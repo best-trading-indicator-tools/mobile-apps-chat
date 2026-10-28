@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { POST } from '../src/app/api/chat/route';
 import { MODES } from '../src/lib/modes';
 import { REVIEW_JUDGMENT } from '../src/lib/review-judgment';
+import { REPLY_STYLE } from '../src/lib/reply-style';
 import { APPLE_POLICY_PRIORITY } from '../src/lib/apple-guidelines';
 import { followupSuggestions } from '../src/lib/chat-followups';
 
@@ -27,6 +28,9 @@ test('review judgment reaches founders and independent experts after their templ
         assert.match(await response.text(), /"type":"done"/);
         const system = payload!.messages.filter(m => m.role === 'system').map(m => m.content).join('\n');
         assert.ok(system.includes(REVIEW_JUDGMENT), `${slug}: ${mode.id}`);
+        assert.ok(system.includes(REPLY_STYLE), `${slug}: ${mode.id} natural voice`);
+        assert.ok(system.indexOf(REPLY_STYLE) > system.lastIndexOf('Current conversation mode:'));
+        assert.ok(system.indexOf(REPLY_STYLE) < system.indexOf(REVIEW_JUDGMENT));
         assert.ok(system.indexOf(REVIEW_JUDGMENT) > system.lastIndexOf('Current conversation mode:'));
         assert.ok(system.endsWith(APPLE_POLICY_PRIORITY));
         if (index % 2) assert.ok(system.includes('VISUAL REVIEW GUIDANCE'));

@@ -343,11 +343,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
   return (
     <>
       {/* Conversation */}
-      <main className="relative flex min-w-0 flex-1 flex-col">
-        <div
-          className="pointer-events-none absolute inset-x-0 top-0 h-[420px] opacity-[0.16] blur-3xl"
-          style={{ background: `radial-gradient(60% 60% at 50% 0%, ${founder.accent}, transparent 70%)` }}
-        />
+      <main className="relative flex min-w-0 flex-1 flex-col bg-bg">
         <header className="relative z-10 flex items-center gap-3 border-b border-line px-4 py-3 sm:px-6">
           <button onClick={onOpenHistory} className="lg:hidden rounded-lg p-1.5 text-muted hover:text-text" aria-label="Open chat history"><HistoryIcon name="sidebar" /></button>
           <Avatar src={founder.avatar} name={founder.name} size={36} accent={founder.accent} ring eager />
@@ -401,7 +397,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                   <button
                     key={q}
                     onClick={() => send(q)}
-                    className="rise rounded-full bg-white/[0.04] hairline px-3.5 py-2 text-left text-[13px] text-muted transition hover:bg-white/[0.08] hover:text-text"
+                    className="rise rounded-full border border-line px-3.5 py-2 text-left text-[13px] text-muted transition hover:border-line-strong hover:text-text"
                   >
                     {q}
                   </button>
@@ -614,7 +610,7 @@ function Message({ msg, founder, pending }: { msg: Msg; founder: Founder; pendin
   if (msg.role === "user") {
     return (
       <div className="rise flex justify-end">
-        <div className="max-w-[85%] whitespace-pre-wrap rounded-3xl rounded-br-lg bg-white/[0.08] px-4 py-3 text-[15px] leading-relaxed">
+        <div className="max-w-[85%] whitespace-pre-wrap rounded-2xl border border-line bg-bg-2 px-4 py-3 text-[15px] leading-relaxed">
           {msg.images?.length ? <div className="mb-2 flex flex-wrap gap-2">{msg.images.map(image => <a key={image.id} href={image.dataUrl} download={image.name} aria-label={`Download ${image.name}`}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={image.dataUrl} alt={image.name} className="max-h-64 max-w-full w-36 rounded-xl object-contain bg-black/20" />
