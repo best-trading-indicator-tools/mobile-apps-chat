@@ -89,20 +89,6 @@ export default function Home() {
         <Link href="/chat/apple-reviewer" className="mt-5 inline-block rounded-full border border-emerald-300/20 bg-emerald-300/5 px-4 py-2 text-xs text-emerald-200 hover:bg-emerald-300/10">Apple’s guidelines built into mobile app advice ↗</Link>
       </section>
 
-      <section aria-labelledby="honest-feedback-title" className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
-        <div className="glass grid gap-6 rounded-[28px] border border-emerald-300/20 p-6 sm:p-8 md:grid-cols-[1.3fr_1fr] md:items-center">
-          <div>
-            <p className="text-[11px] uppercase tracking-[0.18em] text-emerald-200">Honest feedback. No yes-men.</p>
-            <h2 id="honest-feedback-title" className="mt-2 text-2xl font-semibold sm:text-3xl">Already printing? Don’t break it.</h2>
-            <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted">Personas challenge weak ideas and can tell you to keep a winner. No made-up fixes to fill a checklist. Even in Roast mode.</p>
-          </div>
-          <div className="border-l-2 border-emerald-300/40 pl-5">
-            <p className="text-lg leading-relaxed text-text">“Based on what you’ve shown, I’d keep this as is.”</p>
-            <p className="mt-3 text-xs leading-relaxed text-dim">A valid verdict. Bring results for context; screenshots alone can’t prove performance.</p>
-          </div>
-        </div>
-      </section>
-
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
         <Link href="/chat/adapty?mode=roast" className="group glass flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-violet-400/20 transition hover:border-violet-400/40">
           <Avatar src="/avatars/adapty.svg" name="Adapty" size={60} accent="#a78bfa" ring />
@@ -215,6 +201,20 @@ export default function Home() {
           </Link>)}
         </div>
         <p className="mt-4 max-w-3xl text-xs leading-relaxed text-dim">Up to 4 images and 1 video per message. Videos: up to 5 minutes / 250 MB. Reviews use sampled frames, so brief actions may be missed. Speech is transcribed automatically when detected. OpenAI/Gemini can listen for clarity, noise, echo and voice delivery; other providers receive local audio level checks. Choose a vision-capable model.</p>
+      </section>
+
+      <section aria-labelledby="honest-feedback-title" className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
+        <div className="glass grid gap-6 rounded-[28px] border border-emerald-300/20 p-6 sm:p-8 md:grid-cols-[1.3fr_1fr] md:items-center">
+          <div>
+            <p className="text-[11px] uppercase tracking-[0.18em] text-emerald-200">Honest feedback. No yes-men.</p>
+            <h2 id="honest-feedback-title" className="mt-2 text-2xl font-semibold sm:text-3xl">Already printing? Don’t break it.</h2>
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted">Personas challenge weak ideas and can tell you to keep a winner. No made-up fixes to fill a checklist. Even in Roast mode.</p>
+          </div>
+          <div className="border-l-2 border-emerald-300/40 pl-5">
+            <p className="text-lg leading-relaxed text-text">“Based on what you’ve shown, I’d keep this as is.”</p>
+            <p className="mt-3 text-xs leading-relaxed text-dim">A valid verdict. Bring results for context; screenshots alone can’t prove performance.</p>
+          </div>
+        </div>
       </section>
 
       {/* BYOK */}
