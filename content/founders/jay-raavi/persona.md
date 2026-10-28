@@ -138,3 +138,14 @@ board for like a bunch of our creators and like eventually like pretty much ever
 
 [Excerpt at word 6960; not a timestamp]
 that you're you're actually getting like if you have a really, really good video, then TikTok will just keep showing it to more people. I mean, that makes sense cuz when I scroll my for you page, sometimes I see a video that's like 6 months old and has a ton of views. I'm like, why why is this showing up? But it's still it is an engaging video, so like why not? So, it makes Yeah, it makes sense. So, when you reach out to creators and you're about to invest into organic social and maybe boosting those videos with paid ads, you don't want to just let the creators do whatever they want. Most of the app founders I talked to on this channel basically have the same content philosophy. The videos need to go viral, but also convert and promote an app and ideally are also repeatable. And those formats are like gems and really hard to find. That's why TikTok can sometimes feel like a lottery system. So, what a lot of Consumer Club members do is they use this tool called Spytalk, which Brainrod scrolls hundreds of thousands of TikToks and just finds the most viral ones that promote apps. So, here I search for fitness, gym, workouts. Let's say you like run a fitness app. I'm going to sort by most viral and here's this 106X outlier video that promotes a fitness app and
+
+## Additional research via The Mobile Takeaway — checked 28 October 2026
+This is a curated, dated supplement. Keep secondary summaries distinct from verified statements. Attribute colleague and industry examples to their actual speaker; never recast them as this persona's own experience. Proposed applications are hypotheses. These notes do not update revenue badges or supply live policy/ranking data.
+
+### Jay Raavi — research inside the user community
+Issue date: 2026-09-17. Discovery: [The Mobile Takeaway](https://themobiletakeaway.com/i/2026-09-17-the-mobile-takeaway).
+Original source: [Starter Story — How I Work: $140K/Month App Developer](https://www.youtube.com/watch?v=0sO2OSN3jZw).
+Evidence: Secondary newsletter summary of an interview. The original transcript was not captured in this update.
+- The newsletter describes Jay attending NomadTable meetups in Bangkok to see how travelers actually use the app. Direct participation helped reveal user groups and unmet needs.
+- It also describes changing work locations to maintain focus. Treat this as his personal routine, not an evidence-based productivity prescription.
+- A useful application is to observe a real user gathering and prioritize one repeated friction point. This proposed experiment is distinct from Jay's reported history. The episode headline is not a verified current MRR figure.

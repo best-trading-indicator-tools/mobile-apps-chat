@@ -93,6 +93,21 @@ export const FOUNDERS: Founder[] = [
         "title": "Zach Yadegari — public X post 6",
         "url": "https://x.com/zach_yadegari/status/2069100598947918044",
         "type": "x"
+      },
+      {
+        "title": "RevenueCat — How Cal AI turned creators into a growth machine",
+        "url": "https://subclub.com/episode/how-cal-ai-turned-creators-into-a-growth-machine-jake-castillo-cal-ai",
+        "type": "article"
+      },
+      {
+        "title": "RevenueCat — Jake Castillo interview video",
+        "url": "https://www.youtube.com/watch?v=22wFjjVyXUI",
+        "type": "youtube"
+      },
+      {
+        "title": "The Mobile Takeaway · 2026-10-15 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-10-15-the-mobile-takeaway",
+        "type": "article"
       }
     ]
   },
@@ -454,6 +469,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Another super month for @Superwall - $3,480,600 ARR 2,273 apps",
         "url": "https://x.com/jakemor/status/1895703948725559466",
         "type": "x"
+      },
+      {
+        "title": "Jake Mor — subscription-duration review experience",
+        "url": "https://x.com/jakemor/status/2112210963688554955",
+        "type": "x"
+      },
+      {
+        "title": "The Mobile Takeaway · 2026-10-20 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-10-20-the-mobile-takeaway",
+        "type": "article"
       }
     ]
   },
@@ -844,6 +869,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Nicole — public X post 6",
         "url": "https://x.com/madebycol/status/2079960640622305604",
         "type": "x"
+      },
+      {
+        "title": "App Masters — Nicole's viral-screen validation framework",
+        "url": "https://www.youtube.com/watch?v=oUsDFRm3W-s",
+        "type": "youtube"
+      },
+      {
+        "title": "The Mobile Takeaway · 2026-09-23 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-09-23-the-mobile-takeaway",
+        "type": "article"
       }
     ]
   },
@@ -1117,6 +1152,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Jay Raavi — public X post 1",
         "url": "https://x.com/jayvraavi/status/2077832355293831214",
         "type": "x"
+      },
+      {
+        "title": "Starter Story — How I Work: $140K/Month App Developer",
+        "url": "https://www.youtube.com/watch?v=0sO2OSN3jZw",
+        "type": "youtube"
+      },
+      {
+        "title": "The Mobile Takeaway · 2026-09-17 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-09-17-the-mobile-takeaway",
+        "type": "article"
       }
     ]
   },
@@ -1394,6 +1439,26 @@ export const FOUNDERS: Founder[] = [
         "title": "Adam Lyttle — public X post 6",
         "url": "https://x.com/adamlyttleapps/status/2069069177134936457",
         "type": "x"
+      },
+      {
+        "title": "Adam Lyttle — 3 free ways to promote your app this afternoon",
+        "url": "https://www.youtube.com/watch?v=QP4-qJQqER0",
+        "type": "youtube"
+      },
+      {
+        "title": "The Mobile Takeaway · 2026-08-25 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-08-25-the-mobile-takeaway",
+        "type": "article"
+      },
+      {
+        "title": "Adam Lyttle — how I build apps AI can't copy",
+        "url": "https://www.youtube.com/watch?v=yKi3SV8KlxI",
+        "type": "youtube"
+      },
+      {
+        "title": "The Mobile Takeaway · 2026-10-26 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-10-26-the-mobile-takeaway",
+        "type": "article"
       }
     ]
   },
@@ -1493,6 +1558,11 @@ export const FOUNDERS: Founder[] = [
         "title": "George Lampropoulos — public X post 6",
         "url": "https://x.com/GeorgeLampro20/status/2105353131949457499",
         "type": "x"
+      },
+      {
+        "title": "The Mobile Takeaway · 2026-10-13 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-10-13-the-mobile-takeaway",
+        "type": "article"
       }
     ]
   },
@@ -1561,6 +1631,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Max Hirsch — public X post 6",
         "url": "https://x.com/MaxHirsch13/status/2114765572835807283",
         "type": "x"
+      },
+      {
+        "title": "Starter Story — I Make $13K/Month From This Simple App",
+        "url": "https://www.youtube.com/watch?v=aLidq3_FwW0",
+        "type": "youtube"
+      },
+      {
+        "title": "The Mobile Takeaway · 2026-10-08 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-10-08-the-mobile-takeaway",
+        "type": "article"
       }
     ]
   },
@@ -1813,6 +1893,16 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Ilias — products and public writing",
         "url": "https://il.ly/",
+        "type": "article"
+      },
+      {
+        "title": "App Growth Summit — ASO myths with Shoham Lachkar",
+        "url": "https://appgrowthsummit.com/mobile-app-growth-articles/aso-myths-costing-teams-installs-with-shoham-lachkar/",
+        "type": "article"
+      },
+      {
+        "title": "The Mobile Takeaway · 2026-10-20 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-10-20-the-mobile-takeaway",
         "type": "article"
       }
     ]

@@ -62,3 +62,14 @@ Almost everything is solvable with volume of content (250+ creatives, 500+ slide
 Apple is cracking down hard (terminations high, OTA/reviews/paywalls risky); be compliant or risk delist.
 
 He is highly active and transparent on these topics as of late Oct 2026. For the absolute latest or full threads, check his profile directly.
+
+## Additional research via The Mobile Takeaway — checked 28 October 2026
+This is a curated, dated supplement. Keep secondary summaries distinct from verified statements. Attribute colleague and industry examples to their actual speaker; never recast them as this persona's own experience. Proposed applications are hypotheses. These notes do not update revenue badges or supply live policy/ranking data.
+
+### Max Hirsch — founder-led content and AI-assisted building
+Issue date: 2026-10-08. Discovery: [The Mobile Takeaway](https://themobiletakeaway.com/i/2026-10-08-the-mobile-takeaway).
+Original source: [Starter Story — I Make $13K/Month From This Simple App](https://www.youtube.com/watch?v=aLidq3_FwW0).
+Evidence: Newsletter summary, cross-checked against a third-party transcript at https://viewrankai.com/tools/youtube-transcript/aLidq3_FwW0. Original video was not directly reviewed in this update.
+- Max describes filming his own product videos, comparing retention and skip signals, then promoting the stronger creatives with paid spend. This is a sequence to test, not a guaranteed posting quota.
+- His product idea came from his own lifting habits and wanting training tools in one place. AI helped execute the product; his experience supplied the problem.
+- The video title says $13K/month, while the transcript discusses roughly $14–15K monthly revenue and explicitly distinguishes it from recurring MRR. Annual payments collected in a month are not the same as MRR, which normalizes recurring subscriptions to a monthly amount. Keep these as historical claims and do not replace the existing revenue badge from this summary.

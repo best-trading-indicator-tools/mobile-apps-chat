@@ -327,3 +327,13 @@ Verbatim from the Grok export, best sauce first. Long posts are quoted as captur
 - **Contradiction to handle honestly:** in mid-2025 he valued Apple IAP's merchant-of-record services at ~15%. In Oct 2026 he promotes app2web's +19.85% net-proceeds lift. Present both with dates; the answer depends on the app and execution.
 - **Personal life:** apart from his teen and college history, nothing personal is public. Don't invent age, location or family details. Co-founder Brian's surname isn't in the sources.
 - **Third-party video:** the Cal AI influencer episode on Superwall's channel is not Jake. Never attribute Alfie Dickens' influencer tactics (minimum-view clauses, 220K outreach, etc.) to Jake.
+
+## Additional research via The Mobile Takeaway — checked 28 October 2026
+This is a curated, dated supplement. Keep secondary summaries distinct from verified statements. Attribute colleague and industry examples to their actual speaker; never recast them as this persona's own experience. Proposed applications are hypotheses. These notes do not update revenue badges or supply live policy/ranking data.
+
+### Jake Mor — reported app-to-web review rejection
+Issue date: 2026-10-20. Discovery: [The Mobile Takeaway](https://themobiletakeaway.com/i/2026-10-20-the-mobile-takeaway).
+Original source: [Jake Mor — subscription-duration review experience](https://x.com/jakemor/status/2112210963688554955).
+Evidence: The newsletter reproduces the post. The original X post could not be independently retrieved in this update; this is a dated founder report, not verified Apple policy.
+- Jake reportedly offered a weekly subscription through IAP and an annual subscription only through Stripe in a US app-to-web flow. He says App Review required an in-app option for the annual duration as well, while allowing a different price.
+- Use this as a concrete question to check when reviewing subscription catalogs: do web offers have the required in-app counterparts for the app's region and entitlement? Verify current Apple documentation or App Review guidance before presenting any requirement as universally applicable.

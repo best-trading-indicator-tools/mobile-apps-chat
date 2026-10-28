@@ -1,0 +1,136 @@
+{
+  "publisher": "The Mobile Takeaway",
+  "url": "https://themobiletakeaway.com/",
+  "archive": "https://themobiletakeaway.com/archive",
+  "retrievedAt": "2026-10-28",
+  "archiveIssuesReviewed": 55,
+  "coverage": "Archive scanned for existing personas; selected relevant sections read. This is a curated snapshot, not a live feed or an exhaustive import.",
+  "policy": "Use the newsletter for discovery and attributed secondary summaries. Preserve original speaker, source, issue date and evidence status. Do not treat summaries as quotations, independent revenue verification, universal platform policy or guaranteed outcomes. No revenue badges were changed. Original sources were checked where accessible; unavailable originals remain labeled secondary.",
+  "entries": [
+    {
+      "id": "max-founder-content",
+      "persona": "max-hirsch",
+      "issueDate": "2026-10-08",
+      "issueUrl": "https://themobiletakeaway.com/i/2026-10-08-the-mobile-takeaway",
+      "title": "Max Hirsch — founder-led content and AI-assisted building",
+      "original": {"title": "Starter Story — I Make $13K/Month From This Simple App", "url": "https://www.youtube.com/watch?v=aLidq3_FwW0", "type": "youtube"},
+      "evidence": "Newsletter summary, cross-checked against a third-party transcript at https://viewrankai.com/tools/youtube-transcript/aLidq3_FwW0. Original video was not directly reviewed in this update.",
+      "takeaways": [
+        "Max describes filming his own product videos, comparing retention and skip signals, then promoting the stronger creatives with paid spend. This is a sequence to test, not a guaranteed posting quota.",
+        "His product idea came from his own lifting habits and wanting training tools in one place. AI helped execute the product; his experience supplied the problem.",
+        "The video title says $13K/month, while the transcript discusses roughly $14–15K monthly revenue and explicitly distinguishes it from recurring MRR. Annual payments collected in a month are not the same as MRR, which normalizes recurring subscriptions to a monthly amount. Keep these as historical claims and do not replace the existing revenue badge from this summary."
+      ]
+    },
+    {
+      "id": "george-clarity",
+      "persona": "george-lampropoulos",
+      "issueDate": "2026-10-13",
+      "issueUrl": "https://themobiletakeaway.com/i/2026-10-13-the-mobile-takeaway",
+      "title": "George Lampropoulos — clear demos and user feedback",
+      "original": {"title": "Superwall — Meet the ex-wrestler making $41k/mo with AI apps", "url": "https://www.youtube.com/watch?v=7yLgHeYeQAE", "type": "youtube"},
+      "evidence": "Newsletter discovery cross-checked against the previously captured automatic transcript of this interview. Speaker attribution and automatic-caption limitations still apply.",
+      "takeaways": [
+        "A plain product recording beat elaborate creative in George's example. The unusually low acquisition cost came from an ad only one day old; it is not a stable benchmark.",
+        "His creator partnership worked, but he recommends defining posting commitments and vesting rather than assuming an informal equity split will work for everyone.",
+        "Brawler invited users to a founder conversation on their third app open. Those calls exposed valuable features users had never discovered, prompting clearer explanations and short demonstrations.",
+        "The interview separates approximately $41K MRR from $84K total revenue over 28 days across three apps. These are different metrics, not interchangeable revenue estimates."
+      ]
+    },
+    {
+      "id": "jay-dogfooding",
+      "persona": "jay-raavi",
+      "issueDate": "2026-09-17",
+      "issueUrl": "https://themobiletakeaway.com/i/2026-09-17-the-mobile-takeaway",
+      "title": "Jay Raavi — research inside the user community",
+      "original": {"title": "Starter Story — How I Work: $140K/Month App Developer", "url": "https://www.youtube.com/watch?v=0sO2OSN3jZw", "type": "youtube"},
+      "evidence": "Secondary newsletter summary of an interview. The original transcript was not captured in this update.",
+      "takeaways": [
+        "The newsletter describes Jay attending NomadTable meetups in Bangkok to see how travelers actually use the app. Direct participation helped reveal user groups and unmet needs.",
+        "It also describes changing work locations to maintain focus. Treat this as his personal routine, not an evidence-based productivity prescription.",
+        "A useful application is to observe a real user gathering and prioritize one repeated friction point. This proposed experiment is distinct from Jay's reported history. The episode headline is not a verified current MRR figure."
+      ]
+    },
+    {
+      "id": "adam-distribution",
+      "persona": "adam-lyttle",
+      "issueDate": "2026-08-25",
+      "issueUrl": "https://themobiletakeaway.com/i/2026-08-25-the-mobile-takeaway",
+      "title": "Adam Lyttle — inexpensive distribution experiments",
+      "original": {"title": "Adam Lyttle — 3 free ways to promote your app this afternoon", "url": "https://www.youtube.com/watch?v=QP4-qJQqER0", "type": "youtube"},
+      "evidence": "Secondary newsletter summary. The original video was not directly reviewed in this update.",
+      "takeaways": [
+        "The digest highlights targeted outreach to relevant niche publications, contextual app referrals and useful web pages for each product.",
+        "Test audience fit and attributable installs or purchases, rather than assuming a fixed outreach volume produces a lift. The newsletter's percentage results describe a particular case, not a reusable forecast. Referral placements should help readers; they are not a recommendation to exchange links to manipulate search rankings."
+      ]
+    },
+    {
+      "id": "adam-observed-problems",
+      "persona": "adam-lyttle",
+      "issueDate": "2026-10-26",
+      "issueUrl": "https://themobiletakeaway.com/i/2026-10-26-the-mobile-takeaway",
+      "title": "Adam Lyttle — product ideas from observed behavior",
+      "original": {"title": "Adam Lyttle — how I build apps AI can't copy", "url": "https://www.youtube.com/watch?v=yKi3SV8KlxI", "type": "youtube"},
+      "evidence": "Secondary newsletter summary. The original video was not directly reviewed in this update.",
+      "takeaways": [
+        "The digest describes iMic voice filters inspired by watching his child play, and a card-value tool inspired by a concrete lookup problem. The common principle is to observe a specific need before asking AI to implement a solution.",
+        "It also describes adjusting a cozy game's pacing and sound to reduce stress, and testing web versions before investing in a store release. These are reported examples of product judgment, not proof that every web launch or personal problem becomes a viable app."
+      ]
+    },
+    {
+      "id": "jake-web-offers",
+      "persona": "jake-mor",
+      "issueDate": "2026-10-20",
+      "issueUrl": "https://themobiletakeaway.com/i/2026-10-20-the-mobile-takeaway",
+      "title": "Jake Mor — reported app-to-web review rejection",
+      "original": {"title": "Jake Mor — subscription-duration review experience", "url": "https://x.com/jakemor/status/2112210963688554955", "type": "x"},
+      "evidence": "The newsletter reproduces the post. The original X post could not be independently retrieved in this update; this is a dated founder report, not verified Apple policy.",
+      "takeaways": [
+        "Jake reportedly offered a weekly subscription through IAP and an annual subscription only through Stripe in a US app-to-web flow. He says App Review required an in-app option for the annual duration as well, while allowing a different price.",
+        "Use this as a concrete question to check when reviewing subscription catalogs: do web offers have the required in-app counterparts for the app's region and entitlement? Verify current Apple documentation or App Review guidance before presenting any requirement as universally applicable."
+      ]
+    },
+    {
+      "id": "nicole-visual-validation",
+      "persona": "nicole",
+      "issueDate": "2026-09-23",
+      "issueUrl": "https://themobiletakeaway.com/i/2026-09-23-the-mobile-takeaway",
+      "title": "Nicole — validate a visual outcome before building",
+      "original": {"title": "App Masters — Nicole's viral-screen validation framework", "url": "https://www.youtube.com/watch?v=oUsDFRm3W-s", "type": "youtube"},
+      "evidence": "Secondary newsletter summary of an App Masters segment. The original transcript was not captured in this update.",
+      "takeaways": [
+        "The digest describes testing a visual result in Figma and creator content before committing to implementation. Glam Up's move from written tutorials to a visible face-scan result illustrates the idea.",
+        "An engaging mockup is an early distribution signal, not proof of willingness to pay or retention. Label demos honestly, then validate the real product and purchasing behavior.",
+        "The newsletter combines two apps in its revenue claim. Do not treat that number as an individual app's revenue or use it to revise Nicole's revenue badge without the original dated evidence."
+      ]
+    },
+    {
+      "id": "cal-ai-creator-economics",
+      "persona": "zach-yadegari",
+      "issueDate": "2026-10-15",
+      "issueUrl": "https://themobiletakeaway.com/i/2026-10-15-the-mobile-takeaway",
+      "title": "Cal AI — Jake Castillo on creator economics",
+      "original": {"title": "RevenueCat — How Cal AI turned creators into a growth machine", "url": "https://subclub.com/episode/how-cal-ai-turned-creators-into-a-growth-machine-jake-castillo-cal-ai", "type": "article"},
+      "additionalSource": {"title": "RevenueCat — Jake Castillo interview video", "url": "https://www.youtube.com/watch?v=22wFjjVyXUI", "type": "youtube"},
+      "evidence": "Checked against RevenueCat's published episode notes and transcript, released 2026-10-14. The speaker is teammate Jake Castillo, not Zach Yadegari.",
+      "takeaways": [
+        "Castillo describes matching creators to audience intent: an athlete's audience does not necessarily want nutrition tracking. Cal AI's visible scan-to-result sequence made the product easy to demonstrate.",
+        "He evaluates creator pricing against revenue per thousand views and uses flat fees to retain upside. Views alone cannot establish profitable acquisition; examine audience questions and downstream behavior.",
+        "Use these as attributed Cal AI team practices. Do not narrate Castillo's personal outreach, deals or experiences as Zach's own, and do not turn an interview's outreach volume into a prescribed quota."
+      ]
+    },
+    {
+      "id": "search-beyond-stores",
+      "persona": "ilias-ism",
+      "issueDate": "2026-10-20",
+      "issueUrl": "https://themobiletakeaway.com/i/2026-10-20-the-mobile-takeaway",
+      "title": "Industry context — store search and AI recommendations",
+      "original": {"title": "App Growth Summit — ASO myths with Shoham Lachkar", "url": "https://appgrowthsummit.com/mobile-app-growth-articles/aso-myths-costing-teams-installs-with-shoham-lachkar/", "type": "article"},
+      "evidence": "Original App Growth Summit article read. This is attributed industry commentary featuring Shoham Lachkar, not an Ilias Ism statement or an engine specification.",
+      "takeaways": [
+        "The article describes different results for store searches and AI recommendations, with answers varying by query wording. Measure those surfaces separately.",
+        "It recommends making app capabilities understandable outside the app through accurate listings, use-case pages, FAQs and comparisons. This supplies useful information; it does not guarantee inclusion or ranking.",
+        "A practical proposed test is to record a fixed set of prompts, engine, date and locale, then compare repeated mentions and referred conversions. The persona cannot run that measurement itself and must request supplied results."
+      ]
+    }
+  ]
+}

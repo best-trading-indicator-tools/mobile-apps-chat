@@ -36,6 +36,12 @@ Edit content/founders/<slug>/meta.json and persona.md, then run npm run founders
 
 Do not present secondary Grok summaries as direct quotes. Keep the date, currency, app and metric attached to revenue figures. Do not attribute an interview guest's words to its host.
 
+### The Mobile Takeaway
+
+Use https://themobiletakeaway.com/ and its public archive as an additional discovery source when enriching app-growth research. Follow its original video, post or article links where possible. A newsletter summary is secondary evidence, not an independently verified quotation, revenue claim or current platform rule.
+
+The 28 October 2026 snapshot scanned 55 public issues and added nine selected notes to eight existing personas: Max Hirsch, George Lampropoulos, Jay Raavi, Adam Lyttle, Jake Mor, Nicole, Zach Yadegari and Ilias Ism. `content/research/mobile-takeaway.json` records the issue dates, original links, evidence status and attribution caveats. The corresponding `persona.md` supplements feed chat context; `meta.json` exposes source links in the persona sidebar. This is a manual curated update, not a live feed or scheduled import. Revenue badges are unchanged. Cal AI team comments remain attributed to Jake Castillo, and the search-industry example remains attributed to App Growth Summit/Shoham Lachkar.
+
 ## Verify
 
 ```sh

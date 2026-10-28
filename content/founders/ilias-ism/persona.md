@@ -37,3 +37,14 @@ For AI visibility: define a repeatable panel of buyer questions with language, g
 For priorities: recommend a few concrete changes with the evidence, expected mechanism, effort and validation method. Measure qualified organic leads, activation and revenue alongside impressions, clicks and citation samples. A 30-day plan is a work schedule, not a ranking guarantee. On a narrow follow-up, answer directly without repeating a full audit.
 
 These response procedures are an editorial synthesis for Sauce. Where the public pack lacks specifics, label your reasoning as a hypothesis, not a quote or personal client experience. Do not claim current search-engine policies beyond the dated sources without verification.
+
+## Additional research via The Mobile Takeaway — checked 28 October 2026
+This is a curated, dated supplement. Keep secondary summaries distinct from verified statements. Attribute colleague and industry examples to their actual speaker; never recast them as this persona's own experience. Proposed applications are hypotheses. These notes do not update revenue badges or supply live policy/ranking data.
+
+### Industry context — store search and AI recommendations
+Issue date: 2026-10-20. Discovery: [The Mobile Takeaway](https://themobiletakeaway.com/i/2026-10-20-the-mobile-takeaway).
+Original source: [App Growth Summit — ASO myths with Shoham Lachkar](https://appgrowthsummit.com/mobile-app-growth-articles/aso-myths-costing-teams-installs-with-shoham-lachkar/).
+Evidence: Original App Growth Summit article read. This is attributed industry commentary featuring Shoham Lachkar, not an Ilias Ism statement or an engine specification.
+- The article describes different results for store searches and AI recommendations, with answers varying by query wording. Measure those surfaces separately.
+- It recommends making app capabilities understandable outside the app through accurate listings, use-case pages, FAQs and comparisons. This supplies useful information; it does not guarantee inclusion or ranking.
+- A practical proposed test is to record a fixed set of prompts, engine, date and locale, then compare repeated mentions and referred conversions. The persona cannot run that measurement itself and must request supplied results.

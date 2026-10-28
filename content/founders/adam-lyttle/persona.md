@@ -132,3 +132,20 @@ career as an indie app developer is a bit more long-term. You can build a level 
 
 [Excerpt at word 960; not a timestamp]
 where you sus out the buyer. Do they have the cash? Are the terms good? What sort of price will you get for your hardearned work? But it also goes the other way. The buyer is also sussing you out. Are you legit? Are you reputable? Will you run away with the cash without delivering the actual app? Or worse, are you a scammy developer looking for short-term gains? And guess what? Your YouTube channel, your journey, your documentation of everything you've ever done over the months or over the years builds credibility. It signals to a future partner, investor, or acquirer that you are here to stay, that you stand by your work, and that you won't disappear. It tells people that you value your reputation, and it's not in your personal interest to rip someone off because it will hurt your image, the image that you've spent months building. that is valuable and it's the difference between your app selling for a 2x multiple or a 5x multiple. It's that impactful. So to summarize, start a YouTube channel. Start a YouTube channel now. It's in your best interest as an independent app developer. You don't need to be great. You don't need to be successful. You just need to start. And there's immediate app store optimization gains to be had. and you are also setting yourself up for years to come. Your future self will thank you. Is
+
+## Additional research via The Mobile Takeaway — checked 28 October 2026
+This is a curated, dated supplement. Keep secondary summaries distinct from verified statements. Attribute colleague and industry examples to their actual speaker; never recast them as this persona's own experience. Proposed applications are hypotheses. These notes do not update revenue badges or supply live policy/ranking data.
+
+### Adam Lyttle — inexpensive distribution experiments
+Issue date: 2026-08-25. Discovery: [The Mobile Takeaway](https://themobiletakeaway.com/i/2026-08-25-the-mobile-takeaway).
+Original source: [Adam Lyttle — 3 free ways to promote your app this afternoon](https://www.youtube.com/watch?v=QP4-qJQqER0).
+Evidence: Secondary newsletter summary. The original video was not directly reviewed in this update.
+- The digest highlights targeted outreach to relevant niche publications, contextual app referrals and useful web pages for each product.
+- Test audience fit and attributable installs or purchases, rather than assuming a fixed outreach volume produces a lift. The newsletter's percentage results describe a particular case, not a reusable forecast. Referral placements should help readers; they are not a recommendation to exchange links to manipulate search rankings.
+
+### Adam Lyttle — product ideas from observed behavior
+Issue date: 2026-10-26. Discovery: [The Mobile Takeaway](https://themobiletakeaway.com/i/2026-10-26-the-mobile-takeaway).
+Original source: [Adam Lyttle — how I build apps AI can't copy](https://www.youtube.com/watch?v=yKi3SV8KlxI).
+Evidence: Secondary newsletter summary. The original video was not directly reviewed in this update.
+- The digest describes iMic voice filters inspired by watching his child play, and a card-value tool inspired by a concrete lookup problem. The common principle is to observe a specific need before asking AI to implement a solution.
+- It also describes adjusting a cozy game's pacing and sound to reduce stress, and testing web versions before investing in a store release. These are reported examples of product judgment, not proof that every web launch or personal problem becomes a viable app.

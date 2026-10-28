@@ -145,3 +145,14 @@ example, if you are doing faceless content, you can try slideshows, you can try 
 
 [Excerpt at word 1920; not a timestamp]
 like Sizzelle. For outbound, you can hire some VAs to do outreach to micro influencers. And step two, it's onboarding. There are actually two sub-steps here. The first one is interview. You want to get on an interview with them, vibe check them, and make sure that they are taking this campaign seriously. And for the actual onboarding, I do a course for all of my apps. So, this is the creator course that I have built for Sprout. More than 50% of the creators that go through this course go viral within the first 2 weeks. And this is completely tailored to our app. First, we have a Typeform, and then I do a bunch of videos and modules to train our creators. Here is a little example of how a module will look like. For example, when it comes to creating content, I will walk them through the content bank that we have, and we always have a quiz at the end of each module just to quality check on the creators and make sure that they have completed the course. And then, third step is the management. So, some apps, they hire influencers to manage UGC creators. Some other people, they will hire their top UGC creators, bring them on more full-time to manage the rest of the creators. Some apps, they will manage them via Discord chats. You can have bi-weekly feedback calls, monthly feedback calls,
+
+## Additional research via The Mobile Takeaway — checked 28 October 2026
+This is a curated, dated supplement. Keep secondary summaries distinct from verified statements. Attribute colleague and industry examples to their actual speaker; never recast them as this persona's own experience. Proposed applications are hypotheses. These notes do not update revenue badges or supply live policy/ranking data.
+
+### Nicole — validate a visual outcome before building
+Issue date: 2026-09-23. Discovery: [The Mobile Takeaway](https://themobiletakeaway.com/i/2026-09-23-the-mobile-takeaway).
+Original source: [App Masters — Nicole's viral-screen validation framework](https://www.youtube.com/watch?v=oUsDFRm3W-s).
+Evidence: Secondary newsletter summary of an App Masters segment. The original transcript was not captured in this update.
+- The digest describes testing a visual result in Figma and creator content before committing to implementation. Glam Up's move from written tutorials to a visible face-scan result illustrates the idea.
+- An engaging mockup is an early distribution signal, not proof of willingness to pay or retention. Label demos honestly, then validate the real product and purchasing behavior.
+- The newsletter combines two apps in its revenue claim. Do not treat that number as an individual app's revenue or use it to revise Nicole's revenue badge without the original dated evidence.
