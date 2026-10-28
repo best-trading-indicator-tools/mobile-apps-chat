@@ -27,6 +27,21 @@ export const RANKED: Founder[] = FOUNDERS.filter(f => f.kind !== "expert").sort(
   (a, b) => (b.mrr?.monthly ?? -1) - (a.mrr?.monthly ?? -1),
 );
 
+// Keep the SEO specialist at the end of the chat list without changing revenue ranks.
+export const PERSONA_ROSTER: Founder[] = [
+  ...EXPERTS.filter(f => f.specialty !== "search"),
+  ...RANKED,
+  ...EXPERTS.filter(f => f.specialty === "search"),
+];
+
+export function personaExpertise(founder: Founder): string {
+  if (founder.specialty === "search") return "SEO expert · GEO / AEO";
+  if (founder.specialty === "paywalls") return "Paywalls · Pricing & A/B tests";
+  if (founder.specialty === "ugc") return "UGC · Creator growth";
+  if (founder.specialty === "launch") return "Launch videos · Storytelling";
+  return founder.tags.slice(0, 2).join(" · ") || founder.headline;
+}
+
 export function getFounder(slug: string): Founder | undefined {
   return FOUNDERS.find((f) => f.slug === slug);
 }

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { WelcomeButton } from "@/components/WelcomeTour";
-import { formatMonthlyRevenue, RANKED, EXPERTS, type Founder } from "@/lib/founders";
+import { formatMonthlyRevenue, personaExpertise, RANKED, EXPERTS, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/modes";
 
 const MODE_SAMPLES: Record<ModeId, string> = {
@@ -88,7 +88,7 @@ export default function Home() {
         </Link>
         <Link href="/chat/ilias-ism" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-cyan-400/20 transition hover:border-cyan-400/40">
           <Avatar src="/avatars/ilias-ism.jpg" name="Ilias Ism" size={60} accent="#22d3ee" ring />
-          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-cyan-300">Ilias Ism · SEO / GEO / AEO</p><h2 className="mt-2 text-2xl font-semibold">Get found. Get cited. Get customers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask about technical SEO, content that converts, and visibility in AI answers. Bring page copy, screenshots or analytics for a practical review.</p></div>
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-cyan-300">Ilias Ism · SEO expert · GEO / AEO</p><h2 className="mt-2 text-2xl font-semibold">Get found. Get cited. Get customers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask about technical SEO, content that converts, and visibility in AI answers. Bring page copy, screenshots or analytics for a practical review.</p></div>
           <span className="shrink-0 rounded-full bg-cyan-400/15 px-5 py-3 text-sm font-medium text-cyan-200">Talk search with Ilias ↗</span>
         </Link>
         <Link href="/chat/julia-pintar" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-pink-400/20 transition hover:border-pink-400/40">
@@ -105,7 +105,7 @@ export default function Home() {
           {RANKED.filter(f => ["tibo-maker", "pieter-levels", "lino-leighton", "hunter-isaacson", "josh-mohrer", "jesse-venticinque", "guillem-ros", "patrick-stuart-constant", "anada-lakra", "luke-martin-fuller", "yves-benchimol", "alex-vech"].includes(f.slug)).map(f => (
             <Link key={f.slug} href={`/chat/${f.slug}`} className="glass flex items-center gap-4 rounded-2xl p-5 transition hover:bg-white/[0.06]">
               <Avatar src={f.avatar} name={f.name} size={40} />
-              <div className="min-w-0 flex-1"><p className="text-[10px] uppercase tracking-[0.16em] text-dim">New to Sauce</p><p className="mt-1 font-semibold">{f.name}</p><p className="mt-1 text-xs text-muted">{f.headline}</p></div>
+              <div className="min-w-0 flex-1"><p className="text-[10px] uppercase tracking-[0.16em] text-dim">New to Sauce</p><p className="mt-1 font-semibold">{f.name}</p><p className="mt-1 text-xs text-muted">{personaExpertise(f)}</p></div>
               <span aria-hidden="true" className="text-muted">↗</span>
             </Link>
           ))}
@@ -264,7 +264,7 @@ function FounderRow({ founder, rank }: { founder: Founder; rank: number }) {
       <Avatar src={founder.avatar} name={founder.name} size={44} />
       <div className="min-w-0 flex-1">
         <p className="truncate font-medium">{founder.name}</p>
-        <p className="truncate text-xs text-dim">{founder.headline}</p>
+        <p className="text-xs leading-relaxed text-dim">{personaExpertise(founder)}</p>
       </div>
       <div className="text-right">
         <p className="text-sm font-semibold">

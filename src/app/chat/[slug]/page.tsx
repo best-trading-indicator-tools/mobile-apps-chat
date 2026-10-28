@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Chat } from "@/components/Chat";
-import { getFounder, RANKED, EXPERTS } from "@/lib/founders";
+import { getFounder, PERSONA_ROSTER } from "@/lib/founders";
 
 export function generateStaticParams() {
-  return [...EXPERTS, ...RANKED].map((f) => ({ slug: f.slug }));
+  return PERSONA_ROSTER.map((f) => ({ slug: f.slug }));
 }
 
 export async function generateMetadata(props: PageProps<"/chat/[slug]">): Promise<Metadata> {
@@ -31,5 +31,5 @@ async function FounderChat({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const founder = getFounder(slug);
   if (!founder) notFound();
-  return <Chat key={slug} founder={founder} roster={[...EXPERTS, ...RANKED]} />;
+  return <Chat key={slug} founder={founder} roster={PERSONA_ROSTER} />;
 }

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Avatar } from "./Avatar";
 import { personaConversations, searchConversations, type Conversation, type HistorySnapshot } from "@/lib/chat-history";
-import type { Founder } from "@/lib/founders";
+import { personaExpertise, type Founder } from "@/lib/founders";
 
 export function HistoryIcon({ name, size = 18 }: { name: "plus" | "search" | "chevron" | "chat" | "edit" | "trash" | "sidebar" | "close"; size?: number }) {
   const paths = {
@@ -70,8 +70,9 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
     return () => { document.removeEventListener("click", close); document.removeEventListener("keydown", escape); };
   }, [menu]);
 
+  const query = search.trim().toLowerCase();
   const visibleProjects = roster.map(persona => ({ persona, chats: searchConversations(personaConversations(snapshot, persona.slug), search) }))
-    .filter(({ persona, chats }) => !search.trim() || chats.length || persona.name.toLowerCase().includes(search.toLowerCase()));
+    .filter(({ persona, chats }) => !query || chats.length || [persona.name, persona.handle, personaExpertise(persona), ...persona.tags].join(" ").toLowerCase().includes(query));
   const deletedChats = snapshot.conversations.filter(chat => chat.deletedAt).sort((a, b) => b.deletedAt! - a.deletedAt!);
 
   return <>
@@ -108,8 +109,11 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
             <div className={`group flex items-center gap-1 rounded-xl pr-1 transition ${active ? "bg-white/[0.055]" : "hover:bg-white/[0.035]"}`}>
               <button aria-label={`${open ? "Collapse" : "Expand"} ${persona.name}`} aria-expanded={open} onClick={() => setExpanded(current => current.includes(persona.slug) ? current.filter(slug => slug !== persona.slug) : [...current, persona.slug])} className={`shrink-0 rounded-lg py-3 pl-2 pr-0.5 text-dim transition ${open ? "rotate-90" : ""}`}><HistoryIcon name="chevron" size={12} /></button>
               <Link href={`/chat/${persona.slug}${allChats[0] ? `?chat=${allChats[0].id}` : ""}`} onClick={onClose} className="flex min-w-0 flex-1 items-center gap-2 py-2.5">
-                <Avatar src={persona.avatar} name={persona.name} size={25} accent={persona.accent} />
-                <span className={`truncate text-[13px] ${active ? "font-medium text-text" : "text-muted"}`}>{persona.name}</span>
+                <Avatar src={persona.avatar} name={persona.name} size={30} accent={persona.accent} />
+                <span className="min-w-0 flex-1">
+                  <span title={persona.name} className={`block truncate text-[13px] ${active ? "font-medium text-text" : "text-muted"}`}>{persona.name}</span>
+                  <span className="mt-0.5 block text-[10px] leading-4 text-dim">{personaExpertise(persona)}</span>
+                </span>
               </Link>
               <span className="font-mono text-[10px] text-dim">{allChats.length || ""}</span>
               <button aria-label={`New chat with ${persona.name}`} onClick={() => onNew(persona.slug)} disabled={!snapshot.ready} className="rounded-lg p-1.5 text-dim hover:bg-white/10 hover:text-text"><HistoryIcon name="plus" size={14} /></button>
