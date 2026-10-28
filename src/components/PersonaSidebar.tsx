@@ -103,16 +103,16 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
           {search && <button onClick={() => setSearch("")} aria-label="Clear search"><HistoryIcon name="close" size={14} /></button>}
         </label>
         {!trash && <section aria-label="Filter personas" className="space-y-2.5 rounded-xl border border-line bg-white/[0.02] p-2.5">
+          <div className="flex items-center justify-between gap-2 text-[11px]">
+            <button aria-expanded={filtersOpen} aria-controls="persona-filter-options" onClick={() => setFiltersOpen(open => !open)} className="flex items-center gap-1.5 rounded py-1 text-muted hover:text-text"><span className={`transition ${filtersOpen ? "rotate-90" : ""}`}><HistoryIcon name="chevron" size={11} /></span>Filters{activeFilters > 0 && <span className="rounded bg-sauce/15 px-1.5 text-sauce">{activeFilters}</span>}</button>
+            {hasFilters && <button onClick={() => getPersonaFilters().reset()} className="rounded py-1 text-sauce hover:underline" aria-label="Reset persona filters">Reset</button>}
+          </div>
+          {filtersOpen && <div id="persona-filter-options" className="space-y-2.5 border-t border-line pt-2.5">
           <label className="block text-[10px] font-medium uppercase tracking-wider text-dim">Expertise
             <select aria-label="Filter by expertise" value={filters.topic} onChange={event => getPersonaFilters().update({ topic: event.target.value as PersonaFilters["topic"] })} className="mt-1.5 w-full rounded-lg border border-line bg-[#131317] px-2 py-2 text-xs font-normal normal-case tracking-normal text-text outline-none focus:border-sauce/60">
               <option value="all">All expertise</option>{PERSONA_TOPICS.map(topic => <option key={topic.id} value={topic.id}>{topic.label}</option>)}
             </select>
           </label>
-          <div className="flex items-center justify-between gap-2 text-[11px]">
-            <button aria-expanded={filtersOpen} aria-controls="persona-extra-filters" onClick={() => setFiltersOpen(open => !open)} className="flex items-center gap-1.5 rounded py-1 text-muted hover:text-text"><span className={`transition ${filtersOpen ? "rotate-90" : ""}`}><HistoryIcon name="chevron" size={11} /></span>More filters{activeFilters > 0 && <span className="rounded bg-sauce/15 px-1.5 text-sauce">{activeFilters}</span>}</button>
-            {hasFilters && <button onClick={() => getPersonaFilters().reset()} className="rounded py-1 text-sauce hover:underline" aria-label="Reset persona filters">Reset</button>}
-          </div>
-          {filtersOpen && <div id="persona-extra-filters" className="space-y-2.5 border-t border-line pt-2.5">
             <label className="block text-[10px] text-dim">Product focus<select aria-label="Filter by product focus" value={filters.product} onChange={event => getPersonaFilters().update({ product: event.target.value as PersonaFilters["product"] })} className="mt-1 block w-full rounded-lg border border-line bg-[#131317] px-2 py-2 text-xs text-text outline-none focus:border-sauce/60"><option value="all">Any product</option><option value="mobile">Mobile apps</option><option value="saas">SaaS & web</option></select></label>
             <label className="block text-[10px] text-dim">Persona type<select aria-label="Filter by persona type" value={filters.kind} onChange={event => getPersonaFilters().update({ kind: event.target.value as PersonaFilters["kind"] })} className="mt-1 block w-full rounded-lg border border-line bg-[#131317] px-2 py-2 text-xs text-text outline-none focus:border-sauce/60"><option value="all">Founders & specialists</option><option value="founder">Founders</option><option value="expert">Specialists</option></select></label>
             <label className="block text-[10px] text-dim">Sort by<select aria-label="Sort personas" value={filters.sort} onChange={event => getPersonaFilters().update({ sort: event.target.value as PersonaFilters["sort"] })} className="mt-1 block w-full rounded-lg border border-line bg-[#131317] px-2 py-2 text-xs text-text outline-none focus:border-sauce/60"><option value="popular">Popular first</option><option value="name">Name A–Z</option></select></label>
