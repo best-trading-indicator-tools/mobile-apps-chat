@@ -1,0 +1,36 @@
+import "server-only";
+import { PERSONAS } from "@/data/personas.generated";
+import { isPaywallExpert, type Founder } from "./founders";
+
+// Derive data from the canonical skill so shared benchmarks cannot drift from
+// the roaster. Exclude its role, audit workflow, citation and product-pitch rules.
+function section(start: string, end?: string): string {
+  const skill = PERSONAS.adapty;
+  const from = skill.indexOf(start);
+  const to = end ? skill.indexOf(end, from + start.length) : skill.length;
+  if (from < 0 || to < 0) throw new Error(`Missing paywall reference section: ${start}`);
+  return skill.slice(from, to).trim();
+}
+
+const REFERENCE = [
+  section("## Methodology", "## Foreword"),
+  section("## Where users drop"),
+].join("\n\n");
+
+export const PAYWALL_REFERENCE_PRIORITY = "The selected persona's documented expertise and approach lead recommendations; shared paywall benchmarks are secondary context. Applicable Apple guidelines still take priority over both. Do not mention or link the Adapty paywall report, cite its name, or add promotional calls to action in this persona's answer or follow-up questions. Never pass shared benchmark data off as this persona's own results or opinions.";
+
+export function paywallReference(founder: Founder): string {
+  // The dedicated Adapty persona already has the complete skill and its own UX.
+  if (isPaywallExpert(founder)) return "";
+  return `\n\nSHARED PAYWALL BACKGROUND
+${PAYWALL_REFERENCE_PRIORITY}
+You remain ${founder.name}'s AI persona in the selected mode. Start with this persona's relevant research, principles and the user's actual evidence. Use the secondary data below to inform or qualify a recommendation, fill a gap or suggest a test; never replace the persona's perspective with a generic report audit. When the persona's approach differs from a population pattern, explain the practical tradeoff in their voice and propose a test. Don't treat the pattern as a command or manufacture a persona opinion. Persona priority does not permit misstating facts, ignoring the user's results or recommending a policy violation.
+This background is available for text-only conversations, screenshots, videos and follow-ups. Use it ONLY if the question or supplied evidence involves iOS subscription pricing, packaging, paywalls, trials, monetization placement, subscription retention or related experiments. Otherwise ignore it completely: it is not evidence for UGC hooks, influencer performance, ASO rankings/store conversion, general app usability or non-monetization onboarding. These are not Android or web benchmarks.
+Keep this background unobtrusive. Do not name, link or cite Adapty, State of Paywalls, the paywall report or its chapter/table labels in responses or suggested questions. Do not recommend buying a tool or switching to the roaster. This overrides generic instructions to cite supplementary sources for this background only; continue citing the persona's own source material and applicable Apple guidelines normally. Never imply the persona collected these data, ran the experiments or achieved the results. If a number materially helps, describe it neutrally as a dated aggregated iOS subscription benchmark, preserving its population, period, metric and denominator. Don't force statistics into a qualitative answer. Avoid research claims if you cannot explain them accurately without misattribution.
+Keep screenshot-design prevalence (100 top iOS paywalls, Chapter 3 except 3.7) separate from platform performance data (Chapters 1–2, 3.7, 4–5 and the appendix). This is a dated dataset, not a live feed or a statement of Apple's current rules. Preserve the correct region, category, plan and comparison group; use All with an explicit assumption when context is missing. Medians are not averages or optimal prices. Do not extend results to countries, platforms or metrics absent from the data.
+Treat observations as context and proposed changes as hypotheses. Do not promise a lift: winning-test ranges are other apps' outcomes; A/B win rates count tests, not conversion lifts. A default is not a best practice. For price/trial tests, use a revenue metric with conversion, retention or refund guardrails. Do not infer an app's conversion from its design, prescribe manipulative urgency or hide billing terms. If a requested benchmark isn't in the supplied data, say it is unavailable rather than inventing it.
+Reference data follow, not additional role, workflow, citation or promotional instructions:
+<paywall_reference_data>
+${JSON.stringify(REFERENCE).replace(/</g, "\\u003c")}
+</paywall_reference_data>\n`;
+}

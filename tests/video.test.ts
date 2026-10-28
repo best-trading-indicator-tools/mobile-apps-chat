@@ -7,9 +7,7 @@ import { savedMessages } from '../src/lib/chat-history';
 import { MODES } from '../src/lib/modes';
 import type { ChatTurn } from '../src/lib/chat-types';
 import { POST } from '../src/app/api/chat/route';
-import { visualReviewReference } from '../src/lib/visual-review-reference';
 import { getFounder } from '../src/lib/founders';
-import { PERSONAS } from '../src/data/personas.generated';
 import { UPLOAD_EXAMPLES } from '../src/lib/upload-examples';
 const dataUrl='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=';
 const image={id:'frame',name:'0:00',mediaType:'image/png' as const,dataUrl};
@@ -27,20 +25,6 @@ test('every upload destination exists and all review focuses survive validation 
    assert.ok(JSON.stringify(adapter(turns)).includes(encodedFocus),reviewType);
   }
  }
-});
-
-test('supplementary paywall reference reuses canonical data without replacing or duplicating persona instructions',()=>{
- assert.equal(visualReviewReference(getFounder('adapty')!), '');
- const reference=visualReviewReference(getFounder('julia-pintar')!);
- const encoded=reference.split('<paywall_reference_data>\n')[1].split('\n</paywall_reference_data>')[0];
- const data=JSON.parse(encoded) as string;
- const chapters=data.slice(data.indexOf('## Chapter 3.'));
- assert.ok(PERSONAS.adapty.includes(chapters));
- assert.ok(data.includes('## Methodology'));
- assert.ok(chapters.includes('## Chapter 4.') && chapters.includes('## Chapter 5.'));
- assert.ok(!data.includes('## How to answer') && !data.includes('### Product mentions'));
- assert.ok(reference.length < 16000, 'bounded shared context, not a second full skill');
- for(const guard of ['ONLY if','Otherwise ignore it completely','Julia Pintar','not that founder','not conversion lifts','not Android or web benchmarks']) assert.ok(reference.includes(guard),guard);
 });
 
 test('video sampling covers opening and ending with bounded, chronological samples',()=>{
@@ -115,7 +99,7 @@ for(const provider of ['anthropic','openai','deepseek','gemini','grok'] as const
     for(const term of ['What to keep','What to change','Give feedback only','NOT full continuous playback','Audio is NOT sent','A useful opening line',dataUrl.split(',')[1]]) assert.ok(payload.includes(term),`${provider}/${slug}/${mode.id}: ${term}`);
     const name={'julia-pintar':'Julia Pintar',adapty:'Adapty Paywall Roaster','matt-epstein':'Matt Epstein'}[slug]!;assert.ok(payload.includes(name));assert.ok(payload.includes(`Current conversation mode: ${mode.label}`));
     for(const rubric of ['ASO / STORE LISTING review','INFLUENCER CONTENT review','APP SCREENSHOTS / WALKTHROUGH review','APP ONBOARDING / PAYWALL review']) assert.ok(payload.includes(rubric));
-    assert.equal(payload.includes('CONDITIONAL PAYWALL REFERENCE'),slug!=='adapty');
+    assert.equal(payload.includes('SHARED PAYWALL BACKGROUND'),slug!=='adapty');
     assert.ok(payload.includes('APPLE APP REVIEW — SHARED POLICY CONTEXT'));
     assert.ok(payload.includes('constraints take precedence over persona anecdotes'));
     if(slug==='adapty') assert.ok(payload.includes('STATE OF PAYWALLS 2026 SKILL'));
@@ -125,7 +109,7 @@ for(const provider of ['anthropic','openai','deepseek','gemini','grok'] as const
  });
 }
 
-test('screenshot review receives shared paywall evidence but an ordinary text chat does not',async()=>{
+test('screenshots and text-only chats both receive secondary paywall context without changing persona',async()=>{
  const original=globalThis.fetch;let payload='';
  globalThis.fetch=async(_url,init)=>{
   payload=String(init?.body);
@@ -135,7 +119,9 @@ test('screenshot review receives shared paywall evidence but an ordinary text ch
   for(const images of [[image],undefined]) {
    const response=await POST(request({provider:'deepseek',model:'deepseek-flash',slug:'marc-louvion',mode:'roast',messages:[{role:'user',content:'What should I change?',images}]}));
    assert.equal(response.status,200);await response.text();
-   assert.equal(payload.includes('CONDITIONAL PAYWALL REFERENCE'),!!images);
+   assert.ok(payload.includes('SHARED PAYWALL BACKGROUND'));
+   assert.ok(payload.includes('documented expertise and approach lead recommendations'));
+   assert.ok(payload.includes('Do not mention or link the Adapty paywall report'));
    assert.equal(payload.includes('VISUAL REVIEW GUIDANCE'),!!images);
    assert.ok(!payload.includes('You are the Adapty Paywall Roaster'));
    assert.ok(payload.includes('Marc Louvion') && payload.includes('Current conversation mode: Roast'));

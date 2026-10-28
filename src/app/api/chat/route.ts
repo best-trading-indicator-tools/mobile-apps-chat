@@ -7,7 +7,7 @@ import { MAX_REQUEST_BYTES, supportsImages } from "@/lib/chat-types";
 import { KNOWLEDGE } from "@/data/knowledge.generated";
 import { retrieveKnowledge, knowledgeContext } from "@/lib/knowledge";
 import { visualReviewPrompt } from "@/lib/visual-review";
-import { visualReviewReference } from "@/lib/visual-review-reference";
+import { paywallReference, PAYWALL_REFERENCE_PRIORITY } from "@/lib/paywall-reference";
 import { PERSONAS } from "@/data/personas.generated";
 import { currentAppleGuidelines, appleGuidelinesContext, APPLE_POLICY_PRIORITY } from "@/lib/apple-guidelines";
 
@@ -70,7 +70,7 @@ export async function POST(request: Request) {
   try { apple = await currentAppleGuidelines(abort.signal); }
   catch { cleanup(); return error("Request cancelled.", 499); }
   const deltas = streamChat(provider, {
-    apiKey, model, persona: personaPrompt(founder, persona) + research + (hasVisuals ? visualReviewPrompt(founder) + visualReviewReference(founder) : "") + appleGuidelinesContext(apple.policy, apple.check), mode: modePrompt(m, isPaywallExpert(founder)) + (hasVisuals ? " For this visual review, preserve that tone but give feedback only: what to keep, what to change and why. Do not generate scripts, hook variants or a production plan unless explicitly requested." : "") + "\n" + APPLE_POLICY_PRIORITY, effort: m.effort, messages, signal: abort.signal,
+    apiKey, model, persona: personaPrompt(founder, persona) + research + (hasVisuals ? visualReviewPrompt(founder) : "") + paywallReference(founder) + appleGuidelinesContext(apple.policy, apple.check), mode: modePrompt(m, isPaywallExpert(founder)) + (hasVisuals ? " For this visual review, preserve that tone but give feedback only: what to keep, what to change and why. Do not generate scripts, hook variants or a production plan unless explicitly requested." : "") + (isPaywallExpert(founder) ? "" : "\n" + PAYWALL_REFERENCE_PRIORITY) + "\n" + APPLE_POLICY_PRIORITY, effort: m.effort, messages, signal: abort.signal,
   });
   let first: IteratorResult<string>;
   try { first = await deltas.next(); }
