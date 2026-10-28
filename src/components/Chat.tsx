@@ -20,6 +20,7 @@ import { getChatHistory, useChatHistory } from "@/components/chat-history-store"
 import { HistoryIcon, PersonaSidebar } from "@/components/PersonaSidebar";
 import { personaConversations, type Conversation, type ConversationChanges, type HistoryMessage as Msg } from "@/lib/chat-history";
 import { generateChatTitle, type TitleConnection } from "@/components/generate-chat-title";
+import { splitReply, followupSuggestions } from "@/lib/chat-followups";
 
 // Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
 type Recognition = {
@@ -39,27 +40,6 @@ const noopSubscribe = () => () => {};
 function getRecognition(): (new () => Recognition) | null {
   const w = window as unknown as { SpeechRecognition?: new () => Recognition; webkitSpeechRecognition?: new () => Recognition };
   return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
-}
-
-const FOLLOWUP_OPEN = "<followups>";
-
-// Splits a raw assistant reply into visible text and the trailing follow-up suggestions.
-function splitReply(raw: string): { text: string; followups: string[] } {
-  const i = raw.indexOf(FOLLOWUP_OPEN);
-  if (i === -1) {
-    // Hide a half-streamed tag ("<follo") so it never flashes on screen.
-    const partial = raw.lastIndexOf("<");
-    const tail = partial !== -1 ? raw.slice(partial) : "";
-    const hidePartial = tail && FOLLOWUP_OPEN.startsWith(tail);
-    return { text: hidePartial ? raw.slice(0, partial) : raw, followups: [] };
-  }
-  const inner = raw.slice(i + FOLLOWUP_OPEN.length).replace(/<\/followups>[\s\S]*$/, "");
-  const followups = inner
-    .split("||")
-    .map((q) => q.trim())
-    .filter((q) => q.length > 3 && q.length < 160)
-    .slice(0, 3);
-  return { text: raw.slice(0, i).trimEnd(), followups };
 }
 
 export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] }) {
@@ -251,7 +231,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
   useEffect(() => {
     const el = scrollRef.current;
     if (el && stickRef.current) el.scrollTop = el.scrollHeight;
-  }, [messages, error]);
+  }, [messages, error, streaming]);
 
   const send = useCallback(
     async (text: string) => {
@@ -343,8 +323,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
     abortRef.current?.abort();
   }
 
-  const last = messages[messages.length - 1];
-  const lastReply = last?.role === "assistant" ? splitReply(last.content) : null;
+  const suggestions = streaming || error ? [] : followupSuggestions(messages, founder.tags);
   const activeMode = MODES.find((m) => m.id === mode)!;
 
   return (
@@ -402,9 +381,9 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
               </div>
             )}
 
-            {!streaming && lastReply && lastReply.followups.length > 0 && (
-              <div className="mt-5 flex flex-wrap gap-2 pl-11">
-                {lastReply.followups.map((q) => (
+            {suggestions.length > 0 && (
+              <div aria-label="Suggested follow-up questions" className="mt-5 flex flex-wrap gap-2 pl-11">
+                {suggestions.map((q) => (
                   <button
                     key={q}
                     onClick={() => send(q)}

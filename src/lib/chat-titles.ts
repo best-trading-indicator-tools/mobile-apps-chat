@@ -1,10 +1,11 @@
 import type { HistoryMessage } from "./chat-history";
+import { splitReply } from "./chat-followups";
 
 type TitleMessage = Pick<HistoryMessage, "role" | "content">;
 const GREETING = /^(?:hi|hey|hello|hi there|hey there|hello there|how are you|hi how are you|hey how are you|hello how are you|good morning|good evening|bonjour|salut|hola|thanks|thank you|ok|okay|help|help me)[\s!?.]*$/i;
 
 function visibleText(text: string) {
-  return text.replace(/<followups>[\s\S]*$/i, "").replace(/\s+/g, " ").trim();
+  return splitReply(text).text.replace(/\s+/g, " ").trim();
 }
 
 export function isTopicMessage(text: string) {

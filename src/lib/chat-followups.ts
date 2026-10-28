@@ -1,0 +1,103 @@
+type FollowupMessage = { role: "user" | "assistant"; content: string };
+const OPEN = "<followups>";
+
+function questionKey(text: string) {
+  return text.toLowerCase().replace(/[’‘]/g, "'").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
+export function splitReply(raw: string): { text: string; followups: string[] } {
+  const opening = /<followups\s*>/i.exec(raw);
+  if (!opening) {
+    const partial = raw.lastIndexOf("<");
+    const tail = partial === -1 ? "" : raw.slice(partial).toLowerCase();
+    return { text: tail && OPEN.startsWith(tail) ? raw.slice(0, partial) : raw, followups: [] };
+  }
+  const inner = raw.slice(opening.index + opening[0].length).replace(/<\/followups\s*>[\s\S]*$/i, "");
+  const seen = new Set<string>();
+  const followups = inner.split(/\|\||[\r\n]+/).map(q => q.trim().replace(/^(?:[-*•]|\d+[.)])\s+/, "").replace(/^["“]|["”]$/g, ""))
+    .filter(q => {
+      const key = questionKey(q);
+      if (q.length < 5 || q.length > 159 || /[<>]/.test(q) || seen.has(key)) return false;
+      seen.add(key); return true;
+    }).slice(0, 3);
+  return { text: raw.slice(0, opening.index).trimEnd(), followups };
+}
+
+const TOPICS = [
+  { match: /creator.*(?:audience|fit|hir|vet|trial)|(?:audience|hir|vet).*creator|influencer.*(?:fit|hir|vet)|paid trial/i, questions: [
+    "What should I look for in a creator’s comments?", "How would you score a paid creator trial?", "Which warning signs should rule a creator out?",
+    "What should I ask a creator before hiring them?", "How can I validate audience fit with a small budget?", "How do I distinguish strong delivery from follower reach?",
+  ] },
+  { match: /retainer|usage rights|creator (?:pay|deal)|influencer (?:deal|rate)|compensation|pay creators/i, questions: [
+    "Which terms matter most in my first creator deal?", "How should I separate production fees from usage rights?", "What would make performance-based pay a bad fit?",
+    "How should I handle revisions and missed deliverables?", "What evidence would justify renewing a creator deal?", "How can I limit the risk of my first paid trial?",
+  ] },
+  { match: /\b(?:ugc|hook|creative|video|lighting|framing|script)\b/i, questions: [
+    "Which change would improve the opening hook most?", "What’s already working that I should keep?", "Which issue makes the product demonstration less clear?",
+    "What should I change about the framing or lighting?", "Does the ending deliver on the opening promise?", "Which part feels too much like an ad, and why?",
+  ] },
+  { match: /paywall|trial.to.paid|subscription offer/i, questions: [
+    "Which paywall change should I test first?", "What should my primary metric and guardrail be?", "What should I keep unchanged during this paywall test?",
+    "What could explain the result besides the paywall change?", "How can I make the offer clearer without discounting?", "What evidence would justify testing a different trial?",
+  ] },
+  { match: /onboarding|activation|first.session|permission|signup flow/i, questions: [
+    "Where is the biggest friction point in this onboarding?", "What should users experience before seeing the paywall?", "How would I measure whether activation improves?",
+    "Which onboarding step could I simplify first?", "When should I ask for permissions?", "What should I learn from users who leave this flow?",
+  ] },
+  { match: /\b(?:seo|geo|aeo|indexing|backlinks|search intent|ai search|rankings)\b/i, questions: [
+    "Which search-intent gap should I address first?", "How would I measure qualified traffic rather than rankings?", "What evidence do you need to review my page properly?",
+    "What should I check before publishing more pages?", "Which internal links would be most useful?", "How can I tell whether AI search is bringing customers?",
+  ] },
+  { match: /retention|churn|habit|cohort|repeat usage/i, questions: [
+    "Which retention cohort should I inspect first?", "How can I separate an activation problem from churn?", "What should I ask users who stopped returning?",
+    "What would a useful retention experiment look like?", "Which behavior signals that users found real value?", "What could make these retention numbers misleading?",
+  ] },
+  { match: /\b(?:mvp|validation|validate|product.market fit|idea|prototype)\b/i, questions: [
+    "What is the smallest useful test of this idea?", "What evidence would make you abandon this direction?", "Which feature should I leave out of the first version?",
+    "How should I choose the first users to interview?", "What would show willingness to pay?", "How do I separate polite feedback from real demand?",
+  ] },
+  { match: /\b(?:pricing|price|ltv|arpu|annual plan|monthly plan)\b/i, questions: [
+    "How would I test willingness to pay?", "Which pricing assumption should I challenge first?", "How should I measure the revenue effect of this change?",
+    "What would make a lower price the wrong move?", "Which customer segments might need a different offer?", "What should I monitor alongside conversion?",
+  ] },
+  { match: /acquisition|distribution|paid ads|organic growth|first customers|marketing channel|attribution/i, questions: [
+    "Which acquisition channel would you test first?", "How can I tell whether these installs are incremental?", "What should I check before increasing spend?",
+    "Which part of the funnel should I measure next?", "What would make you stop this channel test?", "How could I test this distribution idea with a small budget?",
+  ] },
+];
+
+const GENERAL = [
+  "What should I prioritize from your last answer?", "Can you give a concrete example for my situation?", "What is the biggest mistake to avoid here?",
+  "What assumptions does this recommendation depend on?", "How would I know whether this is working?", "What would change your recommendation?",
+  "What is the smallest useful next step?", "What evidence should I collect before deciding?", "Which trade-off matters most here?",
+  "How would this change with a smaller budget?", "What should I keep unchanged while testing this?", "What could cause this approach to fail?",
+  "How should I compare the alternatives?", "What could I learn directly from users?", "Which part of this advice is the least certain?",
+  "What would you do first as a solo founder?", "What should I stop doing based on this?", "What result would count as a useful early signal?",
+  "What would justify investing more time in this?", "Which decision can wait until I have more evidence?", "How can I tell whether I am solving the right problem?",
+  "What context would help you tailor this advice further?", "What is the most reversible way to try this?", "Which risk should I address before moving forward?",
+];
+
+// Model questions come first. Local fallbacks also repair older saved replies, without another API call.
+export function followupSuggestions(messages: FollowupMessage[], expertise: string[] = []): string[] {
+  const last = messages.at(-1);
+  if (last?.role !== "assistant") return [];
+  const reply = splitReply(last.content);
+  if (!reply.text.trim()) return [];
+  const users = messages.filter(m => m.role === "user");
+  const latestQuestion = users.at(-1)?.content || "";
+  const seen = new Set(users.map(m => questionKey(m.content)));
+  const topics = TOPICS.map(topic => ({ ...topic, score:
+    (topic.match.test(latestQuestion) ? 4 : 0) + (topic.match.test(reply.text) ? 2 : 0) + (topic.match.test(expertise.join(" ")) ? 1 : 0),
+  })).filter(topic => topic.score > 0).sort((a, b) => b.score - a.score);
+  const suggestions: string[] = [];
+  for (const question of [...reply.followups, ...topics.flatMap(topic => topic.questions), ...GENERAL]) {
+    const key = questionKey(question);
+    if (seen.has(key)) continue;
+    seen.add(key); suggestions.push(question);
+    if (suggestions.length === 3) break;
+  }
+  return suggestions;
+}
+
+export const FOLLOWUP_INSTRUCTIONS = `UI response format: After EVERY answer, including the second and all later turns, append exactly one hidden suggestion block: <followups>question one||question two||question three</followups>.
+Write three short, specific questions the user could ask next about the latest answer, in the user's language and from their perspective. Do not repeat questions already asked or reset to generic starter questions. Keep each under 160 characters. This block is UI metadata outside the visible answer and its word limit; include it even after a concise follow-up. For media reviews, keep suggestions about feedback unless the user requests creative production.`;

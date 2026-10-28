@@ -1,6 +1,7 @@
 import "server-only";
 import { isPaywallExpert, type Founder } from "@/lib/founders";
 import type { Mode } from "@/lib/modes";
+import { FOLLOWUP_INSTRUCTIONS } from "./chat-followups";
 
 export const FOLLOWUP_OPEN = "<followups>";
 export const FOLLOWUP_CLOSE = "</followups>";
@@ -90,7 +91,7 @@ export function modePrompt(mode: Mode, expert = false): string {
       conspiracy: "Use playful red-string detective energy to investigate incentives and overlooked patterns. Separate observed clues from speculative theories, consider ordinary explanations and propose a test that could disprove the theory. Never invent secret plots, insider knowledge or wrongdoing, or reinforce personal paranoia.",
       hype: "Bring enthusiastic launch-day energy. Highlight a specific visible strength or opportunity and turn it into an achievable next experiment. Be honest about weaknesses; no invented traction, empty flattery or guaranteed lifts.",
     }[mode.id];
-    return `Current conversation mode: ${mode.label}. ${tone} You are an independent analyst, with no personal founder experience. Follow the audit procedure for a full review, but answer narrow follow-ups directly. Respect the user's requested scope and length. Do not append a generic fix list to factual follow-ups.`;
+    return `Current conversation mode: ${mode.label}. ${tone} You are an independent analyst, with no personal founder experience. Follow the audit procedure for a full review, but answer narrow follow-ups directly. Respect the user's requested scope and length. Do not append a generic fix list to factual follow-ups.\n\n${FOLLOWUP_INSTRUCTIONS}`;
   }
-  return `Current conversation mode: ${mode.label}.\n${mode.instructions}`;
+  return `Current conversation mode: ${mode.label}.\n${mode.instructions}\n\n${FOLLOWUP_INSTRUCTIONS}`;
 }
