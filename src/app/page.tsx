@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { WelcomeButton } from "@/components/WelcomeTour";
-import { formatMonthlyRevenue, personaExpertise, RANKED, EXPERTS, PERSONA_ROSTER, type Founder } from "@/lib/founders";
+import { formatMonthlyRevenue, personaExpertise, RANKED, PERSONA_ROSTER, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/modes";
 import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 
@@ -49,11 +49,7 @@ export default function Home() {
 
       {/* Hero */}
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pt-14 pb-20 text-center sm:pt-24">
-        <p className="rise mx-auto inline-flex items-center gap-2 rounded-full bg-white/[0.05] hairline px-3.5 py-1.5 text-xs text-muted">
-          <span className="h-1.5 w-1.5 rounded-full bg-good" />
-          {RANKED.length} founder personas · public research · {EXPERTS.length} experts
-        </p>
-        <h1 className="rise mx-auto mt-7 max-w-4xl text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-7xl">
+        <h1 className="rise mx-auto max-w-4xl text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-7xl">
           Get the <span className="font-serif italic font-normal sauce-text pr-1">sauce</span> straight from the
           founders who print.
         </h1>
