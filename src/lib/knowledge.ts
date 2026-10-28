@@ -30,6 +30,8 @@ const RELATED: Record<string, string[]> = {
   influencers: ["influencer", "creator", "ugc"], pricing: ["price", "paywall", "subscription"],
   paywalls: ["paywall", "pricing", "conversion"], retention: ["churn", "retention", "habit"],
   marketing: ["distribution", "acquisition", "ads"], seo: ["search", "ranking", "content"],
+  tweet: ["posts", "hooks", "writing"], tweets: ["posts", "hooks", "writing"],
+  twitter: ["posts", "replies", "profile"], bio: ["profile", "positioning"],
 };
 
 // Pass one persona's documents, never a shared pool. Only sourced notes enter chat.

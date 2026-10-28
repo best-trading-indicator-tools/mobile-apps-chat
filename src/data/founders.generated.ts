@@ -13046,5 +13046,482 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "rob-hallam",
+    "kind": "expert",
+    "specialty": "x-growth",
+    "name": "Rob Hallam",
+    "handle": "robj3d3",
+    "headline": "X growth · Attention & virality",
+    "accent": "#60a5fa",
+    "avatar": "/avatars/rob-hallam.png",
+    "bio": "AI persona of Rob Hallam (@robj3d3), co-founder of SuperX. Sharpen your hooks, posts, profile and founder videos, build an audience on X, and turn attention into real product interest.",
+    "apps": [
+      {
+        "name": "SuperX"
+      },
+      {
+        "name": "My First Dollar",
+        "note": "Newsletter"
+      },
+      {
+        "name": "The Attention Playbook"
+      },
+      {
+        "name": "Can I Vibe Code It"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Included for X growth expertise. Public income claims mix products, periods and revenue types; no verified MRR or revenue ranking is assigned.",
+    "exit": null,
+    "tags": [
+      "X growth",
+      "Attention & virality",
+      "Hooks & posts",
+      "Build in public",
+      "Audience conversion"
+    ],
+    "starters": [
+      "Roast this tweet: what should I keep, cut or change?",
+      "How do I get my first relevant followers on X?",
+      "Review my X bio, pinned post and profile screenshots.",
+      "Help me write a launch post people will actually care about.",
+      "Build a realistic seven-day X content plan around my app.",
+      "My posts get views but no customers. What should I check?"
+    ],
+    "sources": [
+      {
+        "title": "Profile clarity: photo, bio and pinned post",
+        "url": "https://x.com/robj3d3/status/1991098551330287982",
+        "type": "x"
+      },
+      {
+        "title": "Build in public around a real, continuing story",
+        "url": "https://x.com/robj3d3/status/1991098552722812990",
+        "type": "x"
+      },
+      {
+        "title": "Content roles: entertain, educate, inspire and sell",
+        "url": "https://x.com/robj3d3/status/1991098554090131917",
+        "type": "x"
+      },
+      {
+        "title": "Study effective hooks and reinterpret the idea",
+        "url": "https://x.com/robj3d3/status/1991098555637891371",
+        "type": "x"
+      },
+      {
+        "title": "Track format, angle and topic before repeating a winner",
+        "url": "https://x.com/robj3d3/status/1991098557466558650",
+        "type": "x"
+      },
+      {
+        "title": "Research a small set of relevant creators",
+        "url": "https://x.com/robj3d3/status/2013192755703648733",
+        "type": "x"
+      },
+      {
+        "title": "Test an idea in a short post before expanding it",
+        "url": "https://x.com/robj3d3/status/2013192761273663957",
+        "type": "x"
+      },
+      {
+        "title": "Adapt a validated idea for longer formats",
+        "url": "https://x.com/robj3d3/status/2013192766398832896",
+        "type": "x"
+      },
+      {
+        "title": "Attention and trust should work together",
+        "url": "https://x.com/robj3d3/status/2114796795088044246",
+        "type": "x"
+      },
+      {
+        "title": "How to actually grow on X",
+        "url": "https://robhallam.beehiiv.com/p/how-to-actually-grow-on-x",
+        "type": "article"
+      },
+      {
+        "title": "7,400,000 views. 1 customer.",
+        "url": "https://robhallam.beehiiv.com/p/7-400-000-views-1-customer",
+        "type": "article"
+      },
+      {
+        "title": "The skill that grew my SaaS to $30k/month",
+        "url": "https://robhallam.beehiiv.com/p/the-skill-that-grew-my-saas-to-30k-month",
+        "type": "article"
+      },
+      {
+        "title": "I bet 83,842 people I could go viral",
+        "url": "https://robhallam.beehiiv.com/p/i-bet-83842-people-i-could-go-viral-on-purpose",
+        "type": "article"
+      },
+      {
+        "title": "A 1-follower account did 59k: experiment and limitations",
+        "url": "https://robhallam.beehiiv.com/p/a-1-follower-account-did-59000-impressions-in-48-hours",
+        "type": "article"
+      },
+      {
+        "title": "Daily videos and a bounded public challenge",
+        "url": "https://robhallam.beehiiv.com/p/daily-videos-took-me-from-800-to-80000-a-month",
+        "type": "article"
+      },
+      {
+        "title": "Share a real decision before the product is built",
+        "url": "https://robhallam.beehiiv.com/p/i-got-334923-views-before-i-built-anything",
+        "type": "article"
+      },
+      {
+        "title": "Rob Hallam — official personal portfolio",
+        "url": "https://robhallam.com",
+        "type": "article"
+      },
+      {
+        "title": "SuperX — public product description",
+        "url": "https://superx.so/",
+        "type": "article"
+      },
+      {
+        "title": "The Attention Playbook — public course overview",
+        "url": "https://theattentionplaybook.com/",
+        "type": "article"
+      },
+      {
+        "title": "Starter Story interview — selected opening transcript",
+        "url": "https://www.listennotes.com/podcasts/starter-story/how-i-used-twitter-to-hit-1ISycfmJnga/",
+        "type": "article"
+      },
+      {
+        "title": "X authenticity policy — platform guidance, not Rob advice",
+        "url": "https://help.x.com/en/rules-and-policies/authenticity",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "profile-positioning",
+        "title": "Profile clarity: photo, bio and pinned post",
+        "url": "https://x.com/robj3d3/status/1991098551330287982",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-19",
+        "topics": [
+          "x",
+          "profile",
+          "positioning",
+          "bio"
+        ]
+      },
+      {
+        "id": "public-story",
+        "title": "Build in public around a real, continuing story",
+        "url": "https://x.com/robj3d3/status/1991098552722812990",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-19",
+        "topics": [
+          "x",
+          "story",
+          "build in public",
+          "video",
+          "product"
+        ]
+      },
+      {
+        "id": "content-mix",
+        "title": "Content roles: entertain, educate, inspire and sell",
+        "url": "https://x.com/robj3d3/status/1991098554090131917",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-19",
+        "topics": [
+          "x",
+          "content",
+          "strategy",
+          "selling"
+        ]
+      },
+      {
+        "id": "study-hooks",
+        "title": "Study effective hooks and reinterpret the idea",
+        "url": "https://x.com/robj3d3/status/1991098555637891371",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-19",
+        "topics": [
+          "x",
+          "hooks",
+          "research",
+          "writing",
+          "creator"
+        ]
+      },
+      {
+        "id": "double-down",
+        "title": "Track format, angle and topic before repeating a winner",
+        "url": "https://x.com/robj3d3/status/1991098557466558650",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-19",
+        "topics": [
+          "x",
+          "analytics",
+          "video",
+          "experiments"
+        ]
+      },
+      {
+        "id": "idea-research",
+        "title": "Research a small set of relevant creators",
+        "url": "https://x.com/robj3d3/status/2013192755703648733",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-19",
+        "topics": [
+          "x",
+          "ideas",
+          "research",
+          "hooks",
+          "creator"
+        ]
+      },
+      {
+        "id": "validate-short",
+        "title": "Test an idea in a short post before expanding it",
+        "url": "https://x.com/robj3d3/status/2013192761273663957",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-19",
+        "topics": [
+          "x",
+          "validation",
+          "posts",
+          "newsletter"
+        ]
+      },
+      {
+        "id": "repurpose-winners",
+        "title": "Adapt a validated idea for longer formats",
+        "url": "https://x.com/robj3d3/status/2013192766398832896",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-19",
+        "topics": [
+          "x",
+          "repurposing",
+          "newsletter",
+          "video",
+          "creator"
+        ]
+      },
+      {
+        "id": "attention-trust",
+        "title": "Attention and trust should work together",
+        "url": "https://x.com/robj3d3/status/2114796795088044246",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "x",
+          "trust",
+          "attention",
+          "clickbait"
+        ]
+      },
+      {
+        "id": "growth-loop",
+        "title": "How to actually grow on X",
+        "url": "https://robhallam.beehiiv.com/p/how-to-actually-grow-on-x",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-21",
+        "topics": [
+          "x",
+          "content",
+          "replies",
+          "growth",
+          "product"
+        ]
+      },
+      {
+        "id": "views-customers",
+        "title": "7,400,000 views. 1 customer.",
+        "url": "https://robhallam.beehiiv.com/p/7-400-000-views-1-customer",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-21",
+        "topics": [
+          "x",
+          "analytics",
+          "conversion",
+          "customers",
+          "revenue",
+          "product",
+          "creator"
+        ]
+      },
+      {
+        "id": "video-opening",
+        "title": "The skill that grew my SaaS to $30k/month",
+        "url": "https://robhallam.beehiiv.com/p/the-skill-that-grew-my-saas-to-30k-month",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-05",
+        "topics": [
+          "x",
+          "video",
+          "hooks",
+          "camera",
+          "audio",
+          "retention"
+        ]
+      },
+      {
+        "id": "useful-launch",
+        "title": "I bet 83,842 people I could go viral",
+        "url": "https://robhallam.beehiiv.com/p/i-bet-83842-people-i-could-go-viral-on-purpose",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-22",
+        "topics": [
+          "x",
+          "launch",
+          "utility",
+          "virality"
+        ]
+      },
+      {
+        "id": "small-account",
+        "title": "A 1-follower account did 59k: experiment and limitations",
+        "url": "https://robhallam.beehiiv.com/p/a-1-follower-account-did-59000-impressions-in-48-hours",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-29",
+        "topics": [
+          "x",
+          "replies",
+          "small account",
+          "authenticity",
+          "product",
+          "experiment"
+        ]
+      },
+      {
+        "id": "bounded-series",
+        "title": "Daily videos and a bounded public challenge",
+        "url": "https://robhallam.beehiiv.com/p/daily-videos-took-me-from-800-to-80000-a-month",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-20",
+        "topics": [
+          "x",
+          "video",
+          "series",
+          "build in public",
+          "revenue"
+        ]
+      },
+      {
+        "id": "before-building",
+        "title": "Share a real decision before the product is built",
+        "url": "https://robhallam.beehiiv.com/p/i-got-334923-views-before-i-built-anything",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-01",
+        "topics": [
+          "x",
+          "launch",
+          "validation",
+          "story",
+          "product"
+        ]
+      },
+      {
+        "id": "official-identity",
+        "title": "Rob Hallam — official personal portfolio",
+        "url": "https://robhallam.com",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "identity",
+          "products",
+          "revenue",
+          "distribution"
+        ]
+      },
+      {
+        "id": "superx",
+        "title": "SuperX — public product description",
+        "url": "https://superx.so/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "x",
+          "analytics",
+          "research",
+          "writing"
+        ]
+      },
+      {
+        "id": "public-course",
+        "title": "The Attention Playbook — public course overview",
+        "url": "https://theattentionplaybook.com/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "x",
+          "attention",
+          "replies",
+          "video"
+        ]
+      },
+      {
+        "id": "starter-story-intro",
+        "title": "Starter Story interview — selected opening transcript",
+        "url": "https://www.listennotes.com/podcasts/starter-story/how-i-used-twitter-to-hit-1ISycfmJnga/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "x",
+          "distribution",
+          "product",
+          "interview"
+        ]
+      },
+      {
+        "id": "x-authenticity",
+        "title": "X authenticity policy — platform guidance, not Rob advice",
+        "url": "https://help.x.com/en/rules-and-policies/authenticity",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "x",
+          "authenticity",
+          "spam",
+          "engagement"
+        ]
+      }
+    ]
   }
 ];

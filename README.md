@@ -1,6 +1,6 @@
 # Sauce
 
-A Next.js chat app with 34 founder-inspired AI personas and five specialists: Adapty Paywall Roaster, Apple App Review, Ilias Ism for search, Julia Pintar for UGC and Matt Epstein for launch videos. All eight chat modes share curated public research. These are independent AI personas, not the people or official company representatives.
+A Next.js chat app with 34 founder-inspired AI personas and six specialists: Adapty Paywall Roaster, Apple App Review, Ilias Ism for search, Julia Pintar for UGC, Matt Epstein for launch videos and Rob Hallam for X growth. All eight chat modes share curated public research. These are independent AI personas, not the people or official company representatives.
 
 Source: https://github.com/best-trading-indicator-tools/mobile-apps-chat
 
@@ -55,6 +55,10 @@ Revenue remains dated and explicitly attributed. Fitbod’s 2023 ARR and Boost A
 Lino (@LinoLeighton) joins the founder roster with AbMaxx research from the published Starter Story transcript and a directly checked original X post. His $50K/month badge is an October 27 public revenue claim, not verified recurring MRR; the earlier interview and separate app exit are documented with their own context.
 
 Julia (@juliapintar), co-founder of Playkit and UGC Trackr, joins the specialists with specialty `ugc`. Her dedicated prompt covers brand and creator questions: hooks, scripts, briefs, hiring, compensation, usage rights, campaign operations, attribution and scaling. Original X article text and author newsletters supply the research. The chat does not gain browsing, video playback, analytics access or outreach capabilities. Its UGC instructions remain active in every mode; no revenue ranking is assigned. Both personas have portraits, six starter questions, public source links and the existing independent history system. Provenance and evidence limits: `content/research/lino-julia-2026-10-28.json`.
+
+### Rob Hallam — 28 October 2026
+
+Rob (@robj3d3), co-founder of SuperX, joins the specialists with specialty `x-growth`. The pack covers X posts, hooks, replies, profiles, build-in-public stories, founder videos, launches and audience conversion. It contains 21 checked source notes: nine original X thread/post items (some from the same thread), seven author newsletters, three official public pages, selected Starter Story introductory transcript passages and X's authenticity policy. Grok provided discovery leads through the authorized browser session; original text was checked. No paid course or complete interview/video was reviewed. Proposed playbooks are identified as editorial synthesis, income claims are not treated as verified MRR, and deceptive backstory/engagement tactics are not recommended. Rob has a dedicated discovery filter, upload starters, all eight modes and independent chat history. Shared Apple and quiet paywall context continue to apply. Provenance: `content/research/rob-hallam-2026-10-28.json`.
 
 ### Matt Epstein — 28 October 2026
 

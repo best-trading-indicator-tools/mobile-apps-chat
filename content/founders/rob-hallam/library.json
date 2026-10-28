@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "profile-positioning",
+      "title": "Profile clarity: photo, bio and pinned post",
+      "url": "https://x.com/robj3d3/status/1991098551330287982",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "profile",
+        "positioning",
+        "bio"
+      ],
+      "summary": "In this part of his November growth thread, Rob recommends a recognizable, consistent profile photo, a simple one-sentence bio and a pinned post that makes the account's purpose clear. The practical question is whether a new visitor quickly understands who this is, why to follow and what they will get. These are his positioning recommendations, not evidence that any bio formula guarantees follows.",
+      "publishedAt": "2025-11-19"
+    },
+    {
+      "id": "public-story",
+      "title": "Build in public around a real, continuing story",
+      "url": "https://x.com/robj3d3/status/1991098552722812990",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "story",
+        "build in public",
+        "video"
+      ],
+      "summary": "Rob describes committing to one goal and showing the imperfect process repeatedly. He uses his public SuperX video challenge as an example of giving people a story to follow rather than only announcing product updates. Adapt this to genuine progress, decisions and lessons. A regular series can make an account recognizable; the post does not establish a universal posting frequency or causal growth effect.",
+      "publishedAt": "2025-11-19"
+    },
+    {
+      "id": "content-mix",
+      "title": "Content roles: entertain, educate, inspire and sell",
+      "url": "https://x.com/robj3d3/status/1991098554090131917",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "content",
+        "strategy",
+        "selling"
+      ],
+      "summary": "Rob proposes a 40/30/20/10 split across entertaining, educational, inspirational and selling content, then describes a cycle of attention, value and results. Treat the percentages as his dated personal heuristic, not a scientifically optimal mix. For a user's plan, choose roles and cadence that fit their audience and resources, and test them against qualified interest rather than enforcing exact quotas.",
+      "publishedAt": "2025-11-19"
+    },
+    {
+      "id": "study-hooks",
+      "title": "Study effective hooks and reinterpret the idea",
+      "url": "https://x.com/robj3d3/status/1991098555637891371",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "hooks",
+        "research",
+        "writing"
+      ],
+      "summary": "Rob recommends examining relevant creators' successful posts to identify the underlying hook, topic and reason they work. His instruction is to reinterpret the useful pattern in your own voice, rather than copying the post. Separate research into an audience problem from imitation of another creator's wording, story or results. The post's broad failure-rate rhetoric is not treated as a measured benchmark.",
+      "publishedAt": "2025-11-19"
+    },
+    {
+      "id": "double-down",
+      "title": "Track format, angle and topic before repeating a winner",
+      "url": "https://x.com/robj3d3/status/1991098557466558650",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "analytics",
+        "video",
+        "experiments"
+      ],
+      "summary": "Rob separates performance by format, angle and topic. He says video and playful feature demonstrations worked for him and recommends repeating a successful pattern instead of abandoning it immediately. His account's historical follower and income figures are self-reports, not current verified MRR. For a user, repeat the underlying useful idea with fresh proof and assess several comparable posts; this is not permission for duplicate spam or a guarantee of momentum.",
+      "publishedAt": "2025-11-19"
+    },
+    {
+      "id": "idea-research",
+      "title": "Research a small set of relevant creators",
+      "url": "https://x.com/robj3d3/status/2013192755703648733",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "ideas",
+        "research",
+        "hooks"
+      ],
+      "summary": "In a thread discussing Dan Koe's workflow, Rob describes studying roughly five to ten relevant creators and developing about ten ideas with an original angle. This is Rob's account of another creator's process, not evidence that Rob achieved Dan's results. Use niche research to understand recurring questions, effective openings and unmet needs; numbers are an adjustable workflow example, not a required output quota.",
+      "publishedAt": "2026-01-19"
+    },
+    {
+      "id": "validate-short",
+      "title": "Test an idea in a short post before expanding it",
+      "url": "https://x.com/robj3d3/status/2013192761273663957",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "validation",
+        "posts",
+        "newsletter"
+      ],
+      "summary": "Continuing his discussion of Dan Koe's process, Rob describes testing compact ideas as X posts before investing in longer material. Audience response can help prioritize expansion. It does not prove purchase intent or that a weak early post means the entire idea is bad. Compare like-for-like posts, consider account size and topic, and do not treat an old character-limit reference as today's universal platform limit.",
+      "publishedAt": "2026-01-19"
+    },
+    {
+      "id": "repurpose-winners",
+      "title": "Adapt a validated idea for longer formats",
+      "url": "https://x.com/robj3d3/status/2013192766398832896",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "repurposing",
+        "newsletter",
+        "video"
+      ],
+      "summary": "Rob describes turning a promising short-form idea into a newsletter, video, carousel, LinkedIn post or short script. Preserve the central insight while adapting depth, opening and presentation to the destination. This is a discussion of a creator workflow, not a promise that one hour of work produces weeks of successful content. No claims are made about private production systems or measured cross-platform lift.",
+      "publishedAt": "2026-01-19"
+    },
+    {
+      "id": "attention-trust",
+      "title": "Attention and trust should work together",
+      "url": "https://x.com/robj3d3/status/2114796795088044246",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "trust",
+        "attention",
+        "clickbait"
+      ],
+      "summary": "The public text accompanying a course teaser distinguishes earning attention from earning trust. Rob argues that attention-grabbing content can sacrifice credibility, while stronger work can earn both. Use curiosity anchored to something real, then deliver the promised value. Only the original post text was reviewed; the attached video and paid lesson were not watched. This record does not represent access to his course.",
+      "publishedAt": "2026-10-26"
+    },
+    {
+      "id": "growth-loop",
+      "title": "How to actually grow on X",
+      "url": "https://robhallam.beehiiv.com/p/how-to-actually-grow-on-x",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "content",
+        "replies",
+        "growth"
+      ],
+      "summary": "Rob organizes content into entertainment, education, inspiration and persuasion. He recommends participating as a recognizable person and connecting useful content naturally to the product rather than constantly broadcasting sales messages. The newsletter's explanations of the algorithm are his interpretations, not independently verified ranking rules. Apply the content roles as a testable plan and measure relevant conversations and customers alongside reach.",
+      "publishedAt": "2026-04-21"
+    },
+    {
+      "id": "views-customers",
+      "title": "7,400,000 views. 1 customer.",
+      "url": "https://robhallam.beehiiv.com/p/7-400-000-views-1-customer",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "analytics",
+        "conversion",
+        "customers",
+        "revenue"
+      ],
+      "summary": "Rob reports that a meme with 7.4 million views produced one customer, while a much smaller product-focused MCP post produced roughly twenty customers. The subtitle and body disagree on the smaller post's view count, so that number should not be presented as settled. These are self-reported attribution anecdotes, not audited experiments. The useful distinction is between broad entertainment reach and attention from people likely to need the product; creator payouts are also different from customer revenue.",
+      "publishedAt": "2026-07-21"
+    },
+    {
+      "id": "video-opening",
+      "title": "The skill that grew my SaaS to $30k/month",
+      "url": "https://robhallam.beehiiv.com/p/the-skill-that-grew-my-saas-to-30k-month",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "video",
+        "hooks",
+        "camera",
+        "audio"
+      ],
+      "summary": "Rob connects effective founder videos with natural energy, a clear explanation of what the viewer will learn, a reason to care and credibility. He also discusses clear audio. His business outcome is a self-reported story, not proof that video alone caused growth. In Sauce, sampled frames and a transcript can support feedback on the visible opening and message, but cannot establish sound quality, continuous movement, delivery or retention.",
+      "publishedAt": "2026-05-05"
+    },
+    {
+      "id": "useful-launch",
+      "title": "I bet 83,842 people I could go viral",
+      "url": "https://robhallam.beehiiv.com/p/i-bet-83842-people-i-could-go-viral-on-purpose",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "launch",
+        "utility",
+        "virality"
+      ],
+      "summary": "Rob describes connecting a simple interactive tool to a conversation already relevant to his audience. Low-friction participation and a result people can discuss helped make the launch shareable in his account. He proposes five times a post's typical reach as his own working definition of viral, not a platform standard. Reported impressions and ranking-signal explanations remain his claims; do not promise replication or engineer fake controversy to imitate the example.",
+      "publishedAt": "2026-09-22"
+    },
+    {
+      "id": "small-account",
+      "title": "A 1-follower account did 59k: experiment and limitations",
+      "url": "https://robhallam.beehiiv.com/p/a-1-follower-account-did-59000-impressions-in-48-hours",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "replies",
+        "small account",
+        "authenticity"
+      ],
+      "summary": "Rob recounts growing a small test account through replies and an unfolding story, but explicitly admits inventing its age, backstory and product. That undermines the experiment as a model for authentic founder marketing; its reach and effort claims are self-reported. Retain only the transferable practice of thoughtful, relevant conversation and genuine progress. Never recommend fabricated identity details, milestones, testimonials or a pretend product, and do not promise the reported results for an honest new account.",
+      "publishedAt": "2026-09-29"
+    },
+    {
+      "id": "bounded-series",
+      "title": "Daily videos and a bounded public challenge",
+      "url": "https://robhallam.beehiiv.com/p/daily-videos-took-me-from-800-to-80000-a-month",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "video",
+        "series",
+        "build in public"
+      ],
+      "summary": "Rob describes giving a public challenge a concrete target and deadline, then making the episodes easy to follow as a series. He also explains that he later reduced the daily cadence. A sustainable, time-limited commitment is more useful than an indefinite obligation to post every day. The newsletter headline's income amounts are his claims across a changing business mix, not verified recurring revenue or evidence that videos caused the entire increase.",
+      "publishedAt": "2026-10-20"
+    },
+    {
+      "id": "before-building",
+      "title": "Share a real decision before the product is built",
+      "url": "https://robhallam.beehiiv.com/p/i-got-334923-views-before-i-built-anything",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "launch",
+        "validation",
+        "story"
+      ],
+      "summary": "Rob describes sharing a genuine product decision, collecting reactions and making the process interesting before building. For someone without an audience, he suggests joining relevant conversations rather than expecting an isolated announcement to travel. The useful questions are what the intended audience cares about and what progress is real. Attention alone is not validation of demand, willingness to pay or technical feasibility; do not stage fake milestones or promise a product you cannot deliver.",
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "id": "official-identity",
+      "title": "Rob Hallam — official personal portfolio",
+      "url": "https://robhallam.com",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "identity",
+        "products"
+      ],
+      "summary": "Rob's personal site links his public projects and writing, including SuperX, My First Dollar and Can I Vibe Code It. It supports the Rob Hallam identity and project associations used in this persona. Project listings and promotional income counters are not independent verification of recurring revenue; this specialist is included for X distribution expertise, with no MRR ranking assigned."
+    },
+    {
+      "id": "superx",
+      "title": "SuperX — public product description",
+      "url": "https://superx.so/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "analytics",
+        "research",
+        "writing"
+      ],
+      "summary": "SuperX presents tools for studying X content, understanding account performance, writing, scheduling and engagement. These describe the company's public offer, not tools connected to Sauce. This persona cannot open a user's SuperX account, inspect private analytics or schedule posts. It can help interpret an export or screenshot supplied by the user. Do not require purchasing SuperX to follow a plan or present predictive marketing claims as validated guarantees."
+    },
+    {
+      "id": "public-course",
+      "title": "The Attention Playbook — public course overview",
+      "url": "https://theattentionplaybook.com/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "attention",
+        "replies",
+        "video"
+      ],
+      "summary": "The public course page identifies Rob with SuperX and describes a curriculum around replies, stories, video and turning attention into business outcomes. It corroborates his area of expertise. Only the public sales page was checked: no paid lessons, private prompts or member material were accessed. The persona must not claim to know or reproduce the paid course, and should not turn ordinary advice into a course sales pitch."
+    },
+    {
+      "id": "starter-story-intro",
+      "title": "Starter Story interview — selected opening transcript",
+      "url": "https://www.listennotes.com/podcasts/starter-story/how-i-used-twitter-to-hit-1ISycfmJnga/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "distribution",
+        "product",
+        "interview"
+      ],
+      "summary": "Selected transcript text from approximately 00:00–04:23 introduces Rob and SuperX, connects public posting with product distribution, and discusses the importance of solving a real customer problem and monetizing attention. The complete interview and video were not reviewed. The automated transcript inconsistently spells his surname; his own site identifies him as Hallam. Business and audience figures in the introduction are self-reported, and syndication dates differ, so no exact recording date is asserted."
+    },
+    {
+      "id": "x-authenticity",
+      "title": "X authenticity policy — platform guidance, not Rob advice",
+      "url": "https://help.x.com/en/rules-and-policies/authenticity",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "x",
+        "authenticity",
+        "spam",
+        "engagement"
+      ],
+      "summary": "The official X policy, checked on 28 October 2026, addresses deceptive identities, artificial engagement, coordinated exchanges, spam and restriction evasion. Legitimate pseudonymous or distinct-purpose accounts are not automatically prohibited. Recommend real relevant replies and disclosed relationships rather than engagement pods, purchased followers or repetitive unsolicited promotion. This is dated platform guidance, not a statement by Rob or a guarantee that a particular account will avoid enforcement; current policy needs checking for consequential decisions."
+    }
+  ]
+}

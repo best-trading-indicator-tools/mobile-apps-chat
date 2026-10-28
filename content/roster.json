@@ -298,5 +298,15 @@
     "headline": "Independent App Store review guidance",
     "accent": "#6ee7b7",
     "avatar": "/avatars/apple-reviewer.svg"
+  },
+  {
+    "slug": "rob-hallam",
+    "name": "Rob Hallam",
+    "handle": "robj3d3",
+    "kind": "expert",
+    "specialty": "x-growth",
+    "headline": "X growth · Attention & virality",
+    "accent": "#60a5fa",
+    "avatar": "/avatars/rob-hallam.png"
   }
 ]

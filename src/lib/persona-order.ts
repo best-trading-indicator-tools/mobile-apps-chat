@@ -20,6 +20,7 @@ export const RECOGNITION_ORDER = [
   "alex-slater",
   "connor-mclaren",
   "matt-epstein",
+  "rob-hallam",
   "jesse-venticinque",
   "guillem-ros",
   "ernesto-lopez",

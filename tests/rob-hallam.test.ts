@@ -1,0 +1,84 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
+import { EXPERTS, RANKED, PERSONA_ROSTER, getFounder, personaExpertise, personaProfile } from '../src/lib/founders';
+import { DEFAULT_PERSONA_FILTERS, discoveryPersona, filterPersonas } from '../src/lib/persona-discovery';
+import { KNOWLEDGE } from '../src/data/knowledge.generated';
+import { PERSONAS } from '../src/data/personas.generated';
+import { retrieveKnowledge } from '../src/lib/knowledge';
+import { MODES } from '../src/lib/modes';
+import { POST } from '../src/app/api/chat/route';
+
+test('Rob is an X specialist discoverable by handle, product and topic without changing pinned experts', () => {
+  const rob = getFounder('rob-hallam')!;
+  assert.equal(rob.name, 'Rob Hallam');
+  assert.equal(rob.specialty, 'x-growth');
+  assert.equal(rob.mrr, null);
+  assert.ok(EXPERTS.includes(rob));
+  assert.ok(!RANKED.includes(rob));
+  assert.equal(rob.starters.length, 6);
+  assert.ok(existsSync(new URL(`../public${rob.avatar}`, import.meta.url)));
+  assert.equal(personaExpertise(rob), 'X growth · Attention & virality');
+  assert.equal(personaProfile(rob).url, 'https://x.com/robj3d3');
+  const personas = PERSONA_ROSTER.map(discoveryPersona);
+  for (const q of ['@robj3d3', 'SuperX', 'twitter', 'X virality']) {
+    assert.ok(filterPersonas(personas, { ...DEFAULT_PERSONA_FILTERS, q }).some(p => p.slug === rob.slug), q);
+  }
+  for (const product of ['mobile', 'saas'] as const) {
+    assert.deepEqual(filterPersonas(personas, { ...DEFAULT_PERSONA_FILTERS, topic: 'x-growth', product, kind: 'expert' }).map(p => p.slug), ['rob-hallam']);
+  }
+  assert.deepEqual(PERSONA_ROSTER.slice(0, 2).map(p => p.slug), ['adapty', 'apple-reviewer']);
+  assert.equal(PERSONA_ROSTER.at(-1)?.slug, 'ilias-ism');
+});
+
+test('Rob research retrieves relevant original notes and preserves attribution and evidence limits', () => {
+  const docs = KNOWLEDGE['rob-hallam'];
+  assert.equal(docs.length, 21);
+  assert.equal(new Set(docs.map(d => d.url)).size, docs.length);
+  for (const doc of docs) {
+    assert.ok(doc.summary.length > 100);
+    assert.equal(doc.checkedAt, '2026-10-28');
+    assert.ok(PERSONAS['rob-hallam'].includes(doc.url));
+  }
+  assert.ok(retrieveKnowledge(docs, 'Roast this tweet').some(d => d.id === 'study-hooks'));
+  assert.ok(retrieveKnowledge(docs, 'Views but no customers').some(d => d.id === 'views-customers'));
+  assert.ok(retrieveKnowledge(docs, 'Improve my bio').some(d => d.id === 'profile-positioning'));
+  assert.match(docs.find(d => d.id === 'small-account')!.summary, /inventing.*backstory/);
+  assert.match(docs.find(d => d.id === 'starter-story-intro')!.summary, /00:00–04:23/);
+  assert.match(PERSONAS['rob-hallam'], /Sauce editorial synthesis/);
+  assert.match(PERSONAS['rob-hallam'], /No complete podcast, video-only lesson or paid course/);
+});
+
+test('Rob text, image and video chats preserve X expertise, all modes and shared policy priorities', async () => {
+  const original = globalThis.fetch;
+  let payload: { messages: { role: string; content: unknown }[] };
+  globalThis.fetch = async (url, init) => {
+    if (String(url).startsWith('https://developer.apple.com/')) throw new Error('isolated test: use checked fallback');
+    payload = JSON.parse(String(init?.body));
+    return new Response('data: {"choices":[{"delta":{"content":"Keep the concrete promise. Make the proof clearer."}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+  };
+  const image = { id: 'frame', name: '0:00', mediaType: 'image/png', dataUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=' };
+  const video = { id: 'clip', name: 'founder.mp4', duration: 8, width: 360, height: 640, times: [0, 7.95], frames: [image, image, image], transcript: 'Here is what my product does.', transcriptSource: 'provided', reviewType: 'general' };
+  try {
+    for (const mode of MODES) for (const attachment of [{}, { images: [image] }, { video }]) {
+      const response = await POST(new Request('http://localhost/api/chat', {
+        method: 'POST', headers: { 'content-type': 'application/json', 'x-sauce-key': 'test-only-key' },
+        body: JSON.stringify({ provider: 'deepseek', model: 'deepseek-flash', slug: 'rob-hallam', mode: mode.id,
+          messages: [{ role: 'user', content: 'Review my X launch post. What should I keep and change?', ...attachment }] }),
+      }));
+      assert.equal(response.status, 200, mode.id);
+      const events = (await response.text()).trim().split('\n').map(line => JSON.parse(line));
+      assert.equal(events[0].type, 'apple-policy');
+      assert.equal(events.at(-1).type, 'done');
+      const system = payload!.messages.filter(m => m.role === 'system').map(m => m.content).join('\n');
+      for (const term of ['KNOWLEDGE PACK: Rob Hallam', 'Your specialty is X growth, attention and virality', `Current conversation mode: ${mode.label}`, 'No guaranteed virality', 'no continuous video playback, audio listening, browsing', 'Apple guideline constraints take precedence', 'Do not name, link or cite Adapty, State of Paywalls', '<followups>']) assert.ok(system.includes(term), term);
+      assert.ok(!system.includes('You are the Adapty Paywall Roaster'));
+      assert.ok(!system.includes('Your specialty is launch videos'));
+      if ('images' in attachment || 'video' in attachment) {
+        assert.ok(system.includes('X POST / PROFILE review'));
+        assert.ok(system.includes('Give feedback only'));
+      }
+      if ('video' in attachment) assert.ok(JSON.stringify(payload!).includes('Audio is NOT sent'));
+    }
+  } finally { globalThis.fetch = original; }
+});

@@ -5,7 +5,7 @@ import { compareRecognition } from "@/lib/persona-order";
 export type Founder = {
   slug: string;
   kind?: "founder" | "expert";
-  specialty?: "paywalls" | "search" | "ugc" | "launch" | "app-review";
+  specialty?: "paywalls" | "search" | "ugc" | "launch" | "app-review" | "x-growth";
   name: string;
   handle?: string;
   profile?: { label: string; url: string };
@@ -45,6 +45,7 @@ export function personaExpertise(founder: Founder): string {
   if (founder.specialty === "paywalls") return "Paywalls · Pricing & A/B tests";
   if (founder.specialty === "ugc") return "UGC · Creator growth";
   if (founder.specialty === "launch") return "Launch videos · Storytelling";
+  if (founder.specialty === "x-growth") return "X growth · Attention & virality";
   return founder.tags.slice(0, 2).join(" · ") || founder.headline;
 }
 
@@ -62,6 +63,7 @@ export function personaSubtitle(founder: Founder): string {
   if (founder.specialty === "search") return "AI persona · SEO / GEO / AEO";
   if (founder.specialty === "ugc") return "AI persona · UGC & creator growth";
   if (founder.specialty === "launch") return "AI persona · Launch videos & strategy";
+  if (founder.specialty === "x-growth") return "AI persona · X growth & virality";
   return founder.handle ? `AI persona · @${founder.handle}` : "AI founder persona";
 }
 
