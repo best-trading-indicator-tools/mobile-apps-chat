@@ -32,7 +32,7 @@ export default async function Image() {
         <div style={{ display: "flex", fontSize: 40, fontStyle: "italic", color: "#ff7a3d" }}>sauce</div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 76, fontWeight: 700, letterSpacing: -2.5, lineHeight: 1.04, maxWidth: 1000 }}>
-            Get the sauce from founders who ship.
+            Get the sauce from founders who print.
           </div>
           <div style={{ marginTop: 22, fontSize: 30, color: "#a8a29e" }}>
             AI personas grounded in public posts and interviews. {MODES.length} chat modes. Pick your vibe.

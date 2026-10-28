@@ -54,7 +54,7 @@ export default function Home() {
         </p>
         <h1 className="rise mx-auto mt-7 max-w-4xl text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-7xl">
           Get the <span className="font-serif italic font-normal sauce-text pr-1">sauce</span> straight from the
-          founders who ship.
+          founders who print.
         </h1>
         <p className="rise mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
           Chat with AI versions of the app makers behind Cal AI, Fitbod, Hevy, Wave AI, BoldVoice, Locket and more.
