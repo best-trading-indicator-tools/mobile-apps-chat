@@ -9,8 +9,169 @@
       "evidence": "verified",
       "publishedAt": "2026-10-16",
       "checkedAt": "2026-10-28",
-      "topics": ["App Review", "privacy", "subscriptions", "metadata", "developer conduct"],
+      "topics": [
+        "App Review",
+        "privacy",
+        "subscriptions",
+        "metadata",
+        "developer conduct"
+      ],
       "summary": "Apple’s official guidelines cover safety, performance, business models, design and legal/privacy obligations. The checked page includes subscription and storefront exceptions, reviewer access, accurate metadata, account deletion, UGC moderation, SDK responsibilities and developer conduct. Sauce supplies the full numbered policy separately to every chat after attempting a fresh fetch; that request’s provenance takes priority over this dated source note. The document also explains review communication and appeals. It is not an approval guarantee or an exhaustive substitute for applicable agreements and laws."
+    },
+    {
+      "id": "apple-account-appeal",
+      "title": "Apple: pending termination and App Review appeals",
+      "url": "https://developer.apple.com/help/app-review/after-submitting-for-review/appeal-to-the-app-review-board",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "account",
+        "terminated",
+        "termination",
+        "appeal",
+        "pending",
+        "rejection"
+      ],
+      "summary": "Apple distinguishes pending termination from an already-terminated membership. Its appeal guidance covers disputed app rejections/removals and accounts facing termination. First clarify the issue through the received App Store Connect message; if unresolved, submit an appeal addressing the exact cited terms and relevant evidence. Already-terminated memberships require the separate Contact Us reinstatement route. The page advises one appeal per rejected/removed app, covering all cited issues. This is a dated source note, not a fresh per-request check."
+    },
+    {
+      "id": "apple-account-reinstatement",
+      "title": "Apple: reinstatement after account termination and regional redress",
+      "url": "https://www.apple.com/legal/dsa/redress-options/en/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "account",
+        "terminated",
+        "termination",
+        "reinstatement",
+        "appeal",
+        "EU"
+      ],
+      "summary": "Apple directs already-terminated developers to the Re-instate a Terminated Developer Program Membership form at https://developer.apple.com/contact/request/app-review/termination/. A petition explains specific grounds for reinstatement and planned improvements to meet the Guidelines, Code of Conduct and Program License Agreement. Separate P2B complaint options depend on the developer’s establishment and applicable regional scope; they are not a worldwide entitlement or a guaranteed payout/reinstatement route. No guaranteed decision time is supplied here. Checked 2026-10-28; do not confuse this dated note with the live Guidelines fetch."
+    },
+    {
+      "id": "apple-account-agreement",
+      "title": "Apple agreement: misconduct and withheld proceeds after termination",
+      "url": "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "account",
+        "terminated",
+        "termination",
+        "proceeds",
+        "payments",
+        "withheld",
+        "fraud",
+        "pricing",
+        "3.2(f)"
+      ],
+      "summary": "The Program License Agreement’s general requirements prohibit interfering with Apple services, fake reviews, confusing app identities and unlawful, misleading or dishonest practices including bait-and-switch pricing. Many developer notices refer to section 3.2(f); distinguish the Program Agreement from App Review Guideline 3.2 and Schedule 2 section 7.1. Schedule 2 section 7.1 permits withholding after termination for a period Apple considers reasonable to calculate and offset refunds, and permits withholding for suspected or determined misconduct involving developers or affiliates. The clause does not supply a universal release deadline or establish that every balance is permanently forfeited. Refund offsets can affect the net amount. Check the developer’s actual accepted agreement and notice; this public text was checked 2026-10-28, not fetched afresh for each chat."
+    },
+    {
+      "id": "apple-proceeds-reports",
+      "title": "Apple: payment requirements and finalized proceeds reports",
+      "url": "https://developer.apple.com/help/app-store-connect/getting-paid/overview-of-receiving-payments/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "account",
+        "terminated",
+        "proceeds",
+        "payment",
+        "earnings",
+        "balance",
+        "45",
+        "reports"
+      ],
+      "summary": "Normal payments require an effective Paid Apps Agreement, banking details, the payment threshold and applicable invoicing. Eligible normal payments arrive within 45 days after the fiscal month closes. This is not a promise for proceeds held following account termination. Payments and Financial Reports show finalized proceeds, paid amounts and exchange rates; these differ from gross sales or estimated revenue. Preserve available reports and ask Apple about the specific hold, adjustments and status. Dated check: 2026-10-28."
+    },
+    {
+      "id": "david-stoppr-termination-2025",
+      "title": "David Attias: Stoppr termination, denied appeal and frozen proceeds — historical account",
+      "url": "https://x.com/david_attisaas/status/1998081954856513893",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "David",
+        "david_attisaas",
+        "Stoppr",
+        "terminated",
+        "termination",
+        "appeal",
+        "proceeds",
+        "payments"
+      ],
+      "summary": "In December 2025 David reported Stoppr’s removal, a pending termination notice, paused proceeds and blocked app transfers. He paraphrased broad accusations, said no specific examples were given, described a 30-day appeal window in his notice, and reported denial roughly a week after his response. He said about 1.5 months of iOS proceeds were frozen. These are his public recollections, not inspected Apple correspondence, independently verified reasons, universal deadlines or final payment outcomes. His initial defense must be read with his later 2026-10-28 reassessment: he then called Stoppr’s ban deserved and discussed paywall/reminder practices. No proof of targeting or Apple insider influence was established.",
+      "publishedAt": "2025-12-08"
+    },
+    {
+      "id": "david-stoppr-reassessment-2026",
+      "title": "David Attias: later reassessment of Stoppr termination",
+      "url": "https://x.com/david_attisaas/status/2115287438964994131",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "David",
+        "david_attisaas",
+        "Stoppr",
+        "terminated",
+        "termination",
+        "appeal",
+        "paywall",
+        "reminder"
+      ],
+      "summary": "On October 28, 2026 David publicly described Stoppr’s ban as deserved. In the same thread he later listed secondary/abandoned-cart paywalls and deliberately absent renewal reminders. This updates his December 2025 defense; do not present the older narrative as his unchanged position. His assessment is not an official Apple finding, proof of a specific enforcement trigger, or evidence that every account termination is justified.",
+      "publishedAt": "2026-10-28"
+    },
+    {
+      "id": "david-paywall-reminders-2026",
+      "title": "David Attias: secondary paywalls and missing renewal reminders",
+      "url": "https://x.com/david_attisaas/status/2115389345234571295",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "David",
+        "david_attisaas",
+        "Stoppr",
+        "terminated",
+        "termination",
+        "secondary",
+        "abandoned",
+        "paywall",
+        "trial",
+        "reminder",
+        "notifications"
+      ],
+      "summary": "In a reply to Lalo asking what he had done, within his thread calling Stoppr’s ban deserved, David listed secondary paywalls, abandoned-cart paywalls and not sending notifications to remind users of an upcoming renewal. The post does not establish Apple’s internal rationale, exact UI implementation, an explicit reminder promise, or a blanket ban on secondary offers. Use it as a firsthand prompt to examine purchase-exit behavior and verify any reminder promise against real delivery. Distinguish a developer’s candid reflection from policy and from proof of a given app’s behavior.",
+      "publishedAt": "2026-10-28"
+    },
+    {
+      "id": "viktor-withheld-proceeds-2023",
+      "title": "Viktor Seraleev: historical unpaid-proceeds report after account closure",
+      "url": "https://x.com/seraleev/status/1727686112125002172",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2023-11-23",
+      "checkedAt": "2026-10-28",
+      "topics": [
+        "Viktor",
+        "Seraleev",
+        "account",
+        "termination",
+        "proceeds",
+        "withheld",
+        "payment"
+      ],
+      "summary": "In November 2023 Viktor Seraleev reported Apple closing his developer account and removing six apps, with $108,878 in revenue unpaid across three months. He said he had hired a lawyer and was preparing a pre-trial claim. These are his historical assertions, not independently audited balances or proof of a legal entitlement. This source does not establish the cause of closure, a successful appeal, final payment recovery or present status. Do not infer that litigation or a public campaign guarantees a result."
     }
   ]
 }

@@ -24,6 +24,10 @@ export function splitReply(raw: string): { text: string; followups: string[] } {
 }
 
 const TOPICS = [
+  { context: /apple|app review|app.?store|developer|storekit|paid apps agreement/i, match: /(?:account|membership|developer).*(?:terminat|suspend|ban)|(?:terminat|suspend|ban).*(?:account|membership|developer)|reinstat|withheld (?:proceeds|payments|funds)|pending termination/i, questions: [
+    "How do I tell whether this is pending termination or a final decision?", "What evidence should I include in a reinstatement request?", "How do I ask Apple about my unpaid proceeds?",
+    "Can you help me interpret the cited clauses in my notice?", "How should I document the fixes and prevent recurrence?", "Which official channel applies to my account’s current status?",
+  ] },
   { match: /creator.*(?:audience|fit|hir|vet|trial)|(?:audience|hir|vet).*creator|influencer.*(?:fit|hir|vet)|paid trial/i, questions: [
     "What should I look for in a creator’s comments?", "How would you score a paid creator trial?", "Which warning signs should rule a creator out?",
     "What should I ask a creator before hiring them?", "How can I validate audience fit with a small budget?", "How do I distinguish strong delivery from follower reach?",
@@ -88,7 +92,7 @@ export function followupSuggestions(messages: FollowupMessage[], expertise: stri
   const seen = new Set(users.map(m => questionKey(m.content)));
   const topics = TOPICS.map(topic => ({ ...topic, score:
     (topic.match.test(latestQuestion) ? 4 : 0) + (topic.match.test(reply.text) ? 2 : 0) + (topic.match.test(expertise.join(" ")) ? 1 : 0),
-  })).filter(topic => topic.score > 0).sort((a, b) => b.score - a.score);
+  })).filter(topic => topic.score > 0 && (!topic.context || topic.context.test(`${latestQuestion} ${reply.text} ${expertise.join(" ")}`))).sort((a, b) => b.score - a.score);
   const suggestions: string[] = [];
   for (const question of [...reply.followups, ...topics.flatMap(topic => topic.questions), ...GENERAL]) {
     const key = questionKey(question);

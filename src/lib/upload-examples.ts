@@ -18,7 +18,7 @@ export function personaUploadQuestions(founder: Pick<Founder, 'specialty' | 'tag
   const specialty = founder.specialty;
   const tags = founder.tags.join(' ');
   const primary = specialty === 'app-review'
-    ? { question: 'Which visible app screens raise App Store review risks?', formats: 'App screenshots or a walkthrough video' }
+    ? { question: 'Do my paywalls, trial promises or payment-exit flow create review risks?', formats: 'Screenshots or a video, including closing or cancelling payment' }
     : specialty === 'subscriptions'
       ? { question: 'Are my subscription prices and trial terms clear, and what should I test?', formats: 'Subscription screenshots or an onboarding video' }
     : specialty === 'paywalls'

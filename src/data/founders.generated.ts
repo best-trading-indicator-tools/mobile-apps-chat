@@ -13139,7 +13139,7 @@ export const FOUNDERS: Founder[] = [
     "headline": "Find review risks before you submit.",
     "accent": "#6ee7b7",
     "avatar": "/avatars/apple-reviewer.svg",
-    "bio": "An independent AI reviewer using Apple’s official App Review Guidelines. Bring app screenshots, onboarding or paywall recordings, store assets or a rejection notice. Get specific risks, cited rules and practical fixes. Not affiliated with Apple; approval and account safety cannot be guaranteed.",
+    "bio": "An independent AI reviewer using Apple’s official App Review Guidelines. Bring app screens, onboarding/paywall recordings, a rejection or termination notice. Get specific risks, evidence questions, and guidance on appeals, reinstatement and unpaid proceeds. Not affiliated with Apple; outcomes cannot be guaranteed.",
     "apps": [],
     "mrr": null,
     "revenueNote": "",
@@ -13151,12 +13151,12 @@ export const FOUNDERS: Founder[] = [
       "Subscriptions"
     ],
     "starters": [
+      "My account got terminated. What now?",
       "Check my app concept for App Store review risks before I build it.",
       "Review my paywall and onboarding screenshots against Apple’s guidelines.",
       "Which issues could put a developer account at risk, and what should I check?",
       "Here is my rejection notice. What does the cited rule mean and what should I fix?",
-      "Review my App Store screenshots and preview video for misleading claims.",
-      "Check my app’s AI data sharing, permissions and account deletion flow."
+      "Review my App Store screenshots and preview video for misleading claims."
     ],
     "sources": [
       {
@@ -13172,6 +13172,21 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Review communication and appeals",
         "url": "https://developer.apple.com/app-store/review/guidelines/#after-you-submit",
+        "type": "article"
+      },
+      {
+        "title": "Appeals for app decisions and pending account termination",
+        "url": "https://developer.apple.com/help/app-review/after-submitting-for-review/appeal-to-the-app-review-board",
+        "type": "article"
+      },
+      {
+        "title": "Request reinstatement of a terminated membership",
+        "url": "https://developer.apple.com/contact/request/app-review/termination/",
+        "type": "article"
+      },
+      {
+        "title": "Developer agreement and Schedule 2 payment terms",
+        "url": "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/",
         "type": "article"
       }
     ],
@@ -13191,6 +13206,156 @@ export const FOUNDERS: Founder[] = [
           "metadata",
           "developer conduct",
           "ugc"
+        ]
+      },
+      {
+        "id": "apple-account-appeal",
+        "title": "Apple: pending termination and App Review appeals",
+        "url": "https://developer.apple.com/help/app-review/after-submitting-for-review/appeal-to-the-app-review-board",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "account",
+          "terminated",
+          "termination",
+          "appeal",
+          "pending",
+          "rejection"
+        ]
+      },
+      {
+        "id": "apple-account-reinstatement",
+        "title": "Apple: reinstatement after account termination and regional redress",
+        "url": "https://www.apple.com/legal/dsa/redress-options/en/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "account",
+          "terminated",
+          "termination",
+          "reinstatement",
+          "appeal",
+          "EU"
+        ]
+      },
+      {
+        "id": "apple-account-agreement",
+        "title": "Apple agreement: misconduct and withheld proceeds after termination",
+        "url": "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "account",
+          "terminated",
+          "termination",
+          "proceeds",
+          "payments",
+          "withheld",
+          "fraud",
+          "pricing",
+          "3.2(f)"
+        ]
+      },
+      {
+        "id": "apple-proceeds-reports",
+        "title": "Apple: payment requirements and finalized proceeds reports",
+        "url": "https://developer.apple.com/help/app-store-connect/getting-paid/overview-of-receiving-payments/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "account",
+          "terminated",
+          "proceeds",
+          "payment",
+          "earnings",
+          "balance",
+          "45",
+          "reports",
+          "revenue"
+        ]
+      },
+      {
+        "id": "david-stoppr-termination-2025",
+        "title": "David Attias: Stoppr termination, denied appeal and frozen proceeds — historical account",
+        "url": "https://x.com/david_attisaas/status/1998081954856513893",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-08",
+        "topics": [
+          "David",
+          "david_attisaas",
+          "Stoppr",
+          "terminated",
+          "termination",
+          "appeal",
+          "proceeds",
+          "payments",
+          "paywall"
+        ]
+      },
+      {
+        "id": "david-stoppr-reassessment-2026",
+        "title": "David Attias: later reassessment of Stoppr termination",
+        "url": "https://x.com/david_attisaas/status/2115287438964994131",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-28",
+        "topics": [
+          "David",
+          "david_attisaas",
+          "Stoppr",
+          "terminated",
+          "termination",
+          "appeal",
+          "paywall",
+          "reminder"
+        ]
+      },
+      {
+        "id": "david-paywall-reminders-2026",
+        "title": "David Attias: secondary paywalls and missing renewal reminders",
+        "url": "https://x.com/david_attisaas/status/2115389345234571295",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-28",
+        "topics": [
+          "David",
+          "david_attisaas",
+          "Stoppr",
+          "terminated",
+          "termination",
+          "secondary",
+          "abandoned",
+          "paywall",
+          "trial",
+          "reminder",
+          "notifications"
+        ]
+      },
+      {
+        "id": "viktor-withheld-proceeds-2023",
+        "title": "Viktor Seraleev: historical unpaid-proceeds report after account closure",
+        "url": "https://x.com/seraleev/status/1727686112125002172",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2023-11-23",
+        "topics": [
+          "Viktor",
+          "Seraleev",
+          "account",
+          "termination",
+          "proceeds",
+          "withheld",
+          "payment",
+          "revenue"
         ]
       }
     ]

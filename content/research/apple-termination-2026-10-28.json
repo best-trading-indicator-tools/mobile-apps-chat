@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-10-28",
+  "method": "User-authorized Chrome extension access to X Grok; two research queries, followed by direct original X post/thread inspection and official Apple pages. Grok discovery was not treated as verified evidence.",
+  "grokConversation": "https://x.com/i/grok?conversation=813d6be3-fdd4-4028-8da2-6355f990ccad",
+  "sources": [
+    "https://developer.apple.com/app-store/review/guidelines/",
+    "https://developer.apple.com/help/app-review/after-submitting-for-review/appeal-to-the-app-review-board",
+    "https://www.apple.com/legal/dsa/redress-options/en/",
+    "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/",
+    "https://developer.apple.com/help/app-store-connect/getting-paid/overview-of-receiving-payments/",
+    "https://x.com/david_attisaas/status/1998081954856513893",
+    "https://x.com/david_attisaas/status/2115287438964994131",
+    "https://x.com/david_attisaas/status/2115389345234571295",
+    "https://x.com/seraleev/status/1727686112125002172"
+  ],
+  "importantDistinctions": [
+    "David’s October 2026 deserved-ban reassessment qualifies his December 2025 defense. Exact Apple findings and eventual payout/reinstatement were not verified.",
+    "Secondary paywalls and lack of reminders are not blanket prohibitions. Evaluate actual misleading promises, consent and behavior.",
+    "Pending termination appeal and final membership reinstatement use different routes.",
+    "Normal payment timing does not establish termination-hold release timing.",
+    "No confirmed successful reinstatement or payment-recovery case found in this bounded X research. Viktor’s 2023 report is a dated unresolved-at-publication example only.",
+    "Only App Review Guidelines are fetched per chat; auxiliary Apple pages and social sources are dated notes."
+  ]
+}
