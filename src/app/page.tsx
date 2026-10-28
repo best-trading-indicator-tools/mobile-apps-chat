@@ -91,8 +91,13 @@ export default function Home() {
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-cyan-300">Ilias Ism · SEO / GEO / AEO</p><h2 className="mt-2 text-2xl font-semibold">Get found. Get cited. Get customers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask about technical SEO, content that converts, and visibility in AI answers. Bring page copy, screenshots or analytics for a practical review.</p></div>
           <span className="shrink-0 rounded-full bg-cyan-400/15 px-5 py-3 text-sm font-medium text-cyan-200">Talk search with Ilias ↗</span>
         </Link>
+        <Link href="/chat/julia-pintar" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-pink-400/20 transition hover:border-pink-400/40">
+          <Avatar src="/avatars/julia-pintar.jpg" name="Julia Pintar" size={60} accent="#f472b6" ring />
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-pink-300">Julia Pintar · UGC & creator growth</p><h2 className="mt-2 text-2xl font-semibold">Better hooks. Better briefs. Better UGC.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask anything about UGC, from finding creators and writing scripts to measuring installs and scaling campaigns. Bring your brief, content or results for a practical review.</p></div>
+          <span className="shrink-0 rounded-full bg-pink-400/15 px-5 py-3 text-sm font-medium text-pink-200">Talk UGC with Julia ↗</span>
+        </Link>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {RANKED.filter(f => ["hunter-isaacson", "josh-mohrer", "jesse-venticinque", "guillem-ros", "patrick-stuart-constant", "anada-lakra", "luke-martin-fuller", "yves-benchimol", "alex-vech"].includes(f.slug)).map(f => (
+          {RANKED.filter(f => ["lino-leighton", "hunter-isaacson", "josh-mohrer", "jesse-venticinque", "guillem-ros", "patrick-stuart-constant", "anada-lakra", "luke-martin-fuller", "yves-benchimol", "alex-vech"].includes(f.slug)).map(f => (
             <Link key={f.slug} href={`/chat/${f.slug}`} className="glass flex items-center gap-4 rounded-2xl p-5 transition hover:bg-white/[0.06]">
               <Avatar src={f.avatar} name={f.name} size={40} />
               <div className="min-w-0 flex-1"><p className="text-[10px] uppercase tracking-[0.16em] text-dim">New to Sauce</p><p className="mt-1 font-semibold">{f.name}</p><p className="mt-1 text-xs text-muted">{f.headline}</p></div>

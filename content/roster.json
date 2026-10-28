@@ -246,5 +246,21 @@
     "headline": "Boost App Social, ScreensDesign & exits",
     "accent": "#fb7185",
     "handle": "VechAlex"
+  },
+  {
+    "slug": "lino-leighton",
+    "name": "Lino Leighton",
+    "handle": "LinoLeighton",
+    "headline": "AbMaxx · niche apps & creator-led growth",
+    "accent": "#f59e0b"
+  },
+  {
+    "slug": "julia-pintar",
+    "kind": "expert",
+    "specialty": "ugc",
+    "name": "Julia Pintar",
+    "handle": "juliapintar",
+    "headline": "UGC · creators, content & app growth",
+    "accent": "#f472b6"
   }
 ]

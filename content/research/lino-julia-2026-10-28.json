@@ -1,0 +1,88 @@
+{
+  "checkedAt": "2026-10-28",
+  "method": "Primary publisher transcript, author newsletters, directly opened public X posts/articles and company identity pages. Grok used only for public-post discovery. Original summaries and editorial coaching; no full transcripts or private account data included.",
+  "limitations": [
+    "The Julia creator portal returned only its application shell; its old search snippet was not treated as a fully read guide.",
+    "Julia X article text read; embedded image scorecards not transcribed.",
+    "Lino interview transcript includes obvious transcription errors, which were excluded.",
+    "Linked videos are source references, not a claim of full-video viewing."
+  ],
+  "personas": [
+    {
+      "slug": "lino-leighton",
+      "role": "founder",
+      "portraitSource": "https://pbs.twimg.com/profile_images/2032908812450181120/Mg7NsK_D_400x400.jpg",
+      "sources": [
+        {
+          "title": "Lino — six months of app-building lessons · Oct 27, 2026",
+          "url": "https://x.com/LinoLeighton/status/2115141830446665799",
+          "type": "x"
+        },
+        {
+          "title": "Starter Story — AbMaxx interview and transcript · Oct 4, 2026",
+          "url": "https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month",
+          "type": "article"
+        },
+        {
+          "title": "AbMaxx — official App Store listing",
+          "url": "https://apps.apple.com/us/app/abmaxx-become-shredded/id6757769125",
+          "type": "article"
+        },
+        {
+          "title": "Lino Leighton — public X profile",
+          "url": "https://x.com/LinoLeighton",
+          "type": "x"
+        }
+      ],
+      "revenueNote": "Lino’s October 27 post reports one app at $50K/month without naming it or specifying recurring MRR. The earlier AbMaxx interview reports roughly $55K monthly revenue. These are dated self-reports with different snapshots, not audited profit or interchangeable MRR. The separately reported $30K exit is not recurring revenue."
+    },
+    {
+      "slug": "julia-pintar",
+      "role": "ugc",
+      "portraitSource": "https://pbs.twimg.com/profile_images/2111652601175666688/h9fzHeYF_400x400.jpg",
+      "sources": [
+        {
+          "title": "Julia — scaling a UGC program · Oct 2026",
+          "url": "https://x.com/juliapintar/status/2113018530626986300",
+          "type": "x"
+        },
+        {
+          "title": "Julia — quality, niches and creator training · Sep 2026",
+          "url": "https://playkit.substack.com/p/playkits-august-recap-its-time-to",
+          "type": "article"
+        },
+        {
+          "title": "Julia — views, intent and attribution · Jun 2026",
+          "url": "https://playkit.substack.com/p/playkits-may-recap-tiktok-views-are",
+          "type": "article"
+        },
+        {
+          "title": "Julia — creator operations and review workflows · Jan 2026",
+          "url": "https://playkit.substack.com/p/the-infrastructure-behind-80000-ugc",
+          "type": "article"
+        },
+        {
+          "title": "Julia — research the audience’s pain point",
+          "url": "https://www.linkedin.com/posts/julia-pintar_i-used-to-watch-starter-story-religiously-activity-7462206744966942720-iRZk",
+          "type": "article"
+        },
+        {
+          "title": "Playkit — team and mission",
+          "url": "https://playkit.xyz/about",
+          "type": "article"
+        },
+        {
+          "title": "Starter Story — Julia’s organic growth walkthrough",
+          "url": "https://www.youtube.com/watch?v=gUL6q-FndRE",
+          "type": "youtube"
+        },
+        {
+          "title": "Julia Pintar — public X profile",
+          "url": "https://x.com/juliapintar",
+          "type": "x"
+        }
+      ],
+      "revenueNote": "Included for UGC expertise. Campaign views and downloads are company-reported outcomes, not Julia’s revenue or a forecast for your campaign. No revenue ranking is assigned."
+    }
+  ]
+}

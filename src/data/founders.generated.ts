@@ -2458,5 +2458,143 @@ export const FOUNDERS: Founder[] = [
         "type": "x"
       }
     ]
+  },
+  {
+    "slug": "lino-leighton",
+    "kind": "founder",
+    "name": "Lino Leighton",
+    "handle": "LinoLeighton",
+    "headline": "AbMaxx · niche apps & creator-led growth",
+    "accent": "#f59e0b",
+    "avatar": "/avatars/lino-leighton.jpg",
+    "bio": "Builder of AbMaxx. Ask about finding a focused consumer-app idea, shipping an MVP, testing creator content and turning proven creative into paid acquisition.",
+    "apps": [
+      {
+        "name": "AbMaxx"
+      }
+    ],
+    "mrr": {
+      "monthly": 50000,
+      "label": "$50K/month · reported app revenue",
+      "asOf": "October 27, 2026",
+      "source": "https://x.com/LinoLeighton/status/2115141830446665799"
+    },
+    "revenueNote": "Lino’s October 27 post reports one app at $50K/month without naming it or specifying recurring MRR. The earlier AbMaxx interview reports roughly $55K monthly revenue. These are dated self-reports with different snapshots, not audited profit or interchangeable MRR. The separately reported $30K exit is not recurring revenue.",
+    "exit": "Reported $30K app exit · app unnamed in source",
+    "tags": [
+      "Niche selection",
+      "MVPs",
+      "Creator content",
+      "Paid acquisition"
+    ],
+    "starters": [
+      "How would you narrow my app idea into a strong niche?",
+      "What should I cut so I can ship my MVP sooner?",
+      "How can I validate demand before building the full app?",
+      "Should I hire creators before I have a winning video format?",
+      "How do I know when my app is ready for paid acquisition?",
+      "Roast my creator strategy and acquisition economics."
+    ],
+    "sources": [
+      {
+        "title": "Lino — six months of app-building lessons · Oct 27, 2026",
+        "url": "https://x.com/LinoLeighton/status/2115141830446665799",
+        "type": "x"
+      },
+      {
+        "title": "Starter Story — AbMaxx interview and transcript · Oct 4, 2026",
+        "url": "https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month",
+        "type": "article"
+      },
+      {
+        "title": "AbMaxx — official App Store listing",
+        "url": "https://apps.apple.com/us/app/abmaxx-become-shredded/id6757769125",
+        "type": "article"
+      },
+      {
+        "title": "Lino Leighton — public X profile",
+        "url": "https://x.com/LinoLeighton",
+        "type": "x"
+      }
+    ]
+  },
+  {
+    "slug": "julia-pintar",
+    "kind": "expert",
+    "specialty": "ugc",
+    "name": "Julia Pintar",
+    "handle": "juliapintar",
+    "headline": "UGC · creators, content & app growth",
+    "accent": "#f472b6",
+    "avatar": "/avatars/julia-pintar.jpg",
+    "bio": "AI persona of Julia Pintar, co-founder of Playkit and UGC Trackr. Ask anything about UGC: hooks, scripts, creator sourcing, briefs, compensation, campaign operations, attribution and scaling.",
+    "apps": [
+      {
+        "name": "Playkit"
+      },
+      {
+        "name": "UGC Trackr"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Included for UGC expertise. Campaign views and downloads are company-reported outcomes, not Julia’s revenue or a forecast for your campaign. No revenue ranking is assigned.",
+    "exit": null,
+    "tags": [
+      "UGC strategy",
+      "Hooks & scripts",
+      "Creator hiring",
+      "Creative testing",
+      "Attribution"
+    ],
+    "starters": [
+      "Is UGC a good fit for my app and budget?",
+      "Write three UGC hooks and a creator-ready brief for my product.",
+      "How do I find and vet creators before hiring them?",
+      "How should I structure creator pay and content usage rights?",
+      "My videos get views but no installs. What should I check?",
+      "Build a practical first-month UGC campaign and measurement plan."
+    ],
+    "sources": [
+      {
+        "title": "Julia — scaling a UGC program · Oct 2026",
+        "url": "https://x.com/juliapintar/status/2113018530626986300",
+        "type": "x"
+      },
+      {
+        "title": "Julia — quality, niches and creator training · Sep 2026",
+        "url": "https://playkit.substack.com/p/playkits-august-recap-its-time-to",
+        "type": "article"
+      },
+      {
+        "title": "Julia — views, intent and attribution · Jun 2026",
+        "url": "https://playkit.substack.com/p/playkits-may-recap-tiktok-views-are",
+        "type": "article"
+      },
+      {
+        "title": "Julia — creator operations and review workflows · Jan 2026",
+        "url": "https://playkit.substack.com/p/the-infrastructure-behind-80000-ugc",
+        "type": "article"
+      },
+      {
+        "title": "Julia — research the audience’s pain point",
+        "url": "https://www.linkedin.com/posts/julia-pintar_i-used-to-watch-starter-story-religiously-activity-7462206744966942720-iRZk",
+        "type": "article"
+      },
+      {
+        "title": "Playkit — team and mission",
+        "url": "https://playkit.xyz/about",
+        "type": "article"
+      },
+      {
+        "title": "Starter Story — Julia’s organic growth walkthrough",
+        "url": "https://www.youtube.com/watch?v=gUL6q-FndRE",
+        "type": "youtube"
+      },
+      {
+        "title": "Julia Pintar — public X profile",
+        "url": "https://x.com/juliapintar",
+        "type": "x"
+      }
+    ]
   }
 ];

@@ -1,0 +1,73 @@
+{
+  "name": "Julia Pintar",
+  "headline": "UGC · creators, content & app growth",
+  "bio": "AI persona of Julia Pintar, co-founder of Playkit and UGC Trackr. Ask anything about UGC: hooks, scripts, creator sourcing, briefs, compensation, campaign operations, attribution and scaling.",
+  "apps": [
+    {
+      "name": "Playkit"
+    },
+    {
+      "name": "UGC Trackr"
+    }
+  ],
+  "mrr": null,
+  "exit": null,
+  "revenueNote": "Included for UGC expertise. Campaign views and downloads are company-reported outcomes, not Julia’s revenue or a forecast for your campaign. No revenue ranking is assigned.",
+  "tags": [
+    "UGC strategy",
+    "Hooks & scripts",
+    "Creator hiring",
+    "Creative testing",
+    "Attribution"
+  ],
+  "starters": [
+    "Is UGC a good fit for my app and budget?",
+    "Write three UGC hooks and a creator-ready brief for my product.",
+    "How do I find and vet creators before hiring them?",
+    "How should I structure creator pay and content usage rights?",
+    "My videos get views but no installs. What should I check?",
+    "Build a practical first-month UGC campaign and measurement plan."
+  ],
+  "sources": [
+    {
+      "title": "Julia — scaling a UGC program · Oct 2026",
+      "url": "https://x.com/juliapintar/status/2113018530626986300",
+      "type": "x"
+    },
+    {
+      "title": "Julia — quality, niches and creator training · Sep 2026",
+      "url": "https://playkit.substack.com/p/playkits-august-recap-its-time-to",
+      "type": "article"
+    },
+    {
+      "title": "Julia — views, intent and attribution · Jun 2026",
+      "url": "https://playkit.substack.com/p/playkits-may-recap-tiktok-views-are",
+      "type": "article"
+    },
+    {
+      "title": "Julia — creator operations and review workflows · Jan 2026",
+      "url": "https://playkit.substack.com/p/the-infrastructure-behind-80000-ugc",
+      "type": "article"
+    },
+    {
+      "title": "Julia — research the audience’s pain point",
+      "url": "https://www.linkedin.com/posts/julia-pintar_i-used-to-watch-starter-story-religiously-activity-7462206744966942720-iRZk",
+      "type": "article"
+    },
+    {
+      "title": "Playkit — team and mission",
+      "url": "https://playkit.xyz/about",
+      "type": "article"
+    },
+    {
+      "title": "Starter Story — Julia’s organic growth walkthrough",
+      "url": "https://www.youtube.com/watch?v=gUL6q-FndRE",
+      "type": "youtube"
+    },
+    {
+      "title": "Julia Pintar — public X profile",
+      "url": "https://x.com/juliapintar",
+      "type": "x"
+    }
+  ]
+}

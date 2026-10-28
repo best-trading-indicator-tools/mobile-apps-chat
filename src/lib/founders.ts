@@ -3,7 +3,7 @@ import { FOUNDERS } from "@/data/founders.generated";
 export type Founder = {
   slug: string;
   kind?: "founder" | "expert";
-  specialty?: "paywalls" | "search";
+  specialty?: "paywalls" | "search" | "ugc";
   name: string;
   handle?: string;
   profile?: { label: string; url: string };
@@ -38,6 +38,7 @@ export function isPaywallExpert(founder: Founder): boolean {
 export function personaSubtitle(founder: Founder): string {
   if (isPaywallExpert(founder)) return "AI analyst · State of Paywalls 2026";
   if (founder.specialty === "search") return "AI persona · SEO / GEO / AEO";
+  if (founder.specialty === "ugc") return "AI persona · UGC & creator growth";
   return founder.handle ? `AI persona · @${founder.handle}` : "AI founder persona";
 }
 
