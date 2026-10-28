@@ -455,6 +455,8 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                     ? "Ask Ilias about SEO, GEO or AEO…"
                     : founder.specialty === "ugc"
                     ? "Ask Julia anything about UGC…"
+                    : founder.specialty === "launch"
+                    ? "Plan your launch video with Matt…"
                     : `Ask ${founder.name.split(" ")[0]} about your app…`
                 }
                 className="min-w-0 max-h-[200px] flex-1 resize-none bg-transparent py-2.5 text-[15px] outline-none placeholder:text-dim"

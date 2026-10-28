@@ -262,5 +262,14 @@
     "handle": "juliapintar",
     "headline": "UGC · creators, content & app growth",
     "accent": "#f472b6"
+  },
+  {
+    "slug": "matt-epstein",
+    "name": "Matt Epstein",
+    "handle": "mattepstein",
+    "headline": "Launch videos · apps, SaaS & products",
+    "accent": "#fbbf24",
+    "kind": "expert",
+    "specialty": "launch"
   }
 ]

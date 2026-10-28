@@ -24,15 +24,15 @@ const instrumentSerif = Instrument_Serif({
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
   title: {
-    default: "Sauce — founders, paywalls & search",
+    default: "Sauce — founders & growth experts",
     template: "%s · Sauce",
   },
   description:
-    "Chat with AI personas of app founders, review paywalls, explore SEO / GEO / AEO, and dictate your questions. Grounded in curated public posts and interviews.",
+    "Chat with AI personas of app founders and experts in paywalls, SEO / GEO / AEO, UGC and launch videos. Grounded in curated public posts and interviews.",
   openGraph: {
-    title: "Sauce — founders, paywalls & search",
+    title: "Sauce — founders & growth experts",
     description:
-      "AI personas of app founders, grounded in curated public posts and interviews. Plus paywall and SEO / GEO / AEO experts.",
+      "AI personas of app founders, grounded in curated public posts and interviews. Plus experts in paywalls, SEO / GEO / AEO, UGC and launch videos.",
     type: "website",
   },
 };

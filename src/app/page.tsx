@@ -96,6 +96,11 @@ export default function Home() {
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-pink-300">Julia Pintar · UGC & creator growth</p><h2 className="mt-2 text-2xl font-semibold">Better hooks. Better briefs. Better UGC.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask anything about UGC, from finding creators and writing scripts to measuring installs and scaling campaigns. Bring your brief, content or results for a practical review.</p></div>
           <span className="shrink-0 rounded-full bg-pink-400/15 px-5 py-3 text-sm font-medium text-pink-200">Talk UGC with Julia ↗</span>
         </Link>
+        <Link href="/chat/matt-epstein" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-amber-400/20 transition hover:border-amber-400/40">
+          <Avatar src="/avatars/matt-epstein.jpg" name="Matt Epstein" size={60} accent="#fbbf24" ring />
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-amber-300">Matt Epstein · Launch videos</p><h2 className="mt-2 text-2xl font-semibold">Make your next launch worth watching.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Turn your app, SaaS, service or product into a clear launch story. Work on hooks, scripts, demos, storyboards, production and distribution.</p></div>
+          <span className="shrink-0 rounded-full bg-amber-400/15 px-5 py-3 text-sm font-medium text-amber-200">Plan a launch with Matt ↗</span>
+        </Link>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {RANKED.filter(f => ["lino-leighton", "hunter-isaacson", "josh-mohrer", "jesse-venticinque", "guillem-ros", "patrick-stuart-constant", "anada-lakra", "luke-martin-fuller", "yves-benchimol", "alex-vech"].includes(f.slug)).map(f => (
             <Link key={f.slug} href={`/chat/${f.slug}`} className="glass flex items-center gap-4 rounded-2xl p-5 transition hover:bg-white/[0.06]">

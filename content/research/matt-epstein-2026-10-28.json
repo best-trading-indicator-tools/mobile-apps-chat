@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-10-28",
+  "slug": "matt-epstein",
+  "role": "launch",
+  "method": "Grok in the user-authorized Chrome session supplied discovery leads. Four original X article/post texts were opened and read directly. Official Shown Media pages verified identity and service scope. Selected publicly indexed Personal IPO transcript excerpts were read; publisher episode notes verified the video identity and date.",
+  "portraitSource": "https://pbs.twimg.com/profile_images/1579169999108841472/F_v6V_oY_400x400.jpg",
+  "sources": [
+    {
+      "title": "Matt — launch script framework · Mar 8, 2026",
+      "url": "https://x.com/mattepstein/status/2030497001851560259",
+      "type": "x"
+    },
+    {
+      "title": "Matt — research, positioning and creative review · May 14, 2026",
+      "url": "https://x.com/mattepstein/status/2054989194414465222",
+      "type": "x"
+    },
+    {
+      "title": "Matt — audience awareness and why launches fail · May 26, 2026",
+      "url": "https://x.com/mattepstein/status/2059412643421565100",
+      "type": "x"
+    },
+    {
+      "title": "Matt — demonstrate the claim · Oct 22, 2026",
+      "url": "https://x.com/mattepstein/status/2113340470390616494",
+      "type": "x"
+    },
+    {
+      "title": "Personal IPO — Matt Epstein on product launches · Nov 2025",
+      "url": "https://www.youtube.com/watch?v=5JjbKYdFccs",
+      "type": "youtube"
+    },
+    {
+      "title": "Personal IPO — interview transcript excerpts via Listen Notes",
+      "url": "https://www.listennotes.com/podcasts/personal-ipo/how-a-23-year-old-built-a-4m-HJ5rC_ei7Iq/",
+      "type": "article"
+    },
+    {
+      "title": "Shown Media — launch services, examples and production FAQ",
+      "url": "https://shownmedia.com/tech",
+      "type": "article"
+    },
+    {
+      "title": "Shown Media — leadership",
+      "url": "https://shownmedia.com/about",
+      "type": "article"
+    }
+  ],
+  "episodeVerification": "https://podcasts.apple.com/us/podcast/how-a-23-year-old-built-a-%244m-viral-product/id1830594282?i=1000738312614",
+  "limitations": [
+    "The Personal IPO video and recent video-only X breakdowns were not watched end-to-end. Only the available transcript excerpts were used; later transcript fetches returned 403.",
+    "Embedded X article videos/images were not treated as independently inspected demonstrations or scorecards.",
+    "Grok interpretations were not used as factual evidence without checking the original text.",
+    "Algorithm explanations, client outcomes and agency revenue are author/company claims, not independent verification or promises. No revenue badge added.",
+    "Original research summaries are separated from Sauce editorial templates. The persona has no browsing, video playback, rendering, publishing or outreach tools."
+  ]
+}
