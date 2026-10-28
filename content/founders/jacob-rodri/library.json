@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "demand-before-build",
+      "title": "Find demand in recent apps before building",
+      "url": "https://x.com/jacobrodri_/status/2094421417357988260",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-08-31",
+      "topics": [
+        "app ideas",
+        "validation",
+        "demand",
+        "competitors",
+        "launch date",
+        "AppKittie"
+      ],
+      "summary": "Original pinned post read on Jacob's X profile. His proposed search starts with apps estimated above $50,000 per month and launched within the past year, then looks for an opportunity to build a better version. The useful principle is to start from observed demand and a concrete improvement rather than an unsupported idea. These are his example filters, not necessary thresholds or proof that a new entrant will succeed. AppKittie's public FAQ labels its revenue figures as modeled estimates; a competitor's revenue is neither Jacob's income nor guaranteed demand for an undifferentiated copy."
+    },
+    {
+      "id": "ratings-opportunity",
+      "title": "Use low ratings to investigate unmet demand",
+      "url": "https://x.com/jacobrodri_/status/2058956926785069163",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-05-25",
+      "topics": [
+        "app ideas",
+        "validation",
+        "reviews",
+        "ratings",
+        "UX",
+        "competition"
+      ],
+      "summary": "Original thread continuation read in Chrome. Jacob suggests filtering for apps above an estimated $50,000 per month, sorting ratings from low to high, and improving the weakest-rated products. It replies to the annual Apple developer publishing fee, not an AppKittie tool fee. The actionable research angle is demand alongside dissatisfaction. Sauce application: read recent reviews to locate a repeated, fixable problem and verify whether reviews concern the current version; a low average rating alone does not establish an opportunity. Do not claim a successful experiment or guaranteed result from this proposal."
+    },
+    {
+      "id": "small-game-selection",
+      "title": "A small-game candidate: scope, weak UX and distribution",
+      "url": "https://x.com/jacobrodri_/status/2107461919473094847",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-10-06",
+      "topics": [
+        "app ideas",
+        "games",
+        "MVP",
+        "validation",
+        "ads",
+        "monetization",
+        "UI"
+      ],
+      "summary": "Original post read. Jacob describes a game he intends to build: small implementation scope, competitors with revenue relative to downloads he finds attractive, weak UI, ads plus an in-app purchase to remove ads, and demonstrable creative. This is a proposed challenge, not evidence he reached its revenue target or completed it in a day. His quoted competitor ratios are not audited unit economics. Monthly downloads are a flow while revenue can include an existing installed base; do not infer lifetime value, ad earnings per user or profitability by dividing those figures. Use the post to discuss buildability, a distinct improvement and a reachable distribution channel."
+    },
+    {
+      "id": "trend-to-use-case",
+      "title": "Turn an immersive workout trend into an app concept",
+      "url": "https://x.com/jacobrodri_/status/2111088962752413829",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-10-16",
+      "topics": [
+        "app ideas",
+        "trends",
+        "TikTok",
+        "workouts",
+        "games",
+        "ads"
+      ],
+      "summary": "Original post text read. Jacob points to an app inspired by the immersive workout trend and describes aggressive ad monetization. The attached video was not reviewed in full, and neither its retention nor financial outcome was verified. The transferable idea is to look for an interactive behavior behind popular content that an app could make repeatable. In applying it, distinguish a short-lived entertainment spike from a useful reason to return. His positive view of trend apps is an opinion; heavy advertising is not automatically a good user experience or a recommendation for the user's product."
+    },
+    {
+      "id": "instagram-format-work",
+      "title": "Jacob’s own Instagram format-selection process",
+      "url": "https://x.com/jacobrodri_/status/2098821354858356797",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-09-12",
+      "topics": [
+        "organic",
+        "Instagram",
+        "formats",
+        "content",
+        "hooks",
+        "product demo"
+      ],
+      "summary": "Original post read. Jacob describes his own approach to organic Instagram: look at successful formats from competitors or other niches, study the sequence and product-placement moment, then publish multiple variations frequently. He claims a product can reach millions without paid ad spend; this is not independently verified conversion or zero production cost. Use this as his documented process when relevant, without attributing an unnamed campaign to AppKittie or inventing its sales. Adapt the mechanism with original scripts and assets rather than copying footage or testimonials. Frequency creates more tests but does not guarantee reach or paying users."
+    },
+    {
+      "id": "travel-reaction-demo",
+      "title": "A travel-app format: reaction, promise, product demo",
+      "url": "https://x.com/jacobrodri_/status/2030289881566752942",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-03-07",
+      "topics": [
+        "organic",
+        "UGC",
+        "TikTok",
+        "hooks",
+        "travel",
+        "product demo"
+      ],
+      "summary": "Original post text read. Jacob breaks down a travel app's format into a surprised creator reaction, a short discovery claim and a demonstration of the app. The useful analysis is how the product resolves the curiosity raised by the hook. The app's revenue number is a third-party claim, not his own revenue or verified proof that the format caused sales. The embedded video was not fully viewed. When reviewing an upload, assess whether the demo actually supports the promise and reaches the right audience; do not recommend faked reactions, testimonials or unsupported superiority claims."
+    },
+    {
+      "id": "own-calorie-app",
+      "title": "Historical calorie-tracker sale listing",
+      "url": "https://x.com/jacobrodri_/status/1987176937639358942",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2025-11-08",
+      "topics": [
+        "own app",
+        "calorie tracker",
+        "organic",
+        "revenue",
+        "exit"
+      ],
+      "summary": "Original post read. Jacob offered an unnamed calorie-tracker app for sale, reporting $6,200 revenue in the preceding month, a launch six months earlier and mostly organic growth. He asked $99,000. This is a dated, self-reported listing, not audited MRR, profit, a completed sale or his current total income. The app name was not given in the checked post. It supports an attributed example that he has worked on an app promoted organically, without inventing its name, exact acquisition strategy, exit or later performance."
+    },
+    {
+      "id": "competitor-workflow",
+      "title": "AppKittie’s competitor research workflow",
+      "url": "https://x.com/jacobrodri_/status/2096229521561190528",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-09-05",
+      "topics": [
+        "AppKittie",
+        "competitors",
+        "research",
+        "ads",
+        "ASO",
+        "onboarding"
+      ],
+      "summary": "Original feature announcement read. Jacob's workflow selects an app, identifies competitors, orders them by reported revenue and examines advertising and store-search ads. At that date, viral videos and onboarding coverage were described as forthcoming in that section. The current public site now advertises those libraries, but this research did not inspect paid dashboards. Treat the announcement as evidence of what he was building, not independent evidence that a labeled winning ad is profitable. Compare the same audience, problem, geography and business model instead of merely the largest visible number."
+    },
+    {
+      "id": "ad-spend-estimates",
+      "title": "Competitor ad-spend figures are estimates",
+      "url": "https://x.com/jacobrodri_/status/2086467552369070365",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-08-09",
+      "topics": [
+        "AppKittie",
+        "competition",
+        "ad spend",
+        "estimates",
+        "paid acquisition"
+      ],
+      "summary": "Original post read. Jacob explicitly calls the app ad-spend figures in AppKittie estimates and describes their use in competitor research. They can suggest that distribution is supported by a paid budget, not prove actual expenditure, profit, return on ad spend or a campaign's conversion rate. Ask whether an apparently viral app also buys distribution before assuming its growth is entirely organic. Keep estimated spend separate from observed ad creative and directly reported business outcomes."
+    },
+    {
+      "id": "organic-video-library",
+      "title": "Research successful apps’ organic video formats",
+      "url": "https://x.com/jacobrodri_/status/2069421196219752687",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-06-23",
+      "topics": [
+        "AppKittie",
+        "organic",
+        "TikTok",
+        "Instagram",
+        "viral videos",
+        "research"
+      ],
+      "summary": "Original product announcement read. Jacob describes building a mobile-app organic video library and recommends filtering for apps with substantial estimated revenue, then examining and adapting their videos. This supports connecting a candidate idea to an observable creative format and distribution channel. The promotional promise of going viral is not a guaranteed outcome; video reach and estimated app revenue do not establish attribution. Do not imply Sauce is connected to his private library, has run an AppKittie query or can access paid data unless an actual tool result is supplied."
+    },
+    {
+      "id": "minigame-feed",
+      "title": "Idea example: a feed of playable minigames",
+      "url": "https://x.com/jacobrodri_/status/1960018401494966757",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2025-08-25",
+      "topics": [
+        "app ideas",
+        "games",
+        "AI",
+        "retention",
+        "content",
+        "organic"
+      ],
+      "summary": "Original post and author reply read. Jacob highlights a feed where users play a minigame and swipe to another, with AI-assisted creation as an additional loop. He speculates about retention and organic TikTok appeal; he does not report measured retention. His reply credits Eike Drescher and links Spielwerk, so this is an existing third-party product, not Jacob's invention or an unbuilt exclusive idea. The transferable principle is pairing a familiar interaction with a new immediately demonstrable unit of value. Validate ongoing use and creation friction rather than equating swiping with retention."
+    },
+    {
+      "id": "fitness-screen-time",
+      "title": "Idea example: combine screen time with a physical action",
+      "url": "https://x.com/jacobrodri_/status/1990066629615514102",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2025-11-16",
+      "topics": [
+        "app ideas",
+        "fitness",
+        "screen time",
+        "habits",
+        "validation",
+        "prototype"
+      ],
+      "summary": "Original post and author reply read. Jacob proposes requiring push-ups before opening a social app. He then clarifies that the clip is an AI workout tracker that inspired the idea, not a working demonstration of his proposed screen-time product. This is a strong example of combining a visible capability with a different repeated user problem. Do not describe it as his shipped app, proven business or a novel idea today. For a proposed implementation, check platform capabilities, user control and accessibility; suggest an honest demo and test the behavior, without claiming a specific permission is available or that a video proves willingness to pay."
+    },
+    {
+      "id": "appkittie-public-method",
+      "title": "AppKittie: research features and estimation methodology",
+      "url": "https://www.appkittie.com/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "AppKittie",
+        "app ideas",
+        "revenue estimates",
+        "competitors",
+        "ASO",
+        "ads",
+        "onboarding",
+        "reviews"
+      ],
+      "summary": "Official public product page and expanded revenue FAQ read in Chrome. AppKittie advertises app discovery by category, launch date, downloads and revenue, alongside competitor ads, organic videos, keywords, reviews and onboarding research. The FAQ explains that revenue is modeled from multiple datasets, rankings, performance and monetization signals. This establishes estimated market intelligence, not access to each app's bank account or independently audited financials. Public sales claims and demo screenshots do not prove accuracy, guaranteed profitable ads or a conversion lift. The persona can explain the research workflow without repeatedly selling the tool or pretending Sauce has private AppKittie access."
+    }
+  ]
+}

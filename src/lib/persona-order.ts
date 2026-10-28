@@ -18,6 +18,7 @@ export const RECOGNITION_ORDER = [
   "adam-lyttle",
   "nevo-david",
   "joseph-choi",
+  "jacob-rodri",
   "jack-friks",
   "mau-baron",
   "alex-slater",

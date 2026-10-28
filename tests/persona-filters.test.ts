@@ -33,7 +33,7 @@ test('expertise, product and type filters combine and never force an irrelevant 
   assert.equal(filterPersonas(personas, {...defaults, topic:'search', q:'Fitbod'}).length, 0);
 });
 test('search understands names, handles, aliases, app names and multiple topic terms', () => {
-  for (const [q, slug] of [['MARC LOU', 'marc-louvion'], ['@illyism', 'ilias-ism'], ['Prayer Lock', 'mau-baron'], ['Fitbod','jesse-venticinque'], ['peter levels','pieter-levels'], ['tibo_maker','tibo-maker'], ['@JosephKChoi','joseph-choi'], ['Consumer Club','joseph-choi']]) {
+  for (const [q, slug] of [['MARC LOU', 'marc-louvion'], ['@illyism', 'ilias-ism'], ['Prayer Lock', 'mau-baron'], ['Fitbod','jesse-venticinque'], ['peter levels','pieter-levels'], ['tibo_maker','tibo-maker'], ['@JosephKChoi','joseph-choi'], ['Consumer Club','joseph-choi'], ['@jacobrodri_','jacob-rodri'], ['AppKittie','jacob-rodri'], ['viral app ideas','jacob-rodri']]) {
     assert.ok(filterPersonas(personas, {...defaults,q}).some(persona => persona.slug === slug), q);
   }
   assert.ok(filterPersonas(personas, {...defaults,q:'ugc hooks'}).some(persona => persona.slug === 'julia-pintar'));

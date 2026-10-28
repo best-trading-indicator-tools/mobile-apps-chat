@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-10-29",
+  "slug": "jacob-rodri",
+  "identity": {
+    "name": "Jacob Rodri",
+    "handle": "jacobrodri_",
+    "role": "AppKittie founder",
+    "source": "https://x.com/jacobrodri_"
+  },
+  "method": [
+    "Queried the user-authorized X Grok via the Chrome extension for primary-source discovery. Grok output was not treated as verified evidence.",
+    "Read twelve original substantive X posts and relevant author replies in Chrome. Additional recent timeline posts informed casing.",
+    "Read the public AppKittie website and expanded revenue-methodology FAQ.",
+    "Used public search/indexes only to locate additional original posts; verified the selected originals directly."
+  ],
+  "limits": [
+    "No private dashboard, financial audit or completed app sale was verified.",
+    "Embedded videos were not fully reviewed. Notes describe checked post text and explicit author clarifications, not unseen footage.",
+    "No current AppKittie MRR established. Historical owned-app revenue and third-party estimates are distinguished.",
+    "Viral ideas and growth predictions are proposals or opinions, not proof of novelty, retention or paying demand.",
+    "Grok incorrectly described the $99 context as a tool fee; the original thread was about Apple developer publishing. Notes use the original."
+  ],
+  "avatar": {
+    "url": "https://pbs.twimg.com/profile_images/1854668321909850112/rN99eiEX_400x400.jpg",
+    "local": "public/avatars/jacob-rodri.jpg",
+    "verification": "Original profile image URL observed in Chrome and downloaded image visually checked"
+  },
+  "sources": [
+    {
+      "id": "demand-before-build",
+      "url": "https://x.com/jacobrodri_/status/2094421417357988260",
+      "evidence": "verified"
+    },
+    {
+      "id": "ratings-opportunity",
+      "url": "https://x.com/jacobrodri_/status/2058956926785069163",
+      "evidence": "verified"
+    },
+    {
+      "id": "small-game-selection",
+      "url": "https://x.com/jacobrodri_/status/2107461919473094847",
+      "evidence": "verified"
+    },
+    {
+      "id": "trend-to-use-case",
+      "url": "https://x.com/jacobrodri_/status/2111088962752413829",
+      "evidence": "verified"
+    },
+    {
+      "id": "instagram-format-work",
+      "url": "https://x.com/jacobrodri_/status/2098821354858356797",
+      "evidence": "verified"
+    },
+    {
+      "id": "travel-reaction-demo",
+      "url": "https://x.com/jacobrodri_/status/2030289881566752942",
+      "evidence": "verified"
+    },
+    {
+      "id": "own-calorie-app",
+      "url": "https://x.com/jacobrodri_/status/1987176937639358942",
+      "evidence": "verified"
+    },
+    {
+      "id": "competitor-workflow",
+      "url": "https://x.com/jacobrodri_/status/2096229521561190528",
+      "evidence": "verified"
+    },
+    {
+      "id": "ad-spend-estimates",
+      "url": "https://x.com/jacobrodri_/status/2086467552369070365",
+      "evidence": "verified"
+    },
+    {
+      "id": "organic-video-library",
+      "url": "https://x.com/jacobrodri_/status/2069421196219752687",
+      "evidence": "verified"
+    },
+    {
+      "id": "minigame-feed",
+      "url": "https://x.com/jacobrodri_/status/1960018401494966757",
+      "evidence": "verified"
+    },
+    {
+      "id": "fitness-screen-time",
+      "url": "https://x.com/jacobrodri_/status/1990066629615514102",
+      "evidence": "verified"
+    },
+    {
+      "id": "appkittie-public-method",
+      "url": "https://www.appkittie.com/",
+      "evidence": "verified"
+    }
+  ]
+}

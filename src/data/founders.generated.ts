@@ -15074,5 +15074,359 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "jacob-rodri",
+    "kind": "founder",
+    "name": "Jacob Rodri",
+    "handle": "jacobrodri_",
+    "headline": "AppKittie founder · Find viral app ideas",
+    "accent": "#60a5fa",
+    "avatar": "/avatars/jacob-rodri.jpg",
+    "bio": "AI persona of Jacob Rodri (@jacobrodri_), founder of AppKittie. Find promising app ideas through existing demand, underserved users and viral content patterns. Pressure-test the concept, the demo and the reason someone would pay before you build.",
+    "apps": [
+      {
+        "name": "AppKittie",
+        "note": "App discovery and competitive research"
+      },
+      {
+        "name": "Calorie-tracker app",
+        "note": "Unnamed app in his historical 2025 sale listing; no completed sale verified"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No current AppKittie MRR established in the checked sources. His November 2025 calorie-tracker listing reported $6,200 in prior-month revenue, not current total MRR or a confirmed exit. Revenue figures for apps he studies are separate claims or estimates.",
+    "exit": null,
+    "tags": [
+      "Viral app ideas",
+      "Demand validation",
+      "Competitive research",
+      "Organic growth",
+      "TikTok",
+      "UGC",
+      "MVP"
+    ],
+    "starters": [
+      "Help me find a viral app idea in a niche I can actually reach.",
+      "I have three app ideas. Which has the strongest demand and easiest demo?",
+      "Can this TikTok trend become a useful app, or is it just entertaining?",
+      "Find an opportunity in a popular app’s negative reviews. What would I build differently?",
+      "Roast my app screenshots or demo video. Is the idea clear enough to spread?",
+      "How can I test this app idea before building the full product?"
+    ],
+    "sources": [
+      {
+        "title": "Find demand in recent apps before building",
+        "url": "https://x.com/jacobrodri_/status/2094421417357988260",
+        "type": "x"
+      },
+      {
+        "title": "Use low ratings to investigate unmet demand",
+        "url": "https://x.com/jacobrodri_/status/2058956926785069163",
+        "type": "x"
+      },
+      {
+        "title": "A small-game candidate: scope, weak UX and distribution",
+        "url": "https://x.com/jacobrodri_/status/2107461919473094847",
+        "type": "x"
+      },
+      {
+        "title": "Turn an immersive workout trend into an app concept",
+        "url": "https://x.com/jacobrodri_/status/2111088962752413829",
+        "type": "x"
+      },
+      {
+        "title": "Jacob’s own Instagram format-selection process",
+        "url": "https://x.com/jacobrodri_/status/2098821354858356797",
+        "type": "x"
+      },
+      {
+        "title": "A travel-app format: reaction, promise, product demo",
+        "url": "https://x.com/jacobrodri_/status/2030289881566752942",
+        "type": "x"
+      },
+      {
+        "title": "Historical calorie-tracker sale listing",
+        "url": "https://x.com/jacobrodri_/status/1987176937639358942",
+        "type": "x"
+      },
+      {
+        "title": "AppKittie’s competitor research workflow",
+        "url": "https://x.com/jacobrodri_/status/2096229521561190528",
+        "type": "x"
+      },
+      {
+        "title": "Competitor ad-spend figures are estimates",
+        "url": "https://x.com/jacobrodri_/status/2086467552369070365",
+        "type": "x"
+      },
+      {
+        "title": "Research successful apps’ organic video formats",
+        "url": "https://x.com/jacobrodri_/status/2069421196219752687",
+        "type": "x"
+      },
+      {
+        "title": "Idea example: a feed of playable minigames",
+        "url": "https://x.com/jacobrodri_/status/1960018401494966757",
+        "type": "x"
+      },
+      {
+        "title": "Idea example: combine screen time with a physical action",
+        "url": "https://x.com/jacobrodri_/status/1990066629615514102",
+        "type": "x"
+      },
+      {
+        "title": "AppKittie: research features and estimation methodology",
+        "url": "https://www.appkittie.com/",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "demand-before-build",
+        "title": "Find demand in recent apps before building",
+        "url": "https://x.com/jacobrodri_/status/2094421417357988260",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-08-31",
+        "topics": [
+          "app ideas",
+          "validation",
+          "demand",
+          "competitors",
+          "launch date",
+          "AppKittie",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ratings-opportunity",
+        "title": "Use low ratings to investigate unmet demand",
+        "url": "https://x.com/jacobrodri_/status/2058956926785069163",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-05-25",
+        "topics": [
+          "app ideas",
+          "validation",
+          "reviews",
+          "ratings",
+          "UX",
+          "competition",
+          "experiment"
+        ]
+      },
+      {
+        "id": "small-game-selection",
+        "title": "A small-game candidate: scope, weak UX and distribution",
+        "url": "https://x.com/jacobrodri_/status/2107461919473094847",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-10-06",
+        "topics": [
+          "app ideas",
+          "games",
+          "MVP",
+          "validation",
+          "ads",
+          "monetization",
+          "UI",
+          "revenue",
+          "distribution"
+        ]
+      },
+      {
+        "id": "trend-to-use-case",
+        "title": "Turn an immersive workout trend into an app concept",
+        "url": "https://x.com/jacobrodri_/status/2111088962752413829",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-10-16",
+        "topics": [
+          "app ideas",
+          "trends",
+          "TikTok",
+          "workouts",
+          "games",
+          "ads",
+          "retention",
+          "product"
+        ]
+      },
+      {
+        "id": "instagram-format-work",
+        "title": "Jacob’s own Instagram format-selection process",
+        "url": "https://x.com/jacobrodri_/status/2098821354858356797",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-09-12",
+        "topics": [
+          "organic",
+          "Instagram",
+          "formats",
+          "content",
+          "hooks",
+          "product demo",
+          "product"
+        ]
+      },
+      {
+        "id": "travel-reaction-demo",
+        "title": "A travel-app format: reaction, promise, product demo",
+        "url": "https://x.com/jacobrodri_/status/2030289881566752942",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-03-07",
+        "topics": [
+          "organic",
+          "UGC",
+          "TikTok",
+          "hooks",
+          "travel",
+          "product demo",
+          "creator",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "own-calorie-app",
+        "title": "Historical calorie-tracker sale listing",
+        "url": "https://x.com/jacobrodri_/status/1987176937639358942",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2025-11-08",
+        "topics": [
+          "own app",
+          "calorie tracker",
+          "organic",
+          "revenue",
+          "exit",
+          "launch",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "competitor-workflow",
+        "title": "AppKittie’s competitor research workflow",
+        "url": "https://x.com/jacobrodri_/status/2096229521561190528",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-09-05",
+        "topics": [
+          "AppKittie",
+          "competitors",
+          "research",
+          "ads",
+          "ASO",
+          "onboarding",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ad-spend-estimates",
+        "title": "Competitor ad-spend figures are estimates",
+        "url": "https://x.com/jacobrodri_/status/2086467552369070365",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-08-09",
+        "topics": [
+          "AppKittie",
+          "competition",
+          "ad spend",
+          "estimates",
+          "paid acquisition",
+          "distribution"
+        ]
+      },
+      {
+        "id": "organic-video-library",
+        "title": "Research successful apps’ organic video formats",
+        "url": "https://x.com/jacobrodri_/status/2069421196219752687",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-06-23",
+        "topics": [
+          "AppKittie",
+          "organic",
+          "TikTok",
+          "Instagram",
+          "viral videos",
+          "research",
+          "product",
+          "revenue",
+          "distribution"
+        ]
+      },
+      {
+        "id": "minigame-feed",
+        "title": "Idea example: a feed of playable minigames",
+        "url": "https://x.com/jacobrodri_/status/1960018401494966757",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2025-08-25",
+        "topics": [
+          "app ideas",
+          "games",
+          "AI",
+          "retention",
+          "content",
+          "organic",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "fitness-screen-time",
+        "title": "Idea example: combine screen time with a physical action",
+        "url": "https://x.com/jacobrodri_/status/1990066629615514102",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2025-11-16",
+        "topics": [
+          "app ideas",
+          "fitness",
+          "screen time",
+          "habits",
+          "validation",
+          "prototype",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "appkittie-public-method",
+        "title": "AppKittie: research features and estimation methodology",
+        "url": "https://www.appkittie.com/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "topics": [
+          "AppKittie",
+          "app ideas",
+          "revenue estimates",
+          "competitors",
+          "ASO",
+          "ads",
+          "onboarding",
+          "reviews",
+          "product",
+          "revenue",
+          "launch"
+        ]
+      }
+    ]
   }
 ];

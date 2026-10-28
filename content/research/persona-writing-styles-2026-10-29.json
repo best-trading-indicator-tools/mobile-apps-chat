@@ -1,13 +1,14 @@
 {
   "checkedAt": "2026-10-29",
-  "scope": "All 43 personas: 40 human founders/specialists and 3 independent analysts.",
+  "scope": "All 45 personas: 42 human founders/specialists and 3 independent analysts.",
   "method": [
     "Six Grok research queries through the user-authorized X account and Chrome extension, asking for original-post samples and capitalization patterns.",
     "Independent Chrome checks of original post text across 38 personal profiles, with 203 timeline/post observations. These are spot checks, not 203 qualifying recent original posts or a random sample.",
     "Representative excerpts below are from the original pages, not copied from Grok answers. Grok-reported sample counts are not presented as independently verified statistics.",
     "Classifications distinguish lowercase openings from the casing of the pronoun I, and casual writing from formal announcements.",
     "For profiles without recent evidence, use neutral sentence case; never infer a writing style from age, revenue or industry.",
-    "Nevo David added later on October 29: one further Grok query for discovery, six original timeline posts and six original long-form posts/articles read in Chrome. His sentence-case decision uses direct post text, not a Grok-only classification."
+    "Nevo David added later on October 29: one further Grok query for discovery, six original timeline posts and six original long-form posts/articles read in Chrome. His sentence-case decision uses direct post text, not a Grok-only classification.",
+    "Jacob Rodri added October 29: Grok used for discovery, then twelve original substantive X posts and their relevant replies plus recent timeline posts read in Chrome. Style based on original text, not Grok classification alone."
   ],
   "limits": [
     "This is a dated editorial assessment, not a permanent personality trait or proof of who physically authored a post.",
@@ -1030,6 +1031,36 @@
           "excerpt": "a few months ago i actually",
           "verification": "expanded original pinned post read in Chrome; lowercase i also appears",
           "pinned": true
+        }
+      ]
+    },
+    {
+      "slug": "jacob-rodri",
+      "name": "Jacob Rodri",
+      "handle": "jacobrodri_",
+      "classification": "mixed",
+      "chatCase": "lowercase",
+      "pronounI": "lower",
+      "note": "Lowercase openings and lowercase i in casual recent posts; sentence case and capital I in product announcements and longer explanations. Use relaxed lowercase chat with readable paragraphs, preserving proper names and acronyms; do not mimic promotional certainty or force slang.",
+      "primaryPostObservations": 15,
+      "sources": [
+        {
+          "url": "https://x.com/jacobrodri_/status/2094421417357988260",
+          "excerpt": "find app ideas that already work",
+          "verification": "original pinned post read in Chrome",
+          "pinned": true
+        },
+        {
+          "url": "https://x.com/jacobrodri_/status/2115474379337560538",
+          "excerpt": "i could stay forever",
+          "verification": "original recent timeline post read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/jacobrodri_/status/2098821354858356797",
+          "excerpt": "The only thing I do to go viral",
+          "verification": "original post read in Chrome",
+          "pinned": false
         }
       ]
     }
