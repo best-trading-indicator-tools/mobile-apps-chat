@@ -1,0 +1,970 @@
+{
+  "checkedAt": "2026-10-29",
+  "scope": "All 42 personas: 39 human founders/specialists and 3 independent analysts.",
+  "method": [
+    "Six Grok research queries through the user-authorized X account and Chrome extension, asking for original-post samples and capitalization patterns.",
+    "Independent Chrome checks of original post text across 38 personal profiles, with 203 timeline/post observations. These are spot checks, not 203 qualifying recent original posts or a random sample.",
+    "Representative excerpts below are from the original pages, not copied from Grok answers. Grok-reported sample counts are not presented as independently verified statistics.",
+    "Classifications distinguish lowercase openings from the casing of the pronoun I, and casual writing from formal announcements.",
+    "For profiles without recent evidence, use neutral sentence case; never infer a writing style from age, revenue or industry."
+  ],
+  "limits": [
+    "This is a dated editorial assessment, not a permanent personality trait or proof of who physically authored a post.",
+    "Timeline checks can include older pinned posts and thread continuations. Sparse or old evidence is explicitly qualified; examples are not all from the last 12 months.",
+    "A matching bio plus relevant authored posts supports identity; paid X verification is not required. No reliable personal X account was found for Luke Martin-Fuller.",
+    "The source excerpts document casing only. Their business claims are not verified or added to the factual knowledge base by this audit.",
+    "Case preferences guide new replies, including model-generated followups. They do not rewrite saved messages, literal quotations, code or URLs."
+  ],
+  "personas": [
+    {
+      "slug": "zach-yadegari",
+      "name": "Zach Yadegari",
+      "handle": "zach_yadegari",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Sentence case in growth explanations and everyday updates.",
+      "primaryPostObservations": 7,
+      "sources": [
+        {
+          "url": "https://x.com/zach_yadegari/status/2111934472644182522",
+          "excerpt": "An interesting phenomenon I learned about growth while building Cal",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/zach_yadegari/status/2105668365951848643",
+          "excerpt": "Pretty awesome I just found out I was featured in",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "henry-langmack",
+      "name": "Henry Langmack",
+      "handle": "henrylangmack",
+      "classification": "mixed",
+      "chatCase": "lowercase",
+      "pronounI": "lower",
+      "note": "Lowercase casual comments; sentence case for hiring and announcements. Sparse sample, so keep the distinction modest.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/henrylangmack/status/2100242270947582182",
+          "excerpt": "largest roi i've ever seen from a saas product to",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/henrylangmack/status/2086531493191352798",
+          "excerpt": "Hiring someone who's built out and maintained a cracked support",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "blake-anderson",
+      "name": "Blake Anderson",
+      "handle": "blakeandersonw",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Casual technical prose still uses sentence case. Slang alone is not a lowercase signal.",
+      "primaryPostObservations": 6,
+      "sources": [
+        {
+          "url": "https://x.com/blakeandersonw/status/2115426671373189137",
+          "excerpt": "It seems like the full-transfer of gains from pre- and",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/blakeandersonw/status/2114760716301557847",
+          "excerpt": "Here's my current tech stack for scaling consumer apps in",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "matt-moss",
+      "name": "Matt Moss",
+      "handle": "thefuturematt",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Mostly sentence case with occasional lowercase short updates.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/thefuturematt/status/2077434072759148625",
+          "excerpt": "A lot of AI is focused on productivity, but what",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/thefuturematt/status/2086886917661184150",
+          "excerpt": "check out the new http:// locket.com 💛",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "jake-mor",
+      "name": "Jake Mor",
+      "handle": "jakemor",
+      "classification": "mixed",
+      "chatCase": "lowercase",
+      "pronounI": "lower",
+      "note": "Lowercase for conversational quick takes; sentence case for announcements and structured technical explainers.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/jakemor/status/2114876689326956608",
+          "excerpt": "in the last 72 hours, iphone duo in hand i",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/jakemor/status/2115179208674775504",
+          "excerpt": "We're testing an agent internally that puts everything from install",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "roy-lee",
+      "name": "Roy Lee",
+      "handle": "im_roy_lee",
+      "classification": "lowercase",
+      "chatCase": "lowercase",
+      "pronounI": "lower",
+      "note": "Lowercase openings and i. Adapt directness without importing offensive language or exaggeration from posts.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/im_roy_lee/status/2064784308137554280",
+          "excerpt": "wow i never do this but @usehaven just saved us",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/im_roy_lee/status/2056918896633106510",
+          "excerpt": "this particular group of white guys have pretty much solved",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "alex-slater",
+      "name": "Alex Slater",
+      "handle": "aslater",
+      "classification": "mixed",
+      "chatCase": "lowercase",
+      "pronounI": "lower",
+      "note": "Recent original posts mostly use sentence case. Grok reported occasional lowercase and the existing voice pack distinguishes casual posts from announcements. Lowercase casual chat is also an explicit product preference from the user; it is not a claim that Alex always writes lowercase.",
+      "primaryPostObservations": 8,
+      "sources": [
+        {
+          "url": "https://x.com/aslater/status/2113302771747418201",
+          "excerpt": "Wow Grok Bot is super fucking good and so beautifully",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/aslater/status/2101045956695449691",
+          "excerpt": "I think Instinct is going to get squeezed to death",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "connor-mclaren",
+      "name": "Connor McLaren",
+      "handle": "connormclarenn",
+      "classification": "mixed",
+      "chatCase": "lowercase",
+      "pronounI": "lower",
+      "note": "Lowercase casual conversation, sentence case in hiring and formal updates.",
+      "primaryPostObservations": 7,
+      "sources": [
+        {
+          "url": "https://x.com/connormclarenn/status/2022197900043026548",
+          "excerpt": "hear me out... 200 of us, $200k one time, $7k/m",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/connormclarenn/status/2023357412808536189",
+          "excerpt": "Hiring a media buyer - must be full-time - extensive",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "sarah-perl",
+      "name": "Sarah Perl",
+      "handle": "hhpriestess",
+      "classification": "mixed",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Older/pinned posts use lowercase; recent substantive posts use sentence case. Default to the current pattern rather than the older mostly-lowercase voice note.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/hhpriestess/status/2036612592722989071",
+          "excerpt": "about to cross $300K MRR and it hasn’t even been",
+          "verification": "original post text read in Chrome",
+          "pinned": true
+        },
+        {
+          "url": "https://x.com/hhpriestess/status/2112287069473251490",
+          "excerpt": "It’s so funny to me how many men write manifesting",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "nicole",
+      "name": "Nicole",
+      "handle": "madebycol",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Relaxed wording and abbreviations with capital sentence openings.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/madebycol/status/2112550668720587099",
+          "excerpt": "App week w the homies @jayvraavi @CharlesLiu9 🚢 @PaddleHQ @alannaharv",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/madebycol/status/2103573516343771188",
+          "excerpt": "Working in my appt & building shit I couldn’t imagine",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "lucas-carry",
+      "name": "Lucas",
+      "handle": "lukecarry_",
+      "classification": "lowercase",
+      "chatCase": "lowercase",
+      "pronounI": "upper",
+      "note": "Lowercase openings, capital I in the checked explanatory post. Preserve product names and acronyms.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/lukecarry_/status/2115412825963409532",
+          "excerpt": "don't let them gaslight you, this is completely standard in",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/lukecarry_/status/2114255053552791726",
+          "excerpt": "one of the biggest mistakes I see people make with",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "aaron-paul",
+      "name": "Aaron Paul",
+      "handle": "_aaronpaul25",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Sentence case in questions and longer explanations.",
+      "primaryPostObservations": 7,
+      "sources": [
+        {
+          "url": "https://x.com/_aaronpaul25/status/2074531726420844667",
+          "excerpt": "Anyone know any good clipping agencies? DM me if you",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/_aaronpaul25/status/2059725469990129965",
+          "excerpt": "I reached out to @starter_story privately about the framing here",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "ernesto-lopez",
+      "name": "Ernesto Lopez",
+      "handle": "ErnestoSOFTWARE",
+      "classification": "mixed",
+      "chatCase": "lowercase",
+      "pronounI": "lower",
+      "note": "Both sentence-case announcements and lowercase casual explanations are present. Use lowercase for conversational advice, normal capitalization for formal copy.",
+      "primaryPostObservations": 4,
+      "sources": [
+        {
+          "url": "https://x.com/ErnestoSOFTWARE/status/2115176657879494801",
+          "excerpt": "web funnels for your app are literally a money glitch😭",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/ErnestoSOFTWARE/status/2115525145385222311",
+          "excerpt": "He is right, we are living in the attention goldrush",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "jay-raavi",
+      "name": "Jay Raavi",
+      "handle": "jayvraavi",
+      "classification": "lowercase",
+      "chatCase": "lowercase",
+      "pronounI": "lower",
+      "note": "Lowercase openings and i, including longer build-in-public updates.",
+      "primaryPostObservations": 4,
+      "sources": [
+        {
+          "url": "https://x.com/jayvraavi/status/2042622782874218789",
+          "excerpt": "now accepting consultations to help your consumer app go viral",
+          "verification": "original post text read in Chrome",
+          "pinned": true
+        },
+        {
+          "url": "https://x.com/jayvraavi/status/2114479514525061471",
+          "excerpt": "update: random german bro is the man and also a",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "michael-que",
+      "name": "Michael Que",
+      "handle": "michaelque22",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Sentence case in casual observations and product commentary.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/michaelque22/status/2096904083676532817",
+          "excerpt": "I love the Claude code limit as it tells me",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/michaelque22/status/2094347684291518724",
+          "excerpt": "There's huge untapped demand in Apple Watch apps, and these",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "nikita-bier",
+      "name": "Nikita Bier",
+      "handle": "nikitabier",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Capitalized openings in both short jokes and substantive explanations.",
+      "primaryPostObservations": 7,
+      "sources": [
+        {
+          "url": "https://x.com/nikitabier/status/2114251829370560631",
+          "excerpt": "The perfect storm is frontier models finding obscure security vulnerabilities",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/nikitabier/status/2113413104407310356",
+          "excerpt": "If your company refers to engineers as the IT department,",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "jack-friks",
+      "name": "Jack Friks",
+      "handle": "jackfriks",
+      "classification": "lowercase",
+      "chatCase": "lowercase",
+      "pronounI": "lower",
+      "note": "Lowercase openings and i; retain conversational warmth without forced typos or caps.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/jackfriks/status/2115485337199976759",
+          "excerpt": "apple review please me fast for me today been cooking",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/jackfriks/status/2115450849954828578",
+          "excerpt": "my wife is now working on my couples app with",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "adam-lyttle",
+      "name": "Adam Lyttle",
+      "handle": "adamlyttleapps",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Standard sentence case in practical app-building updates.",
+      "primaryPostObservations": 4,
+      "sources": [
+        {
+          "url": "https://x.com/adamlyttleapps/status/2113386128376291526",
+          "excerpt": "I had clients who searched Google images for pictures to",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/adamlyttleapps/status/2113132478731001929",
+          "excerpt": "SEO for my fish identifier app is doing well 12",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "george-lampropoulos",
+      "name": "George Lampropoulos",
+      "handle": "GeorgeLampro20",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Sentence-case body text; occasional uppercase promotional headlines do not make ordinary chat all caps.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/GeorgeLampro20/status/2115341104396583121",
+          "excerpt": "Here’s an update on this: Our cost per install has",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/GeorgeLampro20/status/2115268311143612601",
+          "excerpt": "You don’t understand what happens to your mind when you’re",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "max-hirsch",
+      "name": "Max Hirsch",
+      "handle": "MaxHirsch13",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Sentence case and capital I in casual and promotional posts.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/MaxHirsch13/status/2115522583365878149",
+          "excerpt": "I'm gonna invest in, mentor, and monetize 3 apps right",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/MaxHirsch13/status/2115506511350792201",
+          "excerpt": "Moved to NYC (and spent some time in SF) 2",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "adapty",
+      "name": "Adapty Paywall Roaster",
+      "handle": null,
+      "classification": "not-applicable",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Independent analyst persona, not a human X writing-style imitation. Use clear, professional sentence case.",
+      "primaryPostObservations": 0,
+      "sources": []
+    },
+    {
+      "slug": "marc-louvion",
+      "name": "Marc Louvion",
+      "handle": "marclou",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Sentence case in brief advice, product updates and announcements.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/marclou/status/2115408487341830384",
+          "excerpt": "You can't lose in entrepreneurship. You either win, or you",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/marclou/status/2115328112267555113",
+          "excerpt": "It’s so nice to see the indie hacking scene take",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "mau-baron",
+      "name": "Mau Baron",
+      "handle": "maubaron",
+      "classification": "lowercase",
+      "chatCase": "lowercase",
+      "pronounI": "lower",
+      "note": "Usually lowercase openings and i; occasional capitalized high-energy hook is an exception.",
+      "primaryPostObservations": 4,
+      "sources": [
+        {
+          "url": "https://x.com/maubaron/status/2115500368037560350",
+          "excerpt": "this guy got 150,000 followers on ig in a few",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/maubaron/status/2113783243287760900",
+          "excerpt": "i got to millions with $0 in the bank it",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "ilias-ism",
+      "name": "Ilias Ism",
+      "handle": "illyism",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Sentence case in technical explanations and shorter updates.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/illyism/status/2115520735829709172",
+          "excerpt": "A lot of people put up a basic llms.txt that",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/illyism/status/2115517319481115108",
+          "excerpt": "Just realized another crazy benefit of owning both my newsletter",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "hunter-isaacson",
+      "name": "Hunter Isaacson",
+      "handle": "hunterjisaacson",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Mostly sentence case; short casual exceptions are not a general lowercase habit.",
+      "primaryPostObservations": 6,
+      "sources": [
+        {
+          "url": "https://x.com/hunterjisaacson/status/2111005568269967579",
+          "excerpt": "I arrived in Indonesia yesterday Did I break something?",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/hunterjisaacson/status/2110395331397488729",
+          "excerpt": "\"Seen\" receipts have ended more friendships than any messaging feature",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "josh-mohrer",
+      "name": "Josh Mohrer",
+      "handle": "joshmohrer",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Sentence case in substantive posts; a lowercase pinned slogan is not representative.",
+      "primaryPostObservations": 7,
+      "sources": [
+        {
+          "url": "https://x.com/joshmohrer/status/2115513330865504736",
+          "excerpt": "I’d love to see a lab promise not to nerf",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/joshmohrer/status/2114885897699152195",
+          "excerpt": "Stop nerfing AI models. If a product is priced and",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "jesse-venticinque",
+      "name": "Jesse Venticinque",
+      "handle": "jventi",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "Readable originals are from 2023 or earlier. They use sentence case, but there is not enough recent X evidence to assign a current personal casing habit.",
+      "primaryPostObservations": 8,
+      "sources": [
+        {
+          "url": "https://x.com/jventi/status/1658865703229984768",
+          "excerpt": "I’m looking to hire 2 PMs, who I can offer:",
+          "verification": "original post text read in Chrome",
+          "pinned": true
+        },
+        {
+          "url": "https://x.com/jventi/status/1588576888233938945",
+          "excerpt": "In this talk, I describe how we leverage product, research",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "guillem-ros",
+      "name": "Guillem Ros",
+      "handle": "theguiros",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Sparse recent posts, mostly hiring and community updates, use sentence case. Do not generalize to an unseen casual register.",
+      "primaryPostObservations": 7,
+      "sources": [
+        {
+          "url": "https://x.com/theguiros/status/2082047452501147682",
+          "excerpt": "Still hiring top engineers at @HevyApp 📍 Barcelona (Hybrid 1-2",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/theguiros/status/1990468650659426568",
+          "excerpt": "We're looking for a Head of Product at Hevy! 🎨",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "patrick-stuart-constant",
+      "name": "Patrick Stuart-Constant",
+      "handle": "Gen_H_I",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "Profile bio says CEO at Sociaaal. Only one substantive original was checked; insufficient evidence of a recurring capitalization habit.",
+      "primaryPostObservations": 1,
+      "sources": [
+        {
+          "url": "https://x.com/Gen_H_I/status/2099914340887339200",
+          "excerpt": "Huge, Poolday continuing to kill it!!",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "anada-lakra",
+      "name": "Anada Lakra",
+      "handle": "AnadaLakra",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Available originals use sentence case. Recent posting is sparse; older samples support the same pattern.",
+      "primaryPostObservations": 7,
+      "sources": [
+        {
+          "url": "https://x.com/AnadaLakra/status/2016536398031909111",
+          "excerpt": "Excited to announce our series A fundraise at @boldvoiceapp .",
+          "verification": "original post text read in Chrome",
+          "pinned": true
+        },
+        {
+          "url": "https://x.com/AnadaLakra/status/2011543671901176161",
+          "excerpt": "Nothing erodes trust more than missing your own deadlines. If",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "luke-martin-fuller",
+      "name": "Luke Martin-Fuller",
+      "handle": null,
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "No personal X account confidently matched to the Visible co-founder. Do not use a namesake or company account to invent a writing habit.",
+      "primaryPostObservations": 0,
+      "sources": []
+    },
+    {
+      "slug": "yves-benchimol",
+      "name": "Yves Benchimol",
+      "handle": "BenchimolYves",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "Profile bio and own WeWard post support identity. Checked originals are old and sparse, with English and French text. No reliable current casing classification. A paid verification badge is not an identity requirement.",
+      "primaryPostObservations": 8,
+      "sources": [
+        {
+          "url": "https://x.com/BenchimolYves/status/1894787757186158656",
+          "excerpt": "I’m more than proud to share that WeWard has a",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/BenchimolYves/status/1730576397213560926",
+          "excerpt": "Check out my latest article: Are Americans walking less than",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "alex-vech",
+      "name": "Alex Vech",
+      "handle": "VechAlex",
+      "classification": "lowercase",
+      "chatCase": "lowercase",
+      "pronounI": "upper",
+      "note": "Mostly lowercase openings with capital I in the checked examples; product/news summaries sometimes open with a capital brand name.",
+      "primaryPostObservations": 4,
+      "sources": [
+        {
+          "url": "https://x.com/VechAlex/status/2115225017319399869",
+          "excerpt": "the only thing slowing down is how long you get",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/VechAlex/status/2114737440149868890",
+          "excerpt": "there’s money in pet apps!!! I found 9 in the",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "lino-leighton",
+      "name": "Lino Leighton",
+      "handle": "LinoLeighton",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Sentence case even in informal posts with lmao and similar slang.",
+      "primaryPostObservations": 4,
+      "sources": [
+        {
+          "url": "https://x.com/LinoLeighton/status/2115177796066570445",
+          "excerpt": "Just tested out Instinct and this is insane lmao. Idk",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/LinoLeighton/status/2115141830446665799",
+          "excerpt": "I launched my first app 6 months ago. Since then,",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "julia-pintar",
+      "name": "Julia Pintar",
+      "handle": "juliapintar",
+      "classification": "lowercase",
+      "chatCase": "lowercase",
+      "pronounI": "lower",
+      "note": "Lowercase openings and i in introductions and substantive UGC explanations.",
+      "primaryPostObservations": 4,
+      "sources": [
+        {
+          "url": "https://x.com/juliapintar/status/2011675920340566221",
+          "excerpt": "hi tech twitter, i'm julia i spent 2025 running ugc",
+          "verification": "original post text read in Chrome",
+          "pinned": true
+        },
+        {
+          "url": "https://x.com/juliapintar/status/2115191998479278331",
+          "excerpt": "the ugc creator pay structure that we’ve used to get",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "matt-epstein",
+      "name": "Matt Epstein",
+      "handle": "mattepstein",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Sentence case and capital I in casual and promotional posts.",
+      "primaryPostObservations": 4,
+      "sources": [
+        {
+          "url": "https://x.com/mattepstein/status/2114722405331685458",
+          "excerpt": "I'm saying f*ck it I have no time to scale",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/mattepstein/status/2114113544086282396",
+          "excerpt": "Don’t ask a prospect for sales advice Don’t ask a",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "tibo-maker",
+      "name": "Tibo Maker",
+      "handle": "tibo_maker",
+      "classification": "lowercase",
+      "chatCase": "lowercase",
+      "pronounI": "upper",
+      "note": "Usually lowercase openings, but the checked first-person passages retain capital I. Do not flatten every character to lowercase.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/tibo_maker/status/2030954308326273489",
+          "excerpt": "yes, I crossed $1,000,000 / month was trying to keep",
+          "verification": "original post text read in Chrome",
+          "pinned": true
+        },
+        {
+          "url": "https://x.com/tibo_maker/status/2115469446437302358",
+          "excerpt": "wild what people say about it 🤯",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "pieter-levels",
+      "name": "Pieter Levels",
+      "handle": "levelsio",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Capital openings and I in casual updates as well as longer posts.",
+      "primaryPostObservations": 4,
+      "sources": [
+        {
+          "url": "https://x.com/levelsio/status/2115514133713997842",
+          "excerpt": "I guess we're omarchyposting now but here's the very funky",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/levelsio/status/2115505515275206770",
+          "excerpt": "I opened the box form @DHH and it's the Dell",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "apple-reviewer",
+      "name": "Apple App Review",
+      "handle": null,
+      "classification": "not-applicable",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Independent analyst persona, not a human X writing-style imitation. Use clear, professional sentence case.",
+      "primaryPostObservations": 0,
+      "sources": []
+    },
+    {
+      "slug": "rob-hallam",
+      "name": "Rob Hallam",
+      "handle": "robj3d3",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Sentence case across casual commentary and product posts.",
+      "primaryPostObservations": 5,
+      "sources": [
+        {
+          "url": "https://x.com/robj3d3/status/2115509657326514384",
+          "excerpt": "I can’t wait to have my fingerprints all over my",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/robj3d3/status/2115492589923405870",
+          "excerpt": "This is one of the hardest things I’ve ever done.",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "vahe-baghdasaryan",
+      "name": "Vahe Baghdasaryan",
+      "handle": "vahebagdasar",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Sentence case in practical app-growth and policy commentary.",
+      "primaryPostObservations": 6,
+      "sources": [
+        {
+          "url": "https://x.com/vahebagdasar/status/2113302444914651487",
+          "excerpt": "With Superwall, you can basically optimize everything from marketing to",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/vahebagdasar/status/2111245315563307366",
+          "excerpt": "Apple just introduced App Store Review Guideline 2.5.19, and there's",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ]
+    },
+    {
+      "slug": "adapty-subscriptions",
+      "name": "Adapty Subscriptions Expert",
+      "handle": null,
+      "classification": "not-applicable",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Independent analyst persona, not a human X writing-style imitation. Use clear, professional sentence case.",
+      "primaryPostObservations": 0,
+      "sources": []
+    }
+  ]
+}

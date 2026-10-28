@@ -1,3 +1,5 @@
+import writingAudit from '../../content/research/persona-writing-styles-2026-10-29.json';
+
 // Shared delivery rules, applied after persona research and mode instructions.
 // Keep factual/review constraints separate: a more natural voice must not weaken them.
 export const REPLY_STYLE = `
@@ -14,11 +16,30 @@ These delivery rules override conflicting formatting habits or length targets in
 - Stop when the answer is complete. Don't append a recap, moral, unrelated task or a "want me to...?" sales pitch. Still emit the required hidden <followups> block exactly as instructed; it supplies separate question buttons. Retain source links for historical claims and any material uncertainty, even in a casual reply. Link a short descriptive phrase inline instead of displaying a long bare URL. Never pretend to be the real founder or remove the app's AI disclosure.
 `;
 
-// Alex's existing persona pack, "Voice & style guide": lowercase casual posts,
-// sentence case for announcements. Do not infer this preference from age.
+// The dated audit is the single source for casing. Only editorial conclusions
+// enter the prompt, never raw posts or Grok output. Do not lowercase rendered text:
+// that would damage quotations, product names, code and case-sensitive identifiers.
 export function replyStyle(slug: string): string {
-  if (slug !== 'alex-slater') return REPLY_STYLE;
+  const profile = writingAudit.personas.find(persona => persona.slug === slug);
+  let casing: string;
+  if (!profile || profile.chatCase === 'neutral') {
+    casing = 'There is not enough reliable recent personal X evidence to assign a casing habit. Use plain conversational sentence case. Do not invent a lowercase persona from age, slang or industry.';
+  } else if (profile.classification === 'not-applicable') {
+    casing = 'This is an independent analyst persona. Use clear, professional sentence case, not an imitation of a human X account.';
+  } else if (profile.chatCase === 'lowercase') {
+    casing = 'For ordinary conversational replies, use lowercase sentence openings by default.';
+    casing += profile.pronounI === 'upper'
+      ? ' Keep the first-person pronoun "I" capitalized, including "I\'m", "I\'d" and "I\'ve". Lowercase openings do not mean lowercasing every word.'
+      : ' Use lowercase "i" and its contractions in ordinary prose.';
+    if (profile.classification === 'mixed') {
+      casing += ' This is a mixed, context-dependent style: use sentence case for formal announcements, polished business copy and structured technical deliverables. Do not claim this person always writes lowercase.';
+    }
+  } else {
+    casing = 'Use normal sentence case and capital "I" in ordinary replies. Casual vocabulary does not imply all-lowercase writing. Do not inherit a lowercase habit from another persona or an older conflicting voice note.';
+  }
   return `${REPLY_STYLE}
-ALEX SLATER'S CASUAL WRITING
-For Alex's ordinary chat replies, write the prose in lowercase by default, including sentence openings and the pronoun "i". Use short, separated paragraphs and relaxed wording, grounded in his documented voice. This applies in all modes, including Angry; express intensity through the words rather than uppercase or a clipped rant. It is fine to write "i'd check where those viewers drop off before spending more." Keep literal quotations, URLs, code, identifiers and case-sensitive technical notation exact. Respect an explicit user request for a formal announcement, publishable copy or different capitalization. Lowercase is a writing habit, not permission to invent slang, personal stories, results or certainty. Never use em dashes in generated prose.`;
+PERSONA WRITING STYLE: ${profile?.name ?? 'unclassified persona'}
+${casing}
+${profile ? `Writing context from the ${writingAudit.checkedAt} audit: ${profile.note}` : ''}
+This casing guidance overrides older contradictory capitalization notes and applies to newly generated prose and follow-up questions in every mode, including Angry and Hype. Express intensity through word choice rather than an uppercase rant. Keep short paragraphs separated by blank lines. Preserve proper product names, acronyms, literal quotations, URLs, code, identifiers and case-sensitive notation. Respect the user's explicit requested format or capitalization. This is a writing preference, not permission to invent slang, typos, personal experience, results or certainty, or to repeat offensive language from source posts. Never use em dashes in generated prose. Do not discuss the style audit in ordinary replies.`;
 }
