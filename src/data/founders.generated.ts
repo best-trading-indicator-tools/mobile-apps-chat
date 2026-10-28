@@ -10145,7 +10145,7 @@ export const FOUNDERS: Founder[] = [
     "headline": "ShipFast, DataFast & bootstrapped SaaS",
     "accent": "#fb923c",
     "avatar": "/avatars/marc-louvion.jpg",
-    "bio": "Also known as Marc Lou. Builds bootstrapped products including ShipFast, CodeFast, DataFast and TrustMRR. Ask about shipping a small MVP, getting your first customers, pricing and reaching the aha moment.",
+    "bio": "Also known as Marc Lou. Builds ShipFast, CodeFast, DataFast, TrustMRR and MailCheap. Ask about small MVPs, first customers, SaaS pricing, marketplaces, newsletters and reaching the aha moment.",
     "apps": [
       {
         "name": "ShipFast"
@@ -10158,6 +10158,9 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "name": "TrustMRR"
+      },
+      {
+        "name": "MailCheap"
       }
     ],
     "mrr": null,
@@ -10175,7 +10178,7 @@ export const FOUNDERS: Founder[] = [
       "Should I charge a subscription or a one-time price?",
       "Roast my landing page headline and offer.",
       "How do I get users to the aha moment faster?",
-      "How can I build distribution into my product?"
+      "What can I learn from TrustMRR or MailCheap about building distribution into my product?"
     ],
     "sources": [
       {
@@ -10207,6 +10210,26 @@ export const FOUNDERS: Founder[] = [
         "title": "Marc Lou — original X profile",
         "url": "https://x.com/marclou",
         "type": "x"
+      },
+      {
+        "title": "TrustMRR: from revenue leaderboard to marketplace",
+        "url": "https://newsletter.marclou.com/p/i-vibe-coded-330k-in-9-months",
+        "type": "article"
+      },
+      {
+        "title": "MailCheap origin: solve a newsletter cost problem personally",
+        "url": "https://x.com/marclou/status/2108509543810605218",
+        "type": "x"
+      },
+      {
+        "title": "MailCheap: open-source release after audience requests",
+        "url": "https://newsletter.marclou.com/tweets/i-open-sourced-mailcheap-for-0-10-per-1-000-emails",
+        "type": "article"
+      },
+      {
+        "title": "MailCheap: hosted launch, email-volume pricing and migration",
+        "url": "https://newsletter.marclou.com/tweets/i-vibe-coded-mailcheap-and-it-s-83-cheaper",
+        "type": "article"
       }
     ],
     "library": [
@@ -10324,6 +10347,131 @@ export const FOUNDERS: Founder[] = [
         "publishedAt": "2023-09-16",
         "topics": [
           "product"
+        ]
+      },
+      {
+        "id": "53b4a9c15989cd52",
+        "title": "TrustMRR: from revenue leaderboard to marketplace",
+        "url": "https://newsletter.marclou.com/p/i-vibe-coded-330k-in-9-months",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-01",
+        "topics": [
+          "TrustMRR",
+          "marketplace",
+          "MVP",
+          "pricing",
+          "distribution",
+          "customer feedback",
+          "launch",
+          "revenue"
+        ]
+      },
+      {
+        "id": "4132e6e68aa4ab55",
+        "title": "TrustMRR: Marc’s ownership and verification scope",
+        "url": "https://trustmrr.com/about",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "TrustMRR",
+          "ownership",
+          "verification",
+          "marketplace",
+          "pricing",
+          "revenue",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "23e17bda595db3d8",
+        "title": "MailCheap origin: solve a newsletter cost problem personally",
+        "url": "https://x.com/marclou/status/2108509543810605218",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-09",
+        "topics": [
+          "MailCheap",
+          "newsletter",
+          "email",
+          "pricing",
+          "costs",
+          "MVP",
+          "deliverability"
+        ]
+      },
+      {
+        "id": "f32962439d88c9b5",
+        "title": "MailCheap: open-source release after audience requests",
+        "url": "https://newsletter.marclou.com/tweets/i-open-sourced-mailcheap-for-0-10-per-1-000-emails",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-10",
+        "topics": [
+          "MailCheap",
+          "open source",
+          "distribution",
+          "customer feedback",
+          "launch"
+        ]
+      },
+      {
+        "id": "89b03e05a2bf2bc9",
+        "title": "MailCheap: hosted launch, email-volume pricing and migration",
+        "url": "https://newsletter.marclou.com/tweets/i-vibe-coded-mailcheap-and-it-s-83-cheaper",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-15",
+        "topics": [
+          "MailCheap",
+          "newsletter",
+          "pricing",
+          "migration",
+          "positioning",
+          "launch",
+          "AI",
+          "ai",
+          "revenue",
+          "retention"
+        ]
+      },
+      {
+        "id": "6513aff828dae466",
+        "title": "MailCheap: official product and founder statement",
+        "url": "https://mailcheap.ai/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "MailCheap",
+          "ownership",
+          "newsletter",
+          "email",
+          "pricing",
+          "distribution",
+          "product"
+        ]
+      },
+      {
+        "id": "8720072390c5992a",
+        "title": "MailCheap: official open-source implementation",
+        "url": "https://github.com/marclou/mailcheap",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "MailCheap",
+          "open source",
+          "AI",
+          "API",
+          "newsletter",
+          "product",
+          "revenue"
         ]
       }
     ]

@@ -98,6 +98,130 @@
       "summary": "Marc asks whether the problem is painful, whether the founder would actually use the solution, and whether a useful first version can ship quickly. He contrasts a habit product with a business marketing tool and describes the difficulty of building something he does not use. Reduce scope or validate willingness to pay early; his speed advice does not justify skipping security, essential tests or truthful sales promises.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2023-09-16"
+    },
+    {
+      "url": "https://newsletter.marclou.com/p/i-vibe-coded-330k-in-9-months",
+      "title": "TrustMRR: from revenue leaderboard to marketplace",
+      "type": "article",
+      "publishedAt": "2026-09-01",
+      "summary": "Marc reports launching TrustMRR on October 30, 2025 with a simple revenue leaderboard, then adding sponsorship slots and raising their prices as demand grew. When launch traffic declined, several experiments failed. A user request led him to add startup sales on November 30, initially with an asking price and founder contact. He later built deal-workflow tools and added a closing fee. He also made startup pages and revenue images easier to share. These are his retrospective decisions, not a guaranteed growth recipe; cumulative revenue in the article is not MRR.",
+      "topics": [
+        "TrustMRR",
+        "marketplace",
+        "MVP",
+        "pricing",
+        "distribution",
+        "customer feedback",
+        "launch"
+      ],
+      "id": "53b4a9c15989cd52",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "url": "https://trustmrr.com/about",
+      "title": "TrustMRR: Marc’s ownership and verification scope",
+      "type": "article",
+      "summary": "The official page identifies Marc Lou as the independent solo founder. TrustMRR combines payment-provider revenue verification with a software acquisition marketplace, founder contact and deal tools. Provider-verified financial activity is distinct from seller descriptions, asking prices and other unverified claims. Buyers still need their own diligence on ownership, expenses, code and transferability. The page describes a 3% platform closing fee split between buyer and seller, plus additional escrow fees; pricing is a checked October 2026 snapshot, not a permanent rule.",
+      "topics": [
+        "TrustMRR",
+        "ownership",
+        "verification",
+        "marketplace",
+        "pricing"
+      ],
+      "id": "4132e6e68aa4ab55",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "url": "https://x.com/marclou/status/2108509543810605218",
+      "title": "MailCheap origin: solve a newsletter cost problem personally",
+      "type": "x",
+      "publishedAt": "2026-10-09",
+      "summary": "Marc says repeated newsletter-platform price rises prompted him to build his own editor, public archive, API and list-cleanup workflow. His initial implementation used AWS SES and MongoDB. He describes marking inactive readers dormant, sending one re-engagement email, then stopping sends. His projected annual cost was an estimate, not audited realized savings. This is an example of solving his own recurring problem; his broad deliverability explanation is his opinion, not proof that every inactive address is a spam trap.",
+      "topics": [
+        "MailCheap",
+        "newsletter",
+        "email",
+        "pricing",
+        "costs",
+        "MVP",
+        "deliverability"
+      ],
+      "id": "23e17bda595db3d8",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "url": "https://newsletter.marclou.com/tweets/i-open-sourced-mailcheap-for-0-10-per-1-000-emails",
+      "title": "MailCheap: open-source release after audience requests",
+      "type": "article",
+      "publishedAt": "2026-10-10",
+      "summary": "Marc’s own archive reproduces his October 10 X announcement: he released MailCheap for self-hosting after people asked for the source. The release included an editor, public archives, forms/API, statistics and list cleanup. His quoted sending cost and personal savings concern that self-hosted setup, not the later hosted subscription. Useful as a documented example of turning demand around a personal tool into a public release; the post does not prove how many requests converted into paying customers.",
+      "topics": [
+        "MailCheap",
+        "open source",
+        "distribution",
+        "customer feedback",
+        "launch"
+      ],
+      "id": "f32962439d88c9b5",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "url": "https://newsletter.marclou.com/tweets/i-vibe-coded-mailcheap-and-it-s-83-cheaper",
+      "title": "MailCheap: hosted launch, email-volume pricing and migration",
+      "type": "article",
+      "publishedAt": "2026-10-15",
+      "summary": "Marc introduced the hosted MailCheap.ai on October 15, 2026. He positioned it around email-send volume, imports from existing newsletter services, custom sending domains, public issue pages and agent access alongside the UI. His launch comparison used 4,000 subscribers and one weekly email: $19 versus $109 for the named competitor plan, not universal savings. He also explicitly said the hosted service used PostShiba at launch, unlike his initial AWS SES prototype. Neither launch attention nor feature availability establishes customer revenue or retention.",
+      "topics": [
+        "MailCheap",
+        "newsletter",
+        "pricing",
+        "migration",
+        "positioning",
+        "launch",
+        "AI"
+      ],
+      "id": "89b03e05a2bf2bc9",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "url": "https://mailcheap.ai/",
+      "title": "MailCheap: official product and founder statement",
+      "type": "article",
+      "summary": "The official site names Marc Lou as the builder and JustShipIt Pte. Ltd. as operator. Marc says he turned his personal newsletter tool into a public product after requests and uses it for his own newsletter and TrustMRR’s Unicorne. The product offers a hosted service plus open-source self-hosting, send-volume pricing, archives, imports and agent access. Product features and customer testimonials are not Marc’s personal growth outcomes; comparisons and plan limits need their stated date and usage assumptions.",
+      "topics": [
+        "MailCheap",
+        "ownership",
+        "newsletter",
+        "email",
+        "pricing",
+        "distribution"
+      ],
+      "id": "6513aff828dae466",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "url": "https://github.com/marclou/mailcheap",
+      "title": "MailCheap: official open-source implementation",
+      "type": "article",
+      "summary": "Marc’s public repository identifies MailCheap as his newsletter application, with self-hosted and managed-cloud options. The README documents dashboard, REST API and MCP access, imports, public archives, sending safeguards and list cleanup. As checked October 28, 2026, the current app uses AGPL-3.0 while an earlier one-time release remains MIT. Self-hosting still incurs infrastructure and sending costs; source availability is not evidence of revenue, reliable delivery or zero maintenance.",
+      "topics": [
+        "MailCheap",
+        "open source",
+        "AI",
+        "API",
+        "newsletter",
+        "product"
+      ],
+      "id": "8720072390c5992a",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28"
     }
   ]
 }

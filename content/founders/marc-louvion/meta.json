@@ -1,7 +1,7 @@
 {
   "name": "Marc Louvion",
   "headline": "ShipFast, DataFast & bootstrapped SaaS",
-  "bio": "Also known as Marc Lou. Builds bootstrapped products including ShipFast, CodeFast, DataFast and TrustMRR. Ask about shipping a small MVP, getting your first customers, pricing and reaching the aha moment.",
+  "bio": "Also known as Marc Lou. Builds ShipFast, CodeFast, DataFast, TrustMRR and MailCheap. Ask about small MVPs, first customers, SaaS pricing, marketplaces, newsletters and reaching the aha moment.",
   "apps": [
     {
       "name": "ShipFast"
@@ -14,6 +14,9 @@
     },
     {
       "name": "TrustMRR"
+    },
+    {
+      "name": "MailCheap"
     }
   ],
   "mrr": null,
@@ -31,7 +34,7 @@
     "Should I charge a subscription or a one-time price?",
     "Roast my landing page headline and offer.",
     "How do I get users to the aha moment faster?",
-    "How can I build distribution into my product?"
+    "What can I learn from TrustMRR or MailCheap about building distribution into my product?"
   ],
   "sources": [
     {
@@ -63,6 +66,26 @@
       "title": "Marc Lou — original X profile",
       "url": "https://x.com/marclou",
       "type": "x"
+    },
+    {
+      "title": "TrustMRR: from revenue leaderboard to marketplace",
+      "url": "https://newsletter.marclou.com/p/i-vibe-coded-330k-in-9-months",
+      "type": "article"
+    },
+    {
+      "title": "MailCheap origin: solve a newsletter cost problem personally",
+      "url": "https://x.com/marclou/status/2108509543810605218",
+      "type": "x"
+    },
+    {
+      "title": "MailCheap: open-source release after audience requests",
+      "url": "https://newsletter.marclou.com/tweets/i-open-sourced-mailcheap-for-0-10-per-1-000-emails",
+      "type": "article"
+    },
+    {
+      "title": "MailCheap: hosted launch, email-volume pricing and migration",
+      "url": "https://newsletter.marclou.com/tweets/i-vibe-coded-mailcheap-and-it-s-83-cheaper",
+      "type": "article"
     }
   ]
 }
