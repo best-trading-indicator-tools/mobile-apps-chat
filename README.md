@@ -163,6 +163,8 @@ Focused checks: `node --conditions=react-server --import tsx --test tests/web-lo
 
 ## Reusable app profiles
 
+Store country is detected from the App Store URL path or Google Play's `gl` parameter. Links without a country use US by default, with an optional collapsed country control. Language parameters do not select a country, and a country in the URL takes priority over the fallback.
+
 Open **My apps** in the sidebar, or **+ Add app / Edit app** above the chat composer. Save up to ten app profiles in this browser. Each profile supports one App Store listing and one Google Play listing plus owner-written audience, goals, current metrics, pricing and constraints. Review imports before saving. Store descriptions, logos, categories, ratings, descriptions and screenshot URLs are preserved with storefront country and import date. Apple exposes public in-app purchase labels/prices when present; Google Play imports its structured download price and labels missing subscription detail. A free download never implies free subscriptions. Refresh a listing explicitly to update it without replacing owner notes.
 
 Selection becomes the default for new chats across personas. Existing chats retain their own profile selection. Each sent user message saves a bounded context snapshot so a profile edit, switch or removal cannot rewrite previous advice. No profile selected means no new saved-profile context. A removed selection asks the user to choose another app or None. Context is provided to all invited mentors. Repeated snapshots of the same app revision are deduplicated in provider input, with app attribution retained on prior turns.

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseStoreUrl, cleanAppProfile, cleanAppContext, appContextText, type AppProfile } from '../src/lib/app-profile';
+import { parseStoreUrl, storeCountryFromUrl, cleanAppProfile, cleanAppContext, appContextText, type AppProfile } from '../src/lib/app-profile';
 import { parseAppleListing, parseGoogleListing, boundedFetch, importStoreListing } from '../src/lib/store-import';
 import { AppProfileLibrary, APP_PROFILE_PREFIX } from '../src/lib/app-profile-library';
 import { ChatHistory, savedMessages, type HistoryMessage } from '../src/lib/chat-history';
@@ -28,6 +28,13 @@ test('store links are canonical, region-aware and reject arbitrary hosts, creden
  assert.equal(appleLink.appId, '123456789');
  assert.equal(parseStoreUrl('https://apps.apple.com/gb/app/id123456789?utm_source=test', 'fr').country, 'gb');
  assert.equal(parseStoreUrl('https://play.google.com/store/apps/details?id=com.example.app&gl=CA').country, 'ca');
+ assert.equal(storeCountryFromUrl(new URL('https://apps.apple.com/GB/app/id123456789')), 'gb');
+ assert.equal(storeCountryFromUrl(new URL('https://play.google.com/store/apps/details?id=com.example.app&gl=CA&hl=fr')), 'ca');
+ for (const url of ['https://apps.apple.com/app/id123456789?l=fr', 'https://play.google.com/store/apps/details?id=com.example.app&hl=fr', 'https://play.google.com/store/apps/details?id=com.example.app&gl=invalid']) {
+  assert.equal(storeCountryFromUrl(new URL(url)), null);
+  assert.equal(parseStoreUrl(url).country, 'us');
+  assert.equal(parseStoreUrl(url, 'AE').country, 'ae');
+ }
  for (const bad of ['http://apps.apple.com/us/app/id123456789', 'https://apps.apple.com.evil.test/us/app/id123456789', 'https://user:pass@apps.apple.com/us/app/id123456789', 'https://127.0.0.1/', 'https://play.google.com/store/apps/details?id=bad', 'https://apps.apple.com:8443/us/app/id123456789']) assert.throws(() => parseStoreUrl(bad));
 });
 

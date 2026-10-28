@@ -1,7 +1,7 @@
 'use client';
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef, useState } from 'react';
-import { cleanListing, emptyAppProfile, type AppProfile } from '@/lib/app-profile';
+import { cleanListing, emptyAppProfile, parseStoreUrl, storeCountryFromUrl, type AppProfile } from '@/lib/app-profile';
 import { getAppProfiles, useAppProfiles, type OpenAppsOptions } from './app-profile-store';
 import { trapDialogFocus } from './dialog-focus';
 const field = 'w-full rounded-xl border border-line-strong bg-bg px-3 py-2.5 text-sm outline-none focus:border-sauce';
@@ -25,7 +25,7 @@ export function AppProfilesDialog() {
       const apps = getAppProfiles().getSnapshot().profiles;
       callback.current = options?.onSelect;
       setDraft(options?.id ? apps.find(p => p.id === options.id) || null : apps.length ? null : emptyAppProfile());
-      setUrl(''); setError(''); setOpen(true);
+      setUrl(''); setCountry('US'); setError(''); setOpen(true);
     };
     window.addEventListener('sauce:open-apps', show);
     return () => window.removeEventListener('sauce:open-apps', show);
@@ -68,6 +68,11 @@ export function AppProfilesDialog() {
     finally { if (importAbort.current === ctrl) { setBusy(false); importAbort.current = null; } }
   }
   function update(changes: Partial<AppProfile>) { setDraft(current => current ? { ...current, ...changes } : current); }
+  let importRegion: { country: string; fromUrl: boolean } | null = null;
+  try {
+    const target = parseStoreUrl(url, country);
+    importRegion = { country: target.country.toUpperCase(), fromUrl: !!storeCountryFromUrl(new URL(url.trim())) };
+  } catch { /* Wait for a valid store link before showing region options. */ }
   if (!open) return null;
   return <dialog ref={dialog} aria-labelledby="apps-title" onCancel={event => { event.preventDefault(); close(); }} onKeyDown={trapDialogFocus}
     className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto rounded-3xl border border-line-strong bg-[#111114] p-5 text-text shadow-2xl backdrop:bg-black/75 sm:p-7">
@@ -88,8 +93,16 @@ export function AppProfilesDialog() {
       <div className="rounded-2xl border border-line p-4">
         <label htmlFor="app-store-url" className="mb-2 block text-sm font-medium">Import an App Store or Google Play link</label>
         <div className="flex flex-wrap gap-2"><input id="app-store-url" type="url" value={url} onChange={e => setUrl(e.target.value)} onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); void importLink(); } }} placeholder="https://apps.apple.com/… or https://play.google.com/…" className={`${field} min-w-0 flex-1 basis-64`} disabled={busy} maxLength={2000} />
-          <input aria-label="Store country code" title="Two-letter country code, used when the link has no country" maxLength={2} className={`${field} !w-16 uppercase`} value={country} onChange={e => setCountry(e.target.value.replace(/[^a-z]/gi, '').toUpperCase())} disabled={busy} />
           <button className={button} disabled={busy || !url.trim()} onClick={() => void importLink()}>{busy ? 'Importing…' : 'Import'}</button></div>
+        {importRegion && (importRegion.fromUrl
+          ? <p className="mt-2 text-xs text-dim">Country detected from link: {importRegion.country}</p>
+          : <details key={url} className="mt-2 text-xs text-dim">
+            <summary className="cursor-pointer">No country in this link. Using {importRegion.country}. <span className="text-sauce">Change country</span></summary>
+            <label className="mt-2 flex items-center gap-2">Store country
+              <input aria-label="Store country code" placeholder="US" title="Optional two-letter country code for links without a country" maxLength={2} className={`${field} !w-16 uppercase`} value={country} onChange={e => setCountry(e.target.value.replace(/[^a-z]/gi, '').toUpperCase())} disabled={busy} />
+              <span>Optional. Prices and availability can vary by country.</span>
+            </label>
+          </details>)}
         <p className="mt-2 text-xs leading-relaxed text-dim">Add both stores to the same profile, or fill it in yourself. Importing a link fetches its public listing through Sauce. Review the details before saving.</p>
       </div>
       <label className="block text-sm">App name<input className={`${field} mt-2`} value={draft.name} maxLength={160} onChange={e => update({ name: e.target.value })} placeholder="Your app or product" /></label>

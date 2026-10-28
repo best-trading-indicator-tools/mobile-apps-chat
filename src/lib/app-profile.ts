@@ -22,6 +22,12 @@ export function storeAssetUrl(value: unknown): string {
   } catch { return ''; }
 }
 
+export function storeCountryFromUrl(url: URL): string | null {
+  const value = url.hostname === 'apps.apple.com' ? /^\/([a-z]{2})\/app\//i.exec(url.pathname)?.[1]
+    : url.hostname === 'play.google.com' ? url.searchParams.get('gl') : null;
+  return value && /^[a-z]{2}$/i.test(value) ? value.toLowerCase() : null;
+}
+
 export function parseStoreUrl(value: unknown, country = 'us') {
   if (typeof value !== 'string' || value.length > 2000) throw new Error('Paste an App Store or Google Play app link.');
   let url: URL;
@@ -31,14 +37,14 @@ export function parseStoreUrl(value: unknown, country = 'us') {
   if (url.hostname === 'apps.apple.com') {
     const match = /^\/(?:([a-z]{2})\/)?app\/(?:[^/]+\/)?id(\d{5,15})\/?$/i.exec(url.pathname);
     if (match) {
-      const country = (match[1] || region).toLowerCase();
+      const country = storeCountryFromUrl(url) || region;
       return { platform: 'apple' as const, appId: match[2], country, url: `https://apps.apple.com/${country}/app/id${match[2]}?l=en-US` };
     }
   }
   if (url.hostname === 'play.google.com' && /^\/store\/apps\/details(?:\/[^/]*)?\/?$/.test(url.pathname)) {
     const id = url.searchParams.get('id');
     if (id && /^[a-zA-Z][\w]*(?:\.[\w]+)+$/.test(id) && id.length < 200) {
-      const country = /^[a-z]{2}$/i.test(url.searchParams.get('gl') || '') ? url.searchParams.get('gl')!.toLowerCase() : region;
+      const country = storeCountryFromUrl(url) || region;
       return { platform: 'google' as const, appId: id, country, url: `https://play.google.com/store/apps/details?id=${encodeURIComponent(id)}&hl=en&gl=${country.toUpperCase()}` };
     }
   }
