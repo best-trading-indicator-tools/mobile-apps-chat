@@ -23,7 +23,7 @@ import { HistoryIcon, PersonaSidebar } from "@/components/PersonaSidebar";
 import { personaConversations, type Conversation, type ConversationChanges, type HistoryMessage as Msg } from "@/lib/chat-history";
 import { generateChatTitle, type TitleConnection } from "@/components/generate-chat-title";
 import { splitReply, followupSuggestions } from "@/lib/chat-followups";
-import { UPLOAD_EXAMPLES, personaUploadQuestions } from "@/lib/upload-examples";
+import { personaUploadQuestions } from "@/lib/upload-examples";
 import { APPLE_GUIDELINES_URL, cleanApplePolicyCheck, type ApplePolicyCheck } from "@/lib/apple-policy-types";
 
 // Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
@@ -575,16 +575,6 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
       <p className="mt-3 text-xs leading-relaxed text-muted">For onboarding, upload up to 4 screenshots in sequence or a screen recording showing the flow. Include the path to the paywall if you want it reviewed.</p>
       <p className="mt-2 text-[11px] text-dim">Speech is detected and transcribed automatically. OpenAI or Gemini can also review sound and voice; other providers get local audio level checks. A vision-capable model is required.</p>
       <p className="mt-3 max-w-xl text-xs leading-relaxed text-muted"><a href={APPLE_GUIDELINES_URL} target="_blank" rel="noreferrer" className="underline underline-offset-4">Apple’s official guidelines</a> inform mobile app advice across personas. Checked before each reply; a failed check is labeled. AI guidance cannot guarantee approval or account safety.</p>
-      <details className="mt-4 w-full rounded-2xl border border-line p-4 text-left">
-        <summary className="cursor-pointer text-sm text-muted">More upload ideas: onboarding, app screens, ASO & videos</summary>
-        <div className="mt-3 grid gap-2 sm:grid-cols-2">
-          {UPLOAD_EXAMPLES.map(item => <button key={item.id} onClick={() => onUpload(item.prompt)} className="rounded-xl bg-white/[0.03] p-3 text-left hover:bg-white/[0.07]">
-            <span className="block text-sm text-text">↑ {item.title}</span>
-            <span className="mt-1 block text-xs leading-relaxed text-muted">{item.description}</span>
-          </button>)}
-        </div>
-        <p className="mt-3 text-xs leading-relaxed text-dim">Stay with {founder.specialty === "app-review" ? "this reviewer" : founder.name.split(" ")[0]} and your chosen mode. Get what to keep, what to change and why.</p>
-      </details>
       <div className="mt-5 grid w-full gap-2.5 sm:grid-cols-2">
         {founder.starters.slice(0, 6).map((q) => (
           <button
