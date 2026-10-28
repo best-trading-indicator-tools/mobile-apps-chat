@@ -616,7 +616,7 @@ function Dossier({ founder }: { founder: Founder }) {
       <div>
         <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Dossier</p>
         <a
-          href={isPaywallExpert(founder) ? "https://adapty.io/state-of-paywalls/report/" : `https://x.com/${founder.handle}`}
+          href={isPaywallExpert(founder) ? "https://adapty.io/state-of-paywalls/" : `https://x.com/${founder.handle}`}
           target="_blank"
           rel="noreferrer"
           className="mt-2 inline-block text-muted hover:text-text"

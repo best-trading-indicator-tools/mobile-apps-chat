@@ -1600,7 +1600,7 @@ export const FOUNDERS: Founder[] = [
     "sources": [
       {
         "title": "State of Paywalls 2026 — full report",
-        "url": "https://adapty.io/state-of-paywalls/report/",
+        "url": "https://adapty.io/state-of-paywalls/",
         "type": "article"
       },
       {
