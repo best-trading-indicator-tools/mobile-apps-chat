@@ -1,16 +1,22 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
 import {
   PROVIDER_INFO,
   type ProviderId,
+  type OpenSettingsOptions,
   useSettings,
   writeSettings,
 } from "@/components/settings-store";
 
 import { PROVIDER_ORDER as ORDER } from "@/lib/provider-catalog";
+import { openWelcome } from "./onboarding-store";
+import { trapDialogFocus } from "./dialog-focus";
 
 export function SettingsDialog() {
+  const router = useRouter();
+  const dialog = useRef<HTMLDialogElement>(null);
   const settings = useSettings();
   const [open, setOpen] = useState(false);
   const [tab, setTab] = useState<ProviderId>("anthropic");
@@ -18,22 +24,31 @@ export function SettingsDialog() {
   const [reveal, setReveal] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [startChat, setStartChat] = useState<string | null>(null);
 
   useEffect(() => {
-    const show = () => {
+    const show = (event: Event) => {
+      const options = (event as CustomEvent<OpenSettingsOptions | undefined>).detail;
       setOpen(true);
       setError(null);
-      if (settings.provider) setTab(settings.provider);
+      setDraft("");
+      setReveal(false);
+      setStartChat(options?.startChat && /^[a-z0-9-]+$/.test(options.startChat) ? options.startChat : null);
+      setTab(options?.provider ?? settings.provider ?? "anthropic");
     };
+    const hide = () => { dialog.current?.close(); setOpen(false); setDraft(""); };
     window.addEventListener("sauce:open-settings", show);
-    return () => window.removeEventListener("sauce:open-settings", show);
+    window.addEventListener("sauce:open-welcome", hide);
+    return () => { window.removeEventListener("sauce:open-settings", show); window.removeEventListener("sauce:open-welcome", hide); };
   }, [settings.provider]);
 
   useEffect(() => {
     if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    const element = dialog.current;
+    const overflow = document.body.style.overflow;
+    element?.showModal();
+    document.body.style.overflow = "hidden";
+    return () => { element?.close(); document.body.style.overflow = overflow; };
   }, [open]);
 
   if (!open) return null;
@@ -42,6 +57,13 @@ export function SettingsDialog() {
   const savedKey = settings.keys[tab];
   const models = settings.models[tab] ?? [];
   const model = settings.model[tab] ?? models[0];
+
+  function close() {
+    dialog.current?.close();
+    setOpen(false);
+    setDraft("");
+    setReveal(false);
+  }
 
   async function connect() {
     const key = draft.trim();
@@ -78,11 +100,12 @@ export function SettingsDialog() {
   }
 
   return (
-    <div
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-6 bg-black/60 backdrop-blur-sm"
-      onMouseDown={(e) => e.target === e.currentTarget && setOpen(false)}
-      role="dialog"
-      aria-modal="true"
+    <dialog
+      ref={dialog}
+      className="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none items-end justify-center border-0 bg-transparent p-0 text-text sm:items-center sm:p-6 backdrop:bg-black/60 backdrop:backdrop-blur-sm open:flex"
+      onMouseDown={(e) => e.target === e.currentTarget && close()}
+      onCancel={(e) => { e.preventDefault(); close(); }}
+      onKeyDown={trapDialogFocus}
       aria-label="API key settings"
     >
       <div className="rise w-full sm:max-w-xl max-h-[calc(100dvh-24px)] overflow-y-auto rounded-t-3xl sm:rounded-3xl bg-[#0e0e12] hairline p-6 sm:p-7 shadow-2xl">
@@ -94,7 +117,7 @@ export function SettingsDialog() {
             </h2>
           </div>
           <button
-            onClick={() => setOpen(false)}
+            onClick={close}
             className="rounded-full p-2 text-muted hover:text-text hover:bg-white/5"
             aria-label="Close settings"
           >
@@ -212,16 +235,25 @@ export function SettingsDialog() {
         </div>
 
         <div className="mt-6 rounded-2xl bg-white/[0.03] hairline p-4 text-xs leading-relaxed text-muted">
-          <p className="font-medium text-text">🔒 We never store your key.</p>
+          <p className="font-medium text-text">🔒 Your key stays in tab memory.</p>
           <p className="mt-1.5">
-            Your key stays in this tab’s memory and is cleared on reload. We forward it over HTTPS to your
-            chosen provider for each request; Sauce does not save it or log request contents. Text history
+            Your key is cleared on reload. Requests pass through Sauce’s server over HTTPS to your
+            chosen provider; Sauce does not save keys or chat contents on the server, or log request contents. Text history
             is saved only in your browser. Images stay in memory until you leave or reload. Your provider’s
             data policies and API charges apply.
           </p>
         </div>
+        {savedKey && <button onClick={() => {
+          if (settings.provider !== tab) writeSettings({ ...settings, provider: tab });
+          close();
+          if (startChat) router.push(`/chat/${startChat}`);
+        }} className="mt-5 w-full rounded-2xl sauce-bg px-4 py-3 text-sm font-semibold text-white">{startChat ? "Start chatting →" : "Done"}</button>}
+        <div className="mt-4 flex items-center justify-between gap-3 text-[11px] text-muted">
+          <p>Sauce is free. Provider API charges may apply.</p>
+          <button onClick={() => { close(); openWelcome(); }} className="shrink-0 underline underline-offset-4 hover:text-text">Getting started</button>
+        </div>
       </div>
-    </div>
+    </dialog>
   );
 }
 

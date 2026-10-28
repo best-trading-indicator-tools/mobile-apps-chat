@@ -370,7 +370,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
               <div role="alert" className="mt-6 rounded-2xl bg-red-500/10 px-4 py-3 text-sm text-red-200 hairline">
                 {error}{" "}
                 {/key|Settings/i.test(error) && (
-                  <button onClick={openSettings} className="underline underline-offset-4">
+                  <button onClick={() => openSettings()} className="underline underline-offset-4">
                     Open settings
                   </button>
                 )}
@@ -502,7 +502,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                 </>
               ) : (
                 <>
-                  <button onClick={openSettings} className="text-muted underline underline-offset-4 hover:text-text">
+                  <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">
                     Add your API key
                   </button>{" "}
                   to start ·{" "}

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
+import { WelcomeButton } from "@/components/WelcomeTour";
 import { formatMoney, RANKED, EXPERTS, type Founder } from "@/lib/founders";
 import { MODES } from "@/lib/modes";
 
@@ -35,6 +36,7 @@ export default function Home() {
           <a href="#byok" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
             Your key
           </a>
+          <WelcomeButton />
           <SettingsButton />
         </nav>
       </header>

@@ -1,0 +1,169 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import { activeConnection, openSettings, useSettings } from "./settings-store";
+import { dismissWelcome, needsWelcome, openWelcome } from "./onboarding-store";
+import { PROVIDERS, PROVIDER_ORDER, type ProviderId } from "@/lib/provider-catalog";
+import { trapDialogFocus } from "./dialog-focus";
+
+const GOALS = [
+  { title: "Launch & grow", description: "Ideas, first customers and better products.", persona: "Marc Louvion", slug: "marc-louvion", icon: "↗", prompt: "How would you find the first 10 customers for my app?" },
+  { title: "Roast a paywall", description: "Screenshot feedback backed by Adapty’s report.", persona: "Adapty Paywall Roaster", slug: "adapty", icon: "✦", prompt: "Here’s my paywall. What should I change or test first?" },
+  { title: "Get found in search", description: "SEO, AI answers and content that gets noticed.", persona: "Ilias Ism", slug: "ilias-ism", icon: "◎", prompt: "How can my product show up in search and AI answers?" },
+];
+const STEPS = ["Meet Sauce", "Your API key", "Your data"];
+
+export function WelcomeTour() {
+  const router = useRouter();
+  const settings = useSettings();
+  const [open, setOpen] = useState(false);
+  const [step, setStep] = useState(0);
+  const [goal, setGoal] = useState(0);
+  const [provider, setProvider] = useState<ProviderId>("anthropic");
+  const dialog = useRef<HTMLDialogElement>(null);
+  const heading = useRef<HTMLHeadingElement>(null);
+  const content = useRef<HTMLDivElement>(null);
+  const connected = activeConnection(settings)?.provider === provider;
+  const choice = GOALS[goal];
+  const info = PROVIDERS[provider];
+
+  useEffect(() => {
+    const show = () => {
+      setStep(0);
+      setProvider(settings.provider ?? "anthropic");
+      setOpen(true);
+    };
+    const timer = window.setTimeout(() => { if (needsWelcome()) show(); }, 0);
+    window.addEventListener("sauce:open-welcome", show);
+    return () => { window.clearTimeout(timer); window.removeEventListener("sauce:open-welcome", show); };
+  }, [settings.provider]);
+
+  useEffect(() => {
+    if (!open) return;
+    const element = dialog.current;
+    const overflow = document.body.style.overflow;
+    element?.showModal();
+    document.body.style.overflow = "hidden";
+    return () => { element?.close(); document.body.style.overflow = overflow; };
+  }, [open]);
+
+  useEffect(() => {
+    if (!open) return;
+    heading.current?.focus();
+    content.current?.scrollTo(0, 0);
+  }, [open, step]);
+
+  function finish() {
+    dismissWelcome();
+    // Close the native modal before handing focus to settings or a new page.
+    dialog.current?.close();
+    setOpen(false);
+  }
+
+  function start(connect: boolean) {
+    finish();
+    if (connect && !connected) openSettings({ provider, startChat: choice.slug });
+    else router.push(`/chat/${choice.slug}`);
+  }
+
+  return <dialog ref={dialog} aria-labelledby="welcome-title" aria-describedby="welcome-description"
+    onKeyDown={trapDialogFocus}
+    onCancel={event => { event.preventDefault(); finish(); }}
+    className="m-auto w-[calc(100%-24px)] max-w-[620px] max-h-[calc(100dvh-24px)] overflow-hidden rounded-[28px] border border-white/10 bg-[#0e0e12] p-0 text-text shadow-2xl backdrop:bg-black/75 backdrop:backdrop-blur-md open:flex open:flex-col">
+    <div className="shrink-0 px-5 pt-5 sm:px-8 sm:pt-7">
+      <div className="flex items-center justify-between">
+        <span className="font-serif text-[28px] italic leading-none sauce-text">sauce</span>
+        <button onClick={finish} className="rounded-full px-3 py-2 text-xs text-muted hover:bg-white/5 hover:text-text">Skip tour</button>
+      </div>
+      <ol aria-label="Getting started progress" className="mt-6 flex gap-2">
+        {STEPS.map((label, index) => <li key={label} aria-current={step === index ? "step" : undefined} className="min-w-0 flex-1">
+          <div className={`h-1 rounded-full ${index <= step ? "sauce-bg" : "bg-white/10"}`} />
+          <p className={`mt-2 text-[10px] sm:text-[11px] ${step === index ? "text-text" : "text-dim"}`}><span className="mr-1.5 font-mono">0{index + 1}</span>{label}</p>
+        </li>)}
+      </ol>
+    </div>
+
+    <div ref={content} className="min-h-0 overflow-y-auto px-5 pt-7 pb-5 sm:px-8 sm:pt-8">
+      <h2 ref={heading} id="welcome-title" tabIndex={-1} className="text-[28px] font-semibold leading-tight tracking-tight outline-none sm:text-[34px]">
+        {step === 0 ? <>Big ideas. A little <span className="font-serif font-normal italic sauce-text">sauce.</span></> : step === 1 ? <>Your AI. Your <span className="font-serif font-normal italic sauce-text">key.</span></> : <>Your data, <span className="font-serif font-normal italic sauce-text">explained.</span></>}
+      </h2>
+      <p id="welcome-description" className="mt-3 text-sm leading-relaxed text-muted">
+        {step === 0 ? "Think through your next move with AI founder personas and specialist advisors, grounded in public posts, interviews and research." : step === 1 ? "An API key lets Sauce ask your chosen AI provider for answers using your own account. You pick the provider and model." : "Your workspace lives in this browser. AI answers are generated by your provider, with requests sent through Sauce’s server."}
+      </p>
+
+      {step === 0 && <>
+        <p className="mt-5 text-xs font-medium text-text">What would you like to work on?</p>
+        <div className="mt-3 space-y-2" role="group" aria-label="Choose a starting point">
+          {GOALS.map((item, index) => <button key={item.slug} aria-pressed={goal === index} onClick={() => setGoal(index)} className={`flex w-full items-center gap-3 rounded-2xl border p-3.5 text-left transition ${goal === index ? "border-sauce/50 bg-sauce/[0.07]" : "border-line bg-white/[0.02] hover:bg-white/5"}`}>
+            <span aria-hidden="true" className={`grid h-10 w-10 shrink-0 place-items-center rounded-xl text-xl ${goal === index ? "bg-sauce/15 text-sauce" : "bg-white/5 text-muted"}`}>{item.icon}</span>
+            <span className="min-w-0 flex-1"><span className="block text-sm font-medium">{item.title}</span><span className="mt-0.5 block text-xs leading-relaxed text-muted">{item.description}</span></span>
+            <span aria-hidden="true" className={`grid h-4 w-4 shrink-0 place-items-center rounded-full border text-[10px] ${goal === index ? "border-sauce bg-sauce text-black" : "border-white/20"}`}>{goal === index ? "✓" : ""}</span>
+          </button>)}
+        </div>
+        <div aria-live="polite" className="mt-4 rounded-xl bg-white/[0.03] px-4 py-3 text-xs leading-relaxed">
+          <p className="text-muted">Try asking {choice.persona}</p>
+          <p className="mt-1 text-text">“{choice.prompt}”</p>
+        </div>
+        <p className="mt-4 text-[11px] leading-relaxed text-dim">Independent AI personas, not the real people. Answers can be wrong. Add screenshots or dictate a question, and keep separate chats under each persona.</p>
+      </>}
+
+      {step === 1 && <>
+        <div className="mt-5 rounded-2xl border border-sauce/20 bg-sauce/[0.06] p-4">
+          <p className="text-sm font-semibold">Sauce is free. AI usage may cost money.</p>
+          <p className="mt-1.5 text-xs leading-relaxed text-muted">No Sauce subscription or markup. Your provider’s API pricing and limits apply, including chat replies and automatic chat titles.</p>
+        </div>
+        <p className="mt-5 text-xs font-medium">Choose your AI provider</p>
+        <div className="mt-3 grid grid-cols-3 gap-1.5 sm:grid-cols-5" role="group" aria-label="Choose an AI provider">
+          {PROVIDER_ORDER.map(id => <button key={id} aria-pressed={provider === id} onClick={() => setProvider(id)} className={`rounded-xl border px-2 py-2.5 text-xs font-medium transition ${provider === id ? "border-sauce/50 bg-sauce/10 text-text" : "border-line text-muted hover:bg-white/5"}`}>{PROVIDERS[id].label}</button>)}
+        </div>
+        <div className="mt-4 rounded-2xl border border-line bg-white/[0.02] p-4">
+          <ol className="space-y-3 text-xs leading-relaxed text-muted">
+            <li className="flex gap-3"><span className="text-sauce">01</span><span>Open your provider’s console and create an API key.<br /><a href={info.keyUrl} target="_blank" rel="noreferrer" className="mt-1 inline-block font-medium text-text underline underline-offset-4">Get {provider === "openai" ? "an" : "a"} {info.label} API key ↗</a></span></li>
+            <li className="flex gap-3"><span className="text-sauce">02</span><span>Check API billing or available credits with {info.label}.</span></li>
+            <li className="flex gap-3"><span className="text-sauce">03</span><span>Paste the key into Sauce’s settings. We’ll check it and show the models you can use.</span></li>
+          </ol>
+        </div>
+        <p className="mt-4 text-[11px] leading-relaxed text-dim">Use an API key, not your account password. A subscription to a provider’s chat app doesn’t automatically include API access or credits. You can explore Sauce before connecting.</p>
+      </>}
+
+      {step === 2 && <>
+        <div className="mt-5 rounded-2xl border border-line bg-white/[0.025] p-4">
+          <p className="text-xs font-semibold">Saved here, on this browser</p>
+          <dl className="mt-3 space-y-3 text-xs leading-relaxed text-muted">
+            <div><dt className="inline font-medium text-text">Chats & drafts. </dt><dd className="inline">Saved locally, grouped by persona. No account or cloud sync. Clearing browser data removes them.</dd></div>
+            <div><dt className="inline font-medium text-text">Your API key. </dt><dd className="inline">Kept in this tab’s memory, cleared on reload. Reconnect when you come back.</dd></div>
+            <div><dt className="inline font-medium text-text">Screenshots. </dt><dd className="inline">Kept in memory while you’re in that chat; cleared when you leave or reload. Filenames remain in history.</dd></div>
+          </dl>
+        </div>
+        <div className="mt-3 rounded-2xl border border-line p-4">
+          <p className="text-xs font-semibold">When you ask a question</p>
+          <div aria-label={`Your browser, through Sauce’s server, to ${info.label}`} className="mt-3 flex items-center gap-2 text-[10px] sm:text-xs">
+            <span className="flex-1 rounded-lg bg-white/5 px-2 py-2 text-center">Your browser</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-white/5 px-2 py-2 text-center">Sauce server</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-sauce/10 px-2 py-2 text-center text-sauce">{info.label}</span>
+          </div>
+          <p className="mt-3 text-xs leading-relaxed text-muted">Your key, conversation context and attached images pass through our server over HTTPS to your provider. Sauce doesn’t save API keys or chat contents on the server, or log request contents.</p>
+        </div>
+        <details className="mt-4 text-[11px] leading-relaxed text-muted">
+          <summary className="cursor-pointer rounded-lg py-1 text-text">More about privacy & voice</summary>
+          <p className="mt-2">Your provider processes requests under its own data and retention policies. Hosting infrastructure may keep operational logs, such as request metadata. Voice dictation uses your browser’s speech service, which may process audio remotely.</p>
+          <p className="mt-2">Anyone using the same browser profile can see its saved chats. Private browsing or blocked storage may prevent history and this tour preference from being saved.</p>
+        </details>
+        <p className="mt-4 text-xs text-muted">Your starting point: <span className="font-medium text-text">{choice.persona}</span>. You can switch anytime.</p>
+      </>}
+    </div>
+
+    <footer className="shrink-0 border-t border-line bg-[#0e0e12] px-5 py-4 sm:px-8 sm:py-5">
+      <div className="flex items-center gap-3">
+        {step > 0 ? <button onClick={() => setStep(value => value - 1)} className="rounded-xl px-3 py-3 text-sm text-muted hover:bg-white/5 hover:text-text">Back</button> : <span className="text-[11px] text-dim">No sign-up needed</span>}
+        <button onClick={() => step < 2 ? setStep(value => value + 1) : start(true)} className="ml-auto rounded-xl sauce-bg px-5 py-3 text-sm font-semibold text-white transition hover:brightness-110">
+          {step === 0 ? "How it works →" : step === 1 ? "Your data →" : connected ? "Start chatting →" : `Connect ${info.label} →`}
+        </button>
+      </div>
+      {step === 2 && <button onClick={() => start(false)} className="mt-3 w-full rounded-lg py-1 text-xs text-muted hover:text-text">Explore first — connect a key later</button>}
+    </footer>
+  </dialog>;
+}
+
+export function WelcomeButton() {
+  return <button onClick={openWelcome} className="rounded-full px-3 py-2 text-xs text-muted hover:bg-white/5 hover:text-text">Getting started</button>;
+}
