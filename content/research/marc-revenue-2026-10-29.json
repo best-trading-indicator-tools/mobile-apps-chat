@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-10-29",
+  "persona": "marc-louvion",
+  "method": [
+    "Asked the user-authorized X Grok through the Chrome extension for recent monthly reports.",
+    "Read the original September, August and July post text and DOM publication timestamps directly in Chrome.",
+    "All numeric claims here are in original post text; no image OCR or bio-based extrapolation was used."
+  ],
+  "limits": [
+    "Original source verification is not an audit of revenue.",
+    "The September total includes approximately $112K from the HYROX experiment; not pure recurring MRR or a normal-month run rate.",
+    "Product breakdowns are rounded. Use the stated monthly total instead of summing rounded line items.",
+    "No October 2026 portfolio total was found in this check."
+  ],
+  "reports": [
+    {
+      "month": "September 2026",
+      "total": 217071,
+      "date": "2026-09-30",
+      "url": "https://x.com/marclou/status/2105247559690416317",
+      "summary": "Marc reports $217,071 in total portfolio revenue for September 2026. The breakdown includes approximately $112K from his HYROX experiment, $53K from TrustMRR, $31K from DataFast, $7K from CodeFast, $7K from Twitter, $3K from Ship or Die, and $2K from ShipFast, plus smaller products. He explicitly says HYROX inflates the month. These are founder-reported revenue figures, not pure recurring MRR, profit, audited personal income or a sustainable run rate. The product figures are rounded and should not be summed to reconstruct the exact total. MailCheap launched later and is not part of this September breakdown."
+    },
+    {
+      "month": "August 2026",
+      "total": 82221,
+      "date": "2026-08-31",
+      "url": "https://x.com/marclou/status/2094407890467737783",
+      "summary": "Marc reports $82,221 in total portfolio revenue for August 2026. His rounded product breakdown includes TrustMRR at $42K, DataFast at $26K, CodeFast at $4K, Twitter at $4K, ShipFast at $3K and Ship or Die at $2K, plus smaller products. This is a dated founder-reported monthly sales total across different business models, not audited recurring MRR or profit. Keep it separate from the September total and from cumulative sales."
+    },
+    {
+      "month": "July 2026",
+      "total": 98417,
+      "date": "2026-07-31",
+      "url": "https://x.com/marclou/status/2083111675490947495",
+      "summary": "Marc reports $98,417 in total portfolio revenue for July 2026. His rounded breakdown includes TrustMRR at $44K, DataFast at $26K, Ship or Die at $13K, CodeFast at $6K, Twitter at $4K and ShipFast at $4K, plus smaller products. These are historical founder-reported revenue figures, not independently audited MRR, profit or current performance. He describes a strong month for his SaaS and marketplace; do not treat that narrative as evidence of a repeatable growth guarantee."
+    }
+  ]
+}

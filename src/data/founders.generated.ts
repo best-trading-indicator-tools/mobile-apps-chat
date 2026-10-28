@@ -10163,8 +10163,13 @@ export const FOUNDERS: Founder[] = [
         "name": "MailCheap"
       }
     ],
-    "mrr": null,
-    "revenueNote": "His public portfolio mixes subscriptions, courses and one-time sales. No comparable current MRR is assigned here; dated examples remain in the research.",
+    "mrr": {
+      "monthly": 217071,
+      "label": "$217,071 portfolio revenue",
+      "asOf": "September 2026",
+      "source": "https://x.com/marclou/status/2105247559690416317"
+    },
+    "revenueNote": "Self-reported September 2026 total, including approximately $112K from his HYROX experiment. Mixes subscriptions, one-time sales and other income; not recurring MRR, profit or audited personal income. August: $82,221; July: $98,417. Product-level figures in the posts are rounded.",
     "exit": null,
     "tags": [
       "Shipping",
@@ -10181,6 +10186,21 @@ export const FOUNDERS: Founder[] = [
       "What can I learn from TrustMRR or MailCheap about building distribution into my product?"
     ],
     "sources": [
+      {
+        "title": "Marc Lou: September 2026 portfolio revenue report",
+        "url": "https://x.com/marclou/status/2105247559690416317",
+        "type": "x"
+      },
+      {
+        "title": "Marc Lou: August 2026 portfolio revenue report",
+        "url": "https://x.com/marclou/status/2094407890467737783",
+        "type": "x"
+      },
+      {
+        "title": "Marc Lou: July 2026 portfolio revenue report",
+        "url": "https://x.com/marclou/status/2083111675490947495",
+        "type": "x"
+      },
       {
         "title": "Marc — first customers without an audience · Apr 2024",
         "url": "https://newsletter.marclou.com/p/how-to-get-your-1st-customer-for-a-micro-saas",
@@ -10233,6 +10253,57 @@ export const FOUNDERS: Founder[] = [
       }
     ],
     "library": [
+      {
+        "id": "a4174b809fbcc0e8",
+        "title": "Marc Lou: September 2026 portfolio revenue report",
+        "url": "https://x.com/marclou/status/2105247559690416317",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-09-30",
+        "topics": [
+          "revenue",
+          "portfolio",
+          "pricing",
+          "TrustMRR",
+          "DataFast",
+          "experiment",
+          "product"
+        ]
+      },
+      {
+        "id": "8a6a7038029b0127",
+        "title": "Marc Lou: August 2026 portfolio revenue report",
+        "url": "https://x.com/marclou/status/2094407890467737783",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-08-31",
+        "topics": [
+          "revenue",
+          "portfolio",
+          "pricing",
+          "TrustMRR",
+          "DataFast",
+          "product"
+        ]
+      },
+      {
+        "id": "49406c260b8927cc",
+        "title": "Marc Lou: July 2026 portfolio revenue report",
+        "url": "https://x.com/marclou/status/2083111675490947495",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-07-31",
+        "topics": [
+          "revenue",
+          "portfolio",
+          "pricing",
+          "TrustMRR",
+          "DataFast"
+        ]
+      },
       {
         "id": "723105316a33c8f7",
         "title": "Marc — public portfolio (figures change)",
