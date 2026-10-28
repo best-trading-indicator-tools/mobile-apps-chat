@@ -12,6 +12,7 @@ export const RECOGNITION_ORDER = [
   "matt-moss",
   "sarah-perl",
   "jake-mor",
+  "vahe-baghdasaryan",
   "hunter-isaacson",
   "josh-mohrer",
   "adam-lyttle",

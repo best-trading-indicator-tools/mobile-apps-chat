@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "paywall-principles",
+      "title": "5 overlooked paywall improvements that drive more conversions",
+      "url": "https://www.revenuecat.com/blog/growth/paywall-conversion-boosters",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-01",
+      "topics": ["paywall", "copy", "animation", "pricing", "trial"],
+      "summary": "Vahe emphasizes understandable benefits, purposeful motion, visible genuine savings, clear trial terms and meaningful price comparisons. He cautions against copying prominent success stories without understanding context, although the article also makes broad performance claims. Treat those claims as his reported observations, not guaranteed effects. For a review, identify the communication problem before adding decoration. Sauce application: retain the full billing amount and renewal disclosure; a monthly equivalent or trial headline must not obscure what the customer will actually pay."
+    },
+    {
+      "id": "redesign-case-studies",
+      "title": "Four paywall redesigns: results, context and dated trial-toggle advice",
+      "url": "https://www.revenuecat.com/blog/growth/paywall-redesigns-case-studies",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-03-27",
+      "topics": ["paywall", "onboarding", "redesign", "trial toggle", "arpu", "experiment"],
+      "summary": "Four author-reported redesigns cover fintech, exam preparation, party games and food. Changes include clearer hierarchy, fewer choices and relevant proof. Different cases report different outcomes, including conversion, ARPU and revenue; these cannot be combined into a single promised lift. Several variants changed multiple elements, so individual causal effects are not established. The page now carries a February 2026 warning about iOS trial-toggle rejections. Treat those historical examples as context, not current permission; use the official Apple guidance supplied with the conversation before recommending an offer interaction."
+    },
+    {
+      "id": "discount-cannibalization",
+      "title": "Smart discounting: incremental revenue and cannibalization",
+      "url": "https://www.revenuecat.com/blog/growth/smart-discounting-strategies",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-01-09",
+      "topics": ["discount", "cannibalization", "pricing", "revenue", "roas", "payback"],
+      "summary": "Vahe explains that more discounted purchases can still mean less revenue when customers who would have paid full price receive the reduction. Study the cohort's conversion curve, retention and payback needs before choosing offer timing. Past campaigns and price tests can inform a hypothesis; elasticity estimates are approximations. His examples distinguish immediate second offers from later re-engagement rather than prescribing one universal delay. Sauce application: compare net cohort revenue and renewals against a control, and do not assume device model or age proves willingness to pay."
+    },
+    {
+      "id": "lifecycle-segments",
+      "title": "Lifecycle campaigns for canceled, active and expired subscriptions",
+      "url": "https://www.revenuecat.com/blog/growth/lifecycle-marketing-campaigns-optimize-revenue",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": ["lifecycle", "winback", "cancellation", "trial", "expiry", "retention"],
+      "summary": "Vahe separates canceled-but-active subscriptions, canceled-but-active trials and expired access. Remaining entitlement, cancellation timing and engagement change the appropriate message and offer. A canceled renewal is not necessarily lost access today. He discusses value reminders, eligible trial extensions, resubscription and progressive discounts, with frequency and timing tested by segment. Some historical examples discuss multi-year plans and upgrade billing; do not treat them as valid native iOS product configurations or guaranteed immediate charges. Current platform eligibility, subscription-group rules and clear customer consent must govern implementation."
+    },
+    {
+      "id": "search-ads-economics",
+      "title": "Apple Search Ads: attribution, keyword intent and subscription economics",
+      "url": "https://superwall.com/blog/how-i-scaled-an-app-from-usd0-to-usd200k-arr-in-6-months-with-apple-search",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-01-09",
+      "topics": ["apple search ads", "keywords", "attribution", "acquisition", "roas", "custom product pages"],
+      "summary": "Vahe describes an app reaching a reported $200K annual run rate after roughly $100K in Apple Search Ads spend over six months. This is a historical case, not current Tangent MRR or profit. He prioritizes attribution, specific-intent keywords, keyword revenue cohorts, matching Custom Product Pages and the downstream onboarding/paywall journey. Treat his broad guarantees and competitor-performance interpretation as opinions: campaign results alone do not prove product superiority. Proposed follow-up offers should be tested for incremental revenue and customer experience, not deployed to every user automatically."
+    },
+    {
+      "id": "mature-app-growth",
+      "title": "Growing a mature subscription app beyond $1M ARR",
+      "url": "https://superwall.com/blog/unlocking-growth-at-usd1m-arr-proven-strategies-for-scaling-consumer-apps",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-01-02",
+      "topics": ["scale", "premium tier", "packaging", "winback", "transaction abandonment", "lifecycle"],
+      "summary": "Vahe discusses additional growth paths for established consumer apps: win-back offers, higher-value packages, suitable one-off purchases, abandoned-transaction recovery and lifecycle messaging. Premium pricing should correspond to actual added value and support, rather than copying the article's illustrative prices. A closed purchase sheet indicates incomplete checkout; it does not prove price was the reason. Sauce application: diagnose technical failure and user intent, respect dismissal and cancellation, and evaluate each idea against contribution, retention and customer trust."
+    },
+    {
+      "id": "involuntary-churn",
+      "title": "Involuntary churn: payment recovery and grace periods",
+      "url": "https://superwall.com/blog/reduce-involuntary-churn-with-proactive-payment-strategies",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-12-18",
+      "topics": ["involuntary churn", "billing", "payment failure", "recovery", "grace period", "retention"],
+      "summary": "Vahe distinguishes deliberate cancellation from technical payment failure. He describes proactive notices where payment data is available, clear recovery instructions and access during an eligible billing grace period, reporting $215K recovered in under a year. That result is self-reported and not a forecast. The article's approximate 16-day grace period is an example, not a universal setting. Native App Store billing differs from web billing: do not imply the app can see card expiry or collect replacement card details for an Apple-managed subscription."
+    },
+    {
+      "id": "qonversion-interview",
+      "title": "Qonversion interview — pricing, onboarding, paywalls and retention (full published transcript)",
+      "url": "https://qonversion.io/blog/subscription-app-monetization-lessons",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2023-07-03",
+      "topics": ["pricing", "localization", "survey", "onboarding", "paywall", "retention", "podcast"],
+      "summary": "In the full published interview transcript, then-CoinStats growth manager Vahe describes auditing plan mix, surveying different segments and using survey results to design broad price tests rather than setting a price from stated preferences alone. He separates activation experiments from paywall experiments, discusses exposure and meaningful product demonstrations, and uses lifecycle cohorts to investigate churn. A simple feature recording reportedly beat a polished promotional paywall video in one test. These are historical CoinStats examples, not universal results. The transcript has transcription errors; use attributed paraphrases instead of fragile verbatim quotations."
+    },
+    {
+      "id": "superwall-interview-notes",
+      "title": "Superwall Podcast — paywall experiments (official show notes and chapters)",
+      "url": "https://www.buzzsprout.com/2522779/episodes/18216394-vahe-baghdasaryan-our-no-code-apps-made-50m-using-this-paywall",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-12-16",
+      "topics": ["podcast", "paywall", "multi-step", "placement", "trial", "pricing"],
+      "summary": "Official notes and chapter descriptions for the 43-minute interview cover app-specific context, multi-step trial explanations, paywall placement, pricing and abandoned transactions. Only the notes and chapters were reviewed, not the complete recording or transcript. The title's $50M and case improvements are promotional or participant claims, not independently audited revenue. Older trial-toggle, deep-discount and gamified-offer discussion is not current Apple approval. Use this entry to identify topics and point to the interview; do not invent exact spoken advice, quotes or a universal winning design."
+    },
+    {
+      "id": "tangent-superwall",
+      "title": "Superwall acquires Tangent — identity and company context",
+      "url": "https://superwall.com/blog/superwall-acquires-tangent-and-raises-7.5m/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "topics": ["identity", "tangent", "superwall", "acquisition", "flo", "paywalls design"],
+      "summary": "Superwall's announcement identifies Vahe as Tangent's founder, describes its beginnings as Paywalls Design and his previous monetization work at Flo, and confirms the acquisition. Tangent works across subscription stacks, not only Superwall. The announcement's $7.5M is Superwall's total funding, not the Tangent purchase price. Consultancy scale and customer-lift figures are company claims; this source does not establish audited current MRR, an exact exit price or personal income. Preserve that distinction in the persona and dossier."
+    },
+    {
+      "id": "trial-swap",
+      "title": "Trial-to-paid offers: possible upside and cannibalization",
+      "url": "https://x.com/vahebagdasar/status/2078833798398030298",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-19",
+      "topics": ["trial", "swap", "discount", "cannibalization", "arpu"],
+      "summary": "Vahe describes offering a discounted paid subscription after a user starts a trial. He reports 15–17% average ARPU improvement across several customers, while warning it can cannibalize apps whose trial-to-paid conversion is already strong. His below-20% threshold is a personal heuristic, not a universal benchmark. These are self-reported results with no underlying data supplied. Sauce application: never silently end a trial or promise billing behavior; confirm current platform eligibility and require an explicit, understandable choice with charge timing and renewal terms."
+    },
+    {
+      "id": "paid-intro-d90",
+      "title": "Paid introductory offers: compare 90-day cohorts",
+      "url": "https://x.com/vahebagdasar/status/2081138329391931452",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-25",
+      "topics": ["paid trial", "introductory offer", "d90", "arpu", "pricing", "health fitness"],
+      "summary": "Vahe reports pooled 90-day results from ten health/fitness apps with similar pricing. Both combinations retained an annual option with a seven-day free trial; the alternative monthly offer used a $1.99 introductory first 30 days. Reported ARPU rose from $2.23 to $2.89 and paying conversion from 10.2% to 12.7%. These are selected, self-reported cohorts, not evidence that every app should replace a free trial. Keep percentage-point and relative changes distinct, and ask for cohort definitions, renewals and refunds before generalizing. Publication date uses the post's UTC timestamp."
+    },
+    {
+      "id": "onboarding-personalization",
+      "title": "Use relevant onboarding context in the paywall",
+      "url": "https://x.com/vahebagdasar/status/2109993904787603965",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-13",
+      "topics": ["onboarding", "personalization", "paywall", "properties"],
+      "summary": "Vahe recommends using onboarding properties to personalize paywalls in Superwall. This brief post supplies no experiment design or measured lift. Sauce application: carry a user's voluntarily stated goal into a relevant benefit or example, using the existing stack where possible. Do not claim personalization always wins, fabricate personalized results, or transmit unnecessary sensitive answers to a vendor. Test the specific message against a control while preserving privacy, price clarity and the user's ability to choose."
+    }
+  ]
+}

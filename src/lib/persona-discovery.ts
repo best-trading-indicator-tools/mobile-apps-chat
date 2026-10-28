@@ -32,6 +32,7 @@ export const PERSONA_DISCOVERY: Record<string, Discovery> = {
   "matt-moss": { topics: ["creators", "organic", "retention", "operations"], products: ["mobile"], bestFor: "Build a social product people return to and grow it with a small content team." },
   "sarah-perl": { topics: ["organic", "build"], products: ["mobile"], bestFor: "Turn audience insight into a product promise and founder-led content." },
   "jake-mor": { topics: ["paywalls", "build"], products: ["mobile"], bestFor: "Work through onboarding, subscription pricing, and paywall experiments." },
+  "vahe-baghdasaryan": { topics: ["paywalls", "retention", "ads"], products: ["mobile"], bestFor: "Improve subscription pricing, paywall and onboarding experiments, lifecycle retention and Apple Search Ads economics.", aliases: ["vahebagdasar", "vahe bagdasaryan", "Tangent", "Paywalls Design"] },
   "hunter-isaacson": { topics: ["organic", "build"], products: ["mobile"], bestFor: "Find a consumer sharing loop and reduce friction before asking people to invite friends." },
   "josh-mohrer": { topics: ["build", "operations"], products: ["mobile"], bestFor: "Build with AI while keeping product reliability and customer support under control." },
   "adam-lyttle": { topics: ["build", "organic", "paywalls", "operations"], products: ["mobile"], bestFor: "Choose indie app ideas, improve App Store discovery, and monetize a small portfolio." },

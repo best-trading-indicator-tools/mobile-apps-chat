@@ -1,0 +1,122 @@
+{
+  "checkedAt": "2026-10-28",
+  "persona": "vahe-baghdasaryan",
+  "identity": {
+    "name": "Vahe Baghdasaryan",
+    "handle": "vahebagdasar",
+    "role": "Tangent founder; acquisition by Superwall announced July 2026"
+  },
+  "method": [
+    "Grok source discovery through the user-authorized X session in the Chrome extension.",
+    "Three original X posts read directly; the paid-intro post date uses its DOM UTC timestamp.",
+    "Seven authored articles read directly on RevenueCat and Superwall.",
+    "Qonversion full published interview transcript read from its official episode page.",
+    "Superwall podcast official show notes and chapters read; full recording and transcript not reviewed.",
+    "Identity and acquisition checked against Superwall official announcement."
+  ],
+  "limits": [
+    "Original checked means the content was read, not that performance claims were audited.",
+    "No private analytics, current verified MRR, acquisition price or private course material.",
+    "Historical trial-toggle, multi-year and trial-swap examples require current Apple rule and product eligibility checks.",
+    "Excluded a Grok-discovered February discount post as an actionable tactic: its image showed outcome numbers, not the actual design change.",
+    "Sources are summarized in original editorial notes; no full copyrighted transcript is bundled."
+  ],
+  "portrait": {
+    "source": "https://pbs.twimg.com/profile_images/2054367400808628224/XSilWVwn_400x400.jpg",
+    "observedOn": "https://x.com/vahebagdasar",
+    "local": "public/avatars/vahe-baghdasaryan.jpg"
+  },
+  "sources": [
+    {
+      "id": "paywall-principles",
+      "title": "5 overlooked paywall improvements that drive more conversions",
+      "url": "https://www.revenuecat.com/blog/growth/paywall-conversion-boosters",
+      "type": "article",
+      "evidence": "verified"
+    },
+    {
+      "id": "redesign-case-studies",
+      "title": "Four paywall redesigns: results, context and dated trial-toggle advice",
+      "url": "https://www.revenuecat.com/blog/growth/paywall-redesigns-case-studies",
+      "type": "article",
+      "evidence": "verified"
+    },
+    {
+      "id": "discount-cannibalization",
+      "title": "Smart discounting: incremental revenue and cannibalization",
+      "url": "https://www.revenuecat.com/blog/growth/smart-discounting-strategies",
+      "type": "article",
+      "evidence": "verified"
+    },
+    {
+      "id": "lifecycle-segments",
+      "title": "Lifecycle campaigns for canceled, active and expired subscriptions",
+      "url": "https://www.revenuecat.com/blog/growth/lifecycle-marketing-campaigns-optimize-revenue",
+      "type": "article",
+      "evidence": "verified"
+    },
+    {
+      "id": "search-ads-economics",
+      "title": "Apple Search Ads: attribution, keyword intent and subscription economics",
+      "url": "https://superwall.com/blog/how-i-scaled-an-app-from-usd0-to-usd200k-arr-in-6-months-with-apple-search",
+      "type": "article",
+      "evidence": "verified"
+    },
+    {
+      "id": "mature-app-growth",
+      "title": "Growing a mature subscription app beyond $1M ARR",
+      "url": "https://superwall.com/blog/unlocking-growth-at-usd1m-arr-proven-strategies-for-scaling-consumer-apps",
+      "type": "article",
+      "evidence": "verified"
+    },
+    {
+      "id": "involuntary-churn",
+      "title": "Involuntary churn: payment recovery and grace periods",
+      "url": "https://superwall.com/blog/reduce-involuntary-churn-with-proactive-payment-strategies",
+      "type": "article",
+      "evidence": "verified"
+    },
+    {
+      "id": "qonversion-interview",
+      "title": "Qonversion interview — pricing, onboarding, paywalls and retention (full published transcript)",
+      "url": "https://qonversion.io/blog/subscription-app-monetization-lessons",
+      "type": "article",
+      "evidence": "verified"
+    },
+    {
+      "id": "superwall-interview-notes",
+      "title": "Superwall Podcast — paywall experiments (official show notes and chapters)",
+      "url": "https://www.buzzsprout.com/2522779/episodes/18216394-vahe-baghdasaryan-our-no-code-apps-made-50m-using-this-paywall",
+      "type": "article",
+      "evidence": "verified"
+    },
+    {
+      "id": "tangent-superwall",
+      "title": "Superwall acquires Tangent — identity and company context",
+      "url": "https://superwall.com/blog/superwall-acquires-tangent-and-raises-7.5m/",
+      "type": "article",
+      "evidence": "verified"
+    },
+    {
+      "id": "trial-swap",
+      "title": "Trial-to-paid offers: possible upside and cannibalization",
+      "url": "https://x.com/vahebagdasar/status/2078833798398030298",
+      "type": "x",
+      "evidence": "verified"
+    },
+    {
+      "id": "paid-intro-d90",
+      "title": "Paid introductory offers: compare 90-day cohorts",
+      "url": "https://x.com/vahebagdasar/status/2081138329391931452",
+      "type": "x",
+      "evidence": "verified"
+    },
+    {
+      "id": "onboarding-personalization",
+      "title": "Use relevant onboarding context in the paywall",
+      "url": "https://x.com/vahebagdasar/status/2109993904787603965",
+      "type": "x",
+      "evidence": "verified"
+    }
+  ]
+}

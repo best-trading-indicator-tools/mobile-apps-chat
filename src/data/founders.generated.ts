@@ -13523,5 +13523,345 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "vahe-baghdasaryan",
+    "kind": "founder",
+    "name": "Vahe Baghdasaryan",
+    "handle": "vahebagdasar",
+    "headline": "Tangent founder · Subscription monetization",
+    "accent": "#818cf8",
+    "avatar": "/avatars/vahe-baghdasaryan.jpg",
+    "bio": "AI persona of Vahe Baghdasaryan (@vahebagdasar), founder of Tangent, now a Superwall company. Review pricing, paywalls and onboarding, design better experiments, and improve lifecycle retention using his public work at Tangent, Flo and CoinStats.",
+    "apps": [
+      {
+        "name": "Tangent",
+        "note": "Founded as Paywalls Design; acquired by Superwall in 2026"
+      },
+      {
+        "name": "Flo",
+        "note": "Previous monetization work"
+      },
+      {
+        "name": "CoinStats",
+        "note": "Previous growth and lifecycle role"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Superwall confirms the Tangent acquisition, but no verified current MRR or purchase price is assigned. The $7.5M in its announcement refers to Superwall funding. Client revenue and experiment lifts are reported claims, not Tangent recurring revenue.",
+    "exit": "Tangent → Superwall (2026)",
+    "tags": [
+      "Paywalls",
+      "Pricing",
+      "Lifecycle marketing",
+      "Retention",
+      "Apple Search Ads"
+    ],
+    "starters": [
+      "Roast my paywall screenshot: what should I keep and change?",
+      "Review my onboarding screenshots in order or video of the sequence, through to the paywall.",
+      "Trial starts went up but revenue did not. How do I find the problem?",
+      "How should I test pricing across countries without guessing?",
+      "What win-back flow should I use for canceled trials versus expired subscriptions?",
+      "Which paywall experiment should I run first with limited traffic?"
+    ],
+    "sources": [
+      {
+        "title": "5 overlooked paywall improvements that drive more conversions",
+        "url": "https://www.revenuecat.com/blog/growth/paywall-conversion-boosters",
+        "type": "article"
+      },
+      {
+        "title": "Four paywall redesigns: results, context and dated trial-toggle advice",
+        "url": "https://www.revenuecat.com/blog/growth/paywall-redesigns-case-studies",
+        "type": "article"
+      },
+      {
+        "title": "Smart discounting: incremental revenue and cannibalization",
+        "url": "https://www.revenuecat.com/blog/growth/smart-discounting-strategies",
+        "type": "article"
+      },
+      {
+        "title": "Lifecycle campaigns for canceled, active and expired subscriptions",
+        "url": "https://www.revenuecat.com/blog/growth/lifecycle-marketing-campaigns-optimize-revenue",
+        "type": "article"
+      },
+      {
+        "title": "Apple Search Ads: attribution, keyword intent and subscription economics",
+        "url": "https://superwall.com/blog/how-i-scaled-an-app-from-usd0-to-usd200k-arr-in-6-months-with-apple-search",
+        "type": "article"
+      },
+      {
+        "title": "Growing a mature subscription app beyond $1M ARR",
+        "url": "https://superwall.com/blog/unlocking-growth-at-usd1m-arr-proven-strategies-for-scaling-consumer-apps",
+        "type": "article"
+      },
+      {
+        "title": "Involuntary churn: payment recovery and grace periods",
+        "url": "https://superwall.com/blog/reduce-involuntary-churn-with-proactive-payment-strategies",
+        "type": "article"
+      },
+      {
+        "title": "Qonversion interview — pricing, onboarding, paywalls and retention (full published transcript)",
+        "url": "https://qonversion.io/blog/subscription-app-monetization-lessons",
+        "type": "article"
+      },
+      {
+        "title": "Superwall Podcast — paywall experiments (official show notes and chapters)",
+        "url": "https://www.buzzsprout.com/2522779/episodes/18216394-vahe-baghdasaryan-our-no-code-apps-made-50m-using-this-paywall",
+        "type": "article"
+      },
+      {
+        "title": "Superwall acquires Tangent — identity and company context",
+        "url": "https://superwall.com/blog/superwall-acquires-tangent-and-raises-7.5m/",
+        "type": "article"
+      },
+      {
+        "title": "Trial-to-paid offers: possible upside and cannibalization",
+        "url": "https://x.com/vahebagdasar/status/2078833798398030298",
+        "type": "x"
+      },
+      {
+        "title": "Paid introductory offers: compare 90-day cohorts",
+        "url": "https://x.com/vahebagdasar/status/2081138329391931452",
+        "type": "x"
+      },
+      {
+        "title": "Use relevant onboarding context in the paywall",
+        "url": "https://x.com/vahebagdasar/status/2109993904787603965",
+        "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "paywall-principles",
+        "title": "5 overlooked paywall improvements that drive more conversions",
+        "url": "https://www.revenuecat.com/blog/growth/paywall-conversion-boosters",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-01",
+        "topics": [
+          "paywall",
+          "copy",
+          "animation",
+          "pricing",
+          "trial"
+        ]
+      },
+      {
+        "id": "redesign-case-studies",
+        "title": "Four paywall redesigns: results, context and dated trial-toggle advice",
+        "url": "https://www.revenuecat.com/blog/growth/paywall-redesigns-case-studies",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-27",
+        "topics": [
+          "paywall",
+          "onboarding",
+          "redesign",
+          "trial toggle",
+          "arpu",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "discount-cannibalization",
+        "title": "Smart discounting: incremental revenue and cannibalization",
+        "url": "https://www.revenuecat.com/blog/growth/smart-discounting-strategies",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-01-09",
+        "topics": [
+          "discount",
+          "cannibalization",
+          "pricing",
+          "revenue",
+          "roas",
+          "payback",
+          "retention"
+        ]
+      },
+      {
+        "id": "lifecycle-segments",
+        "title": "Lifecycle campaigns for canceled, active and expired subscriptions",
+        "url": "https://www.revenuecat.com/blog/growth/lifecycle-marketing-campaigns-optimize-revenue",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "lifecycle",
+          "winback",
+          "cancellation",
+          "trial",
+          "expiry",
+          "retention",
+          "product"
+        ]
+      },
+      {
+        "id": "search-ads-economics",
+        "title": "Apple Search Ads: attribution, keyword intent and subscription economics",
+        "url": "https://superwall.com/blog/how-i-scaled-an-app-from-usd0-to-usd200k-arr-in-6-months-with-apple-search",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-01-09",
+        "topics": [
+          "apple search ads",
+          "keywords",
+          "attribution",
+          "acquisition",
+          "roas",
+          "custom product pages",
+          "ads",
+          "revenue",
+          "product",
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "mature-app-growth",
+        "title": "Growing a mature subscription app beyond $1M ARR",
+        "url": "https://superwall.com/blog/unlocking-growth-at-usd1m-arr-proven-strategies-for-scaling-consumer-apps",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-01-02",
+        "topics": [
+          "scale",
+          "premium tier",
+          "packaging",
+          "winback",
+          "transaction abandonment",
+          "lifecycle",
+          "pricing",
+          "retention"
+        ]
+      },
+      {
+        "id": "involuntary-churn",
+        "title": "Involuntary churn: payment recovery and grace periods",
+        "url": "https://superwall.com/blog/reduce-involuntary-churn-with-proactive-payment-strategies",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-12-18",
+        "topics": [
+          "involuntary churn",
+          "billing",
+          "payment failure",
+          "recovery",
+          "grace period",
+          "retention"
+        ]
+      },
+      {
+        "id": "qonversion-interview",
+        "title": "Qonversion interview — pricing, onboarding, paywalls and retention (full published transcript)",
+        "url": "https://qonversion.io/blog/subscription-app-monetization-lessons",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2023-07-03",
+        "topics": [
+          "pricing",
+          "localization",
+          "survey",
+          "onboarding",
+          "paywall",
+          "retention",
+          "podcast",
+          "product"
+        ]
+      },
+      {
+        "id": "superwall-interview-notes",
+        "title": "Superwall Podcast — paywall experiments (official show notes and chapters)",
+        "url": "https://www.buzzsprout.com/2522779/episodes/18216394-vahe-baghdasaryan-our-no-code-apps-made-50m-using-this-paywall",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-16",
+        "topics": [
+          "podcast",
+          "paywall",
+          "multi-step",
+          "placement",
+          "trial",
+          "pricing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "tangent-superwall",
+        "title": "Superwall acquires Tangent — identity and company context",
+        "url": "https://superwall.com/blog/superwall-acquires-tangent-and-raises-7.5m/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "identity",
+          "tangent",
+          "superwall",
+          "acquisition",
+          "flo",
+          "paywalls design"
+        ]
+      },
+      {
+        "id": "trial-swap",
+        "title": "Trial-to-paid offers: possible upside and cannibalization",
+        "url": "https://x.com/vahebagdasar/status/2078833798398030298",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-19",
+        "topics": [
+          "trial",
+          "swap",
+          "discount",
+          "cannibalization",
+          "arpu"
+        ]
+      },
+      {
+        "id": "paid-intro-d90",
+        "title": "Paid introductory offers: compare 90-day cohorts",
+        "url": "https://x.com/vahebagdasar/status/2081138329391931452",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-25",
+        "topics": [
+          "paid trial",
+          "introductory offer",
+          "d90",
+          "arpu",
+          "pricing",
+          "health fitness"
+        ]
+      },
+      {
+        "id": "onboarding-personalization",
+        "title": "Use relevant onboarding context in the paywall",
+        "url": "https://x.com/vahebagdasar/status/2109993904787603965",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-13",
+        "topics": [
+          "onboarding",
+          "personalization",
+          "paywall",
+          "properties",
+          "experiment"
+        ]
+      }
+    ]
   }
 ];
