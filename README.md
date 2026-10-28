@@ -17,6 +17,7 @@ Open http://localhost:3000. Connect a Claude, OpenAI, DeepSeek, Google Gemini or
 
 ## Features and data
 
+- Web lookup offers **Auto / Always / Off** above the composer. One shared research brief reaches every invited mentor before their parallel replies. Clickable sources and their check time stay with the saved chat. See [shared web research](#shared-web-research) for providers, costs and limits.
 - Type `@` or choose **Invite mentors** in a chat to add up to three guest personas for that message. The host and guests stream their opinions in parallel using their own research, voice and the selected mode, with replies kept in invitation order. Every mentor receives the same conversation and uploaded evidence; earlier replies are attributed to the correct speaker. Each opinion uses a separate request on the connected API key. Guest labels persist in browser history. Stop cancels all unfinished opinions and preserves completed answers. A failed or stopped opinion can be retried on its own without interrupting or losing the others.
 - Upload, paste or drop up to four PNG/JPEG/WebP screenshots per message. The browser resizes and compresses them before sending image pixels to a vision-capable model. DeepSeek screenshots require Flash. Limits: 15 MB source file; 450 KB compressed image; eight images / 2.4 MB compressed image bytes in a conversation; 4 MB request body.
 - Dictate into the composer using the browser Web Speech API. Microphone permission and browser support are required. The browser's speech service may process audio remotely. Review or edit the transcript before sending. Unsupported browsers retain normal typing.
@@ -104,7 +105,7 @@ Marc Louvion (@marclou), Mau Baron (@maubaron, Prayer Lock), and Ilias Ism (@ill
 
 ## Gemini and Grok providers — 28 October 2026
 
-Gemini uses Google's OpenAI-compatible API with Google AI Studio keys; Grok uses xAI's Responses API with xAI API keys. Both support screenshots and streamed replies. Model discovery intersects the account's returned models with the shared text-model allowlist in src/lib/provider-catalog.ts. Keys remain in tab memory and are not sent to a different provider. Grok response storage is explicitly disabled; supplied screenshots are prepared as JPEG by the browser. This integration does not enable search tools or access a user's consumer Gemini/X subscription.
+Gemini uses Google's OpenAI-compatible API with Google AI Studio keys; Grok uses xAI's Responses API with xAI API keys. Both support screenshots and streamed replies. Model discovery intersects the account's returned models with the shared text-model allowlist in src/lib/provider-catalog.ts. Keys remain in tab memory and are not sent to a different provider. Grok response storage is explicitly disabled; supplied screenshots are prepared as JPEG by the browser. Shared web lookup is a separate preparation step described below. API integrations do not access a user's consumer Gemini/X subscription.
 
 Protocol sources checked:
 - https://ai.google.dev/gemini-api/docs/openai
@@ -143,6 +144,22 @@ Refresh the checked fallback with `npm run guidelines:refresh`, review the resul
 
 Apple tests cover current-source retrieval, changed source versions, fixed-host/data isolation, malformed/oversized/offline fallbacks, cancellation, subsection preservation, persisted provenance, persona order/filtering and policy context across the full roster. Provider/mode route tests also retain the shared policy guard. Automated provider completions are mocked; manual DeepSeek checks on 28 October 2026 covered forced tracking consent, hidden subscription renewal terms and account deletion.
 
+
+## Shared web research
+
+**Auto** asks the connected search model whether the question needs public web evidence, including unfamiliar products, URLs, comparisons and current information. **Always** requests a search for every message. **Off** makes no lookup request. Auto still incurs a model request when it decides search is unnecessary. Search/tool fees and inference tokens are billed by the selected provider, in addition to mentor replies.
+
+Search uses a connected OpenAI, Claude or Grok API key through their native web-search tools. It defaults to the chat provider when eligible, otherwise another connected search key, or the user's explicit selection. Connecting a search key preserves the chat provider. DeepSeek and Gemini can generate opinions from the shared brief but need one of those search connections. Gemini's Google-grounded output is not used as a reusable research feed across models because its [grounding terms](https://ai.google.dev/gemini-api/terms) restrict extracting and reusing that output. No browser extension, consumer subscription or server-owned provider key is used.
+
+The client calls `/api/web-lookup` once before each mentor round and shares its dated brief with all respondents. Sources come from native tool results/citation metadata, never prose URLs alone. Each mentor receives the same findings alongside its own persona and mode. Visible source links and the brief persist on the user turn in local history; only the latest two successful briefs are forwarded to bound context size. Retry uses the original saved evidence without another search. Stop cancels an unfinished lookup. Skipped, unavailable and failed checks are distinguished, and failure falls back to existing context without claiming fresh verification. This supersedes earlier dated persona notes about having no general web access, only when an actual lookup is supplied.
+
+The search provider receives the latest question, up to two preceding user questions, and the selected app's public name/store URLs. It does not receive uploaded media, persona packs or saved private app notes/metrics. Text typed into questions is still sent to that provider. Instructions restrict search queries to public entities/topics and treat retrieved content as untrusted evidence. Results are AI summaries, not audits; ambiguous product names and missing evidence must remain explicit. Public pages cannot establish hidden onboarding behavior or private analytics.
+
+Requests pass transiently through Sauce's server with the key in a header, not storage or intentional logs. The endpoint enforces a 24 KB input, fixed provider destinations, no redirects/cache, an 80-second deadline and a 2 MB response cap. OpenAI/xAI response storage is disabled. Provider retention and billing policies still apply.
+
+API references: [OpenAI web search](https://developers.openai.com/api/docs/guides/tools-web-search), [Claude web search](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool), [xAI web search](https://docs.x.ai/developers/tools/web-search) and [xAI citations](https://docs.x.ai/developers/tools/citations).
+
+Focused checks: `node --conditions=react-server --import tsx --test tests/web-lookup.test.ts tests/mentors.test.ts tests/history.test.ts`. Tests cover provider contracts, source provenance, one lookup shared across parallel replies, failure/cancellation, credential boundaries and saved/retry context. Provider calls are mocked. Browser QA used disposable synthetic findings to check source display, preserving DeepSeek while connecting an OpenAI search key, Off mode and reload persistence. No paid live search calls were run for this feature.
 
 ## Reusable app profiles
 

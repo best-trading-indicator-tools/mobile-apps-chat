@@ -31,6 +31,8 @@ import { mentionAtCaret, mentionedMentors, mentorMatches, removeMention, MAX_GUE
 import { runMentorRound } from "@/lib/mentor-round";
 import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
 import { prepareAppContext } from "@/lib/app-profile-media";
+import { searchConnection, webMode } from '@/lib/web-lookup';
+import { WebLookupControls, WebLookupSources } from './WebLookup';
 
 // Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
 type Recognition = {
@@ -331,6 +333,12 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
           setAudioStatus("");
         }
         await runMentorRound({ history, hostSlug: founder.slug, participants, connection: conn, mode, signal: ctrl.signal,
+          lookup: { mode: webMode(settings.webMode), connection: searchConnection(settings) },
+          onLookupStatus: setAudioStatus,
+          onLookup: lookup => {
+            history[history.length - 1] = { ...history[history.length - 1], webLookup: lookup };
+            setMessages([...history, ...queued]);
+          },
           onReply: (slug, reply) => setMessages(previous => {
             const next = previous.slice();
             next[history.length + participants.indexOf(slug)] = reply;
@@ -346,7 +354,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         inputRef.current?.focus();
       }
     },
-    [conn, founder.slug, roster, messages, mode, images, video, transcribing, appProfile, appProfileId],
+    [conn, founder.slug, roster, messages, mode, images, video, transcribing, appProfile, appProfileId, settings],
   );
 
   async function retryReply(index: number) {
@@ -506,6 +514,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
               </button>)}
             </div>
             {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">{founder.name} + {guests.length} guest{guests.length === 1 ? '' : 's'} · {guests.length + 1} AI replies using your API key. Guests are invited for this message.</p>}
+            <WebLookupControls settings={settings} disabled={streaming} />
             <div className="relative">
             {mention && !streaming && !listening && <MentorPicker options={mentorOptions} active={activeMentionIndex} limitReached={guests.length >= MAX_GUEST_MENTORS} onPick={pickMentor} onClose={() => setMentionDismissed(true)} />}
             <form
@@ -688,7 +697,8 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
 function Message({ msg, founder, pending, onRetry, retryDisabled }: { msg: Msg; founder: Founder; pending: boolean; onRetry: () => void; retryDisabled: boolean }) {
   if (msg.role === "user") {
     return (
-      <div className="rise flex justify-end">
+      <div className="rise">
+        <div className="flex justify-end">
         <div className="max-w-[85%] whitespace-pre-wrap rounded-2xl border border-line bg-bg-2 px-4 py-3 text-[15px] leading-relaxed">
           {msg.images?.length ? <div className="mb-2 flex flex-wrap gap-2">{msg.images.map(image => <a key={image.id} href={image.dataUrl} download={image.name} aria-label={`Download ${image.name}`}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -702,6 +712,8 @@ function Message({ msg, founder, pending, onRetry, retryDisabled }: { msg: Msg; 
           {msg.appContext && <details className="mb-2 text-xs text-dim"><summary className="cursor-pointer">App context: {msg.appContext.name}</summary><p className="mt-1">{msg.appContext.screenshotNote}</p></details>}
           {msg.content}
         </div>
+        </div>
+        <WebLookupSources lookup={msg.webLookup} />
       </div>
     );
   }

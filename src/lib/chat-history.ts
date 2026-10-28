@@ -3,6 +3,7 @@ import { MODES, type ModeId } from "./modes";
 import type { ImageAttachment } from "./chat-types";
 import { cleanGeneratedTitle, fallbackTitle, hasTitleContext } from "./chat-titles";
 import { cleanApplePolicyCheck, type ApplePolicyCheck } from "./apple-policy-types";
+import { cleanWebLookup, type WebLookup } from './web-lookup';
 
 export type HistoryMessage = {
   role: "user" | "assistant";
@@ -12,6 +13,7 @@ export type HistoryMessage = {
   replyStatus?: "queued" | "pending" | "complete" | "error" | "stopped";
   replyError?: string;
   appContext?: AppContext;
+  webLookup?: WebLookup;
   appImages?: ImageAttachment[];
   images?: ImageAttachment[];
   imageNames?: string[];
@@ -64,6 +66,7 @@ export function savedMessages(value: unknown): HistoryMessage[] {
       role: message.role as "user" | "assistant",
       content: message.content,
       ...(message.role === "user" && savedAppContext(message.appContext) ? { appContext: savedAppContext(message.appContext) } : {}),
+      ...(message.role === 'user' && cleanWebLookup(message.webLookup) ? { webLookup: cleanWebLookup(message.webLookup) } : {}),
       ...(message.role === "assistant" && typeof message.personaSlug === "string" && /^[a-z0-9-]{1,80}$/.test(message.personaSlug) ? { personaSlug: message.personaSlug } : {}),
       ...(message.role === "assistant" && ["queued", "pending", "complete", "error", "stopped"].includes(message.replyStatus)
         ? { replyStatus: (["queued", "pending"].includes(message.replyStatus) ? "stopped" : message.replyStatus) as HistoryMessage["replyStatus"] } : {}),

@@ -13,6 +13,7 @@ import { currentAppleGuidelines, appleGuidelinesContext, APPLE_POLICY_PRIORITY }
 import { REVIEW_JUDGMENT } from "@/lib/review-judgment";
 import { mentorParticipants, mentorContext, mentorRoundPrompt } from "@/lib/mentor-context";
 import { replyStyle } from "@/lib/reply-style";
+import { WEB_EVIDENCE_RULES } from '@/lib/web-lookup';
 
 export const maxDuration = 300;
 function error(message: string, status: number) {
@@ -78,7 +79,7 @@ export async function POST(request: Request) {
   catch { cleanup(); return error("Request cancelled.", 499); }
   const conversation = mentorContext(messages, slug, body.hostSlug || slug);
   const deltas = streamChat(provider, {
-    apiKey, model, persona: personaPrompt(founder, persona) + research + (hasVisuals ? visualReviewPrompt(founder) : "") + paywallReference(founder) + appleGuidelinesContext(apple.policy, apple.check), mode: modePrompt(m, isAdaptyExpert(founder)) + (hasVisuals ? " For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested." : "") + (isPaywallExpert(founder) ? "" : "\n" + PAYWALL_REFERENCE_PRIORITY) + "\n" + replyStyle(founder.slug) + "\n" + REVIEW_JUDGMENT + "\n" + APPLE_POLICY_PRIORITY + mentorRoundPrompt(slug, participants), effort: m.effort, messages: conversation, signal: abort.signal,
+    apiKey, model, persona: personaPrompt(founder, persona) + research + (hasVisuals ? visualReviewPrompt(founder) : "") + paywallReference(founder) + appleGuidelinesContext(apple.policy, apple.check), mode: modePrompt(m, isAdaptyExpert(founder)) + (hasVisuals ? " For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested." : "") + (isPaywallExpert(founder) ? "" : "\n" + PAYWALL_REFERENCE_PRIORITY) + "\n" + replyStyle(founder.slug) + "\n" + REVIEW_JUDGMENT + "\n" + APPLE_POLICY_PRIORITY + mentorRoundPrompt(slug, participants) + WEB_EVIDENCE_RULES, effort: m.effort, messages: conversation, signal: abort.signal,
   });
   let first: IteratorResult<string>;
   try { first = await deltas.next(); }

@@ -5,9 +5,12 @@ import { cleanApplePolicyCheck } from './apple-policy-types';
 import { MAX_REQUEST_BYTES } from './chat-types';
 import { splitReply } from './chat-followups';
 import { videoForRequest } from './video-types';
+import { prepareWebLookup } from './web-lookup-client';
+import type { WebConnection, WebLookup, WebMode } from './web-lookup';
 
 export function mentorRequestHistory(history: HistoryMessage[]) {
   const lastUser = history.findLastIndex(m => m.role === 'user');
+  const recentLookups = history.filter(m => m.webLookup?.status === 'searched').slice(-2);
   return history.filter(m => m.content || m.images?.length || m.video || m.imageNames?.length || m.videoName).map(m => {
     const current = m === history[lastUser];
     const appImages = current ? m.appImages || [] : [];
@@ -28,6 +31,7 @@ export function mentorRequestHistory(history: HistoryMessage[]) {
         screenshotNote: current && (appImages.length || !context.attachedScreenshots.length) ? context.screenshotNote : 'Store screenshot pixels from this profile are not attached to this request. Do not pretend to see them.',
       } } : {}),
       ...(m.video ? { video: videoForRequest(m.video) } : {}),
+      ...(m.webLookup && (current || recentLookups.includes(m)) ? { webLookup: m.webLookup } : {}),
     };
   });
 }
@@ -42,11 +46,24 @@ type RoundOptions = {
   mode: ModeId;
   signal: AbortSignal;
   onReply: (slug: string, message: HistoryMessage) => void;
+  lookup?: { mode: WebMode; connection: WebConnection | null };
+  onLookup?: (lookup: WebLookup) => void;
+  onLookupStatus?: (status: string) => void;
   request?: typeof fetch;
 };
 
 /** Stream all opinions concurrently from one input snapshot, with independent reply state. */
-export async function runMentorRound({ history, hostSlug, participants, respondents = participants, connection, mode, signal, onReply, request = fetch }: RoundOptions) {
+export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
+  const history = originalHistory.slice();
+  if (lookup) {
+    onLookupStatus?.(lookup.mode !== 'off' && lookup.connection ? 'Checking the web for this question…' : '');
+    try {
+      const result = await prepareWebLookup(history, lookup.mode, lookup.connection, signal, request);
+      const index = history.findLastIndex(m => m.role === 'user');
+      history[index] = { ...history[index], webLookup: result };
+      onLookup?.(result);
+    } finally { onLookupStatus?.(''); }
+  }
   const messages = mentorRequestHistory(history);
   await Promise.all(respondents.map(async slug => {
     let reply: HistoryMessage = { role: 'assistant', personaSlug: slug, content: '', mode, replyStatus: 'pending' };

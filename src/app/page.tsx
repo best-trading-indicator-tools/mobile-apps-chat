@@ -229,6 +229,7 @@ export default function Home() {
             <div className="mt-6">
               <SettingsButton />
             </div>
+            <p className="mt-4 text-sm leading-relaxed text-muted">Need current information? Auto web lookup finds sources once and shares them with every mentor. Use an OpenAI, Claude or Grok key for search, alongside any chat provider. Search charges apply; turn it off anytime.</p>
           </div>
           <ul className="space-y-3 text-sm">
             {[

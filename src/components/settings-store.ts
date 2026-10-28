@@ -3,6 +3,7 @@
 import { useSyncExternalStore } from "react";
 
 import type { ProviderId } from "@/lib/provider-catalog";
+import { isSearchProvider, webMode, type SearchProvider, type WebMode } from '@/lib/web-lookup';
 export { PROVIDERS as PROVIDER_INFO, type ProviderId } from "@/lib/provider-catalog";
 
 export type Settings = {
@@ -10,6 +11,8 @@ export type Settings = {
   keys: Partial<Record<ProviderId, string>>;
   models: Partial<Record<ProviderId, string[]>>;
   model: Partial<Record<ProviderId, string>>;
+  webMode?: WebMode;
+  searchProvider?: SearchProvider | 'auto';
 };
 
 const STORAGE_KEY = "sauce.settings.v1";
@@ -24,7 +27,8 @@ function read(): Settings {
     const raw = localStorage.getItem(STORAGE_KEY);
     const stored = raw ? JSON.parse(raw) : {};
     // Upgrade old settings without retaining previously persisted credentials.
-    cache = { ...EMPTY, provider: stored.provider ?? null, models: stored.models ?? {}, model: stored.model ?? {}, keys: {} };
+    cache = { ...EMPTY, provider: stored.provider ?? null, models: stored.models ?? {}, model: stored.model ?? {}, keys: {},
+      webMode: webMode(stored.webMode), searchProvider: isSearchProvider(stored.searchProvider) ? stored.searchProvider : 'auto' };
     localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...cache, keys: {} }));
   } catch {
     cache = EMPTY;
@@ -72,7 +76,7 @@ export function activeConnection(s: Settings) {
 }
 
 // Fires an app-wide request to open the settings dialog (e.g. when chatting without a key).
-export type OpenSettingsOptions = { provider?: ProviderId; startChat?: string };
+export type OpenSettingsOptions = { provider?: ProviderId; startChat?: string; forSearch?: boolean };
 
 export function openSettings(options?: OpenSettingsOptions) {
   window.dispatchEvent(new CustomEvent("sauce:open-settings", { detail: options }));

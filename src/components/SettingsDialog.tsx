@@ -13,6 +13,7 @@ import {
 import { PROVIDER_ORDER as ORDER } from "@/lib/provider-catalog";
 import { openWelcome } from "./onboarding-store";
 import { trapDialogFocus } from "./dialog-focus";
+import { isSearchProvider } from '@/lib/web-lookup';
 
 export function SettingsDialog() {
   const router = useRouter();
@@ -25,6 +26,7 @@ export function SettingsDialog() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [startChat, setStartChat] = useState<string | null>(null);
+  const [forSearch, setForSearch] = useState(false);
 
   useEffect(() => {
     const show = (event: Event) => {
@@ -34,6 +36,7 @@ export function SettingsDialog() {
       setDraft("");
       setReveal(false);
       setStartChat(options?.startChat && /^[a-z0-9-]+$/.test(options.startChat) ? options.startChat : null);
+      setForSearch(options?.forSearch === true);
       setTab(options?.provider ?? settings.provider ?? "anthropic");
     };
     const hide = () => { dialog.current?.close(); setOpen(false); setDraft(""); };
@@ -79,7 +82,9 @@ export function SettingsDialog() {
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "Couldn't verify that key.");
       writeSettings({
-        provider: tab,
+        ...settings,
+        provider: forSearch ? settings.provider : tab,
+        ...(forSearch && isSearchProvider(tab) ? { searchProvider: tab } : {}),
         keys: { ...settings.keys, [tab]: key },
         models: { ...settings.models, [tab]: data.models },
         model: { ...settings.model, [tab]: data.models[0] },
@@ -125,8 +130,10 @@ export function SettingsDialog() {
           </button>
         </div>
 
+        {forSearch && <p className="mt-3 text-sm text-muted">Connect a key for shared web research. Your chat provider stays the same.</p>}
+
         <div className="mt-5 grid grid-cols-3 sm:grid-cols-5 gap-1 rounded-2xl bg-white/[0.04] p-1 hairline">
-          {ORDER.map((p) => {
+          {ORDER.filter(p => !forSearch || isSearchProvider(p)).map((p) => {
             const connected = !!settings.keys[p];
             return (
               <button
@@ -179,7 +186,8 @@ export function SettingsDialog() {
                   ))}
                 </select>
               </label>
-              {settings.provider !== tab && (
+              {forSearch && isSearchProvider(tab) && <button onClick={() => { writeSettings({ ...settings, searchProvider: tab }); close(); }} className="w-full rounded-2xl sauce-bg px-4 py-3 text-sm font-semibold text-white">Use {info.label} for web search</button>}
+              {!forSearch && settings.provider !== tab && (
                 <button
                   onClick={() => writeSettings({ ...settings, provider: tab })}
                   className="w-full rounded-2xl sauce-bg px-4 py-3 text-sm font-semibold text-white"

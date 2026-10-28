@@ -3,6 +3,7 @@ import { videoEvidence } from './video-types';
 import type { ChatTurn } from './chat-types';
 import { getFounder } from './founders';
 import { MAX_GUEST_MENTORS } from './mentor-mentions';
+import { webLookupText } from './web-lookup';
 
 export function mentorParticipants(raw: unknown, targetSlug: string, hostSlug: unknown): string[] {
   if (raw === undefined && hostSlug === undefined) return [targetSlug];
@@ -26,6 +27,7 @@ export function mentorContext(messages: ChatTurn[], targetSlug: string, hostSlug
     } : { ...message };
     delete turn.personaSlug;
     if (turn.appContext) { turn.content += appContextText(turn.appContext); delete turn.appContext; }
+    if (turn.webLookup) { turn.content += webLookupText(turn.webLookup); delete turn.webLookup; }
     // Several other-persona turns can merge into one user context block. Flatten
     // each video first so earlier footage is not overwritten by a later upload.
     if (turn.video) {

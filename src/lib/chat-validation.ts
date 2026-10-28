@@ -3,6 +3,7 @@ import { MAX_IMAGE_BYTES, MAX_IMAGES_PER_MESSAGE, MAX_TOTAL_IMAGE_BYTES, type Ch
 import { MAX_VIDEO_SECONDS, MAX_VIDEO_IMAGES, MAX_VIDEO_FRAME_BYTES, MAX_TRANSCRIPT_CHARS, VIDEO_REVIEW_TYPES, type VideoAttachment } from './video-types';
 import { getFounder } from './founders';
 import { cleanAudioEvidence } from './audio-validation';
+import { cleanWebLookup } from './web-lookup';
 
 function cleanImage(img: unknown, maxBytes = MAX_IMAGE_BYTES): ImageAttachment {
   if (!img || typeof img !== 'object') throw new Error('Invalid image attachment.');
@@ -42,6 +43,8 @@ export function cleanMessages(raw: unknown): ChatTurn[] {
     if (m.personaSlug !== undefined && (m.role !== 'assistant' || typeof m.personaSlug !== 'string' || !getFounder(m.personaSlug))) throw new Error('Unknown reply persona.');
     if (m.appContext !== undefined && m.role !== 'user') throw new Error('Only user messages can supply app context.');
     const appContext = m.appContext === undefined ? undefined : cleanAppContext(m.appContext);
+    const webLookup = cleanWebLookup(m.webLookup);
+    if (m.webLookup !== undefined && (m.role !== 'user' || !webLookup)) throw new Error('Invalid web lookup evidence.');
     if (appContext && appContext.attachedScreenshots.length > (m.images?.length || 0)) throw new Error('App screenshots must include image pixels.');
     const images: ImageAttachment[]=(m.images || []).map((img:unknown)=>cleanImage(img));
     if (m.video !== undefined && m.role!=='user') throw new Error('Only user messages can contain videos.');
@@ -53,12 +56,12 @@ export function cleanMessages(raw: unknown): ChatTurn[] {
     const content=m.content.trim();
     if(!content && !images.length && !video) continue;
     const previous=turns.at(-1);
-    if(previous && previous.role===m.role && previous.personaSlug===m.personaSlug && !previous.appContext && !appContext) {
+    if(previous && previous.role===m.role && previous.personaSlug===m.personaSlug && !previous.appContext && !appContext && !previous.webLookup && !webLookup) {
       if (previous.video && video) throw new Error('Send one video per user turn.');
       previous.content+=`\n\n${content}`;
       previous.images=[...(previous.images||[]),...images];
       if(video) previous.video=video;
-    } else turns.push({role:m.role,content,...(appContext?{appContext}:{}),...(m.personaSlug ? {personaSlug:m.personaSlug} : {}),...(images.length?{images}:{}),...(video?{video}:{})});
+    } else turns.push({role:m.role,content,...(appContext?{appContext}:{}),...(webLookup?{webLookup}:{}),...(m.personaSlug ? {personaSlug:m.personaSlug} : {}),...(images.length?{images}:{}),...(video?{video}:{})});
   }
   if(!turns.length || turns[0].role!=='user' || turns.at(-1)?.role!=='user') throw new Error('The conversation must start and end with a user message.');
   return turns;
