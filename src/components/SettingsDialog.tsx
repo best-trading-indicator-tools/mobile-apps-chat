@@ -239,7 +239,7 @@ export function SettingsDialog() {
           <p className="mt-1.5">
             Your key is cleared on reload. Requests pass through Sauce’s server over HTTPS to your
             chosen provider; Sauce does not save keys or chat contents on the server, or log request contents. Text history
-            is saved only in your browser. Pictures, video frames and speech transcripts stay in memory until you leave or reload. Videos are processed locally; only sampled frames and any transcript are sent for analysis. Your provider’s
+            is saved only in your browser. Pictures, video frames, audio samples, listening notes and speech transcripts stay in memory until you leave or reload. Videos are processed locally. Sampled frames and any transcript are sent for analysis; OpenAI/Gemini also receive derived audio for sound feedback, with additional API charges. Your provider’s
             data policies and API charges apply.
           </p>
         </div>

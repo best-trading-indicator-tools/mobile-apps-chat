@@ -126,7 +126,7 @@ export function WelcomeTour() {
           <p className="mt-1 text-text">“{upload.prompt}”</p>
         </div>
         <p className="mt-4 text-xs leading-relaxed text-muted">The asset sets the review focus. Your persona brings their area of expertise; your chat mode sets the tone. Choose Normal for constructive notes or Roast for a sharper take. Either way: <span className="text-text">what to keep, what to change and why.</span></p>
-        <p className="mt-3 text-[11px] leading-relaxed text-dim">Up to 4 images and 1 video per message (5 minutes / 250 MB). Video feedback uses sampled frames and an optional speech transcript, not continuous playback or audio-quality analysis. Brief actions may be missed. A vision-capable model is required.</p>
+        <p className="mt-3 text-[11px] leading-relaxed text-dim">Up to 4 images and 1 video per message (5 minutes / 250 MB). Speech is detected and transcribed automatically when present. OpenAI and Gemini add sound and voice feedback when you send; other providers receive local level checks. Video visuals use sampled frames, so brief actions may be missed. A vision-capable model is required.</p>
       </>}
 
       {step === 2 && <>
@@ -154,7 +154,7 @@ export function WelcomeTour() {
           <dl className="mt-3 space-y-3 text-xs leading-relaxed text-muted">
             <div><dt className="inline font-medium text-text">Chats & drafts. </dt><dd className="inline">Saved locally, grouped by persona. No account or cloud sync. Clearing browser data removes them.</dd></div>
             <div><dt className="inline font-medium text-text">Your API key. </dt><dd className="inline">Kept in this tab’s memory, cleared on reload. Reconnect when you come back.</dd></div>
-            <div><dt className="inline font-medium text-text">Pictures & videos. </dt><dd className="inline">Kept in memory while you’re in that chat; cleared when you leave or reload. Filenames remain in history. Video frames and optional speech transcripts are prepared locally and clear too.</dd></div>
+            <div><dt className="inline font-medium text-text">Pictures & videos. </dt><dd className="inline">Kept in memory while you’re in that chat; cleared when you leave or reload. Filenames remain in history. Video frames, audio samples, listening notes and automatic speech transcripts are prepared in memory and clear too.</dd></div>
           </dl>
         </div>
         <div className="mt-3 rounded-2xl border border-line p-4">
@@ -162,11 +162,11 @@ export function WelcomeTour() {
           <div aria-label={`Your browser, through Sauce’s server, to ${info.label}`} className="mt-3 flex items-center gap-2 text-[10px] sm:text-xs">
             <span className="flex-1 rounded-lg bg-white/5 px-2 py-2 text-center">Your browser</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-white/5 px-2 py-2 text-center">Sauce server</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-sauce/10 px-2 py-2 text-center text-sauce">{info.label}</span>
           </div>
-          <p className="mt-3 text-xs leading-relaxed text-muted">Your key, conversation context, pictures, sampled video frames and any speech transcript pass through our server over HTTPS to your provider. Sauce doesn’t save API keys or chat contents on the server, or log request contents.</p>
+          <p className="mt-3 text-xs leading-relaxed text-muted">Your key, conversation context, pictures, sampled video frames, any speech transcript and derived audio for OpenAI/Gemini sound reviews pass through our server over HTTPS to your provider. Sauce doesn’t save API keys or chat contents on the server, or log request contents.</p>
         </div>
         <details className="mt-4 text-[11px] leading-relaxed text-muted">
           <summary className="cursor-pointer rounded-lg py-1 text-text">More about privacy & voice</summary>
-          <p className="mt-2">Your provider processes requests under its own data and retention policies. Hosting infrastructure may keep operational logs, such as request metadata. Voice dictation uses your browser’s speech service, which may process audio remotely. Video speech transcription is a separate, optional on-device process; its model downloads from Hugging Face on first use. The raw video/audio is not uploaded by Sauce.</p>
+          <p className="mt-2">Your provider processes requests under its own data and retention policies. Hosting infrastructure may keep operational logs, such as request metadata. Voice dictation uses your browser’s speech service, which may process audio remotely. Videos are checked for speech on your device. When speech is detected, the transcription model downloads from Hugging Face on first use; no manual transcript check is required. With OpenAI or Gemini, sending a video also sends derived audio for listening feedback in up to five 60-second parts, with additional API charges. The original video stays on your device.</p>
           <p className="mt-2">Anyone using the same browser profile can see its saved chats. Private browsing or blocked storage may prevent history and this tour preference from being saved.</p>
         </details>
         <p className="mt-4 text-xs text-muted">Your starting point: <span className="font-medium text-text">{choice.persona}</span>. You can switch anytime.</p>

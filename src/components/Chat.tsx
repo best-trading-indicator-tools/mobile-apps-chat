@@ -12,6 +12,7 @@ import { isPaywallExpert, personaSubtitle, personaProfile, type Founder } from "
 import { MODES, type ModeId } from "@/lib/modes";
 import { VideoAttachmentEditor } from "@/components/VideoAttachmentEditor";
 import { prepareVideo } from "@/lib/videos";
+import { reviewVideoAudio } from "@/lib/video-audio-review";
 import { videoForRequest, type PreparedVideo } from "@/lib/video-types";
 import { prepareImage } from "@/lib/images";
 import { MAX_IMAGES_PER_MESSAGE, MAX_REQUEST_BYTES, supportsImages, type ImageAttachment } from "@/lib/chat-types";
@@ -111,6 +112,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
   const [images, setImages] = useState<ImageAttachment[]>([]);
   const [video, setVideo] = useState<PreparedVideo | null>(null);
   const [transcribing, setTranscribing] = useState(false);
+  const [audioStatus, setAudioStatus] = useState("");
   const [prepareStatus, setPrepareStatus] = useState("");
   const prepareAbort = useRef<AbortController | null>(null);
   const videoUrls = useRef(new Set<string>());
@@ -266,7 +268,14 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
       abortRef.current = ctrl;
       let acc = "";
       let applePolicy: ApplePolicyCheck | undefined;
+      let preparedVideo = video;
       try {
+        if (video) {
+          preparedVideo = await reviewVideoAudio(video, conn, ctrl.signal, setAudioStatus);
+          history[history.length - 1] = { ...history[history.length - 1], video: preparedVideo };
+          setMessages([...history, { role: "assistant", content: "", mode }]);
+          setAudioStatus("");
+        }
         const body = JSON.stringify({
           provider: conn.provider, model: conn.model, slug: founder.slug, mode,
           messages: history.map(m => ({ role: m.role, content: m.role === "assistant" ? splitReply(m.content).text : m.content + (m.videoName && !m.video ? `\n[Earlier video is no longer attached: ${m.videoName}. Its frames and transcript are unavailable. Ask for reattachment if needed.]` : "") + (m.imageNames?.length && !m.images?.length ? `\n[Earlier screenshots are no longer attached: ${m.imageNames.join(", ")}. Do not pretend to see them.]` : ""), ...(m.images?.length ? { images: m.images } : {}), ...(m.video ? { video: videoForRequest(m.video) } : {}) })),
@@ -312,8 +321,9 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
         if ((e as Error).name !== "AbortError") {
           setError((e as Error).message);
         }
-        if (!acc) { setMessages(messages); setInput(text); setImages(images); setVideo(video); }
+        if (!acc) { setMessages(messages); setInput(text); setImages(images); setVideo(preparedVideo); }
       } finally {
+        setAudioStatus("");
         setStreaming(false);
         sendingRef.current = false;
         abortRef.current = null;
@@ -428,7 +438,8 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
               <img src={image.dataUrl} alt={image.name} className="h-20 w-20 rounded-lg object-contain" />
               <button type="button" aria-label={`Remove ${image.name}`} onClick={() => setImages(current => current.filter(i => i.id !== image.id))} className="absolute -right-1 -top-1 grid h-6 w-6 place-items-center rounded-full bg-white text-black">×</button>
             </div>)}</div>}
-            {video && <VideoAttachmentEditor key={video.id} video={video} onChange={setVideo} onRemove={removeVideo} onBusy={setTranscribing} />}
+            {video && <VideoAttachmentEditor key={video.id} video={video} onChange={setVideo} onRemove={removeVideo} onBusy={setTranscribing} provider={conn?.provider} />}
+            {audioStatus && <p role="status" className="mb-2 text-xs text-muted">{audioStatus}</p>}
             {preparing && <div className="mb-2 flex items-center gap-3 text-xs text-muted"><p role="status">{prepareStatus}</p><button type="button" className="text-sauce" onClick={() => prepareAbort.current?.abort()}>Cancel</button></div>}
             </div>
             <form
@@ -559,7 +570,7 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
       <div className="mt-4 grid w-full gap-2.5 sm:grid-cols-2">
         {(founder.specialty === "app-review" ? ["Upload app screens — flag App Store review risks", "Upload onboarding or paywall video — check the visible flow"] : isPaywallExpert(founder) ? ["Upload onboarding video — find friction before the paywall", "Upload paywall pictures — what should I test?"] : founder.specialty === "search" ? ["Upload page pictures — improve clarity and search intent", "Upload a product demo — sharpen the message"] : founder.specialty === "x-growth" ? ["Upload X post or profile pictures — roast the hook and positioning", "Upload X video — review the opening and message"] : founder.specialty === "launch" ? ["Upload my launch video — improve the hook and story", "Upload product pictures — sharpen the launch pitch"] : ["Upload UGC video — review hook, lighting and framing", "Upload onboarding video or pictures — find friction"]).map(prompt => <button key={prompt} onClick={() => onUpload(prompt.replace(/^Upload /, "Review my "))} className="rounded-2xl border border-sauce/25 bg-sauce/5 px-4 py-3.5 text-left text-sm text-text hover:bg-sauce/10">↑ {prompt}</button>)}
       </div>
-      <p className="mt-2 text-[11px] text-dim">Video reviews use timestamped samples and an optional speech transcript. A vision-capable model is required.</p>
+      <p className="mt-2 text-[11px] text-dim">Speech is detected and transcribed automatically. OpenAI or Gemini can also review sound and voice; other providers get local audio level checks. A vision-capable model is required.</p>
       <p className="mt-3 max-w-xl text-xs leading-relaxed text-muted"><a href={APPLE_GUIDELINES_URL} target="_blank" rel="noreferrer" className="underline underline-offset-4">Apple’s official guidelines</a> inform mobile app advice across personas. Checked before each reply; a failed check is labeled. AI guidance cannot guarantee approval or account safety.</p>
       <details className="mt-4 w-full rounded-2xl border border-line p-4 text-left">
         <summary className="cursor-pointer text-sm text-muted">More upload ideas: app screens, ASO, walkthroughs & influencer videos</summary>
@@ -604,7 +615,8 @@ function Message({ msg, founder, pending }: { msg: Msg; founder: Founder; pendin
           </a>)}</div> : msg.imageNames?.length ? <p className="mb-2 text-xs text-muted">{msg.imageNames.length} earlier screenshot(s). Reattach to include them in this conversation.</p> : null}
           {msg.video ? <div className="mb-3">
             {msg.video.previewUrl && <video src={msg.video.previewUrl} controls playsInline preload="metadata" aria-label={`Attached video ${msg.video.name}`} className="mb-2 max-h-64 max-w-full rounded-xl" />}
-            <p className="text-xs text-muted">{msg.video.name} · {msg.video.times.length} sampled frames · {msg.video.transcript ? "speech transcript included" : "visual review only"}</p>
+            <p className="text-xs text-muted">{msg.video.name} · {msg.video.times.length} sampled frames · {msg.video.transcript ? "speech transcript included" : msg.video.audio?.speech === 'not-detected' ? "no speech detected" : "no transcript"}{msg.video.audio?.listening ? " · listening notes included" : msg.video.audio?.metrics ? " · audio level checks included" : ""}</p>
+            {msg.video.audio?.listeningFailed && <p className="mt-1 text-xs text-sauce">Sound review could not finish. Feedback uses available frames, speech text and level checks{msg.video.audio.listening ? ", plus the audio intervals that completed" : ""}.</p>}
           </div> : msg.videoName ? <p className="mb-2 text-xs text-muted">Earlier video: {msg.videoName}. Reattach to include its frames and speech transcript.</p> : null}
           {msg.content}
         </div>

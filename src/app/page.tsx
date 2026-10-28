@@ -79,7 +79,7 @@ export default function Home() {
           <Link href="/chat/adapty?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Review my onboarding recording</Link>
           <Link href="/chat/matt-epstein" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Review my launch video</Link>
         </div>
-        <p className="mx-auto mt-3 max-w-xl text-xs leading-relaxed text-dim">Pictures, ads, app screens and videos up to 5 minutes. Video reviews use timestamped frames and an optional speech transcript, with your vision-capable model.</p>
+        <p className="mx-auto mt-3 max-w-xl text-xs leading-relaxed text-dim">Pictures, ads, app screens and videos up to 5 minutes. Speech detection and transcription happen automatically. Connect OpenAI or Gemini for sound and voice feedback too.</p>
         <Link href="/chat/apple-reviewer" className="mt-5 inline-block rounded-full border border-emerald-300/20 bg-emerald-300/5 px-4 py-2 text-xs text-emerald-200 hover:bg-emerald-300/10">Apple’s guidelines built into mobile app advice ↗</Link>
         <div className="rise mt-12 flex justify-center -space-x-3">
           {RANKED.slice(0, 12).map((f) => (
@@ -98,7 +98,7 @@ export default function Home() {
             <p className="mt-2 text-sm leading-relaxed text-muted">{item.description}</p>
           </Link>)}
         </div>
-        <p className="mt-4 max-w-3xl text-xs leading-relaxed text-dim">Up to 4 images and 1 video per message. Videos: up to 5 minutes / 250 MB. Reviews use sampled frames and an optional speech transcript, so brief actions may be missed. They don’t assess sound quality or continuous motion. Choose a vision-capable model.</p>
+        <p className="mt-4 max-w-3xl text-xs leading-relaxed text-dim">Up to 4 images and 1 video per message. Videos: up to 5 minutes / 250 MB. Reviews use sampled frames, so brief actions may be missed. Speech is transcribed automatically when detected. OpenAI/Gemini can listen for clarity, noise, echo and voice delivery; other providers receive local audio level checks. Choose a vision-capable model.</p>
       </section>
 
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
@@ -204,7 +204,7 @@ export default function Home() {
               Connect a Claude, OpenAI, DeepSeek, Google Gemini or Grok API key. Sauce recommends an available
               model from our supported list. Your key stays in tab memory and is forwarded through our server
               for each request. Sauce does not save keys or chat contents on the server. Text history stays in your
-              browser; media and video transcripts are cleared when you leave the chat or reload. Videos are sampled locally; only frames and any speech transcript are sent for analysis. Your provider’s charges and data policies apply.
+              browser; media and video transcripts are cleared when you leave the chat or reload. Videos are sampled locally; frames and any speech transcript are sent for analysis. OpenAI/Gemini sound reviews also send derived audio and incur additional API charges. Your provider’s charges and data policies apply.
             </p>
             <div className="mt-6">
               <SettingsButton />
