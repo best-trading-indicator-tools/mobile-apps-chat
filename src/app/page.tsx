@@ -57,8 +57,8 @@ export default function Home() {
           founders who print.
         </h1>
         <p className="rise mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
-          Chat with AI versions of the app makers behind Cal AI, Fitbod, Hevy, Wave AI, BoldVoice, Locket and more.
-          Grounded in a curated collection of their public posts, articles and interviews about building and growing products. Upload onboarding screenshots in order or a screen recording of the flow, plus app screens, ASO assets, UGC and influencer videos. Get feedback through your chosen persona’s expertise, from a helpful review to a full roast.
+          Chat with AI versions of the founders behind Cal AI, Fitbod, Locket and more.
+          Upload screenshots or videos for advice, feedback or a roast.
         </p>
         <div className="rise mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <a
