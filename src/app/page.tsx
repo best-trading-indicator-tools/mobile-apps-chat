@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { WelcomeButton } from "@/components/WelcomeTour";
-import { formatMonthlyRevenue, personaExpertise, RANKED, EXPERTS, type Founder } from "@/lib/founders";
+import { formatMonthlyRevenue, personaExpertise, RANKED, EXPERTS, PERSONA_ROSTER, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/modes";
 import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 
@@ -20,6 +20,7 @@ const MODE_SAMPLES: Record<ModeId, string> = {
 export default function Home() {
   const podium = RANKED.slice(0, 3);
   const rest = RANKED.slice(3);
+  const featuredFounders = PERSONA_ROSTER.filter(founder => founder.kind !== "expert").slice(0, 12);
   return (
     <div className="relative overflow-x-clip">
       <div
@@ -74,6 +75,11 @@ export default function Home() {
             🌶️ Get my app roasted
           </Link>
         </div>
+        <div className="rise mt-9 flex justify-center -space-x-5 sm:-space-x-3">
+          {featuredFounders.map((f) => (
+            <Avatar key={f.slug} src={f.avatar} name={f.name} size={42} accent="#07070a" ring eager />
+          ))}
+        </div>
         <div className="rise mx-auto mt-7 flex max-w-2xl flex-wrap justify-center gap-2 text-xs text-muted">
           <Link href="/chat/julia-pintar?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Roast my UGC video</Link>
           <Link href="/chat/adapty?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Review my onboarding screens or video</Link>
@@ -81,11 +87,6 @@ export default function Home() {
         </div>
         <p className="mx-auto mt-3 max-w-xl text-xs leading-relaxed text-dim">Pictures, ads, app screens and videos up to 5 minutes. Speech detection and transcription happen automatically. Connect OpenAI or Gemini for sound and voice feedback too.</p>
         <Link href="/chat/apple-reviewer" className="mt-5 inline-block rounded-full border border-emerald-300/20 bg-emerald-300/5 px-4 py-2 text-xs text-emerald-200 hover:bg-emerald-300/10">Apple’s guidelines built into mobile app advice ↗</Link>
-        <div className="rise mt-12 flex justify-center -space-x-3">
-          {RANKED.slice(0, 12).map((f) => (
-            <Avatar key={f.slug} src={f.avatar} name={f.name} size={42} accent="#07070a" ring eager />
-          ))}
-        </div>
       </section>
 
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
