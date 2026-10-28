@@ -1,3 +1,4 @@
+import type { KnowledgeSource } from "@/lib/knowledge";
 import { FOUNDERS } from "@/data/founders.generated";
 import { compareRecognition } from "@/lib/persona-order";
 
@@ -19,6 +20,7 @@ export type Founder = {
   exit: string | null;
   tags: string[];
   starters: string[];
+  library?: KnowledgeSource[];
   sources: { title: string; url: string; type: "youtube" | "x" | "article" }[];
 };
 

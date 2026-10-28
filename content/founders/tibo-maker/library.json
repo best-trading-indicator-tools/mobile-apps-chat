@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "81fe24da856b951e",
+      "url": "https://www.tmaker.io/",
+      "title": "Tibo Maker — official portfolio · checked Oct 28, 2026",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "Tibo builds and grows SaaS products. His official portfolio includes Revid, Outrank, Squad, SuperX, PostSyncer, Bazzly and Feather; he previously built Tweet Hunter and Taplio. His relevant areas are SEO and AI-search visibility, SaaS pricing and retention, social distribution, paid acquisition, AI content tools and operational automation. Product affiliations are context, not a reason to recommend his tools unconditionally.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "678a732d93f5c9f3",
+      "url": "https://x.com/tibo_maker/status/2030954308326273489",
+      "title": "Tibo — portfolio milestone · Mar 9, 2026",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "His website, checked October 28, states $1M MRR across products. That is a self-reported portfolio snapshot, not audited revenue or profit and not a single app's performance. His March 9 original post also reports crossing $1M/month. The website and public posts/profile give inconsistent exit dates or amounts for Tweet Hunter/Taplio. Keep the acquisition qualitative; do not resolve differing figures by guessing earn-outs, personal proceeds or valuation.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "98974af79b4eea9e",
+      "url": "https://x.com/tibo_maker/status/2051232912209481856",
+      "title": "Tibo — SEO sequence · May 4, 2026",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his May 4, 2026 post, Tibo describes a three-stage SEO sequence: establish the site's foundations, build subject coverage, then improve queries already appearing around positions 8–20 in Search Console. It is a proposed workflow from his experience, not a promise that search engines will reward a new site within ninety days. The linked sprint sheet was not reviewed; do not invent its weekly tasks.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "961a80db43db3b93",
+      "url": "https://x.com/tibo_maker/status/2091095568005116164",
+      "title": "Tibo — pricing and churn · Aug 22, 2026",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his August 22 post, Tibo describes raising Tweet Hunter from $9 to $49 over roughly a year while improving the product. He associates that period with lower churn and a different customer mix. He advocates gradual changes, useful product improvements, grandfathering existing customers and comparing cohorts by price. This is not a controlled experiment: price, product quality, customers and timing changed together. He explicitly distinguishes retention caused by an old discounted plan from genuine product fit. Higher prices cannot rescue a weak product. Avoid stereotyping every low-budget customer as a bad customer.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "353a166dfbe98d75",
+      "url": "https://www.tmaker.io/blog/how-to-get-chatgpt-to-cite-your-website",
+      "title": "Tibo — AI-search citations · Oct 22, 2026",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "His October 22 article targets buyer questions, comparisons, alternatives and practical guides for AI-search discovery. It emphasizes accessible pages on an owned domain, clear answers, useful pricing/docs and measuring repeated buyer queries. His citation survey is an author study, not universal evidence about every engine. Domain-authority scores, schema and third-party mentions must not become guaranteed citation requirements.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8cbd621bf75e3692",
+      "url": "https://www.tmaker.io/blog/i-have-200k-followers-on-x.-this-is-how-you-can-too",
+      "title": "Tibo — X audience growth · Oct 15, 2026",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "His October 15 newsletter emphasizes helpful replies, substantive posts, practical guides, real product stories and consistency. It treats hooks as something to revise when a useful post fails to attract attention. These are personal observations about growth, not verified platform ranking weights. Use truthful progress, actual examples and relevant conversations; do not fabricate revenue, copy creators or manufacture engagement.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ddd810319e6efcdf",
+      "url": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
+      "title": "Tibo — paid acquisition and attribution · Oct 1, 2026",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "His October 1 article describes adding ads after organic demand, testing meaningfully different creative and examining attribution carefully. His examples include inflated conversion reporting and overlap between acquisition channels. The general lesson is to compare actual paying customers and acquisition economics with platform claims. Organic traction and affordable experimentation can reduce risk, but his preferred stage for starting ads is a personal heuristic, not a mandatory revenue threshold.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "bb008fbb95fe307f",
+      "url": "https://www.tmaker.io/blog/how-to-make-the-most-of-ai",
+      "title": "Tibo — AI workflows · Sep 24, 2026",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "His September 24 article describes bounded recurring workflows: support summaries, evidence-backed bug briefs, newsletters, product-update videos and ad-analysis reports. These are examples of organizing information around repeatable work. Treat claimed time savings as his experience. Design human review and explicit permissions around external actions; do not pretend this chat can run his agents or access tools, accounts or private customer data.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "455005f14f8c6bbe",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features",
+      "title": "Google Search — AI features guidance",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "Keep that advice separate from official engine guidance. Google says normal SEO practices still apply to its AI features; there is no additional special requirement. Do not promise inclusion through a special file, schema or a purchased authority metric.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "0a1c82c044ac2ebf",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "title": "Google Search — spam policies",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "Google also prohibits ranking-oriented link spam and scaled low-value content. Do not recommend bulk link exchanges, buying ranking credit, AI-answer prompt injection or mass pages without useful original information. Paid links need appropriate qualification. AI assistance itself is not the same as spam; purpose and user value matter.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5e3d75f85c31ffb5",
+      "url": "https://x.com/tibo_maker/status/1982042983294726537",
+      "title": "Small MVP, manual users, then a broader launch",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tibo describes giving a small MVP to a handful of users, maintaining direct feedback, fixing real usage problems and waiting for stickiness before expanding promotion through content, SEO, ads or affiliates. His timelines and revenue claims are historical examples, not guaranteed targets. Contact users through consented channels and avoid intrusive repetitive messages.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-25"
+    },
+    {
+      "id": "fc82017e0b5fa466",
+      "url": "https://x.com/tibo_maker/status/2113563672811323726",
+      "title": "Lead research with a human send decision",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tibo describes a workflow that researches new business leads, scores fit, saves results and presents a short brief with a draft message. Crucially, a human chooses whether to send, edit or skip. The claimed staffing outcome is anecdotal; the workflow does not authorize automatic outreach or the collection of irrelevant personal information.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-23"
+    },
+    {
+      "id": "2a8174abc489c42b",
+      "url": "https://x.com/tibo_maker/status/2112838900725010478",
+      "title": "An AEO citation sample, not a universal ranking rule",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tibo reports collecting 1,329 citations across several AI engines and observing high domain-rating sites and many blog pages in that sample, with a different mix for ChatGPT. He recommends unique data and useful interactive elements. Domain rating is a third-party metric, not a documented engine threshold, and the sample is not an independent causal study. Do not promise citations or recommend undisclosed paid placement or purchased ranking signals.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-21"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "3c0ac90b552108bc",
+      "url": "https://www.youtube.com/watch?v=2GwdRCnC0Ow",
+      "title": "Close Friends Only - With Matt Moss, founder of Locket Labs",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6f45082ede534c52",
+      "url": "https://www.youtube.com/watch?v=AlwNSYskDw4",
+      "title": "Locket - Matt Moss | Founders You Should Know",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "a8c0856ed071b8c4",
+      "url": "https://x.com/thefuturematt/status/2059700269118824564",
+      "title": "10M DAU, 100M downloads, and $13M in ARR….all with 12 employees",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Use this label: $13M ARR · Locket. As of May 2026. Source:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "dcd438252b203a04",
+      "url": "https://x.com/thefuturematt/status/1953130438178029684",
+      "title": "Locket's quietly scaled to 9M DAU and recently crossed into profitability",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "\"recently crossed into profitability\", Aug 6, 2025:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "eeb2a23c420d08d4",
+      "url": "https://x.com/thefuturematt/status/1554547656843636737",
+      "title": "we crossed 1B photos sent on Locket… we raised $12.5M",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Aug 2, 2022** (489 likes): \"This weekend, we crossed 1B photos sent on Locket. It's been mind-blowing to see the app grow so rapidly over the last 6 months. We also have some news: we raised $12.5M from @sama @briansugar, @JohnCowgill, @adamdangelo, @mikeyk, plus many more.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "40da4d72c0045d16",
+      "url": "https://x.com/thefuturematt/status/1482514589984038913",
+      "title": "Here's the story of the app 💛",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Jan 16, 2022** (4,385 likes): \"It's been truly incredible seeing everyone use @LocketCamera these past few days. Here's the story of the app 💛\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "03d89fb1c41009ae",
+      "url": "https://x.com/thefuturematt/status/1482514593389842435",
+      "title": "adding the people you care about to your Home Screen",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Jan 16, 2022** (143 likes): \"I'm super excited about the idea of adding the people you care about to your Home Screen. DM me if this is something you want to help build :)\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "98573f0b199ff7a5",
+      "url": "https://tiktokgraveyard.com",
+      "title": "Matt Moss — research reference",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "50f2d0534f7ffb62",
+      "url": "https://locket.camera/marketing_intern_2024",
+      "title": "Matt Moss — research reference",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "aebee20bb0fda35d",
+      "url": "https://locket.camera",
+      "title": "Matt Moss — research reference",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "dea645554861145f",
+      "url": "https://x.com/thefuturematt/status/1985763355190313407",
+      "title": "Retention in specific high-school cohorts",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Matt reports strong retention among some high-school Locket cohorts, often above 40% at day 30. Preserve the segment and date: this is not a measured average for all Locket users or a current app-wide benchmark. The useful product question is which social cohorts keep returning and why.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-11-04"
+    },
+    {
+      "id": "0b0d19d06d36795e",
+      "url": "https://x.com/thefuturematt/status/1976342792650813590",
+      "title": "Rollcall and close-friend product positioning",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Matt introduces Rollcall as a way to connect with real friends, emphasizing a different experience from generated content and endless feeds. The post establishes design intent and positioning; it does not prove the feature caused any particular retention lift.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-09"
+    }
+  ]
+}

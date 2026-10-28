@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "01728958faad3578",
+      "url": "https://x.com/maubaron/status/2085742493077741599",
+      "title": "Mau — UGC playbook · Aug 2026",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "c038de8962277199",
+      "url": "https://x.com/maubaron/status/2040073706479767857",
+      "title": "Mau — Spark Ads sequence · Apr 2026",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "162244b26e7a3e0a",
+      "url": "https://x.com/maubaron/status/2114802255241396238",
+      "title": "Mau — historical growth and reinvestment · Oct 26, 2026",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "fba4e0edd3000e65",
+      "url": "https://x.com/maubaron",
+      "title": "Mau Baron — original X profile",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "f51fbfbb0d1c02f4",
+      "url": "https://x.com/maubaron/status/2113783243287760900",
+      "title": "Choosing a distribution path with limited cash",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mau describes a slow path learning organic distribution himself. He contrasts that with partnering with an influencer or saving a budget for creators and ads. His suggested $10,000 reserve is a personal heuristic; it is not a universal minimum or a promise of profitable acquisition.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-24"
+    },
+    {
+      "id": "8b5cf01c9c2da96a",
+      "url": "https://x.com/maubaron/status/2106902165314838998",
+      "title": "Human creative winners before AI variations",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mau advocates starting with human UGC formats that have shown results, then producing AI variations. Treat this as his proposed creative workflow, not measured incremental lift. His post includes aggressive multi-account and character-replacement tactics: do not turn those into recommendations for impersonation, unauthorized reuse, fake testimonials or evading platform restrictions. Test consented, licensed variations with honest disclosure.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-05"
+    },
+    {
+      "id": "abf495c7a85f675d",
+      "url": "https://x.com/maubaron/status/2113315136001778158",
+      "title": "Creator-led growth claim in a sponsored post",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mau credits creators with growth to a stated $1.8 million per year. The original post is labeled Paid partnership. Treat it as a dated promotional self-report, not independently audited revenue or evidence that hiring creators guarantees that outcome.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
+    },
+    {
+      "id": "4729a39c1b5d013f",
+      "url": "https://x.com/maubaron/status/2021668224962605378",
+      "title": "Distribution rather than months of private polishing",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mau uses a provocative comparison between a founder polishing an app for months and an influencer rapidly shipping an app to an existing audience. His point prioritizes distribution. The claim is rhetoric, not proof that product quality, safety or retention no longer matter.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-11"
+    }
+  ]
+}

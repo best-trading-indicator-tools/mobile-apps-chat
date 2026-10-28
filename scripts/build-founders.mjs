@@ -1,7 +1,8 @@
 // Merges content/roster.json with research output in content/founders/<slug>/
-// (meta.json + persona.md) into two generated modules:
+// (meta.json + persona.md + library.json) into three generated modules:
 //   src/data/founders.generated.ts  - public card data, safe for the client bundle
 //   src/data/personas.generated.ts  - full persona packs, server-only
+//   src/data/knowledge.generated.ts - source notes for local lookup, server-only
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 const ROSTER = JSON.parse(readFileSync(new URL("../content/roster.json", import.meta.url), "utf8"));
@@ -9,6 +10,7 @@ const ROSTER = JSON.parse(readFileSync(new URL("../content/roster.json", import.
 const root = new URL("..", import.meta.url).pathname;
 const founders = [];
 const personas = {};
+const libraries = {};
 
 for (const base of ROSTER) {
   const dir = join(root, "content", "founders", base.slug);
@@ -21,6 +23,26 @@ for (const base of ROSTER) {
   if (meta.mrr && (!Number.isFinite(meta.mrr.monthly) || !meta.mrr.source?.startsWith("https://"))) throw new Error(`Invalid revenue claim: ${base.slug}`);
   if (meta.mrr?.monthlyUpper !== undefined && (!Number.isFinite(meta.mrr.monthlyUpper) || meta.mrr.monthlyUpper <= meta.mrr.monthly)) throw new Error(`Invalid revenue range: ${base.slug}`);
   if (!base.handle && (!base.profile?.label || !base.profile?.url?.startsWith("https://"))) throw new Error(`Missing public profile: ${base.slug}`);
+  const libraryPath = join(dir, "library.json");
+  const library = existsSync(libraryPath) ? JSON.parse(readFileSync(libraryPath, "utf8")) : { version: 1, documents: [] };
+  if (library.version !== 1 || !Array.isArray(library.documents)) throw new Error(`Invalid library: ${base.slug}`);
+  const urls = new Set();
+  const ids = new Set();
+  for (const doc of library.documents) {
+    let url;
+    try { url = new URL(doc.url); } catch { throw new Error(`Invalid source URL: ${base.slug}`); }
+    if (url.protocol !== "https:" || url.username || url.password || /[\s“”‘’]/u.test(doc.url) || urls.has(doc.url) || ids.has(doc.id)
+      || typeof doc.id !== "string" || !doc.id || !doc.title || typeof doc.summary !== "string"
+      || !["verified", "captured", "curated", "secondary", "reference"].includes(doc.evidence)
+      || !["x", "youtube", "article"].includes(doc.type)
+      || !/^\d{4}-\d{2}-\d{2}$/.test(doc.checkedAt)
+      || (doc.publishedAt && !/^\d{4}-\d{2}-\d{2}$/.test(doc.publishedAt))) throw new Error(`Invalid or duplicate source: ${base.slug} ${doc.url}`);
+    if (doc.evidence === "verified" && doc.summary.length < 40) throw new Error(`Missing checked-source notes: ${base.slug}`);
+    if (doc.evidence === "curated" && (doc.summary.trim().length < 100 || doc.summary.trim() === doc.title)) throw new Error(`Reference-only entry labeled as notes: ${base.slug} ${doc.id}`);
+    if (doc.evidence === "captured" && (!doc.excerpt || doc.excerpt.trim().split(/\s+/).length > 25)) throw new Error(`Invalid archived excerpt: ${base.slug} ${doc.id}`);
+    urls.add(doc.url); ids.add(doc.id);
+  }
+  libraries[base.slug] = library.documents;
   founders.push({
     slug: base.slug,
     kind: base.kind || "founder",
@@ -39,6 +61,11 @@ for (const base of ROSTER) {
     tags: meta.tags || [],
     starters: meta.starters || [],
     sources: meta.sources || [],
+    library: library.documents.map(doc => ({
+      id: doc.id, title: doc.title, url: doc.url, type: doc.type, evidence: doc.evidence,
+      checkedAt: doc.checkedAt, publishedAt: doc.publishedAt,
+      topics: [...new Set([...(doc.topics || []), ...((doc.summary + " " + (doc.excerpt || "")).toLowerCase().match(/\b(?:onboarding|paywall|pricing|creator|ugc|seo|mvp|ai|retention|acquisition|ads|distribution|revenue|hiring|product|brand|launch|experiment)\b/g) || [])])],
+    })),
   });
 }
 
@@ -52,3 +79,5 @@ writeFileSync(
   `${header}import "server-only";\n\nexport const PERSONAS: Record<string, string> = ${JSON.stringify(personas, null, 2)};\n`,
 );
 console.log(`built ${founders.length} founders`);
+
+writeFileSync(join(root, "src/data/knowledge.generated.ts"), `${header}import "server-only";\nimport type { KnowledgeDocument } from "@/lib/knowledge";\n\nexport const KNOWLEDGE: Record<string, KnowledgeDocument[]> = ${JSON.stringify(libraries, null, 2)};\n`);

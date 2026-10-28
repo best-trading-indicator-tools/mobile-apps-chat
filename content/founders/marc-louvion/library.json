@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "723105316a33c8f7",
+      "url": "https://marclou.com/",
+      "title": "Marc — public portfolio (figures change)",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5fe9a6a5eca8539c",
+      "url": "https://x.com/marclou",
+      "title": "Marc Lou — original X profile",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5ee135ef61e2b130",
+      "url": "https://newsletter.marclou.com/p/how-to-get-your-1st-customer-for-a-micro-saas",
+      "title": "Four routes to initial customers",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Marc distinguishes launch platforms, personalized outreach, audience-building and developer-friendly distribution such as useful free tools. He stresses a benefit-focused headline, short tailored outreach and choosing a medium that fits the founder. Audience-building takes time; if several channels fail, revisit the problem and landing-page promise rather than assuming traffic alone fixes it. Platform rules and consent still apply.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-04-06"
+    },
+    {
+      "id": "b9f3c0403484ed01",
+      "url": "https://newsletter.marclou.com/p/how-i-grew-my-saas-to-5k-mrr",
+      "title": "DataFast: focus, feedback and activation",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Marc describes narrowing an analytics product to revenue attribution for entrepreneurs, introducing it to existing product customers, designing shareable features and gathering in-product feedback. He says a funnel analysis exposed onboarding as a major constraint, prompting a simpler path to the useful revenue insight. Revenue and churn values are historical self-reports from September 2025, not audited or current metrics.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-13"
+    },
+    {
+      "id": "106ed2c2c3f88293",
+      "url": "https://newsletter.marclou.com/p/onboarding-is-killing-your-saas",
+      "title": "Remove side quests before the first useful result",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Marc separates the actions necessary to reach DataFast’s revenue-attribution insight from optional tasks such as inviting teammates. He describes contextual documentation based on support questions, a short real dashboard demonstration while users wait for data, and testing sign-up afresh after changes. His before-and-after revenue-per-visitor figures are observational, not an isolated randomized lift. He cautions against optimizing retention before there is evidence of demand.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-09"
+    },
+    {
+      "id": "7a696b4752418bf0",
+      "url": "https://newsletter.marclou.com/p/launch-your-startup-100-times",
+      "title": "Relaunch through positioning or a useful free tool",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Marc proposes three ways to reconsider a quiet launch: changing the presentation, targeting a sharper audience/problem, or releasing a useful standalone feature as a free tool. His DataFast example shifts from general analytics to revenue attribution. Relaunching is an opportunity to learn; it does not authorize spam or pretending an unchanged product is a new breakthrough. Conversion comparisons are dated self-reports.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-02"
+    },
+    {
+      "id": "efd93e64e8d91e86",
+      "url": "https://newsletter.marclou.com/p/the-clickbait-landing-page",
+      "title": "A compelling promise needs immediate proof",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Marc recommends a striking headline followed by answers to the reader’s practical objections: what it does, how it works, trust and price. Remove sections that do not support that promise. His provocative clickbait framing should not be used to justify false claims, invented urgency or fabricated testimonials. Suggested conversion arithmetic is illustrative; a headline rewrite does not guarantee a doubled business.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-19"
+    },
+    {
+      "id": "652c4820bb04be5f",
+      "url": "https://newsletter.marclou.com/p/ditch-your-subscription",
+      "title": "Match the charging model to recurring value",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Marc compares historical one-time and recurring offers across his own products. He proposes one-time payments for bounded value, credits where usage creates costs, and subscriptions when customers receive continuing value. The examples reflect specific products, dates and cohorts; they do not establish that subscriptions are generally bad or that lifetime access is sustainable when service costs continue. Separate monthly one-time sales from MRR.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-10-08"
+    },
+    {
+      "id": "791b7243904f0e25",
+      "url": "https://newsletter.marclou.com/p/3-alternatives-to-free-plans-for-solopreneurs",
+      "title": "Alternatives to an unlimited free plan",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Marc outlines limited credits, time-bounded trials and standalone free tools as alternatives to a permanent free product tier. He argues solo founders should consider support and conversion economics. The conversion percentages and traffic estimates are his dated examples, not universal benchmarks. If proposing an auto-renewing trial, disclose the price, renewal and cancellation clearly; do not turn his preferred duration into a rule for every product.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-01-13"
+    },
+    {
+      "id": "1c44af18d7fa2376",
+      "url": "https://newsletter.marclou.com/p/how-to-validate-a-startup-idea",
+      "title": "Evaluate pain, personal use and time to launch",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Marc asks whether the problem is painful, whether the founder would actually use the solution, and whether a useful first version can ship quickly. He contrasts a habit product with a business marketing tool and describes the difficulty of building something he does not use. Reduce scope or validate willingness to pay early; his speed advice does not justify skipping security, essential tests or truthful sales promises.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2023-09-16"
+    }
+  ]
+}

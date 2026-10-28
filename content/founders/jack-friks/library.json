@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "6295718b72748164",
+      "url": "https://www.youtube.com/watch?v=CtqEbgutSb4",
+      "title": "He Went From Struggling to Make $1 From His App to Turning Down $1M",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "f78fa752c468abc4",
+      "url": "https://x.com/jackfriks/status/[ID",
+      "title": "Jack Friks — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Jack Friks (@jackfriks) is a Canadian solo indie builder (self-taught, “curious guy creating things,” “up and coming wife guy”). Main product is Post Bridge (post-bridge.com), a multi-platform social scheduler he built for his own app marketing needs. He also ships consumer mobile apps and builds in public heavily on X (~183k followers). All quotes below are verbatim from his real posts (with post ID for link: date, and likes where available). No invented quotes.⁠X",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "44396a5262665ec6",
+      "url": "https://x.com/jackfriks/status/2106387010210422937",
+      "title": "Testing content with an AI marketing workflow",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jack describes generating and scheduling content using Claude and Post Bridge, then comparing formats on views and downloads. Automatic download feedback was still planned. The 1,000-download daily target was an aspiration, not an achieved result. Use as a dated workflow example, not evidence that unsupervised automation produces profitable acquisition.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-03"
+    },
+    {
+      "id": "2551cb5766ddc57e",
+      "url": "https://x.com/jackfriks/status/2114496736911614234",
+      "title": "Brand, human design and word of mouth",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jack argues that AI coding plus help from his wife can produce a distinctive app, while explicitly valuing good human designers. He hopes strong design and brand will drive word of mouth without investor funding or advertising. This is a product thesis, not proof of zero total cost or guaranteed organic growth.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-25"
+    },
+    {
+      "id": "37bda2d948502f4b",
+      "url": "https://x.com/jackfriks/status/1860376361002467610",
+      "title": "Learning to code by shipping actual products",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In November 2024 Jack contrasted having little coding ability a year earlier with shipping both a mobile app and a SaaS. He reported historical user and recurring-revenue milestones. Use this as a learning-by-building example; these old figures should not replace current revenue metadata.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-11-23"
+    },
+    {
+      "id": "d82bccdd8a42f638",
+      "url": "https://x.com/jackfriks/status/2114495638234677417",
+      "title": "Separate traction already earned from a launch goal",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jack reports an earlier version reached 150,000 downloads over 90 days, then describes a forthcoming second version with a much larger download goal. The first is a dated self-report; the second is a target, not achieved traction.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-25"
+    },
+    {
+      "id": "14797b03a1b9574a",
+      "url": "https://x.com/jackfriks/status/1980361594162016698",
+      "title": "A launch target is not MRR achieved",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jack announced a couples app, described using it with his fiancée, and set a $5,000 monthly revenue target for the end of 2025. The post supports founder use and public goal-setting; the target must not be restated as actual recurring revenue.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-20"
+    }
+  ]
+}

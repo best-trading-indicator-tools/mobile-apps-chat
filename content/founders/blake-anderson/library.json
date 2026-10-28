@@ -1,0 +1,772 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "21cfa0c5ae650b61",
+      "url": "https://x.com/blakeandersonw/status/2093093103356068204",
+      "title": "Original public revenue statement",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Use this label: $6M+ ARR · 10x. As of Aug 2026. Source:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "53cab9dff42d8ecc",
+      "url": "https://www.youtube.com/watch?v=mGMDyPTR7QU",
+      "title": "The 23-year-old That Made $2.4M with His FIRST App",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "7ebe2373bea7fc5f",
+      "url": "https://www.youtube.com/watch?v=5u9u8yzPEpA",
+      "title": "He Made $10M with 3 iPhone Apps",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ce3fb0a83de41aa3",
+      "url": "https://www.youtube.com/watch?v=d3FSoXHjEfs",
+      "title": "The 23-Year-Old Genius Building Million Dollar Apps",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "e49e793813a39873",
+      "url": "https://www.youtube.com/watch?v=P1fXP1wZH0E",
+      "title": "How Blake Anderson built a $6 Million app with ChatGPT",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "feaa2787a14773ec",
+      "url": "https://x.com/blakeandersonw/status/1924498676572963223",
+      "title": "Blake Anderson — public X post 1",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "06612a187027f191",
+      "url": "https://x.com/blakeandersonw/status/1857984541123580246",
+      "title": "Blake Anderson — public X post 2",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d51e52b5766cf2ab",
+      "url": "https://x.com/blakeandersonw/status/1874935568397934745",
+      "title": "Blake Anderson — public X post 3",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "98bd129489cdfa8f",
+      "url": "https://x.com/blakeandersonw/status/2009267502669336683",
+      "title": "Blake Anderson — public X post 4",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b66d23d26a5f6a47",
+      "url": "https://x.com/blakeandersonw/status/1898741477749997583",
+      "title": "Blake Anderson — public X post 5",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "314dbdee272f1bc5",
+      "url": "https://x.com/blakeandersonw/status/1923830743806984293",
+      "title": "Blake Anderson — public X post 6",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "40b38aaadd9347dd",
+      "url": "https://x.com/blakeandersonw/status/2109639665238094255",
+      "title": "Blake Anderson — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "609ff0b378fe11b3",
+      "url": "https://x.com/blakeandersonw/status/2038276867464061056",
+      "title": "Blake Anderson — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d921b12f51cc3de6",
+      "url": "https://x.com/blakeandersonw/status/1787939401353625795",
+      "title": "Blake Anderson — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "42a006e4687fce24",
+      "url": "https://x.com/blakeandersonw/status/1866524814867042680",
+      "title": "Blake Anderson — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b6b1ffcfd4e63da0",
+      "url": "https://github.com/blakeandersonw/ai-app-playbook",
+      "title": "Blake Anderson — research reference",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "cfc386d341f2809d",
+      "url": "https://x.com/blakeandersonw/status/2114760716301557847",
+      "title": "Blake Anderson — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "42ca0ede88ad619f",
+      "url": "https://x.com/blakeandersonw/status/1903185430243315856",
+      "title": "Blake Anderson — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "75a4a03b074f567c",
+      "url": "https://www.10x.so/careers/founding-engineer",
+      "title": "Blake Anderson — research reference",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "898b4ebb1add1d25",
+      "url": "https://x.com/blakeandersonw/status/2097021718271324218",
+      "title": "Blake Anderson — hiring, engineer · 2026-09-07",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "100k downloads in 1 day 🎉 Hiring founding engineers https:// 10x.so/careers/foundi ng-engineer …",
+      "publishedAt": "2026-09-07",
+      "topics": [
+        "hiring",
+        "engineer"
+      ]
+    },
+    {
+      "id": "4fa8aadea79992a1",
+      "url": "https://x.com/blakeandersonw/status/2029034072308408361",
+      "title": "Blake Anderson — hiring, build · 2026-03-04",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "After the sale of Cal AI, I have invested the majority of my earnings in @10x_apps We're hiring engineers to build... > AI employees >",
+      "publishedAt": "2026-03-04",
+      "topics": [
+        "hiring",
+        "build"
+      ]
+    },
+    {
+      "id": "e66c69bfd3ff94d6",
+      "url": "https://x.com/blakeandersonw/status/2079546712746500140",
+      "title": "Blake Anderson — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "f461172c7e40bc70",
+      "url": "https://x.com/blakeandersonw/status/1980689095769956753",
+      "title": "Blake Anderson — app, ads · 2025-10-21",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Faith is live on the App Store - no ads, no subscriptions. We are the first 100% free AI Bible app! Please share if you",
+      "publishedAt": "2025-10-21",
+      "topics": [
+        "app",
+        "ads"
+      ]
+    },
+    {
+      "id": "c6683f0a71bd6f4a",
+      "url": "https://x.com/blakeandersonw/status/1863641133697417580",
+      "title": "Blake Anderson — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "88cf1dd5daa3fac2",
+      "url": "https://x.com/blakeandersonw/status/1875698933403705816",
+      "title": "Blake Anderson — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "e48dc4162acda521",
+      "url": "https://x.com/blakeandersonw/status/1790075791499305461",
+      "title": "Blake Anderson — app, revenue, build · 2024-05-13",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Built an app that made $2.5m revenue in <6 months from the vision API release. I would 100% build on top of GPT-4o if I",
+      "publishedAt": "2024-05-13",
+      "topics": [
+        "app",
+        "revenue",
+        "build"
+      ]
+    },
+    {
+      "id": "c776e9040d996894",
+      "url": "https://x.com/blakeandersonw/status/2038260392233742849",
+      "title": "Blake Anderson — app, marketing, building · 2026-03-29",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "New app doing 40k+ downloads and 200k+ visitors on <$10k marketing spend @10x_apps I estimate ~$100m opportunity here, but I am not motivated to continue",
+      "publishedAt": "2026-03-29",
+      "topics": [
+        "app",
+        "marketing",
+        "building",
+        "apps"
+      ]
+    },
+    {
+      "id": "6126a37484065755",
+      "url": "https://x.com/blakeandersonw/status/2021226559609168240",
+      "title": "Blake Anderson — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "a889b94c23a36f81",
+      "url": "https://x.com/blakeandersonw/status/2062543179618890162",
+      "title": "Blake Anderson — hiring, engineer, app · 2026-06-04",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Hiring a founding engineer for an app with 500k mau, 80k dau. Targeting 1m dau by end of year. $2.4m ARR, 50% MoM growth. Must",
+      "publishedAt": "2026-06-04",
+      "topics": [
+        "hiring",
+        "engineer",
+        "app",
+        "growth",
+        "building"
+      ]
+    },
+    {
+      "id": "d72c8881584948d3",
+      "url": "https://x.com/blakeandersonw/status/1889727783879823583",
+      "title": "Blake Anderson — build, app · 2025-02-12",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Cursor is cooked 🔥 Bolt and Replit \"build an app on your phone\" tools are incredible... In just a matter of minutes, anybody can build",
+      "publishedAt": "2025-02-12",
+      "topics": [
+        "build",
+        "app"
+      ]
+    },
+    {
+      "id": "1bd7196a45f5d0d8",
+      "url": "https://x.com/blakeandersonw/status/1995490594312093904",
+      "title": "Blake Anderson — app, revenue · 2025-12-01",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "ChatGPT is the number one grossing app in the world. ~30x Grok's revenue. ~55x Claude's revenue. ~130x Gemini's revenue. OpenAI's $1T valuation is reasonable.",
+      "publishedAt": "2025-12-01",
+      "topics": [
+        "app",
+        "revenue"
+      ]
+    },
+    {
+      "id": "a575a6cb161633ef",
+      "url": "https://x.com/blakeandersonw/status/1936372613649219891",
+      "title": "Blake Anderson — app, build, building · 2025-06-21",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "If you’ve built a successful app, I have one message for you: Take the life changing income you’ve made to go build amazing things for",
+      "publishedAt": "2025-06-21",
+      "topics": [
+        "app",
+        "build",
+        "building"
+      ]
+    },
+    {
+      "id": "12ed8c8dd9204172",
+      "url": "https://x.com/blakeandersonw/status/1983689748901437776",
+      "title": "Blake Anderson — design, marketing, creators · 2025-10-30",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "For what I know, Sebastian also does not know how to code or design. He is a marketing guy. If there is evidence of him",
+      "publishedAt": "2025-10-30",
+      "topics": [
+        "design",
+        "marketing",
+        "creators"
+      ]
+    },
+    {
+      "id": "63635bfbef82ca5b",
+      "url": "https://x.com/blakeandersonw/status/2112917341642096973",
+      "title": "Blake Anderson — building, apps, team · 2026-10-21",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Building consumer apps is incredibly fun. Every member of our engineering team has shipped nonstop for the past 3 months! And nobody is required to",
+      "publishedAt": "2026-10-21",
+      "topics": [
+        "building",
+        "apps",
+        "team"
+      ]
+    },
+    {
+      "id": "1be4ed9b32419b97",
+      "url": "https://x.com/blakeandersonw/status/1895207638239191118",
+      "title": "Blake Anderson — team · 2025-02-27",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Spoke about this with the team today... Individual bonuses are good, but can foster in-group competition. Team bonuses encourage collaboration. When the team wins, everybody",
+      "publishedAt": "2025-02-27",
+      "topics": [
+        "team"
+      ]
+    },
+    {
+      "id": "e57e9a856278cf8a",
+      "url": "https://x.com/blakeandersonw/status/1898742085282373814",
+      "title": "Blake Anderson — distribution, building · 2025-03-09",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "\"Distribution doesn't matter, they're building computer intelligence!\" NBA level contracts for top engineering talent. Good distribution -> more capital -> more talent.",
+      "publishedAt": "2025-03-09",
+      "topics": [
+        "distribution",
+        "building"
+      ]
+    },
+    {
+      "id": "73d53727b69fe22b",
+      "url": "https://x.com/blakeandersonw/status/1978801350860279938",
+      "title": "Blake Anderson — hiring, app, design · 2025-10-16",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Hiring a mobile / web app designer today. Must be available for 20hrs work per week. Looking for clean and simple design. DM a link",
+      "publishedAt": "2025-10-16",
+      "topics": [
+        "hiring",
+        "app",
+        "design"
+      ]
+    },
+    {
+      "id": "d8a5932c4f599dac",
+      "url": "https://x.com/blakeandersonw/status/1961221439375511575",
+      "title": "Blake Anderson — apps, creators, founder · 2025-08-29",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "1) Approx. 30-50% of employees at AppMafia Method Apps (AMMA) are VAs doing outreach + closing deals with creators 2) Founder's Arm has the best",
+      "publishedAt": "2025-08-29",
+      "topics": [
+        "apps",
+        "creators",
+        "founder"
+      ]
+    },
+    {
+      "id": "c6632fff39cdb14c",
+      "url": "https://x.com/blakeandersonw/status/2057190401048531192",
+      "title": "Blake Anderson — app, product · 2026-05-20",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Try 10x to start your next app idea. I promise to you it will do better than Claude Code or Codex. The folder is local",
+      "publishedAt": "2026-05-20",
+      "topics": [
+        "app",
+        "product"
+      ]
+    },
+    {
+      "id": "170ae57ea31c5679",
+      "url": "https://x.com/blakeandersonw/status/1994776818180575383",
+      "title": "Blake Anderson — design, build · 2025-11-29",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Note- Designing from first principles will help you upskill and improve your design sense long-term. You should engage in this practice. But it takes a",
+      "publishedAt": "2025-11-29",
+      "topics": [
+        "design",
+        "build"
+      ]
+    },
+    {
+      "id": "3e72928efc1e65c8",
+      "url": "https://x.com/blakeandersonw/status/1933206049739489290",
+      "title": "Blake Anderson — revenue, customers · 2025-06-12",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Introducing ShadowARR We help YC-backed companies swap revenue with each other. Our proprietary network of AI-automated companies and individuals is indistinguishable from real customers! If",
+      "publishedAt": "2025-06-12",
+      "topics": [
+        "revenue",
+        "customers"
+      ]
+    },
+    {
+      "id": "45af36313e35b303",
+      "url": "https://x.com/blakeandersonw/status/1895174118183403721",
+      "title": "Blake Anderson — team · 2025-02-27",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Incredibly proud of what this team has accomplished. A year ago, it was me @zach_yadegari @henrylangmack and an idea. @jakecastilloooo joined as a cofounder, built",
+      "publishedAt": "2025-02-27",
+      "topics": [
+        "team"
+      ]
+    },
+    {
+      "id": "31efc1e489511a39",
+      "url": "https://x.com/blakeandersonw/status/2050666984635781630",
+      "title": "Blake Anderson — build, app · 2026-05-02",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Recurring subscriptions -> token premiums Instead of paying $20/month for a service, your agent will pay a 1.5x token premium when using a custom harness",
+      "publishedAt": "2026-05-02",
+      "topics": [
+        "build",
+        "app"
+      ]
+    },
+    {
+      "id": "29e9e746bb334b98",
+      "url": "https://x.com/blakeandersonw/status/1940534637329371239",
+      "title": "Blake Anderson — revenue, growth · 2025-07-02",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "My father’s software / consulting company did over $100m in revenue and he walked away with nothing. He raised too much, growth slowed, and investors",
+      "publishedAt": "2025-07-02",
+      "topics": [
+        "revenue",
+        "growth"
+      ]
+    },
+    {
+      "id": "4c778ac1a8c52877",
+      "url": "https://x.com/blakeandersonw/status/1959387306349171118",
+      "title": "Blake Anderson — apps · 2025-08-23",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Love me or hate me... I developed many of the most popular tactics for scaling mobile apps today. 20+ apps making $100k+/mo attribute their success",
+      "publishedAt": "2025-08-23",
+      "topics": [
+        "apps"
+      ]
+    },
+    {
+      "id": "31492bbc213d4312",
+      "url": "https://x.com/blakeandersonw/status/2054613404523049012",
+      "title": "Blake Anderson — app, building · 2026-05-13",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Most app founders should not pursue acquisition. Instead, devote 100% of your effort to building systems that can scale beyond your day to day involvement.",
+      "publishedAt": "2026-05-13",
+      "topics": [
+        "app",
+        "building"
+      ]
+    },
+    {
+      "id": "73b3ca8bbd302fec",
+      "url": "https://x.com/blakeandersonw/status/1876801201557139542",
+      "title": "Blake Anderson — build, apps · 2025-01-08",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "> Never had a job or internship > Not even a second-round interview > Graduating from college… > “I’m gonna make $50k in next 12",
+      "publishedAt": "2025-01-08",
+      "topics": [
+        "build",
+        "apps"
+      ]
+    },
+    {
+      "id": "4bbec70ddabe56ab",
+      "url": "https://x.com/blakeandersonw/status/2062555655861383421",
+      "title": "Blake Anderson — build, product · 2026-06-04",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Most people want to be seen more than they want to create. It is much easier to get a badge (college, accelerator, seed round, followers,",
+      "publishedAt": "2026-06-04",
+      "topics": [
+        "build",
+        "product"
+      ]
+    },
+    {
+      "id": "8c1a71f7cf35a2b9",
+      "url": "https://x.com/blakeandersonw/status/1931023472563527905",
+      "title": "Blake Anderson — app, build · 2025-06-06",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Easiest path to 7 figures liquid right now 1. Start an app studio w/ your smartest friends 2. Build things that excite you 3. Double",
+      "publishedAt": "2025-06-06",
+      "topics": [
+        "app",
+        "build"
+      ]
+    },
+    {
+      "id": "683d46d567171a87",
+      "url": "https://x.com/blakeandersonw/status/1980689992038154483",
+      "title": "Blake Anderson — apps, app · 2025-10-21",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Link to download - let me know if you have any feedback. I'm sure there are a lot of bugs right now haha https:// apps.apple.com/app/id67536355",
+      "publishedAt": "2025-10-21",
+      "topics": [
+        "apps",
+        "app"
+      ]
+    },
+    {
+      "id": "eec64a740d7e1dbd",
+      "url": "https://x.com/blakeandersonw/status/1928475099906113956",
+      "title": "Blake Anderson — apps · 2025-05-30",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "2023: > 100+ job apps, 0 interviews > Graduated college with $3k > Vibe-coding AI apps > Older brother giving me loans for groceries 2025:",
+      "publishedAt": "2025-05-30",
+      "topics": [
+        "apps"
+      ]
+    },
+    {
+      "id": "28279d010f922634",
+      "url": "https://x.com/blakeandersonw/status/2053970611903266849",
+      "title": "Blake Anderson — team, shipping · 2026-05-11",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "A team of 14 year olds is shipping faster than teams that have raised 10s of millions. The future of entrepreneurship is going to be",
+      "publishedAt": "2026-05-11",
+      "topics": [
+        "team",
+        "shipping"
+      ]
+    },
+    {
+      "id": "39e5481c366b6bc1",
+      "url": "https://x.com/blakeandersonw/status/2011864403164172689",
+      "title": "Blake Anderson — marketing, hiring · 2026-01-15",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "5k downloads / day on $0 marketing spend. Hiring an operator to manage + scale. 10% equity for full-time work. Easy $10m+ play here.",
+      "publishedAt": "2026-01-15",
+      "topics": [
+        "marketing",
+        "hiring"
+      ]
+    },
+    {
+      "id": "4a648fd23d462075",
+      "url": "https://x.com/blakeandersonw/status/2053971105623224807",
+      "title": "Blake Anderson — app, launch · 2026-05-11",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "One shot this podcast generator for myself with the new version of http:// 10x.app Might actually launch this, it’s pretty sick.",
+      "publishedAt": "2026-05-11",
+      "topics": [
+        "app",
+        "launch"
+      ]
+    },
+    {
+      "id": "b6ccf8fbc0e5eb9c",
+      "url": "https://x.com/blakeandersonw/status/1966921126199890278",
+      "title": "Blake Anderson — building, app · 2025-09-13",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Considering building a free AI Bible app for Christians. I don't like how they are all paid. Anybody interested helping out?",
+      "publishedAt": "2025-09-13",
+      "topics": [
+        "building",
+        "app"
+      ]
+    },
+    {
+      "id": "cd293ccaa8174dbc",
+      "url": "https://x.com/blakeandersonw/status/1899080387067826280",
+      "title": "Blake Anderson — build, content · 2025-03-10",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Build software and create content. The massive shift from legacy institutions (vc's, mainstream media) has only just begun.",
+      "publishedAt": "2025-03-10",
+      "topics": [
+        "build",
+        "content"
+      ]
+    },
+    {
+      "id": "c726ec1805ef00bb",
+      "url": "https://x.com/blakeandersonw/status/1961496548166262990",
+      "title": "Blake Anderson — app · 2025-08-29",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "AR app alpha '27 to '30 ≈ 5 * (AI app alpha '23 to '26) Increase skills, capital, and access to talent until then.",
+      "publishedAt": "2025-08-29",
+      "topics": [
+        "app"
+      ]
+    },
+    {
+      "id": "7256d8019afb09a7",
+      "url": "https://x.com/blakeandersonw/status/2087196707788313043",
+      "title": "Blake Anderson — app · 2026-08-11",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "15 year-olds are outshipping teams that have raised $10m http:// 10x.app is by far the best iOS app dev website.",
+      "publishedAt": "2026-08-11",
+      "topics": [
+        "app"
+      ]
+    },
+    {
+      "id": "162e0dc298b9f947",
+      "url": "https://x.com/blakeandersonw/status/1899614426535522792",
+      "title": "Blake Anderson — apps, revenue · 2025-03-12",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "My ai apps make over $25m annual revenue. But I've also built a dozen that make $0 This was my first...",
+      "publishedAt": "2025-03-12",
+      "topics": [
+        "apps",
+        "revenue"
+      ]
+    },
+    {
+      "id": "5cd8a35a20614f57",
+      "url": "https://x.com/blakeandersonw/status/1959387722805612679",
+      "title": "Blake Anderson — team, apps · 2025-08-23",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Is there a team in the world that is more qualified to sell a course on scaling viral apps?",
+      "publishedAt": "2025-08-23",
+      "topics": [
+        "team",
+        "apps"
+      ]
+    }
+  ]
+}

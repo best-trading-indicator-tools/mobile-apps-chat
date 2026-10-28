@@ -31,9 +31,11 @@ Open http://localhost:3000. Connect a Claude, OpenAI, DeepSeek, Google Gemini or
 Source report: https://adapty.io/state-of-paywalls/report/
 Source skill: https://github.com/vkharlan-adapt/state-of-paywalls-2026-skill
 
+The searchable source library adds relevant per-persona notes to chat context. It distinguishes checked originals, archived excerpts, curated notes, unverified leads and reference links. See [research coverage and maintenance](content/RESEARCH_LIBRARY.md) for exact counts and remaining gaps.
+
 ## Update research
 
-Edit content/founders/<slug>/meta.json and persona.md, then run npm run founders. The generator rejects incomplete packs and writes src/data/*.generated.ts. Roster entries live in content/roster.json. Research provenance and checked revenue posts live under content/.
+Edit content/founders/<slug>/meta.json, persona.md and library.json, then run npm run founders. The generator rejects incomplete packs and writes src/data/*.generated.ts. Roster entries live in content/roster.json. Research provenance and checked revenue posts live under content/.
 
 Do not present secondary Grok summaries as direct quotes. Keep the date, currency, app and metric attached to revenue figures. Do not attribute an interview guest's words to its host.
 
@@ -76,7 +78,7 @@ npx tsc --noEmit
 npm run build
 ```
 
-The 57 tests cover request validation, image context, provider payloads, streaming, the Adapty knowledge pack and separation of Ilias’s search expert role. Provider tests cover official API host routing, model filtering, screenshot follow-ups, reasoning delta exclusion, rejected keys and cancellation. History tests cover legacy migration, independent conversations and personas, drafts, renaming/search, delete/restore, image/credential exclusion, storage failures, separate-tab writes and corrupt data. Title tests cover context readiness, saved placeholders, bounded excerpts, output validation, deduplication, persistence, late-response isolation, manual names, deletion, retries and all five provider adapters. Expansion tests check profile fallbacks, revenue ranges, research and portrait completeness, and routing each of the nine packs through the chat API. The launch-specialist test routes Matt’s pack through all eight modes. Tibo/Pieter tests check their registry entries, revenue distinctions, source completeness and correct pack routing in all eight modes. Automated provider calls are simulated: tests use no real keys or billable model requests. Live AI completions and real microphone transcription require a manual check with the user's key and microphone.
+The 61 tests cover request validation, image context, provider payloads, streaming, the Adapty knowledge pack and separation of Ilias’s search expert role. Provider tests cover official API host routing, model filtering, screenshot follow-ups, reasoning delta exclusion, rejected keys and cancellation. History tests cover legacy migration, independent conversations and personas, drafts, renaming/search, delete/restore, image/credential exclusion, storage failures, separate-tab writes and corrupt data. Title tests cover context readiness, saved placeholders, bounded excerpts, output validation, deduplication, persistence, late-response isolation, manual names, deletion, retries and all five provider adapters. Expansion tests check profile fallbacks, revenue ranges, research and portrait completeness, and routing each of the nine packs through the chat API. The launch-specialist test routes Matt’s pack through all eight modes. Tibo/Pieter tests check their registry entries, revenue distinctions, source completeness and correct pack routing in all eight modes. Library tests cover evidence filtering, bounded selection, URL deduplication, source-text delimiting, public metadata and the actual chat-route context. Automated provider calls are simulated: tests use no real keys or billable model requests. Live AI completions and real microphone transcription require a manual check with the user's key and microphone.
 
 ## Deploy
 

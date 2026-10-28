@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "ef87da7367ed2497",
+      "url": "https://subclub.com/episode/cultivating-organic-growth-with-viral-loops-guillem-ros-salvador-hevy",
+      "title": "RevenueCat Sub Club — organic growth and viral loops · Jun 2023",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6d9f3583bc12f0f0",
+      "url": "https://www.hevyapp.com/about-us/",
+      "title": "Hevy — company and founding team",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "332dfa5470a0934a",
+      "url": "https://www.hevyapp.com/author/guillemros/",
+      "title": "Hevy — Guillem Ros author biography",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8f4a7c6c0c0eebba",
+      "url": "https://x.com/theguiros",
+      "title": "Guillem Ros — public X profile",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ad90a124aa16c6d7",
+      "url": "https://x.com/theguiros/status/1679174972269314048",
+      "title": "Product decisions through UX debate",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Guillem describes good product decisions emerging from extended discussions about user experience rather than relying only on polished visual-design ability. The lesson is to make the reasoning and tradeoffs explicit, not to treat long meetings as intrinsically productive.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2023-07-12"
+    },
+    {
+      "id": "536df5313500d52e",
+      "url": "https://community.asbarcelona.com/news/alumni-news/140/140-Alumni-Spotlight-Guillem-Ros-Salvador-",
+      "title": "Hevy’s problem, community and bootstrapping",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Guillem describes starting Hevy after finding it hard to track gym progress and stay motivated. Community was part of the original problem. The app’s positioning gives athletes tools to manage training rather than prescribing how everyone must exercise. He says the company chose bootstrapping to remain independent, lean and sustainable. Audience numbers in this 2022 interview are historical.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2022-03-04"
+    }
+  ]
+}

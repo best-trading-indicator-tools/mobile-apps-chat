@@ -1,0 +1,612 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "1edf91530075c47c",
+      "url": "https://x.com/im_roy_lee/status/2029606868369236088",
+      "title": "Original public revenue statement",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Use this label: $5.2M ARR · Cluely (historical). As of Jun 2025; corrected Mar 2026. Source:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "773648eaff09f81b",
+      "url": "https://x.com/im_roy_lee/status/1905063484783472859",
+      "title": "Roy Lee — public X post 1",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "f259abab54966458",
+      "url": "https://x.com/im_roy_lee/status/1938718987975827651",
+      "title": "Roy Lee — public X post 2",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "f2047092fcaa5291",
+      "url": "https://x.com/im_roy_lee/status/1936138361011585190",
+      "title": "Roy Lee — public X post 3",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d08ceb56e6ff257c",
+      "url": "https://x.com/im_roy_lee/status/1940489514415542351",
+      "title": "Roy Lee — public X post 4",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "458318539c2021dd",
+      "url": "https://x.com/im_roy_lee/status/1934740529113432139",
+      "title": "Roy Lee — public X post 5",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6ce1294c8aa63217",
+      "url": "https://x.com/im_roy_lee/status/1940675563242639443",
+      "title": "Roy Lee — public X post 6",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "f50b6f98bc0cc3aa",
+      "url": "https://x.com/im_roy_lee/status/1907165655151079729",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "23284509c439a7c7",
+      "url": "https://techcrunch.com/2026/03/05/cluely-ceo-roy-lee-admits-to-publicly-lying-about-revenue-numbers-last-year/",
+      "title": "Roy Lee — research reference",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "be52347bdf16179a",
+      "url": "https://x.com/im_roy_lee/status/1925717613113462849",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "29a50b196a0c68d3",
+      "url": "https://x.com/im_roy_lee/status/1929393207965839621",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "3a2e78ae083b6788",
+      "url": "https://x.com/im_roy_lee/status/1945753984339431789",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "0f6ecdf80741c20c",
+      "url": "https://x.com/im_roy_lee/status/1945753986587627696",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8fc5f7acd77fbfe1",
+      "url": "https://x.com/im_roy_lee/status/1928629670343221536",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "589ba79880473794",
+      "url": "https://x.com/im_roy_lee/status/1928629672759406762",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "3f28561b511083ae",
+      "url": "https://x.com/im_roy_lee/status/1986134920675340645",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "3fc1aa81b0a42ccd",
+      "url": "https://x.com/im_roy_lee/status/1996696126011982100",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "16c05f6b1272c434",
+      "url": "https://x.com/im_roy_lee/status/1972798927104786667",
+      "title": "Roy Lee — growth, users, user · 2025-09-29",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "here's cluely growth in users over time (growth, not user count) low correlation: impressions on x higher correlation: ig/tiktok impressions + billboards tech twitter is",
+      "publishedAt": "2025-09-29",
+      "topics": [
+        "growth",
+        "users",
+        "user"
+      ]
+    },
+    {
+      "id": "531b12ad4525f9ae",
+      "url": "https://x.com/im_roy_lee/status/1926338101229633773",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "99c08428f7d10f51",
+      "url": "https://x.com/im_roy_lee/status/1925294370774818980",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ddf3a083079474d3",
+      "url": "https://x.com/im_roy_lee/status/1926038697067041217",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "21e676addf26a671",
+      "url": "https://x.com/im_roy_lee/status/1965859119728046433",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "c08ab7d88f2645be",
+      "url": "https://x.com/im_roy_lee/status/1983627503764947033",
+      "title": "Roy Lee — content · 2025-10-29",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "i've seen soo many of these ai viral content makers recently and NONE of them work to make viral content, you don't need 1,000 videos,",
+      "publishedAt": "2025-10-29",
+      "topics": [
+        "content"
+      ]
+    },
+    {
+      "id": "e94a540b7571a096",
+      "url": "https://x.com/im_roy_lee/status/1982891248743792888",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "2d5697f1b575aefe",
+      "url": "https://x.com/im_roy_lee/status/2021683498558349488",
+      "title": "Roy Lee — marketing, team · 2026-02-11",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "brutal truthpill is that when ai video gets good enough, the only thing that will matter is who can come up with the funniest prompt",
+      "publishedAt": "2026-02-11",
+      "topics": [
+        "marketing",
+        "team"
+      ]
+    },
+    {
+      "id": "16ff3f5699116771",
+      "url": "https://x.com/im_roy_lee/status/1970959861694558358",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "993296078c96d9d3",
+      "url": "https://x.com/im_roy_lee/status/1938653273214566858",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "2ee0b289f0cf2942",
+      "url": "https://x.com/im_roy_lee/status/1932976674154688605",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8f27039546daced7",
+      "url": "https://x.com/im_roy_lee/status/1948112169503207774",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6d406141bc9ca7d3",
+      "url": "https://x.com/im_roy_lee/status/1948112170488922195",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "17475391eb05a053",
+      "url": "https://x.com/im_roy_lee/status/1983297050717614100",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "eb8a179b4af42d1f",
+      "url": "https://x.com/im_roy_lee/status/2023124347246760437",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ecc47fd4357653a4",
+      "url": "https://x.com/im_roy_lee/status/1954670282448519315",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "43b818f414138d52",
+      "url": "https://x.com/im_roy_lee/status/1914061483149001132",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b5e016fc993c3477",
+      "url": "https://x.com/im_roy_lee/status/1935895376973975946",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "310c73d88da33706",
+      "url": "https://x.com/im_roy_lee/status/2029728864495079505",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "9985057d785006a6",
+      "url": "https://x.com/im_roy_lee/status/1960786798017425659",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**27 Aug 2025** (~770 likes, quoting \"Course ~~live~~ free now\"):",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "02c7cda71e9c9b8d",
+      "url": "https://x.com/im_roy_lee/status/1985880395360190970",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "2b8de26d30602bca",
+      "url": "https://x.com/im_roy_lee/status/2052916895393673339",
+      "title": "Roy Lee — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "a4e367cb07f0ab5d",
+      "url": "https://x.com/im_roy_lee/status/1917779393017176314",
+      "title": "Roy Lee — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "c57a090e93733385",
+      "url": "https://x.com/im_roy_lee/status/2056918896633106510",
+      "title": "Roy Lee — app, building, distribution · 2026-05-20",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "this particular group of white guys have pretty much solved app building and distribution 100k mrr by next month probably",
+      "publishedAt": "2026-05-20",
+      "topics": [
+        "app",
+        "building",
+        "distribution"
+      ]
+    },
+    {
+      "id": "579137cf2c05fb1e",
+      "url": "https://x.com/im_roy_lee/status/1951112939106345469",
+      "title": "Roy Lee — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "9e5fb567ef1d0a38",
+      "url": "https://x.com/im_roy_lee/status/2023877699887133136",
+      "title": "Roy Lee — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "2c01f85bce3f91d4",
+      "url": "https://x.com/im_roy_lee/status/2029734875780014569",
+      "title": "Roy Lee — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d7fb68f31ba05cc8",
+      "url": "https://x.com/im_roy_lee/status/1964161635360084052",
+      "title": "Roy Lee — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5b67b2f05d08df2e",
+      "url": "https://x.com/im_roy_lee/status/1948507869336522980",
+      "title": "Roy Lee — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ad8b9f798d364997",
+      "url": "https://x.com/im_roy_lee/status/1895314443485225027",
+      "title": "Roy Lee — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "50168f5f1b9f47c4",
+      "url": "https://x.com/im_roy_lee/status/1907700608179777544",
+      "title": "Roy Lee — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b497fced10fed8ff",
+      "url": "https://x.com/im_roy_lee/status/1933668336317165707",
+      "title": "Roy Lee — distribution, product · 2025-06-13",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "i don't think \"is distribution > product\" is actually the hypothesis we're testing. we have an amazing product being built by the best engineers i've",
+      "publishedAt": "2025-06-13",
+      "topics": [
+        "distribution",
+        "product"
+      ]
+    },
+    {
+      "id": "ddc72103161e9f94",
+      "url": "https://x.com/im_roy_lee/status/1984045636875088090",
+      "title": "Roy Lee — content · 2025-10-30",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "it's low iq to complain about ai slop content without having made good content yourself given a thousand tries, most of you would not be",
+      "publishedAt": "2025-10-30",
+      "topics": [
+        "content"
+      ]
+    },
+    {
+      "id": "83f0bec7d61074c1",
+      "url": "https://x.com/im_roy_lee/status/1939441091134263558",
+      "title": "Roy Lee — team, building, startup · 2025-06-29",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "the legal team at cluely is one guy: @kcp_esq . to date, he's probably gotten us out of 5 lawsuits. if you're building a startup",
+      "publishedAt": "2025-06-29",
+      "topics": [
+        "team",
+        "building",
+        "startup"
+      ]
+    },
+    {
+      "id": "26e298a80b3e01ce",
+      "url": "https://x.com/im_roy_lee/status/1937996711085150524",
+      "title": "Roy Lee — product, launch · 2025-06-25",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "internally, @cluely just solved our biggest product challenge ever. this is likely the most useful application of AI since cursor. launching in 2 days. every",
+      "publishedAt": "2025-06-25",
+      "topics": [
+        "product",
+        "launch"
+      ]
+    },
+    {
+      "id": "5195a0b7d59eb55f",
+      "url": "https://x.com/im_roy_lee/status/1945981335962886430",
+      "title": "Roy Lee — onboarding, user · 2025-07-17",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "cluely uses your company knowledge base, screen, and audio to guide support reps live during calls. 0 onboarding. 0 user flows to memorize. 0 mistakes.",
+      "publishedAt": "2025-07-17",
+      "topics": [
+        "onboarding",
+        "user"
+      ]
+    },
+    {
+      "id": "9060965292eb15cc",
+      "url": "https://x.com/im_roy_lee/status/1915471941961449761",
+      "title": "Roy Lee — team, launch · 2025-04-24",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "the icon team is so unbelievably gonna good this is an unreal launch video. if you don’t have the budget or balls to do what",
+      "publishedAt": "2025-04-24",
+      "topics": [
+        "team",
+        "launch"
+      ]
+    },
+    {
+      "id": "9865ed390c93e31b",
+      "url": "https://x.com/im_roy_lee/status/1918370394995871784",
+      "title": "Roy Lee — build, app · 2025-05-02",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "$15k for whoever can build me a native mac virtual audio driver so our Electron app can capture system audio w/o third party software. DM",
+      "publishedAt": "2025-05-02",
+      "topics": [
+        "build",
+        "app"
+      ]
+    },
+    {
+      "id": "7b40db18d0bee8cd",
+      "url": "https://x.com/im_roy_lee/status/1927126376924041505",
+      "title": "Roy Lee — hiring, engineer · 2025-05-26",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "cluely's hiring software engineer interns for $200/hr. if you think you're one of the best programmers of our generation, apply. this will be the most",
+      "publishedAt": "2025-05-26",
+      "topics": [
+        "hiring",
+        "engineer"
+      ]
+    },
+    {
+      "id": "ef00b5dd8fe66f4f",
+      "url": "https://x.com/im_roy_lee/status/1949207521203474658",
+      "title": "Roy Lee — content, building · 2025-07-26",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "this is very eloquent. exactly what i mean when i keep talking about the gigantic opportunity in content + building companies please hire more brainrotted",
+      "publishedAt": "2025-07-26",
+      "topics": [
+        "content",
+        "building"
+      ]
+    },
+    {
+      "id": "82e95b20aa927932",
+      "url": "https://x.com/im_roy_lee/status/1965131921626988859",
+      "title": "Roy Lee — startup, launch · 2025-09-08",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "historians will write books on the startup launch video era of 2025 this one deserves at least a page",
+      "publishedAt": "2025-09-08",
+      "topics": [
+        "startup",
+        "launch"
+      ]
+    }
+  ]
+}

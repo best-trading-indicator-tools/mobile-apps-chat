@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "65229bea2a442c2f",
+      "url": "https://x.com/henrylangmack/status/2082188900873961515",
+      "title": "Henry Langmack — public X post 1",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "“Haven’t seen many iOS apps with a sign in this easy @soarflights” — Tue 28 Jul 2026, 2,220 likes. (video of the flow; high engagement",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8f6308f8caf42788",
+      "url": "https://x.com/henrylangmack/status/2100242270947582182",
+      "title": "Henry Langmack — public X post 4",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "“largest roi i've ever seen from a saas product to this day” — Wed 16 Sep 2026, 53 likes (quoting Jake Mor, CEO of Superwall, the paywall company",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "58cb9ecba98a4ec2",
+      "url": "https://x.com/henrylangmack/status/1840095906453963223",
+      "title": "Henry Langmack — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "“forgot how fun building @ 4am is” — Sat 28 Sep 2024, 28 likes",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b9d9c7af67b9a163",
+      "url": "https://x.com/henrylangmack/status/1788376240316952933",
+      "title": "Henry Langmack — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "“Just had our first app chart on the App Store today 😁” — Thu 9 May",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "956a93d38917f2e8",
+      "url": "https://x.com/henrylangmack/status/2077801812975878167",
+      "title": "Travel loyalty as a product moat",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Henry argues that travelers want to connect existing points and airline miles and that loyalty is an important travel moat. The post also recruits for the work. It supports his product direction, not a claim that every contemplated integration was already available.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-16"
+    },
+    {
+      "id": "7eb71c228dfdf02d",
+      "url": "https://x.com/henrylangmack/status/1944932120935485573",
+      "title": "Internal tools as an operating advantage",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Henry credits custom internal tools with streamlining Cal AI operations and supporting growth. His hiring post emphasized TypeScript, Node and rapid learning. This supports investing in real operational bottlenecks, not building dashboards before finding users; the causal growth claim remains self-reported.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-15"
+    },
+    {
+      "id": "190b64aa24d9dd31",
+      "url": "https://x.com/henrylangmack/status/2082203689926947273",
+      "title": "Sign-in as part of an ongoing communication flow",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Henry explains a preference for a sign-in approach that also gives users access to Soar’s iMessage bot. His complaint about another sign-in option is a subjective product tradeoff, not a measured speed benchmark. Keep privacy preferences and explicit communication consent in the design.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-28"
+    },
+    {
+      "id": "d8b69d068ff291eb",
+      "url": "https://x.com/henrylangmack/status/1924457694900953452",
+      "title": "Hiring for mobile execution",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Henry’s historical Cal AI hiring post seeks iOS and Android engineers, welcomes side projects and specifies remote work with Pacific-time overlap. It supports valuing demonstrated building ability and collaboration needs. Salaries and vacancies were dated, and the promotional fastest-growing claim was not verified.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-19"
+    },
+    {
+      "id": "f8d7006a3c7b6c58",
+      "url": "https://x.com/henrylangmack/status/2024900221906403590",
+      "title": "Full-stack hiring criteria",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Henry’s February 2026 recruiting post emphasizes fast shipping, effective use of AI tools and expertise spanning iOS and backend development. This is a historical hiring preference, not an open role or a universal salary benchmark.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-20"
+    }
+  ]
+}

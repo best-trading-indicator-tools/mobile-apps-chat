@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "d908462050bf57a0",
+      "url": "https://x.com/mattepstein/status/2030497001851560259",
+      "title": "Matt — launch script framework · Mar 8, 2026",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "742a17a95282ac9e",
+      "url": "https://x.com/mattepstein/status/2054989194414465222",
+      "title": "Matt — research, positioning and creative review · May 14, 2026",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "672208ab8beedd4c",
+      "url": "https://x.com/mattepstein/status/2059412643421565100",
+      "title": "Matt — audience awareness and why launches fail · May 26, 2026",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "1b296d669d998be5",
+      "url": "https://www.youtube.com/watch?v=5JjbKYdFccs",
+      "title": "Personal IPO — Matt Epstein on product launches · Nov 2025",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8920c50cf5e2df03",
+      "url": "https://www.listennotes.com/podcasts/personal-ipo/how-a-23-year-old-built-a-4m-HJ5rC_ei7Iq/",
+      "title": "Personal IPO — interview transcript excerpts via Listen Notes",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "859973485b80492c",
+      "url": "https://shownmedia.com/tech",
+      "title": "Shown Media — launch services, examples and production FAQ",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "3d6a89d8be06a413",
+      "url": "https://shownmedia.com/about",
+      "title": "Shown Media — leadership",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "81138f31557f5c50",
+      "url": "https://x.com/mattepstein/status/2113340470390616494",
+      "title": "Replace an impressive claim with an observable test",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Matt critiques a launch for telling rather than demonstrating and proposes showing real human reactions alongside the product’s predictions. This is a proposed demonstration, not a completed experiment or proof the product works. Show genuine outputs and representative failures; do not fabricate matching reactions or repeat his view forecast as guaranteed.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
+    },
+    {
+      "id": "2da3d65e787c2800",
+      "url": "https://x.com/mattepstein/status/2103215415115579605",
+      "title": "Qualified demand matters more than raw video views",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Matt reports a Notch launch with several script revisions and hundreds of enterprise demo bookings from a comparatively modest view count. The figures are his promotional self-report, not audited attribution. The useful principle is to measure qualified demand and downstream outcomes rather than optimize only for total impressions.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-24"
+    },
+    {
+      "id": "b871a439ea408a9c",
+      "url": "https://x.com/mattepstein/status/2089449181182066772",
+      "title": "Research warm inbound interest before outreach",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Matt describes an alert that researches new public followers, identifies a potential customer fit and sends him a brief before he decides to message. The claimed revenue and performance multiple are anecdotal and not isolated effects of the automation. This is a workflow example, not permission to message people or collect private data.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-17"
+    }
+  ]
+}

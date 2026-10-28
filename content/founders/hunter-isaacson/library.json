@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "de8794dafc383b14",
+      "url": "https://api.superwall.me/blog/what-we-can-learn-from-the-guy-who-solved-growing-apps",
+      "title": "Superwall — NGL growth lessons · Oct 2025",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "905a2c596d66d75a",
+      "url": "https://www.youtube.com/watch?v=DTree0unT_0",
+      "title": "Superwall — Hunter Isaacson interview",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "07c5dc5c411519a7",
+      "url": "https://x.com/hunterjisaacson/status/2013310249348833641",
+      "title": "Hunter — launch essentials · Jan 2026",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "58b1316f09933026",
+      "url": "https://x.com/hunterjisaacson",
+      "title": "Hunter Isaacson — public X profile",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "4b4abe897b30ad84",
+      "url": "https://x.com/hunterjisaacson/status/1844479146690556042",
+      "title": "Share loops as a growth feature",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Hunter introduces a thread arguing that a viral sharing loop is a central growth feature. Only the opening post was checked; do not invent the unseen thread steps. The cited download total is a historical self-report across his work, not audited revenue.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-10-10"
+    },
+    {
+      "id": "9028e1e7e8241425",
+      "url": "https://x.com/hunterjisaacson/status/2103245424798887979",
+      "title": "Paywall reach versus onboarding length",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Hunter prioritizes getting users to the paywall, and says a long onboarding can work if people continue through it. His roughly 90% paywall-reach target is his opinion, not an industry benchmark. Reconcile this with his earlier preference for fast activation: measure the actual funnel, paid conversion, refunds and revenue per acquired user rather than assuming more paywall views alone means a better business.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-24"
+    },
+    {
+      "id": "395423248b0a31c2",
+      "url": "https://x.com/hunterjisaacson/status/1946615786950332589",
+      "title": "What failed apps taught him about version one",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Hunter favors a minimal first release, early influencer content and a sharing loop. He emphasizes communicating product value within the first minute. These are lessons he reports from prior attempts, not a universal recipe or a guaranteed download result.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-19"
+    },
+    {
+      "id": "27f462646ba2b677",
+      "url": "https://x.com/hunterjisaacson/status/2103361556507693347",
+      "title": "Turn winning organic formats into paid creative",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Hunter describes organic content for reach, creator content for repeatable formats and paid ads for scaling winners. His stated 2–3x ROAS is a target/opinion, not a guaranteed result; contribution margin, attribution windows and retention still matter. He emphasizes staying profitable while iterating.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-25"
+    },
+    {
+      "id": "ab58f41fab7c9a09",
+      "url": "https://x.com/hunterjisaacson/status/1996298901268189476",
+      "title": "Make the first minute demonstrate value",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Hunter recommends a simple, compelling experience that makes the app’s purpose clear very quickly. His preference is a short onboarding with an early valuable moment. Compare this with his later paywall-funnel advice: test completion and activation rather than assuming a fixed number of screens is universally best.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-12-03"
+    }
+  ]
+}

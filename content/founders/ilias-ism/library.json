@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "8475659b08e88d09",
+      "url": "https://github.com/Illyism/seo-skills",
+      "title": "Ilias — original SEO skills and frameworks",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d4373d4344a0600c",
+      "url": "https://il.ly/blog/generative-engine-optimization",
+      "title": "Ilias — GEO and AI citations · Aug 2025",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "e89111b5b0a8f877",
+      "url": "https://x.com/illyism/status/2115339342130667639",
+      "title": "Ilias — competitor glossary analysis · Oct 28, 2026",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "455005f14f8c6bbe",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features",
+      "title": "Google — AI features and your website",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "0a1c82c044ac2ebf",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "title": "Google — spam and link policies",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "31737b2780fff6d4",
+      "url": "https://il.ly/",
+      "title": "Ilias — products and public writing",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "db37d5e3d698fed9",
+      "url": "https://appgrowthsummit.com/mobile-app-growth-articles/aso-myths-costing-teams-installs-with-shoham-lachkar/",
+      "title": "App Growth Summit — ASO myths with Shoham Lachkar",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "1b0acff1dcd5f95a",
+      "url": "https://themobiletakeaway.com/i/2026-10-20-the-mobile-takeaway",
+      "title": "The Mobile Takeaway · 2026-10-20 · source digest",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "96843dbd57a49b8d",
+      "url": "https://github.com/Illyism/seo-skills/blob/main/seo/blitz-seo/SKILL.md",
+      "title": "Ilias Ism — research reference",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "9233d2e848eac3d5",
+      "url": "https://il.ly/blog/write-blog-posts-with-ai",
+      "title": "AI drafts need intent, evidence and editing",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Ilias recommends choosing a concrete search intent, outlining manually, drafting bounded sections, then adding original experience, screenshots and primary references. He calls for fact-checking, clear headings, helpful internal links and revisiting search data after publication. The workflow is editorial guidance, not a ranking guarantee or permission to publish large volumes of unreviewed pages.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "1357d3f6e3664da5",
+      "url": "https://il.ly/blog/seo-vs-paid-ads",
+      "title": "Compare channels using consistent denominators",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Ilias reports a small GenPPT experiment involving paid ads and content investment and favors compounding organic distribution. Caution: the article’s tables compare trials, purchases and visitors under acquisition labels, so the advertised ROI multiple is not a sound like-for-like benchmark. Use it to ask for equivalent conversion definitions, time windows, labor costs and revenue attribution before comparing SEO with paid ads. Traffic from a broad topic may not indicate purchase intent.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "947428831947dfb6",
+      "url": "https://il.ly/blog/aiseotracker",
+      "title": "Measure AI visibility with a repeatable prompt set",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Ilias describes tracking customer questions across several AI engines over time, recording mentions, competitors and cited sources. One manual query is weak evidence because responses vary by wording, model and run. He recommends inspecting cited pages and earning relevant mentions while keeping ordinary search foundations healthy. The article promotes his own tool; product prices and features are dated, and no tactic guarantees inclusion in an AI answer.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b6143b98f38b01f6",
+      "url": "https://il.ly/blog/will-chatgpt-replace-seo",
+      "title": "Search rankings and AI mentions are different outcomes",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Ilias frames AI discovery as an additional visibility problem: whether an assistant mentions and accurately summarizes the brand. He favors clear entities, useful structured explanations and legitimate citations over keyword stuffing or spam. This is his market view, not proof that ordinary SEO is obsolete or that models follow one universal ranking algorithm.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b41955459e7b4fbc",
+      "url": "https://il.ly/blog/google-signin",
+      "title": "Interpret the social-login experiment carefully",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Ilias reports a GenPPT experiment with a visible Google sign-in button plus a sticky modal, compared with a control lacking that presentation. He reports trial-start conversion moving from 7.48% to 15.50%, approximately 107% relative growth, not 107 percentage points. Multiple elements changed, and the reported funnel ends at trial start rather than paid revenue. Treat the result as a dated self-report and test the relevant signup friction locally instead of promising the same lift.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "a50c4d493112e7b0",
+      "url": "https://il.ly/blog/blitz-seo",
+      "title": "Concentrate a search sprint on a valuable page",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Ilias recommends focusing a short SEO sprint on one high-intent query and useful landing page, improving its content, internal links and conversion purpose, and recording changes alongside search data. His reported ranking and traffic improvements are examples, not guarantees. Do not copy any prescribed backlink quota as a requirement or recommend buying ranking signals; link quality, relevance and engine policies matter.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "efd220f0cfa3990f",
+      "url": "https://il.ly/blog/outputmaxxing",
+      "title": "Turn insights into useful outputs",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Ilias describes discovering that an external comparison article accounted for unusually valuable referrals and that its declining visibility affected revenue. He argues analytics products should help produce a useful next action or artifact, not merely report a problem. His cross-product revenue comparisons are observational and do not establish causation. Outreach and publishing still need the user’s authorization and honest disclosure; the article is not permission to send messages or post promotional comments.",
+      "checkedAt": "2026-10-28"
+    }
+  ]
+}

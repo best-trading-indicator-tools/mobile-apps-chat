@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "cf6026d8bf9b8ba9",
+      "url": "https://www.youtube.com/watch?v=uqPC51SGYdo",
+      "title": "Jay Raav Solo Traveler and Founder of Nomadtable.app",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5cec0fa11826b979",
+      "url": "https://www.youtube.com/watch?v=RVnnqTrSKZY",
+      "title": "Copy This UGC Strategy, It'll Make Your App Go Viral",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b484730fbc76e396",
+      "url": "https://x.com/jayvraavi/status/2077832355293831214",
+      "title": "Jay Raavi — public X post 1",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Use this label: $2M ARR · NomadTable. As of Jul 2026. Source:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "134a0fc2465fba2c",
+      "url": "https://www.youtube.com/watch?v=0sO2OSN3jZw",
+      "title": "Starter Story — How I Work: $140K/Month App Developer",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "9f64a1bc684e0d70",
+      "url": "https://themobiletakeaway.com/i/2026-09-17-the-mobile-takeaway",
+      "title": "The Mobile Takeaway · 2026-09-17 · source digest",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "00333ac6525d0d9d",
+      "url": "https://x.com/jayvraavi/status/2082935277098782826",
+      "title": "Validate demand with content before building",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jay credits pre-build content validation as important to Nomad Table. The transferable question is whether real audience response supports the proposed problem and positioning before major implementation. It does not establish that views alone prove willingness to pay.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-30"
+    },
+    {
+      "id": "4750c91ab18930f7",
+      "url": "https://x.com/jayvraavi/status/2063341950745317720",
+      "title": "Word of mouth beyond paid acquisition",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jay argues that creator campaigns and paid acquisition eventually need organic recommendations from users. Treat word of mouth as a useful durability signal to investigate, not proof that paid channels cannot sustain a business or that referrals automatically produce revenue.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-06"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "7f7bb3635c782e03",
+      "url": "https://x.com/juliapintar/status/2113018530626986300",
+      "title": "Julia — scaling a UGC program · Oct 2026",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d4af0605f17379df",
+      "url": "https://playkit.substack.com/p/playkits-august-recap-its-time-to",
+      "title": "Julia — quality, niches and creator training · Sep 2026",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5683ae1b0242f261",
+      "url": "https://playkit.substack.com/p/playkits-may-recap-tiktok-views-are",
+      "title": "Julia — views, intent and attribution · Jun 2026",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8f89504e86c9b838",
+      "url": "https://playkit.substack.com/p/the-infrastructure-behind-80000-ugc",
+      "title": "Julia — creator operations and review workflows · Jan 2026",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "256a0ab56617f0ef",
+      "url": "https://www.linkedin.com/posts/julia-pintar_i-used-to-watch-starter-story-religiously-activity-7462206744966942720-iRZk",
+      "title": "Julia — research the audience’s pain point",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "902810bd1496a524",
+      "url": "https://playkit.xyz/about",
+      "title": "Playkit — team and mission",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8c63eafb67e962cc",
+      "url": "https://www.youtube.com/watch?v=gUL6q-FndRE",
+      "title": "Starter Story — Julia’s organic growth walkthrough",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d8be03d2f68261dd",
+      "url": "https://x.com/juliapintar",
+      "title": "Julia Pintar — public X profile",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "3e66845761f796d1",
+      "url": "https://x.com/juliapintar/status/2094808100196720642",
+      "title": "Three checks before a UGC test",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Julia checks whether a creator can credibly resemble the target customer, whether viewers immediately recognize the problem, and whether a short demonstration reveals the app’s value. If one of those is weak, improve the fit before committing budget. Her demographic examples illustrate particular campaigns, not a rule restricting who can be a creator.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "id": "8bdbbcc55c2a0700",
+      "url": "https://x.com/juliapintar/status/2100207480978411923",
+      "title": "Agree on a UGC learning goal and scorecard",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Julia frames the first UGC test around finding a useful combination of audience, creator, message and format. She separates output pace, audience response and growth outcomes such as downloads and acquisition cost, with weekly reporting. Her two-to-three-month ramp and skew toward rare high-view videos are dated Playkit observations, not universal benchmarks or a guaranteed timeline.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-16"
+    },
+    {
+      "id": "e6083ea2fcd15b22",
+      "url": "https://x.com/juliapintar/status/2113245217897709753",
+      "title": "Authenticity includes disclosure and truthful claims",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Julia advises disclosing brand partnerships, using creators who really use the product and keeping every claimed result truthful. She specifically rejects invented earnings claims. This supports an honest creative brief; a hashtag by itself is not a complete legal compliance determination.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
+    },
+    {
+      "id": "f1e15f5f5bcc85aa",
+      "url": "https://x.com/juliapintar/status/2112176639329345561",
+      "title": "Fix weak resonance before increasing volume",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short reply, Julia recommends reducing volume to find stronger videos when posts consistently receive little attention. This is a directional diagnostic, not proof of a platform restriction or an absolute view threshold for every audience.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-19"
+    }
+  ]
+}

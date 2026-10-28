@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "bd6c8c609f6d96f6",
+      "url": "https://www.youtube.com/watch?v=bhnfZhJWCWY",
+      "title": "How to consistently go viral: Nikita Bier’s playbook for winning at consumer apps",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "2edd42bc1f950d19",
+      "url": "https://x.com/nikitabier/status/1958799724934570401",
+      "title": "Every single tap is a miracle.",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "9b7d86713098002a",
+      "url": "https://x.com/nikitabier/status/1557132295714222080",
+      "title": "is often an extra invite button or ranking contacts correctly",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "74a6cbc113051b83",
+      "url": "https://x.com/nikitabier/status/1597806976250961920",
+      "title": "There are 3 parts to growing a social app",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "fdaeb2009c76af73",
+      "url": "https://x.com/nikitabier/status/1844050353387348081",
+      "title": "You should actually be asking: How much will they let me spend?",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "c8a62808290f8a9f",
+      "url": "https://x.com/nikitabier/status/1824491565622104552",
+      "title": "Making an app go viral is a science",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "22de16fcce3b60c9",
+      "url": "https://x.com/nikitabier/status/1849291216166289772",
+      "title": "There are basically two types of apps you can build",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "e0b270359cc3fe7e",
+      "url": "https://x.com/nikitabier/status/1798372438960730423",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ee9beed1fc0909b4",
+      "url": "https://x.com/nikitabier/status/1916995339732602916",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "3559d797445177da",
+      "url": "https://x.com/nikitabier/status/1837913699723706390",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "0d91e4f733b06bfc",
+      "url": "https://x.com/nikitabier/status/1620821649888264195",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ef16b3b3401b63b4",
+      "url": "https://x.com/nikitabier/status/1864386996522643827",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b69b1bda1c017220",
+      "url": "https://x.com/nikitabier/status/2016563117791293533",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "cc3a4d47cdb62d3e",
+      "url": "https://x.com/nikitabier/status/2090463089225306481",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d1f9fd06c544f092",
+      "url": "https://x.com/nikitabier/status/1965421715732759000",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "92be8c4fab5d55df",
+      "url": "https://x.com/nikitabier/status/2109497987055640958",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "258399e6a955878a",
+      "url": "https://x.com/nikitabier/status/2101763620954894647",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "c98e142d3c637777",
+      "url": "https://x.com/nikitabier/status/1900196586250244526",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "a0d0e9a97e706087",
+      "url": "https://x.com/nikitabier/status/2092488540492079339",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5561ef9a614e5581",
+      "url": "https://x.com/nikitabier/status/2017790464884457863",
+      "title": "Nikita Bier — product, users · 2026-02-01",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Product management is the art of the writing the least amount of code for the greatest benefit to your users.",
+      "publishedAt": "2026-02-01",
+      "topics": [
+        "product",
+        "users"
+      ]
+    },
+    {
+      "id": "ebfabe7003474542",
+      "url": "https://x.com/nikitabier/status/2016186182628249791",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "dbac0e425f0d365b",
+      "url": "https://x.com/nikitabier/status/2058275858331455815",
+      "title": "Nikita Bier — content · 2026-05-23",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "It all boils down to: 1. Providing the best tools to create content 2. Incentivizing the highest quality content 3. Ranking that content so it",
+      "publishedAt": "2026-05-23",
+      "topics": [
+        "content"
+      ]
+    },
+    {
+      "id": "6b4a79211e8d493f",
+      "url": "https://x.com/nikitabier/status/2053650151076692170",
+      "title": "Nikita Bier — creators, content · 2026-05-11",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Pro-tip to video creators: Add captions to your videos. Most people scroll Timeline with volume off. It will increase engagement on your content by 5x.",
+      "publishedAt": "2026-05-11",
+      "topics": [
+        "creators",
+        "content"
+      ]
+    },
+    {
+      "id": "f6fd2df19c6719a0",
+      "url": "https://x.com/nikitabier/status/2101733495987204120",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "c25f2e827b4a43e7",
+      "url": "https://x.com/nikitabier/status/2110049188142813692",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "86242c32258d64bc",
+      "url": "https://x.com/nikitabier/status/2020276963148198294",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "90d5b22abe24c357",
+      "url": "https://x.com/nikitabier/status/2033931821260648659",
+      "title": "Nikita Bier — app, build · 2026-03-17",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "iOS developers: How long is App Review taking for everyone these days? It is now taking longer to get our app approved than it is",
+      "publishedAt": "2026-03-17",
+      "topics": [
+        "app",
+        "build"
+      ]
+    },
+    {
+      "id": "4c3df5f666b0b9e7",
+      "url": "https://x.com/nikitabier/status/2071985808991789204",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "aeffff248ef86991",
+      "url": "https://x.com/nikitabier/status/2106208271778668930",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "a35dc280271b7c74",
+      "url": "https://x.com/nikitabier/status/2110575153751167194",
+      "title": "Nikita Bier — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**15 Oct 2026** (~6K likes, quoting a post saying Dave's Hot Chicken had knocked Muse off the top App Store spot):",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "eb08505a63ea5f38",
+      "url": "https://x.com/nikitabier/status/2043045929750794399",
+      "title": "Nikita Bier — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "9473ade5f6354ef2",
+      "url": "https://x.com/nikitabier/status/2079273272274026718",
+      "title": "Nikita Bier — app, build · 2026-07-20",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Today we're announcing the completion of one of the largest engineering projects in the company's history: We rebuilt the X Android app from scratch It's",
+      "publishedAt": "2026-07-20",
+      "topics": [
+        "app",
+        "build"
+      ]
+    },
+    {
+      "id": "d2a332732e02796c",
+      "url": "https://x.com/nikitabier/status/2111281464742662307",
+      "title": "Nikita Bier — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "9e455ba47b142a68",
+      "url": "https://x.com/nikitabier/status/2074341886333157582",
+      "title": "Nikita Bier — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b2a2fcd37205bdfd",
+      "url": "https://x.com/nikitabier/status/2110931866702536933",
+      "title": "Nikita Bier — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "041bc4ea1671732a",
+      "url": "https://x.com/nikitabier/status/2082140254237241588",
+      "title": "Nikita Bier — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "aa8ac1aa6adabe65",
+      "url": "https://x.com/nikitabier/status/2026162635599921577",
+      "title": "Nikita Bier — product, apps, build · 2026-02-24",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "A lot of product management for a social network is declaring policy objectives so that businesses & apps don’t build in a direction that is",
+      "publishedAt": "2026-02-24",
+      "topics": [
+        "product",
+        "apps",
+        "build"
+      ]
+    },
+    {
+      "id": "7a6053b225893022",
+      "url": "https://x.com/nikitabier/status/2085854481875354080",
+      "title": "Nikita Bier — content, revenue, creators · 2026-08-07",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Today, we’re launching Original Content Rewards. The reality is that Revenue Sharing had reached a point where its incentives were misaligned. Creators should be focused",
+      "publishedAt": "2026-08-07",
+      "topics": [
+        "content",
+        "revenue",
+        "creators"
+      ]
+    },
+    {
+      "id": "1e37c180dca6c301",
+      "url": "https://x.com/nikitabier/status/2037936996820410718",
+      "title": "Nikita Bier — user, app · 2026-03-28",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Every time we do a user survey. What would make X better for you? Normal Person: > Maybe a podcast feature? Guy who reposted 370",
+      "publishedAt": "2026-03-28",
+      "topics": [
+        "user",
+        "app"
+      ]
+    },
+    {
+      "id": "9ee5bbb4b624e6eb",
+      "url": "https://x.com/nikitabier/status/2008954216304587252",
+      "title": "Nikita Bier — app, user · 2026-01-07",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "DM I get everyday: “You need to increase rate limits. I keep getting locked out of the app.” I check their account: User is running",
+      "publishedAt": "2026-01-07",
+      "topics": [
+        "app",
+        "user"
+      ]
+    },
+    {
+      "id": "64a82f775e325e9c",
+      "url": "https://x.com/nikitabier/status/2072434659024347440",
+      "title": "Nikita Bier — creators, building · 2026-07-01",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "To kick things off, we'll also be rewarding creators who livestream by allocating $1 million in the upcoming cycle—so start building your streaming audience now.",
+      "publishedAt": "2026-07-01",
+      "topics": [
+        "creators",
+        "building"
+      ]
+    },
+    {
+      "id": "31eefd0f61f5c041",
+      "url": "https://x.com/nikitabier/status/2035953791594602621",
+      "title": "Nikita Bier — build, app · 2026-03-23",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Love that I can now build a blockbuster app in 30 minutes, only for it to be disrupted in 3 months when the brain-computer singularity",
+      "publishedAt": "2026-03-23",
+      "topics": [
+        "build",
+        "app"
+      ]
+    },
+    {
+      "id": "bb982887a6ae362e",
+      "url": "https://x.com/nikitabier/status/2009742936549028234",
+      "title": "Nikita Bier — users, team · 2026-01-09",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "This is one of the most important thing we've wanted fix at X for power users—so we hope you like it. Special thanks to the",
+      "publishedAt": "2026-01-09",
+      "topics": [
+        "users",
+        "team"
+      ]
+    },
+    {
+      "id": "2e5b1bed5a9eb6b5",
+      "url": "https://x.com/nikitabier/status/2072203879479910490",
+      "title": "Nikita Bier — revenue, users · 2026-07-01",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "In a 3% experiment, removing the Top-30 highest paid revenue share accounts from the For You timeline increased both time spent and daily active users",
+      "publishedAt": "2026-07-01",
+      "topics": [
+        "revenue",
+        "users"
+      ]
+    },
+    {
+      "id": "a08bc5ceea6e1524",
+      "url": "https://x.com/nikitabier/status/2103157168728064438",
+      "title": "Nikita Bier — founder, business · 2026-09-24",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "This post led me to meet the most remarkable founder solving this problem. X is the greatest tool for business in the world.",
+      "publishedAt": "2026-09-24",
+      "topics": [
+        "founder",
+        "business"
+      ]
+    }
+  ]
+}

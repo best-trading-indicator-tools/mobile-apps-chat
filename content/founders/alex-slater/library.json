@@ -1,0 +1,651 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "f51f1be43318c9e2",
+      "url": "https://x.com/connormclarenn/status/1941338975022833850",
+      "title": "Original public revenue statement",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Use this label: $500K/month · Quittr (historical). As of Jul 2025. Source:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "abbaa69054767c49",
+      "url": "https://x.com/aslater/status/2083818201545408951",
+      "title": "Alex Slater — public X post 1",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "24a7c88f174abb1e",
+      "url": "https://x.com/aslater/status/1951745193495138370",
+      "title": "Alex Slater — public X post 2",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Aug 2025: \"The greatest people I know visualized everything they have years before they had it. / Lesson in there.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8b5e715506e33931",
+      "url": "https://x.com/aslater/status/1924118469563335098",
+      "title": "Alex Slater — public X post 3",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6ad4e8041ffbabef",
+      "url": "https://x.com/aslater/status/1930977546771824865",
+      "title": "Alex Slater — public X post 4",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "9fcd7cf2ae09bec5",
+      "url": "https://x.com/aslater/status/1954243771371254022",
+      "title": "Alex Slater — public X post 5",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Aug 2025: \"Yeah man the secret to building a successful consumer app is just to copy us\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d4d56522ce00bfbb",
+      "url": "https://x.com/aslater/status/2103659810486898754",
+      "title": "Alex Slater — public X post 6",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d6c83f40c94b1126",
+      "url": "https://x.com/aslater/status/1828903472491872585",
+      "title": "Alex Slater — paywall, retention, revenue · 2024-08-28",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "we’re shifting our strategy prioritizing MRR over yearly plans. now, we’re A/B testing a paywall with a $19.99 monthly rate 'billed at 67c/day' two months",
+      "publishedAt": "2024-08-28",
+      "topics": [
+        "paywall",
+        "retention",
+        "revenue",
+        "app",
+        "churn"
+      ]
+    },
+    {
+      "id": "5a375f7a368b8581",
+      "url": "https://x.com/aslater/status/1843821407928758610",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Oct 2024: \"just landed in bali / pushed an update to convert 85% of users that don't initially pay / laying the foundations for $1m/month\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "45af685d841f29a5",
+      "url": "https://x.com/aslater/status/1878548859753751010",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Jan 2025: \"I made $100k in 48 hours from a SINGLE video. / Four months ago, I was dead broke. / Your life, business, and world can change overnight...\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "fda0c1225568c31d",
+      "url": "https://x.com/aslater/status/1826567662538838505",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Aug 2024: \"i think we've made approx ~$2500 today / this is video 1 of 5 this creator is signed to post this month / based on this, we can estimate a potential MRR +-$12,000, not factoring in any churn etc...\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "a17610aaf6f721a5",
+      "url": "https://x.com/aslater/status/1835676751680372944",
+      "title": "Alex Slater — distribution, users · 2024-09-16",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "We made $7k yesterday. Now we have more money to put into distribution. More users will enter the sales funnel. And we can keep reinvesting",
+      "publishedAt": "2024-09-16",
+      "topics": [
+        "distribution",
+        "users"
+      ]
+    },
+    {
+      "id": "6a0b929483a74e3a",
+      "url": "https://x.com/aslater/status/1826306147739205809",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Aug 2024: \"We just had our first influencer post on short-form platforms instead of Twitter. / $200 earned in just 5 minutes...\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5b7d89e9d00932f7",
+      "url": "https://x.com/aslater/status/1822950143735513271",
+      "title": "Alex Slater — app, paywalls, conversion · 2024-08-12",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "data is fun spent the last few days optimising my app and paywalls very satisfying to see the conversion & open rate % go up",
+      "publishedAt": "2024-08-12",
+      "topics": [
+        "app",
+        "paywalls",
+        "conversion",
+        "ugc"
+      ]
+    },
+    {
+      "id": "3ab447553bc24899",
+      "url": "https://x.com/aslater/status/1882901249781334507",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Jan 2025: \"This is what peak onboarding performance looks like.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "fe11a1363ebfbbf1",
+      "url": "https://x.com/aslater/status/1859283703211474946",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Nov 2024: \"The reason I hit $100k in revenue in 90 days? / I forced myself not to quit until I hit $1k. / The first $1k felt impossible. / The next $10k felt achievable. / The next $100k felt inevitable...\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "9cb0c8215856caa6",
+      "url": "https://x.com/aslater/status/1935071659796447695",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Jun 2025: \"You have almost zero technical edge to your competitors. / The moat is simply the brand.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ad5dd863283fe718",
+      "url": "https://x.com/aslater/status/1935072632128287176",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Jun 2025: \"Marketing is like asking a girl on a date. / Brand is why she says yes.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ae955dc4850efd52",
+      "url": "https://x.com/aslater/status/1893253045921669440",
+      "title": "Alex Slater — apps, onboarding, influencers · 2025-02-22",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Realistically anyone here could lead consumer apps forward. I plan to steer the formula away from the obvious onboarding>influencers>ads pipeline and more into IRL brand-building",
+      "publishedAt": "2025-02-22",
+      "topics": [
+        "apps",
+        "onboarding",
+        "influencers",
+        "ads",
+        "building"
+      ]
+    },
+    {
+      "id": "b3697b413064e510",
+      "url": "https://x.com/aslater/status/1895432005002870963",
+      "title": "Alex Slater — business, ads, pricing · 2025-02-28",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "A great thought exercise for running your business effectively is 'What would an acquirer do if they bought my company?' Think about the polished ads,",
+      "publishedAt": "2025-02-28",
+      "topics": [
+        "business",
+        "ads",
+        "pricing",
+        "product"
+      ]
+    },
+    {
+      "id": "a76cc5501e690dc4",
+      "url": "https://x.com/aslater/status/1960741100785692793",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Aug 2025: \"We are indisputably the best marketers. / > Rage bait the internet / > Go Viral / > Drop the course for free\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ce7ff691dc46b9a3",
+      "url": "https://x.com/aslater/status/1919394415719702715",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "May 2025: \"I see QUITTR as the first step in building a billion-dollar company focused on selling the apex of human health... Only reason we're not there yet is because our monthly marketing spend has remained the same for 4 months... Project Superhealth.\" (full text via Grok",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "510674979602acea",
+      "url": "https://x.com/aslater/status/2056779696147198424",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "24c1e0536ff23518",
+      "url": "https://x.com/aslater/status/2056906692349002102",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "May 2026: \"The flight industry monetizes confusion. 15 pages could be skipped and condensed to 1. / We'll look back on these booking sites as prehistoric garbage.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "a937087386404d59",
+      "url": "https://x.com/aslater/status/2091279673841889465",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Aug 2026: \"There is so much opportunity to disrupt .COM boom companies rn. Most suck so bad. literally build with AI + grow with Cal AI style marketing = world takeover.\" (via Grok",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8824fa9d3cee8627",
+      "url": "https://x.com/aslater/status/2091905983345795522",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Aug 2026: \"Consumer apps = Fun playground with very short feedback loops where you can learn a f*ck ton & maybe even change ur life. VC Backed company = Very difficult, you can't take money out, but have a chance to change the world and sell for billions of dollars.\" (via Grok",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "e2c3680158365b85",
+      "url": "https://x.com/aslater/status/2077440382342680961",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Jul 2026: \"We begin our SF takeover in the woods of Mill Valley... Our goal is to get 100,000 San Franciscans to use Soar to book their next flight, leaving Google Flights behind forever.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "2ae665ca85357a19",
+      "url": "https://x.com/aslater/status/2082564417947127872",
+      "title": "Alex Slater — hiring, growth, team · 2026-07-29",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "we are still hiring for a head of growth, being full time with us in sf and running up soar to $1B our team prev",
+      "publishedAt": "2026-07-29",
+      "topics": [
+        "hiring",
+        "growth",
+        "team"
+      ]
+    },
+    {
+      "id": "fbe152ff6a7d8067",
+      "url": "https://x.com/aslater/status/1983345578454209017",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Oct 2025: \"being in the shadows / not being public about ur work is the absolute worst... ppl want something to believe in. let it be you\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ee269eb43595c9d0",
+      "url": "https://x.com/aslater/status/1841834857057427712",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Oct 2024: \"when u realise $10k/day is only $3m a year you start to see how many more levels there are to this game\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "dbee7256571f9fa3",
+      "url": "https://x.com/aslater/status/1930521918781681669",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Jun 2025: \"It's a crazy feeling hitting $500K in a month. / Consistency + momentum = / PROGRESS.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "4678b3842cb4690a",
+      "url": "https://x.com/aslater/status/1959986966239604967",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "927a3017b6327696",
+      "url": "https://x.com/aslater/status/2002766347894202686",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Dec 2025: \"never hire for a position you don't know how to do yourself\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "4a5025e3c1a824a8",
+      "url": "https://x.com/aslater/status/1856186138433597795",
+      "title": "Alex Slater — product, launch · 2024-11-12",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "The first iteration of any product should feel embarrassing. If it doesn’t, you waited too long to launch.",
+      "publishedAt": "2024-11-12",
+      "topics": [
+        "product",
+        "launch"
+      ]
+    },
+    {
+      "id": "95d65616f50a23e9",
+      "url": "https://x.com/aslater/status/1923302072939597890",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "May 2025: \"What is this ROI lmao we paid this guy $100\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5aa37a699ca4112b",
+      "url": "https://x.com/aslater/status/2113025141311508755",
+      "title": "Alex Slater — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Oct 2026: \"Does the world want to know what REALLY happened at QUITTR?\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "2964cbfef5f79c09",
+      "url": "https://x.com/aslater/status/2092310109770637514",
+      "title": "Alex Slater — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "1c73e5a0d1649c38",
+      "url": "https://x.com/aslater/status/2059258256946844062",
+      "title": "Alex Slater — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5217806fc2482018",
+      "url": "https://x.com/aslater/status/1959325729616986261",
+      "title": "Alex Slater — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "573695b958f9cc00",
+      "url": "https://x.com/aslater/status/2101045956695449691",
+      "title": "Alex Slater — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5a57765b4f68f1af",
+      "url": "https://x.com/aslater/status/2002816851815104875",
+      "title": "Alex Slater — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "a4b65a372e5b0118",
+      "url": "https://x.com/aslater/status/2099903600340217901",
+      "title": "Alex Slater — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d86267ea5cc010d8",
+      "url": "https://x.com/aslater/status/2011982722193838149",
+      "title": "Alex Slater — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "25354a96476d131c",
+      "url": "https://x.com/aslater/status/2093765855167361462",
+      "title": "Alex Slater — X research lead",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "7ef18da530f9486b",
+      "url": "https://x.com/aslater/status/1851345410993877454",
+      "title": "Alex Slater — apps, app, revenue · 2024-10-29",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "I predict Apple will integrate AI into Xcode, enabling the creation of complete apps from simple prompts. This move, which opens the floodgates to app",
+      "publishedAt": "2024-10-29",
+      "topics": [
+        "apps",
+        "app",
+        "revenue"
+      ]
+    },
+    {
+      "id": "ea617186f06f0d67",
+      "url": "https://x.com/aslater/status/1856366350932820264",
+      "title": "Alex Slater — build, users, user · 2024-11-12",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "A lot of startups fail because they build features they want, not what users need. Listen more, build less. Every feature should justify its place",
+      "publishedAt": "2024-11-12",
+      "topics": [
+        "build",
+        "users",
+        "user"
+      ]
+    },
+    {
+      "id": "8c1b054a393be9e3",
+      "url": "https://x.com/aslater/status/1959988563434483885",
+      "title": "Alex Slater — launch, build, apps · 2025-08-25",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "This was never about the money. The whole point of the launch was to rage bait people and go viral. That worked. Every dollar is",
+      "publishedAt": "2025-08-25",
+      "topics": [
+        "launch",
+        "build",
+        "apps"
+      ]
+    },
+    {
+      "id": "99eda1fb05833885",
+      "url": "https://x.com/aslater/status/1853120653026795972",
+      "title": "Alex Slater — app, team · 2024-11-03",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Launching my Venture App Studio in December. If you have a high-potential app idea and are looking for investment and a team to help you",
+      "publishedAt": "2024-11-03",
+      "topics": [
+        "app",
+        "team"
+      ]
+    },
+    {
+      "id": "d9e444f7eb130923",
+      "url": "https://x.com/aslater/status/1817726620133957954",
+      "title": "Alex Slater — launch, app · 2024-07-29",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Just got a last minute idea before I launch my next project. This will 100x the potential to become the flagship app in the space.",
+      "publishedAt": "2024-07-29",
+      "topics": [
+        "launch",
+        "app"
+      ]
+    },
+    {
+      "id": "f6126e499056102c",
+      "url": "https://x.com/aslater/status/1856372004875612492",
+      "title": "Alex Slater — growth, product · 2024-11-12",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Growth doesn’t fix bad product-market fit. Scaling a mediocre product will only create a mediocre brand. Nail the fundamentals, or scaling will simply accelerate the",
+      "publishedAt": "2024-11-12",
+      "topics": [
+        "growth",
+        "product"
+      ]
+    },
+    {
+      "id": "17e627f7b33c7a7d",
+      "url": "https://x.com/aslater/status/1893256699596693849",
+      "title": "Alex Slater — building, app · 2025-02-22",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "On that note: I'm moving to Georgetown, DC April 1st Vlogging and open-sourcing our journey to $1m/month (if not already there) and building a real",
+      "publishedAt": "2025-02-22",
+      "topics": [
+        "building",
+        "app"
+      ]
+    },
+    {
+      "id": "9663e727100ec0ce",
+      "url": "https://x.com/aslater/status/1747738021431226559",
+      "title": "Alex Slater — app · 2024-01-17",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "It has been 10 days and my app @RecosiaHQ is still banned from the App Store. I’ve sent countless emails and been on ample phone",
+      "publishedAt": "2024-01-17",
+      "topics": [
+        "app"
+      ]
+    },
+    {
+      "id": "ae9ee8644a797e63",
+      "url": "https://x.com/aslater/status/1856186508643893636",
+      "title": "Alex Slater — users, build · 2024-11-12",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "A million users means nothing if they don’t come back. Build something that becomes an everyday tool, and aim to solve a real problem people",
+      "publishedAt": "2024-11-12",
+      "topics": [
+        "users",
+        "build"
+      ]
+    },
+    {
+      "id": "e9b3389436f6da35",
+      "url": "https://x.com/aslater/status/2004839282377376030",
+      "title": "Alex Slater — apps, app · 2025-12-27",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "thoughts + feedback is much appreciated. reset will continue to get better. https:// apps.apple.com/us/app/reset-r eset-your-life/id6755929687 …",
+      "publishedAt": "2025-12-27",
+      "topics": [
+        "apps",
+        "app"
+      ]
+    },
+    {
+      "id": "02b43b800a772b61",
+      "url": "https://x.com/aslater/status/1856186303571775934",
+      "title": "Alex Slater — users, design · 2024-11-12",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "The best form of feedback? Watching what users do without a tutorial. Design it so intuitively they don’t need instructions.",
+      "publishedAt": "2024-11-12",
+      "topics": [
+        "users",
+        "design"
+      ]
+    },
+    {
+      "id": "4d7f011c06a9415b",
+      "url": "https://x.com/aslater/status/1845849918549987812",
+      "title": "Alex Slater — building, apps · 2024-10-14",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "first vid - diving into month 1 of building apps https:// youtu.be/5Il1EjwQLU0?si =D1ENC9Aln7fcCL_E …",
+      "publishedAt": "2024-10-14",
+      "topics": [
+        "building",
+        "apps"
+      ]
+    },
+    {
+      "id": "4a24328a2c90fd23",
+      "url": "https://x.com/aslater/status/1852049178832310739",
+      "title": "Alex Slater — building, founder · 2024-10-31",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "I’m spending less time building and more time managing. This is the next level of being a founder.",
+      "publishedAt": "2024-10-31",
+      "topics": [
+        "building",
+        "founder"
+      ]
+    }
+  ]
+}

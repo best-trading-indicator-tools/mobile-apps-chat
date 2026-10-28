@@ -1,0 +1,1491 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "8b1aa06e3689d12a",
+      "url": "https://x.com/MaxHirsch13/status/2114488032653095284",
+      "title": "Max Hirsch — public X post 1",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Use this label: $15K/month · Maxed AI. As of Oct 2026. Source:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "9c9bd6e2b08f945a",
+      "url": "https://x.com/MaxHirsch13/status/2109490445026054510",
+      "title": "Max Hirsch — public X post 2",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Hiring post referencing scaling from $15k/mo to $500k/mo (Oct 12, 2026; 313 likes):",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "41c2e3c85a8cd758",
+      "url": "https://x.com/MaxHirsch13/status/2104927896699543864",
+      "title": "Max Hirsch — founder, ugc · 2026-09-29",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Hate to break it to you, but if you’re not doing founder-led UGC, you’re not gonna make it. Enjoy your $100 retainer videos…I prefer mine",
+      "publishedAt": "2026-09-29",
+      "topics": [
+        "founder",
+        "ugc"
+      ]
+    },
+    {
+      "id": "008f256a8943bf60",
+      "url": "https://x.com/MaxHirsch13/status/2115201520304046529",
+      "title": "Max Hirsch — public X post 4",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "“UGC creator turned founder or founder turned UGC creator? We all know the right answer” (Oct 27, 2026; 11 likes",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "e5302ea9bda6efc0",
+      "url": "https://x.com/MaxHirsch13/status/2115278556989407646",
+      "title": "Max Hirsch — content, creators, founder · 2026-10-28",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Let your content creators LARP co-founder, head of growth, head of partnerships, etc. Whatever gets them more bought in is a major W",
+      "publishedAt": "2026-10-28",
+      "topics": [
+        "content",
+        "creators",
+        "founder",
+        "growth"
+      ]
+    },
+    {
+      "id": "cf4428ae30959a73",
+      "url": "https://x.com/MaxHirsch13/status/2114765572835807283",
+      "title": "Max Hirsch — public X post 6",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "“I just met an app founder that only gives his UGC creators free app access for the month 😭😭 Give me a break man” (Oct 26, 2026; 76 likes",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "c3788f5b967da6ba",
+      "url": "https://www.youtube.com/watch?v=aLidq3_FwW0",
+      "title": "Starter Story — I Make $13K/Month From This Simple App",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b5acbc477cebb872",
+      "url": "https://themobiletakeaway.com/i/2026-10-08-the-mobile-takeaway",
+      "title": "The Mobile Takeaway · 2026-10-08 · source digest",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "cf724fc601a7c1bb",
+      "url": "https://x.com/MaxHirsch13/status/[ID",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Max Hirsch (@MaxHirsch13) is the founder of Maxed AI (agentic fitness/lifting + nutrition coach app; he also lists Crowdplay.ai). He posts heavily about scaling mobile apps as a founder-led operator, with frequent “sauce” on growth, monetization, and ops. All quotes below are real posts from X (verbatim where possible), with dates, likes, and links ( I focused on the requested topics and aimed for exhaustive coverage from recent and high-engagement posts (40+ distinct insights extracted/grouped). No invented quotes.⁠X",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "04ff37f0f9ab4b01",
+      "url": "https://x.com/MaxHirsch13/status/2115133634415821016",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Advice against quitting: “Have you posted YOURSELF online and made at least 250 creatives? Have you created an automated slideshow system where you've posted AT LEAST 500 faceless Slideshows (with your accounts properly warmed up)? … KEEP fucking pushing.” (Oct 27, 2026; 210 likes",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "aacbcc3b4ad97460",
+      "url": "https://x.com/MaxHirsch13/status/2114747446421053519",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "“Being a ‘content creator’ is one of the most AI-proof jobs” (Oct 26, 2026; 26 likes",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "9e06ae514feb0b8f",
+      "url": "https://x.com/MaxHirsch13/status/2114568305621016739",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Personal brand revenue: “Wow between creator payouts and paid partnerships I’m gonna make $4-6k this month from X… From posting… But yeah bro definitely don’t build that personal brand” (Oct 26, 2026; 94 likes",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b3b22d084c0cad10",
+      "url": "https://x.com/MaxHirsch13/status/2074244750203334737",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "“AI UGC IS TERRIBLE FILM YOURSELF INSTEAD” (Jul 6, 2026; 25 likes",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "69104572789901ba",
+      "url": "https://x.com/MaxHirsch13/status/2083555148693917911",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "TikTok / Instagram / content / links: 9. Instagram App Store links broken outside paid ads — use website redirect (Aug 1, 2026; 378 likes). 10. TikTok/IG in-app browser blocks: Build link-in-bio page that detects and shows overlay instructions (“Tap ••• → Open in browser”) then redirects to store (Oct 20, 2026; 285 likes). 11. Automated first 10k downloads via TikTok slideshows on solid.tech (agent posts in working style, iterate on views) (Oct 8, 2026; 12 likes). 12. Clipping for ROAS: Find 50k+ follower accounts, offer 0.5 CPM (T1) for CTA in slides — “literally free sauce” for 3x+ ROAS (Oct 27, 2026; 77 likes). 13. Fake job listings on Sideshift/@TrybeUGC for free exposure (Oct",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "0f7b9f547e8a5046",
+      "url": "https://x.com/MaxHirsch13/status/2112626598524465296",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "TikTok / Instagram / content / links: 9. Instagram App Store links broken outside paid ads — use website redirect (Aug 1, 2026; 378 likes). 10. TikTok/IG in-app browser blocks: Build link-in-bio page that detects and shows overlay instructions (“Tap ••• → Open in browser”) then redirects to store (Oct 20, 2026; 285 likes). 11. Automated first 10k downloads via TikTok slideshows on solid.tech (agent posts in working style, iterate on views) (Oct 8, 2026; 12 likes). 12. Clipping for ROAS: Find 50k+ follower accounts, offer 0.5 CPM (T1) for CTA in slides — “literally free sauce” for 3x+ ROAS (Oct 27, 2026; 77 likes). 13. Fake job listings on Sideshift/@TrybeUGC for free exposure (Oct",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "7d6c23204d196512",
+      "url": "https://x.com/MaxHirsch13/status/2108002090849288246",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "TikTok / Instagram / content / links: 9. Instagram App Store links broken outside paid ads — use website redirect (Aug 1, 2026; 378 likes). 10. TikTok/IG in-app browser blocks: Build link-in-bio page that detects and shows overlay instructions (“Tap ••• → Open in browser”) then redirects to store (Oct 20, 2026; 285 likes). 11. Automated first 10k downloads via TikTok slideshows on solid.tech (agent posts in working style, iterate on views) (Oct 8, 2026; 12 likes). 12. Clipping for ROAS: Find 50k+ follower accounts, offer 0.5 CPM (T1) for CTA in slides — “literally free sauce” for 3x+ ROAS (Oct 27, 2026; 77 likes). 13. Fake job listings on Sideshift/@TrybeUGC for free exposure (Oct",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "4779ae1c39235a69",
+      "url": "https://x.com/MaxHirsch13/status/2115072822129082734",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "TikTok / Instagram / content / links: 9. Instagram App Store links broken outside paid ads — use website redirect (Aug 1, 2026; 378 likes). 10. TikTok/IG in-app browser blocks: Build link-in-bio page that detects and shows overlay instructions (“Tap ••• → Open in browser”) then redirects to store (Oct 20, 2026; 285 likes). 11. Automated first 10k downloads via TikTok slideshows on solid.tech (agent posts in working style, iterate on views) (Oct 8, 2026; 12 likes). 12. Clipping for ROAS: Find 50k+ follower accounts, offer 0.5 CPM (T1) for CTA in slides — “literally free sauce” for 3x+ ROAS (Oct 27, 2026; 77 likes). 13. Fake job listings on Sideshift/@TrybeUGC for free exposure (Oct",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "2938f0d82dcc801c",
+      "url": "https://x.com/MaxHirsch13/status/2114887129301909504",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "TikTok / Instagram / content / links: 9. Instagram App Store links broken outside paid ads — use website redirect (Aug 1, 2026; 378 likes). 10. TikTok/IG in-app browser blocks: Build link-in-bio page that detects and shows overlay instructions (“Tap ••• → Open in browser”) then redirects to store (Oct 20, 2026; 285 likes). 11. Automated first 10k downloads via TikTok slideshows on solid.tech (agent posts in working style, iterate on views) (Oct 8, 2026; 12 likes). 12. Clipping for ROAS: Find 50k+ follower accounts, offer 0.5 CPM (T1) for CTA in slides — “literally free sauce” for 3x+ ROAS (Oct 27, 2026; 77 likes). 13. Fake job listings on Sideshift/@TrybeUGC for free exposure (Oct",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "c37c1ec5938a5dc4",
+      "url": "https://x.com/MaxHirsch13/status/2109854465243390390",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "TikTok / Instagram / content / links: 9. Instagram App Store links broken outside paid ads — use website redirect (Aug 1, 2026; 378 likes). 10. TikTok/IG in-app browser blocks: Build link-in-bio page that detects and shows overlay instructions (“Tap ••• → Open in browser”) then redirects to store (Oct 20, 2026; 285 likes). 11. Automated first 10k downloads via TikTok slideshows on solid.tech (agent posts in working style, iterate on views) (Oct 8, 2026; 12 likes). 12. Clipping for ROAS: Find 50k+ follower accounts, offer 0.5 CPM (T1) for CTA in slides — “literally free sauce” for 3x+ ROAS (Oct 27, 2026; 77 likes). 13. Fake job listings on Sideshift/@TrybeUGC for free exposure (Oct",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6808f8c7febd69c2",
+      "url": "https://x.com/MaxHirsch13/status/2115293555438620953",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App Store tricks / ASO / approval / localization: 15. Apple now allows video animations for headers/search results: “Easy 15% lift in downloads from 1 Claude Prompt.” (Oct 28, 2026; 97 likes). 16. “Super important feature to add NOW… Apple obviously will give priority to apps that add banners w/ videos” (quoting autoplay banners, up to 30% lift) (Oct 27, 2026; 275 likes). 17. Approval tips: No review prompts in onboarding; straightforward paywall with upfront price bigger font; all iPhone models; no UI/UX bugs; demo account (Oct 18, 2026; 486 likes). 18. Avoid: Fake urgency/win-back timers, early review prompts, weekly price bigger than yearly, missing T&Cs, repeated builds, “no commitment - cancel anytime” language for",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ae630229ab114afd",
+      "url": "https://x.com/MaxHirsch13/status/2115182177038307631",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App Store tricks / ASO / approval / localization: 15. Apple now allows video animations for headers/search results: “Easy 15% lift in downloads from 1 Claude Prompt.” (Oct 28, 2026; 97 likes). 16. “Super important feature to add NOW… Apple obviously will give priority to apps that add banners w/ videos” (quoting autoplay banners, up to 30% lift) (Oct 27, 2026; 275 likes). 17. Approval tips: No review prompts in onboarding; straightforward paywall with upfront price bigger font; all iPhone models; no UI/UX bugs; demo account (Oct 18, 2026; 486 likes). 18. Avoid: Fake urgency/win-back timers, early review prompts, weekly price bigger than yearly, missing T&Cs, repeated builds, “no commitment - cancel anytime” language for",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5b7f61c98561acce",
+      "url": "https://x.com/MaxHirsch13/status/2111671023615852786",
+      "title": "Max Hirsch — app, onboarding, paywall · 2026-10-18",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "If you want your app to get approved by Apple right away, make sure - no review prompts during onboarding - paywall is straightforward and",
+      "publishedAt": "2026-10-18",
+      "topics": [
+        "app",
+        "onboarding",
+        "paywall"
+      ]
+    },
+    {
+      "id": "893ebfa2c5856390",
+      "url": "https://x.com/MaxHirsch13/status/2108937018252406833",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App Store tricks / ASO / approval / localization: 15. Apple now allows video animations for headers/search results: “Easy 15% lift in downloads from 1 Claude Prompt.” (Oct 28, 2026; 97 likes). 16. “Super important feature to add NOW… Apple obviously will give priority to apps that add banners w/ videos” (quoting autoplay banners, up to 30% lift) (Oct 27, 2026; 275 likes). 17. Approval tips: No review prompts in onboarding; straightforward paywall with upfront price bigger font; all iPhone models; no UI/UX bugs; demo account (Oct 18, 2026; 486 likes). 18. Avoid: Fake urgency/win-back timers, early review prompts, weekly price bigger than yearly, missing T&Cs, repeated builds, “no commitment - cancel anytime” language for",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "0fd8c5f7ca486a8d",
+      "url": "https://x.com/MaxHirsch13/status/2111258382053306871",
+      "title": "Max Hirsch — app, launch, apps · 2026-10-17",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "It should cost $500 per app to launch on App Store We need to free the Apple Reviewers of the absolute slop they're seeing right",
+      "publishedAt": "2026-10-17",
+      "topics": [
+        "app",
+        "launch",
+        "apps"
+      ]
+    },
+    {
+      "id": "503d4b1f614e56ca",
+      "url": "https://x.com/MaxHirsch13/status/2115165609671414157",
+      "title": "Max Hirsch — growth, app · 2026-10-27",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Crazy sneaky growth hack: Translate your app, translate your App Store screenshots, and even add the local country’s flag for each one Heard this one",
+      "publishedAt": "2026-10-27",
+      "topics": [
+        "growth",
+        "app"
+      ]
+    },
+    {
+      "id": "f3ae2ad557a8b3fe",
+      "url": "https://x.com/MaxHirsch13/status/2111556220062716364",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App Store tricks / ASO / approval / localization: 15. Apple now allows video animations for headers/search results: “Easy 15% lift in downloads from 1 Claude Prompt.” (Oct 28, 2026; 97 likes). 16. “Super important feature to add NOW… Apple obviously will give priority to apps that add banners w/ videos” (quoting autoplay banners, up to 30% lift) (Oct 27, 2026; 275 likes). 17. Approval tips: No review prompts in onboarding; straightforward paywall with upfront price bigger font; all iPhone models; no UI/UX bugs; demo account (Oct 18, 2026; 486 likes). 18. Avoid: Fake urgency/win-back timers, early review prompts, weekly price bigger than yearly, missing T&Cs, repeated builds, “no commitment - cancel anytime” language for",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "a14b8ae05cee3158",
+      "url": "https://x.com/MaxHirsch13/status/2112999417502748834",
+      "title": "Max Hirsch — user, app · 2026-10-21",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "People realize Apple Reviews don’t stick unless the user actually uses the app a bit and holds it (doesn’t delete) for 7+ days, right?? 😭😭",
+      "publishedAt": "2026-10-21",
+      "topics": [
+        "user",
+        "app"
+      ]
+    },
+    {
+      "id": "54538485a84f5992",
+      "url": "https://x.com/MaxHirsch13/status/2112512065822675406",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App Store tricks / ASO / approval / localization: 15. Apple now allows video animations for headers/search results: “Easy 15% lift in downloads from 1 Claude Prompt.” (Oct 28, 2026; 97 likes). 16. “Super important feature to add NOW… Apple obviously will give priority to apps that add banners w/ videos” (quoting autoplay banners, up to 30% lift) (Oct 27, 2026; 275 likes). 17. Approval tips: No review prompts in onboarding; straightforward paywall with upfront price bigger font; all iPhone models; no UI/UX bugs; demo account (Oct 18, 2026; 486 likes). 18. Avoid: Fake urgency/win-back timers, early review prompts, weekly price bigger than yearly, missing T&Cs, repeated builds, “no commitment - cancel anytime” language for",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "62046c6432e14731",
+      "url": "https://x.com/MaxHirsch13/status/2105118825134137491",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App Store tricks / ASO / approval / localization: 15. Apple now allows video animations for headers/search results: “Easy 15% lift in downloads from 1 Claude Prompt.” (Oct 28, 2026; 97 likes). 16. “Super important feature to add NOW… Apple obviously will give priority to apps that add banners w/ videos” (quoting autoplay banners, up to 30% lift) (Oct 27, 2026; 275 likes). 17. Approval tips: No review prompts in onboarding; straightforward paywall with upfront price bigger font; all iPhone models; no UI/UX bugs; demo account (Oct 18, 2026; 486 likes). 18. Avoid: Fake urgency/win-back timers, early review prompts, weekly price bigger than yearly, missing T&Cs, repeated builds, “no commitment - cancel anytime” language for",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "4b7c23cb9a1e4527",
+      "url": "https://x.com/MaxHirsch13/status/2097722006116376701",
+      "title": "Max Hirsch — paywall, paywalls, users · 2026-09-09",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "SWITCH TO HARD PAYWALL: According to Revenuecat’s yearly report, “hard paywalls convert downloads to paid users at a 10.7% median Day-35 rate, which is 5x",
+      "publishedAt": "2026-09-09",
+      "topics": [
+        "paywall",
+        "paywalls",
+        "users"
+      ]
+    },
+    {
+      "id": "06986e4e2fe3c3dd",
+      "url": "https://x.com/MaxHirsch13/status/2108767715632820379",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Paywalls / pricing / onboarding / freemium: 25. “SWITCH TO HARD PAYWALL: According to Revenuecat’s yearly report, ‘hard paywalls convert downloads to paid users at a 10.7% median Day-35 rate, which is 5x higher than the 2.1% median rate for freemium models’ Freemium is dead.” (Sep 9, 2026; 244 likes). 26. “The easiest way to LOSE in the app game is to offer a free trial DO NOT OFFER A FREE TRIAL. EVER.” (Oct 10, 2026; 112 likes). 27. “I would’ve saved myself 3 months of 0 progress if I just hard paywalled my app from the start 😭 … Freemium doesn’t work… GO HARD PAYWALL AND DONT OFFER FREE TRIALS” (Aug 5, 2026; 130",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "82cc91048fb30c54",
+      "url": "https://x.com/MaxHirsch13/status/2085146558035632281",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Paywalls / pricing / onboarding / freemium: 25. “SWITCH TO HARD PAYWALL: According to Revenuecat’s yearly report, ‘hard paywalls convert downloads to paid users at a 10.7% median Day-35 rate, which is 5x higher than the 2.1% median rate for freemium models’ Freemium is dead.” (Sep 9, 2026; 244 likes). 26. “The easiest way to LOSE in the app game is to offer a free trial DO NOT OFFER A FREE TRIAL. EVER.” (Oct 10, 2026; 112 likes). 27. “I would’ve saved myself 3 months of 0 progress if I just hard paywalled my app from the start 😭 … Freemium doesn’t work… GO HARD PAYWALL AND DONT OFFER FREE TRIALS” (Aug 5, 2026; 130",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b93197de70e769f3",
+      "url": "https://x.com/MaxHirsch13/status/2113998818635124897",
+      "title": "Max Hirsch — paywall, revenue · 2026-10-24",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Hard paywall w/no free trial to maximize revenue —> hard paywall w/ free trial —> freemium Might just be the strategy to scale",
+      "publishedAt": "2026-10-24",
+      "topics": [
+        "paywall",
+        "revenue"
+      ]
+    },
+    {
+      "id": "c236b267abfae359",
+      "url": "https://x.com/MaxHirsch13/status/2115058093914562852",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Paywalls / pricing / onboarding / freemium: 25. “SWITCH TO HARD PAYWALL: According to Revenuecat’s yearly report, ‘hard paywalls convert downloads to paid users at a 10.7% median Day-35 rate, which is 5x higher than the 2.1% median rate for freemium models’ Freemium is dead.” (Sep 9, 2026; 244 likes). 26. “The easiest way to LOSE in the app game is to offer a free trial DO NOT OFFER A FREE TRIAL. EVER.” (Oct 10, 2026; 112 likes). 27. “I would’ve saved myself 3 months of 0 progress if I just hard paywalled my app from the start 😭 … Freemium doesn’t work… GO HARD PAYWALL AND DONT OFFER FREE TRIALS” (Aug 5, 2026; 130",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "cd86216db35833a3",
+      "url": "https://x.com/MaxHirsch13/status/2091943888395075872",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Paywalls / pricing / onboarding / freemium: 25. “SWITCH TO HARD PAYWALL: According to Revenuecat’s yearly report, ‘hard paywalls convert downloads to paid users at a 10.7% median Day-35 rate, which is 5x higher than the 2.1% median rate for freemium models’ Freemium is dead.” (Sep 9, 2026; 244 likes). 26. “The easiest way to LOSE in the app game is to offer a free trial DO NOT OFFER A FREE TRIAL. EVER.” (Oct 10, 2026; 112 likes). 27. “I would’ve saved myself 3 months of 0 progress if I just hard paywalled my app from the start 😭 … Freemium doesn’t work… GO HARD PAYWALL AND DONT OFFER FREE TRIALS” (Aug 5, 2026; 130",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "c6e3c15d6605754c",
+      "url": "https://x.com/MaxHirsch13/status/2112250015716663301",
+      "title": "Max Hirsch — ads, ugc, user · 2026-10-19",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "There is absolutely 0 shot you can run profitable ads and UGC with a freemium model You realize that if you give the user a",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "ads",
+        "ugc",
+        "user"
+      ]
+    },
+    {
+      "id": "a7d600fc558ec04c",
+      "url": "https://x.com/MaxHirsch13/status/2114881079626666040",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Paywalls / pricing / onboarding / freemium: 25. “SWITCH TO HARD PAYWALL: According to Revenuecat’s yearly report, ‘hard paywalls convert downloads to paid users at a 10.7% median Day-35 rate, which is 5x higher than the 2.1% median rate for freemium models’ Freemium is dead.” (Sep 9, 2026; 244 likes). 26. “The easiest way to LOSE in the app game is to offer a free trial DO NOT OFFER A FREE TRIAL. EVER.” (Oct 10, 2026; 112 likes). 27. “I would’ve saved myself 3 months of 0 progress if I just hard paywalled my app from the start 😭 … Freemium doesn’t work… GO HARD PAYWALL AND DONT OFFER FREE TRIALS” (Aug 5, 2026; 130",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8ab8c35d2704f6f5",
+      "url": "https://x.com/MaxHirsch13/status/2114543870667375069",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Paywalls / pricing / onboarding / freemium: 25. “SWITCH TO HARD PAYWALL: According to Revenuecat’s yearly report, ‘hard paywalls convert downloads to paid users at a 10.7% median Day-35 rate, which is 5x higher than the 2.1% median rate for freemium models’ Freemium is dead.” (Sep 9, 2026; 244 likes). 26. “The easiest way to LOSE in the app game is to offer a free trial DO NOT OFFER A FREE TRIAL. EVER.” (Oct 10, 2026; 112 likes). 27. “I would’ve saved myself 3 months of 0 progress if I just hard paywalled my app from the start 😭 … Freemium doesn’t work… GO HARD PAYWALL AND DONT OFFER FREE TRIALS” (Aug 5, 2026; 130",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "4d7a91942eaaf538",
+      "url": "https://x.com/MaxHirsch13/status/2110182330925285480",
+      "title": "Max Hirsch — product, revenue · 2026-10-14",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Higher prices = Less conversions Less renewals Less feedback Lesser product Less revenue 🤷‍♂️",
+      "publishedAt": "2026-10-14",
+      "topics": [
+        "product",
+        "revenue"
+      ]
+    },
+    {
+      "id": "b7ebab22ac5c3f0a",
+      "url": "https://x.com/MaxHirsch13/status/2107532072202150062",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Ads / Meta / ROAS / retention: 35. Meta ads setup: “How to run ads 101: Turn all of this stuff OFF. Meta does NOT cook here.” (Oct 6, 2026; 87 likes). 36. Successful ad example: Engaging iceberg muscle hook, no app mention until ~6s, subtle (Oct 22, 2026; 61 likes). 37. Retention: Invite every user to Discord (channels for progress, bugs, requests, banter) (Oct 10, 2026; 62 likes). 38. Retention 101: Discord + Sentry crash alerts + report-error button + constant user-driven updates + use it yourself (Aug 16, 2026; 122 likes). 39. Talk to users: Core advice in multiple posts (e.g., “Have you actually talked to your users…” and Discord as moat",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "53aa350cb158c1b5",
+      "url": "https://x.com/MaxHirsch13/status/2113409658392027503",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Ads / Meta / ROAS / retention: 35. Meta ads setup: “How to run ads 101: Turn all of this stuff OFF. Meta does NOT cook here.” (Oct 6, 2026; 87 likes). 36. Successful ad example: Engaging iceberg muscle hook, no app mention until ~6s, subtle (Oct 22, 2026; 61 likes). 37. Retention: Invite every user to Discord (channels for progress, bugs, requests, banter) (Oct 10, 2026; 62 likes). 38. Retention 101: Discord + Sentry crash alerts + report-error button + constant user-driven updates + use it yourself (Aug 16, 2026; 122 likes). 39. Talk to users: Core advice in multiple posts (e.g., “Have you actually talked to your users…” and Discord as moat",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ab7d859d20e7e815",
+      "url": "https://x.com/MaxHirsch13/status/2109012173288882492",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Ads / Meta / ROAS / retention: 35. Meta ads setup: “How to run ads 101: Turn all of this stuff OFF. Meta does NOT cook here.” (Oct 6, 2026; 87 likes). 36. Successful ad example: Engaging iceberg muscle hook, no app mention until ~6s, subtle (Oct 22, 2026; 61 likes). 37. Retention: Invite every user to Discord (channels for progress, bugs, requests, banter) (Oct 10, 2026; 62 likes). 38. Retention 101: Discord + Sentry crash alerts + report-error button + constant user-driven updates + use it yourself (Aug 16, 2026; 122 likes). 39. Talk to users: Core advice in multiple posts (e.g., “Have you actually talked to your users…” and Discord as moat",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "62d10efb500da632",
+      "url": "https://x.com/MaxHirsch13/status/2089088893933015236",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Ads / Meta / ROAS / retention: 35. Meta ads setup: “How to run ads 101: Turn all of this stuff OFF. Meta does NOT cook here.” (Oct 6, 2026; 87 likes). 36. Successful ad example: Engaging iceberg muscle hook, no app mention until ~6s, subtle (Oct 22, 2026; 61 likes). 37. Retention: Invite every user to Discord (channels for progress, bugs, requests, banter) (Oct 10, 2026; 62 likes). 38. Retention 101: Discord + Sentry crash alerts + report-error button + constant user-driven updates + use it yourself (Aug 16, 2026; 122 likes). 39. Talk to users: Core advice in multiple posts (e.g., “Have you actually talked to your users…” and Discord as moat",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "a048d996fac55540",
+      "url": "https://x.com/MaxHirsch13/status/2110843258008145938",
+      "title": "Max Hirsch — paywall, ads · 2026-10-15",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Gonna say it again because you guys aren't listening: Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift +",
+      "publishedAt": "2026-10-15",
+      "topics": [
+        "paywall",
+        "ads"
+      ]
+    },
+    {
+      "id": "03130836bffbd2a8",
+      "url": "https://x.com/MaxHirsch13/status/2109478291229077795",
+      "title": "Max Hirsch — building, app, launch · 2026-10-12",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Building an app has never been easier Opus 5.5 Clerky for C Corp Expo + RN Launch on IOS and Android Sideshift for UGC Fal",
+      "publishedAt": "2026-10-12",
+      "topics": [
+        "building",
+        "app",
+        "launch",
+        "ugc",
+        "ads"
+      ]
+    },
+    {
+      "id": "368e2863b92f0ca5",
+      "url": "https://x.com/MaxHirsch13/status/2115242209062662161",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "dfef9b3e8af9f07e",
+      "url": "https://x.com/MaxHirsch13/status/2113837794502250791",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5f263fe40888fbe2",
+      "url": "https://x.com/MaxHirsch13/status/2112974860364173615",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "46bd4a9b67071e78",
+      "url": "https://x.com/MaxHirsch13/status/2091697862069436656",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "64a8a6e3dafe835b",
+      "url": "https://x.com/MaxHirsch13/status/2115105622609826245",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "0482bf0a6e313f3e",
+      "url": "https://x.com/MaxHirsch13/status/2113661253864370394",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "06ae75564f9b26f7",
+      "url": "https://x.com/MaxHirsch13/status/2111637861481259445",
+      "title": "Max Hirsch — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6b891131c0707b88",
+      "url": "https://viewrankai.com/tools/youtube-transcript/aLidq3_FwW0",
+      "title": "Max Hirsch — research reference",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "dbabfeace1eea5a7",
+      "url": "https://x.com/MaxHirsch13/status/2100680354084384890",
+      "title": "Max Hirsch — build, apps, app · 2026-09-17",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "I quit my job and am instead giving out $25k in prizes to build mobile apps. Phase 1 is officially live. Submit your app to",
+      "publishedAt": "2026-09-17",
+      "topics": [
+        "build",
+        "apps",
+        "app"
+      ]
+    },
+    {
+      "id": "46c6802c2a884873",
+      "url": "https://x.com/MaxHirsch13/status/2109163318716105162",
+      "title": "Max Hirsch — build, apps, ugc · 2026-10-11",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "If you’re struggling to build/scale apps, pivot to an agency. So much cash to be made. Incredibly high margin. Help scale apps with UGC/Launch Videos/X",
+      "publishedAt": "2026-10-11",
+      "topics": [
+        "build",
+        "apps",
+        "ugc",
+        "launch",
+        "content"
+      ]
+    },
+    {
+      "id": "bfac5e1370434dc8",
+      "url": "https://x.com/MaxHirsch13/status/2111958437018112391",
+      "title": "Max Hirsch — build, app, revenue · 2026-10-18",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Bro I will literally pay you to build an app with audio 😂 Orrr if you have an existing app with audio and want to",
+      "publishedAt": "2026-10-18",
+      "topics": [
+        "build",
+        "app",
+        "revenue"
+      ]
+    },
+    {
+      "id": "e86e8d66168e8674",
+      "url": "https://x.com/MaxHirsch13/status/2097137229885825190",
+      "title": "Max Hirsch — app, building, apps · 2026-09-08",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Breaking: 7 Brew Coffee has officially passed ChatGPT as the hottest app on the App Store charts. Why are people not building more coffee related",
+      "publishedAt": "2026-09-08",
+      "topics": [
+        "app",
+        "building",
+        "apps"
+      ]
+    },
+    {
+      "id": "e78c728f98f50daa",
+      "url": "https://x.com/MaxHirsch13/status/2107695277218120184",
+      "title": "Max Hirsch — app, founder, building · 2026-10-07",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Talked to an app founder today that said they’re building their IOS app “in just Java” Am I miss something? I’m not technical but… (Btw",
+      "publishedAt": "2026-10-07",
+      "topics": [
+        "app",
+        "founder",
+        "building"
+      ]
+    },
+    {
+      "id": "ea29419c0ba6162b",
+      "url": "https://x.com/MaxHirsch13/status/2107324866680832144",
+      "title": "Max Hirsch — app, founder, revenue · 2026-10-06",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Just talked to an app founder with $200k monthly downloads yet only $30k in revenue. Pitched him on a hard paywall with no free trial",
+      "publishedAt": "2026-10-06",
+      "topics": [
+        "app",
+        "founder",
+        "revenue",
+        "paywall"
+      ]
+    },
+    {
+      "id": "7ed84cfb766fcbe3",
+      "url": "https://x.com/MaxHirsch13/status/2096023408458777059",
+      "title": "Max Hirsch — app, apps · 2026-09-04",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Gonna be living proof that you can scale your app to $1k/day through X. Sign up today and I’ll owe you a favor in the",
+      "publishedAt": "2026-09-04",
+      "topics": [
+        "app",
+        "apps"
+      ]
+    },
+    {
+      "id": "27c641a3ba5483d8",
+      "url": "https://x.com/MaxHirsch13/status/2112953728273654140",
+      "title": "Max Hirsch — app, building, apps · 2026-10-21",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "No consumer is ever using a web app If you’re building for B2B, that’s fine But I’ve never gone to safari and paid for a",
+      "publishedAt": "2026-10-21",
+      "topics": [
+        "app",
+        "building",
+        "apps"
+      ]
+    },
+    {
+      "id": "1983449ec7f2bb81",
+      "url": "https://x.com/MaxHirsch13/status/2098963157528039857",
+      "title": "Max Hirsch — product, user, users · 2026-09-13",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Your product should never be “complete.” It should constantly improve from user feedback. Don’t have feedback? Ask your users. Seek it out. Don’t have users?",
+      "publishedAt": "2026-09-13",
+      "topics": [
+        "product",
+        "user",
+        "users"
+      ]
+    },
+    {
+      "id": "bb3fdb0657e56fd1",
+      "url": "https://x.com/MaxHirsch13/status/2107112692322586758",
+      "title": "Max Hirsch — apps, building, app · 2026-10-05",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "AI image-video generation apps are FREE MONEY Who’s building higgsfield as a mobile app? Over $30M/year for one of the smaller AI video apps",
+      "publishedAt": "2026-10-05",
+      "topics": [
+        "apps",
+        "building",
+        "app"
+      ]
+    },
+    {
+      "id": "0daef14b9a6d0f3c",
+      "url": "https://x.com/MaxHirsch13/status/2111188754262315307",
+      "title": "Max Hirsch — building, team, app · 2026-10-16",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "So much fun building Crowdplay with this team If you’re thinking of building an app with audio data, let’s connect 🤝",
+      "publishedAt": "2026-10-16",
+      "topics": [
+        "building",
+        "team",
+        "app"
+      ]
+    },
+    {
+      "id": "f69f6b859f68bfb5",
+      "url": "https://x.com/MaxHirsch13/status/2108040984420573238",
+      "title": "Max Hirsch — building, apps, creators · 2026-10-08",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Our X community made building mobile apps & scaling them to $10k+ so easy. Genuinely, just follow @loganstakeley @johnappscaler @Super_PK_ @purrdoom @petersapps and you'll be",
+      "publishedAt": "2026-10-08",
+      "topics": [
+        "building",
+        "apps",
+        "creators"
+      ]
+    },
+    {
+      "id": "7103d945b610aefd",
+      "url": "https://x.com/MaxHirsch13/status/2109374258782810328",
+      "title": "Max Hirsch — app, building · 2026-10-11",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "I’ll say it again: I don’t know why more app founders aren’t building with realtime voice models. GPT & Gemini live are getting REALLY good.",
+      "publishedAt": "2026-10-11",
+      "topics": [
+        "app",
+        "building"
+      ]
+    },
+    {
+      "id": "0f05d4a95a9147a6",
+      "url": "https://x.com/MaxHirsch13/status/2109683393554464808",
+      "title": "Max Hirsch — revenue, building, app · 2026-10-12",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "There’s an argument to be made that launching on Android isn’t worth it. Accounts for ~10% of my revenue and probably consumes more than 10%",
+      "publishedAt": "2026-10-12",
+      "topics": [
+        "revenue",
+        "building",
+        "app"
+      ]
+    },
+    {
+      "id": "7da9a0e8d90b02db",
+      "url": "https://x.com/MaxHirsch13/status/2108202384602353999",
+      "title": "Max Hirsch — pricing, revenue · 2026-10-08",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "You’re missing out on so much money if you’re not localizing your pricing. $20 in the US is not $20 in Argentina. Prompt your agent",
+      "publishedAt": "2026-10-08",
+      "topics": [
+        "pricing",
+        "revenue"
+      ]
+    },
+    {
+      "id": "6caf868132190654",
+      "url": "https://x.com/MaxHirsch13/status/2111623992692138313",
+      "title": "Max Hirsch — launch, app · 2026-10-18",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "If you want to launch a mobile app and not be a complete joke, go get an LLC from your state gov, and then pay",
+      "publishedAt": "2026-10-18",
+      "topics": [
+        "launch",
+        "app"
+      ]
+    },
+    {
+      "id": "5809c73643786e6b",
+      "url": "https://x.com/MaxHirsch13/status/2113399776352121060",
+      "title": "Max Hirsch — growth, distribution, team · 2026-10-22",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "I’ll keep it real: growth at Maxed AI is stalling like crazy. And I need someone savvy in the distribution space to come join the",
+      "publishedAt": "2026-10-22",
+      "topics": [
+        "growth",
+        "distribution",
+        "team"
+      ]
+    },
+    {
+      "id": "abd740968368e637",
+      "url": "https://x.com/MaxHirsch13/status/2112705015819255840",
+      "title": "Max Hirsch — build, app, building · 2026-10-21",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "“Anyone can build an app now, it’s cooked bro” Yeah, anyone can. But no one does. Because they’re lazy. Just like anyone CAN go to",
+      "publishedAt": "2026-10-21",
+      "topics": [
+        "build",
+        "app",
+        "building"
+      ]
+    },
+    {
+      "id": "afa418e0766273c6",
+      "url": "https://x.com/MaxHirsch13/status/2103160232402968919",
+      "title": "Max Hirsch — growth, app, users · 2026-09-24",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Growth hack for your app: Create a feature that users WANT to share with their friends. It SHOULD be controversial…and it’s a good thing if",
+      "publishedAt": "2026-09-24",
+      "topics": [
+        "growth",
+        "app",
+        "users"
+      ]
+    },
+    {
+      "id": "4a2054bb9a38a622",
+      "url": "https://x.com/MaxHirsch13/status/2100708339793428689",
+      "title": "Max Hirsch — app, founder, users · 2026-09-17",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "I just met an app founder that he said he prefers inactive users because it leads to “lower API costs” Just remember these are some",
+      "publishedAt": "2026-09-17",
+      "topics": [
+        "app",
+        "founder",
+        "users"
+      ]
+    },
+    {
+      "id": "8c2fa59093b5e6e0",
+      "url": "https://x.com/MaxHirsch13/status/2096402565546053987",
+      "title": "Max Hirsch — app, building, apps · 2026-09-06",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Why is no one on this app building game apps? Arguably one of the larger markets yet all we see is fitness + calorie tracking",
+      "publishedAt": "2026-09-06",
+      "topics": [
+        "app",
+        "building",
+        "apps"
+      ]
+    },
+    {
+      "id": "1c645f67e705f2c1",
+      "url": "https://x.com/MaxHirsch13/status/2109458950794203310",
+      "title": "Max Hirsch — app, founder · 2026-10-12",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Talked to an app founder this week that bragged about paying an app studio $50k for development.. “They only take really good ideas, so I’ve",
+      "publishedAt": "2026-10-12",
+      "topics": [
+        "app",
+        "founder"
+      ]
+    },
+    {
+      "id": "ba2842e62bc81f30",
+      "url": "https://x.com/MaxHirsch13/status/2099167856835346849",
+      "title": "Max Hirsch — ugc, creator · 2026-09-13",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Message me if you’re looking for a UGC creator Down to do low-volume UGC for any brand. The caveat is that all funds go directly",
+      "publishedAt": "2026-09-13",
+      "topics": [
+        "ugc",
+        "creator"
+      ]
+    },
+    {
+      "id": "9b7b511c6146b5eb",
+      "url": "https://x.com/MaxHirsch13/status/2107240561434624494",
+      "title": "Max Hirsch — app, users · 2026-10-05",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "REMINDER TO REMOVE YOUR INACTIVE APP STORE SUBSCRIPTIONS Users can switch to cheaper prices on the App Store and you can lose SERIOUS money",
+      "publishedAt": "2026-10-05",
+      "topics": [
+        "app",
+        "users"
+      ]
+    },
+    {
+      "id": "2cfd7a17a7b47a92",
+      "url": "https://x.com/MaxHirsch13/status/2099243925839950099",
+      "title": "Max Hirsch — building, revenue, app · 2026-09-13",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Building in public with 0 clones and ~30% of my revenue from X 😍😍 Best decision I’ve ever made Fucking love everyone on this app",
+      "publishedAt": "2026-09-13",
+      "topics": [
+        "building",
+        "revenue",
+        "app"
+      ]
+    },
+    {
+      "id": "eb2a38ef066cb0aa",
+      "url": "https://x.com/MaxHirsch13/status/2110210544468893787",
+      "title": "Max Hirsch — engineer, growth · 2026-10-14",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "I’d never hire an engineer. Only growth folks. If you’re cracked at growth, hit me up Upping potential pay to $4k/mo 🤯🤯",
+      "publishedAt": "2026-10-14",
+      "topics": [
+        "engineer",
+        "growth"
+      ]
+    },
+    {
+      "id": "a3de226c621465db",
+      "url": "https://x.com/MaxHirsch13/status/2110421319833854210",
+      "title": "Max Hirsch — app · 2026-10-14",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "People realize that you can send different demographics and searches to different App Store pages, right.... Someone searching \"meal tracker\" should get different app store",
+      "publishedAt": "2026-10-14",
+      "topics": [
+        "app"
+      ]
+    },
+    {
+      "id": "4021442bd14d663f",
+      "url": "https://x.com/MaxHirsch13/status/2106129182174662682",
+      "title": "Max Hirsch — app · 2026-10-02",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Raising money for your app has actually never been easier There’s finally someone that will invest in the scrappy, non-MIT app builder. Happy to introduce",
+      "publishedAt": "2026-10-02",
+      "topics": [
+        "app"
+      ]
+    },
+    {
+      "id": "321e214aa423c2b3",
+      "url": "https://x.com/MaxHirsch13/status/2097484442860216454",
+      "title": "Max Hirsch — onboarding · 2026-09-09",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "One of my favorite onboarding hacks to boost your onboarding to paid %. Include “Cancel anytime” as well as “Made in USA 🇺🇸 “ below",
+      "publishedAt": "2026-09-09",
+      "topics": [
+        "onboarding"
+      ]
+    },
+    {
+      "id": "b0414bd9cbdcf0cc",
+      "url": "https://x.com/MaxHirsch13/status/2097830283689029675",
+      "title": "Max Hirsch — ads · 2026-09-09",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Did all the major tech companies come together and decide to make the UI absolute dog shit for their ads platforms? Because they all look",
+      "publishedAt": "2026-09-09",
+      "topics": [
+        "ads"
+      ]
+    },
+    {
+      "id": "b550ac5e6eeaac8c",
+      "url": "https://x.com/MaxHirsch13/status/2104550010708762797",
+      "title": "Max Hirsch — app · 2026-09-28",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Making viral reels (with your app plugged in) is so easy: Download Instagram edits Scroll viral reels Use a template that works for you and",
+      "publishedAt": "2026-09-28",
+      "topics": [
+        "app"
+      ]
+    },
+    {
+      "id": "775f8f5405beac28",
+      "url": "https://x.com/MaxHirsch13/status/2098102539405140369",
+      "title": "Max Hirsch — app, ads · 2026-09-10",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Most people in the app space will never make it because they’re too afraid to start running paid ads / quit before Meta ever exits",
+      "publishedAt": "2026-09-10",
+      "topics": [
+        "app",
+        "ads"
+      ]
+    },
+    {
+      "id": "0742221ff830c3b0",
+      "url": "https://x.com/MaxHirsch13/status/2097888988799402297",
+      "title": "Max Hirsch — building, revenue · 2026-09-10",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Gotta keep it real with you guys as I’m building in public. We just had our worst day in the last 3 weeks. $ $260",
+      "publishedAt": "2026-09-10",
+      "topics": [
+        "building",
+        "revenue"
+      ]
+    },
+    {
+      "id": "a23afe3f186eae54",
+      "url": "https://x.com/MaxHirsch13/status/2106859421532119369",
+      "title": "Max Hirsch — app · 2026-10-04",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "You may be sitting on an actual goldmine Mobile & web app founders, if your app has audio data, come reach out to us at",
+      "publishedAt": "2026-10-04",
+      "topics": [
+        "app"
+      ]
+    },
+    {
+      "id": "79cf00f6e7a8a1eb",
+      "url": "https://x.com/MaxHirsch13/status/2097349759686017200",
+      "title": "Max Hirsch — building, revenue · 2026-09-08",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Building in public is awesome. And probably accounts for 1/3rd of my revenue… Don’t let anyone scare you into “stealth mode.” Excited to share my",
+      "publishedAt": "2026-09-08",
+      "topics": [
+        "building",
+        "revenue"
+      ]
+    },
+    {
+      "id": "aae486416e10e39f",
+      "url": "https://x.com/MaxHirsch13/status/2109704324876316720",
+      "title": "Max Hirsch — building, app · 2026-10-12",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Fun time hanging with @mitchellsniffle and discussing one of my new projects - Crowdplay. If you’re building an app with audio data, please reach out",
+      "publishedAt": "2026-10-12",
+      "topics": [
+        "building",
+        "app"
+      ]
+    },
+    {
+      "id": "646943a559ccfa79",
+      "url": "https://x.com/MaxHirsch13/status/2112981812775620931",
+      "title": "Max Hirsch — building, app · 2026-10-21",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "I'm in NYC and want to buy you a coffee Hit me up if you're building an app with audio data I'll even pay for",
+      "publishedAt": "2026-10-21",
+      "topics": [
+        "building",
+        "app"
+      ]
+    },
+    {
+      "id": "e2d7592e530a525d",
+      "url": "https://x.com/MaxHirsch13/status/2099568803180904845",
+      "title": "Max Hirsch — ugc, startup · 2026-09-14",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Here’s a UGC format that is absolutely RIPPING. Reaction video with “bro rate my startup” Show the viral feature on ANOTHER phone (not screen recording)",
+      "publishedAt": "2026-09-14",
+      "topics": [
+        "ugc",
+        "startup"
+      ]
+    },
+    {
+      "id": "47749df33b823111",
+      "url": "https://x.com/MaxHirsch13/status/2113298832121356730",
+      "title": "Max Hirsch — app, onboarding · 2026-10-22",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Talked to 5+ successful app founders last night that are all removing review prompts from their onboarding. Worried about Apple delisting them…. Worth noting",
+      "publishedAt": "2026-10-22",
+      "topics": [
+        "app",
+        "onboarding"
+      ]
+    },
+    {
+      "id": "aef07ec2ea0a38ac",
+      "url": "https://x.com/MaxHirsch13/status/2105711687496303021",
+      "title": "Max Hirsch — apps, growth · 2026-10-01",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "I’m in trouble I’m in SF and idk anyone. I’m trying to grind all day, talk mobile apps & growth, and get a lift in",
+      "publishedAt": "2026-10-01",
+      "topics": [
+        "apps",
+        "growth"
+      ]
+    },
+    {
+      "id": "d746645835c5cb01",
+      "url": "https://x.com/MaxHirsch13/status/2110121156288397373",
+      "title": "Max Hirsch — ugc, app · 2026-10-13",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Awesome yet it still can’t make an AI UGC video where the app asset actually fits in the iPhone and the characters’ mouths move properly",
+      "publishedAt": "2026-10-13",
+      "topics": [
+        "ugc",
+        "app"
+      ]
+    },
+    {
+      "id": "cb8ec006ae85596f",
+      "url": "https://x.com/MaxHirsch13/status/2097394028333396103",
+      "title": "Max Hirsch — building, apps · 2026-09-08",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "I just shared everything I’ve learned about building apps in my first ever podcast. This WILL help you get to your first $10k month. Go",
+      "publishedAt": "2026-09-08",
+      "topics": [
+        "building",
+        "apps"
+      ]
+    },
+    {
+      "id": "82666df2c4f5f51e",
+      "url": "https://x.com/MaxHirsch13/status/2109319194580074634",
+      "title": "Max Hirsch — users, business · 2026-10-11",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Hahahahaha I had been way too scared to dispute charges because of Stripe's dispute fee. Don't let Stripe or the users bully you. STAND ON",
+      "publishedAt": "2026-10-11",
+      "topics": [
+        "users",
+        "business"
+      ]
+    },
+    {
+      "id": "8e95920e623df8f0",
+      "url": "https://x.com/MaxHirsch13/status/2102743292114767924",
+      "title": "Max Hirsch — design, app · 2026-09-23",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "I need all of your brutally honest feedback New Maxed AI design 🔥🔥🔥 I think our designer is COOKING. But this is OUR app. Go",
+      "publishedAt": "2026-09-23",
+      "topics": [
+        "design",
+        "app"
+      ]
+    },
+    {
+      "id": "5cfd93131d8cb140",
+      "url": "https://x.com/MaxHirsch13/status/2109294593053470962",
+      "title": "Max Hirsch — building, app · 2026-10-11",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Who’s building Higgsfield as a mobile app? Shouldn’t have to go on web to create high quality AI videos… Oh yeah Higgsfield does 1B run",
+      "publishedAt": "2026-10-11",
+      "topics": [
+        "building",
+        "app"
+      ]
+    },
+    {
+      "id": "392335b650316f88",
+      "url": "https://x.com/MaxHirsch13/status/2107493738042020259",
+      "title": "Max Hirsch — app, apps · 2026-10-06",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Do NOT reach out if you think ASO is how you grow an app Helping @mitchellsniffle sort through all the apps! Ping me your idea",
+      "publishedAt": "2026-10-06",
+      "topics": [
+        "app",
+        "apps"
+      ]
+    },
+    {
+      "id": "082c3431295c26d0",
+      "url": "https://x.com/MaxHirsch13/status/2113697541145395296",
+      "title": "Max Hirsch — building, apps · 2026-10-23",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "A lot of friends keep sending me this... Tough building simple (or rather \"copycat\") apps in crowded niches. Is Apple taking a W here?",
+      "publishedAt": "2026-10-23",
+      "topics": [
+        "building",
+        "apps"
+      ]
+    },
+    {
+      "id": "5db2510b92a6c276",
+      "url": "https://x.com/MaxHirsch13/status/2110856364620951947",
+      "title": "Max Hirsch — hiring, growth · 2026-10-15",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "If you wanna get botted on X just tweet 🚨Hiring engineers & growth people, remote and up to $5k/mo🚨 And you will gain 500 followers",
+      "publishedAt": "2026-10-15",
+      "topics": [
+        "hiring",
+        "growth"
+      ]
+    },
+    {
+      "id": "76a8977bd3e156cf",
+      "url": "https://x.com/MaxHirsch13/status/2096034959249100871",
+      "title": "Max Hirsch — revenue, users · 2026-09-05",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Upsides: capture 2% more revenue from users that dropped off Downsides: Apple developer account banned immediately Hm tough one",
+      "publishedAt": "2026-09-05",
+      "topics": [
+        "revenue",
+        "users"
+      ]
+    },
+    {
+      "id": "3fa538e2fe6a287f",
+      "url": "https://x.com/MaxHirsch13/status/2099520549135274459",
+      "title": "Max Hirsch — app, apps · 2026-09-14",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Just use Nano Banana and make an image generation app to get to $10k/mo. It’s pretty simple. The ARPU is insane on these apps",
+      "publishedAt": "2026-09-14",
+      "topics": [
+        "app",
+        "apps"
+      ]
+    },
+    {
+      "id": "0d55024c898c6fbd",
+      "url": "https://x.com/MaxHirsch13/status/2100933843746254981",
+      "title": "Max Hirsch — app, revenue · 2026-09-18",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "You’re falling behind if you don’t translate your app to every language… It’s so easy and boosts your reach/revenue a ton",
+      "publishedAt": "2026-09-18",
+      "topics": [
+        "app",
+        "revenue"
+      ]
+    },
+    {
+      "id": "a7479af5acf3632e",
+      "url": "https://x.com/MaxHirsch13/status/2114348939730166075",
+      "title": "Max Hirsch — ads · 2026-10-25",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Test everything. Snapchat android ads could provide your highest ROAS. Maybe it’s YouTube ads. Or bing. Keep testing",
+      "publishedAt": "2026-10-25",
+      "topics": [
+        "ads"
+      ]
+    },
+    {
+      "id": "9195099c9d48de8d",
+      "url": "https://x.com/MaxHirsch13/status/2111291042326790516",
+      "title": "Max Hirsch — app, marketing · 2026-10-17",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Go be the guy that gets clowned for launching his own app and going balls to the wall marketing it You won’t regret it",
+      "publishedAt": "2026-10-17",
+      "topics": [
+        "app",
+        "marketing"
+      ]
+    },
+    {
+      "id": "aee96b4c1fd30837",
+      "url": "https://x.com/MaxHirsch13/status/2096003168844820830",
+      "title": "Max Hirsch — onboarding, app · 2026-09-04",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "This tiny change in your onboarding is a MASSIVE difference maker DAY #30 ALREADY OF SCALING MY APP MAXED AI",
+      "publishedAt": "2026-09-04",
+      "topics": [
+        "onboarding",
+        "app"
+      ]
+    },
+    {
+      "id": "82aca801934b2d78",
+      "url": "https://x.com/MaxHirsch13/status/2110776069804724538",
+      "title": "Max Hirsch — apps, building · 2026-10-15",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Hunting apps are so underrated and profitable. $96M ARR for a hunting GPS… Who’s building in this niche?",
+      "publishedAt": "2026-10-15",
+      "topics": [
+        "apps",
+        "building"
+      ]
+    },
+    {
+      "id": "2384ff192d3d918d",
+      "url": "https://x.com/MaxHirsch13/status/2100732988778569987",
+      "title": "Max Hirsch — app, launch · 2026-09-17",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Debunking the biggest myth in the app space: The android testing group is FAKE Launch on android today",
+      "publishedAt": "2026-09-17",
+      "topics": [
+        "app",
+        "launch"
+      ]
+    },
+    {
+      "id": "6f3665463ba3fbb8",
+      "url": "https://x.com/MaxHirsch13/status/2105798736102453447",
+      "title": "Max Hirsch — marketing, app · 2026-10-01",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "I used to spend money marketing my app when it was entirely free 😭😭 Didn’t even have freemium at first",
+      "publishedAt": "2026-10-01",
+      "topics": [
+        "marketing",
+        "app"
+      ]
+    },
+    {
+      "id": "9aa9343e2c59e689",
+      "url": "https://x.com/MaxHirsch13/status/2097446457007538193",
+      "title": "Max Hirsch — ugc, app · 2026-09-08",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "There is NO ONE more prepared and better suited to do UGC for your app than YOU. Start. Posting. Now.",
+      "publishedAt": "2026-09-08",
+      "topics": [
+        "ugc",
+        "app"
+      ]
+    },
+    {
+      "id": "786abbdabacff80b",
+      "url": "https://x.com/MaxHirsch13/status/2113797894218375553",
+      "title": "Max Hirsch — app, apps · 2026-10-24",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "A trend I noticed at app week: All the biggest apps are freemium…. Maybe I’m missing something",
+      "publishedAt": "2026-10-24",
+      "topics": [
+        "app",
+        "apps"
+      ]
+    },
+    {
+      "id": "a050ab08ad898da9",
+      "url": "https://x.com/MaxHirsch13/status/2111907793402024311",
+      "title": "Max Hirsch — apps · 2026-10-18",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "If you think web apps are better than mobile apps for consumer you have a serious skill issue",
+      "publishedAt": "2026-10-18",
+      "topics": [
+        "apps"
+      ]
+    },
+    {
+      "id": "6fb8a5ab63cb69df",
+      "url": "https://x.com/MaxHirsch13/status/2099131968969404474",
+      "title": "Max Hirsch — build, apps · 2026-09-13",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "These are the people we’re competing against to build consumer apps Think we’re okay folks",
+      "publishedAt": "2026-09-13",
+      "topics": [
+        "build",
+        "apps"
+      ]
+    }
+  ]
+}

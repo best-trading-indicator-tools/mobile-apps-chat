@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "bf64674668eba13b",
+      "url": "https://subclub.com/episode/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward",
+      "title": "RevenueCat Sub Club — organic growth and partnerships · Sep 2026",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "c88e2cbda070e35d",
+      "url": "https://careers.wewardapp.com/people/3838490-yves-benchimol",
+      "title": "WeWard — mission",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6ccbb35c4c527acb",
+      "url": "https://www.linkedin.com/in/yvesbenchimol/",
+      "title": "Yves Benchimol — public LinkedIn profile",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "38bb3c5d1493ffc4",
+      "url": "https://www.adammendler.com/yves-benchimol/",
+      "title": "MVPs, market expansion and the COVID pivot",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In his direct interview with Adam Mendler, Yves describes moving from B2B insights to consumer products, then changing WeWard during COVID when outdoor walking was restricted. He recommends validating a simple MVP, tracking success criteria early, and researching local language, advertising economics and sector fit before entering a country. Product experimentation should invite ideas across the team. Marketing needs to explain the value from a newcomer’s perspective rather than assuming the audience understands the product. These are his reported lessons, not proof that every pivot or market launch succeeds.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-09-17"
+    },
+    {
+      "id": "96b0de5ecb77aaca",
+      "url": "https://mobileuseracquisitionshow.com/episode/a-chief-ai-officer-with-yves-benchimol-ceo-co-founder-at-weward/",
+      "title": "Giving AI adoption an owner",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Yves describes assigning someone to map repetitive tasks across teams, identify high-impact opportunities and help people adopt useful agents. In the first 90 days, success means a few workflows actually used, rather than a theoretical strategy. He favors engineering capability where APIs or custom integrations are needed, tests off-the-shelf tools first, and uses demos, training and budgets to support adoption. His support example combines internal knowledge and app data. Treat these as described practices, not independently measured savings; protect user data and keep appropriate human review.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-06"
+    }
+  ]
+}

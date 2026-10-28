@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "fda6f55cd078a8b4",
+      "url": "https://www.youtube.com/watch?v=oxr_Dz1vhdU",
+      "title": "Superwall — Patrick Stuart-Constant & Pablo Sánchez · Jul 2026",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "75b7105e1892d774",
+      "url": "https://www.sociaaal.com/team",
+      "title": "Sociaaal — founding team",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "e41d049c2f946d05",
+      "url": "https://www.linkedin.com/in/patrick-stuart-constant",
+      "title": "Patrick Stuart-Constant — public LinkedIn profile",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "61d1722c78442ce3",
+      "url": "https://www.sociaaal.com/",
+      "title": "Sociaaal — app studio",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "06608d3bac1024a3",
+      "url": "https://podcasts.apple.com/mu/podcast/scaling-gen-z-mobile-apps-with-ai-how-sociaaal/id1790221815?i=1000744772227",
+      "title": "Growth with break-even discipline",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "Publisher episode notes describe Patrick discussing profitable growth, user-centered product development, TikTok and Google acquisition, faster creative production with generative AI, and a lean operating team. Only the public show notes were reviewed, not the recording. The reported growth figures remain dated publisher descriptions; no exact implementation steps or quotes should be invented.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-01-12"
+    },
+    {
+      "id": "d12635c7ba903b8b",
+      "url": "https://sociaaal.substack.com/p/constraints-built-the-machine",
+      "title": "Constraints shaped the app operator",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Patrick describes choosing consumer apps for faster feedback after an earlier technically successful arbitrage business had insufficient spreads after transaction costs. At Sociaaal, difficult retention and monetization economics forced operating discipline and repeated experimentation. He frames the advantage as a portfolio with first-party signals, a human judgment layer for creative selection and AI workflows that enable more experiments. His historical financing and revenue figures are self-reported. The lesson is to connect data, creative and product decisions, not assume AI production alone guarantees profitable acquisition.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-12-17"
+    },
+    {
+      "id": "d9687c0f7847c7e6",
+      "url": "https://patrickstuartconstant.substack.com/p/imagination-isnt-genais-frontier",
+      "title": "Use AI to expand capabilities, not only cut costs",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Patrick distinguishes automating existing tasks from designing activities and products that were previously impractical. He argues human imagination and judgment should determine the direction of AI workflows. This is his philosophical and operating perspective, not an established scientific limit on future AI or evidence that every new workflow creates a market.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-11-04"
+    },
+    {
+      "id": "17f89f564a388910",
+      "url": "https://mobileuseracquisitionshow.com/episode/%f0%9f%9a%80-he-scaled-to-4000-ads-month-using-ai-with-patrick-stuart-constant-%f0%9f%a4%96%f0%9f%93%88/",
+      "title": "Creative scale still needs human judgment",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Patrick distinguishes visual artifacts from generic concepts as two forms of audience fatigue. He argues that AI production needs people who choose new angles, concepts and video formats, supported by tooling and experiments. He describes expanding a creative team while holding output volume steady to improve quality. This is his reported operating experience, not proof that doubling staff produces a predictable CTR lift or that synthetic testimonials are acceptable.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-28"
+    }
+  ]
+}

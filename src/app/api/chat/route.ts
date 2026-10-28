@@ -4,6 +4,8 @@ import { modePrompt, personaPrompt } from "@/lib/prompt";
 import { describeError, isProvider, streamChat, PROVIDERS } from "@/lib/providers";
 import { cleanMessages } from "@/lib/chat-validation";
 import { MAX_REQUEST_BYTES, supportsImages } from "@/lib/chat-types";
+import { KNOWLEDGE } from "@/data/knowledge.generated";
+import { retrieveKnowledge, knowledgeContext } from "@/lib/knowledge";
 import { PERSONAS } from "@/data/personas.generated";
 
 export const maxDuration = 300;
@@ -58,8 +60,10 @@ export async function POST(request: Request) {
   request.signal.addEventListener("abort", onAbort, { once: true });
   if (request.signal.aborted) abort.abort();
   const cleanup = () => request.signal.removeEventListener("abort", onAbort);
+  const query = messages.filter(message => message.role === "user").slice(-3).reverse().map(message => message.content).join("\n");
+  const research = knowledgeContext(retrieveKnowledge(KNOWLEDGE[slug] || [], query));
   const deltas = streamChat(provider, {
-    apiKey, model, persona: personaPrompt(founder, persona), mode: modePrompt(m, isPaywallExpert(founder)), effort: m.effort, messages, signal: abort.signal,
+    apiKey, model, persona: personaPrompt(founder, persona) + research, mode: modePrompt(m, isPaywallExpert(founder)), effort: m.effort, messages, signal: abort.signal,
   });
   let first: IteratorResult<string>;
   try { first = await deltas.next(); }

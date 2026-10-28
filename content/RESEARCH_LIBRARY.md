@@ -1,0 +1,71 @@
+# Persona source libraries
+
+Manual research snapshot: 28 October 2026.
+
+Each non-Adapty persona has `content/founders/<slug>/library.json`. These libraries combine existing source indexes, archived original-post excerpts, existing curated research, and newly checked original posts and articles. The original `persona.md` packs remain part of every chat. Adapty keeps its full published skill.
+
+## What the counts mean
+
+There are 914 indexed records across 37 libraries: 305 have notes or excerpts (111 checked-original notes, 176 archived excerpts, 18 curated notes). The remaining 609 are 385 unverified leads and 224 reference links. Counts are distinct URLs within each persona; the same source can appear under different people. They do not mean 914 newly read articles, full transcripts, or independent studies.
+
+- **Original checked** (`verified`): original text or published transcript was read and paraphrased. This does not independently verify a self-reported claim. Date and attribution caveats stay in the notes.
+- **Archived excerpt** (`captured`): a short excerpt from previously captured original X text. It is partial, not a full-post summary or proof that attached media was watched.
+- **Curated research** (`curated`): existing research notes, selected interview material, publisher episode notes or a clearly attributed secondary newsletter summary. Evidence limits are included where relevant.
+- **Unverified lead** (`secondary`): a link found in earlier Grok research that has not been checked against original content in this pass.
+- **Reference link** (`reference`): source/profile link without substantive extracted notes.
+
+Grok in the user-authorized Chrome session supplied discovery leads; accessible original X posts and publisher/author pages were read separately. Existing archives also supplied original-post excerpts. Full videos were not watched end-to-end. Revenue remains dated/self-reported where applicable; this update does not change the revenue badges.
+
+Coverage is uneven. Jesse Venticinque, Luke Martin-Fuller and Yves Benchimol still have five indexed links each, and several others have fewer than ten. Sarah Perl has many old discovery leads but only one checked note. A thin library is an explicit research gap, not permission to invent posts or multiply one interview into several purported sources.
+
+## How chat uses the library
+
+The server selects up to eight matching notes from the selected persona using the latest three user messages, under a 12,000-character source-record budget. Selection is keyword/topic based, not embeddings or live browsing. It makes no additional model call. Source notes are delimited data with exact citation URLs and evidence labels. Reference-only links and unverified leads are excluded from this additional lookup; the older curated persona pack remains present and is not retroactively fully verified by this feature.
+
+The browser gets source metadata, not the note bodies. The dossier defaults to sources with notes, supports title/topic search, and can reveal all indexed links. Chat history and API-key handling are unchanged. This is a versioned file-based knowledge library; no hosted database, automated research feed or new user-data storage is introduced.
+
+## Updating
+
+Edit a persona's `library.json`, keeping one document per canonical URL, then run `npm run founders`. New checked notes should contain a faithful short paraphrase, exact URL, content type, check date, reliable publication date when available, and attribution/metric caveats. Use `reference` or `secondary` if content has not been extracted. Do not copy full third-party articles into this library. Do not treat Grok summaries as first-person quotations. The build validates IDs, URLs, dates and evidence types and generates public metadata plus the server-only knowledge module.
+
+## Coverage at this snapshot
+
+| Persona | Indexed links | With notes/excerpts | Original checked |
+| --- | ---: | ---: | ---: |
+| Zach Yadegari | 47 | 18 | 0 |
+| Henry Langmack | 9 | 5 | 5 |
+| Blake Anderson | 60 | 37 | 0 |
+| Matt Moss | 12 | 2 | 2 |
+| Jake Mor | 42 | 4 | 4 |
+| Roy Lee | 58 | 14 | 0 |
+| Alex Slater | 57 | 20 | 0 |
+| Connor McLaren | 40 | 3 | 3 |
+| Sarah Perl | 40 | 1 | 1 |
+| Nicole | 20 | 4 | 4 |
+| Lucas | 52 | 7 | 7 |
+| Aaron Paul | 18 | 6 | 6 |
+| Ernesto Lopez | 28 | 3 | 3 |
+| Jay Raavi | 7 | 2 | 2 |
+| Michael Que | 46 | 5 | 5 |
+| Nikita Bier | 45 | 14 | 0 |
+| Jack Friks | 7 | 5 | 5 |
+| Adam Lyttle | 26 | 4 | 4 |
+| George Lampropoulos | 40 | 3 | 3 |
+| Max Hirsch | 114 | 73 | 0 |
+| Marc Louvion | 10 | 8 | 8 |
+| Mau Baron | 8 | 4 | 4 |
+| Ilias Ism | 16 | 7 | 7 |
+| Hunter Isaacson | 9 | 5 | 5 |
+| Josh Mohrer | 6 | 1 | 1 |
+| Jesse Venticinque | 5 | 2 | 1 |
+| Guillem Ros | 6 | 2 | 2 |
+| Patrick Stuart-Constant | 8 | 4 | 3 |
+| Anada Lakra | 9 | 5 | 4 |
+| Luke Martin-Fuller | 5 | 1 | 1 |
+| Yves Benchimol | 5 | 2 | 2 |
+| Alex Vech | 6 | 2 | 2 |
+| Lino Leighton | 7 | 3 | 3 |
+| Julia Pintar | 12 | 4 | 4 |
+| Matt Epstein | 10 | 3 | 3 |
+| Tibo Maker | 13 | 13 | 3 |
+| Pieter Levels | 11 | 9 | 4 |

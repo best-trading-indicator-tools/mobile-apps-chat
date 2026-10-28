@@ -109,6 +109,513 @@ export const FOUNDERS: Founder[] = [
         "url": "https://themobiletakeaway.com/i/2026-10-15-the-mobile-takeaway",
         "type": "article"
       }
+    ],
+    "library": [
+      {
+        "id": "842ef2ee010afe5b",
+        "title": "The 17-Year-Old Who Built a $1.12M/Month Ai App | Zach Yadegari",
+        "url": "https://www.youtube.com/watch?v=t0U3UREdjmo",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6c2391d65720e65b",
+        "title": "Zach is 18 & made $50m from an app. Here's the brutal breakdown of how he did it (and you can too)",
+        "url": "https://www.youtube.com/watch?v=wgTOoJ_UkmQ",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "21b0fbfafa641f39",
+        "title": "Zach Yadegari: Selling Cal Ai for millions at 18-years-old",
+        "url": "https://www.youtube.com/watch?v=5fQ-JyHggBI",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "f1570a0980f28a02",
+        "title": "How I'm Building a Billion Dollar Company (Episode 1)",
+        "url": "https://www.youtube.com/watch?v=nQVDi79A4JI",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "bdf0c70294d779db",
+        "title": "Zach Yadegari — public X post 1",
+        "url": "https://x.com/zach_yadegari/status/2028473704359874652",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "70452376f77e2fc1",
+        "title": "Zach Yadegari — public X post 2",
+        "url": "https://x.com/zach_yadegari/status/2052456627845177386",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "43a28f243f76facf",
+        "title": "Zach Yadegari — public X post 3",
+        "url": "https://x.com/zach_yadegari/status/2099894590723465295",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "441e8b7b047392eb",
+        "title": "Zach Yadegari — public X post 4",
+        "url": "https://x.com/zach_yadegari/status/2072905862478180492",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2afa41858aed3de2",
+        "title": "Zach Yadegari — public X post 5",
+        "url": "https://x.com/zach_yadegari/status/2089740683997319252",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "7bf4d9d00c4fb31d",
+        "title": "Zach Yadegari — app, saas, product · 2026-06-22",
+        "url": "https://x.com/zach_yadegari/status/2069100598947918044",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-22",
+        "topics": [
+          "app",
+          "saas",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "0a0a31837caff3b8",
+        "title": "RevenueCat — How Cal AI turned creators into a growth machine",
+        "url": "https://subclub.com/episode/how-cal-ai-turned-creators-into-a-growth-machine-jake-castillo-cal-ai",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6cafe71be91fb891",
+        "title": "RevenueCat — Jake Castillo interview video",
+        "url": "https://www.youtube.com/watch?v=22wFjjVyXUI",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6ba78787529f21c2",
+        "title": "The Mobile Takeaway · 2026-10-15 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-10-15-the-mobile-takeaway",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c356cfec803b49f9",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://yourpersona.com/band",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "61595cc2e8ed1e3c",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/1950205382745288920",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "de7eac3565c09d4e",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/2028571325233512919",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2984ae4f3cb98fc7",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/2021679198914720212",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "e63fbfbcf0d940cf",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/2061275709226496308",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "964070deb28c744a",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/2009821248675553641",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2f7ea18c5da7a407",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/1845842051314614681",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "e5d9a6d955f3a900",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/1904256712430809398",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "bafc6af91a8f8410",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/1813724119923618252",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "874ee2185abb0db3",
+        "title": "Zach Yadegari — growth, building, influencer · 2026-10-18",
+        "url": "https://x.com/zach_yadegari/status/2111934472644182522",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-18",
+        "topics": [
+          "growth",
+          "building",
+          "influencer",
+          "ai"
+        ]
+      },
+      {
+        "id": "7f80573065f866d7",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/1961585033917206818",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "b320c83906439162",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/2009458128698376680",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "aa2341915bf9e598",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/1982884086327697459",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "1f6dd5d3d03904c4",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/1896965250827575768",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "00aedfb2b1193a33",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/1842596403719417943",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3d006144c522223d",
+        "title": "Zach Yadegari — influencer, ads · 2025-05-15",
+        "url": "https://x.com/zach_yadegari/status/1922855518097248296",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-15",
+        "topics": [
+          "influencer",
+          "ads"
+        ]
+      },
+      {
+        "id": "34cc5832504b5916",
+        "title": "Zach Yadegari — app, team · 2025-12-13",
+        "url": "https://x.com/zach_yadegari/status/1999657374278172977",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-13",
+        "topics": [
+          "app",
+          "team"
+        ]
+      },
+      {
+        "id": "3adb9073613c337b",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/1990831076013711853",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "374d03a4bdc53a64",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/1946275156969550142",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "0d64e6548b13fc9e",
+        "title": "Zach Yadegari — research reference",
+        "url": "https://x.com/zach_yadegari/status/2112019644949385389",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "099281fe1654cc2c",
+        "title": "Zach Yadegari — launch, marketing, build · 2026-04-30",
+        "url": "https://x.com/zach_yadegari/status/2049643939729133580",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-30",
+        "topics": [
+          "launch",
+          "marketing",
+          "build",
+          "ai"
+        ]
+      },
+      {
+        "id": "624eba9840204533",
+        "title": "Zach Yadegari — app, building · 2026-04-18",
+        "url": "https://x.com/zach_yadegari/status/2045296037238104553",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-18",
+        "topics": [
+          "app",
+          "building",
+          "ai"
+        ]
+      },
+      {
+        "id": "4765de900c97f3c3",
+        "title": "Zach Yadegari — app, conversion · 2025-11-30",
+        "url": "https://x.com/zach_yadegari/status/1994932490377842923",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-30",
+        "topics": [
+          "app",
+          "conversion"
+        ]
+      },
+      {
+        "id": "fe0d30723de7dd81",
+        "title": "Zach Yadegari — revenue, app · 2026-01-02",
+        "url": "https://x.com/zach_yadegari/status/2007159415544393762",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-02",
+        "topics": [
+          "revenue",
+          "app"
+        ]
+      },
+      {
+        "id": "440723c35f4aad8e",
+        "title": "Zach Yadegari — revenue, team, customer · 2025-07-11",
+        "url": "https://x.com/zach_yadegari/status/1943472022492975382",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-11",
+        "topics": [
+          "revenue",
+          "team",
+          "customer",
+          "ai"
+        ]
+      },
+      {
+        "id": "9adfbeb4d752b0d8",
+        "title": "Zach Yadegari — build, product, team · 2025-02-27",
+        "url": "https://x.com/zach_yadegari/status/1895173328760979917",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-27",
+        "topics": [
+          "build",
+          "product",
+          "team"
+        ]
+      },
+      {
+        "id": "e6ccbad9d1b05b28",
+        "title": "Zach Yadegari — building, saas · 2025-06-01",
+        "url": "https://x.com/zach_yadegari/status/1929299352087871564",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-01",
+        "topics": [
+          "building",
+          "saas"
+        ]
+      },
+      {
+        "id": "b2e4ccc6e9eb22cd",
+        "title": "Zach Yadegari — marketing, build · 2026-03-07",
+        "url": "https://x.com/zach_yadegari/status/2030350796093526033",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-07",
+        "topics": [
+          "marketing",
+          "build"
+        ]
+      },
+      {
+        "id": "3ba0626fe3ce7bc9",
+        "title": "Zach Yadegari — team, apps · 2026-09-24",
+        "url": "https://x.com/zach_yadegari/status/2103233833277813037",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-24",
+        "topics": [
+          "team",
+          "apps"
+        ]
+      },
+      {
+        "id": "e3986435925aa752",
+        "title": "Zach Yadegari — build, ads · 2026-01-15",
+        "url": "https://x.com/zach_yadegari/status/2011590452588528046",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-15",
+        "topics": [
+          "build",
+          "ads"
+        ]
+      },
+      {
+        "id": "d599da86b70659f9",
+        "title": "Zach Yadegari — engineer, design · 2026-04-17",
+        "url": "https://x.com/zach_yadegari/status/2044952491545047351",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-17",
+        "topics": [
+          "engineer",
+          "design"
+        ]
+      },
+      {
+        "id": "8b60524cbe66afa3",
+        "title": "Zach Yadegari — app, build · 2026-03-02",
+        "url": "https://x.com/zach_yadegari/status/2028522220801159272",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-02",
+        "topics": [
+          "app",
+          "build"
+        ]
+      },
+      {
+        "id": "456ef82a9682468c",
+        "title": "Zach Yadegari — product, growth · 2026-08-06",
+        "url": "https://x.com/zach_yadegari/status/2085183634697568717",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-06",
+        "topics": [
+          "product",
+          "growth"
+        ]
+      },
+      {
+        "id": "d34d3246a4f62314",
+        "title": "Zach Yadegari — onboarding, building · 2025-05-17",
+        "url": "https://x.com/zach_yadegari/status/1923852481886298453",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-17",
+        "topics": [
+          "onboarding",
+          "building"
+        ]
+      }
     ]
   },
   {
@@ -174,6 +681,110 @@ export const FOUNDERS: Founder[] = [
         "title": "Henry Langmack — public X post 6",
         "url": "https://x.com/henrylangmack/status/2024900221906403590",
         "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "65229bea2a442c2f",
+        "title": "Henry Langmack — public X post 1",
+        "url": "https://x.com/henrylangmack/status/2082188900873961515",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8f6308f8caf42788",
+        "title": "Henry Langmack — public X post 4",
+        "url": "https://x.com/henrylangmack/status/2100242270947582182",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "product",
+          "paywall"
+        ]
+      },
+      {
+        "id": "58cb9ecba98a4ec2",
+        "title": "Henry Langmack — research reference",
+        "url": "https://x.com/henrylangmack/status/1840095906453963223",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "b9d9c7af67b9a163",
+        "title": "Henry Langmack — research reference",
+        "url": "https://x.com/henrylangmack/status/1788376240316952933",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "956a93d38917f2e8",
+        "title": "Travel loyalty as a product moat",
+        "url": "https://x.com/henrylangmack/status/2077801812975878167",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-16",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "7eb71c228dfdf02d",
+        "title": "Internal tools as an operating advantage",
+        "url": "https://x.com/henrylangmack/status/1944932120935485573",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-15",
+        "topics": [
+          "ai",
+          "hiring"
+        ]
+      },
+      {
+        "id": "190b64aa24d9dd31",
+        "title": "Sign-in as part of an ongoing communication flow",
+        "url": "https://x.com/henrylangmack/status/2082203689926947273",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-28",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "d8b69d068ff291eb",
+        "title": "Hiring for mobile execution",
+        "url": "https://x.com/henrylangmack/status/1924457694900953452",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-19",
+        "topics": [
+          "ai",
+          "hiring"
+        ]
+      },
+      {
+        "id": "f8d7006a3c7b6c58",
+        "title": "Full-stack hiring criteria",
+        "url": "https://x.com/henrylangmack/status/2024900221906403590",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-20",
+        "topics": [
+          "ai",
+          "hiring"
+        ]
       }
     ]
   },
@@ -277,6 +888,709 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/blakeandersonw/status/1923830743806984293",
         "type": "x"
       }
+    ],
+    "library": [
+      {
+        "id": "21cfa0c5ae650b61",
+        "title": "Original public revenue statement",
+        "url": "https://x.com/blakeandersonw/status/2093093103356068204",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "53cab9dff42d8ecc",
+        "title": "The 23-year-old That Made $2.4M with His FIRST App",
+        "url": "https://www.youtube.com/watch?v=mGMDyPTR7QU",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "7ebe2373bea7fc5f",
+        "title": "He Made $10M with 3 iPhone Apps",
+        "url": "https://www.youtube.com/watch?v=5u9u8yzPEpA",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ce3fb0a83de41aa3",
+        "title": "The 23-Year-Old Genius Building Million Dollar Apps",
+        "url": "https://www.youtube.com/watch?v=d3FSoXHjEfs",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "e49e793813a39873",
+        "title": "How Blake Anderson built a $6 Million app with ChatGPT",
+        "url": "https://www.youtube.com/watch?v=P1fXP1wZH0E",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "feaa2787a14773ec",
+        "title": "Blake Anderson — public X post 1",
+        "url": "https://x.com/blakeandersonw/status/1924498676572963223",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "06612a187027f191",
+        "title": "Blake Anderson — public X post 2",
+        "url": "https://x.com/blakeandersonw/status/1857984541123580246",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d51e52b5766cf2ab",
+        "title": "Blake Anderson — public X post 3",
+        "url": "https://x.com/blakeandersonw/status/1874935568397934745",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "98bd129489cdfa8f",
+        "title": "Blake Anderson — public X post 4",
+        "url": "https://x.com/blakeandersonw/status/2009267502669336683",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "b66d23d26a5f6a47",
+        "title": "Blake Anderson — public X post 5",
+        "url": "https://x.com/blakeandersonw/status/1898741477749997583",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "314dbdee272f1bc5",
+        "title": "Blake Anderson — public X post 6",
+        "url": "https://x.com/blakeandersonw/status/1923830743806984293",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "40b38aaadd9347dd",
+        "title": "Blake Anderson — research reference",
+        "url": "https://x.com/blakeandersonw/status/2109639665238094255",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "609ff0b378fe11b3",
+        "title": "Blake Anderson — research reference",
+        "url": "https://x.com/blakeandersonw/status/2038276867464061056",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d921b12f51cc3de6",
+        "title": "Blake Anderson — research reference",
+        "url": "https://x.com/blakeandersonw/status/1787939401353625795",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "42a006e4687fce24",
+        "title": "Blake Anderson — research reference",
+        "url": "https://x.com/blakeandersonw/status/1866524814867042680",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "b6b1ffcfd4e63da0",
+        "title": "Blake Anderson — research reference",
+        "url": "https://github.com/blakeandersonw/ai-app-playbook",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "cfc386d341f2809d",
+        "title": "Blake Anderson — research reference",
+        "url": "https://x.com/blakeandersonw/status/2114760716301557847",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "42ca0ede88ad619f",
+        "title": "Blake Anderson — research reference",
+        "url": "https://x.com/blakeandersonw/status/1903185430243315856",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "75a4a03b074f567c",
+        "title": "Blake Anderson — research reference",
+        "url": "https://www.10x.so/careers/founding-engineer",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "898b4ebb1add1d25",
+        "title": "Blake Anderson — hiring, engineer · 2026-09-07",
+        "url": "https://x.com/blakeandersonw/status/2097021718271324218",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-07",
+        "topics": [
+          "hiring",
+          "engineer"
+        ]
+      },
+      {
+        "id": "4fa8aadea79992a1",
+        "title": "Blake Anderson — hiring, build · 2026-03-04",
+        "url": "https://x.com/blakeandersonw/status/2029034072308408361",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-04",
+        "topics": [
+          "hiring",
+          "build",
+          "ai"
+        ]
+      },
+      {
+        "id": "e66c69bfd3ff94d6",
+        "title": "Blake Anderson — research reference",
+        "url": "https://x.com/blakeandersonw/status/2079546712746500140",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "f461172c7e40bc70",
+        "title": "Blake Anderson — app, ads · 2025-10-21",
+        "url": "https://x.com/blakeandersonw/status/1980689095769956753",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-21",
+        "topics": [
+          "app",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "c6683f0a71bd6f4a",
+        "title": "Blake Anderson — research reference",
+        "url": "https://x.com/blakeandersonw/status/1863641133697417580",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "88cf1dd5daa3fac2",
+        "title": "Blake Anderson — research reference",
+        "url": "https://x.com/blakeandersonw/status/1875698933403705816",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "e48dc4162acda521",
+        "title": "Blake Anderson — app, revenue, build · 2024-05-13",
+        "url": "https://x.com/blakeandersonw/status/1790075791499305461",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-05-13",
+        "topics": [
+          "app",
+          "revenue",
+          "build"
+        ]
+      },
+      {
+        "id": "c776e9040d996894",
+        "title": "Blake Anderson — app, marketing, building · 2026-03-29",
+        "url": "https://x.com/blakeandersonw/status/2038260392233742849",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-29",
+        "topics": [
+          "app",
+          "marketing",
+          "building",
+          "apps"
+        ]
+      },
+      {
+        "id": "6126a37484065755",
+        "title": "Blake Anderson — research reference",
+        "url": "https://x.com/blakeandersonw/status/2021226559609168240",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "a889b94c23a36f81",
+        "title": "Blake Anderson — hiring, engineer, app · 2026-06-04",
+        "url": "https://x.com/blakeandersonw/status/2062543179618890162",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-04",
+        "topics": [
+          "hiring",
+          "engineer",
+          "app",
+          "growth",
+          "building"
+        ]
+      },
+      {
+        "id": "d72c8881584948d3",
+        "title": "Blake Anderson — build, app · 2025-02-12",
+        "url": "https://x.com/blakeandersonw/status/1889727783879823583",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-12",
+        "topics": [
+          "build",
+          "app"
+        ]
+      },
+      {
+        "id": "1bd7196a45f5d0d8",
+        "title": "Blake Anderson — app, revenue · 2025-12-01",
+        "url": "https://x.com/blakeandersonw/status/1995490594312093904",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-01",
+        "topics": [
+          "app",
+          "revenue"
+        ]
+      },
+      {
+        "id": "a575a6cb161633ef",
+        "title": "Blake Anderson — app, build, building · 2025-06-21",
+        "url": "https://x.com/blakeandersonw/status/1936372613649219891",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-21",
+        "topics": [
+          "app",
+          "build",
+          "building"
+        ]
+      },
+      {
+        "id": "12ed8c8dd9204172",
+        "title": "Blake Anderson — design, marketing, creators · 2025-10-30",
+        "url": "https://x.com/blakeandersonw/status/1983689748901437776",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-30",
+        "topics": [
+          "design",
+          "marketing",
+          "creators"
+        ]
+      },
+      {
+        "id": "63635bfbef82ca5b",
+        "title": "Blake Anderson — building, apps, team · 2026-10-21",
+        "url": "https://x.com/blakeandersonw/status/2112917341642096973",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-21",
+        "topics": [
+          "building",
+          "apps",
+          "team"
+        ]
+      },
+      {
+        "id": "1be4ed9b32419b97",
+        "title": "Blake Anderson — team · 2025-02-27",
+        "url": "https://x.com/blakeandersonw/status/1895207638239191118",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-27",
+        "topics": [
+          "team"
+        ]
+      },
+      {
+        "id": "e57e9a856278cf8a",
+        "title": "Blake Anderson — distribution, building · 2025-03-09",
+        "url": "https://x.com/blakeandersonw/status/1898742085282373814",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-09",
+        "topics": [
+          "distribution",
+          "building"
+        ]
+      },
+      {
+        "id": "73d53727b69fe22b",
+        "title": "Blake Anderson — hiring, app, design · 2025-10-16",
+        "url": "https://x.com/blakeandersonw/status/1978801350860279938",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-16",
+        "topics": [
+          "hiring",
+          "app",
+          "design"
+        ]
+      },
+      {
+        "id": "d8a5932c4f599dac",
+        "title": "Blake Anderson — apps, creators, founder · 2025-08-29",
+        "url": "https://x.com/blakeandersonw/status/1961221439375511575",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-29",
+        "topics": [
+          "apps",
+          "creators",
+          "founder"
+        ]
+      },
+      {
+        "id": "c6632fff39cdb14c",
+        "title": "Blake Anderson — app, product · 2026-05-20",
+        "url": "https://x.com/blakeandersonw/status/2057190401048531192",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-20",
+        "topics": [
+          "app",
+          "product"
+        ]
+      },
+      {
+        "id": "170ae57ea31c5679",
+        "title": "Blake Anderson — design, build · 2025-11-29",
+        "url": "https://x.com/blakeandersonw/status/1994776818180575383",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-29",
+        "topics": [
+          "design",
+          "build"
+        ]
+      },
+      {
+        "id": "3e72928efc1e65c8",
+        "title": "Blake Anderson — revenue, customers · 2025-06-12",
+        "url": "https://x.com/blakeandersonw/status/1933206049739489290",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-12",
+        "topics": [
+          "revenue",
+          "customers",
+          "ai"
+        ]
+      },
+      {
+        "id": "45af36313e35b303",
+        "title": "Blake Anderson — team · 2025-02-27",
+        "url": "https://x.com/blakeandersonw/status/1895174118183403721",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-27",
+        "topics": [
+          "team"
+        ]
+      },
+      {
+        "id": "31efc1e489511a39",
+        "title": "Blake Anderson — build, app · 2026-05-02",
+        "url": "https://x.com/blakeandersonw/status/2050666984635781630",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-02",
+        "topics": [
+          "build",
+          "app"
+        ]
+      },
+      {
+        "id": "29e9e746bb334b98",
+        "title": "Blake Anderson — revenue, growth · 2025-07-02",
+        "url": "https://x.com/blakeandersonw/status/1940534637329371239",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-02",
+        "topics": [
+          "revenue",
+          "growth"
+        ]
+      },
+      {
+        "id": "4c778ac1a8c52877",
+        "title": "Blake Anderson — apps · 2025-08-23",
+        "url": "https://x.com/blakeandersonw/status/1959387306349171118",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-23",
+        "topics": [
+          "apps"
+        ]
+      },
+      {
+        "id": "31492bbc213d4312",
+        "title": "Blake Anderson — app, building · 2026-05-13",
+        "url": "https://x.com/blakeandersonw/status/2054613404523049012",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-13",
+        "topics": [
+          "app",
+          "building",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "73b3ca8bbd302fec",
+        "title": "Blake Anderson — build, apps · 2025-01-08",
+        "url": "https://x.com/blakeandersonw/status/1876801201557139542",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-01-08",
+        "topics": [
+          "build",
+          "apps"
+        ]
+      },
+      {
+        "id": "4bbec70ddabe56ab",
+        "title": "Blake Anderson — build, product · 2026-06-04",
+        "url": "https://x.com/blakeandersonw/status/2062555655861383421",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-04",
+        "topics": [
+          "build",
+          "product"
+        ]
+      },
+      {
+        "id": "8c1a71f7cf35a2b9",
+        "title": "Blake Anderson — app, build · 2025-06-06",
+        "url": "https://x.com/blakeandersonw/status/1931023472563527905",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-06",
+        "topics": [
+          "app",
+          "build"
+        ]
+      },
+      {
+        "id": "683d46d567171a87",
+        "title": "Blake Anderson — apps, app · 2025-10-21",
+        "url": "https://x.com/blakeandersonw/status/1980689992038154483",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-21",
+        "topics": [
+          "apps",
+          "app"
+        ]
+      },
+      {
+        "id": "eec64a740d7e1dbd",
+        "title": "Blake Anderson — apps · 2025-05-30",
+        "url": "https://x.com/blakeandersonw/status/1928475099906113956",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-30",
+        "topics": [
+          "apps",
+          "ai"
+        ]
+      },
+      {
+        "id": "28279d010f922634",
+        "title": "Blake Anderson — team, shipping · 2026-05-11",
+        "url": "https://x.com/blakeandersonw/status/2053970611903266849",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-11",
+        "topics": [
+          "team",
+          "shipping"
+        ]
+      },
+      {
+        "id": "39e5481c366b6bc1",
+        "title": "Blake Anderson — marketing, hiring · 2026-01-15",
+        "url": "https://x.com/blakeandersonw/status/2011864403164172689",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-15",
+        "topics": [
+          "marketing",
+          "hiring"
+        ]
+      },
+      {
+        "id": "4a648fd23d462075",
+        "title": "Blake Anderson — app, launch · 2026-05-11",
+        "url": "https://x.com/blakeandersonw/status/2053971105623224807",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-11",
+        "topics": [
+          "app",
+          "launch"
+        ]
+      },
+      {
+        "id": "b6ccf8fbc0e5eb9c",
+        "title": "Blake Anderson — building, app · 2025-09-13",
+        "url": "https://x.com/blakeandersonw/status/1966921126199890278",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-13",
+        "topics": [
+          "building",
+          "app",
+          "ai"
+        ]
+      },
+      {
+        "id": "cd293ccaa8174dbc",
+        "title": "Blake Anderson — build, content · 2025-03-10",
+        "url": "https://x.com/blakeandersonw/status/1899080387067826280",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-10",
+        "topics": [
+          "build",
+          "content"
+        ]
+      },
+      {
+        "id": "c726ec1805ef00bb",
+        "title": "Blake Anderson — app · 2025-08-29",
+        "url": "https://x.com/blakeandersonw/status/1961496548166262990",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-29",
+        "topics": [
+          "app",
+          "ai"
+        ]
+      },
+      {
+        "id": "7256d8019afb09a7",
+        "title": "Blake Anderson — app · 2026-08-11",
+        "url": "https://x.com/blakeandersonw/status/2087196707788313043",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-11",
+        "topics": [
+          "app"
+        ]
+      },
+      {
+        "id": "162e0dc298b9f947",
+        "title": "Blake Anderson — apps, revenue · 2025-03-12",
+        "url": "https://x.com/blakeandersonw/status/1899614426535522792",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-12",
+        "topics": [
+          "apps",
+          "revenue",
+          "ai"
+        ]
+      },
+      {
+        "id": "5cd8a35a20614f57",
+        "title": "Blake Anderson — team, apps · 2025-08-23",
+        "url": "https://x.com/blakeandersonw/status/1959387722805612679",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-23",
+        "topics": [
+          "team",
+          "apps"
+        ]
+      }
     ]
   },
   {
@@ -368,6 +1682,123 @@ export const FOUNDERS: Founder[] = [
         "title": "adding the people you care about to your Home Screen",
         "url": "https://x.com/thefuturematt/status/1482514593389842435",
         "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "3c0ac90b552108bc",
+        "title": "Close Friends Only - With Matt Moss, founder of Locket Labs",
+        "url": "https://www.youtube.com/watch?v=2GwdRCnC0Ow",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6f45082ede534c52",
+        "title": "Locket - Matt Moss | Founders You Should Know",
+        "url": "https://www.youtube.com/watch?v=AlwNSYskDw4",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "a8c0856ed071b8c4",
+        "title": "10M DAU, 100M downloads, and $13M in ARR….all with 12 employees",
+        "url": "https://x.com/thefuturematt/status/2059700269118824564",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "dcd438252b203a04",
+        "title": "Locket's quietly scaled to 9M DAU and recently crossed into profitability",
+        "url": "https://x.com/thefuturematt/status/1953130438178029684",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "eeb2a23c420d08d4",
+        "title": "we crossed 1B photos sent on Locket… we raised $12.5M",
+        "url": "https://x.com/thefuturematt/status/1554547656843636737",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "40da4d72c0045d16",
+        "title": "Here's the story of the app 💛",
+        "url": "https://x.com/thefuturematt/status/1482514589984038913",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "03d89fb1c41009ae",
+        "title": "adding the people you care about to your Home Screen",
+        "url": "https://x.com/thefuturematt/status/1482514593389842435",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "98573f0b199ff7a5",
+        "title": "Matt Moss — research reference",
+        "url": "https://tiktokgraveyard.com",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "50f2d0534f7ffb62",
+        "title": "Matt Moss — research reference",
+        "url": "https://locket.camera/marketing_intern_2024",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "aebee20bb0fda35d",
+        "title": "Matt Moss — research reference",
+        "url": "https://locket.camera",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "dea645554861145f",
+        "title": "Retention in specific high-school cohorts",
+        "url": "https://x.com/thefuturematt/status/1985763355190313407",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-04",
+        "topics": [
+          "retention",
+          "product"
+        ]
+      },
+      {
+        "id": "0b0d19d06d36795e",
+        "title": "Rollcall and close-friend product positioning",
+        "url": "https://x.com/thefuturematt/status/1976342792650813590",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-09",
+        "topics": [
+          "retention"
+        ]
       }
     ]
   },
@@ -480,6 +1911,461 @@ export const FOUNDERS: Founder[] = [
         "url": "https://themobiletakeaway.com/i/2026-10-20-the-mobile-takeaway",
         "type": "article"
       }
+    ],
+    "library": [
+      {
+        "id": "630fea1a0575c590",
+        "title": "Original public revenue statement",
+        "url": "https://x.com/jakemor/status/2086895840518389965",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "583c2f0faaa364e2",
+        "title": "Mobile App King: 2 Lines of Code Make Him $3.6 Million Per Year",
+        "url": "https://www.youtube.com/watch?v=ZuA_DU0wLEw",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "f1baabbdb868e534",
+        "title": "Free Trial Toggles - banned, full stop.",
+        "url": "https://x.com/jakemor/status/2062199343759626729",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall",
+          "product"
+        ]
+      },
+      {
+        "id": "5e2947050bc865d7",
+        "title": "this paywall technique (invented by Vahe) is massive.",
+        "url": "https://x.com/jakemor/status/2078844311681015905",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall"
+        ]
+      },
+      {
+        "id": "91597b76873af020",
+        "title": "a 2 person team we work with did ~$1.5m in revenue last month.",
+        "url": "https://x.com/jakemor/status/2077951758190379416",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "8afd71ce642b6125",
+        "title": "Another super month for @Superwall - $3,480,600 ARR 2,273 apps",
+        "url": "https://x.com/jakemor/status/1895703948725559466",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5f09641c88a6b8ae",
+        "title": "Jake Mor — subscription-duration review experience",
+        "url": "https://x.com/jakemor/status/2112210963688554955",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "1b0acff1dcd5f95a",
+        "title": "The Mobile Takeaway · 2026-10-20 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-10-20-the-mobile-takeaway",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "55348080d0e2f81a",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2047469485653668089",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8abb032df99e763c",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2081831962977669225",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "de4c56ebb15f9ba2",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2113086135115104742",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding"
+        ]
+      },
+      {
+        "id": "d2687cd4559cbd2a",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2062199341901664567",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "62593317e57c3816",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2062199340349731305",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall",
+          "pricing"
+        ]
+      },
+      {
+        "id": "400c610da7982990",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2062199345592578339",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall"
+        ]
+      },
+      {
+        "id": "4d1348e23fa54bc0",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2062199347328995383",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ec27e7cbeb40be77",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2062199338688795117",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "78d7cac2913d66f4",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2113086125837340973",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "experiment",
+          "onboarding",
+          "paywall",
+          "revenue"
+        ]
+      },
+      {
+        "id": "6c7519cf16a278ea",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2113086128278417538",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding"
+        ]
+      },
+      {
+        "id": "7b3cb5e33a2ee45b",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2113086137275167203",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall"
+        ]
+      },
+      {
+        "id": "b8eba5cecb8ed63c",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2113086132950872507",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding",
+          "revenue",
+          "ads"
+        ]
+      },
+      {
+        "id": "4c1e97afc2763037",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2113086130769805626",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "fc7f8c333a6d2e52",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2113086139640709268",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "acquisition",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "489f9061f8c2ebb4",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2113086141855342907",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "pricing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "818d1d9cb61957d9",
+        "title": "Jake Mor — research reference",
+        "url": "https://maple.dev",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "cb02ab9130d96ee7",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2093767344673927272",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "experiment",
+          "launch",
+          "product"
+        ]
+      },
+      {
+        "id": "d14a18d7ae04085c",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2001142360797839647",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai",
+          "paywall"
+        ]
+      },
+      {
+        "id": "d7a3fa9d33c8f028",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2107662896796733860",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "78a5d3397abd71fd",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2107900868406149358",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding"
+        ]
+      },
+      {
+        "id": "4d9487b33b91dc41",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2105781956621529413",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "49366ef401f235eb",
+        "title": "Jake Mor — research reference",
+        "url": "https://Supervibes.com",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "64d39924104cf879",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2113086144048980440",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "f6c26ed1dc4f0219",
+        "title": "Jake Mor — research reference",
+        "url": "https://speedflight.dev",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "fda0ef9ded5191a6",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2094275790191951874",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "62fe623f72aa9eeb",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2109121366666436623",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall"
+        ]
+      },
+      {
+        "id": "96528fb601a8d73a",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2113688434170568791",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8faf5d74a9c6e819",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2114877524056367238",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c1b9abaf94dcd757",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2108156286399291417",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall"
+        ]
+      },
+      {
+        "id": "df2c239a1f7a69e5",
+        "title": "Jake Mor — research reference",
+        "url": "https://x.com/jakemor/status/2074140191753707798",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "17c3fcc2f84fac7c",
+        "title": "Attribute revenue by paywall placement",
+        "url": "https://x.com/jakemor/status/2080126762596577313",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-23",
+        "topics": [
+          "revenue",
+          "onboarding",
+          "product"
+        ]
+      },
+      {
+        "id": "ceffc59d2afd070a",
+        "title": "Experiment before the paywall as well as on it",
+        "url": "https://x.com/jakemor/status/2079763622449045923",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-22",
+        "topics": [
+          "onboarding",
+          "product"
+        ]
+      },
+      {
+        "id": "5ac4a9be07b739c0",
+        "title": "An internal agent experiment initially made ARPU worse",
+        "url": "https://x.com/jakemor/status/2115179208674775504",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
+        "topics": [
+          "paywall",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "7faa6851cecf0415",
+        "title": "Investigate activation when trial users cancel",
+        "url": "https://x.com/jakemor/status/2087554451779526954",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-12",
+        "topics": [
+          "product",
+          "paywall"
+        ]
+      }
     ]
   },
   {
@@ -556,6 +2442,591 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/im_roy_lee/status/1940675563242639443",
         "type": "x"
       }
+    ],
+    "library": [
+      {
+        "id": "1edf91530075c47c",
+        "title": "Original public revenue statement",
+        "url": "https://x.com/im_roy_lee/status/2029606868369236088",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "773648eaff09f81b",
+        "title": "Roy Lee — public X post 1",
+        "url": "https://x.com/im_roy_lee/status/1905063484783472859",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "f259abab54966458",
+        "title": "Roy Lee — public X post 2",
+        "url": "https://x.com/im_roy_lee/status/1938718987975827651",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "f2047092fcaa5291",
+        "title": "Roy Lee — public X post 3",
+        "url": "https://x.com/im_roy_lee/status/1936138361011585190",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d08ceb56e6ff257c",
+        "title": "Roy Lee — public X post 4",
+        "url": "https://x.com/im_roy_lee/status/1940489514415542351",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "458318539c2021dd",
+        "title": "Roy Lee — public X post 5",
+        "url": "https://x.com/im_roy_lee/status/1934740529113432139",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6ce1294c8aa63217",
+        "title": "Roy Lee — public X post 6",
+        "url": "https://x.com/im_roy_lee/status/1940675563242639443",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "f50b6f98bc0cc3aa",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1907165655151079729",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "23284509c439a7c7",
+        "title": "Roy Lee — research reference",
+        "url": "https://techcrunch.com/2026/03/05/cluely-ceo-roy-lee-admits-to-publicly-lying-about-revenue-numbers-last-year/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "be52347bdf16179a",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1925717613113462849",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "29a50b196a0c68d3",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1929393207965839621",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3a2e78ae083b6788",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1945753984339431789",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "0f6ecdf80741c20c",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1945753986587627696",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8fc5f7acd77fbfe1",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1928629670343221536",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "589ba79880473794",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1928629672759406762",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3f28561b511083ae",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1986134920675340645",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3fc1aa81b0a42ccd",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1996696126011982100",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "16c05f6b1272c434",
+        "title": "Roy Lee — growth, users, user · 2025-09-29",
+        "url": "https://x.com/im_roy_lee/status/1972798927104786667",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-29",
+        "topics": [
+          "growth",
+          "users",
+          "user"
+        ]
+      },
+      {
+        "id": "531b12ad4525f9ae",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1926338101229633773",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "99c08428f7d10f51",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1925294370774818980",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ddf3a083079474d3",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1926038697067041217",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "21e676addf26a671",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1965859119728046433",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c08ab7d88f2645be",
+        "title": "Roy Lee — content · 2025-10-29",
+        "url": "https://x.com/im_roy_lee/status/1983627503764947033",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-29",
+        "topics": [
+          "content",
+          "ai"
+        ]
+      },
+      {
+        "id": "e94a540b7571a096",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1982891248743792888",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2d5697f1b575aefe",
+        "title": "Roy Lee — marketing, team · 2026-02-11",
+        "url": "https://x.com/im_roy_lee/status/2021683498558349488",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-11",
+        "topics": [
+          "marketing",
+          "team",
+          "ai"
+        ]
+      },
+      {
+        "id": "16ff3f5699116771",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1970959861694558358",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "993296078c96d9d3",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1938653273214566858",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2ee0b289f0cf2942",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1932976674154688605",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8f27039546daced7",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1948112169503207774",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6d406141bc9ca7d3",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1948112170488922195",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "17475391eb05a053",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1983297050717614100",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "eb8a179b4af42d1f",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/2023124347246760437",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ecc47fd4357653a4",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1954670282448519315",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "43b818f414138d52",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1914061483149001132",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "b5e016fc993c3477",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1935895376973975946",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "310c73d88da33706",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/2029728864495079505",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "9985057d785006a6",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1960786798017425659",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "02c7cda71e9c9b8d",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/1985880395360190970",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2b8de26d30602bca",
+        "title": "Roy Lee — research reference",
+        "url": "https://x.com/im_roy_lee/status/2052916895393673339",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "a4e367cb07f0ab5d",
+        "title": "Roy Lee — X research lead",
+        "url": "https://x.com/im_roy_lee/status/1917779393017176314",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c57a090e93733385",
+        "title": "Roy Lee — app, building, distribution · 2026-05-20",
+        "url": "https://x.com/im_roy_lee/status/2056918896633106510",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-20",
+        "topics": [
+          "app",
+          "building",
+          "distribution"
+        ]
+      },
+      {
+        "id": "579137cf2c05fb1e",
+        "title": "Roy Lee — X research lead",
+        "url": "https://x.com/im_roy_lee/status/1951112939106345469",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "9e5fb567ef1d0a38",
+        "title": "Roy Lee — X research lead",
+        "url": "https://x.com/im_roy_lee/status/2023877699887133136",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2c01f85bce3f91d4",
+        "title": "Roy Lee — X research lead",
+        "url": "https://x.com/im_roy_lee/status/2029734875780014569",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d7fb68f31ba05cc8",
+        "title": "Roy Lee — X research lead",
+        "url": "https://x.com/im_roy_lee/status/1964161635360084052",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5b67b2f05d08df2e",
+        "title": "Roy Lee — X research lead",
+        "url": "https://x.com/im_roy_lee/status/1948507869336522980",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ad8b9f798d364997",
+        "title": "Roy Lee — X research lead",
+        "url": "https://x.com/im_roy_lee/status/1895314443485225027",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "50168f5f1b9f47c4",
+        "title": "Roy Lee — X research lead",
+        "url": "https://x.com/im_roy_lee/status/1907700608179777544",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "b497fced10fed8ff",
+        "title": "Roy Lee — distribution, product · 2025-06-13",
+        "url": "https://x.com/im_roy_lee/status/1933668336317165707",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-13",
+        "topics": [
+          "distribution",
+          "product"
+        ]
+      },
+      {
+        "id": "ddc72103161e9f94",
+        "title": "Roy Lee — content · 2025-10-30",
+        "url": "https://x.com/im_roy_lee/status/1984045636875088090",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-30",
+        "topics": [
+          "content",
+          "ai"
+        ]
+      },
+      {
+        "id": "83f0bec7d61074c1",
+        "title": "Roy Lee — team, building, startup · 2025-06-29",
+        "url": "https://x.com/im_roy_lee/status/1939441091134263558",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-29",
+        "topics": [
+          "team",
+          "building",
+          "startup"
+        ]
+      },
+      {
+        "id": "26e298a80b3e01ce",
+        "title": "Roy Lee — product, launch · 2025-06-25",
+        "url": "https://x.com/im_roy_lee/status/1937996711085150524",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-25",
+        "topics": [
+          "product",
+          "launch",
+          "ai"
+        ]
+      },
+      {
+        "id": "5195a0b7d59eb55f",
+        "title": "Roy Lee — onboarding, user · 2025-07-17",
+        "url": "https://x.com/im_roy_lee/status/1945981335962886430",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-17",
+        "topics": [
+          "onboarding",
+          "user"
+        ]
+      },
+      {
+        "id": "9060965292eb15cc",
+        "title": "Roy Lee — team, launch · 2025-04-24",
+        "url": "https://x.com/im_roy_lee/status/1915471941961449761",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-04-24",
+        "topics": [
+          "team",
+          "launch"
+        ]
+      },
+      {
+        "id": "9865ed390c93e31b",
+        "title": "Roy Lee — build, app · 2025-05-02",
+        "url": "https://x.com/im_roy_lee/status/1918370394995871784",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-02",
+        "topics": [
+          "build",
+          "app"
+        ]
+      },
+      {
+        "id": "7b40db18d0bee8cd",
+        "title": "Roy Lee — hiring, engineer · 2025-05-26",
+        "url": "https://x.com/im_roy_lee/status/1927126376924041505",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-26",
+        "topics": [
+          "hiring",
+          "engineer"
+        ]
+      },
+      {
+        "id": "ef00b5dd8fe66f4f",
+        "title": "Roy Lee — content, building · 2025-07-26",
+        "url": "https://x.com/im_roy_lee/status/1949207521203474658",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-26",
+        "topics": [
+          "content",
+          "building"
+        ]
+      },
+      {
+        "id": "82e95b20aa927932",
+        "title": "Roy Lee — startup, launch · 2025-09-08",
+        "url": "https://x.com/im_roy_lee/status/1965131921626988859",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-08",
+        "topics": [
+          "startup",
+          "launch"
+        ]
+      }
     ]
   },
   {
@@ -631,6 +3102,629 @@ export const FOUNDERS: Founder[] = [
         "title": "Alex Slater — public X post 6",
         "url": "https://x.com/aslater/status/2103659810486898754",
         "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "f51f1be43318c9e2",
+        "title": "Original public revenue statement",
+        "url": "https://x.com/connormclarenn/status/1941338975022833850",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "abbaa69054767c49",
+        "title": "Alex Slater — public X post 1",
+        "url": "https://x.com/aslater/status/2083818201545408951",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "24a7c88f174abb1e",
+        "title": "Alex Slater — public X post 2",
+        "url": "https://x.com/aslater/status/1951745193495138370",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8b5e715506e33931",
+        "title": "Alex Slater — public X post 3",
+        "url": "https://x.com/aslater/status/1924118469563335098",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6ad4e8041ffbabef",
+        "title": "Alex Slater — public X post 4",
+        "url": "https://x.com/aslater/status/1930977546771824865",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "9fcd7cf2ae09bec5",
+        "title": "Alex Slater — public X post 5",
+        "url": "https://x.com/aslater/status/1954243771371254022",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d4d56522ce00bfbb",
+        "title": "Alex Slater — public X post 6",
+        "url": "https://x.com/aslater/status/2103659810486898754",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d6c83f40c94b1126",
+        "title": "Alex Slater — paywall, retention, revenue · 2024-08-28",
+        "url": "https://x.com/aslater/status/1828903472491872585",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-08-28",
+        "topics": [
+          "paywall",
+          "retention",
+          "revenue",
+          "app",
+          "churn"
+        ]
+      },
+      {
+        "id": "5a375f7a368b8581",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1843821407928758610",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "45af685d841f29a5",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1878548859753751010",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "fda0c1225568c31d",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1826567662538838505",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "creator"
+        ]
+      },
+      {
+        "id": "a17610aaf6f721a5",
+        "title": "Alex Slater — distribution, users · 2024-09-16",
+        "url": "https://x.com/aslater/status/1835676751680372944",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-09-16",
+        "topics": [
+          "distribution",
+          "users"
+        ]
+      },
+      {
+        "id": "6a0b929483a74e3a",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1826306147739205809",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5b7d89e9d00932f7",
+        "title": "Alex Slater — app, paywalls, conversion · 2024-08-12",
+        "url": "https://x.com/aslater/status/1822950143735513271",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-08-12",
+        "topics": [
+          "app",
+          "paywalls",
+          "conversion",
+          "ugc"
+        ]
+      },
+      {
+        "id": "3ab447553bc24899",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1882901249781334507",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding"
+        ]
+      },
+      {
+        "id": "fe11a1363ebfbbf1",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1859283703211474946",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "9cb0c8215856caa6",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1935071659796447695",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "brand"
+        ]
+      },
+      {
+        "id": "ad5dd863283fe718",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1935072632128287176",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "brand"
+        ]
+      },
+      {
+        "id": "ae955dc4850efd52",
+        "title": "Alex Slater — apps, onboarding, influencers · 2025-02-22",
+        "url": "https://x.com/aslater/status/1893253045921669440",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-22",
+        "topics": [
+          "apps",
+          "onboarding",
+          "influencers",
+          "ads",
+          "building",
+          "brand"
+        ]
+      },
+      {
+        "id": "b3697b413064e510",
+        "title": "Alex Slater — business, ads, pricing · 2025-02-28",
+        "url": "https://x.com/aslater/status/1895432005002870963",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-28",
+        "topics": [
+          "business",
+          "ads",
+          "pricing",
+          "product"
+        ]
+      },
+      {
+        "id": "a76cc5501e690dc4",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1960741100785692793",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ce7ff691dc46b9a3",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1919394415719702715",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "510674979602acea",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/2056779696147198424",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "24c1e0536ff23518",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/2056906692349002102",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "a937087386404d59",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/2091279673841889465",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "8824fa9d3cee8627",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/2091905983345795522",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "e2c3680158365b85",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/2077440382342680961",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2ae665ca85357a19",
+        "title": "Alex Slater — hiring, growth, team · 2026-07-29",
+        "url": "https://x.com/aslater/status/2082564417947127872",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-29",
+        "topics": [
+          "hiring",
+          "growth",
+          "team"
+        ]
+      },
+      {
+        "id": "fbe152ff6a7d8067",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1983345578454209017",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ee269eb43595c9d0",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1841834857057427712",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "dbee7256571f9fa3",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1930521918781681669",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "4678b3842cb4690a",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1959986966239604967",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "927a3017b6327696",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/2002766347894202686",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "4a5025e3c1a824a8",
+        "title": "Alex Slater — product, launch · 2024-11-12",
+        "url": "https://x.com/aslater/status/1856186138433597795",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-11-12",
+        "topics": [
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "95d65616f50a23e9",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/1923302072939597890",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5aa37a699ca4112b",
+        "title": "Alex Slater — research reference",
+        "url": "https://x.com/aslater/status/2113025141311508755",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2964cbfef5f79c09",
+        "title": "Alex Slater — X research lead",
+        "url": "https://x.com/aslater/status/2092310109770637514",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "1c73e5a0d1649c38",
+        "title": "Alex Slater — X research lead",
+        "url": "https://x.com/aslater/status/2059258256946844062",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5217806fc2482018",
+        "title": "Alex Slater — X research lead",
+        "url": "https://x.com/aslater/status/1959325729616986261",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "573695b958f9cc00",
+        "title": "Alex Slater — X research lead",
+        "url": "https://x.com/aslater/status/2101045956695449691",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5a57765b4f68f1af",
+        "title": "Alex Slater — X research lead",
+        "url": "https://x.com/aslater/status/2002816851815104875",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "a4b65a372e5b0118",
+        "title": "Alex Slater — X research lead",
+        "url": "https://x.com/aslater/status/2099903600340217901",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d86267ea5cc010d8",
+        "title": "Alex Slater — X research lead",
+        "url": "https://x.com/aslater/status/2011982722193838149",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "25354a96476d131c",
+        "title": "Alex Slater — X research lead",
+        "url": "https://x.com/aslater/status/2093765855167361462",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "7ef18da530f9486b",
+        "title": "Alex Slater — apps, app, revenue · 2024-10-29",
+        "url": "https://x.com/aslater/status/1851345410993877454",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-10-29",
+        "topics": [
+          "apps",
+          "app",
+          "revenue",
+          "ai"
+        ]
+      },
+      {
+        "id": "ea617186f06f0d67",
+        "title": "Alex Slater — build, users, user · 2024-11-12",
+        "url": "https://x.com/aslater/status/1856366350932820264",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-11-12",
+        "topics": [
+          "build",
+          "users",
+          "user"
+        ]
+      },
+      {
+        "id": "8c1b054a393be9e3",
+        "title": "Alex Slater — launch, build, apps · 2025-08-25",
+        "url": "https://x.com/aslater/status/1959988563434483885",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-25",
+        "topics": [
+          "launch",
+          "build",
+          "apps"
+        ]
+      },
+      {
+        "id": "99eda1fb05833885",
+        "title": "Alex Slater — app, team · 2024-11-03",
+        "url": "https://x.com/aslater/status/1853120653026795972",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-11-03",
+        "topics": [
+          "app",
+          "team"
+        ]
+      },
+      {
+        "id": "d9e444f7eb130923",
+        "title": "Alex Slater — launch, app · 2024-07-29",
+        "url": "https://x.com/aslater/status/1817726620133957954",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-07-29",
+        "topics": [
+          "launch",
+          "app"
+        ]
+      },
+      {
+        "id": "f6126e499056102c",
+        "title": "Alex Slater — growth, product · 2024-11-12",
+        "url": "https://x.com/aslater/status/1856372004875612492",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-11-12",
+        "topics": [
+          "growth",
+          "product",
+          "brand"
+        ]
+      },
+      {
+        "id": "17e627f7b33c7a7d",
+        "title": "Alex Slater — building, app · 2025-02-22",
+        "url": "https://x.com/aslater/status/1893256699596693849",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-22",
+        "topics": [
+          "building",
+          "app"
+        ]
+      },
+      {
+        "id": "9663e727100ec0ce",
+        "title": "Alex Slater — app · 2024-01-17",
+        "url": "https://x.com/aslater/status/1747738021431226559",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-01-17",
+        "topics": [
+          "app"
+        ]
+      },
+      {
+        "id": "ae9ee8644a797e63",
+        "title": "Alex Slater — users, build · 2024-11-12",
+        "url": "https://x.com/aslater/status/1856186508643893636",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-11-12",
+        "topics": [
+          "users",
+          "build"
+        ]
+      },
+      {
+        "id": "e9b3389436f6da35",
+        "title": "Alex Slater — apps, app · 2025-12-27",
+        "url": "https://x.com/aslater/status/2004839282377376030",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-27",
+        "topics": [
+          "apps",
+          "app"
+        ]
+      },
+      {
+        "id": "02b43b800a772b61",
+        "title": "Alex Slater — users, design · 2024-11-12",
+        "url": "https://x.com/aslater/status/1856186303571775934",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-11-12",
+        "topics": [
+          "users",
+          "design"
+        ]
+      },
+      {
+        "id": "4d7f011c06a9415b",
+        "title": "Alex Slater — building, apps · 2024-10-14",
+        "url": "https://x.com/aslater/status/1845849918549987812",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-10-14",
+        "topics": [
+          "building",
+          "apps"
+        ]
+      },
+      {
+        "id": "4a24328a2c90fd23",
+        "title": "Alex Slater — building, founder · 2024-10-31",
+        "url": "https://x.com/aslater/status/1852049178832310739",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-10-31",
+        "topics": [
+          "building",
+          "founder"
+        ]
       }
     ]
   },
@@ -713,6 +3807,398 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/connormclarenn/status/18890363173647770387",
         "type": "x"
       }
+    ],
+    "library": [
+      {
+        "id": "f51f1be43318c9e2",
+        "title": "Original public revenue statement",
+        "url": "https://x.com/connormclarenn/status/1941338975022833850",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "56c67a47a879e9dd",
+        "title": "Scaling Beyond Influencers: From Rags to Riches w/ Alex Slater and Co-Founder Connor McLaren",
+        "url": "https://www.youtube.com/watch?v=a3zjBMLzNUM",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8ca660ea095a2546",
+        "title": "Connor McLaren — public X post 2",
+        "url": "https://x.com/connormclarenn/status/1889036310863647048",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "76e17886d57432f6",
+        "title": "Connor McLaren — public X post 3",
+        "url": "https://x.com/connormclarenn/status/1889036312465838216",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "efe7ef4d7a80ec16",
+        "title": "Connor McLaren — public X post 4",
+        "url": "https://x.com/connormclarenn/status/18890363140471197025",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "43cb9d5dbbd3ef1d",
+        "title": "Connor McLaren — public X post 5",
+        "url": "https://x.com/connormclarenn/status/18890363156031981276",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "e4b430d8709e48e7",
+        "title": "Connor McLaren — public X post 6",
+        "url": "https://x.com/connormclarenn/status/18890363173647770387",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "bde6db84bc276cd0",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/18890363192606435388",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "886ee86ad49cdc9f",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1939749601097261326",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ede53cc27cf197d4",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1940894271357538437",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "278be8b0eaf52101",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1939756671431319597",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "798aea40fd573969",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1889713543492079954",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "2dd2b9d530f58a21",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1879960978609303706",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "cdbacdbec252c7db",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1962195996525347227",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "bcd1c4d349cfdddf",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1870307630637367808",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "76465bbb78c87eb5",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1918141709277425664",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c186f4bc8290c129",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1889713636781789369",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2d8fbb56240d8740",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1889050713952502224",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "cf27b272b04bde94",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/2003517512819048510",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall"
+        ]
+      },
+      {
+        "id": "43b867461f9bdcdf",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1908171249513034207",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ce029dc5df9a963a",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1961551487877988499",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "bbd8bcbd24eb7962",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/2023357412808536189",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring",
+          "ads"
+        ]
+      },
+      {
+        "id": "c5de479517c39c7e",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1877678176911986921",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2493c6e0a9537102",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1863317002980409518",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring"
+        ]
+      },
+      {
+        "id": "6495a70703c0f7fe",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1994580062361063580",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "34d3b4e0a3f4d330",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/2011486402731524118",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "1b5fa324e0061999",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1972720677133373602",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ad713c40aeae2e55",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1905620662846120089",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring"
+        ]
+      },
+      {
+        "id": "6a84d63eecdb371e",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1906197471606259882",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "85cac6f7bf06a015",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1947501733858447706",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "82795b095ec6d978",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1939858638140842089",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "60666689a37a0ab5",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1991272224926335373",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "233acc3ae8907fa3",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1939538318091526632",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8e6a73598e3a47f3",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1873135611034439742",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "distribution",
+          "product"
+        ]
+      },
+      {
+        "id": "bd67a66f6f307ac4",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1864744659580522826",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "13f7fcb5ae4a426f",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1906137032620941458",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "21e4620a4ecd8d29",
+        "title": "Connor McLaren — research reference",
+        "url": "https://x.com/connormclarenn/status/1959282298202853440",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "bc077826ec5167e6",
+        "title": "From a failed app to complementary cofounders",
+        "url": "https://x.com/connormclarenn/status/1879611936775487743",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-01-15",
+        "topics": [
+          "distribution",
+          "revenue"
+        ]
+      },
+      {
+        "id": "1d6b14ac0d70ec70",
+        "title": "Find creators through the customer’s interests",
+        "url": "https://x.com/connormclarenn/status/1889036309399777621",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "creator"
+        ]
+      },
+      {
+        "id": "bb1bbf5f00794f83",
+        "title": "Commit to a distribution test long enough to learn",
+        "url": "https://x.com/connormclarenn/status/1873924232242962747",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-12-31",
+        "topics": [
+          "distribution"
+        ]
+      }
     ]
   },
   {
@@ -780,6 +4266,392 @@ export const FOUNDERS: Founder[] = [
         "title": "Sarah Perl — public X post 6",
         "url": "https://x.com/hhpriestess/status/2110163791459524839",
         "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "fd9307ea1841b3b8",
+        "title": "Sarah Perl — public X post 1",
+        "url": "https://x.com/hhpriestess/status/2110058342559186985",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2c011a64963245f8",
+        "title": "Sarah Perl — public X post 2",
+        "url": "https://x.com/hhpriestess/status/2036612592722989071",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "4c9ef3750edd5d6d",
+        "title": "Sarah Perl — public X post 3",
+        "url": "https://x.com/hhpriestess/status/2112287069473251490",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "21d3cbf510659423",
+        "title": "Sarah Perl — public X post 4",
+        "url": "https://x.com/hhpriestess/status/2112028231000093119",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "eb8b824bb8a1b35e",
+        "title": "Sarah Perl — public X post 5",
+        "url": "https://x.com/hhpriestess/status/2112026761450152073",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "952d5c22514dd5ff",
+        "title": "Sarah Perl — public X post 6",
+        "url": "https://x.com/hhpriestess/status/2110163791459524839",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ca2a5d1f52415a4f",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2040192488934195525",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "869e5fe484d089e9",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2096262063525884032",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3c9cfecb0f794356",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2099302629549474040",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "66b7dd20d0a93d34",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2037040177877496273",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "243bc92220301b44",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2036923011337470163",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "brand"
+        ]
+      },
+      {
+        "id": "c60c1d8911a47bf7",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2036923430168113273",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "brand"
+        ]
+      },
+      {
+        "id": "bdf952e74256c53b",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2038660548821242030",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "0d2086f30376e378",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2102504131856380334",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "869206c4b7ec0252",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2043737038868877325",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "08cc52c232707e18",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2043731724354433516",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "768af289b4ead770",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2038793193446048151",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d4880b5c5eea00a6",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2055323199160689021",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "a030187cf92de85b",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2084700505968681452",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "30110b864c6bcb91",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2054231394524545244",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "distribution"
+        ]
+      },
+      {
+        "id": "3d88748b9a88f278",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2067983886219370956",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "515bf8aa9c0ff228",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/1993860733688262988",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "distribution"
+        ]
+      },
+      {
+        "id": "eed0cce8b6048bb5",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/1964584902118297725",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "01c1bacee7e785d2",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2030076808561938881",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "distribution"
+        ]
+      },
+      {
+        "id": "e55dd507f7549163",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2003529552853970963",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "distribution"
+        ]
+      },
+      {
+        "id": "e183a96b8d03723b",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2035008576540848572",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8905a34c52bb4b77",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2036684558553202911",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "4a8d7ac81e85941f",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2036611635301830864",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "dbbec2ba5d0a86d8",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2018928127032885407",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "launch"
+        ]
+      },
+      {
+        "id": "ef02228cbc793b1e",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2021432419027648734",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5fff7751e4e423c5",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2021745212112908514",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "retention"
+        ]
+      },
+      {
+        "id": "4a9bcce226d15660",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2078075316363280825",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "350a8d22cbe0069a",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2046707009970438550",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "0c053c09a0a152a5",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2030075863413199305",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "85b5fdeb0076d538",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2076744785423909026",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5ac2a9b4d800dd90",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/1962697126829547916",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "f855e21180b036a6",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/1961680001784558031",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "80ba456b27745842",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/1988368572964643206",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "distribution"
+        ]
+      },
+      {
+        "id": "a5679f5fc59172cb",
+        "title": "Sarah Perl — research reference",
+        "url": "https://x.com/hhpriestess/status/2109108949806903751",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "776f0a206e1e2475",
+        "title": "Judge work by leverage rather than hours",
+        "url": "https://x.com/hhpriestess/status/2096366798392168792",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-05",
+        "topics": [
+          "product",
+          "distribution"
+        ]
       }
     ]
   },
@@ -880,6 +4752,221 @@ export const FOUNDERS: Founder[] = [
         "url": "https://themobiletakeaway.com/i/2026-09-23-the-mobile-takeaway",
         "type": "article"
       }
+    ],
+    "library": [
+      {
+        "id": "ef61c98250af3a30",
+        "title": "Original public revenue statement",
+        "url": "https://x.com/madebycol/status/2056844019624456401",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "a2b4ba845b871b6e",
+        "title": "she makes $400k/mo from ai apps (while in college)",
+        "url": "https://www.youtube.com/watch?v=Bf12MNPO-Js",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "094ab854d9a0a65c",
+        "title": "My Two Apps Make $150K/Month Each",
+        "url": "https://www.youtube.com/watch?v=32vqaJa90kw",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2b97a5310fedca52",
+        "title": "Nicole — public X post 1",
+        "url": "https://x.com/madebycol/status/2036793326607720532",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d846c0730d893e68",
+        "title": "Nicole — public X post 2",
+        "url": "https://x.com/madebycol/status/2067280267752919290",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "distribution",
+          "retention"
+        ]
+      },
+      {
+        "id": "b91148929d131db7",
+        "title": "Nicole — public X post 3",
+        "url": "https://x.com/madebycol/status/2067281955574452525",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai",
+          "distribution"
+        ]
+      },
+      {
+        "id": "e525b867ddd0d701",
+        "title": "Nicole — public X post 4",
+        "url": "https://x.com/madebycol/status/2078124940901912988",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "mvp",
+          "distribution"
+        ]
+      },
+      {
+        "id": "c06a6245536330a0",
+        "title": "Nicole — public X post 5",
+        "url": "https://x.com/madebycol/status/2028607725265985974",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "fd46b454404ac046",
+        "title": "Nicole — public X post 6",
+        "url": "https://x.com/madebycol/status/2079960640622305604",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "distribution"
+        ]
+      },
+      {
+        "id": "0b40242038711d29",
+        "title": "App Masters — Nicole's viral-screen validation framework",
+        "url": "https://www.youtube.com/watch?v=oUsDFRm3W-s",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "9e8d42bd0a309629",
+        "title": "The Mobile Takeaway · 2026-09-23 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-09-23-the-mobile-takeaway",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "0552e557eacab8a2",
+        "title": "Nicole — research reference",
+        "url": "https://x.com/madebycol/status/2081884086776242327",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "73b3ee536fd233f0",
+        "title": "Nicole — research reference",
+        "url": "https://x.com/madebycol/status/2037379904224825552",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ae3198b730837e95",
+        "title": "Nicole — research reference",
+        "url": "https://x.com/madebycol/status/2040585974850175257",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "pricing"
+        ]
+      },
+      {
+        "id": "c50fe3d6b346b506",
+        "title": "Nicole — research reference",
+        "url": "https://x.com/madebycol/status/2063718399981539693",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads",
+          "ai",
+          "ugc"
+        ]
+      },
+      {
+        "id": "037326f7e31e0da0",
+        "title": "Nicole — research reference",
+        "url": "https://x.com/madebycol/status/2036496518543192519",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3f0b1418e666ea30",
+        "title": "Different economics for influencer reach and UGC assets",
+        "url": "https://x.com/madebycol/status/2081569078406234129",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-27",
+        "topics": [
+          "creator"
+        ]
+      },
+      {
+        "id": "e81b256b376558fb",
+        "title": "Design distribution alongside the product",
+        "url": "https://x.com/madebycol/status/2068123161820823968",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-20",
+        "topics": [
+          "product",
+          "distribution"
+        ]
+      },
+      {
+        "id": "48d6bac1d69479b0",
+        "title": "Source creators for skill and audience response",
+        "url": "https://x.com/madebycol/status/2081579961941479569",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-27",
+        "topics": [
+          "creator"
+        ]
+      },
+      {
+        "id": "c340b397ffae6b02",
+        "title": "A higher-price observation needs a real test",
+        "url": "https://x.com/madebycol/status/2041631977426632952",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-07",
+        "topics": [
+          "revenue",
+          "pricing"
+        ]
+      }
     ]
   },
   {
@@ -953,6 +5040,548 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/lukecarry_/status/1961446712402403577",
         "type": "x"
       }
+    ],
+    "library": [
+      {
+        "id": "a1026a7d971b631b",
+        "title": "Original public revenue statement",
+        "url": "https://x.com/lukecarry_/status/1960624046737121626",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6181c79ae570eb3b",
+        "title": "Lucas — public X post 1",
+        "url": "https://x.com/lukecarry_/status/2114255053552791726",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "be46e7c4204b54a1",
+        "title": "Lucas — public X post 3",
+        "url": "https://x.com/lukecarry_/status/1978785392674607363",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "63ea38dca6f03ba7",
+        "title": "Lucas — public X post 4",
+        "url": "https://x.com/lukecarry_/status/1930364168609378492",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d8a762a32702ae63",
+        "title": "Lucas — public X post 5",
+        "url": "https://x.com/lukecarry_/status/1956372313924161777",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "7d1ec947d6a25303",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1958540411448029430",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5ebaa211fb3c93de",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2101537052051562613",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "fdbe0a26161e94f7",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2046675298721104231",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "26845b66e2225782",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2107054769068196216",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "8f0be3338432dde4",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1924972642437890479",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "4939b20079464b74",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1929167145616765315",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring"
+        ]
+      },
+      {
+        "id": "44b5e30b3ab55fc9",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1963989228192452717",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "2010240de8a0979f",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2098758519621116298",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring"
+        ]
+      },
+      {
+        "id": "c94ad43646495327",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2099829977063518454",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "19dbc6fbc1bff56c",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2038538515575660578",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "cfe7bdd5c3ce440f",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2114400440049865163",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ba08bb787e910faf",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2114285203543953806",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c1d56b5413c0f008",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2111355483621933157",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall",
+          "pricing"
+        ]
+      },
+      {
+        "id": "26c1e9291f7821bf",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2105904619498909855",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall"
+        ]
+      },
+      {
+        "id": "efc49f19b54e7008",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2085066455943434535",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall",
+          "pricing"
+        ]
+      },
+      {
+        "id": "da3ffdedee9bd5a8",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1978495033356538110",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8df85ea9e06ea484",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1996270965089800210",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "retention"
+        ]
+      },
+      {
+        "id": "be96f8e10bddb45a",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2024417391556644969",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "retention"
+        ]
+      },
+      {
+        "id": "5819059224c8050a",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2112556696665292801",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "581193b75a43df9c",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2112580623621922939",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5c0fdf75f7cbe9c2",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2110630097321619673",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ff2d9f29a982b2a8",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1956597364480974874",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c283a5a56c578012",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1939402193708421375",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "fa519b8b7c3f49ba",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1958192167983407301",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "3196753c190b6079",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1947685241285710332",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "59c3f7361643a706",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1978790951704461443",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring"
+        ]
+      },
+      {
+        "id": "7ebde48a852f4251",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2077374291537023021",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "135da7018aa2d152",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1985755595396518148",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "042649400017aaec",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1965416801942262171",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d1ca3b3aab865e07",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2099097574481256772",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "acquisition"
+        ]
+      },
+      {
+        "id": "5db0d379d2e0a8d9",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2098773546910499002",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "62da809a33beb931",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2061116460324245788",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3d674dae8d85bc3a",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1924146926880194965",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "46b6cf60d607ff92",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1981475929517130127",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "9e3777f090816837",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1939675880353411314",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "launch"
+        ]
+      },
+      {
+        "id": "bbd5cd6f0c760879",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2105315097614897507",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "9b7e6f0541f55352",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/1972527870833574325",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "7720d062eb492ab7",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2112909822265835956",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2339ad869d5da086",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2114514943936545122",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c3c37289e240e885",
+        "title": "Lucas — research reference",
+        "url": "https://x.com/lukecarry_/status/2114400891742617898",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "f96b364bb857a95d",
+        "title": "Learn a content format before automating it",
+        "url": "https://x.com/lukecarry_/status/2109935188885286971",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "distribution",
+          "ai"
+        ]
+      },
+      {
+        "id": "433e39364539ca91",
+        "title": "What a viral revenue screenshot leaves out",
+        "url": "https://x.com/lukecarry_/status/1952825043383402785",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "creator",
+          "pricing"
+        ]
+      },
+      {
+        "id": "c1844d0df3eea8a6",
+        "title": "Separate category demand from channel saturation",
+        "url": "https://x.com/lukecarry_/status/2062445592656142410",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-04",
+        "topics": [
+          "acquisition",
+          "creator",
+          "distribution"
+        ]
+      },
+      {
+        "id": "8dfa65789dc86afa",
+        "title": "Creator sourcing across several channels",
+        "url": "https://x.com/lukecarry_/status/1950628618423709969",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-30",
+        "topics": [
+          "creator",
+          "hiring",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "f054113d2b2398e8",
+        "title": "A historical retainer-plus-bonus offer",
+        "url": "https://x.com/lukecarry_/status/1963348905111994836",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-03",
+        "topics": [
+          "creator"
+        ]
+      },
+      {
+        "id": "2696f055f8b0d7eb",
+        "title": "Put a meaningful value action before the offer",
+        "url": "https://x.com/lukecarry_/status/2103365689591701801",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-25",
+        "topics": [
+          "product",
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "ba05c50cfffd980d",
+        "title": "Creator coaching should optimize conversion, not only reach",
+        "url": "https://x.com/lukecarry_/status/1961446712402403577",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-29",
+        "topics": []
+      }
     ]
   },
   {
@@ -1023,6 +5652,215 @@ export const FOUNDERS: Founder[] = [
         "title": "Aaron Paul — public X post 6",
         "url": "https://x.com/_aaronpaul25/status/2054980736445276191",
         "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "7bd259c24ae9e2e8",
+        "title": "Aaron Paul — public X post 1",
+        "url": "https://x.com/_aaronpaul25/status/2059258328199418126",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "9ae01e6a69efb9c4",
+        "title": "Aaron Paul — public X post 2",
+        "url": "https://x.com/_aaronpaul25/status/2059310300436861025",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "e06a3cb24531d462",
+        "title": "Aaron Paul — public X post 3",
+        "url": "https://x.com/_aaronpaul25/status/2054923222122996076",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "16dd8d709f01095d",
+        "title": "Aaron Paul — public X post 4",
+        "url": "https://x.com/_aaronpaul25/status/2055073675100004520",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "674dd25882507125",
+        "title": "Aaron Paul — public X post 5",
+        "url": "https://x.com/_aaronpaul25/status/2054980734796878237",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "e0203e05df3aaad2",
+        "title": "Aaron Paul — public X post 6",
+        "url": "https://x.com/_aaronpaul25/status/2054980736445276191",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "e4428049706183b9",
+        "title": "Aaron Paul — research reference",
+        "url": "https://x.com/_aaronpaul25/status/2059656986602418411",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall"
+        ]
+      },
+      {
+        "id": "51879ba563d146e6",
+        "title": "Aaron Paul — research reference",
+        "url": "https://x.com/_aaronpaul25/status/2055295368141709474",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "eca5bdb13a16ce55",
+        "title": "Aaron Paul — research reference",
+        "url": "https://x.com/_aaronpaul25/status/2055441483101082055",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai",
+          "creator",
+          "ads"
+        ]
+      },
+      {
+        "id": "3ac70a955f5c11f3",
+        "title": "Aaron Paul — research reference",
+        "url": "https://x.com/_aaronpaul25/status/2058578861508501513",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "pricing",
+          "paywall",
+          "retention",
+          "revenue"
+        ]
+      },
+      {
+        "id": "14ed0e14e5a055fb",
+        "title": "Aaron Paul — research reference",
+        "url": "https://x.com/_aaronpaul25/status/2059052499479224472",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring"
+        ]
+      },
+      {
+        "id": "4831fa68f0fbdae2",
+        "title": "Aaron Paul — research reference",
+        "url": "https://x.com/_aaronpaul25/status/2054980754019582183",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring"
+        ]
+      },
+      {
+        "id": "f1c62f48083b9f53",
+        "title": "Creator operations beyond a training course",
+        "url": "https://x.com/_aaronpaul25/status/2054980751922266183",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-14",
+        "topics": [
+          "creator"
+        ]
+      },
+      {
+        "id": "cdf5ebe917d43233",
+        "title": "Feature-specific campaigns and paywalls",
+        "url": "https://x.com/_aaronpaul25/status/2056758913765106120",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-19",
+        "topics": [
+          "paywall"
+        ]
+      },
+      {
+        "id": "753df1784a28512a",
+        "title": "Why a lower conversion rate can produce more revenue",
+        "url": "https://x.com/_aaronpaul25/status/2054980744213102963",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-14",
+        "topics": [
+          "paywall",
+          "retention",
+          "revenue"
+        ]
+      },
+      {
+        "id": "82c471e3739bc09a",
+        "title": "A creator playbook needs product-specific adaptation",
+        "url": "https://x.com/_aaronpaul25/status/2055360817286041639",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-15",
+        "topics": [
+          "creator",
+          "retention",
+          "revenue"
+        ]
+      },
+      {
+        "id": "8b7ab0d7f4b8fb81",
+        "title": "Personalized value recap after onboarding",
+        "url": "https://x.com/_aaronpaul25/status/2054980742258532821",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-14",
+        "topics": [
+          "onboarding"
+        ]
+      },
+      {
+        "id": "6b6ec2dd995ac9b6",
+        "title": "Feature demand can matter more than paywall mechanics",
+        "url": "https://x.com/_aaronpaul25/status/2056717255187239035",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-19",
+        "topics": [
+          "paywall",
+          "acquisition",
+          "product"
+        ]
       }
     ]
   },
@@ -1100,6 +5938,314 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/ErnestoSOFTWARE/status/2103125405888618871",
         "type": "x"
       }
+    ],
+    "library": [
+      {
+        "id": "921dfca7c332667d",
+        "title": "Original public revenue statement",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2114715158656200851",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "06086b84c8659c15",
+        "title": "Ernesto Lopez — public X post 1",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2106729791067931044",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "distribution"
+        ]
+      },
+      {
+        "id": "947f534fc7621435",
+        "title": "Ernesto Lopez — public X post 2",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2114776607990948012",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "a4e1dd5dba145c5b",
+        "title": "Ernesto Lopez — public X post 3",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2103534688048414959",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "distribution"
+        ]
+      },
+      {
+        "id": "016f4b957b5cfefd",
+        "title": "Ernesto Lopez — public X post 4",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2108663498100150288",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "efe72db39152c052",
+        "title": "Ernesto Lopez — public X post 5",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2100655242538836124",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "4cde79a47de72e12",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2114203719248060556",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "43d9cc88f1fef076",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2115228620121653458",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "7d594efa2c5ab62d",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2099188258768916511",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc",
+          "ads"
+        ]
+      },
+      {
+        "id": "7122f5fa785ebb48",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2115176657879494801",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "5392718614f96261",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2108973670882304102",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "2dfbb82968e27fab",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2114809285880189414",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "f2ed14cd3fd00dc3",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2112704906415006166",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "7cfd29995ad034c8",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2110917624167108665",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads",
+          "ai",
+          "ugc"
+        ]
+      },
+      {
+        "id": "e162697adfaaac40",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2112550805312012465",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "864207561f8a7470",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2107979185075458475",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding"
+        ]
+      },
+      {
+        "id": "5e3a889b4826e43c",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2090843397913289171",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding"
+        ]
+      },
+      {
+        "id": "9a7083700efc6390",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2065859389924274270",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "launch"
+        ]
+      },
+      {
+        "id": "d66a48bd9c07be02",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2107525878871642168",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "af4f3229bdfe0435",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2108243359450173934",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3b1c1a65976468d8",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2106821100390715655",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "75e983213af826ad",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2102262310563660263",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "ccc196073eb8480a",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2111537722699501942",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "53bd18dc99fdf6b5",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2084355534640066907",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall",
+          "mvp"
+        ]
+      },
+      {
+        "id": "cfd1312351a95b2e",
+        "title": "Ernesto Lopez — research reference",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2082877522614653339",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "4250d2bfdb80308a",
+        "title": "Margins, onboarding and retention together",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2079294899850031326",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-20",
+        "topics": [
+          "creator",
+          "ads",
+          "onboarding",
+          "retention",
+          "product",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "d0f25c08ba4867a9",
+        "title": "Early app scaling with creators and a web funnel",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2092004839559721148",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-24",
+        "topics": []
+      },
+      {
+        "id": "ec49cec053dec253",
+        "title": "Systems, live feedback and repeated experiments",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2103125405888618871",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-24",
+        "topics": [
+          "creator",
+          "product",
+          "acquisition",
+          "onboarding"
+        ]
+      }
     ]
   },
   {
@@ -1162,6 +6308,77 @@ export const FOUNDERS: Founder[] = [
         "title": "The Mobile Takeaway · 2026-09-17 · source digest",
         "url": "https://themobiletakeaway.com/i/2026-09-17-the-mobile-takeaway",
         "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "cf6026d8bf9b8ba9",
+        "title": "Jay Raav Solo Traveler and Founder of Nomadtable.app",
+        "url": "https://www.youtube.com/watch?v=uqPC51SGYdo",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5cec0fa11826b979",
+        "title": "Copy This UGC Strategy, It'll Make Your App Go Viral",
+        "url": "https://www.youtube.com/watch?v=RVnnqTrSKZY",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "b484730fbc76e396",
+        "title": "Jay Raavi — public X post 1",
+        "url": "https://x.com/jayvraavi/status/2077832355293831214",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "134a0fc2465fba2c",
+        "title": "Starter Story — How I Work: $140K/Month App Developer",
+        "url": "https://www.youtube.com/watch?v=0sO2OSN3jZw",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "9f64a1bc684e0d70",
+        "title": "The Mobile Takeaway · 2026-09-17 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-09-17-the-mobile-takeaway",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "00333ac6525d0d9d",
+        "title": "Validate demand with content before building",
+        "url": "https://x.com/jayvraavi/status/2082935277098782826",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-30",
+        "topics": []
+      },
+      {
+        "id": "4750c91ab18930f7",
+        "title": "Word of mouth beyond paid acquisition",
+        "url": "https://x.com/jayvraavi/status/2063341950745317720",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-06",
+        "topics": [
+          "creator",
+          "acquisition",
+          "revenue"
+        ]
       }
     ]
   },
@@ -1230,6 +6447,505 @@ export const FOUNDERS: Founder[] = [
         "title": "Michael Que — public X post 6",
         "url": "https://x.com/michaelque22/status/1982225029916975163",
         "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "1e3b911085c15e3e",
+        "title": "Watch this if you're an app founder in the trenches",
+        "url": "https://www.youtube.com/watch?v=FVkUs264EXU",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "31f2eb83325d7431",
+        "title": "Michael Que — public X post 1",
+        "url": "https://x.com/michaelque22/status/1972011714205176206",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "17ee9026fe60b937",
+        "title": "Michael Que — public X post 2",
+        "url": "https://x.com/michaelque22/status/1972738284943298898",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "53bb5accee6a6337",
+        "title": "Michael Que — public X post 3",
+        "url": "https://x.com/michaelque22/status/1978171361165033864",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc",
+          "product"
+        ]
+      },
+      {
+        "id": "391e1cc9798a6004",
+        "title": "Michael Que — public X post 4",
+        "url": "https://x.com/michaelque22/status/1983630917383127385",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "871e9df0c7e1c0ff",
+        "title": "Michael Que — public X post 5",
+        "url": "https://x.com/michaelque22/status/1986854184088485940",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "17439183c109e52a",
+        "title": "Michael Que — public X post 6",
+        "url": "https://x.com/michaelque22/status/1982225029916975163",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "95231a7a06cb07a0",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2078934272920989932",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue",
+          "ai",
+          "ugc"
+        ]
+      },
+      {
+        "id": "e6d2bdfd50b59060",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2087708258865946728",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "7b9a34cb30e2b789",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2083790273734455319",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc",
+          "brand"
+        ]
+      },
+      {
+        "id": "f9c89c68d7b9b4e5",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2091029428545736783",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "c691d5948c99d5a3",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2009447151592722828",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "0dcf6dbfd6b883a8",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/1982280546555179301",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding"
+        ]
+      },
+      {
+        "id": "618de27862fa93e0",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2046438140299059459",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding"
+        ]
+      },
+      {
+        "id": "9485fd6d24ce1277",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/1983740106008883555",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding"
+        ]
+      },
+      {
+        "id": "25df3d4fc126791a",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2049922681777086603",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall"
+        ]
+      },
+      {
+        "id": "c1e218ed74c8b7ab",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2059468624818286877",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "a8b502bf73db735b",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2075771069621789073",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "paywall",
+          "experiment"
+        ]
+      },
+      {
+        "id": "f0df3fb06de86269",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2017824611547701475",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "076561be87559fb9",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2094347684291518724",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "fd8bb099173a5518",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2094448977731297498",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "f7a0ea181c306aed",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2088191473426866662",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d97fab847453ddb4",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2084096899485970837",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "e4e0b569f0edbcfa",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2088448073915826676",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "retention"
+        ]
+      },
+      {
+        "id": "5c18656c9cf298ba",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2092945960838353195",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "retention"
+        ]
+      },
+      {
+        "id": "76288d1c08bb6e67",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2103824558512132184",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "retention"
+        ]
+      },
+      {
+        "id": "65f623b34fede062",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2048550590683172979",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ad7ebc8ed3eb6ae3",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2075760015290274274",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads",
+          "retention"
+        ]
+      },
+      {
+        "id": "af831aefe0ba8435",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2086035345662210114",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "44de2c2b0760aac6",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2079734848340603206",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "0e73dd9a3a6d60b1",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2044252464816247121",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "11ae2e979943587e",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2090993237783941357",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5759859919a957ad",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2091010266842751232",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "5b430d7f749084cd",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2115023216561561691",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "0dd9296e85253c44",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2094641275417108501",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c041310de5cf9d24",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2079666055316746565",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "a20d5aab2d0cd192",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2073145475054678167",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai",
+          "product",
+          "distribution"
+        ]
+      },
+      {
+        "id": "4dd9db12b913d901",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2071303699062812930",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "81256971a512e4a9",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2071311520395334100",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5274e487dc8a26df",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2032603256443253110",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "650b9605a655348f",
+        "title": "Michael Que — research reference",
+        "url": "https://x.com/michaelque22/status/2044789322038047012",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "creator"
+        ]
+      },
+      {
+        "id": "5894b49131e8d710",
+        "title": "Triangulate creator attribution",
+        "url": "https://x.com/michaelque22/status/2018438283999445483",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "creator",
+          "revenue",
+          "onboarding",
+          "pricing"
+        ]
+      },
+      {
+        "id": "f5e067c20b421085",
+        "title": "A growth timeline with several constraints",
+        "url": "https://x.com/michaelque22/status/2008457472248320377",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-06",
+        "topics": [
+          "acquisition",
+          "creator",
+          "paywall",
+          "ads",
+          "retention",
+          "revenue"
+        ]
+      },
+      {
+        "id": "54097b619a26fabc",
+        "title": "Creator compensation with a defined measurement window",
+        "url": "https://x.com/michaelque22/status/1989061070070378571",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-13",
+        "topics": [
+          "creator"
+        ]
+      },
+      {
+        "id": "686ae330cfedb709",
+        "title": "Connect customer understanding to the entire funnel",
+        "url": "https://x.com/michaelque22/status/2075771065171587311",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-11",
+        "topics": [
+          "onboarding",
+          "creator",
+          "experiment"
+        ]
+      },
+      {
+        "id": "8acd489cdb0584d8",
+        "title": "Creator fatigue is a diagnostic question",
+        "url": "https://x.com/michaelque22/status/2107324117326377018",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-06",
+        "topics": []
       }
     ]
   },
@@ -1318,6 +7034,471 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/nikitabier/status/1849291216166289772",
         "type": "x"
       }
+    ],
+    "library": [
+      {
+        "id": "bd6c8c609f6d96f6",
+        "title": "How to consistently go viral: Nikita Bier’s playbook for winning at consumer apps",
+        "url": "https://www.youtube.com/watch?v=bhnfZhJWCWY",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2edd42bc1f950d19",
+        "title": "Every single tap is a miracle.",
+        "url": "https://x.com/nikitabier/status/1958799724934570401",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "9b7d86713098002a",
+        "title": "is often an extra invite button or ranking contacts correctly",
+        "url": "https://x.com/nikitabier/status/1557132295714222080",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "74a6cbc113051b83",
+        "title": "There are 3 parts to growing a social app",
+        "url": "https://x.com/nikitabier/status/1597806976250961920",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "fdaeb2009c76af73",
+        "title": "You should actually be asking: How much will they let me spend?",
+        "url": "https://x.com/nikitabier/status/1844050353387348081",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c8a62808290f8a9f",
+        "title": "Making an app go viral is a science",
+        "url": "https://x.com/nikitabier/status/1824491565622104552",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "22de16fcce3b60c9",
+        "title": "There are basically two types of apps you can build",
+        "url": "https://x.com/nikitabier/status/1849291216166289772",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "e0b270359cc3fe7e",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/1798372438960730423",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ee9beed1fc0909b4",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/1916995339732602916",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3559d797445177da",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/1837913699723706390",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "0d91e4f733b06bfc",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/1620821649888264195",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ef16b3b3401b63b4",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/1864386996522643827",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "b69b1bda1c017220",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/2016563117791293533",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "cc3a4d47cdb62d3e",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/2090463089225306481",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d1f9fd06c544f092",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/1965421715732759000",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "92be8c4fab5d55df",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/2109497987055640958",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "258399e6a955878a",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/2101763620954894647",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c98e142d3c637777",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/1900196586250244526",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "a0d0e9a97e706087",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/2092488540492079339",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5561ef9a614e5581",
+        "title": "Nikita Bier — product, users · 2026-02-01",
+        "url": "https://x.com/nikitabier/status/2017790464884457863",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-01",
+        "topics": [
+          "product",
+          "users"
+        ]
+      },
+      {
+        "id": "ebfabe7003474542",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/2016186182628249791",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "dbac0e425f0d365b",
+        "title": "Nikita Bier — content · 2026-05-23",
+        "url": "https://x.com/nikitabier/status/2058275858331455815",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-23",
+        "topics": [
+          "content"
+        ]
+      },
+      {
+        "id": "6b4a79211e8d493f",
+        "title": "Nikita Bier — creators, content · 2026-05-11",
+        "url": "https://x.com/nikitabier/status/2053650151076692170",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-11",
+        "topics": [
+          "creators",
+          "content"
+        ]
+      },
+      {
+        "id": "f6fd2df19c6719a0",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/2101733495987204120",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c25f2e827b4a43e7",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/2110049188142813692",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "86242c32258d64bc",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/2020276963148198294",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "90d5b22abe24c357",
+        "title": "Nikita Bier — app, build · 2026-03-17",
+        "url": "https://x.com/nikitabier/status/2033931821260648659",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-17",
+        "topics": [
+          "app",
+          "build"
+        ]
+      },
+      {
+        "id": "4c3df5f666b0b9e7",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/2071985808991789204",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "aeffff248ef86991",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/2106208271778668930",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "a35dc280271b7c74",
+        "title": "Nikita Bier — research reference",
+        "url": "https://x.com/nikitabier/status/2110575153751167194",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "eb08505a63ea5f38",
+        "title": "Nikita Bier — X research lead",
+        "url": "https://x.com/nikitabier/status/2043045929750794399",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "9473ade5f6354ef2",
+        "title": "Nikita Bier — app, build · 2026-07-20",
+        "url": "https://x.com/nikitabier/status/2079273272274026718",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-20",
+        "topics": [
+          "app",
+          "build"
+        ]
+      },
+      {
+        "id": "d2a332732e02796c",
+        "title": "Nikita Bier — X research lead",
+        "url": "https://x.com/nikitabier/status/2111281464742662307",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "9e455ba47b142a68",
+        "title": "Nikita Bier — X research lead",
+        "url": "https://x.com/nikitabier/status/2074341886333157582",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "b2a2fcd37205bdfd",
+        "title": "Nikita Bier — X research lead",
+        "url": "https://x.com/nikitabier/status/2110931866702536933",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "041bc4ea1671732a",
+        "title": "Nikita Bier — X research lead",
+        "url": "https://x.com/nikitabier/status/2082140254237241588",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "aa8ac1aa6adabe65",
+        "title": "Nikita Bier — product, apps, build · 2026-02-24",
+        "url": "https://x.com/nikitabier/status/2026162635599921577",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-24",
+        "topics": [
+          "product",
+          "apps",
+          "build"
+        ]
+      },
+      {
+        "id": "7a6053b225893022",
+        "title": "Nikita Bier — content, revenue, creators · 2026-08-07",
+        "url": "https://x.com/nikitabier/status/2085854481875354080",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-07",
+        "topics": [
+          "content",
+          "revenue",
+          "creators"
+        ]
+      },
+      {
+        "id": "1e37c180dca6c301",
+        "title": "Nikita Bier — user, app · 2026-03-28",
+        "url": "https://x.com/nikitabier/status/2037936996820410718",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-28",
+        "topics": [
+          "user",
+          "app"
+        ]
+      },
+      {
+        "id": "9ee5bbb4b624e6eb",
+        "title": "Nikita Bier — app, user · 2026-01-07",
+        "url": "https://x.com/nikitabier/status/2008954216304587252",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-07",
+        "topics": [
+          "app",
+          "user"
+        ]
+      },
+      {
+        "id": "64a82f775e325e9c",
+        "title": "Nikita Bier — creators, building · 2026-07-01",
+        "url": "https://x.com/nikitabier/status/2072434659024347440",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-01",
+        "topics": [
+          "creators",
+          "building"
+        ]
+      },
+      {
+        "id": "31eefd0f61f5c041",
+        "title": "Nikita Bier — build, app · 2026-03-23",
+        "url": "https://x.com/nikitabier/status/2035953791594602621",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-23",
+        "topics": [
+          "build",
+          "app"
+        ]
+      },
+      {
+        "id": "bb982887a6ae362e",
+        "title": "Nikita Bier — users, team · 2026-01-09",
+        "url": "https://x.com/nikitabier/status/2009742936549028234",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-09",
+        "topics": [
+          "users",
+          "team"
+        ]
+      },
+      {
+        "id": "2e5b1bed5a9eb6b5",
+        "title": "Nikita Bier — revenue, users · 2026-07-01",
+        "url": "https://x.com/nikitabier/status/2072203879479910490",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-01",
+        "topics": [
+          "revenue",
+          "users",
+          "experiment"
+        ]
+      },
+      {
+        "id": "a08bc5ceea6e1524",
+        "title": "Nikita Bier — founder, business · 2026-09-24",
+        "url": "https://x.com/nikitabier/status/2103157168728064438",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-24",
+        "topics": [
+          "founder",
+          "business"
+        ]
+      }
     ]
   },
   {
@@ -1361,6 +7542,88 @@ export const FOUNDERS: Founder[] = [
         "title": "He Went From Struggling to Make $1 From His App to Turning Down $1M",
         "url": "https://www.youtube.com/watch?v=CtqEbgutSb4",
         "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "6295718b72748164",
+        "title": "He Went From Struggling to Make $1 From His App to Turning Down $1M",
+        "url": "https://www.youtube.com/watch?v=CtqEbgutSb4",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "f78fa752c468abc4",
+        "title": "Jack Friks — research reference",
+        "url": "https://x.com/jackfriks/status/[ID",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "44396a5262665ec6",
+        "title": "Testing content with an AI marketing workflow",
+        "url": "https://x.com/jackfriks/status/2106387010210422937",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-03",
+        "topics": [
+          "acquisition"
+        ]
+      },
+      {
+        "id": "2551cb5766ddc57e",
+        "title": "Brand, human design and word of mouth",
+        "url": "https://x.com/jackfriks/status/2114496736911614234",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-25",
+        "topics": [
+          "ai",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "37bda2d948502f4b",
+        "title": "Learning to code by shipping actual products",
+        "url": "https://x.com/jackfriks/status/1860376361002467610",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-11-23",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "d82bccdd8a42f638",
+        "title": "Separate traction already earned from a launch goal",
+        "url": "https://x.com/jackfriks/status/2114495638234677417",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-25",
+        "topics": []
+      },
+      {
+        "id": "14797b03a1b9574a",
+        "title": "A launch target is not MRR achieved",
+        "url": "https://x.com/jackfriks/status/1980361594162016698",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-20",
+        "topics": [
+          "revenue"
+        ]
       }
     ]
   },
@@ -1459,6 +7722,285 @@ export const FOUNDERS: Founder[] = [
         "title": "The Mobile Takeaway · 2026-10-26 · source digest",
         "url": "https://themobiletakeaway.com/i/2026-10-26-the-mobile-takeaway",
         "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "8ef1b21444d9107d",
+        "title": "My $1M Indie App Playbook (no team or funding required)",
+        "url": "https://www.youtube.com/watch?v=TLvNdp44bZ8",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "51f615fcf6dafd71",
+        "title": "This indie app developer PLAYBOOK is crazy enough to (actually) work",
+        "url": "https://www.youtube.com/watch?v=3Oy_-E2IbOc",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ec82a5111f7b74d0",
+        "title": "Why EVERY indie app dev should be on YouTube",
+        "url": "https://www.youtube.com/watch?v=L0LovslxRG8",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "e3530d2a0607e6cf",
+        "title": "Adam Lyttle — public X post 2",
+        "url": "https://x.com/adamlyttleapps/status/2106914748029895158",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "77002889de688fa7",
+        "title": "Adam Lyttle — public X post 3",
+        "url": "https://x.com/adamlyttleapps/status/2109778354455105872",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "15ed39b0a355f3a5",
+        "title": "Adam Lyttle — public X post 4",
+        "url": "https://x.com/adamlyttleapps/status/1611727227917406212",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6846dded3b7e5da4",
+        "title": "Adam Lyttle — public X post 5",
+        "url": "https://x.com/adamlyttleapps/status/2111215087755362632",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "127c0ea94cbe9419",
+        "title": "Adam Lyttle — 3 free ways to promote your app this afternoon",
+        "url": "https://www.youtube.com/watch?v=QP4-qJQqER0",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3c1a5ec08d804ffb",
+        "title": "The Mobile Takeaway · 2026-08-25 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-08-25-the-mobile-takeaway",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "0eb6708fc96aa1f4",
+        "title": "Adam Lyttle — how I build apps AI can't copy",
+        "url": "https://www.youtube.com/watch?v=yKi3SV8KlxI",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "262f51908380d677",
+        "title": "The Mobile Takeaway · 2026-10-26 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-10-26-the-mobile-takeaway",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "cd6877cec8875b6f",
+        "title": "Adam Lyttle — research reference",
+        "url": "https://x.com/adamlyttleapps/status/2108828015392375257",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "25742467b2ab26d1",
+        "title": "Adam Lyttle — research reference",
+        "url": "https://x.com/adamlyttleapps/status/2090807569476628917",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "ead1dca93d8cf69d",
+        "title": "Adam Lyttle — research reference",
+        "url": "https://x.com/adamlyttleapps/status/2093363309261238615",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "035ceef33cea7abd",
+        "title": "Adam Lyttle — research reference",
+        "url": "https://x.com/adamlyttleapps/status/2103270357218283615",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "1f5ce8e6c053cfb1",
+        "title": "Adam Lyttle — research reference",
+        "url": "https://x.com/adamlyttleapps/status/1931555536841081153",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "distribution",
+          "seo",
+          "launch"
+        ]
+      },
+      {
+        "id": "237117b002fd8cf7",
+        "title": "Adam Lyttle — research reference",
+        "url": "https://x.com/adamlyttleapps/status/2037849652364824796",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "distribution",
+          "seo",
+          "launch"
+        ]
+      },
+      {
+        "id": "8b1372a639a98180",
+        "title": "Adam Lyttle — research reference",
+        "url": "https://x.com/adamlyttleapps/status/2111230379957141899",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "pricing",
+          "paywall",
+          "distribution"
+        ]
+      },
+      {
+        "id": "2f14c908a8ca7618",
+        "title": "Adam Lyttle — research reference",
+        "url": "https://x.com/adamlyttleapps/status/2100821717048610866",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai",
+          "onboarding",
+          "product"
+        ]
+      },
+      {
+        "id": "b6cc10bb38f8a97c",
+        "title": "Adam Lyttle — research reference",
+        "url": "https://x.com/adamlyttleapps/status/2107935730916114539",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "b41bd7f73388af32",
+        "title": "Adam Lyttle — research reference",
+        "url": "https://x.com/adamlyttleapps/status/2108741876123848822",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "aed4878e37f087c7",
+        "title": "Adam Lyttle — research reference",
+        "url": "https://x.com/adamlyttleapps/status/2079796541712412823",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "c5740713dc159d87",
+        "title": "Improve monetization after distribution exists",
+        "url": "https://x.com/adamlyttleapps/status/1929733455728034074",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-03",
+        "topics": [
+          "paywall",
+          "revenue",
+          "distribution"
+        ]
+      },
+      {
+        "id": "48682bd87b2b56d0",
+        "title": "Carry validation learnings into the launch",
+        "url": "https://x.com/adamlyttleapps/status/2069069177134936457",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-22",
+        "topics": [
+          "pricing",
+          "onboarding",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "dbb3205fa3ada781",
+        "title": "Measure search performance by query and market",
+        "url": "https://x.com/adamlyttleapps/status/2113132478731001929",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
+        "topics": []
+      },
+      {
+        "id": "4ec2c5f1ba0402e9",
+        "title": "Marketing as an experimental process",
+        "url": "https://x.com/adamlyttleapps/status/2112263379675189360",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-19",
+        "topics": []
       }
     ]
   },
@@ -1564,6 +8106,425 @@ export const FOUNDERS: Founder[] = [
         "url": "https://themobiletakeaway.com/i/2026-10-13-the-mobile-takeaway",
         "type": "article"
       }
+    ],
+    "library": [
+      {
+        "id": "682935f12f7083ee",
+        "title": "Original public revenue statement",
+        "url": "https://x.com/GeorgeLampro20/status/2107629227805901090",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "b58bec4cfa24a718",
+        "title": "Meet the ex-wrestler making $41k/mo with AI apps",
+        "url": "https://www.youtube.com/watch?v=7yLgHeYeQAE",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "09f60a94dd4d9735",
+        "title": "How I grew my mobile app to $17K per month",
+        "url": "https://www.youtube.com/watch?v=8kM-JcKpcDs",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ffbf059459260269",
+        "title": "This Kid Found the Fastest Way to Make Money With AI Apps",
+        "url": "https://www.youtube.com/watch?v=oaXnY1YExjE",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "f8ed32828bf0f20e",
+        "title": "Building a Combat Sports App Empire with AI W/ George Lampropoulos",
+        "url": "https://www.youtube.com/watch?v=XQQEWBOwy-4",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "67eecf6563901a4c",
+        "title": "George Lampropoulos — public X post 1",
+        "url": "https://x.com/GeorgeLampro20/status/2103218347995545931",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "73259b267df84b2d",
+        "title": "George Lampropoulos — public X post 2",
+        "url": "https://x.com/GeorgeLampro20/status/2115298811316732395",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "creator"
+        ]
+      },
+      {
+        "id": "d0119fcdf4e615dc",
+        "title": "George Lampropoulos — public X post 3",
+        "url": "https://x.com/GeorgeLampro20/status/2110879809140064717",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "1563954c7e7c0a2c",
+        "title": "George Lampropoulos — public X post 5",
+        "url": "https://x.com/GeorgeLampro20/status/2096284885291786563",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "dcdd1a4348e0e7f5",
+        "title": "George Lampropoulos — public X post 6",
+        "url": "https://x.com/GeorgeLampro20/status/2105353131949457499",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "bf6a479212eea5af",
+        "title": "The Mobile Takeaway · 2026-10-13 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-10-13-the-mobile-takeaway",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6ebe7fea74d61b55",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2081979523873038368",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "brand"
+        ]
+      },
+      {
+        "id": "d7adc16e27668167",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2024330285371052287",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "712a1b2764289c86",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2114550670132924590",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "a8aa3b29e00ea27f",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2114760313027600817",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "817e9a6065135a84",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2111005099195617681",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "e45a9d70f5d955fe",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2110852793691177176",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring"
+        ]
+      },
+      {
+        "id": "39bf2ef52a8230b5",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2113351020663218597",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "creator"
+        ]
+      },
+      {
+        "id": "aaca6c865db1cafe",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2025096790736076929",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3b6296a0bdc85dc5",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2110854380845195411",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "606224db37201205",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2113891952173228453",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "74b6912ab24b2e8b",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2111686365935231050",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3f24ce75e814b8ea",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2111531497853518294",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "dd6b03b65c0d84d8",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2097887024355152023",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "04b1ea557d36b519",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2111879024632795138",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding"
+        ]
+      },
+      {
+        "id": "1e8f8a7b6d685f3e",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2091625555216982381",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai",
+          "pricing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "6825cc6fbcb9633f",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2091289563494773162",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "12b3a914483ac926",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2092005201158791303",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "pricing"
+        ]
+      },
+      {
+        "id": "f7d039b3c7b8dd02",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2106589242759827498",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "e5b357dac61b1b3b",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2114520043136356762",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "retention"
+        ]
+      },
+      {
+        "id": "7261a894658f23d9",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2107363839851573254",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "4e1bfe25cdd5f90c",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2113698625960218658",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring"
+        ]
+      },
+      {
+        "id": "1cbcc1382621562d",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2112585443904466952",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "28dd29e041d93fd3",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2115178350293520391",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "fb6e71fb7a25cc1b",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2113891503445569700",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "236e1297cec193f0",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2106483309702479998",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "fbd8dc981d70ee2d",
+        "title": "George Lampropoulos — research reference",
+        "url": "https://x.com/GeorgeLampro20/status/2112063179811430536",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring",
+          "ai"
+        ]
+      },
+      {
+        "id": "cfcd5f5b3351513d",
+        "title": "A streak feature is not a retention strategy",
+        "url": "https://x.com/GeorgeLampro20/status/2110956236208259314",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-16",
+        "topics": [
+          "product",
+          "retention"
+        ]
+      },
+      {
+        "id": "e0a663e0cb40e3c4",
+        "title": "A product demonstration can be the ad",
+        "url": "https://x.com/GeorgeLampro20/status/2101733941023547847",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-20",
+        "topics": [
+          "ads",
+          "creator"
+        ]
+      },
+      {
+        "id": "798264e5fd2ce06c",
+        "title": "Good upstream ad metrics can still yield no purchases",
+        "url": "https://x.com/GeorgeLampro20/status/2096760580258369768",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-07",
+        "topics": []
+      }
     ]
   },
   {
@@ -1642,6 +8603,1491 @@ export const FOUNDERS: Founder[] = [
         "url": "https://themobiletakeaway.com/i/2026-10-08-the-mobile-takeaway",
         "type": "article"
       }
+    ],
+    "library": [
+      {
+        "id": "8b1aa06e3689d12a",
+        "title": "Max Hirsch — public X post 1",
+        "url": "https://x.com/MaxHirsch13/status/2114488032653095284",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "9c9bd6e2b08f945a",
+        "title": "Max Hirsch — public X post 2",
+        "url": "https://x.com/MaxHirsch13/status/2109490445026054510",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring"
+        ]
+      },
+      {
+        "id": "41c2e3c85a8cd758",
+        "title": "Max Hirsch — founder, ugc · 2026-09-29",
+        "url": "https://x.com/MaxHirsch13/status/2104927896699543864",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-29",
+        "topics": [
+          "founder",
+          "ugc"
+        ]
+      },
+      {
+        "id": "008f256a8943bf60",
+        "title": "Max Hirsch — public X post 4",
+        "url": "https://x.com/MaxHirsch13/status/2115201520304046529",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc",
+          "creator"
+        ]
+      },
+      {
+        "id": "e5302ea9bda6efc0",
+        "title": "Max Hirsch — content, creators, founder · 2026-10-28",
+        "url": "https://x.com/MaxHirsch13/status/2115278556989407646",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-28",
+        "topics": [
+          "content",
+          "creators",
+          "founder",
+          "growth"
+        ]
+      },
+      {
+        "id": "cf4428ae30959a73",
+        "title": "Max Hirsch — public X post 6",
+        "url": "https://x.com/MaxHirsch13/status/2114765572835807283",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ugc"
+        ]
+      },
+      {
+        "id": "c3788f5b967da6ba",
+        "title": "Starter Story — I Make $13K/Month From This Simple App",
+        "url": "https://www.youtube.com/watch?v=aLidq3_FwW0",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "b5acbc477cebb872",
+        "title": "The Mobile Takeaway · 2026-10-08 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-10-08-the-mobile-takeaway",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "cf724fc601a7c1bb",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/[ID",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "04ff37f0f9ab4b01",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2115133634415821016",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "aacbcc3b4ad97460",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2114747446421053519",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "creator",
+          "ai"
+        ]
+      },
+      {
+        "id": "9e06ae514feb0b8f",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2114568305621016739",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "brand",
+          "revenue",
+          "creator"
+        ]
+      },
+      {
+        "id": "b3b22d084c0cad10",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2074244750203334737",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai",
+          "ugc"
+        ]
+      },
+      {
+        "id": "69104572789901ba",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2083555148693917911",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "0f7b9f547e8a5046",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2112626598524465296",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "7d6c23204d196512",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2108002090849288246",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "4779ae1c39235a69",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2115072822129082734",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "2938f0d82dcc801c",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2114887129301909504",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "c37c1ec5938a5dc4",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2109854465243390390",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "6808f8c7febd69c2",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2115293555438620953",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "ae630229ab114afd",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2115182177038307631",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "5b7f61c98561acce",
+        "title": "Max Hirsch — app, onboarding, paywall · 2026-10-18",
+        "url": "https://x.com/MaxHirsch13/status/2111671023615852786",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-18",
+        "topics": [
+          "app",
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "893ebfa2c5856390",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2108937018252406833",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "0fd8c5f7ca486a8d",
+        "title": "Max Hirsch — app, launch, apps · 2026-10-17",
+        "url": "https://x.com/MaxHirsch13/status/2111258382053306871",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-17",
+        "topics": [
+          "app",
+          "launch",
+          "apps"
+        ]
+      },
+      {
+        "id": "503d4b1f614e56ca",
+        "title": "Max Hirsch — growth, app · 2026-10-27",
+        "url": "https://x.com/MaxHirsch13/status/2115165609671414157",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
+        "topics": [
+          "growth",
+          "app"
+        ]
+      },
+      {
+        "id": "f3ae2ad557a8b3fe",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2111556220062716364",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "a14b8ae05cee3158",
+        "title": "Max Hirsch — user, app · 2026-10-21",
+        "url": "https://x.com/MaxHirsch13/status/2112999417502748834",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-21",
+        "topics": [
+          "user",
+          "app"
+        ]
+      },
+      {
+        "id": "54538485a84f5992",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2112512065822675406",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "62046c6432e14731",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2105118825134137491",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "4b7c23cb9a1e4527",
+        "title": "Max Hirsch — paywall, paywalls, users · 2026-09-09",
+        "url": "https://x.com/MaxHirsch13/status/2097722006116376701",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-09",
+        "topics": [
+          "paywall",
+          "paywalls",
+          "users"
+        ]
+      },
+      {
+        "id": "06986e4e2fe3c3dd",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2108767715632820379",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "pricing",
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "82cc91048fb30c54",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2085146558035632281",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "pricing",
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "b93197de70e769f3",
+        "title": "Max Hirsch — paywall, revenue · 2026-10-24",
+        "url": "https://x.com/MaxHirsch13/status/2113998818635124897",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-24",
+        "topics": [
+          "paywall",
+          "revenue"
+        ]
+      },
+      {
+        "id": "c236b267abfae359",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2115058093914562852",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "pricing",
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "cd86216db35833a3",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2091943888395075872",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "pricing",
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "c6e3c15d6605754c",
+        "title": "Max Hirsch — ads, ugc, user · 2026-10-19",
+        "url": "https://x.com/MaxHirsch13/status/2112250015716663301",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "ads",
+          "ugc",
+          "user"
+        ]
+      },
+      {
+        "id": "a7d600fc558ec04c",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2114881079626666040",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "pricing",
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "8ab8c35d2704f6f5",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2114543870667375069",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "pricing",
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "4d7a91942eaaf538",
+        "title": "Max Hirsch — product, revenue · 2026-10-14",
+        "url": "https://x.com/MaxHirsch13/status/2110182330925285480",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-14",
+        "topics": [
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "b7ebab22ac5c3f0a",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2107532072202150062",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads",
+          "retention"
+        ]
+      },
+      {
+        "id": "53aa350cb158c1b5",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2113409658392027503",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads",
+          "retention"
+        ]
+      },
+      {
+        "id": "ab7d859d20e7e815",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2109012173288882492",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads",
+          "retention"
+        ]
+      },
+      {
+        "id": "62d10efb500da632",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2089088893933015236",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads",
+          "retention"
+        ]
+      },
+      {
+        "id": "a048d996fac55540",
+        "title": "Max Hirsch — paywall, ads · 2026-10-15",
+        "url": "https://x.com/MaxHirsch13/status/2110843258008145938",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-15",
+        "topics": [
+          "paywall",
+          "ads"
+        ]
+      },
+      {
+        "id": "03130836bffbd2a8",
+        "title": "Max Hirsch — building, app, launch · 2026-10-12",
+        "url": "https://x.com/MaxHirsch13/status/2109478291229077795",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-12",
+        "topics": [
+          "building",
+          "app",
+          "launch",
+          "ugc",
+          "ads"
+        ]
+      },
+      {
+        "id": "368e2863b92f0ca5",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2115242209062662161",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring",
+          "paywall",
+          "ads",
+          "ugc",
+          "ai",
+          "mvp"
+        ]
+      },
+      {
+        "id": "dfef9b3e8af9f07e",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2113837794502250791",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring",
+          "paywall",
+          "ads",
+          "ugc",
+          "ai",
+          "mvp"
+        ]
+      },
+      {
+        "id": "5f263fe40888fbe2",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2112974860364173615",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring",
+          "paywall",
+          "ads",
+          "ugc",
+          "ai",
+          "mvp"
+        ]
+      },
+      {
+        "id": "46bd4a9b67071e78",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2091697862069436656",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring",
+          "paywall",
+          "ads",
+          "ugc",
+          "ai",
+          "mvp"
+        ]
+      },
+      {
+        "id": "64a8a6e3dafe835b",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2115105622609826245",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring",
+          "paywall",
+          "ads",
+          "ugc",
+          "ai",
+          "mvp"
+        ]
+      },
+      {
+        "id": "0482bf0a6e313f3e",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2113661253864370394",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring",
+          "paywall",
+          "ads",
+          "ugc",
+          "ai",
+          "mvp"
+        ]
+      },
+      {
+        "id": "06ae75564f9b26f7",
+        "title": "Max Hirsch — research reference",
+        "url": "https://x.com/MaxHirsch13/status/2111637861481259445",
+        "type": "x",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "hiring",
+          "paywall",
+          "ads",
+          "ugc",
+          "ai",
+          "mvp"
+        ]
+      },
+      {
+        "id": "6b891131c0707b88",
+        "title": "Max Hirsch — research reference",
+        "url": "https://viewrankai.com/tools/youtube-transcript/aLidq3_FwW0",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "dbabfeace1eea5a7",
+        "title": "Max Hirsch — build, apps, app · 2026-09-17",
+        "url": "https://x.com/MaxHirsch13/status/2100680354084384890",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-17",
+        "topics": [
+          "build",
+          "apps",
+          "app"
+        ]
+      },
+      {
+        "id": "46c6802c2a884873",
+        "title": "Max Hirsch — build, apps, ugc · 2026-10-11",
+        "url": "https://x.com/MaxHirsch13/status/2109163318716105162",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-11",
+        "topics": [
+          "build",
+          "apps",
+          "ugc",
+          "launch",
+          "content"
+        ]
+      },
+      {
+        "id": "bfac5e1370434dc8",
+        "title": "Max Hirsch — build, app, revenue · 2026-10-18",
+        "url": "https://x.com/MaxHirsch13/status/2111958437018112391",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-18",
+        "topics": [
+          "build",
+          "app",
+          "revenue"
+        ]
+      },
+      {
+        "id": "e86e8d66168e8674",
+        "title": "Max Hirsch — app, building, apps · 2026-09-08",
+        "url": "https://x.com/MaxHirsch13/status/2097137229885825190",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-08",
+        "topics": [
+          "app",
+          "building",
+          "apps"
+        ]
+      },
+      {
+        "id": "e78c728f98f50daa",
+        "title": "Max Hirsch — app, founder, building · 2026-10-07",
+        "url": "https://x.com/MaxHirsch13/status/2107695277218120184",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-07",
+        "topics": [
+          "app",
+          "founder",
+          "building"
+        ]
+      },
+      {
+        "id": "ea29419c0ba6162b",
+        "title": "Max Hirsch — app, founder, revenue · 2026-10-06",
+        "url": "https://x.com/MaxHirsch13/status/2107324866680832144",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-06",
+        "topics": [
+          "app",
+          "founder",
+          "revenue",
+          "paywall"
+        ]
+      },
+      {
+        "id": "7ed84cfb766fcbe3",
+        "title": "Max Hirsch — app, apps · 2026-09-04",
+        "url": "https://x.com/MaxHirsch13/status/2096023408458777059",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-04",
+        "topics": [
+          "app",
+          "apps"
+        ]
+      },
+      {
+        "id": "27c641a3ba5483d8",
+        "title": "Max Hirsch — app, building, apps · 2026-10-21",
+        "url": "https://x.com/MaxHirsch13/status/2112953728273654140",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-21",
+        "topics": [
+          "app",
+          "building",
+          "apps"
+        ]
+      },
+      {
+        "id": "1983449ec7f2bb81",
+        "title": "Max Hirsch — product, user, users · 2026-09-13",
+        "url": "https://x.com/MaxHirsch13/status/2098963157528039857",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-13",
+        "topics": [
+          "product",
+          "user",
+          "users"
+        ]
+      },
+      {
+        "id": "bb3fdb0657e56fd1",
+        "title": "Max Hirsch — apps, building, app · 2026-10-05",
+        "url": "https://x.com/MaxHirsch13/status/2107112692322586758",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-05",
+        "topics": [
+          "apps",
+          "building",
+          "app",
+          "ai"
+        ]
+      },
+      {
+        "id": "0daef14b9a6d0f3c",
+        "title": "Max Hirsch — building, team, app · 2026-10-16",
+        "url": "https://x.com/MaxHirsch13/status/2111188754262315307",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-16",
+        "topics": [
+          "building",
+          "team",
+          "app"
+        ]
+      },
+      {
+        "id": "f69f6b859f68bfb5",
+        "title": "Max Hirsch — building, apps, creators · 2026-10-08",
+        "url": "https://x.com/MaxHirsch13/status/2108040984420573238",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-08",
+        "topics": [
+          "building",
+          "apps",
+          "creators"
+        ]
+      },
+      {
+        "id": "7103d945b610aefd",
+        "title": "Max Hirsch — app, building · 2026-10-11",
+        "url": "https://x.com/MaxHirsch13/status/2109374258782810328",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-11",
+        "topics": [
+          "app",
+          "building"
+        ]
+      },
+      {
+        "id": "0f05d4a95a9147a6",
+        "title": "Max Hirsch — revenue, building, app · 2026-10-12",
+        "url": "https://x.com/MaxHirsch13/status/2109683393554464808",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-12",
+        "topics": [
+          "revenue",
+          "building",
+          "app"
+        ]
+      },
+      {
+        "id": "7da9a0e8d90b02db",
+        "title": "Max Hirsch — pricing, revenue · 2026-10-08",
+        "url": "https://x.com/MaxHirsch13/status/2108202384602353999",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-08",
+        "topics": [
+          "pricing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "6caf868132190654",
+        "title": "Max Hirsch — launch, app · 2026-10-18",
+        "url": "https://x.com/MaxHirsch13/status/2111623992692138313",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-18",
+        "topics": [
+          "launch",
+          "app"
+        ]
+      },
+      {
+        "id": "5809c73643786e6b",
+        "title": "Max Hirsch — growth, distribution, team · 2026-10-22",
+        "url": "https://x.com/MaxHirsch13/status/2113399776352121060",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "growth",
+          "distribution",
+          "team",
+          "ai"
+        ]
+      },
+      {
+        "id": "abd740968368e637",
+        "title": "Max Hirsch — build, app, building · 2026-10-21",
+        "url": "https://x.com/MaxHirsch13/status/2112705015819255840",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-21",
+        "topics": [
+          "build",
+          "app",
+          "building"
+        ]
+      },
+      {
+        "id": "afa418e0766273c6",
+        "title": "Max Hirsch — growth, app, users · 2026-09-24",
+        "url": "https://x.com/MaxHirsch13/status/2103160232402968919",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-24",
+        "topics": [
+          "growth",
+          "app",
+          "users"
+        ]
+      },
+      {
+        "id": "4a2054bb9a38a622",
+        "title": "Max Hirsch — app, founder, users · 2026-09-17",
+        "url": "https://x.com/MaxHirsch13/status/2100708339793428689",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-17",
+        "topics": [
+          "app",
+          "founder",
+          "users"
+        ]
+      },
+      {
+        "id": "8c2fa59093b5e6e0",
+        "title": "Max Hirsch — app, building, apps · 2026-09-06",
+        "url": "https://x.com/MaxHirsch13/status/2096402565546053987",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-06",
+        "topics": [
+          "app",
+          "building",
+          "apps"
+        ]
+      },
+      {
+        "id": "1c645f67e705f2c1",
+        "title": "Max Hirsch — app, founder · 2026-10-12",
+        "url": "https://x.com/MaxHirsch13/status/2109458950794203310",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-12",
+        "topics": [
+          "app",
+          "founder"
+        ]
+      },
+      {
+        "id": "ba2842e62bc81f30",
+        "title": "Max Hirsch — ugc, creator · 2026-09-13",
+        "url": "https://x.com/MaxHirsch13/status/2099167856835346849",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-13",
+        "topics": [
+          "ugc",
+          "creator",
+          "brand"
+        ]
+      },
+      {
+        "id": "9b7b511c6146b5eb",
+        "title": "Max Hirsch — app, users · 2026-10-05",
+        "url": "https://x.com/MaxHirsch13/status/2107240561434624494",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-05",
+        "topics": [
+          "app",
+          "users"
+        ]
+      },
+      {
+        "id": "2cfd7a17a7b47a92",
+        "title": "Max Hirsch — building, revenue, app · 2026-09-13",
+        "url": "https://x.com/MaxHirsch13/status/2099243925839950099",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-13",
+        "topics": [
+          "building",
+          "revenue",
+          "app"
+        ]
+      },
+      {
+        "id": "eb2a38ef066cb0aa",
+        "title": "Max Hirsch — engineer, growth · 2026-10-14",
+        "url": "https://x.com/MaxHirsch13/status/2110210544468893787",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-14",
+        "topics": [
+          "engineer",
+          "growth"
+        ]
+      },
+      {
+        "id": "a3de226c621465db",
+        "title": "Max Hirsch — app · 2026-10-14",
+        "url": "https://x.com/MaxHirsch13/status/2110421319833854210",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-14",
+        "topics": [
+          "app"
+        ]
+      },
+      {
+        "id": "4021442bd14d663f",
+        "title": "Max Hirsch — app · 2026-10-02",
+        "url": "https://x.com/MaxHirsch13/status/2106129182174662682",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-02",
+        "topics": [
+          "app"
+        ]
+      },
+      {
+        "id": "321e214aa423c2b3",
+        "title": "Max Hirsch — onboarding · 2026-09-09",
+        "url": "https://x.com/MaxHirsch13/status/2097484442860216454",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-09",
+        "topics": [
+          "onboarding"
+        ]
+      },
+      {
+        "id": "b0414bd9cbdcf0cc",
+        "title": "Max Hirsch — ads · 2026-09-09",
+        "url": "https://x.com/MaxHirsch13/status/2097830283689029675",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-09",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "b550ac5e6eeaac8c",
+        "title": "Max Hirsch — app · 2026-09-28",
+        "url": "https://x.com/MaxHirsch13/status/2104550010708762797",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-28",
+        "topics": [
+          "app"
+        ]
+      },
+      {
+        "id": "775f8f5405beac28",
+        "title": "Max Hirsch — app, ads · 2026-09-10",
+        "url": "https://x.com/MaxHirsch13/status/2098102539405140369",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-10",
+        "topics": [
+          "app",
+          "ads"
+        ]
+      },
+      {
+        "id": "0742221ff830c3b0",
+        "title": "Max Hirsch — building, revenue · 2026-09-10",
+        "url": "https://x.com/MaxHirsch13/status/2097888988799402297",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-10",
+        "topics": [
+          "building",
+          "revenue"
+        ]
+      },
+      {
+        "id": "a23afe3f186eae54",
+        "title": "Max Hirsch — app · 2026-10-04",
+        "url": "https://x.com/MaxHirsch13/status/2106859421532119369",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-04",
+        "topics": [
+          "app"
+        ]
+      },
+      {
+        "id": "79cf00f6e7a8a1eb",
+        "title": "Max Hirsch — building, revenue · 2026-09-08",
+        "url": "https://x.com/MaxHirsch13/status/2097349759686017200",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-08",
+        "topics": [
+          "building",
+          "revenue"
+        ]
+      },
+      {
+        "id": "aae486416e10e39f",
+        "title": "Max Hirsch — building, app · 2026-10-12",
+        "url": "https://x.com/MaxHirsch13/status/2109704324876316720",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-12",
+        "topics": [
+          "building",
+          "app"
+        ]
+      },
+      {
+        "id": "646943a559ccfa79",
+        "title": "Max Hirsch — building, app · 2026-10-21",
+        "url": "https://x.com/MaxHirsch13/status/2112981812775620931",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-21",
+        "topics": [
+          "building",
+          "app"
+        ]
+      },
+      {
+        "id": "e2d7592e530a525d",
+        "title": "Max Hirsch — ugc, startup · 2026-09-14",
+        "url": "https://x.com/MaxHirsch13/status/2099568803180904845",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-14",
+        "topics": [
+          "ugc",
+          "startup"
+        ]
+      },
+      {
+        "id": "47749df33b823111",
+        "title": "Max Hirsch — app, onboarding · 2026-10-22",
+        "url": "https://x.com/MaxHirsch13/status/2113298832121356730",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "app",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "aef07ec2ea0a38ac",
+        "title": "Max Hirsch — apps, growth · 2026-10-01",
+        "url": "https://x.com/MaxHirsch13/status/2105711687496303021",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-01",
+        "topics": [
+          "apps",
+          "growth"
+        ]
+      },
+      {
+        "id": "d746645835c5cb01",
+        "title": "Max Hirsch — ugc, app · 2026-10-13",
+        "url": "https://x.com/MaxHirsch13/status/2110121156288397373",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-13",
+        "topics": [
+          "ugc",
+          "app",
+          "ai"
+        ]
+      },
+      {
+        "id": "cb8ec006ae85596f",
+        "title": "Max Hirsch — building, apps · 2026-09-08",
+        "url": "https://x.com/MaxHirsch13/status/2097394028333396103",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-08",
+        "topics": [
+          "building",
+          "apps"
+        ]
+      },
+      {
+        "id": "82666df2c4f5f51e",
+        "title": "Max Hirsch — users, business · 2026-10-11",
+        "url": "https://x.com/MaxHirsch13/status/2109319194580074634",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-11",
+        "topics": [
+          "users",
+          "business"
+        ]
+      },
+      {
+        "id": "8e95920e623df8f0",
+        "title": "Max Hirsch — design, app · 2026-09-23",
+        "url": "https://x.com/MaxHirsch13/status/2102743292114767924",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-23",
+        "topics": [
+          "design",
+          "app",
+          "ai"
+        ]
+      },
+      {
+        "id": "5cfd93131d8cb140",
+        "title": "Max Hirsch — building, app · 2026-10-11",
+        "url": "https://x.com/MaxHirsch13/status/2109294593053470962",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-11",
+        "topics": [
+          "building",
+          "app",
+          "ai"
+        ]
+      },
+      {
+        "id": "392335b650316f88",
+        "title": "Max Hirsch — app, apps · 2026-10-06",
+        "url": "https://x.com/MaxHirsch13/status/2107493738042020259",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-06",
+        "topics": [
+          "app",
+          "apps"
+        ]
+      },
+      {
+        "id": "082c3431295c26d0",
+        "title": "Max Hirsch — building, apps · 2026-10-23",
+        "url": "https://x.com/MaxHirsch13/status/2113697541145395296",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-23",
+        "topics": [
+          "building",
+          "apps"
+        ]
+      },
+      {
+        "id": "5db2510b92a6c276",
+        "title": "Max Hirsch — hiring, growth · 2026-10-15",
+        "url": "https://x.com/MaxHirsch13/status/2110856364620951947",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-15",
+        "topics": [
+          "hiring",
+          "growth"
+        ]
+      },
+      {
+        "id": "76a8977bd3e156cf",
+        "title": "Max Hirsch — revenue, users · 2026-09-05",
+        "url": "https://x.com/MaxHirsch13/status/2096034959249100871",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-05",
+        "topics": [
+          "revenue",
+          "users"
+        ]
+      },
+      {
+        "id": "3fa538e2fe6a287f",
+        "title": "Max Hirsch — app, apps · 2026-09-14",
+        "url": "https://x.com/MaxHirsch13/status/2099520549135274459",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-14",
+        "topics": [
+          "app",
+          "apps"
+        ]
+      },
+      {
+        "id": "0d55024c898c6fbd",
+        "title": "Max Hirsch — app, revenue · 2026-09-18",
+        "url": "https://x.com/MaxHirsch13/status/2100933843746254981",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-18",
+        "topics": [
+          "app",
+          "revenue"
+        ]
+      },
+      {
+        "id": "a7479af5acf3632e",
+        "title": "Max Hirsch — ads · 2026-10-25",
+        "url": "https://x.com/MaxHirsch13/status/2114348939730166075",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-25",
+        "topics": [
+          "ads"
+        ]
+      },
+      {
+        "id": "9195099c9d48de8d",
+        "title": "Max Hirsch — app, marketing · 2026-10-17",
+        "url": "https://x.com/MaxHirsch13/status/2111291042326790516",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-17",
+        "topics": [
+          "app",
+          "marketing"
+        ]
+      },
+      {
+        "id": "aee96b4c1fd30837",
+        "title": "Max Hirsch — onboarding, app · 2026-09-04",
+        "url": "https://x.com/MaxHirsch13/status/2096003168844820830",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-04",
+        "topics": [
+          "onboarding",
+          "app",
+          "ai"
+        ]
+      },
+      {
+        "id": "82aca801934b2d78",
+        "title": "Max Hirsch — apps, building · 2026-10-15",
+        "url": "https://x.com/MaxHirsch13/status/2110776069804724538",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-15",
+        "topics": [
+          "apps",
+          "building"
+        ]
+      },
+      {
+        "id": "2384ff192d3d918d",
+        "title": "Max Hirsch — app, launch · 2026-09-17",
+        "url": "https://x.com/MaxHirsch13/status/2100732988778569987",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-17",
+        "topics": [
+          "app",
+          "launch"
+        ]
+      },
+      {
+        "id": "6f3665463ba3fbb8",
+        "title": "Max Hirsch — marketing, app · 2026-10-01",
+        "url": "https://x.com/MaxHirsch13/status/2105798736102453447",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-01",
+        "topics": [
+          "marketing",
+          "app"
+        ]
+      },
+      {
+        "id": "9aa9343e2c59e689",
+        "title": "Max Hirsch — ugc, app · 2026-09-08",
+        "url": "https://x.com/MaxHirsch13/status/2097446457007538193",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-08",
+        "topics": [
+          "ugc",
+          "app"
+        ]
+      },
+      {
+        "id": "786abbdabacff80b",
+        "title": "Max Hirsch — app, apps · 2026-10-24",
+        "url": "https://x.com/MaxHirsch13/status/2113797894218375553",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-24",
+        "topics": [
+          "app",
+          "apps"
+        ]
+      },
+      {
+        "id": "a050ab08ad898da9",
+        "title": "Max Hirsch — apps · 2026-10-18",
+        "url": "https://x.com/MaxHirsch13/status/2111907793402024311",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-18",
+        "topics": [
+          "apps"
+        ]
+      },
+      {
+        "id": "6fb8a5ab63cb69df",
+        "title": "Max Hirsch — build, apps · 2026-09-13",
+        "url": "https://x.com/MaxHirsch13/status/2099131968969404474",
+        "type": "x",
+        "evidence": "captured",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-13",
+        "topics": [
+          "build",
+          "apps"
+        ]
+      }
     ]
   },
   {
@@ -1688,7 +10134,8 @@ export const FOUNDERS: Founder[] = [
         "url": "https://github.com/vkharlan-adapt/state-of-paywalls-2026-skill",
         "type": "article"
       }
-    ]
+    ],
+    "library": []
   },
   {
     "slug": "marc-louvion",
@@ -1761,6 +10208,124 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/marclou",
         "type": "x"
       }
+    ],
+    "library": [
+      {
+        "id": "723105316a33c8f7",
+        "title": "Marc — public portfolio (figures change)",
+        "url": "https://marclou.com/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5fe9a6a5eca8539c",
+        "title": "Marc Lou — original X profile",
+        "url": "https://x.com/marclou",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5ee135ef61e2b130",
+        "title": "Four routes to initial customers",
+        "url": "https://newsletter.marclou.com/p/how-to-get-your-1st-customer-for-a-micro-saas",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-04-06",
+        "topics": [
+          "launch",
+          "distribution"
+        ]
+      },
+      {
+        "id": "b9f3c0403484ed01",
+        "title": "DataFast: focus, feedback and activation",
+        "url": "https://newsletter.marclou.com/p/how-i-grew-my-saas-to-5k-mrr",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-13",
+        "topics": [
+          "product",
+          "revenue",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "106ed2c2c3f88293",
+        "title": "Remove side quests before the first useful result",
+        "url": "https://newsletter.marclou.com/p/onboarding-is-killing-your-saas",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-09",
+        "topics": [
+          "revenue",
+          "retention"
+        ]
+      },
+      {
+        "id": "7a696b4752418bf0",
+        "title": "Relaunch through positioning or a useful free tool",
+        "url": "https://newsletter.marclou.com/p/launch-your-startup-100-times",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-02",
+        "topics": [
+          "launch",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "efd93e64e8d91e86",
+        "title": "A compelling promise needs immediate proof",
+        "url": "https://newsletter.marclou.com/p/the-clickbait-landing-page",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-19",
+        "topics": []
+      },
+      {
+        "id": "652c4820bb04be5f",
+        "title": "Match the charging model to recurring value",
+        "url": "https://newsletter.marclou.com/p/ditch-your-subscription",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-10-08",
+        "topics": []
+      },
+      {
+        "id": "791b7243904f0e25",
+        "title": "Alternatives to an unlimited free plan",
+        "url": "https://newsletter.marclou.com/p/3-alternatives-to-free-plans-for-solopreneurs",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-01-13",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "1c44af18d7fa2376",
+        "title": "Evaluate pain, personal use and time to launch",
+        "url": "https://newsletter.marclou.com/p/how-to-validate-a-startup-idea",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2023-09-16",
+        "topics": [
+          "product"
+        ]
+      }
     ]
   },
   {
@@ -1819,6 +10384,98 @@ export const FOUNDERS: Founder[] = [
         "title": "Mau Baron — original X profile",
         "url": "https://x.com/maubaron",
         "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "01728958faad3578",
+        "title": "Mau — UGC playbook · Aug 2026",
+        "url": "https://x.com/maubaron/status/2085742493077741599",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c038de8962277199",
+        "title": "Mau — Spark Ads sequence · Apr 2026",
+        "url": "https://x.com/maubaron/status/2040073706479767857",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "162244b26e7a3e0a",
+        "title": "Mau — historical growth and reinvestment · Oct 26, 2026",
+        "url": "https://x.com/maubaron/status/2114802255241396238",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "fba4e0edd3000e65",
+        "title": "Mau Baron — original X profile",
+        "url": "https://x.com/maubaron",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "f51fbfbb0d1c02f4",
+        "title": "Choosing a distribution path with limited cash",
+        "url": "https://x.com/maubaron/status/2113783243287760900",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-24",
+        "topics": [
+          "distribution",
+          "ads",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "8b5cf01c9c2da96a",
+        "title": "Human creative winners before AI variations",
+        "url": "https://x.com/maubaron/status/2106902165314838998",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-05",
+        "topics": [
+          "ugc",
+          "ai"
+        ]
+      },
+      {
+        "id": "abf495c7a85f675d",
+        "title": "Creator-led growth claim in a sponsored post",
+        "url": "https://x.com/maubaron/status/2113315136001778158",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "revenue",
+          "hiring"
+        ]
+      },
+      {
+        "id": "4729a39c1b5d013f",
+        "title": "Distribution rather than months of private polishing",
+        "url": "https://x.com/maubaron/status/2021668224962605378",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-11",
+        "topics": [
+          "distribution",
+          "product",
+          "retention"
+        ]
       }
     ]
   },
@@ -1905,6 +10562,174 @@ export const FOUNDERS: Founder[] = [
         "url": "https://themobiletakeaway.com/i/2026-10-20-the-mobile-takeaway",
         "type": "article"
       }
+    ],
+    "library": [
+      {
+        "id": "8475659b08e88d09",
+        "title": "Ilias — original SEO skills and frameworks",
+        "url": "https://github.com/Illyism/seo-skills",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d4373d4344a0600c",
+        "title": "Ilias — GEO and AI citations · Aug 2025",
+        "url": "https://il.ly/blog/generative-engine-optimization",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "e89111b5b0a8f877",
+        "title": "Ilias — competitor glossary analysis · Oct 28, 2026",
+        "url": "https://x.com/illyism/status/2115339342130667639",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "455005f14f8c6bbe",
+        "title": "Google — AI features and your website",
+        "url": "https://developers.google.com/search/docs/appearance/ai-features",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "0a1c82c044ac2ebf",
+        "title": "Google — spam and link policies",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "31737b2780fff6d4",
+        "title": "Ilias — products and public writing",
+        "url": "https://il.ly/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "db37d5e3d698fed9",
+        "title": "App Growth Summit — ASO myths with Shoham Lachkar",
+        "url": "https://appgrowthsummit.com/mobile-app-growth-articles/aso-myths-costing-teams-installs-with-shoham-lachkar/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "1b0acff1dcd5f95a",
+        "title": "The Mobile Takeaway · 2026-10-20 · source digest",
+        "url": "https://themobiletakeaway.com/i/2026-10-20-the-mobile-takeaway",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "96843dbd57a49b8d",
+        "title": "Ilias Ism — research reference",
+        "url": "https://github.com/Illyism/seo-skills/blob/main/seo/blitz-seo/SKILL.md",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "9233d2e848eac3d5",
+        "title": "AI drafts need intent, evidence and editing",
+        "url": "https://il.ly/blog/write-blog-posts-with-ai",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "1357d3f6e3664da5",
+        "title": "Compare channels using consistent denominators",
+        "url": "https://il.ly/blog/seo-vs-paid-ads",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "experiment",
+          "ads",
+          "distribution",
+          "acquisition",
+          "revenue",
+          "seo"
+        ]
+      },
+      {
+        "id": "947428831947dfb6",
+        "title": "Measure AI visibility with a repeatable prompt set",
+        "url": "https://il.ly/blog/aiseotracker",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "b6143b98f38b01f6",
+        "title": "Search rankings and AI mentions are different outcomes",
+        "url": "https://il.ly/blog/will-chatgpt-replace-seo",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai",
+          "brand",
+          "seo"
+        ]
+      },
+      {
+        "id": "b41955459e7b4fbc",
+        "title": "Interpret the social-login experiment carefully",
+        "url": "https://il.ly/blog/google-signin",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "a50c4d493112e7b0",
+        "title": "Concentrate a search sprint on a valuable page",
+        "url": "https://il.ly/blog/blitz-seo",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "seo"
+        ]
+      },
+      {
+        "id": "efd220f0cfa3990f",
+        "title": "Turn insights into useful outputs",
+        "url": "https://il.ly/blog/outputmaxxing",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue",
+          "product"
+        ]
+      }
     ]
   },
   {
@@ -1961,6 +10786,109 @@ export const FOUNDERS: Founder[] = [
         "title": "Hunter Isaacson — public X profile",
         "url": "https://x.com/hunterjisaacson",
         "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "de8794dafc383b14",
+        "title": "Superwall — NGL growth lessons · Oct 2025",
+        "url": "https://api.superwall.me/blog/what-we-can-learn-from-the-guy-who-solved-growing-apps",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "905a2c596d66d75a",
+        "title": "Superwall — Hunter Isaacson interview",
+        "url": "https://www.youtube.com/watch?v=DTree0unT_0",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "07c5dc5c411519a7",
+        "title": "Hunter — launch essentials · Jan 2026",
+        "url": "https://x.com/hunterjisaacson/status/2013310249348833641",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "58b1316f09933026",
+        "title": "Hunter Isaacson — public X profile",
+        "url": "https://x.com/hunterjisaacson",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "4b4abe897b30ad84",
+        "title": "Share loops as a growth feature",
+        "url": "https://x.com/hunterjisaacson/status/1844479146690556042",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-10-10",
+        "topics": [
+          "revenue"
+        ]
+      },
+      {
+        "id": "9028e1e7e8241425",
+        "title": "Paywall reach versus onboarding length",
+        "url": "https://x.com/hunterjisaacson/status/2103245424798887979",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-24",
+        "topics": [
+          "paywall",
+          "onboarding",
+          "revenue"
+        ]
+      },
+      {
+        "id": "395423248b0a31c2",
+        "title": "What failed apps taught him about version one",
+        "url": "https://x.com/hunterjisaacson/status/1946615786950332589",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-19",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "27f462646ba2b677",
+        "title": "Turn winning organic formats into paid creative",
+        "url": "https://x.com/hunterjisaacson/status/2103361556507693347",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-25",
+        "topics": [
+          "creator",
+          "ads",
+          "retention"
+        ]
+      },
+      {
+        "id": "ab58f41fab7c9a09",
+        "title": "Make the first minute demonstrate value",
+        "url": "https://x.com/hunterjisaacson/status/1996298901268189476",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-03",
+        "topics": [
+          "onboarding",
+          "paywall"
+        ]
       }
     ]
   },
@@ -2027,6 +10955,66 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/joshmohrer",
         "type": "x"
       }
+    ],
+    "library": [
+      {
+        "id": "1b0a24da46769601",
+        "title": "Wave-hosted transcript — Adapty interview · Oct 2026",
+        "url": "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ddc3641fac00e92a",
+        "title": "Adapty — 40K paid subscribers, solo builder interview · Oct 2026",
+        "url": "https://www.youtube.com/watch?v=39FSZVeIo2E",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "2bbaf9b06faf8337",
+        "title": "Adapty — earlier Wave case study",
+        "url": "https://adapty.io/case-studies/wave/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6674fa1e4dd9864c",
+        "title": "Josh Mohrer — personal site",
+        "url": "https://www.joshmohrer.com/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "aea23738ae61b395",
+        "title": "Josh Mohrer — public X profile",
+        "url": "https://x.com/joshmohrer",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "e168af2efb3cd020",
+        "title": "Make the product usable by agents, not just a chat box",
+        "url": "https://x.com/joshmohrer/status/2082515313913180455",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-29",
+        "topics": [
+          "ai",
+          "product"
+        ]
+      }
     ]
   },
   {
@@ -2086,6 +11074,59 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/jventi",
         "type": "x"
       }
+    ],
+    "library": [
+      {
+        "id": "3b321ebd6f72ccce",
+        "title": "Fitbod — company and founders",
+        "url": "https://fitbod.me/about/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "47ea48543c560a14",
+        "title": "Fitbod — Jesse Venticinque biography",
+        "url": "https://fitbod.me/jesse-venticinque/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c419683c282cb7ef",
+        "title": "Jesse Venticinque — public X profile",
+        "url": "https://x.com/jventi",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ddcc45188cbc24a2",
+        "title": "Fitbod’s origin and customer feedback",
+        "url": "https://fitbod.me/podcast/built-episode-001/",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "2f3c82e9fafad443",
+        "title": "Prioritize the constraint and interview non-converters",
+        "url": "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "acquisition",
+          "retention",
+          "product"
+        ]
+      }
     ]
   },
   {
@@ -2139,6 +11180,66 @@ export const FOUNDERS: Founder[] = [
         "title": "Guillem Ros — public X profile",
         "url": "https://x.com/theguiros",
         "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "ef87da7367ed2497",
+        "title": "RevenueCat Sub Club — organic growth and viral loops · Jun 2023",
+        "url": "https://subclub.com/episode/cultivating-organic-growth-with-viral-loops-guillem-ros-salvador-hevy",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6d9f3583bc12f0f0",
+        "title": "Hevy — company and founding team",
+        "url": "https://www.hevyapp.com/about-us/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "332dfa5470a0934a",
+        "title": "Hevy — Guillem Ros author biography",
+        "url": "https://www.hevyapp.com/author/guillemros/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8f4a7c6c0c0eebba",
+        "title": "Guillem Ros — public X profile",
+        "url": "https://x.com/theguiros",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ad90a124aa16c6d7",
+        "title": "Product decisions through UX debate",
+        "url": "https://x.com/theguiros/status/1679174972269314048",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2023-07-12",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "536df5313500d52e",
+        "title": "Hevy’s problem, community and bootstrapping",
+        "url": "https://community.asbarcelona.com/news/alumni-news/140/140-Alumni-Spotlight-Guillem-Ros-Salvador-",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2022-03-04",
+        "topics": []
       }
     ]
   },
@@ -2211,6 +11312,98 @@ export const FOUNDERS: Founder[] = [
         "url": "https://www.sociaaal.com/",
         "type": "article"
       }
+    ],
+    "library": [
+      {
+        "id": "fda6f55cd078a8b4",
+        "title": "Superwall — Patrick Stuart-Constant & Pablo Sánchez · Jul 2026",
+        "url": "https://www.youtube.com/watch?v=oxr_Dz1vhdU",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "75b7105e1892d774",
+        "title": "Sociaaal — founding team",
+        "url": "https://www.sociaaal.com/team",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "e41d049c2f946d05",
+        "title": "Patrick Stuart-Constant — public LinkedIn profile",
+        "url": "https://www.linkedin.com/in/patrick-stuart-constant",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "61d1722c78442ce3",
+        "title": "Sociaaal — app studio",
+        "url": "https://www.sociaaal.com/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "06608d3bac1024a3",
+        "title": "Growth with break-even discipline",
+        "url": "https://podcasts.apple.com/mu/podcast/scaling-gen-z-mobile-apps-with-ai-how-sociaaal/id1790221815?i=1000744772227",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-12",
+        "topics": [
+          "product",
+          "acquisition",
+          "ai"
+        ]
+      },
+      {
+        "id": "d12635c7ba903b8b",
+        "title": "Constraints shaped the app operator",
+        "url": "https://sociaaal.substack.com/p/constraints-built-the-machine",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-17",
+        "topics": [
+          "retention",
+          "ai",
+          "revenue",
+          "product",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "d9687c0f7847c7e6",
+        "title": "Use AI to expand capabilities, not only cut costs",
+        "url": "https://patrickstuartconstant.substack.com/p/imagination-isnt-genais-frontier",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-04",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "17f89f564a388910",
+        "title": "Creative scale still needs human judgment",
+        "url": "https://mobileuseracquisitionshow.com/episode/%f0%9f%9a%80-he-scaled-to-4000-ads-month-using-ai-with-patrick-stuart-constant-%f0%9f%a4%96%f0%9f%93%88/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-28",
+        "topics": [
+          "ai"
+        ]
+      }
     ]
   },
   {
@@ -2276,6 +11469,106 @@ export const FOUNDERS: Founder[] = [
         "url": "https://www.linkedin.com/in/anadalakra/",
         "type": "article"
       }
+    ],
+    "library": [
+      {
+        "id": "2b2ee8bd0826d679",
+        "title": "RevenueCat Sub Club — charging from day one · Sep 2026",
+        "url": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "83f665ee64a6c457",
+        "title": "BoldVoice — mission and founders",
+        "url": "https://boldvoice.com/about-us",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d324cc62bf61f98b",
+        "title": "Y Combinator — BoldVoice and founders",
+        "url": "https://www.ycombinator.com/companies/boldvoice",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "9372990223c957ba",
+        "title": "Anada Lakra — public LinkedIn profile",
+        "url": "https://www.linkedin.com/in/anadalakra/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "ba6e4d90642bbcb0",
+        "title": "Validate willingness to pay before building the app",
+        "url": "https://hollywoodslate.substack.com/p/creating-impact-with-ai-how-ceo-anada",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-11-27",
+        "topics": [
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "fba25c2ddaf6e9f4",
+        "title": "Customer feedback changed the brand name",
+        "url": "https://www.linkedin.com/pulse/how-wellocution-became-boldvoice-anada-lakra",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2021-07-12",
+        "topics": []
+      },
+      {
+        "id": "290831f6c700951c",
+        "title": "Early launch and product-market fit as a spectrum",
+        "url": "https://pmfshow.buzzsprout.com/1889238/episodes/18977152-she-bet-on-a-consumer-app-when-every-vc-wanted-b2b-then-grew-to-10m-arr-anada-lakra-founder-of-boldvoice",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-16",
+        "topics": [
+          "product",
+          "revenue",
+          "pricing"
+        ]
+      },
+      {
+        "id": "e5bb67d213519def",
+        "title": "Personal experience plus professional preparation",
+        "url": "https://www.alumni.hbs.edu/news-insights/podcast/well-said",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2022-03-24",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "a44eb05c07985890",
+        "title": "Clarity rather than erasing identity",
+        "url": "https://www.startupeable.com/en/boldvoice-audio-ai-lab/",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-25",
+        "topics": [
+          "product",
+          "revenue"
+        ]
+      }
     ]
   },
   {
@@ -2338,6 +11631,55 @@ export const FOUNDERS: Founder[] = [
         "url": "https://www.linkedin.com/in/luke-martin-fuller/",
         "type": "article"
       }
+    ],
+    "library": [
+      {
+        "id": "7fa1ebe36f3e964b",
+        "title": "RevenueCat Sub Club — $10M ARR without a paywall test · Aug 2026",
+        "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "05297b45921b05d4",
+        "title": "Visible — product and team",
+        "url": "https://www.makevisible.com/about",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "69bf72c1300e593f",
+        "title": "Calm/Storm — Luke Martin-Fuller, co-founder and COO",
+        "url": "https://www.calmstorm.vc/founders/luke-martin-fuller",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "93e4ea0b5ce8b588",
+        "title": "Luke Martin-Fuller — public LinkedIn profile",
+        "url": "https://www.linkedin.com/in/luke-martin-fuller/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "7d9a1716f84fcd23",
+        "title": "Visible’s free-app-to-wearable path",
+        "url": "https://www.linkedin.com/posts/visiblehealth_meet-harry-leeming-and-luke-martin-fuller-activity-7407468543706890241-s0-5",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "product"
+        ]
+      }
     ]
   },
   {
@@ -2394,6 +11736,59 @@ export const FOUNDERS: Founder[] = [
         "title": "Yves Benchimol — public LinkedIn profile",
         "url": "https://www.linkedin.com/in/yvesbenchimol/",
         "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "bf64674668eba13b",
+        "title": "RevenueCat Sub Club — organic growth and partnerships · Sep 2026",
+        "url": "https://subclub.com/episode/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "c88e2cbda070e35d",
+        "title": "WeWard — mission",
+        "url": "https://careers.wewardapp.com/people/3838490-yves-benchimol",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6ccbb35c4c527acb",
+        "title": "Yves Benchimol — public LinkedIn profile",
+        "url": "https://www.linkedin.com/in/yvesbenchimol/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "38bb3c5d1493ffc4",
+        "title": "MVPs, market expansion and the COVID pivot",
+        "url": "https://www.adammendler.com/yves-benchimol/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2024-09-17",
+        "topics": [
+          "mvp",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "96b0de5ecb77aaca",
+        "title": "Giving AI adoption an owner",
+        "url": "https://mobileuseracquisitionshow.com/episode/a-chief-ai-officer-with-yves-benchimol-ceo-co-founder-at-weward/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-06",
+        "topics": []
       }
     ]
   },
@@ -2457,6 +11852,71 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/VechAlex",
         "type": "x"
       }
+    ],
+    "library": [
+      {
+        "id": "6affde082718ca23",
+        "title": "Adapty SubHub — road to a seven-figure exit · May 2025",
+        "url": "https://podcasts.apple.com/us/podcast/the-road-to-a-7-figure-exit-with-alex-vech/id1796013806?i=1000708336159",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "31eec47e5acf7f4c",
+        "title": "ScreensDesign — product",
+        "url": "https://screensdesign.com/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "dcd484e7b37db94b",
+        "title": "Alex — App Store screenshots sell outcomes · Jul 2026",
+        "url": "https://x.com/VechAlex/status/2078113004114096552",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "84ace5581eac8c16",
+        "title": "Alex Vech — public X profile",
+        "url": "https://x.com/VechAlex",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8aaa85861b17d1af",
+        "title": "Offer-toggle paywall teardown",
+        "url": "https://x.com/VechAlex/status/2071621378340458802",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-29",
+        "topics": [
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "a6576827847af3af",
+        "title": "Onboarding can start before installation",
+        "url": "https://x.com/VechAlex/status/2114090726405407166",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-24",
+        "topics": [
+          "product",
+          "acquisition",
+          "onboarding"
+        ]
+      }
     ]
   },
   {
@@ -2515,6 +11975,83 @@ export const FOUNDERS: Founder[] = [
         "title": "Lino Leighton — public X profile",
         "url": "https://x.com/LinoLeighton",
         "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "5794ed71518fbe7f",
+        "title": "Lino — six months of app-building lessons · Oct 27, 2026",
+        "url": "https://x.com/LinoLeighton/status/2115141830446665799",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "bcd792864b45e4e0",
+        "title": "Starter Story — AbMaxx interview and transcript · Oct 4, 2026",
+        "url": "https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "b5433dd9cf537ba3",
+        "title": "AbMaxx — official App Store listing",
+        "url": "https://apps.apple.com/us/app/abmaxx-become-shredded/id6757769125",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "711e47b13318fbed",
+        "title": "Lino Leighton — public X profile",
+        "url": "https://x.com/LinoLeighton",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5c1f72c6bcd8916d",
+        "title": "Influencer partnership with explicit deliverables",
+        "url": "https://x.com/LinoLeighton/status/2106481503903371590",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-03",
+        "topics": [
+          "creator",
+          "ads"
+        ]
+      },
+      {
+        "id": "f18a52f7c91047e9",
+        "title": "Retention ideas: social, progress and gamification",
+        "url": "https://x.com/LinoLeighton/status/2114411856638992737",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-25",
+        "topics": [
+          "retention",
+          "product"
+        ]
+      },
+      {
+        "id": "c95b68a2783d4582",
+        "title": "Attention and conversion play different roles",
+        "url": "https://x.com/LinoLeighton/status/2113316998335664262",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "creator",
+          "revenue"
+        ]
       }
     ]
   },
@@ -2595,6 +12132,129 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/juliapintar",
         "type": "x"
       }
+    ],
+    "library": [
+      {
+        "id": "7f7bb3635c782e03",
+        "title": "Julia — scaling a UGC program · Oct 2026",
+        "url": "https://x.com/juliapintar/status/2113018530626986300",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d4af0605f17379df",
+        "title": "Julia — quality, niches and creator training · Sep 2026",
+        "url": "https://playkit.substack.com/p/playkits-august-recap-its-time-to",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "5683ae1b0242f261",
+        "title": "Julia — views, intent and attribution · Jun 2026",
+        "url": "https://playkit.substack.com/p/playkits-may-recap-tiktok-views-are",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8f89504e86c9b838",
+        "title": "Julia — creator operations and review workflows · Jan 2026",
+        "url": "https://playkit.substack.com/p/the-infrastructure-behind-80000-ugc",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "256a0ab56617f0ef",
+        "title": "Julia — research the audience’s pain point",
+        "url": "https://www.linkedin.com/posts/julia-pintar_i-used-to-watch-starter-story-religiously-activity-7462206744966942720-iRZk",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "902810bd1496a524",
+        "title": "Playkit — team and mission",
+        "url": "https://playkit.xyz/about",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8c63eafb67e962cc",
+        "title": "Starter Story — Julia’s organic growth walkthrough",
+        "url": "https://www.youtube.com/watch?v=gUL6q-FndRE",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "d8be03d2f68261dd",
+        "title": "Julia Pintar — public X profile",
+        "url": "https://x.com/juliapintar",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3e66845761f796d1",
+        "title": "Three checks before a UGC test",
+        "url": "https://x.com/juliapintar/status/2094808100196720642",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-01",
+        "topics": [
+          "creator"
+        ]
+      },
+      {
+        "id": "8bdbbcc55c2a0700",
+        "title": "Agree on a UGC learning goal and scorecard",
+        "url": "https://x.com/juliapintar/status/2100207480978411923",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-16",
+        "topics": [
+          "ugc",
+          "creator",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "e6083ea2fcd15b22",
+        "title": "Authenticity includes disclosure and truthful claims",
+        "url": "https://x.com/juliapintar/status/2113245217897709753",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "f1e15f5f5bcc85aa",
+        "title": "Fix weak resonance before increasing volume",
+        "url": "https://x.com/juliapintar/status/2112176639329345561",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-19",
+        "topics": []
+      }
     ]
   },
   {
@@ -2670,6 +12330,109 @@ export const FOUNDERS: Founder[] = [
         "title": "Shown Media — leadership",
         "url": "https://shownmedia.com/about",
         "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "d908462050bf57a0",
+        "title": "Matt — launch script framework · Mar 8, 2026",
+        "url": "https://x.com/mattepstein/status/2030497001851560259",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "742a17a95282ac9e",
+        "title": "Matt — research, positioning and creative review · May 14, 2026",
+        "url": "https://x.com/mattepstein/status/2054989194414465222",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "672208ab8beedd4c",
+        "title": "Matt — audience awareness and why launches fail · May 26, 2026",
+        "url": "https://x.com/mattepstein/status/2059412643421565100",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "1b296d669d998be5",
+        "title": "Personal IPO — Matt Epstein on product launches · Nov 2025",
+        "url": "https://www.youtube.com/watch?v=5JjbKYdFccs",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "8920c50cf5e2df03",
+        "title": "Personal IPO — interview transcript excerpts via Listen Notes",
+        "url": "https://www.listennotes.com/podcasts/personal-ipo/how-a-23-year-old-built-a-4m-HJ5rC_ei7Iq/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "859973485b80492c",
+        "title": "Shown Media — launch services, examples and production FAQ",
+        "url": "https://shownmedia.com/tech",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "3d6a89d8be06a413",
+        "title": "Shown Media — leadership",
+        "url": "https://shownmedia.com/about",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "81138f31557f5c50",
+        "title": "Replace an impressive claim with an observable test",
+        "url": "https://x.com/mattepstein/status/2113340470390616494",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "launch",
+          "product",
+          "experiment"
+        ]
+      },
+      {
+        "id": "2da3d65e787c2800",
+        "title": "Qualified demand matters more than raw video views",
+        "url": "https://x.com/mattepstein/status/2103215415115579605",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-24",
+        "topics": [
+          "launch"
+        ]
+      },
+      {
+        "id": "b871a439ea408a9c",
+        "title": "Research warm inbound interest before outreach",
+        "url": "https://x.com/mattepstein/status/2089449181182066772",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-17",
+        "topics": [
+          "revenue"
+        ]
       }
     ]
   },
@@ -2782,6 +12545,169 @@ export const FOUNDERS: Founder[] = [
         "url": "https://developers.google.com/search/docs/essentials/spam-policies",
         "type": "article"
       }
+    ],
+    "library": [
+      {
+        "id": "81fe24da856b951e",
+        "title": "Tibo Maker — official portfolio · checked Oct 28, 2026",
+        "url": "https://www.tmaker.io/",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "seo",
+          "ai",
+          "pricing",
+          "retention",
+          "distribution",
+          "acquisition",
+          "product"
+        ]
+      },
+      {
+        "id": "678a732d93f5c9f3",
+        "title": "Tibo — portfolio milestone · Mar 9, 2026",
+        "url": "https://x.com/tibo_maker/status/2030954308326273489",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "98974af79b4eea9e",
+        "title": "Tibo — SEO sequence · May 4, 2026",
+        "url": "https://x.com/tibo_maker/status/2051232912209481856",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "seo"
+        ]
+      },
+      {
+        "id": "961a80db43db3b93",
+        "title": "Tibo — pricing and churn · Aug 22, 2026",
+        "url": "https://x.com/tibo_maker/status/2091095568005116164",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "product",
+          "experiment",
+          "retention"
+        ]
+      },
+      {
+        "id": "353a166dfbe98d75",
+        "title": "Tibo — AI-search citations · Oct 22, 2026",
+        "url": "https://www.tmaker.io/blog/how-to-get-chatgpt-to-cite-your-website",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai",
+          "pricing"
+        ]
+      },
+      {
+        "id": "8cbd621bf75e3692",
+        "title": "Tibo — X audience growth · Oct 15, 2026",
+        "url": "https://www.tmaker.io/blog/i-have-200k-followers-on-x.-this-is-how-you-can-too",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ddd810319e6efcdf",
+        "title": "Tibo — paid acquisition and attribution · Oct 1, 2026",
+        "url": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ads",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "bb008fbb95fe307f",
+        "title": "Tibo — AI workflows · Sep 24, 2026",
+        "url": "https://www.tmaker.io/blog/how-to-make-the-most-of-ai",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "455005f14f8c6bbe",
+        "title": "Google Search — AI features guidance",
+        "url": "https://developers.google.com/search/docs/appearance/ai-features",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "seo",
+          "ai"
+        ]
+      },
+      {
+        "id": "0a1c82c044ac2ebf",
+        "title": "Google Search — spam policies",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "ai"
+        ]
+      },
+      {
+        "id": "5e3d75f85c31ffb5",
+        "title": "Small MVP, manual users, then a broader launch",
+        "url": "https://x.com/tibo_maker/status/1982042983294726537",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-25",
+        "topics": [
+          "mvp",
+          "seo",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "fc82017e0b5fa466",
+        "title": "Lead research with a human send decision",
+        "url": "https://x.com/tibo_maker/status/2113563672811323726",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-23",
+        "topics": []
+      },
+      {
+        "id": "2a8174abc489c42b",
+        "title": "An AEO citation sample, not a universal ranking rule",
+        "url": "https://x.com/tibo_maker/status/2112838900725010478",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-21",
+        "topics": [
+          "ai"
+        ]
+      }
     ]
   },
   {
@@ -2875,6 +12801,129 @@ export const FOUNDERS: Founder[] = [
         "title": "Lex Fridman #440 — Pieter Levels interview",
         "url": "https://youtube.com/watch?v=oFtjKbXKqbg",
         "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "4e928a157d33e370",
+        "title": "Pieter — official project history",
+        "url": "https://levels.io/projects",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "product",
+          "ai",
+          "mvp",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f407393bfe41b77c",
+        "title": "Pieter — business revenue vs investment gains · Sep 23, 2026",
+        "url": "https://x.com/levelsio/status/2102739359715774665",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "e82dde2805448f33",
+        "title": "Pieter — bootstrapping principles · Feb 24, 2026",
+        "url": "https://levels.io/how-to-build-bootstrapped-startup-without-funding/",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "product"
+        ]
+      },
+      {
+        "id": "6d728a5c40032c05",
+        "title": "Pieter — building MVPs · Sep 2, 2014",
+        "url": "https://levels.io/how-i-build-my-minimum-viable-products/",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": [
+          "mvp",
+          "product"
+        ]
+      },
+      {
+        "id": "97dd3568118c46b7",
+        "title": "Pieter — twelve startups experiment · Mar 1, 2014",
+        "url": "https://levels.io/12-startups-12-months/",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "71f2f1efbcf07aeb",
+        "title": "Lex Fridman #440 — first-party transcript · Aug 20, 2024",
+        "url": "https://lexfridman.com/pieter-levels-transcript/",
+        "type": "article",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "6b23681d670367b8",
+        "title": "Lex Fridman #440 — Pieter Levels interview",
+        "url": "https://www.youtube.com/watch?v=oFtjKbXKqbg",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-10-28",
+        "topics": []
+      },
+      {
+        "id": "7013e48812d8dc16",
+        "title": "What can remain defensible as software gets cheaper",
+        "url": "https://levels.io/moats-left-data-network-capital",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-12",
+        "topics": [
+          "distribution",
+          "ai"
+        ]
+      },
+      {
+        "id": "77f677f31c8e41ae",
+        "title": "His preference for cash over an earn-out",
+        "url": "https://levels.io/never-agree-earn-out-selling",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-18",
+        "topics": [
+          "acquisition"
+        ]
+      },
+      {
+        "id": "9552c3e1af570e53",
+        "title": "Where he builds internal tools and where he still buys",
+        "url": "https://levels.io/replaced-saas-with-vibe-coded-services",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-09",
+        "topics": []
+      },
+      {
+        "id": "653b762b3ff80206",
+        "title": "Removing a community price barrier changes the model",
+        "url": "https://levels.io/nomads-com-free-after-a-decade",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-05",
+        "topics": []
       }
     ]
   }

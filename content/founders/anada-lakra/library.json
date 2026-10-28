@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "2b2ee8bd0826d679",
+      "url": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra",
+      "title": "RevenueCat Sub Club — charging from day one · Sep 2026",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "83f665ee64a6c457",
+      "url": "https://boldvoice.com/about-us",
+      "title": "BoldVoice — mission and founders",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d324cc62bf61f98b",
+      "url": "https://www.ycombinator.com/companies/boldvoice",
+      "title": "Y Combinator — BoldVoice and founders",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "9372990223c957ba",
+      "url": "https://www.linkedin.com/in/anadalakra/",
+      "title": "Anada Lakra — public LinkedIn profile",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ba6e4d90642bbcb0",
+      "url": "https://hollywoodslate.substack.com/p/creating-impact-with-ai-how-ceo-anada",
+      "title": "Validate willingness to pay before building the app",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Anada describes testing the problem manually with emailed videos and worksheets before she could afford app development. This produced the first paying users. Her product combines expert coaching and AI pronunciation feedback, informed by her own difficulty being understood as a non-native English speaker. She advises defining the next milestone, finding a low-cost way to prove it, and using customer emails and reviews to stay close to the problem. The interview supports paid validation and resourcefulness, not a guaranteed fundraising outcome.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-11-27"
+    },
+    {
+      "id": "fba25c2ddaf6e9f4",
+      "url": "https://www.linkedin.com/pulse/how-wellocution-became-boldvoice-anada-lakra",
+      "title": "Customer feedback changed the brand name",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Anada explains that Wellocution was hard for intended users to pronounce, remember and share. The team defined criteria around pronunciation, spelling and a .com domain, brainstormed purpose and function, checked availability and asked users to choose among candidates. Users preferred BoldVoice over the team’s favorite. This is a concrete example of letting the target audience influence naming and word of mouth, rather than assuming founder taste equals customer comprehension.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2021-07-12"
+    },
+    {
+      "id": "290831f6c700951c",
+      "url": "https://pmfshow.buzzsprout.com/1889238/episodes/18977152-she-bet-on-a-consumer-app-when-every-vc-wanted-b2b-then-grew-to-10m-arr-anada-lakra-founder-of-boldvoice",
+      "title": "Early launch and product-market fit as a spectrum",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In the opening transcript, Anada stresses launching an imperfect first version to learn from actual users. She distinguishes personal familiarity with the problem from product-market fit, which she describes as gradual and supported by both revenue and usage. Publisher chapter notes also identify early community marketing, YouTube creators and annual pricing as topics; do not invent the details of unreviewed passages.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-16"
+    },
+    {
+      "id": "e5bb67d213519def",
+      "url": "https://www.alumni.hbs.edu/news-insights/podcast/well-said",
+      "title": "Personal experience plus professional preparation",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Anada describes noticing that international students still faced speaking-confidence difficulties years after her own university experience. Seeing a friend seek an accent coach helped connect the problem to a possible service. Product-management work prepared her to pursue it. The lesson is to investigate a recurring underserved problem, not assume personal pain alone establishes a market.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2022-03-24"
+    },
+    {
+      "id": "a44eb05c07985890",
+      "url": "https://www.startupeable.com/en/boldvoice-audio-ai-lab/",
+      "title": "Clarity rather than erasing identity",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "The publisher’s interview notes describe BoldVoice prioritizing pronunciation, cadence and word stress that affect comprehension, while rejecting the framing that everyone should sound American. Treat this as product positioning reported by the publisher; the notes do not independently validate speech-model superiority or clinical outcomes. Conflicting team-size/revenue shorthand on the page is not used as a benchmark.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-25"
+    }
+  ]
+}

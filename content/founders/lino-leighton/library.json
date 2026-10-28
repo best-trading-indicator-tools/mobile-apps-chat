@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "5794ed71518fbe7f",
+      "url": "https://x.com/LinoLeighton/status/2115141830446665799",
+      "title": "Lino — six months of app-building lessons · Oct 27, 2026",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "bcd792864b45e4e0",
+      "url": "https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month",
+      "title": "Starter Story — AbMaxx interview and transcript · Oct 4, 2026",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b5433dd9cf537ba3",
+      "url": "https://apps.apple.com/us/app/abmaxx-become-shredded/id6757769125",
+      "title": "AbMaxx — official App Store listing",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "711e47b13318fbed",
+      "url": "https://x.com/LinoLeighton",
+      "title": "Lino Leighton — public X profile",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5c1f72c6bcd8916d",
+      "url": "https://x.com/LinoLeighton/status/2106481503903371590",
+      "title": "Influencer partnership with explicit deliverables",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lino describes trading vested equity for recurring creator deliverables: posts on the creator’s own pages plus separate assets for paid ads. His example used 15% equity, four monthly posts and two ad videos weekly. This is his reported arrangement, not a standard deal, legal recommendation or appropriate valuation for every company. Clarify scope, vesting and usage rights before proposing a structure.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-03"
+    },
+    {
+      "id": "f18a52f7c91047e9",
+      "url": "https://x.com/LinoLeighton/status/2114411856638992737",
+      "title": "Retention ideas: social, progress and gamification",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lino suggests social interaction, levels and achievements, and recurring progress reports as retention ideas. These are candidate features to test against the product’s actual recurring value. The joking notification aside is not evidence that every app should disable notifications, and the post contains no measured lift.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-25"
+    },
+    {
+      "id": "c95b68a2783d4582",
+      "url": "https://x.com/LinoLeighton/status/2113316998335664262",
+      "title": "Attention and conversion play different roles",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lino distinguishes clips that create awareness from paid campaigns that retarget interested viewers and seek conversion. He also combines creator content with clipping. Treat this as a proposed channel mix, with rights and permissions for reused content; it is not a revenue guarantee or proof that view counts establish incremental purchases.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
+    }
+  ]
+}

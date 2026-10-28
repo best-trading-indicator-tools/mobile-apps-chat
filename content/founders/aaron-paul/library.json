@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "7bd259c24ae9e2e8",
+      "url": "https://x.com/_aaronpaul25/status/2059258328199418126",
+      "title": "Aaron Paul — public X post 1",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "May 26, 2026 (post with 839 likes): “Glam Up hit $1.8m ARR in 8 months. Sprout hit $3m ARR in 7 months. The key to that was our UGC playbook.” Link:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "9ae01e6a69efb9c4",
+      "url": "https://x.com/_aaronpaul25/status/2059310300436861025",
+      "title": "Aaron Paul — public X post 2",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "May 26, 2026 (post with 839 likes): “Glam Up hit $1.8m ARR in 8 months. Sprout hit $3m ARR in 7 months. The key to that was our UGC playbook.” Link:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "e06a3cb24531d462",
+      "url": "https://x.com/_aaronpaul25/status/2054923222122996076",
+      "title": "Aaron Paul — public X post 3",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Use this label: $250K+ MRR · Sprout. As of May 2026. Source:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "16dd8d709f01095d",
+      "url": "https://x.com/_aaronpaul25/status/2055073675100004520",
+      "title": "Aaron Paul — public X post 4",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "May 14, 2026 (~147 likes): “At Glam Up's peak, we were doing ~$150k MRR, hit #3 in lifestyle in the US (beating Tinder & Hinge), and reached 1m+ downloads just 6 months in.” Link: (Later posts reference 2M downloads on Glam Up",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "674dd25882507125",
+      "url": "https://x.com/_aaronpaul25/status/2054980734796878237",
+      "title": "Aaron Paul — public X post 5",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Insights drawn only from his real posts (clustered May 2026). Quotes are verbatim. Dates, likes, and links provided. Many come from a detailed thread responding to podcast coverage ( and replies) plus standalone posts. Total distinct actionable points exceed 40 when counting sub-points, mechanisms, and related statements",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "e0203e05df3aaad2",
+      "url": "https://x.com/_aaronpaul25/status/2054980736445276191",
+      "title": "Aaron Paul — public X post 6",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "May 14, 2026 (thread, ~28 likes on subpost): “#1 — The podcast mentioned our 3-friends referral didn't really move conversion. That's true, but it misses why that mechanic existed in the first place. The point wasn't the in-app k-factor. It was getting users to comment about it under the videos. A few comments is the difference between a 1k view video and a 1M view video. That's a 1000x swing in impressions which is close to a 1000x swing in revenue. Especially today, the k-factor that matters in consumer is less about your app, but more about the video of your app.” Link: (thread root",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "e4428049706183b9",
+      "url": "https://x.com/_aaronpaul25/status/2059656986602418411",
+      "title": "Aaron Paul — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "May 27, 2026 (2 likes, continuation): “so we’d post videos and people would see it, download the app and then hit a hard paywall. and then once they hit it, they would come back to video commenting their referral code to try and bypass the hard paywall for free. so this would end up with so many comments around that driving engagement and make the video more viral.” Link:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "51879ba563d146e6",
+      "url": "https://x.com/_aaronpaul25/status/2055295368141709474",
+      "title": "Aaron Paul — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "May 15, 2026 (23 likes): “fr this is actually a bad week for us. we usually average 150m views / week. step it up @dillonmendes_ @bybaileeho” (quoting a 100M views in 7 days post). Link:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "eca5bdb13a16ce55",
+      "url": "https://x.com/_aaronpaul25/status/2055441483101082055",
+      "title": "Aaron Paul — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "May 16, 2026 (116 likes): Credit to Blake Anderson (@blakeandersonw) for showing the AI + mobile + short-form opportunity; “Glam Up and Sprout don't exist if I never met him in 2024.” Link: 8–10. Multiple posts emphasize faceless/slideshow formats, high-view accounts he ran early (first breakout for Glam Up, ~40% of views in one claim), internal creator course + coaching for reliability, and scaling views via systems rather than pure paid ads (no paid ads claimed in public coverage",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "3ac70a955f5c11f3",
+      "url": "https://x.com/_aaronpaul25/status/2058578861508501513",
+      "title": "Aaron Paul — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Paywalls & Pricing: 11. May 14, 2026 (~20 likes): “#3 — The interview touched on hard paywalling driving big conversion lifts. True for us at Glam Up but we moved away from it for Sprout. Now users can poke around see real jobs, then hit the hard paywall on swipe. Conversion actually dropped slightly. However, retention and revenue went up. Hypothesis: users who convert after seeing value churn less than users who convert from FOMO. Why? Cause if you converted off FOMO and we don’t have jobs in your field on the app that’s an instant churn and refund request. The conversion lift from hard paywalls was getting eaten by retention later so it just",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "14ed0e14e5a055fb",
+      "url": "https://x.com/_aaronpaul25/status/2059052499479224472",
+      "title": "Aaron Paul — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App Ideas, Tools, Hiring, Mindset: 21. May 25, 2026 (2 likes): “Don't think too much - just ship it. You have to shut off your brain and not overthink or sweat the small stuff especially early on. It's even easier now with Claude Code and Codex. So just gogogogo. and then see how it pans out and then polish it + expand on that feature.” Link: 22. May 14, 2026 (~20 likes on #5): Stopped building Glam Up because “I don't care about makeup lol. I decided to work on Sprout which is a space I’m much more interested in. I personally prefer to focus when working on things and I felt the opportunity with",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "4831fa68f0fbdae2",
+      "url": "https://x.com/_aaronpaul25/status/2054980754019582183",
+      "title": "Aaron Paul — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "App Ideas, Tools, Hiring, Mindset: 21. May 25, 2026 (2 likes): “Don't think too much - just ship it. You have to shut off your brain and not overthink or sweat the small stuff especially early on. It's even easier now with Claude Code and Codex. So just gogogogo. and then see how it pans out and then polish it + expand on that feature.” Link: 22. May 14, 2026 (~20 likes on #5): Stopped building Glam Up because “I don't care about makeup lol. I decided to work on Sprout which is a space I’m much more interested in. I personally prefer to focus when working on things and I felt the opportunity with",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "f1c62f48083b9f53",
+      "url": "https://x.com/_aaronpaul25/status/2054980751922266183",
+      "title": "Creator operations beyond a training course",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Aaron says Sprout’s creator program depends on sourcing, one-to-one coaching, content research, payment operations and reliability, not a course alone. He emphasizes paying on time and honoring agreed bonuses and credits cofounder Dillon Mendes and the coaching team. The reach claim remains self-reported; do not attribute the whole operating system to Aaron alone.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-14"
+    },
+    {
+      "id": "cdf5ebe917d43233",
+      "url": "https://x.com/_aaronpaul25/status/2056758913765106120",
+      "title": "Feature-specific campaigns and paywalls",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Aaron says Sprout has separate flows for different features, with a corresponding campaign and paywall; color analysis is his example. This is an implementation detail from a reply, not evidence of a measured conversion lift or a recommendation to hide billing terms.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-19"
+    },
+    {
+      "id": "753df1784a28512a",
+      "url": "https://x.com/_aaronpaul25/status/2054980744213102963",
+      "title": "Why a lower conversion rate can produce more revenue",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Aaron says Glam Up benefited from a hard paywall, but Sprout improved retention and revenue after letting users inspect real jobs before gating an action. Conversion fell slightly. His hypothesis is that users who see relevant value are less likely to cancel than users paying from fear of missing out. Measure revenue and retention alongside conversion; this dated comparison is not a universal rule.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-14"
+    },
+    {
+      "id": "82c471e3739bc09a",
+      "url": "https://x.com/_aaronpaul25/status/2055360817286041639",
+      "title": "A creator playbook needs product-specific adaptation",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Aaron says a copied internal creator playbook will not automatically work for another app. He identifies recruiting, vetting, scripts, compensation, operating systems and creator retention as separate design decisions. The large view total is self-reported; it is not a conversion or revenue metric.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-15"
+    },
+    {
+      "id": "8b7ab0d7f4b8fb81",
+      "url": "https://x.com/_aaronpaul25/status/2054980742258532821",
+      "title": "Personalized value recap after onboarding",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Aaron describes using onboarding answers to generate three personalized messages about what the app will do for that user. He reports doing this in Sprout and Glam Up. This is a described implementation and perceived-value hypothesis; the post does not supply a controlled conversion lift or verified current model costs.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-14"
+    },
+    {
+      "id": "6b6ec2dd995ac9b6",
+      "url": "https://x.com/_aaronpaul25/status/2056717255187239035",
+      "title": "Feature demand can matter more than paywall mechanics",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Aaron reports Glam Up users choosing a qualitative color-analysis feature while paywall conversion was comparable across features. He interprets the selection as acquisition and product-value fit. Keep the observation tied to this app’s users; do not generalize preferences to all women or claim that removing numbers causes better monetization.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-19"
+    }
+  ]
+}

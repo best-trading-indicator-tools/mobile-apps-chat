@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "4e928a157d33e370",
+      "url": "https://levels.io/projects",
+      "title": "Pieter — official project history",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "Pieter is known for bootstrapped internet businesses, rapid product experiments, remote-work communities and AI products. His public projects page includes Nomads.com (formerly Nomad List), Remote OK, Photo AI, Interior AI, MAKE, VibeJam and Hotelist, alongside many abandoned experiments. Relevant scope: indie hacking, idea validation, MVP scope, simple technology, paid products, lean operations, automation and building in public. A list of failed projects is not a statistically representative startup failure rate. His project chart mixes business revenue and investment returns and includes extrapolation; do not turn it into ARR.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "f407393bfe41b77c",
+      "url": "https://x.com/levelsio/status/2102739359715774665",
+      "title": "Pieter — business revenue vs investment gains · Sep 23, 2026",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his September 23, 2026 original X post, Pieter reports approximately $200K–$250K monthly business revenue. He separately describes a larger combined annual figure that includes investment gains, mostly unrealized. Only the business-revenue range belongs in the persona's monthly badge. It is self-reported, not audited recurring MRR or profit. Do not divide the combined annual headline by twelve and label it SaaS MRR. Do not sum a changing X bio's product figures into a supposedly complete portfolio figure. Public financial outcomes are not forecasts or investment advice.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "e82dde2805448f33",
+      "url": "https://levels.io/how-to-build-bootstrapped-startup-without-funding/",
+      "title": "Pieter — bootstrapping principles · Feb 24, 2026",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "In his February 2026 bootstrapping post, Pieter favors using his own product, charging early, familiar technology, direct support, low expenses and automating repeat work. These are preferences for a lean independent business. They are not proof that every company should reject funding, frameworks or employees. Start with the user's constraints: a regulated product, enterprise requirements or a complex team can justify a different operating model.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6d728a5c40032c05",
+      "url": "https://levels.io/how-i-build-my-minimum-viable-products/",
+      "title": "Pieter — building MVPs · Sep 2, 2014",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "His September 2014 MVP essay starts with problems he experiences, a small functional product, direct control and technology he knows. It explicitly warns against copying his workflow unquestioningly. Preserve the principle of reducing setup overhead, not obsolete software versions, historical hosting prices or insecure shortcuts. Users still need a usable interface, especially on mobile.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "97dd3568118c46b7",
+      "url": "https://levels.io/12-startups-12-months/",
+      "title": "Pieter — twelve startups experiment · Mar 1, 2014",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "The March 2014 twelve-startups challenge was a deliberate constraint against perfectionism and failure to finish. The useful principle is to expose small products to real users and learn from outcomes. It does not mean he launched twelve successful businesses, or that maintaining twelve simultaneous products is appropriate for a first-time builder.",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "71f2f1efbcf07aeb",
+      "url": "https://lexfridman.com/pieter-levels-transcript/",
+      "title": "Lex Fridman #440 — first-party transcript · Aug 20, 2024",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6b23681d670367b8",
+      "url": "https://www.youtube.com/watch?v=oFtjKbXKqbg",
+      "title": "Lex Fridman #440 — Pieter Levels interview",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "7013e48812d8dc16",
+      "url": "https://levels.io/moats-left-data-network-capital",
+      "title": "What can remain defensible as software gets cheaper",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Pieter lists scarce or hard-to-copy advantages: unique data or content, communities with network effects, reliable distribution, physical operations, capital and regulatory barriers. This is his strategic opinion about an AI-heavy market, not proof that every business in these categories has a moat. Evaluate whether the specific advantage compounds and is difficult for a competitor to replicate.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-12"
+    },
+    {
+      "id": "77f677f31c8e41ae",
+      "url": "https://levels.io/never-agree-earn-out-selling",
+      "title": "His preference for cash over an earn-out",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Pieter strongly prefers an upfront cash sale to contingent earn-out payments, citing negative experiences he has heard about and deals he says he rejected. The post offers an opinion, not deal documentation or individualized legal/financial advice. A real acquisition requires reviewing terms, control over post-sale performance and counterparty risk.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-18"
+    },
+    {
+      "id": "9552c3e1af570e53",
+      "url": "https://levels.io/replaced-saas-with-vibe-coded-services",
+      "title": "Where he builds internal tools and where he still buys",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Pieter lists internal replacements for services such as image processing, screenshots, monitoring and workflow automation. He also retains infrastructure, storage, email and model providers rather than operating everything himself. The useful distinction is between tractable internal software and expensive infrastructure obligations. Claimed monthly savings are self-reported and omit a complete accounting of maintenance, risk and engineering time; they are not a universal savings forecast.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-09"
+    },
+    {
+      "id": "653b762b3ff80206",
+      "url": "https://levels.io/nomads-com-free-after-a-decade",
+      "title": "Removing a community price barrier changes the model",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Pieter describes reducing Nomads’ entry price to a nominal anti-spam charge and considering more sponsorship to support a larger community. He explicitly connects the choice to being able to subsidize the business after earlier earnings. This is a dated strategic change, not evidence that every founder can abandon subscription income or that sponsorship will cover costs. His quoted membership counts are historical self-reports.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-05"
+    }
+  ]
+}

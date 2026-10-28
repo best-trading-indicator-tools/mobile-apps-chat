@@ -4,6 +4,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { SourceLibrary } from "@/components/SourceLibrary";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
@@ -614,8 +615,6 @@ function Message({ msg, founder, pending }: { msg: Msg; founder: Founder; pendin
 
 function Dossier({ founder }: { founder: Founder }) {
   const profile = personaProfile(founder);
-  const youtube = founder.sources.filter((s) => s.type === "youtube");
-  const other = founder.sources.filter((s) => s.type !== "youtube");
   return (
     <div className="space-y-7 text-sm">
       <div>
@@ -675,34 +674,7 @@ function Dossier({ founder }: { founder: Founder }) {
           ))}
         </div>
       )}
-      {youtube.length > 0 && (
-        <div>
-          <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Interview sources</p>
-          <ul className="mt-2 space-y-2">
-            {youtube.slice(0, 8).map((s) => (
-              <li key={s.url}>
-                <a href={s.url} target="_blank" rel="noreferrer" className="line-clamp-2 text-muted hover:text-text">
-                  ▶ {s.title}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-      {other.length > 0 && (
-        <div>
-          <p className="text-[11px] uppercase tracking-[0.16em] text-dim">{isPaywallExpert(founder) ? "Report & skill" : "Research & sources"}</p>
-          <ul className="mt-2 space-y-2">
-            {other.slice(0, 6).map((s) => (
-              <li key={s.url}>
-                <a href={s.url} target="_blank" rel="noreferrer" className="line-clamp-2 text-muted hover:text-text">
-                  {s.title}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
+      <SourceLibrary key={founder.slug} founder={founder} />
       <p className="text-[11px] leading-relaxed text-dim">
         {isPaywallExpert(founder) ? "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service." : `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`}
       </p>

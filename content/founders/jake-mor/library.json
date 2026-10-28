@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "630fea1a0575c590",
+      "url": "https://x.com/jakemor/status/2086895840518389965",
+      "title": "Original public revenue statement",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Use this label: $9M ARR · Superwall. As of Aug 2026. Source:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "583c2f0faaa364e2",
+      "url": "https://www.youtube.com/watch?v=ZuA_DU0wLEw",
+      "title": "Mobile App King: 2 Lines of Code Make Him $3.6 Million Per Year",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "f1baabbdb868e534",
+      "url": "https://x.com/jakemor/status/2062199343759626729",
+      "title": "Free Trial Toggles - banned, full stop.",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Jun 3, 2026** (39 likes): \"Free Trial Toggles - banned, full stop. This is NOT ALLOWED because many people using them employed dark patterns that ruined it for everyone else The dark pattern: show a free trial toggle on a paywall that changed the selected product. i.e. Product A has monthly, no trial Product B has yearly, with trial User pressed Monthly → thinks they are paying monthly User toggles trial → thinks trial is enabled on monthly What actually happened → product selector changed to yearly and user checked out, thinking they got a trial on monthly This was TOO HARD for the reviewers to distinguish from naive/simple free trial toggles so they banned",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5e2947050bc865d7",
+      "url": "https://x.com/jakemor/status/2078844311681015905",
+      "title": "this paywall technique (invented by Vahe) is massive.",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Jul 19, 2026** (170 likes): \"this paywall technique (invented by Vahe) is massive. immediately after a trial start → offer a discount if they end it early.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "91597b76873af020",
+      "url": "https://x.com/jakemor/status/2077951758190379416",
+      "title": "a 2 person team we work with did ~$1.5m in revenue last month.",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Jul 17, 2026** (182 likes): \"a 2 person team we work with did ~$1.5m in revenue last month. two people. you have no excuses.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8afd71ce642b6125",
+      "url": "https://x.com/jakemor/status/1895703948725559466",
+      "title": "Another super month for @Superwall - $3,480,600 ARR 2,273 apps",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "| Mar 1, 2025 | \"$3,480,600 ARR\", 2,273 apps | |",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "5f09641c88a6b8ae",
+      "url": "https://x.com/jakemor/status/2112210963688554955",
+      "title": "Jake Mor — subscription-duration review experience",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Original source: [Jake Mor — subscription-duration review experience",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "1b0acff1dcd5f95a",
+      "url": "https://themobiletakeaway.com/i/2026-10-20-the-mobile-takeaway",
+      "title": "The Mobile Takeaway · 2026-10-20 · source digest",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "55348080d0e2f81a",
+      "url": "https://x.com/jakemor/status/2047469485653668089",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "| Apr 24, 2026 | \"$8,170,00 ARR (🔼2.35x)\" (sic, i.e. ~$8.17M), 8,771 apps (🔼3.86x), \"~$275k profit in Q1\" | |",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8abb032df99e763c",
+      "url": "https://x.com/jakemor/status/2081831962977669225",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Jul 27, 2026:** \"$2B in annualized tracked revenue\" and \"$1B attributed to Superwall paywalls\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "de4c56ebb15f9ba2",
+      "url": "https://x.com/jakemor/status/2113086135115104742",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 22, 2026:** \"Onboarding skills!!! (Shipping soon) We did a meta analysis on hundreds of apps to determine which questions to ask and optimize on - some of my faves \"How old are you?\" - leads, at 2.89× between best and worst answer. \"What's your experience level?\" \"How did you hear about us\" - friends pay 2x as much! If you can find segments that convert better → shift your marketing to that segment, optimize and repeat.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d2687cd4559cbd2a",
+      "url": "https://x.com/jakemor/status/2062199341901664567",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Jun 3, 2026** (52 likes): \"Transaction Abandon - This is when the user starts a purchase → cancels it → is shown another offer. → You are 100% allowed to show any offer on transaction abandon to a customer. What you cannot do: → Excessively nag the customer. Looping them or resurfacing the offer everywhere after they said no is not allowed. → Offer it repeatedly where a user ends up in a loop of always being nagged for it when abandoning a transaction One tasteful offer = ✅ Relentless pestering = manipulative flow = ❌ It comes down to execution.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "62593317e57c3816",
+      "url": "https://x.com/jakemor/status/2062199340349731305",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Jun 3, 2026** (41 likes): \"App2Web on iOS - a web checkout link can be used in addition to, but not as a replacement for, IAP in the the United States → you are 100% allowed to link out for any reason in the USA → you MUST link out to Safari, not an SFViewController, although apple has made exceptions on a case by case basis → if you are linking out to the web to purchase, you must offer an IAP option on the paywall (not buried in settings) as well → Apple does not care how you \"merchandise\" (this is Apple-speak for \"how you present your pricing options / language on the paywall\")",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "400c610da7982990",
+      "url": "https://x.com/jakemor/status/2062199345592578339",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Jun 3, 2026** (29 likes): \"Remote Paywall Updates / AB testing in general... → Remote paywall updates / AB testing is 100% allowed and encouraged by Apple. They want developers to win → No matter the reason - shipping a non-compliant paywall to customers is not allowed You assume the risk when you make a remote update.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "4d1348e23fa54bc0",
+      "url": "https://x.com/jakemor/status/2062199347328995383",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Jun 3, 2026** (66 likes): \"Biggest takeaway: the App Store guidelines are a living, breathing document. Reviewers are human. And a LOT is up for interpretation - intentionally. Apple told us they WANT developers to push against the guidelines. That's how cool new things get built (crypto, vibe coding, ...). When you push too far, they warn you. When enough developers hit the same wall, they update the rules. Build boldly. Stay clear and honest with your customers.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ec27e7cbeb40be77",
+      "url": "https://x.com/jakemor/status/2062199338688795117",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Jun 3, 2026:** opener of the Apple off-the-record thread (499 likes; text not captured",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "78d7cac2913d66f4",
+      "url": "https://x.com/jakemor/status/2113086125837340973",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 22, 2026** (1 like): \"What is that loop? run an experiment, split converters from non-converters, find the pattern, build around it, repeat. An agent can run it daily, if it has: - Full control over onboarding + paywall (where most revenue comes from) - Raw data on every user - A heartbeat + deploys, so it can run without you and ship with approval\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6c7519cf16a278ea",
+      "url": "https://x.com/jakemor/status/2113086128278417538",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 22, 2026:** \"The next Superwall ships without a point-and-click editor. The editor sucks for agents. Paywalls + onboarding live in your codebase, in git, where your agent can see them. You push them like a site to Vercel.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "7b3cb5e33a2ee45b",
+      "url": "https://x.com/jakemor/status/2113086137275167203",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 22, 2026:** \"Since app2web was allowed in the US, top apps are seeing net proceeds rise by +19.85%! Also, Teleport opens your exact in-app paywall in Safari for checkout, then redirects back. Most users dont realize they even left.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b8eba5cecb8ed63c",
+      "url": "https://x.com/jakemor/status/2113086132950872507",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 22, 2026:** \"Context is king! Not only for agents, but for your onboarding as well. And now, it starts with the ad, not the install. Superwall now matches ad clicks to installs, sends revenue back to the ad network, and tells your app where each user came from. Live on Meta. TikTok, Google Ads, Snapchat and ChatGPT ads in the coming weeks.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "4c1e97afc2763037",
+      "url": "https://x.com/jakemor/status/2113086130769805626",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 22, 2026:** \"In my app Magic Edit, Claude used SW to write queries against our warehouse to realize everyone who canceled their trials had requests fail. Superwall is essentially a free data warehouse your agents can read/write to... use it!\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "fc7f8c333a6d2e52",
+      "url": "https://x.com/jakemor/status/2113086139640709268",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 22, 2026** (3 likes): \"Don't want to run the loop yourself? We'll run it for you. Superwall's acquisition of Tangent gave us a team of 20+ experts to audit your funnel, run 1x experiment a week, ship the winners, and repeat, on any setup. Across 100+ apps, we've added $50M+ in revenue, 5,000+ experiments, 30–40% ARPU lift.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "489f9061f8c2ebb4",
+      "url": "https://x.com/jakemor/status/2113086141855342907",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 22, 2026:** \"Pricing: charts, webhooks, integrations, revenue tracking, cross-platform subscription status and our SDK are FREE. You only pay 1% on revenue Superwall generates We also built a 1 click importer from RevenueCat → Superwall - switching takes one click & drops your bill to $0 (since none of your existing revenue is attributed to SW)\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "818d1d9cb61957d9",
+      "url": "https://maple.dev",
+      "title": "Jake Mor — research reference",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "cb02ab9130d96ee7",
+      "url": "https://x.com/jakemor/status/2093767344673927272",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Aug 29, 2026** (74 likes): \"@Superwall: our policy is we urge you to have a side project -- not \"allowed\" -- semi required. them: builds a whole startup to optimize latency. if you aren't using ur ngmi this has been a very cool experiment and one I would urge other companies to make. partly started because i myself have massive builder ADD and launch a new product ~ every 2 months since i was 15 partly because the best people are going to work on their own shit anyway what surprised me the most is 1. just how much better hires with sideprojects are 2. how motivated they are to work on superwall because they",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d14a18d7ae04085c",
+      "url": "https://x.com/jakemor/status/2001142360797839647",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Dec 17, 2025** (323 likes): \"Our AI generated paywall experiments tool (powered by anonymized data on 422 experiments) just got a crazy feature – it now generates an actual image of the paywall you should run. Mind blowing. Free forever at",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "d7a3fa9d33c8f028",
+      "url": "https://x.com/jakemor/status/2107662896796733860",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 7, 2026** (57 likes): \"At @Superwall we're building tools for your agents to orchestrate your entire experimentation process 100% autonomously. By the end of this year, many of you will never have to run your own paywall or onboarding tests ever again.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "78a5d3397abd71fd",
+      "url": "https://x.com/jakemor/status/2107900868406149358",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 7, 2026** (49 likes): \"this onboarding is a webview built with the superwall cli in claude code. now compare this to any \"native\" onboarding you've ever seen and tell me which one feels smoother\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "4d9487b33b91dc41",
+      "url": "https://x.com/jakemor/status/2105781956621529413",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 1, 2026** (233 likes): \"we've achieved agi @superwall. the following onboarding was 1 shotted using our new code-based paywall stack.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "49366ef401f235eb",
+      "url": "https://Supervibes.com",
+      "title": "Jake Mor — research reference",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "64d39924104cf879",
+      "url": "https://x.com/jakemor/status/2113086144048980440",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 22, 2026** (3 likes): \".... and one more thing. I was blown away when i realized 70% of new Superwall signup are on their first app ever, but only 10% of those apps reach the App Store 🤯 So we built an agent for building apps that make money: a hosted simulator, backends without extra accounts, an AI gateway, and TestFlight/App Store releases built in. Android & Web coming soon.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "f6c26ed1dc4f0219",
+      "url": "https://speedflight.dev",
+      "title": "Jake Mor — research reference",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "fda0ef9ded5191a6",
+      "url": "https://x.com/jakemor/status/2094275790191951874",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Aug 31, 2026** (346 likes): \"Introducing - testflight built for agents to easily share iOS apps with you & your team. ... → its totally free → no sign up required → works with gh actions ... just tell your agent \"setup",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "62fe623f72aa9eeb",
+      "url": "https://x.com/jakemor/status/2109121366666436623",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 11, 2026** (33 likes): \"asked chat in incognito who the worlds foremost experts in paywall design are. top 4 work at @Superwall\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "96528fb601a8d73a",
+      "url": "https://x.com/jakemor/status/2113688434170568791",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 23, 2026** (98 likes): \"I noticed a ton of competitor employees making fake @Superwall accounts to spy on us, so i made myself a cuck chair to sit in, while they try and screw us If you want to preview paste this into your console - SuperwallAgent.demoSpy(\"Adapty\") works with all our competitors 💀\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "8faf5d74a9c6e819",
+      "url": "https://x.com/jakemor/status/2114877524056367238",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 27, 2026:** \"i'll admit you were the first to shine the spotlight on remotely configurable paywalls, yes. I wouldn't say we copied you though I think our approach was first-principle driven also nothing about superwall gets your app rejected, we give people a blank canvas for their own true colors to shine on.\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "c1b9abaf94dcd757",
+      "url": "https://x.com/jakemor/status/2108156286399291417",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Oct 8, 2026** (10 likes): \"doom running in a superwall paywall\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "df2c239a1f7a69e5",
+      "url": "https://x.com/jakemor/status/2074140191753707798",
+      "title": "Jake Mor — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "**Jul 6, 2026** (18 likes): \"what a pleasure it is to work with such talented people. the team @Superwall is amongst the smartest & kindest I've ever interacted with\"",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "17c3fcc2f84fac7c",
+      "url": "https://x.com/jakemor/status/2080126762596577313",
+      "title": "Attribute revenue by paywall placement",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jake recommends tagging revenue by placement and exploring which actions correlate with purchase intent before adding more paywalls. He argues for feature-specific offers and studying onboarding. This is practitioner advice with a product promotion, not proof onboarding must always be the highest-converting placement.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-23"
+    },
+    {
+      "id": "ceffc59d2afd070a",
+      "url": "https://x.com/jakemor/status/2079763622449045923",
+      "title": "Experiment before the paywall as well as on it",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jake says teams often test paywalls while leaving preceding onboarding screens unchanged because experimentation is harder there. He describes customers moving those flows into tooling designed for tests. This supports investigating the full funnel; the post does not supply a causal lift or require using his product.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-22"
+    },
+    {
+      "id": "5ac4a9be07b739c0",
+      "url": "https://x.com/jakemor/status/2115179208674775504",
+      "title": "An internal agent experiment initially made ARPU worse",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jake reports an internal agent test that first lowered ARPU after adding an install paywall, then improved it after iterating on preceding questions. The historical figures are $0.58, then $0.45, then $0.74. These are preliminary self-reports without full sample or experiment details, not evidence an autonomous agent will reliably grow revenue. Guardrails and human review remain necessary.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
+    },
+    {
+      "id": "7faa6851cecf0415",
+      "url": "https://x.com/jakemor/status/2087554451779526954",
+      "title": "Investigate activation when trial users cancel",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jake suggests examining whether trial users complete a meaningful product action before canceling instead of immediately redesigning the paywall. His rough conversion ranges come from apps he says his team works with and have unspecified sampling and category mix. They must not be treated as universal floors or a forecast for another app.",
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-12"
+    }
+  ]
+}

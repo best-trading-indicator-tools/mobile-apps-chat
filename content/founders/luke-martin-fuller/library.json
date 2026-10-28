@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "7fa1ebe36f3e964b",
+      "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
+      "title": "RevenueCat Sub Club — $10M ARR without a paywall test · Aug 2026",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "05297b45921b05d4",
+      "url": "https://www.makevisible.com/about",
+      "title": "Visible — product and team",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "69bf72c1300e593f",
+      "url": "https://www.calmstorm.vc/founders/luke-martin-fuller",
+      "title": "Calm/Storm — Luke Martin-Fuller, co-founder and COO",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "93e4ea0b5ce8b588",
+      "url": "https://www.linkedin.com/in/luke-martin-fuller/",
+      "title": "Luke Martin-Fuller — public LinkedIn profile",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "7d9a1716f84fcd23",
+      "url": "https://www.linkedin.com/posts/visiblehealth_meet-harry-leeming-and-luke-martin-fuller-activity-7407468543706890241-s0-5",
+      "title": "Visible’s free-app-to-wearable path",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "The company’s cofounder video transcript describes beginning with a free app and using that momentum to build a wearable product. Harry Leeming, not Luke, describes his own Long COVID experience. The team emphasizes designing for people with energy-limiting conditions rather than assuming fitness-tracker workflows fit their needs. Reported team, user and research milestones are company claims at publication; the transcript does not establish clinical efficacy. Both founders speak, so do not turn every sentence into a Luke quotation.",
+      "checkedAt": "2026-10-28"
+    }
+  ]
+}

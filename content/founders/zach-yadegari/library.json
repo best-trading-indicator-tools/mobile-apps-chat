@@ -1,0 +1,542 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "842ef2ee010afe5b",
+      "url": "https://www.youtube.com/watch?v=t0U3UREdjmo",
+      "title": "The 17-Year-Old Who Built a $1.12M/Month Ai App | Zach Yadegari",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6c2391d65720e65b",
+      "url": "https://www.youtube.com/watch?v=wgTOoJ_UkmQ",
+      "title": "Zach is 18 & made $50m from an app. Here's the brutal breakdown of how he did it (and you can too)",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "21b0fbfafa641f39",
+      "url": "https://www.youtube.com/watch?v=5fQ-JyHggBI",
+      "title": "Zach Yadegari: Selling Cal Ai for millions at 18-years-old",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "f1570a0980f28a02",
+      "url": "https://www.youtube.com/watch?v=nQVDi79A4JI",
+      "title": "How I'm Building a Billion Dollar Company (Episode 1)",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "bdf0c70294d779db",
+      "url": "https://x.com/zach_yadegari/status/2028473704359874652",
+      "title": "Zach Yadegari — public X post 1",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "70452376f77e2fc1",
+      "url": "https://x.com/zach_yadegari/status/2052456627845177386",
+      "title": "Zach Yadegari — public X post 2",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Use this label: $300K MRR · current company at the time. As of May 2026. Source:",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "43a28f243f76facf",
+      "url": "https://x.com/zach_yadegari/status/2099894590723465295",
+      "title": "Zach Yadegari — public X post 3",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "441e8b7b047392eb",
+      "url": "https://x.com/zach_yadegari/status/2072905862478180492",
+      "title": "Zach Yadegari — public X post 4",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "2afa41858aed3de2",
+      "url": "https://x.com/zach_yadegari/status/2089740683997319252",
+      "title": "Zach Yadegari — public X post 5",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "7bf4d9d00c4fb31d",
+      "url": "https://x.com/zach_yadegari/status/2069100598947918044",
+      "title": "Zach Yadegari — app, saas, product · 2026-06-22",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "I'm looking to spend up to $1M to acquire or partner with an app, saas, or ecom store. I care about the product being high",
+      "publishedAt": "2026-06-22",
+      "topics": [
+        "app",
+        "saas",
+        "product",
+        "revenue"
+      ]
+    },
+    {
+      "id": "0a0a31837caff3b8",
+      "url": "https://subclub.com/episode/how-cal-ai-turned-creators-into-a-growth-machine-jake-castillo-cal-ai",
+      "title": "RevenueCat — How Cal AI turned creators into a growth machine",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6cafe71be91fb891",
+      "url": "https://www.youtube.com/watch?v=22wFjjVyXUI",
+      "title": "RevenueCat — Jake Castillo interview video",
+      "type": "youtube",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "6ba78787529f21c2",
+      "url": "https://themobiletakeaway.com/i/2026-10-15-the-mobile-takeaway",
+      "title": "The Mobile Takeaway · 2026-10-15 · source digest",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "c356cfec803b49f9",
+      "url": "https://yourpersona.com/band",
+      "title": "Zach Yadegari — research reference",
+      "type": "article",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "61595cc2e8ed1e3c",
+      "url": "https://x.com/zach_yadegari/status/1950205382745288920",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "de7eac3565c09d4e",
+      "url": "https://x.com/zach_yadegari/status/2028571325233512919",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "2984ae4f3cb98fc7",
+      "url": "https://x.com/zach_yadegari/status/2021679198914720212",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "e63fbfbcf0d940cf",
+      "url": "https://x.com/zach_yadegari/status/2061275709226496308",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "964070deb28c744a",
+      "url": "https://x.com/zach_yadegari/status/2009821248675553641",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "2f7ea18c5da7a407",
+      "url": "https://x.com/zach_yadegari/status/1845842051314614681",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "e5d9a6d955f3a900",
+      "url": "https://x.com/zach_yadegari/status/1904256712430809398",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "bafc6af91a8f8410",
+      "url": "https://x.com/zach_yadegari/status/1813724119923618252",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "874ee2185abb0db3",
+      "url": "https://x.com/zach_yadegari/status/2111934472644182522",
+      "title": "Zach Yadegari — growth, building, influencer · 2026-10-18",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "An interesting phenomenon I learned about growth while building Cal AI is that it's often the smaller influencer that charge the most money. They have",
+      "publishedAt": "2026-10-18",
+      "topics": [
+        "growth",
+        "building",
+        "influencer"
+      ]
+    },
+    {
+      "id": "7f80573065f866d7",
+      "url": "https://x.com/zach_yadegari/status/1961585033917206818",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b320c83906439162",
+      "url": "https://x.com/zach_yadegari/status/2009458128698376680",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "aa2341915bf9e598",
+      "url": "https://x.com/zach_yadegari/status/1982884086327697459",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "1f6dd5d3d03904c4",
+      "url": "https://x.com/zach_yadegari/status/1896965250827575768",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "00aedfb2b1193a33",
+      "url": "https://x.com/zach_yadegari/status/1842596403719417943",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "3d006144c522223d",
+      "url": "https://x.com/zach_yadegari/status/1922855518097248296",
+      "title": "Zach Yadegari — influencer, ads · 2025-05-15",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "🚨 We have thousands of influencer videos ready to scale as paid ads 🚨 Looking for someone to lead ad buying + creative direction. $10k/mo",
+      "publishedAt": "2025-05-15",
+      "topics": [
+        "influencer",
+        "ads"
+      ]
+    },
+    {
+      "id": "34cc5832504b5916",
+      "url": "https://x.com/zach_yadegari/status/1999657374278172977",
+      "title": "Zach Yadegari — app, team · 2025-12-13",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "If you are super hard working but haven’t found success in the app space yet, this is for you. I am giving Evan and his",
+      "publishedAt": "2025-12-13",
+      "topics": [
+        "app",
+        "team"
+      ]
+    },
+    {
+      "id": "3adb9073613c337b",
+      "url": "https://x.com/zach_yadegari/status/1990831076013711853",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "374d03a4bdc53a64",
+      "url": "https://x.com/zach_yadegari/status/1946275156969550142",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "reference",
+      "summary": "",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "0d64e6548b13fc9e",
+      "url": "https://x.com/zach_yadegari/status/2112019644949385389",
+      "title": "Zach Yadegari — research reference",
+      "type": "x",
+      "evidence": "secondary",
+      "summary": "Mon 19 Oct 2026 | 20 likes (relevant clarification) |",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "099281fe1654cc2c",
+      "url": "https://x.com/zach_yadegari/status/2049643939729133580",
+      "title": "Zach Yadegari — launch, marketing, build · 2026-04-30",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "$177k one month after launch. My new stealth company is even growing faster than Cal AI. We’re looking to bring on a Head of Email",
+      "publishedAt": "2026-04-30",
+      "topics": [
+        "launch",
+        "marketing",
+        "build"
+      ]
+    },
+    {
+      "id": "624eba9840204533",
+      "url": "https://x.com/zach_yadegari/status/2045296037238104553",
+      "title": "Zach Yadegari — app, building · 2026-04-18",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Twitter timeline yesterday: \"Cal AI banned from app store\" Twitter timeline today: \"Cal AI back on app store\" If you guys spent the amount of",
+      "publishedAt": "2026-04-18",
+      "topics": [
+        "app",
+        "building"
+      ]
+    },
+    {
+      "id": "4765de900c97f3c3",
+      "url": "https://x.com/zach_yadegari/status/1994932490377842923",
+      "title": "Zach Yadegari — app, conversion · 2025-11-30",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Respect to Jack for not being profit-hungry but just wanted to point out that if the app was hard-paywalled he would have made over 6-figures",
+      "publishedAt": "2025-11-30",
+      "topics": [
+        "app",
+        "conversion"
+      ]
+    },
+    {
+      "id": "fe0d30723de7dd81",
+      "url": "https://x.com/zach_yadegari/status/2007159415544393762",
+      "title": "Zach Yadegari — revenue, app · 2026-01-02",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "When you see disproportionate revenue to downloads like this, it often means the revenue is primarily from existing recurring subscriptions and the app is no",
+      "publishedAt": "2026-01-02",
+      "topics": [
+        "revenue",
+        "app"
+      ]
+    },
+    {
+      "id": "440723c35f4aad8e",
+      "url": "https://x.com/zach_yadegari/status/1943472022492975382",
+      "title": "Zach Yadegari — revenue, team, customer · 2025-07-11",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "We need more cracked people to help us grow @ Cal AI! Join our revenue team! - $90-120k base + 20% bonus You must be",
+      "publishedAt": "2025-07-11",
+      "topics": [
+        "revenue",
+        "team",
+        "customer"
+      ]
+    },
+    {
+      "id": "9adfbeb4d752b0d8",
+      "url": "https://x.com/zach_yadegari/status/1895173328760979917",
+      "title": "Zach Yadegari — build, product, team · 2025-02-27",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "This was not an average day, but it is a testament to what you can accomplish when you build a great product and execute with",
+      "publishedAt": "2025-02-27",
+      "topics": [
+        "build",
+        "product",
+        "team"
+      ]
+    },
+    {
+      "id": "e6ccbad9d1b05b28",
+      "url": "https://x.com/zach_yadegari/status/1929299352087871564",
+      "title": "Zach Yadegari — building, saas · 2025-06-01",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "The best opportunities for kids to make real money online: Building SAAS Creating Fortnite & Roblox maps Promoting on tik tok shop YouTube channels Snapchat",
+      "publishedAt": "2025-06-01",
+      "topics": [
+        "building",
+        "saas"
+      ]
+    },
+    {
+      "id": "b2e4ccc6e9eb22cd",
+      "url": "https://x.com/zach_yadegari/status/2030350796093526033",
+      "title": "Zach Yadegari — marketing, build · 2026-03-07",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Block out the noise. Identify a common need or want among a certain group of people. Doesn’t matter if it’s been made before, if these",
+      "publishedAt": "2026-03-07",
+      "topics": [
+        "marketing",
+        "build"
+      ]
+    },
+    {
+      "id": "3ba0626fe3ce7bc9",
+      "url": "https://x.com/zach_yadegari/status/2103233833277813037",
+      "title": "Zach Yadegari — team, apps · 2026-09-24",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Update - Persona is now a 9-figure company! +We are also looking to bring on a CTO to the team. We are generous on equity",
+      "publishedAt": "2026-09-24",
+      "topics": [
+        "team",
+        "apps"
+      ]
+    },
+    {
+      "id": "e3986435925aa752",
+      "url": "https://x.com/zach_yadegari/status/2011590452588528046",
+      "title": "Zach Yadegari — build, ads · 2026-01-15",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Someone should build Cluely for old people. It actively monitors the screen constantly and prevents them from clicking sketchy links ands ads that are most",
+      "publishedAt": "2026-01-15",
+      "topics": [
+        "build",
+        "ads"
+      ]
+    },
+    {
+      "id": "d599da86b70659f9",
+      "url": "https://x.com/zach_yadegari/status/2044952491545047351",
+      "title": "Zach Yadegari — engineer, design · 2026-04-17",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Working on a new project. This time I'm getting into hardware. I'm looking for an embedded systems engineer to design custom PCBs and work hands-on",
+      "publishedAt": "2026-04-17",
+      "topics": [
+        "engineer",
+        "design"
+      ]
+    },
+    {
+      "id": "8b60524cbe66afa3",
+      "url": "https://x.com/zach_yadegari/status/2028522220801159272",
+      "title": "Zach Yadegari — app, build · 2026-03-02",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Free million dollar app idea for someone to build: Semantic search for instagram followers. “Show me only blonde girls” “Show me people I follow who",
+      "publishedAt": "2026-03-02",
+      "topics": [
+        "app",
+        "build"
+      ]
+    },
+    {
+      "id": "456ef82a9682468c",
+      "url": "https://x.com/zach_yadegari/status/2085183634697568717",
+      "title": "Zach Yadegari — product, growth · 2026-08-06",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "Working on product and constantly improving it is very important, not solely focusing on growth. But 2 pixels! Come on",
+      "publishedAt": "2026-08-06",
+      "topics": [
+        "product",
+        "growth"
+      ]
+    },
+    {
+      "id": "d34d3246a4f62314",
+      "url": "https://x.com/zach_yadegari/status/1923852481886298453",
+      "title": "Zach Yadegari — onboarding, building · 2025-05-17",
+      "type": "x",
+      "evidence": "captured",
+      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
+      "checkedAt": "2026-10-28",
+      "excerpt": "You guys have spent more time breaking down our onboarding flow than we spent building it 😂 Stop overthinking",
+      "publishedAt": "2025-05-17",
+      "topics": [
+        "onboarding",
+        "building"
+      ]
+    }
+  ]
+}
