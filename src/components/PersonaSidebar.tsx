@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { openAppProfiles } from "./app-profile-store";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Avatar } from "./Avatar";
 import { personaConversations, searchConversations, type Conversation, type HistorySnapshot } from "@/lib/chat-history";
@@ -183,6 +184,7 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
       </div>
       <div className="max-h-[55dvh] shrink-0 space-y-3 overflow-y-auto px-3 pb-4">
         <button onClick={() => onNew(founder.slug)} disabled={!snapshot.ready} className="flex w-full items-center gap-2.5 rounded-xl bg-white/[0.07] px-3 py-2.5 text-sm text-text transition hover:bg-white/10 disabled:opacity-40"><HistoryIcon name="edit" />New chat<span className="ml-auto text-dim"><HistoryIcon name="plus" size={15} /></span></button>
+        <button onClick={() => openAppProfiles()} className="mt-2 flex w-full items-center justify-between rounded-xl border border-line px-3 py-2 text-sm text-muted hover:text-text"><span>My apps</span><span className="text-xs text-dim">Saved context ↗</span></button>
         <label className="flex items-center gap-2 rounded-xl border border-line bg-black/15 px-3 py-2 text-dim focus-within:border-white/20">
           <HistoryIcon name="search" size={16} /><input aria-label="Search personas and chats" placeholder="Name, app, expertise, or chat…" maxLength={120} value={search} onChange={event => { setSearch(event.target.value); setTrash(false); }} className="min-w-0 flex-1 bg-transparent text-xs text-text outline-none placeholder:text-dim" />
           {search && <button onClick={() => setSearch("")} aria-label="Clear search"><HistoryIcon name="close" size={14} /></button>}

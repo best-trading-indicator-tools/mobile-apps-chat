@@ -1,3 +1,4 @@
+import { cleanAppContext } from './app-profile';
 import { MAX_IMAGE_BYTES, MAX_IMAGES_PER_MESSAGE, MAX_TOTAL_IMAGE_BYTES, type ChatTurn, type ImageAttachment } from './chat-types';
 import { MAX_VIDEO_SECONDS, MAX_VIDEO_IMAGES, MAX_VIDEO_FRAME_BYTES, MAX_TRANSCRIPT_CHARS, VIDEO_REVIEW_TYPES, type VideoAttachment } from './video-types';
 import { getFounder } from './founders';
@@ -39,6 +40,9 @@ export function cleanMessages(raw: unknown): ChatTurn[] {
     if (!m || (m.role!=='user' && m.role!=='assistant') || typeof m.content!=='string' || m.content.length>12000) throw new Error('Each message must contain at most 12,000 characters.');
     if (m.images !== undefined && (!Array.isArray(m.images) || m.images.length>MAX_IMAGES_PER_MESSAGE || (m.role!=='user' && m.images.length))) throw new Error('Attach up to 4 images to a user message.');
     if (m.personaSlug !== undefined && (m.role !== 'assistant' || typeof m.personaSlug !== 'string' || !getFounder(m.personaSlug))) throw new Error('Unknown reply persona.');
+    if (m.appContext !== undefined && m.role !== 'user') throw new Error('Only user messages can supply app context.');
+    const appContext = m.appContext === undefined ? undefined : cleanAppContext(m.appContext);
+    if (appContext && appContext.attachedScreenshots.length > (m.images?.length || 0)) throw new Error('App screenshots must include image pixels.');
     const images: ImageAttachment[]=(m.images || []).map((img:unknown)=>cleanImage(img));
     if (m.video !== undefined && m.role!=='user') throw new Error('Only user messages can contain videos.');
     const video=m.video===undefined?undefined:cleanVideo(m.video);
@@ -49,12 +53,12 @@ export function cleanMessages(raw: unknown): ChatTurn[] {
     const content=m.content.trim();
     if(!content && !images.length && !video) continue;
     const previous=turns.at(-1);
-    if(previous && previous.role===m.role && previous.personaSlug===m.personaSlug) {
+    if(previous && previous.role===m.role && previous.personaSlug===m.personaSlug && !previous.appContext && !appContext) {
       if (previous.video && video) throw new Error('Send one video per user turn.');
       previous.content+=`\n\n${content}`;
       previous.images=[...(previous.images||[]),...images];
       if(video) previous.video=video;
-    } else turns.push({role:m.role,content,...(m.personaSlug ? {personaSlug:m.personaSlug} : {}),...(images.length?{images}:{}),...(video?{video}:{})});
+    } else turns.push({role:m.role,content,...(appContext?{appContext}:{}),...(m.personaSlug ? {personaSlug:m.personaSlug} : {}),...(images.length?{images}:{}),...(video?{video}:{})});
   }
   if(!turns.length || turns[0].role!=='user' || turns.at(-1)?.role!=='user') throw new Error('The conversation must start and end with a user message.');
   return turns;

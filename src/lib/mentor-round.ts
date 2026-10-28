@@ -7,15 +7,29 @@ import { splitReply } from './chat-followups';
 import { videoForRequest } from './video-types';
 
 export function mentorRequestHistory(history: HistoryMessage[]) {
-  return history.filter(m => m.content || m.images?.length || m.video || m.imageNames?.length || m.videoName).map(m => ({
-    role: m.role,
-    ...(m.role === 'assistant' && m.personaSlug ? { personaSlug: m.personaSlug } : {}),
-    content: m.role === 'assistant' ? splitReply(m.content).text + (m.replyStatus === 'stopped' || m.replyStatus === 'error' ? '\n[This earlier reply was interrupted and may be incomplete.]' : '') : m.content
-      + (m.videoName && !m.video ? `\n[Earlier video is no longer attached: ${m.videoName}. Its frames and transcript are unavailable. Ask for reattachment if needed.]` : '')
-      + (m.imageNames?.length && !m.images?.length ? `\n[Earlier screenshots are no longer attached: ${m.imageNames.join(', ')}. Do not pretend to see them.]` : ''),
-    ...(m.images?.length ? { images: m.images } : {}),
-    ...(m.video ? { video: videoForRequest(m.video) } : {}),
-  }));
+  const lastUser = history.findLastIndex(m => m.role === 'user');
+  return history.filter(m => m.content || m.images?.length || m.video || m.imageNames?.length || m.videoName).map(m => {
+    const current = m === history[lastUser];
+    const appImages = current ? m.appImages || [] : [];
+    const images = [...(m.images || []), ...appImages];
+    const context = m.appContext;
+    // Repeated snapshots stay in saved history, but one copy per app revision is enough for the model.
+    const latestVersion = context && !history.slice(history.indexOf(m) + 1).some(later => later.appContext?.id === context.id && later.appContext.updatedAt === context.updatedAt);
+    return {
+      role: m.role,
+      ...(m.role === 'assistant' && m.personaSlug ? { personaSlug: m.personaSlug } : {}),
+      content: m.role === 'assistant' ? splitReply(m.content).text + (m.replyStatus === 'stopped' || m.replyStatus === 'error' ? '\n[This earlier reply was interrupted and may be incomplete.]' : '') : m.content
+        + (context ? `\n[App discussed in this turn: ${context.name}]` : current && history.some(h => h.appContext) ? '\n[No saved app profile is selected for this message. Use the question and conversation to determine which app, if any, is being discussed.]' : '')
+        + (m.videoName && !m.video ? `\n[Earlier video is no longer attached: ${m.videoName}. Its frames and transcript are unavailable. Ask for reattachment if needed.]` : '')
+        + (m.imageNames?.length && !m.images?.length ? `\n[Earlier screenshots are no longer attached: ${m.imageNames.join(', ')}. Do not pretend to see them.]` : ''),
+      ...(images.length ? { images } : {}),
+      ...(context && latestVersion ? { appContext: { ...context,
+        attachedScreenshots: current ? context.attachedScreenshots.slice(0, appImages.length) : [],
+        screenshotNote: current && (appImages.length || !context.attachedScreenshots.length) ? context.screenshotNote : 'Store screenshot pixels from this profile are not attached to this request. Do not pretend to see them.',
+      } } : {}),
+      ...(m.video ? { video: videoForRequest(m.video) } : {}),
+    };
+  });
 }
 
 type RoundOptions = {

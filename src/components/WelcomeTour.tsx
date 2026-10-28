@@ -153,6 +153,7 @@ export function WelcomeTour() {
         <div className="mt-5 rounded-2xl border border-line bg-white/[0.025] p-4">
           <p className="text-xs font-semibold">Saved here, on this browser</p>
           <dl className="mt-3 space-y-3 text-xs leading-relaxed text-muted">
+            <div><dt className="inline font-medium text-text">App profiles. </dt><dd className="inline">Import App Store or Google Play links in My apps. Save listing details and your own notes once, then select the app in any persona chat. Selected context is shared with your AI provider.</dd></div>
             <div><dt className="inline font-medium text-text">Chats & drafts. </dt><dd className="inline">Saved locally, grouped by persona. No account or cloud sync. Clearing browser data removes them.</dd></div>
             <div><dt className="inline font-medium text-text">Your API key. </dt><dd className="inline">Kept in this tab’s memory, cleared on reload. Reconnect when you come back.</dd></div>
             <div><dt className="inline font-medium text-text">Pictures & videos. </dt><dd className="inline">Kept in memory while you’re in that chat; cleared when you leave or reload. Filenames remain in history. Video frames, audio samples, listening notes and automatic speech transcripts are prepared in memory and clear too.</dd></div>

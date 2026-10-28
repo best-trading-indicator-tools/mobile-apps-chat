@@ -1,3 +1,4 @@
+import { cleanAppContext, type AppContext } from "./app-profile";
 import { MODES, type ModeId } from "./modes";
 import type { ImageAttachment } from "./chat-types";
 import { cleanGeneratedTitle, fallbackTitle, hasTitleContext } from "./chat-titles";
@@ -10,6 +11,8 @@ export type HistoryMessage = {
   personaSlug?: string;
   replyStatus?: "queued" | "pending" | "complete" | "error" | "stopped";
   replyError?: string;
+  appContext?: AppContext;
+  appImages?: ImageAttachment[];
   images?: ImageAttachment[];
   imageNames?: string[];
   video?: import("./video-types").VideoAttachment & { previewUrl?: string };
@@ -29,10 +32,11 @@ export type Conversation = {
   mode: ModeId;
   messages: HistoryMessage[];
   draft: string;
+  appProfileId?: string | null;
   deletedAt?: number;
 };
 
-export type ConversationChanges = Pick<Conversation, "messages" | "mode" | "draft">;
+export type ConversationChanges = Pick<Conversation, "messages" | "mode" | "draft" | "appProfileId">;
 export type HistorySnapshot = { conversations: Conversation[]; ready: boolean; error: string | null };
 export type HistoryStorage = Pick<Storage, "length" | "key" | "getItem" | "setItem" | "removeItem">;
 
@@ -48,13 +52,18 @@ function validMode(value: unknown): value is ModeId {
   return MODES.some(mode => mode.id === value);
 }
 
-// Persist only text and attachment names. API keys and image pixels never enter history storage.
+// Persist text, app context and attachment names. API keys and image pixels never enter history storage.
+function savedAppContext(raw: unknown) {
+  try { const context = cleanAppContext(raw); return { ...context, attachedScreenshots: [], screenshotNote: "Store screenshot pixels are not saved in chat history." }; } catch { return undefined; }
+}
+
 export function savedMessages(value: unknown): HistoryMessage[] {
   if (!Array.isArray(value)) return [];
   return value.filter(message => message && ["user", "assistant"].includes(message.role) && typeof message.content === "string")
     .map(message => ({
       role: message.role as "user" | "assistant",
       content: message.content,
+      ...(message.role === "user" && savedAppContext(message.appContext) ? { appContext: savedAppContext(message.appContext) } : {}),
       ...(message.role === "assistant" && typeof message.personaSlug === "string" && /^[a-z0-9-]{1,80}$/.test(message.personaSlug) ? { personaSlug: message.personaSlug } : {}),
       ...(message.role === "assistant" && ["queued", "pending", "complete", "error", "stopped"].includes(message.replyStatus)
         ? { replyStatus: (["queued", "pending"].includes(message.replyStatus) ? "stopped" : message.replyStatus) as HistoryMessage["replyStatus"] } : {}),
@@ -78,6 +87,7 @@ function parseConversation(raw: string | null, slugs: Set<string>): Conversation
   const draft = typeof value.draft === "string" ? value.draft : "";
   return {
     id: value.id, slug: value.slug, messages, draft,
+    ...(value.appProfileId === null || (typeof value.appProfileId === "string" && /^[\w-]{1,100}$/.test(value.appProfileId)) ? { appProfileId: value.appProfileId } : {}),
     title: (value.renamed === true || value.generatedTitle === true) && typeof value.title === "string" && value.title.trim() ? value.title.slice(0, 100) : conversationTitle(messages),
     renamed: value.renamed === true,
     ...(value.generatedTitle === true ? { generatedTitle: true } : {}),
@@ -161,10 +171,10 @@ export class ChatHistory {
     this.publish([...this.snapshot.conversations.filter(item => !(item.slug === chat.slug && item.id === chat.id)), chat], error);
   }
 
-  create(slug: string, mode: ModeId) {
+  create(slug: string, mode: ModeId, appProfileId?: string | null) {
     if (!this.slugs.has(slug)) throw new Error("Unknown persona");
     const time = this.now();
-    const chat: Conversation = { id: this.makeId(), slug, title: "New chat", renamed: false, createdAt: time, updatedAt: time, mode, messages: [], draft: "" };
+    const chat: Conversation = { id: this.makeId(), slug, appProfileId: appProfileId || null, title: "New chat", renamed: false, createdAt: time, updatedAt: time, mode, messages: [], draft: "" };
     this.save(chat);
     return chat;
   }
@@ -174,8 +184,9 @@ export class ChatHistory {
     // A late stream or component cleanup must never recreate a deleted conversation.
     if (!current || current.deletedAt) return;
     const messages = savedMessages(changes.messages);
-    if (JSON.stringify(messages) === JSON.stringify(current.messages) && current.draft === changes.draft && current.mode === changes.mode) return;
-    this.save({ ...current, messages, draft: changes.draft, mode: changes.mode, title: current.renamed || current.generatedTitle ? current.title : conversationTitle(messages), updatedAt: this.now() });
+    const appProfileId = changes.appProfileId === undefined ? current.appProfileId : changes.appProfileId;
+    if (JSON.stringify(messages) === JSON.stringify(current.messages) && current.draft === changes.draft && current.mode === changes.mode && current.appProfileId === appProfileId) return;
+    this.save({ ...current, messages, appProfileId, draft: changes.draft, mode: changes.mode, title: current.renamed || current.generatedTitle ? current.title : conversationTitle(messages), updatedAt: this.now() });
   }
 
   beginTitle(slug: string, id: string) {

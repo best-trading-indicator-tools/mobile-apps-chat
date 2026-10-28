@@ -29,6 +29,8 @@ import { APPLE_GUIDELINES_URL } from "@/lib/apple-policy-types";
 import { MentorPicker } from "@/components/MentorPicker";
 import { mentionAtCaret, mentionedMentors, mentorMatches, removeMention, MAX_GUEST_MENTORS } from "@/lib/mentor-mentions";
 import { runMentorRound } from "@/lib/mentor-round";
+import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
+import { prepareAppContext } from "@/lib/app-profile-media";
 
 // Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
 type Recognition = {
@@ -55,6 +57,7 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
   const searchParams = useSearchParams();
   const slugs = useMemo(() => roster.map(persona => persona.slug), [roster]);
   const snapshot = useChatHistory(slugs);
+  const apps = useAppProfiles();
   const [mobileOpen, setMobileOpen] = useState(false);
   const closeSidebar = useCallback(() => setMobileOpen(false), []);
   const requestedId = searchParams.get("chat");
@@ -64,14 +67,14 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
   const active = chats.find(chat => chat.id === requestedId);
 
   useEffect(() => {
-    if (!snapshot.ready || active) return;
+    if (!snapshot.ready || !apps.ready || active) return;
     const repository = getChatHistory(slugs);
     // Re-read before creating, including during React's development effect replay.
     const existing = personaConversations(repository.getSnapshot(), founder.slug)[0];
-    const chat = existing ?? repository.create(founder.slug, defaultMode);
+    const chat = existing ?? repository.create(founder.slug, defaultMode, apps.defaultId);
     if (urlMode && existing) repository.update(chat.slug, chat.id, { messages: chat.messages, draft: chat.draft, mode: defaultMode });
     router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
-  }, [snapshot.ready, active, founder.slug, defaultMode, urlMode, slugs, router]);
+  }, [snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, slugs, router]);
 
   const selectChat = useCallback((chat: Conversation) => {
     router.push(`/chat/${chat.slug}?chat=${chat.id}`, { scroll: false });
@@ -79,7 +82,7 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
   }, [router]);
   const newChat = useCallback((slug: string) => {
     const persona = roster.find(item => item.slug === slug)!;
-    const chat = getChatHistory(slugs).create(slug, isPaywallExpert(persona) ? "roast" : "normal");
+    const chat = getChatHistory(slugs).create(slug, isPaywallExpert(persona) ? "roast" : "normal", getAppProfiles().getSnapshot().defaultId);
     selectChat(chat);
   }, [roster, slugs, selectChat]);
   const saveChat = useCallback((changes: ConversationChanges) => {
@@ -110,6 +113,9 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   onNew: () => void; onOpenHistory: () => void; historyWarning: string | null;
 }) {
   const settings = useSettings();
+  const apps = useAppProfiles();
+  const [appProfileId, setAppProfileId] = useState<string | null>(thread.appProfileId || null);
+  const appProfile = apps.profiles.find(p => p.id === appProfileId);
   const conn = activeConnection(settings);
   const [messages, setMessages] = useState<Msg[]>(thread.messages);
   const [mode, setMode] = useState<ModeId>(thread.mode);
@@ -142,6 +148,14 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   const [listening, setListening] = useState(false);
   const voiceSupported = useSyncExternalStore(noopSubscribe, () => !!getRecognition(), () => false);
   const recognitionRef = useRef<Recognition | null>(null);
+
+  useEffect(() => {
+    const select = (event: Event) => {
+      if (!sendingRef.current) setAppProfileId((event as CustomEvent<string | null>).detail);
+    };
+    window.addEventListener('sauce:use-app', select);
+    return () => window.removeEventListener('sauce:use-app', select);
+  }, []);
 
   function updateInput(value: string, position: number) {
     setInput(value); setCaret(position); setMentionDismissed(false); setMentionIndex(0);
@@ -243,12 +257,12 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
     if (rec) { rec.onresult = null; rec.onend = null; rec.onerror = null; rec.abort(); }
   }, []);
 
-  const latestConversation = useRef<ConversationChanges>({ messages: thread.messages, mode: thread.mode, draft: thread.draft });
+  const latestConversation = useRef<ConversationChanges>({ messages: thread.messages, mode: thread.mode, draft: thread.draft, appProfileId: thread.appProfileId || null });
   useEffect(() => {
-    latestConversation.current = { messages, mode, draft: input };
+    latestConversation.current = { messages, mode, draft: input, appProfileId };
     const timer = window.setTimeout(() => onSave(latestConversation.current), 200);
     return () => window.clearTimeout(timer);
-  }, [messages, mode, input, onSave]);
+  }, [messages, mode, input, appProfileId, onSave]);
 
   const titleProvider = conn?.provider, titleModel = conn?.model, titleKey = conn?.apiKey;
   useEffect(() => {
@@ -273,6 +287,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
     async (text: string) => {
       const content = text.trim();
       if ((!content && !images.length && !video) || sendingRef.current || preparingRef.current || transcribing) return;
+      if (appProfileId && !appProfile) { setError("This app profile was removed. Choose another app or No app context before sending."); return; }
       if (!conn) {
         openSettings();
         return;
@@ -302,6 +317,12 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
       abortRef.current = ctrl;
       let preparedVideo = video;
       try {
+        if (appProfile) {
+          setAudioStatus("Preparing saved app context…");
+          const context = await prepareAppContext(appProfile, history, conn, ctrl.signal);
+          history[history.length - 1] = { ...history[history.length - 1], ...context };
+          setMessages([...history, ...queued]); setAudioStatus("");
+        }
         if (video) {
           preparedVideo = await reviewVideoAudio(video, conn, ctrl.signal, setAudioStatus);
           ctrl.signal.throwIfAborted();
@@ -318,14 +339,14 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         });
       } catch (e) {
         if (!ctrl.signal.aborted) setError((e as Error).message);
-        // Audio preparation failed before any mentor request; restore the unsent material.
+        // Context or audio preparation failed before any mentor request; restore the unsent material.
         setMessages(messages); setInput(text); setImages(images); setVideo(preparedVideo);
       } finally {
         setAudioStatus(""); setStreaming(false); sendingRef.current = false; abortRef.current = null;
         inputRef.current?.focus();
       }
     },
-    [conn, founder.slug, roster, messages, mode, images, video, transcribing],
+    [conn, founder.slug, roster, messages, mode, images, video, transcribing, appProfile, appProfileId],
   );
 
   async function retryReply(index: number) {
@@ -343,10 +364,18 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
     const ctrl = new AbortController(); abortRef.current = ctrl;
     sendingRef.current = true; setStreaming(true); setError(null);
     try {
+      const context = history.at(-1)?.appContext;
+      if (context) {
+        setAudioStatus("Preparing saved app context…");
+        const prepared = await prepareAppContext(context, history, conn, ctrl.signal);
+        history[history.length - 1] = { ...history[history.length - 1], ...prepared };
+        setMessages(previous => previous.map((message, i) => i === userIndex ? history[userIndex] : message));
+        setAudioStatus("");
+      }
       await runMentorRound({ history, hostSlug: founder.slug, participants, respondents: [slug], connection: conn, mode: original.mode || mode, signal: ctrl.signal,
         onReply: (_, reply) => setMessages(previous => previous.map((message, i) => i === index ? reply : message)),
       });
-    } finally { sendingRef.current = false; setStreaming(false); abortRef.current = null; }
+    } catch (e) { if (!ctrl.signal.aborted) setError((e as Error).message); } finally { setAudioStatus(""); sendingRef.current = false; setStreaming(false); abortRef.current = null; }
   }
 
   function stop() {
@@ -429,6 +458,19 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         {/* Composer */}
         <div className="relative z-10 border-t border-line bg-bg/80 backdrop-blur-xl">
           <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pt-3 pb-4">
+            <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
+              <label htmlFor="chat-app-context" className="text-dim">App context</label>
+              <select id="chat-app-context" value={appProfileId || ''} disabled={streaming} onChange={e => {
+                const id = e.target.value || null;
+                try { getAppProfiles().select(id); setAppProfileId(id); setError(null); } catch (err) { setError((err as Error).message); }
+              }} className="max-w-56 rounded-lg border border-line bg-bg px-2 py-1.5 text-muted disabled:opacity-40">
+                <option value="">No app context</option>
+                {appProfileId && !appProfile && <option value={appProfileId}>Removed profile</option>}
+                {apps.profiles.map(profile => <option key={profile.id} value={profile.id}>{profile.name}</option>)}
+              </select>
+              <button disabled={streaming} onClick={() => openAppProfiles({ id: appProfile?.id, onSelect: setAppProfileId })} className="text-sauce disabled:opacity-40">{appProfile ? 'Edit app' : '+ Add app'}</button>
+              {appProfile && <span className="text-dim">Shared with all mentors{appProfile.includeScreenshots && appProfile.selectedScreenshots.length > 0 ? ` · ${!conn ? `${appProfile.selectedScreenshots.length} ASO images with a vision model` : supportsImages(conn.provider, conn.model) ? `${appProfile.selectedScreenshots.length} ASO images when space allows` : 'text only with this model'}` : ''}</span>}
+            </div>
             <div role="group" aria-label="Chat mode" className="mb-2 flex flex-wrap items-center gap-1.5">
               {MODES.map((m) => (
                 <button
@@ -657,6 +699,7 @@ function Message({ msg, founder, pending, onRetry, retryDisabled }: { msg: Msg; 
             <p className="text-xs text-muted">{msg.video.name} · {msg.video.times.length} sampled frames · {msg.video.transcript ? "speech transcript included" : msg.video.audio?.speech === 'not-detected' ? "no speech detected" : "no transcript"}{msg.video.audio?.listening ? " · listening notes included" : msg.video.audio?.metrics ? " · audio level checks included" : ""}</p>
             {msg.video.audio?.listeningFailed && <p className="mt-1 text-xs text-sauce">Sound review could not finish. Feedback uses available frames, speech text and level checks{msg.video.audio.listening ? ", plus the audio intervals that completed" : ""}.</p>}
           </div> : msg.videoName ? <p className="mb-2 text-xs text-muted">Earlier video: {msg.videoName}. Reattach to include its frames and speech transcript.</p> : null}
+          {msg.appContext && <details className="mb-2 text-xs text-dim"><summary className="cursor-pointer">App context: {msg.appContext.name}</summary><p className="mt-1">{msg.appContext.screenshotNote}</p></details>}
           {msg.content}
         </div>
       </div>

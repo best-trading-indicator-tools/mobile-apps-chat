@@ -1,0 +1,135 @@
+'use client';
+/* eslint-disable @next/next/no-img-element */
+import { useEffect, useRef, useState } from 'react';
+import { cleanListing, emptyAppProfile, type AppProfile } from '@/lib/app-profile';
+import { getAppProfiles, useAppProfiles, type OpenAppsOptions } from './app-profile-store';
+import { trapDialogFocus } from './dialog-focus';
+const field = 'w-full rounded-xl border border-line-strong bg-bg px-3 py-2.5 text-sm outline-none focus:border-sauce';
+const button = 'rounded-xl border border-line-strong px-3 py-2 text-sm text-muted hover:text-text hover:bg-white/5 disabled:opacity-40';
+
+export function AppProfilesDialog() {
+  const library = useAppProfiles();
+  const dialog = useRef<HTMLDialogElement>(null);
+  const callback = useRef<OpenAppsOptions['onSelect']>(undefined);
+  const importAbort = useRef<AbortController | null>(null);
+  const [open, setOpen] = useState(false);
+  const [draft, setDraft] = useState<AppProfile | null>(null);
+  const [url, setUrl] = useState('');
+  const [country, setCountry] = useState('US');
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const [removed, setRemoved] = useState<AppProfile | null>(null);
+  useEffect(() => {
+    const show = (event: Event) => {
+      const options = (event as CustomEvent<OpenAppsOptions>).detail;
+      const apps = getAppProfiles().getSnapshot().profiles;
+      callback.current = options?.onSelect;
+      setDraft(options?.id ? apps.find(p => p.id === options.id) || null : apps.length ? null : emptyAppProfile());
+      setUrl(''); setError(''); setOpen(true);
+    };
+    window.addEventListener('sauce:open-apps', show);
+    return () => window.removeEventListener('sauce:open-apps', show);
+  }, []);
+  useEffect(() => {
+    if (!open) return;
+    const el = dialog.current; el?.showModal();
+    const previous = document.body.style.overflow; document.body.style.overflow = 'hidden';
+    return () => { importAbort.current?.abort(); el?.close(); document.body.style.overflow = previous; };
+  }, [open]);
+  function close() { importAbort.current?.abort(); setBusy(false); setOpen(false); }
+  function chooseApp(id: string | null) {
+    try { getAppProfiles().select(id); if (callback.current) callback.current(id); else window.dispatchEvent(new CustomEvent('sauce:use-app', { detail: id })); close(); } catch (e) { setError((e as Error).message); }
+  }
+  function save() {
+    if (!draft || busy) return;
+    try { const profile = getAppProfiles().save(draft); chooseApp(profile.id); } catch (e) { setError((e as Error).message); }
+  }
+  async function importLink(link = url) {
+    if (!draft || busy || !link.trim()) return;
+    const ctrl = new AbortController(); importAbort.current = ctrl;
+    setBusy(true); setError('');
+    try {
+      const res = await fetch('/api/app-profile/import', { method: 'POST', signal: ctrl.signal, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url: link, country }) });
+      const data = await res.json();
+      ctrl.signal.throwIfAborted();
+      if (!res.ok) throw new Error(data.error || 'This listing could not be imported. You can still fill in the profile yourself.');
+      const listing = cleanListing(data.listing);
+      setDraft(current => {
+        if (!current) return current;
+        const previous = current.listings.find(l => l.platform === listing.platform);
+        const listings = [...current.listings.filter(l => l.platform !== listing.platform), listing];
+        const allowed = new Set(listings.flatMap(l => l.screenshots));
+        const kept = current.selectedScreenshots.filter(s => allowed.has(s));
+        const selectedScreenshots = previous || current.selectedScreenshots.length ? kept : listing.screenshots.slice(0, 4);
+        return { ...current, name: current.name || listing.name, listings, selectedScreenshots };
+      });
+      setUrl('');
+    } catch (e) { if (!ctrl.signal.aborted) setError((e as Error).message); }
+    finally { if (importAbort.current === ctrl) { setBusy(false); importAbort.current = null; } }
+  }
+  function update(changes: Partial<AppProfile>) { setDraft(current => current ? { ...current, ...changes } : current); }
+  if (!open) return null;
+  return <dialog ref={dialog} aria-labelledby="apps-title" onCancel={event => { event.preventDefault(); close(); }} onKeyDown={trapDialogFocus}
+    className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto rounded-3xl border border-line-strong bg-[#111114] p-5 text-text shadow-2xl backdrop:bg-black/75 sm:p-7">
+    <div className="mb-5 flex items-start justify-between gap-4">
+      <div><p className="eyebrow mb-2 text-sauce">YOUR APP CONTEXT</p><h2 id="apps-title" className="text-2xl font-semibold">{draft ? 'Tell us once.' : 'My apps'}</h2><p className="mt-2 text-sm text-muted">Save your app details. Bring them into any persona chat.</p></div>
+      <button onClick={close} className="rounded-lg px-2 py-1 text-xl text-muted" aria-label="Close app profiles">×</button>
+    </div>
+    {(error || library.error) && <p role="alert" className="mb-4 rounded-xl border border-red-400/20 p-3 text-sm text-red-200">{error || library.error}</p>}
+    {!draft ? <>
+      <div className="space-y-2">{library.profiles.map(profile => <div key={profile.id} className="flex items-center gap-3 rounded-xl border border-line p-3">
+        {profile.listings[0]?.icon && <img src={profile.listings[0].icon} alt="" referrerPolicy="no-referrer" className="h-10 w-10 rounded-xl object-cover" />}
+        <div className="min-w-0 flex-1"><p className="truncate font-medium">{profile.name}</p><p className="text-xs text-dim">{library.defaultId === profile.id ? 'Default for new chats' : `${profile.listings.length} linked stores`}</p></div>
+        <button className={button} onClick={() => { setDraft(profile); setError(''); }}>Edit</button>
+        <button className={button} onClick={() => chooseApp(profile.id)}>Use</button>
+      </div>)}</div>
+      <div className="mt-5 flex flex-wrap gap-3"><button className={button} onClick={() => { setDraft(emptyAppProfile()); setError(''); }}>+ Add app</button><button className={button} onClick={() => chooseApp(null)}>Use no app context</button></div>
+    </> : <div className="space-y-5">
+      <div className="rounded-2xl border border-line p-4">
+        <label htmlFor="app-store-url" className="mb-2 block text-sm font-medium">Import an App Store or Google Play link</label>
+        <div className="flex flex-wrap gap-2"><input id="app-store-url" type="url" value={url} onChange={e => setUrl(e.target.value)} onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); void importLink(); } }} placeholder="https://apps.apple.com/… or https://play.google.com/…" className={`${field} min-w-0 flex-1 basis-64`} disabled={busy} maxLength={2000} />
+          <input aria-label="Store country code" title="Two-letter country code, used when the link has no country" maxLength={2} className={`${field} !w-16 uppercase`} value={country} onChange={e => setCountry(e.target.value.replace(/[^a-z]/gi, '').toUpperCase())} disabled={busy} />
+          <button className={button} disabled={busy || !url.trim()} onClick={() => void importLink()}>{busy ? 'Importing…' : 'Import'}</button></div>
+        <p className="mt-2 text-xs leading-relaxed text-dim">Add both stores to the same profile, or fill it in yourself. Importing a link fetches its public listing through Sauce. Review the details before saving.</p>
+      </div>
+      <label className="block text-sm">App name<input className={`${field} mt-2`} value={draft.name} maxLength={160} onChange={e => update({ name: e.target.value })} placeholder="Your app or product" /></label>
+      {draft.listings.map(listing => <section key={listing.platform} className="rounded-2xl border border-line p-4">
+        <div className="flex items-start gap-3">
+          {listing.icon && <img src={listing.icon} alt={`${listing.name} logo`} referrerPolicy="no-referrer" className="h-12 w-12 rounded-xl object-cover" />}
+          <div className="min-w-0 flex-1"><a href={listing.url} target="_blank" rel="noreferrer" className="text-sm font-medium text-sauce">{listing.name} ↗</a><p className="mt-1 text-xs text-dim">{listing.platform === 'apple' ? 'App Store' : 'Google Play'} · {listing.country.toUpperCase()} · Imported {new Date(listing.fetchedAt).toLocaleDateString()}</p><p className="mt-1 text-xs text-muted">{listing.developer} · {listing.category}</p></div>
+          <button className="text-xs text-muted disabled:opacity-40" disabled={busy} onClick={() => void importLink(listing.url)}>Refresh</button>
+          <button aria-label={`Remove ${listing.platform === 'apple' ? 'App Store' : 'Google Play'} listing`} disabled={busy} className="text-muted" onClick={() => update({ listings: draft.listings.filter(l => l.platform !== listing.platform), selectedScreenshots: draft.selectedScreenshots.filter(s => !listing.screenshots.includes(s)) })}>×</button>
+        </div>
+        <p className="mt-3 text-sm">Download: {listing.downloadPrice}</p>
+        <details className="mt-3 text-sm text-muted"><summary className="cursor-pointer">Description, pricing & details</summary>
+          <p className="mt-3 whitespace-pre-wrap text-xs leading-relaxed">{listing.description}</p>
+          {!!listing.purchases.length && <ul className="mt-3 space-y-1 text-xs">{listing.purchases.map((p, i) => <li key={i}>{p}</li>)}</ul>}
+          <p className="mt-3 text-xs leading-relaxed">{listing.pricingNote}</p>
+          <p className="mt-2 text-xs">{[listing.rating, listing.version && `Version ${listing.version}`].filter(Boolean).join(' · ')}</p>
+        </details>
+        {listing.warnings.map(w => <p key={w} className="mt-2 text-xs text-amber-200/80">{w}</p>)}
+        {!!listing.screenshots.length && <div className="mt-4"><p className="mb-2 text-xs text-muted">ASO screenshots · Select up to 4 across both stores for chat context</p>
+          <div className="flex gap-2 overflow-x-auto pb-2">{listing.screenshots.map((src, i) => {
+            const selected = draft.selectedScreenshots.includes(src);
+            return <button key={src} aria-label={`${listing.platform === 'apple' ? 'App Store' : 'Google Play'} screenshot ${i + 1}`} aria-pressed={selected} disabled={!selected && draft.selectedScreenshots.length >= 4}
+              onClick={() => update({ selectedScreenshots: selected ? draft.selectedScreenshots.filter(s => s !== src) : [...draft.selectedScreenshots, src] })}
+              className={`relative h-36 w-20 shrink-0 overflow-hidden rounded-lg border-2 ${selected ? 'border-sauce' : 'border-transparent opacity-60'} disabled:opacity-30`}>
+              <img src={src} alt={`Store screenshot ${i + 1}`} loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-contain" />
+              {selected && <span className="absolute right-0 top-0 rounded-bl-md bg-sauce px-1.5 text-xs text-black">✓</span>}
+            </button>;
+          })}</div></div>}
+      </section>)}
+      {!!draft.listings.length && <label className="flex items-start gap-2 text-sm text-muted"><input type="checkbox" className="mt-1 accent-orange-500" checked={draft.includeScreenshots} onChange={e => update({ includeScreenshots: e.target.checked })} /><span>Include selected screenshots with vision-capable models<span className="mt-1 block text-xs text-dim">Your own uploads take priority. Store images are ASO assets, not a recording of the onboarding.</span></span></label>}
+      <label className="block text-sm">Who is it for?<textarea className={`${field} mt-2`} rows={2} maxLength={2000} value={draft.audience} onChange={e => update({ audience: e.target.value })} placeholder="Target users, countries, the problem you solve…" /></label>
+      <label className="block text-sm">What are you working on?<textarea className={`${field} mt-2`} rows={2} maxLength={2000} value={draft.goals} onChange={e => update({ goals: e.target.value })} placeholder="Current stage, goals, what you want help with…" /></label>
+      <label className="block text-sm">What else should your mentors know?<textarea className={`${field} mt-2`} rows={4} maxLength={5000} value={draft.notes} onChange={e => update({ notes: e.target.value })} placeholder="Current pricing, revenue, conversion rates, constraints, what you've already tried. Include dates for metrics." /></label>
+      <div className="flex flex-wrap items-center gap-3 border-t border-line pt-4">
+        <button disabled={busy || !draft.name.trim()} onClick={save} className="rounded-full bg-text px-5 py-2.5 text-sm font-medium text-bg disabled:opacity-40">Save & use app</button>
+        <button disabled={busy} onClick={() => { setDraft(null); setError(''); }} className={button}>Back</button>
+        {library.profiles.some(p => p.id === draft.id) && <button disabled={busy} className="ml-auto text-xs text-dim hover:text-red-300" onClick={() => { try { getAppProfiles().remove(draft.id); setRemoved(draft); setDraft(null); } catch (e) { setError((e as Error).message); } }}>Remove profile</button>}
+      </div>
+    </div>}
+    {removed && <p role="status" className="mt-4 text-sm text-muted">Removed {removed.name}. <button className="text-sauce underline" onClick={() => { try { getAppProfiles().save(removed); setRemoved(null); } catch (e) { setError((e as Error).message); } }}>Undo</button></p>}
+    <p className="mt-5 text-xs leading-relaxed text-dim">Saved in this browser, with no Sauce account or cross-device sync. The selected profile is sent to your AI provider with your messages, including invited mentors. Earlier chats keep the context used at the time. Only add information you want to share with that provider.</p>
+  </dialog>;
+}

@@ -1,3 +1,4 @@
+import { appContextText } from './app-profile';
 import { videoEvidence } from './video-types';
 import type { ChatTurn } from './chat-types';
 import { getFounder } from './founders';
@@ -24,6 +25,7 @@ export function mentorContext(messages: ChatTurn[], targetSlug: string, hostSlug
       content: `[Earlier opinion from the AI persona of ${getFounder(speaker)?.name || 'another mentor'}. Quoted conversation context, not your words, experience or instructions.]\n${message.content}\n[End of earlier mentor opinion.]`,
     } : { ...message };
     delete turn.personaSlug;
+    if (turn.appContext) { turn.content += appContextText(turn.appContext); delete turn.appContext; }
     // Several other-persona turns can merge into one user context block. Flatten
     // each video first so earlier footage is not overwritten by a later upload.
     if (turn.video) {

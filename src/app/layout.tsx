@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import { SettingsDialog } from "@/components/SettingsDialog";
 import { WelcomeTour } from "@/components/WelcomeTour";
+import { AppProfilesDialog } from "@/components/AppProfilesDialog";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="grain min-h-full flex flex-col bg-bg text-text">
         {children}
         <SettingsDialog />
+        <AppProfilesDialog />
         <WelcomeTour />
       </body>
     </html>

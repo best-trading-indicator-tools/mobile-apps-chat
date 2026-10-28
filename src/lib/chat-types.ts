@@ -11,6 +11,7 @@ export type ChatTurn = {
   role: "user" | "assistant";
   content: string;
   personaSlug?: string;
+  appContext?: import("./app-profile").AppContext;
   images?: ImageAttachment[];
   video?: import("./video-types").VideoAttachment;
 };
