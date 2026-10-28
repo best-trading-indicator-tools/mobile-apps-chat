@@ -88,24 +88,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="uploads" aria-labelledby="uploads-title" className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
-        <p className="text-[11px] uppercase tracking-[0.18em] text-sauce">Show it. Get feedback.</p>
-        <h2 id="uploads-title" className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Your app. Your content. A fresh pair of eyes.</h2>
-        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted">Upload images or videos to any persona. The review follows what you share, the persona’s expertise and your selected mode — Normal, Roast, Deep dive and more. Get what to keep, what to change and why.</p>
-        <div className="mt-6 rounded-2xl border border-sauce/25 bg-sauce/5 p-5 sm:p-6">
-          <h3 className="text-lg font-semibold">Review the onboarding, from the first screen to the paywall.</h3>
-          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted">Upload screenshots in the order users see them, or a screen recording showing the onboarding sequence. Get feedback on the flow, copy, confusing steps, permission timing and transition to the paywall, through your chosen persona and mode.</p>
-          <p className="mt-3 text-xs leading-relaxed text-dim">Up to 4 screenshots per message. For a longer sequence, use a video up to 5 minutes. Sauce reviews what you upload; it doesn’t open or navigate your app. Video reviews use sampled frames, so brief screens or interactions can be missed.</p>
-        </div>
-        <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {UPLOAD_EXAMPLES.map(item => <Link key={item.id} href={`/chat/${item.slug}`} className="group rounded-2xl border border-line bg-white/[0.025] p-5 transition hover:border-sauce/40 hover:bg-white/[0.05]">
-            <h3 className="flex items-center justify-between gap-3 text-sm font-semibold">{item.title}<span aria-hidden="true" className="text-muted group-hover:text-sauce">↗</span></h3>
-            <p className="mt-2 text-sm leading-relaxed text-muted">{item.description}</p>
-          </Link>)}
-        </div>
-        <p className="mt-4 max-w-3xl text-xs leading-relaxed text-dim">Up to 4 images and 1 video per message. Videos: up to 5 minutes / 250 MB. Reviews use sampled frames, so brief actions may be missed. Speech is transcribed automatically when detected. OpenAI/Gemini can listen for clarity, noise, echo and voice delivery; other providers receive local audio level checks. Choose a vision-capable model.</p>
-      </section>
-
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
         <Link href="/chat/adapty?mode=roast" className="group glass flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-violet-400/20 transition hover:border-violet-400/40">
           <Avatar src="/avatars/adapty.svg" name="Adapty" size={60} accent="#a78bfa" ring />
@@ -195,6 +177,24 @@ export default function Home() {
             </div>
           ))}
         </div>
+      </section>
+
+      <section id="uploads" aria-labelledby="uploads-title" className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
+        <p className="text-[11px] uppercase tracking-[0.18em] text-sauce">Show it. Get feedback.</p>
+        <h2 id="uploads-title" className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Your app. Your content. A fresh pair of eyes.</h2>
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted">Upload images or videos to any persona. The review follows what you share, the persona’s expertise and your selected mode — Normal, Roast, Deep dive and more. Get what to keep, what to change and why.</p>
+        <div className="mt-6 rounded-2xl border border-sauce/25 bg-sauce/5 p-5 sm:p-6">
+          <h3 className="text-lg font-semibold">Review the onboarding, from the first screen to the paywall.</h3>
+          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted">Upload screenshots in the order users see them, or a screen recording showing the onboarding sequence. Get feedback on the flow, copy, confusing steps, permission timing and transition to the paywall, through your chosen persona and mode.</p>
+          <p className="mt-3 text-xs leading-relaxed text-dim">Up to 4 screenshots per message. For a longer sequence, use a video up to 5 minutes. Sauce reviews what you upload; it doesn’t open or navigate your app. Video reviews use sampled frames, so brief screens or interactions can be missed.</p>
+        </div>
+        <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {UPLOAD_EXAMPLES.map(item => <Link key={item.id} href={`/chat/${item.slug}`} className="group rounded-2xl border border-line bg-white/[0.025] p-5 transition hover:border-sauce/40 hover:bg-white/[0.05]">
+            <h3 className="flex items-center justify-between gap-3 text-sm font-semibold">{item.title}<span aria-hidden="true" className="text-muted group-hover:text-sauce">↗</span></h3>
+            <p className="mt-2 text-sm leading-relaxed text-muted">{item.description}</p>
+          </Link>)}
+        </div>
+        <p className="mt-4 max-w-3xl text-xs leading-relaxed text-dim">Up to 4 images and 1 video per message. Videos: up to 5 minutes / 250 MB. Reviews use sampled frames, so brief actions may be missed. Speech is transcribed automatically when detected. OpenAI/Gemini can listen for clarity, noise, echo and voice delivery; other providers receive local audio level checks. Choose a vision-capable model.</p>
       </section>
 
       {/* BYOK */}
