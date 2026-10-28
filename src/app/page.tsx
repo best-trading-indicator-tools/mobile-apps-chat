@@ -80,12 +80,12 @@ export default function Home() {
             <Avatar key={f.slug} src={f.avatar} name={f.name} size={42} accent="#07070a" ring eager />
           ))}
         </div>
-        <div className="rise mx-auto mt-7 flex max-w-2xl flex-wrap justify-center gap-2 text-xs text-muted">
+        <div className="rise mx-auto mt-7 flex flex-wrap justify-center gap-2 text-xs text-muted">
           <Link href="/chat/julia-pintar?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Roast my UGC video</Link>
           <Link href="/chat/adapty?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Review my onboarding screens or video</Link>
           <Link href="/chat/matt-epstein" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Review my launch video</Link>
+          <Link href="/chat/apple-reviewer" className="rounded-full border border-emerald-300/20 bg-emerald-300/5 px-4 py-2 text-emerald-200 hover:bg-emerald-300/10">Apple’s guidelines built into mobile app advice ↗</Link>
         </div>
-        <Link href="/chat/apple-reviewer" className="mt-5 inline-block rounded-full border border-emerald-300/20 bg-emerald-300/5 px-4 py-2 text-xs text-emerald-200 hover:bg-emerald-300/10">Apple’s guidelines built into mobile app advice ↗</Link>
       </section>
 
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
