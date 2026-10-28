@@ -15,6 +15,7 @@ import { MAX_IMAGES_PER_MESSAGE, MAX_REQUEST_BYTES, supportsImages, type ImageAt
 import { getChatHistory, useChatHistory } from "@/components/chat-history-store";
 import { HistoryIcon, PersonaSidebar } from "@/components/PersonaSidebar";
 import { personaConversations, type Conversation, type ConversationChanges, type HistoryMessage as Msg } from "@/lib/chat-history";
+import { generateChatTitle, type TitleConnection } from "@/components/generate-chat-title";
 
 // Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
 type Recognition = {
@@ -92,6 +93,12 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
   const saveChat = useCallback((changes: ConversationChanges) => {
     if (requestedId) getChatHistory(slugs).update(founder.slug, requestedId, changes);
   }, [founder.slug, requestedId, slugs]);
+  const titleChat = useCallback((changes: ConversationChanges, connection: TitleConnection) => {
+    if (!requestedId) return;
+    const repository = getChatHistory(slugs);
+    repository.update(founder.slug, requestedId, changes);
+    void generateChatTitle(repository, founder.slug, requestedId, connection);
+  }, [founder.slug, requestedId, slugs]);
 
   return <div className="flex h-dvh overflow-hidden">
     <PersonaSidebar founder={founder} roster={roster} snapshot={snapshot} activeId={active?.id}
@@ -100,13 +107,14 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
       onDelete={chat => getChatHistory(slugs).trash(chat.slug, chat.id)}
       onRestore={chat => getChatHistory(slugs).restore(chat.slug, chat.id)} />
     {active ? <ConversationView key={`${founder.slug}/${active.id}`} founder={founder} thread={active}
-      onSave={saveChat} onNew={() => newChat(founder.slug)} onOpenHistory={() => setMobileOpen(true)} historyWarning={snapshot.error} />
+      onSave={saveChat} onTitle={titleChat} onNew={() => newChat(founder.slug)} onOpenHistory={() => setMobileOpen(true)} historyWarning={snapshot.error} />
       : <main className="flex flex-1 items-center justify-center text-sm text-dim" role="status">Opening your conversation…</main>}
   </div>;
 }
 
-function ConversationView({ founder, thread, onSave, onNew, onOpenHistory, historyWarning }: {
+function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHistory, historyWarning }: {
   founder: Founder; thread: Conversation; onSave: (changes: ConversationChanges) => void;
+  onTitle: (changes: ConversationChanges, connection: TitleConnection) => void;
   onNew: () => void; onOpenHistory: () => void; historyWarning: string | null;
 }) {
   const settings = useSettings();
@@ -201,6 +209,12 @@ function ConversationView({ founder, thread, onSave, onNew, onOpenHistory, histo
     const timer = window.setTimeout(() => onSave(latestConversation.current), 200);
     return () => window.clearTimeout(timer);
   }, [messages, mode, input, onSave]);
+
+  const titleProvider = conn?.provider, titleModel = conn?.model, titleKey = conn?.apiKey;
+  useEffect(() => {
+    if (streaming || sendingRef.current || !titleProvider || !titleModel || !titleKey) return;
+    onTitle(latestConversation.current, { provider: titleProvider, model: titleModel, apiKey: titleKey });
+  }, [messages, streaming, titleProvider, titleModel, titleKey, onTitle]);
 
   // Flush drafts and partial replies when switching chats or leaving the page.
   // The keyed component and captured thread ID keep late streams in their original chat.

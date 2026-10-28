@@ -1,5 +1,6 @@
 import { MODES, type ModeId } from "./modes";
 import type { ImageAttachment } from "./chat-types";
+import { cleanGeneratedTitle, fallbackTitle, hasTitleContext } from "./chat-titles";
 
 export type HistoryMessage = {
   role: "user" | "assistant";
@@ -14,6 +15,8 @@ export type Conversation = {
   slug: string;
   title: string;
   renamed: boolean;
+  generatedTitle?: boolean;
+  titleAttemptMessages?: number;
   createdAt: number;
   updatedAt: number;
   mode: ModeId;
@@ -51,11 +54,7 @@ export function savedMessages(value: unknown): HistoryMessage[] {
     .filter(message => message.content.length > 0 || message.imageNames.length > 0);
 }
 
-export function conversationTitle(messages: HistoryMessage[], draft = "") {
-  const first = messages.find(message => message.role === "user");
-  const text = (first?.content || draft).replace(/\s+/g, " ").trim();
-  return text ? text.slice(0, 70) : first?.imageNames?.length ? `Screenshots · ${first.imageNames[0]}`.slice(0, 70) : "New chat";
-}
+export const conversationTitle = fallbackTitle;
 
 function parseConversation(raw: string | null, slugs: Set<string>): Conversation | null {
   if (!raw) return null;
@@ -66,8 +65,10 @@ function parseConversation(raw: string | null, slugs: Set<string>): Conversation
   const draft = typeof value.draft === "string" ? value.draft : "";
   return {
     id: value.id, slug: value.slug, messages, draft,
-    title: typeof value.title === "string" && value.title.trim() ? value.title.slice(0, 100) : conversationTitle(messages, draft),
+    title: (value.renamed === true || value.generatedTitle === true) && typeof value.title === "string" && value.title.trim() ? value.title.slice(0, 100) : conversationTitle(messages),
     renamed: value.renamed === true,
+    ...(value.generatedTitle === true ? { generatedTitle: true } : {}),
+    ...(Number.isSafeInteger(value.titleAttemptMessages) && value.titleAttemptMessages > 0 ? { titleAttemptMessages: value.titleAttemptMessages } : {}),
     createdAt: value.createdAt, updatedAt: value.updatedAt,
     mode: validMode(value.mode) ? value.mode : "normal",
     ...(Number.isFinite(value.deletedAt) ? { deletedAt: value.deletedAt } : {}),
@@ -161,7 +162,24 @@ export class ChatHistory {
     if (!current || current.deletedAt) return;
     const messages = savedMessages(changes.messages);
     if (JSON.stringify(messages) === JSON.stringify(current.messages) && current.draft === changes.draft && current.mode === changes.mode) return;
-    this.save({ ...current, messages, draft: changes.draft, mode: changes.mode, title: current.renamed ? current.title : conversationTitle(messages, changes.draft), updatedAt: this.now() });
+    this.save({ ...current, messages, draft: changes.draft, mode: changes.mode, title: current.renamed || current.generatedTitle ? current.title : conversationTitle(messages), updatedAt: this.now() });
+  }
+
+  beginTitle(slug: string, id: string) {
+    const current = this.snapshot.conversations.find(chat => chat.slug === slug && chat.id === id);
+    if (!current || current.deletedAt || current.renamed || current.generatedTitle || !hasTitleContext(current.messages)
+      || (current.titleAttemptMessages ?? 0) >= current.messages.length) return null;
+    const attempt = current.messages.length;
+    this.save({ ...current, titleAttemptMessages: attempt });
+    return { messages: current.messages, attempt };
+  }
+
+  applyTitle(slug: string, id: string, attempt: number, raw: unknown) {
+    const title = cleanGeneratedTitle(raw);
+    const current = this.snapshot.conversations.find(chat => chat.slug === slug && chat.id === id);
+    if (!title || !current || current.deletedAt || current.renamed || current.generatedTitle || current.titleAttemptMessages !== attempt) return;
+    // Title-only updates must not reorder chats or replace their messages and drafts.
+    this.save({ ...current, title, generatedTitle: true });
   }
 
   rename(slug: string, id: string, title: string) {

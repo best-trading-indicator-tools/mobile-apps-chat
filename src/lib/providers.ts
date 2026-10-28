@@ -13,6 +13,7 @@ export type ChatRequest = {
   persona: string; // stable, cacheable system block
   mode: string; // per-mode system block
   effort: "low" | "medium";
+  maxOutputTokens?: number;
   messages: ChatTurn[];
   signal?: AbortSignal;
 };
@@ -56,7 +57,7 @@ async function* streamAnthropic(req: ChatRequest): AsyncGenerator<string> {
   const client = new Anthropic({ apiKey: req.apiKey, maxRetries: 1 });
   const stream = client.beta.messages.stream({
     model: req.model,
-    max_tokens: 16000,
+    max_tokens: req.maxOutputTokens ?? 16000,
     // Server-side fallback: if the model declines on policy grounds, the API retries
     // on its default fallback model inside the same call.
     betas: ["server-side-fallback-2026-07-01"],
@@ -92,7 +93,7 @@ async function* streamResponses(provider: "openai" | "grok", req: ChatRequest): 
       input: openaiMessages(req.messages),
     }),
     reasoning: { effort: req.effort },
-    max_output_tokens: 16000,
+    max_output_tokens: req.maxOutputTokens ?? 16000,
     store: false,
     stream: true,
   }, { signal: req.signal });
@@ -111,7 +112,7 @@ async function* streamCompletions(provider: "deepseek" | "gemini", req: ChatRequ
       { role: "system", content: `${req.persona}\n\n${req.mode}` },
       ...chatCompletionMessages(req.messages),
     ],
-    max_tokens: 16000,
+    max_tokens: req.maxOutputTokens ?? 16000,
     ...(provider === "gemini" ? { reasoning_effort: req.effort } : {}),
     stream: true,
   }, { signal: req.signal });
