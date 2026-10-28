@@ -5,8 +5,13 @@ export const MAX_VIDEO_SECONDS = 300;
 export const MAX_VIDEO_IMAGES = 8;
 export const MAX_VIDEO_FRAME_BYTES = 160_000;
 export const MAX_TRANSCRIPT_CHARS = 10_000;
-export const VIDEO_REVIEW_TYPES = ['auto', 'ugc', 'onboarding', 'general'] as const;
+export const VIDEO_REVIEW_TYPES = ['auto', 'ugc', 'influencer', 'onboarding', 'app', 'aso', 'general'] as const;
 export type VideoReviewType = typeof VIDEO_REVIEW_TYPES[number];
+export const VIDEO_REVIEW_LABELS: Record<VideoReviewType, string> = {
+  auto: 'Let the persona decide', ugc: 'UGC / marketing', influencer: 'Influencer content',
+  onboarding: 'App onboarding / paywall', app: 'App walkthrough / demo',
+  aso: 'ASO / store preview', general: 'Other / launch video',
+};
 export type VideoAttachment = {
   id: string;
   name: string;

@@ -1,16 +1,47 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { videoSampleTimes, videoForRequest, videoEvidence, MAX_VIDEO_FRAME_BYTES, type VideoAttachment } from '../src/lib/video-types';
+import { videoSampleTimes, videoForRequest, videoEvidence, MAX_VIDEO_FRAME_BYTES, VIDEO_REVIEW_TYPES, type VideoAttachment } from '../src/lib/video-types';
 import { cleanMessages, cleanVideo } from '../src/lib/chat-validation';
 import { anthropicMessages, openaiMessages, chatCompletionMessages } from '../src/lib/provider-messages';
 import { savedMessages } from '../src/lib/chat-history';
 import { MODES } from '../src/lib/modes';
 import type { ChatTurn } from '../src/lib/chat-types';
 import { POST } from '../src/app/api/chat/route';
+import { visualReviewReference } from '../src/lib/visual-review-reference';
+import { getFounder } from '../src/lib/founders';
+import { PERSONAS } from '../src/data/personas.generated';
+import { UPLOAD_EXAMPLES } from '../src/lib/upload-examples';
 const dataUrl='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=';
 const image={id:'frame',name:'0:00',mediaType:'image/png' as const,dataUrl};
 const video: VideoAttachment={id:'clip',name:'ugc.mp4',duration:8,width:360,height:640,times:[0,1,7.95],frames:[image,image,image],transcript:'[0:00] A useful opening line.',transcriptSource:'provided',reviewType:'ugc'};
 function request(body:unknown){return new Request('http://localhost/api/chat',{method:'POST',headers:{'content-type':'application/json','x-sauce-key':'fake-test-key'},body:JSON.stringify(body)});}
+
+test('every upload destination exists and all review focuses survive validation and provider conversion',()=>{
+ for(const example of UPLOAD_EXAMPLES) assert.ok(getFounder(example.slug),example.slug);
+ for(const reviewType of VIDEO_REVIEW_TYPES) {
+  const sent=videoForRequest({...video,reviewType});
+  const turns=cleanMessages([{role:'user',content:'Please review this.',video:sent}]);
+  assert.equal(turns[0].video?.reviewType,reviewType);
+  const encodedFocus=JSON.stringify(`"reviewType":"${reviewType}"`).slice(1,-1);
+  for(const adapter of [anthropicMessages,openaiMessages,chatCompletionMessages]) {
+   assert.ok(JSON.stringify(adapter(turns)).includes(encodedFocus),reviewType);
+  }
+ }
+});
+
+test('supplementary paywall reference reuses canonical data without replacing or duplicating persona instructions',()=>{
+ assert.equal(visualReviewReference(getFounder('adapty')!), '');
+ const reference=visualReviewReference(getFounder('julia-pintar')!);
+ const encoded=reference.split('<paywall_reference_data>\n')[1].split('\n</paywall_reference_data>')[0];
+ const data=JSON.parse(encoded) as string;
+ const chapters=data.slice(data.indexOf('## Chapter 3.'));
+ assert.ok(PERSONAS.adapty.includes(chapters));
+ assert.ok(data.includes('## Methodology'));
+ assert.ok(chapters.includes('## Chapter 4.') && chapters.includes('## Chapter 5.'));
+ assert.ok(!data.includes('## How to answer') && !data.includes('### Product mentions'));
+ assert.ok(reference.length < 16000, 'bounded shared context, not a second full skill');
+ for(const guard of ['ONLY if','Otherwise ignore it completely','Julia Pintar','not that founder','not conversion lifts','not Android or web benchmarks']) assert.ok(reference.includes(guard),guard);
+});
 
 test('video sampling covers opening and ending with bounded, chronological samples',()=>{
  for(const duration of [0.1,0.5,1,4,30,120,300]) {
@@ -77,14 +108,35 @@ for(const provider of ['anthropic','openai','deepseek','gemini','grok'] as const
   };
   try{
    const model={anthropic:'claude-opus-5-5',openai:'gpt-6-astra',deepseek:'deepseek-flash',gemini:'gemini-4-argon',grok:'grok-4.7'}[provider];
-   for(const slug of ['julia-pintar','adapty','matt-epstein']) for(const mode of MODES) {
-    const response=await POST(request({provider,model,slug,mode:mode.id,messages:[{role:'user',content:'What should I keep or change?',video:{...video,reviewType:slug==='adapty'?'onboarding':'ugc'}}]}));
+   for(const slug of ['julia-pintar','adapty','matt-epstein']) for(const [index,mode] of MODES.entries()) {
+    const reviewType=VIDEO_REVIEW_TYPES[index % VIDEO_REVIEW_TYPES.length];
+    const response=await POST(request({provider,model,slug,mode:mode.id,messages:[{role:'user',content:'What should I keep or change?',video:{...video,reviewType}}]}));
     assert.equal(response.status,200);assert.match(await response.text(),/Keep the readable product screen/);
     for(const term of ['What to keep','What to change','Give feedback only','NOT full continuous playback','Audio is NOT sent','A useful opening line',dataUrl.split(',')[1]]) assert.ok(payload.includes(term),`${provider}/${slug}/${mode.id}: ${term}`);
     const name={'julia-pintar':'Julia Pintar',adapty:'Adapty Paywall Roaster','matt-epstein':'Matt Epstein'}[slug]!;assert.ok(payload.includes(name));assert.ok(payload.includes(`Current conversation mode: ${mode.label}`));
+    for(const rubric of ['ASO / STORE LISTING review','INFLUENCER CONTENT review','APP SCREENSHOTS / WALKTHROUGH review','APP ONBOARDING / PAYWALL review']) assert.ok(payload.includes(rubric));
+    assert.equal(payload.includes('CONDITIONAL PAYWALL REFERENCE'),slug!=='adapty');
     if(slug==='adapty') assert.ok(payload.includes('STATE OF PAYWALLS 2026 SKILL'));
     else assert.ok(!payload.includes('STATE OF PAYWALLS 2026 SKILL'));
    }
   }finally{globalThis.fetch=original;}
  });
 }
+
+test('screenshot review receives shared paywall evidence but an ordinary text chat does not',async()=>{
+ const original=globalThis.fetch;let payload='';
+ globalThis.fetch=async(_url,init)=>{
+  payload=String(init?.body);
+  return new Response('data: {"choices":[{"delta":{"content":"Review ready."}}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
+ };
+ try {
+  for(const images of [[image],undefined]) {
+   const response=await POST(request({provider:'deepseek',model:'deepseek-flash',slug:'marc-louvion',mode:'roast',messages:[{role:'user',content:'What should I change?',images}]}));
+   assert.equal(response.status,200);await response.text();
+   assert.equal(payload.includes('CONDITIONAL PAYWALL REFERENCE'),!!images);
+   assert.equal(payload.includes('VISUAL REVIEW GUIDANCE'),!!images);
+   assert.ok(!payload.includes('You are the Adapty Paywall Roaster'));
+   assert.ok(payload.includes('Marc Louvion') && payload.includes('Current conversation mode: Roast'));
+  }
+ } finally {globalThis.fetch=original;}
+});

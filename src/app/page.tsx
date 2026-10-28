@@ -4,6 +4,7 @@ import { SettingsButton } from "@/components/SettingsDialog";
 import { WelcomeButton } from "@/components/WelcomeTour";
 import { formatMonthlyRevenue, personaExpertise, RANKED, EXPERTS, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/modes";
+import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 
 const MODE_SAMPLES: Record<ModeId, string> = {
   normal: "Post 3 slideshows a day on 5 fresh accounts for 30 days before you touch paid. Most of you quit on day 9.",
@@ -57,7 +58,7 @@ export default function Home() {
         </h1>
         <p className="rise mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
           Chat with AI versions of the app makers behind Cal AI, Fitbod, Hevy, Wave AI, BoldVoice, Locket and more.
-          Grounded in a curated collection of their public posts, articles and interviews about building and growing products. Upload pictures or a video and get feedback in their style — from a helpful review to a full roast.
+          Grounded in a curated collection of their public posts, articles and interviews about building and growing products. Upload app screenshots, ASO assets or videos — onboarding, app walkthroughs, UGC and influencer content. Get feedback through your chosen persona’s expertise, from a helpful review to a full roast.
         </p>
         <div className="rise mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <a
@@ -86,10 +87,23 @@ export default function Home() {
         </div>
       </section>
 
+      <section id="uploads" aria-labelledby="uploads-title" className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
+        <p className="text-[11px] uppercase tracking-[0.18em] text-sauce">Show it. Get feedback.</p>
+        <h2 id="uploads-title" className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Your app. Your content. A fresh pair of eyes.</h2>
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted">Upload images or videos to any persona. The review follows what you share, the persona’s expertise and your selected mode — Normal, Roast, Deep dive and more. Get what to keep, what to change and why.</p>
+        <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {UPLOAD_EXAMPLES.map(item => <Link key={item.id} href={`/chat/${item.slug}`} className="group rounded-2xl border border-line bg-white/[0.025] p-5 transition hover:border-sauce/40 hover:bg-white/[0.05]">
+            <h3 className="flex items-center justify-between gap-3 text-sm font-semibold">{item.title}<span aria-hidden="true" className="text-muted group-hover:text-sauce">↗</span></h3>
+            <p className="mt-2 text-sm leading-relaxed text-muted">{item.description}</p>
+          </Link>)}
+        </div>
+        <p className="mt-4 max-w-3xl text-xs leading-relaxed text-dim">Up to 4 images and 1 video per message. Videos: up to 5 minutes / 250 MB. Reviews use sampled frames and an optional speech transcript, so brief actions may be missed. They don’t assess sound quality or continuous motion. Choose a vision-capable model.</p>
+      </section>
+
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
         <Link href="/chat/adapty?mode=roast" className="group glass flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-violet-400/20 transition hover:border-violet-400/40">
           <Avatar src="/avatars/adapty.svg" name="Adapty" size={60} accent="#a78bfa" ring />
-          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Meet your paywall expert</p><h2 className="mt-2 text-2xl font-semibold">A little roast. A lot of data.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload paywall pictures or an onboarding screen recording. Get a scorecard and three ranked tests from the Adapty State of Paywalls 2026 skill.</p></div>
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Meet your paywall expert</p><h2 className="mt-2 text-2xl font-semibold">A little roast. A lot of data.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload paywall pictures or an onboarding screen recording. Get a scorecard, the biggest points of friction and three ranked ideas to test.</p></div>
           <span className="shrink-0 rounded-full bg-violet-400/15 px-5 py-3 text-sm font-medium text-violet-200">Roast my paywall ↗</span>
         </Link>
         <Link href="/chat/ilias-ism" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-cyan-400/20 transition hover:border-cyan-400/40">
@@ -104,7 +118,7 @@ export default function Home() {
         </Link>
         <Link href="/chat/matt-epstein" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-amber-400/20 transition hover:border-amber-400/40">
           <Avatar src="/avatars/matt-epstein.jpg" name="Matt Epstein" size={60} accent="#fbbf24" ring />
-          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-amber-300">Matt Epstein · Launch videos</p><h2 className="mt-2 text-2xl font-semibold">Make your next launch worth watching.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Turn your app, SaaS, service or product into a clear launch story. Upload a launch video or product pictures. Work on hooks, scripts, demos, storyboards, production and distribution.</p></div>
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-amber-300">Matt Epstein · Launch videos</p><h2 className="mt-2 text-2xl font-semibold">Make your next launch worth watching.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload a launch video or product pictures for feedback on the hook, story, demo and call to action. Find out what to keep, what to change and why.</p></div>
           <span className="shrink-0 rounded-full bg-amber-400/15 px-5 py-3 text-sm font-medium text-amber-200">Plan a launch with Matt ↗</span>
         </Link>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

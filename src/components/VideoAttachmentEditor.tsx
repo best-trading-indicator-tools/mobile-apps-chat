@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { transcribeVideo } from '@/lib/video-transcription';
-import { MAX_TRANSCRIPT_CHARS, videoTime, type PreparedVideo, type VideoReviewType } from '@/lib/video-types';
+import { MAX_TRANSCRIPT_CHARS, VIDEO_REVIEW_TYPES, VIDEO_REVIEW_LABELS, videoTime, type PreparedVideo, type VideoReviewType } from '@/lib/video-types';
 
 export function VideoAttachmentEditor({video,onChange,onRemove,onBusy}: {video:PreparedVideo;onChange:(video:PreparedVideo)=>void;onRemove:()=>void;onBusy:(busy:boolean)=>void}) {
   const [status,setStatus]=useState('');
@@ -38,7 +38,7 @@ export function VideoAttachmentEditor({video,onChange,onRemove,onBusy}: {video:P
       </div>
       <button type="button" onClick={()=>{abort.current?.abort();onRemove();}} aria-label={`Remove video ${video.name}`} className="rounded px-2 py-1 text-muted hover:bg-white/10">×</button>
     </div>
-    <label className="mt-3 block text-muted">Review focus<select aria-label="Video review focus" value={video.reviewType} onChange={e=>onChange({...video,reviewType:e.target.value as VideoReviewType})} className="ml-2 max-w-full rounded border border-line bg-bg px-2 py-1.5 text-text"><option value="auto">Let the persona decide</option><option value="ugc">UGC / marketing</option><option value="onboarding">App onboarding / paywall</option><option value="general">Other / launch video</option></select></label>
+    <label className="mt-3 block text-muted">Review focus<select aria-label="Video review focus" value={video.reviewType} onChange={e=>onChange({...video,reviewType:e.target.value as VideoReviewType})} className="mt-1 block w-full rounded border border-line bg-bg px-2 py-1.5 text-text">{VIDEO_REVIEW_TYPES.map(type=><option key={type} value={type}>{VIDEO_REVIEW_LABELS[type]}</option>)}</select></label>
     <details className="mt-3" open={busy || undefined}>
       <summary className="cursor-pointer text-muted">{video.transcript ? "Speech transcript ready — view or correct" : "Speech transcript for hook & script feedback"}</summary>
       <p className="mt-2 text-[11px] text-dim">Transcribe on your device (about 100 MB download on first use), or paste spoken lines. This doesn’t analyze music or sound quality.</p>

@@ -21,6 +21,7 @@ import { HistoryIcon, PersonaSidebar } from "@/components/PersonaSidebar";
 import { personaConversations, type Conversation, type ConversationChanges, type HistoryMessage as Msg } from "@/lib/chat-history";
 import { generateChatTitle, type TitleConnection } from "@/components/generate-chat-title";
 import { splitReply, followupSuggestions } from "@/lib/chat-followups";
+import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 
 // Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
 type Recognition = {
@@ -552,6 +553,16 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
         {(isPaywallExpert(founder) ? ["Upload onboarding video — find friction before the paywall", "Upload paywall pictures — what should I test?"] : founder.specialty === "search" ? ["Upload page pictures — improve clarity and search intent", "Upload a product demo — sharpen the message"] : founder.specialty === "launch" ? ["Upload my launch video — improve the hook and story", "Upload product pictures — sharpen the launch pitch"] : ["Upload UGC video — review hook, lighting and framing", "Upload onboarding video or pictures — find friction"]).map(prompt => <button key={prompt} onClick={() => onUpload(prompt.replace(/^Upload /, "Review my "))} className="rounded-2xl border border-sauce/25 bg-sauce/5 px-4 py-3.5 text-left text-sm text-text hover:bg-sauce/10">↑ {prompt}</button>)}
       </div>
       <p className="mt-2 text-[11px] text-dim">Video reviews use timestamped samples and an optional speech transcript. A vision-capable model is required.</p>
+      <details className="mt-4 w-full rounded-2xl border border-line p-4 text-left">
+        <summary className="cursor-pointer text-sm text-muted">More upload ideas: app screens, ASO, walkthroughs & influencer videos</summary>
+        <div className="mt-3 grid gap-2 sm:grid-cols-2">
+          {UPLOAD_EXAMPLES.map(item => <button key={item.id} onClick={() => onUpload(item.prompt)} className="rounded-xl bg-white/[0.03] p-3 text-left hover:bg-white/[0.07]">
+            <span className="block text-sm text-text">↑ {item.title}</span>
+            <span className="mt-1 block text-xs leading-relaxed text-muted">{item.description}</span>
+          </button>)}
+        </div>
+        <p className="mt-3 text-xs leading-relaxed text-dim">Stay with {founder.name.split(" ")[0]} and your chosen mode. Get what to keep, what to change and why.</p>
+      </details>
       <div className="mt-5 grid w-full gap-2.5 sm:grid-cols-2">
         {founder.starters.slice(0, 6).map((q) => (
           <button
