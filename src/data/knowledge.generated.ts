@@ -8527,10 +8527,10 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "1b0a24da46769601",
       "url": "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
-      "title": "Wave-hosted transcript — Adapty interview · Oct 2026",
+      "title": "Keep reliability and customer feedback inside a lean operation",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Existing notes from Wave’s published Adapty transcript describe Josh learning development with AI, automating support while still reading customer issues, and treating reliable recording as hard engineering work. He favors a manageable profitable business and lets users experience value through freemium. Offer tests should distinguish his personal subscription preferences from customer behavior. Subscriber and ARR figures are historical founder reports.",
       "checkedAt": "2026-10-28"
     },
     {
@@ -8631,10 +8631,10 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "ef87da7367ed2497",
       "url": "https://subclub.com/episode/cultivating-organic-growth-with-viral-loops-guillem-ros-salvador-hevy",
-      "title": "RevenueCat Sub Club — organic growth and viral loops · Jun 2023",
+      "title": "Give a social fitness product standalone utility",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "The existing Hevy-specific interview notes describe three pillars: workout tracking, analytics and social connection. Guillem discusses early organic growth, store discovery, user feedback and a small team’s focus. Pricing is considered alongside accessibility and word of mouth. The unrelated meditation/family-plan takeaway block on the publisher page is excluded; audience size does not establish revenue.",
       "checkedAt": "2026-10-28"
     },
     {
@@ -8689,10 +8689,10 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "fda6f55cd078a8b4",
       "url": "https://www.youtube.com/watch?v=oxr_Dz1vhdU",
-      "title": "Superwall — Patrick Stuart-Constant & Pablo Sánchez · Jul 2026",
+      "title": "Share operational learning without erasing each app’s context",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Existing notes from the joint Patrick and Pablo Sánchez interview describe acquiring apps with demand, improving monetization, repeatable creative production and sharing portfolio learning. A Celebs example involves removing an onboarding paywall; it is a context-specific experiment, not a general rule. Studio practices are attributed to the joint discussion, not automatically to Patrick alone. Annualized studio revenue is distinct from recurring ARR.",
       "checkedAt": "2026-10-28"
     },
     {
@@ -8767,10 +8767,10 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "2b2ee8bd0826d679",
       "url": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra",
-      "title": "RevenueCat Sub Club — charging from day one · Sep 2026",
+      "title": "Judge paywall tests after refunds and mature cohorts",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Existing interview notes describe charging early for professional users, recurring interviews involving every employee, and a hard-paywall experiment whose trial-start advantage disappeared after refunds. Evaluate mature cohorts and net receipts. Accent Oracle illustrates a discovery funnel, but a viral audience does not prove subscription demand. Revenue and team size are dated interview claims.",
       "checkedAt": "2026-10-28"
     },
     {
@@ -8855,10 +8855,10 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "7fa1ebe36f3e964b",
       "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
-      "title": "RevenueCat Sub Club — $10M ARR without a paywall test · Aug 2026",
+      "title": "Screen for customer fit before optimizing checkout",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Existing RevenueCat interview notes describe Luke discussing an extended free-product phase, screening out unsuitable customers, compensating actual customers for ad participation, and a hardware-shaped web purchase journey. Visible’s reported growth without paywall tests does not establish that testing is ineffective. Separate Luke’s role from CEO Harry Leeming and business outcomes from clinical evidence.",
       "checkedAt": "2026-10-28"
     },
     {
@@ -8902,10 +8902,10 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "bf64674668eba13b",
       "url": "https://subclub.com/episode/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward",
-      "title": "RevenueCat Sub Club — organic growth and partnerships · Sep 2026",
+      "title": "Measure the user outcome and localize organic distribution",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Existing interview notes describe years of press and organic growth before Meta/Google ads, direct affiliate partnerships and choosing walking activity rather than time in app as the desired outcome. PR retainers still cost money. Country expansion requires local adaptation. The episode title and conversation use different audience snapshots, and rewards paid to users are not company revenue.",
       "checkedAt": "2026-10-28"
     },
     {
@@ -8951,10 +8951,10 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "6affde082718ca23",
       "url": "https://podcasts.apple.com/us/podcast/the-road-to-a-7-figure-exit-with-alex-vech/id1796013806?i=1000708336159",
-      "title": "Adapty SubHub — road to a seven-figure exit · May 2025",
+      "title": "Include working capital when evaluating paid growth",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Existing publisher episode notes cover Boost App Social’s move from a web hashtag tool to iOS, combining features into a toolkit, creative and onboarding experiments, and cash pressure between ad bills and app-store payouts. Reported $100K MRR belongs to the pre-exit business; the seven-figure sale is a separate historical claim, not current ScreensDesign revenue. The recording was not reviewed end-to-end.",
       "checkedAt": "2026-10-28"
     },
     {
@@ -8969,10 +8969,10 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "dcd484e7b37db94b",
       "url": "https://x.com/VechAlex/status/2078113004114096552",
-      "title": "Alex — App Store screenshots sell outcomes · Jul 2026",
+      "title": "Sell the outcome in store screenshots before onboarding",
       "type": "x",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Existing notes from Alex’s July 17 original post emphasize that onboarding can only help after someone downloads. Store screenshots should communicate the user’s outcome. The post promotes studying successful examples through ScreensDesign; a successful app’s design is inspiration for a test, not proof that copying it will reproduce its revenue.",
       "checkedAt": "2026-10-28"
     },
     {
@@ -9009,19 +9009,19 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "5794ed71518fbe7f",
       "url": "https://x.com/LinoLeighton/status/2115141830446665799",
-      "title": "Lino — six months of app-building lessons · Oct 27, 2026",
+      "title": "Prioritize shipping and organic learning over endless polish",
       "type": "x",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Existing notes on Lino’s October 27 post describe one app at a self-reported $50K/month and a separate $30K exit, along with a focus on launching, testing marketing organically and doing consequential work. His suggested download-to-paid threshold is a personal heuristic, not an industry benchmark or proof of profitability. Acquisition cost, plan mix, refunds and retention still matter.",
       "checkedAt": "2026-10-28"
     },
     {
       "id": "bcd792864b45e4e0",
       "url": "https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month",
-      "title": "Starter Story — AbMaxx interview and transcript · Oct 4, 2026",
+      "title": "Validate creative before committing to expensive creators",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "The existing Starter Story transcript notes describe Lino choosing a narrow fitness audience, rebuilding an early prototype and spending on large creators before finding a successful format. He later partnered with a fitness creator through an equity arrangement and amplified effective creative. Test interest and smaller creator executions first. This is one founder’s experience; equity is not free advertising, and the transcript contains errors in names and tool spellings.",
       "checkedAt": "2026-10-28"
     },
     {
@@ -9077,46 +9077,46 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "7f7bb3635c782e03",
       "url": "https://x.com/juliapintar/status/2113018530626986300",
-      "title": "Julia — scaling a UGC program · Oct 2026",
+      "title": "Recruit for delivery and improve repeatable formats",
       "type": "x",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Existing notes from Julia’s original October article describe screening creators through an application, interview and paid trial; selecting for natural delivery and responsiveness to feedback; and briefing opening lines, talking points and annotated references. Review the hook, delivery and product integration before publishing. Repeated useful executions are stronger evidence than one breakout. Image-only scorecards and exact thresholds were not extracted; campaign view totals are not forecasts.",
       "checkedAt": "2026-10-28"
     },
     {
       "id": "d4af0605f17379df",
       "url": "https://playkit.substack.com/p/playkits-august-recap-its-time-to",
-      "title": "Julia — quality, niches and creator training · Sep 2026",
+      "title": "Build community relevance and invest in creator training",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "The existing September newsletter notes describe Playkit publishing fewer videos alongside stronger comment engagement, emphasizing recognizable community context, training and creator retention. This is an observational company account. It does not isolate lower volume as the cause of improvement or establish an ideal posting cadence for every product.",
       "checkedAt": "2026-10-28"
     },
     {
       "id": "5683ae1b0242f261",
       "url": "https://playkit.substack.com/p/playkits-may-recap-tiktok-views-are",
-      "title": "Julia — views, intent and attribution · Jun 2026",
+      "title": "Look for qualified interest behind a view count",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "The existing June newsletter notes distinguish entertaining reach from comments about the actual product or customer problem. Julia suggests turning genuine audience questions into useful reply videos and examining conversion signals before paid amplification. Trackr attribution claims were not independently validated; a download spike beside a viral post does not by itself establish causal lift.",
       "checkedAt": "2026-10-28"
     },
     {
       "id": "8f89504e86c9b838",
       "url": "https://playkit.substack.com/p/the-infrastructure-behind-80000-ugc",
-      "title": "Julia — creator operations and review workflows · Jan 2026",
+      "title": "Centralize review and deliverables before scaling creators",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "The existing January newsletter notes describe replacing scattered messages and spreadsheets with a shared view of deliverables, deadlines, review status and performance. Julia recommends reviewing submissions before publication and providing clear feedback. These operating principles can be implemented in a modest spreadsheet or project tool; they do not require buying the promoted product.",
       "checkedAt": "2026-10-28"
     },
     {
       "id": "256a0ab56617f0ef",
       "url": "https://www.linkedin.com/posts/julia-pintar_i-used-to-watch-starter-story-religiously-activity-7462206744966942720-iRZk",
-      "title": "Julia — research the audience’s pain point",
+      "title": "Research the desired outcome beyond the app category",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "In the existing notes on Julia’s public Starter Story reflection, she recommends researching the audience’s desired outcome and emotional problem rather than relying only on software-category terms. For a study tool, academic success can reveal more natural customer language than app terminology. This helps discover situations and wording; it does not justify copying creators or assigning insecurities to a demographic.",
       "checkedAt": "2026-10-28"
     },
     {
@@ -9191,28 +9191,28 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "d908462050bf57a0",
       "url": "https://x.com/mattepstein/status/2030497001851560259",
-      "title": "Matt — launch script framework · Mar 8, 2026",
+      "title": "Make the launch promise visible through real use",
       "type": "x",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Existing research on Matt’s March article describes an opening outcome, concrete product demonstrations, relevant credibility and a useful offer. The demo follows a recognizable customer performing a task so the benefit is understandable. Two demos and giveaways are optional examples, not universal rules. His distribution opinions are not verified platform ranking rules; claims and shown results must remain truthful.",
       "checkedAt": "2026-10-28"
     },
     {
       "id": "742a17a95282ac9e",
       "url": "https://x.com/mattepstein/status/2054989194414465222",
-      "title": "Matt — research, positioning and creative review · May 14, 2026",
+      "title": "Separate research, hook writing and critical editing",
       "type": "x",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Existing notes on Matt’s May 14 article describe studying customer language and competing launches before choosing positioning. Separate generating hooks, criticizing them and rewriting them, followed by a human edit and nontechnical comprehension check. Show a before-state and the changed behavior. The promotional article does not guarantee virality, and this chat does not possess the agency’s private prompts or agent system.",
       "checkedAt": "2026-10-28"
     },
     {
       "id": "672208ab8beedd4c",
       "url": "https://x.com/mattepstein/status/2059412643421565100",
-      "title": "Matt — audience awareness and why launches fail · May 26, 2026",
+      "title": "Match the launch story to audience awareness",
       "type": "x",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Existing notes on Matt’s May 26 article argue that production quality cannot rescue a story that ignores the viewer’s problem. His IPAS outline introduces the offer, describes the problem and its consequences, then explains the solution’s mechanism. Adapt the amount of context to whether viewers recognize the problem or already compare products. Campaign anecdotes remain attributed examples, not validated benchmarks.",
       "checkedAt": "2026-10-28"
     },
     {
@@ -9227,19 +9227,19 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "8920c50cf5e2df03",
       "url": "https://www.listennotes.com/podcasts/personal-ipo/how-a-23-year-old-built-a-4m-HJ5rC_ei7Iq/",
-      "title": "Personal IPO — interview transcript excerpts via Listen Notes",
+      "title": "Plan the hero video and distribution together",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Selected Personal IPO transcript passages in the existing pack describe founder-led video, positioning and copy before production, polished product demonstrations, and separate distribution work across X and LinkedIn. Coordinate launch assets and partner posting times. Reported reach and business outcomes are the guest’s selected campaign accounts, not forecasts. Only selected transcript passages were reviewed, not the complete recording.",
       "checkedAt": "2026-10-28"
     },
     {
       "id": "859973485b80492c",
       "url": "https://shownmedia.com/tech",
-      "title": "Shown Media — launch services, examples and production FAQ",
+      "title": "Budget for the whole launch production process",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "curated",
+      "summary": "Existing notes from Shown Media’s service page describe scripting, filming, storyboarding, post-production and distribution. Its four-to-six-week agency timeline was a dated description, not a current quote or universal requirement. The FAQ says results cannot be guaranteed and a launch spike is temporary. Company-published impressions and testimonials do not establish customers, recurring revenue or causal lift.",
       "checkedAt": "2026-10-28"
     },
     {

@@ -6,7 +6,7 @@ Each non-Adapty persona has `content/founders/<slug>/library.json`. These librar
 
 ## What the counts mean
 
-There are 914 indexed records across 37 libraries: 305 have notes or excerpts (111 checked-original notes, 176 archived excerpts, 18 curated notes). The remaining 609 are 385 unverified leads and 224 reference links. Counts are distinct URLs within each persona; the same source can appear under different people. They do not mean 914 newly read articles, full transcripts, or independent studies.
+There are 914 indexed records across 37 libraries: 325 have notes or excerpts (111 checked-original notes, 176 archived excerpts, 38 curated notes). The remaining 589 are 385 unverified leads and 204 reference links. Counts are distinct URLs within each persona; the same source can appear under different people. They do not mean 914 newly read articles, full transcripts, or independent studies.
 
 - **Original checked** (`verified`): original text or published transcript was read and paraphrased. This does not independently verify a self-reported claim. Date and attribution caveats stay in the notes.
 - **Archived excerpt** (`captured`): a short excerpt from previously captured original X text. It is partial, not a full-post summary or proof that attached media was watched.
@@ -56,16 +56,16 @@ Edit a persona's `library.json`, keeping one document per canonical URL, then ru
 | Mau Baron | 8 | 4 | 4 |
 | Ilias Ism | 16 | 7 | 7 |
 | Hunter Isaacson | 9 | 5 | 5 |
-| Josh Mohrer | 6 | 1 | 1 |
+| Josh Mohrer | 6 | 2 | 1 |
 | Jesse Venticinque | 5 | 2 | 1 |
-| Guillem Ros | 6 | 2 | 2 |
-| Patrick Stuart-Constant | 8 | 4 | 3 |
-| Anada Lakra | 9 | 5 | 4 |
-| Luke Martin-Fuller | 5 | 1 | 1 |
-| Yves Benchimol | 5 | 2 | 2 |
-| Alex Vech | 6 | 2 | 2 |
-| Lino Leighton | 7 | 3 | 3 |
-| Julia Pintar | 12 | 4 | 4 |
-| Matt Epstein | 10 | 3 | 3 |
+| Guillem Ros | 6 | 3 | 2 |
+| Patrick Stuart-Constant | 8 | 5 | 3 |
+| Anada Lakra | 9 | 6 | 4 |
+| Luke Martin-Fuller | 5 | 2 | 1 |
+| Yves Benchimol | 5 | 3 | 2 |
+| Alex Vech | 6 | 4 | 2 |
+| Lino Leighton | 7 | 5 | 3 |
+| Julia Pintar | 12 | 9 | 4 |
+| Matt Epstein | 10 | 8 | 3 |
 | Tibo Maker | 13 | 13 | 3 |
 | Pieter Levels | 11 | 9 | 4 |

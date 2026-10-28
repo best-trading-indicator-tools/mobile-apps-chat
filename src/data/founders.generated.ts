@@ -10959,12 +10959,14 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "1b0a24da46769601",
-        "title": "Wave-hosted transcript — Adapty interview · Oct 2026",
+        "title": "Keep reliability and customer feedback inside a lean operation",
         "url": "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "ai"
+        ]
       },
       {
         "id": "ddc3641fac00e92a",
@@ -11185,12 +11187,15 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "ef87da7367ed2497",
-        "title": "RevenueCat Sub Club — organic growth and viral loops · Jun 2023",
+        "title": "Give a social fitness product standalone utility",
         "url": "https://subclub.com/episode/cultivating-organic-growth-with-viral-loops-guillem-ros-salvador-hevy",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "pricing",
+          "revenue"
+        ]
       },
       {
         "id": "6d9f3583bc12f0f0",
@@ -11316,12 +11321,17 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "fda6f55cd078a8b4",
-        "title": "Superwall — Patrick Stuart-Constant & Pablo Sánchez · Jul 2026",
+        "title": "Share operational learning without erasing each app’s context",
         "url": "https://www.youtube.com/watch?v=oxr_Dz1vhdU",
         "type": "youtube",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "onboarding",
+          "paywall",
+          "experiment",
+          "revenue"
+        ]
       },
       {
         "id": "75b7105e1892d774",
@@ -11473,12 +11483,16 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "2b2ee8bd0826d679",
-        "title": "RevenueCat Sub Club — charging from day one · Sep 2026",
+        "title": "Judge paywall tests after refunds and mature cohorts",
         "url": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "paywall",
+          "experiment",
+          "revenue"
+        ]
       },
       {
         "id": "83f665ee64a6c457",
@@ -11635,12 +11649,15 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "7fa1ebe36f3e964b",
-        "title": "RevenueCat Sub Club — $10M ARR without a paywall test · Aug 2026",
+        "title": "Screen for customer fit before optimizing checkout",
         "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "product",
+          "paywall"
+        ]
       },
       {
         "id": "05297b45921b05d4",
@@ -11741,12 +11758,15 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "bf64674668eba13b",
-        "title": "RevenueCat Sub Club — organic growth and partnerships · Sep 2026",
+        "title": "Measure the user outcome and localize organic distribution",
         "url": "https://subclub.com/episode/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "ads",
+          "revenue"
+        ]
       },
       {
         "id": "c88e2cbda070e35d",
@@ -11856,12 +11876,15 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "6affde082718ca23",
-        "title": "Adapty SubHub — road to a seven-figure exit · May 2025",
+        "title": "Include working capital when evaluating paid growth",
         "url": "https://podcasts.apple.com/us/podcast/the-road-to-a-7-figure-exit-with-alex-vech/id1796013806?i=1000708336159",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "onboarding",
+          "revenue"
+        ]
       },
       {
         "id": "31eec47e5acf7f4c",
@@ -11874,12 +11897,15 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "dcd484e7b37db94b",
-        "title": "Alex — App Store screenshots sell outcomes · Jul 2026",
+        "title": "Sell the outcome in store screenshots before onboarding",
         "url": "https://x.com/VechAlex/status/2078113004114096552",
         "type": "x",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "onboarding",
+          "revenue"
+        ]
       },
       {
         "id": "84ace5581eac8c16",
@@ -11980,21 +12006,26 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "5794ed71518fbe7f",
-        "title": "Lino — six months of app-building lessons · Oct 27, 2026",
+        "title": "Prioritize shipping and organic learning over endless polish",
         "url": "https://x.com/LinoLeighton/status/2115141830446665799",
         "type": "x",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "acquisition",
+          "retention"
+        ]
       },
       {
         "id": "bcd792864b45e4e0",
-        "title": "Starter Story — AbMaxx interview and transcript · Oct 4, 2026",
+        "title": "Validate creative before committing to expensive creators",
         "url": "https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "creator"
+        ]
       },
       {
         "id": "b5433dd9cf537ba3",
@@ -12136,46 +12167,56 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "7f7bb3635c782e03",
-        "title": "Julia — scaling a UGC program · Oct 2026",
+        "title": "Recruit for delivery and improve repeatable formats",
         "url": "https://x.com/juliapintar/status/2113018530626986300",
         "type": "x",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "product"
+        ]
       },
       {
         "id": "d4af0605f17379df",
-        "title": "Julia — quality, niches and creator training · Sep 2026",
+        "title": "Build community relevance and invest in creator training",
         "url": "https://playkit.substack.com/p/playkits-august-recap-its-time-to",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "creator",
+          "retention",
+          "product"
+        ]
       },
       {
         "id": "5683ae1b0242f261",
-        "title": "Julia — views, intent and attribution · Jun 2026",
+        "title": "Look for qualified interest behind a view count",
         "url": "https://playkit.substack.com/p/playkits-may-recap-tiktok-views-are",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "product"
+        ]
       },
       {
         "id": "8f89504e86c9b838",
-        "title": "Julia — creator operations and review workflows · Jan 2026",
+        "title": "Centralize review and deliverables before scaling creators",
         "url": "https://playkit.substack.com/p/the-infrastructure-behind-80000-ugc",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "product"
+        ]
       },
       {
         "id": "256a0ab56617f0ef",
-        "title": "Julia — research the audience’s pain point",
+        "title": "Research the desired outcome beyond the app category",
         "url": "https://www.linkedin.com/posts/julia-pintar_i-used-to-watch-starter-story-religiously-activity-7462206744966942720-iRZk",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
         "topics": []
       },
@@ -12335,28 +12376,31 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "d908462050bf57a0",
-        "title": "Matt — launch script framework · Mar 8, 2026",
+        "title": "Make the launch promise visible through real use",
         "url": "https://x.com/mattepstein/status/2030497001851560259",
         "type": "x",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "product",
+          "distribution"
+        ]
       },
       {
         "id": "742a17a95282ac9e",
-        "title": "Matt — research, positioning and creative review · May 14, 2026",
+        "title": "Separate research, hook writing and critical editing",
         "url": "https://x.com/mattepstein/status/2054989194414465222",
         "type": "x",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
         "topics": []
       },
       {
         "id": "672208ab8beedd4c",
-        "title": "Matt — audience awareness and why launches fail · May 26, 2026",
+        "title": "Match the launch story to audience awareness",
         "url": "https://x.com/mattepstein/status/2059412643421565100",
         "type": "x",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
         "topics": []
       },
@@ -12371,21 +12415,29 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "8920c50cf5e2df03",
-        "title": "Personal IPO — interview transcript excerpts via Listen Notes",
+        "title": "Plan the hero video and distribution together",
         "url": "https://www.listennotes.com/podcasts/personal-ipo/how-a-23-year-old-built-a-4m-HJ5rC_ei7Iq/",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "product",
+          "distribution",
+          "launch"
+        ]
       },
       {
         "id": "859973485b80492c",
-        "title": "Shown Media — launch services, examples and production FAQ",
+        "title": "Budget for the whole launch production process",
         "url": "https://shownmedia.com/tech",
         "type": "article",
-        "evidence": "reference",
+        "evidence": "curated",
         "checkedAt": "2026-10-28",
-        "topics": []
+        "topics": [
+          "distribution",
+          "launch",
+          "revenue"
+        ]
       },
       {
         "id": "3d6a89d8be06a413",
