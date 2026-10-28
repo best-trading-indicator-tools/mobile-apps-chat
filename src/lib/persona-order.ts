@@ -1,0 +1,49 @@
+// Editorial order for the app-builder / indie-hacker audience, curated Oct 28, 2026.
+// Based on public visibility and the existing research packs, not revenue or a live
+// follower-count score. Adapty and the SEO specialist are placed separately below.
+export const RECOGNITION_ORDER = [
+  "pieter-levels",
+  "nikita-bier",
+  "marc-louvion",
+  "tibo-maker",
+  "roy-lee",
+  "zach-yadegari",
+  "blake-anderson",
+  "matt-moss",
+  "sarah-perl",
+  "jake-mor",
+  "hunter-isaacson",
+  "josh-mohrer",
+  "adam-lyttle",
+  "jack-friks",
+  "mau-baron",
+  "alex-slater",
+  "connor-mclaren",
+  "matt-epstein",
+  "jesse-venticinque",
+  "guillem-ros",
+  "ernesto-lopez",
+  "nicole",
+  "aaron-paul",
+  "jay-raavi",
+  "max-hirsch",
+  "george-lampropoulos",
+  "lino-leighton",
+  "julia-pintar",
+  "alex-vech",
+  "henry-langmack",
+  "lucas-carry",
+  "michael-que",
+  "yves-benchimol",
+  "anada-lakra",
+  "luke-martin-fuller",
+  "patrick-stuart-constant",
+];
+
+const recognitionRank = new Map(RECOGNITION_ORDER.map((slug, index) => [slug, index]));
+
+export function compareRecognition(a: { slug: string }, b: { slug: string }): number {
+  // Unlisted additions remain visible after the curated entries.
+  return (recognitionRank.get(a.slug) ?? RECOGNITION_ORDER.length)
+    - (recognitionRank.get(b.slug) ?? RECOGNITION_ORDER.length);
+}

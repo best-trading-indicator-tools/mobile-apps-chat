@@ -1,4 +1,5 @@
 import { FOUNDERS } from "@/data/founders.generated";
+import { compareRecognition } from "@/lib/persona-order";
 
 export type Founder = {
   slug: string;
@@ -27,11 +28,12 @@ export const RANKED: Founder[] = FOUNDERS.filter(f => f.kind !== "expert").sort(
   (a, b) => (b.mrr?.monthly ?? -1) - (a.mrr?.monthly ?? -1),
 );
 
-// Keep the SEO specialist at the end of the chat list without changing revenue ranks.
+// Adapty stays pinned first; other personas use a curated recognition order.
+// Keep the SEO specialist at the end as requested. Revenue rankings are separate.
 export const PERSONA_ROSTER: Founder[] = [
-  ...EXPERTS.filter(f => f.specialty !== "search"),
-  ...RANKED,
-  ...EXPERTS.filter(f => f.specialty === "search"),
+  ...FOUNDERS.filter(f => f.specialty === "paywalls"),
+  ...FOUNDERS.filter(f => f.specialty !== "paywalls" && f.specialty !== "search").sort(compareRecognition),
+  ...FOUNDERS.filter(f => f.specialty === "search"),
 ];
 
 export function personaExpertise(founder: Founder): string {

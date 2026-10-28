@@ -95,6 +95,7 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
         <p className="text-[10px] font-medium uppercase tracking-[0.18em] text-dim">{trash ? "Recently deleted" : "Your personas"}</p>
         {trash ? <button onClick={() => setTrash(false)} className="text-xs text-muted hover:text-text">Back</button> : <span className="text-[10px] text-dim">{roster.length} projects</span>}
       </div>
+      {!trash && <p className="px-5 pb-2 text-[10px] text-dim" title="Curated by recognition among app builders and indie hackers. Adapty stays first; the SEO expert stays at the end.">Adapty pinned · Popular founders first</p>}
       <nav aria-label={trash ? "Deleted chats" : "Personas and conversations"} className="min-h-0 flex-1 space-y-1 overflow-y-auto px-2 pb-6 scrollbar-none">
         {!snapshot.ready && <p className="px-3 py-4 text-xs text-dim">Loading your chats…</p>}
         {trash ? deletedChats.length ? deletedChats.map(chat => <div key={`${chat.slug}/${chat.id}`} className="rounded-xl p-3 hover:bg-white/[0.03]">
