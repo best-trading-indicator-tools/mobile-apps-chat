@@ -1,0 +1,23 @@
+{
+  "slug": "adapty-subscriptions",
+  "checkedAt": "2026-10-28",
+  "sources": [
+    {
+      "url": "https://github.com/adaptyteam/growth-expert-skill",
+      "revision": "18864eff6993ed512e475506b80cb0dd161035ba",
+      "file": "ios-monetization-expert.skill / ios-monetization-expert/SKILL.md",
+      "sha256": "1fbb88e313e6498f5ba2b37c983bf172d2c8103d08a93d6bcc1580fb9ecadb43",
+      "coverage": "Complete 32,803-byte skill, including benchmark tables, source links and projection procedure. Preserved verbatim inside persona.md. README declares MIT."
+    },
+    {
+      "url": "https://adapty.io/state-of-in-app-subscriptions-report/",
+      "coverage": "Official methodology and retention/funnel text read. 2026 edition, 2025 transactions, mostly Apple App Store; gross USD revenue, not net as stated by skill."
+    }
+  ],
+  "implementationNotes": [
+    "Independent expert, not a founder impersonation or official Adapty representative. Default placement midway through the roster; landing card separated from the paywall roaster.",
+    "Full skill only in this persona; shared paywall background remains secondary and unpromoted. Apple guidelines take precedence.",
+    "Explicit corrections: report gross revenue definition; ambiguous annual retention table; invalid decreasing quarterly cumulative renewals; calculator ARPU is actually payer LTV; example ROAS 0.99 is not breakeven.",
+    "Calculator defaults are modeling assumptions, not guaranteed outcomes. No new calculator execution tool or dashboard access is claimed."
+  ]
+}

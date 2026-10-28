@@ -1,0 +1,41 @@
+{
+  "name": "Adapty Subscriptions Expert",
+  "headline": "Pricing, trials and retention. Put your numbers in context.",
+  "bio": "Benchmark your subscription app with Adapty’s State of In-App Subscriptions 2026. Compare pricing, trials, retention and refunds, or explore LTV and acquisition payback scenarios. The report covers 2025 transactions; projections are estimates.",
+  "apps": [
+    {
+      "name": "State of In-App Subscriptions 2026",
+      "note": "2025 transactions · 16,000+ apps · $3B+ revenue"
+    }
+  ],
+  "mrr": null,
+  "exit": null,
+  "tags": [
+    "Subscriptions",
+    "Pricing",
+    "Trials",
+    "LTV & CAC",
+    "Retention",
+    "Refunds"
+  ],
+  "starters": [
+    "How do my subscription metrics compare with similar apps?",
+    "Should I offer weekly, monthly or annual plans?",
+    "Would a free trial make sense for my app and category?",
+    "Can you model my LTV and acquisition payback from my numbers?",
+    "Where should I focus first to reduce churn and refunds?",
+    "Review my onboarding screenshots or screen recording: what should I keep or change before the paywall?"
+  ],
+  "sources": [
+    {
+      "title": "State of In-App Subscriptions 2026 — report",
+      "url": "https://adapty.io/state-of-in-app-subscriptions-report/",
+      "type": "article"
+    },
+    {
+      "title": "iOS Monetization Expert — source skill",
+      "url": "https://github.com/adaptyteam/growth-expert-skill",
+      "type": "article"
+    }
+  ]
+}

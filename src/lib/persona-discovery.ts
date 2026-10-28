@@ -21,6 +21,7 @@ type Discovery = { topics: TopicId[]; products: ProductFocus[]; bestFor: string;
 // Multiple product focuses mean the persona has relevant material for either.
 export const PERSONA_DISCOVERY: Record<string, Discovery> = {
   adapty: { topics: ["paywalls"], products: ["mobile"], bestFor: "Review a paywall screenshot, compare benchmarks, and choose your next A/B test." },
+  "adapty-subscriptions": { topics: ["paywalls", "retention", "ads"], products: ["mobile"], bestFor: "Benchmark subscription pricing, trials, churn and refunds, or model LTV, CAC and acquisition payback.", aliases: ["Adapty subscriptions report", "State of In-App Subscriptions 2026", "iOS monetization expert", "growth expert"] },
   "apple-reviewer": { topics: ["app-review", "paywalls", "build"], products: ["mobile"], bestFor: "Check app concepts, screenshots, store assets, privacy and rejection notices against Apple's official guidelines.", aliases: ["apple reviewer", "app store review", "account termination", "compliance"] },
   "pieter-levels": { topics: ["build", "operations", "launch"], products: ["saas"], bestFor: "Validate a small idea, ship with simple tools, and run a lean bootstrapped business.", aliases: ["levelsio", "peter levels"] },
   "nikita-bier": { topics: ["organic", "build", "retention"], products: ["mobile"], bestFor: "Design sharing loops and a first experience that gets a consumer app moving." },

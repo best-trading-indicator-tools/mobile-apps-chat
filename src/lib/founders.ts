@@ -5,7 +5,7 @@ import { compareRecognition } from "@/lib/persona-order";
 export type Founder = {
   slug: string;
   kind?: "founder" | "expert";
-  specialty?: "paywalls" | "search" | "ugc" | "launch" | "app-review" | "x-growth";
+  specialty?: "paywalls" | "subscriptions" | "search" | "ugc" | "launch" | "app-review" | "x-growth";
   name: string;
   handle?: string;
   profile?: { label: string; url: string };
@@ -43,6 +43,7 @@ export function personaExpertise(founder: Founder): string {
   if (founder.specialty === "app-review") return "App Review · Guidelines & account risks";
   if (founder.specialty === "search") return "SEO expert · GEO / AEO";
   if (founder.specialty === "paywalls") return "Paywalls · Pricing & A/B tests";
+  if (founder.specialty === "subscriptions") return "Subscriptions · LTV & retention";
   if (founder.specialty === "ugc") return "UGC · Creator growth";
   if (founder.specialty === "launch") return "Launch videos · Storytelling";
   if (founder.specialty === "x-growth") return "X growth · Attention & virality";
@@ -57,9 +58,14 @@ export function isPaywallExpert(founder: Founder): boolean {
   return founder.specialty === "paywalls";
 }
 
+export function isAdaptyExpert(founder: Founder): boolean {
+  return isPaywallExpert(founder) || founder.specialty === "subscriptions";
+}
+
 export function personaSubtitle(founder: Founder): string {
   if (founder.specialty === "app-review") return "Independent AI reviewer · not affiliated with Apple";
   if (isPaywallExpert(founder)) return "AI analyst · State of Paywalls 2026";
+  if (founder.specialty === "subscriptions") return "AI analyst · State of In-App Subscriptions 2026";
   if (founder.specialty === "search") return "AI persona · SEO / GEO / AEO";
   if (founder.specialty === "ugc") return "AI persona · UGC & creator growth";
   if (founder.specialty === "launch") return "AI persona · Launch videos & strategy";

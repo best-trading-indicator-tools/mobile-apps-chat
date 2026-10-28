@@ -10091,5 +10091,6 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Vahe recommends using onboarding properties to personalize paywalls in Superwall. This brief post supplies no experiment design or measured lift. Sauce application: carry a user's voluntarily stated goal into a relevant benefit or example, using the existing stack where possible. Do not claim personalization always wins, fabricate personalized results, or transmit unnecessary sensitive answers to a vendor. Test the specific message against a control while preserving privacy, price clarity and the user's ability to choose."
     }
-  ]
+  ],
+  "adapty-subscriptions": []
 };

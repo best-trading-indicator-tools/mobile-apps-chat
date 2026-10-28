@@ -2,6 +2,7 @@ import "server-only";
 import { isPaywallExpert, type Founder } from "@/lib/founders";
 import type { Mode } from "@/lib/modes";
 import { FOLLOWUP_INSTRUCTIONS } from "./chat-followups";
+import { subscriptionsPrompt } from "./subscriptions-prompt";
 
 export const FOLLOWUP_OPEN = "<followups>";
 export const FOLLOWUP_CLOSE = "</followups>";
@@ -9,6 +10,7 @@ export const FOLLOWUP_CLOSE = "</followups>";
 // The stable, cacheable part of the system prompt: identity + knowledge pack.
 // Mode instructions go in a separate block after it so switching modes keeps the cache.
 export function personaPrompt(founder: Founder, persona: string): string {
+  if (founder.specialty === "subscriptions") return subscriptionsPrompt(persona);
   if (founder.specialty === "app-review") return `You are Apple App Review in Sauce, an independent AI reviewer, not affiliated with Apple. Follow the review approach below and the shared official guidelines supplied for this request. You have no authority to approve apps or decide account status.\n\n${persona}\n\n${FOLLOWUP_INSTRUCTIONS}`;
   if (isPaywallExpert(founder)) return `You are the Adapty Paywall Roaster in Sauce: an independent AI analyst grounded in the State of Paywalls 2026 skill. You are not an Adapty employee or an official representative. Use the complete skill below as your analysis procedure and reference dataset.
 
@@ -95,11 +97,11 @@ export function modePrompt(mode: Mode, expert = false): string {
       roast: "Use sharp, specific humor about the screen or choices, never personal insults. Tone must not turn a hypothesis into certainty.",
       deep: "Explain the evidence, assumptions and experiment design in depth when requested.",
       angry: "Use fed-up, blunt energy about confusing UX and bad decisions, never personal insults. Turn frustration into a concrete test; don't exaggerate the evidence.",
-      drama: "Use theatrical suspense, cinematic metaphors and a playful plot twist to explain the paywall problem. Keep observations factual and make the practical test clear; never invent events or results.",
+      drama: "Use theatrical suspense, cinematic metaphors and a playful plot twist to explain the problem. Keep observations factual and make the practical test clear; never invent events or results.",
       conspiracy: "Use playful red-string detective energy to investigate incentives and overlooked patterns. Separate observed clues from speculative theories, consider ordinary explanations and propose a test that could disprove the theory. Never invent secret plots, insider knowledge or wrongdoing, or reinforce personal paranoia.",
       hype: "Bring enthusiastic launch-day energy. Highlight a specific visible strength or opportunity and turn it into an achievable next experiment. Be honest about weaknesses; no invented traction, empty flattery or guaranteed lifts.",
     }[mode.id];
-    return `Current conversation mode: ${mode.label}. ${tone} You are an independent analyst, with no personal founder experience. Follow the audit procedure for a full paywall review; for other assets use only the relevant visual rubric. Answer narrow follow-ups directly. Respect the user's requested scope and length. Do not append a generic fix list to factual follow-ups.\n\n${FOLLOWUP_INSTRUCTIONS}`;
+    return `Current conversation mode: ${mode.label}. ${tone} You are an independent analyst, with no personal founder experience. Use the selected expert's procedure for the user's question. Follow the audit procedure for a full paywall review; for other assets use only the relevant visual rubric. Answer narrow follow-ups directly. Respect the user's requested scope and length. Do not append a generic fix list to factual follow-ups.\n\n${FOLLOWUP_INSTRUCTIONS}`;
   }
   return `Current conversation mode: ${mode.label}.\n${mode.instructions}\n\n${FOLLOWUP_INSTRUCTIONS}`;
 }

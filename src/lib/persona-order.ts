@@ -22,6 +22,8 @@ export const RECOGNITION_ORDER = [
   "connor-mclaren",
   "matt-epstein",
   "rob-hallam",
+  // Deliberately midway through the roster, away from the pinned paywall expert.
+  "adapty-subscriptions",
   "jesse-venticinque",
   "guillem-ros",
   "ernesto-lopez",

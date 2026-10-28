@@ -8,7 +8,7 @@ import { SourceLibrary } from "@/components/SourceLibrary";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
-import { isPaywallExpert, personaSubtitle, personaProfile, type Founder } from "@/lib/founders";
+import { isAdaptyExpert, isPaywallExpert, personaSubtitle, personaProfile, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/modes";
 import { VideoAttachmentEditor } from "@/components/VideoAttachmentEditor";
 import { prepareVideo } from "@/lib/videos";
@@ -473,6 +473,8 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                     ? "Listening… tap mic to stop"
                     : founder.specialty === "app-review"
                     ? "Ask about App Store review risks…"
+                    : founder.specialty === "subscriptions"
+                    ? "Ask about pricing, trials, LTV or retention…"
                     : mode === "roast"
                     ? `What should ${founder.name.split(" ")[0]} roast?`
                     : founder.specialty === "search"
@@ -539,7 +541,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                   to start ·{" "}
                 </>
               )}
-              {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : isPaywallExpert(founder) ? "Independent AI analyst · not affiliated with Adapty" : `AI persona, not the real ${founder.name.split(" ")[0]}`}
+              {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : isAdaptyExpert(founder) ? "Independent AI analyst · not affiliated with Adapty" : `AI persona, not the real ${founder.name.split(" ")[0]}`}
             </p>
           </div>
         </div>
@@ -731,7 +733,7 @@ function Dossier({ founder }: { founder: Founder }) {
       )}
       <SourceLibrary key={founder.slug} founder={founder} />
       <p className="text-[11px] leading-relaxed text-dim">
-        {founder.specialty === "app-review" ? "Independent AI reviewer using Apple’s public guidelines, checked before each reply. Not affiliated with Apple and cannot approve apps or guarantee account safety." : isPaywallExpert(founder) ? "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service." : `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`}
+        {founder.specialty === "app-review" ? "Independent AI reviewer using Apple’s public guidelines, checked before each reply. Not affiliated with Apple and cannot approve apps or guarantee account safety." : isAdaptyExpert(founder) ? "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service." : `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`}
       </p>
     </div>
   );
