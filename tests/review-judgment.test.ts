@@ -17,7 +17,7 @@ test('review judgment reaches founders and independent experts after their templ
   };
   const image = { id: 'screen', name: 'paywall.png', mediaType: 'image/png', dataUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=' };
   try {
-    for (const slug of ['marc-louvion', 'julia-pintar', 'ilias-ism', 'adapty', 'adapty-subscriptions', 'apple-reviewer']) {
+    for (const slug of ['marc-louvion', 'alex-slater', 'julia-pintar', 'ilias-ism', 'adapty', 'adapty-subscriptions', 'apple-reviewer']) {
       for (const [index, mode] of MODES.entries()) {
         const response = await POST(new Request('http://localhost/api/chat', {
           method: 'POST', headers: { 'content-type': 'application/json', 'x-sauce-key': 'test-only-key' },
@@ -29,6 +29,7 @@ test('review judgment reaches founders and independent experts after their templ
         const system = payload!.messages.filter(m => m.role === 'system').map(m => m.content).join('\n');
         assert.ok(system.includes(REVIEW_JUDGMENT), `${slug}: ${mode.id}`);
         assert.ok(system.includes(REPLY_STYLE), `${slug}: ${mode.id} natural voice`);
+        assert.equal(system.includes("ALEX SLATER'S CASUAL WRITING"), slug === 'alex-slater', `${slug}: no voice leakage`);
         assert.ok(system.indexOf(REPLY_STYLE) > system.lastIndexOf('Current conversation mode:'));
         assert.ok(system.indexOf(REPLY_STYLE) < system.indexOf(REVIEW_JUDGMENT));
         assert.ok(system.indexOf(REVIEW_JUDGMENT) > system.lastIndexOf('Current conversation mode:'));

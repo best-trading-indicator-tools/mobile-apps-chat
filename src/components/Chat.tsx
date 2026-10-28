@@ -4,6 +4,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { remarkChatLayout, withoutEmDashes } from "@/lib/chat-markdown";
 import { SourceLibrary } from "@/components/SourceLibrary";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
@@ -399,7 +400,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                     onClick={() => send(q)}
                     className="rise rounded-full border border-line px-3.5 py-2 text-left text-[13px] text-muted transition hover:border-line-strong hover:text-text"
                   >
-                    {q}
+                    {withoutEmDashes(q)}
                   </button>
                 ))}
               </div>
@@ -643,7 +644,7 @@ function Message({ msg, founder, pending }: { msg: Msg; founder: Founder; pendin
         {text ? (
           <div className="prose-chat overflow-x-auto">
             <ReactMarkdown
-              remarkPlugins={[remarkGfm]}
+              remarkPlugins={[remarkGfm, [remarkChatLayout, { splitLongParagraphs: !pending }]]}
               components={{ a: (props) => <a {...props} target="_blank" rel="noreferrer" /> }}
             >
               {text}
