@@ -25,7 +25,7 @@ test('expertise, product and type filters combine and never force an irrelevant 
   const seoExpert = filterPersonas(personas, { ...defaults, topic:'search', product:'saas', kind:'expert' });
   assert.deepEqual(seoExpert.map(persona => persona.slug), ['ilias-ism']);
   const creators = filterPersonas(personas, {...defaults, topic:'creators', kind:'expert', product:'mobile'});
-  assert.deepEqual(creators.map(persona => persona.slug), ['julia-pintar']);
+  assert.deepEqual(creators.map(persona => persona.slug), ['joseph-choi', 'julia-pintar']);
   const paywalls = filterPersonas(personas, {...defaults, topic:'paywalls', product:'mobile'});
   assert.equal(paywalls[0].slug, 'adapty');
   assert.ok(paywalls.some(persona => persona.slug === 'jake-mor'));
@@ -33,7 +33,7 @@ test('expertise, product and type filters combine and never force an irrelevant 
   assert.equal(filterPersonas(personas, {...defaults, topic:'search', q:'Fitbod'}).length, 0);
 });
 test('search understands names, handles, aliases, app names and multiple topic terms', () => {
-  for (const [q, slug] of [['MARC LOU', 'marc-louvion'], ['@illyism', 'ilias-ism'], ['Prayer Lock', 'mau-baron'], ['Fitbod','jesse-venticinque'], ['peter levels','pieter-levels'], ['tibo_maker','tibo-maker']]) {
+  for (const [q, slug] of [['MARC LOU', 'marc-louvion'], ['@illyism', 'ilias-ism'], ['Prayer Lock', 'mau-baron'], ['Fitbod','jesse-venticinque'], ['peter levels','pieter-levels'], ['tibo_maker','tibo-maker'], ['@JosephKChoi','joseph-choi'], ['Consumer Club','joseph-choi']]) {
     assert.ok(filterPersonas(personas, {...defaults,q}).some(persona => persona.slug === slug), q);
   }
   assert.ok(filterPersonas(personas, {...defaults,q:'ugc hooks'}).some(persona => persona.slug === 'julia-pintar'));

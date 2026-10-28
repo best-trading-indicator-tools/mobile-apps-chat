@@ -1,0 +1,137 @@
+{
+  "checkedAt": "2026-10-29",
+  "slug": "joseph-choi",
+  "identity": {
+    "name": "Joseph Choi",
+    "handle": "JosephKChoi",
+    "role": "Consumer Club founder; consumer app growth operator; Superwall host/producer",
+    "source": "https://x.com/JosephKChoi"
+  },
+  "method": [
+    "Grok queried through the user-authorized X account and Chrome extension for discovery. Grok claims were not treated as verified source material.",
+    "Eight selected original X posts were read in Chrome; eleven unique timeline/original posts informed the writing-style review.",
+    "Three solo educational videos on the Superwall YouTube channel were identified through Grok and the Mobile Takeaway archive. Original titles, dates, descriptions and chapter links were checked in Chrome.",
+    "YouTube captions returned HTTP 429 and the transcript panel did not load. Original public video audio was downloaded with yt-dlp and transcribed locally using faster-whisper small.en. All three generated transcripts were read in full.",
+    "All 55 publicly listed Mobile Takeaway issues were searched for Joseph and the three exact video IDs. Three issues linked these solo lessons; those sections were read.",
+    "The founder-controlled Consumer Club page was read for the current growth-system offering."
+  ],
+  "limits": [
+    "No guest interview transcript imported for this persona. The solo videos may also be syndicated on a podcast feed, but these sources are Joseph teaching without a guest.",
+    "Automatic transcription is not manually corrected verbatim evidence. Names, numbers and embedded clip dialogue may contain errors. Summaries prioritize the main teaching and are cross-checked against publisher descriptions and newsletter coverage.",
+    "No complete visual playback review, access to private classes or independent financial audit.",
+    "No sourced personal or Consumer Club MRR. Featured app and client figures are explicitly attributed.",
+    "Newsletter summaries cover the same three videos and are not independent confirmation of results.",
+    "The current Consumer Club sales page is not proof of promised outcomes."
+  ],
+  "avatar": {
+    "url": "https://pbs.twimg.com/profile_images/1699323299594125312/WDkYVU48_400x400.jpg",
+    "local": "public/avatars/joseph-choi.jpg",
+    "verification": "Current X profile image observed in Chrome; downloaded asset visually checked"
+  },
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U",
+      "publishedAt": "2026-10-11",
+      "durationSeconds": 589.48,
+      "transcriptMethod": "local faster-whisper small.en, English, int8 CPU",
+      "transcriptSegments": 235,
+      "transcriptSha256": "ed62858fa918e1b37ba5e1f215455f5692693bab38e1120b2d9c8db12429fd7c",
+      "coverage": "Complete generated transcript read; video description and chapter links checked; no full visual review"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Qh314MypshM",
+      "publishedAt": "2026-10-08",
+      "durationSeconds": 634.6,
+      "transcriptMethod": "local faster-whisper small.en, English, int8 CPU",
+      "transcriptSegments": 306,
+      "transcriptSha256": "f24973fed7efc78120d2b5e7026d0f47b4979990ac0830e5ac11e3d883442103",
+      "coverage": "Complete generated transcript read; video description and chapter links checked; no full visual review"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0mOLs315i04",
+      "publishedAt": "2026-09-23",
+      "durationSeconds": 1020.2,
+      "transcriptMethod": "local faster-whisper small.en, English, int8 CPU",
+      "transcriptSegments": 489,
+      "transcriptSha256": "592f82d1f77070e379ded72be731fe40fb26cab2469a7b7fa9089c4b1893dc7b",
+      "coverage": "Complete generated transcript read; video description and chapter links checked; no full visual review"
+    }
+  ],
+  "sources": [
+    {
+      "id": "solo-launch-blueprint",
+      "url": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U",
+      "evidence": "verified"
+    },
+    {
+      "id": "solo-viewer-to-buyer",
+      "url": "https://www.youtube.com/watch?v=Qh314MypshM",
+      "evidence": "verified"
+    },
+    {
+      "id": "solo-organic-growth-system",
+      "url": "https://www.youtube.com/watch?v=0mOLs315i04",
+      "evidence": "verified"
+    },
+    {
+      "id": "consumer-club-system",
+      "url": "https://joinconsumerclub.com/",
+      "evidence": "verified"
+    },
+    {
+      "id": "creator-agency-vetting",
+      "url": "https://x.com/JosephKChoi/status/1940137476359635290",
+      "evidence": "verified"
+    },
+    {
+      "id": "three-creative-levels",
+      "url": "https://x.com/JosephKChoi/status/1907172006111445046",
+      "evidence": "verified"
+    },
+    {
+      "id": "viral-trifecta",
+      "url": "https://x.com/JosephKChoi/status/1917260789510979669",
+      "evidence": "verified"
+    },
+    {
+      "id": "influencer-partner-fit",
+      "url": "https://x.com/JosephKChoi/status/2003161245336142209",
+      "evidence": "verified"
+    },
+    {
+      "id": "retention-before-scale",
+      "url": "https://x.com/JosephKChoi/status/1851735636505461191",
+      "evidence": "verified"
+    },
+    {
+      "id": "funnel-opinion",
+      "url": "https://x.com/JosephKChoi/status/1876685953718169847",
+      "evidence": "verified"
+    },
+    {
+      "id": "recent-client-channel",
+      "url": "https://x.com/JosephKChoi/status/2115508979681947840",
+      "evidence": "verified"
+    },
+    {
+      "id": "superwall-channel-work",
+      "url": "https://x.com/JosephKChoi/status/2112083525591769542",
+      "evidence": "verified"
+    },
+    {
+      "id": "takeaway-launch-coverage",
+      "url": "https://themobiletakeaway.com/i/2026-10-12-the-mobile-takeaway",
+      "evidence": "curated"
+    },
+    {
+      "id": "takeaway-psychology-coverage",
+      "url": "https://themobiletakeaway.com/i/2026-10-09-the-mobile-takeaway",
+      "evidence": "curated"
+    },
+    {
+      "id": "takeaway-organic-coverage",
+      "url": "https://themobiletakeaway.com/i/2026-09-24-the-mobile-takeaway",
+      "evidence": "curated"
+    }
+  ]
+}

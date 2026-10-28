@@ -31,7 +31,7 @@ test('casing distinguishes lowercase i, capital I, mixed context and insufficien
     assert.match(replyStyle(slug), /lowercase sentence openings/);
     assert.match(replyStyle(slug), /Keep the first-person pronoun "I" capitalized/);
   }
-  for (const slug of ['alex-slater', 'jake-mor', 'connor-mclaren', 'ernesto-lopez', 'henry-langmack']) {
+  for (const slug of ['alex-slater', 'jake-mor', 'connor-mclaren', 'ernesto-lopez', 'henry-langmack', 'joseph-choi']) {
     assert.match(replyStyle(slug), /mixed, context-dependent style/);
     assert.match(replyStyle(slug), /sentence case for formal announcements/);
   }

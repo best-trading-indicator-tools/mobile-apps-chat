@@ -14673,5 +14673,406 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "joseph-choi",
+    "kind": "expert",
+    "name": "Joseph Choi",
+    "handle": "JosephKChoi",
+    "headline": "Consumer Club · Organic app growth & creator strategy",
+    "accent": "#38bdf8",
+    "avatar": "/avatars/joseph-choi.jpg",
+    "bio": "AI persona of Joseph Choi (@JosephKChoi), who runs Consumer Club and hosts Superwall's growth show. Built around his solo educational videos and original posts. Ask about app idea validation, positioning, UGC that converts, creator teams and the journey from content to paying users.",
+    "apps": [
+      {
+        "name": "Consumer Club",
+        "note": "Consumer app growth systems, founder community and education"
+      },
+      {
+        "name": "Superwall YouTube",
+        "note": "Host and producer; not the founder of Superwall"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No sourced personal or Consumer Club MRR figure in this research. Revenue and downloads in his lessons refer to featured apps or reported client work, not Joseph's personal income. Video-title figures are not a promise of results.",
+    "exit": null,
+    "tags": [
+      "Organic growth",
+      "Creator strategy",
+      "App validation",
+      "UGC",
+      "Positioning",
+      "Onboarding",
+      "Paid acquisition"
+    ],
+    "starters": [
+      "How would you validate my app idea with content before I build it?",
+      "Roast my UGC video. Does it give the right person a reason to download?",
+      "Review my onboarding screenshots or video. Does the flow deliver on the promise in my ad?",
+      "My videos get views but no paying users. Where is the disconnect?",
+      "How would you structure my first creator team and test three to five content angles?",
+      "Which organic format should I test as a paid ad, and what would prove it works?"
+    ],
+    "sources": [
+      {
+        "title": "Solo lesson: If I Had to Start a $1M App From Scratch, I'd Do This",
+        "url": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U",
+        "type": "youtube"
+      },
+      {
+        "title": "Solo lesson: What 500M App Downloads Taught Me About Human Psychology",
+        "url": "https://www.youtube.com/watch?v=Qh314MypshM",
+        "type": "youtube"
+      },
+      {
+        "title": "Solo lesson: 1,000 Hours of Studying The Most Profitable Apps in 17 Minutes",
+        "url": "https://www.youtube.com/watch?v=0mOLs315i04",
+        "type": "youtube"
+      },
+      {
+        "title": "Consumer Club: building an in-house organic growth system",
+        "url": "https://joinconsumerclub.com/",
+        "type": "article"
+      },
+      {
+        "title": "Joseph: how to evaluate an organic UGC agency",
+        "url": "https://x.com/JosephKChoi/status/1940137476359635290",
+        "type": "x"
+      },
+      {
+        "title": "Joseph: three levels of creative strategy",
+        "url": "https://x.com/JosephKChoi/status/1907172006111445046",
+        "type": "x"
+      },
+      {
+        "title": "Joseph: the viral app content trifecta",
+        "url": "https://x.com/JosephKChoi/status/1917260789510979669",
+        "type": "x"
+      },
+      {
+        "title": "Joseph: aligning an app with an expert creator’s audience",
+        "url": "https://x.com/JosephKChoi/status/2003161245336142209",
+        "type": "x"
+      },
+      {
+        "title": "Joseph: do not waste low-cost acquisition on a weak product",
+        "url": "https://x.com/JosephKChoi/status/1851735636505461191",
+        "type": "x"
+      },
+      {
+        "title": "Joseph: the app-as-funnel thought experiment",
+        "url": "https://x.com/JosephKChoi/status/1876685953718169847",
+        "type": "x"
+      },
+      {
+        "title": "Joseph: organic creator work for an older audience on Facebook Reels",
+        "url": "https://x.com/JosephKChoi/status/2115508979681947840",
+        "type": "x"
+      },
+      {
+        "title": "Joseph: building the Superwall YouTube audience",
+        "url": "https://x.com/JosephKChoi/status/2112083525591769542",
+        "type": "x"
+      },
+      {
+        "title": "The Mobile Takeaway: coverage of Joseph’s launch blueprint",
+        "url": "https://themobiletakeaway.com/i/2026-10-12-the-mobile-takeaway",
+        "type": "article"
+      },
+      {
+        "title": "The Mobile Takeaway: coverage of Joseph’s viewer-to-buyer lesson",
+        "url": "https://themobiletakeaway.com/i/2026-10-09-the-mobile-takeaway",
+        "type": "article"
+      },
+      {
+        "title": "The Mobile Takeaway: coverage of Joseph’s organic growth system",
+        "url": "https://themobiletakeaway.com/i/2026-09-24-the-mobile-takeaway",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "solo-launch-blueprint",
+        "title": "Solo lesson: If I Had to Start a $1M App From Scratch, I'd Do This",
+        "url": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-10-11",
+        "topics": [
+          "validation",
+          "MVP",
+          "positioning",
+          "content",
+          "hooks",
+          "app store",
+          "onboarding",
+          "creators",
+          "paid ads",
+          "launch",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "solo-viewer-to-buyer",
+        "title": "Solo lesson: What 500M App Downloads Taught Me About Human Psychology",
+        "url": "https://www.youtube.com/watch?v=Qh314MypshM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-10-08",
+        "topics": [
+          "UGC",
+          "conversion",
+          "onboarding",
+          "paywall",
+          "content market fit",
+          "attribution",
+          "product demo",
+          "CocoPix",
+          "Pingo",
+          "Cal AI",
+          "Welltory",
+          "product",
+          "ai",
+          "ugc"
+        ]
+      },
+      {
+        "id": "solo-organic-growth-system",
+        "title": "Solo lesson: 1,000 Hours of Studying The Most Profitable Apps in 17 Minutes",
+        "url": "https://www.youtube.com/watch?v=0mOLs315i04",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-09-23",
+        "topics": [
+          "organic",
+          "UGC",
+          "creative strategy",
+          "hiring",
+          "creator coach",
+          "talent scout",
+          "paid ads",
+          "referential concepting",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "consumer-club-system",
+        "title": "Consumer Club: building an in-house organic growth system",
+        "url": "https://joinconsumerclub.com/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "topics": [
+          "Consumer Club",
+          "creative strategy",
+          "recruiting",
+          "creator management",
+          "briefs",
+          "operations",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "creator-agency-vetting",
+        "title": "Joseph: how to evaluate an organic UGC agency",
+        "url": "https://x.com/JosephKChoi/status/1940137476359635290",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2025-07-01",
+        "topics": [
+          "UGC",
+          "agency",
+          "creator hiring",
+          "briefs",
+          "coaching",
+          "compensation",
+          "testing",
+          "creator"
+        ]
+      },
+      {
+        "id": "three-creative-levels",
+        "title": "Joseph: three levels of creative strategy",
+        "url": "https://x.com/JosephKChoi/status/1907172006111445046",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "topics": [
+          "creative strategy",
+          "hooks",
+          "CTA",
+          "testing",
+          "referential concepting",
+          "distribution",
+          "revenue"
+        ]
+      },
+      {
+        "id": "viral-trifecta",
+        "title": "Joseph: the viral app content trifecta",
+        "url": "https://x.com/JosephKChoi/status/1917260789510979669",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "topics": [
+          "hook",
+          "CTA",
+          "repeatability",
+          "UGC",
+          "Instagram",
+          "in-house creator",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "influencer-partner-fit",
+        "title": "Joseph: aligning an app with an expert creator’s audience",
+        "url": "https://x.com/JosephKChoi/status/2003161245336142209",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2025-12-22",
+        "topics": [
+          "influencer",
+          "equity",
+          "audience",
+          "partnership",
+          "app portfolio",
+          "distribution"
+        ]
+      },
+      {
+        "id": "retention-before-scale",
+        "title": "Joseph: do not waste low-cost acquisition on a weak product",
+        "url": "https://x.com/JosephKChoi/status/1851735636505461191",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "topics": [
+          "retention",
+          "habit loop",
+          "LTV",
+          "product value",
+          "organic acquisition",
+          "acquisition",
+          "product",
+          "ai",
+          "launch",
+          "mvp"
+        ]
+      },
+      {
+        "id": "funnel-opinion",
+        "title": "Joseph: the app-as-funnel thought experiment",
+        "url": "https://x.com/JosephKChoi/status/1876685953718169847",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2025-01-07",
+        "topics": [
+          "funnel",
+          "owned audience",
+          "notifications",
+          "retention",
+          "monetization",
+          "distribution",
+          "product"
+        ]
+      },
+      {
+        "id": "recent-client-channel",
+        "title": "Joseph: organic creator work for an older audience on Facebook Reels",
+        "url": "https://x.com/JosephKChoi/status/2115508979681947840",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "topics": [
+          "organic",
+          "Facebook Reels",
+          "audience",
+          "format testing",
+          "client work",
+          "ugc"
+        ]
+      },
+      {
+        "id": "superwall-channel-work",
+        "title": "Joseph: building the Superwall YouTube audience",
+        "url": "https://x.com/JosephKChoi/status/2112083525591769542",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "YouTube",
+          "content",
+          "audience building",
+          "Superwall",
+          "creator operations"
+        ]
+      },
+      {
+        "id": "takeaway-launch-coverage",
+        "title": "The Mobile Takeaway: coverage of Joseph’s launch blueprint",
+        "url": "https://themobiletakeaway.com/i/2026-10-12-the-mobile-takeaway",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-10-12",
+        "topics": [
+          "newsletter",
+          "validation",
+          "content",
+          "launch",
+          "positioning",
+          "onboarding",
+          "experiment"
+        ]
+      },
+      {
+        "id": "takeaway-psychology-coverage",
+        "title": "The Mobile Takeaway: coverage of Joseph’s viewer-to-buyer lesson",
+        "url": "https://themobiletakeaway.com/i/2026-10-09-the-mobile-takeaway",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-10-09",
+        "topics": [
+          "newsletter",
+          "UGC",
+          "conversion",
+          "onboarding",
+          "paywall",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "takeaway-organic-coverage",
+        "title": "The Mobile Takeaway: coverage of Joseph’s organic growth system",
+        "url": "https://themobiletakeaway.com/i/2026-09-24-the-mobile-takeaway",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-09-24",
+        "topics": [
+          "newsletter",
+          "organic",
+          "creators",
+          "hiring",
+          "paid ads",
+          "product",
+          "revenue"
+        ]
+      }
+    ]
   }
 ];

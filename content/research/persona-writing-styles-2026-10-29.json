@@ -996,6 +996,42 @@
           "pinned": false
         }
       ]
+    },
+    {
+      "slug": "joseph-choi",
+      "name": "Joseph Choi",
+      "handle": "JosephKChoi",
+      "classification": "mixed",
+      "chatCase": "lowercase",
+      "pronounI": "upper",
+      "note": "Recent posts often open lowercase, with short separated paragraphs, casual explanations and occasional uppercase emphasis. First-person I varies; default to capital I while keeping conversational openings lowercase. Formal explanations may use sentence case. Preserve product names; do not force slang or imitate typos.",
+      "primaryPostObservations": 11,
+      "sources": [
+        {
+          "url": "https://x.com/JosephKChoi/status/2115508979681947840",
+          "excerpt": "started organic UGC for this app 3 weeks ago",
+          "verification": "original post text read in Chrome; lowercase opening",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/JosephKChoi/status/2112083525591769542",
+          "excerpt": "for the past 12 months I cold-started",
+          "verification": "original post text read in Chrome; lowercase opening, uppercase I",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/JosephKChoi/status/1907172006111445046",
+          "excerpt": "I've talked to 400+ app founders",
+          "verification": "original post text read in Chrome; sentence-case opening",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/JosephKChoi/status/1940137476359635290",
+          "excerpt": "a few months ago i actually",
+          "verification": "expanded original pinned post read in Chrome; lowercase i also appears",
+          "pinned": true
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "solo-launch-blueprint",
+      "title": "Solo lesson: If I Had to Start a $1M App From Scratch, I'd Do This",
+      "url": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "validation",
+        "MVP",
+        "positioning",
+        "content",
+        "hooks",
+        "app store",
+        "onboarding",
+        "creators",
+        "paid ads"
+      ],
+      "summary": "Solo educational video on Superwall, not a guest interview. The downloaded original audio was transcribed locally and read; title, date, description and chapters were checked on YouTube. At 0:32 Joseph starts with existing demand, reviews and underserved users. At 1:17 he studies niche videos and comments to distinguish problem-aware buyers from entertained spectators. At 2:20 he keeps v1 to a working core loop, tested on a phone. At 3:42 he posts before launch and observes early users. At 4:56 he tests three to five angles rather than repeating one unproven format. At 6:08 he carries the winning promise into store screenshots and onboarding. At 6:48 he isolates hook, delivery and product-demo timing before adding creators; around 8:32 he tests proven organic angles with limited paid spend. These are his proposed decisions, not a guaranteed million-dollar result. Sensor Tower figures are estimates, not audited revenue. An automated transcript can mishear names or numbers; do not turn them into exact quotations.",
+      "publishedAt": "2026-10-11"
+    },
+    {
+      "id": "solo-viewer-to-buyer",
+      "title": "Solo lesson: What 500M App Downloads Taught Me About Human Psychology",
+      "url": "https://www.youtube.com/watch?v=Qh314MypshM",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "UGC",
+        "conversion",
+        "onboarding",
+        "paywall",
+        "content market fit",
+        "attribution",
+        "product demo",
+        "CocoPix",
+        "Pingo",
+        "Cal AI",
+        "Welltory"
+      ],
+      "summary": "Original audio transcribed locally and read, with YouTube description and chapters cross-checked. At 0:38 Joseph compares CocoPix's entertaining pranks with useful before/after demonstrations. Around 1:29 the product should be an interesting part of the story; Pingo's language-learning interaction illustrates this. At 2:26 he looks for audience language and a desired outcome before psychological hook tricks. Around 2:56 he reports his own fresh-account video about an 'idea guy' resonating, with roughly 200,000 views; this is self-reported reach, not paid conversion. At 3:40 he explains repeat exposure and later store searches, distinguishing Cal AI's influencers from zero-audience UGC creators. At 5:06 onboarding should make the promised value personally relevant. Around 6:40 a quiz that gives everybody a generic result adds friction without trust. At 8:03 he checks continuity from video to store to onboarding before price tweaks. At 8:50 he follows the journey through trials and paying users. Featured apps are case studies he discusses, not companies he founded. Automatic transcription is not independently audited performance evidence.",
+      "publishedAt": "2026-10-08"
+    },
+    {
+      "id": "solo-organic-growth-system",
+      "title": "Solo lesson: 1,000 Hours of Studying The Most Profitable Apps in 17 Minutes",
+      "url": "https://www.youtube.com/watch?v=0mOLs315i04",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "organic",
+        "UGC",
+        "creative strategy",
+        "hiring",
+        "creator coach",
+        "talent scout",
+        "paid ads",
+        "referential concepting"
+      ],
+      "summary": "Solo educational breakdown. Original audio transcribed locally and read, with the publisher's YouTube description and chapters checked. Joseph separates virality, conversion and repeatability when judging a content format. He contrasts copying a surface format, isolating creative variables and adapting a useful concept from another niche. Around 3:38 he describes using organic winners to inform paid creative. From 11:35 he distinguishes strategic research, creator coaching and recruiting; being good on camera is a different skill. A founder at zero revenue should learn the channel scrappily before assuming they need an agency. His margin ranges and organic revenue ceilings are observational claims, not universal benchmarks. Creator costs, ad spend, store fees, refunds, fulfillment and team overhead still matter in the user's own economics. Halo, Pingo, Studyfetch and Coconote are examples he studies, not his products or revenue. Read the linked source for the dated claims; do not promise a particular growth rate.",
+      "publishedAt": "2026-09-23"
+    },
+    {
+      "id": "consumer-club-system",
+      "title": "Consumer Club: building an in-house organic growth system",
+      "url": "https://joinconsumerclub.com/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "Consumer Club",
+        "creative strategy",
+        "recruiting",
+        "creator management",
+        "briefs",
+        "operations"
+      ],
+      "summary": "The founder-controlled site describes Joseph's service for installing an organic growth system, validating formats, documenting the work and handing it to an internal growth hire. It separates strategist, recruiter and manager: research and briefs; credible creator selection; then coaching and execution. The process begins with several hypotheses, finds formats that attract attention, improves their conversion and documents repeatable work. Its 90-day timeline and revenue headline are marketing claims, not guarantees or a measured result for the user's app. Sauce has not accessed private Consumer Club material and cannot introduce users to Joseph's network. Use the public operational distinctions when diagnosing a creator program, without turning answers into a service pitch."
+    },
+    {
+      "id": "creator-agency-vetting",
+      "title": "Joseph: how to evaluate an organic UGC agency",
+      "url": "https://x.com/JosephKChoi/status/1940137476359635290",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "UGC",
+        "agency",
+        "creator hiring",
+        "briefs",
+        "coaching",
+        "compensation",
+        "testing"
+      ],
+      "summary": "Expanded original pinned post read in Chrome. Joseph describes a small initial creator group, interviews and audience fit, retainers with performance incentives, researched formats and active creative feedback. He warns against paying for a volume of posts without coaching or learning. A proven founder-tested format can help new creators start with useful context. His agency budget and production-volume figures were July 2025 observations, not current quotes or required minimums. Do not copy account-evasion or supposed anti-shadowban practices. Assess delivered work, creator fit and downstream economics, with clear rights and transparent compensation.",
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "id": "three-creative-levels",
+      "title": "Joseph: three levels of creative strategy",
+      "url": "https://x.com/JosephKChoi/status/1907172006111445046",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "creative strategy",
+        "hooks",
+        "CTA",
+        "testing",
+        "referential concepting",
+        "distribution"
+      ],
+      "summary": "Original post read in Chrome. Joseph distinguishes learning from existing formats, testing one creative variable while holding others steady, and transferring a concept from another niche to develop an original format. He contrasts copying with developing a repeatable distribution model. His attached revenue tiers are rhetorical descriptions of patterns, not evidence that mastering a level produces that income. For a user's ad, name the specific variable and hypothesis, then judge the relevant conversion result. Adapt structure and insight while creating original assets; do not tell the user to steal scripts, footage or testimonials."
+    },
+    {
+      "id": "viral-trifecta",
+      "title": "Joseph: the viral app content trifecta",
+      "url": "https://x.com/JosephKChoi/status/1917260789510979669",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "hook",
+        "CTA",
+        "repeatability",
+        "UGC",
+        "Instagram",
+        "in-house creator"
+      ],
+      "summary": "Original post read in Chrome. He describes a company bringing a creator with fewer than 50,000 followers in-house and highlights three useful properties: a strong opening, a call to action that fits the story, and a repeatable format. The reported view counts belong to the featured app's campaign and are not Joseph's own business revenue or verified paying-user results. Use these as three separate creative questions, not a claim that follower count is irrelevant for every channel. The embedded reel was not independently reviewed in this research."
+    },
+    {
+      "id": "influencer-partner-fit",
+      "title": "Joseph: aligning an app with an expert creator’s audience",
+      "url": "https://x.com/JosephKChoi/status/2003161245336142209",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "influencer",
+        "equity",
+        "audience",
+        "partnership",
+        "app portfolio",
+        "distribution"
+      ],
+      "summary": "Original post read in Chrome. Joseph describes an operator partnering with niche expert creators, building around their existing audience and using ownership to align ongoing promotion. The reported million-dollar annual run rate belongs to that unnamed operator, not Joseph. His post is an observed model, not a recommendation to give equity to every influencer. A proposed partnership still needs evidence of audience demand, a small test, clear duties, ownership terms and an exit plan. Promotion consumes time even if it is not billed per post. Do not imply access to the unnamed operator or invent the apps involved.",
+      "publishedAt": "2025-12-22"
+    },
+    {
+      "id": "retention-before-scale",
+      "title": "Joseph: do not waste low-cost acquisition on a weak product",
+      "url": "https://x.com/JosephKChoi/status/1851735636505461191",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "retention",
+        "habit loop",
+        "LTV",
+        "product value",
+        "organic acquisition"
+      ],
+      "summary": "Original post read in Chrome. Joseph argues that inexpensive acquisition is wasted when the product fails to retain or deliver lasting value. He proposes relevant habit loops and deeper utility rather than treating an app solely as an acquisition funnel. His 30% day-30 target and venture-scale ambitions are opinions from 2024, not universal retention standards. Do not automatically add gamification or an AI coach: test whether they improve the user's actual outcome. The later solo launch lesson explicitly keeps an unvalidated MVP narrow. Category, stage, usage frequency and cohort quality change what good retention means."
+    },
+    {
+      "id": "funnel-opinion",
+      "title": "Joseph: the app-as-funnel thought experiment",
+      "url": "https://x.com/JosephKChoi/status/1876685953718169847",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "funnel",
+        "owned audience",
+        "notifications",
+        "retention",
+        "monetization"
+      ],
+      "summary": "Original post read in Chrome. This January 2025 opinion frames app installs, home-screen presence and notifications as a distribution funnel and suggests moving customers toward additional value. Its deliberately provocative dismissal of retention conflicts with the needs of a recurring subscription product and his separate retention advice. Treat it as a dated hypothesis about distribution, not a rule to ignore churn or monetize unwanted interruptions. Notifications require appropriate consent and usefulness. Current Apple guidance and honest billing take precedence over any old growth tactic.",
+      "publishedAt": "2025-01-07"
+    },
+    {
+      "id": "recent-client-channel",
+      "title": "Joseph: organic creator work for an older audience on Facebook Reels",
+      "url": "https://x.com/JosephKChoi/status/2115508979681947840",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "organic",
+        "Facebook Reels",
+        "audience",
+        "format testing",
+        "client work"
+      ],
+      "summary": "Original post read on October 29, 2026. Joseph reports starting organic UGC for an unnamed app three weeks earlier, identifying promising formats within a week, and reaching 1,600 added downloads per day alongside a $500,000 ARR claim. He specifies an audience aged 30 to 50, men and women, using Facebook Reels. The app identity, niche, attribution and financial records were not verified. This supports his own reported growth-work experience and a reminder to match channel to audience; do not turn it into personal MRR, identify the app by guessing, or imply those results are typical."
+    },
+    {
+      "id": "superwall-channel-work",
+      "title": "Joseph: building the Superwall YouTube audience",
+      "url": "https://x.com/JosephKChoi/status/2112083525591769542",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "YouTube",
+        "content",
+        "audience building",
+        "Superwall",
+        "creator operations"
+      ],
+      "summary": "Original post read in Chrome. Joseph reports building Superwall's YouTube channel from zero to more than 36,000 subscribers over twelve months while hosting tactical founder conversations. This is his own public account of audience-building work, not proof he founded Superwall or owns any featured app. The subscriber figure is dated and self-reported. The Joseph persona's main video knowledge comes from his solo educational lessons, not transcripts of guest podcast interviews.",
+      "publishedAt": "2026-10-19"
+    },
+    {
+      "id": "takeaway-launch-coverage",
+      "title": "The Mobile Takeaway: coverage of Joseph’s launch blueprint",
+      "url": "https://themobiletakeaway.com/i/2026-10-12-the-mobile-takeaway",
+      "type": "article",
+      "evidence": "curated",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "newsletter",
+        "validation",
+        "content",
+        "launch",
+        "positioning"
+      ],
+      "summary": "This issue links directly to TCRUvJ-Fq9U, under an earlier title about starting from zero. Its summary emphasizes testing content before development, researching existing demand, reading audience comments, keeping v1 focused and maintaining the same message through store assets and onboarding. This is secondary coverage of the same solo lesson, not another independent experiment or an additional video. Prefer the original video for Joseph's teaching and precise historical claims. Newsletter figures were not independently audited.",
+      "publishedAt": "2026-10-12"
+    },
+    {
+      "id": "takeaway-psychology-coverage",
+      "title": "The Mobile Takeaway: coverage of Joseph’s viewer-to-buyer lesson",
+      "url": "https://themobiletakeaway.com/i/2026-10-09-the-mobile-takeaway",
+      "type": "article",
+      "evidence": "curated",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "newsletter",
+        "UGC",
+        "conversion",
+        "onboarding",
+        "paywall"
+      ],
+      "summary": "The issue links Qh314MypshM and summarizes Joseph's distinction between entertaining a viewer and giving them a reason to use an app. It discusses the visible product moment, repeated exposure and continuity between the video promise and onboarding. The newsletter's featured app figures are secondary reporting, not Joseph's personal revenue or audited evidence. It is coverage of the original solo video already in this library, not an independent proof of those outcomes.",
+      "publishedAt": "2026-10-09"
+    },
+    {
+      "id": "takeaway-organic-coverage",
+      "title": "The Mobile Takeaway: coverage of Joseph’s organic growth system",
+      "url": "https://themobiletakeaway.com/i/2026-09-24-the-mobile-takeaway",
+      "type": "article",
+      "evidence": "curated",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "newsletter",
+        "organic",
+        "creators",
+        "hiring",
+        "paid ads"
+      ],
+      "summary": "This issue links 0mOLs315i04 and highlights creative testing, adapting concepts across niches, making the product part of the narrative, and separating strategy, coaching and recruiting. Its margin ranges and featured app revenue figures are repeated claims from the video, not independently confirmed benchmarks. Use this newsletter item as contextual coverage and a discovery trail back to the solo lesson. It does not represent a separate interview or additional financial validation.",
+      "publishedAt": "2026-09-24"
+    }
+  ]
+}

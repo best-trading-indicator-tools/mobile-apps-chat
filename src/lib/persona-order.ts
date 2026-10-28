@@ -17,6 +17,7 @@ export const RECOGNITION_ORDER = [
   "josh-mohrer",
   "adam-lyttle",
   "nevo-david",
+  "joseph-choi",
   "jack-friks",
   "mau-baron",
   "alex-slater",

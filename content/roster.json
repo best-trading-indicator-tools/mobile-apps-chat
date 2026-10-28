@@ -335,5 +335,13 @@
     "handle": "wickedguro",
     "headline": "Postiz founder · Distribution & AI automation",
     "accent": "#a78bfa"
+  },
+  {
+    "slug": "joseph-choi",
+    "name": "Joseph Choi",
+    "handle": "JosephKChoi",
+    "kind": "expert",
+    "headline": "Consumer Club · Organic app growth & creator strategy",
+    "accent": "#38bdf8"
   }
 ]
