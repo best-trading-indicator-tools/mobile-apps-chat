@@ -736,9 +736,9 @@ function Message({ msg, founder, pending, onRetry, retryDisabled }: { msg: Msg; 
             <span className="h-1.5 w-1.5 rounded-full bg-muted" />
           </div>
         ) : null}
-        {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">Waiting for their turn…</p>}
+        {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">Preparing context…</p>}
         {(msg.replyStatus === "error" || msg.replyStatus === "stopped") && <div className="mt-2 text-xs text-muted" role="status">
-          <p>{msg.replyStatus === "stopped" ? (text ? "Reply stopped." : "This opinion wasn’t requested yet or was stopped.") : msg.replyError || "This reply could not finish."}</p>
+          <p>{msg.replyStatus === "stopped" ? "Reply stopped." : msg.replyError || "This reply could not finish."}</p>
           <button type="button" disabled={retryDisabled} onClick={onRetry} className="mt-2 text-sauce underline underline-offset-4 disabled:opacity-40">{text ? "Retry this opinion" : "Get this opinion"}</button>
           {/key|Settings/i.test(msg.replyError || "") && <button type="button" onClick={() => openSettings()} className="ml-3 underline underline-offset-4">Open settings</button>}
         </div>}

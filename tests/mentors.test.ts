@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { setImmediate as nextTurn } from 'node:timers/promises';
 import { mentionedMentors, mentionAtCaret, mentorMatches, removeMention } from '../src/lib/mentor-mentions';
 import { mentorContext, mentorParticipants } from '../src/lib/mentor-context';
 import { runMentorRound, mentorRequestHistory } from '../src/lib/mentor-round';
@@ -20,6 +21,23 @@ const history: HistoryMessage[] = [
  { role: 'user', content: '@marc-louvion @julia-pintar What would you each try?', images: [image], video },
 ];
 const replyResponse = (text = 'A useful opinion.') => new Response(JSON.stringify({ type: 'delta', text }) + '\n' + JSON.stringify({ type: 'done' }), { headers: { 'content-type': 'application/x-ndjson' } });
+
+function controlledResponses() {
+ const streams = new Map<string, ReadableStreamDefaultController<Uint8Array>>();
+ const cancelled: string[] = [];
+ const signals: AbortSignal[] = [];
+ const request: typeof fetch = async (_url, init) => {
+  const slug = JSON.parse(String(init?.body)).slug;
+  signals.push(init!.signal!);
+  return new Response(new ReadableStream<Uint8Array>({
+   start(controller) { streams.set(slug, controller); },
+   cancel() { cancelled.push(slug); },
+  }));
+ };
+ const emit = (slug: string, event: object) => streams.get(slug)!.enqueue(new TextEncoder().encode(JSON.stringify(event) + '\n'));
+ const finish = (slug: string) => { emit(slug, { type: 'done' }); streams.get(slug)!.close(); };
+ return { request, streams, cancelled, signals, emit, finish };
+}
 
 test('mentions resolve exact slugs and X handles once, exclude the host and ignore email addresses', () => {
  assert.deepEqual(mentionedMentors('@marc-louvion @marclou @julia-pintar @wickedguro test@marc-louvion @not-a-person', PERSONA_ROSTER, host).map(p => p.slug), ['marc-louvion', 'julia-pintar']);
@@ -88,14 +106,74 @@ test('one round sends independent, identical context with media to every mentor,
  assert.ok(!JSON.stringify(requests).includes(connection.apiKey));
 });
 
-test('stop retains partial text and prevents remaining mentor requests', async () => {
+test('every mentor starts together and streams independently, even when guests finish before the host or fail', async () => {
  const ctrl = new AbortController();
- const replies = new Map<string, HistoryMessage>(); let calls = 0;
- await runMentorRound({ history, hostSlug: host, participants, connection, mode: 'normal', signal: ctrl.signal,
-  onReply: (slug, reply) => { replies.set(slug, reply); if (reply.content && reply.replyStatus === 'pending') ctrl.abort(); },
-  request: async () => { calls++; return replyResponse('Partial text'); },
+ const replies = new Map<string, HistoryMessage>();
+ const controlled = controlledResponses(); let settled = false;
+ const round = runMentorRound({ history, hostSlug: host, participants, connection, mode: 'normal', signal: ctrl.signal,
+  onReply: (slug, reply) => replies.set(slug, reply), request: controlled.request,
+ }).then(() => { settled = true; });
+ try {
+  // No response has sent a single byte yet: a sequential loop cannot start the guests here.
+  assert.deepEqual([...controlled.streams.keys()], participants);
+  assert.deepEqual([...replies.values()].map(r => r.replyStatus), ['pending', 'pending', 'pending']);
+  controlled.emit('julia-pintar', { type: 'delta', text: 'Julia first. ' });
+  controlled.emit(host, { type: 'delta', text: 'Nevo partial. ' });
+  await nextTurn();
+  assert.equal(replies.get('julia-pintar')?.content, 'Julia first. ');
+  assert.equal(replies.get(host)?.content, 'Nevo partial. ');
+  controlled.emit('marc-louvion', { type: 'delta', text: 'Marc partial.' });
+  controlled.emit('marc-louvion', { type: 'error', message: 'Provider unavailable' });
+  controlled.finish('julia-pintar');
+  await nextTurn();
+  assert.equal(replies.get('julia-pintar')?.replyStatus, 'complete');
+  assert.equal(replies.get('marc-louvion')?.replyStatus, 'error');
+  assert.equal(replies.get('marc-louvion')?.content, 'Marc partial.');
+  assert.equal(replies.get('marc-louvion')?.replyError, 'Provider unavailable');
+  assert.equal(replies.get(host)?.replyStatus, 'pending');
+  assert.equal(settled, false);
+  controlled.emit(host, { type: 'delta', text: 'Nevo finished.' });
+  controlled.finish(host);
+  await round;
+  assert.equal(replies.get(host)?.content, 'Nevo partial. Nevo finished.');
+  assert.equal(replies.get(host)?.replyStatus, 'complete');
+ } finally { ctrl.abort(); await round; }
+});
+
+test('stop cancels all active streams, retains partial text and leaves completed opinions intact', async () => {
+ const ctrl = new AbortController();
+ const replies = new Map<string, HistoryMessage>();
+ const controlled = controlledResponses();
+ const round = runMentorRound({ history, hostSlug: host, participants, connection, mode: 'normal', signal: ctrl.signal,
+  onReply: (slug, reply) => replies.set(slug, reply), request: controlled.request,
  });
- assert.equal(calls, 1); assert.equal(replies.get(host)?.content, 'Partial text');
+ try {
+  assert.deepEqual([...controlled.streams.keys()], participants);
+  assert.ok(controlled.signals.every(signal => signal === ctrl.signal));
+  controlled.emit('julia-pintar', { type: 'delta', text: 'Julia complete.' });
+  controlled.finish('julia-pintar');
+  controlled.emit(host, { type: 'delta', text: 'Partial text' });
+  await nextTurn();
+  ctrl.abort();
+  await round;
+  assert.equal(replies.get(host)?.content, 'Partial text');
+  assert.equal(replies.get(host)?.replyStatus, 'stopped');
+  assert.equal(replies.get('marc-louvion')?.replyStatus, 'stopped');
+  assert.equal(replies.get('marc-louvion')?.content, '');
+  assert.equal(replies.get('julia-pintar')?.replyStatus, 'complete');
+  assert.equal(replies.get('julia-pintar')?.content, 'Julia complete.');
+  assert.deepEqual(controlled.cancelled.sort(), [host, 'marc-louvion'].sort());
+ } finally { ctrl.abort(); await round; }
+});
+
+test('a round stopped before sending makes no provider requests', async () => {
+ const ctrl = new AbortController(); ctrl.abort();
+ const replies = new Map<string, HistoryMessage>();
+ const controlled = controlledResponses();
+ await runMentorRound({ history, hostSlug: host, participants, connection, mode: 'normal', signal: ctrl.signal,
+  onReply: (slug, reply) => replies.set(slug, reply), request: controlled.request,
+ });
+ assert.equal(controlled.streams.size, 0);
  for (const slug of participants) assert.equal(replies.get(slug)?.replyStatus, 'stopped');
 });
 

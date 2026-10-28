@@ -45,12 +45,12 @@ type RoundOptions = {
   request?: typeof fetch;
 };
 
-/** Independent opinions share one immutable input; failures never erase completed replies. */
+/** Stream all opinions concurrently from one input snapshot, with independent reply state. */
 export async function runMentorRound({ history, hostSlug, participants, respondents = participants, connection, mode, signal, onReply, request = fetch }: RoundOptions) {
   const messages = mentorRequestHistory(history);
-  for (const slug of respondents) {
+  await Promise.all(respondents.map(async slug => {
     let reply: HistoryMessage = { role: 'assistant', personaSlug: slug, content: '', mode, replyStatus: 'pending' };
-    if (signal.aborted) { onReply(slug, { ...reply, replyStatus: 'stopped' }); continue; }
+    if (signal.aborted) { onReply(slug, { ...reply, replyStatus: 'stopped' }); return; }
     onReply(slug, reply);
     try {
       const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages });
@@ -63,6 +63,8 @@ export async function runMentorRound({ history, hostSlug, participants, responde
         throw new Error(data.error || `Request failed (${res.status})`);
       }
       const reader = res.body.getReader();
+      const cancelReader = () => { void reader.cancel().catch(() => {}); };
+      signal.addEventListener('abort', cancelReader, { once: true });
       const decoder = new TextDecoder();
       let buffer = '', completed = false;
       const consume = (line: string) => {
@@ -88,12 +90,15 @@ export async function runMentorRound({ history, hostSlug, participants, responde
         signal.throwIfAborted();
         if (!completed) throw new Error('The connection ended before this reply finished.');
         if (!reply.content.trim()) throw new Error('The model returned an empty reply.');
-      } finally { await reader.cancel().catch(() => {}); }
+      } finally {
+        signal.removeEventListener('abort', cancelReader);
+        await reader.cancel().catch(() => {});
+      }
       onReply(slug, { ...reply, replyStatus: 'complete' });
     } catch (error) {
       onReply(slug, { ...reply, replyStatus: signal.aborted ? 'stopped' : 'error',
         ...(!signal.aborted ? { replyError: error instanceof Error ? error.message : 'This reply could not finish.' } : {}),
       });
     }
-  }
+  }));
 }
