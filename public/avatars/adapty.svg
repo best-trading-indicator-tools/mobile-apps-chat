@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" rx="20" fill="#6d28d9"/><path d="M22 56 39 22h4l16 34H47l-2-7H33l-3 7Z" fill="white"/><path d="m36 40 4-10 4 10Z" fill="#6d28d9"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <!-- Official Adapty mark: https://adapty.io/img/favicon/favicon.svg (2026-10-28). -->
+  <circle cx="40" cy="40" r="40" fill="#fff"/>
+  <path transform="translate(18.75 15) scale(1.25)" fill-rule="evenodd" clip-rule="evenodd" d="M34 0C25.1667 0 18 4.16667 18 13V40C26.8333 40 34 32.8333 34 24V0ZM0 24C0 32.8333 7.16667 40 16 40V8C7.16667 8 0 15.1667 0 24Z" fill="#6720FF"/>
+</svg>
