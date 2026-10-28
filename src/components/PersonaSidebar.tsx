@@ -1,10 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Avatar } from "./Avatar";
 import { personaConversations, searchConversations, type Conversation, type HistorySnapshot } from "@/lib/chat-history";
 import { personaExpertise, type Founder } from "@/lib/founders";
+import { PERSONA_TOPICS, discoveryPersona, filterPersonas, type PersonaFilters } from "@/lib/persona-discovery";
+import { getPersonaFilters, usePersonaFilters } from "./persona-filter-store";
 
 export function HistoryIcon({ name, size = 18 }: { name: "plus" | "search" | "chevron" | "chat" | "edit" | "trash" | "sidebar" | "close"; size?: number }) {
   const paths = {
@@ -36,7 +38,11 @@ type Props = {
 
 export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen, onClose, onSelect, onNew, onRename, onDelete, onRestore }: Props) {
   const [expanded, setExpanded] = useState<string[]>([founder.slug]);
-  const [search, setSearch] = useState("");
+  const filters = usePersonaFilters();
+  const search = filters.q;
+  const setSearch = (q: string) => getPersonaFilters().update({ q });
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const discovery = useMemo(() => roster.map(discoveryPersona), [roster]);
   const [menu, setMenu] = useState<string | null>(null);
   const [editing, setEditing] = useState<string | null>(null);
   const [name, setName] = useState("");
@@ -52,7 +58,7 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") onClose();
       if (event.key !== "Tab" || !panel) return;
-      const items = Array.from(panel.querySelectorAll<HTMLElement>('button:not(:disabled), a[href], input')).filter(item => item.getClientRects().length > 0);
+      const items = Array.from(panel.querySelectorAll<HTMLElement>('button:not(:disabled), a[href], input, select')).filter(item => item.getClientRects().length > 0);
       const first = items[0], last = items[items.length - 1];
       if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
       else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
@@ -71,8 +77,14 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
   }, [menu]);
 
   const query = search.trim().toLowerCase();
-  const visibleProjects = roster.map(persona => ({ persona, chats: searchConversations(personaConversations(snapshot, persona.slug), search) }))
-    .filter(({ persona, chats }) => !query || chats.length || [persona.name, persona.handle, personaExpertise(persona), ...persona.tags].join(" ").toLowerCase().includes(query));
+  const matchingNames = new Set(filterPersonas(discovery, filters).map(persona => persona.slug));
+  const visibleProjects = filterPersonas(discovery, { ...filters, q: "" }).map(item => {
+    const persona = roster.find(candidate => candidate.slug === item.slug)!;
+    return { persona, chats: searchConversations(personaConversations(snapshot, persona.slug), search) };
+  }).filter(({ persona, chats }) => !query || chats.length || matchingNames.has(persona.slug));
+  const activeFilters = Number(filters.topic !== "all") + Number(filters.product !== "all") + Number(filters.kind !== "all") + Number(filters.sort !== "popular");
+  const hasFilters = activeFilters > 0 || !!search;
+  const currentHidden = !visibleProjects.some(({ persona }) => persona.slug === founder.slug);
   const deletedChats = snapshot.conversations.filter(chat => chat.deletedAt).sort((a, b) => b.deletedAt! - a.deletedAt!);
 
   return <>
@@ -84,18 +96,35 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
         <button onClick={onClose} aria-label="Close chat history" className="rounded-lg p-2 text-muted hover:bg-white/5 lg:hidden"><HistoryIcon name="close" /></button>
         <span className="hidden rounded-md border border-line px-1.5 py-0.5 font-mono text-[10px] tracking-wide text-dim lg:block">WORKSPACE</span>
       </div>
-      <div className="space-y-3 px-3 pb-4">
+      <div className="max-h-[55dvh] shrink-0 space-y-3 overflow-y-auto px-3 pb-4">
         <button onClick={() => onNew(founder.slug)} disabled={!snapshot.ready} className="flex w-full items-center gap-2.5 rounded-xl bg-white/[0.07] px-3 py-2.5 text-sm text-text transition hover:bg-white/10 disabled:opacity-40"><HistoryIcon name="edit" />New chat<span className="ml-auto text-dim"><HistoryIcon name="plus" size={15} /></span></button>
         <label className="flex items-center gap-2 rounded-xl border border-line bg-black/15 px-3 py-2 text-dim focus-within:border-white/20">
-          <HistoryIcon name="search" size={16} /><input aria-label="Search personas and chats" placeholder="Search personas & chats" value={search} onChange={event => { setSearch(event.target.value); setTrash(false); }} className="min-w-0 flex-1 bg-transparent text-xs text-text outline-none placeholder:text-dim" />
+          <HistoryIcon name="search" size={16} /><input aria-label="Search personas and chats" placeholder="Name, app, expertise, or chat…" maxLength={120} value={search} onChange={event => { setSearch(event.target.value); setTrash(false); }} className="min-w-0 flex-1 bg-transparent text-xs text-text outline-none placeholder:text-dim" />
           {search && <button onClick={() => setSearch("")} aria-label="Clear search"><HistoryIcon name="close" size={14} /></button>}
         </label>
+        {!trash && <section aria-label="Filter personas" className="space-y-2.5 rounded-xl border border-line bg-white/[0.02] p-2.5">
+          <label className="block text-[10px] font-medium uppercase tracking-wider text-dim">Expertise
+            <select aria-label="Filter by expertise" value={filters.topic} onChange={event => getPersonaFilters().update({ topic: event.target.value as PersonaFilters["topic"] })} className="mt-1.5 w-full rounded-lg border border-line bg-[#131317] px-2 py-2 text-xs font-normal normal-case tracking-normal text-text outline-none focus:border-sauce/60">
+              <option value="all">All expertise</option>{PERSONA_TOPICS.map(topic => <option key={topic.id} value={topic.id}>{topic.label}</option>)}
+            </select>
+          </label>
+          <div className="flex items-center justify-between gap-2 text-[11px]">
+            <button aria-expanded={filtersOpen} aria-controls="persona-extra-filters" onClick={() => setFiltersOpen(open => !open)} className="flex items-center gap-1.5 rounded py-1 text-muted hover:text-text"><span className={`transition ${filtersOpen ? "rotate-90" : ""}`}><HistoryIcon name="chevron" size={11} /></span>More filters{activeFilters > 0 && <span className="rounded bg-sauce/15 px-1.5 text-sauce">{activeFilters}</span>}</button>
+            {hasFilters && <button onClick={() => getPersonaFilters().reset()} className="rounded py-1 text-sauce hover:underline" aria-label="Reset persona filters">Reset</button>}
+          </div>
+          {filtersOpen && <div id="persona-extra-filters" className="space-y-2.5 border-t border-line pt-2.5">
+            <label className="block text-[10px] text-dim">Product focus<select aria-label="Filter by product focus" value={filters.product} onChange={event => getPersonaFilters().update({ product: event.target.value as PersonaFilters["product"] })} className="mt-1 block w-full rounded-lg border border-line bg-[#131317] px-2 py-2 text-xs text-text outline-none focus:border-sauce/60"><option value="all">Any product</option><option value="mobile">Mobile apps</option><option value="saas">SaaS & web</option></select></label>
+            <label className="block text-[10px] text-dim">Persona type<select aria-label="Filter by persona type" value={filters.kind} onChange={event => getPersonaFilters().update({ kind: event.target.value as PersonaFilters["kind"] })} className="mt-1 block w-full rounded-lg border border-line bg-[#131317] px-2 py-2 text-xs text-text outline-none focus:border-sauce/60"><option value="all">Founders & specialists</option><option value="founder">Founders</option><option value="expert">Specialists</option></select></label>
+            <label className="block text-[10px] text-dim">Sort by<select aria-label="Sort personas" value={filters.sort} onChange={event => getPersonaFilters().update({ sort: event.target.value as PersonaFilters["sort"] })} className="mt-1 block w-full rounded-lg border border-line bg-[#131317] px-2 py-2 text-xs text-text outline-none focus:border-sauce/60"><option value="popular">Popular first</option><option value="name">Name A–Z</option></select></label>
+          </div>}
+        </section>}
       </div>
       <div className="flex items-center justify-between px-5 pb-2">
         <p className="text-[10px] font-medium uppercase tracking-[0.18em] text-dim">{trash ? "Recently deleted" : "Your personas"}</p>
-        {trash ? <button onClick={() => setTrash(false)} className="text-xs text-muted hover:text-text">Back</button> : <span className="text-[10px] text-dim">{roster.length} projects</span>}
+        {trash ? <button onClick={() => setTrash(false)} className="text-xs text-muted hover:text-text">Back</button> : <span className="text-[10px] text-dim">{visibleProjects.length} / {roster.length}</span>}
       </div>
-      {!trash && <p className="px-5 pb-2 text-[10px] text-dim" title="Curated by recognition among app builders and indie hackers. Adapty stays first; the SEO expert stays at the end.">Adapty pinned · Popular founders first</p>}
+      {!trash && <p className="px-5 pb-2 text-[10px] text-dim" title="Curated by recognition among app builders and indie hackers. Adapty stays first; the SEO expert stays at the end.">{visibleProjects.some(({ persona }) => persona.slug === "adapty") ? "Adapty pinned · " : ""}{filters.sort === "popular" ? "Popular founders first" : "Alphabetical"}</p>}
+      {!trash && currentHidden && <p className="mx-3 mb-2 rounded-lg bg-white/[0.03] px-2.5 py-2 text-[10px] leading-relaxed text-dim">{founder.name} is outside these filters. Your current chat stays open.</p>}
       <nav aria-label={trash ? "Deleted chats" : "Personas and conversations"} className="min-h-0 flex-1 space-y-1 overflow-y-auto px-2 pb-6 scrollbar-none">
         {!snapshot.ready && <p className="px-3 py-4 text-xs text-dim">Loading your chats…</p>}
         {trash ? deletedChats.length ? deletedChats.map(chat => <div key={`${chat.slug}/${chat.id}`} className="rounded-xl p-3 hover:bg-white/[0.03]">
@@ -145,7 +174,7 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
             </div>}
           </div>;
         })}
-        {!trash && !visibleProjects.length && <p className="px-3 py-5 text-xs text-dim">No personas or chats match “{search}”.</p>}
+        {!trash && !visibleProjects.length && <p className="px-3 py-5 text-xs text-dim">No personas match{search ? ` “${search}” and these filters` : " these filters"}. <button onClick={() => getPersonaFilters().reset()} className="mt-2 block text-sauce hover:underline">Show all personas</button></p>}
       </nav>
       <div className="border-t border-line p-3">
         {deleted && <div role="status" className="mb-3 flex items-center justify-between rounded-lg bg-white/5 px-3 py-2 text-xs text-muted">Chat deleted<button onClick={() => { onRestore(deleted); setDeleted(null); }} className="text-sauce">Undo</button></div>}

@@ -1,0 +1,93 @@
+import type { Founder } from "./founders";
+
+export const PERSONA_TOPICS = [
+  { id: "build", label: "Validate & build", keywords: "idea validation mvp coding shipping bootstrapping" },
+  { id: "paywalls", label: "Paywalls & pricing", keywords: "monetization subscriptions conversion ab tests pricing paywall onboarding" },
+  { id: "creators", label: "Creators & UGC", keywords: "ugc influencer creators tiktok hooks briefs scripts" },
+  { id: "organic", label: "Organic growth", keywords: "organic viral distribution audience aso app store word of mouth" },
+  { id: "ads", label: "Paid acquisition", keywords: "ads paid acquisition creative testing spark meta" },
+  { id: "search", label: "SEO & AI search", keywords: "seo geo aeo search intent rankings ai citations" },
+  { id: "launch", label: "Launches & video", keywords: "launch video demos storytelling positioning" },
+  { id: "retention", label: "Retention & research", keywords: "retention churn activation feedback user research customer fit" },
+  { id: "operations", label: "Scale & operations", keywords: "team operations automation portfolio acquisitions exits support" },
+] as const;
+export type TopicId = typeof PERSONA_TOPICS[number]["id"];
+export type ProductFocus = "mobile" | "saas";
+type Discovery = { topics: TopicId[]; products: ProductFocus[]; bestFor: string; aliases?: string[] };
+
+// Editorial matches to the existing research packs, not inferred from revenue or fame.
+// Multiple product focuses mean the persona has relevant material for either.
+export const PERSONA_DISCOVERY: Record<string, Discovery> = {
+  adapty: { topics: ["paywalls"], products: ["mobile"], bestFor: "Review a paywall screenshot, compare benchmarks, and choose your next A/B test." },
+  "pieter-levels": { topics: ["build", "operations", "launch"], products: ["saas"], bestFor: "Validate a small idea, ship with simple tools, and run a lean bootstrapped business.", aliases: ["levelsio", "peter levels"] },
+  "nikita-bier": { topics: ["organic", "build", "retention"], products: ["mobile"], bestFor: "Design sharing loops and a first experience that gets a consumer app moving." },
+  "marc-louvion": { topics: ["build", "paywalls", "search", "launch"], products: ["saas"], bestFor: "Ship an MVP, find your first customers, and improve pricing and activation.", aliases: ["marc lou", "marclou"] },
+  "tibo-maker": { topics: ["search", "paywalls", "ads", "retention", "operations"], products: ["saas"], bestFor: "Grow SaaS through search, pricing, retention, and repeatable marketing workflows.", aliases: ["thibault louis lucas", "tibo_maker"] },
+  "roy-lee": { topics: ["launch", "organic"], products: ["saas"], bestFor: "Sharpen positioning and plan a founder-led launch that earns attention." },
+  "zach-yadegari": { topics: ["creators", "organic", "paywalls"], products: ["mobile"], bestFor: "Connect a clear app promise with creator distribution and effective onboarding." },
+  "blake-anderson": { topics: ["build", "organic", "operations"], products: ["mobile"], bestFor: "Explore consumer AI app ideas, distribution, and finding the right building partners." },
+  "matt-moss": { topics: ["creators", "organic", "retention", "operations"], products: ["mobile"], bestFor: "Build a social product people return to and grow it with a small content team." },
+  "sarah-perl": { topics: ["organic", "build"], products: ["mobile"], bestFor: "Turn audience insight into a product promise and founder-led content." },
+  "jake-mor": { topics: ["paywalls", "build"], products: ["mobile"], bestFor: "Work through onboarding, subscription pricing, and paywall experiments." },
+  "hunter-isaacson": { topics: ["organic", "build"], products: ["mobile"], bestFor: "Find a consumer sharing loop and reduce friction before asking people to invite friends." },
+  "josh-mohrer": { topics: ["build", "operations"], products: ["mobile"], bestFor: "Build with AI while keeping product reliability and customer support under control." },
+  "adam-lyttle": { topics: ["build", "organic", "paywalls", "operations"], products: ["mobile"], bestFor: "Choose indie app ideas, improve App Store discovery, and monetize a small portfolio." },
+  "jack-friks": { topics: ["build", "organic"], products: ["mobile", "saas"], bestFor: "Build in public and use your own content to find early customers." },
+  "mau-baron": { topics: ["creators", "ads", "organic"], products: ["mobile"], bestFor: "Find creator formats that convert, then test TikTok Spark Ads and scale the team.", aliases: ["mau barron", "prayerlock"] },
+  "alex-slater": { topics: ["creators", "ads", "operations"], products: ["mobile"], bestFor: "Structure creator trials, evaluate audience fit, and organize growth operations." },
+  "connor-mclaren": { topics: ["creators", "organic", "build"], products: ["mobile"], bestFor: "Validate demand and turn creator partnerships into a distribution channel." },
+  "matt-epstein": { topics: ["launch"], products: ["mobile", "saas"], bestFor: "Turn your launch into a clear story, script, product demo, and distribution plan." },
+  "jesse-venticinque": { topics: ["retention", "build"], products: ["mobile"], bestFor: "Interview non-converters, find the activation bottleneck, and prioritize product work." },
+  "guillem-ros": { topics: ["organic", "retention", "build"], products: ["mobile"], bestFor: "Balance standalone product value, community, App Store discovery, and pricing trust." },
+  "ernesto-lopez": { topics: ["creators", "organic", "operations"], products: ["mobile"], bestFor: "Build repeatable creator systems and share operational learning across apps." },
+  nicole: { topics: ["creators", "organic", "build"], products: ["mobile"], bestFor: "Test a visual app concept and build a UGC process with a small team." },
+  "aaron-paul": { topics: ["creators", "build", "organic"], products: ["mobile"], bestFor: "Connect product design, creator content, and bootstrapped consumer-app growth." },
+  "jay-raavi": { topics: ["creators", "organic", "build"], products: ["mobile"], bestFor: "Start with your own content, support early creators, and build word of mouth." },
+  "max-hirsch": { topics: ["organic", "paywalls", "retention"], products: ["mobile"], bestFor: "Use founder content and customer feedback to test paywalls and localization." },
+  "george-lampropoulos": { topics: ["build", "creators", "paywalls"], products: ["mobile"], bestFor: "Build a focused app with AI and make its value easy to demonstrate through creators." },
+  "lino-leighton": { topics: ["build", "creators", "ads"], products: ["mobile"], bestFor: "Choose a narrow niche, ship an MVP, and validate creative before increasing spend." },
+  "julia-pintar": { topics: ["creators", "ads"], products: ["mobile", "saas"], bestFor: "Find creators, write stronger briefs and hooks, and measure a UGC program." },
+  "alex-vech": { topics: ["paywalls", "ads", "organic", "operations"], products: ["mobile"], bestFor: "Improve store screenshots and onboarding, model paid growth, or prepare an app exit." },
+  "henry-langmack": { topics: ["build", "paywalls", "operations"], products: ["mobile"], bestFor: "Simplify the product experience and build internal tools that remove operational friction." },
+  "lucas-carry": { topics: ["creators", "ads"], products: ["mobile"], bestFor: "Test UGC and faceless creative, then evaluate paid distribution economics." },
+  "michael-que": { topics: ["ads", "paywalls", "build"], products: ["mobile"], bestFor: "Diagnose early traction through creative tests, onboarding, and monetization." },
+  "yves-benchimol": { topics: ["organic", "retention", "operations"], products: ["mobile"], bestFor: "Plan earned media, affiliate partnerships, and expansion into a new country." },
+  "anada-lakra": { topics: ["retention", "paywalls", "build", "ads"], products: ["mobile"], bestFor: "Validate willingness to pay and judge subscription experiments after refunds." },
+  "luke-martin-fuller": { topics: ["retention", "creators", "paywalls"], products: ["mobile"], bestFor: "Define the right customer, build trust, and map a hardware-backed subscription journey." },
+  "patrick-stuart-constant": { topics: ["operations", "ads", "paywalls"], products: ["mobile"], bestFor: "Evaluate app acquisitions and organize creative and monetization tests across a portfolio." },
+  "ilias-ism": { topics: ["search"], products: ["mobile", "saas"], bestFor: "Improve SEO, search intent, and visibility in AI answers with clearer, useful content.", aliases: ["illyism", "seo expert"] },
+};
+
+export type DiscoverablePersona = Pick<Founder, "slug" | "name" | "handle" | "avatar" | "accent" | "kind" | "tags"> & Discovery & { apps: string[] };
+export function discoveryPersona(founder: Founder): DiscoverablePersona {
+  const discovery = PERSONA_DISCOVERY[founder.slug] ?? { topics: [], products: [], bestFor: founder.bio };
+  return { slug: founder.slug, name: founder.name, handle: founder.handle, avatar: founder.avatar,
+    accent: founder.accent, kind: founder.kind, tags: founder.tags, apps: founder.apps.map(app => app.name), ...discovery };
+}
+export type PersonaFilters = { q: string; topic: TopicId | "all"; product: ProductFocus | "all"; kind: "all" | "founder" | "expert"; sort: "popular" | "name" };
+export const DEFAULT_PERSONA_FILTERS: PersonaFilters = { q: "", topic: "all", product: "all", kind: "all", sort: "popular" };
+export function normalizePersonaFilters(value: unknown): PersonaFilters {
+  const data = value && typeof value === "object" ? value as Record<string, unknown> : {};
+  return { q: typeof data.q === "string" ? data.q.slice(0, 120) : "", topic: PERSONA_TOPICS.some(item => item.id === data.topic) ? data.topic as TopicId : "all",
+    product: data.product === "mobile" || data.product === "saas" ? data.product : "all",
+    kind: data.kind === "founder" || data.kind === "expert" ? data.kind : "all", sort: data.sort === "name" ? "name" : "popular" };
+}
+function normalize(text: string): string {
+  return text.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+export function filterPersonas(personas: DiscoverablePersona[], filters: PersonaFilters): DiscoverablePersona[] {
+  const terms = normalize(filters.q).split(/\s+/).filter(Boolean);
+  const results = personas.filter(persona => {
+    if (filters.topic !== "all" && !persona.topics.includes(filters.topic)) return false;
+    if (filters.product !== "all" && !persona.products.includes(filters.product)) return false;
+    if (filters.kind !== "all" && (persona.kind || "founder") !== filters.kind) return false;
+    const search = normalize([persona.name, persona.handle, persona.bestFor, ...persona.apps, ...persona.tags,
+      ...(persona.aliases || []), ...PERSONA_TOPICS.filter(topic => persona.topics.includes(topic.id)).map(topic => `${topic.label} ${topic.keywords}`)].join(" "));
+    return terms.every(term => search.includes(term));
+  });
+  if (filters.sort === "name") results.sort((a, b) => a.name.localeCompare(b.name));
+  // Pin only when relevant: an unrelated filter must never add Adapty to results.
+  const pin = results.findIndex(persona => persona.slug === "adapty");
+  if (pin > 0) results.unshift(...results.splice(pin, 1));
+  return results;
+}
