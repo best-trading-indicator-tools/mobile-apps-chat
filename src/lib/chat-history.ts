@@ -1,0 +1,192 @@
+import { MODES, type ModeId } from "./modes";
+import type { ImageAttachment } from "./chat-types";
+
+export type HistoryMessage = {
+  role: "user" | "assistant";
+  content: string;
+  mode?: ModeId;
+  images?: ImageAttachment[];
+  imageNames?: string[];
+};
+
+export type Conversation = {
+  id: string;
+  slug: string;
+  title: string;
+  renamed: boolean;
+  createdAt: number;
+  updatedAt: number;
+  mode: ModeId;
+  messages: HistoryMessage[];
+  draft: string;
+  deletedAt?: number;
+};
+
+export type ConversationChanges = Pick<Conversation, "messages" | "mode" | "draft">;
+export type HistorySnapshot = { conversations: Conversation[]; ready: boolean; error: string | null };
+export type HistoryStorage = Pick<Storage, "length" | "key" | "getItem" | "setItem" | "removeItem">;
+
+export const HISTORY_PREFIX = "sauce.history.v1.";
+export const EMPTY_HISTORY: HistorySnapshot = { conversations: [], ready: false, error: null };
+const STORAGE_WARNING = "Chat history couldn’t be saved in this browser. Keep this tab open; check your browser storage before leaving.";
+
+export function conversationKey(slug: string, id: string) {
+  return `${HISTORY_PREFIX}${slug}.${id}`;
+}
+
+function validMode(value: unknown): value is ModeId {
+  return MODES.some(mode => mode.id === value);
+}
+
+// Persist only text and attachment names. API keys and image pixels never enter history storage.
+export function savedMessages(value: unknown): HistoryMessage[] {
+  if (!Array.isArray(value)) return [];
+  return value.filter(message => message && ["user", "assistant"].includes(message.role) && typeof message.content === "string")
+    .map(message => ({
+      role: message.role as "user" | "assistant",
+      content: message.content,
+      ...(validMode(message.mode) ? { mode: message.mode } : {}),
+      imageNames: (Array.isArray(message.images) ? message.images.map((image: ImageAttachment) => image?.name) : Array.isArray(message.imageNames) ? message.imageNames : []).filter((name: unknown): name is string => typeof name === "string"),
+    }))
+    .filter(message => message.content.length > 0 || message.imageNames.length > 0);
+}
+
+export function conversationTitle(messages: HistoryMessage[], draft = "") {
+  const first = messages.find(message => message.role === "user");
+  const text = (first?.content || draft).replace(/\s+/g, " ").trim();
+  return text ? text.slice(0, 70) : first?.imageNames?.length ? `Screenshots · ${first.imageNames[0]}`.slice(0, 70) : "New chat";
+}
+
+function parseConversation(raw: string | null, slugs: Set<string>): Conversation | null {
+  if (!raw) return null;
+  const value = JSON.parse(raw);
+  if (!value || typeof value.id !== "string" || !/^[\w-]+$/.test(value.id) || !slugs.has(value.slug)
+    || !Number.isFinite(value.createdAt) || !Number.isFinite(value.updatedAt) || !Array.isArray(value.messages)) return null;
+  const messages = savedMessages(value.messages);
+  const draft = typeof value.draft === "string" ? value.draft : "";
+  return {
+    id: value.id, slug: value.slug, messages, draft,
+    title: typeof value.title === "string" && value.title.trim() ? value.title.slice(0, 100) : conversationTitle(messages, draft),
+    renamed: value.renamed === true,
+    createdAt: value.createdAt, updatedAt: value.updatedAt,
+    mode: validMode(value.mode) ? value.mode : "normal",
+    ...(Number.isFinite(value.deletedAt) ? { deletedAt: value.deletedAt } : {}),
+  };
+}
+
+export function personaConversations(snapshot: HistorySnapshot, slug: string) {
+  return snapshot.conversations.filter(chat => chat.slug === slug && !chat.deletedAt)
+    .sort((a, b) => b.updatedAt - a.updatedAt || b.createdAt - a.createdAt || a.id.localeCompare(b.id));
+}
+
+export function searchConversations(chats: Conversation[], query: string) {
+  const term = query.trim().toLocaleLowerCase();
+  return term ? chats.filter(chat => [chat.title, chat.draft, ...chat.messages.map(message => message.content)].some(text => text.toLocaleLowerCase().includes(term))) : chats;
+}
+
+/** One record per conversation keeps edits to separate chats in separate tabs independent. */
+export class ChatHistory {
+  private snapshot: HistorySnapshot;
+  private listeners = new Set<() => void>();
+  private slugs: Set<string>;
+
+  constructor(private storage: HistoryStorage | null, slugs: string[], private now = Date.now, private makeId = () => crypto.randomUUID()) {
+    this.slugs = new Set(slugs);
+    const conversations: Conversation[] = [];
+    let error: string | null = storage ? null : STORAGE_WARNING;
+    if (storage) {
+      try {
+        for (let i = 0; i < storage.length; i++) {
+          const key = storage.key(i);
+          if (!key?.startsWith(HISTORY_PREFIX)) continue;
+          try {
+            const chat = parseConversation(storage.getItem(key), this.slugs);
+            if (chat && key === conversationKey(chat.slug, chat.id)) conversations.push(chat);
+          } catch { error = "Some saved history could not be opened. The original data has been kept in your browser."; }
+        }
+        for (const slug of slugs) {
+          const legacyKey = `sauce.chat.${slug}`;
+          const raw = storage.getItem(legacyKey);
+          if (!raw) continue;
+          try {
+            const legacy = JSON.parse(raw);
+            const messages = savedMessages(legacy?.messages);
+            if (!messages.length) continue;
+            if (!conversations.some(chat => chat.slug === slug && chat.id === "legacy")) {
+              const time = this.now();
+              const chat: Conversation = { id: "legacy", slug, title: conversationTitle(messages), renamed: false, messages, mode: validMode(legacy.mode) ? legacy.mode : "normal", draft: "", createdAt: time, updatedAt: time };
+              // Remove the old record only after its replacement is safely saved.
+              conversations.push(chat);
+              storage.setItem(conversationKey(slug, chat.id), JSON.stringify(chat));
+            }
+            storage.removeItem(legacyKey);
+          } catch { error = STORAGE_WARNING; }
+        }
+      } catch { error = STORAGE_WARNING; }
+    }
+    this.snapshot = { conversations, ready: true, error };
+  }
+
+  getSnapshot = () => this.snapshot;
+  subscribe = (listener: () => void) => {
+    this.listeners.add(listener);
+    return () => { this.listeners.delete(listener); };
+  };
+
+  private publish(conversations: Conversation[], error = this.snapshot.error) {
+    this.snapshot = { conversations, ready: true, error };
+    this.listeners.forEach(listener => listener());
+  }
+
+  private save(chat: Conversation) {
+    let error = this.snapshot.error;
+    try {
+      if (!this.storage) throw new Error("Storage unavailable");
+      this.storage.setItem(conversationKey(chat.slug, chat.id), JSON.stringify(chat));
+    } catch { error = STORAGE_WARNING; }
+    this.publish([...this.snapshot.conversations.filter(item => !(item.slug === chat.slug && item.id === chat.id)), chat], error);
+  }
+
+  create(slug: string, mode: ModeId) {
+    if (!this.slugs.has(slug)) throw new Error("Unknown persona");
+    const time = this.now();
+    const chat: Conversation = { id: this.makeId(), slug, title: "New chat", renamed: false, createdAt: time, updatedAt: time, mode, messages: [], draft: "" };
+    this.save(chat);
+    return chat;
+  }
+
+  update(slug: string, id: string, changes: ConversationChanges) {
+    const current = this.snapshot.conversations.find(chat => chat.slug === slug && chat.id === id);
+    // A late stream or component cleanup must never recreate a deleted conversation.
+    if (!current || current.deletedAt) return;
+    const messages = savedMessages(changes.messages);
+    if (JSON.stringify(messages) === JSON.stringify(current.messages) && current.draft === changes.draft && current.mode === changes.mode) return;
+    this.save({ ...current, messages, draft: changes.draft, mode: changes.mode, title: current.renamed ? current.title : conversationTitle(messages, changes.draft), updatedAt: this.now() });
+  }
+
+  rename(slug: string, id: string, title: string) {
+    const current = this.snapshot.conversations.find(chat => chat.slug === slug && chat.id === id && !chat.deletedAt);
+    if (current && title.trim()) this.save({ ...current, title: title.trim().slice(0, 100), renamed: true });
+  }
+
+  trash(slug: string, id: string) {
+    const current = this.snapshot.conversations.find(chat => chat.slug === slug && chat.id === id && !chat.deletedAt);
+    if (current) this.save({ ...current, deletedAt: this.now() });
+  }
+
+  restore(slug: string, id: string) {
+    const current = this.snapshot.conversations.find(chat => chat.slug === slug && chat.id === id && chat.deletedAt);
+    if (current) { const restored = { ...current }; delete restored.deletedAt; this.save(restored); }
+  }
+
+  // Apply only the changed record; never overwrite another chat with a stale whole-library snapshot.
+  receive(key: string | null, value: string | null) {
+    if (!key?.startsWith(HISTORY_PREFIX)) return;
+    try {
+      const chat = parseConversation(value, this.slugs);
+      const others = this.snapshot.conversations.filter(item => conversationKey(item.slug, item.id) !== key);
+      if (chat && key === conversationKey(chat.slug, chat.id)) this.publish([...others, chat]);
+      else if (value === null) this.publish(others);
+    } catch { /* Retain the current readable copy if another tab writes invalid data. */ }
+  }
+}

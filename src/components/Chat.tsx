@@ -1,18 +1,20 @@
 "use client";
 
-import Link from "next/link";
-import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
-import { formatMoney, isPaywallExpert, personaSubtitle, type Founder } from "@/lib/founders";
+import { isPaywallExpert, personaSubtitle, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/modes";
 import { prepareImage } from "@/lib/images";
 import { MAX_IMAGES_PER_MESSAGE, MAX_REQUEST_BYTES, supportsImages, type ImageAttachment } from "@/lib/chat-types";
 
-type Msg = { role: "user" | "assistant"; content: string; mode?: ModeId; images?: ImageAttachment[]; imageNames?: string[] };
+import { getChatHistory, useChatHistory } from "@/components/chat-history-store";
+import { HistoryIcon, PersonaSidebar } from "@/components/PersonaSidebar";
+import { personaConversations, type Conversation, type ConversationChanges, type HistoryMessage as Msg } from "@/lib/chat-history";
 
 // Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
 type Recognition = {
@@ -55,16 +57,63 @@ function splitReply(raw: string): { text: string; followups: string[] } {
   return { text: raw.slice(0, i).trimEnd(), followups };
 }
 
-function storageKey(slug: string) {
-  return `sauce.chat.${slug}`;
+export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] }) {
+  const router = useRouter();
+  const searchParams = useSearchParams();
+  const slugs = useMemo(() => roster.map(persona => persona.slug), [roster]);
+  const snapshot = useChatHistory(slugs);
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const closeSidebar = useCallback(() => setMobileOpen(false), []);
+  const requestedId = searchParams.get("chat");
+  const urlMode = searchParams.get("mode");
+  const defaultMode: ModeId = MODES.some(mode => mode.id === urlMode) ? urlMode as ModeId : isPaywallExpert(founder) ? "roast" : "normal";
+  const chats = personaConversations(snapshot, founder.slug);
+  const active = chats.find(chat => chat.id === requestedId);
+
+  useEffect(() => {
+    if (!snapshot.ready || active) return;
+    const repository = getChatHistory(slugs);
+    // Re-read before creating, including during React's development effect replay.
+    const existing = personaConversations(repository.getSnapshot(), founder.slug)[0];
+    const chat = existing ?? repository.create(founder.slug, defaultMode);
+    if (urlMode && existing) repository.update(chat.slug, chat.id, { messages: chat.messages, draft: chat.draft, mode: defaultMode });
+    router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
+  }, [snapshot.ready, active, founder.slug, defaultMode, urlMode, slugs, router]);
+
+  const selectChat = useCallback((chat: Conversation) => {
+    router.push(`/chat/${chat.slug}?chat=${chat.id}`, { scroll: false });
+    setMobileOpen(false);
+  }, [router]);
+  const newChat = useCallback((slug: string) => {
+    const persona = roster.find(item => item.slug === slug)!;
+    const chat = getChatHistory(slugs).create(slug, isPaywallExpert(persona) ? "roast" : "normal");
+    selectChat(chat);
+  }, [roster, slugs, selectChat]);
+  const saveChat = useCallback((changes: ConversationChanges) => {
+    if (requestedId) getChatHistory(slugs).update(founder.slug, requestedId, changes);
+  }, [founder.slug, requestedId, slugs]);
+
+  return <div className="flex h-dvh overflow-hidden">
+    <PersonaSidebar founder={founder} roster={roster} snapshot={snapshot} activeId={active?.id}
+      mobileOpen={mobileOpen} onClose={closeSidebar} onSelect={selectChat} onNew={newChat}
+      onRename={(chat, title) => getChatHistory(slugs).rename(chat.slug, chat.id, title)}
+      onDelete={chat => getChatHistory(slugs).trash(chat.slug, chat.id)}
+      onRestore={chat => getChatHistory(slugs).restore(chat.slug, chat.id)} />
+    {active ? <ConversationView key={`${founder.slug}/${active.id}`} founder={founder} thread={active}
+      onSave={saveChat} onNew={() => newChat(founder.slug)} onOpenHistory={() => setMobileOpen(true)} historyWarning={snapshot.error} />
+      : <main className="flex flex-1 items-center justify-center text-sm text-dim" role="status">Opening your conversation…</main>}
+  </div>;
 }
 
-export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] }) {
+function ConversationView({ founder, thread, onSave, onNew, onOpenHistory, historyWarning }: {
+  founder: Founder; thread: Conversation; onSave: (changes: ConversationChanges) => void;
+  onNew: () => void; onOpenHistory: () => void; historyWarning: string | null;
+}) {
   const settings = useSettings();
   const conn = activeConnection(settings);
-  const [messages, setMessages] = useState<Msg[]>([]);
-  const [mode, setMode] = useState<ModeId>(isPaywallExpert(founder) ? "roast" : "normal");
-  const [input, setInput] = useState("");
+  const [messages, setMessages] = useState<Msg[]>(thread.messages);
+  const [mode, setMode] = useState<ModeId>(thread.mode);
+  const [input, setInput] = useState(thread.draft);
   const [images, setImages] = useState<ImageAttachment[]>([]);
   const [preparing, setPreparing] = useState(false);
   const [dragging, setDragging] = useState(false);
@@ -73,7 +122,6 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
   const preparingRef = useRef(false);
   const [streaming, setStreaming] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [loaded, setLoaded] = useState(false);
   const abortRef = useRef<AbortController | null>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
@@ -147,27 +195,20 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
     if (rec) { rec.onresult = null; rec.onend = null; rec.onerror = null; rec.abort(); }
   }, []);
 
-  // Restore this founder's conversation and an optional ?mode= from the URL. localStorage only
-  // exists in the browser, so this has to run after hydration.
+  const latestConversation = useRef<ConversationChanges>({ messages: thread.messages, mode: thread.mode, draft: thread.draft });
   useEffect(() => {
-    /* eslint-disable react-hooks/set-state-in-effect */
-    try {
-      const saved = JSON.parse(localStorage.getItem(storageKey(founder.slug)) || "null");
-      if (Array.isArray(saved?.messages)) setMessages(saved.messages.filter((m: Msg) => m && ["user", "assistant"].includes(m.role) && typeof m.content === "string").map((m: Msg) => ({ role: m.role, content: m.content, mode: m.mode, imageNames: Array.isArray(m.imageNames) ? m.imageNames.filter(n => typeof n === "string") : [] })));
-      if (MODES.some(m => m.id === saved?.mode)) setMode(saved.mode);
-    } catch {}
-    const urlMode = new URLSearchParams(window.location.search).get("mode");
-    if (urlMode && MODES.some((m) => m.id === urlMode)) setMode(urlMode as ModeId);
-    setLoaded(true);
-    /* eslint-enable react-hooks/set-state-in-effect */
-  }, [founder.slug]);
+    latestConversation.current = { messages, mode, draft: input };
+    const timer = window.setTimeout(() => onSave(latestConversation.current), 200);
+    return () => window.clearTimeout(timer);
+  }, [messages, mode, input, onSave]);
 
+  // Flush drafts and partial replies when switching chats or leaving the page.
+  // The keyed component and captured thread ID keep late streams in their original chat.
   useEffect(() => {
-    if (!loaded || streaming) return;
-    try {
-      localStorage.setItem(storageKey(founder.slug), JSON.stringify({ messages: messages.slice(-38).map(m => ({ role: m.role, content: m.content, mode: m.mode, imageNames: m.images?.map(i => i.name) ?? m.imageNames })), mode }));
-    } catch {}
-  }, [messages, mode, loaded, streaming, founder.slug]);
+    const flush = () => onSave(latestConversation.current);
+    window.addEventListener("pagehide", flush);
+    return () => { window.removeEventListener("pagehide", flush); flush(); };
+  }, [onSave]);
 
   useEffect(() => {
     const el = scrollRef.current;
@@ -263,52 +304,12 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
     abortRef.current?.abort();
   }
 
-  function reset() {
-    if (sendingRef.current || preparingRef.current) return;
-    if (recognitionRef.current) { recognitionRef.current.onresult = null; recognitionRef.current.abort(); }
-    setMessages([]);
-    setImages([]);
-    setInput("");
-    setError(null);
-  }
-
   const last = messages[messages.length - 1];
   const lastReply = last?.role === "assistant" ? splitReply(last.content) : null;
   const activeMode = MODES.find((m) => m.id === mode)!;
 
   return (
-    <div className="flex h-dvh overflow-hidden">
-      {/* Founder switcher */}
-      <aside className="hidden lg:flex w-[264px] shrink-0 flex-col border-r border-line bg-bg-2/60">
-        <Link href="/" className="flex items-center gap-2 px-5 pt-5 pb-4">
-          <Wordmark />
-        </Link>
-        <p className="px-5 pb-2 text-[11px] uppercase tracking-[0.16em] text-dim">Expert & founder roster</p>
-        <nav className="flex-1 overflow-y-auto scrollbar-none px-2 pb-4">
-          {roster.map((f, i) => {
-            const active = f.slug === founder.slug;
-            return (
-              <Link
-                key={f.slug}
-                href={`/chat/${f.slug}`}
-                className={`flex items-center gap-3 rounded-xl px-3 py-2 transition ${
-                  active ? "bg-white/[0.07]" : "hover:bg-white/[0.04]"
-                }`}
-              >
-                <span className="w-4 text-right font-mono text-[11px] text-dim">{f.kind === "expert" ? "✦" : i + 1 - roster.filter(f => f.kind === "expert").length}</span>
-                <Avatar src={f.avatar} name={f.name} size={28} />
-                <span className="min-w-0 flex-1">
-                  <span className={`block truncate text-sm ${active ? "text-text" : "text-muted"}`}>{f.name}</span>
-                </span>
-                <span className="font-mono text-[11px] text-dim">
-                  {f.kind === "expert" ? "Expert" : f.mrr ? formatMoney(f.mrr.monthly) : f.exit ? "exit" : "—"}
-                </span>
-              </Link>
-            );
-          })}
-        </nav>
-      </aside>
-
+    <>
       {/* Conversation */}
       <main className="relative flex min-w-0 flex-1 flex-col">
         <div
@@ -316,22 +317,13 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
           style={{ background: `radial-gradient(60% 60% at 50% 0%, ${founder.accent}, transparent 70%)` }}
         />
         <header className="relative z-10 flex items-center gap-3 border-b border-line px-4 py-3 sm:px-6">
-          <Link href="/" className="lg:hidden rounded-full p-1.5 text-muted hover:text-text" aria-label="Back to founders">
-            <svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8l5 5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
-          </Link>
+          <button onClick={onOpenHistory} className="lg:hidden rounded-lg p-1.5 text-muted hover:text-text" aria-label="Open chat history"><HistoryIcon name="sidebar" /></button>
           <Avatar src={founder.avatar} name={founder.name} size={36} accent={founder.accent} ring eager />
           <div className="min-w-0 flex-1">
             <p className="truncate text-[15px] font-semibold leading-tight">{founder.name}</p>
-            <p className="truncate text-xs text-dim">
-              {personaSubtitle(founder)}
-              {founder.mrr && <span className="text-muted"> · {founder.mrr.label}</span>}
-            </p>
+            <p className="truncate text-xs text-dim" title={personaSubtitle(founder)}>{thread.title}</p>
           </div>
-          {messages.length > 0 && (
-            <button onClick={reset} disabled={streaming || preparing} className="text-xs text-dim hover:text-text disabled:opacity-30">
-              New chat
-            </button>
-          )}
+          <button onClick={onNew} aria-label="Start a new conversation" title="New chat" className="rounded-lg p-2 text-dim hover:bg-white/5 hover:text-text"><HistoryIcon name="edit" /></button>
           <SettingsButton compact />
         </header>
 
@@ -344,6 +336,7 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
           className="relative flex-1 overflow-y-auto"
         >
           <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-10 pt-8">
+            {historyWarning && <p role="alert" className="mb-5 rounded-xl border border-amber-500/20 bg-amber-500/10 px-4 py-3 text-xs text-amber-200">{historyWarning}</p>}
             {messages.length === 0 ? (
               <EmptyState founder={founder} onPick={send} />
             ) : (
@@ -511,15 +504,7 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
       <aside className="hidden xl:block w-[300px] shrink-0 overflow-y-auto scrollbar-none border-l border-line bg-bg-2/60 p-6">
         <Dossier founder={founder} />
       </aside>
-    </div>
-  );
-}
-
-function Wordmark() {
-  return (
-    <span className="text-[22px] font-semibold tracking-tight">
-      <span className="font-serif italic font-normal sauce-text text-[26px]">sauce</span>
-    </span>
+    </>
   );
 }
 
@@ -566,7 +551,7 @@ function Message({ msg, founder, pending }: { msg: Msg; founder: Founder; pendin
           {msg.images?.length ? <div className="mb-2 flex flex-wrap gap-2">{msg.images.map(image => <a key={image.id} href={image.dataUrl} download={image.name} aria-label={`Download ${image.name}`}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={image.dataUrl} alt={image.name} className="max-h-64 max-w-full w-36 rounded-xl object-contain bg-black/20" />
-          </a>)}</div> : msg.imageNames?.length ? <p className="mb-2 text-xs text-muted">{msg.imageNames.length} earlier screenshot(s). Reattach to include them after reload.</p> : null}
+          </a>)}</div> : msg.imageNames?.length ? <p className="mb-2 text-xs text-muted">{msg.imageNames.length} earlier screenshot(s). Reattach to include them in this conversation.</p> : null}
           {msg.content}
         </div>
       </div>

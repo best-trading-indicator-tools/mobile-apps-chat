@@ -1,0 +1,130 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { ChatHistory, conversationKey, personaConversations, searchConversations, type HistoryStorage } from "../src/lib/chat-history";
+
+class MemoryStorage implements HistoryStorage {
+  data = new Map<string, string>();
+  failWrites = false;
+  get length() { return this.data.size; }
+  key(index: number) { return Array.from(this.data.keys())[index] ?? null; }
+  getItem(key: string) { return this.data.get(key) ?? null; }
+  setItem(key: string, value: string) { if (this.failWrites) throw new Error("Quota exceeded"); this.data.set(key, value); }
+  removeItem(key: string) { this.data.delete(key); }
+}
+
+const slugs = ["adapty", "marc-louvion"];
+function fixture(storage = new MemoryStorage()) {
+  let time = 100, id = 0;
+  return { storage, history: new ChatHistory(storage, slugs, () => ++time, () => `chat-${++id}`) };
+}
+const messages = [{ role: "user" as const, content: "Review my annual plan" }, { role: "assistant" as const, content: "Show its renewal price clearly." }];
+
+test("existing persona chats migrate once with full text, mode and screenshot names", () => {
+  const storage = new MemoryStorage();
+  storage.setItem("sauce.chat.adapty", JSON.stringify({ messages: [...messages, { role: "user", content: "", imageNames: ["paywall.png"] }], mode: "roast" }));
+  const first = new ChatHistory(storage, slugs);
+  const chat = personaConversations(first.getSnapshot(), "adapty")[0];
+  assert.equal(chat.id, "legacy"); assert.equal(chat.mode, "roast"); assert.equal(chat.messages.length, 3);
+  assert.deepEqual(chat.messages[2].imageNames, ["paywall.png"]);
+  assert.equal(storage.getItem("sauce.chat.adapty"), null);
+  const second = new ChatHistory(storage, slugs);
+  assert.equal(second.getSnapshot().conversations.length, 1);
+  second.trash("adapty", "legacy");
+  storage.setItem("sauce.chat.adapty", JSON.stringify({ messages, mode: "roast" }));
+  const replay = new ChatHistory(storage, slugs);
+  assert.equal(personaConversations(replay.getSnapshot(), "adapty").length, 0, "old data cannot resurrect a deleted migrated chat");
+});
+
+test("new chats retain earlier conversations and keep personas, drafts and modes separate after reload", () => {
+  const { history, storage } = fixture();
+  const first = history.create("adapty", "roast");
+  history.update(first.slug, first.id, { messages, mode: "roast", draft: "What about the CTA?" });
+  const second = history.create("adapty", "normal");
+  history.update(second.slug, second.id, { messages: [{ role: "user", content: "Another app" }], mode: "deep", draft: "Different draft" });
+  const marc = history.create("marc-louvion", "normal");
+  history.update(marc.slug, marc.id, { messages: [{ role: "user", content: "Find first customers" }], mode: "normal", draft: "" });
+  const restored = new ChatHistory(storage, slugs).getSnapshot();
+  const chats = personaConversations(restored, "adapty");
+  assert.equal(chats.length, 2); assert.equal(chats[0].id, second.id);
+  assert.equal(chats[1].draft, "What about the CTA?"); assert.deepEqual(chats[1].messages.map(message => message.content), messages.map(message => message.content));
+  assert.equal(chats[0].mode, "deep");
+  assert.equal(personaConversations(restored, "marc-louvion").length, 1);
+  assert.equal(chats.some(chat => chat.messages.some(message => message.content.includes("customers"))), false);
+});
+
+test("renamed titles survive new replies; search finds titles and message content", () => {
+  const { history } = fixture();
+  const chat = history.create("adapty", "roast");
+  history.update(chat.slug, chat.id, { messages, mode: "roast", draft: "" });
+  assert.equal(history.getSnapshot().conversations[0].title, "Review my annual plan");
+  history.rename(chat.slug, chat.id, "  Paywall experiments  ");
+  history.update(chat.slug, chat.id, { messages: [...messages, { role: "user", content: "Keep going" }], mode: "roast", draft: "" });
+  const chats = personaConversations(history.getSnapshot(), chat.slug);
+  assert.equal(chats[0].title, "Paywall experiments");
+  assert.equal(searchConversations(chats, "EXPERIMENTS").length, 1);
+  assert.equal(searchConversations(chats, "renewal price").length, 1);
+  assert.equal(searchConversations(chats, "different persona").length, 0);
+});
+
+test("deleted chats stay recoverable and late stream writes cannot recreate them", () => {
+  const { history, storage } = fixture();
+  const chat = history.create("adapty", "roast");
+  history.update(chat.slug, chat.id, { messages, mode: "roast", draft: "Saved draft" });
+  history.trash(chat.slug, chat.id);
+  history.update(chat.slug, chat.id, { messages: [{ role: "assistant", content: "Late stream" }], mode: "normal", draft: "" });
+  assert.equal(personaConversations(history.getSnapshot(), chat.slug).length, 0);
+  const reloaded = new ChatHistory(storage, slugs);
+  reloaded.restore(chat.slug, chat.id);
+  const restored = personaConversations(reloaded.getSnapshot(), chat.slug)[0];
+  assert.equal(restored.draft, "Saved draft"); assert.equal(restored.messages.length, 2); assert.equal(restored.mode, "roast");
+});
+
+test("history serializes only text and image names, never pixels or unexpected credential fields", () => {
+  const { history, storage } = fixture();
+  const chat = history.create("adapty", "roast");
+  const raw = JSON.parse(JSON.stringify({ messages: [{ role: "user", content: "", apiKey: "test-only-secret", images: [{ name: "pricing.png", dataUrl: "data:image/png;base64,pixels", id: "image-1", mediaType: "image/png" }] }, { role: "system", content: "Injected system instruction" }], mode: "roast", draft: "", apiKey: "test-only-secret" }));
+  history.update(chat.slug, chat.id, raw);
+  const stored = storage.getItem(conversationKey(chat.slug, chat.id))!;
+  for (const forbidden of ["test-only-secret", "apiKey", "data:image", "Injected system"]) assert.equal(stored.includes(forbidden), false);
+  assert.match(stored, /pricing.png/);
+  assert.equal(history.getSnapshot().conversations[0].title, "Screenshots · pricing.png");
+});
+
+test("storage failures keep legacy data and current work readable in memory with a visible warning", () => {
+  const storage = new MemoryStorage();
+  storage.setItem("sauce.chat.adapty", JSON.stringify({ messages, mode: "roast" }));
+  storage.failWrites = true;
+  const { history } = fixture(storage);
+  assert.ok(storage.getItem("sauce.chat.adapty"));
+  assert.equal(personaConversations(history.getSnapshot(), "adapty")[0].messages.length, 2);
+  assert.ok(history.getSnapshot().error);
+  const chat = history.create("marc-louvion", "normal");
+  history.update(chat.slug, chat.id, { messages, mode: "normal", draft: "Still here" });
+  assert.equal(personaConversations(history.getSnapshot(), chat.slug)[0].draft, "Still here");
+});
+
+test("separate-tab edits to separate chats do not replace the entire history library", () => {
+  const { history: first, storage } = fixture();
+  const one = first.create("adapty", "roast");
+  const second = new ChatHistory(storage, slugs, () => 200, () => "from-second-tab");
+  const two = second.create("marc-louvion", "normal");
+  first.update(one.slug, one.id, { messages, mode: "roast", draft: "First tab draft" });
+  second.update(two.slug, two.id, { messages: [], mode: "normal", draft: "Second tab draft" });
+  first.receive(conversationKey(two.slug, two.id), storage.getItem(conversationKey(two.slug, two.id)));
+  const reloaded = new ChatHistory(storage, slugs).getSnapshot();
+  assert.equal(reloaded.conversations.length, 2);
+  assert.equal(first.getSnapshot().conversations.length, 2);
+  assert.equal(personaConversations(reloaded, one.slug)[0].draft, "First tab draft");
+  assert.equal(personaConversations(reloaded, two.slug)[0].draft, "Second tab draft");
+});
+
+test("malformed saved history is preserved without preventing other conversations from opening", () => {
+  const { history, storage } = fixture();
+  const chat = history.create("adapty", "roast");
+  history.update(chat.slug, chat.id, { messages, mode: "roast", draft: "" });
+  const broken = conversationKey("adapty", "broken");
+  storage.setItem(broken, "{invalid json");
+  const snapshot = new ChatHistory(storage, slugs).getSnapshot();
+  assert.equal(personaConversations(snapshot, "adapty").length, 1);
+  assert.ok(snapshot.error); assert.equal(storage.getItem(broken), "{invalid json");
+});

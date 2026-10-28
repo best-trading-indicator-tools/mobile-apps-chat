@@ -1,0 +1,152 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
+import { Avatar } from "./Avatar";
+import { personaConversations, searchConversations, type Conversation, type HistorySnapshot } from "@/lib/chat-history";
+import type { Founder } from "@/lib/founders";
+
+export function HistoryIcon({ name, size = 18 }: { name: "plus" | "search" | "chevron" | "chat" | "edit" | "trash" | "sidebar" | "close"; size?: number }) {
+  const paths = {
+    plus: "M12 5v14M5 12h14",
+    search: "m16.5 16.5 4 4M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0",
+    chevron: "m9 5 7 7-7 7",
+    chat: "M20 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-2 2v-10A8.5 8.5 0 0 1 20 11.5Z",
+    edit: "m14 5 5 5M4 20l5-1L21 7a2.8 2.8 0 0 0-4-4L5 15l-1 5Z",
+    trash: "M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7",
+    sidebar: "M8 3v18M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z",
+    close: "m6 6 12 12M6 18 18 6",
+  };
+  return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d={paths[name]} stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>;
+}
+
+type Props = {
+  roster: Founder[];
+  founder: Founder;
+  snapshot: HistorySnapshot;
+  activeId?: string;
+  mobileOpen: boolean;
+  onClose: () => void;
+  onSelect: (chat: Conversation) => void;
+  onNew: (slug: string) => void;
+  onRename: (chat: Conversation, title: string) => void;
+  onDelete: (chat: Conversation) => void;
+  onRestore: (chat: Conversation) => void;
+};
+
+export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen, onClose, onSelect, onNew, onRename, onDelete, onRestore }: Props) {
+  const [expanded, setExpanded] = useState<string[]>([founder.slug]);
+  const [search, setSearch] = useState("");
+  const [menu, setMenu] = useState<string | null>(null);
+  const [editing, setEditing] = useState<string | null>(null);
+  const [name, setName] = useState("");
+  const [trash, setTrash] = useState(false);
+  const [deleted, setDeleted] = useState<Conversation | null>(null);
+  const panelRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const previous = document.activeElement as HTMLElement | null;
+    const panel = panelRef.current;
+    panel?.querySelector<HTMLButtonElement>("button")?.focus();
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") onClose();
+      if (event.key !== "Tab" || !panel) return;
+      const items = Array.from(panel.querySelectorAll<HTMLElement>('button:not(:disabled), a[href], input')).filter(item => item.getClientRects().length > 0);
+      const first = items[0], last = items[items.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => { window.removeEventListener("keydown", onKey); previous?.focus(); };
+  }, [mobileOpen, onClose]);
+
+  useEffect(() => {
+    if (!menu) return;
+    const close = (event: MouseEvent) => { if (!(event.target as Element).closest("[data-chat-actions]")) setMenu(null); };
+    const escape = (event: KeyboardEvent) => { if (event.key === "Escape") setMenu(null); };
+    document.addEventListener("click", close);
+    document.addEventListener("keydown", escape);
+    return () => { document.removeEventListener("click", close); document.removeEventListener("keydown", escape); };
+  }, [menu]);
+
+  const visibleProjects = roster.map(persona => ({ persona, chats: searchConversations(personaConversations(snapshot, persona.slug), search) }))
+    .filter(({ persona, chats }) => !search.trim() || chats.length || persona.name.toLowerCase().includes(search.toLowerCase()));
+  const deletedChats = snapshot.conversations.filter(chat => chat.deletedAt).sort((a, b) => b.deletedAt! - a.deletedAt!);
+
+  return <>
+    {mobileOpen && <div className="fixed inset-0 z-30 bg-black/65 backdrop-blur-sm lg:hidden" onClick={onClose} aria-hidden="true" />}
+    <aside ref={panelRef} aria-label="Persona chat history" role={mobileOpen ? "dialog" : undefined} aria-modal={mobileOpen || undefined}
+      className={`${mobileOpen ? "flex" : "hidden"} fixed inset-y-0 left-0 z-40 w-[300px] max-w-[88vw] flex-col border-r border-line bg-[#0c0c10] lg:static lg:flex lg:w-[292px] lg:shrink-0`}>
+      <div className="flex items-center justify-between px-5 pt-5 pb-4">
+        <Link href="/" aria-label="Sauce home" className="font-serif text-[28px] italic sauce-text">sauce</Link>
+        <button onClick={onClose} aria-label="Close chat history" className="rounded-lg p-2 text-muted hover:bg-white/5 lg:hidden"><HistoryIcon name="close" /></button>
+        <span className="hidden rounded-md border border-line px-1.5 py-0.5 font-mono text-[10px] tracking-wide text-dim lg:block">WORKSPACE</span>
+      </div>
+      <div className="space-y-3 px-3 pb-4">
+        <button onClick={() => onNew(founder.slug)} disabled={!snapshot.ready} className="flex w-full items-center gap-2.5 rounded-xl bg-white/[0.07] px-3 py-2.5 text-sm text-text transition hover:bg-white/10 disabled:opacity-40"><HistoryIcon name="edit" />New chat<span className="ml-auto text-dim"><HistoryIcon name="plus" size={15} /></span></button>
+        <label className="flex items-center gap-2 rounded-xl border border-line bg-black/15 px-3 py-2 text-dim focus-within:border-white/20">
+          <HistoryIcon name="search" size={16} /><input aria-label="Search personas and chats" placeholder="Search personas & chats" value={search} onChange={event => { setSearch(event.target.value); setTrash(false); }} className="min-w-0 flex-1 bg-transparent text-xs text-text outline-none placeholder:text-dim" />
+          {search && <button onClick={() => setSearch("")} aria-label="Clear search"><HistoryIcon name="close" size={14} /></button>}
+        </label>
+      </div>
+      <div className="flex items-center justify-between px-5 pb-2">
+        <p className="text-[10px] font-medium uppercase tracking-[0.18em] text-dim">{trash ? "Recently deleted" : "Your personas"}</p>
+        {trash ? <button onClick={() => setTrash(false)} className="text-xs text-muted hover:text-text">Back</button> : <span className="text-[10px] text-dim">{roster.length} projects</span>}
+      </div>
+      <nav aria-label={trash ? "Deleted chats" : "Personas and conversations"} className="min-h-0 flex-1 space-y-1 overflow-y-auto px-2 pb-6 scrollbar-none">
+        {!snapshot.ready && <p className="px-3 py-4 text-xs text-dim">Loading your chats…</p>}
+        {trash ? deletedChats.length ? deletedChats.map(chat => <div key={`${chat.slug}/${chat.id}`} className="rounded-xl p-3 hover:bg-white/[0.03]">
+          <p className="truncate text-sm text-muted">{chat.title}</p><p className="mt-0.5 text-[10px] text-dim">{roster.find(persona => persona.slug === chat.slug)?.name}</p>
+          <button onClick={() => { onRestore(chat); setDeleted(null); }} className="mt-2 text-xs text-sauce hover:underline">Restore chat</button>
+        </div>) : <p className="px-3 py-4 text-xs text-dim">No deleted chats.</p> : visibleProjects.map(({ persona, chats }) => {
+          const active = persona.slug === founder.slug;
+          const open = expanded.includes(persona.slug) || !!search.trim();
+          const allChats = personaConversations(snapshot, persona.slug);
+          const keyPrefix = `${persona.slug}/`;
+          return <div key={persona.slug}>
+            <div className={`group flex items-center gap-1 rounded-xl pr-1 transition ${active ? "bg-white/[0.055]" : "hover:bg-white/[0.035]"}`}>
+              <button aria-label={`${open ? "Collapse" : "Expand"} ${persona.name}`} aria-expanded={open} onClick={() => setExpanded(current => current.includes(persona.slug) ? current.filter(slug => slug !== persona.slug) : [...current, persona.slug])} className={`shrink-0 rounded-lg py-3 pl-2 pr-0.5 text-dim transition ${open ? "rotate-90" : ""}`}><HistoryIcon name="chevron" size={12} /></button>
+              <Link href={`/chat/${persona.slug}${allChats[0] ? `?chat=${allChats[0].id}` : ""}`} onClick={onClose} className="flex min-w-0 flex-1 items-center gap-2 py-2.5">
+                <Avatar src={persona.avatar} name={persona.name} size={25} accent={persona.accent} />
+                <span className={`truncate text-[13px] ${active ? "font-medium text-text" : "text-muted"}`}>{persona.name}</span>
+              </Link>
+              <span className="font-mono text-[10px] text-dim">{allChats.length || ""}</span>
+              <button aria-label={`New chat with ${persona.name}`} onClick={() => onNew(persona.slug)} disabled={!snapshot.ready} className="rounded-lg p-1.5 text-dim hover:bg-white/10 hover:text-text"><HistoryIcon name="plus" size={14} /></button>
+            </div>
+            {open && <div className="ml-[22px] mt-1 mb-2 border-l border-line pl-2">
+              {!chats.length ? <button onClick={() => onNew(persona.slug)} className="w-full px-3 py-2 text-left text-xs text-dim hover:text-muted">{search ? "No matching chats" : "Start a conversation"}</button> : chats.map(chat => {
+                const key = keyPrefix + chat.id;
+                const selected = active && chat.id === activeId;
+                return <div key={key} className={`group relative rounded-lg ${selected ? "bg-white/[0.085]" : "hover:bg-white/[0.035]"}`}>
+                  {editing === key ? <form className="px-2 py-2" onSubmit={event => { event.preventDefault(); if (name.trim()) { onRename(chat, name); setEditing(null); } }}>
+                    <input autoFocus aria-label="Conversation name" maxLength={100} value={name} onChange={event => setName(event.target.value)} onKeyDown={event => { if (event.key === "Escape") setEditing(null); }} className="w-full rounded-md border border-sauce/50 bg-bg px-2 py-1 text-xs outline-none" />
+                    <div className="mt-1.5 flex gap-3 text-[11px]"><button type="submit" disabled={!name.trim()} className="text-sauce disabled:opacity-30">Save</button><button type="button" onClick={() => setEditing(null)} className="text-dim">Cancel</button></div>
+                  </form> : <div className="flex items-center gap-0.5">
+                    <button onClick={() => { setMenu(null); onSelect(chat); }} aria-current={selected ? "page" : undefined} title={chat.title} className="flex min-w-0 flex-1 items-start gap-2 py-2.5 pl-3 text-left">
+                      <span className={`mt-0.5 shrink-0 ${selected ? "text-sauce" : "text-dim"}`}><HistoryIcon name="chat" size={13} /></span>
+                      <span className="min-w-0"><span className={`block truncate text-[12px] ${selected ? "text-text" : "text-muted"}`}>{chat.title}</span><span className="mt-0.5 block text-[10px] text-dim">{!chat.messages.length && chat.draft ? "Draft · " : ""}{new Date(chat.updatedAt).toLocaleDateString(undefined, { month: "short", day: "numeric" })}</span></span>
+                    </button>
+                    <div data-chat-actions className="relative shrink-0 pr-1">
+                      <button aria-label={`Options for ${chat.title}`} aria-expanded={menu === key} onClick={() => setMenu(menu === key ? null : key)} className="rounded-md px-2 py-2 text-sm text-dim hover:bg-white/10 hover:text-text">···</button>
+                      {menu === key && <div className="absolute right-1 top-8 z-20 w-36 rounded-xl border border-line-strong bg-[#1b1b20] p-1 shadow-xl">
+                        <button onClick={() => { setEditing(key); setName(chat.title); setMenu(null); }} className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-xs text-muted hover:bg-white/5"><HistoryIcon name="edit" size={14} />Rename</button>
+                        <button onClick={() => { onDelete(chat); setDeleted(chat); setMenu(null); }} className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-xs text-red-300 hover:bg-white/5"><HistoryIcon name="trash" size={14} />Delete chat</button>
+                      </div>}
+                    </div>
+                  </div>}
+                </div>;
+              })}
+            </div>}
+          </div>;
+        })}
+        {!trash && !visibleProjects.length && <p className="px-3 py-5 text-xs text-dim">No personas or chats match “{search}”.</p>}
+      </nav>
+      <div className="border-t border-line p-3">
+        {deleted && <div role="status" className="mb-3 flex items-center justify-between rounded-lg bg-white/5 px-3 py-2 text-xs text-muted">Chat deleted<button onClick={() => { onRestore(deleted); setDeleted(null); }} className="text-sauce">Undo</button></div>}
+        <button onClick={() => { setTrash(value => !value); setMenu(null); }} className="mb-2 flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-xs text-dim hover:bg-white/5 hover:text-muted"><HistoryIcon name="trash" size={14} />Recently deleted{deletedChats.length > 0 && <span className="ml-auto">{deletedChats.length}</span>}</button>
+        <p className="px-2 text-[10px] leading-relaxed text-dim">Saved in this browser · private to this device</p>
+      </div>
+    </aside>
+  </>;
+}
