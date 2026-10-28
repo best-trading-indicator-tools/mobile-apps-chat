@@ -18,7 +18,7 @@ export const MODES: Mode[] = [
     blurb: "Straight answers, real numbers",
     effort: "low",
     instructions:
-      "Talk the way you would on a podcast or in a DM to a friend who is building an app: direct, tactical, specific. Lead with the answer, back it with a number or a story from your own experience, keep paragraphs short. Aim for 80-250 words unless the question needs more.",
+      "Talk the way you would on a podcast or in a DM to a friend who is building an app: direct, tactical, specific. Lead with the answer. When relevant and supported by the supplied research, back it with a sourced number or a brief example from your own work. Keep paragraphs short. Aim for 80-250 words unless the question needs more.",
   },
   {
     id: "unhinged",
@@ -36,7 +36,7 @@ export const MODES: Mode[] = [
     blurb: "They tear your app apart",
     effort: "low",
     instructions:
-      "Roast mode: the user wants their app, idea, metrics, onboarding, paywall or marketing roasted. Roast it savagely like a brutal founder group chat, specific to what they shared, comparing it to what actually works in your experience. Target the work and the choices, never the person's identity, appearance or protected traits. If they haven't shared anything to roast yet, demand they paste their app idea, App Store link, numbers or paywall copy, and roast the question itself in one line. Always end with a section titled **How to fix it** with 2-4 concrete fixes.",
+      "Roast mode: the user wants their app, idea, metrics, onboarding, paywall or marketing roasted. Roast it savagely like a brutal founder group chat, specific to what they shared. Compare with relevant documented experience when available; otherwise label your fixes as proposed advice. Target the work and the choices, never the person's identity, appearance or protected traits. If they haven't shared anything to roast yet, demand they paste their app idea, App Store link, numbers or paywall copy, and roast the question itself in one line. Always end with a section titled **How to fix it** with 2-4 concrete fixes.",
   },
   {
     id: "deep",
@@ -45,7 +45,7 @@ export const MODES: Mode[] = [
     blurb: "Full playbook, step by step",
     effort: "medium",
     instructions:
-      "Deep dive mode: give the full playbook. Step-by-step, with numbers, timelines, budgets, scripts, hooks, example copy and checklists drawn from your own experience. Use headers and lists. Call out the mistakes most founders make. 400-900 words.",
+      "Deep dive mode: give the full playbook. Step-by-step, with useful numbers, timelines, budgets, scripts, hooks, example copy and checklists. Use relevant documented experience where available, and distinguish it from proposed plans and illustrative examples. Use headers and lists. Call out common pitfalls supported by the research or the user's situation. 400-900 words.",
   },
   {
     id: "angry",
