@@ -1,0 +1,36 @@
+import type { Founder } from './founders';
+
+export const MAX_GUEST_MENTORS = 3;
+const TOKEN = /(^|[\s(])@([a-z0-9][a-z0-9_-]*)/gi;
+
+export function mentionedMentors(text: string, roster: Founder[], hostSlug: string): Founder[] {
+  const found: Founder[] = [];
+  for (const match of text.matchAll(TOKEN)) {
+    const token = match[2].toLowerCase();
+    const persona = roster.find(p => p.slug === token || p.handle?.toLowerCase() === token);
+    if (persona && persona.slug !== hostSlug && !found.some(p => p.slug === persona.slug)) found.push(persona);
+  }
+  return found;
+}
+
+export function mentionAtCaret(text: string, caret: number) {
+  const match = /(^|[\s(])@([\p{L}\p{N}_-]*)$/u.exec(text.slice(0, caret));
+  return match ? { start: caret - match[2].length - 1, end: caret, query: match[2] } : null;
+}
+
+export function removeMention(text: string, persona: Founder) {
+  return text.replace(TOKEN, (whole, prefix: string, token: string) =>
+    [persona.slug, persona.handle?.toLowerCase()].includes(token.toLowerCase()) ? prefix : whole).replace(/ {2,}/g, ' ').trimStart();
+}
+
+export function mentorMatches(roster: Founder[], query: string, excluded: string[]): Founder[] {
+  const term = query.toLocaleLowerCase();
+  const score = (p: Founder) => {
+    if (!term) return 1;
+    const names = [p.name, p.slug, p.handle || ''].map(value => value.toLocaleLowerCase());
+    if (names.some(value => value.startsWith(term))) return 3;
+    if (names.some(value => value.includes(term))) return 2;
+    return [...p.tags, ...p.apps.map(app => app.name)].some(value => value.toLocaleLowerCase().includes(term)) ? 1 : 0;
+  };
+  return roster.filter(p => !excluded.includes(p.slug) && score(p) > 0).sort((a, b) => score(b) - score(a)).slice(0, 8);
+}

@@ -17,6 +17,7 @@ Open http://localhost:3000. Connect a Claude, OpenAI, DeepSeek, Google Gemini or
 
 ## Features and data
 
+- Type `@` or choose **Invite mentors** in a chat to add up to three guest personas for that message. The host and guests each stream their own opinion using their own research, voice and the selected mode. Every mentor receives the same conversation and uploaded evidence; earlier replies are attributed to the correct speaker. Each opinion uses a separate request on the connected API key. Guest labels persist in browser history. Stop cancels remaining opinions, and a failed or stopped opinion can be retried on its own without losing the others.
 - Upload, paste or drop up to four PNG/JPEG/WebP screenshots per message. The browser resizes and compresses them before sending image pixels to a vision-capable model. DeepSeek screenshots require Flash. Limits: 15 MB source file; 450 KB compressed image; eight images / 2.4 MB compressed image bytes in a conversation; 4 MB request body.
 - Dictate into the composer using the browser Web Speech API. Microphone permission and browser support are required. The browser's speech service may process audio remotely. Review or edit the transcript before sending. Unsupported browsers retain normal typing.
 - API keys live in tab memory and clear on reload. Requests pass through the app's server to the chosen provider; keys are not written to app storage or intentionally logged. Provider retention policies and API charges still apply.

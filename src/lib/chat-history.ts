@@ -7,6 +7,9 @@ export type HistoryMessage = {
   role: "user" | "assistant";
   content: string;
   mode?: ModeId;
+  personaSlug?: string;
+  replyStatus?: "queued" | "pending" | "complete" | "error" | "stopped";
+  replyError?: string;
   images?: ImageAttachment[];
   imageNames?: string[];
   video?: import("./video-types").VideoAttachment & { previewUrl?: string };
@@ -52,12 +55,16 @@ export function savedMessages(value: unknown): HistoryMessage[] {
     .map(message => ({
       role: message.role as "user" | "assistant",
       content: message.content,
+      ...(message.role === "assistant" && typeof message.personaSlug === "string" && /^[a-z0-9-]{1,80}$/.test(message.personaSlug) ? { personaSlug: message.personaSlug } : {}),
+      ...(message.role === "assistant" && ["queued", "pending", "complete", "error", "stopped"].includes(message.replyStatus)
+        ? { replyStatus: (["queued", "pending"].includes(message.replyStatus) ? "stopped" : message.replyStatus) as HistoryMessage["replyStatus"] } : {}),
+      ...(message.role === "assistant" && typeof message.replyError === "string" ? { replyError: message.replyError.slice(0, 400) } : {}),
       ...(validMode(message.mode) ? { mode: message.mode } : {}),
       ...(message.role === "assistant" && cleanApplePolicyCheck(message.applePolicy) ? { applePolicy: cleanApplePolicyCheck(message.applePolicy) } : {}),
       ...(typeof message.video?.name === "string" ? { videoName: message.video.name.slice(0,160) } : typeof message.videoName === "string" ? { videoName: message.videoName.slice(0,160) } : {}),
       imageNames: (Array.isArray(message.images) ? message.images.map((image: ImageAttachment) => image?.name) : Array.isArray(message.imageNames) ? message.imageNames : []).filter((name: unknown): name is string => typeof name === "string"),
     }))
-    .filter(message => message.content.length > 0 || message.imageNames.length > 0 || !!message.videoName);
+    .filter(message => message.content.length > 0 || message.imageNames.length > 0 || !!message.videoName || !!message.replyStatus);
 }
 
 export const conversationTitle = fallbackTitle;

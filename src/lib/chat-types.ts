@@ -10,6 +10,7 @@ export type ImageAttachment = {
 export type ChatTurn = {
   role: "user" | "assistant";
   content: string;
+  personaSlug?: string;
   images?: ImageAttachment[];
   video?: import("./video-types").VideoAttachment;
 };

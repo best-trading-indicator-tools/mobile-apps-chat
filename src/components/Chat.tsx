@@ -14,9 +14,9 @@ import { MODES, type ModeId } from "@/lib/modes";
 import { VideoAttachmentEditor } from "@/components/VideoAttachmentEditor";
 import { prepareVideo } from "@/lib/videos";
 import { reviewVideoAudio } from "@/lib/video-audio-review";
-import { videoForRequest, type PreparedVideo } from "@/lib/video-types";
+import { type PreparedVideo } from "@/lib/video-types";
 import { prepareImage } from "@/lib/images";
-import { MAX_IMAGES_PER_MESSAGE, MAX_REQUEST_BYTES, supportsImages, type ImageAttachment } from "@/lib/chat-types";
+import { MAX_IMAGES_PER_MESSAGE, supportsImages, type ImageAttachment } from "@/lib/chat-types";
 
 import { getChatHistory, useChatHistory } from "@/components/chat-history-store";
 import { HistoryIcon, PersonaSidebar } from "@/components/PersonaSidebar";
@@ -24,7 +24,11 @@ import { personaConversations, type Conversation, type ConversationChanges, type
 import { generateChatTitle, type TitleConnection } from "@/components/generate-chat-title";
 import { splitReply, followupSuggestions } from "@/lib/chat-followups";
 import { personaUploadQuestions } from "@/lib/upload-examples";
-import { APPLE_GUIDELINES_URL, cleanApplePolicyCheck, type ApplePolicyCheck } from "@/lib/apple-policy-types";
+import { APPLE_GUIDELINES_URL } from "@/lib/apple-policy-types";
+
+import { MentorPicker } from "@/components/MentorPicker";
+import { mentionAtCaret, mentionedMentors, mentorMatches, removeMention, MAX_GUEST_MENTORS } from "@/lib/mentor-mentions";
+import { runMentorRound } from "@/lib/mentor-round";
 
 // Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
 type Recognition = {
@@ -94,14 +98,14 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
       onRename={(chat, title) => getChatHistory(slugs).rename(chat.slug, chat.id, title)}
       onDelete={chat => getChatHistory(slugs).trash(chat.slug, chat.id)}
       onRestore={chat => getChatHistory(slugs).restore(chat.slug, chat.id)} />
-    {active ? <ConversationView key={`${founder.slug}/${active.id}`} founder={founder} thread={active}
+    {active ? <ConversationView key={`${founder.slug}/${active.id}`} founder={founder} roster={roster} thread={active}
       onSave={saveChat} onTitle={titleChat} onNew={() => newChat(founder.slug)} onOpenHistory={() => setMobileOpen(true)} historyWarning={snapshot.error} />
       : <main className="flex flex-1 items-center justify-center text-sm text-dim" role="status">Opening your conversation…</main>}
   </div>;
 }
 
-function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHistory, historyWarning }: {
-  founder: Founder; thread: Conversation; onSave: (changes: ConversationChanges) => void;
+function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onOpenHistory, historyWarning }: {
+  founder: Founder; roster: Founder[]; thread: Conversation; onSave: (changes: ConversationChanges) => void;
   onTitle: (changes: ConversationChanges, connection: TitleConnection) => void;
   onNew: () => void; onOpenHistory: () => void; historyWarning: string | null;
 }) {
@@ -110,6 +114,13 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
   const [messages, setMessages] = useState<Msg[]>(thread.messages);
   const [mode, setMode] = useState<ModeId>(thread.mode);
   const [input, setInput] = useState(thread.draft);
+  const [caret, setCaret] = useState(thread.draft.length);
+  const [mentionDismissed, setMentionDismissed] = useState(false);
+  const [mentionIndex, setMentionIndex] = useState(0);
+  const guests = mentionedMentors(input, roster, founder.slug);
+  const mention = !mentionDismissed ? mentionAtCaret(input, caret) : null;
+  const mentorOptions = mentorMatches(roster, mention?.query || '', [founder.slug, ...guests.map(p => p.slug)]);
+  const activeMentionIndex = Math.min(mentionIndex, Math.max(0, mentorOptions.length - 1));
   const [images, setImages] = useState<ImageAttachment[]>([]);
   const [video, setVideo] = useState<PreparedVideo | null>(null);
   const [transcribing, setTranscribing] = useState(false);
@@ -131,6 +142,26 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
   const [listening, setListening] = useState(false);
   const voiceSupported = useSyncExternalStore(noopSubscribe, () => !!getRecognition(), () => false);
   const recognitionRef = useRef<Recognition | null>(null);
+
+  function updateInput(value: string, position: number) {
+    setInput(value); setCaret(position); setMentionDismissed(false); setMentionIndex(0);
+  }
+
+  function pickMentor(persona: Founder) {
+    if (!mention || guests.length >= MAX_GUEST_MENTORS) return;
+    const before = input.slice(0, mention.start);
+    const insertion = `@${persona.slug} `;
+    updateInput(before + insertion + input.slice(mention.end), before.length + insertion.length);
+    requestAnimationFrame(() => { inputRef.current?.focus(); inputRef.current?.setSelectionRange(before.length + insertion.length, before.length + insertion.length); });
+  }
+
+  function openMentors() {
+    const position = inputRef.current?.selectionStart ?? input.length;
+    const before = input.slice(0, position);
+    const insertion = `${before && !/\s$/.test(before) ? ' ' : ''}@`;
+    updateInput(before + insertion + input.slice(position), before.length + insertion.length);
+    requestAnimationFrame(() => { inputRef.current?.focus(); inputRef.current?.setSelectionRange(before.length + insertion.length, before.length + insertion.length); });
+  }
 
   async function addMedia(files: File[]) {
     if (!files.length || preparingRef.current || sendingRef.current || transcribing) return;
@@ -250,95 +281,81 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
         setError("This model cannot read pictures or video frames. Choose a vision-capable model in Settings.");
         return;
       }
-      if (messages.length >= 38) { setError("This conversation is full. Start a new chat to keep going."); return; }
+      const invited = mentionedMentors(text, roster, founder.slug);
+      if (invited.length > MAX_GUEST_MENTORS) { setError("Invite up to 3 guest mentors per message."); return; }
+      const participants = [founder.slug, ...invited.map(p => p.slug)];
+      if (messages.length + 1 + participants.length > 40) { setError("This conversation is full. Start a new chat to keep going."); return; }
       if (recognitionRef.current) {
-        // Late dictation results must not refill the box after sending.
         recognitionRef.current.onresult = null;
         recognitionRef.current.stop();
       }
       setError(null);
       sendingRef.current = true;
-      setInput("");
-      setImages([]);
-      setVideo(null);
+      setMentionDismissed(true);
+      setInput(""); setImages([]); setVideo(null);
       stickRef.current = true;
-      const history: Msg[] = [...messages.filter(m => m.content || m.images?.length || m.video || m.videoName || m.imageNames?.length), { role: "user", content: content || (video ? "Review this video." : "Review these pictures."), ...(images.length ? { images } : {}), ...(video ? { video } : {}) }];
-      setMessages([...history, { role: "assistant", content: "", mode }]);
+      const history: Msg[] = [...messages, { role: "user", content: content || (video ? "Review this video." : "Review these pictures."), ...(images.length ? { images } : {}), ...(video ? { video } : {}) }];
+      const queued: Msg[] = participants.map(slug => ({ role: "assistant", personaSlug: slug, content: "", mode, replyStatus: "queued" }));
+      setMessages([...history, ...queued]);
       setStreaming(true);
       const ctrl = new AbortController();
       abortRef.current = ctrl;
-      let acc = "";
-      let applePolicy: ApplePolicyCheck | undefined;
       let preparedVideo = video;
       try {
         if (video) {
           preparedVideo = await reviewVideoAudio(video, conn, ctrl.signal, setAudioStatus);
+          ctrl.signal.throwIfAborted();
           history[history.length - 1] = { ...history[history.length - 1], video: preparedVideo };
-          setMessages([...history, { role: "assistant", content: "", mode }]);
+          setMessages([...history, ...queued]);
           setAudioStatus("");
         }
-        const body = JSON.stringify({
-          provider: conn.provider, model: conn.model, slug: founder.slug, mode,
-          messages: history.map(m => ({ role: m.role, content: m.role === "assistant" ? splitReply(m.content).text : m.content + (m.videoName && !m.video ? `\n[Earlier video is no longer attached: ${m.videoName}. Its frames and transcript are unavailable. Ask for reattachment if needed.]` : "") + (m.imageNames?.length && !m.images?.length ? `\n[Earlier screenshots are no longer attached: ${m.imageNames.join(", ")}. Do not pretend to see them.]` : ""), ...(m.images?.length ? { images: m.images } : {}), ...(m.video ? { video: videoForRequest(m.video) } : {}) })),
-        });
-        if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new Error("This chat is too large. Start a new chat or use fewer pictures/videos.");
-        const res = await fetch("/api/chat", {
-          method: "POST",
-          signal: ctrl.signal,
-          headers: { "Content-Type": "application/json", "x-sauce-key": conn.apiKey },
-          body,
-        });
-        if (!res.ok || !res.body) {
-          const data = await res.json().catch(() => ({}));
-          throw new Error(data.error || `Request failed (${res.status})`);
-        }
-        const reader = res.body.getReader();
-        const decoder = new TextDecoder();
-        let buffer = "";
-        let completed = false;
-        while (true) {
-          const { done, value } = await reader.read();
-          if (done) break;
-          buffer += decoder.decode(value, { stream: true });
-          const lines = buffer.split("\n");
-          buffer = lines.pop() || "";
-          for (const line of lines) {
-            if (!line) continue;
-            const event = JSON.parse(line);
-            if (event.type === "error") throw new Error(event.message);
-            if (event.type === "done") completed = true;
-            if (event.type === "delta") acc += event.text;
-            if (event.type === "apple-policy") applePolicy = cleanApplePolicyCheck(event.check);
-          }
-          setMessages((prev) => {
-            const next = prev.slice();
-            next[next.length - 1] = { role: "assistant", content: acc, mode, applePolicy };
+        await runMentorRound({ history, hostSlug: founder.slug, participants, connection: conn, mode, signal: ctrl.signal,
+          onReply: (slug, reply) => setMessages(previous => {
+            const next = previous.slice();
+            next[history.length + participants.indexOf(slug)] = reply;
             return next;
-          });
-        }
-        if (!completed) throw new Error("The connection ended before the reply finished. Please try again.");
-        if (!acc.trim()) throw new Error("Empty reply from the model. Try again.");
+          }),
+        });
       } catch (e) {
-        if ((e as Error).name !== "AbortError") {
-          setError((e as Error).message);
-        }
-        if (!acc) { setMessages(messages); setInput(text); setImages(images); setVideo(preparedVideo); }
+        if (!ctrl.signal.aborted) setError((e as Error).message);
+        // Audio preparation failed before any mentor request; restore the unsent material.
+        setMessages(messages); setInput(text); setImages(images); setVideo(preparedVideo);
       } finally {
-        setAudioStatus("");
-        setStreaming(false);
-        sendingRef.current = false;
-        abortRef.current = null;
+        setAudioStatus(""); setStreaming(false); sendingRef.current = false; abortRef.current = null;
         inputRef.current?.focus();
       }
     },
-    [conn, founder.slug, messages, mode, images, video, transcribing],
+    [conn, founder.slug, roster, messages, mode, images, video, transcribing],
   );
+
+  async function retryReply(index: number) {
+    if (sendingRef.current || preparingRef.current || transcribing) return;
+    if (!conn) { openSettings(); return; }
+    const original = messages[index];
+    const slug = original.personaSlug || founder.slug;
+    let userIndex = index - 1;
+    while (userIndex >= 0 && messages[userIndex].role !== "user") userIndex--;
+    if (userIndex < 0) return;
+    const history = messages.slice(0, userIndex + 1);
+    const roundEnd = messages.findIndex((message, i) => i > userIndex && message.role === "user");
+    const replies = messages.slice(userIndex + 1, roundEnd < 0 ? messages.length : roundEnd);
+    const participants = [...new Set([founder.slug, ...replies.map(message => message.personaSlug || founder.slug)])];
+    const ctrl = new AbortController(); abortRef.current = ctrl;
+    sendingRef.current = true; setStreaming(true); setError(null);
+    try {
+      await runMentorRound({ history, hostSlug: founder.slug, participants, respondents: [slug], connection: conn, mode: original.mode || mode, signal: ctrl.signal,
+        onReply: (_, reply) => setMessages(previous => previous.map((message, i) => i === index ? reply : message)),
+      });
+    } finally { sendingRef.current = false; setStreaming(false); abortRef.current = null; }
+  }
 
   function stop() {
     abortRef.current?.abort();
   }
 
-  const suggestions = streaming || error ? [] : followupSuggestions(messages, founder.tags);
+  const lastAnswer = messages.findLast(message => message.role === "assistant" && message.content && !["error", "stopped"].includes(message.replyStatus || ""));
+  const suggestionPersona = roster.find(persona => persona.slug === lastAnswer?.personaSlug) || founder;
+  const suggestions = streaming || error ? [] : followupSuggestions(messages.filter(message => !["error", "stopped"].includes(message.replyStatus || "")), suggestionPersona.tags);
   const activeMode = MODES.find((m) => m.id === mode)!;
 
   return (
@@ -374,8 +391,9 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                   <Message
                     key={i}
                     msg={m}
-                    founder={founder}
-                    pending={streaming && i === messages.length - 1}
+                    founder={roster.find(persona => persona.slug === m.personaSlug) || founder}
+                    pending={streaming && m.replyStatus === "pending"}
+                    onRetry={() => retryReply(i)} retryDisabled={streaming || preparing || transcribing}
                   />
                 ))}
               </div>
@@ -397,10 +415,10 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                 {suggestions.map((q) => (
                   <button
                     key={q}
-                    onClick={() => send(q)}
+                    onClick={() => send(suggestionPersona.slug === founder.slug ? q : `@${suggestionPersona.slug} ${q}`)}
                     className="rise rounded-full border border-line px-3.5 py-2 text-left text-[13px] text-muted transition hover:border-line-strong hover:text-text"
                   >
-                    {withoutEmDashes(q)}
+                    {suggestionPersona.slug !== founder.slug && <span className="mr-1.5 text-sauce">@{suggestionPersona.name.split(" ")[0]}</span>}{withoutEmDashes(q)}
                   </button>
                 ))}
               </div>
@@ -439,6 +457,15 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
             {audioStatus && <p role="status" className="mb-2 text-xs text-muted">{audioStatus}</p>}
             {preparing && <div className="mb-2 flex items-center gap-3 text-xs text-muted"><p role="status">{prepareStatus}</p><button type="button" className="text-sauce" onClick={() => prepareAbort.current?.abort()}>Cancel</button></div>}
             </div>
+            <div className="mb-2 flex flex-wrap items-center gap-2" aria-label="Mentors for this message">
+              <button type="button" onClick={openMentors} disabled={streaming || listening} className="rounded-lg px-1 py-1 text-xs text-muted hover:text-text disabled:opacity-40">@ Invite mentors</button>
+              {guests.map(persona => <button key={persona.slug} type="button" onClick={() => { setInput(removeMention(input, persona)); setMentionDismissed(true); }} aria-label={`Remove ${persona.name} from this message`} className="flex items-center gap-1.5 rounded-full border border-line px-2 py-1 text-xs text-muted hover:text-text">
+                <Avatar src={persona.avatar} name={persona.name} size={18} />{persona.name}<span aria-hidden="true">×</span>
+              </button>)}
+            </div>
+            {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">{founder.name} + {guests.length} guest{guests.length === 1 ? '' : 's'} · {guests.length + 1} AI replies using your API key. Guests are invited for this message.</p>}
+            <div className="relative">
+            {mention && !streaming && !listening && <MentorPicker options={mentorOptions} active={activeMentionIndex} limitReached={guests.length >= MAX_GUEST_MENTORS} onPick={pickMentor} onClose={() => setMentionDismissed(true)} />}
             <form
               onDragOver={e => { if (e.dataTransfer.types.includes("Files")) { e.preventDefault(); setDragging(true); } }}
               onDragLeave={() => setDragging(false)}
@@ -453,12 +480,30 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
               <textarea
                 ref={inputRef}
                 value={input}
-                onChange={(e) => setInput(e.target.value)}
+                onChange={(e) => updateInput(e.target.value, e.target.selectionStart)}
+                onSelect={e => setCaret(e.currentTarget.selectionStart)}
+                aria-autocomplete="list"
+                aria-controls={mention && !streaming ? "mentor-options" : undefined}
+                aria-activedescendant={mention && !streaming && guests.length < MAX_GUEST_MENTORS && mentorOptions[activeMentionIndex] ? `mentor-option-${mentorOptions[activeMentionIndex].slug}` : undefined}
                 readOnly={listening}
                 maxLength={12000}
                 aria-label="Your message"
                 onPaste={e => { const files = Array.from(e.clipboardData.items).filter(i => i.type.startsWith("image/")).map(i => i.getAsFile()).filter((f): f is File => !!f); if (files.length) { e.preventDefault(); void addMedia(files); } }}
                 onKeyDown={(e) => {
+                  if (e.nativeEvent.isComposing) return;
+                  if (mention && !streaming && !listening) {
+                    if (e.key === "Escape") { e.preventDefault(); setMentionDismissed(true); return; }
+                    if (mentorOptions.length && guests.length < MAX_GUEST_MENTORS) {
+                      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+                        e.preventDefault();
+                        const next = (activeMentionIndex + (e.key === "ArrowDown" ? 1 : -1) + mentorOptions.length) % mentorOptions.length;
+                        setMentionIndex(next);
+                        document.getElementById(`mentor-option-${mentorOptions[next].slug}`)?.scrollIntoView({ block: "nearest" });
+                        return;
+                      }
+                      if ((e.key === "Enter" && !e.shiftKey) || e.key === "Tab") { e.preventDefault(); pickMentor(mentorOptions[activeMentionIndex]); return; }
+                    }
+                  }
                   if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {
                     e.preventDefault();
                     send(input);
@@ -524,6 +569,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                 </button>
               )}
             </form>
+            </div>
             <p className="mt-2 text-center text-[10px] text-dim">4 pictures (PNG/JPEG/WebP) + 1 video (MP4/MOV/WebM, 5 min, 250 MB) · {listening ? "Listening — tap the mic to finish" : voiceSupported ? "Dictation uses your browser’s speech service; review before sending" : "Voice needs a browser with speech recognition, such as Chrome"}</p>
             <p className="mt-2 text-center text-[11px] text-dim">
               {conn ? (
@@ -597,7 +643,7 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
   );
 }
 
-function Message({ msg, founder, pending }: { msg: Msg; founder: Founder; pending: boolean }) {
+function Message({ msg, founder, pending, onRetry, retryDisabled }: { msg: Msg; founder: Founder; pending: boolean; onRetry: () => void; retryDisabled: boolean }) {
   if (msg.role === "user") {
     return (
       <div className="rise flex justify-end">
@@ -647,6 +693,12 @@ function Message({ msg, founder, pending }: { msg: Msg; founder: Founder; pendin
             <span className="h-1.5 w-1.5 rounded-full bg-muted" />
           </div>
         ) : null}
+        {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">Waiting for their turn…</p>}
+        {(msg.replyStatus === "error" || msg.replyStatus === "stopped") && <div className="mt-2 text-xs text-muted" role="status">
+          <p>{msg.replyStatus === "stopped" ? (text ? "Reply stopped." : "This opinion wasn’t requested yet or was stopped.") : msg.replyError || "This reply could not finish."}</p>
+          <button type="button" disabled={retryDisabled} onClick={onRetry} className="mt-2 text-sauce underline underline-offset-4 disabled:opacity-40">{text ? "Retry this opinion" : "Get this opinion"}</button>
+          {/key|Settings/i.test(msg.replyError || "") && <button type="button" onClick={() => openSettings()} className="ml-3 underline underline-offset-4">Open settings</button>}
+        </div>}
         {msg.applePolicy && <p className={`mt-3 text-[11px] leading-relaxed ${msg.applePolicy.status === "fallback" ? "text-amber-300" : "text-dim"}`}>
           <a href={APPLE_GUIDELINES_URL} target="_blank" rel="noreferrer" className="underline underline-offset-4">Apple guidelines</a>
           {msg.applePolicy.status === "live" ? ` · checked ${new Date(msg.applePolicy.checkedAt).toLocaleString()}` : ` · live check unavailable; using copy checked ${new Date(msg.applePolicy.fetchedAt).toLocaleDateString()}. Verify current rules before acting.`}

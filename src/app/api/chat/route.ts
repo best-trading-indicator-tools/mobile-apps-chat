@@ -11,6 +11,7 @@ import { paywallReference, PAYWALL_REFERENCE_PRIORITY } from "@/lib/paywall-refe
 import { PERSONAS } from "@/data/personas.generated";
 import { currentAppleGuidelines, appleGuidelinesContext, APPLE_POLICY_PRIORITY } from "@/lib/apple-guidelines";
 import { REVIEW_JUDGMENT } from "@/lib/review-judgment";
+import { mentorParticipants, mentorContext, mentorRoundPrompt } from "@/lib/mentor-context";
 import { replyStyle } from "@/lib/reply-style";
 
 export const maxDuration = 300;
@@ -51,7 +52,11 @@ export async function POST(request: Request) {
   const persona = PERSONAS[slug];
   if (!founder || !persona) return error("Unknown persona.", 404);
   let messages;
-  try { messages = cleanMessages(body.messages); }
+  let participants;
+  try {
+    participants = mentorParticipants(body.participants, slug, body.hostSlug);
+    messages = cleanMessages(body.messages);
+  }
   catch (e) { return error((e as Error).message, 400); }
   if (messages.some(m => m.images?.length || m.video) && !supportsImages(provider, model)) {
     return error("This model cannot read images or video frames. Choose a vision-capable model in Settings.", 400);
@@ -71,8 +76,9 @@ export async function POST(request: Request) {
   let apple;
   try { apple = await currentAppleGuidelines(abort.signal); }
   catch { cleanup(); return error("Request cancelled.", 499); }
+  const conversation = mentorContext(messages, slug, body.hostSlug || slug);
   const deltas = streamChat(provider, {
-    apiKey, model, persona: personaPrompt(founder, persona) + research + (hasVisuals ? visualReviewPrompt(founder) : "") + paywallReference(founder) + appleGuidelinesContext(apple.policy, apple.check), mode: modePrompt(m, isAdaptyExpert(founder)) + (hasVisuals ? " For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested." : "") + (isPaywallExpert(founder) ? "" : "\n" + PAYWALL_REFERENCE_PRIORITY) + "\n" + replyStyle(founder.slug) + "\n" + REVIEW_JUDGMENT + "\n" + APPLE_POLICY_PRIORITY, effort: m.effort, messages, signal: abort.signal,
+    apiKey, model, persona: personaPrompt(founder, persona) + research + (hasVisuals ? visualReviewPrompt(founder) : "") + paywallReference(founder) + appleGuidelinesContext(apple.policy, apple.check), mode: modePrompt(m, isAdaptyExpert(founder)) + (hasVisuals ? " For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested." : "") + (isPaywallExpert(founder) ? "" : "\n" + PAYWALL_REFERENCE_PRIORITY) + "\n" + replyStyle(founder.slug) + "\n" + REVIEW_JUDGMENT + "\n" + APPLE_POLICY_PRIORITY + mentorRoundPrompt(slug, participants), effort: m.effort, messages: conversation, signal: abort.signal,
   });
   let first: IteratorResult<string>;
   try { first = await deltas.next(); }

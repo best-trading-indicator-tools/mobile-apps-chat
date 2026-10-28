@@ -1,0 +1,151 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mentionedMentors, mentionAtCaret, mentorMatches, removeMention } from '../src/lib/mentor-mentions';
+import { mentorContext, mentorParticipants } from '../src/lib/mentor-context';
+import { runMentorRound, mentorRequestHistory } from '../src/lib/mentor-round';
+import { getFounder, PERSONA_ROSTER } from '../src/lib/founders';
+import { cleanMessages } from '../src/lib/chat-validation';
+import { ChatHistory, type HistoryMessage } from '../src/lib/chat-history';
+import { POST } from '../src/app/api/chat/route';
+import type { VideoAttachment } from '../src/lib/video-types';
+
+const host = 'nevo-david';
+const participants = [host, 'marc-louvion', 'julia-pintar'];
+const connection = { provider: 'deepseek' as const, model: 'deepseek-flash', apiKey: 'test-only-not-a-real-key' };
+const image = { id: 'frame', name: 'screen.png', mediaType: 'image/png' as const, dataUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=' };
+const video: VideoAttachment = { id: 'clip', name: 'demo.mp4', duration: 2, width: 100, height: 100, times: [0, 1], frames: [image, image, image], transcript: 'Try the app', transcriptSource: 'provided', reviewType: 'ugc' };
+const history: HistoryMessage[] = [
+ { role: 'user', content: 'My app has no paid users.' },
+ { role: 'assistant', content: 'Nevo original advice.', personaSlug: host },
+ { role: 'user', content: '@marc-louvion @julia-pintar What would you each try?', images: [image], video },
+];
+const replyResponse = (text = 'A useful opinion.') => new Response(JSON.stringify({ type: 'delta', text }) + '\n' + JSON.stringify({ type: 'done' }), { headers: { 'content-type': 'application/x-ndjson' } });
+
+test('mentions resolve exact slugs and X handles once, exclude the host and ignore email addresses', () => {
+ assert.deepEqual(mentionedMentors('@marc-louvion @marclou @julia-pintar @wickedguro test@marc-louvion @not-a-person', PERSONA_ROSTER, host).map(p => p.slug), ['marc-louvion', 'julia-pintar']);
+ assert.deepEqual(mentionAtCaret('ask @jul please', 8), { start: 4, end: 8, query: 'jul' });
+ assert.equal(mentionAtCaret('test@example', 12), null);
+ assert.ok(mentorMatches(PERSONA_ROSTER, 'UGC', [host]).some(p => p.slug === 'julia-pintar'));
+ assert.equal(removeMention('@marc-louvion @marclou thoughts?', getFounder('marc-louvion')!), 'thoughts?');
+ assert.deepEqual(mentionedMentors('@marc-louvion-extra', PERSONA_ROSTER, host), []);
+});
+
+test('server rejects fabricated identities, duplicate guests and oversized cohorts', () => {
+ assert.deepEqual(mentorParticipants(participants, 'julia-pintar', host), participants);
+ for (const list of [[host, host], [host, 'fake'], [...participants, 'adapty', 'apple-reviewer'], ['marc-louvion', host]]) assert.throws(() => mentorParticipants(list, host, host));
+ assert.throws(() => mentorParticipants([host], 'julia-pintar', host));
+ assert.throws(() => cleanMessages([{ role: 'user', content: 'x' }, { role: 'assistant', content: 'x', personaSlug: 'fake' }, { role: 'user', content: 'next' }]));
+ assert.throws(() => cleanMessages([{ role: 'user', content: 'x', personaSlug: host }]));
+});
+
+test('history preserves guest identities and keeps other mentors out of the target assistant role', () => {
+ const turns = cleanMessages([
+  { role: 'user', content: 'Question' },
+  { role: 'assistant', content: 'Legacy host reply' },
+  { role: 'assistant', content: 'Marc says this', personaSlug: 'marc-louvion' },
+  { role: 'assistant', content: 'Julia says this', personaSlug: 'julia-pintar' },
+  { role: 'user', content: 'Now compare their reasoning', images: [image] },
+ ]);
+ assert.equal(turns.length, 5);
+ const context = mentorContext(turns, 'marc-louvion', host);
+ assert.deepEqual(context.filter(t => t.role === 'assistant').map(t => t.content), ['Marc says this']);
+ assert.match(context[0].content, /Nevo David[\s\S]*Legacy host reply/);
+ assert.match(context.at(-1)!.content, /Julia Pintar[\s\S]*Now compare/);
+ assert.equal(context.at(-1)!.images?.[0].dataUrl, image.dataUrl);
+ assert.equal(JSON.stringify(context).includes('personaSlug'), false);
+});
+
+test('two earlier uploads survive role merging with their distinct transcripts and frames', () => {
+ const context = mentorContext([
+  { role: 'user', content: 'First video', video },
+  { role: 'assistant', content: 'A guest opinion', personaSlug: 'julia-pintar' },
+  { role: 'user', content: 'Second video', video: { ...video, name: 'second.mp4', transcript: 'A different line' } },
+ ], host, host);
+ assert.equal(context.length, 1);
+ assert.equal(context[0].images?.length, 6);
+ assert.match(context[0].content, /Try the app/); assert.match(context[0].content, /A different line/);
+ assert.equal(video.transcript, 'Try the app');
+});
+
+test('one round sends independent, identical context with media to every mentor, retaining completed replies through a guest failure', async () => {
+ const requests: Record<string, unknown>[] = [];
+ const replies = new Map<string, HistoryMessage>();
+ await runMentorRound({ history, hostSlug: host, participants, connection, mode: 'roast', signal: new AbortController().signal,
+  onReply: (slug, reply) => replies.set(slug, reply),
+  request: async (_url, init) => {
+   const body = JSON.parse(String(init?.body)); requests.push(body);
+   assert.equal(new Headers(init?.headers).get('x-sauce-key'), connection.apiKey);
+   return body.slug === 'marc-louvion' ? Response.json({ error: 'Test provider unavailable' }, { status: 503 }) : replyResponse(`Opinion from ${body.slug}`);
+  },
+ });
+ assert.deepEqual(requests.map(r => r.slug), participants);
+ assert.deepEqual(requests[0].messages, requests[2].messages);
+ assert.ok(JSON.stringify(requests[2].messages).includes(image.dataUrl));
+ assert.ok(!JSON.stringify(requests[2].messages).includes('Opinion from nevo'));
+ assert.equal(replies.get(host)?.replyStatus, 'complete');
+ assert.equal(replies.get('marc-louvion')?.replyStatus, 'error');
+ assert.equal(replies.get('julia-pintar')?.replyStatus, 'complete');
+ assert.ok(!JSON.stringify(requests).includes(connection.apiKey));
+});
+
+test('stop retains partial text and prevents remaining mentor requests', async () => {
+ const ctrl = new AbortController();
+ const replies = new Map<string, HistoryMessage>(); let calls = 0;
+ await runMentorRound({ history, hostSlug: host, participants, connection, mode: 'normal', signal: ctrl.signal,
+  onReply: (slug, reply) => { replies.set(slug, reply); if (reply.content && reply.replyStatus === 'pending') ctrl.abort(); },
+  request: async () => { calls++; return replyResponse('Partial text'); },
+ });
+ assert.equal(calls, 1); assert.equal(replies.get(host)?.content, 'Partial text');
+ for (const slug of participants) assert.equal(replies.get(slug)?.replyStatus, 'stopped');
+});
+
+test('retry requests only the selected mentor and a missing stream completion is recoverable', async () => {
+ const calls: string[] = []; let latest: HistoryMessage | undefined;
+ await runMentorRound({ history, hostSlug: host, participants, respondents: ['marc-louvion'], connection, mode: 'roast', signal: new AbortController().signal,
+  onReply: (_, reply) => { latest = reply; }, request: async (_url, init) => {
+   calls.push(JSON.parse(String(init?.body)).slug);
+   return new Response('{"type":"delta","text":"Partial"}\n');
+  },
+ });
+ assert.deepEqual(calls, ['marc-louvion']); assert.equal(latest?.replyStatus, 'error'); assert.equal(latest?.content, 'Partial');
+});
+
+test('cohort replies survive browser history reload; pending becomes stopped without saving pixels or keys', () => {
+ const data = new Map<string, string>();
+ const storage = { get length() { return data.size; }, key: (i: number) => [...data.keys()][i] || null, getItem: (k: string) => data.get(k) || null, setItem: (k: string, v: string) => { data.set(k, v); }, removeItem: (k: string) => { data.delete(k); } };
+ const repo = new ChatHistory(storage, participants);
+ const chat = repo.create(host, 'roast');
+ repo.update(host, chat.id, { mode: 'roast', draft: '@julia-pintar more?', messages: [...history,
+  { role: 'assistant', personaSlug: host, content: 'Done', replyStatus: 'complete' },
+  { role: 'assistant', personaSlug: 'marc-louvion', content: 'Part', replyStatus: 'pending' },
+  { role: 'assistant', personaSlug: 'julia-pintar', content: '', replyStatus: 'queued' },
+ ] });
+ const restored = new ChatHistory(storage, participants).getSnapshot().conversations[0];
+ assert.deepEqual(restored.messages.slice(-3).map(m => [m.personaSlug, m.replyStatus]), [[host, 'complete'], ['marc-louvion', 'stopped'], ['julia-pintar', 'stopped']]);
+ assert.equal(restored.draft, '@julia-pintar more?');
+ assert.ok(![...data.values()].join('').includes('data:image'));
+ const context = mentorRequestHistory(restored.messages);
+ assert.match(JSON.stringify(context), /Earlier video is no longer attached/);
+ assert.match(JSON.stringify(context), /interrupted and may be incomplete/);
+ assert.equal(context.at(-1)?.personaSlug, 'marc-louvion');
+});
+
+test('actual chat route loads each mentor’s own pack and mode, with attributed prior replies', async () => {
+ const original = globalThis.fetch; const payloads: string[] = [];
+ globalThis.fetch = async (_url, init) => {
+  if (init?.body) payloads.push(String(init.body));
+  return new Response('data: {"choices":[{"delta":{"content":"My own opinion."}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+ };
+ try {
+  for (const slug of participants) {
+   const response = await POST(new Request('http://localhost/api/chat', { method: 'POST', headers: { 'content-type': 'application/json', 'x-sauce-key': connection.apiKey }, body: JSON.stringify({ ...connection, apiKey: undefined, slug, hostSlug: host, participants, mode: 'roast', messages: mentorRequestHistory(history) }) }));
+   assert.equal(response.status, 200); assert.match(await response.text(), /"type":"done"/);
+   const payload = payloads.at(-1)!;
+   assert.ok(payload.includes(`KNOWLEDGE PACK: ${getFounder(slug)!.name}`));
+   assert.ok(payload.includes(`You are answering only as ${getFounder(slug)!.name}`));
+   assert.ok(payload.includes('Current conversation mode: Roast'));
+   assert.ok(payload.includes(image.dataUrl.split(',')[1]));
+   if (slug !== host) assert.ok(payload.includes('Earlier opinion from the AI persona of Nevo David'));
+  }
+ } finally { globalThis.fetch = original; }
+});
