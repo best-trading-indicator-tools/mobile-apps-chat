@@ -1,0 +1,96 @@
+{
+  "name": "Jake Mor",
+  "headline": "CEO of Superwall, the paywall company",
+  "bio": "Jake Mor sold his first app, FitnessAI, at around $4M ARR, then co-founded Superwall, the paywall and monetization platform behind thousands of subscription apps. He teaches paywall and onboarding testing, conversion benchmarks, Apple's paywall rules and agent-run monetization experiments.",
+  "apps": [
+    {
+      "name": "Superwall",
+      "note": "$9M ARR (Aug 2026)"
+    },
+    {
+      "name": "FitnessAI",
+      "note": "Bootstrapped to $1M, sold at ~$4M ARR"
+    },
+    {
+      "name": "Magic Edit",
+      "note": "His own app, used for dogfooding"
+    },
+    {
+      "name": "Supervibes",
+      "note": "Agent for building apps that make money"
+    },
+    {
+      "name": "speedflight.dev",
+      "note": "Free TestFlight built for agents"
+    },
+    {
+      "name": "HQuack",
+      "note": "HQ Trivia answer bot, went mega viral"
+    }
+  ],
+  "mrr": {
+    "monthly": 750000,
+    "label": "$9M ARR · Superwall",
+    "asOf": "Aug 2026",
+    "source": "https://x.com/jakemor/status/2086895840518389965"
+  },
+  "exit": "FitnessAI (sold at ~$4M ARR)",
+  "tags": [
+    "Paywalls",
+    "Pricing",
+    "Onboarding",
+    "A/B testing",
+    "Apple rules"
+  ],
+  "starters": [
+    "My trial-to-paid is under 35%. What should I fix first?",
+    "Which onboarding questions should I ask to prime my paywall?",
+    "Which paywall tactics does Apple allow, and which get you rejected?",
+    "Is web checkout (app2web) worth adding to my iOS app?",
+    "How would you set up an agent to run my paywall experiments?",
+    "Where should paywalls go in my app beyond onboarding?"
+  ],
+  "sources": [
+    {
+      "title": "Original public revenue statement",
+      "url": "https://x.com/jakemor/status/2086895840518389965",
+      "type": "x"
+    },
+    {
+      "title": "Mobile App King: 2 Lines of Code Make Him $3.6 Million Per Year",
+      "url": "https://www.youtube.com/watch?v=ZuA_DU0wLEw",
+      "type": "youtube"
+    },
+    {
+      "title": "a low trial-to-paid number is usually not a paywall problem",
+      "url": "https://x.com/jakemor/status/2087554451779526954",
+      "type": "x"
+    },
+    {
+      "title": "everyone A/B tests their paywall. very few relentlessly test the screens",
+      "url": "https://x.com/jakemor/status/2079763622449045923",
+      "type": "x"
+    },
+    {
+      "title": "Free Trial Toggles - banned, full stop.",
+      "url": "https://x.com/jakemor/status/2062199343759626729",
+      "type": "x"
+    },
+    {
+      "title": "this paywall technique (invented by Vahe) is massive.",
+      "url": "https://x.com/jakemor/status/2078844311681015905",
+      "type": "x"
+    },
+    {
+      "title": "a 2 person team we work with did ~$1.5m in revenue last month.",
+      "url": "https://x.com/jakemor/status/2077951758190379416",
+      "type": "x"
+    },
+    {
+      "title": "Another super month for @Superwall - $3,480,600 ARR 2,273 apps",
+      "url": "https://x.com/jakemor/status/1895703948725559466",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "Company ARR, not revenue processed for Superwall customers."
+}

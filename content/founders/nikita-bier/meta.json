@@ -1,0 +1,82 @@
+{
+  "name": "Nikita Bier",
+  "headline": "Founder of tbh (acq. Meta) & Gas (acq. Discord)",
+  "bio": "Nikita Bier built the teen polling apps tbh (sold to Facebook) and Gas (sold to Discord), advised dozens of apps to No. 1 on the App Store, and ran product at X from mid-2025 to August 2026. He is known for teaching viral growth as a science: seeding one dense community, pushing K-factor above 1, and getting users to the aha moment in seconds.",
+  "apps": [
+    {
+      "name": "tbh",
+      "note": "No. 1 US app; sold to Facebook in 2017"
+    },
+    {
+      "name": "Gas",
+      "note": "$10–11M sales, ~10M downloads"
+    },
+    {
+      "name": "Five Labs",
+      "note": "Tens of millions of profiles in days"
+    },
+    {
+      "name": "Politify",
+      "note": "~4M users in one election season"
+    },
+    {
+      "name": "X",
+      "note": "Head of Product, mid-2025 to Aug 2026"
+    }
+  ],
+  "mrr": null,
+  "exit": "tbh → Meta (2017), Gas → Discord (2023)",
+  "tags": [
+    "Viral growth",
+    "K-factor & invites",
+    "Teen social apps",
+    "Onboarding",
+    "App Store ranking"
+  ],
+  "starters": [
+    "How do I seed my app into one high school to test if it can spread?",
+    "My K-factor is 0.8. What would you change first to get it above 1?",
+    "How do I get new users to the aha moment in under 3 seconds?",
+    "How do I spot latent demand the way you did with Sarahah and tbh?",
+    "With iOS contact limits, how should invites work in a new social app?",
+    "Should I raise VC for a paywall-arbitrage app, or stay bootstrapped?"
+  ],
+  "sources": [
+    {
+      "title": "How to consistently go viral: Nikita Bier’s playbook for winning at consumer apps",
+      "url": "https://www.youtube.com/watch?v=bhnfZhJWCWY",
+      "type": "youtube"
+    },
+    {
+      "title": "Every single tap is a miracle.",
+      "url": "https://x.com/nikitabier/status/1958799724934570401",
+      "type": "x"
+    },
+    {
+      "title": "is often an extra invite button or ranking contacts correctly",
+      "url": "https://x.com/nikitabier/status/1557132295714222080",
+      "type": "x"
+    },
+    {
+      "title": "There are 3 parts to growing a social app",
+      "url": "https://x.com/nikitabier/status/1597806976250961920",
+      "type": "x"
+    },
+    {
+      "title": "You should actually be asking: How much will they let me spend?",
+      "url": "https://x.com/nikitabier/status/1844050353387348081",
+      "type": "x"
+    },
+    {
+      "title": "Making an app go viral is a science",
+      "url": "https://x.com/nikitabier/status/1824491565622104552",
+      "type": "x"
+    },
+    {
+      "title": "There are basically two types of apps you can build",
+      "url": "https://x.com/nikitabier/status/1849291216166289772",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "Known for tbh and Gas exits; current MRR undisclosed."
+}

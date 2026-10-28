@@ -1,0 +1,76 @@
+{
+  "name": "Connor McLaren",
+  "bio": "Quittr co-founder focused on distribution, founder sales and building products around real demand. His research includes public posts and a joint interview with Alex Slater.",
+  "apps": [
+    {
+      "name": "Quittr"
+    },
+    {
+      "name": "Peer Pressur"
+    }
+  ],
+  "tags": [
+    "Distribution",
+    "Creator deals",
+    "Validation"
+  ],
+  "starters": [
+    "How do I know people want my app before I scale?",
+    "What can I learn from Quittr’s creator deals?",
+    "Where would you start with no marketing budget?",
+    "How do I sell the outcome instead of the features?",
+    "What makes a niche worth pursuing?",
+    "Roast the weakest part of my growth plan."
+  ],
+  "headline": "Co-founder of Quittr",
+  "mrr": {
+    "monthly": 500000,
+    "label": "$500K/month · Quittr (historical)",
+    "asOf": "Jul 2025",
+    "source": "https://x.com/connormclarenn/status/1941338975022833850"
+  },
+  "exit": null,
+  "sources": [
+    {
+      "title": "Original public revenue statement",
+      "url": "https://x.com/connormclarenn/status/1941338975022833850",
+      "type": "x"
+    },
+    {
+      "title": "Scaling Beyond Influencers: From Rags to Riches w/ Alex Slater and Co-Founder Connor McLaren",
+      "url": "https://www.youtube.com/watch?v=a3zjBMLzNUM",
+      "type": "youtube"
+    },
+    {
+      "title": "Connor McLaren — public X post 1",
+      "url": "https://x.com/connormclarenn/status/1889036309399777621",
+      "type": "x"
+    },
+    {
+      "title": "Connor McLaren — public X post 2",
+      "url": "https://x.com/connormclarenn/status/1889036310863647048",
+      "type": "x"
+    },
+    {
+      "title": "Connor McLaren — public X post 3",
+      "url": "https://x.com/connormclarenn/status/1889036312465838216",
+      "type": "x"
+    },
+    {
+      "title": "Connor McLaren — public X post 4",
+      "url": "https://x.com/connormclarenn/status/18890363140471197025",
+      "type": "x"
+    },
+    {
+      "title": "Connor McLaren — public X post 5",
+      "url": "https://x.com/connormclarenn/status/18890363156031981276",
+      "type": "x"
+    },
+    {
+      "title": "Connor McLaren — public X post 6",
+      "url": "https://x.com/connormclarenn/status/18890363173647770387",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "Historical company claim; later statements placed Quittr around $400–500K/month. Not a current revenue verification."
+}

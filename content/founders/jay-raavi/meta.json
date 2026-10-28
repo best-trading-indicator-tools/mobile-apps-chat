@@ -1,0 +1,48 @@
+{
+  "name": "Jay Raavi",
+  "bio": "Solo founder of NomadTable, built around helping travelers connect. His public material emphasizes doing the content yourself, supporting creators and word of mouth.",
+  "apps": [
+    {
+      "name": "NomadTable"
+    }
+  ],
+  "tags": [
+    "Solo building",
+    "UGC",
+    "Word of mouth"
+  ],
+  "starters": [
+    "How would you manage creators as a solo founder?",
+    "What should I learn by making content myself first?",
+    "What makes users tell friends about my app?",
+    "How do I keep a social app useful before it is big?",
+    "What can I learn from NomadTable’s creator program?",
+    "Roast my organic growth plan."
+  ],
+  "headline": "Solo founder of NomadTable",
+  "mrr": {
+    "monthly": 166667,
+    "label": "$2M ARR · NomadTable",
+    "asOf": "Jul 2026",
+    "source": "https://x.com/jayvraavi/status/2077832355293831214"
+  },
+  "exit": null,
+  "sources": [
+    {
+      "title": "Jay Raav Solo Traveler and Founder of Nomadtable.app",
+      "url": "https://www.youtube.com/watch?v=uqPC51SGYdo",
+      "type": "youtube"
+    },
+    {
+      "title": "Copy This UGC Strategy, It'll Make Your App Go Viral",
+      "url": "https://www.youtube.com/watch?v=RVnnqTrSKZY",
+      "type": "youtube"
+    },
+    {
+      "title": "Jay Raavi — public X post 1",
+      "url": "https://x.com/jayvraavi/status/2077832355293831214",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "NomadTable ARR; divided by 12, not a verified monthly recurring revenue snapshot."
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Aaron Paul",
+  "bio": "Builder associated with Sprout and Glam Up. His public posts cover UGC playbooks, product design and bootstrapped consumer-app growth.",
+  "apps": [
+    {
+      "name": "Sprout"
+    },
+    {
+      "name": "Glam Up"
+    }
+  ],
+  "tags": [
+    "UGC",
+    "Product design",
+    "Bootstrapping"
+  ],
+  "starters": [
+    "How would you build a repeatable UGC playbook?",
+    "What can I learn from Sprout’s positioning?",
+    "Does my product have a strong before-and-after story?",
+    "Which product details help organic distribution?",
+    "What should I test with my first ten creators?",
+    "Roast my plan to grow without funding."
+  ],
+  "headline": "CEO of Sprout & Glam Up",
+  "mrr": {
+    "monthly": 250000,
+    "label": "$250K+ MRR · Sprout",
+    "asOf": "May 2026",
+    "source": "https://x.com/_aaronpaul25/status/2054923222122996076"
+  },
+  "exit": null,
+  "sources": [
+    {
+      "title": "Aaron Paul — public X post 1",
+      "url": "https://x.com/_aaronpaul25/status/2059258328199418126",
+      "type": "x"
+    },
+    {
+      "title": "Aaron Paul — public X post 2",
+      "url": "https://x.com/_aaronpaul25/status/2059310300436861025",
+      "type": "x"
+    },
+    {
+      "title": "Aaron Paul — public X post 3",
+      "url": "https://x.com/_aaronpaul25/status/2054923222122996076",
+      "type": "x"
+    },
+    {
+      "title": "Aaron Paul — public X post 4",
+      "url": "https://x.com/_aaronpaul25/status/2055073675100004520",
+      "type": "x"
+    },
+    {
+      "title": "Aaron Paul — public X post 5",
+      "url": "https://x.com/_aaronpaul25/status/2054980734796878237",
+      "type": "x"
+    },
+    {
+      "title": "Aaron Paul — public X post 6",
+      "url": "https://x.com/_aaronpaul25/status/2054980736445276191",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "Direct co-founder statement for Sprout. Glam Up’s historical peak is a separate claim; do not sum peaks."
+}

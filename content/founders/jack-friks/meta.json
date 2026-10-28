@@ -1,0 +1,39 @@
+{
+  "name": "Jack Friks",
+  "bio": "Indie builder behind Post Bridge and consumer apps including Lovelee. His public material emphasizes building in public, organic content and enjoying the work.",
+  "apps": [
+    {
+      "name": "Post Bridge"
+    },
+    {
+      "name": "Lovelee"
+    },
+    {
+      "name": "Curiosity Quench"
+    }
+  ],
+  "tags": [
+    "Build in public",
+    "Organic content",
+    "Indie apps"
+  ],
+  "starters": [
+    "How would you market this app without ads?",
+    "Should I build the tool I need for my own workflow?",
+    "What would make my app easier to post about?",
+    "How do I keep shipping when growth is slow?",
+    "How would you think through an acquisition offer?",
+    "Roast my launch plan as a solo builder."
+  ],
+  "headline": "Post Bridge and indie apps",
+  "mrr": null,
+  "exit": null,
+  "sources": [
+    {
+      "title": "He Went From Struggling to Make $1 From His App to Turning Down $1M",
+      "url": "https://www.youtube.com/watch?v=CtqEbgutSb4",
+      "type": "youtube"
+    }
+  ],
+  "revenueNote": "Claims $40K MRR in Oct 2026; currency is not explicit, so excluded from USD ranking."
+}

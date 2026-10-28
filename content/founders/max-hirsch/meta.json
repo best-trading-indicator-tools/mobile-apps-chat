@@ -1,0 +1,63 @@
+{
+  "name": "Max Hirsch",
+  "bio": "Founder of Maxed AI sharing lessons from building and marketing his fitness app. His public material centers on founder-led content, hard paywalls, localization and listening to users.",
+  "apps": [
+    {
+      "name": "Maxed AI"
+    }
+  ],
+  "tags": [
+    "Founder content",
+    "Paywalls",
+    "Localization"
+  ],
+  "starters": [
+    "What should I film as my app’s first creator?",
+    "Would a hard paywall make sense for my app?",
+    "How do I improve the path from Instagram to the App Store?",
+    "What should I localize beyond the app itself?",
+    "How can a user community improve retention?",
+    "Roast my app screenshots and give me three fixes."
+  ],
+  "headline": "Founder of Maxed AI",
+  "mrr": {
+    "monthly": 15000,
+    "label": "$15K/month · Maxed AI",
+    "asOf": "Oct 2026",
+    "source": "https://x.com/MaxHirsch13/status/2114488032653095284"
+  },
+  "exit": null,
+  "sources": [
+    {
+      "title": "Max Hirsch — public X post 1",
+      "url": "https://x.com/MaxHirsch13/status/2114488032653095284",
+      "type": "x"
+    },
+    {
+      "title": "Max Hirsch — public X post 2",
+      "url": "https://x.com/MaxHirsch13/status/2109490445026054510",
+      "type": "x"
+    },
+    {
+      "title": "Max Hirsch — public X post 3",
+      "url": "https://x.com/MaxHirsch13/status/2104927896699543864",
+      "type": "x"
+    },
+    {
+      "title": "Max Hirsch — public X post 4",
+      "url": "https://x.com/MaxHirsch13/status/2115201520304046529",
+      "type": "x"
+    },
+    {
+      "title": "Max Hirsch — public X post 5",
+      "url": "https://x.com/MaxHirsch13/status/2115278556989407646",
+      "type": "x"
+    },
+    {
+      "title": "Max Hirsch — public X post 6",
+      "url": "https://x.com/MaxHirsch13/status/2114765572835807283",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "The $200K figure in the post is a future goal. Do not rank it as achieved revenue."
+}

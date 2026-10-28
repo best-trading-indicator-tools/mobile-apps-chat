@@ -1,0 +1,175 @@
+[
+  {
+    "slug": "zach-yadegari",
+    "name": "Zach Yadegari",
+    "handle": "zach_yadegari",
+    "headline": "Co-founder & CEO of Cal AI",
+    "accent": "#ff6a2b"
+  },
+  {
+    "slug": "henry-langmack",
+    "name": "Henry Langmack",
+    "handle": "henrylangmack",
+    "headline": "Co-founder of Cal AI, Rift",
+    "accent": "#f97316"
+  },
+  {
+    "slug": "blake-anderson",
+    "name": "Blake Anderson",
+    "handle": "blakeandersonw",
+    "headline": "Umax, RizzGPT, Cal AI",
+    "accent": "#38bdf8"
+  },
+  {
+    "slug": "matt-moss",
+    "name": "Matt Moss",
+    "handle": "thefuturematt",
+    "headline": "Founder of Locket",
+    "accent": "#facc15"
+  },
+  {
+    "slug": "jake-mor",
+    "name": "Jake Mor",
+    "handle": "jakemor",
+    "headline": "CEO of Superwall, the paywall company",
+    "accent": "#a78bfa"
+  },
+  {
+    "slug": "roy-lee",
+    "name": "Roy Lee",
+    "handle": "im_roy_lee",
+    "headline": "CEO of Cluely",
+    "accent": "#22d3ee"
+  },
+  {
+    "slug": "alex-slater",
+    "name": "Alex Slater",
+    "handle": "aslater",
+    "headline": "Co-founder of Quittr, Rift",
+    "accent": "#34d399"
+  },
+  {
+    "slug": "connor-mclaren",
+    "name": "Connor McLaren",
+    "handle": "connormclarenn",
+    "headline": "Co-founder of Quittr",
+    "accent": "#10b981"
+  },
+  {
+    "slug": "sarah-perl",
+    "name": "Sarah Perl",
+    "handle": "hhpriestess",
+    "headline": "Founder of Stella",
+    "accent": "#f472b6"
+  },
+  {
+    "slug": "nicole",
+    "name": "Nicole",
+    "handle": "madebycol",
+    "headline": "Builds viral AI apps",
+    "accent": "#fb7185"
+  },
+  {
+    "slug": "lucas-carry",
+    "name": "Lucas",
+    "handle": "lukecarry_",
+    "headline": "Consumer apps",
+    "accent": "#60a5fa"
+  },
+  {
+    "slug": "aaron-paul",
+    "name": "Aaron Paul",
+    "handle": "_aaronpaul25",
+    "headline": "CEO of Sprout & Glam Up",
+    "accent": "#4ade80"
+  },
+  {
+    "slug": "ernesto-lopez",
+    "name": "Ernesto Lopez",
+    "handle": "ErnestoSOFTWARE",
+    "headline": "Owns a portfolio of B2C apps",
+    "accent": "#fbbf24"
+  },
+  {
+    "slug": "jay-raavi",
+    "name": "Jay Raavi",
+    "handle": "jayvraavi",
+    "headline": "Solo founder of NomadTable",
+    "accent": "#2dd4bf"
+  },
+  {
+    "slug": "michael-que",
+    "name": "Michael Que",
+    "handle": "michaelque22",
+    "headline": "1M+ downloads, #2 Health & Fitness UK",
+    "accent": "#818cf8"
+  },
+  {
+    "slug": "nikita-bier",
+    "name": "Nikita Bier",
+    "handle": "nikitabier",
+    "headline": "Founder of tbh and Gas",
+    "accent": "#e879f9"
+  },
+  {
+    "slug": "jack-friks",
+    "name": "Jack Friks",
+    "handle": "jackfriks",
+    "headline": "Post Bridge and indie apps",
+    "accent": "#a3e635"
+  },
+  {
+    "slug": "adam-lyttle",
+    "name": "Adam Lyttle",
+    "handle": "adamlyttleapps",
+    "headline": "Indie app developer",
+    "accent": "#f59e0b"
+  },
+  {
+    "slug": "george-lampropoulos",
+    "name": "George Lampropoulos",
+    "handle": "GeorgeLampro20",
+    "headline": "Combat sports AI apps",
+    "accent": "#ef4444"
+  },
+  {
+    "slug": "max-hirsch",
+    "name": "Max Hirsch",
+    "handle": "MaxHirsch13",
+    "headline": "Founder of Maxed AI",
+    "accent": "#94a3b8"
+  },
+  {
+    "slug": "adapty",
+    "name": "Adapty Paywall Roaster",
+    "handle": "adapty",
+    "kind": "expert",
+    "headline": "Your paywall. The data. No sugarcoating.",
+    "accent": "#a78bfa",
+    "avatar": "/avatars/adapty.svg",
+    "specialty": "paywalls"
+  },
+  {
+    "slug": "marc-louvion",
+    "name": "Marc Louvion",
+    "handle": "marclou",
+    "headline": "ShipFast, DataFast & bootstrapped SaaS",
+    "accent": "#fb923c"
+  },
+  {
+    "slug": "mau-baron",
+    "name": "Mau Baron",
+    "handle": "maubaron",
+    "headline": "Prayer Lock · UGC & mobile-app growth",
+    "accent": "#fbbf24"
+  },
+  {
+    "slug": "ilias-ism",
+    "name": "Ilias Ism",
+    "handle": "illyism",
+    "headline": "SEO, GEO & AEO · search that converts",
+    "accent": "#22d3ee",
+    "kind": "expert",
+    "specialty": "search"
+  }
+]

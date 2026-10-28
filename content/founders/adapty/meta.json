@@ -1,0 +1,39 @@
+{
+  "name": "Adapty Paywall Roaster",
+  "headline": "Your paywall. The data. No sugarcoating.",
+  "bio": "Drop in a paywall screenshot for a pointed, evidence-based review. Get a scorecard, relevant benchmarks and three tests grounded in Adapty’s State of Paywalls 2026.",
+  "apps": [
+    {
+      "name": "State of Paywalls 2026",
+      "note": "78,000+ paywalls · 30,000+ apps"
+    }
+  ],
+  "mrr": null,
+  "exit": null,
+  "tags": [
+    "Paywall roast",
+    "Pricing",
+    "A/B tests",
+    "Benchmarks"
+  ],
+  "starters": [
+    "Roast my paywall screenshot. What should I fix first?",
+    "Compare these two paywalls and pick the first test.",
+    "Is my annual plan too expensive for my category?",
+    "Should I offer a free trial or use a hard paywall?",
+    "My trial-to-paid rate is low. Where should I look?",
+    "What should happen after someone closes my paywall?"
+  ],
+  "sources": [
+    {
+      "title": "State of Paywalls 2026 — full report",
+      "url": "https://adapty.io/state-of-paywalls/report/",
+      "type": "article"
+    },
+    {
+      "title": "State of Paywalls 2026 — source skill",
+      "url": "https://github.com/vkharlan-adapt/state-of-paywalls-2026-skill",
+      "type": "article"
+    }
+  ]
+}

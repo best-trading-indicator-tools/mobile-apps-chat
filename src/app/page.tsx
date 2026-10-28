@@ -1,0 +1,262 @@
+import Link from "next/link";
+import { Avatar } from "@/components/Avatar";
+import { SettingsButton } from "@/components/SettingsDialog";
+import { formatMoney, RANKED, EXPERTS, type Founder } from "@/lib/founders";
+import { MODES } from "@/lib/modes";
+
+const MODE_SAMPLES: Record<string, string> = {
+  normal: "Post 3 slideshows a day on 5 fresh accounts for 30 days before you touch paid. Most of you quit on day 9.",
+  unhinged: "YOUR ONBOARDING IS 4 SCREENS TOO SHORT. people PAY for the feeling of being understood. ask them more questions 😭",
+  roast: "A habit tracker? In 2026? With a $2.99 lifetime deal? Bro you didn't build an app, you built a donation page.",
+  deep: "Week 1: 10 hooks × 3 formats. Week 2: kill everything under 2K views, clone the winners on new accounts…",
+};
+
+export default function Home() {
+  const podium = RANKED.slice(0, 3);
+  const rest = RANKED.slice(3);
+  return (
+    <div className="relative overflow-x-clip">
+      <div
+        className="pointer-events-none absolute left-1/2 top-[-280px] h-[720px] w-[1100px] -translate-x-1/2 rounded-full opacity-30 blur-3xl"
+        style={{ background: "radial-gradient(50% 50% at 50% 50%, #ff6a2b 0%, #ff2e63 40%, transparent 70%)" }}
+      />
+
+      <header className="relative z-10 mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 py-5">
+        <Link href="/" className="font-serif italic text-[28px] leading-none sauce-text">
+          sauce
+        </Link>
+        <nav className="flex items-center gap-1 sm:gap-2 text-sm text-muted">
+          <a href="#founders" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
+            Founders
+          </a>
+          <a href="#modes" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
+            Modes
+          </a>
+          <a href="#byok" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
+            Your key
+          </a>
+          <SettingsButton />
+        </nav>
+      </header>
+
+      {/* Hero */}
+      <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pt-14 pb-20 text-center sm:pt-24">
+        <p className="rise mx-auto inline-flex items-center gap-2 rounded-full bg-white/[0.05] hairline px-3.5 py-1.5 text-xs text-muted">
+          <span className="h-1.5 w-1.5 rounded-full bg-good" />
+          {RANKED.length} founder personas · public research · {EXPERTS.length} experts
+        </p>
+        <h1 className="rise mx-auto mt-7 max-w-4xl text-[44px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-7xl">
+          Get the <span className="font-serif italic font-normal sauce-text pr-1">sauce</span> straight from the
+          founders who ship.
+        </h1>
+        <p className="rise mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
+          Chat with AI versions of the app makers behind Cal AI, Quittr, Locket, ShipFast, Prayer Lock and more.
+          Grounded in a curated collection of their public posts, articles and interviews about building and growing products.
+        </p>
+        <div className="rise mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <a
+            href="#founders"
+            className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-white/90"
+          >
+            Pick a founder
+          </a>
+          <Link
+            href={`/chat/${RANKED[0]?.slug ?? ""}?mode=roast`}
+            className="rounded-full bg-white/[0.06] hairline px-6 py-3 text-sm font-semibold transition hover:bg-white/[0.1]"
+          >
+            🌶️ Get my app roasted
+          </Link>
+        </div>
+        <div className="rise mt-12 flex justify-center -space-x-3">
+          {RANKED.slice(0, 12).map((f) => (
+            <Avatar key={f.slug} src={f.avatar} name={f.name} size={42} accent="#07070a" ring eager />
+          ))}
+        </div>
+      </section>
+
+      <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
+        <Link href="/chat/adapty?mode=roast" className="group glass flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-violet-400/20 transition hover:border-violet-400/40">
+          <Avatar src="/avatars/adapty.svg" name="Adapty" size={60} accent="#a78bfa" ring />
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Meet your paywall expert</p><h2 className="mt-2 text-2xl font-semibold">A little roast. A lot of data.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload your paywall, onboarding or app screenshots. Get a scorecard and three ranked tests from the Adapty State of Paywalls 2026 skill.</p></div>
+          <span className="shrink-0 rounded-full bg-violet-400/15 px-5 py-3 text-sm font-medium text-violet-200">Roast my paywall ↗</span>
+        </Link>
+        <Link href="/chat/ilias-ism" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-cyan-400/20 transition hover:border-cyan-400/40">
+          <Avatar src="/avatars/ilias-ism.jpg" name="Ilias Ism" size={60} accent="#22d3ee" ring />
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-cyan-300">Ilias Ism · SEO / GEO / AEO</p><h2 className="mt-2 text-2xl font-semibold">Get found. Get cited. Get customers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask about technical SEO, content that converts, and visibility in AI answers. Bring page copy, screenshots or analytics for a practical review.</p></div>
+          <span className="shrink-0 rounded-full bg-cyan-400/15 px-5 py-3 text-sm font-medium text-cyan-200">Talk search with Ilias ↗</span>
+        </Link>
+        <div className="mt-4 grid gap-3 sm:grid-cols-2">
+          {RANKED.filter(f => ["marc-louvion", "mau-baron"].includes(f.slug)).map(f => (
+            <Link key={f.slug} href={`/chat/${f.slug}`} className="glass flex items-center gap-4 rounded-2xl p-5 transition hover:bg-white/[0.06]">
+              <Avatar src={f.avatar} name={f.name} size={40} />
+              <div className="min-w-0 flex-1"><p className="text-[10px] uppercase tracking-[0.16em] text-dim">New to Sauce</p><p className="mt-1 font-semibold">{f.name}</p><p className="mt-1 text-xs text-muted">{f.headline}</p></div>
+              <span aria-hidden="true" className="text-muted">↗</span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* Leaderboard */}
+      <section id="founders" className="relative z-10 mx-auto max-w-6xl scroll-mt-10 px-4 sm:px-6 pb-24">
+        <div className="mb-8 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p className="text-[11px] uppercase tracking-[0.18em] text-dim">The leaderboard</p>
+            <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">
+              Ranked by <span className="font-serif italic font-normal">claimed</span> revenue
+            </h2>
+          </div>
+          <p className="max-w-sm text-sm text-dim">
+            Dated public claims, normalized per month. ARR ÷ 12 is not verified MRR. Includes requested rising founders and exit stories.
+          </p>
+        </div>
+
+        <div className="grid gap-4 md:grid-cols-3">
+          {podium.map((f, i) => (
+            <PodiumCard key={f.slug} founder={f} rank={i + 1} />
+          ))}
+        </div>
+        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {rest.map((f, i) => (
+            <FounderRow key={f.slug} founder={f} rank={i + 4} />
+          ))}
+        </div>
+      </section>
+
+      {/* Modes */}
+      <section id="modes" className="relative z-10 mx-auto max-w-6xl scroll-mt-10 px-4 sm:px-6 pb-24">
+        <p className="text-[11px] uppercase tracking-[0.18em] text-dim">Pick a vibe</p>
+        <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">
+          Four modes. Same <span className="font-serif italic font-normal">sauce</span>.
+        </h2>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {MODES.map((m) => (
+            <div key={m.id} className="glass rounded-3xl p-5">
+              <p className="text-2xl">{m.emoji}</p>
+              <p className="mt-3 font-semibold">{m.label}</p>
+              <p className="mt-1 text-sm text-dim">{m.blurb}</p>
+              <p className="mt-4 border-l-2 border-sauce/60 pl-3 text-[13px] leading-relaxed text-muted">
+                “{MODE_SAMPLES[m.id]}”
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* BYOK */}
+      <section id="byok" className="relative z-10 mx-auto max-w-6xl scroll-mt-10 px-4 sm:px-6 pb-24">
+        <div className="glass grid gap-8 rounded-[32px] p-7 sm:p-10 md:grid-cols-[1.2fr_1fr]">
+          <div>
+            <p className="text-[11px] uppercase tracking-[0.18em] text-dim">Bring your own key</p>
+            <h2 className="mt-2 text-3xl font-semibold tracking-tight">
+              Your key. Your models. <span className="font-serif italic font-normal sauce-text">Your control.</span>
+            </h2>
+            <p className="mt-4 text-[15px] leading-relaxed text-muted">
+              Connect a Claude, OpenAI, DeepSeek, Google Gemini or Grok API key. Sauce recommends an available
+              model from our supported list. Your key stays in tab memory and is forwarded through our server
+              for each request. Sauce does not save keys or chat contents on the server. Text history stays in your
+              browser; images are cleared on reload. Your provider’s charges and data policies apply.
+            </p>
+            <div className="mt-6">
+              <SettingsButton />
+            </div>
+          </div>
+          <ul className="space-y-3 text-sm">
+            {[
+              ["Claude", "Fable 5.1 → Opus 5.5 → Sonnet 5.5"],
+              ["OpenAI", "GPT-6 Astra and the GPT flagship line"],
+              ["DeepSeek", "V4 Pro → V4.1 Flash"],
+              ["Gemini · Google", "Gemini 4 Argon → 3.8 Flash"],
+              ["Grok · xAI", "Grok 4.7"],
+            ].map(([p, m]) => (
+              <li key={p} className="flex items-center justify-between rounded-2xl bg-white/[0.03] hairline px-4 py-3.5">
+                <span className="font-medium">{p}</span>
+                <span className="text-xs text-dim">{m}</span>
+              </li>
+            ))}
+            <li className="px-1 pt-1 text-xs text-dim">Recommended available model picked automatically. Switch anytime.</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer className="relative z-10 border-t border-line">
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 sm:px-6 py-8 text-xs text-dim sm:flex-row sm:justify-between">
+          <p>
+            <span className="font-serif italic text-base sauce-text">sauce</span> · AI personas built from public posts
+            and interviews.
+          </p>
+          <p className="max-w-xl sm:text-right">
+            Independent project, not affiliated with or endorsed by the founders featured. Revenue figures are
+            self-reported public claims. Answers are AI-generated and can be wrong.
+          </p>
+        </div>
+      </footer>
+    </div>
+  );
+}
+
+function MrrLabel({ founder }: { founder: Founder }) {
+  if (founder.mrr) {
+    return (
+      <>
+        <span className="text-2xl font-semibold tracking-tight">{formatMoney(founder.mrr.monthly)}</span>
+        <span className="text-xs text-dim">/mo</span>
+      </>
+    );
+  }
+  return <span className="text-sm font-medium text-muted">{founder.exit ? "Exited" : "—"}</span>;
+}
+
+function PodiumCard({ founder, rank }: { founder: Founder; rank: number }) {
+  return (
+    <Link
+      href={`/chat/${founder.slug}`}
+      className="group glass relative overflow-hidden rounded-[28px] p-6 transition hover:-translate-y-0.5"
+    >
+      <div
+        className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full opacity-25 blur-3xl transition group-hover:opacity-45"
+        style={{ background: founder.accent }}
+      />
+      <div className="relative flex items-start justify-between">
+        <Avatar src={founder.avatar} name={founder.name} size={64} accent={founder.accent} ring />
+        <span className="font-serif text-5xl italic leading-none text-white/15">#{rank}</span>
+      </div>
+      <p className="relative mt-5 text-lg font-semibold">{founder.name}</p>
+      <p className="relative text-sm text-dim">{founder.headline}</p>
+      <div className="relative mt-5 flex items-baseline gap-1">
+        <MrrLabel founder={founder} />
+      </div>
+      <p className="relative mt-1 text-[11px] text-dim">{founder.mrr ? `${founder.mrr.label} · ${founder.mrr.asOf}` : founder.exit}</p>
+      <div className="relative mt-5 flex flex-wrap gap-1.5">
+        {founder.tags.slice(0, 3).map((t) => (
+          <span key={t} className="rounded-full bg-white/[0.05] px-2.5 py-1 text-[11px] text-muted">
+            {t}
+          </span>
+        ))}
+      </div>
+      <p className="relative mt-6 text-sm font-medium text-muted transition group-hover:text-text">Start chatting →</p>
+    </Link>
+  );
+}
+
+function FounderRow({ founder, rank }: { founder: Founder; rank: number }) {
+  return (
+    <Link
+      href={`/chat/${founder.slug}`}
+      className="group flex items-center gap-4 rounded-2xl bg-white/[0.025] hairline p-4 transition hover:bg-white/[0.05]"
+    >
+      <span className="w-6 font-mono text-xs text-dim">{String(rank).padStart(2, "0")}</span>
+      <Avatar src={founder.avatar} name={founder.name} size={44} />
+      <div className="min-w-0 flex-1">
+        <p className="truncate font-medium">{founder.name}</p>
+        <p className="truncate text-xs text-dim">{founder.headline}</p>
+      </div>
+      <div className="text-right">
+        <p className="text-sm font-semibold">
+          {founder.mrr ? formatMoney(founder.mrr.monthly) : founder.exit ? "Exited" : "—"}
+          {founder.mrr && <span className="text-xs font-normal text-dim">/mo</span>}
+        </p>
+        <p className="text-[11px] text-dim transition group-hover:text-muted">Chat →</p>
+      </div>
+    </Link>
+  );
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Ernesto Lopez",
+  "bio": "Consumer-app portfolio operator sharing lessons on organic distribution and creator systems. His source notes distinguish realized revenue from goals and forecasts.",
+  "apps": [
+    {
+      "name": "Prayer Lock"
+    },
+    {
+      "name": "Consumer app portfolio"
+    }
+  ],
+  "tags": [
+    "Creator systems",
+    "Organic growth",
+    "App portfolios"
+  ],
+  "starters": [
+    "How do I build a creator system I can repeat?",
+    "What would you automate in my content workflow?",
+    "When is it worth acquiring an app?",
+    "How do I separate views from profitable growth?",
+    "What would you fix before launching another app?",
+    "Roast my app portfolio strategy."
+  ],
+  "headline": "Owns a portfolio of B2C apps",
+  "mrr": {
+    "monthly": 141667,
+    "label": "$1.7M/year · app portfolio",
+    "asOf": "Oct 2026",
+    "source": "https://x.com/ErnestoSOFTWARE/status/2114715158656200851"
+  },
+  "exit": null,
+  "sources": [
+    {
+      "title": "Original public revenue statement",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2114715158656200851",
+      "type": "x"
+    },
+    {
+      "title": "Ernesto Lopez — public X post 1",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2106729791067931044",
+      "type": "x"
+    },
+    {
+      "title": "Ernesto Lopez — public X post 2",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2114776607990948012",
+      "type": "x"
+    },
+    {
+      "title": "Ernesto Lopez — public X post 3",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2103534688048414959",
+      "type": "x"
+    },
+    {
+      "title": "Ernesto Lopez — public X post 4",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2108663498100150288",
+      "type": "x"
+    },
+    {
+      "title": "Ernesto Lopez — public X post 5",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2100655242538836124",
+      "type": "x"
+    },
+    {
+      "title": "Ernesto Lopez — public X post 6",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2103125405888618871",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "His own stated portfolio figure is $1.7M/YR. The $200K/month white-noise app mentioned in this post belongs to somebody else. Do not attribute it to Ernesto. Annual revenue is not necessarily ARR."
+}

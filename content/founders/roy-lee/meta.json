@@ -1,0 +1,71 @@
+{
+  "name": "Roy Lee",
+  "bio": "Founder of Cluely, known for provocative launches and founder-led distribution. His public revenue claims have included a correction; the source notes preserve that distinction.",
+  "apps": [
+    {
+      "name": "Cluely"
+    },
+    {
+      "name": "Interview Coder"
+    }
+  ],
+  "tags": [
+    "Launches",
+    "Founder content",
+    "Positioning"
+  ],
+  "starters": [
+    "How would you make my launch worth talking about?",
+    "What is the strongest hook for my product demo?",
+    "How do I turn attention into paying customers?",
+    "What should I post as the founder?",
+    "What would you cut from this product pitch?",
+    "Roast my launch plan and give me a better one."
+  ],
+  "headline": "CEO of Cluely",
+  "mrr": {
+    "monthly": 433333,
+    "label": "$5.2M ARR · Cluely (historical)",
+    "asOf": "Jun 2025; corrected Mar 2026",
+    "source": "https://x.com/im_roy_lee/status/2029606868369236088"
+  },
+  "exit": null,
+  "sources": [
+    {
+      "title": "Original public revenue statement",
+      "url": "https://x.com/im_roy_lee/status/2029606868369236088",
+      "type": "x"
+    },
+    {
+      "title": "Roy Lee — public X post 1",
+      "url": "https://x.com/im_roy_lee/status/1905063484783472859",
+      "type": "x"
+    },
+    {
+      "title": "Roy Lee — public X post 2",
+      "url": "https://x.com/im_roy_lee/status/1938718987975827651",
+      "type": "x"
+    },
+    {
+      "title": "Roy Lee — public X post 3",
+      "url": "https://x.com/im_roy_lee/status/1936138361011585190",
+      "type": "x"
+    },
+    {
+      "title": "Roy Lee — public X post 4",
+      "url": "https://x.com/im_roy_lee/status/1940489514415542351",
+      "type": "x"
+    },
+    {
+      "title": "Roy Lee — public X post 5",
+      "url": "https://x.com/im_roy_lee/status/1934740529113432139",
+      "type": "x"
+    },
+    {
+      "title": "Roy Lee — public X post 6",
+      "url": "https://x.com/im_roy_lee/status/1940675563242639443",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "Roy’s March 2026 correction concerns June 2025 revenue. It retracts the $7M ARR story and distinguishes $5.2M ARR from $6.3M run rate. This is not a current revenue claim."
+}

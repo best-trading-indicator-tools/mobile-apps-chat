@@ -1,0 +1,63 @@
+{
+  "name": "Sarah Perl",
+  "bio": "Founder of Stella, translating an audience and understanding of its needs into a consumer app. Her public material covers founder-led content, positioning and emotional product value.",
+  "apps": [
+    {
+      "name": "Stella"
+    }
+  ],
+  "tags": [
+    "Audience",
+    "Organic growth",
+    "Positioning"
+  ],
+  "starters": [
+    "How do I turn an existing audience into app users?",
+    "Does this onboarding speak my users’ language?",
+    "What emotional outcome should my app sell?",
+    "How would you market without paid ads?",
+    "Which content would make my app feel personal?",
+    "Roast my app’s headline and value proposition."
+  ],
+  "headline": "Founder of Stella",
+  "mrr": {
+    "monthly": 500000,
+    "label": "≈$500K/month · Stella",
+    "asOf": "Oct 2026",
+    "source": "https://x.com/hhpriestess/status/2110058342559186985"
+  },
+  "exit": null,
+  "sources": [
+    {
+      "title": "Sarah Perl — public X post 1",
+      "url": "https://x.com/hhpriestess/status/2110058342559186985",
+      "type": "x"
+    },
+    {
+      "title": "Sarah Perl — public X post 2",
+      "url": "https://x.com/hhpriestess/status/2036612592722989071",
+      "type": "x"
+    },
+    {
+      "title": "Sarah Perl — public X post 3",
+      "url": "https://x.com/hhpriestess/status/2112287069473251490",
+      "type": "x"
+    },
+    {
+      "title": "Sarah Perl — public X post 4",
+      "url": "https://x.com/hhpriestess/status/2112028231000093119",
+      "type": "x"
+    },
+    {
+      "title": "Sarah Perl — public X post 5",
+      "url": "https://x.com/hhpriestess/status/2112026761450152073",
+      "type": "x"
+    },
+    {
+      "title": "Sarah Perl — public X post 6",
+      "url": "https://x.com/hhpriestess/status/2110163791459524839",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "Approximate monthly revenue claim; not explicitly labeled recurring MRR."
+}

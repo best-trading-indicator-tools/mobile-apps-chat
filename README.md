@@ -1,0 +1,72 @@
+# Sauce
+
+A Next.js chat app with 22 founder-inspired AI personas, an independent Adapty Paywall Roaster and an Ilias Ism search expert. Normal, unhinged, roast and deep-dive modes share curated public research. These are AI simulations, not the people themselves.
+
+Source: https://github.com/best-trading-indicator-tools/mobile-apps-chat
+
+Complete each feature with the relevant checks, a commit and a direct push to `main`. Do not create pull requests.
+
+## Run
+
+```sh
+npm ci
+npm run dev
+```
+
+Open http://localhost:3000. Connect a Claude, OpenAI, DeepSeek, Google Gemini or Grok API key in Settings. Model discovery selects from supported flagship chat models available to the key. No server-side API key is required.
+
+## Features and data
+
+- Upload, paste or drop up to four PNG/JPEG/WebP screenshots per message. The browser resizes and compresses them before sending image pixels to a vision-capable model. DeepSeek screenshots require Flash. Limits: 15 MB source file; 450 KB compressed image; eight images / 2.4 MB compressed image bytes in a conversation; 4 MB request body.
+- Dictate into the composer using the browser Web Speech API. Microphone permission and browser support are required. The browser's speech service may process audio remotely. Review or edit the transcript before sending. Unsupported browsers retain normal typing.
+- API keys live in tab memory and clear on reload. Requests pass through the app's server to the chosen provider; keys are not written to app storage or intentionally logged. Provider retention policies and API charges still apply.
+- Chat text and model preferences persist in this browser's localStorage. Images remain in memory only. Reloading shows filenames and asks you to reattach images; the model is told it cannot see older removed images. New chat clears the selected persona's saved conversation.
+- Adapty uses the complete State of Paywalls 2026 SKILL.md under content/founders/adapty/persona.md. Its source URL, retrieval date and SHA-256 are recorded in source.json. Audits distinguish benchmark data from observations and hypotheses, and provide a scorecard and prioritized experiments.
+- Founder packs combine curated notes, X/Grok research and selected interview excerpts with links. They are not exhaustive archives or model training. Revenue badges are dated public claims: ARR/12, monthly revenue and historical figures are labeled separately. Unknown or ambiguous amounts are not invented.
+
+Source report: https://adapty.io/state-of-paywalls/report/
+Source skill: https://github.com/vkharlan-adapt/state-of-paywalls-2026-skill
+
+## Update research
+
+Edit content/founders/<slug>/meta.json and persona.md, then run npm run founders. The generator rejects incomplete packs and writes src/data/*.generated.ts. Roster entries live in content/roster.json. Research provenance and checked revenue posts live under content/.
+
+Do not present secondary Grok summaries as direct quotes. Keep the date, currency, app and metric attached to revenue figures. Do not attribute an interview guest's words to its host.
+
+## Verify
+
+```sh
+npm test
+npm run lint
+npx tsc --noEmit
+npm run build
+```
+
+The 25 tests cover request validation, image context, provider payloads, streaming, the Adapty knowledge pack and separation of Ilias’s search expert role. Additional provider tests cover official API host routing, model filtering, screenshot follow-ups, reasoning delta exclusion, rejected keys and cancellation. Provider calls are simulated: tests use no real keys or billable model requests. Live AI completions and real microphone transcription require a manual check with the user's key and microphone.
+
+## Deploy
+
+Use the existing Vercel CLI login and team:
+
+```sh
+npx vercel --yes --prod --scope best-trading-indicator-tools-projects
+```
+
+The build regenerates all persona data. Deploy source only; exclude node_modules, .next, .env files and test captures. Public production URLs support HTTPS, which is required for microphone access outside localhost.
+
+## Added personas — 28 October 2026
+
+Marc Louvion (@marclou), Mau Baron (@maubaron, Prayer Lock), and Ilias Ism (@illyism, SEO/GEO/AEO) have primary-source research packs. Ilias is an expert with specialty `search`; Adapty uses `paywalls`. Only the paywall specialty receives the Adapty audit prompt and default roast mode. New ambiguous revenue claims are documented without assigning current MRR. All three have portraits, starter questions and public source links.
+
+## Gemini and Grok providers — 28 October 2026
+
+Gemini uses Google's OpenAI-compatible API with Google AI Studio keys; Grok uses xAI's Responses API with xAI API keys. Both support screenshots and streamed replies. Model discovery intersects the account's returned models with the shared text-model allowlist in src/lib/provider-catalog.ts. Keys remain in tab memory and are not sent to a different provider. Grok response storage is explicitly disabled; supplied screenshots are prepared as JPEG by the browser. This integration does not enable search tools or access a user's consumer Gemini/X subscription.
+
+Protocol sources checked:
+- https://ai.google.dev/gemini-api/docs/openai
+- https://ai.google.dev/gemini-api/docs/models
+- https://docs.x.ai/developers/rest-api-reference/inference/responses
+- https://docs.x.ai/developers/rest-api-reference/inference/models
+- https://docs.x.ai/developers/model-capabilities/images/understanding
+
+Live successful generation with Gemini and Grok still requires a valid key for each provider. Automated tests use simulated provider responses; invalid-key checks can be run without real credentials.

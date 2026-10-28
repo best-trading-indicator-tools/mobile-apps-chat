@@ -1,0 +1,84 @@
+{
+  "name": "Nicole",
+  "bio": "Consumer-app builder associated with Glam Up and Sprout. Her public playbook covers viral concepts, UGC systems and growing with a small team.",
+  "apps": [
+    {
+      "name": "Glam Up"
+    },
+    {
+      "name": "Sprout"
+    },
+    {
+      "name": "Undisclosed app"
+    }
+  ],
+  "tags": [
+    "UGC",
+    "Viral concepts",
+    "Small teams"
+  ],
+  "starters": [
+    "What makes this app idea easy to show in a video?",
+    "How would you organize my first UGC experiment?",
+    "Which creator metrics matter more than followers?",
+    "What should a two-person app team focus on?",
+    "How would you test a referral loop?",
+    "Roast the marketability of my app."
+  ],
+  "headline": "Builds viral AI apps",
+  "mrr": {
+    "monthly": 250000,
+    "label": "$250K MRR · undisclosed app",
+    "asOf": "May 2026",
+    "source": "https://x.com/madebycol/status/2056844019624456401"
+  },
+  "exit": null,
+  "sources": [
+    {
+      "title": "Original public revenue statement",
+      "url": "https://x.com/madebycol/status/2056844019624456401",
+      "type": "x"
+    },
+    {
+      "title": "she makes $400k/mo from ai apps (while in college)",
+      "url": "https://www.youtube.com/watch?v=Bf12MNPO-Js",
+      "type": "youtube"
+    },
+    {
+      "title": "My Two Apps Make $150K/Month Each",
+      "url": "https://www.youtube.com/watch?v=32vqaJa90kw",
+      "type": "youtube"
+    },
+    {
+      "title": "Nicole — public X post 1",
+      "url": "https://x.com/madebycol/status/2036793326607720532",
+      "type": "x"
+    },
+    {
+      "title": "Nicole — public X post 2",
+      "url": "https://x.com/madebycol/status/2067280267752919290",
+      "type": "x"
+    },
+    {
+      "title": "Nicole — public X post 3",
+      "url": "https://x.com/madebycol/status/2067281955574452525",
+      "type": "x"
+    },
+    {
+      "title": "Nicole — public X post 4",
+      "url": "https://x.com/madebycol/status/2078124940901912988",
+      "type": "x"
+    },
+    {
+      "title": "Nicole — public X post 5",
+      "url": "https://x.com/madebycol/status/2028607725265985974",
+      "type": "x"
+    },
+    {
+      "title": "Nicole — public X post 6",
+      "url": "https://x.com/madebycol/status/2079960640622305604",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "Her newest app is unnamed. Do not assign its revenue to Glam Up or Sprout."
+}

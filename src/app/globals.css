@@ -1,0 +1,206 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #07070a;
+  --bg-2: #0c0c10;
+  --panel: rgba(255, 255, 255, 0.035);
+  --panel-strong: rgba(255, 255, 255, 0.06);
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.14);
+  --text: #f5f5f4;
+  --muted: #a8a29e;
+  --dim: #78716c;
+  --sauce: #ff6a2b;
+  --sauce-2: #ff2e63;
+  --sauce-soft: rgba(255, 106, 43, 0.14);
+  --good: #4ade80;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
+  --color-panel: var(--panel);
+  --color-panel-strong: var(--panel-strong);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-dim: var(--dim);
+  --color-sauce: var(--sauce);
+  --color-sauce-2: var(--sauce-2);
+  --color-good: var(--good);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-instrument-serif);
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+body {
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(255, 106, 43, 0.35);
+  color: #fff;
+}
+
+/* Soft film grain over everything for a printed, premium texture */
+.grain::before {
+  content: "";
+  position: fixed;
+  inset: -50%;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+.sauce-text {
+  background: linear-gradient(100deg, #ffb36b 0%, var(--sauce) 35%, var(--sauce-2) 80%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.sauce-bg {
+  background: linear-gradient(100deg, var(--sauce) 0%, var(--sauce-2) 100%);
+}
+
+.hairline {
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.glass {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+  box-shadow:
+    inset 0 0 0 1px var(--line),
+    0 20px 60px -30px rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(18px);
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  scrollbar-width: none;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes pulse-dot {
+  0%,
+  80%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.typing span {
+  animation: pulse-dot 1.2s infinite ease-in-out;
+}
+.typing span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.typing span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+/* Markdown inside chat bubbles */
+.prose-chat {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #e7e5e4;
+}
+.prose-chat > * + * {
+  margin-top: 0.75em;
+}
+.prose-chat strong {
+  color: #fff;
+  font-weight: 600;
+}
+.prose-chat a {
+  color: #ffb08a;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(255, 176, 138, 0.4);
+}
+.prose-chat ul,
+.prose-chat ol {
+  padding-left: 1.2em;
+}
+.prose-chat ul {
+  list-style: disc;
+}
+.prose-chat ol {
+  list-style: decimal;
+}
+.prose-chat li + li {
+  margin-top: 0.3em;
+}
+.prose-chat li::marker {
+  color: var(--dim);
+}
+.prose-chat h1,
+.prose-chat h2,
+.prose-chat h3 {
+  font-weight: 600;
+  color: #fff;
+  font-size: 1.02em;
+}
+.prose-chat code {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 0.88em;
+  background: rgba(255, 255, 255, 0.07);
+  padding: 0.12em 0.35em;
+  border-radius: 6px;
+}
+.prose-chat pre {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.9em 1em;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+.prose-chat pre code {
+  background: none;
+  padding: 0;
+}
+.prose-chat blockquote {
+  border-left: 2px solid var(--sauce);
+  padding-left: 0.9em;
+  color: var(--muted);
+}
+.prose-chat table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92em;
+}
+.prose-chat th,
+.prose-chat td {
+  border-bottom: 1px solid var(--line);
+  padding: 0.4em 0.5em;
+  text-align: left;
+}

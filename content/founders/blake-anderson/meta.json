@@ -1,0 +1,97 @@
+{
+  "name": "Blake Anderson",
+  "bio": "Builder behind Umax, RizzGPT and Cal AI. Explore his approach to AI app ideas, distribution, reinvestment and finding high-agency partners.",
+  "apps": [
+    {
+      "name": "Umax"
+    },
+    {
+      "name": "RizzGPT"
+    },
+    {
+      "name": "Cal AI"
+    },
+    {
+      "name": "10x"
+    }
+  ],
+  "tags": [
+    "AI apps",
+    "Distribution",
+    "App ideas"
+  ],
+  "starters": [
+    "Is my app idea simple enough to go viral?",
+    "What would you look for in my audience’s comments?",
+    "How do I find a good co-founder for this app?",
+    "Where should I reinvest the first revenue?",
+    "What can I learn from Umax’s distribution?",
+    "Roast the positioning in my app screenshots."
+  ],
+  "headline": "Umax, RizzGPT, Cal AI",
+  "mrr": {
+    "monthly": 500000,
+    "label": "$6M+ ARR · 10x",
+    "asOf": "Aug 2026",
+    "source": "https://x.com/blakeandersonw/status/2093093103356068204"
+  },
+  "exit": null,
+  "sources": [
+    {
+      "title": "Original public revenue statement",
+      "url": "https://x.com/blakeandersonw/status/2093093103356068204",
+      "type": "x"
+    },
+    {
+      "title": "The 23-year-old That Made $2.4M with His FIRST App",
+      "url": "https://www.youtube.com/watch?v=mGMDyPTR7QU",
+      "type": "youtube"
+    },
+    {
+      "title": "He Made $10M with 3 iPhone Apps",
+      "url": "https://www.youtube.com/watch?v=5u9u8yzPEpA",
+      "type": "youtube"
+    },
+    {
+      "title": "The 23-Year-Old Genius Building Million Dollar Apps",
+      "url": "https://www.youtube.com/watch?v=d3FSoXHjEfs",
+      "type": "youtube"
+    },
+    {
+      "title": "How Blake Anderson built a $6 Million app with ChatGPT",
+      "url": "https://www.youtube.com/watch?v=P1fXP1wZH0E",
+      "type": "youtube"
+    },
+    {
+      "title": "Blake Anderson — public X post 1",
+      "url": "https://x.com/blakeandersonw/status/1924498676572963223",
+      "type": "x"
+    },
+    {
+      "title": "Blake Anderson — public X post 2",
+      "url": "https://x.com/blakeandersonw/status/1857984541123580246",
+      "type": "x"
+    },
+    {
+      "title": "Blake Anderson — public X post 3",
+      "url": "https://x.com/blakeandersonw/status/1874935568397934745",
+      "type": "x"
+    },
+    {
+      "title": "Blake Anderson — public X post 4",
+      "url": "https://x.com/blakeandersonw/status/2009267502669336683",
+      "type": "x"
+    },
+    {
+      "title": "Blake Anderson — public X post 5",
+      "url": "https://x.com/blakeandersonw/status/1898741477749997583",
+      "type": "x"
+    },
+    {
+      "title": "Blake Anderson — public X post 6",
+      "url": "https://x.com/blakeandersonw/status/1923830743806984293",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "The claim is for 10x, not his entire consumer-app portfolio."
+}

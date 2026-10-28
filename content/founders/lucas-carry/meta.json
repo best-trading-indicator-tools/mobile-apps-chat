@@ -1,0 +1,68 @@
+{
+  "name": "Lucas",
+  "bio": "Consumer-app operator sharing candid lessons on UGC, faceless content and paid distribution. Specific app names and current portfolio revenue are not consistently disclosed.",
+  "apps": [
+    {
+      "name": "Consumer apps"
+    }
+  ],
+  "tags": [
+    "UGC",
+    "Creative testing",
+    "Paid ads"
+  ],
+  "starters": [
+    "Are my UGC costs reasonable for this app?",
+    "What makes a slideshow actually convert?",
+    "How should I test my first paid creatives?",
+    "Which growth metrics would you ignore?",
+    "How do I tell a good creator from a good salesperson?",
+    "Roast the unit economics of my marketing plan."
+  ],
+  "headline": "Consumer apps",
+  "mrr": {
+    "monthly": 14000,
+    "label": "≈$14K/month · consumer apps",
+    "asOf": "Aug 2025",
+    "source": "https://x.com/lukecarry_/status/1960624046737121626"
+  },
+  "exit": null,
+  "sources": [
+    {
+      "title": "Original public revenue statement",
+      "url": "https://x.com/lukecarry_/status/1960624046737121626",
+      "type": "x"
+    },
+    {
+      "title": "Lucas — public X post 1",
+      "url": "https://x.com/lukecarry_/status/2114255053552791726",
+      "type": "x"
+    },
+    {
+      "title": "Lucas — public X post 2",
+      "url": "https://x.com/lukecarry_/status/2109935188885286971",
+      "type": "x"
+    },
+    {
+      "title": "Lucas — public X post 3",
+      "url": "https://x.com/lukecarry_/status/1978785392674607363",
+      "type": "x"
+    },
+    {
+      "title": "Lucas — public X post 4",
+      "url": "https://x.com/lukecarry_/status/1930364168609378492",
+      "type": "x"
+    },
+    {
+      "title": "Lucas — public X post 5",
+      "url": "https://x.com/lukecarry_/status/1956372313924161777",
+      "type": "x"
+    },
+    {
+      "title": "Lucas — public X post 6",
+      "url": "https://x.com/lukecarry_/status/1961446712402403577",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "Latest absolute personal figure verified in this research. The Oct 2026 $252K post quotes Andrei Shemet’s app; it is not Lucas’s revenue."
+}

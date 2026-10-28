@@ -1,0 +1,706 @@
+"use client";
+
+import Link from "next/link";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
+import { Avatar } from "@/components/Avatar";
+import { SettingsButton } from "@/components/SettingsDialog";
+import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
+import { formatMoney, isPaywallExpert, personaSubtitle, type Founder } from "@/lib/founders";
+import { MODES, type ModeId } from "@/lib/modes";
+import { prepareImage } from "@/lib/images";
+import { MAX_IMAGES_PER_MESSAGE, MAX_REQUEST_BYTES, supportsImages, type ImageAttachment } from "@/lib/chat-types";
+
+type Msg = { role: "user" | "assistant"; content: string; mode?: ModeId; images?: ImageAttachment[]; imageNames?: string[] };
+
+// Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
+type Recognition = {
+  lang: string;
+  continuous: boolean;
+  interimResults: boolean;
+  start: () => void;
+  stop: () => void;
+  abort: () => void;
+  onresult: ((e: { resultIndex: number; results: ArrayLike<ArrayLike<{ transcript: string }> & { isFinal: boolean }> }) => void) | null;
+  onerror: ((e: { error: string }) => void) | null;
+  onend: (() => void) | null;
+};
+
+const noopSubscribe = () => () => {};
+
+function getRecognition(): (new () => Recognition) | null {
+  const w = window as unknown as { SpeechRecognition?: new () => Recognition; webkitSpeechRecognition?: new () => Recognition };
+  return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
+}
+
+const FOLLOWUP_OPEN = "<followups>";
+
+// Splits a raw assistant reply into visible text and the trailing follow-up suggestions.
+function splitReply(raw: string): { text: string; followups: string[] } {
+  const i = raw.indexOf(FOLLOWUP_OPEN);
+  if (i === -1) {
+    // Hide a half-streamed tag ("<follo") so it never flashes on screen.
+    const partial = raw.lastIndexOf("<");
+    const tail = partial !== -1 ? raw.slice(partial) : "";
+    const hidePartial = tail && FOLLOWUP_OPEN.startsWith(tail);
+    return { text: hidePartial ? raw.slice(0, partial) : raw, followups: [] };
+  }
+  const inner = raw.slice(i + FOLLOWUP_OPEN.length).replace(/<\/followups>[\s\S]*$/, "");
+  const followups = inner
+    .split("||")
+    .map((q) => q.trim())
+    .filter((q) => q.length > 3 && q.length < 160)
+    .slice(0, 3);
+  return { text: raw.slice(0, i).trimEnd(), followups };
+}
+
+function storageKey(slug: string) {
+  return `sauce.chat.${slug}`;
+}
+
+export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] }) {
+  const settings = useSettings();
+  const conn = activeConnection(settings);
+  const [messages, setMessages] = useState<Msg[]>([]);
+  const [mode, setMode] = useState<ModeId>(isPaywallExpert(founder) ? "roast" : "normal");
+  const [input, setInput] = useState("");
+  const [images, setImages] = useState<ImageAttachment[]>([]);
+  const [preparing, setPreparing] = useState(false);
+  const [dragging, setDragging] = useState(false);
+  const fileRef = useRef<HTMLInputElement>(null);
+  const sendingRef = useRef(false);
+  const preparingRef = useRef(false);
+  const [streaming, setStreaming] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [loaded, setLoaded] = useState(false);
+  const abortRef = useRef<AbortController | null>(null);
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLTextAreaElement>(null);
+  const stickRef = useRef(true);
+  const [listening, setListening] = useState(false);
+  const voiceSupported = useSyncExternalStore(noopSubscribe, () => !!getRecognition(), () => false);
+  const recognitionRef = useRef<Recognition | null>(null);
+
+  async function addImages(files: File[]) {
+    if (preparingRef.current || sendingRef.current) return;
+    if (images.length + files.length > MAX_IMAGES_PER_MESSAGE) { setError("Attach up to 4 screenshots per message."); return; }
+    preparingRef.current = true;
+    setPreparing(true);
+    setError(null);
+    try {
+      const prepared = await Promise.all(files.map(prepareImage));
+      setImages(previous => [...previous, ...prepared]);
+    } catch (e) { setError((e as Error).message); }
+    finally { preparingRef.current = false; setPreparing(false); }
+  }
+
+  // Keep the composer sized to its content, including text that arrives from dictation.
+  useEffect(() => {
+    const el = inputRef.current;
+    if (!el) return;
+    el.style.height = "auto";
+    el.style.height = `${Math.min(el.scrollHeight, 200)}px`;
+  }, [input]);
+
+  function toggleVoice() {
+    if (recognitionRef.current) {
+      recognitionRef.current?.stop();
+      return;
+    }
+    const Ctor = getRecognition();
+    if (!Ctor) {
+      setError("Voice input isn't supported in this browser. Try Chrome, Edge or Safari.");
+      return;
+    }
+    const rec = new Ctor();
+    rec.lang = navigator.language || "en-US";
+    rec.continuous = true;
+    rec.interimResults = true;
+    const base = input.trim();
+    rec.onresult = (e) => {
+      const spoken = Array.from(e.results).map(r => r[0].transcript.trim()).join(" ").trim();
+      setInput(base && spoken ? `${base} ${spoken}` : base || spoken);
+    };
+    rec.onerror = (e) => {
+      if (e.error === "not-allowed" || e.error === "service-not-allowed") {
+        setError("Microphone access is blocked. Allow it in your browser's site settings to use voice.");
+      } else if (e.error !== "no-speech" && e.error !== "aborted") {
+        setError(`Voice input stopped (${e.error}).`);
+      }
+    };
+    rec.onend = () => {
+      setListening(false);
+      recognitionRef.current = null;
+      inputRef.current?.focus();
+    };
+    recognitionRef.current = rec;
+    setError(null);
+    setListening(true);
+    try { rec.start(); }
+    catch { recognitionRef.current = null; setListening(false); setError("Couldn't start voice input. Check microphone access and try again."); }
+  }
+
+  useEffect(() => () => {
+    abortRef.current?.abort();
+    const rec = recognitionRef.current;
+    if (rec) { rec.onresult = null; rec.onend = null; rec.onerror = null; rec.abort(); }
+  }, []);
+
+  // Restore this founder's conversation and an optional ?mode= from the URL. localStorage only
+  // exists in the browser, so this has to run after hydration.
+  useEffect(() => {
+    /* eslint-disable react-hooks/set-state-in-effect */
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey(founder.slug)) || "null");
+      if (Array.isArray(saved?.messages)) setMessages(saved.messages.filter((m: Msg) => m && ["user", "assistant"].includes(m.role) && typeof m.content === "string").map((m: Msg) => ({ role: m.role, content: m.content, mode: m.mode, imageNames: Array.isArray(m.imageNames) ? m.imageNames.filter(n => typeof n === "string") : [] })));
+      if (MODES.some(m => m.id === saved?.mode)) setMode(saved.mode);
+    } catch {}
+    const urlMode = new URLSearchParams(window.location.search).get("mode");
+    if (urlMode && MODES.some((m) => m.id === urlMode)) setMode(urlMode as ModeId);
+    setLoaded(true);
+    /* eslint-enable react-hooks/set-state-in-effect */
+  }, [founder.slug]);
+
+  useEffect(() => {
+    if (!loaded || streaming) return;
+    try {
+      localStorage.setItem(storageKey(founder.slug), JSON.stringify({ messages: messages.slice(-38).map(m => ({ role: m.role, content: m.content, mode: m.mode, imageNames: m.images?.map(i => i.name) ?? m.imageNames })), mode }));
+    } catch {}
+  }, [messages, mode, loaded, streaming, founder.slug]);
+
+  useEffect(() => {
+    const el = scrollRef.current;
+    if (el && stickRef.current) el.scrollTop = el.scrollHeight;
+  }, [messages, error]);
+
+  const send = useCallback(
+    async (text: string) => {
+      const content = text.trim();
+      if ((!content && !images.length) || sendingRef.current || preparingRef.current) return;
+      if (!conn) {
+        openSettings();
+        return;
+      }
+      if ((images.length || messages.some(m => m.images?.length)) && !supportsImages(conn.provider, conn.model)) {
+        setError("This model cannot read screenshots. Choose a vision-capable model in Settings.");
+        return;
+      }
+      if (messages.length >= 38) { setError("This conversation is full. Start a new chat to keep going."); return; }
+      if (recognitionRef.current) {
+        // Late dictation results must not refill the box after sending.
+        recognitionRef.current.onresult = null;
+        recognitionRef.current.stop();
+      }
+      setError(null);
+      sendingRef.current = true;
+      setInput("");
+      setImages([]);
+      stickRef.current = true;
+      const history: Msg[] = [...messages.filter(m => m.content || m.images?.length), { role: "user", content, ...(images.length ? { images } : {}) }];
+      setMessages([...history, { role: "assistant", content: "", mode }]);
+      setStreaming(true);
+      const ctrl = new AbortController();
+      abortRef.current = ctrl;
+      let acc = "";
+      try {
+        const body = JSON.stringify({
+          provider: conn.provider, model: conn.model, slug: founder.slug, mode,
+          messages: history.map(m => ({ role: m.role, content: m.role === "assistant" ? splitReply(m.content).text : m.content + (m.imageNames?.length && !m.images?.length ? `\n[Earlier screenshots are no longer attached: ${m.imageNames.join(", ")}. Do not pretend to see them.]` : ""), ...(m.images?.length ? { images: m.images } : {}) })),
+        });
+        if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new Error("This chat is too large. Start a new chat or use fewer screenshots.");
+        const res = await fetch("/api/chat", {
+          method: "POST",
+          signal: ctrl.signal,
+          headers: { "Content-Type": "application/json", "x-sauce-key": conn.apiKey },
+          body,
+        });
+        if (!res.ok || !res.body) {
+          const data = await res.json().catch(() => ({}));
+          throw new Error(data.error || `Request failed (${res.status})`);
+        }
+        const reader = res.body.getReader();
+        const decoder = new TextDecoder();
+        let buffer = "";
+        let completed = false;
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          buffer += decoder.decode(value, { stream: true });
+          const lines = buffer.split("\n");
+          buffer = lines.pop() || "";
+          for (const line of lines) {
+            if (!line) continue;
+            const event = JSON.parse(line);
+            if (event.type === "error") throw new Error(event.message);
+            if (event.type === "done") completed = true;
+            if (event.type === "delta") acc += event.text;
+          }
+          setMessages((prev) => {
+            const next = prev.slice();
+            next[next.length - 1] = { role: "assistant", content: acc, mode };
+            return next;
+          });
+        }
+        if (!completed) throw new Error("The connection ended before the reply finished. Please try again.");
+        if (!acc.trim()) throw new Error("Empty reply from the model. Try again.");
+      } catch (e) {
+        if ((e as Error).name !== "AbortError") {
+          setError((e as Error).message);
+        }
+        if (!acc) { setMessages(messages); setInput(text); setImages(images); }
+      } finally {
+        setStreaming(false);
+        sendingRef.current = false;
+        abortRef.current = null;
+        inputRef.current?.focus();
+      }
+    },
+    [conn, founder.slug, messages, mode, images],
+  );
+
+  function stop() {
+    abortRef.current?.abort();
+  }
+
+  function reset() {
+    if (sendingRef.current || preparingRef.current) return;
+    if (recognitionRef.current) { recognitionRef.current.onresult = null; recognitionRef.current.abort(); }
+    setMessages([]);
+    setImages([]);
+    setInput("");
+    setError(null);
+  }
+
+  const last = messages[messages.length - 1];
+  const lastReply = last?.role === "assistant" ? splitReply(last.content) : null;
+  const activeMode = MODES.find((m) => m.id === mode)!;
+
+  return (
+    <div className="flex h-dvh overflow-hidden">
+      {/* Founder switcher */}
+      <aside className="hidden lg:flex w-[264px] shrink-0 flex-col border-r border-line bg-bg-2/60">
+        <Link href="/" className="flex items-center gap-2 px-5 pt-5 pb-4">
+          <Wordmark />
+        </Link>
+        <p className="px-5 pb-2 text-[11px] uppercase tracking-[0.16em] text-dim">Expert & founder roster</p>
+        <nav className="flex-1 overflow-y-auto scrollbar-none px-2 pb-4">
+          {roster.map((f, i) => {
+            const active = f.slug === founder.slug;
+            return (
+              <Link
+                key={f.slug}
+                href={`/chat/${f.slug}`}
+                className={`flex items-center gap-3 rounded-xl px-3 py-2 transition ${
+                  active ? "bg-white/[0.07]" : "hover:bg-white/[0.04]"
+                }`}
+              >
+                <span className="w-4 text-right font-mono text-[11px] text-dim">{f.kind === "expert" ? "✦" : i + 1 - roster.filter(f => f.kind === "expert").length}</span>
+                <Avatar src={f.avatar} name={f.name} size={28} />
+                <span className="min-w-0 flex-1">
+                  <span className={`block truncate text-sm ${active ? "text-text" : "text-muted"}`}>{f.name}</span>
+                </span>
+                <span className="font-mono text-[11px] text-dim">
+                  {f.kind === "expert" ? "Expert" : f.mrr ? formatMoney(f.mrr.monthly) : f.exit ? "exit" : "—"}
+                </span>
+              </Link>
+            );
+          })}
+        </nav>
+      </aside>
+
+      {/* Conversation */}
+      <main className="relative flex min-w-0 flex-1 flex-col">
+        <div
+          className="pointer-events-none absolute inset-x-0 top-0 h-[420px] opacity-[0.16] blur-3xl"
+          style={{ background: `radial-gradient(60% 60% at 50% 0%, ${founder.accent}, transparent 70%)` }}
+        />
+        <header className="relative z-10 flex items-center gap-3 border-b border-line px-4 py-3 sm:px-6">
+          <Link href="/" className="lg:hidden rounded-full p-1.5 text-muted hover:text-text" aria-label="Back to founders">
+            <svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8l5 5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
+          </Link>
+          <Avatar src={founder.avatar} name={founder.name} size={36} accent={founder.accent} ring eager />
+          <div className="min-w-0 flex-1">
+            <p className="truncate text-[15px] font-semibold leading-tight">{founder.name}</p>
+            <p className="truncate text-xs text-dim">
+              {personaSubtitle(founder)}
+              {founder.mrr && <span className="text-muted"> · {founder.mrr.label}</span>}
+            </p>
+          </div>
+          {messages.length > 0 && (
+            <button onClick={reset} disabled={streaming || preparing} className="text-xs text-dim hover:text-text disabled:opacity-30">
+              New chat
+            </button>
+          )}
+          <SettingsButton compact />
+        </header>
+
+        <div
+          ref={scrollRef}
+          onScroll={(e) => {
+            const el = e.currentTarget;
+            stickRef.current = el.scrollHeight - el.scrollTop - el.clientHeight < 80;
+          }}
+          className="relative flex-1 overflow-y-auto"
+        >
+          <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-10 pt-8">
+            {messages.length === 0 ? (
+              <EmptyState founder={founder} onPick={send} />
+            ) : (
+              <div className="space-y-7">
+                {messages.map((m, i) => (
+                  <Message
+                    key={i}
+                    msg={m}
+                    founder={founder}
+                    pending={streaming && i === messages.length - 1}
+                  />
+                ))}
+              </div>
+            )}
+
+            {error && (
+              <div role="alert" className="mt-6 rounded-2xl bg-red-500/10 px-4 py-3 text-sm text-red-200 hairline">
+                {error}{" "}
+                {/key|Settings/i.test(error) && (
+                  <button onClick={openSettings} className="underline underline-offset-4">
+                    Open settings
+                  </button>
+                )}
+              </div>
+            )}
+
+            {!streaming && lastReply && lastReply.followups.length > 0 && (
+              <div className="mt-5 flex flex-wrap gap-2 pl-11">
+                {lastReply.followups.map((q) => (
+                  <button
+                    key={q}
+                    onClick={() => send(q)}
+                    className="rise rounded-full bg-white/[0.04] hairline px-3.5 py-2 text-left text-[13px] text-muted transition hover:bg-white/[0.08] hover:text-text"
+                  >
+                    {q}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+        </div>
+
+        {/* Composer */}
+        <div className="relative z-10 border-t border-line bg-bg/80 backdrop-blur-xl">
+          <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pt-3 pb-4">
+            <div className="mb-2.5 flex items-center gap-1.5 overflow-x-auto scrollbar-none">
+              {MODES.map((m) => (
+                <button
+                  key={m.id}
+                  onClick={() => setMode(m.id)}
+                  title={m.blurb}
+                  className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-medium transition ${
+                    mode === m.id ? "bg-white text-black" : "bg-white/[0.04] text-muted hairline hover:text-text"
+                  }`}
+                >
+                  <span className="mr-1">{m.emoji}</span>
+                  {m.label}
+                </button>
+              ))}
+              <span className="ml-auto hidden sm:inline shrink-0 pl-3 text-[11px] text-dim">{activeMode.blurb}</span>
+            </div>
+            <input ref={fileRef} type="file" accept="image/png,image/jpeg,image/webp" multiple className="hidden" aria-label="Choose screenshots" onChange={e => { void addImages(Array.from(e.target.files || [])); e.target.value = ""; }} />
+            {images.length > 0 && <div className="mb-3 flex flex-wrap gap-2">{images.map(image => <div key={image.id} className="relative rounded-xl border border-line bg-panel p-1">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={image.dataUrl} alt={image.name} className="h-20 w-20 rounded-lg object-contain" />
+              <button type="button" aria-label={`Remove ${image.name}`} onClick={() => setImages(current => current.filter(i => i.id !== image.id))} className="absolute -right-1 -top-1 grid h-6 w-6 place-items-center rounded-full bg-white text-black">×</button>
+            </div>)}</div>}
+            {preparing && <p role="status" className="mb-2 text-xs text-muted">Preparing screenshots…</p>}
+            <form
+              onDragOver={e => { if (e.dataTransfer.types.includes("Files")) { e.preventDefault(); setDragging(true); } }}
+              onDragLeave={() => setDragging(false)}
+              onDrop={e => { e.preventDefault(); setDragging(false); void addImages(Array.from(e.dataTransfer.files)); }}
+              onSubmit={(e) => {
+                e.preventDefault();
+                send(input);
+              }}
+              className={`glass flex items-end gap-1 sm:gap-2 rounded-3xl p-2 focus-within:ring-2 focus-within:ring-sauce/30 ${dragging ? "ring-2 ring-sauce" : ""}`}
+            >
+              <button type="button" onClick={() => fileRef.current?.click()} disabled={streaming || preparing} aria-label="Add screenshots" title="Attach screenshots, paste or drop images" className="grid h-10 w-9 shrink-0 place-items-center rounded-full text-muted hover:bg-white/10 disabled:opacity-30"><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" strokeWidth="1.6"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><path d="m4 17 5-5 4 4 3-3 5 5" stroke="currentColor" strokeWidth="1.6"/></svg></button>
+              <textarea
+                ref={inputRef}
+                value={input}
+                onChange={(e) => setInput(e.target.value)}
+                readOnly={listening}
+                maxLength={12000}
+                aria-label="Your message"
+                onPaste={e => { const files = Array.from(e.clipboardData.items).filter(i => i.type.startsWith("image/")).map(i => i.getAsFile()).filter((f): f is File => !!f); if (files.length) { e.preventDefault(); void addImages(files); } }}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {
+                    e.preventDefault();
+                    send(input);
+                  }
+                }}
+                rows={1}
+                placeholder={
+                  listening
+                    ? "Listening… tap mic to stop"
+                    : mode === "roast"
+                    ? `What should ${founder.name.split(" ")[0]} roast?`
+                    : founder.specialty === "search"
+                    ? "Ask Ilias about SEO, GEO or AEO…"
+                    : `Ask ${founder.name.split(" ")[0]} about your app…`
+                }
+                className="min-w-0 max-h-[200px] flex-1 resize-none bg-transparent py-2.5 text-[15px] outline-none placeholder:text-dim"
+              />
+              {!streaming && (
+                <button
+                  type="button"
+                  onClick={toggleVoice}
+                  className={`relative grid h-10 w-10 shrink-0 place-items-center rounded-full transition ${
+                    listening ? "bg-red-500/90 text-white" : "text-muted hover:bg-white/[0.08] hover:text-text"
+                  }`}
+                  aria-label={listening ? "Stop voice input" : "Speak your message"}
+                  aria-pressed={listening}
+                  title={listening ? "Stop dictation" : "Voice: speak instead of typing"}
+                >
+                  {listening && <span className="absolute inset-0 animate-ping rounded-full bg-red-500/40" />}
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" className="relative">
+                    <rect x="9" y="3" width="6" height="11" rx="3" stroke="currentColor" strokeWidth="1.8" />
+                    <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+                  </svg>
+                </button>
+              )}
+              {streaming ? (
+                <button
+                  type="button"
+                  onClick={stop}
+                  className="grid h-10 w-10 place-items-center rounded-full bg-white/10 text-text hover:bg-white/15"
+                  aria-label="Stop"
+                >
+                  <span className="h-3 w-3 rounded-[3px] bg-current" />
+                </button>
+              ) : (
+                <button
+                  type="submit"
+                  disabled={(!input.trim() && !images.length) || preparing}
+                  className="grid h-10 w-10 place-items-center rounded-full sauce-bg text-white transition disabled:opacity-30"
+                  aria-label="Send"
+                >
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 13V3M3.5 7.5L8 3l4.5 4.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                </button>
+              )}
+            </form>
+            <p className="mt-2 text-center text-[10px] text-dim">PNG, JPEG or WebP · up to 4 images · {listening ? "Listening — tap the mic to finish" : voiceSupported ? "Dictation uses your browser’s speech service; review before sending" : "Voice needs a browser with speech recognition, such as Chrome"}</p>
+            <p className="mt-2 text-center text-[11px] text-dim">
+              {conn ? (
+                <>
+                  {PROVIDER_INFO[conn.provider].label} · {conn.model} · key in tab memory ·{" "}
+                </>
+              ) : (
+                <>
+                  <button onClick={openSettings} className="text-muted underline underline-offset-4 hover:text-text">
+                    Add your API key
+                  </button>{" "}
+                  to start ·{" "}
+                </>
+              )}
+              {isPaywallExpert(founder) ? "Independent AI analyst · not affiliated with Adapty" : `AI persona, not the real ${founder.name.split(" ")[0]}`}
+            </p>
+          </div>
+        </div>
+      </main>
+
+      {/* Dossier */}
+      <aside className="hidden xl:block w-[300px] shrink-0 overflow-y-auto scrollbar-none border-l border-line bg-bg-2/60 p-6">
+        <Dossier founder={founder} />
+      </aside>
+    </div>
+  );
+}
+
+function Wordmark() {
+  return (
+    <span className="text-[22px] font-semibold tracking-tight">
+      <span className="font-serif italic font-normal sauce-text text-[26px]">sauce</span>
+    </span>
+  );
+}
+
+function EmptyState({ founder, onPick }: { founder: Founder; onPick: (q: string) => void }) {
+  return (
+    <div className="rise flex flex-col items-center pt-6 text-center">
+      <Avatar src={founder.avatar} name={founder.name} size={88} accent={founder.accent} ring eager />
+      <h1 className="mt-5 text-3xl font-semibold tracking-tight sm:text-4xl">{founder.name}</h1>
+      <p className="mt-1.5 text-sm text-muted">{founder.headline}</p>
+      {founder.mrr && (
+        <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/[0.04] hairline px-3 py-1 text-xs text-muted">
+          <span className="h-1.5 w-1.5 rounded-full bg-good" />
+          {founder.mrr.label} · claimed {founder.mrr.asOf}
+        </p>
+      )}
+      {founder.bio && <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted">{founder.bio}</p>}
+      <div className="mt-8 grid w-full gap-2.5 sm:grid-cols-2">
+        {founder.starters.slice(0, 6).map((q) => (
+          <button
+            key={q}
+            onClick={() => onPick(q)}
+            className="group rounded-2xl bg-white/[0.03] hairline px-4 py-3.5 text-left text-sm text-muted transition hover:bg-white/[0.06] hover:text-text"
+          >
+            <span className="mr-2 opacity-50 group-hover:opacity-100" style={{ color: founder.accent }}>
+              ↗
+            </span>
+            {q}
+          </button>
+        ))}
+      </div>
+      <details className="xl:hidden mt-7 w-full rounded-2xl border border-line p-4 text-left">
+        <summary className="cursor-pointer text-sm text-muted">About this persona & sources</summary>
+        <div className="mt-5"><Dossier founder={founder} /></div>
+      </details>
+    </div>
+  );
+}
+
+function Message({ msg, founder, pending }: { msg: Msg; founder: Founder; pending: boolean }) {
+  if (msg.role === "user") {
+    return (
+      <div className="rise flex justify-end">
+        <div className="max-w-[85%] whitespace-pre-wrap rounded-3xl rounded-br-lg bg-white/[0.08] px-4 py-3 text-[15px] leading-relaxed">
+          {msg.images?.length ? <div className="mb-2 flex flex-wrap gap-2">{msg.images.map(image => <a key={image.id} href={image.dataUrl} download={image.name} aria-label={`Download ${image.name}`}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={image.dataUrl} alt={image.name} className="max-h-64 max-w-full w-36 rounded-xl object-contain bg-black/20" />
+          </a>)}</div> : msg.imageNames?.length ? <p className="mb-2 text-xs text-muted">{msg.imageNames.length} earlier screenshot(s). Reattach to include them after reload.</p> : null}
+          {msg.content}
+        </div>
+      </div>
+    );
+  }
+  const { text } = splitReply(msg.content);
+  const mode = MODES.find((m) => m.id === msg.mode);
+  return (
+    <div className="rise flex gap-3">
+      <Avatar src={founder.avatar} name={founder.name} size={32} />
+      <div className="min-w-0 flex-1 pt-1">
+        <p className="mb-1.5 text-xs text-dim">
+          <span className="text-muted">{founder.name}</span>
+          {mode && mode.id !== "normal" && (
+            <span>
+              {" "}
+              · {mode.emoji} {mode.label}
+            </span>
+          )}
+        </p>
+        {text ? (
+          <div className="prose-chat overflow-x-auto">
+            <ReactMarkdown
+              remarkPlugins={[remarkGfm]}
+              components={{ a: (props) => <a {...props} target="_blank" rel="noreferrer" /> }}
+            >
+              {text}
+            </ReactMarkdown>
+          </div>
+        ) : pending ? (
+          <div className="typing flex gap-1 pt-2">
+            <span className="h-1.5 w-1.5 rounded-full bg-muted" />
+            <span className="h-1.5 w-1.5 rounded-full bg-muted" />
+            <span className="h-1.5 w-1.5 rounded-full bg-muted" />
+          </div>
+        ) : null}
+      </div>
+    </div>
+  );
+}
+
+function Dossier({ founder }: { founder: Founder }) {
+  const youtube = founder.sources.filter((s) => s.type === "youtube");
+  const other = founder.sources.filter((s) => s.type !== "youtube");
+  return (
+    <div className="space-y-7 text-sm">
+      <div>
+        <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Dossier</p>
+        <a
+          href={isPaywallExpert(founder) ? "https://adapty.io/state-of-paywalls/report/" : `https://x.com/${founder.handle}`}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-2 inline-block text-muted hover:text-text"
+        >
+          {isPaywallExpert(founder) ? "Read the report" : `@${founder.handle}`} ↗
+        </a>
+      </div>
+      {founder.mrr && (
+        <div>
+          <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Claimed revenue</p>
+          <p className="mt-2 text-2xl font-semibold tracking-tight">{founder.mrr.label}</p>
+          <p className="mt-1 text-xs text-dim">
+            Self-reported, {founder.mrr.asOf}
+            {founder.mrr.source && (
+              <>
+                {" · "}
+                <a href={founder.mrr.source} target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-text">
+                  source
+                </a>
+              </>
+            )}
+          </p>
+        </div>
+      )}
+      {founder.exit && (
+        <div>
+          <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Exits</p>
+          <p className="mt-2 text-muted">{founder.exit}</p>
+        </div>
+      )}
+      {founder.revenueNote && <p className="text-xs leading-relaxed text-dim">{founder.revenueNote}</p>}
+      {founder.apps.length > 0 && (
+        <div>
+          <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Products & projects</p>
+          <ul className="mt-2 space-y-2">
+            {founder.apps.map((a) => (
+              <li key={a.name}>
+                <span className="text-text">{a.name}</span>
+                {a.note && <span className="text-dim"> · {a.note}</span>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {founder.tags.length > 0 && (
+        <div className="flex flex-wrap gap-1.5">
+          {founder.tags.map((t) => (
+            <span key={t} className="rounded-full bg-white/[0.04] hairline px-2.5 py-1 text-[11px] text-muted">
+              {t}
+            </span>
+          ))}
+        </div>
+      )}
+      {youtube.length > 0 && (
+        <div>
+          <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Interview sources</p>
+          <ul className="mt-2 space-y-2">
+            {youtube.slice(0, 8).map((s) => (
+              <li key={s.url}>
+                <a href={s.url} target="_blank" rel="noreferrer" className="line-clamp-2 text-muted hover:text-text">
+                  ▶ {s.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {other.length > 0 && (
+        <div>
+          <p className="text-[11px] uppercase tracking-[0.16em] text-dim">{isPaywallExpert(founder) ? "Report & skill" : "Research & sources"}</p>
+          <ul className="mt-2 space-y-2">
+            {other.slice(0, 6).map((s) => (
+              <li key={s.url}>
+                <a href={s.url} target="_blank" rel="noreferrer" className="line-clamp-2 text-muted hover:text-text">
+                  {s.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      <p className="text-[11px] leading-relaxed text-dim">
+        {isPaywallExpert(founder) ? "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service." : `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`}
+      </p>
+    </div>
+  );
+}

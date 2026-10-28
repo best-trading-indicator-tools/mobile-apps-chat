@@ -1,0 +1,86 @@
+import { getFounder, isPaywallExpert } from "@/lib/founders";
+import { getMode } from "@/lib/modes";
+import { modePrompt, personaPrompt } from "@/lib/prompt";
+import { describeError, isProvider, streamChat, PROVIDERS } from "@/lib/providers";
+import { cleanMessages } from "@/lib/chat-validation";
+import { MAX_REQUEST_BYTES, supportsImages } from "@/lib/chat-types";
+import { PERSONAS } from "@/data/personas.generated";
+
+export const maxDuration = 300;
+function error(message: string, status: number) {
+  return Response.json({ error: message }, { status, headers: { "Cache-Control": "no-store" } });
+}
+async function readBody(request: Request) {
+  if (Number(request.headers.get("content-length")) > MAX_REQUEST_BYTES) throw new Error("Request too large. Start a new chat or attach fewer screenshots.");
+  const reader = request.body?.getReader();
+  if (!reader) throw new Error("Empty request.");
+  const decoder = new TextDecoder();
+  let bytes = 0;
+  let text = "";
+  while (true) {
+    const chunk = await reader.read();
+    if (chunk.done) break;
+    bytes += chunk.value.byteLength;
+    if (bytes > MAX_REQUEST_BYTES) {
+      await reader.cancel();
+      throw new Error("Request too large. Start a new chat or attach fewer screenshots.");
+    }
+    text += decoder.decode(chunk.value, { stream: true });
+  }
+  return JSON.parse(text + decoder.decode());
+}
+export async function POST(request: Request) {
+  const apiKey = request.headers.get("x-sauce-key")?.trim();
+  if (!apiKey || apiKey.length > 512) return error("Add your API key in Settings to start chatting.", 401);
+  let body;
+  try { body = await readBody(request); }
+  catch (e) { return error(e instanceof SyntaxError ? "Invalid request." : (e as Error).message, 400); }
+  if (!body || typeof body !== "object") return error("Invalid request.", 400);
+  const { provider, model, slug, mode } = body;
+  if (!isProvider(provider) || typeof model !== "string" || !PROVIDERS[provider].preferred.includes(model) || typeof slug !== "string") {
+    return error("Choose a supported chat model in Settings.", 400);
+  }
+  const founder = getFounder(slug);
+  const persona = PERSONAS[slug];
+  if (!founder || !persona) return error("Unknown persona.", 404);
+  let messages;
+  try { messages = cleanMessages(body.messages); }
+  catch (e) { return error((e as Error).message, 400); }
+  if (messages.some(m => m.images?.length) && !supportsImages(provider, model)) {
+    return error("This model cannot read screenshots. Choose a vision-capable model in Settings.", 400);
+  }
+  if (provider === "grok" && messages.some(m => m.images?.some(image => image.mediaType === "image/webp"))) {
+    return error("Grok accepts PNG or JPEG screenshots. Reattach this image so Sauce can prepare a JPEG copy.", 400);
+  }
+  const m = getMode(typeof mode === "string" ? mode : undefined);
+  const abort = new AbortController();
+  const onAbort = () => abort.abort();
+  request.signal.addEventListener("abort", onAbort, { once: true });
+  if (request.signal.aborted) abort.abort();
+  const cleanup = () => request.signal.removeEventListener("abort", onAbort);
+  const deltas = streamChat(provider, {
+    apiKey, model, persona: personaPrompt(founder, persona), mode: modePrompt(m, isPaywallExpert(founder)), effort: m.effort, messages, signal: abort.signal,
+  });
+  let first: IteratorResult<string>;
+  try { first = await deltas.next(); }
+  catch (err) { cleanup(); const detail = describeError(err); return error(detail.message, detail.status); }
+  const encoder = new TextEncoder();
+  const encode = (event: object) => encoder.encode(JSON.stringify(event) + "\n");
+  let firstPending = true;
+  const stream = new ReadableStream<Uint8Array>({
+    async pull(controller) {
+      try {
+        const chunk = firstPending ? first : await deltas.next();
+        firstPending = false;
+        if (chunk.done) {
+          controller.enqueue(encode({ type: "done" })); controller.close(); cleanup();
+        } else controller.enqueue(encode({ type: "delta", text: chunk.value }));
+      } catch (err) {
+        if (!abort.signal.aborted) { controller.enqueue(encode({ type: "error", message: describeError(err).message })); controller.close(); }
+        cleanup();
+      }
+    },
+    async cancel() { abort.abort(); cleanup(); await deltas.return(undefined).catch(() => {}); },
+  });
+  return new Response(stream, { headers: { "Content-Type": "application/x-ndjson; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" } });
+}

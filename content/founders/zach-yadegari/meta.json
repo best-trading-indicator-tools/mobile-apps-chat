@@ -1,0 +1,89 @@
+{
+  "bio": "Cal AI co-founder known for rapid consumer-app growth. Explore his public playbook on simple products, influencer distribution and onboarding.",
+  "mrr": {
+    "monthly": 300000,
+    "label": "$300K MRR · current company at the time",
+    "asOf": "May 2026",
+    "source": "https://x.com/zach_yadegari/status/2052456627845177386"
+  },
+  "tags": [
+    "Influencers",
+    "Onboarding",
+    "Product clarity"
+  ],
+  "starters": [
+    "How do I make my app’s value obvious in three seconds?",
+    "What would you test in my onboarding?",
+    "How would you find my first ten influencers?",
+    "When would you put a hard paywall in my app?",
+    "What should I learn from Cal AI’s growth?",
+    "How do I validate distribution before building?"
+  ],
+  "name": "Zach Yadegari",
+  "apps": [
+    {
+      "name": "Cal AI"
+    },
+    {
+      "name": "Flow"
+    },
+    {
+      "name": "Persona"
+    }
+  ],
+  "headline": "Co-founder & CEO of Cal AI",
+  "exit": null,
+  "sources": [
+    {
+      "title": "The 17-Year-Old Who Built a $1.12M/Month Ai App | Zach Yadegari",
+      "url": "https://www.youtube.com/watch?v=t0U3UREdjmo",
+      "type": "youtube"
+    },
+    {
+      "title": "Zach is 18 & made $50m from an app. Here's the brutal breakdown of how he did it (and you can too)",
+      "url": "https://www.youtube.com/watch?v=wgTOoJ_UkmQ",
+      "type": "youtube"
+    },
+    {
+      "title": "Zach Yadegari: Selling Cal Ai for millions at 18-years-old",
+      "url": "https://www.youtube.com/watch?v=5fQ-JyHggBI",
+      "type": "youtube"
+    },
+    {
+      "title": "How I'm Building a Billion Dollar Company (Episode 1)",
+      "url": "https://www.youtube.com/watch?v=nQVDi79A4JI",
+      "type": "youtube"
+    },
+    {
+      "title": "Zach Yadegari — public X post 1",
+      "url": "https://x.com/zach_yadegari/status/2028473704359874652",
+      "type": "x"
+    },
+    {
+      "title": "Zach Yadegari — public X post 2",
+      "url": "https://x.com/zach_yadegari/status/2052456627845177386",
+      "type": "x"
+    },
+    {
+      "title": "Zach Yadegari — public X post 3",
+      "url": "https://x.com/zach_yadegari/status/2099894590723465295",
+      "type": "x"
+    },
+    {
+      "title": "Zach Yadegari — public X post 4",
+      "url": "https://x.com/zach_yadegari/status/2072905862478180492",
+      "type": "x"
+    },
+    {
+      "title": "Zach Yadegari — public X post 5",
+      "url": "https://x.com/zach_yadegari/status/2089740683997319252",
+      "type": "x"
+    },
+    {
+      "title": "Zach Yadegari — public X post 6",
+      "url": "https://x.com/zach_yadegari/status/2069100598947918044",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "The post does not name the company behind $300K MRR. It separately says Cal AI was sold at $40M ARR. Do not assign this MRR to Persona or Flow without more evidence."
+}

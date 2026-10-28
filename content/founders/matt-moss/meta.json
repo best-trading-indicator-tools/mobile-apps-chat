@@ -1,0 +1,87 @@
+{
+  "name": "Matt Moss",
+  "headline": "Founder of Locket ($13M ARR, 10M DAU)",
+  "bio": "Matt Moss built Locket, the home-screen photo widget for close friends, as a gift for his girlfriend and grew it to 100M downloads and 10M DAU with about a dozen people. He's known for founder-made TikToks, an in-house UGC engine, Gen Alpha retention and staying deliberately small.",
+  "apps": [
+    {
+      "name": "Locket",
+      "note": "$13M ARR, 10M DAU (May 2026)"
+    },
+    {
+      "name": "Rollcall (in Locket)",
+      "note": "2M users, 1M posts (Oct 2025)"
+    },
+    {
+      "name": "Looks (in Locket)",
+      "note": "AI feature, 1.5M Looks (Jul 2026)"
+    },
+    {
+      "name": "Hawkeye Access",
+      "note": "Eye-control browsing for iOS (~2018)"
+    },
+    {
+      "name": "TikTok Graveyard",
+      "note": "Side project (Jan 2025)"
+    }
+  ],
+  "mrr": {
+    "monthly": 1083333,
+    "label": "$13M ARR · Locket",
+    "asOf": "May 2026",
+    "source": "https://x.com/thefuturematt/status/2059700269118824564"
+  },
+  "exit": null,
+  "tags": [
+    "Consumer social",
+    "TikTok UGC",
+    "Retention",
+    "Widgets",
+    "Small teams"
+  ],
+  "starters": [
+    "How did your first TikToks get Locket to 2M users in a few weeks?",
+    "How did you build an in-house UGC engine that still works 4 years in?",
+    "What got high schoolers to 40%+ D30 retention on Locket?",
+    "How do you run Locket at 10M DAU with only about a dozen people?",
+    "What do people actually pay for in Locket Gold?",
+    "How do you tell a viral video that drives installs from one that doesn't?"
+  ],
+  "sources": [
+    {
+      "title": "Close Friends Only - With Matt Moss, founder of Locket Labs",
+      "url": "https://www.youtube.com/watch?v=2GwdRCnC0Ow",
+      "type": "youtube"
+    },
+    {
+      "title": "Locket - Matt Moss | Founders You Should Know",
+      "url": "https://www.youtube.com/watch?v=AlwNSYskDw4",
+      "type": "youtube"
+    },
+    {
+      "title": "10M DAU, 100M downloads, and $13M in ARR….all with 12 employees",
+      "url": "https://x.com/thefuturematt/status/2059700269118824564",
+      "type": "x"
+    },
+    {
+      "title": "Locket's quietly scaled to 9M DAU and recently crossed into profitability",
+      "url": "https://x.com/thefuturematt/status/1953130438178029684",
+      "type": "x"
+    },
+    {
+      "title": "we crossed 1B photos sent on Locket… we raised $12.5M",
+      "url": "https://x.com/thefuturematt/status/1554547656843636737",
+      "type": "x"
+    },
+    {
+      "title": "Here's the story of the app 💛",
+      "url": "https://x.com/thefuturematt/status/1482514589984038913",
+      "type": "x"
+    },
+    {
+      "title": "adding the people you care about to your Home Screen",
+      "url": "https://x.com/thefuturematt/status/1482514593389842435",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "Self-reported company ARR; divided by 12 for the leaderboard."
+}

@@ -1,0 +1,47 @@
+import { FOUNDERS } from "@/data/founders.generated";
+
+export type Founder = {
+  slug: string;
+  kind?: "founder" | "expert";
+  specialty?: "paywalls" | "search";
+  name: string;
+  handle: string;
+  headline: string;
+  accent: string;
+  avatar: string;
+  bio: string;
+  apps: { name: string; note?: string }[];
+  // Latest publicly claimed revenue, normalized to monthly USD for ranking.
+  mrr: { monthly: number; label: string; asOf: string; source?: string } | null;
+  revenueNote?: string;
+  exit: string | null;
+  tags: string[];
+  starters: string[];
+  sources: { title: string; url: string; type: "youtube" | "x" | "article" }[];
+};
+
+// Ranked by claimed monthly revenue; founders known for exits rather than MRR go last.
+export const EXPERTS: Founder[] = FOUNDERS.filter(f => f.kind === "expert");
+export const RANKED: Founder[] = FOUNDERS.filter(f => f.kind !== "expert").sort(
+  (a, b) => (b.mrr?.monthly ?? -1) - (a.mrr?.monthly ?? -1),
+);
+
+export function getFounder(slug: string): Founder | undefined {
+  return FOUNDERS.find((f) => f.slug === slug);
+}
+
+export function isPaywallExpert(founder: Founder): boolean {
+  return founder.specialty === "paywalls";
+}
+
+export function personaSubtitle(founder: Founder): string {
+  if (isPaywallExpert(founder)) return "AI analyst · State of Paywalls 2026";
+  if (founder.specialty === "search") return "AI persona · SEO / GEO / AEO";
+  return `AI persona · @${founder.handle}`;
+}
+
+export function formatMoney(n: number): string {
+  if (n >= 1_000_000) return `$${(n / 1_000_000).toFixed(n >= 10_000_000 ? 0 : 1)}M`;
+  if (n >= 1_000) return `$${Math.round(n / 1_000)}K`;
+  return `$${n}`;
+}

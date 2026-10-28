@@ -1,0 +1,71 @@
+{
+  "name": "Alex Slater",
+  "bio": "Co-founder of Quittr and Rift. Public interviews and posts cover influencer deals, creative testing and building growth operations.",
+  "apps": [
+    {
+      "name": "Quittr"
+    },
+    {
+      "name": "Rift"
+    }
+  ],
+  "tags": [
+    "Influencers",
+    "UGC",
+    "Growth operations"
+  ],
+  "starters": [
+    "How would you structure my first creator deal?",
+    "How do I test creators before scaling spend?",
+    "Which parts of creator outreach can I systemize?",
+    "Why might good views produce no sales?",
+    "What would you change in this onboarding?",
+    "Roast my plan to scale with influencers."
+  ],
+  "headline": "Co-founder of Quittr, Rift",
+  "mrr": {
+    "monthly": 500000,
+    "label": "$500K/month · Quittr (historical)",
+    "asOf": "Jul 2025",
+    "source": "https://x.com/connormclarenn/status/1941338975022833850"
+  },
+  "exit": null,
+  "sources": [
+    {
+      "title": "Original public revenue statement",
+      "url": "https://x.com/connormclarenn/status/1941338975022833850",
+      "type": "x"
+    },
+    {
+      "title": "Alex Slater — public X post 1",
+      "url": "https://x.com/aslater/status/2083818201545408951",
+      "type": "x"
+    },
+    {
+      "title": "Alex Slater — public X post 2",
+      "url": "https://x.com/aslater/status/1951745193495138370",
+      "type": "x"
+    },
+    {
+      "title": "Alex Slater — public X post 3",
+      "url": "https://x.com/aslater/status/1924118469563335098",
+      "type": "x"
+    },
+    {
+      "title": "Alex Slater — public X post 4",
+      "url": "https://x.com/aslater/status/1930977546771824865",
+      "type": "x"
+    },
+    {
+      "title": "Alex Slater — public X post 5",
+      "url": "https://x.com/aslater/status/1954243771371254022",
+      "type": "x"
+    },
+    {
+      "title": "Alex Slater — public X post 6",
+      "url": "https://x.com/aslater/status/2103659810486898754",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "Historical company claim by co-founder Connor. Not current Rift revenue; later statements placed Quittr around $400–500K/month."
+}

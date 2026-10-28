@@ -1,0 +1,73 @@
+{
+  "name": "Adam Lyttle",
+  "bio": "Indie app developer sharing a portfolio-based approach to shipping and monetization. His own videos cover app ideas, ASO, paywalls and building a sustainable solo business.",
+  "apps": [
+    {
+      "name": "App All Day portfolio"
+    }
+  ],
+  "tags": [
+    "ASO",
+    "Paywalls",
+    "Indie portfolio"
+  ],
+  "starters": [
+    "How do I choose an app idea with search demand?",
+    "What would you change in my App Store screenshots?",
+    "How should I test pricing in a small app?",
+    "When is it time to improve an app instead of ship another?",
+    "How can YouTube support my app business?",
+    "Roast my indie app portfolio plan."
+  ],
+  "headline": "Indie app developer",
+  "mrr": null,
+  "exit": null,
+  "sources": [
+    {
+      "title": "My $1M Indie App Playbook (no team or funding required)",
+      "url": "https://www.youtube.com/watch?v=TLvNdp44bZ8",
+      "type": "youtube"
+    },
+    {
+      "title": "This indie app developer PLAYBOOK is crazy enough to (actually) work",
+      "url": "https://www.youtube.com/watch?v=3Oy_-E2IbOc",
+      "type": "youtube"
+    },
+    {
+      "title": "Why EVERY indie app dev should be on YouTube",
+      "url": "https://www.youtube.com/watch?v=L0LovslxRG8",
+      "type": "youtube"
+    },
+    {
+      "title": "Adam Lyttle — public X post 1",
+      "url": "https://x.com/adamlyttleapps/status/1929733455728034074",
+      "type": "x"
+    },
+    {
+      "title": "Adam Lyttle — public X post 2",
+      "url": "https://x.com/adamlyttleapps/status/2106914748029895158",
+      "type": "x"
+    },
+    {
+      "title": "Adam Lyttle — public X post 3",
+      "url": "https://x.com/adamlyttleapps/status/2109778354455105872",
+      "type": "x"
+    },
+    {
+      "title": "Adam Lyttle — public X post 4",
+      "url": "https://x.com/adamlyttleapps/status/1611727227917406212",
+      "type": "x"
+    },
+    {
+      "title": "Adam Lyttle — public X post 5",
+      "url": "https://x.com/adamlyttleapps/status/2111215087755362632",
+      "type": "x"
+    },
+    {
+      "title": "Adam Lyttle — public X post 6",
+      "url": "https://x.com/adamlyttleapps/status/2069069177134936457",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "Current portfolio revenue unverified; individual-app and lifetime sales figures are not portfolio MRR."
+}

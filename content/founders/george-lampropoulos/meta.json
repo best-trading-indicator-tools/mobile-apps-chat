@@ -1,0 +1,94 @@
+{
+  "name": "George Lampropoulos",
+  "bio": "Former wrestler building combat-sports apps with AI tools. His public playbook connects a demonstrable product moment with creator distribution and practical onboarding tests.",
+  "apps": [
+    {
+      "name": "Wrestle AI"
+    },
+    {
+      "name": "Brawler"
+    },
+    {
+      "name": "Fight AI"
+    }
+  ],
+  "tags": [
+    "AI building",
+    "Combat sports",
+    "Creator deals"
+  ],
+  "starters": [
+    "What is the five-second demo moment in my app?",
+    "How would you test this idea with AI app-building tools?",
+    "How do I find creators for a narrow niche?",
+    "What should I learn from watching a parent use my app?",
+    "How should I test trial and pricing decisions?",
+    "Roast my app idea before I build it."
+  ],
+  "headline": "Combat sports AI apps",
+  "mrr": {
+    "monthly": 126000,
+    "label": "$126K revenue in 30 days",
+    "asOf": "Oct 2026",
+    "source": "https://x.com/GeorgeLampro20/status/2107629227805901090"
+  },
+  "exit": null,
+  "sources": [
+    {
+      "title": "Original public revenue statement",
+      "url": "https://x.com/GeorgeLampro20/status/2107629227805901090",
+      "type": "x"
+    },
+    {
+      "title": "Meet the ex-wrestler making $41k/mo with AI apps",
+      "url": "https://www.youtube.com/watch?v=7yLgHeYeQAE",
+      "type": "youtube"
+    },
+    {
+      "title": "How I grew my mobile app to $17K per month",
+      "url": "https://www.youtube.com/watch?v=8kM-JcKpcDs",
+      "type": "youtube"
+    },
+    {
+      "title": "This Kid Found the Fastest Way to Make Money With AI Apps",
+      "url": "https://www.youtube.com/watch?v=oaXnY1YExjE",
+      "type": "youtube"
+    },
+    {
+      "title": "Building a Combat Sports App Empire with AI W/ George Lampropoulos",
+      "url": "https://www.youtube.com/watch?v=XQQEWBOwy-4",
+      "type": "youtube"
+    },
+    {
+      "title": "George Lampropoulos — public X post 1",
+      "url": "https://x.com/GeorgeLampro20/status/2103218347995545931",
+      "type": "x"
+    },
+    {
+      "title": "George Lampropoulos — public X post 2",
+      "url": "https://x.com/GeorgeLampro20/status/2115298811316732395",
+      "type": "x"
+    },
+    {
+      "title": "George Lampropoulos — public X post 3",
+      "url": "https://x.com/GeorgeLampro20/status/2110879809140064717",
+      "type": "x"
+    },
+    {
+      "title": "George Lampropoulos — public X post 4",
+      "url": "https://x.com/GeorgeLampro20/status/2101733941023547847",
+      "type": "x"
+    },
+    {
+      "title": "George Lampropoulos — public X post 5",
+      "url": "https://x.com/GeorgeLampro20/status/2096284885291786563",
+      "type": "x"
+    },
+    {
+      "title": "George Lampropoulos — public X post 6",
+      "url": "https://x.com/GeorgeLampro20/status/2105353131949457499",
+      "type": "x"
+    }
+  ],
+  "revenueNote": "Portfolio last-30-day revenue, not necessarily recurring MRR. The $500K figure is lifetime revenue and $1M is a goal."
+}

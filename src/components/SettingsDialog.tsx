@@ -1,0 +1,245 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import {
+  PROVIDER_INFO,
+  type ProviderId,
+  useSettings,
+  writeSettings,
+} from "@/components/settings-store";
+
+import { PROVIDER_ORDER as ORDER } from "@/lib/provider-catalog";
+
+export function SettingsDialog() {
+  const settings = useSettings();
+  const [open, setOpen] = useState(false);
+  const [tab, setTab] = useState<ProviderId>("anthropic");
+  const [draft, setDraft] = useState("");
+  const [reveal, setReveal] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    const show = () => {
+      setOpen(true);
+      setError(null);
+      if (settings.provider) setTab(settings.provider);
+    };
+    window.addEventListener("sauce:open-settings", show);
+    return () => window.removeEventListener("sauce:open-settings", show);
+  }, [settings.provider]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  if (!open) return null;
+
+  const info = PROVIDER_INFO[tab];
+  const savedKey = settings.keys[tab];
+  const models = settings.models[tab] ?? [];
+  const model = settings.model[tab] ?? models[0];
+
+  async function connect() {
+    const key = draft.trim();
+    if (!key || busy) return;
+    setBusy(true);
+    setError(null);
+    try {
+      const res = await fetch("/api/models", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-sauce-key": key },
+        body: JSON.stringify({ provider: tab }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "Couldn't verify that key.");
+      writeSettings({
+        provider: tab,
+        keys: { ...settings.keys, [tab]: key },
+        models: { ...settings.models, [tab]: data.models },
+        model: { ...settings.model, [tab]: data.models[0] },
+      });
+      setDraft("");
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Couldn't verify that key.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  function disconnect() {
+    const keys = { ...settings.keys };
+    delete keys[tab];
+    const nextProvider = settings.provider === tab ? (ORDER.find((p) => p !== tab && keys[p]) ?? null) : settings.provider;
+    writeSettings({ ...settings, keys, provider: nextProvider });
+  }
+
+  return (
+    <div
+      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-6 bg-black/60 backdrop-blur-sm"
+      onMouseDown={(e) => e.target === e.currentTarget && setOpen(false)}
+      role="dialog"
+      aria-modal="true"
+      aria-label="API key settings"
+    >
+      <div className="rise w-full sm:max-w-xl max-h-[calc(100dvh-24px)] overflow-y-auto rounded-t-3xl sm:rounded-3xl bg-[#0e0e12] hairline p-6 sm:p-7 shadow-2xl">
+        <div className="flex items-start justify-between gap-4">
+          <div>
+            <p className="text-[11px] uppercase tracking-[0.18em] text-dim">Settings</p>
+            <h2 className="mt-1 text-2xl font-semibold tracking-tight">
+              Bring your <span className="font-serif italic font-normal sauce-text">own key</span>
+            </h2>
+          </div>
+          <button
+            onClick={() => setOpen(false)}
+            className="rounded-full p-2 text-muted hover:text-text hover:bg-white/5"
+            aria-label="Close settings"
+          >
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
+          </button>
+        </div>
+
+        <div className="mt-5 grid grid-cols-3 sm:grid-cols-5 gap-1 rounded-2xl bg-white/[0.04] p-1 hairline">
+          {ORDER.map((p) => {
+            const connected = !!settings.keys[p];
+            return (
+              <button
+                key={p}
+                aria-pressed={tab === p}
+                disabled={busy}
+                onClick={() => {
+                  setTab(p);
+                  setError(null);
+                  setDraft("");
+                  setReveal(false);
+                }}
+                className={`relative rounded-xl px-2 py-2.5 text-sm font-medium transition disabled:opacity-50 ${
+                  tab === p ? "bg-white/[0.09] text-text" : "text-muted hover:text-text"
+                }`}
+              >
+                {PROVIDER_INFO[p].label}
+                {connected && <span className="absolute right-2 top-2 h-1.5 w-1.5 rounded-full bg-good" />}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="mt-5 space-y-3">
+          {savedKey ? (
+            <>
+              <div className="flex items-center justify-between rounded-2xl bg-white/[0.03] hairline px-4 py-3">
+                <div className="min-w-0">
+                  <p className="text-sm font-medium">{info.label} connected</p>
+                  <p className="font-mono text-xs text-dim truncate">
+                    {savedKey.slice(0, 7)}••••••••{savedKey.slice(-4)}
+                  </p>
+                </div>
+                <button onClick={disconnect} className="text-xs text-muted hover:text-text underline underline-offset-4">
+                  Remove
+                </button>
+              </div>
+              <label className="block">
+                <span className="text-xs text-dim">Model</span>
+                <select
+                  value={model}
+                  onChange={(e) => writeSettings({ ...settings, model: { ...settings.model, [tab]: e.target.value } })}
+                  className="mt-1.5 w-full appearance-none rounded-2xl bg-white/[0.04] hairline px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-sauce/40"
+                >
+                  {models.map((m, i) => (
+                    <option key={m} value={m} className="bg-[#0e0e12]">
+                      {m}
+                      {i === 0 ? "  (recommended)" : ""}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              {settings.provider !== tab && (
+                <button
+                  onClick={() => writeSettings({ ...settings, provider: tab })}
+                  className="w-full rounded-2xl sauce-bg px-4 py-3 text-sm font-semibold text-white"
+                >
+                  Use {info.label} for chats
+                </button>
+              )}
+              {settings.provider === tab && (
+                <p className="text-xs text-good">Active: all chats use {info.label} · {model}</p>
+              )}
+            </>
+          ) : (
+            <>
+              <div className="flex gap-2">
+                <div className="relative min-w-0 flex-1">
+                  <input
+                    aria-label={`${info.label} API key`}
+                    type={reveal ? "text" : "password"}
+                    value={draft}
+                    onChange={(e) => setDraft(e.target.value)}
+                    onKeyDown={(e) => e.key === "Enter" && connect()}
+                    placeholder={info.keyHint}
+                    disabled={busy}
+                    autoComplete="off"
+                    spellCheck={false}
+                    className="w-full rounded-2xl bg-white/[0.04] hairline px-4 py-3 pr-14 font-mono text-sm outline-none placeholder:text-dim focus:ring-2 focus:ring-sauce/40"
+                  />
+                  <button
+                    onClick={() => setReveal((r) => !r)}
+                    className="absolute right-3 top-1/2 -translate-y-1/2 text-[11px] text-dim hover:text-text"
+                    type="button"
+                  >
+                    {reveal ? "hide" : "show"}
+                  </button>
+                </div>
+                <button
+                  onClick={connect}
+                  disabled={busy || !draft.trim()}
+                  className="rounded-2xl sauce-bg px-5 text-sm font-semibold text-white disabled:opacity-40"
+                >
+                  {busy ? "Checking…" : "Connect"}
+                </button>
+              </div>
+              <p className="text-xs text-dim">
+                {info.note}. No key yet?{" "}
+                <a href={info.keyUrl} target="_blank" rel="noreferrer" className="text-muted underline underline-offset-4 hover:text-text">
+                  Get {info.label === "OpenAI" ? "an" : "a"} {info.label} key ↗
+                </a>
+              </p>
+            </>
+          )}
+          {error && <p role="alert" className="rounded-xl bg-red-500/10 px-3 py-2 text-xs text-red-300">{error}</p>}
+        </div>
+
+        <div className="mt-6 rounded-2xl bg-white/[0.03] hairline p-4 text-xs leading-relaxed text-muted">
+          <p className="font-medium text-text">🔒 We never store your key.</p>
+          <p className="mt-1.5">
+            Your key stays in this tab’s memory and is cleared on reload. We forward it over HTTPS to your
+            chosen provider for each request; Sauce does not save it or log request contents. Text history
+            is saved only in your browser. Images stay in memory until you leave or reload. Your provider’s
+            data policies and API charges apply.
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function SettingsButton({ compact = false }: { compact?: boolean }) {
+  const settings = useSettings();
+  const connected = settings.provider && settings.keys[settings.provider];
+  const label = connected ? PROVIDER_INFO[settings.provider!].label : "Add API key";
+  return (
+    <button
+      onClick={() => window.dispatchEvent(new Event("sauce:open-settings"))}
+      aria-label="API key settings"
+      className="group inline-flex items-center gap-2 rounded-full bg-white/[0.05] hairline px-3.5 py-2 text-sm text-muted transition hover:bg-white/[0.08] hover:text-text"
+    >
+      <span className={`h-1.5 w-1.5 rounded-full ${connected ? "bg-good" : "bg-sauce animate-pulse"}`} />
+      {compact && connected ? null : <span className={compact ? "hidden sm:inline" : ""}>{label}</span>}
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" className="opacity-60 group-hover:opacity-100">
+        <path d="M10.5 2.5a3 3 0 0 0-2.83 4l-5.17 5.17V13.5h1.83l.67-.67V11.5h1.33l.67-.67V9.5h1.33l.84-.84a3 3 0 1 0 1.33-6.16Z" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" />
+      </svg>
+    </button>
+  );
+}

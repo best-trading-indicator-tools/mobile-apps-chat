@@ -1,0 +1,154 @@
+import "server-only";
+import Anthropic from "@anthropic-ai/sdk";
+import OpenAI from "openai";
+import type { ChatTurn } from "./chat-types";
+import { anthropicMessages, openaiMessages, chatCompletionMessages } from "./provider-messages";
+
+import { PROVIDERS, type ProviderId } from "./provider-catalog";
+export { PROVIDERS, isProvider, type ProviderId } from "./provider-catalog";
+
+export type ChatRequest = {
+  apiKey: string;
+  model: string;
+  persona: string; // stable, cacheable system block
+  mode: string; // per-mode system block
+  effort: "low" | "medium";
+  messages: ChatTurn[];
+  signal?: AbortSignal;
+};
+
+type CompatibleProvider = Exclude<ProviderId, "anthropic">;
+const BASE_URLS: Record<CompatibleProvider, string | undefined> = {
+  openai: undefined,
+  deepseek: "https://api.deepseek.com",
+  gemini: "https://generativelanguage.googleapis.com/v1beta/openai/",
+  grok: "https://api.x.ai/v1",
+};
+
+function openaiClient(provider: CompatibleProvider, apiKey: string) {
+  return new OpenAI({ apiKey, baseURL: BASE_URLS[provider], maxRetries: 1 });
+}
+
+// Lists supported models available to this key, in recommendation order. Doubles as key validation.
+export async function listModels(provider: ProviderId, apiKey: string): Promise<string[]> {
+  const ids: string[] = [];
+  if (provider === "anthropic") {
+    const client = new Anthropic({ apiKey, maxRetries: 1 });
+    for await (const m of client.models.list({ limit: 100 })) ids.push(m.id);
+  } else {
+    const client = openaiClient(provider, apiKey);
+    for await (const m of client.models.list()) ids.push(provider === "gemini" ? m.id.replace(/^models\//, "") : m.id);
+  }
+  const available = new Set(ids);
+  const ranked = PROVIDERS[provider].preferred.filter((id) => available.has(id));
+  // Never offer embeddings, audio or image-generation models as chat fallbacks.
+  return ranked;
+}
+
+// Streams plain text deltas for one assistant turn.
+export async function* streamChat(provider: ProviderId, req: ChatRequest): AsyncGenerator<string> {
+  if (provider === "anthropic") yield* streamAnthropic(req);
+  else if (provider === "openai" || provider === "grok") yield* streamResponses(provider, req);
+  else yield* streamCompletions(provider, req);
+}
+
+async function* streamAnthropic(req: ChatRequest): AsyncGenerator<string> {
+  const client = new Anthropic({ apiKey: req.apiKey, maxRetries: 1 });
+  const stream = client.beta.messages.stream({
+    model: req.model,
+    max_tokens: 16000,
+    // Server-side fallback: if the model declines on policy grounds, the API retries
+    // on its default fallback model inside the same call.
+    betas: ["server-side-fallback-2026-07-01"],
+    fallbacks: "default",
+    output_config: { effort: req.effort },
+    system: [
+      { type: "text", text: req.persona, cache_control: { type: "ephemeral" } },
+      { type: "text", text: req.mode },
+    ],
+    cache_control: { type: "ephemeral" },
+    messages: anthropicMessages(req.messages),
+  }, { signal: req.signal });
+  for await (const event of stream) {
+    if (event.type === "content_block_delta" && event.delta.type === "text_delta") {
+      yield event.delta.text;
+    }
+  }
+  const final = await stream.finalMessage();
+  if (final.stop_reason === "refusal") {
+    yield "\n\n_(The model declined to answer this one. Try rephrasing it.)_";
+  }
+}
+
+async function* streamResponses(provider: "openai" | "grok", req: ChatRequest): AsyncGenerator<string> {
+  const client = openaiClient(provider, req.apiKey);
+  const stream = await client.responses.create({
+    model: req.model,
+    // Grok uses an explicit system input; OpenAI retains its instructions field.
+    ...(provider === "grok" ? {
+      input: [{ role: "system" as const, content: `${req.persona}\n\n${req.mode}` }, ...openaiMessages(req.messages)],
+    } : {
+      instructions: `${req.persona}\n\n${req.mode}`,
+      input: openaiMessages(req.messages),
+    }),
+    reasoning: { effort: req.effort },
+    max_output_tokens: 16000,
+    store: false,
+    stream: true,
+  }, { signal: req.signal });
+  for await (const event of stream) {
+    if (event.type === "response.output_text.delta") yield event.delta;
+    else if (event.type === "error") throw new Error(event.message);
+    else if (event.type === "response.failed") throw new Error("The provider could not complete this response.");
+  }
+}
+
+async function* streamCompletions(provider: "deepseek" | "gemini", req: ChatRequest): AsyncGenerator<string> {
+  const client = openaiClient(provider, req.apiKey);
+  const stream = await client.chat.completions.create({
+    model: req.model,
+    messages: [
+      { role: "system", content: `${req.persona}\n\n${req.mode}` },
+      ...chatCompletionMessages(req.messages),
+    ],
+    max_tokens: 16000,
+    ...(provider === "gemini" ? { reasoning_effort: req.effort } : {}),
+    stream: true,
+  }, { signal: req.signal });
+  for await (const chunk of stream) {
+    const text = chunk.choices[0]?.delta?.content;
+    if (text) yield text;
+  }
+}
+
+// Turns SDK errors into a short message that's safe to show the user (never echoes the key).
+export function describeError(err: unknown): { status: number; message: string } {
+  // Google and xAI can report invalid keys as HTTP 400, with different error shapes.
+  const providerError = err instanceof OpenAI.APIError ? err.error : undefined;
+  const details = providerError?.details;
+  const message = typeof providerError === "string" ? providerError :
+    typeof providerError?.message === "string" ? providerError.message : "";
+  const invalidKeyReason = Array.isArray(details) && details.some(detail =>
+    detail?.reason === "API_KEY_INVALID" || detail?.reason === "API_KEY_EXPIRED");
+  const invalidKeyMessage = err instanceof OpenAI.BadRequestError &&
+    /API key not valid|Please pass a valid API key|Incorrect API key provided|API key expired/i.test(message);
+  if (invalidKeyReason || invalidKeyMessage || err instanceof Anthropic.AuthenticationError || err instanceof OpenAI.AuthenticationError) {
+    return { status: 401, message: "That API key was rejected by the provider. Double-check it in Settings." };
+  }
+  if (err instanceof Anthropic.PermissionDeniedError || err instanceof OpenAI.PermissionDeniedError) {
+    return { status: 403, message: "Your key doesn't have access to this model. Pick another model in Settings." };
+  }
+  if (err instanceof Anthropic.NotFoundError || err instanceof OpenAI.NotFoundError) {
+    return { status: 404, message: "This model isn't available on your account. Pick another model in Settings." };
+  }
+  if (err instanceof Anthropic.RateLimitError || err instanceof OpenAI.RateLimitError) {
+    return { status: 429, message: "The provider rate-limited your key (or you're out of credits). Try again in a moment." };
+  }
+  if (err instanceof Anthropic.BadRequestError || err instanceof OpenAI.BadRequestError) {
+    return { status: 400, message: "The provider rejected this request. Try a different model, a shorter chat, or fewer images." };
+  }
+  if (err instanceof Anthropic.APIError || err instanceof OpenAI.APIError) {
+    return { status: 502, message: `Provider error (${err.status ?? "network"}). Try again.` };
+  }
+  return { status: 500, message: "Something went wrong talking to the model. Try again." };
+}

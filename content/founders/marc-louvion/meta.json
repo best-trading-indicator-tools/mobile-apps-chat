@@ -1,0 +1,68 @@
+{
+  "name": "Marc Louvion",
+  "headline": "ShipFast, DataFast & bootstrapped SaaS",
+  "bio": "Also known as Marc Lou. Builds bootstrapped products including ShipFast, CodeFast, DataFast and TrustMRR. Ask about shipping a small MVP, getting your first customers, pricing and reaching the aha moment.",
+  "apps": [
+    {
+      "name": "ShipFast"
+    },
+    {
+      "name": "DataFast"
+    },
+    {
+      "name": "CodeFast"
+    },
+    {
+      "name": "TrustMRR"
+    }
+  ],
+  "mrr": null,
+  "exit": null,
+  "revenueNote": "His public portfolio mixes subscriptions, courses and one-time sales. No comparable current MRR is assigned here; dated examples remain in the research.",
+  "tags": [
+    "Shipping",
+    "First customers",
+    "Bootstrapping",
+    "SaaS pricing"
+  ],
+  "starters": [
+    "What would you cut from my MVP so I can launch this week?",
+    "How can I get my first 10 customers with no audience?",
+    "Should I charge a subscription or a one-time price?",
+    "Roast my landing page headline and offer.",
+    "How do I get users to the aha moment faster?",
+    "How can I build distribution into my product?"
+  ],
+  "sources": [
+    {
+      "title": "Marc — first customers without an audience · Apr 2024",
+      "url": "https://newsletter.marclou.com/p/how-to-get-your-1st-customer-for-a-micro-saas",
+      "type": "article"
+    },
+    {
+      "title": "Marc — DataFast positioning and growth · Sep 2025",
+      "url": "https://newsletter.marclou.com/p/how-i-grew-my-saas-to-5k-mrr",
+      "type": "article"
+    },
+    {
+      "title": "Marc — shorten the path to value · Aug 2025",
+      "url": "https://newsletter.marclou.com/p/onboarding-is-killing-your-saas",
+      "type": "article"
+    },
+    {
+      "title": "Marc — subscriptions versus one-time payments · Oct 2024",
+      "url": "https://newsletter.marclou.com/p/ditch-your-subscription",
+      "type": "article"
+    },
+    {
+      "title": "Marc — public portfolio (figures change)",
+      "url": "https://marclou.com/",
+      "type": "article"
+    },
+    {
+      "title": "Marc Lou — original X profile",
+      "url": "https://x.com/marclou",
+      "type": "x"
+    }
+  ]
+}
