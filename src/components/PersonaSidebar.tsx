@@ -210,10 +210,17 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
         {!snapshot.ready && <p className="px-3 py-4 text-xs text-dim">Loading your chats…</p>}
         {trash ? <>
           <div className="flex items-center justify-between px-3 pb-2"><p className="text-[10px] font-medium uppercase tracking-[0.18em] text-dim">Recently deleted</p><button onClick={() => setTrash(false)} className="text-xs text-muted hover:text-text">Back</button></div>
-          {deletedChats.length ? deletedChats.map(chat => <div key={`${chat.slug}/${chat.id}`} className="rounded-xl p-3 hover:bg-white/[0.03]">
-            <p className="truncate text-sm text-muted">{chat.title}</p><p className="mt-0.5 text-[10px] text-dim">{roster.find(persona => persona.slug === chat.slug)?.name}</p>
-            <button onClick={() => { onRestore(chat); setDeleted(null); }} className="mt-2 text-xs text-sauce hover:underline">Restore chat</button>
-          </div>) : <p className="px-3 py-4 text-xs text-dim">No deleted chats.</p>}
+          {deletedChats.length ? deletedChats.map(chat => {
+            const persona = roster.find(persona => persona.slug === chat.slug);
+            return <div key={`${chat.slug}/${chat.id}`} className="flex items-start gap-2.5 rounded-xl p-3 hover:bg-white/[0.03]">
+              {persona && <Avatar src={persona.avatar} name={persona.name} size={32} accent={persona.accent} />}
+              <div className="min-w-0 flex-1">
+                <p title={chat.title} className="truncate text-sm text-muted">{chat.title}</p>
+                <p className="mt-0.5 text-[10px] text-dim">{persona?.name || chat.slug}</p>
+                <button onClick={() => { onRestore(chat); setDeleted(null); }} className="mt-2 text-xs text-sauce hover:underline">Restore chat</button>
+              </div>
+            </div>;
+          }) : <p className="px-3 py-4 text-xs text-dim">No deleted chats.</p>}
         </> : <>
           {visiblePins.length > 0 && <section aria-label="Pinned personas and chats" className="mb-4 space-y-1">
             <div className="flex items-center justify-between px-3 pb-1"><h2 className="flex items-center gap-1.5 text-[10px] font-medium uppercase tracking-[0.18em] text-muted"><HistoryIcon name="pin" size={12} />Pinned</h2><span className="text-[10px] text-dim">{visiblePins.length}</span></div>
