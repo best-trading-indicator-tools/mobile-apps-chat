@@ -10,7 +10,7 @@ import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 
 const GOALS = [
   { title: "Launch & grow", description: "Ideas, first customers and better products.", persona: "Marc Louvion", slug: "marc-louvion", icon: "↗", prompt: "How would you find the first 10 customers for my app?" },
-  { title: "Roast a paywall", description: "Paywall pictures or onboarding recordings: find what to test.", persona: "Adapty Paywall Roaster", slug: "adapty", icon: "✦", prompt: "Here’s my paywall. What should I change or test first?" },
+  { title: "Roast a paywall", description: "Paywall pictures, onboarding screenshots or a sequence video: find what to test.", persona: "Adapty Paywall Roaster", slug: "adapty", icon: "✦", prompt: "Here’s my paywall. What should I change or test first?" },
   { title: "Check App Store review risks", description: "Apple’s guidelines, specific risks and what to fix before submitting.", persona: "Apple App Review", slug: "apple-reviewer", icon: "✓", prompt: "Check my app’s onboarding and paywall against Apple’s guidelines." },
   { title: "Review a UGC video", description: "Hook, script, lighting and framing: what to keep or change.", persona: "Julia Pintar", slug: "julia-pintar", icon: "▷", prompt: "Review my UGC video: what should I keep or change, and why?" },
   { title: "Get found in search", description: "SEO, AI answers and content that gets noticed.", persona: "Ilias Ism", slug: "ilias-ism", icon: "◎", prompt: "How can my product show up in search and AI answers?" },
@@ -126,6 +126,7 @@ export function WelcomeTour() {
           <p className="mt-1 text-text">“{upload.prompt}”</p>
         </div>
         <p className="mt-4 text-xs leading-relaxed text-muted">The asset sets the review focus. Your persona brings their area of expertise; your chat mode sets the tone. Choose Normal for constructive notes or Roast for a sharper take. Either way: <span className="text-text">what to keep, what to change and why.</span></p>
+        <p className="mt-3 text-xs leading-relaxed text-muted">For onboarding, upload screenshots in the order users see them or a screen recording of the sequence. Show the first screen through to the paywall to get feedback on the flow, copy, friction and permission timing.</p>
         <p className="mt-3 text-[11px] leading-relaxed text-dim">Up to 4 images and 1 video per message (5 minutes / 250 MB). Speech is detected and transcribed automatically when present. OpenAI and Gemini add sound and voice feedback when you send; other providers receive local level checks. Video visuals use sampled frames, so brief actions may be missed. A vision-capable model is required.</p>
       </>}
 
