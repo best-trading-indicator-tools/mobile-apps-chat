@@ -1,0 +1,69 @@
+'use client';
+/* eslint-disable @next/next/no-img-element */
+import { useEffect, useState } from 'react';
+import type { StoreListing } from '@/lib/app-profile';
+import type { StoreSearchFilter, StoreSearchResponse } from '@/lib/store-search-types';
+
+const stores = { apple: 'App Store', google: 'Google Play' };
+export function StoreAppSearch({ country, onCountry, listings, disabled, onSelect }: {
+  country: string; onCountry: (country: string) => void; listings: StoreListing[];
+  disabled: boolean; onSelect: (url: string) => void;
+}) {
+  const [query, setQuery] = useState('');
+  const [store, setStore] = useState<StoreSearchFilter>('all');
+  const [retry, setRetry] = useState(0);
+  const [response, setResponse] = useState<{ key: string; data?: StoreSearchResponse; error?: string } | null>(null);
+  const term = query.trim();
+  const valid = term.length >= 2 && /^[a-z]{2}$/i.test(country);
+  const key = JSON.stringify([term, country, store, retry]);
+  const current = response?.key === key ? response : null;
+  useEffect(() => {
+    if (!valid) return;
+    const ctrl = new AbortController();
+    const timer = setTimeout(async () => {
+      try {
+        const res = await fetch('/api/app-profile/search', { method: 'POST', signal: ctrl.signal,
+          headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ query: term, country, store }) });
+        const data = await res.json();
+        if (!res.ok || !Array.isArray(data.results) || !Array.isArray(data.unavailable)) throw new Error(data.error || 'Search could not finish. Try again or paste a store link.');
+        if (!ctrl.signal.aborted) setResponse({ key, data });
+      } catch (error) {
+        if (!ctrl.signal.aborted) setResponse({ key, error: error instanceof Error ? error.message : 'Search could not finish.' });
+      }
+    }, 700);
+    return () => { clearTimeout(timer); ctrl.abort(); };
+  }, [key, term, country, store, valid]);
+
+  return <div>
+    <label htmlFor="app-name-search" className="mb-2 block text-sm">Search by app name</label>
+    <input id="app-name-search" type="search" autoComplete="off" maxLength={80} value={query} disabled={disabled}
+      onChange={event => setQuery(event.target.value)} placeholder="e.g. Stoppr, Hevy, Cal AI…"
+      className="w-full rounded-xl border border-line-strong bg-bg px-3 py-2.5 text-sm outline-none focus:border-sauce" />
+    <details className="mt-2 text-xs text-dim"><summary className="cursor-pointer">Search options · {store === 'all' ? 'Both stores' : stores[store]} · {country || 'US'}</summary>
+      <div className="mt-2 flex flex-wrap items-center gap-3">
+        <label>Store <select aria-label="Search app store" value={store} disabled={disabled} onChange={event => setStore(event.target.value as StoreSearchFilter)} className="rounded-lg border border-line bg-bg p-2 text-muted"><option value="all">Both stores</option><option value="apple">App Store</option><option value="google">Google Play</option></select></label>
+        <label>Country <input aria-label="App search country" title="Two-letter storefront country" maxLength={2} value={country} disabled={disabled} onChange={event => onCountry(event.target.value.replace(/[^a-z]/gi, '').toUpperCase())} onBlur={() => { if (!/^[a-z]{2}$/i.test(country)) onCountry('US'); }} className="w-14 rounded-lg border border-line bg-bg p-2 uppercase text-muted" /></label>
+      </div>
+    </details>
+    <div role="status" aria-live="polite" className="mt-3 text-xs text-dim">
+      {!term ? 'Type at least 2 characters to find matching apps.' : valid && !current ? 'Searching the stores…' : !valid ? 'Enter an app name and a two-letter search country.' : null}
+      {current?.error && <p className="text-amber-200/80">{current.error} <button type="button" onClick={() => setRetry(value => value + 1)} className="text-sauce underline">Retry</button></p>}
+      {!!current?.data?.unavailable.length && <p className="text-amber-200/80">{current.data.unavailable.map(s => stores[s]).join(' and ')} search is unavailable. {current.data.results.length ? 'Other store results are shown.' : 'Try again or paste a store link.'} <button type="button" onClick={() => setRetry(value => value + 1)} className="text-sauce underline">Retry</button></p>}
+      {current?.data && !current.data.unavailable.length && !current.data.results.length && <p>No apps found. Try another name, change the search country or paste the store link.</p>}
+      {!!current?.data?.results.length && <p>{current.data.results.length} matches · Choose your app to import its listing.</p>}
+    </div>
+    {!!current?.data?.results.length && <ul aria-label="Matching apps" className="mt-2 max-h-80 space-y-1 overflow-y-auto rounded-xl border border-line p-1">
+      {current.data.results.map(app => {
+        const added = listings.some(listing => listing.platform === app.platform && listing.appId === app.appId);
+        return <li key={`${app.platform}/${app.appId}`} className="flex items-center gap-1 rounded-lg hover:bg-white/[0.04]">
+          <button type="button" disabled={disabled || added} aria-label={`Import ${app.name} from ${stores[app.platform]}`} onClick={() => onSelect(app.url)} className="flex min-w-0 flex-1 items-center gap-3 p-2.5 text-left disabled:opacity-50">
+            {app.icon ? <img src={app.icon} alt="" loading="lazy" referrerPolicy="no-referrer" className="h-10 w-10 shrink-0 rounded-xl object-cover" /> : <span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-line text-muted">{app.name[0]}</span>}
+            <span className="min-w-0 flex-1"><span className="block truncate text-sm font-medium" title={app.name}>{app.name}</span><span className="mt-0.5 block truncate text-xs text-muted">{app.developer || 'Developer not listed'}{app.category ? ` · ${app.category}` : ''}</span><span className="mt-1 block text-[10px] text-dim">{stores[app.platform]} · {app.country.toUpperCase()}</span></span>
+            <span className="shrink-0 text-xs text-sauce">{added ? 'Added ✓' : 'Import'}</span>
+          </button>
+          <a href={app.url} target="_blank" rel="noreferrer" aria-label={`View ${app.name} on ${stores[app.platform]}`} className="rounded-lg p-2 text-muted hover:text-text">↗</a>
+        </li>;
+      })}
+    </ul>}
+  </div>;
+}

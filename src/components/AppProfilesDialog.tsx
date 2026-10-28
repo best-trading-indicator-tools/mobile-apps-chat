@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { cleanListing, emptyAppProfile, parseStoreUrl, storeCountryFromUrl, type AppProfile } from '@/lib/app-profile';
 import { getAppProfiles, useAppProfiles, type OpenAppsOptions } from './app-profile-store';
 import { trapDialogFocus } from './dialog-focus';
+import { StoreAppSearch } from './StoreAppSearch';
 const field = 'w-full rounded-xl border border-line-strong bg-bg px-3 py-2.5 text-sm outline-none focus:border-sauce';
 const button = 'rounded-xl border border-line-strong px-3 py-2 text-sm text-muted hover:text-text hover:bg-white/5 disabled:opacity-40';
 
@@ -16,6 +17,7 @@ export function AppProfilesDialog() {
   const [draft, setDraft] = useState<AppProfile | null>(null);
   const [url, setUrl] = useState('');
   const [country, setCountry] = useState('US');
+  const [importMode, setImportMode] = useState<'search' | 'url'>('search');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [removed, setRemoved] = useState<AppProfile | null>(null);
@@ -25,7 +27,7 @@ export function AppProfilesDialog() {
       const apps = getAppProfiles().getSnapshot().profiles;
       callback.current = options?.onSelect;
       setDraft(options?.id ? apps.find(p => p.id === options.id) || null : apps.length ? null : emptyAppProfile());
-      setUrl(''); setCountry('US'); setError(''); setOpen(true);
+      setUrl(''); setCountry('US'); setImportMode('search'); setError(''); setOpen(true);
     };
     window.addEventListener('sauce:open-apps', show);
     return () => window.removeEventListener('sauce:open-apps', show);
@@ -91,6 +93,11 @@ export function AppProfilesDialog() {
       <div className="mt-5 flex flex-wrap gap-3"><button className={button} onClick={() => { setDraft(emptyAppProfile()); setError(''); }}>+ Add app</button><button className={button} onClick={() => chooseApp(null)}>Use no app context</button></div>
     </> : <div className="space-y-5">
       <div className="rounded-2xl border border-line p-4">
+        <div role="group" aria-label="Find your app" className="mb-4 flex gap-2">
+          <button type="button" aria-pressed={importMode === 'search'} disabled={busy} onClick={() => setImportMode('search')} className={`${button} ${importMode === 'search' ? '!border-sauce/40 !text-sauce bg-sauce/10' : ''}`}>Search by name</button>
+          <button type="button" aria-pressed={importMode === 'url'} disabled={busy} onClick={() => setImportMode('url')} className={`${button} ${importMode === 'url' ? '!border-sauce/40 !text-sauce bg-sauce/10' : ''}`}>Paste URL</button>
+        </div>
+        {importMode === 'search' ? <StoreAppSearch country={country} onCountry={setCountry} listings={draft.listings} disabled={busy} onSelect={link => void importLink(link)} /> : <>
         <label htmlFor="app-store-url" className="mb-2 block text-sm font-medium">Import an App Store or Google Play link</label>
         <div className="flex flex-wrap gap-2"><input id="app-store-url" type="url" value={url} onChange={e => setUrl(e.target.value)} onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); void importLink(); } }} placeholder="https://apps.apple.com/… or https://play.google.com/…" className={`${field} min-w-0 flex-1 basis-64`} disabled={busy} maxLength={2000} />
           <button className={button} disabled={busy || !url.trim()} onClick={() => void importLink()}>{busy ? 'Importing…' : 'Import'}</button></div>
@@ -103,6 +110,8 @@ export function AppProfilesDialog() {
               <span>Optional. Prices and availability can vary by country.</span>
             </label>
           </details>)}
+        </>}
+        {busy && importMode === 'search' && <p role="status" className="mt-3 text-xs text-sauce">Importing the selected app…</p>}
         <p className="mt-2 text-xs leading-relaxed text-dim">Add both stores to the same profile, or fill it in yourself. Importing a link fetches its public listing through Sauce. Review the details before saving.</p>
       </div>
       <label className="block text-sm">App name<input className={`${field} mt-2`} value={draft.name} maxLength={160} onChange={e => update({ name: e.target.value })} placeholder="Your app or product" /></label>
