@@ -10,6 +10,9 @@ import { SettingsButton } from "@/components/SettingsDialog";
 import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
 import { isPaywallExpert, personaSubtitle, personaProfile, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/modes";
+import { VideoAttachmentEditor } from "@/components/VideoAttachmentEditor";
+import { prepareVideo } from "@/lib/videos";
+import { videoForRequest, type PreparedVideo } from "@/lib/video-types";
 import { prepareImage } from "@/lib/images";
 import { MAX_IMAGES_PER_MESSAGE, MAX_REQUEST_BYTES, supportsImages, type ImageAttachment } from "@/lib/chat-types";
 
@@ -124,6 +127,11 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
   const [mode, setMode] = useState<ModeId>(thread.mode);
   const [input, setInput] = useState(thread.draft);
   const [images, setImages] = useState<ImageAttachment[]>([]);
+  const [video, setVideo] = useState<PreparedVideo | null>(null);
+  const [transcribing, setTranscribing] = useState(false);
+  const [prepareStatus, setPrepareStatus] = useState("");
+  const prepareAbort = useRef<AbortController | null>(null);
+  const videoUrls = useRef(new Set<string>());
   const [preparing, setPreparing] = useState(false);
   const [dragging, setDragging] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
@@ -139,18 +147,33 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
   const voiceSupported = useSyncExternalStore(noopSubscribe, () => !!getRecognition(), () => false);
   const recognitionRef = useRef<Recognition | null>(null);
 
-  async function addImages(files: File[]) {
-    if (preparingRef.current || sendingRef.current) return;
-    if (images.length + files.length > MAX_IMAGES_PER_MESSAGE) { setError("Attach up to 4 screenshots per message."); return; }
+  async function addMedia(files: File[]) {
+    if (!files.length || preparingRef.current || sendingRef.current || transcribing) return;
+    const videoFiles = files.filter(f => f.type.startsWith("video/") || /\.(mp4|mov|m4v|webm)$/i.test(f.name));
+    const imageFiles = files.filter(f => !videoFiles.includes(f));
+    if (images.length + imageFiles.length > MAX_IMAGES_PER_MESSAGE) { setError("Attach up to 4 pictures per message."); return; }
+    if (videoFiles.length + (video ? 1 : 0) > 1) { setError("Attach one video per message. Remove the current video to replace it."); return; }
     preparingRef.current = true;
-    setPreparing(true);
-    setError(null);
+    setPreparing(true); setPrepareStatus("Preparing pictures…"); setError(null);
+    const controller = new AbortController(); prepareAbort.current = controller;
     try {
-      const prepared = await Promise.all(files.map(prepareImage));
+      const prepared = await Promise.all(imageFiles.map(prepareImage));
+      const clip = videoFiles[0] ? await prepareVideo(videoFiles[0], controller.signal, setPrepareStatus) : null;
+      controller.signal.throwIfAborted();
       setImages(previous => [...previous, ...prepared]);
-    } catch (e) { setError((e as Error).message); }
-    finally { preparingRef.current = false; setPreparing(false); }
+      if (clip) { videoUrls.current.add(clip.previewUrl); setVideo(clip); }
+    } catch (e) { if (!controller.signal.aborted) setError((e as Error).message); }
+    finally { preparingRef.current = false; setPreparing(false); prepareAbort.current = null; }
   }
+
+  function removeVideo() {
+    if (video) { URL.revokeObjectURL(video.previewUrl); videoUrls.current.delete(video.previewUrl); }
+    setVideo(null); setTranscribing(false);
+  }
+  useEffect(() => {
+    const urls = videoUrls.current;
+    return () => { prepareAbort.current?.abort(); for (const url of urls) URL.revokeObjectURL(url); urls.clear(); };
+  }, []);
 
   // Keep the composer sized to its content, including text that arrives from dictation.
   useEffect(() => {
@@ -233,13 +256,13 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
   const send = useCallback(
     async (text: string) => {
       const content = text.trim();
-      if ((!content && !images.length) || sendingRef.current || preparingRef.current) return;
+      if ((!content && !images.length && !video) || sendingRef.current || preparingRef.current || transcribing) return;
       if (!conn) {
         openSettings();
         return;
       }
-      if ((images.length || messages.some(m => m.images?.length)) && !supportsImages(conn.provider, conn.model)) {
-        setError("This model cannot read screenshots. Choose a vision-capable model in Settings.");
+      if ((images.length || video || messages.some(m => m.images?.length || m.video)) && !supportsImages(conn.provider, conn.model)) {
+        setError("This model cannot read pictures or video frames. Choose a vision-capable model in Settings.");
         return;
       }
       if (messages.length >= 38) { setError("This conversation is full. Start a new chat to keep going."); return; }
@@ -252,8 +275,9 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
       sendingRef.current = true;
       setInput("");
       setImages([]);
+      setVideo(null);
       stickRef.current = true;
-      const history: Msg[] = [...messages.filter(m => m.content || m.images?.length), { role: "user", content, ...(images.length ? { images } : {}) }];
+      const history: Msg[] = [...messages.filter(m => m.content || m.images?.length || m.video || m.videoName || m.imageNames?.length), { role: "user", content: content || (video ? "Review this video." : "Review these pictures."), ...(images.length ? { images } : {}), ...(video ? { video } : {}) }];
       setMessages([...history, { role: "assistant", content: "", mode }]);
       setStreaming(true);
       const ctrl = new AbortController();
@@ -262,9 +286,9 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
       try {
         const body = JSON.stringify({
           provider: conn.provider, model: conn.model, slug: founder.slug, mode,
-          messages: history.map(m => ({ role: m.role, content: m.role === "assistant" ? splitReply(m.content).text : m.content + (m.imageNames?.length && !m.images?.length ? `\n[Earlier screenshots are no longer attached: ${m.imageNames.join(", ")}. Do not pretend to see them.]` : ""), ...(m.images?.length ? { images: m.images } : {}) })),
+          messages: history.map(m => ({ role: m.role, content: m.role === "assistant" ? splitReply(m.content).text : m.content + (m.videoName && !m.video ? `\n[Earlier video is no longer attached: ${m.videoName}. Its frames and transcript are unavailable. Ask for reattachment if needed.]` : "") + (m.imageNames?.length && !m.images?.length ? `\n[Earlier screenshots are no longer attached: ${m.imageNames.join(", ")}. Do not pretend to see them.]` : ""), ...(m.images?.length ? { images: m.images } : {}), ...(m.video ? { video: videoForRequest(m.video) } : {}) })),
         });
-        if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new Error("This chat is too large. Start a new chat or use fewer screenshots.");
+        if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new Error("This chat is too large. Start a new chat or use fewer pictures/videos.");
         const res = await fetch("/api/chat", {
           method: "POST",
           signal: ctrl.signal,
@@ -304,7 +328,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
         if ((e as Error).name !== "AbortError") {
           setError((e as Error).message);
         }
-        if (!acc) { setMessages(messages); setInput(text); setImages(images); }
+        if (!acc) { setMessages(messages); setInput(text); setImages(images); setVideo(video); }
       } finally {
         setStreaming(false);
         sendingRef.current = false;
@@ -312,7 +336,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
         inputRef.current?.focus();
       }
     },
-    [conn, founder.slug, messages, mode, images],
+    [conn, founder.slug, messages, mode, images, video, transcribing],
   );
 
   function stop() {
@@ -353,7 +377,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
           <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-10 pt-8">
             {historyWarning && <p role="alert" className="mb-5 rounded-xl border border-amber-500/20 bg-amber-500/10 px-4 py-3 text-xs text-amber-200">{historyWarning}</p>}
             {messages.length === 0 ? (
-              <EmptyState founder={founder} onPick={send} />
+              <EmptyState founder={founder} onPick={send} onUpload={prompt => { setInput(prompt); fileRef.current?.click(); }} />
             ) : (
               <div className="space-y-7">
                 {messages.map((m, i) => (
@@ -414,24 +438,27 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
               ))}
             </div>
             <p className="mb-2.5 text-[11px] text-dim">{activeMode.blurb}</p>
-            <input ref={fileRef} type="file" accept="image/png,image/jpeg,image/webp" multiple className="hidden" aria-label="Choose screenshots" onChange={e => { void addImages(Array.from(e.target.files || [])); e.target.value = ""; }} />
+            <input ref={fileRef} type="file" accept="image/png,image/jpeg,image/webp,video/mp4,video/quicktime,video/webm,.mov,.m4v" multiple className="hidden" aria-label="Choose pictures or video" onChange={e => { void addMedia(Array.from(e.target.files || [])); e.target.value = ""; }} />
+            <div className="max-h-[40dvh] overflow-y-auto">
             {images.length > 0 && <div className="mb-3 flex flex-wrap gap-2">{images.map(image => <div key={image.id} className="relative rounded-xl border border-line bg-panel p-1">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={image.dataUrl} alt={image.name} className="h-20 w-20 rounded-lg object-contain" />
               <button type="button" aria-label={`Remove ${image.name}`} onClick={() => setImages(current => current.filter(i => i.id !== image.id))} className="absolute -right-1 -top-1 grid h-6 w-6 place-items-center rounded-full bg-white text-black">×</button>
             </div>)}</div>}
-            {preparing && <p role="status" className="mb-2 text-xs text-muted">Preparing screenshots…</p>}
+            {video && <VideoAttachmentEditor key={video.id} video={video} onChange={setVideo} onRemove={removeVideo} onBusy={setTranscribing} />}
+            {preparing && <div className="mb-2 flex items-center gap-3 text-xs text-muted"><p role="status">{prepareStatus}</p><button type="button" className="text-sauce" onClick={() => prepareAbort.current?.abort()}>Cancel</button></div>}
+            </div>
             <form
               onDragOver={e => { if (e.dataTransfer.types.includes("Files")) { e.preventDefault(); setDragging(true); } }}
               onDragLeave={() => setDragging(false)}
-              onDrop={e => { e.preventDefault(); setDragging(false); void addImages(Array.from(e.dataTransfer.files)); }}
+              onDrop={e => { e.preventDefault(); setDragging(false); void addMedia(Array.from(e.dataTransfer.files)); }}
               onSubmit={(e) => {
                 e.preventDefault();
                 send(input);
               }}
               className={`glass flex items-end gap-1 sm:gap-2 rounded-3xl p-2 focus-within:ring-2 focus-within:ring-sauce/30 ${dragging ? "ring-2 ring-sauce" : ""}`}
             >
-              <button type="button" onClick={() => fileRef.current?.click()} disabled={streaming || preparing} aria-label="Add screenshots" title="Attach screenshots, paste or drop images" className="grid h-10 w-9 shrink-0 place-items-center rounded-full text-muted hover:bg-white/10 disabled:opacity-30"><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" strokeWidth="1.6"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><path d="m4 17 5-5 4 4 3-3 5 5" stroke="currentColor" strokeWidth="1.6"/></svg></button>
+              <button type="button" onClick={() => fileRef.current?.click()} disabled={streaming || preparing || transcribing} aria-label="Upload pictures or video" title="Upload pictures or a video, or drop files here" className="grid h-10 w-9 shrink-0 place-items-center rounded-full text-muted hover:bg-white/10 disabled:opacity-30"><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" strokeWidth="1.6"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><path d="m4 17 5-5 4 4 3-3 5 5" stroke="currentColor" strokeWidth="1.6"/></svg></button>
               <textarea
                 ref={inputRef}
                 value={input}
@@ -439,7 +466,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                 readOnly={listening}
                 maxLength={12000}
                 aria-label="Your message"
-                onPaste={e => { const files = Array.from(e.clipboardData.items).filter(i => i.type.startsWith("image/")).map(i => i.getAsFile()).filter((f): f is File => !!f); if (files.length) { e.preventDefault(); void addImages(files); } }}
+                onPaste={e => { const files = Array.from(e.clipboardData.items).filter(i => i.type.startsWith("image/")).map(i => i.getAsFile()).filter((f): f is File => !!f); if (files.length) { e.preventDefault(); void addMedia(files); } }}
                 onKeyDown={(e) => {
                   if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {
                     e.preventDefault();
@@ -492,7 +519,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
               ) : (
                 <button
                   type="submit"
-                  disabled={(!input.trim() && !images.length) || preparing}
+                  disabled={(!input.trim() && !images.length && !video) || preparing || transcribing}
                   className="grid h-10 w-10 place-items-center rounded-full sauce-bg text-white transition disabled:opacity-30"
                   aria-label="Send"
                 >
@@ -500,7 +527,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                 </button>
               )}
             </form>
-            <p className="mt-2 text-center text-[10px] text-dim">PNG, JPEG or WebP · up to 4 images · {listening ? "Listening — tap the mic to finish" : voiceSupported ? "Dictation uses your browser’s speech service; review before sending" : "Voice needs a browser with speech recognition, such as Chrome"}</p>
+            <p className="mt-2 text-center text-[10px] text-dim">4 pictures (PNG/JPEG/WebP) + 1 video (MP4/MOV/WebM, 5 min, 250 MB) · {listening ? "Listening — tap the mic to finish" : voiceSupported ? "Dictation uses your browser’s speech service; review before sending" : "Voice needs a browser with speech recognition, such as Chrome"}</p>
             <p className="mt-2 text-center text-[11px] text-dim">
               {conn ? (
                 <>
@@ -528,7 +555,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
   );
 }
 
-function EmptyState({ founder, onPick }: { founder: Founder; onPick: (q: string) => void }) {
+function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (q: string) => void; onUpload: (q:string) => void }) {
   return (
     <div className="rise flex flex-col items-center pt-6 text-center">
       <Avatar src={founder.avatar} name={founder.name} size={88} accent={founder.accent} ring eager />
@@ -541,7 +568,12 @@ function EmptyState({ founder, onPick }: { founder: Founder; onPick: (q: string)
         </p>
       )}
       {founder.bio && <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted">{founder.bio}</p>}
-      <div className="mt-8 grid w-full gap-2.5 sm:grid-cols-2">
+      <p className="mt-5 max-w-lg text-sm text-muted">Upload pictures or a video for feedback from {founder.name.split(" ")[0]}. Your chosen mode shapes the review.</p>
+      <div className="mt-4 grid w-full gap-2.5 sm:grid-cols-2">
+        {(isPaywallExpert(founder) ? ["Upload onboarding video — find friction before the paywall", "Upload paywall pictures — what should I test?"] : founder.specialty === "search" ? ["Upload page pictures — improve clarity and search intent", "Upload a product demo — sharpen the message"] : founder.specialty === "launch" ? ["Upload my launch video — improve the hook and story", "Upload product pictures — sharpen the launch pitch"] : ["Upload UGC video — review hook, lighting and framing", "Upload onboarding video or pictures — find friction"]).map(prompt => <button key={prompt} onClick={() => onUpload(prompt.replace(/^Upload /, "Review my "))} className="rounded-2xl border border-sauce/25 bg-sauce/5 px-4 py-3.5 text-left text-sm text-text hover:bg-sauce/10">↑ {prompt}</button>)}
+      </div>
+      <p className="mt-2 text-[11px] text-dim">Video reviews use timestamped samples and an optional speech transcript. A vision-capable model is required.</p>
+      <div className="mt-5 grid w-full gap-2.5 sm:grid-cols-2">
         {founder.starters.slice(0, 6).map((q) => (
           <button
             key={q}
@@ -572,6 +604,10 @@ function Message({ msg, founder, pending }: { msg: Msg; founder: Founder; pendin
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={image.dataUrl} alt={image.name} className="max-h-64 max-w-full w-36 rounded-xl object-contain bg-black/20" />
           </a>)}</div> : msg.imageNames?.length ? <p className="mb-2 text-xs text-muted">{msg.imageNames.length} earlier screenshot(s). Reattach to include them in this conversation.</p> : null}
+          {msg.video ? <div className="mb-3">
+            {msg.video.previewUrl && <video src={msg.video.previewUrl} controls playsInline preload="metadata" aria-label={`Attached video ${msg.video.name}`} className="mb-2 max-h-64 max-w-full rounded-xl" />}
+            <p className="text-xs text-muted">{msg.video.name} · {msg.video.times.length} sampled frames · {msg.video.transcript ? "speech transcript included" : "visual review only"}</p>
+          </div> : msg.videoName ? <p className="mb-2 text-xs text-muted">Earlier video: {msg.videoName}. Reattach to include its frames and speech transcript.</p> : null}
           {msg.content}
         </div>
       </div>

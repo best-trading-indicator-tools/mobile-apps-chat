@@ -46,7 +46,7 @@ test('launch chat streams Matt research and preserves its specialty across all e
       const system = payload!.messages.find(m => m.role === 'system')!.content;
       assert.ok(system.includes('KNOWLEDGE PACK: Matt Epstein'));
       assert.ok(system.includes('Your specialty is launch videos for apps, SaaS, services and products'));
-      assert.ok(system.includes('no browsing, video playback, rendering, publishing'));
+      assert.ok(system.includes('no continuous video playback, audio listening, browsing, rendering, publishing'));
       assert.ok(system.includes('No guaranteed virality'));
       assert.ok(system.includes(`Current conversation mode: ${mode.label}`));
       assert.ok(!system.includes('STATE OF PAYWALLS 2026 SKILL'));

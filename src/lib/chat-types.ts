@@ -11,6 +11,7 @@ export type ChatTurn = {
   role: "user" | "assistant";
   content: string;
   images?: ImageAttachment[];
+  video?: import("./video-types").VideoAttachment;
 };
 
 export const MAX_IMAGES_PER_MESSAGE = 4;

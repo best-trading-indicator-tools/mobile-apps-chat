@@ -6,6 +6,7 @@ import { cleanMessages } from "@/lib/chat-validation";
 import { MAX_REQUEST_BYTES, supportsImages } from "@/lib/chat-types";
 import { KNOWLEDGE } from "@/data/knowledge.generated";
 import { retrieveKnowledge, knowledgeContext } from "@/lib/knowledge";
+import { visualReviewPrompt } from "@/lib/visual-review";
 import { PERSONAS } from "@/data/personas.generated";
 
 export const maxDuration = 300;
@@ -48,8 +49,8 @@ export async function POST(request: Request) {
   let messages;
   try { messages = cleanMessages(body.messages); }
   catch (e) { return error((e as Error).message, 400); }
-  if (messages.some(m => m.images?.length) && !supportsImages(provider, model)) {
-    return error("This model cannot read screenshots. Choose a vision-capable model in Settings.", 400);
+  if (messages.some(m => m.images?.length || m.video) && !supportsImages(provider, model)) {
+    return error("This model cannot read images or video frames. Choose a vision-capable model in Settings.", 400);
   }
   if (provider === "grok" && messages.some(m => m.images?.some(image => image.mediaType === "image/webp"))) {
     return error("Grok accepts PNG or JPEG screenshots. Reattach this image so Sauce can prepare a JPEG copy.", 400);
@@ -63,7 +64,7 @@ export async function POST(request: Request) {
   const query = messages.filter(message => message.role === "user").slice(-3).reverse().map(message => message.content).join("\n");
   const research = knowledgeContext(retrieveKnowledge(KNOWLEDGE[slug] || [], query));
   const deltas = streamChat(provider, {
-    apiKey, model, persona: personaPrompt(founder, persona) + research, mode: modePrompt(m, isPaywallExpert(founder)), effort: m.effort, messages, signal: abort.signal,
+    apiKey, model, persona: personaPrompt(founder, persona) + research + (messages.some(m => m.video || m.images?.length) ? visualReviewPrompt(founder) : ""), mode: modePrompt(m, isPaywallExpert(founder)) + (messages.some(message => message.video || message.images?.length) ? " For this visual review, preserve that tone but give feedback only: what to keep, what to change and why. Do not generate scripts, hook variants or a production plan unless explicitly requested." : ""), effort: m.effort, messages, signal: abort.signal,
   });
   let first: IteratorResult<string>;
   try { first = await deltas.next(); }

@@ -107,3 +107,13 @@ Protocol sources checked:
 - https://docs.x.ai/developers/model-capabilities/images/understanding
 
 Live successful generation with Gemini and Grok still requires a valid key for each provider. Automated tests use simulated provider responses; invalid-key checks can be run without real credentials.
+
+## Video and picture reviews
+
+The chat upload button, drag/drop composer and starter cards accept up to four pictures plus one video per turn. Videos: MP4/MOV/WebM/M4V, up to 250 MB and 5 minutes, browser-decodable codecs (H.264/AAC recommended). The browser extracts up to 36 timestamped samples and two opening close-ups as compact JPEG contact sheets; no raw video/audio upload or hosted media storage. This is a sampled visual review, not continuous playback. A provider/model with image input is required, including DeepSeek Flash rather than text-only DeepSeek models.
+
+On attachment, an on-device Whisper tiny transcription worker starts automatically and downloads its model from Hugging Face on first use (roughly 100 MB); the runtime is served by Sauce. Transcription is optional: users can cancel/skip, paste or edit a transcript (10,000-character limit) and continue with visuals if speech cannot be decoded. Transcripts can be inaccurate. Music, audio quality and vocal delivery are not evaluated. Model/runtime caches may persist in the browser; media/transcripts do not. API requests carry only sampled JPEGs, metadata and any transcript, within the existing 4 MB request / 2.4 MB image-byte budget. At most two videos and eight standalone images per chat request; larger contexts require a new chat.
+
+The shared review guidance augments each persona and all eight modes. UGC/marketing reviews give feedback on hooks, story, product integration, lighting/exposure, framing and readable text: what to keep/change and why. Onboarding reviews cover the visible sequence, activation, friction and paywall transition. The composer offers Auto, UGC, Onboarding and Other focus. Findings use timestamps and distinguish observations from hypotheses; they never imply full-motion or audio inspection. No video editing, replacement scripts or production plans are generated unless explicitly requested. See `content/VIDEO_REVIEWS.md` for prompt provenance.
+
+`predev` / `prebuild` copy the pinned Transformers.js browser runtime into ignored `public/speech/`. Video previews, frames and transcripts stay in conversation memory; history persists only filenames. Switching chats/reloading requires reattaching the video. Existing text and picture history remains compatible.

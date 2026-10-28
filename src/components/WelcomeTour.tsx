@@ -9,7 +9,8 @@ import { trapDialogFocus } from "./dialog-focus";
 
 const GOALS = [
   { title: "Launch & grow", description: "Ideas, first customers and better products.", persona: "Marc Louvion", slug: "marc-louvion", icon: "↗", prompt: "How would you find the first 10 customers for my app?" },
-  { title: "Roast a paywall", description: "Screenshot feedback backed by Adapty’s report.", persona: "Adapty Paywall Roaster", slug: "adapty", icon: "✦", prompt: "Here’s my paywall. What should I change or test first?" },
+  { title: "Roast a paywall", description: "Pictures or onboarding recordings, reviewed with Adapty’s report.", persona: "Adapty Paywall Roaster", slug: "adapty", icon: "✦", prompt: "Here’s my paywall. What should I change or test first?" },
+  { title: "Review a UGC video", description: "Hook, script, lighting and framing: what to keep or change.", persona: "Julia Pintar", slug: "julia-pintar", icon: "▷", prompt: "Review my UGC video: what should I keep or change, and why?" },
   { title: "Get found in search", description: "SEO, AI answers and content that gets noticed.", persona: "Ilias Ism", slug: "ilias-ism", icon: "◎", prompt: "How can my product show up in search and AI answers?" },
 ];
 const STEPS = ["Meet Sauce", "Your API key", "Your data"];
@@ -105,7 +106,7 @@ export function WelcomeTour() {
           <p className="text-muted">Try asking {choice.persona}</p>
           <p className="mt-1 text-text">“{choice.prompt}”</p>
         </div>
-        <p className="mt-4 text-[11px] leading-relaxed text-dim">Independent AI personas, not the real people. Answers can be wrong. Add screenshots or dictate a question, and keep separate chats under each persona.</p>
+        <p className="mt-4 text-[11px] leading-relaxed text-dim">Independent AI personas, not the real people. Answers can be wrong. Upload pictures or videos, or dictate a question, and keep separate chats under each persona.</p>
       </>}
 
       {step === 1 && <>
@@ -133,7 +134,7 @@ export function WelcomeTour() {
           <dl className="mt-3 space-y-3 text-xs leading-relaxed text-muted">
             <div><dt className="inline font-medium text-text">Chats & drafts. </dt><dd className="inline">Saved locally, grouped by persona. No account or cloud sync. Clearing browser data removes them.</dd></div>
             <div><dt className="inline font-medium text-text">Your API key. </dt><dd className="inline">Kept in this tab’s memory, cleared on reload. Reconnect when you come back.</dd></div>
-            <div><dt className="inline font-medium text-text">Screenshots. </dt><dd className="inline">Kept in memory while you’re in that chat; cleared when you leave or reload. Filenames remain in history.</dd></div>
+            <div><dt className="inline font-medium text-text">Pictures & videos. </dt><dd className="inline">Kept in memory while you’re in that chat; cleared when you leave or reload. Filenames remain in history. Video frames and optional speech transcripts are prepared locally and clear too.</dd></div>
           </dl>
         </div>
         <div className="mt-3 rounded-2xl border border-line p-4">
@@ -141,11 +142,11 @@ export function WelcomeTour() {
           <div aria-label={`Your browser, through Sauce’s server, to ${info.label}`} className="mt-3 flex items-center gap-2 text-[10px] sm:text-xs">
             <span className="flex-1 rounded-lg bg-white/5 px-2 py-2 text-center">Your browser</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-white/5 px-2 py-2 text-center">Sauce server</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-sauce/10 px-2 py-2 text-center text-sauce">{info.label}</span>
           </div>
-          <p className="mt-3 text-xs leading-relaxed text-muted">Your key, conversation context and attached images pass through our server over HTTPS to your provider. Sauce doesn’t save API keys or chat contents on the server, or log request contents.</p>
+          <p className="mt-3 text-xs leading-relaxed text-muted">Your key, conversation context, pictures, sampled video frames and any speech transcript pass through our server over HTTPS to your provider. Sauce doesn’t save API keys or chat contents on the server, or log request contents.</p>
         </div>
         <details className="mt-4 text-[11px] leading-relaxed text-muted">
           <summary className="cursor-pointer rounded-lg py-1 text-text">More about privacy & voice</summary>
-          <p className="mt-2">Your provider processes requests under its own data and retention policies. Hosting infrastructure may keep operational logs, such as request metadata. Voice dictation uses your browser’s speech service, which may process audio remotely.</p>
+          <p className="mt-2">Your provider processes requests under its own data and retention policies. Hosting infrastructure may keep operational logs, such as request metadata. Voice dictation uses your browser’s speech service, which may process audio remotely. Video speech transcription is a separate, optional on-device process; its model downloads from Hugging Face on first use. The raw video/audio is not uploaded by Sauce.</p>
           <p className="mt-2">Anyone using the same browser profile can see its saved chats. Private browsing or blocked storage may prevent history and this tour preference from being saved.</p>
         </details>
         <p className="mt-4 text-xs text-muted">Your starting point: <span className="font-medium text-text">{choice.persona}</span>. You can switch anytime.</p>

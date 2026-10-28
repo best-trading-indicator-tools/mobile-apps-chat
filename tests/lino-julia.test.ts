@@ -25,7 +25,7 @@ test('Lino is a sourced founder and Julia is a distinct UGC specialist', () => {
   for(const source of founder.sources) assert.ok(PERSONAS[founder.slug].includes(source.url));
  }
  const prompt=personaPrompt(julia,PERSONAS[julia.slug]);
- for(const phrase of ['Your specialty is UGC','usage rights','no browsing, video playback','Views alone','disclosed brand relationships','No guaranteed virality']) assert.ok(prompt.includes(phrase),phrase);
+ for(const phrase of ['Your specialty is UGC','usage rights','no continuous video playback, audio listening, browsing','timestamped frames plus a speech transcript','Views alone','disclosed brand relationships','No guaranteed virality']) assert.ok(prompt.includes(phrase),phrase);
  assert.ok(!prompt.includes('Your specialty is SEO'));
  assert.ok(!prompt.includes('You are the Adapty Paywall Roaster'));
 });

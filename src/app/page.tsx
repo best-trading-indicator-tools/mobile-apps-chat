@@ -57,7 +57,7 @@ export default function Home() {
         </h1>
         <p className="rise mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
           Chat with AI versions of the app makers behind Cal AI, Fitbod, Hevy, Wave AI, BoldVoice, Locket and more.
-          Grounded in a curated collection of their public posts, articles and interviews about building and growing products.
+          Grounded in a curated collection of their public posts, articles and interviews about building and growing products. Upload pictures or a video and get feedback in their style — from a helpful review to a full roast.
         </p>
         <div className="rise mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <a
@@ -73,6 +73,12 @@ export default function Home() {
             🌶️ Get my app roasted
           </Link>
         </div>
+        <div className="rise mx-auto mt-7 flex max-w-2xl flex-wrap justify-center gap-2 text-xs text-muted">
+          <Link href="/chat/julia-pintar?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Roast my UGC video</Link>
+          <Link href="/chat/adapty?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Review my onboarding recording</Link>
+          <Link href="/chat/matt-epstein" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Review my launch video</Link>
+        </div>
+        <p className="mx-auto mt-3 max-w-xl text-xs leading-relaxed text-dim">Pictures, ads, app screens and videos up to 5 minutes. Video reviews use timestamped frames and an optional speech transcript, with your vision-capable model.</p>
         <div className="rise mt-12 flex justify-center -space-x-3">
           {RANKED.slice(0, 12).map((f) => (
             <Avatar key={f.slug} src={f.avatar} name={f.name} size={42} accent="#07070a" ring eager />
@@ -83,7 +89,7 @@ export default function Home() {
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
         <Link href="/chat/adapty?mode=roast" className="group glass flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-violet-400/20 transition hover:border-violet-400/40">
           <Avatar src="/avatars/adapty.svg" name="Adapty" size={60} accent="#a78bfa" ring />
-          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Meet your paywall expert</p><h2 className="mt-2 text-2xl font-semibold">A little roast. A lot of data.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload your paywall, onboarding or app screenshots. Get a scorecard and three ranked tests from the Adapty State of Paywalls 2026 skill.</p></div>
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Meet your paywall expert</p><h2 className="mt-2 text-2xl font-semibold">A little roast. A lot of data.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload paywall pictures or an onboarding screen recording. Get a scorecard and three ranked tests from the Adapty State of Paywalls 2026 skill.</p></div>
           <span className="shrink-0 rounded-full bg-violet-400/15 px-5 py-3 text-sm font-medium text-violet-200">Roast my paywall ↗</span>
         </Link>
         <Link href="/chat/ilias-ism" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-cyan-400/20 transition hover:border-cyan-400/40">
@@ -93,12 +99,12 @@ export default function Home() {
         </Link>
         <Link href="/chat/julia-pintar" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-pink-400/20 transition hover:border-pink-400/40">
           <Avatar src="/avatars/julia-pintar.jpg" name="Julia Pintar" size={60} accent="#f472b6" ring />
-          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-pink-300">Julia Pintar · UGC & creator growth</p><h2 className="mt-2 text-2xl font-semibold">Better hooks. Better briefs. Better UGC.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask anything about UGC, from finding creators and writing scripts to measuring installs and scaling campaigns. Bring your brief, content or results for a practical review.</p></div>
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-pink-300">Julia Pintar · UGC & creator growth</p><h2 className="mt-2 text-2xl font-semibold">Better hooks. Better briefs. Better UGC.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask anything about UGC, from finding creators and writing scripts to measuring installs and scaling campaigns. Upload your UGC video or pictures to review the hook, script, lighting, camera framing and product moment. Bring results to discuss performance.</p></div>
           <span className="shrink-0 rounded-full bg-pink-400/15 px-5 py-3 text-sm font-medium text-pink-200">Talk UGC with Julia ↗</span>
         </Link>
         <Link href="/chat/matt-epstein" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-amber-400/20 transition hover:border-amber-400/40">
           <Avatar src="/avatars/matt-epstein.jpg" name="Matt Epstein" size={60} accent="#fbbf24" ring />
-          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-amber-300">Matt Epstein · Launch videos</p><h2 className="mt-2 text-2xl font-semibold">Make your next launch worth watching.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Turn your app, SaaS, service or product into a clear launch story. Work on hooks, scripts, demos, storyboards, production and distribution.</p></div>
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-amber-300">Matt Epstein · Launch videos</p><h2 className="mt-2 text-2xl font-semibold">Make your next launch worth watching.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Turn your app, SaaS, service or product into a clear launch story. Upload a launch video or product pictures. Work on hooks, scripts, demos, storyboards, production and distribution.</p></div>
           <span className="shrink-0 rounded-full bg-amber-400/15 px-5 py-3 text-sm font-medium text-amber-200">Plan a launch with Matt ↗</span>
         </Link>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -170,7 +176,7 @@ export default function Home() {
               Connect a Claude, OpenAI, DeepSeek, Google Gemini or Grok API key. Sauce recommends an available
               model from our supported list. Your key stays in tab memory and is forwarded through our server
               for each request. Sauce does not save keys or chat contents on the server. Text history stays in your
-              browser; images are cleared on reload. Your provider’s charges and data policies apply.
+              browser; media and video transcripts are cleared when you leave the chat or reload. Videos are sampled locally; only frames and any speech transcript are sent for analysis. Your provider’s charges and data policies apply.
             </p>
             <div className="mt-6">
               <SettingsButton />
