@@ -28,7 +28,8 @@ test('lookup has a document limit, deduplicates URLs and keeps source text as da
 test('every non-Adapty persona has a valid separate library; public metadata omits note bodies', () => {
  for (const founder of FOUNDERS) {
   const docs = KNOWLEDGE[founder.slug];
-  if (founder.slug === 'adapty') { assert.equal(docs.length, 0); continue; }
+  // Both Adapty analysts use dedicated report packs rather than per-founder notes.
+  if (['adapty', 'adapty-subscriptions'].includes(founder.slug)) { assert.equal(docs.length, 0); continue; }
   assert.ok(docs.length, founder.slug);
   assert.equal(new Set(docs.map(d => d.url)).size, docs.length);
   assert.equal(new Set(docs.map(d => d.id)).size, docs.length);

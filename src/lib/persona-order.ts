@@ -1,4 +1,4 @@
-// Editorial order for the app-builder / indie-hacker audience, curated Oct 28, 2026.
+// Editorial order for the app-builder / indie-hacker audience, curated Oct 29, 2026.
 // Based on public visibility and the existing research packs, not revenue or a live
 // follower-count score. Adapty and the SEO specialist are placed separately below.
 export const RECOGNITION_ORDER = [
@@ -16,6 +16,7 @@ export const RECOGNITION_ORDER = [
   "hunter-isaacson",
   "josh-mohrer",
   "adam-lyttle",
+  "nevo-david",
   "jack-friks",
   "mau-baron",
   "alex-slater",

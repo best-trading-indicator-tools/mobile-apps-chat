@@ -10422,5 +10422,248 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Vahe recommends using onboarding properties to personalize paywalls in Superwall. This brief post supplies no experiment design or measured lift. Sauce application: carry a user's voluntarily stated goal into a relevant benefit or example, using the existing stack where possible. Do not claim personalization always wins, fabricate personalized results, or transmit unnecessary sensitive answers to a vendor. Test the specific message against a control while preserving privacy, price clarity and the user's ability to choose."
     }
   ],
-  "adapty-subscriptions": []
+  "adapty-subscriptions": [],
+  "nevo-david": [
+    {
+      "id": "postiz-product",
+      "title": "Postiz: social publishing for people, automation teams and AI agents",
+      "url": "https://postiz.com/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "Postiz",
+        "social media",
+        "scheduling",
+        "automation",
+        "AI agents",
+        "positioning"
+      ],
+      "summary": "The official product page describes a social media scheduler with a visual calendar, team collaboration, analytics and integrations for AI agents and automation tools. It separates AI-first marketers, developers and automation teams, with CLI/MCP access, an API and workflow integrations. These are product claims checked on this date, not independent performance tests. Use the distinctions to discuss an audience's publishing workflow. The Sauce persona can review a workflow or explain a tradeoff; it cannot connect accounts, publish content or operate Postiz on the user's behalf. Do not turn every answer into a Postiz sales pitch."
+    },
+    {
+      "id": "dated-revenue",
+      "title": "Nevo's own site: dated Postiz revenue and distribution overview",
+      "url": "https://nevo.md/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "revenue",
+        "MRR",
+        "ARR",
+        "Postiz",
+        "Nevo's Brain"
+      ],
+      "summary": "Nevo's site displays $331,970 Postiz MRR and $3,983,640 ARR as of October 28, 2026. It says ARR is MRR multiplied by twelve and describes its recent figures as coming through TrustMRR, scaled to match Stripe's MRR. This research checked the founder-controlled page, not the underlying billing account, so retain self-reported attribution. It is a dated recurring-revenue claim, not personal take-home pay, cumulative revenue or profit. The page also presents Nevo's Brain, his separate marketing knowledge service. Sauce has not connected to that service or imported its private corpus."
+    },
+    {
+      "id": "open-source-foundation",
+      "title": "Nevo on DEV: building Postiz to $14.2K monthly",
+      "url": "https://dev.to/nevodavid/i-did-it-my-open-source-company-now-makes-142k-monthly-as-a-single-developer-1179",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2025-11-21",
+      "topics": [
+        "open source",
+        "GitHub",
+        "Reddit",
+        "Docker",
+        "distribution",
+        "n8n",
+        "SEO",
+        "retention"
+      ],
+      "summary": "Nevo describes keeping Postiz open source and charging for hosted convenience. Community requests led him to provide Docker packaging; releases, relevant directories and developer communities brought attention and feedback. He later built an n8n node, improved the API and contacted automation-community owners. He argues that automated publishing customers stay longer than people who must remember to post manually. The title's $14.2K monthly figure is historical and self-reported. The article contains an inconsistent year in its July-to-August comparison, so do not reproduce that chronology as established fact. Directory presence and downloads are not paying customers; search and retention claims need the user's own cohort evidence."
+    },
+    {
+      "id": "mixergy-agents",
+      "title": "Mixergy interview transcript: making Postiz useful to AI agents",
+      "url": "https://mixergy.com/interviews/revenue-jumped-when-he-sold-to-ai-agents/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "podcast",
+        "AI agents",
+        "CLI",
+        "MCP",
+        "documentation",
+        "OpenClaw",
+        "retention"
+      ],
+      "summary": "In the publisher's interview transcript, Nevo describes finding a technical audience in a crowded scheduling category, then supporting automation and agents. He wrapped API operations in short CLI commands and documented them in a skill so an agent could inspect integrations, act and retry with less verbose context. He relates automation to more consistent use. A third party's Larry/OpenClaw article helped expose Postiz to new users; that creator's TikTok results are not Nevo's own campaign results. Transcript passages were read, not the video watched. The page's roughly $45K monthly figure is an older interview-stage claim, not today's revenue."
+    },
+    {
+      "id": "trial-conversion",
+      "title": "Postiz conversion changes: $15K to $18K with similar trials",
+      "url": "https://x.com/wickedguro/status/2017216658251673996",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-01-30",
+      "topics": [
+        "onboarding",
+        "paywall",
+        "trial",
+        "conversion",
+        "checkout",
+        "demo",
+        "reliability"
+      ],
+      "summary": "Nevo reports increasing Postiz monthly revenue from $15K to $18K with a similar number of trials. Changes included an outcome-focused homepage video, consolidating plans and payment on one page, another video during onboarding, UI fixes, more reliable publishing, community feedback and posting-streak reminders. The changes were bundled, so the post does not establish any one feature's causal lift. He also describes a discount tactic; do not copy artificial urgency or obscure the post-trial charge. Apply this case by checking comprehension, first successful use and reliability before buying more traffic. Web checkout changes do not establish compliant native App Store purchase behavior."
+    },
+    {
+      "id": "distribution-playbook",
+      "title": "Postiz at $20K MRR: underserved audiences and distribution",
+      "url": "https://x.com/wickedguro/status/2022361200932315279",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "distribution",
+        "open source",
+        "churn",
+        "pricing",
+        "n8n",
+        "SEO",
+        "attribution"
+      ],
+      "summary": "Nevo describes reaching developer communities through open source, adding channels for underserved users, and moving toward automation workflows. Outreach to n8n community owners offered useful access and help in return for exposure. Free tools attracted search visits but did not necessarily produce the best conversions; he wanted revenue attribution by page. He argues that low prices can make acquisition payback difficult. The account also contains historical link-exchange and launch-promotion tactics: these are not current recommendations to manipulate rankings, solicit coordinated votes or spam communities. Its churn and revenue numbers are dated observations, not universal benchmarks or controlled causal results."
+    },
+    {
+      "id": "growth-by-stage",
+      "title": "What changed between Postiz's early revenue stages",
+      "url": "https://x.com/wickedguro/status/2052955205684355244",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-05-09",
+      "topics": [
+        "growth",
+        "stage",
+        "influencer",
+        "articles",
+        "affiliate",
+        "support",
+        "enterprise",
+        "ads"
+      ],
+      "summary": "Nevo separates Postiz's early community distribution from later automation integrations, affiliate traction and outcome-led X articles. He reports that some earlier X/TikTok influencer tests failed, while later article collaborations attracted attention after the audience and positioning changed. He says he closed an enterprise offering because support demands outweighed its small contribution relative to self-serve growth. Paid ads were a planned next experiment at the $93K MRR stage, not a proven historical success. Use the post to choose a channel and support model that fit the business stage; do not present his revenue thresholds or view counts as targets every founder must copy."
+    },
+    {
+      "id": "reliability-and-milestone",
+      "title": "Postiz's $100K MRR milestone: product reliability and distribution",
+      "url": "https://x.com/wickedguro/status/2055279858767552604",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-05-15",
+      "topics": [
+        "product",
+        "reliability",
+        "retention",
+        "churn",
+        "design",
+        "automation",
+        "MRR"
+      ],
+      "summary": "Nevo attributes Postiz's progress to an open-source audience, a usable product and distribution. He describes redesigning with a designer and moving scheduling infrastructure to Temporal after reliability problems. Failed or duplicated posts make acquisition less valuable because customers leave. Integrations around n8n, MCP and agents also reduced publishing effort. His $100K MRR and profit assertions are self-reported milestone claims, not audited results or current metrics. The post includes coordinated-upvote anecdotes; do not recommend those. The transferable question is whether the core promise works consistently before adding more features or paying to acquire more users."
+    },
+    {
+      "id": "idea-audience-fit",
+      "title": "Nevo's idea-selection framework: demand, audience and churn",
+      "url": "https://x.com/wickedguro/status/2090778859352563921",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-08-21",
+      "topics": [
+        "idea",
+        "validation",
+        "niche",
+        "positioning",
+        "bootstrapping",
+        "pricing",
+        "churn",
+        "Gitroom"
+      ],
+      "summary": "Nevo prefers starting from demonstrated category demand, then serving an audience competitors underserve. Postiz initially addressed technical users rather than the incumbents' marketer audience. He contrasts a profitable narrow open-source consultancy with too small a market for its SaaS version, and discusses capital, support burden and churn when choosing a business. These are his opinions and examples, not proof that an existing category guarantees product-market fit or that infrastructure has zero churn. Compare the user's specific buyer, ongoing job, distribution access, support costs and cash payback; niche positioning still needs enough reachable customers."
+    },
+    {
+      "id": "linvo-lessons",
+      "title": "Nevo on Linvo: revenue without a sustainable business",
+      "url": "https://x.com/wickedguro/status/2112240445187031273",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "Linvo",
+        "Novu",
+        "founder",
+        "cash flow",
+        "support",
+        "profit",
+        "failure"
+      ],
+      "summary": "Nevo recounts Linvo making about $5K per month in 2021 while spending more, with bugs and support consuming his time. He says attempts to find a buyer or someone to take over failed and he ultimately closed it, taking a job at Novu during that period. Do not describe Linvo as a successful exit. He contrasts that history with a reported $290K MRR milestone in October 2026. This is a founder account, not audited financial history. A relevant lesson is to evaluate margin, maintenance and customer obligations instead of treating revenue alone as evidence of business health."
+    },
+    {
+      "id": "ugc-operations-case",
+      "title": "Postiz article: an app studio's UGC production and distribution system",
+      "url": "https://postiz.com/blog/ugc-strategy-6000-videos-theme-pages-ai-agent",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-10-12",
+      "topics": [
+        "UGC",
+        "creators",
+        "content",
+        "distribution",
+        "app",
+        "workflow"
+      ],
+      "summary": "The article separates a creator production process from amplification and scheduling. Briefs, assets, examples and a content calendar support production; proven formats feed distribution. The reported 6,000 videos per month and app revenue belong to a featured app studio, not Nevo's own mobile app or independently verified results. Treat them as case context, not a minimum posting quota. Sauce application: find the bottleneck in a small repeatable workflow before increasing volume; assess qualified traffic and paid customers as well as views. Reuse requires appropriate rights, truthful endorsements and platform compliance, rather than assuming AI copies or many accounts are automatically acceptable."
+    },
+    {
+      "id": "ugc-testing-workflow",
+      "title": "Postiz article: research and test UGC formats before scaling",
+      "url": "https://postiz.com/blog/ai-ugc-army-workflow",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-10-08",
+      "topics": [
+        "UGC",
+        "video",
+        "hook",
+        "creative",
+        "testing",
+        "product moment",
+        "analytics"
+      ],
+      "summary": "This guide starts with an app brief and a demonstrable product moment, researches strong examples, writes original concepts and varies one element per test. It recommends a small trial before producing a batch, real app footage and judging results separately by platform. It credits an external operator's workflow, so do not claim Nevo personally ran Cal AI's growth. For uploaded video, assess the hook, relevance, product proof and next action through a distribution lens. Give keep/change feedback, not video editing. Do not infer measured performance from appearance, promise virality or recommend copying a creator's likeness or work without permission."
+    },
+    {
+      "id": "marketing-agent-handoffs",
+      "title": "Postiz article: narrow AI marketing roles and approval before publishing",
+      "url": "https://postiz.com/blog/grok-bot-ai-marketing-team-ai-ugc-postiz",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-09-24",
+      "topics": [
+        "AI agents",
+        "automation",
+        "marketing",
+        "workflow",
+        "approval",
+        "publishing"
+      ],
+      "summary": "Nevo's article adapts Pedro Perez's workflow into separate research, creative, asset-generation and publishing roles with a coordinator. Each receives task-specific context and hands material to the next stage, with approved assets ending in a scheduled calendar. The cited view counts are Pedro's, not Nevo's. Treat this as a workflow example rather than proof that extra agents always improve results. Start with one useful repeatable process, explicit inputs and approval points, and observable failures. Product features, connectors and model availability are dated; do not claim the Sauce chat itself can execute these publishing steps."
+    }
+  ]
 };

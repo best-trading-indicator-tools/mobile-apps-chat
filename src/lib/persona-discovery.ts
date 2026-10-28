@@ -37,6 +37,7 @@ export const PERSONA_DISCOVERY: Record<string, Discovery> = {
   "hunter-isaacson": { topics: ["organic", "build"], products: ["mobile"], bestFor: "Find a consumer sharing loop and reduce friction before asking people to invite friends." },
   "josh-mohrer": { topics: ["build", "operations"], products: ["mobile"], bestFor: "Build with AI while keeping product reliability and customer support under control." },
   "adam-lyttle": { topics: ["build", "organic", "paywalls", "operations"], products: ["mobile"], bestFor: "Choose indie app ideas, improve App Store discovery, and monetize a small portfolio." },
+  "nevo-david": { topics: ["organic", "operations", "build", "retention", "x-growth", "creators", "search"], products: ["saas", "mobile"], bestFor: "Find an underserved audience, grow through open source and social content, and build useful AI publishing workflows.", aliases: ["wickedguro", "Postiz", "Gitroom", "open source", "AI agents", "n8n"] },
   "jack-friks": { topics: ["build", "organic"], products: ["mobile", "saas"], bestFor: "Build in public and use your own content to find early customers." },
   "mau-baron": { topics: ["creators", "ads", "organic"], products: ["mobile"], bestFor: "Find creator formats that convert, then test TikTok Spark Ads and scale the team.", aliases: ["mau barron", "prayerlock"] },
   "alex-slater": { topics: ["creators", "ads", "operations"], products: ["mobile"], bestFor: "Structure creator trials, evaluate audience fit, and organize growth operations." },

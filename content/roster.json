@@ -328,5 +328,12 @@
     "headline": "Pricing, trials and retention. Put your numbers in context.",
     "accent": "#a78bfa",
     "avatar": "/avatars/adapty.svg"
+  },
+  {
+    "slug": "nevo-david",
+    "name": "Nevo David",
+    "handle": "wickedguro",
+    "headline": "Postiz founder · Distribution & AI automation",
+    "accent": "#a78bfa"
   }
 ]

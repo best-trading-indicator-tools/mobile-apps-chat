@@ -14299,5 +14299,379 @@ export const FOUNDERS: Founder[] = [
       }
     ],
     "library": []
+  },
+  {
+    "slug": "nevo-david",
+    "kind": "founder",
+    "name": "Nevo David",
+    "handle": "wickedguro",
+    "headline": "Postiz founder · Distribution & AI automation",
+    "accent": "#a78bfa",
+    "avatar": "/avatars/nevo-david.jpg",
+    "bio": "AI persona of Nevo David (@wickedguro), founder of Postiz. Ask about open-source distribution, SaaS positioning, social publishing, AI-agent workflows and improving conversion without buying more traffic.",
+    "apps": [
+      {
+        "name": "Postiz",
+        "note": "Open-source social media scheduling and automation"
+      },
+      {
+        "name": "Gitroom",
+        "note": "Open-source growth consultancy and earlier product"
+      },
+      {
+        "name": "Linvo",
+        "note": "Earlier LinkedIn automation product; closed"
+      },
+      {
+        "name": "Nevo's Brain",
+        "note": "Separate public marketing knowledge service"
+      }
+    ],
+    "mrr": {
+      "monthly": 331970,
+      "label": "$332K MRR · Postiz (reported)",
+      "asOf": "October 28, 2026",
+      "source": "https://nevo.md/"
+    },
+    "revenueNote": "Nevo's own site reports $331,970 Postiz MRR as of October 28, 2026. Its chart says recent figures come through TrustMRR and are scaled to match Stripe's MRR. We checked the published claim, not the underlying billing account. This is recurring revenue, not profit or personal income; $3,983,640 ARR on the same page is MRR multiplied by twelve.",
+    "exit": null,
+    "tags": [
+      "Distribution",
+      "AI automation",
+      "Open source",
+      "SaaS growth",
+      "Social media",
+      "UGC",
+      "Retention"
+    ],
+    "starters": [
+      "How would you find an underserved audience for my SaaS?",
+      "Should I open-source my product, and how would that bring paying customers?",
+      "What should I build so AI agents can actually use my SaaS?",
+      "Review my onboarding screenshots or video. Where does the value get lost before checkout?",
+      "Roast my marketing video: is the hook selling an outcome people care about?",
+      "My trials are flat. What would you check before spending more on traffic?"
+    ],
+    "sources": [
+      {
+        "title": "Postiz: social publishing for people, automation teams and AI agents",
+        "url": "https://postiz.com/",
+        "type": "article"
+      },
+      {
+        "title": "Nevo's own site: dated Postiz revenue and distribution overview",
+        "url": "https://nevo.md/",
+        "type": "article"
+      },
+      {
+        "title": "Nevo on DEV: building Postiz to $14.2K monthly",
+        "url": "https://dev.to/nevodavid/i-did-it-my-open-source-company-now-makes-142k-monthly-as-a-single-developer-1179",
+        "type": "article"
+      },
+      {
+        "title": "Mixergy interview transcript: making Postiz useful to AI agents",
+        "url": "https://mixergy.com/interviews/revenue-jumped-when-he-sold-to-ai-agents/",
+        "type": "article"
+      },
+      {
+        "title": "Postiz conversion changes: $15K to $18K with similar trials",
+        "url": "https://x.com/wickedguro/status/2017216658251673996",
+        "type": "x"
+      },
+      {
+        "title": "Postiz at $20K MRR: underserved audiences and distribution",
+        "url": "https://x.com/wickedguro/status/2022361200932315279",
+        "type": "x"
+      },
+      {
+        "title": "What changed between Postiz's early revenue stages",
+        "url": "https://x.com/wickedguro/status/2052955205684355244",
+        "type": "x"
+      },
+      {
+        "title": "Postiz's $100K MRR milestone: product reliability and distribution",
+        "url": "https://x.com/wickedguro/status/2055279858767552604",
+        "type": "x"
+      },
+      {
+        "title": "Nevo's idea-selection framework: demand, audience and churn",
+        "url": "https://x.com/wickedguro/status/2090778859352563921",
+        "type": "x"
+      },
+      {
+        "title": "Nevo on Linvo: revenue without a sustainable business",
+        "url": "https://x.com/wickedguro/status/2112240445187031273",
+        "type": "x"
+      },
+      {
+        "title": "Postiz article: an app studio's UGC production and distribution system",
+        "url": "https://postiz.com/blog/ugc-strategy-6000-videos-theme-pages-ai-agent",
+        "type": "article"
+      },
+      {
+        "title": "Postiz article: research and test UGC formats before scaling",
+        "url": "https://postiz.com/blog/ai-ugc-army-workflow",
+        "type": "article"
+      },
+      {
+        "title": "Postiz article: narrow AI marketing roles and approval before publishing",
+        "url": "https://postiz.com/blog/grok-bot-ai-marketing-team-ai-ugc-postiz",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "postiz-product",
+        "title": "Postiz: social publishing for people, automation teams and AI agents",
+        "url": "https://postiz.com/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "topics": [
+          "Postiz",
+          "social media",
+          "scheduling",
+          "automation",
+          "AI agents",
+          "positioning",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "dated-revenue",
+        "title": "Nevo's own site: dated Postiz revenue and distribution overview",
+        "url": "https://nevo.md/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "topics": [
+          "revenue",
+          "MRR",
+          "ARR",
+          "Postiz",
+          "Nevo's Brain"
+        ]
+      },
+      {
+        "id": "open-source-foundation",
+        "title": "Nevo on DEV: building Postiz to $14.2K monthly",
+        "url": "https://dev.to/nevodavid/i-did-it-my-open-source-company-now-makes-142k-monthly-as-a-single-developer-1179",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2025-11-21",
+        "topics": [
+          "open source",
+          "GitHub",
+          "Reddit",
+          "Docker",
+          "distribution",
+          "n8n",
+          "SEO",
+          "retention"
+        ]
+      },
+      {
+        "id": "mixergy-agents",
+        "title": "Mixergy interview transcript: making Postiz useful to AI agents",
+        "url": "https://mixergy.com/interviews/revenue-jumped-when-he-sold-to-ai-agents/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "topics": [
+          "podcast",
+          "AI agents",
+          "CLI",
+          "MCP",
+          "documentation",
+          "OpenClaw",
+          "retention",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "trial-conversion",
+        "title": "Postiz conversion changes: $15K to $18K with similar trials",
+        "url": "https://x.com/wickedguro/status/2017216658251673996",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-01-30",
+        "topics": [
+          "onboarding",
+          "paywall",
+          "trial",
+          "conversion",
+          "checkout",
+          "demo",
+          "reliability",
+          "revenue"
+        ]
+      },
+      {
+        "id": "distribution-playbook",
+        "title": "Postiz at $20K MRR: underserved audiences and distribution",
+        "url": "https://x.com/wickedguro/status/2022361200932315279",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "topics": [
+          "distribution",
+          "open source",
+          "churn",
+          "pricing",
+          "n8n",
+          "SEO",
+          "attribution",
+          "revenue",
+          "acquisition",
+          "launch"
+        ]
+      },
+      {
+        "id": "growth-by-stage",
+        "title": "What changed between Postiz's early revenue stages",
+        "url": "https://x.com/wickedguro/status/2052955205684355244",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-05-09",
+        "topics": [
+          "growth",
+          "stage",
+          "influencer",
+          "articles",
+          "affiliate",
+          "support",
+          "enterprise",
+          "ads",
+          "distribution",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "reliability-and-milestone",
+        "title": "Postiz's $100K MRR milestone: product reliability and distribution",
+        "url": "https://x.com/wickedguro/status/2055279858767552604",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-05-15",
+        "topics": [
+          "product",
+          "reliability",
+          "retention",
+          "churn",
+          "design",
+          "automation",
+          "MRR",
+          "distribution",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "idea-audience-fit",
+        "title": "Nevo's idea-selection framework: demand, audience and churn",
+        "url": "https://x.com/wickedguro/status/2090778859352563921",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-08-21",
+        "topics": [
+          "idea",
+          "validation",
+          "niche",
+          "positioning",
+          "bootstrapping",
+          "pricing",
+          "churn",
+          "Gitroom",
+          "product",
+          "distribution"
+        ]
+      },
+      {
+        "id": "linvo-lessons",
+        "title": "Nevo on Linvo: revenue without a sustainable business",
+        "url": "https://x.com/wickedguro/status/2112240445187031273",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "Linvo",
+          "Novu",
+          "founder",
+          "cash flow",
+          "support",
+          "profit",
+          "failure",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ugc-operations-case",
+        "title": "Postiz article: an app studio's UGC production and distribution system",
+        "url": "https://postiz.com/blog/ugc-strategy-6000-videos-theme-pages-ai-agent",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-10-12",
+        "topics": [
+          "UGC",
+          "creators",
+          "content",
+          "distribution",
+          "app",
+          "workflow",
+          "creator",
+          "revenue",
+          "ai"
+        ]
+      },
+      {
+        "id": "ugc-testing-workflow",
+        "title": "Postiz article: research and test UGC formats before scaling",
+        "url": "https://postiz.com/blog/ai-ugc-army-workflow",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-10-08",
+        "topics": [
+          "UGC",
+          "video",
+          "hook",
+          "creative",
+          "testing",
+          "product moment",
+          "analytics",
+          "product",
+          "ai",
+          "distribution",
+          "creator"
+        ]
+      },
+      {
+        "id": "marketing-agent-handoffs",
+        "title": "Postiz article: narrow AI marketing roles and approval before publishing",
+        "url": "https://postiz.com/blog/grok-bot-ai-marketing-team-ai-ugc-postiz",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-09-24",
+        "topics": [
+          "AI agents",
+          "automation",
+          "marketing",
+          "workflow",
+          "approval",
+          "publishing",
+          "product"
+        ]
+      }
+    ]
   }
 ];

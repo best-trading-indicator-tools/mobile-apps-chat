@@ -1,0 +1,99 @@
+{
+  "checkedAt": "2026-10-29",
+  "slug": "nevo-david",
+  "identity": {
+    "name": "Nevo David",
+    "handle": "wickedguro",
+    "product": "Postiz",
+    "sources": [
+      "https://x.com/wickedguro",
+      "https://postiz.com/blog/author/nevodavid"
+    ]
+  },
+  "method": [
+    "Grok queried through the user-authorized X account and Chrome extension for discovery.",
+    "Six original business posts/articles and six timeline posts read directly in Chrome.",
+    "Official Postiz/personal pages, DEV article and selected publisher-hosted Mixergy interview-transcript passages read directly.",
+    "Three authored Postiz articles reviewed; their featured operator results kept separate from Nevo personal results."
+  ],
+  "limits": [
+    "No podcast video watched or independent financial audit performed.",
+    "Grok summaries and inaccessible secondary leads were not inserted as verified factual notes.",
+    "Current revenue uses the dated founder-controlled nevo.md page, not an authenticated billing API.",
+    "Nevo Brain MCP was not installed or queried; no private corpus imported.",
+    "Original posting date omitted for the February distribution article because index metadata and browser date differ.",
+    "Historical source tactics are not endorsements of link schemes, coordinated votes, spam or hidden billing."
+  ],
+  "avatar": {
+    "url": "https://pbs.twimg.com/profile_images/2089387713976041474/I8Jv6dD0_400x400.jpg",
+    "local": "public/avatars/nevo-david.jpg",
+    "verification": "Current X profile image, directly observed in Chrome"
+  },
+  "sources": [
+    {
+      "id": "postiz-product",
+      "url": "https://postiz.com/",
+      "evidence": "verified"
+    },
+    {
+      "id": "dated-revenue",
+      "url": "https://nevo.md/",
+      "evidence": "verified"
+    },
+    {
+      "id": "open-source-foundation",
+      "url": "https://dev.to/nevodavid/i-did-it-my-open-source-company-now-makes-142k-monthly-as-a-single-developer-1179",
+      "evidence": "verified"
+    },
+    {
+      "id": "mixergy-agents",
+      "url": "https://mixergy.com/interviews/revenue-jumped-when-he-sold-to-ai-agents/",
+      "evidence": "verified"
+    },
+    {
+      "id": "trial-conversion",
+      "url": "https://x.com/wickedguro/status/2017216658251673996",
+      "evidence": "verified"
+    },
+    {
+      "id": "distribution-playbook",
+      "url": "https://x.com/wickedguro/status/2022361200932315279",
+      "evidence": "verified"
+    },
+    {
+      "id": "growth-by-stage",
+      "url": "https://x.com/wickedguro/status/2052955205684355244",
+      "evidence": "verified"
+    },
+    {
+      "id": "reliability-and-milestone",
+      "url": "https://x.com/wickedguro/status/2055279858767552604",
+      "evidence": "verified"
+    },
+    {
+      "id": "idea-audience-fit",
+      "url": "https://x.com/wickedguro/status/2090778859352563921",
+      "evidence": "verified"
+    },
+    {
+      "id": "linvo-lessons",
+      "url": "https://x.com/wickedguro/status/2112240445187031273",
+      "evidence": "verified"
+    },
+    {
+      "id": "ugc-operations-case",
+      "url": "https://postiz.com/blog/ugc-strategy-6000-videos-theme-pages-ai-agent",
+      "evidence": "verified"
+    },
+    {
+      "id": "ugc-testing-workflow",
+      "url": "https://postiz.com/blog/ai-ugc-army-workflow",
+      "evidence": "verified"
+    },
+    {
+      "id": "marketing-agent-handoffs",
+      "url": "https://postiz.com/blog/grok-bot-ai-marketing-team-ai-ugc-postiz",
+      "evidence": "verified"
+    }
+  ]
+}
