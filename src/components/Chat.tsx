@@ -7,7 +7,7 @@ import remarkGfm from "remark-gfm";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
-import { isPaywallExpert, personaSubtitle, type Founder } from "@/lib/founders";
+import { isPaywallExpert, personaSubtitle, personaProfile, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/modes";
 import { prepareImage } from "@/lib/images";
 import { MAX_IMAGES_PER_MESSAGE, MAX_REQUEST_BYTES, supportsImages, type ImageAttachment } from "@/lib/chat-types";
@@ -609,6 +609,7 @@ function Message({ msg, founder, pending }: { msg: Msg; founder: Founder; pendin
 }
 
 function Dossier({ founder }: { founder: Founder }) {
+  const profile = personaProfile(founder);
   const youtube = founder.sources.filter((s) => s.type === "youtube");
   const other = founder.sources.filter((s) => s.type !== "youtube");
   return (
@@ -616,12 +617,12 @@ function Dossier({ founder }: { founder: Founder }) {
       <div>
         <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Dossier</p>
         <a
-          href={isPaywallExpert(founder) ? "https://adapty.io/state-of-paywalls/" : `https://x.com/${founder.handle}`}
+          href={profile.url}
           target="_blank"
           rel="noreferrer"
           className="mt-2 inline-block text-muted hover:text-text"
         >
-          {isPaywallExpert(founder) ? "Read the report" : `@${founder.handle}`} ↗
+          {profile.label} ↗
         </a>
       </div>
       {founder.mrr && (

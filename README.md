@@ -1,6 +1,6 @@
 # Sauce
 
-A Next.js chat app with 22 founder-inspired AI personas, an independent Adapty Paywall Roaster and an Ilias Ism search expert. Normal, unhinged, roast and deep-dive modes share curated public research. These are AI simulations, not the people themselves.
+A Next.js chat app with 31 founder-inspired AI personas, an independent Adapty Paywall Roaster and an Ilias Ism search expert. Normal, unhinged, roast and deep-dive modes share curated public research. These are AI simulations, not the people themselves.
 
 Source: https://github.com/best-trading-indicator-tools/mobile-apps-chat
 
@@ -36,6 +36,14 @@ Edit content/founders/<slug>/meta.json and persona.md, then run npm run founders
 
 Do not present secondary Grok summaries as direct quotes. Keep the date, currency, app and metric attached to revenue figures. Do not attribute an interview guest's words to its host.
 
+### Nine additional app founders — 28 October 2026
+
+Hunter Isaacson (NGL/Bags), Josh Mohrer (Wave AI), Jesse Venticinque (Fitbod), Guillem Ros (Hevy), Patrick Stuart-Constant (Sociaaal), Anada Lakra (BoldVoice), Luke Martin-Fuller (Visible), Yves Benchimol (WeWard) and Alex Vech (Boost App Social/ScreensDesign) each have a sourced knowledge pack, portrait, six starter questions and their own persona chat history. All chat modes and providers use the same existing routes.
+
+`content/research/founder-expansion-2026-10-28.json` records sources and portrait provenance. Six packs use published interview transcripts; the others use publisher articles or episode descriptions and selected directly checked X posts. Grok was used through the user-authorized Chrome session for public-post discovery; unverified leads are excluded from factual claims. Source videos are linked without claiming they were all watched end-to-end. Founders without a confirmed personal X handle use their public LinkedIn profile.
+
+Revenue remains dated and explicitly attributed. Fitbod’s 2023 ARR and Boost App Social’s pre-exit MRR are historical. Wave’s $6–7M ARR remains a range, normalized to $500–583K per month and ranked at its lower bound. Sociaaal’s annualized revenue is not labeled recurring ARR. NGL, Hevy and WeWard have no invented revenue badge.
+
 ### The Mobile Takeaway
 
 Use https://themobiletakeaway.com/ and its public archive as an additional discovery source when enriching app-growth research. Follow its original video, post or article links where possible. A newsletter summary is secondary evidence, not an independently verified quotation, revenue claim or current platform rule.
@@ -51,7 +59,7 @@ npx tsc --noEmit
 npm run build
 ```
 
-The 47 tests cover request validation, image context, provider payloads, streaming, the Adapty knowledge pack and separation of Ilias’s search expert role. Provider tests cover official API host routing, model filtering, screenshot follow-ups, reasoning delta exclusion, rejected keys and cancellation. History tests cover legacy migration, independent conversations and personas, drafts, renaming/search, delete/restore, image/credential exclusion, storage failures, separate-tab writes and corrupt data. Title tests cover context readiness, saved placeholders, bounded excerpts, output validation, deduplication, persistence, late-response isolation, manual names, deletion, retries and all five provider adapters. Automated provider calls are simulated: tests use no real keys or billable model requests. Live AI completions and real microphone transcription require a manual check with the user's key and microphone.
+The 51 tests cover request validation, image context, provider payloads, streaming, the Adapty knowledge pack and separation of Ilias’s search expert role. Provider tests cover official API host routing, model filtering, screenshot follow-ups, reasoning delta exclusion, rejected keys and cancellation. History tests cover legacy migration, independent conversations and personas, drafts, renaming/search, delete/restore, image/credential exclusion, storage failures, separate-tab writes and corrupt data. Title tests cover context readiness, saved placeholders, bounded excerpts, output validation, deduplication, persistence, late-response isolation, manual names, deletion, retries and all five provider adapters. Expansion tests check profile fallbacks, revenue ranges, research and portrait completeness, and routing each of the nine packs through the chat API. Automated provider calls are simulated: tests use no real keys or billable model requests. Live AI completions and real microphone transcription require a manual check with the user's key and microphone.
 
 ## Deploy
 

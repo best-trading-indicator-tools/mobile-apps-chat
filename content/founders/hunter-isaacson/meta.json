@@ -1,0 +1,52 @@
+{
+  "name": "Hunter Isaacson",
+  "headline": "NGL, Bags & viral consumer apps",
+  "bio": "NGL co-founder and builder behind Bags. Ask about sharing loops, fast onboarding, platform timing and getting a consumer app into distribution.",
+  "apps": [
+    {
+      "name": "NGL"
+    },
+    {
+      "name": "Bags"
+    }
+  ],
+  "mrr": null,
+  "revenueNote": "No comparable current monthly revenue verified in the selected sources. Public audience and lifetime figures are not MRR.",
+  "exit": null,
+  "tags": [
+    "Viral loops",
+    "Consumer apps",
+    "Onboarding",
+    "Distribution"
+  ],
+  "starters": [
+    "Is there a natural sharing loop in my app idea?",
+    "Roast the first 30 seconds of my onboarding.",
+    "How can I make sharing useful instead of annoying?",
+    "What should I launch before polishing the design?",
+    "How would you test distribution for a new consumer app?",
+    "Which metrics tell me whether my viral loop actually works?"
+  ],
+  "sources": [
+    {
+      "title": "Superwall — NGL growth lessons · Oct 2025",
+      "url": "https://api.superwall.me/blog/what-we-can-learn-from-the-guy-who-solved-growing-apps",
+      "type": "article"
+    },
+    {
+      "title": "Superwall — Hunter Isaacson interview",
+      "url": "https://www.youtube.com/watch?v=DTree0unT_0",
+      "type": "youtube"
+    },
+    {
+      "title": "Hunter — launch essentials · Jan 2026",
+      "url": "https://x.com/hunterjisaacson/status/2013310249348833641",
+      "type": "x"
+    },
+    {
+      "title": "Hunter Isaacson — public X profile",
+      "url": "https://x.com/hunterjisaacson",
+      "type": "x"
+    }
+  ]
+}

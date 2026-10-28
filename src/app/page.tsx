@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { WelcomeButton } from "@/components/WelcomeTour";
-import { formatMoney, RANKED, EXPERTS, type Founder } from "@/lib/founders";
+import { formatMonthlyRevenue, RANKED, EXPERTS, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/modes";
 
 const MODE_SAMPLES: Record<ModeId, string> = {
@@ -56,7 +56,7 @@ export default function Home() {
           founders who ship.
         </h1>
         <p className="rise mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
-          Chat with AI versions of the app makers behind Cal AI, Quittr, Locket, ShipFast, Prayer Lock and more.
+          Chat with AI versions of the app makers behind Cal AI, Fitbod, Hevy, Wave AI, BoldVoice, Locket and more.
           Grounded in a curated collection of their public posts, articles and interviews about building and growing products.
         </p>
         <div className="rise mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -91,8 +91,8 @@ export default function Home() {
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-cyan-300">Ilias Ism · SEO / GEO / AEO</p><h2 className="mt-2 text-2xl font-semibold">Get found. Get cited. Get customers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask about technical SEO, content that converts, and visibility in AI answers. Bring page copy, screenshots or analytics for a practical review.</p></div>
           <span className="shrink-0 rounded-full bg-cyan-400/15 px-5 py-3 text-sm font-medium text-cyan-200">Talk search with Ilias ↗</span>
         </Link>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2">
-          {RANKED.filter(f => ["marc-louvion", "mau-baron"].includes(f.slug)).map(f => (
+        <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {RANKED.filter(f => ["hunter-isaacson", "josh-mohrer", "jesse-venticinque", "guillem-ros", "patrick-stuart-constant", "anada-lakra", "luke-martin-fuller", "yves-benchimol", "alex-vech"].includes(f.slug)).map(f => (
             <Link key={f.slug} href={`/chat/${f.slug}`} className="glass flex items-center gap-4 rounded-2xl p-5 transition hover:bg-white/[0.06]">
               <Avatar src={f.avatar} name={f.name} size={40} />
               <div className="min-w-0 flex-1"><p className="text-[10px] uppercase tracking-[0.16em] text-dim">New to Sauce</p><p className="mt-1 font-semibold">{f.name}</p><p className="mt-1 text-xs text-muted">{f.headline}</p></div>
@@ -112,7 +112,7 @@ export default function Home() {
             </h2>
           </div>
           <p className="max-w-sm text-sm text-dim">
-            Dated public claims, normalized per month. ARR ÷ 12 is not verified MRR. Includes requested rising founders and exit stories.
+            Dated public claims, normalized per month. ARR ÷ 12 is not verified MRR. Ranges rank by their lower bound. Includes historical figures and exit stories.
           </p>
         </div>
 
@@ -204,7 +204,7 @@ function MrrLabel({ founder }: { founder: Founder }) {
   if (founder.mrr) {
     return (
       <>
-        <span className="text-2xl font-semibold tracking-tight">{formatMoney(founder.mrr.monthly)}</span>
+        <span className="text-2xl font-semibold tracking-tight">{formatMonthlyRevenue(founder.mrr)}</span>
         <span className="text-xs text-dim">/mo</span>
       </>
     );
@@ -258,7 +258,7 @@ function FounderRow({ founder, rank }: { founder: Founder; rank: number }) {
       </div>
       <div className="text-right">
         <p className="text-sm font-semibold">
-          {founder.mrr ? formatMoney(founder.mrr.monthly) : founder.exit ? "Exited" : "—"}
+          {founder.mrr ? formatMonthlyRevenue(founder.mrr) : founder.exit ? "Exited" : "—"}
           {founder.mrr && <span className="text-xs font-normal text-dim">/mo</span>}
         </p>
         <p className="text-[11px] text-dim transition group-hover:text-muted">Chat →</p>

@@ -1,0 +1,54 @@
+{
+  "name": "Luke Martin-Fuller",
+  "headline": "Visible & mission-led health products",
+  "bio": "Visible co-founder and COO. Works on a wearable-assisted product for people managing energy-limiting illness. Ask about customer fit, trust and growing a health subscription.",
+  "apps": [
+    {
+      "name": "Visible"
+    }
+  ],
+  "mrr": {
+    "monthly": 833333.3333333334,
+    "label": "$10M subscription ARR · Visible",
+    "asOf": "August 2026",
+    "source": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible"
+  },
+  "revenueNote": "Historical interview claim of $10M subscription ARR in August 2026. About $833K/month normalized; this is not verified MRR and does not imply hardware sales are recurring.",
+  "exit": null,
+  "tags": [
+    "Customer fit",
+    "Health products",
+    "Subscriptions",
+    "Customer creatives"
+  ],
+  "starters": [
+    "When should onboarding tell someone my app is not for them?",
+    "How can I validate a health app before optimizing its paywall?",
+    "How do I involve real customers in ad creation?",
+    "Which metrics show that the wrong customers are subscribing?",
+    "How should hardware change my subscription funnel?",
+    "How can I grow without weakening user trust?"
+  ],
+  "sources": [
+    {
+      "title": "RevenueCat Sub Club — $10M ARR without a paywall test · Aug 2026",
+      "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
+      "type": "article"
+    },
+    {
+      "title": "Visible — product and team",
+      "url": "https://www.makevisible.com/about",
+      "type": "article"
+    },
+    {
+      "title": "Calm/Storm — Luke Martin-Fuller, co-founder and COO",
+      "url": "https://www.calmstorm.vc/founders/luke-martin-fuller",
+      "type": "article"
+    },
+    {
+      "title": "Luke Martin-Fuller — public LinkedIn profile",
+      "url": "https://www.linkedin.com/in/luke-martin-fuller/",
+      "type": "article"
+    }
+  ]
+}

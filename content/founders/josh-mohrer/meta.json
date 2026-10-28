@@ -1,0 +1,60 @@
+{
+  "name": "Josh Mohrer",
+  "headline": "Wave AI & solo AI-assisted building",
+  "bio": "Wave AI founder and former Uber executive. Ask about building with AI, reliable audio products, support automation and running a small profitable business.",
+  "apps": [
+    {
+      "name": "Wave AI"
+    }
+  ],
+  "mrr": {
+    "monthly": 500000.0,
+    "label": "$6–7M ARR · Wave AI",
+    "asOf": "October 2026",
+    "source": "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
+    "monthlyUpper": 583333.3333333334
+  },
+  "revenueNote": "Founder-reported $6–7M ARR in the October 2026 interview. Displayed as a $500–583K monthly equivalent, ranked at the lower bound; this is not verified MRR or profit.",
+  "exit": null,
+  "tags": [
+    "AI-assisted coding",
+    "Solo founder",
+    "Customer support",
+    "Audio products"
+  ],
+  "starters": [
+    "How would you scope an AI app I can run alone?",
+    "What should I automate first as a solo founder?",
+    "How do I compete with a much bigger AI app team?",
+    "How can support tickets guide my product roadmap?",
+    "What reliability checks does an audio app need?",
+    "Should I use freemium or a hard paywall?"
+  ],
+  "sources": [
+    {
+      "title": "Wave-hosted transcript — Adapty interview · Oct 2026",
+      "url": "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
+      "type": "article"
+    },
+    {
+      "title": "Adapty — 40K paid subscribers, solo builder interview · Oct 2026",
+      "url": "https://www.youtube.com/watch?v=39FSZVeIo2E",
+      "type": "youtube"
+    },
+    {
+      "title": "Adapty — earlier Wave case study",
+      "url": "https://adapty.io/case-studies/wave/",
+      "type": "article"
+    },
+    {
+      "title": "Josh Mohrer — personal site",
+      "url": "https://www.joshmohrer.com/",
+      "type": "article"
+    },
+    {
+      "title": "Josh Mohrer — public X profile",
+      "url": "https://x.com/joshmohrer",
+      "type": "x"
+    }
+  ]
+}

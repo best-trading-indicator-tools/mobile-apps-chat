@@ -171,5 +171,80 @@
     "accent": "#22d3ee",
     "kind": "expert",
     "specialty": "search"
+  },
+  {
+    "slug": "hunter-isaacson",
+    "name": "Hunter Isaacson",
+    "headline": "NGL, Bags & viral consumer apps",
+    "accent": "#f97316",
+    "handle": "hunterjisaacson"
+  },
+  {
+    "slug": "josh-mohrer",
+    "name": "Josh Mohrer",
+    "headline": "Wave AI & solo AI-assisted building",
+    "accent": "#38bdf8",
+    "handle": "joshmohrer"
+  },
+  {
+    "slug": "jesse-venticinque",
+    "name": "Jesse Venticinque",
+    "headline": "Fitbod & retention-led product growth",
+    "accent": "#ef4444",
+    "handle": "jventi"
+  },
+  {
+    "slug": "guillem-ros",
+    "name": "Guillem Ros",
+    "headline": "Hevy & community-driven fitness growth",
+    "accent": "#60a5fa",
+    "handle": "theguiros"
+  },
+  {
+    "slug": "patrick-stuart-constant",
+    "name": "Patrick Stuart-Constant",
+    "headline": "Sociaaal & app portfolio operations",
+    "accent": "#a78bfa",
+    "profile": {
+      "label": "LinkedIn profile",
+      "url": "https://www.linkedin.com/in/patrick-stuart-constant"
+    }
+  },
+  {
+    "slug": "anada-lakra",
+    "name": "Anada Lakra",
+    "headline": "BoldVoice & high-intent subscription products",
+    "accent": "#e879f9",
+    "profile": {
+      "label": "LinkedIn profile",
+      "url": "https://www.linkedin.com/in/anadalakra/"
+    }
+  },
+  {
+    "slug": "luke-martin-fuller",
+    "name": "Luke Martin-Fuller",
+    "headline": "Visible & mission-led health products",
+    "accent": "#34d399",
+    "profile": {
+      "label": "LinkedIn profile",
+      "url": "https://www.linkedin.com/in/luke-martin-fuller/"
+    }
+  },
+  {
+    "slug": "yves-benchimol",
+    "name": "Yves Benchimol",
+    "headline": "WeWard & real-world habit growth",
+    "accent": "#fbbf24",
+    "profile": {
+      "label": "LinkedIn profile",
+      "url": "https://www.linkedin.com/in/yvesbenchimol/"
+    }
+  },
+  {
+    "slug": "alex-vech",
+    "name": "Alex Vech",
+    "headline": "Boost App Social, ScreensDesign & exits",
+    "accent": "#fb7185",
+    "handle": "VechAlex"
   }
 ]

@@ -5,14 +5,15 @@ export type Founder = {
   kind?: "founder" | "expert";
   specialty?: "paywalls" | "search";
   name: string;
-  handle: string;
+  handle?: string;
+  profile?: { label: string; url: string };
   headline: string;
   accent: string;
   avatar: string;
   bio: string;
   apps: { name: string; note?: string }[];
   // Latest publicly claimed revenue, normalized to monthly USD for ranking.
-  mrr: { monthly: number; label: string; asOf: string; source?: string } | null;
+  mrr: { monthly: number; monthlyUpper?: number; label: string; asOf: string; source?: string } | null;
   revenueNote?: string;
   exit: string | null;
   tags: string[];
@@ -37,7 +38,20 @@ export function isPaywallExpert(founder: Founder): boolean {
 export function personaSubtitle(founder: Founder): string {
   if (isPaywallExpert(founder)) return "AI analyst · State of Paywalls 2026";
   if (founder.specialty === "search") return "AI persona · SEO / GEO / AEO";
-  return `AI persona · @${founder.handle}`;
+  return founder.handle ? `AI persona · @${founder.handle}` : "AI founder persona";
+}
+
+export function personaProfile(founder: Founder): { label: string; url: string } {
+  if (isPaywallExpert(founder)) return { label: "Read the report", url: "https://adapty.io/state-of-paywalls/" };
+  if (founder.profile) return founder.profile;
+  if (founder.handle) return { label: `@${founder.handle}`, url: `https://x.com/${founder.handle}` };
+  return { label: "Public source", url: founder.sources[0].url };
+}
+
+export function formatMonthlyRevenue(revenue: NonNullable<Founder["mrr"]>): string {
+  return revenue.monthlyUpper
+    ? `${formatMoney(revenue.monthly)}–${formatMoney(revenue.monthlyUpper)}`
+    : formatMoney(revenue.monthly);
 }
 
 export function formatMoney(n: number): string {

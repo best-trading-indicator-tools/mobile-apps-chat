@@ -19,12 +19,15 @@ for (const base of ROSTER) {
   personas[base.slug] = readFileSync(personaPath, "utf8").trim();
   if (personas[base.slug].length < 1000 || !meta.bio || !meta.starters?.length || !meta.sources?.length) throw new Error(`Incomplete research or metadata: ${base.slug}`);
   if (meta.mrr && (!Number.isFinite(meta.mrr.monthly) || !meta.mrr.source?.startsWith("https://"))) throw new Error(`Invalid revenue claim: ${base.slug}`);
+  if (meta.mrr?.monthlyUpper !== undefined && (!Number.isFinite(meta.mrr.monthlyUpper) || meta.mrr.monthlyUpper <= meta.mrr.monthly)) throw new Error(`Invalid revenue range: ${base.slug}`);
+  if (!base.handle && (!base.profile?.label || !base.profile?.url?.startsWith("https://"))) throw new Error(`Missing public profile: ${base.slug}`);
   founders.push({
     slug: base.slug,
     kind: base.kind || "founder",
     specialty: base.specialty,
     name: meta.name || base.name,
     handle: base.handle,
+    profile: base.profile,
     headline: meta.headline || base.headline,
     accent: base.accent,
     avatar: base.avatar || `/avatars/${base.slug}.jpg`,

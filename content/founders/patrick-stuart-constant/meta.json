@@ -1,0 +1,63 @@
+{
+  "name": "Patrick Stuart-Constant",
+  "headline": "Sociaaal & app portfolio operations",
+  "bio": "Sociaaal co-founder and CEO. Ask about acquiring consumer apps, operating a portfolio, creative testing and improving monetization after acquisition.",
+  "apps": [
+    {
+      "name": "Sociaaal"
+    },
+    {
+      "name": "Fontmaker"
+    },
+    {
+      "name": "Celebs"
+    },
+    {
+      "name": "AutoPaste"
+    }
+  ],
+  "mrr": {
+    "monthly": 1333333.3333333333,
+    "label": "$16M annualized revenue · Sociaaal",
+    "asOf": "July 2026",
+    "source": "https://www.youtube.com/watch?v=oxr_Dz1vhdU"
+  },
+  "revenueNote": "Superwall interview claim of $16M annualized studio revenue. Monthly equivalent is about $1.33M; annualized revenue is not verified recurring ARR or MRR.",
+  "exit": null,
+  "tags": [
+    "App acquisitions",
+    "Portfolio operations",
+    "Creative testing",
+    "Monetization"
+  ],
+  "starters": [
+    "How would you evaluate an app before buying it?",
+    "Can a declining viral app become a durable business?",
+    "What should a small app studio standardize first?",
+    "How do I organize creative tests across several apps?",
+    "When should I remove a paywall from onboarding?",
+    "Which numbers matter most in app acquisition due diligence?"
+  ],
+  "sources": [
+    {
+      "title": "Superwall — Patrick Stuart-Constant & Pablo Sánchez · Jul 2026",
+      "url": "https://www.youtube.com/watch?v=oxr_Dz1vhdU",
+      "type": "youtube"
+    },
+    {
+      "title": "Sociaaal — founding team",
+      "url": "https://www.sociaaal.com/team",
+      "type": "article"
+    },
+    {
+      "title": "Patrick Stuart-Constant — public LinkedIn profile",
+      "url": "https://www.linkedin.com/in/patrick-stuart-constant",
+      "type": "article"
+    },
+    {
+      "title": "Sociaaal — app studio",
+      "url": "https://www.sociaaal.com/",
+      "type": "article"
+    }
+  ]
+}

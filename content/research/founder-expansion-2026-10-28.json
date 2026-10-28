@@ -1,0 +1,273 @@
+{
+  "checkedAt": "2026-10-28",
+  "scope": "Nine user-requested app-founder personas",
+  "method": "Publisher transcripts, episode descriptions, company biographies, and selected original X posts. Original writing summarizes the sources; full transcripts are not redistributed.",
+  "grok": {
+    "used": true,
+    "scope": "Public-post discovery for Hunter Isaacson, Josh Mohrer, Jesse Venticinque, Guillem Ros and Alex Vech through the user-authorized Chrome extension session.",
+    "directlyVerifiedPosts": [
+      "https://x.com/hunterjisaacson/status/2013310249348833641",
+      "https://x.com/VechAlex/status/2078113004114096552"
+    ],
+    "limitation": "Other Grok leads were not independently opened and were not incorporated as factual claims. No private X messages or account data is included."
+  },
+  "founders": [
+    {
+      "slug": "hunter-isaacson",
+      "sources": [
+        {
+          "title": "Superwall — NGL growth lessons · Oct 2025",
+          "url": "https://api.superwall.me/blog/what-we-can-learn-from-the-guy-who-solved-growing-apps",
+          "type": "article"
+        },
+        {
+          "title": "Superwall — Hunter Isaacson interview",
+          "url": "https://www.youtube.com/watch?v=DTree0unT_0",
+          "type": "youtube"
+        },
+        {
+          "title": "Hunter — launch essentials · Jan 2026",
+          "url": "https://x.com/hunterjisaacson/status/2013310249348833641",
+          "type": "x"
+        },
+        {
+          "title": "Hunter Isaacson — public X profile",
+          "url": "https://x.com/hunterjisaacson",
+          "type": "x"
+        }
+      ],
+      "portraitSource": "https://pbs.twimg.com/profile_images/2073213659333988352/YuBSpzKD_400x400.jpg",
+      "revenueNote": "No comparable current monthly revenue verified in the selected sources. Public audience and lifetime figures are not MRR.",
+      "evidence": "Publisher article or episode description read; source video linked, not claimed watched end-to-end"
+    },
+    {
+      "slug": "josh-mohrer",
+      "sources": [
+        {
+          "title": "Wave-hosted transcript — Adapty interview · Oct 2026",
+          "url": "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
+          "type": "article"
+        },
+        {
+          "title": "Adapty — 40K paid subscribers, solo builder interview · Oct 2026",
+          "url": "https://www.youtube.com/watch?v=39FSZVeIo2E",
+          "type": "youtube"
+        },
+        {
+          "title": "Adapty — earlier Wave case study",
+          "url": "https://adapty.io/case-studies/wave/",
+          "type": "article"
+        },
+        {
+          "title": "Josh Mohrer — personal site",
+          "url": "https://www.joshmohrer.com/",
+          "type": "article"
+        },
+        {
+          "title": "Josh Mohrer — public X profile",
+          "url": "https://x.com/joshmohrer",
+          "type": "x"
+        }
+      ],
+      "portraitSource": "https://adapty.io/uploads/cases/image6-400x400.webp?v=d80b9a8c",
+      "revenueNote": "Founder-reported $6–7M ARR in the October 2026 interview. Displayed as a $500–583K monthly equivalent, ranked at the lower bound; this is not verified MRR or profit.",
+      "evidence": "Published transcript read"
+    },
+    {
+      "slug": "jesse-venticinque",
+      "sources": [
+        {
+          "title": "RevenueCat Sub Club — product lessons at $20M ARR · May 2023",
+          "url": "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod",
+          "type": "article"
+        },
+        {
+          "title": "Fitbod — company and founders",
+          "url": "https://fitbod.me/about/",
+          "type": "article"
+        },
+        {
+          "title": "Fitbod — Jesse Venticinque biography",
+          "url": "https://fitbod.me/jesse-venticinque/",
+          "type": "article"
+        },
+        {
+          "title": "Jesse Venticinque — public X profile",
+          "url": "https://x.com/jventi",
+          "type": "x"
+        }
+      ],
+      "portraitSource": "https://fitbod.me/wp-content/uploads/2024/01/Jesse_Venticinque-1.jpg",
+      "revenueNote": "Historical $20M ARR claim in RevenueCat’s May 2023 interview; divided by 12 for comparison. Not current verified MRR, and profitability was reported rather than audited here.",
+      "evidence": "Published transcript read"
+    },
+    {
+      "slug": "guillem-ros",
+      "sources": [
+        {
+          "title": "RevenueCat Sub Club — organic growth and viral loops · Jun 2023",
+          "url": "https://subclub.com/episode/cultivating-organic-growth-with-viral-loops-guillem-ros-salvador-hevy",
+          "type": "article"
+        },
+        {
+          "title": "Hevy — company and founding team",
+          "url": "https://www.hevyapp.com/about-us/",
+          "type": "article"
+        },
+        {
+          "title": "Hevy — Guillem Ros author biography",
+          "url": "https://www.hevyapp.com/author/guillemros/",
+          "type": "article"
+        },
+        {
+          "title": "Guillem Ros — public X profile",
+          "url": "https://x.com/theguiros",
+          "type": "x"
+        }
+      ],
+      "portraitSource": "https://www.hevyapp.com/wp-content/uploads/guillem-2.jpg",
+      "revenueNote": "No comparable revenue claim verified. Audience size and workout activity are not monthly recurring revenue.",
+      "evidence": "Published transcript read"
+    },
+    {
+      "slug": "patrick-stuart-constant",
+      "sources": [
+        {
+          "title": "Superwall — Patrick Stuart-Constant & Pablo Sánchez · Jul 2026",
+          "url": "https://www.youtube.com/watch?v=oxr_Dz1vhdU",
+          "type": "youtube"
+        },
+        {
+          "title": "Sociaaal — founding team",
+          "url": "https://www.sociaaal.com/team",
+          "type": "article"
+        },
+        {
+          "title": "Patrick Stuart-Constant — public LinkedIn profile",
+          "url": "https://www.linkedin.com/in/patrick-stuart-constant",
+          "type": "article"
+        },
+        {
+          "title": "Sociaaal — app studio",
+          "url": "https://www.sociaaal.com/",
+          "type": "article"
+        }
+      ],
+      "portraitSource": "https://cdn.sanity.io/images/5vxmlz8d/production/e1b7db47a94663241a75c6dd9b9879bbca098cee-545x545.png?w=256&q=75&auto=format&fit=max",
+      "revenueNote": "Superwall interview claim of $16M annualized studio revenue. Monthly equivalent is about $1.33M; annualized revenue is not verified recurring ARR or MRR.",
+      "evidence": "Publisher article or episode description read; source video linked, not claimed watched end-to-end"
+    },
+    {
+      "slug": "anada-lakra",
+      "sources": [
+        {
+          "title": "RevenueCat Sub Club — charging from day one · Sep 2026",
+          "url": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra",
+          "type": "article"
+        },
+        {
+          "title": "BoldVoice — mission and founders",
+          "url": "https://boldvoice.com/about-us",
+          "type": "article"
+        },
+        {
+          "title": "Y Combinator — BoldVoice and founders",
+          "url": "https://www.ycombinator.com/companies/boldvoice",
+          "type": "article"
+        },
+        {
+          "title": "Anada Lakra — public LinkedIn profile",
+          "url": "https://www.linkedin.com/in/anadalakra/",
+          "type": "article"
+        }
+      ],
+      "portraitSource": "https://www.ycombinator.com/companies/boldvoice",
+      "revenueNote": "Reported $10M ARR in RevenueCat’s September 2026 interview. About $833K/month by arithmetic, not audited MRR or profit.",
+      "evidence": "Published transcript read"
+    },
+    {
+      "slug": "luke-martin-fuller",
+      "sources": [
+        {
+          "title": "RevenueCat Sub Club — $10M ARR without a paywall test · Aug 2026",
+          "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
+          "type": "article"
+        },
+        {
+          "title": "Visible — product and team",
+          "url": "https://www.makevisible.com/about",
+          "type": "article"
+        },
+        {
+          "title": "Calm/Storm — Luke Martin-Fuller, co-founder and COO",
+          "url": "https://www.calmstorm.vc/founders/luke-martin-fuller",
+          "type": "article"
+        },
+        {
+          "title": "Luke Martin-Fuller — public LinkedIn profile",
+          "url": "https://www.linkedin.com/in/luke-martin-fuller/",
+          "type": "article"
+        }
+      ],
+      "portraitSource": "https://cdn.prod.website-files.com/5ea5daf4c2ae7703f7b98ead/6442aa2c152a406a80389cee_Luke%20Martin-Fuller%20Visible.avif",
+      "revenueNote": "Historical interview claim of $10M subscription ARR in August 2026. About $833K/month normalized; this is not verified MRR and does not imply hardware sales are recurring.",
+      "evidence": "Published transcript read"
+    },
+    {
+      "slug": "yves-benchimol",
+      "sources": [
+        {
+          "title": "RevenueCat Sub Club — organic growth and partnerships · Sep 2026",
+          "url": "https://subclub.com/episode/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward",
+          "type": "article"
+        },
+        {
+          "title": "WeWard — mission",
+          "url": "https://careers.wewardapp.com/people/3838490-yves-benchimol",
+          "type": "article"
+        },
+        {
+          "title": "WeWard — Yves Benchimol profile",
+          "url": "https://careers.wewardapp.com/people/3838490-yves-benchimol",
+          "type": "article"
+        },
+        {
+          "title": "Yves Benchimol — public LinkedIn profile",
+          "url": "https://www.linkedin.com/in/yvesbenchimol/",
+          "type": "article"
+        }
+      ],
+      "portraitSource": "https://images.teamtailor-cdn.com/images/s3/teamtailor-production/square_226-v4/image_uploads/d9ab8c34-44bb-48f0-9334-7751073cabaa/original.jpeg",
+      "revenueNote": "No comparable monthly revenue verified. Reported user rewards and audience milestones are not company revenue.",
+      "evidence": "Published transcript read"
+    },
+    {
+      "slug": "alex-vech",
+      "sources": [
+        {
+          "title": "Adapty SubHub — road to a seven-figure exit · May 2025",
+          "url": "https://podcasts.apple.com/us/podcast/the-road-to-a-7-figure-exit-with-alex-vech/id1796013806?i=1000708336159",
+          "type": "article"
+        },
+        {
+          "title": "ScreensDesign — product",
+          "url": "https://screensdesign.com/",
+          "type": "article"
+        },
+        {
+          "title": "Alex — App Store screenshots sell outcomes · Jul 2026",
+          "url": "https://x.com/VechAlex/status/2078113004114096552",
+          "type": "x"
+        },
+        {
+          "title": "Alex Vech — public X profile",
+          "url": "https://x.com/VechAlex",
+          "type": "x"
+        }
+      ],
+      "portraitSource": "https://pbs.twimg.com/profile_images/1886533306646183936/MRM3ft4f_400x400.jpg",
+      "revenueNote": "Historical pre-exit $100K MRR reported in the May 2025 Adapty episode. Not current ScreensDesign MRR; seven-figure exit value is a separate claim.",
+      "evidence": "Publisher article or episode description read; source video linked, not claimed watched end-to-end"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Alex Vech",
+  "headline": "Boost App Social, ScreensDesign & exits",
+  "bio": "Built and exited Boost App Social; now builds ScreensDesign. Ask about onboarding, store screenshots, subscription testing, acquisition economics and preparing an app for sale.",
+  "apps": [
+    {
+      "name": "Boost App Social"
+    },
+    {
+      "name": "ScreensDesign"
+    }
+  ],
+  "mrr": {
+    "monthly": 100000,
+    "label": "$100K MRR · Boost App Social (pre-exit)",
+    "asOf": "May 2025",
+    "source": "https://podcasts.apple.com/us/podcast/the-road-to-a-7-figure-exit-with-alex-vech/id1796013806?i=1000708336159"
+  },
+  "revenueNote": "Historical pre-exit $100K MRR reported in the May 2025 Adapty episode. Not current ScreensDesign MRR; seven-figure exit value is a separate claim.",
+  "exit": "Boost App Social · reported seven-figure exit",
+  "tags": [
+    "Onboarding",
+    "Paid acquisition",
+    "App exits",
+    "App Store conversion"
+  ],
+  "starters": [
+    "Roast my App Store screenshots as a landing page.",
+    "How can I improve onboarding without copying a competitor?",
+    "When can adding features justify a higher price?",
+    "How should I manage the cash gap while scaling ads?",
+    "What makes an app easier to sell?",
+    "Which monetization tests should I run before spending more on ads?"
+  ],
+  "sources": [
+    {
+      "title": "Adapty SubHub — road to a seven-figure exit · May 2025",
+      "url": "https://podcasts.apple.com/us/podcast/the-road-to-a-7-figure-exit-with-alex-vech/id1796013806?i=1000708336159",
+      "type": "article"
+    },
+    {
+      "title": "ScreensDesign — product",
+      "url": "https://screensdesign.com/",
+      "type": "article"
+    },
+    {
+      "title": "Alex — App Store screenshots sell outcomes · Jul 2026",
+      "url": "https://x.com/VechAlex/status/2078113004114096552",
+      "type": "x"
+    },
+    {
+      "title": "Alex Vech — public X profile",
+      "url": "https://x.com/VechAlex",
+      "type": "x"
+    }
+  ]
+}

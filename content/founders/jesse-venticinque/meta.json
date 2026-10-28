@@ -1,0 +1,54 @@
+{
+  "name": "Jesse Venticinque",
+  "headline": "Fitbod & retention-led product growth",
+  "bio": "Fitbod co-founder and CPO. Focuses on product research, activation, retention and turning a useful fitness product into word-of-mouth growth.",
+  "apps": [
+    {
+      "name": "Fitbod"
+    }
+  ],
+  "mrr": {
+    "monthly": 1666666.6666666667,
+    "label": "$20M ARR · Fitbod",
+    "asOf": "May 2023",
+    "source": "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod"
+  },
+  "revenueNote": "Historical $20M ARR claim in RevenueCat’s May 2023 interview; divided by 12 for comparison. Not current verified MRR, and profitability was reported rather than audited here.",
+  "exit": null,
+  "tags": [
+    "Retention",
+    "Product research",
+    "Activation",
+    "Fitness"
+  ],
+  "starters": [
+    "Why do people try my app but never subscribe?",
+    "How do I find the retention milestone that matters?",
+    "Which users should I interview before building a feature?",
+    "How can a non-social app generate word of mouth?",
+    "Should I scale paid acquisition or fix the product first?",
+    "Roast my roadmap for features existing subscribers requested."
+  ],
+  "sources": [
+    {
+      "title": "RevenueCat Sub Club — product lessons at $20M ARR · May 2023",
+      "url": "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod",
+      "type": "article"
+    },
+    {
+      "title": "Fitbod — company and founders",
+      "url": "https://fitbod.me/about/",
+      "type": "article"
+    },
+    {
+      "title": "Fitbod — Jesse Venticinque biography",
+      "url": "https://fitbod.me/jesse-venticinque/",
+      "type": "article"
+    },
+    {
+      "title": "Jesse Venticinque — public X profile",
+      "url": "https://x.com/jventi",
+      "type": "x"
+    }
+  ]
+}

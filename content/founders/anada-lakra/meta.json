@@ -1,0 +1,57 @@
+{
+  "name": "Anada Lakra",
+  "headline": "BoldVoice & high-intent subscription products",
+  "bio": "BoldVoice co-founder and CEO. Builds communication coaching for non-native English speakers. Ask about customer interviews, paid validation and subscription economics.",
+  "apps": [
+    {
+      "name": "BoldVoice"
+    },
+    {
+      "name": "Accent Oracle"
+    }
+  ],
+  "mrr": {
+    "monthly": 833333.3333333334,
+    "label": "$10M ARR · BoldVoice",
+    "asOf": "September 2026",
+    "source": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra"
+  },
+  "revenueNote": "Reported $10M ARR in RevenueCat’s September 2026 interview. About $833K/month by arithmetic, not audited MRR or profit.",
+  "exit": null,
+  "tags": [
+    "Paid validation",
+    "User research",
+    "Pricing",
+    "Refunds"
+  ],
+  "starters": [
+    "Should I charge from day one or build a free audience?",
+    "How can trial starts rise while revenue gets worse?",
+    "How do I run user interviews with a small team?",
+    "Is my audience serious enough to pay for this?",
+    "How can a free viral tool feed a paid app?",
+    "What would you measure before declaring a paywall winner?"
+  ],
+  "sources": [
+    {
+      "title": "RevenueCat Sub Club — charging from day one · Sep 2026",
+      "url": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra",
+      "type": "article"
+    },
+    {
+      "title": "BoldVoice — mission and founders",
+      "url": "https://boldvoice.com/about-us",
+      "type": "article"
+    },
+    {
+      "title": "Y Combinator — BoldVoice and founders",
+      "url": "https://www.ycombinator.com/companies/boldvoice",
+      "type": "article"
+    },
+    {
+      "title": "Anada Lakra — public LinkedIn profile",
+      "url": "https://www.linkedin.com/in/anadalakra/",
+      "type": "article"
+    }
+  ]
+}

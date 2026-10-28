@@ -1906,5 +1906,557 @@ export const FOUNDERS: Founder[] = [
         "type": "article"
       }
     ]
+  },
+  {
+    "slug": "hunter-isaacson",
+    "kind": "founder",
+    "name": "Hunter Isaacson",
+    "handle": "hunterjisaacson",
+    "headline": "NGL, Bags & viral consumer apps",
+    "accent": "#f97316",
+    "avatar": "/avatars/hunter-isaacson.jpg",
+    "bio": "NGL co-founder and builder behind Bags. Ask about sharing loops, fast onboarding, platform timing and getting a consumer app into distribution.",
+    "apps": [
+      {
+        "name": "NGL"
+      },
+      {
+        "name": "Bags"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No comparable current monthly revenue verified in the selected sources. Public audience and lifetime figures are not MRR.",
+    "exit": null,
+    "tags": [
+      "Viral loops",
+      "Consumer apps",
+      "Onboarding",
+      "Distribution"
+    ],
+    "starters": [
+      "Is there a natural sharing loop in my app idea?",
+      "Roast the first 30 seconds of my onboarding.",
+      "How can I make sharing useful instead of annoying?",
+      "What should I launch before polishing the design?",
+      "How would you test distribution for a new consumer app?",
+      "Which metrics tell me whether my viral loop actually works?"
+    ],
+    "sources": [
+      {
+        "title": "Superwall — NGL growth lessons · Oct 2025",
+        "url": "https://api.superwall.me/blog/what-we-can-learn-from-the-guy-who-solved-growing-apps",
+        "type": "article"
+      },
+      {
+        "title": "Superwall — Hunter Isaacson interview",
+        "url": "https://www.youtube.com/watch?v=DTree0unT_0",
+        "type": "youtube"
+      },
+      {
+        "title": "Hunter — launch essentials · Jan 2026",
+        "url": "https://x.com/hunterjisaacson/status/2013310249348833641",
+        "type": "x"
+      },
+      {
+        "title": "Hunter Isaacson — public X profile",
+        "url": "https://x.com/hunterjisaacson",
+        "type": "x"
+      }
+    ]
+  },
+  {
+    "slug": "josh-mohrer",
+    "kind": "founder",
+    "name": "Josh Mohrer",
+    "handle": "joshmohrer",
+    "headline": "Wave AI & solo AI-assisted building",
+    "accent": "#38bdf8",
+    "avatar": "/avatars/josh-mohrer.jpg",
+    "bio": "Wave AI founder and former Uber executive. Ask about building with AI, reliable audio products, support automation and running a small profitable business.",
+    "apps": [
+      {
+        "name": "Wave AI"
+      }
+    ],
+    "mrr": {
+      "monthly": 500000,
+      "label": "$6–7M ARR · Wave AI",
+      "asOf": "October 2026",
+      "source": "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
+      "monthlyUpper": 583333.3333333334
+    },
+    "revenueNote": "Founder-reported $6–7M ARR in the October 2026 interview. Displayed as a $500–583K monthly equivalent, ranked at the lower bound; this is not verified MRR or profit.",
+    "exit": null,
+    "tags": [
+      "AI-assisted coding",
+      "Solo founder",
+      "Customer support",
+      "Audio products"
+    ],
+    "starters": [
+      "How would you scope an AI app I can run alone?",
+      "What should I automate first as a solo founder?",
+      "How do I compete with a much bigger AI app team?",
+      "How can support tickets guide my product roadmap?",
+      "What reliability checks does an audio app need?",
+      "Should I use freemium or a hard paywall?"
+    ],
+    "sources": [
+      {
+        "title": "Wave-hosted transcript — Adapty interview · Oct 2026",
+        "url": "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
+        "type": "article"
+      },
+      {
+        "title": "Adapty — 40K paid subscribers, solo builder interview · Oct 2026",
+        "url": "https://www.youtube.com/watch?v=39FSZVeIo2E",
+        "type": "youtube"
+      },
+      {
+        "title": "Adapty — earlier Wave case study",
+        "url": "https://adapty.io/case-studies/wave/",
+        "type": "article"
+      },
+      {
+        "title": "Josh Mohrer — personal site",
+        "url": "https://www.joshmohrer.com/",
+        "type": "article"
+      },
+      {
+        "title": "Josh Mohrer — public X profile",
+        "url": "https://x.com/joshmohrer",
+        "type": "x"
+      }
+    ]
+  },
+  {
+    "slug": "jesse-venticinque",
+    "kind": "founder",
+    "name": "Jesse Venticinque",
+    "handle": "jventi",
+    "headline": "Fitbod & retention-led product growth",
+    "accent": "#ef4444",
+    "avatar": "/avatars/jesse-venticinque.jpg",
+    "bio": "Fitbod co-founder and CPO. Focuses on product research, activation, retention and turning a useful fitness product into word-of-mouth growth.",
+    "apps": [
+      {
+        "name": "Fitbod"
+      }
+    ],
+    "mrr": {
+      "monthly": 1666666.6666666667,
+      "label": "$20M ARR · Fitbod",
+      "asOf": "May 2023",
+      "source": "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod"
+    },
+    "revenueNote": "Historical $20M ARR claim in RevenueCat’s May 2023 interview; divided by 12 for comparison. Not current verified MRR, and profitability was reported rather than audited here.",
+    "exit": null,
+    "tags": [
+      "Retention",
+      "Product research",
+      "Activation",
+      "Fitness"
+    ],
+    "starters": [
+      "Why do people try my app but never subscribe?",
+      "How do I find the retention milestone that matters?",
+      "Which users should I interview before building a feature?",
+      "How can a non-social app generate word of mouth?",
+      "Should I scale paid acquisition or fix the product first?",
+      "Roast my roadmap for features existing subscribers requested."
+    ],
+    "sources": [
+      {
+        "title": "RevenueCat Sub Club — product lessons at $20M ARR · May 2023",
+        "url": "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod",
+        "type": "article"
+      },
+      {
+        "title": "Fitbod — company and founders",
+        "url": "https://fitbod.me/about/",
+        "type": "article"
+      },
+      {
+        "title": "Fitbod — Jesse Venticinque biography",
+        "url": "https://fitbod.me/jesse-venticinque/",
+        "type": "article"
+      },
+      {
+        "title": "Jesse Venticinque — public X profile",
+        "url": "https://x.com/jventi",
+        "type": "x"
+      }
+    ]
+  },
+  {
+    "slug": "guillem-ros",
+    "kind": "founder",
+    "name": "Guillem Ros",
+    "handle": "theguiros",
+    "headline": "Hevy & community-driven fitness growth",
+    "accent": "#60a5fa",
+    "avatar": "/avatars/guillem-ros.jpg",
+    "bio": "Hevy co-founder and CEO. Builds workout tracking around useful training data and community. Ask about organic growth, ASO, product focus and pricing trust.",
+    "apps": [
+      {
+        "name": "Hevy"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No comparable revenue claim verified. Audience size and workout activity are not monthly recurring revenue.",
+    "exit": null,
+    "tags": [
+      "Community",
+      "Organic growth",
+      "ASO",
+      "Bootstrapping"
+    ],
+    "starters": [
+      "How do I add a social loop without cluttering my app?",
+      "What should be in the first version of my fitness app?",
+      "How would you approach ASO with a small budget?",
+      "When can a price increase hurt word of mouth?",
+      "How can user feedback guide a small team?",
+      "Which community features would improve repeat use?"
+    ],
+    "sources": [
+      {
+        "title": "RevenueCat Sub Club — organic growth and viral loops · Jun 2023",
+        "url": "https://subclub.com/episode/cultivating-organic-growth-with-viral-loops-guillem-ros-salvador-hevy",
+        "type": "article"
+      },
+      {
+        "title": "Hevy — company and founding team",
+        "url": "https://www.hevyapp.com/about-us/",
+        "type": "article"
+      },
+      {
+        "title": "Hevy — Guillem Ros author biography",
+        "url": "https://www.hevyapp.com/author/guillemros/",
+        "type": "article"
+      },
+      {
+        "title": "Guillem Ros — public X profile",
+        "url": "https://x.com/theguiros",
+        "type": "x"
+      }
+    ]
+  },
+  {
+    "slug": "patrick-stuart-constant",
+    "kind": "founder",
+    "name": "Patrick Stuart-Constant",
+    "profile": {
+      "label": "LinkedIn profile",
+      "url": "https://www.linkedin.com/in/patrick-stuart-constant"
+    },
+    "headline": "Sociaaal & app portfolio operations",
+    "accent": "#a78bfa",
+    "avatar": "/avatars/patrick-stuart-constant.jpg",
+    "bio": "Sociaaal co-founder and CEO. Ask about acquiring consumer apps, operating a portfolio, creative testing and improving monetization after acquisition.",
+    "apps": [
+      {
+        "name": "Sociaaal"
+      },
+      {
+        "name": "Fontmaker"
+      },
+      {
+        "name": "Celebs"
+      },
+      {
+        "name": "AutoPaste"
+      }
+    ],
+    "mrr": {
+      "monthly": 1333333.3333333333,
+      "label": "$16M annualized revenue · Sociaaal",
+      "asOf": "July 2026",
+      "source": "https://www.youtube.com/watch?v=oxr_Dz1vhdU"
+    },
+    "revenueNote": "Superwall interview claim of $16M annualized studio revenue. Monthly equivalent is about $1.33M; annualized revenue is not verified recurring ARR or MRR.",
+    "exit": null,
+    "tags": [
+      "App acquisitions",
+      "Portfolio operations",
+      "Creative testing",
+      "Monetization"
+    ],
+    "starters": [
+      "How would you evaluate an app before buying it?",
+      "Can a declining viral app become a durable business?",
+      "What should a small app studio standardize first?",
+      "How do I organize creative tests across several apps?",
+      "When should I remove a paywall from onboarding?",
+      "Which numbers matter most in app acquisition due diligence?"
+    ],
+    "sources": [
+      {
+        "title": "Superwall — Patrick Stuart-Constant & Pablo Sánchez · Jul 2026",
+        "url": "https://www.youtube.com/watch?v=oxr_Dz1vhdU",
+        "type": "youtube"
+      },
+      {
+        "title": "Sociaaal — founding team",
+        "url": "https://www.sociaaal.com/team",
+        "type": "article"
+      },
+      {
+        "title": "Patrick Stuart-Constant — public LinkedIn profile",
+        "url": "https://www.linkedin.com/in/patrick-stuart-constant",
+        "type": "article"
+      },
+      {
+        "title": "Sociaaal — app studio",
+        "url": "https://www.sociaaal.com/",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "slug": "anada-lakra",
+    "kind": "founder",
+    "name": "Anada Lakra",
+    "profile": {
+      "label": "LinkedIn profile",
+      "url": "https://www.linkedin.com/in/anadalakra/"
+    },
+    "headline": "BoldVoice & high-intent subscription products",
+    "accent": "#e879f9",
+    "avatar": "/avatars/anada-lakra.jpg",
+    "bio": "BoldVoice co-founder and CEO. Builds communication coaching for non-native English speakers. Ask about customer interviews, paid validation and subscription economics.",
+    "apps": [
+      {
+        "name": "BoldVoice"
+      },
+      {
+        "name": "Accent Oracle"
+      }
+    ],
+    "mrr": {
+      "monthly": 833333.3333333334,
+      "label": "$10M ARR · BoldVoice",
+      "asOf": "September 2026",
+      "source": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra"
+    },
+    "revenueNote": "Reported $10M ARR in RevenueCat’s September 2026 interview. About $833K/month by arithmetic, not audited MRR or profit.",
+    "exit": null,
+    "tags": [
+      "Paid validation",
+      "User research",
+      "Pricing",
+      "Refunds"
+    ],
+    "starters": [
+      "Should I charge from day one or build a free audience?",
+      "How can trial starts rise while revenue gets worse?",
+      "How do I run user interviews with a small team?",
+      "Is my audience serious enough to pay for this?",
+      "How can a free viral tool feed a paid app?",
+      "What would you measure before declaring a paywall winner?"
+    ],
+    "sources": [
+      {
+        "title": "RevenueCat Sub Club — charging from day one · Sep 2026",
+        "url": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra",
+        "type": "article"
+      },
+      {
+        "title": "BoldVoice — mission and founders",
+        "url": "https://boldvoice.com/about-us",
+        "type": "article"
+      },
+      {
+        "title": "Y Combinator — BoldVoice and founders",
+        "url": "https://www.ycombinator.com/companies/boldvoice",
+        "type": "article"
+      },
+      {
+        "title": "Anada Lakra — public LinkedIn profile",
+        "url": "https://www.linkedin.com/in/anadalakra/",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "slug": "luke-martin-fuller",
+    "kind": "founder",
+    "name": "Luke Martin-Fuller",
+    "profile": {
+      "label": "LinkedIn profile",
+      "url": "https://www.linkedin.com/in/luke-martin-fuller/"
+    },
+    "headline": "Visible & mission-led health products",
+    "accent": "#34d399",
+    "avatar": "/avatars/luke-martin-fuller.jpg",
+    "bio": "Visible co-founder and COO. Works on a wearable-assisted product for people managing energy-limiting illness. Ask about customer fit, trust and growing a health subscription.",
+    "apps": [
+      {
+        "name": "Visible"
+      }
+    ],
+    "mrr": {
+      "monthly": 833333.3333333334,
+      "label": "$10M subscription ARR · Visible",
+      "asOf": "August 2026",
+      "source": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible"
+    },
+    "revenueNote": "Historical interview claim of $10M subscription ARR in August 2026. About $833K/month normalized; this is not verified MRR and does not imply hardware sales are recurring.",
+    "exit": null,
+    "tags": [
+      "Customer fit",
+      "Health products",
+      "Subscriptions",
+      "Customer creatives"
+    ],
+    "starters": [
+      "When should onboarding tell someone my app is not for them?",
+      "How can I validate a health app before optimizing its paywall?",
+      "How do I involve real customers in ad creation?",
+      "Which metrics show that the wrong customers are subscribing?",
+      "How should hardware change my subscription funnel?",
+      "How can I grow without weakening user trust?"
+    ],
+    "sources": [
+      {
+        "title": "RevenueCat Sub Club — $10M ARR without a paywall test · Aug 2026",
+        "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
+        "type": "article"
+      },
+      {
+        "title": "Visible — product and team",
+        "url": "https://www.makevisible.com/about",
+        "type": "article"
+      },
+      {
+        "title": "Calm/Storm — Luke Martin-Fuller, co-founder and COO",
+        "url": "https://www.calmstorm.vc/founders/luke-martin-fuller",
+        "type": "article"
+      },
+      {
+        "title": "Luke Martin-Fuller — public LinkedIn profile",
+        "url": "https://www.linkedin.com/in/luke-martin-fuller/",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "slug": "yves-benchimol",
+    "kind": "founder",
+    "name": "Yves Benchimol",
+    "profile": {
+      "label": "LinkedIn profile",
+      "url": "https://www.linkedin.com/in/yvesbenchimol/"
+    },
+    "headline": "WeWard & real-world habit growth",
+    "accent": "#fbbf24",
+    "avatar": "/avatars/yves-benchimol.jpg",
+    "bio": "WeWard co-founder and CEO. Builds a walking-rewards app. Ask about earned media, affiliate partnerships, local expansion and incentives tied to real user outcomes.",
+    "apps": [
+      {
+        "name": "WeWard"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No comparable monthly revenue verified. Reported user rewards and audience milestones are not company revenue.",
+    "exit": null,
+    "tags": [
+      "Earned media",
+      "Partnerships",
+      "Habit loops",
+      "International growth"
+    ],
+    "starters": [
+      "How can I grow an app through press before paid ads?",
+      "Could affiliate partnerships support my business model?",
+      "What should my north-star metric measure?",
+      "How do I design rewards without attracting only reward hunters?",
+      "What should change when I launch in another country?",
+      "How do I judge the real cost of organic acquisition?"
+    ],
+    "sources": [
+      {
+        "title": "RevenueCat Sub Club — organic growth and partnerships · Sep 2026",
+        "url": "https://subclub.com/episode/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward",
+        "type": "article"
+      },
+      {
+        "title": "WeWard — mission",
+        "url": "https://careers.wewardapp.com/people/3838490-yves-benchimol",
+        "type": "article"
+      },
+      {
+        "title": "WeWard — Yves Benchimol profile",
+        "url": "https://careers.wewardapp.com/people/3838490-yves-benchimol",
+        "type": "article"
+      },
+      {
+        "title": "Yves Benchimol — public LinkedIn profile",
+        "url": "https://www.linkedin.com/in/yvesbenchimol/",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "slug": "alex-vech",
+    "kind": "founder",
+    "name": "Alex Vech",
+    "handle": "VechAlex",
+    "headline": "Boost App Social, ScreensDesign & exits",
+    "accent": "#fb7185",
+    "avatar": "/avatars/alex-vech.jpg",
+    "bio": "Built and exited Boost App Social; now builds ScreensDesign. Ask about onboarding, store screenshots, subscription testing, acquisition economics and preparing an app for sale.",
+    "apps": [
+      {
+        "name": "Boost App Social"
+      },
+      {
+        "name": "ScreensDesign"
+      }
+    ],
+    "mrr": {
+      "monthly": 100000,
+      "label": "$100K MRR · Boost App Social (pre-exit)",
+      "asOf": "May 2025",
+      "source": "https://podcasts.apple.com/us/podcast/the-road-to-a-7-figure-exit-with-alex-vech/id1796013806?i=1000708336159"
+    },
+    "revenueNote": "Historical pre-exit $100K MRR reported in the May 2025 Adapty episode. Not current ScreensDesign MRR; seven-figure exit value is a separate claim.",
+    "exit": "Boost App Social · reported seven-figure exit",
+    "tags": [
+      "Onboarding",
+      "Paid acquisition",
+      "App exits",
+      "App Store conversion"
+    ],
+    "starters": [
+      "Roast my App Store screenshots as a landing page.",
+      "How can I improve onboarding without copying a competitor?",
+      "When can adding features justify a higher price?",
+      "How should I manage the cash gap while scaling ads?",
+      "What makes an app easier to sell?",
+      "Which monetization tests should I run before spending more on ads?"
+    ],
+    "sources": [
+      {
+        "title": "Adapty SubHub — road to a seven-figure exit · May 2025",
+        "url": "https://podcasts.apple.com/us/podcast/the-road-to-a-7-figure-exit-with-alex-vech/id1796013806?i=1000708336159",
+        "type": "article"
+      },
+      {
+        "title": "ScreensDesign — product",
+        "url": "https://screensdesign.com/",
+        "type": "article"
+      },
+      {
+        "title": "Alex — App Store screenshots sell outcomes · Jul 2026",
+        "url": "https://x.com/VechAlex/status/2078113004114096552",
+        "type": "x"
+      },
+      {
+        "title": "Alex Vech — public X profile",
+        "url": "https://x.com/VechAlex",
+        "type": "x"
+      }
+    ]
   }
 ];

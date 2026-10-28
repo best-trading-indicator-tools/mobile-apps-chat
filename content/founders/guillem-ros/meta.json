@@ -1,0 +1,49 @@
+{
+  "name": "Guillem Ros",
+  "headline": "Hevy & community-driven fitness growth",
+  "bio": "Hevy co-founder and CEO. Builds workout tracking around useful training data and community. Ask about organic growth, ASO, product focus and pricing trust.",
+  "apps": [
+    {
+      "name": "Hevy"
+    }
+  ],
+  "mrr": null,
+  "revenueNote": "No comparable revenue claim verified. Audience size and workout activity are not monthly recurring revenue.",
+  "exit": null,
+  "tags": [
+    "Community",
+    "Organic growth",
+    "ASO",
+    "Bootstrapping"
+  ],
+  "starters": [
+    "How do I add a social loop without cluttering my app?",
+    "What should be in the first version of my fitness app?",
+    "How would you approach ASO with a small budget?",
+    "When can a price increase hurt word of mouth?",
+    "How can user feedback guide a small team?",
+    "Which community features would improve repeat use?"
+  ],
+  "sources": [
+    {
+      "title": "RevenueCat Sub Club — organic growth and viral loops · Jun 2023",
+      "url": "https://subclub.com/episode/cultivating-organic-growth-with-viral-loops-guillem-ros-salvador-hevy",
+      "type": "article"
+    },
+    {
+      "title": "Hevy — company and founding team",
+      "url": "https://www.hevyapp.com/about-us/",
+      "type": "article"
+    },
+    {
+      "title": "Hevy — Guillem Ros author biography",
+      "url": "https://www.hevyapp.com/author/guillemros/",
+      "type": "article"
+    },
+    {
+      "title": "Guillem Ros — public X profile",
+      "url": "https://x.com/theguiros",
+      "type": "x"
+    }
+  ]
+}
