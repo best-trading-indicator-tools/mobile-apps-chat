@@ -10,6 +10,7 @@ import { visualReviewPrompt } from "@/lib/visual-review";
 import { paywallReference, PAYWALL_REFERENCE_PRIORITY } from "@/lib/paywall-reference";
 import { PERSONAS } from "@/data/personas.generated";
 import { currentAppleGuidelines, appleGuidelinesContext, APPLE_POLICY_PRIORITY } from "@/lib/apple-guidelines";
+import { REVIEW_JUDGMENT } from "@/lib/review-judgment";
 
 export const maxDuration = 300;
 function error(message: string, status: number) {
@@ -70,7 +71,7 @@ export async function POST(request: Request) {
   try { apple = await currentAppleGuidelines(abort.signal); }
   catch { cleanup(); return error("Request cancelled.", 499); }
   const deltas = streamChat(provider, {
-    apiKey, model, persona: personaPrompt(founder, persona) + research + (hasVisuals ? visualReviewPrompt(founder) : "") + paywallReference(founder) + appleGuidelinesContext(apple.policy, apple.check), mode: modePrompt(m, isAdaptyExpert(founder)) + (hasVisuals ? " For this visual review, preserve that tone but give feedback only: what to keep, what to change and why. Do not generate scripts, hook variants or a production plan unless explicitly requested." : "") + (isPaywallExpert(founder) ? "" : "\n" + PAYWALL_REFERENCE_PRIORITY) + "\n" + APPLE_POLICY_PRIORITY, effort: m.effort, messages, signal: abort.signal,
+    apiKey, model, persona: personaPrompt(founder, persona) + research + (hasVisuals ? visualReviewPrompt(founder) : "") + paywallReference(founder) + appleGuidelinesContext(apple.policy, apple.check), mode: modePrompt(m, isAdaptyExpert(founder)) + (hasVisuals ? " For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested." : "") + (isPaywallExpert(founder) ? "" : "\n" + PAYWALL_REFERENCE_PRIORITY) + "\n" + REVIEW_JUDGMENT + "\n" + APPLE_POLICY_PRIORITY, effort: m.effort, messages, signal: abort.signal,
   });
   let first: IteratorResult<string>;
   try { first = await deltas.next(); }

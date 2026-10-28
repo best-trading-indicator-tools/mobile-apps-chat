@@ -33,19 +33,19 @@ const TOPICS = [
     "How should I handle revisions and missed deliverables?", "What evidence would justify renewing a creator deal?", "How can I limit the risk of my first paid trial?",
   ] },
   { match: /\b(?:ugc|hook|creative|video|lighting|framing|script)\b/i, questions: [
-    "Which change would improve the opening hook most?", "What’s already working that I should keep?", "Which issue makes the product demonstration less clear?",
-    "What should I change about the framing or lighting?", "Does the ending deliver on the opening promise?", "Which part feels too much like an ad, and why?",
+    "What’s already working that I should keep?", "Does the opening need a change, or would you keep it?", "Is the product demonstration clear enough?",
+    "Is there a meaningful framing or lighting issue?", "Does the ending deliver on the opening promise?", "Does the tone fit this audience and purpose?",
   ] },
   { match: /paywall|trial.to.paid|subscription offer/i, questions: [
-    "Which paywall change should I test first?", "What should my primary metric and guardrail be?", "What should I keep unchanged during this paywall test?",
-    "What could explain the result besides the paywall change?", "How can I make the offer clearer without discounting?", "What evidence would justify testing a different trial?",
+    "Would you keep this paywall as it is?", "What evidence would justify changing it?", "What do these results tell us about the offer?",
+    "What could explain the result besides the paywall?", "Is the offer already clear enough?", "What evidence would justify testing a different trial?",
   ] },
   { match: /onboarding|activation|first.session|permission|signup flow/i, questions: [
-    "Where is the biggest friction point in this onboarding?", "What should users experience before seeing the paywall?", "How would I measure whether activation improves?",
-    "Which onboarding step could I simplify first?", "When should I ask for permissions?", "What should I learn from users who leave this flow?",
+    "Is there meaningful friction, or would you keep this flow?", "What should users experience before seeing the paywall?", "What do the activation results tell us?",
+    "Would simplifying a step help or remove useful context?", "Is the permission timing appropriate?", "What should I learn from users who leave this flow?",
   ] },
   { match: /\b(?:seo|geo|aeo|indexing|backlinks|search intent|ai search|rankings)\b/i, questions: [
-    "Which search-intent gap should I address first?", "How would I measure qualified traffic rather than rankings?", "What evidence do you need to review my page properly?",
+    "Is there a search-intent gap worth addressing?", "How would I measure qualified traffic rather than rankings?", "What evidence do you need to review my page properly?",
     "What should I check before publishing more pages?", "Which internal links would be most useful?", "How can I tell whether AI search is bringing customers?",
   ] },
   { match: /retention|churn|habit|cohort|repeat usage/i, questions: [
@@ -57,7 +57,7 @@ const TOPICS = [
     "How should I choose the first users to interview?", "What would show willingness to pay?", "How do I separate polite feedback from real demand?",
   ] },
   { match: /\b(?:pricing|price|ltv|arpu|annual plan|monthly plan)\b/i, questions: [
-    "How would I test willingness to pay?", "Which pricing assumption should I challenge first?", "How should I measure the revenue effect of this change?",
+    "Does the evidence support keeping my current price?", "Which pricing assumption should I challenge first?", "What would justify a pricing experiment?",
     "What would make a lower price the wrong move?", "Which customer segments might need a different offer?", "What should I monitor alongside conversion?",
   ] },
   { match: /acquisition|distribution|paid ads|organic growth|first customers|marketing channel|attribution/i, questions: [
@@ -67,7 +67,7 @@ const TOPICS = [
 ];
 
 const GENERAL = [
-  "What should I prioritize from your last answer?", "Can you give a concrete example for my situation?", "What is the biggest mistake to avoid here?",
+  "What should I take away from your last answer?", "Can you give a concrete example for my situation?", "What would change your judgment?",
   "What assumptions does this recommendation depend on?", "How would I know whether this is working?", "What would change your recommendation?",
   "What is the smallest useful next step?", "What evidence should I collect before deciding?", "Which trade-off matters most here?",
   "How would this change with a smaller budget?", "What should I keep unchanged while testing this?", "What could cause this approach to fail?",
@@ -101,4 +101,5 @@ export function followupSuggestions(messages: FollowupMessage[], expertise: stri
 
 export const FOLLOWUP_INSTRUCTIONS = `UI response format: After EVERY answer, including the second and all later turns, append exactly one hidden suggestion block: <followups>question one||question two||question three</followups>.
 Write three short, specific questions the user could ask next about the latest answer, in the user's language and from their perspective. Do not repeat questions already asked or reset to generic starter questions. Keep each under 160 characters. This block is UI metadata outside the visible answer and its word limit; include it even after a concise follow-up. For media reviews, keep suggestions about feedback unless the user requests creative production.
+Match the verdict: after a keep-as-is answer, explore why it works or what evidence would change the judgment. Do not presume a flaw, prescribe a test or manufacture an improvement through a follow-up question.
 When onboarding is relevant and has not been shown, one question may invite a review of ordered onboarding screenshots or a video of the sequence. Match the selected persona's expertise: value before the paywall, permission/consent risks, activation friction, or whether the first experience delivers the ad/launch/landing-page promise. If the flow is already attached, suggest specific keep/change questions about that evidence instead of asking for another upload. Do not force an onboarding question into unrelated conversations.`;

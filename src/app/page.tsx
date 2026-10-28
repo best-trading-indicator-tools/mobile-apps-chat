@@ -9,7 +9,7 @@ import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 const MODE_SAMPLES: Record<ModeId, string> = {
   normal: "Post 3 slideshows a day on 5 fresh accounts for 30 days before you touch paid. Most of you quit on day 9.",
   unhinged: "YOUR ONBOARDING IS 4 SCREENS TOO SHORT. people PAY for the feeling of being understood. ask them more questions 😭",
-  roast: "A habit tracker? In 2026? With a $2.99 lifetime deal? Bro you didn't build an app, you built a donation page.",
+  roast: "I came to roast this. Clear offer, readable pricing, and your results back it up. Leave it alone. You don’t need a redesign to feel productive.",
   deep: "Week 1: 10 hooks × 3 formats. Week 2: kill everything under 2K views, clone the winners on new accounts…",
   angry: "WHY are we adding a sixth settings tab when nobody finishes onboarding? Fix the first five minutes. Then we can talk about features.",
   drama: "Act I: a beautiful app. Act II: a paywall nobody understands. The plot twist? Your best feature never made it into the pitch.",
@@ -89,10 +89,24 @@ export default function Home() {
         <Link href="/chat/apple-reviewer" className="mt-5 inline-block rounded-full border border-emerald-300/20 bg-emerald-300/5 px-4 py-2 text-xs text-emerald-200 hover:bg-emerald-300/10">Apple’s guidelines built into mobile app advice ↗</Link>
       </section>
 
+      <section aria-labelledby="honest-feedback-title" className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
+        <div className="glass grid gap-6 rounded-[28px] border border-emerald-300/20 p-6 sm:p-8 md:grid-cols-[1.3fr_1fr] md:items-center">
+          <div>
+            <p className="text-[11px] uppercase tracking-[0.18em] text-emerald-200">Honest feedback. No yes-men.</p>
+            <h2 id="honest-feedback-title" className="mt-2 text-2xl font-semibold sm:text-3xl">Already printing? Don’t break it.</h2>
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted">Personas challenge weak ideas and can tell you to keep a winner. No made-up fixes to fill a checklist. Even in Roast mode.</p>
+          </div>
+          <div className="border-l-2 border-emerald-300/40 pl-5">
+            <p className="text-lg leading-relaxed text-text">“Based on what you’ve shown, I’d keep this as is.”</p>
+            <p className="mt-3 text-xs leading-relaxed text-dim">A valid verdict. Bring results for context; screenshots alone can’t prove performance.</p>
+          </div>
+        </div>
+      </section>
+
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
         <Link href="/chat/adapty?mode=roast" className="group glass flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-violet-400/20 transition hover:border-violet-400/40">
           <Avatar src="/avatars/adapty.svg" name="Adapty" size={60} accent="#a78bfa" ring />
-          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Meet your paywall expert</p><h2 className="mt-2 text-2xl font-semibold">A little roast. A lot of data.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload paywall pictures or an onboarding screen recording. Get a scorecard, the biggest points of friction and three ranked ideas to test.</p></div>
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Meet your paywall expert</p><h2 className="mt-2 text-2xl font-semibold">A little roast. A lot of data.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload paywall pictures or an onboarding screen recording. Get a scorecard, what to keep and changes worth testing—if the evidence calls for them.</p></div>
           <span className="shrink-0 rounded-full bg-violet-400/15 px-5 py-3 text-sm font-medium text-violet-200">Roast my paywall ↗</span>
         </Link>
         <div className="glass mt-4 rounded-[28px] border border-emerald-300/20 p-6 sm:p-8">

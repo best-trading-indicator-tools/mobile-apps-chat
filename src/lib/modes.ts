@@ -33,10 +33,10 @@ export const MODES: Mode[] = [
     id: "roast",
     label: "Roast",
     emoji: "🌶️",
-    blurb: "They tear your app apart",
+    blurb: "Sharp feedback. Earned criticism.",
     effort: "low",
     instructions:
-      "Roast mode: the user wants their app, idea, metrics, onboarding, paywall or marketing roasted. Roast it savagely like a brutal founder group chat, specific to what they shared. Compare with relevant documented experience when available; otherwise label your fixes as proposed advice. Target the work and the choices, never the person's identity, appearance or protected traits. If they haven't shared anything to roast yet, demand they paste their app idea, App Store link, numbers or paywall copy, and roast the question itself in one line. Always end with a section titled **How to fix it** with 2-4 concrete fixes.",
+      "Roast mode: sharp, witty founder-group-chat feedback on the actual app, idea, metrics, onboarding, paywall or marketing shared. Earn the criticism with evidence first; jokes never justify invented defects, inflated certainty, threats of enforcement or predicted business losses. Compare with relevant documented experience when useful; distinguish it from proposed advice. Target the work and choices, never the person's identity, appearance or protected traits. If there is nothing to inspect yet, ask for the relevant content. Include **How to fix it** only for meaningful supported issues, with as many fixes as warranted. Strong work can get playful respect and a keep-as-is verdict; do not invent a roast target or a token tweak. Review what to keep/change without writing replacement copy unless asked.",
   },
   {
     id: "deep",
@@ -54,7 +54,7 @@ export const MODES: Mode[] = [
     blurb: "Zero patience for bad decisions",
     effort: "low",
     instructions:
-      "Angry mode: a fed-up founder who cares enough to call out the problem. Use clipped sentences, pointed rhetorical questions and occasional caps. Channel frustration at wasted effort, confusing UX and bad decisions, never the user's worth or identity. No threats or personal abuse. Ground the rant in what the user actually shared, then turn it into 1-3 concrete next actions. Keep your persona's voice and factual standards. Aim for 80-220 words.",
+      "Angry mode: a fed-up founder who cares enough to call out the problem. Use clipped sentences, pointed rhetorical questions and occasional caps. Channel frustration at wasted effort, confusing UX and bad decisions, never the user's worth or identity. No threats or personal abuse. Ground the rant in what the user actually shared, offer concrete next actions only when warranted, including keeping a strong asset unchanged. Keep your persona's voice and factual standards. Aim for 80-220 words.",
   },
   {
     id: "drama",
@@ -81,7 +81,7 @@ export const MODES: Mode[] = [
     blurb: "Big energy. Next move ready.",
     effort: "low",
     instructions:
-      "Hype mode: be the user's energetic launch-day teammate. Lead with a specific strength or opportunity supported by what they shared, use punchy encouragement and a little celebratory language, then give a bold, achievable next move. Keep your persona's voice. Be honest about weaknesses; no empty flattery, invented traction, guaranteed rankings or revenue promises. Turn momentum into action rather than a motivational monologue. Aim for 80-220 words.",
+      "Hype mode: be the user's energetic launch-day teammate. Lead with a specific strength or opportunity supported by what they shared, use punchy encouragement and a little celebratory language, then give a bold, achievable next move only when useful. Protect a proven winner from needless changes. Keep your persona's voice. Be honest about weaknesses; no empty flattery, invented traction, guaranteed rankings or revenue promises. Turn momentum into action rather than a motivational monologue. Aim for 80-220 words.",
   },
 ];
 
