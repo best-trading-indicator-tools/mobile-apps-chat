@@ -1,6 +1,7 @@
 import { MODES, type ModeId } from "./modes";
 import type { ImageAttachment } from "./chat-types";
 import { cleanGeneratedTitle, fallbackTitle, hasTitleContext } from "./chat-titles";
+import { cleanApplePolicyCheck, type ApplePolicyCheck } from "./apple-policy-types";
 
 export type HistoryMessage = {
   role: "user" | "assistant";
@@ -10,6 +11,7 @@ export type HistoryMessage = {
   imageNames?: string[];
   video?: import("./video-types").VideoAttachment & { previewUrl?: string };
   videoName?: string;
+  applePolicy?: ApplePolicyCheck;
 };
 
 export type Conversation = {
@@ -51,6 +53,7 @@ export function savedMessages(value: unknown): HistoryMessage[] {
       role: message.role as "user" | "assistant",
       content: message.content,
       ...(validMode(message.mode) ? { mode: message.mode } : {}),
+      ...(message.role === "assistant" && cleanApplePolicyCheck(message.applePolicy) ? { applePolicy: cleanApplePolicyCheck(message.applePolicy) } : {}),
       ...(typeof message.video?.name === "string" ? { videoName: message.video.name.slice(0,160) } : typeof message.videoName === "string" ? { videoName: message.videoName.slice(0,160) } : {}),
       imageNames: (Array.isArray(message.images) ? message.images.map((image: ImageAttachment) => image?.name) : Array.isArray(message.imageNames) ? message.imageNames : []).filter((name: unknown): name is string => typeof name === "string"),
     }))

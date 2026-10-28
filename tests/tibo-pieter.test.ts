@@ -55,7 +55,8 @@ test('both founder packs stream through the chat API in every mode without exper
         }));
         assert.equal(response.status, 200, `${slug}/${mode.id}`);
         const events = (await response.text()).trim().split('\n').map(line => JSON.parse(line));
-        assert.equal(events[0].text, 'Here is a proposed experiment.');
+        assert.equal(events[0].type, 'apple-policy');
+        assert.equal(events.find(event => event.type === 'delta')?.text, 'Here is a proposed experiment.');
         assert.equal(events.at(-1).type, 'done');
         const system = payload!.messages.find(m => m.role === 'system')!.content;
         assert.ok(system.includes(`KNOWLEDGE PACK: ${getFounder(slug)!.name}`));

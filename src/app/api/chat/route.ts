@@ -9,6 +9,7 @@ import { retrieveKnowledge, knowledgeContext } from "@/lib/knowledge";
 import { visualReviewPrompt } from "@/lib/visual-review";
 import { visualReviewReference } from "@/lib/visual-review-reference";
 import { PERSONAS } from "@/data/personas.generated";
+import { currentAppleGuidelines, appleGuidelinesContext, APPLE_POLICY_PRIORITY } from "@/lib/apple-guidelines";
 
 export const maxDuration = 300;
 function error(message: string, status: number) {
@@ -65,8 +66,11 @@ export async function POST(request: Request) {
   const query = messages.filter(message => message.role === "user").slice(-3).reverse().map(message => message.content).join("\n");
   const research = knowledgeContext(retrieveKnowledge(KNOWLEDGE[slug] || [], query));
   const hasVisuals = messages.some(message => message.video || message.images?.length);
+  let apple;
+  try { apple = await currentAppleGuidelines(abort.signal); }
+  catch { cleanup(); return error("Request cancelled.", 499); }
   const deltas = streamChat(provider, {
-    apiKey, model, persona: personaPrompt(founder, persona) + research + (hasVisuals ? visualReviewPrompt(founder) + visualReviewReference(founder) : ""), mode: modePrompt(m, isPaywallExpert(founder)) + (hasVisuals ? " For this visual review, preserve that tone but give feedback only: what to keep, what to change and why. Do not generate scripts, hook variants or a production plan unless explicitly requested." : ""), effort: m.effort, messages, signal: abort.signal,
+    apiKey, model, persona: personaPrompt(founder, persona) + research + (hasVisuals ? visualReviewPrompt(founder) + visualReviewReference(founder) : "") + appleGuidelinesContext(apple.policy, apple.check), mode: modePrompt(m, isPaywallExpert(founder)) + (hasVisuals ? " For this visual review, preserve that tone but give feedback only: what to keep, what to change and why. Do not generate scripts, hook variants or a production plan unless explicitly requested." : "") + "\n" + APPLE_POLICY_PRIORITY, effort: m.effort, messages, signal: abort.signal,
   });
   let first: IteratorResult<string>;
   try { first = await deltas.next(); }
@@ -75,6 +79,7 @@ export async function POST(request: Request) {
   const encode = (event: object) => encoder.encode(JSON.stringify(event) + "\n");
   let firstPending = true;
   const stream = new ReadableStream<Uint8Array>({
+    start(controller) { controller.enqueue(encode({ type: "apple-policy", check: apple.check })); },
     async pull(controller) {
       try {
         const chunk = firstPending ? first : await deltas.next();

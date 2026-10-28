@@ -11,6 +11,7 @@ import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 const GOALS = [
   { title: "Launch & grow", description: "Ideas, first customers and better products.", persona: "Marc Louvion", slug: "marc-louvion", icon: "↗", prompt: "How would you find the first 10 customers for my app?" },
   { title: "Roast a paywall", description: "Paywall pictures or onboarding recordings: find what to test.", persona: "Adapty Paywall Roaster", slug: "adapty", icon: "✦", prompt: "Here’s my paywall. What should I change or test first?" },
+  { title: "Check App Store review risks", description: "Apple’s guidelines, specific risks and what to fix before submitting.", persona: "Apple App Review", slug: "apple-reviewer", icon: "✓", prompt: "Check my app’s onboarding and paywall against Apple’s guidelines." },
   { title: "Review a UGC video", description: "Hook, script, lighting and framing: what to keep or change.", persona: "Julia Pintar", slug: "julia-pintar", icon: "▷", prompt: "Review my UGC video: what should I keep or change, and why?" },
   { title: "Get found in search", description: "SEO, AI answers and content that gets noticed.", persona: "Ilias Ism", slug: "ilias-ism", icon: "◎", prompt: "How can my product show up in search and AI answers?" },
 ];
@@ -109,7 +110,8 @@ export function WelcomeTour() {
           <p className="text-muted">Try asking {choice.persona}</p>
           <p className="mt-1 text-text">“{choice.prompt}”</p>
         </div>
-        <p className="mt-4 text-[11px] leading-relaxed text-dim">Independent AI personas, not the real people. Answers can be wrong. Upload pictures or videos, or dictate a question, and keep separate chats under each persona.</p>
+        <p className="mt-4 text-xs leading-relaxed text-muted">Apple’s official guidelines inform mobile app advice across all personas. Checked before each reply, with a dated warning if the check fails. This helps flag risks; it cannot guarantee approval or protect an account from termination.</p>
+        <p className="mt-3 text-[11px] leading-relaxed text-dim">Independent AI personas, not the real people or official company representatives. Answers can be wrong. Upload pictures or videos, or dictate a question, and keep separate chats under each persona.</p>
       </>}
 
       {step === 1 && <>

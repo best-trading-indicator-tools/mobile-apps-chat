@@ -1,6 +1,7 @@
 import type { Founder } from "./founders";
 
 export const PERSONA_TOPICS = [
+  { id: "app-review", label: "App Review & guidelines", keywords: "apple ios app store review compliance rejection termination privacy guidelines" },
   { id: "build", label: "Validate & build", keywords: "idea validation mvp coding shipping bootstrapping" },
   { id: "paywalls", label: "Paywalls & pricing", keywords: "monetization subscriptions conversion ab tests pricing paywall onboarding" },
   { id: "creators", label: "Creators & UGC", keywords: "ugc influencer creators tiktok hooks briefs scripts" },
@@ -19,6 +20,7 @@ type Discovery = { topics: TopicId[]; products: ProductFocus[]; bestFor: string;
 // Multiple product focuses mean the persona has relevant material for either.
 export const PERSONA_DISCOVERY: Record<string, Discovery> = {
   adapty: { topics: ["paywalls"], products: ["mobile"], bestFor: "Review a paywall screenshot, compare benchmarks, and choose your next A/B test." },
+  "apple-reviewer": { topics: ["app-review", "paywalls", "build"], products: ["mobile"], bestFor: "Check app concepts, screenshots, store assets, privacy and rejection notices against Apple's official guidelines.", aliases: ["apple reviewer", "app store review", "account termination", "compliance"] },
   "pieter-levels": { topics: ["build", "operations", "launch"], products: ["saas"], bestFor: "Validate a small idea, ship with simple tools, and run a lean bootstrapped business.", aliases: ["levelsio", "peter levels"] },
   "nikita-bier": { topics: ["organic", "build", "retention"], products: ["mobile"], bestFor: "Design sharing loops and a first experience that gets a consumer app moving." },
   "marc-louvion": { topics: ["build", "paywalls", "search", "launch"], products: ["saas"], bestFor: "Ship an MVP, find your first customers, and improve pricing and activation.", aliases: ["marc lou", "marclou"] },
@@ -86,8 +88,10 @@ export function filterPersonas(personas: DiscoverablePersona[], filters: Persona
     return terms.every(term => search.includes(term));
   });
   if (filters.sort === "name") results.sort((a, b) => a.name.localeCompare(b.name));
-  // Pin only when relevant: an unrelated filter must never add Adapty to results.
-  const pin = results.findIndex(persona => persona.slug === "adapty");
-  if (pin > 0) results.unshift(...results.splice(pin, 1));
+  // Keep these experts in order only when they match the user's filters.
+  for (const slug of ["apple-reviewer", "adapty"]) {
+    const pin = results.findIndex(persona => persona.slug === slug);
+    if (pin > 0) results.unshift(...results.splice(pin, 1));
+  }
   return results;
 }

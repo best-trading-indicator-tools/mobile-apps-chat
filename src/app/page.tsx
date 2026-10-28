@@ -80,6 +80,7 @@ export default function Home() {
           <Link href="/chat/matt-epstein" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Review my launch video</Link>
         </div>
         <p className="mx-auto mt-3 max-w-xl text-xs leading-relaxed text-dim">Pictures, ads, app screens and videos up to 5 minutes. Video reviews use timestamped frames and an optional speech transcript, with your vision-capable model.</p>
+        <Link href="/chat/apple-reviewer" className="mt-5 inline-block rounded-full border border-emerald-300/20 bg-emerald-300/5 px-4 py-2 text-xs text-emerald-200 hover:bg-emerald-300/10">Apple’s guidelines built into mobile app advice ↗</Link>
         <div className="rise mt-12 flex justify-center -space-x-3">
           {RANKED.slice(0, 12).map((f) => (
             <Avatar key={f.slug} src={f.avatar} name={f.name} size={42} accent="#07070a" ring eager />
@@ -106,6 +107,14 @@ export default function Home() {
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Meet your paywall expert</p><h2 className="mt-2 text-2xl font-semibold">A little roast. A lot of data.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload paywall pictures or an onboarding screen recording. Get a scorecard, the biggest points of friction and three ranked ideas to test.</p></div>
           <span className="shrink-0 rounded-full bg-violet-400/15 px-5 py-3 text-sm font-medium text-violet-200">Roast my paywall ↗</span>
         </Link>
+        <div className="glass mt-4 rounded-[28px] border border-emerald-300/20 p-6 sm:p-8">
+          <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
+            <Avatar src="/avatars/apple-reviewer.svg" name="Apple App Review" size={60} accent="#6ee7b7" ring />
+            <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-emerald-200">Apple App Review · Independent AI reviewer</p><h2 className="mt-2 text-2xl font-semibold">Build for growth. Check the rules.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Spot App Store review and developer-account risks in your app, paywall, onboarding, store assets or rejection notice. Get the relevant guideline, what needs evidence and what to change.</p></div>
+            <Link href="/chat/apple-reviewer" className="shrink-0 rounded-full bg-emerald-300/10 px-5 py-3 text-sm font-medium text-emerald-200 hover:bg-emerald-300/20">Check my app ↗</Link>
+          </div>
+          <div className="mt-6 border-t border-white/10 pt-5 text-sm leading-relaxed text-muted"><p><span className="font-medium text-text">Guidelines across every mobile app conversation.</span> Apple’s official rules are supplied to all personas, so growth recommendations can flag review risks and offer alternatives. Sauce checks the official page before each reply and shows when it was checked.</p><p className="mt-2 text-xs text-dim">If the live check fails, you’ll see a dated fallback warning. Independent AI guidance, not an Apple service: it cannot guarantee compliance, approval or protection from account termination. <a href="https://developer.apple.com/app-store/review/guidelines/" target="_blank" rel="noreferrer" className="underline underline-offset-4">Read Apple’s guidelines ↗</a></p></div>
+        </div>
         <Link href="/chat/ilias-ism" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-cyan-400/20 transition hover:border-cyan-400/40">
           <Avatar src="/avatars/ilias-ism.jpg" name="Ilias Ism" size={60} accent="#22d3ee" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-cyan-300">Ilias Ism · SEO expert · GEO / AEO</p><h2 className="mt-2 text-2xl font-semibold">Get found. Get cited. Get customers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask about technical SEO, content that converts, and visibility in AI answers. Bring page copy, screenshots or analytics for a practical review.</p></div>

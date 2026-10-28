@@ -12978,5 +12978,73 @@ export const FOUNDERS: Founder[] = [
         "topics": []
       }
     ]
+  },
+  {
+    "slug": "apple-reviewer",
+    "kind": "expert",
+    "specialty": "app-review",
+    "name": "Apple App Review",
+    "profile": {
+      "label": "Apple’s official guidelines",
+      "url": "https://developer.apple.com/app-store/review/guidelines/"
+    },
+    "headline": "Find review risks before you submit.",
+    "accent": "#6ee7b7",
+    "avatar": "/avatars/apple-reviewer.svg",
+    "bio": "An independent AI reviewer using Apple’s official App Review Guidelines. Bring app screenshots, onboarding or paywall recordings, store assets or a rejection notice. Get specific risks, cited rules and practical fixes. Not affiliated with Apple; approval and account safety cannot be guaranteed.",
+    "apps": [],
+    "mrr": null,
+    "revenueNote": "",
+    "exit": null,
+    "tags": [
+      "App Review",
+      "Guidelines",
+      "Privacy",
+      "Subscriptions"
+    ],
+    "starters": [
+      "Check my app concept for App Store review risks before I build it.",
+      "Review my paywall and onboarding screenshots against Apple’s guidelines.",
+      "Which issues could put a developer account at risk, and what should I check?",
+      "Here is my rejection notice. What does the cited rule mean and what should I fix?",
+      "Review my App Store screenshots and preview video for misleading claims.",
+      "Check my app’s AI data sharing, permissions and account deletion flow."
+    ],
+    "sources": [
+      {
+        "title": "Apple App Review Guidelines — checked for each reply",
+        "url": "https://developer.apple.com/app-store/review/guidelines/",
+        "type": "article"
+      },
+      {
+        "title": "Developer conduct and account risks — guideline 5.6",
+        "url": "https://developer.apple.com/app-store/review/guidelines/#code-of-conduct",
+        "type": "article"
+      },
+      {
+        "title": "Review communication and appeals",
+        "url": "https://developer.apple.com/app-store/review/guidelines/#after-you-submit",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "apple-review-guidelines",
+        "title": "Apple App Review Guidelines — official policy source",
+        "url": "https://developer.apple.com/app-store/review/guidelines/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-16",
+        "topics": [
+          "App Review",
+          "privacy",
+          "subscriptions",
+          "metadata",
+          "developer conduct",
+          "ugc"
+        ]
+      }
+    ]
   }
 ];

@@ -41,7 +41,8 @@ test('launch chat streams Matt research and preserves its specialty across all e
       }));
       assert.equal(response.status, 200, mode.id);
       const events = (await response.text()).trim().split('\n').map(line => JSON.parse(line));
-      assert.equal(events[0].text, 'Here is a proposed launch concept.');
+      assert.equal(events[0].type, 'apple-policy');
+      assert.equal(events.find(event => event.type === 'delta')?.text, 'Here is a proposed launch concept.');
       assert.equal(events.at(-1).type, 'done');
       const system = payload!.messages.find(m => m.role === 'system')!.content;
       assert.ok(system.includes('KNOWLEDGE PACK: Matt Epstein'));

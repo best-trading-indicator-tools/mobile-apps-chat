@@ -5,7 +5,7 @@ import { compareRecognition } from "@/lib/persona-order";
 export type Founder = {
   slug: string;
   kind?: "founder" | "expert";
-  specialty?: "paywalls" | "search" | "ugc" | "launch";
+  specialty?: "paywalls" | "search" | "ugc" | "launch" | "app-review";
   name: string;
   handle?: string;
   profile?: { label: string; url: string };
@@ -30,15 +30,17 @@ export const RANKED: Founder[] = FOUNDERS.filter(f => f.kind !== "expert").sort(
   (a, b) => (b.mrr?.monthly ?? -1) - (a.mrr?.monthly ?? -1),
 );
 
-// Adapty stays pinned first; other personas use a curated recognition order.
+// Adapty stays first, followed by App Review; founders use recognition order.
 // Keep the SEO specialist at the end as requested. Revenue rankings are separate.
 export const PERSONA_ROSTER: Founder[] = [
   ...FOUNDERS.filter(f => f.specialty === "paywalls"),
-  ...FOUNDERS.filter(f => f.specialty !== "paywalls" && f.specialty !== "search").sort(compareRecognition),
+  ...FOUNDERS.filter(f => f.specialty === "app-review"),
+  ...FOUNDERS.filter(f => !["paywalls", "app-review", "search"].includes(f.specialty || "")).sort(compareRecognition),
   ...FOUNDERS.filter(f => f.specialty === "search"),
 ];
 
 export function personaExpertise(founder: Founder): string {
+  if (founder.specialty === "app-review") return "App Review · Guidelines & account risks";
   if (founder.specialty === "search") return "SEO expert · GEO / AEO";
   if (founder.specialty === "paywalls") return "Paywalls · Pricing & A/B tests";
   if (founder.specialty === "ugc") return "UGC · Creator growth";
@@ -55,6 +57,7 @@ export function isPaywallExpert(founder: Founder): boolean {
 }
 
 export function personaSubtitle(founder: Founder): string {
+  if (founder.specialty === "app-review") return "Independent AI reviewer · not affiliated with Apple";
   if (isPaywallExpert(founder)) return "AI analyst · State of Paywalls 2026";
   if (founder.specialty === "search") return "AI persona · SEO / GEO / AEO";
   if (founder.specialty === "ugc") return "AI persona · UGC & creator growth";

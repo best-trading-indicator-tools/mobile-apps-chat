@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "apple-review-guidelines",
+      "title": "Apple App Review Guidelines — official policy source",
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-10-16",
+      "checkedAt": "2026-10-28",
+      "topics": ["App Review", "privacy", "subscriptions", "metadata", "developer conduct"],
+      "summary": "Apple’s official guidelines cover safety, performance, business models, design and legal/privacy obligations. The checked page includes subscription and storefront exceptions, reviewer access, accurate metadata, account deletion, UGC moderation, SDK responsibilities and developer conduct. Sauce supplies the full numbered policy separately to every chat after attempting a fresh fetch; that request’s provenance takes priority over this dated source note. The document also explains review communication and appeals. It is not an approval guarantee or an exhaustive substitute for applicable agreements and laws."
+    }
+  ]
+}

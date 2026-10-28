@@ -22,6 +22,7 @@ import { personaConversations, type Conversation, type ConversationChanges, type
 import { generateChatTitle, type TitleConnection } from "@/components/generate-chat-title";
 import { splitReply, followupSuggestions } from "@/lib/chat-followups";
 import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
+import { APPLE_GUIDELINES_URL, cleanApplePolicyCheck, type ApplePolicyCheck } from "@/lib/apple-policy-types";
 
 // Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
 type Recognition = {
@@ -264,6 +265,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
       const ctrl = new AbortController();
       abortRef.current = ctrl;
       let acc = "";
+      let applePolicy: ApplePolicyCheck | undefined;
       try {
         const body = JSON.stringify({
           provider: conn.provider, model: conn.model, slug: founder.slug, mode,
@@ -296,10 +298,11 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
             if (event.type === "error") throw new Error(event.message);
             if (event.type === "done") completed = true;
             if (event.type === "delta") acc += event.text;
+            if (event.type === "apple-policy") applePolicy = cleanApplePolicyCheck(event.check);
           }
           setMessages((prev) => {
             const next = prev.slice();
-            next[next.length - 1] = { role: "assistant", content: acc, mode };
+            next[next.length - 1] = { role: "assistant", content: acc, mode, applePolicy };
             return next;
           });
         }
@@ -457,6 +460,8 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                 placeholder={
                   listening
                     ? "Listening… tap mic to stop"
+                    : founder.specialty === "app-review"
+                    ? "Ask about App Store review risks…"
                     : mode === "roast"
                     ? `What should ${founder.name.split(" ")[0]} roast?`
                     : founder.specialty === "search"
@@ -521,7 +526,7 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                   to start ·{" "}
                 </>
               )}
-              {isPaywallExpert(founder) ? "Independent AI analyst · not affiliated with Adapty" : `AI persona, not the real ${founder.name.split(" ")[0]}`}
+              {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : isPaywallExpert(founder) ? "Independent AI analyst · not affiliated with Adapty" : `AI persona, not the real ${founder.name.split(" ")[0]}`}
             </p>
           </div>
         </div>
@@ -548,11 +553,12 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
         </p>
       )}
       {founder.bio && <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted">{founder.bio}</p>}
-      <p className="mt-5 max-w-lg text-sm text-muted">Upload pictures or a video for feedback from {founder.name.split(" ")[0]}. Your chosen mode shapes the review.</p>
+      <p className="mt-5 max-w-lg text-sm text-muted">Upload pictures or a video for feedback from {founder.specialty === "app-review" ? "this independent reviewer" : founder.name.split(" ")[0]}. Your chosen mode shapes the review.</p>
       <div className="mt-4 grid w-full gap-2.5 sm:grid-cols-2">
-        {(isPaywallExpert(founder) ? ["Upload onboarding video — find friction before the paywall", "Upload paywall pictures — what should I test?"] : founder.specialty === "search" ? ["Upload page pictures — improve clarity and search intent", "Upload a product demo — sharpen the message"] : founder.specialty === "launch" ? ["Upload my launch video — improve the hook and story", "Upload product pictures — sharpen the launch pitch"] : ["Upload UGC video — review hook, lighting and framing", "Upload onboarding video or pictures — find friction"]).map(prompt => <button key={prompt} onClick={() => onUpload(prompt.replace(/^Upload /, "Review my "))} className="rounded-2xl border border-sauce/25 bg-sauce/5 px-4 py-3.5 text-left text-sm text-text hover:bg-sauce/10">↑ {prompt}</button>)}
+        {(founder.specialty === "app-review" ? ["Upload app screens — flag App Store review risks", "Upload onboarding or paywall video — check the visible flow"] : isPaywallExpert(founder) ? ["Upload onboarding video — find friction before the paywall", "Upload paywall pictures — what should I test?"] : founder.specialty === "search" ? ["Upload page pictures — improve clarity and search intent", "Upload a product demo — sharpen the message"] : founder.specialty === "launch" ? ["Upload my launch video — improve the hook and story", "Upload product pictures — sharpen the launch pitch"] : ["Upload UGC video — review hook, lighting and framing", "Upload onboarding video or pictures — find friction"]).map(prompt => <button key={prompt} onClick={() => onUpload(prompt.replace(/^Upload /, "Review my "))} className="rounded-2xl border border-sauce/25 bg-sauce/5 px-4 py-3.5 text-left text-sm text-text hover:bg-sauce/10">↑ {prompt}</button>)}
       </div>
       <p className="mt-2 text-[11px] text-dim">Video reviews use timestamped samples and an optional speech transcript. A vision-capable model is required.</p>
+      <p className="mt-3 max-w-xl text-xs leading-relaxed text-muted"><a href={APPLE_GUIDELINES_URL} target="_blank" rel="noreferrer" className="underline underline-offset-4">Apple’s official guidelines</a> inform mobile app advice across personas. Checked before each reply; a failed check is labeled. AI guidance cannot guarantee approval or account safety.</p>
       <details className="mt-4 w-full rounded-2xl border border-line p-4 text-left">
         <summary className="cursor-pointer text-sm text-muted">More upload ideas: app screens, ASO, walkthroughs & influencer videos</summary>
         <div className="mt-3 grid gap-2 sm:grid-cols-2">
@@ -561,7 +567,7 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
             <span className="mt-1 block text-xs leading-relaxed text-muted">{item.description}</span>
           </button>)}
         </div>
-        <p className="mt-3 text-xs leading-relaxed text-dim">Stay with {founder.name.split(" ")[0]} and your chosen mode. Get what to keep, what to change and why.</p>
+        <p className="mt-3 text-xs leading-relaxed text-dim">Stay with {founder.specialty === "app-review" ? "this reviewer" : founder.name.split(" ")[0]} and your chosen mode. Get what to keep, what to change and why.</p>
       </details>
       <div className="mt-5 grid w-full gap-2.5 sm:grid-cols-2">
         {founder.starters.slice(0, 6).map((q) => (
@@ -634,6 +640,11 @@ function Message({ msg, founder, pending }: { msg: Msg; founder: Founder; pendin
             <span className="h-1.5 w-1.5 rounded-full bg-muted" />
           </div>
         ) : null}
+        {msg.applePolicy && <p className={`mt-3 text-[11px] leading-relaxed ${msg.applePolicy.status === "fallback" ? "text-amber-300" : "text-dim"}`}>
+          <a href={APPLE_GUIDELINES_URL} target="_blank" rel="noreferrer" className="underline underline-offset-4">Apple guidelines</a>
+          {msg.applePolicy.status === "live" ? ` · checked ${new Date(msg.applePolicy.checkedAt).toLocaleString()}` : ` · live check unavailable; using copy checked ${new Date(msg.applePolicy.fetchedAt).toLocaleDateString()}. Verify current rules before acting.`}
+          <span className="block">Source updated {msg.applePolicy.sourceDate}. Guidance, not Apple approval.</span>
+        </p>}
       </div>
     </div>
   );
@@ -702,7 +713,7 @@ function Dossier({ founder }: { founder: Founder }) {
       )}
       <SourceLibrary key={founder.slug} founder={founder} />
       <p className="text-[11px] leading-relaxed text-dim">
-        {isPaywallExpert(founder) ? "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service." : `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`}
+        {founder.specialty === "app-review" ? "Independent AI reviewer using Apple’s public guidelines, checked before each reply. Not affiliated with Apple and cannot approve apps or guarantee account safety." : isPaywallExpert(founder) ? "Independent AI analyst based on Adapty’s published report and skill. Not an official Adapty service." : `AI simulation built from curated public research. Not affiliated with or endorsed by ${founder.name}.`}
       </p>
     </div>
   );

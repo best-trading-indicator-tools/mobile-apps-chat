@@ -17,7 +17,8 @@ test('discovery covers the roster without exposing full research or losing defau
   const all = filterPersonas(personas, defaults);
   assert.deepEqual(all.map(persona => persona.slug), PERSONA_ROSTER.map(persona => persona.slug));
   assert.equal(all[0].slug, 'adapty');
-  assert.equal(all[1].slug, 'pieter-levels');
+  assert.equal(all[1].slug, 'apple-reviewer');
+  assert.equal(all[2].slug, 'pieter-levels');
   assert.equal(all.at(-1)?.slug, 'ilias-ism');
 });
 test('expertise, product and type filters combine and never force an irrelevant pinned persona', () => {
@@ -45,7 +46,8 @@ test('malformed filter preferences fall back and sorting never mutates the roste
   const before = personas.map(persona => persona.slug);
   const alphabetical = filterPersonas(personas, {...defaults,sort:'name'});
   assert.equal(alphabetical[0].slug,'adapty');
-  assert.equal(alphabetical[1].name,'Aaron Paul');
+  assert.equal(alphabetical[1].slug,'apple-reviewer');
+  assert.equal(alphabetical[2].name,'Aaron Paul');
   assert.deepEqual(personas.map(persona => persona.slug),before);
 });
 

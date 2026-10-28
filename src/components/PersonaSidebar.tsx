@@ -123,7 +123,7 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
         <p className="text-[10px] font-medium uppercase tracking-[0.18em] text-dim">{trash ? "Recently deleted" : "Your personas"}</p>
         {trash ? <button onClick={() => setTrash(false)} className="text-xs text-muted hover:text-text">Back</button> : <span className="text-[10px] text-dim">{visibleProjects.length} / {roster.length}</span>}
       </div>
-      {!trash && <p className="px-5 pb-2 text-[10px] text-dim" title="Curated by recognition among app builders and indie hackers. Adapty stays first; the SEO expert stays at the end.">{visibleProjects.some(({ persona }) => persona.slug === "adapty") ? "Adapty pinned · " : ""}{filters.sort === "popular" ? "Popular founders first" : "Alphabetical"}</p>}
+      {!trash && <p className="px-5 pb-2 text-[10px] text-dim" title="Adapty first, Apple App Review next, then founders by recognition. Filters show only matching personas.">{visibleProjects.some(({ persona }) => ["adapty", "apple-reviewer"].includes(persona.slug)) ? "Review experts pinned · " : ""}{filters.sort === "popular" ? "Popular founders first" : "Alphabetical"}</p>}
       {!trash && currentHidden && <p className="mx-3 mb-2 rounded-lg bg-white/[0.03] px-2.5 py-2 text-[10px] leading-relaxed text-dim">{founder.name} is outside these filters. Your current chat stays open.</p>}
       <nav aria-label={trash ? "Deleted chats" : "Personas and conversations"} className="min-h-0 flex-1 space-y-1 overflow-y-auto px-2 pb-6 scrollbar-none">
         {!snapshot.ready && <p className="px-3 py-4 text-xs text-dim">Loading your chats…</p>}

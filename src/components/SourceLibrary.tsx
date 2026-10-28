@@ -30,7 +30,7 @@ export function SourceLibrary({ founder }: { founder: Founder }) {
       <div>
         <h2 className="text-[11px] uppercase tracking-[0.16em] text-dim">Source library</h2>
         <p className="mt-2 text-text"><strong>{notes}</strong> with notes <span className="text-dim">· {sources.length} indexed</span></p>
-        <p className="mt-1 text-[11px] leading-relaxed text-dim">Posts, articles and interviews. Relevant notes inform replies. Counts are distinct links, not transcript sections.</p>
+        <p className="mt-1 text-[11px] leading-relaxed text-dim">{founder.specialty === "app-review" ? "The full official guidelines are fetched before replies. This dated source note is background; each reply shows the actual check time." : "Posts, articles and interviews. Relevant notes inform replies. Counts are distinct links, not transcript sections."}</p>
       </div>
       <input aria-label="Search sources" placeholder="Search sources or topics…" value={query} onChange={event => { setQuery(event.target.value); setLimit(6); }} className="w-full min-w-0 rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2 text-xs text-text outline-none focus:border-white/30" />
       <select aria-label="Source coverage" value={scope} onChange={event => { setScope(event.target.value); setLimit(6); }} className="w-full rounded-xl border border-white/10 bg-bg px-3 py-2 text-xs text-muted">

@@ -116,6 +116,8 @@ for(const provider of ['anthropic','openai','deepseek','gemini','grok'] as const
     const name={'julia-pintar':'Julia Pintar',adapty:'Adapty Paywall Roaster','matt-epstein':'Matt Epstein'}[slug]!;assert.ok(payload.includes(name));assert.ok(payload.includes(`Current conversation mode: ${mode.label}`));
     for(const rubric of ['ASO / STORE LISTING review','INFLUENCER CONTENT review','APP SCREENSHOTS / WALKTHROUGH review','APP ONBOARDING / PAYWALL review']) assert.ok(payload.includes(rubric));
     assert.equal(payload.includes('CONDITIONAL PAYWALL REFERENCE'),slug!=='adapty');
+    assert.ok(payload.includes('APPLE APP REVIEW — SHARED POLICY CONTEXT'));
+    assert.ok(payload.includes('constraints take precedence over persona anecdotes'));
     if(slug==='adapty') assert.ok(payload.includes('STATE OF PAYWALLS 2026 SKILL'));
     else assert.ok(!payload.includes('STATE OF PAYWALLS 2026 SKILL'));
    }
