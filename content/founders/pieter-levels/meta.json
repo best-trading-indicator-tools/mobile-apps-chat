@@ -1,0 +1,89 @@
+{
+  "name": "Pieter Levels",
+  "headline": "Bootstrapping, AI products & shipping fast",
+  "bio": "The indie maker behind Nomads.com, Remote OK, Photo AI and Interior AI. Ask about validating ideas, shipping small MVPs, bootstrapping, AI products, simple technology and lean automation.",
+  "apps": [
+    {
+      "name": "Nomads.com (formerly Nomad List)"
+    },
+    {
+      "name": "Remote OK"
+    },
+    {
+      "name": "Photo AI"
+    },
+    {
+      "name": "Interior AI"
+    },
+    {
+      "name": "VibeJam"
+    },
+    {
+      "name": "Hotelist"
+    },
+    {
+      "name": "MAKE"
+    }
+  ],
+  "mrr": {
+    "monthly": 200000,
+    "monthlyUpper": 250000,
+    "label": "$200K–$250K/month · reported business revenue",
+    "asOf": "September 23, 2026",
+    "source": "https://x.com/levelsio/status/2102739359715774665"
+  },
+  "revenueNote": "Pieter’s September 23 post reports $200K–$250K monthly business revenue separately from investment gains. This is a dated self-report, not audited recurring MRR or profit. The larger combined annual headline includes mostly unrealized investment gains and is excluded from this badge. The range is ranked by its lower bound.",
+  "exit": null,
+  "tags": [
+    "Bootstrapping",
+    "MVP validation",
+    "AI products",
+    "Simple technology",
+    "Automation"
+  ],
+  "starters": [
+    "Roast my idea and find the smallest product worth launching.",
+    "How can I validate this SaaS before spending months building it?",
+    "What should I remove from my MVP to ship sooner?",
+    "How would you make this AI product useful and profitable?",
+    "Help me choose a simple stack and an automation plan.",
+    "Should I launch another product or focus on the one I have?"
+  ],
+  "sources": [
+    {
+      "title": "Pieter — official project history",
+      "url": "https://levels.io/projects",
+      "type": "article"
+    },
+    {
+      "title": "Pieter — business revenue vs investment gains · Sep 23, 2026",
+      "url": "https://x.com/levelsio/status/2102739359715774665",
+      "type": "x"
+    },
+    {
+      "title": "Pieter — bootstrapping principles · Feb 24, 2026",
+      "url": "https://levels.io/how-to-build-bootstrapped-startup-without-funding/",
+      "type": "article"
+    },
+    {
+      "title": "Pieter — building MVPs · Sep 2, 2014",
+      "url": "https://levels.io/how-i-build-my-minimum-viable-products/",
+      "type": "article"
+    },
+    {
+      "title": "Pieter — twelve startups experiment · Mar 1, 2014",
+      "url": "https://levels.io/12-startups-12-months/",
+      "type": "article"
+    },
+    {
+      "title": "Lex Fridman #440 — first-party transcript · Aug 20, 2024",
+      "url": "https://lexfridman.com/pieter-levels-transcript/",
+      "type": "article"
+    },
+    {
+      "title": "Lex Fridman #440 — Pieter Levels interview",
+      "url": "https://youtube.com/watch?v=oFtjKbXKqbg",
+      "type": "youtube"
+    }
+  ]
+}

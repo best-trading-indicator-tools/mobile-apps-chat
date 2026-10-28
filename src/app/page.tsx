@@ -102,7 +102,7 @@ export default function Home() {
           <span className="shrink-0 rounded-full bg-amber-400/15 px-5 py-3 text-sm font-medium text-amber-200">Plan a launch with Matt ↗</span>
         </Link>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {RANKED.filter(f => ["lino-leighton", "hunter-isaacson", "josh-mohrer", "jesse-venticinque", "guillem-ros", "patrick-stuart-constant", "anada-lakra", "luke-martin-fuller", "yves-benchimol", "alex-vech"].includes(f.slug)).map(f => (
+          {RANKED.filter(f => ["tibo-maker", "pieter-levels", "lino-leighton", "hunter-isaacson", "josh-mohrer", "jesse-venticinque", "guillem-ros", "patrick-stuart-constant", "anada-lakra", "luke-martin-fuller", "yves-benchimol", "alex-vech"].includes(f.slug)).map(f => (
             <Link key={f.slug} href={`/chat/${f.slug}`} className="glass flex items-center gap-4 rounded-2xl p-5 transition hover:bg-white/[0.06]">
               <Avatar src={f.avatar} name={f.name} size={40} />
               <div className="min-w-0 flex-1"><p className="text-[10px] uppercase tracking-[0.16em] text-dim">New to Sauce</p><p className="mt-1 font-semibold">{f.name}</p><p className="mt-1 text-xs text-muted">{f.headline}</p></div>

@@ -271,5 +271,19 @@
     "accent": "#fbbf24",
     "kind": "expert",
     "specialty": "launch"
+  },
+  {
+    "slug": "tibo-maker",
+    "name": "Tibo Maker",
+    "handle": "tibo_maker",
+    "headline": "SEO, SaaS growth & AI workflows",
+    "accent": "#fb923c"
+  },
+  {
+    "slug": "pieter-levels",
+    "name": "Pieter Levels",
+    "handle": "levelsio",
+    "headline": "Bootstrapping, AI products & shipping fast",
+    "accent": "#38bdf8"
   }
 ]

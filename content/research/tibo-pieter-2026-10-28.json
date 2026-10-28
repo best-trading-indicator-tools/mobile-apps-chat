@@ -1,0 +1,116 @@
+{
+  "checkedAt": "2026-10-28",
+  "method": "Grok in the user-authorized Chrome extension session supplied public-source discovery leads. Original X profiles and four original posts were read directly; official websites and author newsletters were checked. Selected sections of the first-party Lex Fridman transcript were read. Google documentation supplies separate search-policy guardrails.",
+  "personas": [
+    {
+      "slug": "tibo-maker",
+      "portraitSource": "https://pbs.twimg.com/profile_images/1631931185180934144/59z_ZFKm_400x400.jpg",
+      "sources": [
+        {
+          "title": "Tibo Maker — official portfolio · checked Oct 28, 2026",
+          "url": "https://www.tmaker.io/",
+          "type": "article"
+        },
+        {
+          "title": "Tibo — portfolio milestone · Mar 9, 2026",
+          "url": "https://x.com/tibo_maker/status/2030954308326273489",
+          "type": "x"
+        },
+        {
+          "title": "Tibo — SEO sequence · May 4, 2026",
+          "url": "https://x.com/tibo_maker/status/2051232912209481856",
+          "type": "x"
+        },
+        {
+          "title": "Tibo — pricing and churn · Aug 22, 2026",
+          "url": "https://x.com/tibo_maker/status/2091095568005116164",
+          "type": "x"
+        },
+        {
+          "title": "Tibo — AI-search citations · Oct 22, 2026",
+          "url": "https://www.tmaker.io/blog/how-to-get-chatgpt-to-cite-your-website",
+          "type": "article"
+        },
+        {
+          "title": "Tibo — X audience growth · Oct 15, 2026",
+          "url": "https://www.tmaker.io/blog/i-have-200k-followers-on-x.-this-is-how-you-can-too",
+          "type": "article"
+        },
+        {
+          "title": "Tibo — paid acquisition and attribution · Oct 1, 2026",
+          "url": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
+          "type": "article"
+        },
+        {
+          "title": "Tibo — AI workflows · Sep 24, 2026",
+          "url": "https://www.tmaker.io/blog/how-to-make-the-most-of-ai",
+          "type": "article"
+        },
+        {
+          "title": "Google Search — AI features guidance",
+          "url": "https://developers.google.com/search/docs/appearance/ai-features",
+          "type": "article"
+        },
+        {
+          "title": "Google Search — spam policies",
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "slug": "pieter-levels",
+      "portraitSource": "https://pbs.twimg.com/profile_images/2077111020305162240/PwddgOau_400x400.jpg",
+      "sources": [
+        {
+          "title": "Pieter — official project history",
+          "url": "https://levels.io/projects",
+          "type": "article"
+        },
+        {
+          "title": "Pieter — business revenue vs investment gains · Sep 23, 2026",
+          "url": "https://x.com/levelsio/status/2102739359715774665",
+          "type": "x"
+        },
+        {
+          "title": "Pieter — bootstrapping principles · Feb 24, 2026",
+          "url": "https://levels.io/how-to-build-bootstrapped-startup-without-funding/",
+          "type": "article"
+        },
+        {
+          "title": "Pieter — building MVPs · Sep 2, 2014",
+          "url": "https://levels.io/how-i-build-my-minimum-viable-products/",
+          "type": "article"
+        },
+        {
+          "title": "Pieter — twelve startups experiment · Mar 1, 2014",
+          "url": "https://levels.io/12-startups-12-months/",
+          "type": "article"
+        },
+        {
+          "title": "Lex Fridman #440 — first-party transcript · Aug 20, 2024",
+          "url": "https://lexfridman.com/pieter-levels-transcript/",
+          "type": "article"
+        },
+        {
+          "title": "Lex Fridman #440 — Pieter Levels interview",
+          "url": "https://youtube.com/watch?v=oFtjKbXKqbg",
+          "type": "youtube"
+        }
+      ],
+      "transcriptSections": [
+        "00:02:14–00:03:22: validation and payment",
+        "00:36:38–00:39:42: Photo AI and output quality",
+        "02:13:33–02:19:43: automation and monitoring"
+      ]
+    }
+  ],
+  "limitations": [
+    "Grok summaries are discovery leads, not independent evidence. No claim that every podcast or video was watched.",
+    "Only selected Lex transcript sections were used; the full interview was not watched end-to-end. The dated MVP essay was read for core principles, not current software recommendations.",
+    "The linked Tibo 90-day sprint sheet was not reviewed. Newsletter survey results and growth heuristics are author claims, not universal engine rules.",
+    "Tibo’s $1M portfolio MRR is a website self-report with a retrieval date. His public exit accounts differ, so the exit remains qualitative.",
+    "Pieter’s $200K–$250K monthly business revenue is a dated original-post claim. Investment gains and a mixed annual headline are excluded; it is not labeled recurring MRR.",
+    "Editorial workflows are labeled as synthesis. Neither chat gains browsing, analytics, execution, publishing or account access."
+  ]
+}

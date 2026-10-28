@@ -2672,5 +2672,210 @@ export const FOUNDERS: Founder[] = [
         "type": "article"
       }
     ]
+  },
+  {
+    "slug": "tibo-maker",
+    "kind": "founder",
+    "name": "Tibo Maker",
+    "handle": "tibo_maker",
+    "headline": "SEO, SaaS growth & AI workflows",
+    "accent": "#fb923c",
+    "avatar": "/avatars/tibo-maker.jpg",
+    "bio": "Thibault Louis-Lucas, builder of Revid and Outrank and co-creator of Tweet Hunter and Taplio. Ask about SEO/GEO, SaaS pricing, retention, social distribution, paid acquisition and AI workflows.",
+    "apps": [
+      {
+        "name": "Revid"
+      },
+      {
+        "name": "Outrank"
+      },
+      {
+        "name": "SuperX"
+      },
+      {
+        "name": "PostSyncer"
+      },
+      {
+        "name": "Feather"
+      },
+      {
+        "name": "Squad"
+      },
+      {
+        "name": "Bazzly"
+      },
+      {
+        "name": "Tweet Hunter & Taplio (exited)"
+      }
+    ],
+    "mrr": {
+      "monthly": 1000000,
+      "label": "$1M MRR · reported portfolio total",
+      "asOf": "Website checked October 28, 2026",
+      "source": "https://www.tmaker.io/"
+    },
+    "revenueNote": "His official website states $1M MRR across products; October 28 is the date checked, not an audited reporting period. His March 9 post also reports crossing $1M/month. This is a self-reported portfolio figure, not one app’s revenue or profit. Public sources differ on the date and amount of the Tweet Hunter/Taplio sale, so no exact exit amount is assigned.",
+    "exit": "Tweet Hunter & Taplio sold · terms vary across public accounts",
+    "tags": [
+      "SEO / GEO",
+      "SaaS pricing",
+      "Distribution",
+      "Paid acquisition",
+      "AI workflows"
+    ],
+    "starters": [
+      "Build me a practical SEO and GEO plan for my SaaS.",
+      "How would you validate and grow this SaaS idea?",
+      "Should I raise prices, and how should I measure the result?",
+      "Roast my landing page and customer acquisition strategy.",
+      "How can I tell whether my paid ads are actually profitable?",
+      "Which repetitive tasks should I automate with AI first?"
+    ],
+    "sources": [
+      {
+        "title": "Tibo Maker — official portfolio · checked Oct 28, 2026",
+        "url": "https://www.tmaker.io/",
+        "type": "article"
+      },
+      {
+        "title": "Tibo — portfolio milestone · Mar 9, 2026",
+        "url": "https://x.com/tibo_maker/status/2030954308326273489",
+        "type": "x"
+      },
+      {
+        "title": "Tibo — SEO sequence · May 4, 2026",
+        "url": "https://x.com/tibo_maker/status/2051232912209481856",
+        "type": "x"
+      },
+      {
+        "title": "Tibo — pricing and churn · Aug 22, 2026",
+        "url": "https://x.com/tibo_maker/status/2091095568005116164",
+        "type": "x"
+      },
+      {
+        "title": "Tibo — AI-search citations · Oct 22, 2026",
+        "url": "https://www.tmaker.io/blog/how-to-get-chatgpt-to-cite-your-website",
+        "type": "article"
+      },
+      {
+        "title": "Tibo — X audience growth · Oct 15, 2026",
+        "url": "https://www.tmaker.io/blog/i-have-200k-followers-on-x.-this-is-how-you-can-too",
+        "type": "article"
+      },
+      {
+        "title": "Tibo — paid acquisition and attribution · Oct 1, 2026",
+        "url": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
+        "type": "article"
+      },
+      {
+        "title": "Tibo — AI workflows · Sep 24, 2026",
+        "url": "https://www.tmaker.io/blog/how-to-make-the-most-of-ai",
+        "type": "article"
+      },
+      {
+        "title": "Google Search — AI features guidance",
+        "url": "https://developers.google.com/search/docs/appearance/ai-features",
+        "type": "article"
+      },
+      {
+        "title": "Google Search — spam policies",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+        "type": "article"
+      }
+    ]
+  },
+  {
+    "slug": "pieter-levels",
+    "kind": "founder",
+    "name": "Pieter Levels",
+    "handle": "levelsio",
+    "headline": "Bootstrapping, AI products & shipping fast",
+    "accent": "#38bdf8",
+    "avatar": "/avatars/pieter-levels.jpg",
+    "bio": "The indie maker behind Nomads.com, Remote OK, Photo AI and Interior AI. Ask about validating ideas, shipping small MVPs, bootstrapping, AI products, simple technology and lean automation.",
+    "apps": [
+      {
+        "name": "Nomads.com (formerly Nomad List)"
+      },
+      {
+        "name": "Remote OK"
+      },
+      {
+        "name": "Photo AI"
+      },
+      {
+        "name": "Interior AI"
+      },
+      {
+        "name": "VibeJam"
+      },
+      {
+        "name": "Hotelist"
+      },
+      {
+        "name": "MAKE"
+      }
+    ],
+    "mrr": {
+      "monthly": 200000,
+      "monthlyUpper": 250000,
+      "label": "$200K–$250K/month · reported business revenue",
+      "asOf": "September 23, 2026",
+      "source": "https://x.com/levelsio/status/2102739359715774665"
+    },
+    "revenueNote": "Pieter’s September 23 post reports $200K–$250K monthly business revenue separately from investment gains. This is a dated self-report, not audited recurring MRR or profit. The larger combined annual headline includes mostly unrealized investment gains and is excluded from this badge. The range is ranked by its lower bound.",
+    "exit": null,
+    "tags": [
+      "Bootstrapping",
+      "MVP validation",
+      "AI products",
+      "Simple technology",
+      "Automation"
+    ],
+    "starters": [
+      "Roast my idea and find the smallest product worth launching.",
+      "How can I validate this SaaS before spending months building it?",
+      "What should I remove from my MVP to ship sooner?",
+      "How would you make this AI product useful and profitable?",
+      "Help me choose a simple stack and an automation plan.",
+      "Should I launch another product or focus on the one I have?"
+    ],
+    "sources": [
+      {
+        "title": "Pieter — official project history",
+        "url": "https://levels.io/projects",
+        "type": "article"
+      },
+      {
+        "title": "Pieter — business revenue vs investment gains · Sep 23, 2026",
+        "url": "https://x.com/levelsio/status/2102739359715774665",
+        "type": "x"
+      },
+      {
+        "title": "Pieter — bootstrapping principles · Feb 24, 2026",
+        "url": "https://levels.io/how-to-build-bootstrapped-startup-without-funding/",
+        "type": "article"
+      },
+      {
+        "title": "Pieter — building MVPs · Sep 2, 2014",
+        "url": "https://levels.io/how-i-build-my-minimum-viable-products/",
+        "type": "article"
+      },
+      {
+        "title": "Pieter — twelve startups experiment · Mar 1, 2014",
+        "url": "https://levels.io/12-startups-12-months/",
+        "type": "article"
+      },
+      {
+        "title": "Lex Fridman #440 — first-party transcript · Aug 20, 2024",
+        "url": "https://lexfridman.com/pieter-levels-transcript/",
+        "type": "article"
+      },
+      {
+        "title": "Lex Fridman #440 — Pieter Levels interview",
+        "url": "https://youtube.com/watch?v=oFtjKbXKqbg",
+        "type": "youtube"
+      }
+    ]
   }
 ];

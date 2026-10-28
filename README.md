@@ -1,6 +1,6 @@
 # Sauce
 
-A Next.js chat app with 32 founder-inspired AI personas and four specialists: Adapty Paywall Roaster, Ilias Ism for search, Julia Pintar for UGC and Matt Epstein for launch videos. All eight chat modes share curated public research. These are AI simulations, not the people themselves.
+A Next.js chat app with 34 founder-inspired AI personas and four specialists: Adapty Paywall Roaster, Ilias Ism for search, Julia Pintar for UGC and Matt Epstein for launch videos. All eight chat modes share curated public research. These are AI simulations, not the people themselves.
 
 Source: https://github.com/best-trading-indicator-tools/mobile-apps-chat
 
@@ -54,6 +54,12 @@ Julia (@juliapintar), co-founder of Playkit and UGC Trackr, joins the specialist
 
 Matt (@mattepstein), co-founder and CEO of Shown Media, joins the specialists with specialty `launch`. His scope covers launch videos for apps, SaaS, services and products: positioning, concepts, hooks, scripts, demos, storyboards, production, distribution and measurement. Four original X article/post texts, official company pages and selected Personal IPO transcript excerpts ground the pack. Grok supplied discovery leads; original text was checked directly. The full interview and video-only X breakdowns were not watched end-to-end. Proposed creative templates are separated from public advice, and agency results are not forecasts or a revenue ranking. The chat has no video playback, rendering or publishing tools. Provenance: `content/research/matt-epstein-2026-10-28.json`.
 
+### Tibo Maker and Pieter Levels — 28 October 2026
+
+Tibo (@tibo_maker) covers SEO/GEO, SaaS pricing and retention, social distribution, paid acquisition and AI workflows. Pieter (@levelsio) covers indie hacking, validation, MVPs, bootstrapping, AI products, simple technology and automation. Both join the founder roster with portraits, six starters, source links and independent chat histories. Their packs use original X posts and author articles; Pieter also uses selected first-party Lex Fridman transcript sections. Grok supplied discovery leads through the user-authorized Chrome session. Neither persona gains live browsing or execution capabilities.
+
+Tibo’s $1M portfolio MRR badge is a self-report from his website checked October 28; the exact exit amount is omitted because his public accounts differ. Pieter’s dated $200K–$250K monthly business-revenue range excludes investment gains and is not called recurring MRR. Provenance and limits: `content/research/tibo-pieter-2026-10-28.json`.
+
 ### The Mobile Takeaway
 
 Use https://themobiletakeaway.com/ and its public archive as an additional discovery source when enriching app-growth research. Follow its original video, post or article links where possible. A newsletter summary is secondary evidence, not an independently verified quotation, revenue claim or current platform rule.
@@ -69,7 +75,7 @@ npx tsc --noEmit
 npm run build
 ```
 
-The 55 tests cover request validation, image context, provider payloads, streaming, the Adapty knowledge pack and separation of Ilias’s search expert role. Provider tests cover official API host routing, model filtering, screenshot follow-ups, reasoning delta exclusion, rejected keys and cancellation. History tests cover legacy migration, independent conversations and personas, drafts, renaming/search, delete/restore, image/credential exclusion, storage failures, separate-tab writes and corrupt data. Title tests cover context readiness, saved placeholders, bounded excerpts, output validation, deduplication, persistence, late-response isolation, manual names, deletion, retries and all five provider adapters. Expansion tests check profile fallbacks, revenue ranges, research and portrait completeness, and routing each of the nine packs through the chat API. The launch-specialist test routes Matt’s pack through all eight modes. Automated provider calls are simulated: tests use no real keys or billable model requests. Live AI completions and real microphone transcription require a manual check with the user's key and microphone.
+The 57 tests cover request validation, image context, provider payloads, streaming, the Adapty knowledge pack and separation of Ilias’s search expert role. Provider tests cover official API host routing, model filtering, screenshot follow-ups, reasoning delta exclusion, rejected keys and cancellation. History tests cover legacy migration, independent conversations and personas, drafts, renaming/search, delete/restore, image/credential exclusion, storage failures, separate-tab writes and corrupt data. Title tests cover context readiness, saved placeholders, bounded excerpts, output validation, deduplication, persistence, late-response isolation, manual names, deletion, retries and all five provider adapters. Expansion tests check profile fallbacks, revenue ranges, research and portrait completeness, and routing each of the nine packs through the chat API. The launch-specialist test routes Matt’s pack through all eight modes. Tibo/Pieter tests check their registry entries, revenue distinctions, source completeness and correct pack routing in all eight modes. Automated provider calls are simulated: tests use no real keys or billable model requests. Live AI completions and real microphone transcription require a manual check with the user's key and microphone.
 
 ## Deploy
 
