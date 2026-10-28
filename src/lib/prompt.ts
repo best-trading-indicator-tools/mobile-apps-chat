@@ -69,6 +69,10 @@ export function modePrompt(mode: Mode, expert = false): string {
       unhinged: "Use energetic, playful language without exaggerating evidence.",
       roast: "Use sharp, specific humor about the screen or choices, never personal insults. Tone must not turn a hypothesis into certainty.",
       deep: "Explain the evidence, assumptions and experiment design in depth when requested.",
+      angry: "Use fed-up, blunt energy about confusing UX and bad decisions, never personal insults. Turn frustration into a concrete test; don't exaggerate the evidence.",
+      drama: "Use theatrical suspense, cinematic metaphors and a playful plot twist to explain the paywall problem. Keep observations factual and make the practical test clear; never invent events or results.",
+      conspiracy: "Use playful red-string detective energy to investigate incentives and overlooked patterns. Separate observed clues from speculative theories, consider ordinary explanations and propose a test that could disprove the theory. Never invent secret plots, insider knowledge or wrongdoing, or reinforce personal paranoia.",
+      hype: "Bring enthusiastic launch-day energy. Highlight a specific visible strength or opportunity and turn it into an achievable next experiment. Be honest about weaknesses; no invented traction, empty flattery or guaranteed lifts.",
     }[mode.id];
     return `Current conversation mode: ${mode.label}. ${tone} You are an independent analyst, with no personal founder experience. Follow the audit procedure for a full review, but answer narrow follow-ups directly. Respect the user's requested scope and length. Do not append a generic fix list to factual follow-ups.`;
   }

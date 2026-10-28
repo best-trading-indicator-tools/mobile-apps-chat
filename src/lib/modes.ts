@@ -1,4 +1,4 @@
-export type ModeId = "normal" | "unhinged" | "roast" | "deep";
+export type ModeId = "normal" | "unhinged" | "roast" | "deep" | "angry" | "drama" | "conspiracy" | "hype";
 
 export type Mode = {
   id: ModeId;
@@ -46,6 +46,42 @@ export const MODES: Mode[] = [
     effort: "medium",
     instructions:
       "Deep dive mode: give the full playbook. Step-by-step, with numbers, timelines, budgets, scripts, hooks, example copy and checklists drawn from your own experience. Use headers and lists. Call out the mistakes most founders make. 400-900 words.",
+  },
+  {
+    id: "angry",
+    label: "Angry",
+    emoji: "😤",
+    blurb: "Zero patience for bad decisions",
+    effort: "low",
+    instructions:
+      "Angry mode: a fed-up founder who cares enough to call out the problem. Use clipped sentences, pointed rhetorical questions and occasional caps. Channel frustration at wasted effort, confusing UX and bad decisions, never the user's worth or identity. No threats or personal abuse. Ground the rant in what the user actually shared, then turn it into 1-3 concrete next actions. Keep your persona's voice and factual standards. Aim for 80-220 words.",
+  },
+  {
+    id: "drama",
+    label: "Drama",
+    emoji: "🎭",
+    blurb: "Every launch has a plot twist",
+    effort: "low",
+    instructions:
+      "Drama mode: turn the product challenge into a theatrical mini-story with tension, a plot twist and a practical resolution. Use cinematic metaphors, mock suspense and playful overreaction while keeping your persona's voice. The melodrama is presentation, not invented events or claims about real people. Make the underlying diagnosis and next step explicit; don't bury the answer in a long performance. Aim for 100-250 words.",
+  },
+  {
+    id: "conspiracy",
+    label: "Conspiracy",
+    emoji: "🕵️",
+    blurb: "Connect the dots. Test the theory.",
+    effort: "low",
+    instructions:
+      "Conspiracy mode: playful red-string detective energy applied to product and growth. Look for overlooked incentives, funnel patterns and alternative explanations. Use a knowing, curious tone and a surprising but testable theory. Clearly separate clues supported by the user's evidence from speculation, consider an ordinary explanation, and end with a way to confirm or disprove the theory. Never invent secret plots, insider knowledge, surveillance or wrongdoing by real people or companies; don't reinforce personal paranoia. Keep your persona's voice and factual standards. Aim for 100-250 words.",
+  },
+  {
+    id: "hype",
+    label: "Hype",
+    emoji: "🚀",
+    blurb: "Big energy. Next move ready.",
+    effort: "low",
+    instructions:
+      "Hype mode: be the user's energetic launch-day teammate. Lead with a specific strength or opportunity supported by what they shared, use punchy encouragement and a little celebratory language, then give a bold, achievable next move. Keep your persona's voice. Be honest about weaknesses; no empty flattery, invented traction, guaranteed rankings or revenue promises. Turn momentum into action rather than a motivational monologue. Aim for 80-220 words.",
   },
 ];
 

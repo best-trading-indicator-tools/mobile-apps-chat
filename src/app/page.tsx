@@ -3,13 +3,17 @@ import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { WelcomeButton } from "@/components/WelcomeTour";
 import { formatMoney, RANKED, EXPERTS, type Founder } from "@/lib/founders";
-import { MODES } from "@/lib/modes";
+import { MODES, type ModeId } from "@/lib/modes";
 
-const MODE_SAMPLES: Record<string, string> = {
+const MODE_SAMPLES: Record<ModeId, string> = {
   normal: "Post 3 slideshows a day on 5 fresh accounts for 30 days before you touch paid. Most of you quit on day 9.",
   unhinged: "YOUR ONBOARDING IS 4 SCREENS TOO SHORT. people PAY for the feeling of being understood. ask them more questions 😭",
   roast: "A habit tracker? In 2026? With a $2.99 lifetime deal? Bro you didn't build an app, you built a donation page.",
   deep: "Week 1: 10 hooks × 3 formats. Week 2: kill everything under 2K views, clone the winners on new accounts…",
+  angry: "WHY are we adding a sixth settings tab when nobody finishes onboarding? Fix the first five minutes. Then we can talk about features.",
+  drama: "Act I: a beautiful app. Act II: a paywall nobody understands. The plot twist? Your best feature never made it into the pitch.",
+  conspiracy: "Get the red string. People tap the offer, then disappear. A pricing conspiracy? Or confusing renewal copy? Let’s test the ordinary explanation first.",
+  hype: "You’ve got a clear problem and a working prototype. That’s something to build on. Now get it in front of five real users and make the next version sharper. LET’S GO.",
 };
 
 export default function Home() {
@@ -128,7 +132,7 @@ export default function Home() {
       <section id="modes" className="relative z-10 mx-auto max-w-6xl scroll-mt-10 px-4 sm:px-6 pb-24">
         <p className="text-[11px] uppercase tracking-[0.18em] text-dim">Pick a vibe</p>
         <h2 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">
-          Four modes. Same <span className="font-serif italic font-normal">sauce</span>.
+          {MODES.length} modes. Same <span className="font-serif italic font-normal">sauce</span>.
         </h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {MODES.map((m) => (

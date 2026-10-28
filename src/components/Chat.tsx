@@ -396,11 +396,12 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
         {/* Composer */}
         <div className="relative z-10 border-t border-line bg-bg/80 backdrop-blur-xl">
           <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pt-3 pb-4">
-            <div className="mb-2.5 flex items-center gap-1.5 overflow-x-auto scrollbar-none">
+            <div role="group" aria-label="Chat mode" className="mb-2 flex flex-wrap items-center gap-1.5">
               {MODES.map((m) => (
                 <button
                   key={m.id}
                   onClick={() => setMode(m.id)}
+                  aria-pressed={mode === m.id}
                   title={m.blurb}
                   className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-medium transition ${
                     mode === m.id ? "bg-white text-black" : "bg-white/[0.04] text-muted hairline hover:text-text"
@@ -410,8 +411,8 @@ function ConversationView({ founder, thread, onSave, onTitle, onNew, onOpenHisto
                   {m.label}
                 </button>
               ))}
-              <span className="ml-auto hidden sm:inline shrink-0 pl-3 text-[11px] text-dim">{activeMode.blurb}</span>
             </div>
+            <p className="mb-2.5 text-[11px] text-dim">{activeMode.blurb}</p>
             <input ref={fileRef} type="file" accept="image/png,image/jpeg,image/webp" multiple className="hidden" aria-label="Choose screenshots" onChange={e => { void addImages(Array.from(e.target.files || [])); e.target.value = ""; }} />
             {images.length > 0 && <div className="mb-3 flex flex-wrap gap-2">{images.map(image => <div key={image.id} className="relative rounded-xl border border-line bg-panel p-1">
               {/* eslint-disable-next-line @next/next/no-img-element */}

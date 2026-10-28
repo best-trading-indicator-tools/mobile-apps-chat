@@ -2,6 +2,7 @@ import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { RANKED } from "@/lib/founders";
+import { MODES } from "@/lib/modes";
 
 export const alt = "Sauce — founders, paywalls & search";
 export const size = { width: 1200, height: 630 };
@@ -34,7 +35,7 @@ export default async function Image() {
             Get the sauce from founders who ship.
           </div>
           <div style={{ marginTop: 22, fontSize: 30, color: "#a8a29e" }}>
-            AI personas grounded in public posts and interviews. Normal, unhinged or roast mode.
+            AI personas grounded in public posts and interviews. {MODES.length} chat modes. Pick your vibe.
           </div>
         </div>
         <div style={{ display: "flex" }}>
