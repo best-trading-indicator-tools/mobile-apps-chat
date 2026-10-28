@@ -13,7 +13,7 @@ export function HistoryIcon({ name, size = 18 }: { name: "plus" | "search" | "ch
     plus: "M12 5v14M5 12h14",
     search: "m16.5 16.5 4 4M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0",
     chevron: "m9 5 7 7-7 7",
-    chat: "M20 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-2 2v-10A8.5 8.5 0 0 1 20 11.5Z",
+    chat: "M21 15a3 3 0 0 1-3 3H8l-5 3V7a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8ZM7.5 9h9M7.5 13h6",
     edit: "m14 5 5 5M4 20l5-1L21 7a2.8 2.8 0 0 0-4-4L5 15l-1 5Z",
     trash: "M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7",
     sidebar: "M8 3v18M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z",
@@ -158,7 +158,7 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
                     <div className="mt-1.5 flex gap-3 text-[11px]"><button type="submit" disabled={!name.trim()} className="text-sauce disabled:opacity-30">Save</button><button type="button" onClick={() => setEditing(null)} className="text-dim">Cancel</button></div>
                   </form> : <div className="flex items-center gap-0.5">
                     <button onClick={() => { setMenu(null); onSelect(chat); }} aria-current={selected ? "page" : undefined} title={chat.title} className="flex min-w-0 flex-1 items-start gap-2 py-2.5 pl-3 text-left">
-                      <span className={`mt-0.5 shrink-0 ${selected ? "text-sauce" : "text-dim"}`}><HistoryIcon name="chat" size={13} /></span>
+                      <span className={`mt-px shrink-0 transition-colors ${selected ? "text-muted" : "text-dim group-hover:text-muted"}`}><HistoryIcon name="chat" size={16} /></span>
                       <span className="min-w-0"><span className={`block truncate text-[12px] ${selected ? "text-text" : "text-muted"}`}>{chat.title}</span><span className="mt-0.5 block text-[10px] text-dim">{!chat.messages.length && chat.draft ? "Draft · " : ""}{new Date(chat.updatedAt).toLocaleDateString(undefined, { month: "short", day: "numeric" })}</span></span>
                     </button>
                     <div data-chat-actions className="relative shrink-0 pr-1">
