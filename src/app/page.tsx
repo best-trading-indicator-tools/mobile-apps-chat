@@ -85,7 +85,6 @@ export default function Home() {
           <Link href="/chat/adapty?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Review my onboarding screens or video</Link>
           <Link href="/chat/matt-epstein" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Review my launch video</Link>
         </div>
-        <p className="mx-auto mt-3 max-w-xl text-xs leading-relaxed text-dim">Pictures, ads, app screens and videos up to 5 minutes. Speech detection and transcription happen automatically. Connect OpenAI or Gemini for sound and voice feedback too.</p>
         <Link href="/chat/apple-reviewer" className="mt-5 inline-block rounded-full border border-emerald-300/20 bg-emerald-300/5 px-4 py-2 text-xs text-emerald-200 hover:bg-emerald-300/10">Apple’s guidelines built into mobile app advice ↗</Link>
       </section>
 
