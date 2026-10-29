@@ -15428,5 +15428,136 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "david-attias",
+    "kind": "founder",
+    "name": "David Attias",
+    "handle": "david_attisaas",
+    "headline": "STOPPR maker · Find your viral app feature",
+    "accent": "#fb923c",
+    "avatar": "/avatars/david-attias.jpg",
+    "bio": "AI persona of David Attias (@david_attisaas). Find the one feature people understand with the sound off and want to try on their own photos, room or data. Turn it into a clear demo, a useful MVP and a test before you build.",
+    "apps": [
+      {
+        "name": "STOPPR",
+        "note": "Historical sugar-quitting app project"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No current MRR verified for this persona. Historical revenue and ranking claims are not current revenue or profit.",
+    "exit": null,
+    "tags": [
+      "Viral app features",
+      "Sound-off demos",
+      "Product differentiation",
+      "Shareable results",
+      "MVP",
+      "Organic growth"
+    ],
+    "starters": [
+      "Find the one viral feature my app is missing.",
+      "Would someone understand my app demo with the sound off?",
+      "Give me three visual feature ideas that fit my app’s core value.",
+      "Turn my strongest feature into a 10-second demo storyboard.",
+      "How can I test this aha feature before I build it?",
+      "People watch my videos but don’t download. Is the feature or the demo the problem?"
+    ],
+    "sources": [
+      {
+        "title": "Find the visual aha feature: David’s sound-off prompt",
+        "url": "https://x.com/david_attisaas/status/2111479347425296476",
+        "type": "x"
+      },
+      {
+        "title": "Make the product’s value visible in the marketing",
+        "url": "https://x.com/david_attisaas/status/2107497106751607267",
+        "type": "x"
+      },
+      {
+        "title": "Research other storefronts for an underserved audience",
+        "url": "https://x.com/david_attisaas/status/2016881552542879769",
+        "type": "x"
+      },
+      {
+        "title": "David Attias: public profile",
+        "url": "https://x.com/david_attisaas",
+        "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "sound-off-feature",
+        "title": "Find the visual aha feature: David’s sound-off prompt",
+        "url": "https://x.com/david_attisaas/status/2111479347425296476",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-10-17",
+        "topics": [
+          "viral feature",
+          "sound off",
+          "aha moment",
+          "demo",
+          "storyboard",
+          "MVP",
+          "monetization",
+          "mvp",
+          "retention"
+        ]
+      },
+      {
+        "id": "product-demonstrates-value",
+        "title": "Make the product’s value visible in the marketing",
+        "url": "https://x.com/david_attisaas/status/2107497106751607267",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-10-06",
+        "topics": [
+          "product",
+          "viral feature",
+          "demo",
+          "marketing",
+          "conversion"
+        ]
+      },
+      {
+        "id": "local-market-angle",
+        "title": "Research other storefronts for an underserved audience",
+        "url": "https://x.com/david_attisaas/status/2016881552542879769",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "publishedAt": "2026-01-29",
+        "topics": [
+          "ideas",
+          "audience",
+          "differentiation",
+          "competitors",
+          "localization",
+          "validation",
+          "product",
+          "revenue",
+          "experiment",
+          "distribution"
+        ]
+      },
+      {
+        "id": "public-profile",
+        "title": "David Attias: public profile",
+        "url": "https://x.com/david_attisaas",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-29",
+        "topics": [
+          "David Attias",
+          "STOPPR",
+          "Adapty",
+          "revenue",
+          "ai"
+        ]
+      }
+    ]
   }
 ];

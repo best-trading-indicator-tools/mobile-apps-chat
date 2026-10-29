@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "sound-off-feature",
+      "title": "Find the visual aha feature: David’s sound-off prompt",
+      "url": "https://x.com/david_attisaas/status/2111479347425296476",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-10-17",
+      "topics": [
+        "viral feature",
+        "sound off",
+        "aha moment",
+        "demo",
+        "storyboard",
+        "MVP",
+        "monetization"
+      ],
+      "summary": "Original X post read in Chrome. David publishes a feature-discovery prompt built around a short silent vertical demo. Its seven filters cover immediate comprehension, visible input-to-output transformation, a personal reason to try it, little effort, a result worth sharing, connection to the core paid value, and practical implementation. It proposes ten varied candidates scored for visual impact, sound-off clarity, personal appeal, monetization fit and feasibility, then develops three and chooses one. The detailed output includes the opening shot, an 8–15-second storyboard, implementation questions, a small MVP and five prototype hooks to test before coding. The time targets and scores are design heuristics, not measured performance or guaranteed virality. Requests for an app name indicate curiosity, not proof of installs, payment or retention. The post's example products illustrate mechanisms; they are not David's products. This public version uses ten candidates; the earlier owner-supplied French workshop prompt used twenty."
+    },
+    {
+      "id": "product-demonstrates-value",
+      "title": "Make the product’s value visible in the marketing",
+      "url": "https://x.com/david_attisaas/status/2107497106751607267",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-10-06",
+      "topics": [
+        "product",
+        "viral feature",
+        "demo",
+        "marketing",
+        "conversion"
+      ],
+      "summary": "Original post and David's author reply read in Chrome. David explicitly frames this as his opinion: a distinctive, compelling feature can carry much of a short video's persuasion, so a simple reaction hook followed by a real demonstration may be enough. The quoted post's downloads, audience percentage and conversion rate belong to another founder and must not be attributed to David. In his reply David describes Umax's face-improvement promise as the distinctive attraction at the time. This is not evidence that a reaction hook always works, that Umax's underlying assessments are accurate, or that appearance ratings are advisable. Apply the useful principle by showing the actual outcome and the reason the target audience wants it; do not substitute a gimmick or an unsupported efficacy claim for useful product value."
+    },
+    {
+      "id": "local-market-angle",
+      "title": "Research other storefronts for an underserved audience",
+      "url": "https://x.com/david_attisaas/status/2016881552542879769",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "publishedAt": "2026-01-29",
+      "topics": [
+        "ideas",
+        "audience",
+        "differentiation",
+        "competitors",
+        "localization",
+        "validation"
+      ],
+      "summary": "Original X post read in Chrome. David proposes examining successful app concepts in other country storefronts, then checking whether the same need is underserved locally and whether the product can be improved or adapted to a narrower audience. His example suggests a dog-breed or other-animal variation. The post supplies a research direction, not verified competitor revenue, proof that a niche is empty, or a completed experiment. A different country code is only a starting point for research. Validate local language, alternatives, demand and distribution, and create a meaningfully distinct product rather than copying branding, screens or assets. A narrower niche needs a useful difference; a superficial reskin is not sufficient."
+    },
+    {
+      "id": "public-profile",
+      "title": "David Attias: public profile",
+      "url": "https://x.com/david_attisaas",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-29",
+      "topics": [
+        "David Attias",
+        "STOPPR",
+        "Adapty"
+      ],
+      "summary": "Public X profile read in Chrome on October 29, 2026. It identifies David Attias as @david_attisaas, DevRel at Adapty, and a maker of STOPPR. The profile self-reports a peak French store ranking; no current revenue or independently audited ranking was established for this pack. The profile portrait was downloaded from its publicly displayed photo. The persona is an AI simulation; it does not speak for David or Adapty."
+    }
+  ]
+}

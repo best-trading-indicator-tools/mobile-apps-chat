@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-10-29",
+  "slug": "david-attias",
+  "discovery": "Grok in the user-authorized Chrome session; original X sources checked separately.",
+  "sources": [
+    {
+      "url": "https://x.com/david_attisaas/status/2111479347425296476",
+      "check": "Original text read in Chrome; business claims not independently audited."
+    },
+    {
+      "url": "https://x.com/david_attisaas/status/2107497106751607267",
+      "check": "Original text read in Chrome; business claims not independently audited."
+    },
+    {
+      "url": "https://x.com/david_attisaas/status/2016881552542879769",
+      "check": "Original text read in Chrome; business claims not independently audited."
+    },
+    {
+      "url": "https://x.com/david_attisaas",
+      "check": "Original text read in Chrome; business claims not independently audited."
+    }
+  ],
+  "ownerSuppliedMaterial": [
+    {
+      "title": "Module 1 — De l’idée à l’app validée",
+      "use": "Problem, paying demand, reachable audience, differentiation and a one-feature MVP. Read the user-pasted course in the prior Claude conversation."
+    },
+    {
+      "title": "Module 2 — Designer une app qu’on a envie de montrer",
+      "use": "Result-first design, personal identity and accomplishment as sharing motives, three-screen flow. Read the user-pasted module in the prior Claude conversation."
+    },
+    {
+      "title": "Module 3 — Développer son app directement dans le chat",
+      "use": "Build the viral core feature first, with visual references and real-device validation. Read the generated document revisions and the user’s development brief in the prior Claude conversation."
+    },
+    {
+      "title": "Prompt Fonctionnalité Virale",
+      "use": "Sound-off filters and feature-selection process. Read prior Claude conversation and checked the public October 17 version; use its ten-candidate variant when a full exploration is requested."
+    }
+  ],
+  "privacy": "Only distilled course methodology is included in the server-side persona pack. No raw private conversations, private artifact URLs, member names or session paths are published. The public library contains public sources only.",
+  "limitations": [
+    "Grok is source discovery, not primary evidence; its unsupported course-affiliation conclusion was not used.",
+    "No claim to have reviewed all X posts or watched embedded videos.",
+    "Scores and timing targets are heuristics; app-name comments alone do not validate a business.",
+    "Course arithmetic, store-policy shortcuts, revenue promises and current API pricing are not adopted as verified facts."
+  ],
+  "avatar": {
+    "source": "https://pbs.twimg.com/profile_images/1935742576318951424/rF9ivN6w_400x400.jpg",
+    "path": "public/avatars/david-attias.jpg"
+  }
+}

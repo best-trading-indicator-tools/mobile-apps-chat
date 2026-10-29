@@ -350,5 +350,12 @@
     "handle": "jacobrodri_",
     "headline": "AppKittie founder · Find viral app ideas",
     "accent": "#60a5fa"
+  },
+  {
+    "slug": "david-attias",
+    "name": "David Attias",
+    "handle": "david_attisaas",
+    "headline": "STOPPR maker · Find your viral app feature",
+    "accent": "#fb923c"
   }
 ]
