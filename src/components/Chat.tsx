@@ -327,6 +327,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
       if (appProfileId && !appProfile) { setError("This app profile was removed. Choose another app or No app context before sending."); return; }
       // A keyless visitor's first message in a new chat is the free roast.
       const freeRoast = !conn && !messages.length && !video && !freeRoastUsed();
+      let freeAnswered = false;
       const connection = conn ?? (freeRoast ? FREE_CONNECTION : null);
       if (!connection) {
         openSettings();
@@ -405,13 +406,17 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             history[history.length - 1] = { ...history[history.length - 1], webLookup: lookup };
             setMessages([...history, ...queued]);
           },
-          onReply: (slug, reply) => setMessages(previous => {
-            const next = previous.slice();
-            next[history.length + participants.indexOf(slug)] = reply;
-            return next;
-          }),
+          onReply: (slug, reply) => {
+            if (reply.replyStatus === "complete") freeAnswered = true;
+            setMessages(previous => {
+              const next = previous.slice();
+              next[history.length + participants.indexOf(slug)] = reply;
+              return next;
+            });
+          },
         });
-        if (freeRoast) { markFreeRoastUsed(); setFreeRoastDone(true); }
+        // The server enforces the limit; locally, only an answered free roast shows the "that was it" note.
+        if (freeRoast) { markFreeRoastUsed(); setFreeRoastDone(freeAnswered); }
       } catch (e) {
         if (!ctrl.signal.aborted) setError((e as Error).message);
         // Context or audio preparation failed before any mentor request; restore the unsent material.
