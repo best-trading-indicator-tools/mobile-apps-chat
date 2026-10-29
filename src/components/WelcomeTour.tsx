@@ -198,5 +198,5 @@ export function WelcomeTour() {
 }
 
 export function WelcomeButton() {
-  return <button onClick={openWelcome} className="rounded-full px-3 py-2 text-xs text-muted hover:bg-panel-strong hover:text-text">Getting started</button>;
+  return <button onClick={openWelcome} className="rounded-full px-3 py-2 text-sm text-muted hover:text-text">Getting started</button>;
 }

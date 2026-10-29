@@ -280,6 +280,7 @@ export default function Home() {
             and interviews.
             <Link href="/connect" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Use Sauce in your AI: MCP & skill ↗</Link>
             <Link href="/advertise" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Advertise on GimmeTheSauce ↗</Link>
+            <Link href="/trust" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">How we handle your API key ↗</Link>
           </p>
           <p className="max-w-xl sm:text-right">
             Independent project, not affiliated with or endorsed by the founders featured. Revenue figures are
