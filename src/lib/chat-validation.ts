@@ -43,6 +43,8 @@ export function cleanMessages(raw: unknown): ChatTurn[] {
     if (m.personaSlug !== undefined && (m.role !== 'assistant' || typeof m.personaSlug !== 'string' || !getFounder(m.personaSlug))) throw new Error('Unknown reply persona.');
     if (m.appContext !== undefined && m.role !== 'user') throw new Error('Only user messages can supply app context.');
     const appContext = m.appContext === undefined ? undefined : cleanAppContext(m.appContext);
+    if (m.contextAppId !== undefined && (m.role !== 'user' || typeof m.contextAppId !== 'string' || !/^[\w-]{1,100}$/.test(m.contextAppId) || (appContext && m.contextAppId !== appContext.id))) throw new Error('Invalid app context identity.');
+    const contextAppId = m.contextAppId as string | undefined;
     const webLookup = cleanWebLookup(m.webLookup);
     if (m.webLookup !== undefined && (m.role !== 'user' || !webLookup)) throw new Error('Invalid web lookup evidence.');
     if (appContext && appContext.attachedScreenshots.length > (m.images?.length || 0)) throw new Error('App screenshots must include image pixels.');
@@ -56,12 +58,12 @@ export function cleanMessages(raw: unknown): ChatTurn[] {
     const content=m.content.trim();
     if(!content && !images.length && !video) continue;
     const previous=turns.at(-1);
-    if(previous && previous.role===m.role && previous.personaSlug===m.personaSlug && !previous.appContext && !appContext && !previous.webLookup && !webLookup) {
+    if(previous && previous.role===m.role && previous.personaSlug===m.personaSlug && previous.contextAppId===contextAppId && !previous.appContext && !appContext && !previous.webLookup && !webLookup) {
       if (previous.video && video) throw new Error('Send one video per user turn.');
       previous.content+=`\n\n${content}`;
       previous.images=[...(previous.images||[]),...images];
       if(video) previous.video=video;
-    } else turns.push({role:m.role,content,...(appContext?{appContext}:{}),...(webLookup?{webLookup}:{}),...(m.personaSlug ? {personaSlug:m.personaSlug} : {}),...(images.length?{images}:{}),...(video?{video}:{})});
+    } else turns.push({role:m.role,content,...(contextAppId?{contextAppId}:{}),...(appContext?{appContext}:{}),...(webLookup?{webLookup}:{}),...(m.personaSlug ? {personaSlug:m.personaSlug} : {}),...(images.length?{images}:{}),...(video?{video}:{})});
   }
   if(!turns.length || turns[0].role!=='user' || turns.at(-1)?.role!=='user') throw new Error('The conversation must start and end with a user message.');
   return turns;

@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter, useSearchParams } from "next/navigation";
+import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -33,6 +34,7 @@ import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-s
 import { prepareAppContext } from "@/lib/app-profile-media";
 import { searchConnection, webMode } from '@/lib/web-lookup';
 import { WebLookupControls, WebLookupSources } from './WebLookup';
+import { openAppMemory } from './AppMemoryDialog';
 
 // Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
 type Recognition = {
@@ -419,6 +421,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
           className="relative flex-1 overflow-y-auto"
         >
           <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-10 pt-8">
+            <Link href="/start" className="mb-5 inline-flex rounded-full border border-line px-3 py-2 text-xs text-muted hover:text-text">Find the right mentors for a problem ↗</Link>
             {historyWarning && <p role="alert" className="mb-5 rounded-xl border border-amber-500/20 bg-amber-500/10 px-4 py-3 text-xs text-amber-200">{historyWarning}</p>}
             {messages.length === 0 ? (
               <EmptyState founder={founder} onPick={send} onUpload={prompt => { setInput(prompt); fileRef.current?.click(); }} />
@@ -477,6 +480,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 {apps.profiles.map(profile => <option key={profile.id} value={profile.id}>{profile.name}</option>)}
               </select>
               <button disabled={streaming} onClick={() => openAppProfiles({ id: appProfile?.id, onSelect: setAppProfileId })} className="text-sauce disabled:opacity-40">{appProfile ? 'Edit app' : '+ Add app'}</button>
+              {appProfile && <button disabled={streaming} onClick={() => openAppMemory(appProfile.id)} className="text-sauce disabled:opacity-40">App memory{appProfile.memories?.length ? ` (${appProfile.memories.length})` : ''}</button>}
               {appProfile && <span className="text-dim">Shared with all mentors{appProfile.includeScreenshots && appProfile.selectedScreenshots.length > 0 ? ` · ${!conn ? `${appProfile.selectedScreenshots.length} ASO images with a vision model` : supportsImages(conn.provider, conn.model) ? `${appProfile.selectedScreenshots.length} ASO images when space allows` : 'text only with this model'}` : ''}</span>}
             </div>
             <div role="group" aria-label="Chat mode" className="mb-2 flex flex-wrap items-center gap-1.5">

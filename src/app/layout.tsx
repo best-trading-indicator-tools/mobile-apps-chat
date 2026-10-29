@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import { SettingsDialog } from "@/components/SettingsDialog";
 import { WelcomeTour } from "@/components/WelcomeTour";
 import { AppProfilesDialog } from "@/components/AppProfilesDialog";
+import { AppMemoryDialog } from "@/components/AppMemoryDialog";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -53,6 +54,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
         <SettingsDialog />
         <AppProfilesDialog />
+        <AppMemoryDialog />
         <WelcomeTour />
       </body>
     </html>

@@ -5,7 +5,7 @@ import { describeError, isProvider, streamChat, PROVIDERS } from "@/lib/provider
 import { cleanMessages } from "@/lib/chat-validation";
 import { MAX_REQUEST_BYTES, supportsImages } from "@/lib/chat-types";
 import { KNOWLEDGE } from "@/data/knowledge.generated";
-import { retrieveKnowledge, knowledgeContext } from "@/lib/knowledge";
+import { retrieveKnowledge, knowledgeContext, knowledgeQuery } from "@/lib/knowledge";
 import { visualReviewPrompt } from "@/lib/visual-review";
 import { paywallReference, PAYWALL_REFERENCE_PRIORITY } from "@/lib/paywall-reference";
 import { PERSONAS } from "@/data/personas.generated";
@@ -71,7 +71,7 @@ export async function POST(request: Request) {
   request.signal.addEventListener("abort", onAbort, { once: true });
   if (request.signal.aborted) abort.abort();
   const cleanup = () => request.signal.removeEventListener("abort", onAbort);
-  const query = messages.filter(message => message.role === "user").slice(-3).reverse().map(message => message.content).join("\n");
+  const query = knowledgeQuery(messages);
   const research = knowledgeContext(retrieveKnowledge(KNOWLEDGE[slug] || [], query));
   const hasVisuals = messages.some(message => message.video || message.images?.length);
   let apple;

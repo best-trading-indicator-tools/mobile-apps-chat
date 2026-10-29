@@ -12,6 +12,7 @@ export type ChatTurn = {
   content: string;
   personaSlug?: string;
   appContext?: import("./app-profile").AppContext;
+  contextAppId?: string;
   webLookup?: import("./web-lookup").WebLookup;
   images?: ImageAttachment[];
   video?: import("./video-types").VideoAttachment;

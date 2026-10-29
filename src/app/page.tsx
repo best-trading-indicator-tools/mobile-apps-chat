@@ -58,12 +58,12 @@ export default function Home() {
           Upload screenshots or videos for advice, feedback or a roast.
         </p>
         <div className="rise mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <a
-            href="#founders"
+          <Link
+            href="/start"
             className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-white/90"
           >
-            Pick a founder
-          </a>
+            Find the right mentors
+          </Link>
           <Link
             href={`/chat/${RANKED[0]?.slug ?? ""}?mode=roast`}
             className="rounded-full bg-white/[0.06] hairline px-6 py-3 text-sm font-semibold transition hover:bg-white/[0.1]"

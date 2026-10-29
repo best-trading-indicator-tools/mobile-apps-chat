@@ -20,6 +20,7 @@ export function mentorRequestHistory(history: HistoryMessage[]) {
     const latestVersion = context && !history.slice(history.indexOf(m) + 1).some(later => later.appContext?.id === context.id && later.appContext.updatedAt === context.updatedAt);
     return {
       role: m.role,
+      ...(m.role === 'user' && context ? { contextAppId: context.id } : {}),
       ...(m.role === 'assistant' && m.personaSlug ? { personaSlug: m.personaSlug } : {}),
       content: m.role === 'assistant' ? splitReply(m.content).text + (m.replyStatus === 'stopped' || m.replyStatus === 'error' ? '\n[This earlier reply was interrupted and may be incomplete.]' : '') : m.content
         + (context ? `\n[App discussed in this turn: ${context.name}]` : current && history.some(h => h.appContext) ? '\n[No saved app profile is selected for this message. Use the question and conversation to determine which app, if any, is being discussed.]' : '')

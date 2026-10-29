@@ -1,4 +1,6 @@
 // This module has no provider or network dependency: library lookup is local.
+import type { ChatTurn } from './chat-types';
+import { detectProblemTopics } from './problem-brief';
 export type Evidence = "verified" | "captured" | "curated" | "secondary" | "reference";
 export type KnowledgeSource = {
   id: string;
@@ -21,9 +23,9 @@ export const EVIDENCE_LABEL: Record<Evidence, string> = {
 export function hasKnowledge(source: { evidence: Evidence }): boolean {
   return source.evidence === "verified" || source.evidence === "captured" || source.evidence === "curated";
 }
-const STOP = new Set("a an the and or but to of for in on with is it i me my we our you your how what why when do does should can would could about this that have has from into at as are be get more help please".split(" "));
+const STOP = new Set("a an the and or but to of for in on with is it i me my we our you your how what why when do does should can would could about this that have has from into at as are be get more help please app apps advice think tell situation problem main focus happening outcome desired current stage context confirmed supplied first relevant perspective evidence assumptions question questions useful recommendation give explain change changes actually particular based same also mine next".split(" "));
 function tokens(text: string): string[] {
-  return [...new Set((text.toLowerCase().match(/[\p{L}\p{N}]{3,}/gu) || []).filter(t => !STOP.has(t)))];
+  return [...new Set((text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[\p{L}\p{N}]{3,}/gu) || []).filter(t => !STOP.has(t)))];
 }
 const RELATED: Record<string, string[]> = {
   creators: ["creator", "ugc", "influencer"], creator: ["creators", "ugc", "influencer"],
@@ -32,19 +34,50 @@ const RELATED: Record<string, string[]> = {
   marketing: ["distribution", "acquisition", "ads"], seo: ["search", "ranking", "content"],
   tweet: ["posts", "hooks", "writing"], tweets: ["posts", "hooks", "writing"],
   twitter: ["posts", "replies", "profile"], bio: ["profile", "positioning"],
+  churn: ['retention', 'cancellation', 'lifecycle'], activation: ['onboarding', 'friction'],
+  onboarding: ['activation', 'first experience'], installs: ['acquisition', 'distribution'],
+  trial: ['trials', 'subscription'], trials: ['trial', 'subscription'],
+  abonnement: ['subscription', 'pricing'], abonnements: ['subscription', 'pricing'],
+  utilisateurs: ['users', 'audience'], clients: ['customers', 'audience'],
+  payant: ['pricing', 'subscription'], prix: ['pricing', 'price'],
 };
 
+export type KnowledgeQuery = { focus: string; previous: string; app: string };
+/** Use the latest selected app, never the last app found somewhere in old history. */
+export function knowledgeQuery(messages: ChatTurn[]): KnowledgeQuery {
+  const users = messages.filter(m => m.role === 'user');
+  const latest = users.at(-1);
+  const profile = latest?.appContext;
+  const previous: string[] = [];
+  for (let i = users.length - 2; i >= 0 && previous.length < 2; i--) {
+    if ((users[i].appContext?.id || users[i].contextAppId || null) !== (profile?.id || null)) break;
+    previous.push(users[i].content.slice(-1800));
+  }
+  return { focus: latest?.content || '', previous: previous.join('\n'), app: profile ? [profile.stage, profile.businessModel,
+    profile.goals, profile.audience, profile.notes.slice(0, 2000), ...profile.listings.map(l => l.category),
+    ...(profile.memories || []).slice(-4).map(m => `${m.kind} ${m.status}: ${m.title} ${m.detail.slice(0, 250)} ${m.outcome.slice(0, 250)}`)
+  ].filter(Boolean).join('\n').slice(0, 5000) : '' };
+}
+function expandedTerms(text: string, limit: number): string[] {
+  const terms = tokens(text).slice(0, limit);
+  return [...new Set([...terms, ...terms.flatMap(term => RELATED[term] || []),
+    ...detectProblemTopics(text).slice(0, 2).flatMap(topic => tokens(topic.research))])];
+}
+
 // Pass one persona's documents, never a shared pool. Only sourced notes enter chat.
-export function retrieveKnowledge(documents: KnowledgeDocument[], query: string, maxChars = 12_000): KnowledgeDocument[] {
-  const terms = tokens(query).slice(0, 100);
-  for (const term of [...terms]) terms.push(...(RELATED[term] || []));
-  const unique = [...new Set(terms)];
-  if (!unique.length || maxChars <= 0) return [];
+export function retrieveKnowledge(documents: KnowledgeDocument[], query: string | KnowledgeQuery, maxChars = 12_000): KnowledgeDocument[] {
+  const input = typeof query === 'string' ? { focus: query, previous: '', app: '' } : query;
+  const focus = expandedTerms(input.focus, 100), previous = expandedTerms(input.previous, 60), app = expandedTerms(input.app, 100);
+  if ((!focus.length && !previous.length && !app.length) || maxChars <= 0) return [];
+  const explicitTopic = detectProblemTopics(input.focus).length > 0;
   const ranked = documents.filter(d => hasKnowledge(d) && (d.summary || d.excerpt)).map(d => {
     const title = new Set(tokens(d.title));
     const topics = new Set(tokens(d.topics?.join(" ") || ""));
     const body = new Set(tokens(`${d.summary} ${d.excerpt || ""}`));
-    const score = unique.reduce((sum, term) => sum + (title.has(term) ? 3 : 0) + (topics.has(term) ? 4 : 0) + (body.has(term) ? 1 : 0), 0);
+    const match = (terms: string[]) => terms.reduce((sum, term) => sum + (title.has(term) ? 3 : 0) + (topics.has(term) ? 4 : 0) + (body.has(term) ? 1 : 0), 0) / Math.sqrt(Math.max(1, terms.length));
+    const direct = match(focus);
+    // A concrete new question leads. App history helps rank relevant examples, not hijack the topic.
+    const score = explicitTopic && !direct ? 0 : direct * 5 + match(previous) * 1.5 + match(app);
     return { document: d, score };
   }).filter(d => d.score > 0).sort((a, b) => b.score - a.score || a.document.id.localeCompare(b.document.id));
   const selected: KnowledgeDocument[] = [];

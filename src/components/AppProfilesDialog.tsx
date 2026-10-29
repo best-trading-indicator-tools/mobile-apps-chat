@@ -5,6 +5,7 @@ import { cleanListing, emptyAppProfile, parseStoreUrl, storeCountryFromUrl, type
 import { getAppProfiles, useAppProfiles, type OpenAppsOptions } from './app-profile-store';
 import { trapDialogFocus } from './dialog-focus';
 import { StoreAppSearch } from './StoreAppSearch';
+import { APP_STAGES, BUSINESS_MODELS } from '@/lib/app-memory';
 const field = 'w-full rounded-xl border border-line-strong bg-bg px-3 py-2.5 text-sm outline-none focus:border-sauce';
 const button = 'rounded-xl border border-line-strong px-3 py-2 text-sm text-muted hover:text-text hover:bg-white/5 disabled:opacity-40';
 
@@ -44,7 +45,11 @@ export function AppProfilesDialog() {
   }
   function save() {
     if (!draft || busy) return;
-    try { const profile = getAppProfiles().save(draft); chooseApp(profile.id); } catch (e) { setError((e as Error).message); }
+    try {
+      const latest = getAppProfiles().getSnapshot().profiles.find(p => p.id === draft.id);
+      const profile = getAppProfiles().save({ ...draft, ...(latest ? { memories: latest.memories } : {}) });
+      chooseApp(profile.id);
+    } catch (e) { setError((e as Error).message); }
   }
   async function importLink(link = url) {
     if (!draft || busy || !link.trim()) return;
@@ -115,6 +120,10 @@ export function AppProfilesDialog() {
         <p className="mt-2 text-xs leading-relaxed text-dim">Add both stores to the same profile, or fill it in yourself. Importing a link fetches its public listing through Sauce. Review the details before saving.</p>
       </div>
       <label className="block text-sm">App name<input className={`${field} mt-2`} value={draft.name} maxLength={160} onChange={e => update({ name: e.target.value })} placeholder="Your app or product" /></label>
+      <div className="grid gap-4 sm:grid-cols-2">
+        <label className="block text-sm">Stage<select className={`${field} mt-2`} value={draft.stage || ''} onChange={e => update({ stage: e.target.value as AppProfile['stage'] || undefined })}><option value="">Not specified</option>{APP_STAGES.map(stage => <option key={stage} value={stage}>{stage}</option>)}</select></label>
+        <label className="block text-sm">Business model<select className={`${field} mt-2`} value={draft.businessModel || ''} onChange={e => update({ businessModel: e.target.value as AppProfile['businessModel'] || undefined })}><option value="">Not specified</option>{BUSINESS_MODELS.map(model => <option key={model} value={model}>{model}</option>)}</select></label>
+      </div>
       {draft.listings.map(listing => <section key={listing.platform} className="rounded-2xl border border-line p-4">
         <div className="flex items-start gap-3">
           {listing.icon && <img src={listing.icon} alt={`${listing.name} logo`} referrerPolicy="no-referrer" className="h-12 w-12 rounded-xl object-cover" />}
