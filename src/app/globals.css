@@ -129,6 +129,16 @@ body {
   animation-delay: 0.3s;
 }
 
+@keyframes prompt-caret {
+  50% { opacity: 0; }
+}
+.prompt-caret {
+  animation: prompt-caret 1s step-end infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .prompt-caret { animation: none; }
+}
+
 /* Replies sit directly on the conversation canvas. */
 .prose-chat {
   font-size: 15px;

@@ -5,11 +5,12 @@ import { useEffect, useRef, useState } from 'react';
 import type { Founder } from '@/lib/founders';
 import { PROBLEM_TOPICS, detectProblemTopics, inferProblemProduct, recommendMentors, problemBriefDraft, cleanProblemRoute, type ProblemRoute, type ProblemBrief as Brief } from '@/lib/problem-brief';
 import { Avatar } from './Avatar';
+import { ProblemQuestion } from './ProblemQuestion';
 import { getChatHistory } from './chat-history-store';
 import { useAppProfiles, openAppProfiles } from './app-profile-store';
 import { activeConnection, openSettings, useSettings } from './settings-store';
 
-const field = 'w-full rounded-xl border border-line-strong bg-bg/70 px-3 py-2.5 text-sm outline-none focus:border-sauce';
+const field = 'w-full rounded-xl border border-line-strong bg-[#0b0b0e] px-3 py-2.5 text-sm outline-none focus:border-sauce';
 export function ProblemBrief({ roster }: { roster: Founder[] }) {
   const router = useRouter(); const apps = useAppProfiles();
   const connection = activeConnection(useSettings());
@@ -79,7 +80,7 @@ export function ProblemBrief({ roster }: { roster: Founder[] }) {
       {showingMatch ? <>
         <h1 ref={resultHeading} tabIndex={-1} className="text-3xl font-semibold tracking-tight outline-none sm:text-4xl">Here’s who can help.</h1>
         <div className="mt-3 flex items-start justify-between gap-4"><p className="line-clamp-2 text-sm leading-relaxed text-muted">{problem}</p><button onClick={editProblem} className="shrink-0 py-1 text-sm text-sauce">Edit problem</button></div>
-        <section aria-label="Your matched mentors" className="mt-5 rounded-2xl border border-sauce/20 bg-gradient-to-b from-sauce/[0.06] to-transparent p-4 sm:p-5">
+        <section aria-label="Your matched mentors" className="mt-5 rounded-2xl border border-line-strong bg-[#101014] p-4 sm:p-5">
           <p className="text-xs text-muted">{app && <span>{app.name} · </span>}{topic?.label}{route.secondaryTopicId && <span> + {PROBLEM_TOPICS.find(t => t.id === route.secondaryTopicId)?.label.toLowerCase()}</span>}</p>
           <div className="mt-4 space-y-3">{selected.map((slug, index) => { const persona = roster.find(p => p.slug === slug)!; return <div key={slug} className="flex items-start gap-3"><Avatar src={persona.avatar} name={persona.name} size={36} /><div className="min-w-0 flex-1"><p className="text-sm font-medium">{persona.name}<span className="ml-2 text-[10px] uppercase text-dim">{index === 0 ? 'Lead' : 'Guest'}</span></p><p className="mt-1 line-clamp-2 text-xs leading-relaxed text-muted">{route.mentors.find(m => m.slug === slug)?.reason || 'Added by you for another perspective.'}</p></div></div>; })}</div>
           {error && <p role="alert" className="mt-4 text-sm text-red-200">{error}</p>}
@@ -92,9 +93,9 @@ export function ProblemBrief({ roster }: { roster: Founder[] }) {
       </> : <>
         <h1 className="text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">What’s holding your app back?</h1>
         <p className="mt-2 text-sm leading-relaxed text-muted">Describe the problem. We’ll find the right mentors.</p>
-        <form onSubmit={e => { e.preventDefault(); void analyze(); }} className="mt-5 space-y-4 rounded-2xl border border-line bg-white/[0.025] p-4 sm:p-5">
+        <form onSubmit={e => { e.preventDefault(); void analyze(); }} className="mt-5 space-y-3 rounded-2xl border border-line bg-[#101014] p-4 sm:p-5">
           <div><div className="mb-2 flex items-center justify-between"><label htmlFor="brief-app" className="text-xs font-medium">App <span className="font-normal text-dim">(optional)</span></label>{app && <button type="button" className="text-xs text-muted hover:text-sauce" onClick={() => openAppProfiles({ id: app.id, onSelect: id => setAppId(id || '') })}>Edit app</button>}</div><div className="flex items-center gap-3"><select id="brief-app" className={`${field} min-w-0 flex-1`} value={selectedAppId || ''} onChange={e => { setAppId(e.target.value); setError(''); }}><option value="">An idea / no saved app</option>{selectedAppId && !app && <option value={selectedAppId}>Removed profile</option>}{apps.profiles.map(p => <option key={p.id} value={p.id}>{p.name}</option>)}</select><button type="button" className="min-h-11 shrink-0 text-xs text-sauce" onClick={() => openAppProfiles({ quickSelect: true, onSelect: id => setAppId(id || '') })}>+ Add app</button></div></div>
-          <label className="block text-sm font-medium">What’s happening?<textarea ref={problemField} className={`${field} mt-2 min-h-24 resize-y`} rows={3} maxLength={2000} required value={problem} onChange={e => { setProblem(e.target.value); setError(''); }} placeholder="e.g. People install my fitness app but leave during onboarding. Very few reach the paywall." /></label>
+          <ProblemQuestion value={problem} inputRef={problemField} onChange={value => { setProblem(value); setError(''); }} />
           {route?.clarification && <p role="status" className="text-sm leading-relaxed text-sauce">{route.clarification} <span className="text-muted">Add that detail above.</span></p>}
           {error && <p role="alert" className="text-sm text-red-200">{error}</p>}
           <button type="submit" disabled={!apps.ready || !problem.trim() || busy === inputKey} className="min-h-11 w-full rounded-full bg-sauce px-5 py-3 text-sm font-semibold text-black disabled:opacity-40">{busy === inputKey ? 'Finding your mentors…' : 'Find my mentors →'}</button>
