@@ -66,14 +66,14 @@ export default function Home() {
           </Link>
           <a
             href="#demo"
-            className="inline-flex items-center gap-2 rounded-full bg-panel hairline px-6 py-3 text-sm font-semibold transition hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce"
+            className="inline-flex items-center gap-2 rounded-full border border-text bg-bg px-6 py-3 text-sm font-semibold text-text transition hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce"
           >
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5.5a1 1 0 0 1 1.5-.87l10 6.5a1 1 0 0 1 0 1.74l-10 6.5A1 1 0 0 1 8 18.5z" /></svg>
+            <svg className="text-sauce" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5.5a1 1 0 0 1 1.5-.87l10 6.5a1 1 0 0 1 0 1.74l-10 6.5A1 1 0 0 1 8 18.5z" /></svg>
             Watch the demo
           </a>
           <Link
             href={`/chat/${RANKED[0]?.slug ?? ""}?mode=roast`}
-            className="rounded-full bg-panel hairline px-6 py-3 text-sm font-semibold transition hover:bg-panel-strong"
+            className="rounded-full bg-sauce px-6 py-3 text-sm font-semibold text-black transition hover:bg-[#ff8450]"
           >
             🌶️ Get my app roasted
           </Link>
@@ -84,9 +84,6 @@ export default function Home() {
           ))}
         </div>
         <div className="rise mx-auto mt-7 flex flex-wrap justify-center gap-2 text-xs text-muted">
-          <Link href="/chat/julia-pintar?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text hover:bg-panel-strong bg-panel">↑ Roast my UGC video</Link>
-          <Link href="/chat/adapty?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text hover:bg-panel-strong bg-panel">↑ Review my onboarding screens or video</Link>
-          <Link href="/chat/matt-epstein" className="rounded-full border border-line px-4 py-2 hover:text-text hover:bg-panel-strong bg-panel">↑ Review my launch video</Link>
           <Link href="/chat/apple-reviewer" className="rounded-full border border-[#31584a] bg-[#18312b] px-4 py-2 text-emerald-200 hover:bg-[#24443a]">Apple’s guidelines built into mobile app advice ↗</Link>
         </div>
       </section>
