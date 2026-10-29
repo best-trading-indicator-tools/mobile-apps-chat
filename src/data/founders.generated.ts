@@ -118,6 +118,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-11-28",
         "topics": []
       },
       {
@@ -127,6 +128,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-05",
         "topics": []
       },
       {
@@ -136,6 +138,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-02",
         "topics": []
       },
       {
@@ -145,6 +148,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-25",
         "topics": []
       },
       {
@@ -154,6 +158,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-02",
         "topics": []
       },
       {
@@ -163,6 +168,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-07",
         "topics": []
       },
       {
@@ -172,6 +178,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-15",
         "topics": []
       },
       {
@@ -181,6 +188,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-03",
         "topics": []
       },
       {
@@ -190,6 +198,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-18",
         "topics": []
       },
       {
@@ -223,6 +232,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-14",
         "topics": []
       },
       {
@@ -250,6 +260,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-29",
         "topics": []
       },
       {
@@ -259,6 +270,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-02",
         "topics": []
       },
       {
@@ -268,6 +280,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-11",
         "topics": []
       },
       {
@@ -277,6 +290,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-01",
         "topics": []
       },
       {
@@ -286,6 +300,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-10",
         "topics": []
       },
       {
@@ -295,6 +310,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-10-14",
         "topics": []
       },
       {
@@ -304,6 +320,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-24",
         "topics": []
       },
       {
@@ -313,6 +330,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-07-17",
         "topics": []
       },
       {
@@ -337,6 +355,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-30",
         "topics": []
       },
       {
@@ -346,6 +365,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-09",
         "topics": []
       },
       {
@@ -355,6 +375,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-27",
         "topics": []
       },
       {
@@ -364,6 +385,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-04",
         "topics": []
       },
       {
@@ -373,6 +395,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-10-05",
         "topics": []
       },
       {
@@ -408,6 +431,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-18",
         "topics": []
       },
       {
@@ -417,6 +441,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-18",
         "topics": []
       },
       {
@@ -426,6 +451,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-19",
         "topics": []
       },
       {
@@ -691,6 +717,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-28",
         "topics": []
       },
       {
@@ -700,6 +727,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-16",
         "topics": [
           "product",
           "paywall"
@@ -712,6 +740,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-09-28",
         "topics": []
       },
       {
@@ -721,6 +750,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-05-09",
         "topics": []
       },
       {
@@ -897,6 +927,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-27",
         "topics": []
       },
       {
@@ -906,6 +937,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-08-01",
         "topics": []
       },
       {
@@ -915,6 +947,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-12-29",
         "topics": []
       },
       {
@@ -924,6 +957,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-06-26",
         "topics": []
       },
       {
@@ -933,6 +967,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-09-03",
         "topics": []
       },
       {
@@ -942,6 +977,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-19",
         "topics": []
       },
       {
@@ -951,6 +987,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-11-17",
         "topics": []
       },
       {
@@ -960,6 +997,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-01-02",
         "topics": []
       },
       {
@@ -969,6 +1007,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-08",
         "topics": []
       },
       {
@@ -978,6 +1017,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-09",
         "topics": []
       },
       {
@@ -987,6 +1027,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-17",
         "topics": []
       },
       {
@@ -996,6 +1037,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-12",
         "topics": []
       },
       {
@@ -1005,6 +1047,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-29",
         "topics": []
       },
       {
@@ -1014,6 +1057,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-05-07",
         "topics": []
       },
       {
@@ -1023,6 +1067,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-12-10",
         "topics": []
       },
       {
@@ -1041,6 +1086,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
         "topics": []
       },
       {
@@ -1050,6 +1096,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-21",
         "topics": []
       },
       {
@@ -1095,6 +1142,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-21",
         "topics": []
       },
       {
@@ -1118,6 +1166,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-12-02",
         "topics": []
       },
       {
@@ -1127,6 +1176,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-01-05",
         "topics": []
       },
       {
@@ -1165,6 +1215,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-10",
         "topics": []
       },
       {
@@ -1692,6 +1743,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-19",
         "topics": []
       },
       {
@@ -1701,6 +1753,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2022-05-19",
         "topics": []
       },
       {
@@ -1710,6 +1763,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-27",
         "topics": []
       },
       {
@@ -1719,6 +1773,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-06",
         "topics": []
       },
       {
@@ -1728,6 +1783,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2022-08-02",
         "topics": []
       },
       {
@@ -1737,6 +1793,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2022-01-16",
         "topics": []
       },
       {
@@ -1746,6 +1803,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2022-01-16",
         "topics": []
       },
       {
@@ -1920,6 +1978,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-10",
         "topics": []
       },
       {
@@ -1929,6 +1988,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-19",
         "topics": []
       },
       {
@@ -1938,6 +1998,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-03",
         "topics": [
           "paywall",
           "product"
@@ -1950,6 +2011,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-19",
         "topics": [
           "paywall"
         ]
@@ -1961,6 +2023,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-17",
         "topics": [
           "revenue"
         ]
@@ -1972,6 +2035,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-01",
         "topics": []
       },
       {
@@ -1981,6 +2045,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-19",
         "topics": []
       },
       {
@@ -1999,6 +2064,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-24",
         "topics": []
       },
       {
@@ -2008,6 +2074,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-27",
         "topics": [
           "revenue"
         ]
@@ -2019,6 +2086,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
         "topics": [
           "onboarding"
         ]
@@ -2030,6 +2098,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-03",
         "topics": []
       },
       {
@@ -2039,6 +2108,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-03",
         "topics": [
           "paywall",
           "pricing"
@@ -2051,6 +2121,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-03",
         "topics": [
           "paywall"
         ]
@@ -2062,6 +2133,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-03",
         "topics": []
       },
       {
@@ -2071,6 +2143,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-03",
         "topics": []
       },
       {
@@ -2080,6 +2153,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
         "topics": [
           "experiment",
           "onboarding",
@@ -2094,6 +2168,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
         "topics": [
           "onboarding"
         ]
@@ -2105,6 +2180,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
         "topics": [
           "paywall"
         ]
@@ -2116,6 +2192,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
         "topics": [
           "onboarding",
           "revenue",
@@ -2129,6 +2206,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
         "topics": []
       },
       {
@@ -2138,6 +2216,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
         "topics": [
           "acquisition",
           "experiment",
@@ -2151,6 +2230,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
         "topics": [
           "pricing",
           "revenue"
@@ -2172,6 +2252,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-29",
         "topics": [
           "experiment",
           "launch",
@@ -2185,6 +2266,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-17",
         "topics": [
           "ai",
           "paywall"
@@ -2197,6 +2279,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-07",
         "topics": [
           "paywall",
           "onboarding"
@@ -2209,6 +2292,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-07",
         "topics": [
           "onboarding"
         ]
@@ -2220,6 +2304,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-01",
         "topics": [
           "onboarding",
           "paywall"
@@ -2241,6 +2326,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
         "topics": [
           "ai"
         ]
@@ -2261,6 +2347,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-31",
         "topics": []
       },
       {
@@ -2270,6 +2357,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-11",
         "topics": [
           "paywall"
         ]
@@ -2281,6 +2369,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-23",
         "topics": []
       },
       {
@@ -2290,6 +2379,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": []
       },
       {
@@ -2299,6 +2389,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-08",
         "topics": [
           "paywall"
         ]
@@ -2310,6 +2401,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-06",
         "topics": []
       },
       {
@@ -2451,6 +2543,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-05",
         "topics": []
       },
       {
@@ -2460,6 +2553,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-27",
         "topics": []
       },
       {
@@ -2469,6 +2563,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-27",
         "topics": []
       },
       {
@@ -2478,6 +2573,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-20",
         "topics": []
       },
       {
@@ -2487,6 +2583,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-02",
         "topics": []
       },
       {
@@ -2496,6 +2593,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-16",
         "topics": []
       },
       {
@@ -2505,6 +2603,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-03",
         "topics": []
       },
       {
@@ -2514,6 +2613,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-04-01",
         "topics": []
       },
       {
@@ -2532,6 +2632,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-23",
         "topics": []
       },
       {
@@ -2541,6 +2642,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-02",
         "topics": []
       },
       {
@@ -2550,6 +2652,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-17",
         "topics": []
       },
       {
@@ -2559,6 +2662,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-17",
         "topics": []
       },
       {
@@ -2568,6 +2672,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-31",
         "topics": []
       },
       {
@@ -2577,6 +2682,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-31",
         "topics": []
       },
       {
@@ -2586,6 +2692,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-05",
         "topics": []
       },
       {
@@ -2595,6 +2702,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-04",
         "topics": []
       },
       {
@@ -2618,6 +2726,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-24",
         "topics": []
       },
       {
@@ -2627,6 +2736,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-21",
         "topics": []
       },
       {
@@ -2636,6 +2746,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-23",
         "topics": []
       },
       {
@@ -2645,6 +2756,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-10",
         "topics": []
       },
       {
@@ -2667,6 +2779,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-27",
         "topics": []
       },
       {
@@ -2690,6 +2803,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-24",
         "topics": []
       },
       {
@@ -2699,6 +2813,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-27",
         "topics": []
       },
       {
@@ -2708,6 +2823,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-12",
         "topics": []
       },
       {
@@ -2717,6 +2833,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-23",
         "topics": []
       },
       {
@@ -2726,6 +2843,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-23",
         "topics": []
       },
       {
@@ -2735,6 +2853,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-28",
         "topics": []
       },
       {
@@ -2744,6 +2863,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-15",
         "topics": []
       },
       {
@@ -2753,6 +2873,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-10",
         "topics": []
       },
       {
@@ -2762,6 +2883,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-04-20",
         "topics": []
       },
       {
@@ -2771,6 +2893,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-20",
         "topics": []
       },
       {
@@ -2780,6 +2903,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-06",
         "topics": []
       },
       {
@@ -2789,6 +2913,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-27",
         "topics": []
       },
       {
@@ -2798,6 +2923,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-05",
         "topics": []
       },
       {
@@ -2807,6 +2933,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-09",
         "topics": []
       },
       {
@@ -2816,6 +2943,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-01",
         "topics": []
       },
       {
@@ -2839,6 +2967,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-01",
         "topics": []
       },
       {
@@ -2848,6 +2977,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-17",
         "topics": []
       },
       {
@@ -2857,6 +2987,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-06",
         "topics": []
       },
       {
@@ -2866,6 +2997,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-06",
         "topics": []
       },
       {
@@ -2875,6 +3007,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-24",
         "topics": []
       },
       {
@@ -2884,6 +3017,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-28",
         "topics": []
       },
       {
@@ -2893,6 +3027,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-04-03",
         "topics": []
       },
       {
@@ -3112,6 +3247,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-05",
         "topics": []
       },
       {
@@ -3121,6 +3257,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-02",
         "topics": []
       },
       {
@@ -3130,6 +3267,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-02",
         "topics": []
       },
       {
@@ -3139,6 +3277,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-18",
         "topics": []
       },
       {
@@ -3148,6 +3287,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-06",
         "topics": []
       },
       {
@@ -3157,6 +3297,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-09",
         "topics": []
       },
       {
@@ -3166,6 +3307,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-26",
         "topics": []
       },
       {
@@ -3191,6 +3333,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-10-09",
         "topics": []
       },
       {
@@ -3200,6 +3343,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-01-12",
         "topics": []
       },
       {
@@ -3209,6 +3353,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-08-22",
         "topics": [
           "creator"
         ]
@@ -3233,6 +3378,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-08-21",
         "topics": []
       },
       {
@@ -3257,6 +3403,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-01-24",
         "topics": [
           "onboarding"
         ]
@@ -3268,6 +3415,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-11-20",
         "topics": [
           "revenue"
         ]
@@ -3279,6 +3427,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-17",
         "topics": [
           "brand"
         ]
@@ -3290,6 +3439,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-17",
         "topics": [
           "brand"
         ]
@@ -3333,6 +3483,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-27",
         "topics": []
       },
       {
@@ -3342,6 +3493,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-05",
         "topics": []
       },
       {
@@ -3351,6 +3503,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-19",
         "topics": []
       },
       {
@@ -3360,6 +3513,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-20",
         "topics": []
       },
       {
@@ -3369,6 +3523,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-22",
         "topics": [
           "ai"
         ]
@@ -3380,6 +3535,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-24",
         "topics": []
       },
       {
@@ -3389,6 +3545,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-15",
         "topics": []
       },
       {
@@ -3412,6 +3569,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-29",
         "topics": []
       },
       {
@@ -3421,6 +3579,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-10-03",
         "topics": []
       },
       {
@@ -3430,6 +3589,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-05",
         "topics": []
       },
       {
@@ -3439,6 +3599,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-25",
         "topics": []
       },
       {
@@ -3448,6 +3609,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-21",
         "topics": []
       },
       {
@@ -3470,6 +3632,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-16",
         "topics": []
       },
       {
@@ -3479,6 +3642,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-21",
         "topics": []
       },
       {
@@ -3488,6 +3652,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-25",
         "topics": []
       },
       {
@@ -3497,6 +3662,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-26",
         "topics": []
       },
       {
@@ -3506,6 +3672,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-23",
         "topics": []
       },
       {
@@ -3515,6 +3682,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-18",
         "topics": []
       },
       {
@@ -3524,6 +3692,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-21",
         "topics": []
       },
       {
@@ -3533,6 +3702,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-15",
         "topics": []
       },
       {
@@ -3542,6 +3712,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-16",
         "topics": []
       },
       {
@@ -3551,6 +3722,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-29",
         "topics": []
       },
       {
@@ -3816,6 +3988,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-05",
         "topics": []
       },
       {
@@ -3825,6 +3998,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-10-31",
         "topics": []
       },
       {
@@ -3834,6 +4008,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-10",
         "topics": []
       },
       {
@@ -3843,6 +4018,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-10",
         "topics": [
           "product"
         ]
@@ -3890,6 +4066,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-30",
         "topics": []
       },
       {
@@ -3899,6 +4076,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-03",
         "topics": []
       },
       {
@@ -3908,6 +4086,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-30",
         "topics": []
       },
       {
@@ -3917,6 +4096,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-12",
         "topics": [
           "ads"
         ]
@@ -3928,6 +4108,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-01-16",
         "topics": [
           "ugc"
         ]
@@ -3939,6 +4120,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-31",
         "topics": []
       },
       {
@@ -3948,6 +4130,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-12-21",
         "topics": []
       },
       {
@@ -3957,6 +4140,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-02",
         "topics": []
       },
       {
@@ -3966,6 +4150,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-12",
         "topics": []
       },
       {
@@ -3975,6 +4160,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-02-10",
         "topics": []
       },
       {
@@ -3984,6 +4170,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-23",
         "topics": [
           "paywall"
         ]
@@ -3995,6 +4182,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-04-04",
         "topics": []
       },
       {
@@ -4004,6 +4192,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-29",
         "topics": [
           "ads"
         ]
@@ -4015,6 +4204,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-16",
         "topics": [
           "hiring",
           "ads"
@@ -4027,6 +4217,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-01-10",
         "topics": []
       },
       {
@@ -4036,6 +4227,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-12-01",
         "topics": [
           "hiring"
         ]
@@ -4047,6 +4239,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-29",
         "topics": []
       },
       {
@@ -4056,6 +4249,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-14",
         "topics": []
       },
       {
@@ -4065,6 +4259,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-29",
         "topics": []
       },
       {
@@ -4074,6 +4269,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-28",
         "topics": [
           "hiring"
         ]
@@ -4085,6 +4281,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-30",
         "topics": []
       },
       {
@@ -4094,6 +4291,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-22",
         "topics": []
       },
       {
@@ -4103,6 +4301,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-01",
         "topics": []
       },
       {
@@ -4112,6 +4311,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-19",
         "topics": []
       },
       {
@@ -4121,6 +4321,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-30",
         "topics": []
       },
       {
@@ -4130,6 +4331,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-12-28",
         "topics": [
           "distribution",
           "product"
@@ -4142,6 +4344,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-12-05",
         "topics": []
       },
       {
@@ -4151,6 +4354,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-30",
         "topics": []
       },
       {
@@ -4160,6 +4364,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-23",
         "topics": []
       },
       {
@@ -4276,6 +4481,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-13",
         "topics": []
       },
       {
@@ -4285,6 +4491,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-25",
         "topics": []
       },
       {
@@ -4294,6 +4501,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-19",
         "topics": []
       },
       {
@@ -4303,6 +4511,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-19",
         "topics": []
       },
       {
@@ -4312,6 +4521,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-19",
         "topics": []
       },
       {
@@ -4321,6 +4531,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-14",
         "topics": []
       },
       {
@@ -4330,6 +4541,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-03",
         "topics": []
       },
       {
@@ -4339,6 +4551,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-05",
         "topics": []
       },
       {
@@ -4348,6 +4561,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-14",
         "topics": []
       },
       {
@@ -4357,6 +4571,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-26",
         "topics": [
           "revenue"
         ]
@@ -4368,6 +4583,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-25",
         "topics": [
           "brand"
         ]
@@ -4379,6 +4595,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-25",
         "topics": [
           "brand"
         ]
@@ -4390,6 +4607,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-30",
         "topics": []
       },
       {
@@ -4399,6 +4617,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-22",
         "topics": []
       },
       {
@@ -4408,6 +4627,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-13",
         "topics": []
       },
       {
@@ -4417,6 +4637,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-13",
         "topics": []
       },
       {
@@ -4426,6 +4647,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-31",
         "topics": []
       },
       {
@@ -4435,6 +4657,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-15",
         "topics": []
       },
       {
@@ -4444,6 +4667,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-04",
         "topics": []
       },
       {
@@ -4453,6 +4677,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-12",
         "topics": [
           "distribution"
         ]
@@ -4464,6 +4689,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-19",
         "topics": []
       },
       {
@@ -4473,6 +4699,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-27",
         "topics": [
           "distribution"
         ]
@@ -4484,6 +4711,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-07",
         "topics": []
       },
       {
@@ -4493,6 +4721,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-07",
         "topics": [
           "distribution"
         ]
@@ -4504,6 +4733,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-23",
         "topics": [
           "distribution"
         ]
@@ -4515,6 +4745,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-20",
         "topics": []
       },
       {
@@ -4524,6 +4755,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-25",
         "topics": []
       },
       {
@@ -4533,6 +4765,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-25",
         "topics": []
       },
       {
@@ -4542,6 +4775,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-04",
         "topics": [
           "launch"
         ]
@@ -4553,6 +4787,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-11",
         "topics": []
       },
       {
@@ -4562,6 +4797,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-12",
         "topics": [
           "retention"
         ]
@@ -4573,6 +4809,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-17",
         "topics": []
       },
       {
@@ -4582,6 +4819,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-21",
         "topics": []
       },
       {
@@ -4591,6 +4829,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-07",
         "topics": []
       },
       {
@@ -4600,6 +4839,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-13",
         "topics": []
       },
       {
@@ -4609,6 +4849,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-02",
         "topics": []
       },
       {
@@ -4618,6 +4859,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-30",
         "topics": []
       },
       {
@@ -4627,6 +4869,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-11",
         "topics": [
           "distribution"
         ]
@@ -4638,6 +4881,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-11",
         "topics": []
       },
       {
@@ -4761,6 +5005,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-19",
         "topics": []
       },
       {
@@ -4770,6 +5015,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-11",
         "topics": []
       },
       {
@@ -4779,6 +5025,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-17",
         "topics": []
       },
       {
@@ -4788,6 +5035,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-25",
         "topics": []
       },
       {
@@ -4797,6 +5045,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-17",
         "topics": [
           "distribution",
           "retention"
@@ -4809,6 +5058,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-17",
         "topics": [
           "ai",
           "distribution"
@@ -4821,6 +5071,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-17",
         "topics": [
           "mvp",
           "distribution"
@@ -4833,6 +5084,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-02",
         "topics": [
           "ads"
         ]
@@ -4844,6 +5096,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-22",
         "topics": [
           "distribution"
         ]
@@ -4855,6 +5108,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-22",
         "topics": []
       },
       {
@@ -4873,6 +5127,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-27",
         "topics": []
       },
       {
@@ -4882,6 +5137,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-27",
         "topics": []
       },
       {
@@ -4891,6 +5147,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-05",
         "topics": [
           "pricing"
         ]
@@ -4902,6 +5159,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-07",
         "topics": [
           "ads",
           "ai",
@@ -4915,6 +5173,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-24",
         "topics": []
       },
       {
@@ -5049,6 +5308,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-27",
         "topics": []
       },
       {
@@ -5058,6 +5318,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-25",
         "topics": []
       },
       {
@@ -5067,6 +5328,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-16",
         "topics": []
       },
       {
@@ -5076,6 +5338,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-04",
         "topics": []
       },
       {
@@ -5085,6 +5348,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-15",
         "topics": [
           "ugc"
         ]
@@ -5096,6 +5360,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-21",
         "topics": []
       },
       {
@@ -5105,6 +5370,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-20",
         "topics": [
           "ugc"
         ]
@@ -5116,6 +5382,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-21",
         "topics": []
       },
       {
@@ -5125,6 +5392,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-05",
         "topics": [
           "revenue"
         ]
@@ -5136,6 +5404,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-20",
         "topics": [
           "ugc"
         ]
@@ -5147,6 +5416,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-01",
         "topics": [
           "hiring"
         ]
@@ -5158,6 +5428,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-05",
         "topics": [
           "ugc"
         ]
@@ -5169,6 +5440,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-12",
         "topics": [
           "hiring"
         ]
@@ -5180,6 +5452,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-15",
         "topics": []
       },
       {
@@ -5189,6 +5462,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-30",
         "topics": []
       },
       {
@@ -5198,6 +5472,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-25",
         "topics": []
       },
       {
@@ -5207,6 +5482,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-25",
         "topics": []
       },
       {
@@ -5216,6 +5492,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-17",
         "topics": [
           "paywall",
           "pricing"
@@ -5228,6 +5505,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-02",
         "topics": [
           "paywall"
         ]
@@ -5239,6 +5517,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-05",
         "topics": [
           "paywall",
           "pricing"
@@ -5251,6 +5530,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-15",
         "topics": []
       },
       {
@@ -5260,6 +5540,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-03",
         "topics": [
           "retention"
         ]
@@ -5271,6 +5552,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-19",
         "topics": [
           "retention"
         ]
@@ -5282,6 +5564,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-20",
         "topics": [
           "ai",
           "ads"
@@ -5294,6 +5577,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-20",
         "topics": []
       },
       {
@@ -5303,6 +5587,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-15",
         "topics": []
       },
       {
@@ -5312,6 +5597,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-16",
         "topics": []
       },
       {
@@ -5321,6 +5607,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-29",
         "topics": [
           "ai"
         ]
@@ -5332,6 +5619,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-20",
         "topics": [
           "ugc"
         ]
@@ -5343,6 +5631,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-22",
         "topics": [
           "ugc"
         ]
@@ -5354,6 +5643,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-16",
         "topics": [
           "hiring"
         ]
@@ -5365,6 +5655,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-15",
         "topics": [
           "revenue"
         ]
@@ -5376,6 +5667,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-04",
         "topics": []
       },
       {
@@ -5385,6 +5677,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-09",
         "topics": []
       },
       {
@@ -5394,6 +5687,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-13",
         "topics": [
           "acquisition"
         ]
@@ -5405,6 +5699,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-12",
         "topics": []
       },
       {
@@ -5414,6 +5709,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-31",
         "topics": []
       },
       {
@@ -5423,6 +5719,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-05-18",
         "topics": [
           "ai"
         ]
@@ -5434,6 +5731,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-23",
         "topics": [
           "revenue"
         ]
@@ -5445,6 +5743,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-30",
         "topics": [
           "launch"
         ]
@@ -5456,6 +5755,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-30",
         "topics": []
       },
       {
@@ -5465,6 +5765,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-29",
         "topics": []
       },
       {
@@ -5474,6 +5775,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-21",
         "topics": []
       },
       {
@@ -5483,6 +5785,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
         "topics": []
       },
       {
@@ -5492,6 +5795,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-25",
         "topics": []
       },
       {
@@ -5501,6 +5805,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "verified",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-13",
         "topics": [
           "distribution",
           "ai"
@@ -5513,6 +5818,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "verified",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-05",
         "topics": [
           "creator",
           "pricing"
@@ -5662,6 +5968,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-26",
         "topics": [
           "ugc"
         ]
@@ -5673,6 +5980,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-26",
         "topics": [
           "ugc"
         ]
@@ -5684,6 +5992,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-14",
         "topics": []
       },
       {
@@ -5693,6 +6002,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-14",
         "topics": []
       },
       {
@@ -5702,6 +6012,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-14",
         "topics": []
       },
       {
@@ -5711,6 +6022,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-14",
         "topics": [
           "revenue"
         ]
@@ -5722,6 +6034,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-27",
         "topics": [
           "paywall"
         ]
@@ -5733,6 +6046,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-15",
         "topics": []
       },
       {
@@ -5742,6 +6056,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-16",
         "topics": [
           "ai",
           "creator",
@@ -5755,6 +6070,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-24",
         "topics": [
           "pricing",
           "paywall",
@@ -5769,6 +6085,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-25",
         "topics": [
           "hiring"
         ]
@@ -5780,6 +6097,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-14",
         "topics": [
           "hiring"
         ]
@@ -5947,6 +6265,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
         "topics": []
       },
       {
@@ -5956,6 +6275,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-04",
         "topics": [
           "distribution"
         ]
@@ -5967,6 +6287,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
         "topics": []
       },
       {
@@ -5976,6 +6297,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-25",
         "topics": [
           "distribution"
         ]
@@ -5987,6 +6309,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-09",
         "topics": []
       },
       {
@@ -5996,6 +6319,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-17",
         "topics": [
           "revenue"
         ]
@@ -6007,6 +6331,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-25",
         "topics": [
           "ai"
         ]
@@ -6018,6 +6343,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": []
       },
       {
@@ -6027,6 +6353,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-13",
         "topics": [
           "ugc",
           "ads"
@@ -6039,6 +6366,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": [
           "ads"
         ]
@@ -6050,6 +6378,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-10",
         "topics": [
           "ads"
         ]
@@ -6061,6 +6390,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
         "topics": [
           "ads"
         ]
@@ -6072,6 +6402,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-21",
         "topics": [
           "ads"
         ]
@@ -6083,6 +6414,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-16",
         "topics": [
           "ads",
           "ai",
@@ -6096,6 +6428,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-20",
         "topics": [
           "ads",
           "ai"
@@ -6108,6 +6441,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-07",
         "topics": [
           "onboarding"
         ]
@@ -6119,6 +6453,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-21",
         "topics": [
           "onboarding"
         ]
@@ -6130,6 +6465,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-13",
         "topics": [
           "launch"
         ]
@@ -6141,6 +6477,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-06",
         "topics": []
       },
       {
@@ -6150,6 +6487,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-08",
         "topics": []
       },
       {
@@ -6159,6 +6497,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-04",
         "topics": []
       },
       {
@@ -6168,6 +6507,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-22",
         "topics": [
           "onboarding",
           "paywall"
@@ -6180,6 +6520,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-17",
         "topics": []
       },
       {
@@ -6189,6 +6530,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-03",
         "topics": [
           "paywall",
           "mvp"
@@ -6201,6 +6543,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-30",
         "topics": []
       },
       {
@@ -6318,6 +6661,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-09",
         "topics": []
       },
       {
@@ -6327,6 +6671,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-23",
         "topics": []
       },
       {
@@ -6336,6 +6681,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-16",
         "topics": []
       },
       {
@@ -6345,6 +6691,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-16",
         "topics": []
       },
       {
@@ -6457,6 +6804,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-28",
         "topics": []
       },
       {
@@ -6466,6 +6814,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-27",
         "topics": [
           "product"
         ]
@@ -6477,6 +6826,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-29",
         "topics": []
       },
       {
@@ -6486,6 +6836,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-14",
         "topics": [
           "ugc",
           "product"
@@ -6498,6 +6849,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-29",
         "topics": []
       },
       {
@@ -6507,6 +6859,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-07",
         "topics": [
           "ai"
         ]
@@ -6518,6 +6871,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-25",
         "topics": [
           "ugc"
         ]
@@ -6529,6 +6883,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-19",
         "topics": [
           "revenue",
           "ai",
@@ -6542,6 +6897,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-13",
         "topics": [
           "ugc"
         ]
@@ -6553,6 +6909,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-02",
         "topics": [
           "ugc",
           "brand"
@@ -6565,6 +6922,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-22",
         "topics": [
           "ugc"
         ]
@@ -6576,6 +6934,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-09",
         "topics": [
           "ugc"
         ]
@@ -6587,6 +6946,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-26",
         "topics": [
           "onboarding"
         ]
@@ -6598,6 +6958,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-21",
         "topics": [
           "onboarding"
         ]
@@ -6609,6 +6970,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-10-30",
         "topics": [
           "onboarding"
         ]
@@ -6620,6 +6982,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-30",
         "topics": [
           "paywall"
         ]
@@ -6631,6 +6994,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-27",
         "topics": []
       },
       {
@@ -6640,6 +7004,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-11",
         "topics": [
           "paywall",
           "experiment"
@@ -6652,6 +7017,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-01",
         "topics": []
       },
       {
@@ -6661,6 +7027,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-31",
         "topics": []
       },
       {
@@ -6670,6 +7037,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-31",
         "topics": [
           "ads"
         ]
@@ -6681,6 +7049,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-14",
         "topics": []
       },
       {
@@ -6690,6 +7059,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-03",
         "topics": [
           "ads"
         ]
@@ -6701,6 +7071,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-15",
         "topics": [
           "retention"
         ]
@@ -6712,6 +7083,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-27",
         "topics": [
           "retention"
         ]
@@ -6723,6 +7095,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-26",
         "topics": [
           "retention"
         ]
@@ -6734,6 +7107,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-26",
         "topics": []
       },
       {
@@ -6743,6 +7117,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-11",
         "topics": [
           "ads",
           "retention"
@@ -6755,6 +7130,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-08",
         "topics": [
           "ads"
         ]
@@ -6766,6 +7142,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-22",
         "topics": [
           "ai",
           "revenue"
@@ -6778,6 +7155,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-15",
         "topics": []
       },
       {
@@ -6787,6 +7165,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-22",
         "topics": []
       },
       {
@@ -6796,6 +7175,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-22",
         "topics": [
           "revenue"
         ]
@@ -6807,6 +7187,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": []
       },
       {
@@ -6816,6 +7197,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-01",
         "topics": []
       },
       {
@@ -6825,6 +7207,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-21",
         "topics": []
       },
       {
@@ -6834,6 +7217,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-03",
         "topics": [
           "ai",
           "product",
@@ -6847,6 +7231,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-28",
         "topics": []
       },
       {
@@ -6856,6 +7241,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-28",
         "topics": []
       },
       {
@@ -6865,6 +7251,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-13",
         "topics": [
           "revenue"
         ]
@@ -6876,6 +7263,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-16",
         "topics": [
           "creator"
         ]
@@ -6887,6 +7275,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "verified",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-02",
         "topics": [
           "creator",
           "revenue",
@@ -7043,6 +7432,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-08-25",
         "topics": []
       },
       {
@@ -7052,6 +7442,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-22",
         "topics": []
       },
       {
@@ -7061,6 +7452,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2022-08-09",
         "topics": []
       },
       {
@@ -7070,6 +7462,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2022-11-30",
         "topics": []
       },
       {
@@ -7079,6 +7472,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-10-09",
         "topics": []
       },
       {
@@ -7088,6 +7482,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-08-16",
         "topics": []
       },
       {
@@ -7097,6 +7492,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-10-24",
         "topics": []
       },
       {
@@ -7106,6 +7502,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-06-05",
         "topics": []
       },
       {
@@ -7115,6 +7512,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-04-28",
         "topics": []
       },
       {
@@ -7124,6 +7522,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-09-22",
         "topics": []
       },
       {
@@ -7133,6 +7532,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2023-02-01",
         "topics": []
       },
       {
@@ -7142,6 +7542,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-12-04",
         "topics": []
       },
       {
@@ -7151,6 +7552,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-28",
         "topics": []
       },
       {
@@ -7160,6 +7562,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-20",
         "topics": []
       },
       {
@@ -7169,6 +7572,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-09-09",
         "topics": []
       },
       {
@@ -7178,6 +7582,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-12",
         "topics": []
       },
       {
@@ -7187,6 +7592,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-20",
         "topics": []
       },
       {
@@ -7196,6 +7602,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-03-13",
         "topics": []
       },
       {
@@ -7205,6 +7612,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-26",
         "topics": []
       },
       {
@@ -7227,6 +7635,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-27",
         "topics": []
       },
       {
@@ -7261,6 +7670,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-20",
         "topics": []
       },
       {
@@ -7270,6 +7680,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-13",
         "topics": []
       },
       {
@@ -7279,6 +7690,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-07",
         "topics": []
       },
       {
@@ -7301,6 +7713,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-06-30",
         "topics": []
       },
       {
@@ -7310,6 +7723,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-03",
         "topics": []
       },
       {
@@ -7319,6 +7733,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-15",
         "topics": []
       },
       {
@@ -7328,6 +7743,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-11",
         "topics": []
       },
       {
@@ -7350,6 +7766,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-17",
         "topics": []
       },
       {
@@ -7359,6 +7776,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-07",
         "topics": []
       },
       {
@@ -7368,6 +7786,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-16",
         "topics": []
       },
       {
@@ -7377,6 +7796,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-28",
         "topics": []
       },
       {
@@ -7552,6 +7972,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-21",
         "topics": []
       },
       {
@@ -7732,6 +8153,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-08-29",
         "topics": []
       },
       {
@@ -7741,6 +8163,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-08-20",
         "topics": []
       },
       {
@@ -7750,6 +8173,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-28",
         "topics": []
       },
       {
@@ -7759,6 +8183,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-05",
         "topics": []
       },
       {
@@ -7768,6 +8193,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-12",
         "topics": []
       },
       {
@@ -7777,6 +8203,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2023-01-07",
         "topics": []
       },
       {
@@ -7786,6 +8213,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-16",
         "topics": [
           "ai"
         ]
@@ -7797,6 +8225,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-21",
         "topics": []
       },
       {
@@ -7815,6 +8244,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-23",
         "topics": []
       },
       {
@@ -7833,6 +8263,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-10",
         "topics": []
       },
       {
@@ -7842,6 +8273,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-21",
         "topics": [
           "ai"
         ]
@@ -7853,6 +8285,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-28",
         "topics": [
           "ai"
         ]
@@ -7864,6 +8297,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-24",
         "topics": [
           "product"
         ]
@@ -7875,6 +8309,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-06-08",
         "topics": [
           "distribution",
           "seo",
@@ -7888,6 +8323,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-28",
         "topics": [
           "distribution",
           "seo",
@@ -7901,6 +8337,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-16",
         "topics": [
           "pricing",
           "paywall",
@@ -7914,6 +8351,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-18",
         "topics": [
           "ai",
           "onboarding",
@@ -7927,6 +8365,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-07",
         "topics": [
           "revenue"
         ]
@@ -7938,6 +8377,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-10",
         "topics": [
           "revenue"
         ]
@@ -7949,6 +8389,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-22",
         "topics": [
           "revenue"
         ]
@@ -8115,6 +8556,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-07",
         "topics": [
           "revenue"
         ]
@@ -8126,6 +8568,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-12",
         "topics": []
       },
       {
@@ -8135,6 +8578,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-12-14",
         "topics": []
       },
       {
@@ -8144,6 +8588,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-19",
         "topics": []
       },
       {
@@ -8153,6 +8598,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-03",
         "topics": []
       },
       {
@@ -8162,6 +8608,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-24",
         "topics": []
       },
       {
@@ -8171,6 +8618,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-28",
         "topics": [
           "creator"
         ]
@@ -8182,6 +8630,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-15",
         "topics": [
           "ads"
         ]
@@ -8193,6 +8642,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-05",
         "topics": []
       },
       {
@@ -8202,6 +8652,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-30",
         "topics": []
       },
       {
@@ -8220,6 +8671,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-28",
         "topics": [
           "brand"
         ]
@@ -8231,6 +8683,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-19",
         "topics": [
           "ai"
         ]
@@ -8242,6 +8695,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
         "topics": [
           "ads",
           "ai"
@@ -8254,6 +8708,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
         "topics": [
           "ai",
           "ads"
@@ -8266,6 +8721,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-16",
         "topics": []
       },
       {
@@ -8275,6 +8731,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-15",
         "topics": [
           "hiring"
         ]
@@ -8286,6 +8743,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
         "topics": [
           "creator"
         ]
@@ -8297,6 +8755,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-02-21",
         "topics": []
       },
       {
@@ -8306,6 +8765,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-15",
         "topics": []
       },
       {
@@ -8315,6 +8775,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-24",
         "topics": []
       },
       {
@@ -8324,6 +8785,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-18",
         "topics": []
       },
       {
@@ -8333,6 +8795,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-17",
         "topics": [
           "ai"
         ]
@@ -8344,6 +8807,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-10",
         "topics": [
           "revenue"
         ]
@@ -8355,6 +8819,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-18",
         "topics": [
           "onboarding"
         ]
@@ -8366,6 +8831,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-23",
         "topics": [
           "ai",
           "pricing",
@@ -8379,6 +8845,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-22",
         "topics": [
           "ai"
         ]
@@ -8390,6 +8857,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-24",
         "topics": [
           "pricing"
         ]
@@ -8401,6 +8869,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-04",
         "topics": [
           "revenue",
           "onboarding"
@@ -8413,6 +8882,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
         "topics": [
           "retention"
         ]
@@ -8424,6 +8894,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-06",
         "topics": [
           "product"
         ]
@@ -8435,6 +8906,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-23",
         "topics": [
           "hiring"
         ]
@@ -8446,6 +8918,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-20",
         "topics": []
       },
       {
@@ -8455,6 +8928,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": []
       },
       {
@@ -8464,6 +8938,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-24",
         "topics": [
           "ads"
         ]
@@ -8475,6 +8950,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-03",
         "topics": []
       },
       {
@@ -8484,6 +8960,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-19",
         "topics": [
           "hiring",
           "ai"
@@ -8612,6 +9089,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-25",
         "topics": [
           "ai"
         ]
@@ -8623,6 +9101,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-12",
         "topics": [
           "hiring"
         ]
@@ -8647,6 +9126,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": [
           "ugc",
           "creator"
@@ -8674,6 +9154,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
         "topics": [
           "ugc"
         ]
@@ -8685,6 +9166,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-07",
         "topics": []
       },
       {
@@ -8714,6 +9196,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": []
       },
       {
@@ -8723,6 +9206,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
         "topics": [
           "creator",
           "ai"
@@ -8735,6 +9219,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
         "topics": [
           "brand",
           "revenue",
@@ -8748,6 +9233,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-06",
         "topics": [
           "ai",
           "ugc"
@@ -8760,6 +9246,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-01",
         "topics": [
           "ads"
         ]
@@ -8771,6 +9258,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-20",
         "topics": [
           "ads"
         ]
@@ -8782,6 +9270,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-08",
         "topics": [
           "ads"
         ]
@@ -8793,6 +9282,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": [
           "ads"
         ]
@@ -8804,6 +9294,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": [
           "ads"
         ]
@@ -8815,6 +9306,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-13",
         "topics": [
           "ads"
         ]
@@ -8826,6 +9318,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-28",
         "topics": [
           "onboarding",
           "paywall"
@@ -8838,6 +9331,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": [
           "onboarding",
           "paywall"
@@ -8864,6 +9358,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-10",
         "topics": [
           "onboarding",
           "paywall"
@@ -8903,6 +9398,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-17",
         "topics": [
           "onboarding",
           "paywall"
@@ -8928,6 +9424,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-20",
         "topics": [
           "onboarding",
           "paywall"
@@ -8940,6 +9437,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-30",
         "topics": [
           "onboarding",
           "paywall"
@@ -8966,6 +9464,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-10",
         "topics": [
           "pricing",
           "onboarding",
@@ -8979,6 +9478,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-05",
         "topics": [
           "pricing",
           "onboarding",
@@ -9005,6 +9505,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": [
           "pricing",
           "onboarding",
@@ -9018,6 +9519,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-24",
         "topics": [
           "pricing",
           "onboarding",
@@ -9045,6 +9547,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": [
           "pricing",
           "onboarding",
@@ -9058,6 +9561,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
         "topics": [
           "pricing",
           "onboarding",
@@ -9084,6 +9588,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-06",
         "topics": [
           "ads",
           "retention"
@@ -9096,6 +9601,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-22",
         "topics": [
           "ads",
           "retention"
@@ -9108,6 +9614,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-10",
         "topics": [
           "ads",
           "retention"
@@ -9120,6 +9627,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-16",
         "topics": [
           "ads",
           "retention"
@@ -9161,6 +9669,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-28",
         "topics": [
           "hiring",
           "paywall",
@@ -9177,6 +9686,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-24",
         "topics": [
           "hiring",
           "paywall",
@@ -9193,6 +9703,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-21",
         "topics": [
           "hiring",
           "paywall",
@@ -9209,6 +9720,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-24",
         "topics": [
           "hiring",
           "paywall",
@@ -9225,6 +9737,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": [
           "hiring",
           "paywall",
@@ -9241,6 +9754,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-23",
         "topics": [
           "hiring",
           "paywall",
@@ -9257,6 +9771,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "secondary",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-18",
         "topics": [
           "hiring",
           "paywall",
@@ -10613,6 +11128,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-07",
         "topics": []
       },
       {
@@ -10622,6 +11138,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-04-03",
         "topics": []
       },
       {
@@ -10631,6 +11148,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-26",
         "topics": []
       },
       {
@@ -10808,6 +11326,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-28",
         "topics": []
       },
       {
@@ -11024,6 +11543,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-07-25",
         "topics": []
       },
       {
@@ -11033,6 +11553,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-01-19",
         "topics": []
       },
       {
@@ -11194,6 +11715,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-19",
         "topics": []
       },
       {
@@ -11545,6 +12067,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "curated",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-28",
         "topics": [
           "onboarding",
           "paywall",
@@ -12121,6 +12644,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "curated",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-07-17",
         "topics": [
           "onboarding",
           "revenue"
@@ -12230,6 +12754,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "curated",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-27",
         "topics": [
           "acquisition",
           "retention"
@@ -12391,6 +12916,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "curated",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-10-21",
         "topics": [
           "product"
         ]
@@ -12455,6 +12981,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-16",
         "topics": []
       },
       {
@@ -12600,6 +13127,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "curated",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-08",
         "topics": [
           "product",
           "distribution"
@@ -12612,6 +13140,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "curated",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-14",
         "topics": []
       },
       {
@@ -12621,6 +13150,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "curated",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-26",
         "topics": []
       },
       {
@@ -12630,6 +13160,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2025-11-25",
         "topics": []
       },
       {
@@ -12842,6 +13373,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "curated",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-03-09",
         "topics": [
           "revenue",
           "acquisition"
@@ -12854,6 +13386,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "curated",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-05-04",
         "topics": [
           "seo"
         ]
@@ -12865,6 +13398,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "curated",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-08-22",
         "topics": [
           "product",
           "experiment",
@@ -13096,6 +13630,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "curated",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2026-09-23",
         "topics": [
           "revenue",
           "product"
@@ -13149,6 +13684,7 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube",
         "evidence": "reference",
         "checkedAt": "2026-10-28",
+        "publishedAt": "2024-08-20",
         "topics": []
       },
       {
@@ -14517,6 +15053,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "verified",
         "checkedAt": "2026-10-29",
+        "publishedAt": "2026-02-13",
         "topics": [
           "distribution",
           "open source",
@@ -14904,6 +15441,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "verified",
         "checkedAt": "2026-10-29",
+        "publishedAt": "2025-04-01",
         "topics": [
           "creative strategy",
           "hooks",
@@ -14921,6 +15459,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "verified",
         "checkedAt": "2026-10-29",
+        "publishedAt": "2025-04-29",
         "topics": [
           "hook",
           "CTA",
@@ -14956,6 +15495,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "verified",
         "checkedAt": "2026-10-29",
+        "publishedAt": "2024-10-30",
         "topics": [
           "retention",
           "habit loop",
@@ -14994,6 +15534,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x",
         "evidence": "verified",
         "checkedAt": "2026-10-29",
+        "publishedAt": "2026-10-28",
         "topics": [
           "organic",
           "Facebook Reels",

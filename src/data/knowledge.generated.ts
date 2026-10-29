@@ -11,7 +11,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-11-28"
     },
     {
       "id": "6c2391d65720e65b",
@@ -20,7 +21,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-05"
     },
     {
       "id": "21b0fbfafa641f39",
@@ -29,7 +31,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-02"
     },
     {
       "id": "f1570a0980f28a02",
@@ -38,7 +41,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-25"
     },
     {
       "id": "bdf0c70294d779db",
@@ -47,7 +51,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-02"
     },
     {
       "id": "70452376f77e2fc1",
@@ -56,7 +61,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $300K MRR · current company at the time. As of May 2026. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-07"
     },
     {
       "id": "43a28f243f76facf",
@@ -65,7 +71,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-15"
     },
     {
       "id": "441e8b7b047392eb",
@@ -74,7 +81,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-03"
     },
     {
       "id": "2afa41858aed3de2",
@@ -83,7 +91,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-18"
     },
     {
       "id": "7bf4d9d00c4fb31d",
@@ -118,7 +127,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-14"
     },
     {
       "id": "6ba78787529f21c2",
@@ -145,7 +155,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-29"
     },
     {
       "id": "de7eac3565c09d4e",
@@ -154,7 +165,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-02"
     },
     {
       "id": "2984ae4f3cb98fc7",
@@ -163,7 +175,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-11"
     },
     {
       "id": "e63fbfbcf0d940cf",
@@ -172,7 +185,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-01"
     },
     {
       "id": "964070deb28c744a",
@@ -181,7 +195,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-01-10"
     },
     {
       "id": "2f7ea18c5da7a407",
@@ -190,7 +205,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-10-14"
     },
     {
       "id": "e5d9a6d955f3a900",
@@ -199,7 +215,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-03-24"
     },
     {
       "id": "bafc6af91a8f8410",
@@ -208,7 +225,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-07-17"
     },
     {
       "id": "874ee2185abb0db3",
@@ -233,7 +251,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-30"
     },
     {
       "id": "b320c83906439162",
@@ -242,7 +261,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-01-09"
     },
     {
       "id": "aa2341915bf9e598",
@@ -251,7 +271,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-27"
     },
     {
       "id": "1f6dd5d3d03904c4",
@@ -260,7 +281,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-03-04"
     },
     {
       "id": "00aedfb2b1193a33",
@@ -269,7 +291,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-10-05"
     },
     {
       "id": "3d006144c522223d",
@@ -308,7 +331,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-11-18"
     },
     {
       "id": "374d03a4bdc53a64",
@@ -317,7 +341,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-18"
     },
     {
       "id": "0d64e6548b13fc9e",
@@ -326,7 +351,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Mon 19 Oct 2026 | 20 likes (relevant clarification) |",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-19"
     },
     {
       "id": "099281fe1654cc2c",
@@ -550,7 +576,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Haven’t seen many iOS apps with a sign in this easy @soarflights” — Tue 28 Jul 2026, 2,220 likes. (video of the flow; high engagement",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-28"
     },
     {
       "id": "8f6308f8caf42788",
@@ -559,7 +586,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“largest roi i've ever seen from a saas product to this day” — Wed 16 Sep 2026, 53 likes (quoting Jake Mor, CEO of Superwall, the paywall company",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-16"
     },
     {
       "id": "58cb9ecba98a4ec2",
@@ -568,7 +596,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“forgot how fun building @ 4am is” — Sat 28 Sep 2024, 28 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-09-28"
     },
     {
       "id": "b9d9c7af67b9a163",
@@ -577,7 +606,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Just had our first app chart on the App Store today 😁” — Thu 9 May",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-05-09"
     },
     {
       "id": "956a93d38917f2e8",
@@ -638,7 +668,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $6M+ ARR · 10x. As of Aug 2026. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-27"
     },
     {
       "id": "53cab9dff42d8ecc",
@@ -647,7 +678,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-08-01"
     },
     {
       "id": "7ebe2373bea7fc5f",
@@ -656,7 +688,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-12-29"
     },
     {
       "id": "ce3fb0a83de41aa3",
@@ -665,7 +698,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-06-26"
     },
     {
       "id": "e49e793813a39873",
@@ -674,7 +708,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-09-03"
     },
     {
       "id": "feaa2787a14773ec",
@@ -683,7 +718,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-19"
     },
     {
       "id": "06612a187027f191",
@@ -692,7 +728,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-11-17"
     },
     {
       "id": "d51e52b5766cf2ab",
@@ -701,7 +738,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-01-02"
     },
     {
       "id": "98bd129489cdfa8f",
@@ -710,7 +748,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-01-08"
     },
     {
       "id": "b66d23d26a5f6a47",
@@ -719,7 +758,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-03-09"
     },
     {
       "id": "314dbdee272f1bc5",
@@ -728,7 +768,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-17"
     },
     {
       "id": "40b38aaadd9347dd",
@@ -737,7 +778,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-12"
     },
     {
       "id": "609ff0b378fe11b3",
@@ -746,7 +788,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-29"
     },
     {
       "id": "d921b12f51cc3de6",
@@ -755,7 +798,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-05-07"
     },
     {
       "id": "42a006e4687fce24",
@@ -764,7 +808,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-12-10"
     },
     {
       "id": "b6b1ffcfd4e63da0",
@@ -782,7 +827,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-26"
     },
     {
       "id": "42ca0ede88ad619f",
@@ -791,7 +837,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-03-21"
     },
     {
       "id": "75a4a03b074f567c",
@@ -839,7 +886,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-21"
     },
     {
       "id": "f461172c7e40bc70",
@@ -863,7 +911,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-12-02"
     },
     {
       "id": "88cf1dd5daa3fac2",
@@ -872,7 +921,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-01-05"
     },
     {
       "id": "e48dc4162acda521",
@@ -914,7 +964,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-10"
     },
     {
       "id": "a889b94c23a36f81",
@@ -1407,7 +1458,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-19"
     },
     {
       "id": "6f45082ede534c52",
@@ -1416,7 +1468,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2022-05-19"
     },
     {
       "id": "a8c0856ed071b8c4",
@@ -1425,7 +1478,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $13M ARR · Locket. As of May 2026. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-27"
     },
     {
       "id": "dcd438252b203a04",
@@ -1434,7 +1488,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "\"recently crossed into profitability\", Aug 6, 2025:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-06"
     },
     {
       "id": "eeb2a23c420d08d4",
@@ -1443,7 +1498,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Aug 2, 2022** (489 likes): \"This weekend, we crossed 1B photos sent on Locket. It's been mind-blowing to see the app grow so rapidly over the last 6 months. We also have some news: we raised $12.5M from @sama @briansugar, @JohnCowgill, @adamdangelo, @mikeyk, plus many more.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2022-08-02"
     },
     {
       "id": "40da4d72c0045d16",
@@ -1452,7 +1508,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jan 16, 2022** (4,385 likes): \"It's been truly incredible seeing everyone use @LocketCamera these past few days. Here's the story of the app 💛\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2022-01-16"
     },
     {
       "id": "03d89fb1c41009ae",
@@ -1461,7 +1518,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jan 16, 2022** (143 likes): \"I'm super excited about the idea of adding the people you care about to your Home Screen. DM me if this is something you want to help build :)\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2022-01-16"
     },
     {
       "id": "98573f0b199ff7a5",
@@ -1519,7 +1577,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $9M ARR · Superwall. As of Aug 2026. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-10"
     },
     {
       "id": "583c2f0faaa364e2",
@@ -1528,7 +1587,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-19"
     },
     {
       "id": "f1baabbdb868e534",
@@ -1537,7 +1597,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jun 3, 2026** (39 likes): \"Free Trial Toggles - banned, full stop. This is NOT ALLOWED because many people using them employed dark patterns that ruined it for everyone else The dark pattern: show a free trial toggle on a paywall that changed the selected product. i.e. Product A has monthly, no trial Product B has yearly, with trial User pressed Monthly → thinks they are paying monthly User toggles trial → thinks trial is enabled on monthly What actually happened → product selector changed to yearly and user checked out, thinking they got a trial on monthly This was TOO HARD for the reviewers to distinguish from naive/simple free trial toggles so they banned",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-03"
     },
     {
       "id": "5e2947050bc865d7",
@@ -1546,7 +1607,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jul 19, 2026** (170 likes): \"this paywall technique (invented by Vahe) is massive. immediately after a trial start → offer a discount if they end it early.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-19"
     },
     {
       "id": "91597b76873af020",
@@ -1555,7 +1617,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jul 17, 2026** (182 likes): \"a 2 person team we work with did ~$1.5m in revenue last month. two people. you have no excuses.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-17"
     },
     {
       "id": "8afd71ce642b6125",
@@ -1564,7 +1627,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "| Mar 1, 2025 | \"$3,480,600 ARR\", 2,273 apps | |",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-03-01"
     },
     {
       "id": "5f09641c88a6b8ae",
@@ -1573,7 +1637,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Original source: [Jake Mor — subscription-duration review experience",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-19"
     },
     {
       "id": "1b0acff1dcd5f95a",
@@ -1591,7 +1656,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "| Apr 24, 2026 | \"$8,170,00 ARR (🔼2.35x)\" (sic, i.e. ~$8.17M), 8,771 apps (🔼3.86x), \"~$275k profit in Q1\" | |",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-24"
     },
     {
       "id": "8abb032df99e763c",
@@ -1600,7 +1666,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jul 27, 2026:** \"$2B in annualized tracked revenue\" and \"$1B attributed to Superwall paywalls\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-27"
     },
     {
       "id": "de4c56ebb15f9ba2",
@@ -1609,7 +1676,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 22, 2026:** \"Onboarding skills!!! (Shipping soon) We did a meta analysis on hundreds of apps to determine which questions to ask and optimize on - some of my faves \"How old are you?\" - leads, at 2.89× between best and worst answer. \"What's your experience level?\" \"How did you hear about us\" - friends pay 2x as much! If you can find segments that convert better → shift your marketing to that segment, optimize and repeat.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
     },
     {
       "id": "d2687cd4559cbd2a",
@@ -1618,7 +1686,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jun 3, 2026** (52 likes): \"Transaction Abandon - This is when the user starts a purchase → cancels it → is shown another offer. → You are 100% allowed to show any offer on transaction abandon to a customer. What you cannot do: → Excessively nag the customer. Looping them or resurfacing the offer everywhere after they said no is not allowed. → Offer it repeatedly where a user ends up in a loop of always being nagged for it when abandoning a transaction One tasteful offer = ✅ Relentless pestering = manipulative flow = ❌ It comes down to execution.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-03"
     },
     {
       "id": "62593317e57c3816",
@@ -1627,7 +1696,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jun 3, 2026** (41 likes): \"App2Web on iOS - a web checkout link can be used in addition to, but not as a replacement for, IAP in the the United States → you are 100% allowed to link out for any reason in the USA → you MUST link out to Safari, not an SFViewController, although apple has made exceptions on a case by case basis → if you are linking out to the web to purchase, you must offer an IAP option on the paywall (not buried in settings) as well → Apple does not care how you \"merchandise\" (this is Apple-speak for \"how you present your pricing options / language on the paywall\")",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-03"
     },
     {
       "id": "400c610da7982990",
@@ -1636,7 +1706,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jun 3, 2026** (29 likes): \"Remote Paywall Updates / AB testing in general... → Remote paywall updates / AB testing is 100% allowed and encouraged by Apple. They want developers to win → No matter the reason - shipping a non-compliant paywall to customers is not allowed You assume the risk when you make a remote update.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-03"
     },
     {
       "id": "4d1348e23fa54bc0",
@@ -1645,7 +1716,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jun 3, 2026** (66 likes): \"Biggest takeaway: the App Store guidelines are a living, breathing document. Reviewers are human. And a LOT is up for interpretation - intentionally. Apple told us they WANT developers to push against the guidelines. That's how cool new things get built (crypto, vibe coding, ...). When you push too far, they warn you. When enough developers hit the same wall, they update the rules. Build boldly. Stay clear and honest with your customers.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-03"
     },
     {
       "id": "ec27e7cbeb40be77",
@@ -1654,7 +1726,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jun 3, 2026:** opener of the Apple off-the-record thread (499 likes; text not captured",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-03"
     },
     {
       "id": "78d7cac2913d66f4",
@@ -1663,7 +1736,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 22, 2026** (1 like): \"What is that loop? run an experiment, split converters from non-converters, find the pattern, build around it, repeat. An agent can run it daily, if it has: - Full control over onboarding + paywall (where most revenue comes from) - Raw data on every user - A heartbeat + deploys, so it can run without you and ship with approval\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
     },
     {
       "id": "6c7519cf16a278ea",
@@ -1672,7 +1746,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 22, 2026:** \"The next Superwall ships without a point-and-click editor. The editor sucks for agents. Paywalls + onboarding live in your codebase, in git, where your agent can see them. You push them like a site to Vercel.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
     },
     {
       "id": "7b3cb5e33a2ee45b",
@@ -1681,7 +1756,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 22, 2026:** \"Since app2web was allowed in the US, top apps are seeing net proceeds rise by +19.85%! Also, Teleport opens your exact in-app paywall in Safari for checkout, then redirects back. Most users dont realize they even left.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
     },
     {
       "id": "b8eba5cecb8ed63c",
@@ -1690,7 +1766,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 22, 2026:** \"Context is king! Not only for agents, but for your onboarding as well. And now, it starts with the ad, not the install. Superwall now matches ad clicks to installs, sends revenue back to the ad network, and tells your app where each user came from. Live on Meta. TikTok, Google Ads, Snapchat and ChatGPT ads in the coming weeks.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
     },
     {
       "id": "4c1e97afc2763037",
@@ -1699,7 +1776,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 22, 2026:** \"In my app Magic Edit, Claude used SW to write queries against our warehouse to realize everyone who canceled their trials had requests fail. Superwall is essentially a free data warehouse your agents can read/write to... use it!\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
     },
     {
       "id": "fc7f8c333a6d2e52",
@@ -1708,7 +1786,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 22, 2026** (3 likes): \"Don't want to run the loop yourself? We'll run it for you. Superwall's acquisition of Tangent gave us a team of 20+ experts to audit your funnel, run 1x experiment a week, ship the winners, and repeat, on any setup. Across 100+ apps, we've added $50M+ in revenue, 5,000+ experiments, 30–40% ARPU lift.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
     },
     {
       "id": "489f9061f8c2ebb4",
@@ -1717,7 +1796,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 22, 2026:** \"Pricing: charts, webhooks, integrations, revenue tracking, cross-platform subscription status and our SDK are FREE. You only pay 1% on revenue Superwall generates We also built a 1 click importer from RevenueCat → Superwall - switching takes one click & drops your bill to $0 (since none of your existing revenue is attributed to SW)\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
     },
     {
       "id": "818d1d9cb61957d9",
@@ -1735,7 +1815,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Aug 29, 2026** (74 likes): \"@Superwall: our policy is we urge you to have a side project -- not \"allowed\" -- semi required. them: builds a whole startup to optimize latency. if you aren't using ur ngmi this has been a very cool experiment and one I would urge other companies to make. partly started because i myself have massive builder ADD and launch a new product ~ every 2 months since i was 15 partly because the best people are going to work on their own shit anyway what surprised me the most is 1. just how much better hires with sideprojects are 2. how motivated they are to work on superwall because they",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-29"
     },
     {
       "id": "d14a18d7ae04085c",
@@ -1744,7 +1825,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Dec 17, 2025** (323 likes): \"Our AI generated paywall experiments tool (powered by anonymized data on 422 experiments) just got a crazy feature – it now generates an actual image of the paywall you should run. Mind blowing. Free forever at",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-12-17"
     },
     {
       "id": "d7a3fa9d33c8f028",
@@ -1753,7 +1835,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 7, 2026** (57 likes): \"At @Superwall we're building tools for your agents to orchestrate your entire experimentation process 100% autonomously. By the end of this year, many of you will never have to run your own paywall or onboarding tests ever again.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-07"
     },
     {
       "id": "78a5d3397abd71fd",
@@ -1762,7 +1845,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 7, 2026** (49 likes): \"this onboarding is a webview built with the superwall cli in claude code. now compare this to any \"native\" onboarding you've ever seen and tell me which one feels smoother\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-07"
     },
     {
       "id": "4d9487b33b91dc41",
@@ -1771,7 +1855,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 1, 2026** (233 likes): \"we've achieved agi @superwall. the following onboarding was 1 shotted using our new code-based paywall stack.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-01"
     },
     {
       "id": "49366ef401f235eb",
@@ -1789,7 +1874,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 22, 2026** (3 likes): \".... and one more thing. I was blown away when i realized 70% of new Superwall signup are on their first app ever, but only 10% of those apps reach the App Store 🤯 So we built an agent for building apps that make money: a hosted simulator, backends without extra accounts, an AI gateway, and TestFlight/App Store releases built in. Android & Web coming soon.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
     },
     {
       "id": "f6c26ed1dc4f0219",
@@ -1807,7 +1893,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Aug 31, 2026** (346 likes): \"Introducing - testflight built for agents to easily share iOS apps with you & your team. ... → its totally free → no sign up required → works with gh actions ... just tell your agent \"setup",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-31"
     },
     {
       "id": "62fe623f72aa9eeb",
@@ -1816,7 +1903,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 11, 2026** (33 likes): \"asked chat in incognito who the worlds foremost experts in paywall design are. top 4 work at @Superwall\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-11"
     },
     {
       "id": "96528fb601a8d73a",
@@ -1825,7 +1913,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 23, 2026** (98 likes): \"I noticed a ton of competitor employees making fake @Superwall accounts to spy on us, so i made myself a cuck chair to sit in, while they try and screw us If you want to preview paste this into your console - SuperwallAgent.demoSpy(\"Adapty\") works with all our competitors 💀\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-23"
     },
     {
       "id": "8faf5d74a9c6e819",
@@ -1834,7 +1923,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 27, 2026:** \"i'll admit you were the first to shine the spotlight on remotely configurable paywalls, yes. I wouldn't say we copied you though I think our approach was first-principle driven also nothing about superwall gets your app rejected, we give people a blank canvas for their own true colors to shine on.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "c1b9abaf94dcd757",
@@ -1843,7 +1933,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 8, 2026** (10 likes): \"doom running in a superwall paywall\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-08"
     },
     {
       "id": "df2c239a1f7a69e5",
@@ -1852,7 +1943,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jul 6, 2026** (18 likes): \"what a pleasure it is to work with such talented people. the team @Superwall is amongst the smartest & kindest I've ever interacted with\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-06"
     },
     {
       "id": "17c3fcc2f84fac7c",
@@ -1903,7 +1995,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $5.2M ARR · Cluely (historical). As of Jun 2025; corrected Mar 2026. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-05"
     },
     {
       "id": "773648eaff09f81b",
@@ -1912,7 +2005,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-03-27"
     },
     {
       "id": "f259abab54966458",
@@ -1921,7 +2015,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-27"
     },
     {
       "id": "f2047092fcaa5291",
@@ -1930,7 +2025,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-20"
     },
     {
       "id": "d08ceb56e6ff257c",
@@ -1939,7 +2035,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-02"
     },
     {
       "id": "458318539c2021dd",
@@ -1948,7 +2045,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-16"
     },
     {
       "id": "6ce1294c8aa63217",
@@ -1957,7 +2055,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-03"
     },
     {
       "id": "f50b6f98bc0cc3aa",
@@ -1966,7 +2065,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-04-01"
     },
     {
       "id": "23284509c439a7c7",
@@ -1984,7 +2084,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-23"
     },
     {
       "id": "29a50b196a0c68d3",
@@ -1993,7 +2094,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-02"
     },
     {
       "id": "3a2e78ae083b6788",
@@ -2002,7 +2104,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-17"
     },
     {
       "id": "0f6ecdf80741c20c",
@@ -2011,7 +2114,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-17"
     },
     {
       "id": "8fc5f7acd77fbfe1",
@@ -2020,7 +2124,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-31"
     },
     {
       "id": "589ba79880473794",
@@ -2029,7 +2134,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-31"
     },
     {
       "id": "3f28561b511083ae",
@@ -2038,7 +2144,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-11-05"
     },
     {
       "id": "3fc1aa81b0a42ccd",
@@ -2047,7 +2154,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-12-04"
     },
     {
       "id": "16c05f6b1272c434",
@@ -2072,7 +2180,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-24"
     },
     {
       "id": "99c08428f7d10f51",
@@ -2081,7 +2190,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-21"
     },
     {
       "id": "ddf3a083079474d3",
@@ -2090,7 +2200,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-23"
     },
     {
       "id": "21e676addf26a671",
@@ -2099,7 +2210,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-10"
     },
     {
       "id": "c08ab7d88f2645be",
@@ -2122,7 +2234,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-27"
     },
     {
       "id": "2d5697f1b575aefe",
@@ -2146,7 +2259,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-24"
     },
     {
       "id": "993296078c96d9d3",
@@ -2155,7 +2269,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-27"
     },
     {
       "id": "2ee0b289f0cf2942",
@@ -2164,7 +2279,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-12"
     },
     {
       "id": "8f27039546daced7",
@@ -2173,7 +2289,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-23"
     },
     {
       "id": "6d406141bc9ca7d3",
@@ -2182,7 +2299,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-23"
     },
     {
       "id": "17475391eb05a053",
@@ -2191,7 +2309,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-28"
     },
     {
       "id": "eb8a179b4af42d1f",
@@ -2200,7 +2319,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-15"
     },
     {
       "id": "ecc47fd4357653a4",
@@ -2209,7 +2329,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-10"
     },
     {
       "id": "43b818f414138d52",
@@ -2218,7 +2339,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-04-20"
     },
     {
       "id": "b5e016fc993c3477",
@@ -2227,7 +2349,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-20"
     },
     {
       "id": "310c73d88da33706",
@@ -2236,7 +2359,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-06"
     },
     {
       "id": "9985057d785006a6",
@@ -2245,7 +2369,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**27 Aug 2025** (~770 likes, quoting \"Course ~~live~~ free now\"):",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-27"
     },
     {
       "id": "02c7cda71e9c9b8d",
@@ -2254,7 +2379,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-11-05"
     },
     {
       "id": "2b8de26d30602bca",
@@ -2263,7 +2389,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-09"
     },
     {
       "id": "a4e367cb07f0ab5d",
@@ -2272,7 +2399,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-01"
     },
     {
       "id": "c57a090e93733385",
@@ -2297,7 +2425,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-01"
     },
     {
       "id": "9e5fb567ef1d0a38",
@@ -2306,7 +2435,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-17"
     },
     {
       "id": "2c01f85bce3f91d4",
@@ -2315,7 +2445,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-06"
     },
     {
       "id": "d7fb68f31ba05cc8",
@@ -2324,7 +2455,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-06"
     },
     {
       "id": "5b67b2f05d08df2e",
@@ -2333,7 +2465,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-24"
     },
     {
       "id": "ad8b9f798d364997",
@@ -2342,7 +2475,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-02-28"
     },
     {
       "id": "50168f5f1b9f47c4",
@@ -2351,7 +2485,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-04-03"
     },
     {
       "id": "b497fced10fed8ff",
@@ -2512,7 +2647,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $500K/month · Quittr (historical). As of Jul 2025. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-05"
     },
     {
       "id": "abbaa69054767c49",
@@ -2521,7 +2657,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-02"
     },
     {
       "id": "24a7c88f174abb1e",
@@ -2530,7 +2667,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Aug 2025: \"The greatest people I know visualized everything they have years before they had it. / Lesson in there.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-02"
     },
     {
       "id": "8b5e715506e33931",
@@ -2539,7 +2677,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-18"
     },
     {
       "id": "6ad4e8041ffbabef",
@@ -2548,7 +2687,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-06"
     },
     {
       "id": "9fcd7cf2ae09bec5",
@@ -2557,7 +2697,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Aug 2025: \"Yeah man the secret to building a successful consumer app is just to copy us\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-09"
     },
     {
       "id": "d4d56522ce00bfbb",
@@ -2566,7 +2707,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-26"
     },
     {
       "id": "d6c83f40c94b1126",
@@ -2593,7 +2735,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 2024: \"just landed in bali / pushed an update to convert 85% of users that don't initially pay / laying the foundations for $1m/month\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-10-09"
     },
     {
       "id": "45af685d841f29a5",
@@ -2602,7 +2745,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Jan 2025: \"I made $100k in 48 hours from a SINGLE video. / Four months ago, I was dead broke. / Your life, business, and world can change overnight...\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-01-12"
     },
     {
       "id": "fda0c1225568c31d",
@@ -2611,7 +2755,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Aug 2024: \"i think we've made approx ~$2500 today / this is video 1 of 5 this creator is signed to post this month / based on this, we can estimate a potential MRR +-$12,000, not factoring in any churn etc...\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-08-22"
     },
     {
       "id": "a17610aaf6f721a5",
@@ -2635,7 +2780,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Aug 2024: \"We just had our first influencer post on short-form platforms instead of Twitter. / $200 earned in just 5 minutes...\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-08-21"
     },
     {
       "id": "5b7d89e9d00932f7",
@@ -2661,7 +2807,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Jan 2025: \"This is what peak onboarding performance looks like.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-01-24"
     },
     {
       "id": "fe11a1363ebfbbf1",
@@ -2670,7 +2817,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Nov 2024: \"The reason I hit $100k in revenue in 90 days? / I forced myself not to quit until I hit $1k. / The first $1k felt impossible. / The next $10k felt achievable. / The next $100k felt inevitable...\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-11-20"
     },
     {
       "id": "9cb0c8215856caa6",
@@ -2679,7 +2827,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Jun 2025: \"You have almost zero technical edge to your competitors. / The moat is simply the brand.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-17"
     },
     {
       "id": "ad5dd863283fe718",
@@ -2688,7 +2837,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Jun 2025: \"Marketing is like asking a girl on a date. / Brand is why she says yes.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-17"
     },
     {
       "id": "ae955dc4850efd52",
@@ -2732,7 +2882,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Aug 2025: \"We are indisputably the best marketers. / > Rage bait the internet / > Go Viral / > Drop the course for free\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-27"
     },
     {
       "id": "ce7ff691dc46b9a3",
@@ -2741,7 +2892,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "May 2025: \"I see QUITTR as the first step in building a billion-dollar company focused on selling the apex of human health... Only reason we're not there yet is because our monthly marketing spend has remained the same for 4 months... Project Superhealth.\" (full text via Grok",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-05"
     },
     {
       "id": "510674979602acea",
@@ -2750,7 +2902,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-19"
     },
     {
       "id": "24c1e0536ff23518",
@@ -2759,7 +2912,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "May 2026: \"The flight industry monetizes confusion. 15 pages could be skipped and condensed to 1. / We'll look back on these booking sites as prehistoric garbage.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-20"
     },
     {
       "id": "a937087386404d59",
@@ -2768,7 +2922,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Aug 2026: \"There is so much opportunity to disrupt .COM boom companies rn. Most suck so bad. literally build with AI + grow with Cal AI style marketing = world takeover.\" (via Grok",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-22"
     },
     {
       "id": "8824fa9d3cee8627",
@@ -2777,7 +2932,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Aug 2026: \"Consumer apps = Fun playground with very short feedback loops where you can learn a f*ck ton & maybe even change ur life. VC Backed company = Very difficult, you can't take money out, but have a chance to change the world and sell for billions of dollars.\" (via Grok",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-24"
     },
     {
       "id": "e2c3680158365b85",
@@ -2786,7 +2942,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Jul 2026: \"We begin our SF takeover in the woods of Mill Valley... Our goal is to get 100,000 San Franciscans to use Soar to book their next flight, leaving Google Flights behind forever.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-15"
     },
     {
       "id": "2ae665ca85357a19",
@@ -2811,7 +2968,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 2025: \"being in the shadows / not being public about ur work is the absolute worst... ppl want something to believe in. let it be you\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-29"
     },
     {
       "id": "ee269eb43595c9d0",
@@ -2820,7 +2978,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 2024: \"when u realise $10k/day is only $3m a year you start to see how many more levels there are to this game\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-10-03"
     },
     {
       "id": "dbee7256571f9fa3",
@@ -2829,7 +2988,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Jun 2025: \"It's a crazy feeling hitting $500K in a month. / Consistency + momentum = / PROGRESS.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-05"
     },
     {
       "id": "4678b3842cb4690a",
@@ -2838,7 +2998,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-25"
     },
     {
       "id": "927a3017b6327696",
@@ -2847,7 +3008,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Dec 2025: \"never hire for a position you don't know how to do yourself\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-12-21"
     },
     {
       "id": "4a5025e3c1a824a8",
@@ -2871,7 +3033,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "May 2025: \"What is this ROI lmao we paid this guy $100\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-16"
     },
     {
       "id": "5aa37a699ca4112b",
@@ -2880,7 +3043,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 2026: \"Does the world want to know what REALLY happened at QUITTR?\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-21"
     },
     {
       "id": "2964cbfef5f79c09",
@@ -2889,7 +3053,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-25"
     },
     {
       "id": "1c73e5a0d1649c38",
@@ -2898,7 +3063,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-26"
     },
     {
       "id": "5217806fc2482018",
@@ -2907,7 +3073,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-23"
     },
     {
       "id": "573695b958f9cc00",
@@ -2916,7 +3083,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-18"
     },
     {
       "id": "5a57765b4f68f1af",
@@ -2925,7 +3093,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-12-21"
     },
     {
       "id": "a4b65a372e5b0118",
@@ -2934,7 +3103,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-15"
     },
     {
       "id": "d86267ea5cc010d8",
@@ -2943,7 +3113,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-01-16"
     },
     {
       "id": "25354a96476d131c",
@@ -2952,7 +3123,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-29"
     },
     {
       "id": "7ef18da530f9486b",
@@ -3160,7 +3332,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $500K/month · Quittr (historical). As of Jul 2025. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-05"
     },
     {
       "id": "56c67a47a879e9dd",
@@ -3169,7 +3342,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-10-31"
     },
     {
       "id": "8ca660ea095a2546",
@@ -3178,7 +3352,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Outreach volume: “Now that you have the leads start sending DMs. There’s no perfect formula, it’s a game of volume. Test and iterate messages, you’ll find what works for you. When I started I would send 50-100 DMs daily.” (Feb 10, 2025; ~11 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-02-10"
     },
     {
       "id": "76e17886d57432f6",
@@ -3187,7 +3362,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Qualification focuses on views: “Once they respond, quality them by looking at the views their reels/ videos bring in. We care about views, NOT followers. Talk to them about your product, who you are, and why it’s a good fit for them.” (Feb 10, 2025; ~8 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-02-10"
     },
     {
       "id": "efe7ef4d7a80ec16",
@@ -3232,7 +3408,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Most influencer advice is bad: “Most influencer marketing advice is complete shit.” (June 30, 2025; 58 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-30"
     },
     {
       "id": "ede53cc27cf197d4",
@@ -3241,7 +3418,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Multiple ways to win: “Or try everything. Pay influencers a portion upfront with a view guarantee. There isn’t one way to win this game 🥀” (July 3, 2025; 35 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-03"
     },
     {
       "id": "278be8b0eaf52101",
@@ -3250,7 +3428,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Influencers priority: “Influencers are the priority” (June 30, 2025; 1 like). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-30"
     },
     {
       "id": "798aea40fd573969",
@@ -3259,7 +3438,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Faceless content: “What marketing? It’s influencers and ads 😹. If you’re referring to faceless content, that’s done through agencies” (Feb 12, 2025; 0 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-02-12"
     },
     {
       "id": "2dd2b9d530f58a21",
@@ -3268,7 +3448,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "UGC: “she must be interested in our ugc offer 😂 whoever she (or he, probably a dude) is converting needs @QUITTR_app” (Jan 16, 2025; 16 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-01-16"
     },
     {
       "id": "cdbacdbec252c7db",
@@ -3277,7 +3458,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Organic fallback: “I’d recommend creating organic content on your own account if you can’t afford influencers yet. You’ll build a lot more authority and trust to convert viewers” (Aug 31, 2025; 1 like). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-31"
     },
     {
       "id": "bcd1c4d349cfdddf",
@@ -3286,7 +3468,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "TikTok longevity: “TikTok is staying though, too much money and opportunity for the U.S” (Dec 21, 2024; 0 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-12-21"
     },
     {
       "id": "76465bbb78c87eb5",
@@ -3295,7 +3478,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Don’t box views: “You boxed it in w the 1M views. I don’t think anyone should box themselves In like that” (May 2, 2025; 8 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-02"
     },
     {
       "id": "c186f4bc8290c129",
@@ -3304,7 +3488,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Test DMs: “Test all. I like DMs” (Feb 12, 2025; 1 like). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-02-12"
     },
     {
       "id": "2d8fbb56240d8740",
@@ -3313,7 +3498,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Meta verification helps DMs: “Our quittr page, meta verification boost DMs as well” (Feb 10, 2025; 2 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-02-10"
     },
     {
       "id": "cf27b272b04bde94",
@@ -3322,7 +3508,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Paywall tool: “lol superwall made our paywall a template…” (Dec 23, 2025; 2 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-12-23"
     },
     {
       "id": "43b867461f9bdcdf",
@@ -3331,7 +3518,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App Store Connect opacity: “Anyone crack apple, specifically app store connect? I get the feeling apple purposely makes it difficult to see their fee (COGS)” (Apr 4, 2025; 10 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-04-04"
     },
     {
       "id": "ce029dc5df9a963a",
@@ -3340,7 +3528,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Ads agency: “I literally make $50k/m with my ads agency thanks to Caleb” (Aug 29, 2025; 1 like). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-29"
     },
     {
       "id": "bbd8bcbd24eb7962",
@@ -3349,7 +3538,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Hiring for ads/SKAN: “Hiring a media buyer - must be full-time - extensive SKAN knowledge 💰220k base + equity” (Feb 16, 2026; 22 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-16"
     },
     {
       "id": "c5de479517c39c7e",
@@ -3358,7 +3548,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Charts/ranking: “#17 on the charts 📈 Ngl I found out cause of @aslater ‘s post this morning 😂 Nonetheless, still sick” (Jan 10, 2025; 37 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-01-10"
     },
     {
       "id": "2493c6e0a9537102",
@@ -3367,7 +3558,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Growth hiring: “$100k in < 90 days Huge December in the works and we're hiring! Looking for a head of growth to handle all influencer relations and social media” (Dec 1, 2024; 26 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-12-01"
     },
     {
       "id": "6495a70703c0f7fe",
@@ -3376,7 +3568,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Internal tools for content: “ngl i forgot how much fun it is building i spent Thanksgiving building an internal tool for Quittr to help direct content let's see if it works Or it's just retarded needless to say... i enjoyed the process” (Nov 29, 2025; 17 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-11-29"
     },
     {
       "id": "34d3b4e0a3f4d330",
@@ -3385,7 +3578,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Against pure copycats: “I aCcIdEnTaLly StUmBlEd On A $100M aPp IdEa is this really what we have come to? slop around copying app ideas to just make money. I completely support the ‘go make your bag’ approach but the idea that really takes off is the one you least expect. all the great founders in this space have failed time and time again before they saw any success repetition of the process will bear the fruit that changes your life not copying apps making money go find an idea that you genuinely believe in, one that you know you can do a better job, one that when shit hits the fan you won’t quit for",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-01-14"
     },
     {
       "id": "1b5fa324e0061999",
@@ -3394,7 +3588,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Restaurant app idea: “App Idea. build the turbo learn for restaurants. as I read out my order, the waitress is telling me to slow down, wait, and even confirm different items because she has to add each item one by one in the handheld POS system. this especially is fucked when you want to edit or add to your order. why not have an app where you just click 'record' and your job is done. to make money, you take a cut of the payment processing and don't charge restaurants a dime. now i wanna build this lol, dm me” (Sep 29, 2025; 42 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-29"
     },
     {
       "id": "ad713c40aeae2e55",
@@ -3403,7 +3598,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Android rebuild hiring: “So we paid for someone to build Quittr on Android Now he won’t give us the source code 🥳 and he’s using my name in analogies 🕺 and wants more money 😂 SO I am gonna pay someone $5k to: - re develop quittr on android - 14 day timeline - $1k bonus if done in a week - potential long term fit with team Email alex@bitlabs.vc if this is you” (Mar 28, 2025; 494 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-03-28"
     },
     {
       "id": "6a84d63eecdb371e",
@@ -3412,7 +3608,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Internal tools / cracked devs: “Starting to build internal tools Looking for cracked devs 👇 (Mar 30, 2025; 17 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-03-30"
     },
     {
       "id": "85cac6f7bf06a015",
@@ -3421,7 +3618,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Mindset – action: “@aslater and I built a multi million dollar company in under a year with our bare hands and $3k in the bank If this isn’t the American dream then idk what is Get off your ass and start doing shit The life you want is right in front of you” (July 22, 2025; 225 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-22"
     },
     {
       "id": "82795b095ec6d978",
@@ -3430,7 +3628,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Priorities: “The only thing I care about right now is - 7 hrs of sleep - 12 hrs of work - 2 hrs of daily activity + sunlight - Whole Food diet” (July 1, 2025; 391 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-01"
     },
     {
       "id": "60666689a37a0ab5",
@@ -3439,7 +3638,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Billionaire advice: “Just got off the phone with a Billionaire His one piece of advice? ‘Get comfortable being uncomfortable’ As simple as this is we subconsciously want to feel comfortable So we push things off that eventually grow and come back to bite us in the ass Avoid long term pain and deal with it now” (Nov 19, 2025; 19 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-11-19"
     },
     {
       "id": "233acc3ae8907fa3",
@@ -3448,7 +3648,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "$100M ambition: “Quittr will be a $100M+ company - mark my words” (June 30, 2025; 312 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-30"
     },
     {
       "id": "8e6a73598e3a47f3",
@@ -3457,7 +3658,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Distribution > product building: “I grew @QUITTR_app to 100K in less than 90 days. I quickly realized how wrong I was taught entrepreneurship — ‘how to build a startup’ NOT ‘how to make money in startups’ It’s easier than ever to build, yet people struggle to prioritize a simple, yet crucial step: distribution You can’t sell a product if you have no one to sell to. It’s a game of distribution not product building nowadays. Get more eyes on your product, and you’ll have more data to refine your business model. Cheers” (Dec 28, 2024; 201 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-12-28"
     },
     {
       "id": "bd67a66f6f307ac4",
@@ -3466,7 +3668,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Systems and teams: “The common thread? Team, Drive, and Systems. While many said running multiple ventures was impossible, building the right systems and teams has made it achievable.” (Dec 5, 2024; part of longer post). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-12-05"
     },
     {
       "id": "13f7fcb5ae4a426f",
@@ -3475,7 +3678,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Apartment / $1M loading: “So @aslater and I are paying $10k/m for an apartment in DC Smart? … Probably not Necessary? …Yes Why? … wait and see $1M mrr loading If you’re around. DM me” (Mar 30, 2025; 83 likes). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-03-30"
     },
     {
       "id": "21e4620a4ecd8d29",
@@ -3484,7 +3688,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "$6M (Aug 23, 2025; 116 likes): “The secrets to how we built QUITTR to $6M are just $997” (in context of a course). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-23"
     },
     {
       "id": "bc077826ec5167e6",
@@ -3525,7 +3730,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: ≈$500K/month · Stella. As of Oct 2026. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-13"
     },
     {
       "id": "2c011a64963245f8",
@@ -3534,7 +3740,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Mar 25, 2026: \"about to cross $300K MRR and it hasn't even been 2 months since i launched my app\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-25"
     },
     {
       "id": "4c9ef3750edd5d6d",
@@ -3543,7 +3750,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 19, 2026** (19 likes): \"It's so funny to me how many men write manifesting off completely and then see the life I live, give a shot, and then get everything they want\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-19"
     },
     {
       "id": "21d3cbf510659423",
@@ -3552,7 +3760,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 19, 2026** (72 likes): \"Highlyyy recommend reading biographies of very successful founders. Understand their psyche and you'll understand everything\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-19"
     },
     {
       "id": "eb8b824bb8a1b35e",
@@ -3561,7 +3770,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 19, 2026** (50 likes): \"Frolicking in nature and thinking about how to take over the world\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-19"
     },
     {
       "id": "952d5c22514dd5ff",
@@ -3570,7 +3780,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 14, 2026** (97 likes): \"How do people date someone who's not as ambitious as them? Having an ambition gap sounds like hell. I do not get it. Ambition, to me at least, is the most intimate thing to ever exist. It's the physical representation of my soul. Dating someone who isn't as ambitious or can't fully understand what drives me or what I do feels like translating my soul to them. Speaking a language they'll never understand.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-14"
     },
     {
       "id": "ca2a5d1f52415a4f",
@@ -3579,7 +3790,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Apr 3, 2026: \"the mindset of a girl making 300K MRR w her cute app\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-03"
     },
     {
       "id": "869e5fe484d089e9",
@@ -3588,7 +3800,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Sep 5, 2026: \"your app goes up $25K MRR while you're eating nectarines in italy\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-05"
     },
     {
       "id": "3c9cfecb0f794356",
@@ -3597,7 +3810,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Sep 14, 2026: \"making onlyfans level MRR off a bootstrapped app i built\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-14"
     },
     {
       "id": "66b7dd20d0a93d34",
@@ -3606,7 +3820,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Mar 26, 2026** (122 likes): \"your fear of being seen is costing you millions you'd 10X your revenue in a couple weeks if you started posting on tiktok like genuinely ask yourself why you don't - and realize it's all mental 30 seconds to film -> can make u millions no brainer and yet you're not doing it which is literally why i teach manifestation. maybe its time you try my app boo\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-26"
     },
     {
       "id": "243bc92220301b44",
@@ -3615,7 +3830,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Mar 25, 2026** (19 likes): \"well my app was novel & it's doing well not because of the type of app it is but because i have a personal brand. spend time posting tiktoks not thinking of app ideas\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-25"
     },
     {
       "id": "c60c1d8911a47bf7",
@@ -3624,7 +3840,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Mar 25, 2026** (9 likes): \"it's not my niche that made me successful but my personal brand that did :) time to start posting TikToks. any niche can make millions\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-25"
     },
     {
       "id": "bdf952e74256c53b",
@@ -3633,7 +3850,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Mar 30, 2026** (174 likes): \"highest roi thing i've done in my entire life was post a fucking tiktok\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-30"
     },
     {
       "id": "0d2086f30376e378",
@@ -3642,7 +3860,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Sep 22, 2026** (157 likes): \"i constantly think about just how much more i'd be able to accomplish as a founder if i was a man. the amount of hours i spend on admin being a woman is never ending and exhausting. i don't want to do any of it but it isn't much of a choice. every time i get my nails done i think about how my boyfriend is already 3 hours ahead of me because no one expect him to have his nails done. or when im on my period and have zero motivation for an entire week each month, how much my boyfriend's been able to accomplish in the time ive",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-22"
     },
     {
       "id": "869206c4b7ec0252",
@@ -3651,7 +3870,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Apr 13, 2026** (66 likes): \"your only competitive advantage as a man in tech right now is that women haven't heard of claude code yet\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-13"
     },
     {
       "id": "08cc52c232707e18",
@@ -3660,7 +3880,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Apr 13, 2026** (34 likes): \"the reason you're not seeing the MRR you want to see is because you're a slave to your circumstances. you move from desperation and lack instead of conviction and blind faith. your mindset is 'i need this to work' instead of 'i'm certain it will'. what feeds you can starve you too. if you only move like a winner when you're winning - you'll always be a slave to your circumstances. but if you remain neutral, regulate your nervous system and move from winner's frequency regardless of the numbers - that's when you'll see illogical growth.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-13"
     },
     {
       "id": "768af289b4ead770",
@@ -3669,7 +3890,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Mar 31, 2026** (246 likes): \"WOMEN should start building apps for WOMEN 💗\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-31"
     },
     {
       "id": "d4880b5c5eea00a6",
@@ -3678,7 +3900,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**May 15, 2026** (409 likes): \"yeah sex is cool but have u ever told someone you're an app founder and watched them realize your app is on their home screen\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-15"
     },
     {
       "id": "a030187cf92de85b",
@@ -3687,7 +3910,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Aug 4, 2026** (272 likes): \"all because one day i woke up and decided to post a TikTok\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-04"
     },
     {
       "id": "30110b864c6bcb91",
@@ -3696,7 +3920,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**May 12, 2026** (45 likes): \"copycat dupe apps are the price of greatness. it's a sign that you're headed to the fucking top. at the same time, when you own the market and distribution, you won't see it as a threat as much as inspiration and motivation\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-12"
     },
     {
       "id": "3d88748b9a88f278",
@@ -3705,7 +3930,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jun 19, 2026** (73 likes): \"i am obsessed with claude code and building. the level of agency i feel knowing i can create any tool i want is insane. wild that so many people esp women don't even know this shit exists\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-19"
     },
     {
       "id": "515bf8aa9c0ff228",
@@ -3714,7 +3940,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Nov 27, 2025** (3 likes): \"crazy how once you master the skill of virality you're set for life. any endeavor you take up, you can make millions. tiktok shop, saas, info, anything. distribution is king\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-11-27"
     },
     {
       "id": "eed0cce8b6048bb5",
@@ -3723,7 +3950,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Sep 7, 2025** (2 likes): \"the more you think 'damn i hope my crush doesn't see this video', the more likely your video will go viral. cringe makes millions\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-07"
     },
     {
       "id": "01c1bacee7e785d2",
@@ -3732,7 +3960,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Mar 7, 2026** (11 likes): \"the future belongs to women because women dominate distribution and distribution is everything\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-07"
     },
     {
       "id": "e55dd507f7549163",
@@ -3741,7 +3970,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Dec 23, 2025** (6 likes): \"the second the girlies get into the app space it's game over. the girlies dominate distribution, and distribution is everything\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-12-23"
     },
     {
       "id": "e183a96b8d03723b",
@@ -3750,7 +3980,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Mar 20, 2026** (27 likes): \"the next billion dollar founder isn't at stanford. she's filming a TikTok get ready with me video in her bathroom right now.\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-20"
     },
     {
       "id": "8905a34c52bb4b77",
@@ -3759,7 +3990,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Mar 25, 2026** (16 likes): \"i will say it helps that i'm in influencer but also i'm so wildly committed to the game. find someone who's obsessed & will give it everything they have\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-25"
     },
     {
       "id": "4a8d7ac81e85941f",
@@ -3768,7 +4000,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Mar 25, 2026** (4 likes): \"babes with claude code and the help of an engineer there's no problem\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-25"
     },
     {
       "id": "dbbec2ba5d0a86d8",
@@ -3777,7 +4010,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Feb 4, 2026** (5 likes): \"launching my app mid-flight with my phone battery on 8% and forgetting my charger but still charting top 80 in my category is actually how i pictured my app launch day would go. adhd legend\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-04"
     },
     {
       "id": "ef02228cbc793b1e",
@@ -3786,7 +4020,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Feb 11, 2026** (3 likes): \"delusion isn't a disorder. it's an app. download stella on the app store\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-11"
     },
     {
       "id": "5fff7751e4e423c5",
@@ -3795,7 +4030,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Feb 12, 2026** (9 likes): \"MRR this, retention that… this is the kind of shit i live for\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-12"
     },
     {
       "id": "4a9bcce226d15660",
@@ -3804,7 +4040,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jul 17, 2026** (32 likes): \"becoming an app founder has been one of the highest ROI decisions of my life outside of the money\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-17"
     },
     {
       "id": "350a8d22cbe0069a",
@@ -3813,7 +4050,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Apr 21, 2026** (137 likes): \"from posting tiktoks in my dorm room to speaking at NYU Stern, the internet made my dreams come true\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-21"
     },
     {
       "id": "0c053c09a0a152a5",
@@ -3822,7 +4060,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Mar 7, 2026** (11 likes): \"oh to live in a time where you can change your economic destiny by posting a tiktok or building an app using technology that didn't exist a year ago\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-07"
     },
     {
       "id": "85b5fdeb0076d538",
@@ -3831,7 +4070,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Jul 13, 2026** (64 likes): \"most hated woman in tech core 💋\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-13"
     },
     {
       "id": "5ac2a9b4d800dd90",
@@ -3840,7 +4080,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Sep 2, 2025** (3 likes): \"i make spirituality content that goes viral - who wants to build the next app w me?\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-02"
     },
     {
       "id": "f855e21180b036a6",
@@ -3849,7 +4090,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Aug 30, 2025** (0 likes): \"befriend someone who goes viral on tiktok constantly\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-30"
     },
     {
       "id": "80ba456b27745842",
@@ -3858,7 +4100,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Nov 11, 2025** (1 like): \"distribution wins every time\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-11-11"
     },
     {
       "id": "a5679f5fc59172cb",
@@ -3867,7 +4110,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**Oct 11, 2026** (61 likes): \"The two most brainrot app marketers sitting in a tree…\"",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-11"
     },
     {
       "id": "776f0a206e1e2475",
@@ -3888,7 +4132,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $250K MRR · undisclosed app. As of May 2026. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-19"
     },
     {
       "id": "a2b4ba845b871b6e",
@@ -3897,7 +4142,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-11"
     },
     {
       "id": "094ab854d9a0a65c",
@@ -3906,7 +4152,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-17"
     },
     {
       "id": "2b97a5310fedca52",
@@ -3915,7 +4162,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Depends on the app idea. Some apps do better w referral loops & it can be a huge driver. But other apps may not be” (25 Mar 2026, 2 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-25"
     },
     {
       "id": "d846c0730d893e68",
@@ -3924,7 +4172,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Just built this tanning app design out in 5 min when I was taking a break. Tanning apps always go pretty viral during summer times. If you wanna test out distribution, this could be a good idea! Not good for retention, but if you’re just trying distribution out, this type of app can easily go viral! (Built this design out w Superapp & prompts from Claude)” (17 Jun 2026, 79 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-17"
     },
     {
       "id": "b91148929d131db7",
@@ -3933,7 +4182,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Built another sunset predictor out. I don't think I've seen an app like this... Also if you're using AI app builders, you can easily come up with 20+ ideas and just see which one is most distribution-friendly” (17 Jun 2026, 57 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-17"
     },
     {
       "id": "e525b867ddd0d701",
@@ -3942,7 +4192,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Garage-rave anecdote → quick sky/stars + zodiac analysis MVP in 5 min on Superapp + Claude: “My drunk ass thought it was a genius idea LOL especially in the astrology niche... You can make the design way better for distribution.” (17 Jul 2026, 73 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-17"
     },
     {
       "id": "c06a6245536330a0",
@@ -3951,7 +4202,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“I built my 4th app and got 100K users in 44 days. No influencers, paid ads or UGCs.” (2 Mar 2026, 290 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-02"
     },
     {
       "id": "fd46b454404ac046",
@@ -3960,7 +4212,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Creating IOS apps has never been so easy😭 Been using Superapp on mac/browser for building apps, might post some new ideas out + distribution strat” (22 Jul 2026, 64 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-22"
     },
     {
       "id": "0b40242038711d29",
@@ -3969,7 +4222,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-22"
     },
     {
       "id": "9e8d42bd0a309629",
@@ -3987,7 +4241,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Can't understand why influencer marketing is still hype” (27 Jul",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-27"
     },
     {
       "id": "73b3ee536fd233f0",
@@ -3996,7 +4251,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-27"
     },
     {
       "id": "ae3198b730837e95",
@@ -4005,7 +4261,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Almost hit 9M views today, also A/B/C testing pricing rn, will lyk what works best!” (5 Apr 2026, 28 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-05"
     },
     {
       "id": "c50fe3d6b346b506",
@@ -4014,7 +4271,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "% organic on 500K downloads in 5 months; seeking ads / AI UGC / affiliate killers (7 Jun 2026, 184 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-07"
     },
     {
       "id": "037326f7e31e0da0",
@@ -4023,7 +4281,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Playbook drop: “This is how I got 1M users in 6 months. Finally dropping it! It's 60 pages lol [tally]. If you repost & follow, I'll send you some extra sauce🌶️” (24 Mar 2026, 1717 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-24"
     },
     {
       "id": "3f0b1418e666ea30",
@@ -4074,7 +4333,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: ≈$14K/month · consumer apps. As of Aug 2025. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-27"
     },
     {
       "id": "6181c79ae570eb3b",
@@ -4083,7 +4343,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“one of the biggest mistakes I see people make with organic is paying for the wrong audience most people don't know this but you can estimate the audience demographics of any TikTok account there's a /followers endpoint that returns each follower's location... check WHERE the audience actually is ...lesson learned the hard way :)” (25 Oct 2026, 31 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-25"
     },
     {
       "id": "be46e7c4204b54a1",
@@ -4092,7 +4353,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“this was my biggest mistake when I started I know this tweet has gone viral and some ppl here use my tool but I strongly don’t recommend using it if you’re starting from scratch when I started I thought phone farms were super cool as a dev I’d just throw that slop on tiktok and with enough volume I’d hit 100k MRR in no time no real marketing to do right?! turned out I bought 10 phones all ready to post, perfectly warmed up … but had no idea what to post and the formats I tried were all shitty then I brainrotted myself, studied what works started again with only 5 accounts on different",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-16"
     },
     {
       "id": "63ea38dca6f03ba7",
@@ -4101,7 +4363,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“in short: - new TikTok accounts get a boost - warm them up for a few days so TikTok sees you as real & niches properly - max 2–3 accounts per phone” (4 Jun 2025, 25 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-04"
     },
     {
       "id": "d8a762a32702ae63",
@@ -4110,7 +4373,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“quick tip when posting TikTok UGC: block comments mentioning \"ad\" or \"promo\" so people keep engaging with your content” (15 Aug 2025, 207 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-15"
     },
     {
       "id": "7d1ec947d6a25303",
@@ -4119,7 +4383,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“🔎 TikTok hack to find winning formats I imported 37 of my competitors accounts into my tracking tool as soon as a content pops off, I tell my creators to copy it can't miss a winning format this way” (21 Aug 2025, 121 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-21"
     },
     {
       "id": "5ebaa211fb3c93de",
@@ -4128,7 +4393,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“long text on screen, aka the favorite format of lazy UGC agencies” (20 Sep 2026, 31 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-20"
     },
     {
       "id": "fdbe0a26161e94f7",
@@ -4137,7 +4403,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“game changer for tiktok slideshows & content creation in general” (re ChatGPT Images 2.0, 21 Apr 2026, 7 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-21"
     },
     {
       "id": "26845b66e2225782",
@@ -4146,7 +4413,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“hmmm I know an app in the health/fitness niche doing this range of revenue with only slideshows it def needs some economic validation but it doesnt necessarily have to be super expensive either” (5 Oct 2026, 1 like) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-05"
     },
     {
       "id": "8f0be3338432dde4",
@@ -4155,7 +4423,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“update on my $40k MRR app challenge: ... Tiktok marketing planned - will start with ~10/15 accounts (1/3 faceless, 2/3 UGC) ... buy some iPhone 8 on Craigslist & warm up the accounts - find some UGC creators” (20 May 2025, 10 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-20"
     },
     {
       "id": "4939b20079464b74",
@@ -4164,7 +4433,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“picked up those 4 on Craigslist today, more to come! hiring creators & video editors to make content time to flood TikTok 🔥” (1 Jun 2025, 18 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-01"
     },
     {
       "id": "44b5e30b3ab55fc9",
@@ -4173,7 +4443,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“if your UGC hook + demo aren't pulling views check the different @cluely accounts, some good format inspos in there” (5 Sep 2025, 23 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-05"
     },
     {
       "id": "2010240de8a0979f",
@@ -4182,7 +4453,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“the thing is most of the time what they call clipping is just hiring faceless content creators in that sense yes it can bring customers” (12 Sep 2026, 1 like) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-12"
     },
     {
       "id": "c94ad43646495327",
@@ -4191,7 +4463,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“are you able to estimate your RPM? that's usually a good metric to look at for organic, especially to know your ROI on your creators payment structure” (15 Sep 2026, 1 like) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-15"
     },
     {
       "id": "19dbc6fbc1bff56c",
@@ -4200,7 +4473,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“if you're building apps, there's a real arbitrage on focusing on tier 2 countries sure ARPU is lower than the US... but CPMs are dead cheap, it's literally so easy to go viral there there's a reason why it's still untapped: - the culture / language barrier can be tough - it's HARD to find creators out there - scaling is slower since you have to tackle each market individually but if you crack this, you unlock one of the biggest market inefficiencies right now even in the US i haven't seen profit margins like these” (30 Mar 2026, 151 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-30"
     },
     {
       "id": "cfe7bdd5c3ce440f",
@@ -4209,7 +4483,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“nothing as easy as it is for TikTok afaik” (25 Oct 2026, 1 like) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-25"
     },
     {
       "id": "ba08bb787e910faf",
@@ -4218,7 +4493,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“classic shit, I see so many formats praised on here who just go viral in low PPC” (25 Oct 2026, 1 like) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-25"
     },
     {
       "id": "c1d56b5413c0f008",
@@ -4227,7 +4503,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“nice gotta raise this paywall rate and up your pricing too 👀” (17 Oct 2026, 2 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-17"
     },
     {
       "id": "26c1e9291f7821bf",
@@ -4236,7 +4513,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“this paywall isn’t compliant right?” (2 Oct 2026, 0 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-02"
     },
     {
       "id": "efc49f19b54e7008",
@@ -4245,7 +4523,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“have you tried hard paywall or playing with pricing experiments?” (5 Aug 2026, 0 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-05"
     },
     {
       "id": "da3ffdedee9bd5a8",
@@ -4254,7 +4533,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“god give me the patience of app devs relying only on ASO” (15 Oct 2025, 62 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-15"
     },
     {
       "id": "8df85ea9e06ea484",
@@ -4263,7 +4543,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“b2c is just ecom with a potential of retention” (3 Dec 2025, 1 like) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-12-03"
     },
     {
       "id": "be96f8e10bddb45a",
@@ -4272,7 +4553,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“wonder what the d-30 retention looks like on short drama apps” (19 Feb 2026, 0 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-19"
     },
     {
       "id": "5819059224c8050a",
@@ -4281,7 +4563,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“252k MRR with AI slideshows... and 190 ads” (20 Oct 2026, 5 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-20"
     },
     {
       "id": "581193b75a43df9c",
@@ -4290,7 +4573,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-20"
     },
     {
       "id": "5c0fdf75f7cbe9c2",
@@ -4299,7 +4583,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“if you're under 10k MRR and you prioritized vibe coding your own email sending solution to save $20/mo on Resend instead of acquiring more users you're ngmi” (15 Oct 2026, 44 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-15"
     },
     {
       "id": "ff2d9f29a982b2a8",
@@ -4308,7 +4593,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“vibe coding a production app is retarded the tech is not there yet and it'll be a hassle to maintain show me a vibe coded app that: - is 5+ screens & interact w/ an API - does 3k+ MRR or has a large user base - doesn't have security/scale issues and I'll shut the fuck up” (16 Aug 2025, 4377 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-16"
     },
     {
       "id": "c283a5a56c578012",
@@ -4317,7 +4603,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“vibe coding is broken, only devs really leverage AI atm” (29 Jun 2025, 3 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-29"
     },
     {
       "id": "fa519b8b7c3f49ba",
@@ -4326,7 +4613,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“I thought the hard part with UGC creators would be finding winning formats and making good content turns out it’s all about managing students who stop posting for 3 days because they got too fucked up and hope you won’t notice” (20 Aug 2025, 72 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-20"
     },
     {
       "id": "3196753c190b6079",
@@ -4335,7 +4623,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“tested Fiverr for UGC creators 50% are just scammers selling stolen TikToks from random girls” (22 Jul 2025, 18 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-22"
     },
     {
       "id": "59c3f7361643a706",
@@ -4344,7 +4633,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“as long as you drive them, show them the right content formats, train them... it's fine hiring beginner who are consistent & open to feedback” (16 Oct 2025, 2 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-16"
     },
     {
       "id": "7ebde48a852f4251",
@@ -4353,7 +4643,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“little hack on sensortower: the revenue they show is only tracked as of the 1st day of the current month but if you go to the developer page, the estimates are magically up to date good way to spot apps with strong momentum before everyone else” (15 Jul 2026, 29 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-15"
     },
     {
       "id": "135da7018aa2d152",
@@ -4362,7 +4653,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“we all end up building internal tools for tracking performance haha” (4 Nov 2025, 1 like) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-11-04"
     },
     {
       "id": "042649400017aaec",
@@ -4371,7 +4663,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“surprised how marketing tools are gatekept as a dev, you push your code on Github so others can benefit, right? today I had to bulk download my creators TikToks without watermark but couldn't find a free tool that's not legacy so many ppl must've coded this again and again 🤦‍♂️” (9 Sep 2025, 7 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-09"
     },
     {
       "id": "d1ca3b3aab865e07",
@@ -4380,7 +4673,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“what surprises me way more is how many app founders get to 10-20k/mo with decent margins and then focus on selling consultations or building a SaaS for other founders instead of just locking in and growing their app they probably think they can't grow it further or that their market is saturated but 90% of the time they don't realize they already did the hatdest part: getting to PMF and validating an acquisition channel don’t underestimate your TAM. this kind of situation is exactly why so many studios focus on buying apps from indie founders who don’t realize they could reach 6 figs pretty straightforwardly... everyone is exploiting their own arbitrage :) no judgement if",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-13"
     },
     {
       "id": "5db0d379d2e0a8d9",
@@ -4389,7 +4683,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“surprisingly i don't think there are many real larpers on here i'm talking about guys posting fake MRR screenshots claiming to have an app making 10-50k/mo when in reality it basically doesn't exist ofc there are many ppl who will: - hide their razor thin margins so they can do paid shills - round up their numbers to sell consultations more easily - take the one day they had a double digit conversion rate and pretend it's every day but it's super easy to find someone's app and besides 2 or 3 accounts i've looked into, most actually have a real app that looks like it's getting some traffic” (12 Sep 2026, 29 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-12"
     },
     {
       "id": "62da809a33beb931",
@@ -4398,7 +4693,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“the other day I met a solo founder making ~$200k/mo from an app launched at the beginning of the year he told me he got inspired by my first app and found an unconventional angle in the niche that no one spotted before for this app, there's no K-factor optimization, advanced monetization A/B tests, or dark patterns at all and even crazier, he was just running 2 TikTok accounts promoting it himself first time I've witnessed such strong PMF... and people will still complain that all the ideas are taken in 2026 😮‍💨” (31 May 2026, 190 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-31"
     },
     {
       "id": "3d674dae8d85bc3a",
@@ -4407,7 +4703,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“🔎 just found a mobile app idea only 1 competitor active for a few months, making 40k MRR according to SensorTower app is kinda basic but viral potential on Tiktok goal is to have it live in less than 2 weeks, will share everything here 🤯 feels like the early days of Cal AI” (18 May 2025, 86 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-05-18"
     },
     {
       "id": "46b6cf60d607ff92",
@@ -4416,7 +4713,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“just found an app for trans men to masculinize their voice polemics aside, it’s a super niche idea curious how much revenue you can make solving a deep pain in a tightly scoped market” (23 Oct 2025, 17 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-23"
     },
     {
       "id": "9e3777f090816837",
@@ -4425,7 +4723,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“business idea I won’t have time to build but someone should: launch a dev studio targeting successful iOS-only apps built in Swift scrape the App Store top 100, reverse engineer their IPAs to know if they're built in Swift find apps with traction but no Android version... offer a fixed-price package... outsource to cracked Kotlin devs on Upwork... these teams have budget, PMF, and users begging for Android → they just never prioritized it” (30 Jun 2025, 25 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-30"
     },
     {
       "id": "bbd5cd6f0c760879",
@@ -4434,7 +4733,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“funny how hitting $10k/mo with my first app felt like such a huge achievement when I started a year ago now it's just a milestone we quickly celebrate before locking back in perspective really does its thing ig” (30 Sep 2026, 65 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-30"
     },
     {
       "id": "9b7e6f0541f55352",
@@ -4443,7 +4743,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“the truth is for app devs who don’t have a course or tool to sell: the more you make the less you need to yap about it on twitter I initially built my audience so I have a backup in case my app doesn’t work out. now I’m mostly using this account to reach out to other ppl in the industry and about 1:1 copycats, they’re the laziest & most annoying: ... remember reaching 10k MRR isn’t the hard part in b2c, it’s everything beyond that” (29 Sep 2025, 2 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-29"
     },
     {
       "id": "7720d062eb492ab7",
@@ -4452,7 +4753,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“MRR has already 3x'd since we hung this masterpiece” (21 Oct 2026, 43 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-21"
     },
     {
       "id": "2339ad869d5da086",
@@ -4461,7 +4763,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“hate rarely comes from above” (26 Oct 2026, 3 likes) —",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-26"
     },
     {
       "id": "c3c37289e240e885",
@@ -4470,7 +4773,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-25"
     },
     {
       "id": "f96b364bb857a95d",
@@ -4479,7 +4783,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "verified",
       "summary": "Lucas argues that founders should manually publish, iterate and learn why a format converts before building automation around it. He contrasts actual distribution work with premature dashboards and infrastructure. His broad AI criticism is rhetorical; the useful principle is to validate the workflow first. Do not recommend platform evasion, phone farms or deceptive accounts.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-13"
     },
     {
       "id": "433e39364539ca91",
@@ -4488,7 +4793,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "verified",
       "summary": "Lucas explains that many tested formats failed, some high-view posts did not convert, and two successful posts on his own account drove the recent spike. He mentions churn risk, platform fees, support workload, creator training, pricing tests and payout timing. These are dated operating observations, not guaranteed current margins or advice to manufacture favorable reviews.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-05"
     },
     {
       "id": "c1844d0df3eea8a6",
@@ -4549,7 +4855,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "May 26, 2026 (post with 839 likes): “Glam Up hit $1.8m ARR in 8 months. Sprout hit $3m ARR in 7 months. The key to that was our UGC playbook.” Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-26"
     },
     {
       "id": "9ae01e6a69efb9c4",
@@ -4558,7 +4865,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "May 26, 2026 (post with 839 likes): “Glam Up hit $1.8m ARR in 8 months. Sprout hit $3m ARR in 7 months. The key to that was our UGC playbook.” Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-26"
     },
     {
       "id": "e06a3cb24531d462",
@@ -4567,7 +4875,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $250K+ MRR · Sprout. As of May 2026. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-14"
     },
     {
       "id": "16dd8d709f01095d",
@@ -4576,7 +4885,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "May 14, 2026 (~147 likes): “At Glam Up's peak, we were doing ~$150k MRR, hit #3 in lifestyle in the US (beating Tinder & Hinge), and reached 1m+ downloads just 6 months in.” Link: (Later posts reference 2M downloads on Glam Up",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-14"
     },
     {
       "id": "674dd25882507125",
@@ -4585,7 +4895,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Insights drawn only from his real posts (clustered May 2026). Quotes are verbatim. Dates, likes, and links provided. Many come from a detailed thread responding to podcast coverage ( and replies) plus standalone posts. Total distinct actionable points exceed 40 when counting sub-points, mechanisms, and related statements",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-14"
     },
     {
       "id": "e0203e05df3aaad2",
@@ -4594,7 +4905,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "May 14, 2026 (thread, ~28 likes on subpost): “#1 — The podcast mentioned our 3-friends referral didn't really move conversion. That's true, but it misses why that mechanic existed in the first place. The point wasn't the in-app k-factor. It was getting users to comment about it under the videos. A few comments is the difference between a 1k view video and a 1M view video. That's a 1000x swing in impressions which is close to a 1000x swing in revenue. Especially today, the k-factor that matters in consumer is less about your app, but more about the video of your app.” Link: (thread root",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-14"
     },
     {
       "id": "e4428049706183b9",
@@ -4603,7 +4915,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "May 27, 2026 (2 likes, continuation): “so we’d post videos and people would see it, download the app and then hit a hard paywall. and then once they hit it, they would come back to video commenting their referral code to try and bypass the hard paywall for free. so this would end up with so many comments around that driving engagement and make the video more viral.” Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-27"
     },
     {
       "id": "51879ba563d146e6",
@@ -4612,7 +4925,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "May 15, 2026 (23 likes): “fr this is actually a bad week for us. we usually average 150m views / week. step it up @dillonmendes_ @bybaileeho” (quoting a 100M views in 7 days post). Link:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-15"
     },
     {
       "id": "eca5bdb13a16ce55",
@@ -4621,7 +4935,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "May 16, 2026 (116 likes): Credit to Blake Anderson (@blakeandersonw) for showing the AI + mobile + short-form opportunity; “Glam Up and Sprout don't exist if I never met him in 2024.” Link: 8–10. Multiple posts emphasize faceless/slideshow formats, high-view accounts he ran early (first breakout for Glam Up, ~40% of views in one claim), internal creator course + coaching for reliability, and scaling views via systems rather than pure paid ads (no paid ads claimed in public coverage",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-16"
     },
     {
       "id": "3ac70a955f5c11f3",
@@ -4630,7 +4945,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Paywalls & Pricing: 11. May 14, 2026 (~20 likes): “#3 — The interview touched on hard paywalling driving big conversion lifts. True for us at Glam Up but we moved away from it for Sprout. Now users can poke around see real jobs, then hit the hard paywall on swipe. Conversion actually dropped slightly. However, retention and revenue went up. Hypothesis: users who convert after seeing value churn less than users who convert from FOMO. Why? Cause if you converted off FOMO and we don’t have jobs in your field on the app that’s an instant churn and refund request. The conversion lift from hard paywalls was getting eaten by retention later so it just",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-24"
     },
     {
       "id": "14ed0e14e5a055fb",
@@ -4639,7 +4955,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App Ideas, Tools, Hiring, Mindset: 21. May 25, 2026 (2 likes): “Don't think too much - just ship it. You have to shut off your brain and not overthink or sweat the small stuff especially early on. It's even easier now with Claude Code and Codex. So just gogogogo. and then see how it pans out and then polish it + expand on that feature.” Link: 22. May 14, 2026 (~20 likes on #5): Stopped building Glam Up because “I don't care about makeup lol. I decided to work on Sprout which is a space I’m much more interested in. I personally prefer to focus when working on things and I felt the opportunity with",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-25"
     },
     {
       "id": "4831fa68f0fbdae2",
@@ -4648,7 +4965,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App Ideas, Tools, Hiring, Mindset: 21. May 25, 2026 (2 likes): “Don't think too much - just ship it. You have to shut off your brain and not overthink or sweat the small stuff especially early on. It's even easier now with Claude Code and Codex. So just gogogogo. and then see how it pans out and then polish it + expand on that feature.” Link: 22. May 14, 2026 (~20 likes on #5): Stopped building Glam Up because “I don't care about makeup lol. I decided to work on Sprout which is a space I’m much more interested in. I personally prefer to focus when working on things and I felt the opportunity with",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-14"
     },
     {
       "id": "f1c62f48083b9f53",
@@ -4719,7 +5037,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $1.7M/year · app portfolio. As of Oct 2026. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-26"
     },
     {
       "id": "06086b84c8659c15",
@@ -4728,7 +5047,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 4, 2026 (post 2106729791067931044, 496 likes): “Don’t waste your time. We posted 6000 video per month and scaled our app to $150,000/mo. We got 3 YT plaques from how hard we cracked distribution. There is only 3 things standing between you and your first $100k/mo. Read this article or send it to claude and you will know what to do.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-04"
     },
     {
       "id": "947f534fc7621435",
@@ -4737,7 +5057,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 26, 2026 (2114776607990948012, ~246–248 likes): “We built Prayer lock in public & scaled it from $0 to $150k/mo. its all documented on X from day 1. We have 3 YT plaque buttons 1000s of accounts. Prayer lock was on it way to $1M/mo as a freemium app… everything we shared here on X, is battle tested sauce. the whole playbook is public but in the end building in public is what got us banned.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-26"
     },
     {
       "id": "a4e1dd5dba145c5b",
@@ -4746,7 +5067,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Sep 24, 2026 (2103534688048414959, 939 likes): “This is insane..😭 11.5M views with 1 account. These guys cracked faceless distribution. they could be making $20k-$30k/mo easily if they promoted a health & fitness app. this format also works insanely well on tiktok slideshows. and you can literally make an account like this in 3 simple steps: 1. go to arcads 2. drop in your app + the slideshow format you want to copy 3. arcads now automates the carousels for you…”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-25"
     },
     {
       "id": "016f4b957b5cfefd",
@@ -4755,7 +5077,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 9, 2026 (2108663498100150288, 88 likes): “Claude Motion + Clipping + Higgs = $50,000/mo side hustle… before, you had to: → Join a clipping campaign → Spend 3 hours analyzing… now → … Use the Higgsfield katana skill to auto edit all your videos → 200 videos/day on autopilot… There are 100s of campaigns that pay $1 - 5 CPMS that you can join today and automate the work for.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-09"
     },
     {
       "id": "efe72db39152c052",
@@ -4764,7 +5087,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Sep 17, 2026 (2100655242538836124, 62 likes): “Paying clippers a $1CPM to market your app is a permanent mistake. instead You can literally scale an app to $20k/mo+ with $0 upfront spent on marketing by having the clippers work on a revenue share model. give them a percentage of the income they generate you. and they focus on high converting formats rather than view maxxing.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-17"
     },
     {
       "id": "4cde79a47de72e12",
@@ -4773,7 +5097,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 25, 2026 (2114203719248060556, 609 likes): “Holy sh*t... these explainer videos are literally a goldmine. 3,000,000 views with 26 reels on videos 100% produced by AI… run a loop Literally until your mac blows up And you have 1200 videos for the month. Then post the videos across 20 accounts 1 account = TT ,YT and IG. if you do this level of volume, it will literally be impossible for your app not to make atleast $10-$40k/mo unless you are producing slop.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-25"
     },
     {
       "id": "43d9cc88f1fef076",
@@ -4782,7 +5107,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 27, 2026 (2115228620121653458, 33 likes): “Holy F*CK this acc is an absolute masterclass in organic marketing. this account is 18 days old and it already generated 9.4M views with only 25 videos. its a tiny animated robot… this is the future of marketing and you can literally 1 shot these videos with higgsfield content factory. Iiterally the cheapest marketing that exists rn.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "7d594efa2c5ab62d",
@@ -4791,7 +5117,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Sep 13, 2026 (2099188258768916511, 109 likes): “NAH... this is crazy😭 $1M/mrr for a coloring app. ArtWorkout… you can build this in 24 hours with GPT 6 ASTRA. → hire 5 UGC creators, have them color in trendy things like brainrots or 67. → automate faceless accounts with Fable 5.1 its very effective at this: → spark ads on the winning videos. congratulations you're now rich off drawing.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-13"
     },
     {
       "id": "7122f5fa785ebb48",
@@ -4800,7 +5127,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 27, 2026 (2115176657879494801, 21 likes): “web funnels for your app are literally a money glitch😭… they cut what they pay per new driver by up to 8x with 1 web quiz. the quiz trains your ads to know exactly how to find your ICP. also web funnels have 100% attribution rate. so not only do you save on fees but you get better users. web funnels are literally a cheat code if you run ads.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "5392718614f96261",
@@ -4809,7 +5137,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 10, 2026 (2108973670882304102, 63 likes): “every app above $200,000/mo uses web funnels for their meta ads. its simply the most effective way to operate. →3% instead of 30% in fees on all your app purchases. →your ads optimize better. →100% attribution rate… today FunnelFox dropped their offical MCP that means claude can now 1 shot your entire web funnel.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-10"
     },
     {
       "id": "2dfbb82968e27fab",
@@ -4818,7 +5147,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 26, 2026 (2114809285880189414, 78 likes): “Holy sh*t.. this mobile games $44M/mo secret just got exposed. Whiteout survival makes $520m/yr. And the secret is in the 500+ meta ads they run. they abuse playable ads. ads where you can literally try out the game during the ad… and now you can 1 shot those with higgsfield playable ads feature. im bullish on mobile games.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-26"
     },
     {
       "id": "f2ed14cd3fd00dc3",
@@ -4827,7 +5157,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 20, 2026 (2112704906415006166, 57 likes): “This has to be ilegal😭. I just turned one of our $100,000 ads Into 20 different variations for $0.14 cents… swapped it for a woman and changed the voice. Now i can test my ad creatives 100s of times →by gender →enviroment →add random objects… these small factors are what make an ad print or not.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-21"
     },
     {
       "id": "7cfd29995ad034c8",
@@ -4836,7 +5167,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 16, 2026 (2110917624167108665, 629 likes): “Paid ads are cooked 😭. Kling dissapeared for 8 months and now they dropped this killer. And you cannot even tell its AI anymore... I literally made 10 ads for under $5… you can litreally produce hyper-realistic UGC winning ads for less than $1 with Kling 4 + Higgsfield MCP.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-16"
     },
     {
       "id": "e162697adfaaac40",
@@ -4845,7 +5177,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 20, 2026 (2112550805312012465, 45 likes): “Wan 3.0 is literally absurd 😭. I paired it up with Opus 5.5 using the higgs mcp. And it made me 10 ads for 10 different products… everyday i see ecom bros going viral 30 million+ views for products printing $100k/mo+ With these type of AI videos. and now you can make them for less than $1.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-20"
     },
     {
       "id": "864207561f8a7470",
@@ -4854,7 +5187,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 7, 2026 (2107979185075458475, 156 likes): “I forced claude to analyze 21,346 app onboardings in a 5 hour loop. then gave it the goal to build the PERFECT app onboarding. 1 hour later it gave me this $1M onboarding structure. Steal the full prompt & structure in the comments for your next moonshot app.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-07"
     },
     {
       "id": "5e3a889b4826e43c",
@@ -4863,7 +5197,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Aug 21, 2026 (2090843397913289171, 298 likes): “Nah son this is crazy😭. $200k/mo alarm clock app has 44 onboarding screens. they need 44 screens to convince you to pay for something that is free on your iphone. but it works… → 200,000 downloads →Viral clips doing 10.1M views. →and ultimately $200,000 in rev. you genuenly need to stop overthinking your app idea.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-21"
     },
     {
       "id": "9a7083700efc6390",
@@ -4872,7 +5207,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Jun 13, 2026 (2065859389924274270, 79 likes): “We launched an android version for our app and forgot about it. 3 months later it hit 50k downloads. It's just there printing $ And downloads Without us doing any extra work. Whoever tells you to not launch an Android version to your app Is just not serious.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-13"
     },
     {
       "id": "d66a48bd9c07be02",
@@ -4881,7 +5217,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 6, 2026 (2107525878871642168, 75 likes): “I found a $2.4M app idea scrolling 😭. This app makes $200,000/mo and its so simple, all it does is record 1 second of your life every single day then makes it into a montage… a 1 feature app that doesn’t solve any problems is making $200,000/mo.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-06"
     },
     {
       "id": "af4f3229bdfe0435",
@@ -4890,7 +5227,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 8, 2026 (2108243359450173934, 118 likes): “This is a hidden $1M/yr app idea. 16.2M views with 100 posts. Solar Smash a universe sandbox app makes $300,000/mo. Opus 5.5 can build this easily. the marketing is clear. make ridiculous simulations. And plug the app.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-08"
     },
     {
       "id": "3b1c1a65976468d8",
@@ -4899,7 +5237,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 4, 2026 (2106821100390715655, 527 likes): “I found a $1M app idea while scrolling😭… duolingo for money management… a tiktok account thats clearing over 20M views/mo Teaching ‘The secreats’ of wealthy people. That proves demand… If they plugged in an app like this into their videos... They would be clearing a $100k/months easy.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-04"
     },
     {
       "id": "75e983213af826ad",
@@ -4908,7 +5247,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Sep 22, 2026 (2102262310563660263, 122 likes): “She is so right... if theres a literal charging app making $40,000/mo then your app idea has potential… find a validated app idea and after that its simple: → Make a banger app (good onboarding + high conv paywall) → Post 300 videos/mo → Generate 1 - 10M views → Analyze the results. This all you need for your first $10 - 20k/mo.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-22"
     },
     {
       "id": "ccc196073eb8480a",
@@ -4917,7 +5257,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Oct 17, 2026 (2111537722699501942, 192 likes): “This is actually insane 😭. Piano apps are printing $700,000/mo. its so stupidly easy to build a $1M/YR music app… a piano playing a famous song (Claude can automate this) then a CTA to their app… these videos get millions of views. and clearly they convert well. you are overcomplicating marketing.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-17"
     },
     {
       "id": "53bd18dc99fdf6b5",
@@ -4926,7 +5267,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Aug 3, 2026 (2084355534640066907, 150 likes): “We launched 3 new apps in the last 7 days… I literally ran a Claude /loop + Whop Cli for paywall checkouts… in a few hours we had a working mvp ready to collect $.”",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-03"
     },
     {
       "id": "cfd1312351a95b2e",
@@ -4935,7 +5277,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Jul 30, 2026 (2082877522614653339, 58 likes): “I sacrificed this body for $200k/mrr… 3 years later I gained 40 pounds But made millions. And it was not worth it... → daily redbulls → Takeouts everyday → maybe 1,000 steps per day → 18 hour work days → 4 hours of sleep average… no amount of financial success can match the feeling of having a strong and healthy body.” (Restarted gym, steps, protein",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-30"
     },
     {
       "id": "4250d2bfdb80308a",
@@ -4976,7 +5319,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-09"
     },
     {
       "id": "5cec0fa11826b979",
@@ -4985,7 +5329,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-23"
     },
     {
       "id": "b484730fbc76e396",
@@ -4994,7 +5339,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $2M ARR · NomadTable. As of Jul 2026. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-16"
     },
     {
       "id": "134a0fc2465fba2c",
@@ -5003,7 +5349,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-16"
     },
     {
       "id": "9f64a1bc684e0d70",
@@ -5043,7 +5390,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-28"
     },
     {
       "id": "31f2eb83325d7431",
@@ -5052,7 +5400,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“The new TikTok algorithm is here. You can literally use your competitor’s influencer post, change up one frame at the end to promote your product instead, AND GET MORE VIEWS” — Sat, 27 Sep 2025; 234 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-27"
     },
     {
       "id": "17ee9026fe60b937",
@@ -5061,7 +5410,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Here’s how I get faceless content for 0.20 each. Pure luck” — Mon, 29 Sep 2025; 28 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-29"
     },
     {
       "id": "53bb5accee6a6337",
@@ -5070,7 +5420,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“yea the problem is that once you have a good slideshow format, app guys like me will just rip it and have 10 of my guys in Eastern Europe copy the same thing for 50% less cost. There's nothing protecting a slideshow format, whereas for UGC at least it matters if the person is charismatic. For slideshows, you can copy and paste and get the same views. If you're good at making slideshows, the best thing you can do for yourself is sell your own product.” — Tue, 14 Oct 2025; 12 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-14"
     },
     {
       "id": "391e1cc9798a6004",
@@ -5079,7 +5430,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Please make a tool where I paste the link of my competitors faceless format, and you just copy it and make 100 of the same thing.” — Wed, 29 Oct 2025; 8 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-29"
     },
     {
       "id": "871e9df0c7e1c0ff",
@@ -5088,7 +5440,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“If you can make faceless AI videos like this, please DM me” (linked TikTok) — Fri, 07 Nov 2025; 5 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-11-07"
     },
     {
       "id": "17439183c109e52a",
@@ -5097,7 +5450,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“is that for faceless? I've never been able to close any actual influencers at $1 CPM. Only works for UGC or countries with lower cost of living” — Sat, 25 Oct 2025; 1 like",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-25"
     },
     {
       "id": "95231a7a06cb07a0",
@@ -5106,7 +5460,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“The reason this guy never made over 10K/month (revenue) with his app is that he doesn’t have a network of creators that can churn out new creatives for him. And AI UGC does not work on young people.” — Sun, 19 Jul 2026; 80 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-19"
     },
     {
       "id": "e6d2bdfd50b59060",
@@ -5115,7 +5470,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“For the UGC killers out there, what’s the secret to warming up Instagram accounts faster. For tiktok I’ve usually been able to get the first few videos to go viral, but for Instagram it’s always taken a few weeks or even months.” — Thu, 13 Aug 2026; 64 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-13"
     },
     {
       "id": "7b9a34cb30e2b789",
@@ -5124,7 +5480,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“The generic advice is scroll 20 min a day in niche for 3 days to start UGC shadowbanned. Here’s how I’ve actually avoided shadowbans with almost all my creators. First prepare a bunch of “warmup scripts”, purely engagement video in the niche, have them also respond to all comments. Pay creators a warmup bonus ($20) if one of their warmup videos crosses over 1K views. It incentives them to actually scroll. No brand content until a video can cross 1K views. I’ve literally seen a video get 2 millions views on the first post, that’s how good this warm up process is.” — Sun, 02 Aug 2026; 58 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-02"
     },
     {
       "id": "f9c89c68d7b9b4e5",
@@ -5133,7 +5490,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Not true, only if that UGC video sucked at converting.” — Sat, 22 Aug 2026; 2 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-22"
     },
     {
       "id": "c691d5948c99d5a3",
@@ -5142,7 +5500,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“25 million views, these are the top 2 comments. The people on TikTok are catching on fast to UGC.” — Fri, 09 Jan 2026; 195 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-01-09"
     },
     {
       "id": "0dcf6dbfd6b883a8",
@@ -5151,7 +5510,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“I don’t care how shitty your app is. Every new app should be getting close to a 5 star review. Put the “leave a review” popup in your onboarding, and you will get a flood of 5 stars naturally.” — Sun, 26 Oct 2025; 298 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-26"
     },
     {
       "id": "618de27862fa93e0",
@@ -5160,7 +5520,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Wait this happened just for adding the review prompt during onboarding???” — Tue, 21 Apr 2026; 3 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-21"
     },
     {
       "id": "9485fd6d24ce1277",
@@ -5169,7 +5530,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“curious why for your niche it's so hard to get above 80%? For a height app we've made the onboarding excruciatingly long and the completion rate is typically 90%, we haven't went in to optimize completion rate yet.” — Thu, 30 Oct 2025; 4 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-10-30"
     },
     {
       "id": "25df3d4fc126791a",
@@ -5178,7 +5540,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Couldn’t gotten there in half the time with a hard paywall.” — Thu, 30 Apr 2026; 1 like",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-30"
     },
     {
       "id": "c1e218ed74c8b7ab",
@@ -5187,7 +5550,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“these guys have like the highest ratio of downloads to review for a hard-paywalled app” — Wed, 27 May 2026; 4 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-27"
     },
     {
       "id": "a8b502bf73db735b",
@@ -5196,7 +5560,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“first time that ARPU jumped when we did a paywall experiment.” — Sat, 11 Jul 2026; 11 likes (thread",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-11"
     },
     {
       "id": "f0df3fb06de86269",
@@ -5205,7 +5570,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“In my a/b tests big iphones can afford to pay 25% more than normal iphones. and iphone se's ARPU is half that of a regular iPhone.” — Sun, 01 Feb 2026; 53 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-01"
     },
     {
       "id": "076561be87559fb9",
@@ -5214,7 +5580,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“There's huge untapped demand in Apple Watch apps, and these people all have money (since they can afford an Apple Watch)” — Mon, 31 Aug 2026; 48 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-31"
     },
     {
       "id": "fd8bb099173a5518",
@@ -5223,7 +5590,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Apple Watch ppl have to download from the App Store, so you just advertise it as a normal app and say something about Apple Watch in the hook then run ads on those videos” — same day; 2 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-31"
     },
     {
       "id": "f7a0ea181c306aed",
@@ -5232,7 +5600,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Didn't realize tiktok was actually giving me free ad credits everyday. I'm running a new app and being using install bid protection campaigns to get more signals. It's learning for me for free.” — Fri, 14 Aug 2026; 9 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-14"
     },
     {
       "id": "d97fab847453ddb4",
@@ -5241,7 +5610,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Tiktok ads get banned all the time then when you appeal you usually win. There's no excuse not to automate the appeal process so that your ads are always running. Mine is unbanned within a minute” — Mon, 03 Aug 2026; 15 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-03"
     },
     {
       "id": "e4e0b569f0edbcfa",
@@ -5250,7 +5620,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“So this is how mobile apps make money with shit retention” — Sat, 15 Aug 2026; 14 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-15"
     },
     {
       "id": "5c18656c9cf298ba",
@@ -5259,7 +5630,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Honestly this is great retention strategy by @stanleybystan” — Thu, 27 Aug 2026; 15 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-27"
     },
     {
       "id": "76288d1c08bb6e67",
@@ -5268,7 +5640,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“what's your tech stack for improving and tracking retention?” — Sat, 26 Sep 2026; 1 like",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-26"
     },
     {
       "id": "65f623b34fede062",
@@ -5277,7 +5650,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“It's been a tough March and April losing Meta as a channel entirely after profile got randomly banned. We finally got it back to what it was without relying on Meta and replaced it with 3 other growth channels. Fuck meta but they can't keep us down.” — Sun, 26 Apr 2026; 38 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-26"
     },
     {
       "id": "ad7ebc8ed3eb6ae3",
@@ -5286,7 +5660,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Arc: “Paid ads didn’t work… Paid ads finally worked. Retention improved.” And “My meta and tiktok ads was barely even spending money… after getting over the beginners hump… ROAS in January was absolutely crazy, consistently 2-3X.” — 2026 posts. and arc",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-11"
     },
     {
       "id": "af831aefe0ba8435",
@@ -5295,7 +5670,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Haha if you keep flexing your TikTok ads more people will get into them and your CPAs will go back” — Sat, 08 Aug 2026; 1 like",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-08"
     },
     {
       "id": "44de2c2b0760aac6",
@@ -5304,7 +5680,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Everyone saids “oh android ppl never pay bro don’t do it” Meanwhile with AI it takes one hour to get it up and running. There’s no excuse not to do it. Yes it’s true my iOS app makes 10x the amount of android, but my android revenue can still pay my rent every month.” — Wed, 22 Jul 2026; 21 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-22"
     },
     {
       "id": "0e73dd9a3a6d60b1",
@@ -5313,7 +5690,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“My app uses research data to predict the height of teenagers. It does exactly what it promises.” — Wed, 15 Apr 2026; 0 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-15"
     },
     {
       "id": "11ae2e979943587e",
@@ -5322,7 +5700,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Negotiate a fixed deal with revenuecat, or threaten to switch to superwall. Or do a partner with revenuecat. There’s a lot of ways to reduce those costs. At bigger scale people even code their own because the costs get unreasonably high.” — Sat, 22 Aug 2026; 48 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-22"
     },
     {
       "id": "5759859919a957ad",
@@ -5331,7 +5710,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Not with revenue cat, but I was negotiating fixed rates with superwall and Adapty.” — same day; 2 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-22"
     },
     {
       "id": "5b430d7f749084cd",
@@ -5340,7 +5720,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“why tinybird over other analytics software like posthog?” — Tue, 27 Oct 2026; 1 like",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "0dd9296e85253c44",
@@ -5349,7 +5730,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Maybe try to arbitrage Grok + cursor credits. And definitely I feel like everyone should have multiple subscriptions, OpenAI, Grok, Claude. Paying for API credits doesn't seem to be worth it” — Tue, 01 Sep 2026; 1 like",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-01"
     },
     {
       "id": "c041310de5cf9d24",
@@ -5358,7 +5740,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Still, the experience gained along the way to hitting 100K/month is much more valuable than a SWE at Meta. 100K/month is just the starting point for something much more” — Tue, 21 Jul 2026; 11 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-21"
     },
     {
       "id": "a20d5aab2d0cd192",
@@ -5367,7 +5750,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Every b2c indie hacker that tries to avoid marketing does the following >uses open claw to make AI carousels that convert like shit >spend a bunch of time doing ASO only to make 50 apps and make 500 mrr > uses product hunt, x, hackernews as distribution channels >treats @marclou and @levelsio like god even though they are the customer being sold to” — Fri, 03 Jul 2026; 123 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-03"
     },
     {
       "id": "4dd9db12b913d901",
@@ -5376,7 +5760,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“No hate to the guy but it's genuinely crazy that guys with 1K MRR can be a voice of authority here on X and get good engagement numbers.” — Sun, 28 Jun 2026; 137 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-28"
     },
     {
       "id": "81256971a512e4a9",
@@ -5385,7 +5770,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Just shows it doesn’t matter what your MRR is you can still just post and build a following. I think I started sharing my learnings at like 3K MRR” — same day; 4 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-28"
     },
     {
       "id": "5274e487dc8a26df",
@@ -5394,7 +5780,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“I used to take sensortower super seriously. Back in January it was quite accurate for my app. Now the revenue number is 6 times less than my real revenue… almost always an underestimate.” — Fri, 13 Mar 2026; 41 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-13"
     },
     {
       "id": "650b9605a655348f",
@@ -5403,7 +5790,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Platform bans: “It’s sad in 2026 we just live under the thumbs of big platform bans. Have had my meta banned, top TikTok creator profile banned.” — Thu, 16 Apr 2026; 15 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-16"
     },
     {
       "id": "5894b49131e8d710",
@@ -5412,7 +5800,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "verified",
       "summary": "Michael suggests combining creator links, timing of content and revenue spikes, an onboarding attribution question and knowledge of which formats convert. He sees a small creator roster as a useful learning stage for pricing formats. Correlated spikes and self-reported attribution are imperfect: do not present the combination as causal measurement or exact channel ROI.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-02"
     },
     {
       "id": "f5e067c20b421085",
@@ -5463,7 +5852,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-08-25"
     },
     {
       "id": "2edd42bc1f950d19",
@@ -5472,7 +5862,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-22"
     },
     {
       "id": "9b7d86713098002a",
@@ -5481,7 +5872,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2022-08-09"
     },
     {
       "id": "74a6cbc113051b83",
@@ -5490,7 +5882,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2022-11-30"
     },
     {
       "id": "fdaeb2009c76af73",
@@ -5499,7 +5892,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-10-09"
     },
     {
       "id": "c8a62808290f8a9f",
@@ -5508,7 +5902,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-08-16"
     },
     {
       "id": "22de16fcce3b60c9",
@@ -5517,7 +5912,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-10-24"
     },
     {
       "id": "e0b270359cc3fe7e",
@@ -5526,7 +5922,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-06-05"
     },
     {
       "id": "ee9beed1fc0909b4",
@@ -5535,7 +5932,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-04-28"
     },
     {
       "id": "3559d797445177da",
@@ -5544,7 +5942,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-09-22"
     },
     {
       "id": "0d91e4f733b06bfc",
@@ -5553,7 +5952,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2023-02-01"
     },
     {
       "id": "ef16b3b3401b63b4",
@@ -5562,7 +5962,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-12-04"
     },
     {
       "id": "b69b1bda1c017220",
@@ -5571,7 +5972,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-01-28"
     },
     {
       "id": "cc3a4d47cdb62d3e",
@@ -5580,7 +5982,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-20"
     },
     {
       "id": "d1f9fd06c544f092",
@@ -5589,7 +5992,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-09-09"
     },
     {
       "id": "92be8c4fab5d55df",
@@ -5598,7 +6002,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-12"
     },
     {
       "id": "258399e6a955878a",
@@ -5607,7 +6012,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-20"
     },
     {
       "id": "c98e142d3c637777",
@@ -5616,7 +6022,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-03-13"
     },
     {
       "id": "a0d0e9a97e706087",
@@ -5625,7 +6032,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-26"
     },
     {
       "id": "5561ef9a614e5581",
@@ -5649,7 +6057,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-01-27"
     },
     {
       "id": "dbac0e425f0d365b",
@@ -5687,7 +6096,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-20"
     },
     {
       "id": "c25f2e827b4a43e7",
@@ -5696,7 +6106,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-13"
     },
     {
       "id": "86242c32258d64bc",
@@ -5705,7 +6116,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-07"
     },
     {
       "id": "90d5b22abe24c357",
@@ -5729,7 +6141,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-30"
     },
     {
       "id": "aeffff248ef86991",
@@ -5738,7 +6151,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-03"
     },
     {
       "id": "a35dc280271b7c74",
@@ -5747,7 +6161,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "**15 Oct 2026** (~6K likes, quoting a post saying Dave's Hot Chicken had knocked Muse off the top App Store spot):",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-15"
     },
     {
       "id": "eb08505a63ea5f38",
@@ -5756,7 +6171,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-11"
     },
     {
       "id": "9473ade5f6354ef2",
@@ -5780,7 +6196,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-17"
     },
     {
       "id": "9e455ba47b142a68",
@@ -5789,7 +6206,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-07"
     },
     {
       "id": "b2a2fcd37205bdfd",
@@ -5798,7 +6216,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-16"
     },
     {
       "id": "041bc4ea1671732a",
@@ -5807,7 +6226,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Discovered in earlier Grok research. Original text has not been independently checked.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-28"
     },
     {
       "id": "aa8ac1aa6adabe65",
@@ -5955,7 +6375,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-12-21"
     },
     {
       "id": "f78fa752c468abc4",
@@ -6025,7 +6446,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-08-29"
     },
     {
       "id": "51f615fcf6dafd71",
@@ -6034,7 +6456,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-08-20"
     },
     {
       "id": "ec82a5111f7b74d0",
@@ -6043,7 +6466,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-01-28"
     },
     {
       "id": "e3530d2a0607e6cf",
@@ -6052,7 +6476,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Specific app updates (Oct 2025–2026 window): “Now $600MRR and still growing… This app is now on autopilot… And it’s replicable” (5 Oct 2026, 348 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-05"
     },
     {
       "id": "77002889de688fa7",
@@ -6061,7 +6486,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Follow-up: “Growth slowing? Leap from $600 → $700 MRR slowing down… Lowest number of active trials to date” (12 Oct 2026, 45 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-12"
     },
     {
       "id": "15ed39b0a355f3a5",
@@ -6070,7 +6496,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Weekend-built app acquired for $27,200 (no landing page, server, mailing list, socials; zero build/market/distribute/host cost). “Last year an app I built was acquired for $27,200… I built it in a weekend… If you're not building Apps… why not?” (7 Jan 2023, 520 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2023-01-07"
     },
     {
       "id": "6846dded3b7e5da4",
@@ -6079,7 +6506,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "OB Wheel pregnancy tracker: high-ranking but never successfully monetized (AI chatbot advice rejected as “harmful”); removed Oct 2026 due to medical-app risk after peptide bans. “Today I removed my high ranking OB Wheel… So the only call for now: remove it from the App Store… Saying goodbye to my OG app portfolio is a hard thing to do.” (16 Oct 2026, 96 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-16"
     },
     {
       "id": "127c0ea94cbe9419",
@@ -6088,7 +6516,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-21"
     },
     {
       "id": "3c1a5ec08d804ffb",
@@ -6106,7 +6535,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-23"
     },
     {
       "id": "262f51908380d677",
@@ -6124,7 +6554,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Remix/clone carefully: cloning many apps (his + others) led to termination risk. “I had one guy reach out who cloned all my apps and all other indie apps. Within a week. Like 50 apps. ‘Help me I followed what you did and they are terminating my account’ What did you think would happen?” (10 Oct 2026, 127 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-10"
     },
     {
       "id": "25742467b2ab26d1",
@@ -6133,7 +6564,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Realised I’m an idea guy. Leaning into it with ai. Can just do all the things now. No dev bottleneck.” (21 Aug 2026, 1 like",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-21"
     },
     {
       "id": "ead1dca93d8cf69d",
@@ -6142,7 +6574,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Ship fast with AI loops (blind orchestrator + subagents for graphics/iteration to avoid regression). Detailed 10-step “blind loop” for escape-room game (5 days idea-to-release). (28 Aug 2026, 149 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-28"
     },
     {
       "id": "035ceef33cea7abd",
@@ -6151,7 +6584,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Focus on product that resonates over pure feature volume. “Organic reach from ASO alone is mostly dead. Particularly for new consumer/utility apps… The best way is to increase your surface level (more apps built). But more apps = more spammy… So the answer is to focus on product. Not features. Find an idea that works, that resonates and build that.” (24 Sep 2026, 93 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-24"
     },
     {
       "id": "1f5ce8e6c053cfb1",
@@ -6160,7 +6594,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "ASO / distribution 8. ASO still used (Everank tool: thousands of apps/keywords tracked; free checkers). Fish Identifier ranking #1 US/UK for key terms + Google SEO. (22 Oct 2026, 63 likes). 9. Web referrer became #3 download source (Google #1 of that). (22 Oct 2026). 10. Lifetime offer on launch to capture Apple boost for keywords. “New strategy just dropped? Offer lifetime on app launch to capture Apple boost for popular keywords…” (8 Jun 2025, 266 likes). 11. Spanish-learning game ranked #5 for “spanish learning games”, #50 for “learn spanish” on launch. (15 Jul 2026, 104 likes). 12. Shift: “I don’t think I cracked marketing at all. Went from ASO to just experimentation… you pull",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-06-08"
     },
     {
       "id": "237117b002fd8cf7",
@@ -6169,7 +6604,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "ASO / distribution 8. ASO still used (Everank tool: thousands of apps/keywords tracked; free checkers). Fish Identifier ranking #1 US/UK for key terms + Google SEO. (22 Oct 2026, 63 likes). 9. Web referrer became #3 download source (Google #1 of that). (22 Oct 2026). 10. Lifetime offer on launch to capture Apple boost for keywords. “New strategy just dropped? Offer lifetime on app launch to capture Apple boost for popular keywords…” (8 Jun 2025, 266 likes). 11. Spanish-learning game ranked #5 for “spanish learning games”, #50 for “learn spanish” on launch. (15 Jul 2026, 104 likes). 12. Shift: “I don’t think I cracked marketing at all. Went from ASO to just experimentation… you pull",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-28"
     },
     {
       "id": "8b1372a639a98180",
@@ -6178,7 +6614,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Paywalls / pricing / monetization 14. High-converting paywall was the major lever after distribution was solved (the $800k post above). 15. Only weekly + annual (no one-time). “I don't have one time purchases. Only weekly + annual subscriptions.” (5 Oct 2026). 16. Hard paywall forces faster decision. “A hard paywall kinda forces them to make a decision quicker. In the moment they actually need/want the app instead of delaying the decision (which costs sales).” (3 Sep 2026, 1 like). 17. Avoid remote paywall flags / abandon-cart / exit offers / false free-trial claims (Apple targeting them). “New App Review guidelines seem to directly target remote paywall flags.” (16 Oct 2026, 148 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-16"
     },
     {
       "id": "2f14c908a8ca7618",
@@ -6187,7 +6624,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "AI coding tools 26. Heavy Claude / GPT / Astra / Fable / Codex use for code, screenshots, onboarding skills, game graphics loops. “Blind loop” technique to prevent agent regression. 27. Balance warning: “I’ve been letting vibe coding and this ai hype cycle eat into every part of my life. I lost balance… I fell down the ai rabbit hole and everything around me fell apart.” (18 Sep 2026, 78 likes). 28. Idea-to-product speed increased; still needs human playtesting/fun judgment. Graphics alone insufficient",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-18"
     },
     {
       "id": "b6cc10bb38f8a97c",
@@ -6196,7 +6634,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Shipping fast / mindset / Apple risk 29. Portfolio of many small non-revenue apps is now a liability (spam look). Cull old apps. “Your daily reminder to cull old apps. Having a portfolio of small bets not making any revenue is a liability.” (7 Oct 2026, 47 likes). 30. Apple escalates after spam rejections (feels like ~3 strikes). Account review can follow. Clean portfolio so it doesn’t look spammy. Slow release cycle. Stop remote flags/abandon offers. “Best course of action: 1. Get a spam rejection… Consider abandoning it… 2. Clean up your portfolio… 3. Slow down app release cycle. Stop doing an app a week or an app a month. Small bets is not where",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-07"
     },
     {
       "id": "b41bd7f73388af32",
@@ -6205,7 +6644,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Shipping fast / mindset / Apple risk 29. Portfolio of many small non-revenue apps is now a liability (spam look). Cull old apps. “Your daily reminder to cull old apps. Having a portfolio of small bets not making any revenue is a liability.” (7 Oct 2026, 47 likes). 30. Apple escalates after spam rejections (feels like ~3 strikes). Account review can follow. Clean portfolio so it doesn’t look spammy. Slow release cycle. Stop remote flags/abandon offers. “Best course of action: 1. Get a spam rejection… Consider abandoning it… 2. Clean up your portfolio… 3. Slow down app release cycle. Stop doing an app a week or an app a month. Small bets is not where",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-10"
     },
     {
       "id": "aed4878e37f087c7",
@@ -6214,7 +6654,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Shipping fast / mindset / Apple risk 29. Portfolio of many small non-revenue apps is now a liability (spam look). Cull old apps. “Your daily reminder to cull old apps. Having a portfolio of small bets not making any revenue is a liability.” (7 Oct 2026, 47 likes). 30. Apple escalates after spam rejections (feels like ~3 strikes). Account review can follow. Clean portfolio so it doesn’t look spammy. Slow release cycle. Stop remote flags/abandon offers. “Best course of action: 1. Get a spam rejection… Consider abandoning it… 2. Clean up your portfolio… 3. Slow down app release cycle. Stop doing an app a week or an app a month. Small bets is not where",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-22"
     },
     {
       "id": "c5740713dc159d87",
@@ -6265,7 +6706,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $126K revenue in 30 days. As of Oct 2026. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-07"
     },
     {
       "id": "b58bec4cfa24a718",
@@ -6274,7 +6716,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-12"
     },
     {
       "id": "09f60a94dd4d9735",
@@ -6283,7 +6726,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-12-14"
     },
     {
       "id": "ffbf059459260269",
@@ -6292,7 +6736,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-19"
     },
     {
       "id": "f8ed32828bf0f20e",
@@ -6301,7 +6746,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-03"
     },
     {
       "id": "67eecf6563901a4c",
@@ -6310,7 +6756,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Slideshow format: “Let’s breakdown why this slideshow format works: - Snapchat hook feels super personal. - The hook creates a ton of curiosity so you’ll pay attention - By the time your done reading the text you’ve increased their watch time so it will get shown to way more people. - The apps name is on the top of the screen so they don’t need to CTA and with no CTA’s it feels way less like an ad. Solid stuff.” (Sep 24, 2026; 118 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-24"
     },
     {
       "id": "73259b267df84b2d",
@@ -6319,7 +6766,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Cheap influencer signing hack: “UNDERRATED HACK TO SIGN INFLUENCERS FOR DIRT CHEAP. You’re going to have larp hard that your a really official start up and instead of sponsoring them a role give them a job with a really nice title and make their job doing like 100 posts. It will come out to way less than signing them as a creator. This especially works on highschool creators or college creators who want something that looks good on their resume.” (Oct 28, 2026; 48 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-28"
     },
     {
       "id": "d0119fcdf4e615dc",
@@ -6328,7 +6776,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Learn ads from TikTok Shop: “Want to learn ads —> study TikTok shop Trust.” (Oct 15, 2026; 19 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-15"
     },
     {
       "id": "1563954c7e7c0a2c",
@@ -6337,7 +6786,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Invest in organic: “Invest in organic btw.” (Sep 5, 2026; 64 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-05"
     },
     {
       "id": "dcdd1a4348e0e7f5",
@@ -6346,7 +6796,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Personal TikTok volume: “I’ve filmed 800+ TikTok’s in my life for my businesses lol.” (Sep 30, 2026; 9 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-30"
     },
     {
       "id": "bf6a479212eea5af",
@@ -6364,7 +6815,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "From his long growth playbook (Jul 28, 2026; 943 likes, 3548 bookmarks): Engineer Instagram/TikTok feed as your ideal customer to surface influencers; DM 100/day with “Paid promo?” opener; get off DMs onto phone calls ASAP for closing; target creators with stable 25k+ avg views (followers irrelevant); use verified brand page + collab posts for credibility/social proof; CPM-style deals ($2–3) with view guarantees and partial upfront; milk every video post-deal; meme pages and organic as part of the mix. Full article linked in post",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-28"
     },
     {
       "id": "d7adc16e27668167",
@@ -6373,7 +6825,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Early meme pages: Mentioned paying meme pages for early Fight AI traction. (Feb 19, 2026 context",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-19"
     },
     {
       "id": "712a1b2764289c86",
@@ -6382,7 +6835,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Paid ads sauce endorsement (quoting a long Pep AI thread): “Paid ads sauce Sit and take notes 👇” (Oct 26, 2026; 26 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-26"
     },
     {
       "id": "a8aa3b29e00ea27f",
@@ -6391,7 +6845,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "AI creatives for ads: Kling 4.0 on Arcads for precise motion/character control to recreate winners, swap characters, test hooks, localize without reshoots. “AI creative production is getting ridiculously cheap.” (Oct 26, 2026; 10 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-26"
     },
     {
       "id": "817e9a6065135a84",
@@ -6400,7 +6855,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Meta frustration (heavy spender): Multiple posts about spending heavily ($40k/month range mentioned), support issues at odd hours, and calling out Meta. (Oct 16–18, 2026 examples, e.g. 48 likes on one",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-16"
     },
     {
       "id": "e45a9d70f5d955fe",
@@ -6409,7 +6865,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Hiring Head of Influencer Marketing for scaled campaigns + $100k+/mo portfolio. (Oct 15, 2026; 28 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-15"
     },
     {
       "id": "39bf2ef52a8230b5",
@@ -6418,7 +6875,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Scaling creator program: “Bro I need to lock in 😭 I’m ngl it’s time scale our creator program…” (Oct 22, 2026; 44 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
     },
     {
       "id": "aaca6c865db1cafe",
@@ -6427,7 +6885,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Core claim: “I launched my first app using Rork in July. Second app in late September. I’ve made $130k+ from the apps I’ve built through the platform. I’ve been offered to sell those apps for over a quarter million. I don’t even know how to code. Learning to code is dead.” (Feb 21, 2026; 1995 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-02-21"
     },
     {
       "id": "3b6296a0bdc85dc5",
@@ -6436,7 +6895,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Scale of Rork output: “Boxing app has 100k+ lines of code and does $60k/mo with over 100k downloads with a 4.8 star rating. Rork built the entire thing. Your limiting beliefs are holding you back.” (Oct 15, 2026; 102 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-15"
     },
     {
       "id": "606224db37201205",
@@ -6445,7 +6905,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Rork users winning: “Rork users can’t stop winning btw. Rork helped a kid make more money than his teachers 😭” (Oct 24, 2026; 13 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-24"
     },
     {
       "id": "74b6912ab24b2e8b",
@@ -6454,7 +6915,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "th app: “4th app just hit the AppStore. Big things soon…” (Oct 18, 2026; 41 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-18"
     },
     {
       "id": "3f24ce75e814b8ea",
@@ -6463,7 +6925,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Apple review anecdote (Wrestle Ai): “You can meet with Apple and watch them manually review your app. I did this when I submitted Wrestle Ai and the app reviewer gave me like a checklist of everything I needed and told me if I fixed it in the next 20 minutes he would approve me.” (Oct 17, 2026; 1083 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-17"
     },
     {
       "id": "dd6b03b65c0d84d8",
@@ -6472,7 +6935,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Swift vs Expo: Prefers Swift for quality; suggests prompting Rork for Kotlin rebuild for Android (~20% revenue potential). (Sep 10, 2026; 62 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-10"
     },
     {
       "id": "04b1ea557d36b519",
@@ -6481,7 +6945,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Mom test (recurring): “FORCE YOUR MOM TO DOWNLOAD YOUR APP!!!! Every app I make my mom test it… parents read every line of your copy… My mom uses biggest font (like a lot of parents). This made the onboarding unreadable!” (Oct 18, 2026; 109 likes) [ Agreed with similar advice later",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-18"
     },
     {
       "id": "1e8f8a7b6d685f3e",
@@ -6490,7 +6955,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Price for mindshare/growth loop over max ARPU: “With Wrestle AI, we intentionally optimized pricing for mindshare… In December and January alone, we captured an extra $20k/month largely from K-factor and word-of-mouth… Higher prices ≠ more revenue.” (Aug 23, 2026; 67 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-23"
     },
     {
       "id": "6825cc6fbcb9633f",
@@ -6499,7 +6965,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Free trials: “Just get rid of your free trial bro” 🥀 NO. TEST EVERYTHING!!! … There’s a reason Wrestle AI has a free trial while another one of my apps is hard paywalled. … Stop copying Twitter advice and test your own app” (Aug 22, 2026; 45 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-22"
     },
     {
       "id": "12b3a914483ac926",
@@ -6508,7 +6975,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "A/B testing pricing caveat: Only works with large volume; many people under 2k downloads/mo testing too early. (Aug 24, 2026; 41 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-24"
     },
     {
       "id": "f7d039b3c7b8dd02",
@@ -6517,7 +6985,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Easiest revenue levers: “The easiest way to increase your revenue is through onboarding and price optimization.” (Oct 4, 2026; 35 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-04"
     },
     {
       "id": "e5b357dac61b1b3b",
@@ -6526,7 +6995,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Looksmaxxing retention theory: Users download for the rating, not daily routines. Retain by helping them “control how others view him.” (Oct 26, 2026; 21 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-26"
     },
     {
       "id": "7261a894658f23d9",
@@ -6535,7 +7005,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "UI clarity > aesthetics: “The highlest leverage thing you can do is dial in your UI by optimizing for clarity over asthetics. A gross looking UI that clearly explains what the product does beats a bueatiful UI. EVERY TIME!!!” (Oct 6, 2026; 19 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-06"
     },
     {
       "id": "4e1bfe25cdd5f90c",
@@ -6544,7 +7015,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Hiring technical: “🚨🚨Hiring🚨🚨 I need some technical with Taste. Apps built in Swift Ui. UX/UI is the biggest challenge. If you stick with me you could have a decent equity % in something massive.” (Oct 23, 2026; 56 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-23"
     },
     {
       "id": "1cbcc1382621562d",
@@ -6553,7 +7025,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Build in public benefits: Job, founders met, exit, hires, cofounders, $11k sponsorships/consulting, X payouts, events. “So I think the trade off was worth it.” (Oct 20, 2026; 121 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-20"
     },
     {
       "id": "28dd29e041d93fd3",
@@ -6562,7 +7035,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Generalized self-efficacy: “Generalized self efficacy is the most important trait if you ever want to be someone. Your mind filters how you perceive things. If you believe you can do anything, your mind will be open to all possible solutions. Don’t accept a No. Find a Yes.” (Oct 27, 2026; 17 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "fb6e71fb7a25cc1b",
@@ -6571,7 +7045,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Scaling mindset: “Make sure you don’t live in the scaling rat race… We pulled back marketing spend and instead invested: time, effort, and money into building out scalable systems and infrastructure. The goal is to build a business. Not a one legged system that generates money through ads.” (Oct 24, 2026; 51 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-24"
     },
     {
       "id": "236e1297cec193f0",
@@ -6580,7 +7055,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Investing call: Wanted to put $250k into apps with hunger, ~$1k/mo traction, build-in-public founders. (Oct 3, 2026; 290 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-03"
     },
     {
       "id": "fbd8dc981d70ee2d",
@@ -6589,7 +7065,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Latest strong claims (as of late Oct 2026): Portfolio aiming for $500k/mo by January after a down month (~10% decline, first such); total lifetime crossed half a million by early Oct with $126k in the prior 30 days (Oct 7 post, 45 likes) [ Boxing/Wrestle-related app at $60k/mo + 100k+ downloads + 4.8 stars (Oct 15). Hiring post referenced $100k+/month portfolio. Earlier: $130k+ from Rork apps by Feb 2026; Wrestle AI $160k in first 6 months; $52k in 28 days around the Jul playbook; individual older app ~$925 MRR / $20k lifetime (selling for $10k, Oct 19) [ another older one sold/considered at higher prices. One passive Fight AI ~$1k/mo",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-19"
     },
     {
       "id": "cfcd5f5b3351513d",
@@ -6630,7 +7107,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $15K/month · Maxed AI. As of Oct 2026. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-25"
     },
     {
       "id": "9c9bd6e2b08f945a",
@@ -6639,7 +7117,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Hiring post referencing scaling from $15k/mo to $500k/mo (Oct 12, 2026; 313 likes):",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-12"
     },
     {
       "id": "41c2e3c85a8cd758",
@@ -6663,7 +7142,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“UGC creator turned founder or founder turned UGC creator? We all know the right answer” (Oct 27, 2026; 11 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "e5302ea9bda6efc0",
@@ -6689,7 +7169,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“I just met an app founder that only gives his UGC creators free app access for the month 😭😭 Give me a break man” (Oct 26, 2026; 76 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-26"
     },
     {
       "id": "c3788f5b967da6ba",
@@ -6698,7 +7179,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-07"
     },
     {
       "id": "b5acbc477cebb872",
@@ -6725,7 +7207,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Advice against quitting: “Have you posted YOURSELF online and made at least 250 creatives? Have you created an automated slideshow system where you've posted AT LEAST 500 faceless Slideshows (with your accounts properly warmed up)? … KEEP fucking pushing.” (Oct 27, 2026; 210 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "aacbcc3b4ad97460",
@@ -6734,7 +7217,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“Being a ‘content creator’ is one of the most AI-proof jobs” (Oct 26, 2026; 26 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-26"
     },
     {
       "id": "9e06ae514feb0b8f",
@@ -6743,7 +7227,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Personal brand revenue: “Wow between creator payouts and paid partnerships I’m gonna make $4-6k this month from X… From posting… But yeah bro definitely don’t build that personal brand” (Oct 26, 2026; 94 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-26"
     },
     {
       "id": "b3b22d084c0cad10",
@@ -6752,7 +7237,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "“AI UGC IS TERRIBLE FILM YOURSELF INSTEAD” (Jul 6, 2026; 25 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-06"
     },
     {
       "id": "69104572789901ba",
@@ -6761,7 +7247,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "TikTok / Instagram / content / links: 9. Instagram App Store links broken outside paid ads — use website redirect (Aug 1, 2026; 378 likes). 10. TikTok/IG in-app browser blocks: Build link-in-bio page that detects and shows overlay instructions (“Tap ••• → Open in browser”) then redirects to store (Oct 20, 2026; 285 likes). 11. Automated first 10k downloads via TikTok slideshows on solid.tech (agent posts in working style, iterate on views) (Oct 8, 2026; 12 likes). 12. Clipping for ROAS: Find 50k+ follower accounts, offer 0.5 CPM (T1) for CTA in slides — “literally free sauce” for 3x+ ROAS (Oct 27, 2026; 77 likes). 13. Fake job listings on Sideshift/@TrybeUGC for free exposure (Oct",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-01"
     },
     {
       "id": "0f7b9f547e8a5046",
@@ -6770,7 +7257,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "TikTok / Instagram / content / links: 9. Instagram App Store links broken outside paid ads — use website redirect (Aug 1, 2026; 378 likes). 10. TikTok/IG in-app browser blocks: Build link-in-bio page that detects and shows overlay instructions (“Tap ••• → Open in browser”) then redirects to store (Oct 20, 2026; 285 likes). 11. Automated first 10k downloads via TikTok slideshows on solid.tech (agent posts in working style, iterate on views) (Oct 8, 2026; 12 likes). 12. Clipping for ROAS: Find 50k+ follower accounts, offer 0.5 CPM (T1) for CTA in slides — “literally free sauce” for 3x+ ROAS (Oct 27, 2026; 77 likes). 13. Fake job listings on Sideshift/@TrybeUGC for free exposure (Oct",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-20"
     },
     {
       "id": "7d6c23204d196512",
@@ -6779,7 +7267,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "TikTok / Instagram / content / links: 9. Instagram App Store links broken outside paid ads — use website redirect (Aug 1, 2026; 378 likes). 10. TikTok/IG in-app browser blocks: Build link-in-bio page that detects and shows overlay instructions (“Tap ••• → Open in browser”) then redirects to store (Oct 20, 2026; 285 likes). 11. Automated first 10k downloads via TikTok slideshows on solid.tech (agent posts in working style, iterate on views) (Oct 8, 2026; 12 likes). 12. Clipping for ROAS: Find 50k+ follower accounts, offer 0.5 CPM (T1) for CTA in slides — “literally free sauce” for 3x+ ROAS (Oct 27, 2026; 77 likes). 13. Fake job listings on Sideshift/@TrybeUGC for free exposure (Oct",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-08"
     },
     {
       "id": "4779ae1c39235a69",
@@ -6788,7 +7277,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "TikTok / Instagram / content / links: 9. Instagram App Store links broken outside paid ads — use website redirect (Aug 1, 2026; 378 likes). 10. TikTok/IG in-app browser blocks: Build link-in-bio page that detects and shows overlay instructions (“Tap ••• → Open in browser”) then redirects to store (Oct 20, 2026; 285 likes). 11. Automated first 10k downloads via TikTok slideshows on solid.tech (agent posts in working style, iterate on views) (Oct 8, 2026; 12 likes). 12. Clipping for ROAS: Find 50k+ follower accounts, offer 0.5 CPM (T1) for CTA in slides — “literally free sauce” for 3x+ ROAS (Oct 27, 2026; 77 likes). 13. Fake job listings on Sideshift/@TrybeUGC for free exposure (Oct",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "2938f0d82dcc801c",
@@ -6797,7 +7287,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "TikTok / Instagram / content / links: 9. Instagram App Store links broken outside paid ads — use website redirect (Aug 1, 2026; 378 likes). 10. TikTok/IG in-app browser blocks: Build link-in-bio page that detects and shows overlay instructions (“Tap ••• → Open in browser”) then redirects to store (Oct 20, 2026; 285 likes). 11. Automated first 10k downloads via TikTok slideshows on solid.tech (agent posts in working style, iterate on views) (Oct 8, 2026; 12 likes). 12. Clipping for ROAS: Find 50k+ follower accounts, offer 0.5 CPM (T1) for CTA in slides — “literally free sauce” for 3x+ ROAS (Oct 27, 2026; 77 likes). 13. Fake job listings on Sideshift/@TrybeUGC for free exposure (Oct",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "c37c1ec5938a5dc4",
@@ -6806,7 +7297,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "TikTok / Instagram / content / links: 9. Instagram App Store links broken outside paid ads — use website redirect (Aug 1, 2026; 378 likes). 10. TikTok/IG in-app browser blocks: Build link-in-bio page that detects and shows overlay instructions (“Tap ••• → Open in browser”) then redirects to store (Oct 20, 2026; 285 likes). 11. Automated first 10k downloads via TikTok slideshows on solid.tech (agent posts in working style, iterate on views) (Oct 8, 2026; 12 likes). 12. Clipping for ROAS: Find 50k+ follower accounts, offer 0.5 CPM (T1) for CTA in slides — “literally free sauce” for 3x+ ROAS (Oct 27, 2026; 77 likes). 13. Fake job listings on Sideshift/@TrybeUGC for free exposure (Oct",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-13"
     },
     {
       "id": "6808f8c7febd69c2",
@@ -6815,7 +7307,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App Store tricks / ASO / approval / localization: 15. Apple now allows video animations for headers/search results: “Easy 15% lift in downloads from 1 Claude Prompt.” (Oct 28, 2026; 97 likes). 16. “Super important feature to add NOW… Apple obviously will give priority to apps that add banners w/ videos” (quoting autoplay banners, up to 30% lift) (Oct 27, 2026; 275 likes). 17. Approval tips: No review prompts in onboarding; straightforward paywall with upfront price bigger font; all iPhone models; no UI/UX bugs; demo account (Oct 18, 2026; 486 likes). 18. Avoid: Fake urgency/win-back timers, early review prompts, weekly price bigger than yearly, missing T&Cs, repeated builds, “no commitment - cancel anytime” language for",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-28"
     },
     {
       "id": "ae630229ab114afd",
@@ -6824,7 +7317,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App Store tricks / ASO / approval / localization: 15. Apple now allows video animations for headers/search results: “Easy 15% lift in downloads from 1 Claude Prompt.” (Oct 28, 2026; 97 likes). 16. “Super important feature to add NOW… Apple obviously will give priority to apps that add banners w/ videos” (quoting autoplay banners, up to 30% lift) (Oct 27, 2026; 275 likes). 17. Approval tips: No review prompts in onboarding; straightforward paywall with upfront price bigger font; all iPhone models; no UI/UX bugs; demo account (Oct 18, 2026; 486 likes). 18. Avoid: Fake urgency/win-back timers, early review prompts, weekly price bigger than yearly, missing T&Cs, repeated builds, “no commitment - cancel anytime” language for",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "5b7f61c98561acce",
@@ -6849,7 +7343,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App Store tricks / ASO / approval / localization: 15. Apple now allows video animations for headers/search results: “Easy 15% lift in downloads from 1 Claude Prompt.” (Oct 28, 2026; 97 likes). 16. “Super important feature to add NOW… Apple obviously will give priority to apps that add banners w/ videos” (quoting autoplay banners, up to 30% lift) (Oct 27, 2026; 275 likes). 17. Approval tips: No review prompts in onboarding; straightforward paywall with upfront price bigger font; all iPhone models; no UI/UX bugs; demo account (Oct 18, 2026; 486 likes). 18. Avoid: Fake urgency/win-back timers, early review prompts, weekly price bigger than yearly, missing T&Cs, repeated builds, “no commitment - cancel anytime” language for",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-10"
     },
     {
       "id": "0fd8c5f7ca486a8d",
@@ -6889,7 +7384,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App Store tricks / ASO / approval / localization: 15. Apple now allows video animations for headers/search results: “Easy 15% lift in downloads from 1 Claude Prompt.” (Oct 28, 2026; 97 likes). 16. “Super important feature to add NOW… Apple obviously will give priority to apps that add banners w/ videos” (quoting autoplay banners, up to 30% lift) (Oct 27, 2026; 275 likes). 17. Approval tips: No review prompts in onboarding; straightforward paywall with upfront price bigger font; all iPhone models; no UI/UX bugs; demo account (Oct 18, 2026; 486 likes). 18. Avoid: Fake urgency/win-back timers, early review prompts, weekly price bigger than yearly, missing T&Cs, repeated builds, “no commitment - cancel anytime” language for",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-17"
     },
     {
       "id": "a14b8ae05cee3158",
@@ -6913,7 +7409,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App Store tricks / ASO / approval / localization: 15. Apple now allows video animations for headers/search results: “Easy 15% lift in downloads from 1 Claude Prompt.” (Oct 28, 2026; 97 likes). 16. “Super important feature to add NOW… Apple obviously will give priority to apps that add banners w/ videos” (quoting autoplay banners, up to 30% lift) (Oct 27, 2026; 275 likes). 17. Approval tips: No review prompts in onboarding; straightforward paywall with upfront price bigger font; all iPhone models; no UI/UX bugs; demo account (Oct 18, 2026; 486 likes). 18. Avoid: Fake urgency/win-back timers, early review prompts, weekly price bigger than yearly, missing T&Cs, repeated builds, “no commitment - cancel anytime” language for",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-20"
     },
     {
       "id": "62046c6432e14731",
@@ -6922,7 +7419,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App Store tricks / ASO / approval / localization: 15. Apple now allows video animations for headers/search results: “Easy 15% lift in downloads from 1 Claude Prompt.” (Oct 28, 2026; 97 likes). 16. “Super important feature to add NOW… Apple obviously will give priority to apps that add banners w/ videos” (quoting autoplay banners, up to 30% lift) (Oct 27, 2026; 275 likes). 17. Approval tips: No review prompts in onboarding; straightforward paywall with upfront price bigger font; all iPhone models; no UI/UX bugs; demo account (Oct 18, 2026; 486 likes). 18. Avoid: Fake urgency/win-back timers, early review prompts, weekly price bigger than yearly, missing T&Cs, repeated builds, “no commitment - cancel anytime” language for",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-30"
     },
     {
       "id": "4b7c23cb9a1e4527",
@@ -6947,7 +7445,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Paywalls / pricing / onboarding / freemium: 25. “SWITCH TO HARD PAYWALL: According to Revenuecat’s yearly report, ‘hard paywalls convert downloads to paid users at a 10.7% median Day-35 rate, which is 5x higher than the 2.1% median rate for freemium models’ Freemium is dead.” (Sep 9, 2026; 244 likes). 26. “The easiest way to LOSE in the app game is to offer a free trial DO NOT OFFER A FREE TRIAL. EVER.” (Oct 10, 2026; 112 likes). 27. “I would’ve saved myself 3 months of 0 progress if I just hard paywalled my app from the start 😭 … Freemium doesn’t work… GO HARD PAYWALL AND DONT OFFER FREE TRIALS” (Aug 5, 2026; 130",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-10"
     },
     {
       "id": "82cc91048fb30c54",
@@ -6956,7 +7455,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Paywalls / pricing / onboarding / freemium: 25. “SWITCH TO HARD PAYWALL: According to Revenuecat’s yearly report, ‘hard paywalls convert downloads to paid users at a 10.7% median Day-35 rate, which is 5x higher than the 2.1% median rate for freemium models’ Freemium is dead.” (Sep 9, 2026; 244 likes). 26. “The easiest way to LOSE in the app game is to offer a free trial DO NOT OFFER A FREE TRIAL. EVER.” (Oct 10, 2026; 112 likes). 27. “I would’ve saved myself 3 months of 0 progress if I just hard paywalled my app from the start 😭 … Freemium doesn’t work… GO HARD PAYWALL AND DONT OFFER FREE TRIALS” (Aug 5, 2026; 130",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-05"
     },
     {
       "id": "b93197de70e769f3",
@@ -6980,7 +7480,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Paywalls / pricing / onboarding / freemium: 25. “SWITCH TO HARD PAYWALL: According to Revenuecat’s yearly report, ‘hard paywalls convert downloads to paid users at a 10.7% median Day-35 rate, which is 5x higher than the 2.1% median rate for freemium models’ Freemium is dead.” (Sep 9, 2026; 244 likes). 26. “The easiest way to LOSE in the app game is to offer a free trial DO NOT OFFER A FREE TRIAL. EVER.” (Oct 10, 2026; 112 likes). 27. “I would’ve saved myself 3 months of 0 progress if I just hard paywalled my app from the start 😭 … Freemium doesn’t work… GO HARD PAYWALL AND DONT OFFER FREE TRIALS” (Aug 5, 2026; 130",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "cd86216db35833a3",
@@ -6989,7 +7490,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Paywalls / pricing / onboarding / freemium: 25. “SWITCH TO HARD PAYWALL: According to Revenuecat’s yearly report, ‘hard paywalls convert downloads to paid users at a 10.7% median Day-35 rate, which is 5x higher than the 2.1% median rate for freemium models’ Freemium is dead.” (Sep 9, 2026; 244 likes). 26. “The easiest way to LOSE in the app game is to offer a free trial DO NOT OFFER A FREE TRIAL. EVER.” (Oct 10, 2026; 112 likes). 27. “I would’ve saved myself 3 months of 0 progress if I just hard paywalled my app from the start 😭 … Freemium doesn’t work… GO HARD PAYWALL AND DONT OFFER FREE TRIALS” (Aug 5, 2026; 130",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-24"
     },
     {
       "id": "c6e3c15d6605754c",
@@ -7014,7 +7516,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Paywalls / pricing / onboarding / freemium: 25. “SWITCH TO HARD PAYWALL: According to Revenuecat’s yearly report, ‘hard paywalls convert downloads to paid users at a 10.7% median Day-35 rate, which is 5x higher than the 2.1% median rate for freemium models’ Freemium is dead.” (Sep 9, 2026; 244 likes). 26. “The easiest way to LOSE in the app game is to offer a free trial DO NOT OFFER A FREE TRIAL. EVER.” (Oct 10, 2026; 112 likes). 27. “I would’ve saved myself 3 months of 0 progress if I just hard paywalled my app from the start 😭 … Freemium doesn’t work… GO HARD PAYWALL AND DONT OFFER FREE TRIALS” (Aug 5, 2026; 130",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "8ab8c35d2704f6f5",
@@ -7023,7 +7526,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Paywalls / pricing / onboarding / freemium: 25. “SWITCH TO HARD PAYWALL: According to Revenuecat’s yearly report, ‘hard paywalls convert downloads to paid users at a 10.7% median Day-35 rate, which is 5x higher than the 2.1% median rate for freemium models’ Freemium is dead.” (Sep 9, 2026; 244 likes). 26. “The easiest way to LOSE in the app game is to offer a free trial DO NOT OFFER A FREE TRIAL. EVER.” (Oct 10, 2026; 112 likes). 27. “I would’ve saved myself 3 months of 0 progress if I just hard paywalled my app from the start 😭 … Freemium doesn’t work… GO HARD PAYWALL AND DONT OFFER FREE TRIALS” (Aug 5, 2026; 130",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-26"
     },
     {
       "id": "4d7a91942eaaf538",
@@ -7047,7 +7551,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Ads / Meta / ROAS / retention: 35. Meta ads setup: “How to run ads 101: Turn all of this stuff OFF. Meta does NOT cook here.” (Oct 6, 2026; 87 likes). 36. Successful ad example: Engaging iceberg muscle hook, no app mention until ~6s, subtle (Oct 22, 2026; 61 likes). 37. Retention: Invite every user to Discord (channels for progress, bugs, requests, banter) (Oct 10, 2026; 62 likes). 38. Retention 101: Discord + Sentry crash alerts + report-error button + constant user-driven updates + use it yourself (Aug 16, 2026; 122 likes). 39. Talk to users: Core advice in multiple posts (e.g., “Have you actually talked to your users…” and Discord as moat",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-06"
     },
     {
       "id": "53aa350cb158c1b5",
@@ -7056,7 +7561,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Ads / Meta / ROAS / retention: 35. Meta ads setup: “How to run ads 101: Turn all of this stuff OFF. Meta does NOT cook here.” (Oct 6, 2026; 87 likes). 36. Successful ad example: Engaging iceberg muscle hook, no app mention until ~6s, subtle (Oct 22, 2026; 61 likes). 37. Retention: Invite every user to Discord (channels for progress, bugs, requests, banter) (Oct 10, 2026; 62 likes). 38. Retention 101: Discord + Sentry crash alerts + report-error button + constant user-driven updates + use it yourself (Aug 16, 2026; 122 likes). 39. Talk to users: Core advice in multiple posts (e.g., “Have you actually talked to your users…” and Discord as moat",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-22"
     },
     {
       "id": "ab7d859d20e7e815",
@@ -7065,7 +7571,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Ads / Meta / ROAS / retention: 35. Meta ads setup: “How to run ads 101: Turn all of this stuff OFF. Meta does NOT cook here.” (Oct 6, 2026; 87 likes). 36. Successful ad example: Engaging iceberg muscle hook, no app mention until ~6s, subtle (Oct 22, 2026; 61 likes). 37. Retention: Invite every user to Discord (channels for progress, bugs, requests, banter) (Oct 10, 2026; 62 likes). 38. Retention 101: Discord + Sentry crash alerts + report-error button + constant user-driven updates + use it yourself (Aug 16, 2026; 122 likes). 39. Talk to users: Core advice in multiple posts (e.g., “Have you actually talked to your users…” and Discord as moat",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-10"
     },
     {
       "id": "62d10efb500da632",
@@ -7074,7 +7581,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "Ads / Meta / ROAS / retention: 35. Meta ads setup: “How to run ads 101: Turn all of this stuff OFF. Meta does NOT cook here.” (Oct 6, 2026; 87 likes). 36. Successful ad example: Engaging iceberg muscle hook, no app mention until ~6s, subtle (Oct 22, 2026; 61 likes). 37. Retention: Invite every user to Discord (channels for progress, bugs, requests, banter) (Oct 10, 2026; 62 likes). 38. Retention 101: Discord + Sentry crash alerts + report-error button + constant user-driven updates + use it yourself (Aug 16, 2026; 122 likes). 39. Talk to users: Core advice in multiple posts (e.g., “Have you actually talked to your users…” and Discord as moat",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-16"
     },
     {
       "id": "a048d996fac55540",
@@ -7116,7 +7624,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-28"
     },
     {
       "id": "dfef9b3e8af9f07e",
@@ -7125,7 +7634,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-24"
     },
     {
       "id": "5f263fe40888fbe2",
@@ -7134,7 +7644,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-21"
     },
     {
       "id": "46bd4a9b67071e78",
@@ -7143,7 +7654,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-24"
     },
     {
       "id": "64a8a6e3dafe835b",
@@ -7152,7 +7664,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "0482bf0a6e313f3e",
@@ -7161,7 +7674,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-23"
     },
     {
       "id": "06ae75564f9b26f7",
@@ -7170,7 +7684,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "secondary",
       "summary": "App ideas / tools / stack / hiring / mindset: 40. Stack/formula: “Opus 5.5 + Expo + Hard Paywall w/out free trial + Meta Ads + Sideshift + Clipping = $$$$ It could not be easier right now.” (Oct 15, 2026; 2515 likes). 41. Building easier: Opus 5.5, Clerky (C Corp), Expo + RN, iOS/Android, Sideshift UGC, Fal AI slideshows, Meta winners (Oct 12, 2026; 182 likes). 42. “This isn’t 2022, you don’t need to build a mobile app with Base44 or Lovable 😭” (Oct 28, 2026; 10 likes). 43. “Why do people still use app builders and not Claude atp?” (Oct 24, 2026; 47 likes). 44. Speed: MVP on TestFlight in 6 hours, App",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-18"
     },
     {
       "id": "6b891131c0707b88",
@@ -8394,7 +8909,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-07"
     },
     {
       "id": "c038de8962277199",
@@ -8403,7 +8919,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-03"
     },
     {
       "id": "162244b26e7a3e0a",
@@ -8412,7 +8929,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-26"
     },
     {
       "id": "fba4e0edd3000e65",
@@ -8490,7 +9008,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-28"
     },
     {
       "id": "455005f14f8c6bbe",
@@ -8627,7 +9146,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-07-25"
     },
     {
       "id": "07c5dc5c411519a7",
@@ -8636,7 +9156,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-01-19"
     },
     {
       "id": "58b1316f09933026",
@@ -8715,7 +9236,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-19"
     },
     {
       "id": "2bbaf9b06faf8337",
@@ -8868,7 +9390,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "curated",
       "summary": "Existing notes from the joint Patrick and Pablo Sánchez interview describe acquiring apps with demand, improving monetization, repeatable creative production and sharing portfolio learning. A Celebs example involves removing an onboarding paywall; it is a context-specific experiment, not a general rule. Studio practices are attributed to the joint discussion, not automatically to Patrick alone. Annualized studio revenue is distinct from recurring ARR.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-28"
     },
     {
       "id": "75b7105e1892d774",
@@ -9148,7 +9671,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "curated",
       "summary": "Existing notes from Alex’s July 17 original post emphasize that onboarding can only help after someone downloads. Store screenshots should communicate the user’s outcome. The post promotes studying successful examples through ScreensDesign; a successful app’s design is inspiration for a test, not proof that copying it will reproduce its revenue.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-17"
     },
     {
       "id": "84ace5581eac8c16",
@@ -9188,7 +9712,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "curated",
       "summary": "Existing notes on Lino’s October 27 post describe one app at a self-reported $50K/month and a separate $30K exit, along with a focus on launching, testing marketing organically and doing consequential work. His suggested download-to-paid threshold is a personal heuristic, not an industry benchmark or proof of profitability. Acquisition cost, plan mix, refunds and retention still matter.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-27"
     },
     {
       "id": "bcd792864b45e4e0",
@@ -9256,7 +9781,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "curated",
       "summary": "Existing notes from Julia’s original October article describe screening creators through an application, interview and paid trial; selecting for natural delivery and responsiveness to feedback; and briefing opening lines, talking points and annotated references. Review the hook, delivery and product integration before publishing. Repeated useful executions are stronger evidence than one breakout. Image-only scorecards and exact thresholds were not extracted; campaign view totals are not forecasts.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-21"
     },
     {
       "id": "d4af0605f17379df",
@@ -9310,7 +9836,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-16"
     },
     {
       "id": "d8be03d2f68261dd",
@@ -9370,7 +9897,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "curated",
       "summary": "Existing research on Matt’s March article describes an opening outcome, concrete product demonstrations, relevant credibility and a useful offer. The demo follows a recognizable customer performing a task so the benefit is understandable. Two demos and giveaways are optional examples, not universal rules. His distribution opinions are not verified platform ranking rules; claims and shown results must remain truthful.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-08"
     },
     {
       "id": "742a17a95282ac9e",
@@ -9379,7 +9907,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "curated",
       "summary": "Existing notes on Matt’s May 14 article describe studying customer language and competing launches before choosing positioning. Separate generating hooks, criticizing them and rewriting them, followed by a human edit and nontechnical comprehension check. Show a before-state and the changed behavior. The promotional article does not guarantee virality, and this chat does not possess the agency’s private prompts or agent system.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-14"
     },
     {
       "id": "672208ab8beedd4c",
@@ -9388,7 +9917,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "curated",
       "summary": "Existing notes on Matt’s May 26 article argue that production quality cannot rescue a story that ignores the viewer’s problem. His IPAS outline introduces the offer, describes the problem and its consequences, then explains the solution’s mechanism. Adapt the amount of context to whether viewers recognize the problem or already compare products. Campaign anecdotes remain attributed examples, not validated benchmarks.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-26"
     },
     {
       "id": "1b296d669d998be5",
@@ -9397,7 +9927,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-11-25"
     },
     {
       "id": "8920c50cf5e2df03",
@@ -9474,7 +10005,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "curated",
       "summary": "His website, checked October 28, states $1M MRR across products. That is a self-reported portfolio snapshot, not audited revenue or profit and not a single app's performance. His March 9 original post also reports crossing $1M/month. The website and public posts/profile give inconsistent exit dates or amounts for Tweet Hunter/Taplio. Keep the acquisition qualitative; do not resolve differing figures by guessing earn-outs, personal proceeds or valuation.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-09"
     },
     {
       "id": "98974af79b4eea9e",
@@ -9483,7 +10015,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "curated",
       "summary": "In his May 4, 2026 post, Tibo describes a three-stage SEO sequence: establish the site's foundations, build subject coverage, then improve queries already appearing around positions 8–20 in Search Console. It is a proposed workflow from his experience, not a promise that search engines will reward a new site within ninety days. The linked sprint sheet was not reviewed; do not invent its weekly tasks.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-04"
     },
     {
       "id": "961a80db43db3b93",
@@ -9492,7 +10025,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "curated",
       "summary": "In his August 22 post, Tibo describes raising Tweet Hunter from $9 to $49 over roughly a year while improving the product. He associates that period with lower churn and a different customer mix. He advocates gradual changes, useful product improvements, grandfathering existing customers and comparing cohorts by price. This is not a controlled experiment: price, product quality, customers and timing changed together. He explicitly distinguishes retention caused by an old discounted plan from genuine product fit. Higher prices cannot rescue a weak product. Avoid stereotyping every low-budget customer as a bad customer.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-22"
     },
     {
       "id": "353a166dfbe98d75",
@@ -9596,7 +10130,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "curated",
       "summary": "In his September 23, 2026 original X post, Pieter reports approximately $200K–$250K monthly business revenue. He separately describes a larger combined annual figure that includes investment gains, mostly unrealized. Only the business-revenue range belongs in the persona's monthly badge. It is self-reported, not audited recurring MRR or profit. Do not divide the combined annual headline by twelve and label it SaaS MRR. Do not sum a changing X bio's product figures into a supposedly complete portfolio figure. Public financial outcomes are not forecasts or investment advice.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-23"
     },
     {
       "id": "e82dde2805448f33",
@@ -9641,7 +10176,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-08-20"
     },
     {
       "id": "7013e48812d8dc16",
@@ -10530,7 +11066,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "SEO",
         "attribution"
       ],
-      "summary": "Nevo describes reaching developer communities through open source, adding channels for underserved users, and moving toward automation workflows. Outreach to n8n community owners offered useful access and help in return for exposure. Free tools attracted search visits but did not necessarily produce the best conversions; he wanted revenue attribution by page. He argues that low prices can make acquisition payback difficult. The account also contains historical link-exchange and launch-promotion tactics: these are not current recommendations to manipulate rankings, solicit coordinated votes or spam communities. Its churn and revenue numbers are dated observations, not universal benchmarks or controlled causal results."
+      "summary": "Nevo describes reaching developer communities through open source, adding channels for underserved users, and moving toward automation workflows. Outreach to n8n community owners offered useful access and help in return for exposure. Free tools attracted search visits but did not necessarily produce the best conversions; he wanted revenue attribution by page. He argues that low prices can make acquisition payback difficult. The account also contains historical link-exchange and launch-promotion tactics: these are not current recommendations to manipulate rankings, solicit coordinated votes or spam communities. Its churn and revenue numbers are dated observations, not universal benchmarks or controlled causal results.",
+      "publishedAt": "2026-02-13"
     },
     {
       "id": "growth-by-stage",
@@ -10782,7 +11319,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "referential concepting",
         "distribution"
       ],
-      "summary": "Original post read in Chrome. Joseph distinguishes learning from existing formats, testing one creative variable while holding others steady, and transferring a concept from another niche to develop an original format. He contrasts copying with developing a repeatable distribution model. His attached revenue tiers are rhetorical descriptions of patterns, not evidence that mastering a level produces that income. For a user's ad, name the specific variable and hypothesis, then judge the relevant conversion result. Adapt structure and insight while creating original assets; do not tell the user to steal scripts, footage or testimonials."
+      "summary": "Original post read in Chrome. Joseph distinguishes learning from existing formats, testing one creative variable while holding others steady, and transferring a concept from another niche to develop an original format. He contrasts copying with developing a repeatable distribution model. His attached revenue tiers are rhetorical descriptions of patterns, not evidence that mastering a level produces that income. For a user's ad, name the specific variable and hypothesis, then judge the relevant conversion result. Adapt structure and insight while creating original assets; do not tell the user to steal scripts, footage or testimonials.",
+      "publishedAt": "2025-04-01"
     },
     {
       "id": "viral-trifecta",
@@ -10799,7 +11337,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Instagram",
         "in-house creator"
       ],
-      "summary": "Original post read in Chrome. He describes a company bringing a creator with fewer than 50,000 followers in-house and highlights three useful properties: a strong opening, a call to action that fits the story, and a repeatable format. The reported view counts belong to the featured app's campaign and are not Joseph's own business revenue or verified paying-user results. Use these as three separate creative questions, not a claim that follower count is irrelevant for every channel. The embedded reel was not independently reviewed in this research."
+      "summary": "Original post read in Chrome. He describes a company bringing a creator with fewer than 50,000 followers in-house and highlights three useful properties: a strong opening, a call to action that fits the story, and a repeatable format. The reported view counts belong to the featured app's campaign and are not Joseph's own business revenue or verified paying-user results. Use these as three separate creative questions, not a claim that follower count is irrelevant for every channel. The embedded reel was not independently reviewed in this research.",
+      "publishedAt": "2025-04-29"
     },
     {
       "id": "influencer-partner-fit",
@@ -10833,7 +11372,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "product value",
         "organic acquisition"
       ],
-      "summary": "Original post read in Chrome. Joseph argues that inexpensive acquisition is wasted when the product fails to retain or deliver lasting value. He proposes relevant habit loops and deeper utility rather than treating an app solely as an acquisition funnel. His 30% day-30 target and venture-scale ambitions are opinions from 2024, not universal retention standards. Do not automatically add gamification or an AI coach: test whether they improve the user's actual outcome. The later solo launch lesson explicitly keeps an unvalidated MVP narrow. Category, stage, usage frequency and cohort quality change what good retention means."
+      "summary": "Original post read in Chrome. Joseph argues that inexpensive acquisition is wasted when the product fails to retain or deliver lasting value. He proposes relevant habit loops and deeper utility rather than treating an app solely as an acquisition funnel. His 30% day-30 target and venture-scale ambitions are opinions from 2024, not universal retention standards. Do not automatically add gamification or an AI coach: test whether they improve the user's actual outcome. The later solo launch lesson explicitly keeps an unvalidated MVP narrow. Category, stage, usage frequency and cohort quality change what good retention means.",
+      "publishedAt": "2024-10-30"
     },
     {
       "id": "funnel-opinion",
@@ -10866,7 +11406,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "format testing",
         "client work"
       ],
-      "summary": "Original post read on October 29, 2026. Joseph reports starting organic UGC for an unnamed app three weeks earlier, identifying promising formats within a week, and reaching 1,600 added downloads per day alongside a $500,000 ARR claim. He specifies an audience aged 30 to 50, men and women, using Facebook Reels. The app identity, niche, attribution and financial records were not verified. This supports his own reported growth-work experience and a reminder to match channel to audience; do not turn it into personal MRR, identify the app by guessing, or imply those results are typical."
+      "summary": "Original post read on October 29, 2026. Joseph reports starting organic UGC for an unnamed app three weeks earlier, identifying promising formats within a week, and reaching 1,600 added downloads per day alongside a $500,000 ARR claim. He specifies an audience aged 30 to 50, men and women, using Facebook Reels. The app identity, niche, attribution and financial records were not verified. This supports his own reported growth-work experience and a reminder to match channel to audience; do not turn it into personal MRR, identify the app by guessing, or imply those results are typical.",
+      "publishedAt": "2026-10-28"
     },
     {
       "id": "superwall-channel-work",
