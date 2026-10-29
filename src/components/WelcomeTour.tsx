@@ -39,7 +39,7 @@ export function WelcomeTour() {
       setProvider(settings.provider ?? "anthropic");
       setOpen(true);
     };
-    const timer = window.setTimeout(() => { if (needsWelcome()) show(); }, 0);
+    const timer = window.setTimeout(() => { if (needsWelcome() && window.location.pathname !== '/start') show(); }, 0);
     window.addEventListener("sauce:open-welcome", show);
     return () => { window.clearTimeout(timer); window.removeEventListener("sauce:open-welcome", show); };
   }, [settings.provider]);
@@ -79,7 +79,7 @@ export function WelcomeTour() {
     <div className="shrink-0 px-5 pt-5 sm:px-8 sm:pt-7">
       <div className="flex items-center justify-between">
         <span className="font-serif text-[28px] italic leading-none sauce-text">sauce</span>
-        <button onClick={finish} className="rounded-full px-3 py-2 text-xs text-muted hover:bg-white/5 hover:text-text">Skip tour</button>
+        <div className="flex items-center gap-1"><button onClick={() => { finish(); router.push('/start'); }} className="rounded-full px-3 py-2 text-xs text-sauce hover:bg-white/5">Find my mentors</button><button onClick={finish} className="rounded-full px-3 py-2 text-xs text-muted hover:bg-white/5 hover:text-text">Skip tour</button></div>
       </div>
       <ol aria-label="Getting started progress" className="mt-6 flex gap-2">
         {STEPS.map((label, index) => <li key={label} aria-current={step === index ? "step" : undefined} className="min-w-0 flex-1">
