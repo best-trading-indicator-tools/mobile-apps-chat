@@ -1,0 +1,120 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import snapshot from '../content/policies/apple-review.json';
+import { PERSONAS } from '../src/data/personas.generated';
+import { getFounder } from '../src/lib/founders';
+import { buildChatPrompt } from '../src/lib/chat-prompt';
+import { personaCore, researchSections, relevantResearch, selectAppleSections } from '../src/lib/context-selection';
+import { estimateTextReply, totalCost } from '../src/lib/request-cost';
+import { estimateMentorCost } from '../src/lib/estimate-mentor-cost';
+import { streamChat } from '../src/lib/providers';
+import { POST as estimate } from '../src/app/api/chat/estimate/route';
+import { POST as title } from '../src/app/api/chat/title/route';
+import { POST as lookup } from '../src/app/api/web-lookup/route';
+
+const query = (focus: string) => ({ focus, previous: '', app: '' });
+const apple = { policy: snapshot, check: { status: 'live' as const, checkedAt: '2026-10-29T12:00:00Z', fetchedAt: snapshot.fetchedAt, sourceDate: snapshot.sourceDate } };
+const request = (body: unknown, key?: string) => new Request('http://localhost/api/test', { method: 'POST', headers: { 'content-type': 'application/json', ...(key ? { 'x-sauce-key': key } : {}) }, body: JSON.stringify(body) });
+const events = () => new Response('data: {"type":"response.output_text.delta","delta":"Useful title"}\n\ndata: {"type":"response.completed","response":{"status":"completed"}}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+
+test('growing persona research stays budgeted, attributed and separate from stable voice', () => {
+  const full = PERSONAS['lucas-carry'];
+  assert.ok(personaCore(full).length < 4000);
+  assert.ok(researchSections(full).length > 5);
+  const original = relevantResearch(full, query('UGC creator audience demographics'), 8000, true);
+  assert.ok(original.includes('https://x.com/lukecarry_/status/'));
+  assert.ok(original.includes('audience'));
+  const larger = full + Array.from({ length: 100 }, (_, i) => `\n\n## Unrelated astronomy ${i}\nStars and planets.\n`).join('');
+  assert.equal(relevantResearch(larger, query('UGC creator audience demographics'), 8000, true), original);
+  assert.ok(original.length <= 8000);
+  const table = '## Trial conversion\nDenominator: trials ended in 30 days.\n\n| Plan | Rate |\n|---|---|\n| Annual | 30% |';
+  assert.ok(relevantResearch(table, query('annual trial conversion'), 1000).includes(table));
+  assert.equal(relevantResearch(table, query('annual trial conversion'), 30), '');
+  const duration = relevantResearch(PERSONAS.adapty, query('trial duration distribution for health fitness'), 12000, true);
+  assert.match(duration, /K\. Trial length/);
+  assert.match(personaCore(PERSONAS.adapty), /Cell format/);
+});
+
+test('stable prefix stays identical across questions and timestamps; topic research changes', () => {
+  const founder = getFounder('marc-louvion')!;
+  const a = buildChatPrompt(founder, [{ role: 'user', content: 'How do I find my first SaaS customers?' }], 'normal', [founder.slug], apple);
+  const b = buildChatPrompt(founder, [{ role: 'user', content: 'Review my annual trial paywall.' }], 'roast', [founder.slug, 'pieter-levels'], { ...apple, check: { ...apple.check, checkedAt: '2026-10-29T13:00:00Z' } });
+  assert.equal(a.persona, b.persona);
+  assert.ok(!a.persona.includes(apple.check.checkedAt));
+  assert.ok(!a.context.includes('<paywall_reference_data>'));
+  assert.ok(b.context.includes('<paywall_reference_data>'));
+  assert.ok(b.context.includes('2026-10-29T13:00:00Z'));
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 65000);
+  assert.match(a.persona, /Marc|ShipFast/);
+  assert.ok(!a.context.includes('lukecarry_'));
+});
+
+test('selected Apple rules retain parents, storefront exceptions, deletion and developer conduct', () => {
+  const sections = selectAppleSections(snapshot, query('Review onboarding, payment, privacy and account deletion'), true);
+  for (const id of ['3.1', '3.1.1', '3.1.1(a)', '5.1', '5.1.1(v)', '5.6']) assert.ok(sections.some(s => s.number === id), id);
+  for (const selected of sections) assert.equal(selected.text, snapshot.sections.find(s => s.number === selected.number)!.text);
+  const general = selectAppleSections(snapshot, query('Finding my first SaaS customers'));
+  assert.ok(general.length < snapshot.sections.length / 2);
+});
+
+test('OpenAI explicit cache ends before changing context, while answer model stays selected', async () => {
+  const original = globalThis.fetch; const sent: Record<string, any>[] = [];
+  globalThis.fetch = async (_url, init) => { sent.push(JSON.parse(String(init?.body))); return events(); };
+  try {
+    for (const context of ['Evidence A / checked yesterday', 'Evidence B / checked today']) {
+      for await (const _ of streamChat('openai', { apiKey: 'synthetic', model: 'gpt-6-astra', persona: 'Stable persona', context, mode: 'Normal', effort: 'low', messages: [{ role: 'user', content: context }] })) { /* consume */ }
+    }
+    assert.deepEqual(sent[0].input[0], sent[1].input[0]);
+    assert.deepEqual(sent[0].prompt_cache_options, { mode: 'explicit', ttl: '30m' });
+    assert.equal(sent[0].input[0].content[0].prompt_cache_breakpoint.mode, 'explicit');
+    assert.notDeepEqual(sent[0].input[1], sent[1].input[1]);
+    assert.equal(sent[0].model, 'gpt-6-astra');
+    assert.equal(sent[0].store, false);
+    assert.equal(JSON.stringify(sent[0]).match(/prompt_cache_breakpoint/g)?.length, 1);
+    for await (const _ of streamChat('openai', { apiKey: 'synthetic', model: 'gpt-5.2', persona: 'Stable persona', context: 'Relevant context', mode: 'Normal', effort: 'low', messages: [{ role: 'user', content: 'Hi' }] })) { /* consume */ }
+    assert.equal(sent[2].prompt_cache_options, undefined);
+    assert.ok(sent[2].instructions.includes('Relevant context'));
+  } finally { globalThis.fetch = original; }
+});
+
+test('OpenAI title and search endpoints force Luna without expensive fallback', async () => {
+  const original = globalThis.fetch; const sent: Record<string, any>[] = [];
+  globalThis.fetch = async (_url, init) => { sent.push(JSON.parse(String(init?.body))); return events(); };
+  try {
+    const response = await title(request({ provider: 'openai', model: 'gpt-6-astra', messages: [{ role: 'user', content: 'How should I price annual subscriptions?' }, { role: 'assistant', content: 'Test pricing with revenue guardrails.' }] }, 'synthetic'));
+    assert.equal(response.status, 200); assert.equal(sent[0].model, 'gpt-6-luna');
+    sent.length = 0;
+    globalThis.fetch = async (_url, init) => { sent.push(JSON.parse(String(init?.body))); return Response.json({ error: 'Unavailable' }, { status: 404 }); };
+    const result = await lookup(request({ provider: 'openai', model: 'gpt-6-astra', mode: 'auto', question: 'What is Stoppr?', previousQuestions: [] }, 'synthetic'));
+    assert.equal((await result.json()).status, 'error');
+    assert.equal(sent.length, 1); assert.equal(sent[0].model, 'gpt-6-luna');
+  } finally { globalThis.fetch = original; }
+});
+
+test('estimates count all mentors, include fresh cache writes and never price unknown models at zero', () => {
+  const now = Date.parse('2026-10-29');
+  const one = estimateTextReply('openai', 'gpt-6-astra', 'a'.repeat(4000), 'b'.repeat(3600), now);
+  assert.equal(one.low, (1000 * 12.5 + 1000 * 10 + 512 * 50) / 1e6);
+  assert.ok(one.high! > one.low!);
+  const rows = Array.from({ length: 3 }, (_, i) => ({ slug: String(i), name: 'Mentor', ...one }));
+  assert.equal(totalCost(rows).high, one.high! * 3);
+  assert.equal(estimateTextReply('deepseek', 'deepseek-v4-pro', 'a', 'b', now).low, null);
+  assert.equal(estimateTextReply('openai', 'gpt-6-astra', 'a', 'b', Date.parse('2026-12-01')).high, null);
+});
+
+test('preview has no provider calls, credentials or media bytes; validates persona list', async () => {
+  const original = globalThis.fetch; let called = 0;
+  globalThis.fetch = async () => { called++; throw new Error('No network in estimate'); };
+  try {
+    const body = { provider: 'openai', model: 'gpt-6-astra', mode: 'normal', hostSlug: 'marc-louvion', participants: ['marc-louvion','pieter-levels'], mediaCount: 0, messages: [{ role: 'user', content: 'How do I find customers?' }] };
+    const response = await estimate(request(body)); const result = await response.json();
+    assert.equal(response.status, 200); assert.equal(result.rows.length, 2); assert.ok(result.high > result.low); assert.equal(called, 0);
+    assert.equal((await estimate(request({ ...body, participants: ['unknown'] }))).status, 400);
+    assert.equal((await estimate(request({ ...body, messages: [{ role: 'user', content: 'Hi', images: [] }] }))).status, 400);
+    await estimateMentorCost({ history: [{ role: 'user', content: 'Review this', images: [{ id: 'x', name: 'private.png', mediaType: 'image/png', dataUrl: 'data:image/png;base64,PRIVATE' }] }], participants: body.participants, hostSlug: body.hostSlug, provider: body.provider, model: body.model, mode: 'normal', savedImageCount: 2, signal: new AbortController().signal }, async (_url, init) => {
+      assert.equal(new Headers(init?.headers).has('x-sauce-key'), false);
+      const payload = String(init?.body); assert.ok(!payload.includes('PRIVATE')); assert.equal(JSON.parse(payload).mediaCount, 3);
+      return Response.json(result);
+    });
+  } finally { globalThis.fetch = original; }
+});

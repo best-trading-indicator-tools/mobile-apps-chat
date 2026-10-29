@@ -42,7 +42,7 @@ test('complete source skill is preserved and scoped to its own persona, with exp
   for (const section of ['## LTV Benchmarks', '## Pricing Benchmarks', '## Conversion Benchmarks', '## Retention Benchmarks', '## Refund Rate Benchmarks', '## LTV Prediction Calculator']) assert.ok(skill.includes(section), section);
   const prompt = personaPrompt(founder, PERSONAS[slug]);
   for (const text of ['gross USD revenue', '2025 transactions', 'quarterly defaults fall', 'net payer LTV', '0.99 at six months is below break-even', 'Projections:', 'Do not add a product pitch']) assert.ok(prompt.includes(text), text);
-  assert.ok(!personaPrompt(getFounder('marc-louvion')!, PERSONAS['marc-louvion']).includes('COMPLETE IOS MONETIZATION EXPERT SOURCE SKILL'));
+  assert.ok(!personaPrompt(getFounder('marc-louvion')!, PERSONAS['marc-louvion']).includes('IOS MONETIZATION EXPERT SOURCE SKILL: PROCEDURE AND RETRIEVED SECTIONS'));
   assert.ok(!prompt.includes('You are the Adapty Paywall Roaster'));
 });
 
@@ -65,7 +65,7 @@ test('chat sends the subscriptions skill, selected voice, visual feedback and Ap
       assert.equal(response.status, 200);
       assert.match(await response.text(), /"type":"done"/);
       const system = payload!.messages.filter(m => m.role === 'system').map(m => m.content).join('\n');
-      for (const text of ['COMPLETE IOS MONETIZATION EXPERT SOURCE SKILL', `Current conversation mode: ${mode.label}`, 'independent analyst, with no personal founder experience', 'Give feedback only', 'Apple guideline constraints take precedence', 'Continue citing your own State of In-App Subscriptions 2026 report', '<followups>']) assert.ok(system.includes(text), text);
+      for (const text of ['IOS MONETIZATION EXPERT SOURCE SKILL: PROCEDURE AND RETRIEVED SECTIONS', `Current conversation mode: ${mode.label}`, 'independent analyst, with no personal founder experience', 'Give feedback only', 'Apple guideline constraints take precedence', 'Continue citing your own State of In-App Subscriptions 2026 report', '<followups>']) assert.ok(system.includes(text), text);
       assert.ok(!system.includes('You are the Adapty Paywall Roaster'));
     }
   } finally { globalThis.fetch = original; }

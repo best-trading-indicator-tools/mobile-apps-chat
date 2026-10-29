@@ -1,3 +1,4 @@
+import { utilityModel } from "@/lib/utility-model";
 import { cleanGeneratedTitle, TITLE_INSTRUCTIONS } from "@/lib/chat-titles";
 import { describeError, isProvider, PROVIDERS, streamChat } from "@/lib/providers";
 
@@ -39,7 +40,7 @@ export async function POST(request: Request) {
   try {
     let result = "";
     for await (const delta of streamChat(provider, {
-      apiKey, model, persona: TITLE_INSTRUCTIONS, mode: "Return only the title or null.", effort: "low", maxOutputTokens: 1024,
+      apiKey, model: utilityModel(provider, model), persona: TITLE_INSTRUCTIONS, mode: "Return only the title or null.", backgroundTask: true, effort: "low", maxOutputTokens: 1024,
       messages: [{ role: "user", content: JSON.stringify(messages.map(message => ({ role: message.role, content: message.content }))) }], signal,
     })) {
       result += delta;

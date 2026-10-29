@@ -1,5 +1,8 @@
 "use client";
 
+import { RequestCostPreview } from './RequestCostPreview';
+import { estimateMentorCost } from '@/lib/estimate-mentor-cost';
+import type { RequestCost } from '@/lib/request-cost';
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from 'next/link';
 import { ChatSponsorPlacement } from './ChatSponsorPlacement';
@@ -155,6 +158,12 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   const [streaming, setStreaming] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const abortRef = useRef<AbortController | null>(null);
+  const costDecision = useRef<((approved: boolean) => void) | null>(null);
+  const costAbort = useRef<AbortController | null>(null);
+  const [costPreview, setCostPreview] = useState<{ cost: RequestCost | null; loading: boolean; error: string | null } | null>(null);
+  const closeCost = (approved: boolean) => {
+    costAbort.current?.abort(); costDecision.current?.(approved); costDecision.current = null; setCostPreview(null);
+  };
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const { scrollRef, contentRef, replySpaceRef, following, beginReply, jumpToLatest, scrollEvents } = useChatScroll(messages, error, streaming);
   const [listening, setListening] = useState(false);
@@ -284,6 +293,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
 
   useEffect(() => () => {
     abortRef.current?.abort();
+    costAbort.current?.abort(); costDecision.current?.(false);
     const rec = recognitionRef.current;
     if (rec) { rec.onresult = null; rec.onend = null; rec.onerror = null; rec.abort(); }
   }, []);
@@ -329,6 +339,24 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
       if (recognitionRef.current) {
         recognitionRef.current.onresult = null;
         recognitionRef.current.stop();
+      }
+      if (participants.length > 1) {
+        sendingRef.current = true;
+        const controller = new AbortController(); costAbort.current = controller;
+        setCostPreview({ cost: null, loading: true, error: null });
+        const decision = new Promise<boolean>(resolve => { costDecision.current = resolve; });
+        const estimateHistory: Msg[] = [...messages, { role: 'user', content: content || (video ? 'Review this video.' : 'Review these pictures.'),
+          ...(images.length ? { images } : {}), ...(video ? { video } : {}),
+          ...(appProfile ? { appContext: { ...appProfile, attachedScreenshots: [], screenshotNote: 'Selected store screenshots will be attached when sent.' } } : {}),
+        }];
+        void estimateMentorCost({ history: estimateHistory, participants, hostSlug: founder.slug, provider: conn.provider, model: conn.model, mode,
+          savedImageCount: appProfile?.includeScreenshots ? appProfile.selectedScreenshots.length : 0,
+          signal: AbortSignal.any([controller.signal, AbortSignal.timeout(15000)]),
+        }).then(cost => { if (!controller.signal.aborted) setCostPreview({ cost, loading: false, error: null }); })
+          .catch(() => { if (!controller.signal.aborted) setCostPreview({ cost: null, loading: false, error: 'Could not estimate this request. Nothing has been sent to an AI provider.' }); });
+        const approved = await decision;
+        sendingRef.current = false;
+        if (!approved) return;
       }
       setError(null);
       sendingRef.current = true;
@@ -562,6 +590,8 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
               </button>)}
             </div>
             {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">{founder.name} + {guests.length} guest{guests.length === 1 ? '' : 's'} · {guests.length + 1} AI replies, one at a time, using your API key. {mentorSlugs.length ? 'Your chosen team stays for follow-ups. Extra @mentions join one message.' : 'Guests are invited for this message.'}</p>}
+            {guests.length > 0 && <p className="mb-2 text-xs text-muted">You’ll see a cost preview before this team request is sent.</p>}
+            {costPreview && <RequestCostPreview {...costPreview} hasAudio={!!video} searchEnabled={webMode(settings.webMode) !== 'off' && !!searchConnection(settings)} onCancel={() => closeCost(false)} onSend={() => closeCost(true)} />}
             <WebLookupStatus settings={settings} disabled={streaming} />
             <div className="relative">
             {mention && !streaming && !listening && <MentorPicker options={mentorOptions} active={activeMentionIndex} limitReached={guests.length >= MAX_GUEST_MENTORS} onPick={pickMentor} onClose={() => setMentionDismissed(true)} />}

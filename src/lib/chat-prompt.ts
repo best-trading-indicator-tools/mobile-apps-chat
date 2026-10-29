@@ -1,0 +1,44 @@
+import 'server-only';
+import { type Founder, isAdaptyExpert, isPaywallExpert } from './founders';
+import { getMode } from './modes';
+import { personaPrompt, modePrompt } from './prompt';
+import { PERSONAS } from '@/data/personas.generated';
+import { KNOWLEDGE } from '@/data/knowledge.generated';
+import { knowledgeQuery, retrieveKnowledge, knowledgeContext } from './knowledge';
+import { personaCore, relevantResearch } from './context-selection';
+import { paywallReference, PAYWALL_REFERENCE_PRIORITY } from './paywall-reference';
+import { appleGuidelinesContext, APPLE_POLICY_PRIORITY } from './apple-guidelines';
+import { visualReviewPrompt } from './visual-review';
+import { replyStyle } from './reply-style';
+import { REVIEW_JUDGMENT } from './review-judgment';
+import { WEB_EVIDENCE_RULES } from './web-lookup';
+import { mentorRoundPrompt } from './mentor-context';
+import type { ChatTurn } from './chat-types';
+import type { AppleGuidelines } from './apple-policy-parser';
+import type { ApplePolicyCheck } from './apple-policy-types';
+
+// Shared by generation and the no-provider cost preview. Library size does not
+// determine prompt size: whole relevant passages compete for fixed budgets.
+export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: string | undefined, participants: string[], apple: { policy: AppleGuidelines; check: ApplePolicyCheck }, visualsOverride = false) {
+  const raw = PERSONAS[founder.slug];
+  const query = knowledgeQuery(messages);
+  for (const slug of participants) query.focus = query.focus.replaceAll(`@${slug}`, "");
+  const hasVisuals = visualsOverride || messages.some(m => m.images?.length || m.video);
+  const m = getMode(mode);
+  const stable = personaPrompt(founder, personaCore(raw)) + '\n' + replyStyle(founder.slug) + '\n' + REVIEW_JUDGMENT
+    + '\n' + APPLE_POLICY_PRIORITY + (isPaywallExpert(founder) ? '' : '\n' + PAYWALL_REFERENCE_PRIORITY) + WEB_EVIDENCE_RULES
+    + '\nResearch is retrieved from the full source library for this question. Only selected passages follow. Missing evidence is unknown: do not invent examples, numbers or rules. Ask a specific follow-up if the supplied passages do not support an answer.';
+  const research = relevantResearch(raw, query, 12000, true);
+  const context = (research ? '\nRELEVANT PERSONA SOURCE SECTIONS\n' + research : '')
+    + knowledgeContext(retrieveKnowledge(KNOWLEDGE[founder.slug] || [], query, 8000))
+    + (hasVisuals ? visualReviewPrompt(founder) : '')
+    + paywallReference(founder, query, hasVisuals)
+    + appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals }) + "\n" + APPLE_POLICY_PRIORITY;
+  return {
+    persona: stable,
+    context,
+    mode: modePrompt(m, isAdaptyExpert(founder)) + "\nMode changes voice only. The writing-style rules, evidence standards and REVIEW JUDGMENT override any mode or source template that demands criticism, invented fixes or a fixed number of tests." + mentorRoundPrompt(founder.slug, participants)
+      + (hasVisuals ? ' For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested.' : ''),
+    effort: m.effort,
+  };
+}

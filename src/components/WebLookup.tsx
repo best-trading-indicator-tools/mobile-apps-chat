@@ -1,5 +1,6 @@
 'use client';
 
+import { utilityModel } from '@/lib/utility-model';
 import { PROVIDERS } from '@/lib/provider-catalog';
 import { SEARCH_PROVIDERS, searchConnection, webMode, type SearchProvider, type WebLookup } from '@/lib/web-lookup';
 import { openSettings, writeSettings, type Settings } from './settings-store';
@@ -33,7 +34,7 @@ export function WebSearchSettings({ settings, disabled }: { settings: Settings; 
         </select>
       </label>
       <p className="leading-relaxed">{connection
-        ? `Relevant question text goes to ${PROVIDERS[connection.provider].label} for shared research. Provider charges apply. Searching every message can add time and cost.`
+        ? `Relevant question text goes to ${PROVIDERS[connection.provider].label} (${utilityModel(connection.provider, connection.model)}) for shared research. Your mentor answer model stays the same. Provider charges apply. Searching every message can add time and cost.`
         : 'Connect OpenAI, Claude or Grok above to enable web research, including when your chat uses DeepSeek or Gemini.'}</p>
     </>}
   </fieldset>;

@@ -1,19 +1,11 @@
-import { getFounder, isAdaptyExpert, isPaywallExpert } from "@/lib/founders";
-import { getMode } from "@/lib/modes";
-import { modePrompt, personaPrompt } from "@/lib/prompt";
+import { buildChatPrompt } from "@/lib/chat-prompt";
+import { getFounder } from "@/lib/founders";
 import { describeError, isProvider, streamChat, PROVIDERS } from "@/lib/providers";
 import { cleanMessages } from "@/lib/chat-validation";
 import { MAX_REQUEST_BYTES, supportsImages } from "@/lib/chat-types";
-import { KNOWLEDGE } from "@/data/knowledge.generated";
-import { retrieveKnowledge, knowledgeContext, knowledgeQuery } from "@/lib/knowledge";
-import { visualReviewPrompt } from "@/lib/visual-review";
-import { paywallReference, PAYWALL_REFERENCE_PRIORITY } from "@/lib/paywall-reference";
 import { PERSONAS } from "@/data/personas.generated";
-import { currentAppleGuidelines, appleGuidelinesContext, APPLE_POLICY_PRIORITY } from "@/lib/apple-guidelines";
-import { REVIEW_JUDGMENT } from "@/lib/review-judgment";
-import { mentorParticipants, mentorContext, mentorRoundPrompt } from "@/lib/mentor-context";
-import { replyStyle } from "@/lib/reply-style";
-import { WEB_EVIDENCE_RULES } from '@/lib/web-lookup';
+import { currentAppleGuidelines } from "@/lib/apple-guidelines";
+import { mentorParticipants, mentorContext } from "@/lib/mentor-context";
 
 export const maxDuration = 300;
 function error(message: string, status: number) {
@@ -65,21 +57,17 @@ export async function POST(request: Request) {
   if (provider === "grok" && messages.some(m => m.images?.some(image => image.mediaType === "image/webp"))) {
     return error("Grok accepts PNG or JPEG screenshots. Reattach this image so Sauce can prepare a JPEG copy.", 400);
   }
-  const m = getMode(typeof mode === "string" ? mode : undefined);
   const abort = new AbortController();
   const onAbort = () => abort.abort();
   request.signal.addEventListener("abort", onAbort, { once: true });
   if (request.signal.aborted) abort.abort();
   const cleanup = () => request.signal.removeEventListener("abort", onAbort);
-  const query = knowledgeQuery(messages);
-  const research = knowledgeContext(retrieveKnowledge(KNOWLEDGE[slug] || [], query));
-  const hasVisuals = messages.some(message => message.video || message.images?.length);
   let apple;
   try { apple = await currentAppleGuidelines(abort.signal); }
   catch { cleanup(); return error("Request cancelled.", 499); }
   const conversation = mentorContext(messages, slug, body.hostSlug || slug);
   const deltas = streamChat(provider, {
-    apiKey, model, persona: personaPrompt(founder, persona) + research + (hasVisuals ? visualReviewPrompt(founder) : "") + paywallReference(founder) + appleGuidelinesContext(apple.policy, apple.check), mode: modePrompt(m, isAdaptyExpert(founder)) + (hasVisuals ? " For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested." : "") + (isPaywallExpert(founder) ? "" : "\n" + PAYWALL_REFERENCE_PRIORITY) + "\n" + replyStyle(founder.slug) + "\n" + REVIEW_JUDGMENT + "\n" + APPLE_POLICY_PRIORITY + mentorRoundPrompt(slug, participants) + WEB_EVIDENCE_RULES, effort: m.effort, messages: conversation, signal: abort.signal,
+    apiKey, model, ...buildChatPrompt(founder, messages, typeof mode === "string" ? mode : undefined, participants, apple), messages: conversation, signal: abort.signal,
   });
   let first: IteratorResult<string>;
   try { first = await deltas.next(); }

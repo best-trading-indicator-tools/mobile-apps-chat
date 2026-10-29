@@ -98,10 +98,10 @@ test('all personas receive shared rules and provenance; Apple reviewer remains i
    assert.equal(events[0].type,'apple-policy');assert.equal(events[0].check.status,'live');
    assert.ok(providerPayload.includes('APPLE APP REVIEW — SHARED POLICY CONTEXT'),persona.slug);
    assert.ok(providerPayload.includes('constraints take precedence'),persona.slug);
-   assert.ok(providerPayload.includes('3.1.1(a)') && providerPayload.includes('5.1.1(v)'),persona.slug);
+   assert.ok(providerPayload.includes('3.1.1(a)') && providerPayload.includes('2.3.1') && providerPayload.includes('5.6'),persona.slug);
    assert.ok(providerPayload.includes(persona.name));assert.ok(providerPayload.includes('Current conversation mode: Roast'));
    if(persona.slug==='apple-reviewer') assert.ok(providerPayload.includes('not affiliated with Apple'));
-   assert.equal(providerPayload.includes('SHARED PAYWALL BACKGROUND'),persona.slug!=='adapty');
+   assert.equal(providerPayload.includes('SHARED PAYWALL BACKGROUND'),false, 'Hiding features is a review-policy question, not a report benchmark query');
    if(persona.slug!=='adapty') {
     assert.ok(providerPayload.includes('documented expertise and approach lead recommendations'));
     assert.ok(providerPayload.includes('Do not mention or link the Adapty paywall report'));

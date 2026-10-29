@@ -31,7 +31,7 @@ export function lookupRequest(connection: WebConnection, mode: WebMode, question
   if (connection.provider === 'anthropic') return {
     url: 'https://api.anthropic.com/v1/messages',
     headers: { 'x-api-key': connection.apiKey, 'anthropic-version': '2023-06-01', 'Content-Type': 'application/json' },
-    body: { model: connection.model, max_tokens: 2600, system: instructions,
+    body: { model: connection.model, max_tokens: 2600, system: instructions, output_config: { effort: "low" },
       tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 3 }],
       messages: [{ role: 'user', content: input }],
     },

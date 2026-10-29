@@ -1,3 +1,4 @@
+import { MAX_MENTOR_OUTPUT_TOKENS } from "./request-cost";
 import "server-only";
 import Anthropic from "@anthropic-ai/sdk";
 import OpenAI from "openai";
@@ -11,11 +12,13 @@ export type ChatRequest = {
   apiKey: string;
   model: string;
   persona: string; // stable, cacheable system block
+  context?: string; // retrieved evidence, never part of the stable cache boundary
   mode: string; // per-mode system block
   effort: "low" | "medium";
   maxOutputTokens?: number;
   // Short routing requests should return JSON without DeepSeek's default high-effort thinking.
   fastJson?: boolean;
+  backgroundTask?: boolean;
   messages: ChatTurn[];
   signal?: AbortSignal;
 };
@@ -59,17 +62,15 @@ async function* streamAnthropic(req: ChatRequest): AsyncGenerator<string> {
   const client = new Anthropic({ apiKey: req.apiKey, maxRetries: 1 });
   const stream = client.beta.messages.stream({
     model: req.model,
-    max_tokens: req.maxOutputTokens ?? 16000,
+    max_tokens: req.maxOutputTokens ?? MAX_MENTOR_OUTPUT_TOKENS,
     // Server-side fallback: if the model declines on policy grounds, the API retries
     // on its default fallback model inside the same call.
-    betas: ["server-side-fallback-2026-07-01"],
-    fallbacks: "default",
+    ...(req.backgroundTask ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" as const }),
     output_config: { effort: req.effort },
     system: [
       { type: "text", text: req.persona, cache_control: { type: "ephemeral" } },
-      { type: "text", text: req.mode },
+      { type: "text", text: `${req.mode}\n\n${req.context || ""}` },
     ],
-    cache_control: { type: "ephemeral" },
     messages: anthropicMessages(req.messages),
   }, { signal: req.signal });
   for await (const event of stream) {
@@ -87,15 +88,23 @@ async function* streamResponses(provider: "openai" | "grok", req: ChatRequest): 
   const client = openaiClient(provider, req.apiKey);
   const stream = await client.responses.create({
     model: req.model,
-    // Grok uses an explicit system input; OpenAI retains its instructions field.
+    // Cache only stable instructions on models that charge for cache writes.
+    // Changing evidence, timestamps and history must stay after the boundary.
     ...(provider === "grok" ? {
-      input: [{ role: "system" as const, content: `${req.persona}\n\n${req.mode}` }, ...openaiMessages(req.messages)],
+      input: [{ role: "system" as const, content: `${req.persona}\n\n${req.mode}\n\n${req.context || ""}` }, ...openaiMessages(req.messages)],
+    } : /^(gpt-6(?:[.-]|$)|gpt-5\.6(?:[.-]|$))/.test(req.model) ? {
+      prompt_cache_options: { mode: "explicit" as const, ttl: "30m" as const },
+      input: [
+        { role: "developer" as const, content: [{ type: "input_text" as const, text: req.persona, prompt_cache_breakpoint: { mode: "explicit" as const } }] },
+        { role: "developer" as const, content: `${req.mode}\n\n${req.context || ""}` },
+        ...openaiMessages(req.messages),
+      ],
     } : {
-      instructions: `${req.persona}\n\n${req.mode}`,
+      instructions: `${req.persona}\n\n${req.mode}\n\n${req.context || ""}`,
       input: openaiMessages(req.messages),
     }),
     reasoning: { effort: req.effort },
-    max_output_tokens: req.maxOutputTokens ?? 16000,
+    max_output_tokens: req.maxOutputTokens ?? MAX_MENTOR_OUTPUT_TOKENS,
     store: false,
     stream: true,
   }, { signal: req.signal });
@@ -111,12 +120,13 @@ async function* streamCompletions(provider: "deepseek" | "gemini", req: ChatRequ
   const stream = await client.chat.completions.create({
     model: req.model,
     messages: [
-      { role: "system", content: `${req.persona}\n\n${req.mode}` },
+      { role: "system", content: `${req.persona}\n\n${req.mode}\n\n${req.context || ""}` },
       ...chatCompletionMessages(req.messages),
     ],
-    max_tokens: req.maxOutputTokens ?? 16000,
+    max_tokens: req.maxOutputTokens ?? MAX_MENTOR_OUTPUT_TOKENS,
     ...(provider === "gemini" ? { reasoning_effort: req.effort } : {}),
-    ...(req.fastJson && provider === "deepseek" ? { thinking: { type: "disabled" }, response_format: { type: "json_object" as const } } : {}),
+    ...((req.fastJson || req.backgroundTask) && provider === "deepseek" ? { thinking: { type: "disabled" } } : {}),
+    ...(req.fastJson && provider === "deepseek" ? { response_format: { type: "json_object" as const } } : {}),
     stream: true,
   }, { signal: req.signal });
   for await (const chunk of stream) {

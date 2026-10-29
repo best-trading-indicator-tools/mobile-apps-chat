@@ -1,3 +1,4 @@
+import { utilityModel } from "@/lib/utility-model";
 import { PROVIDERS } from '@/lib/provider-catalog';
 import { smallJson } from '@/lib/small-json';
 import { isSearchProvider } from '@/lib/web-lookup';
@@ -18,7 +19,7 @@ export async function POST(request: Request) {
   const cancel = new AbortController();
   const signal = AbortSignal.any([request.signal, cancel.signal, AbortSignal.timeout(80_000)]);
   try {
-    return Response.json(await searchWeb({ provider, model, apiKey }, mode, question, signal), { headers });
+    return Response.json(await searchWeb({ provider, model: utilityModel(provider, model), apiKey }, mode, question, signal), { headers });
   } catch {
     return Response.json({ status: 'error', provider, checkedAt: new Date().toISOString(), summary: '', sources: [],
       note: 'Web lookup could not finish. Answers use existing context; live information was not verified.',

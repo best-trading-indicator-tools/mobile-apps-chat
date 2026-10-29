@@ -3,6 +3,9 @@ import snapshot from "../../content/policies/apple-review.json";
 import { parseAppleGuidelines, type AppleGuidelines } from "./apple-policy-parser";
 import { APPLE_GUIDELINES_URL, type ApplePolicyCheck } from "./apple-policy-types";
 
+import { selectAppleSections, queryText } from "./context-selection";
+import type { KnowledgeQuery } from "./knowledge";
+
 const MAX_PAGE_BYTES = 1_000_000;
 let lastGood: AppleGuidelines = snapshot;
 
@@ -37,7 +40,9 @@ export async function currentAppleGuidelines(signal?: AbortSignal, fetcher: type
 
 export const APPLE_POLICY_PRIORITY = "Apple guideline constraints take precedence over persona anecdotes, growth tactics, Adapty benchmarks and every chat mode. Do not recommend a conflicting tactic as compliant. Explain the conflict and offer an alternative consistent with the supplied rules. Never guarantee approval, compliance or protection from account termination.";
 
-export function appleGuidelinesContext(policy: AppleGuidelines, check: ApplePolicyCheck): string {
+export function appleGuidelinesContext(policy: AppleGuidelines, check: ApplePolicyCheck, selection?: { query: KnowledgeQuery; hasVisuals: boolean }): string {
+  const sections = selection ? selectAppleSections(policy, selection.query, selection.hasVisuals) : policy.sections;
+  const process = !selection || /review|reject|terminat|suspend|appeal|submit|proceeds/.test(queryText(selection.query).toLowerCase());
   return `\n\nAPPLE APP REVIEW — SHARED POLICY CONTEXT
 ${APPLE_POLICY_PRIORITY}
 This reference is available to every persona. Apply it to Apple-platform mobile apps, their paywalls, onboarding, store assets, privacy, acquisition tactics and submission/account questions. For Android-only, web-only or unrelated questions, do not impose Apple's rules or add an irrelevant policy lecture. If platform, storefront, distribution method, entitlement or business model changes the answer, ask a focused question or give explicitly conditional branches. Never turn a US/storefront/entitlement exception into a worldwide rule. The linked agreements and entitlement terms may impose additional requirements; this page alone is not an exhaustive legal/compliance review.
@@ -47,8 +52,8 @@ Before giving an Apple-app recommendation, check relevant guideline numbers. Dis
 For review or termination concerns, separate an app rejection from account-level misconduct; no invented probability or claim that every rejection causes termination. Ask for the actual notice and relevant context, with secrets redacted. Recommend fixing documented issues, accurate reviewer access/notes and official review/appeal channels. Do not suggest hiding functionality, misleading reviewers, fake reviews, copied apps, sham identities or bypassing a termination. The official page's intro, 2.3, 3.1, 4.3 and 5.6 are especially relevant, but inspect all applicable sections.
 For Apple-app paywall/onboarding reviews, examine the purchase journey beyond the first screen. Check visible secondary/downsell/abandoned-payment offers after dismissing a paywall, cancelling the native purchase sheet or a failed purchase. Compare trial eligibility, selected plan, full charge, renewal price/interval and consent across screens. When a fallback offer removes a previously advertised trial, explicitly check that it discloses the immediate charge and does not carry over a free-trial CTA or reminder promise. Check both trial-eligible and ineligible users. Flag evidenced bait-and-switch, fake urgency, misleading free claims or repeated purchase prompts; do not declare all secondary offers or hard paywalls prohibited. If the exit/cancellation branch is missing and material, ask what happens or request that branch. A native payment sheet alone does not make misleading earlier copy acceptable.
 If the asset promises a trial or renewal reminder, ask whether it is actually sent, by which channel and when, including permission-denied/closed-app/delivery-failure behavior. A screenshot, toggle or sampled video cannot prove delivery. Do not invent a universal developer-reminder requirement or presume Apple/system messages fulfill the app's own promise. Use applicable supplied rules on truthful offers and developer conduct; distinguish observations, hypotheses and implementation questions. Ask at most three relevant unanswered questions visibly in the reply, not only in suggestion metadata. Do not repeat questions already answered, infer unseen misconduct or invent fixes for a flow whose evidence supports keeping it.
-This full source includes parent and child sections separately; read them together and preserve their exceptions. For payment, external links and subscriptions, consult the exact applicable 3.1 subsections rather than relying on old founder advice or blanket rules. Privacy, AI sharing consent, account deletion, login alternatives, UGC moderation, children, SDKs and truthful metadata deserve attention when relevant.
+This is a selection from the full current source. Missing sections are unknown, not permission; ask for clarification when an applicable exception is absent. Included parent and child sections are represented separately; read them together and preserve their exceptions. For payment, external links and subscriptions, consult the exact applicable 3.1 subsections rather than relying on old founder advice or blanket rules. Privacy, AI sharing consent, account deletion, login alternatives, UGC moderation, children, SDKs and truthful metadata deserve attention when relevant.
 <apple_guidelines_source>
-${JSON.stringify({ url: policy.url, sourceDate: policy.sourceDate, introduction: policy.introduction, beforeSubmission: policy.beforeSubmission, sections: policy.sections.map(s => ({ ...s, url: `${APPLE_GUIDELINES_URL}#${s.anchor}` })), afterSubmission: policy.afterSubmission }).replace(/</g, "\\u003c")}
+${JSON.stringify({ url: policy.url, sourceDate: policy.sourceDate, introduction: process ? policy.introduction : undefined, beforeSubmission: process ? policy.beforeSubmission : undefined, sections: sections.map(s => ({ ...s, url: `${APPLE_GUIDELINES_URL}#${s.anchor}` })), afterSubmission: process ? policy.afterSubmission : undefined }).replace(/</g, "\\u003c")}
 </apple_guidelines_source>\n`;
 }

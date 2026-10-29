@@ -31,9 +31,9 @@ test('review judgment reaches founders and independent experts after their templ
         assert.ok(system.includes(REPLY_STYLE), `${slug}: ${mode.id} natural voice`);
         assert.ok(system.includes(replyStyle(slug)), `${slug}: own casing rules reach provider`);
         assert.equal((system.match(/PERSONA WRITING STYLE:/g) ?? []).length, 1, `${slug}: no voice leakage`);
-        assert.ok(system.indexOf(REPLY_STYLE) > system.lastIndexOf('Current conversation mode:'));
+        assert.ok(system.indexOf(REPLY_STYLE) < system.lastIndexOf('Current conversation mode:'), 'Writing rules stay in the stable cache prefix');
         assert.ok(system.indexOf(REPLY_STYLE) < system.indexOf(REVIEW_JUDGMENT));
-        assert.ok(system.indexOf(REVIEW_JUDGMENT) > system.lastIndexOf('Current conversation mode:'));
+        assert.ok(system.indexOf('Mode changes voice only.') > system.lastIndexOf('Current conversation mode:'), 'Dynamic mode explicitly defers to stable evidence and writing rules');
         assert.ok(system.endsWith(APPLE_POLICY_PRIORITY));
         if (index % 2) assert.ok(system.includes('VISUAL REVIEW GUIDANCE'));
         if (slug === 'adapty') assert.ok(system.indexOf(REVIEW_JUDGMENT) > system.indexOf('=== END SKILL ==='));
