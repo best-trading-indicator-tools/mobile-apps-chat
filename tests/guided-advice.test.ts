@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { PROBLEM_TOPICS, detectProblemTopics, recommendMentors, problemBriefDraft, cleanProblemRoute, type ProblemBrief } from '../src/lib/problem-brief';
+import { PROBLEM_TOPICS, detectProblemTopics, inferProblemProduct, recommendMentors, problemBriefDraft, cleanProblemRoute, type ProblemBrief } from '../src/lib/problem-brief';
 import { PERSONA_ROSTER } from '../src/lib/founders';
 import { cleanAppMemories, type AppMemory } from '../src/lib/app-memory';
 import { cleanAppContext, cleanAppProfile, appContextText, type AppProfile } from '../src/lib/app-profile';
@@ -58,6 +58,16 @@ test('solo, mixed problem and SaaS teams stay bounded and do not use revenue ran
   assert.equal(recommendMentors({ ...brief, product: 'saas', team: false }, PERSONA_ROSTER)[0].slug, 'tibo-maker');
   assert.deepEqual(recommendMentors({ ...brief, topicId: 'unknown' }, PERSONA_ROSTER), []);
   assert.deepEqual(recommendMentors(brief, []), []);
+});
+test('a description alone routes mobile and SaaS questions without extra questionnaire fields', () => {
+  for (const [problem, expected] of [['My SaaS trial is not converting', 'tibo-maker'], ['My fitness app paywall is not converting', 'adapty']] as const) {
+    const topic = detectProblemTopics(problem)[0];
+    const minimal = { problem, topicId: topic.id, outcome: '', constraints: '', stage: '', product: inferProblemProduct(problem), team: false };
+    assert.equal(recommendMentors(minimal, PERSONA_ROSTER)[0].slug, expected);
+    const draft = problemBriefDraft(minimal, []);
+    assert.match(draft, new RegExp(problem));
+    assert.doesNotMatch(draft, /Desired outcome:|Constraints:|Stage:/);
+  }
 });
 test('guided brief survives history reload as an unsent draft with the selected app and invited mentors', () => {
   const store = storage(); const slugs = PERSONA_ROSTER.map(p => p.slug); const history = new ChatHistory(store, slugs);

@@ -32,6 +32,9 @@ export function detectProblemTopics(text: string): ProblemTopic[] {
     .filter(match => match.score > 0).sort((a, b) => b.score - a.score).map(match => match.topic);
 }
 export type ProblemBrief = { problem: string; outcome: string; constraints: string; topicId: string; secondaryTopicId?: string; stage: string; product: 'mobile' | 'saas'; team: boolean };
+export function inferProblemProduct(problem: string): ProblemBrief['product'] {
+  return /\b(?:saas|web app|web product|web platform|website|browser extension)\b/.test(normalize(problem)) ? 'saas' : 'mobile';
+}
 export type ProblemRoute = { topicId: string | null; secondaryTopicId: string | null; reasoning: string; clarification: string | null; mentors: { slug: string; reason: string }[] };
 export function cleanProblemRoute(raw: unknown, roster: Pick<Founder, 'slug'>[]): ProblemRoute {
   if (!raw || typeof raw !== 'object') throw new Error('The mentor match was incomplete. Please try again.');
