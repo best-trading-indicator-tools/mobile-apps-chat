@@ -83,9 +83,6 @@ export default function Home() {
             <Avatar key={f.slug} src={f.avatar} name={f.name} size={42} accent="#07070a" ring eager />
           ))}
         </div>
-        <div className="rise mx-auto mt-7 flex flex-wrap justify-center gap-2 text-xs text-muted">
-          <Link href="/chat/apple-reviewer" className="rounded-full border border-[#31584a] bg-[#18312b] px-4 py-2 text-emerald-200 hover:bg-[#24443a]">Apple’s guidelines built into mobile app advice ↗</Link>
-        </div>
       </section>
 
       <WhySauce />
