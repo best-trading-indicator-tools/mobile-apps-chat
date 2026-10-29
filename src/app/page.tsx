@@ -249,6 +249,7 @@ export default function Home() {
               for each request. Sauce does not save keys or chat contents on the server. Text history stays in your
               browser; media and video transcripts are cleared when you leave the chat or reload. Videos are sampled locally; frames and any speech transcript are sent for analysis. OpenAI/Gemini sound reviews also send derived audio and incur additional API charges. Your provider’s charges and data policies apply.
             </p>
+            <a href="/trust" className="mt-4 inline-block text-sm text-text underline underline-offset-4">How we handle your key →</a>
             <div className="mt-6">
               <SettingsButton />
             </div>

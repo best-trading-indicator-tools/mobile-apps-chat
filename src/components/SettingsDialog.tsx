@@ -241,6 +241,10 @@ export function SettingsDialog() {
                   Get {info.label === "OpenAI" ? "an" : "a"} {info.label} key ↗
                 </a>
               </p>
+              <p className="text-xs text-muted">
+                Safest: create a key just for GimmeTheSauce, give it a small spending limit (e.g. $5/month) in your {info.label} dashboard, and revoke it anytime.{" "}
+                <a href="/trust" target="_blank" className="underline underline-offset-4 hover:text-text">How we handle your key ↗</a>
+              </p>
             </>
           )}
           {error && <p role="alert" className="rounded-xl bg-[#361f24] px-3 py-2 text-xs text-red-300">{error}</p>}
@@ -265,10 +269,11 @@ export function SettingsDialog() {
         <div className="mt-6 rounded-2xl bg-panel hairline p-4 text-xs leading-relaxed text-muted">
           <p className="font-medium text-text">🔒 Your key stays in tab memory.</p>
           <p className="mt-1.5">
-            Your key is cleared on reload. Requests pass through Sauce’s server over HTTPS to your
-            chosen provider; Sauce does not save your keys or chat contents on the server, or log request contents. Text history
+            Your key is cleared on reload. Requests pass through GimmeTheSauce’s server over HTTPS to your
+            chosen provider; GimmeTheSauce does not save your keys or chat contents on the server, or log request contents. Text history
             is saved only in your browser. Pictures, video frames, audio samples, listening notes and speech transcripts stay in memory until you leave or reload. Videos are processed locally. Sampled frames and any transcript are sent for analysis; OpenAI/Gemini also receive derived audio for sound feedback, with additional API charges. Your provider’s
-            data policies and API charges apply.
+            data policies and API charges apply.{" "}
+            <a href="/trust" target="_blank" className="text-text underline underline-offset-4">Details ↗</a>
           </p>
         </div>
         {savedKey && <button onClick={() => {
