@@ -8,6 +8,7 @@ import remarkGfm from "remark-gfm";
 import { remarkChatLayout, withoutEmDashes } from "@/lib/chat-markdown";
 import { SourceLibrary } from "@/components/SourceLibrary";
 import { useChatScroll } from './use-chat-scroll';
+import { useDossierPanel } from './use-dossier-panel';
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
@@ -122,6 +123,8 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   onNew: () => void; onOpenHistory: () => void; historyWarning: string | null;
 }) {
   const settings = useSettings();
+  const [dossierExpanded, setDossierExpanded] = useDossierPanel();
+  const dossierToggleRef = useRef<HTMLButtonElement>(null);
   const apps = useAppProfiles();
   const [appProfileId, setAppProfileId] = useState<string | null>(thread.appProfileId || null);
   const appProfile = apps.profiles.find(p => p.id === appProfileId);
@@ -423,6 +426,13 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
           </div>
           <button onClick={onNew} aria-label="Start a new conversation" title="New chat" className="rounded-lg p-2 text-dim hover:bg-white/5 hover:text-text"><HistoryIcon name="edit" /></button>
           <SettingsButton compact />
+          <button ref={dossierToggleRef} type="button" onClick={() => setDossierExpanded(!dossierExpanded)}
+            aria-expanded={dossierExpanded} aria-controls="persona-dossier"
+            className="hidden xl:inline-flex items-center gap-2 rounded-lg px-2.5 py-2 text-xs text-muted hover:bg-white/5 hover:text-text focus-visible:outline-2 focus-visible:outline-sauce"
+            title={dossierExpanded ? "Hide persona details and sources" : "Show persona details and sources"}>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6"><rect x="3" y="4" width="18" height="16" rx="3" /><path d="M15 4v16" /></svg>
+            {dossierExpanded ? "Hide details" : "Show details"}
+          </button>
         </header>
 
         <div
@@ -661,8 +671,8 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
       </main>
 
       {/* Dossier */}
-      <aside className="hidden xl:block w-[300px] shrink-0 overflow-y-auto scrollbar-none border-l border-line bg-bg-2/60 p-6">
-        <Dossier founder={founder} />
+      <aside id="persona-dossier" aria-label="Persona details" className={dossierExpanded ? "hidden xl:block w-[300px] shrink-0 overflow-y-auto scrollbar-none border-l border-line bg-bg-2/60 p-6" : "hidden"}>
+        <Dossier founder={founder} onClose={() => { dossierToggleRef.current?.focus(); setDossierExpanded(false); }} />
       </aside>
     </>
   );
@@ -783,12 +793,17 @@ function Message({ msg, founder, pending, onRetry, retryDisabled }: { msg: Msg; 
   );
 }
 
-function Dossier({ founder }: { founder: Founder }) {
+function Dossier({ founder, onClose }: { founder: Founder; onClose?: () => void }) {
   const profile = personaProfile(founder);
   return (
     <div className="space-y-7 text-sm">
       <div>
-        <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Dossier</p>
+        <div className="flex items-center justify-between gap-3">
+          <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Dossier</p>
+          {onClose && <button type="button" onClick={onClose} aria-label="Collapse persona details" title="Collapse persona details" className="-my-2 -mr-2 rounded-lg p-2 text-dim hover:bg-white/5 hover:text-text focus-visible:outline-2 focus-visible:outline-sauce">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="m9 5 7 7-7 7" /></svg>
+          </button>}
+        </div>
         <a
           href={profile.url}
           target="_blank"
