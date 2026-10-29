@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SauceLogo } from '@/components/SauceLogo';
 import { SponsorCard } from '@/components/SponsorCard';
-import { SPONSOR_EMAIL, SPONSOR_PRICE, SPONSOR_REQUEST_URL } from '@/lib/sponsorship';
+import { SPONSOR_EMAIL, SPONSOR_REQUEST_URL } from '@/lib/sponsorship';
 import { SponsorOffer } from '@/components/SponsorOffer';
 
 export const metadata: Metadata = {
@@ -37,7 +37,7 @@ export default function AdvertisePage() {
           <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-[#ff9468]">For brands building for builders</p>
           <h1 id="advertise-heading" className="mt-6 text-[43px] font-medium leading-[1.04] tracking-[-0.035em] sm:text-[64px]">Be part of their<br /><span className="font-serif text-[1.15em] font-normal italic text-[#ff7644]">next move.</span></h1>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-[#bdb3aa] sm:text-lg">Your product, in the workspace where app builders think through growth, monetization and what to build next.</p>
-          <a href={SPONSOR_REQUEST_URL} className="mt-6 inline-flex min-h-11 items-center rounded-full bg-[#f4ede1] px-5 py-3 text-sm font-semibold text-[#17110d] lg:hidden">Request a slot · from US${SPONSOR_PRICE}/mo <span className="ml-2" aria-hidden="true">↗</span></a>
+          <a href={SPONSOR_REQUEST_URL} className="mt-6 inline-flex min-h-11 items-center rounded-full bg-[#f4ede1] px-5 py-3 text-sm font-semibold text-[#17110d] lg:hidden">Request a sponsor slot <span className="ml-2" aria-hidden="true">↗</span></a>
           <p className="mt-5 hidden max-w-lg text-sm leading-relaxed text-[#8e857e] lg:block">A clearly labeled placement between chat rounds. A direct link to your product. Advice stays independent.</p>
         </div>
         <SponsorOffer />

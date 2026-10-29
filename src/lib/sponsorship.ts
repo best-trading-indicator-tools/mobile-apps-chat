@@ -1,5 +1,5 @@
 export const SPONSOR_EMAIL = 'daveatt.attias@gmail.com';
-// Starting offer only. Live billing has not launched; this is not a paid-sponsor counter.
+// Base rate. Live quotes add the verified first-paid-advertiser count server-side.
 export const SPONSOR_PRICE = 399;
 export const SPONSOR_PRICE_STEP = 200;
 
