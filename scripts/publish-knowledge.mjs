@@ -33,8 +33,10 @@ if (await git('diff', '--cached', '--name-only')) {
 await assertCurrent();
 const sha = await git('rev-parse', 'HEAD');
 const result = JSON.parse(await run('npx', ['--yes', 'vercel@65.7.0', 'deploy', '--prod', '--skip-domain', '--yes', '--json']));
-if (result.status !== 'ok' || result.deployment?.readyState !== 'READY') throw new Error('Deployment did not become ready; production was not promoted.');
-const url = result.deployment.url;
+// The CLI wraps the deployment in { status, deployment } only for detected agents; Actions gets the bare deployment.
+const deployment = result.deployment ?? result;
+if ((result.status ?? 'ok') !== 'ok' || deployment.error || deployment.readyState !== 'READY') throw new Error('Deployment did not become ready; production was not promoted.');
+const url = deployment.url;
 if (typeof url !== 'string' || !/^https:\/\/[a-z0-9-]+\.vercel\.app$/.test(url)) throw new Error('Invalid deployment URL');
 // Building can take minutes. A newer main must never be replaced by this run.
 await assertCurrent();
