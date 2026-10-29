@@ -11,8 +11,9 @@ node scripts/sauce.mjs list_personas '{}'
 node scripts/sauce.mjs list_personas '{"query":"UGC"}'
 node scripts/sauce.mjs get_persona_context '{"slug":"julia-pintar","question":"creator compensation","mode":"normal"}'
 node scripts/sauce.mjs search_sources '{"slug":"julia-pintar","query":"creator compensation","limit":5}'
-node scripts/sauce.mjs get_review_guidance '{"topic":"apple"}'
-node scripts/sauce.mjs get_review_guidance '{"topic":"paywalls","persona":"marc-louvion"}'
+node scripts/sauce.mjs get_review_guidance '{"topic":"apple","question":"weekly subscription paywall"}'
+node scripts/sauce.mjs get_apple_section '{"number":"3.1.2"}'
+node scripts/sauce.mjs get_review_guidance '{"topic":"paywalls","persona":"marc-louvion","question":"annual plan pricing"}'
 ```
 
 Run from this skill’s directory, or use the script’s absolute path. Arguments can also be piped as JSON to stdin when the second argument is omitted. Quote shell arguments safely. Do not put private data in command arguments or send it to Sauce.

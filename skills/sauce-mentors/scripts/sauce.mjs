@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 // Dependency-free HTTP fallback for hosts without MCP support.
 
-const allowed = new Set(['list_personas', 'get_persona_context', 'search_sources', 'get_review_guidance']);
+const allowed = new Set(['list_personas', 'get_persona_context', 'search_sources', 'get_review_guidance', 'get_apple_section']);
 const [tool, argument] = process.argv.slice(2);
 try {
-  if (!allowed.has(tool)) throw new Error('Usage: node sauce.mjs <list_personas|get_persona_context|search_sources|get_review_guidance> [JSON arguments]');
+  if (!allowed.has(tool)) throw new Error('Usage: node sauce.mjs <list_personas|get_persona_context|search_sources|get_review_guidance|get_apple_section> [JSON arguments]');
   let input = argument;
   if (input === undefined) {
     input = '';

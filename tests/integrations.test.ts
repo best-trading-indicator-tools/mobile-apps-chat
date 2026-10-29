@@ -26,7 +26,7 @@ for (const mode of ['legacy', 'auto'] as const) {
     try {
       await client.connect(new StreamableHTTPClientTransport(new URL(url), { fetch: mcpFetch }));
       const tools = await client.listTools();
-      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['get_persona_context', 'get_review_guidance', 'list_personas', 'search_sources']);
+      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['get_apple_section', 'get_persona_context', 'get_review_guidance', 'list_personas', 'search_sources']);
       assert.ok(tools.tools.every(t => t.annotations?.readOnlyHint && !t.annotations?.destructiveHint));
       const [julia, marc] = await Promise.all(['julia-pintar', 'marc-louvion'].map(slug => client.callTool({ name: 'get_persona_context', arguments: { slug, question: 'first creator campaign', mode: 'roast' } })));
       for (const [output, slug] of [[julia, 'julia-pintar'], [marc, 'marc-louvion']] as const) {
