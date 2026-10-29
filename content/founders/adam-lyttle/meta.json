@@ -89,5 +89,10 @@
       "type": "article"
     }
   ],
-  "revenueNote": "Current portfolio revenue unverified; individual-app and lifetime sales figures are not portfolio MRR."
+  "revenueNote": "Current portfolio revenue unverified; individual-app and lifetime sales figures are not portfolio MRR.",
+  "mentoring": {
+    "email": "adamlyttleapps@gmail.com",
+    "note": "Adam offers 1:1 mentoring for indie app makers.",
+    "approvedAt": "2026-10-29"
+  }
 }

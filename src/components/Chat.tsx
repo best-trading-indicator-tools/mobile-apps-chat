@@ -897,6 +897,13 @@ function Dossier({ founder, onClose }: { founder: Founder; onClose?: () => void 
           {profile.label} ↗
         </a>
       </div>
+      {founder.mentoring && (
+        <div className="rounded-2xl border border-sauce bg-sauce-soft p-4">
+          <p className="text-[11px] uppercase tracking-[0.16em] text-sauce">Real mentoring</p>
+          <p className="mt-2 text-text">Want advice from the real {founder.name.split(" ")[0]}? {founder.mentoring.note}</p>
+          <a href={`mailto:${founder.mentoring.email}`} className="mt-2 inline-block font-medium text-text underline underline-offset-4">{founder.mentoring.email}</a>
+        </div>
+      )}
       {founder.mrr && (
         <div>
           <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Claimed revenue</p>
