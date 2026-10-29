@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export function SauceLogo({ compact = false }: { compact?: boolean }) {
   return (
-    <span className={`relative block h-9 shrink-0 overflow-hidden mix-blend-lighten ${compact ? "w-[140px] sm:w-[184px]" : "w-[168px] sm:w-[184px]"}`}>
+    <span className={`relative block h-9 shrink-0 overflow-hidden mix-blend-lighten ${compact ? "w-[128px] sm:w-[184px]" : "w-[168px] sm:w-[184px]"}`}>
       <Image
         src="/brand/gimmethesauce-logo.webp"
         alt="GimmeTheSauce"

@@ -30,7 +30,7 @@ export default function Home() {
         style={{ background: "radial-gradient(50% 50% at 50% 50%, #ff6a2b 0%, #ff2e63 40%, transparent 70%)" }}
       />
 
-      <header className="relative z-10 mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 py-5">
+      <header className="relative z-10 mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 py-5 mix-blend-lighten">
         <Link href="/" aria-label="Sauce home" className="shrink-0">
           <SauceLogo />
         </Link>
