@@ -1,0 +1,95 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { withDeadline } from '../src/lib/with-deadline';
+import { requestMentorMatch } from '../src/lib/mentor-match-request';
+import { detectProblemTopics, recommendMentors, type ProblemBrief } from '../src/lib/problem-brief';
+import { PERSONA_ROSTER } from '../src/lib/founders';
+import { streamChat } from '../src/lib/providers';
+import { POST } from '../src/app/api/advice-route/route';
+import { ChatHistory } from '../src/lib/chat-history';
+import { conversationMentors } from '../src/lib/mentor-mentions';
+
+test('the chosen team survives draft edits, follow-ups and reloads, without re-adding deselected mentors', () => {
+  const data = new Map<string, string>();
+  const storage = { get length() { return data.size; }, key: (i: number) => [...data.keys()][i] || null, getItem: (k: string) => data.get(k) || null, setItem: (k: string, v: string) => { data.set(k, v); }, removeItem: (k: string) => { data.delete(k); } };
+  const slugs = PERSONA_ROSTER.map(p => p.slug);
+  const history = new ChatHistory(storage, slugs);
+  const chat = history.create('joseph-choi', 'normal');
+  history.update(chat.slug, chat.id, { messages: [], mode: 'normal', draft: 'no sales', mentorSlugs: ['adapty', 'adapty', 'joseph-choi', 'unknown'] });
+  history.update(chat.slug, chat.id, { messages: [], mode: 'normal', draft: 'What should I try next?' });
+  const restored = new ChatHistory(storage, slugs).getSnapshot().conversations[0];
+  assert.deepEqual(restored.mentorSlugs, ['adapty']);
+  assert.deepEqual(conversationMentors(restored.draft, PERSONA_ROSTER, chat.slug, restored.mentorSlugs).map(p => p.slug), ['adapty']);
+  assert.deepEqual(conversationMentors('@adapty @david-attias', PERSONA_ROSTER, chat.slug, restored.mentorSlugs).map(p => p.slug), ['adapty', 'david-attias']);
+  history.update(chat.slug, chat.id, { messages: [], mode: 'normal', draft: '', mentorSlugs: [] });
+  assert.deepEqual(new ChatHistory(storage, slugs).getSnapshot().conversations[0].mentorSlugs, []);
+});
+
+test('short sales and single-topic briefs get three relevant choices, but specialist-only topics are not padded', () => {
+  for (const problem of ['no sales', 'pas de ventes', 'Improve my onboarding', 'Find a viral feature']) {
+    const topic = detectProblemTopics(problem)[0];
+    const brief: ProblemBrief = { problem, topicId: topic.id, product: 'mobile', team: true, stage: '', outcome: '', constraints: '' };
+    const matches = recommendMentors(brief, PERSONA_ROSTER);
+    assert.equal(matches.length, 3, problem);
+    assert.equal(new Set(matches.map(m => m.slug)).size, 3);
+    if (problem === 'no sales') {
+      assert.equal(topic.id, 'sales');
+      assert.deepEqual(matches.map(m => m.slug), ['jesse-venticinque', 'joseph-choi', 'adapty']);
+      assert.equal(recommendMentors({ ...brief, product: 'saas' }, PERSONA_ROSTER).length, 3);
+    }
+  }
+  assert.equal(recommendMentors({ problem: 'Apple rejected my app', topicId: 'app-review', product: 'mobile', team: true, stage: '', outcome: '', constraints: '' }, PERSONA_ROSTER).length, 1);
+});
+
+test('deadline releases the caller and aborts work even if a provider ignores cancellation', async () => {
+  let signal: AbortSignal | undefined;
+  await assert.rejects(withDeadline(s => { signal = s; return new Promise(() => {}); }, 10), { name: 'TimeoutError' });
+  assert.equal(signal?.aborted, true);
+  const cancel = new AbortController();
+  const result = withDeadline(() => new Promise(() => {}), 1000, cancel.signal);
+  cancel.abort();
+  await assert.rejects(result, { name: 'AbortError' });
+});
+
+test('matching handles a stuck body, an HTML gateway error, cancellation, and a successful retry', async () => {
+  const original = globalThis.fetch;
+  try {
+    globalThis.fetch = async () => new Response(new ReadableStream({ start() {} }), { headers: { 'content-type': 'application/json' } });
+    await assert.rejects(requestMentorMatch({}, 'test-key', new AbortController().signal, 10), /Matching took too long/);
+    globalThis.fetch = async () => new Response('<html>Gateway timeout</html>', { status: 504 });
+    await assert.rejects(requestMentorMatch({}, 'test-key', new AbortController().signal), /incomplete response/);
+    globalThis.fetch = async () => new Promise(() => {});
+    const cancel = new AbortController();
+    const pending = requestMentorMatch({}, 'test-key', cancel.signal);
+    cancel.abort();
+    await assert.rejects(pending, { name: 'AbortError' });
+    globalThis.fetch = async () => Response.json({ route: { topicId: 'sales' } });
+    assert.deepEqual(await requestMentorMatch({}, 'test-key', new AbortController().signal), { topicId: 'sales' });
+  } finally { globalThis.fetch = original; }
+});
+
+test('fast JSON is limited to matching and does not turn off thinking for normal DeepSeek chat', async () => {
+  const original = globalThis.fetch;
+  let sent: Record<string, unknown> = {};
+  globalThis.fetch = async (_url, init) => {
+    sent = JSON.parse(String(init?.body));
+    return new Response('data: {"choices":[{"delta":{"content":"hello"}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+  };
+  try {
+    for await (const text of streamChat('deepseek', { apiKey: 'test-key', model: 'deepseek-v4-pro', persona: 'Test', mode: 'Normal', effort: 'low', messages: [{ role: 'user', content: 'Hello' }] })) assert.equal(text, 'hello');
+    assert.equal(sent.thinking, undefined);
+    assert.equal(sent.response_format, undefined);
+  } finally { globalThis.fetch = original; }
+});
+
+test('empty reasoning-only and malformed provider matches produce a useful retriable error', async () => {
+  const original = globalThis.fetch;
+  try {
+    for (const delta of [{ reasoning_content: 'not a usable match' }, { content: '{"topicId":' }]) {
+      globalThis.fetch = async () => new Response(`data: ${JSON.stringify({ choices: [{ delta }] })}\n\ndata: [DONE]\n\n`, { headers: { 'content-type': 'text/event-stream' } });
+      const response = await POST(new Request('http://localhost/api/advice-route', { method: 'POST', headers: { 'content-type': 'application/json', 'x-sauce-key': 'test-key' }, body: JSON.stringify({ provider: 'deepseek', model: 'deepseek-v4-pro', problem: 'no sales', product: 'mobile' }) }));
+      assert.equal(response.status, 502);
+      assert.match((await response.json()).error, /complete mentor match/);
+    }
+  } finally { globalThis.fetch = original; }
+});

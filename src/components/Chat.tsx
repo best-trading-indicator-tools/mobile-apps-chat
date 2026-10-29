@@ -32,7 +32,7 @@ import { personaUploadQuestions } from "@/lib/upload-examples";
 import { APPLE_GUIDELINES_URL } from "@/lib/apple-policy-types";
 
 import { MentorPicker } from "@/components/MentorPicker";
-import { mentionAtCaret, mentionedMentors, mentorMatches, removeMention, MAX_GUEST_MENTORS } from "@/lib/mentor-mentions";
+import { mentionAtCaret, conversationMentors, mentorMatches, removeMention, MAX_GUEST_MENTORS } from "@/lib/mentor-mentions";
 import { runMentorRound } from "@/lib/mentor-round";
 import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
 import { prepareAppContext } from "@/lib/app-profile-media";
@@ -131,7 +131,8 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   const [caret, setCaret] = useState(thread.draft.length);
   const [mentionDismissed, setMentionDismissed] = useState(false);
   const [mentionIndex, setMentionIndex] = useState(0);
-  const guests = mentionedMentors(input, roster, founder.slug);
+  const [mentorSlugs, setMentorSlugs] = useState(thread.mentorSlugs || []);
+  const guests = conversationMentors(input, roster, founder.slug, mentorSlugs);
   const mention = !mentionDismissed ? mentionAtCaret(input, caret) : null;
   const mentorOptions = mentorMatches(roster, mention?.query || '', [founder.slug, ...guests.map(p => p.slug)]);
   const activeMentionIndex = Math.min(mentionIndex, Math.max(0, mentorOptions.length - 1));
@@ -278,12 +279,12 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
     if (rec) { rec.onresult = null; rec.onend = null; rec.onerror = null; rec.abort(); }
   }, []);
 
-  const latestConversation = useRef<ConversationChanges>({ messages: thread.messages, mode: thread.mode, draft: thread.draft, appProfileId: thread.appProfileId || null });
+  const latestConversation = useRef<ConversationChanges>({ messages: thread.messages, mode: thread.mode, draft: thread.draft, appProfileId: thread.appProfileId || null, mentorSlugs: thread.mentorSlugs });
   useEffect(() => {
-    latestConversation.current = { messages, mode, draft: input, appProfileId };
+    latestConversation.current = { messages, mode, draft: input, appProfileId, mentorSlugs };
     const timer = window.setTimeout(() => onSave(latestConversation.current), 200);
     return () => window.clearTimeout(timer);
-  }, [messages, mode, input, appProfileId, onSave]);
+  }, [messages, mode, input, appProfileId, mentorSlugs, onSave]);
 
   const titleProvider = conn?.provider, titleModel = conn?.model, titleKey = conn?.apiKey;
   useEffect(() => {
@@ -317,7 +318,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         setError("This model cannot read pictures or video frames. Choose a vision-capable model in Settings.");
         return;
       }
-      const invited = mentionedMentors(text, roster, founder.slug);
+      const invited = conversationMentors(text, roster, founder.slug, mentorSlugs);
       if (invited.length > MAX_GUEST_MENTORS) { setError("Invite up to 3 guest mentors per message."); return; }
       const participants = [founder.slug, ...invited.map(p => p.slug)];
       if (messages.length + 1 + participants.length > 40) { setError("This conversation is full. Start a new chat to keep going."); return; }
@@ -373,7 +374,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         inputRef.current?.focus();
       }
     },
-    [conn, founder.slug, roster, messages, mode, images, video, transcribing, appProfile, appProfileId, settings],
+    [conn, founder.slug, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings],
   );
 
   async function retryReply(index: number) {
@@ -531,11 +532,11 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             </div>
             <div className="mb-2 flex flex-wrap items-center gap-2" aria-label="Mentors for this message">
               <button type="button" onClick={openMentors} disabled={streaming || listening} className="rounded-lg px-1 py-1 text-xs text-muted hover:text-text disabled:opacity-40">@ Invite mentors</button>
-              {guests.map(persona => <button key={persona.slug} type="button" onClick={() => { setInput(removeMention(input, persona)); setMentionDismissed(true); }} aria-label={`Remove ${persona.name} from this message`} className="flex items-center gap-1.5 rounded-full border border-line px-2 py-1 text-xs text-muted hover:text-text">
-                <Avatar src={persona.avatar} name={persona.name} size={18} />{persona.name}<span aria-hidden="true">×</span>
+              {guests.map(persona => <button key={persona.slug} type="button" disabled={streaming || listening} onClick={() => { setMentorSlugs(slugs => slugs.filter(slug => slug !== persona.slug)); setInput(removeMention(input, persona)); setMentionDismissed(true); }} aria-label={`Remove ${persona.name} from this ${mentorSlugs.includes(persona.slug) ? 'chat' : 'message'}`} className="flex items-center gap-1.5 rounded-full border border-line px-2 py-1 text-xs text-muted hover:text-text disabled:opacity-40">
+                <Avatar src={persona.avatar} name={persona.name} size={18} />{persona.name}{mentorSlugs.includes(persona.slug) && <span className="text-[10px] text-dim">In this chat</span>}<span aria-hidden="true">×</span>
               </button>)}
             </div>
-            {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">{founder.name} + {guests.length} guest{guests.length === 1 ? '' : 's'} · {guests.length + 1} AI replies using your API key. Guests are invited for this message.</p>}
+            {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">{founder.name} + {guests.length} guest{guests.length === 1 ? '' : 's'} · {guests.length + 1} AI replies using your API key. {mentorSlugs.length ? 'Your chosen team stays for follow-ups. Extra @mentions join one message.' : 'Guests are invited for this message.'}</p>}
             <WebLookupControls settings={settings} disabled={streaming} />
             <div className="relative">
             {mention && !streaming && !listening && <MentorPicker options={mentorOptions} active={activeMentionIndex} limitReached={guests.length >= MAX_GUEST_MENTORS} onPick={pickMentor} onClose={() => setMentionDismissed(true)} />}

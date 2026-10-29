@@ -14,6 +14,8 @@ export type ChatRequest = {
   mode: string; // per-mode system block
   effort: "low" | "medium";
   maxOutputTokens?: number;
+  // Short routing requests should return JSON without DeepSeek's default high-effort thinking.
+  fastJson?: boolean;
   messages: ChatTurn[];
   signal?: AbortSignal;
 };
@@ -114,6 +116,7 @@ async function* streamCompletions(provider: "deepseek" | "gemini", req: ChatRequ
     ],
     max_tokens: req.maxOutputTokens ?? 16000,
     ...(provider === "gemini" ? { reasoning_effort: req.effort } : {}),
+    ...(req.fastJson && provider === "deepseek" ? { thinking: { type: "disabled" }, response_format: { type: "json_object" as const } } : {}),
     stream: true,
   }, { signal: req.signal });
   for await (const chunk of stream) {

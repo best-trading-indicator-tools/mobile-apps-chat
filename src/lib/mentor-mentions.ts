@@ -13,6 +13,11 @@ export function mentionedMentors(text: string, roster: Founder[], hostSlug: stri
   return found;
 }
 
+export function conversationMentors(text: string, roster: Founder[], hostSlug: string, savedSlugs: string[] = []): Founder[] {
+  const saved = savedSlugs.flatMap(slug => roster.find(p => p.slug === slug && slug !== hostSlug) ?? []);
+  return [...saved, ...mentionedMentors(text, roster, hostSlug)].filter((p, i, all) => all.findIndex(other => other.slug === p.slug) === i);
+}
+
 export function mentionAtCaret(text: string, caret: number) {
   const match = /(^|[\s(])@([\p{L}\p{N}_-]*)$/u.exec(text.slice(0, caret));
   return match ? { start: caret - match[2].length - 1, end: caret, query: match[2] } : null;

@@ -37,10 +37,11 @@ export type Conversation = {
   messages: HistoryMessage[];
   draft: string;
   appProfileId?: string | null;
+  mentorSlugs?: string[];
   deletedAt?: number;
 };
 
-export type ConversationChanges = Pick<Conversation, "messages" | "mode" | "draft" | "appProfileId">;
+export type ConversationChanges = Pick<Conversation, "messages" | "mode" | "draft" | "appProfileId" | "mentorSlugs">;
 export type HistorySnapshot = { conversations: Conversation[]; ready: boolean; error: string | null };
 export type HistoryStorage = Pick<Storage, "length" | "key" | "getItem" | "setItem" | "removeItem">;
 
@@ -84,6 +85,10 @@ export function savedMessages(value: unknown): HistoryMessage[] {
 
 export const conversationTitle = fallbackTitle;
 
+function savedMentors(value: unknown, host: string, slugs: Set<string>): string[] {
+  return Array.isArray(value) ? [...new Set(value.filter((slug): slug is string => typeof slug === 'string' && slug !== host && slugs.has(slug)))].slice(0, 2) : [];
+}
+
 function parseConversation(raw: string | null, slugs: Set<string>): Conversation | null {
   if (!raw) return null;
   const value = JSON.parse(raw);
@@ -93,6 +98,7 @@ function parseConversation(raw: string | null, slugs: Set<string>): Conversation
   const draft = typeof value.draft === "string" ? value.draft : "";
   return {
     id: value.id, slug: value.slug, messages, draft,
+    ...(Array.isArray(value.mentorSlugs) ? { mentorSlugs: savedMentors(value.mentorSlugs, value.slug, slugs) } : {}),
     ...(value.appProfileId === null || (typeof value.appProfileId === "string" && /^[\w-]{1,100}$/.test(value.appProfileId)) ? { appProfileId: value.appProfileId } : {}),
     title: (value.renamed === true || value.generatedTitle === true) && typeof value.title === "string" && value.title.trim() ? value.title.slice(0, 100) : conversationTitle(messages),
     renamed: value.renamed === true,
@@ -191,8 +197,9 @@ export class ChatHistory {
     if (!current || current.deletedAt) return;
     const messages = savedMessages(changes.messages);
     const appProfileId = changes.appProfileId === undefined ? current.appProfileId : changes.appProfileId;
-    if (JSON.stringify(messages) === JSON.stringify(current.messages) && current.draft === changes.draft && current.mode === changes.mode && current.appProfileId === appProfileId) return;
-    this.save({ ...current, messages, appProfileId, draft: changes.draft, mode: changes.mode, title: current.renamed || current.generatedTitle ? current.title : conversationTitle(messages), updatedAt: this.now() });
+    const mentorSlugs = changes.mentorSlugs === undefined ? current.mentorSlugs : savedMentors(changes.mentorSlugs, slug, this.slugs);
+    if (JSON.stringify(messages) === JSON.stringify(current.messages) && current.draft === changes.draft && current.mode === changes.mode && current.appProfileId === appProfileId && JSON.stringify(current.mentorSlugs) === JSON.stringify(mentorSlugs)) return;
+    this.save({ ...current, messages, appProfileId, mentorSlugs, draft: changes.draft, mode: changes.mode, title: current.renamed || current.generatedTitle ? current.title : conversationTitle(messages), updatedAt: this.now() });
   }
 
   beginTitle(slug: string, id: string) {

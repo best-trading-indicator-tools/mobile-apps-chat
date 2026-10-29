@@ -53,6 +53,9 @@ test('actual AI routing endpoint bounds input, forwards selected app context, an
     assert.deepEqual((await response.json()).route, route);
     assert.match(payload, /New lifters/); assert.match(payload, /No clear improvement/); assert.match(payload, /funnel sequence/);
     assert.doesNotMatch(payload, /test-only/); assert.equal(JSON.parse(payload).max_tokens, 2048);
+    assert.deepEqual(JSON.parse(payload).thinking, { type: 'disabled' });
+    assert.deepEqual(JSON.parse(payload).response_format, { type: 'json_object' });
+    assert.match(payload, /Suggest THREE relevant personas/);
     const importedApp = { ...profile, audience: '', listings: audienceListings };
     assert.equal((await POST(request({ app: importedApp }))).status, 200);
     const supplied = JSON.parse(JSON.parse(payload).messages.at(-1).content).app;
