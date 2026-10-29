@@ -10,9 +10,10 @@ async function run(command, args) {
   try {
     const result = await exec(command, args, { maxBuffer: 8 * 1024 * 1024 });
     return result.stdout.trim();
-  } catch {
-    // Do not copy subprocess errors: they can include deployment credentials.
-    throw new Error(`${command} ${args[0]} failed. Existing production is unchanged until promotion succeeds.`);
+  } catch (error) {
+    // Subprocess output can include deployment credentials, so only a redacted tail is shown.
+    const detail = String(error.stderr || '').split(process.env.VERCEL_TOKEN).join('***').trim().split('\n').slice(-8).join('\n');
+    throw new Error(`${command} ${args.join(' ')} failed. Existing production is unchanged until promotion succeeds.\n${detail}`);
   }
 }
 const git = (...args) => run('git', args);
@@ -40,6 +41,7 @@ const url = deployment.url;
 if (typeof url !== 'string' || !/^https:\/\/[a-z0-9-]+\.vercel\.app$/.test(url)) throw new Error('Invalid deployment URL');
 // Building can take minutes. A newer main must never be replaced by this run.
 await assertCurrent();
-await run('npx', ['--yes', 'vercel@65.7.0', 'promote', url, '--yes']);
+// Unlike deploy, promote ignores the project link and needs the team passed explicitly on a fresh runner.
+await run('npx', ['--yes', 'vercel@65.7.0', 'promote', url, '--yes', '--scope', process.env.VERCEL_ORG_ID]);
 console.log(`Published knowledge and index from ${sha.slice(0, 7)}.`);
 if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `## Knowledge published\n\nRevision: ${sha}\n\nResearch and the available search index were built and deployed together.\n`);
