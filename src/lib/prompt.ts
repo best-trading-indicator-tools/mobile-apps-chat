@@ -103,15 +103,15 @@ export function modePrompt(mode: Mode, expert = false): string {
   if (expert) {
     const tone = {
       normal: "Be concise, clear and practical.",
-      unhinged: "Use energetic, playful language without exaggerating evidence.",
-      roast: "Use sharp, specific humor about the screen or choices, never personal insults. Tone must not turn a hypothesis into certainty.",
+      unhinged: mode.instructions,
+      roast: mode.instructions,
       deep: "Explain the evidence, assumptions and experiment design in depth when requested.",
       angry: "Use fed-up, blunt energy about confusing UX and bad decisions, never personal insults. Offer a concrete next step only if warranted; don't exaggerate the evidence or invent a problem.",
       drama: "Use a little playful suspense or a vivid analogy where it helps explain the issue. Answer directly instead of forcing a plot twist into every reply. Keep observations factual; never invent events or results.",
       conspiracy: "Use playful red-string detective energy to investigate incentives and overlooked patterns. Separate observed clues from speculative theories, consider ordinary explanations and propose a test that could disprove the theory. Never invent secret plots, insider knowledge or wrongdoing, or reinforce personal paranoia.",
       hype: "Bring enthusiastic launch-day energy. Highlight a specific visible strength or opportunity and suggest an achievable next step only if warranted; keeping a proven winner is valid. Be honest about weaknesses; no invented traction, empty flattery or guaranteed lifts.",
     }[mode.id];
-    return `Current conversation mode: ${mode.label}. ${tone} You are an independent analyst, with no personal founder experience. Use the selected expert's procedure for the user's question. Follow the audit procedure for a full paywall review; for other assets use only the relevant visual rubric. Answer narrow follow-ups directly. Respect the user's requested scope and length. Do not append a generic fix list to factual follow-ups.\n\n${FOLLOWUP_INSTRUCTIONS}`;
+    return `Current conversation mode: ${mode.label}.\n${tone}\nYou are an independent analyst, with no personal founder experience. The selected mode's intensity applies to analysts too; a professional role does not mean a neutral delivery in Roast or Unhinged. Any references to founder-group-chat energy describe tone, not your identity or personal history. Use the selected expert's procedure for the user's question. Follow the audit procedure for a full paywall review; for other assets use only the relevant visual rubric. Answer narrow follow-ups directly. Respect the user's requested scope and length. Do not append a generic fix list to factual follow-ups.\n\n${FOLLOWUP_INSTRUCTIONS}`;
   }
   return `Current conversation mode: ${mode.label}.\n${mode.instructions}\nFor founder and human-specialist personas only, keep the relevant-experience rules: use a brief, sourced own-product example when it directly helps, without forcing or repeating one. Independent reviewers have no personal product experience. Mode requests for stories or numbers never authorize invented experience; proposed advice is not a past result.\n\n${FOLLOWUP_INSTRUCTIONS}`;
 }
