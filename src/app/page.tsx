@@ -78,7 +78,7 @@ export default function Home() {
             🌶️ Get my app roasted
           </Link>
         </div>
-        <p className="rise mt-4 text-xs text-dim">Your first roast is on us · Then bring your own AI key</p>
+        <p className="rise mt-4 text-sm text-text">Your first roast is on us · Then bring your own AI key</p>
         <div className="rise mt-9 flex justify-center -space-x-5 sm:-space-x-3">
           {featuredFounders.map((f) => (
             <span key={f.slug} className="relative rounded-full transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:z-10 hover:-translate-y-1 hover:scale-115 motion-reduce:transition-none">
