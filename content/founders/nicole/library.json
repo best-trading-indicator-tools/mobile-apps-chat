@@ -8,7 +8,8 @@
       "type": "x",
       "evidence": "secondary",
       "summary": "Use this label: $250K MRR · undisclosed app. As of May 2026. Source:",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-19"
     },
     {
       "id": "a2b4ba845b871b6e",
@@ -17,7 +18,8 @@
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-11"
     },
     {
       "id": "094ab854d9a0a65c",
@@ -26,7 +28,8 @@
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-17"
     },
     {
       "id": "2b97a5310fedca52",
@@ -35,7 +38,8 @@
       "type": "x",
       "evidence": "secondary",
       "summary": "“Depends on the app idea. Some apps do better w referral loops & it can be a huge driver. But other apps may not be” (25 Mar 2026, 2 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-25"
     },
     {
       "id": "d846c0730d893e68",
@@ -44,7 +48,8 @@
       "type": "x",
       "evidence": "secondary",
       "summary": "“Just built this tanning app design out in 5 min when I was taking a break. Tanning apps always go pretty viral during summer times. If you wanna test out distribution, this could be a good idea! Not good for retention, but if you’re just trying distribution out, this type of app can easily go viral! (Built this design out w Superapp & prompts from Claude)” (17 Jun 2026, 79 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-17"
     },
     {
       "id": "b91148929d131db7",
@@ -53,7 +58,8 @@
       "type": "x",
       "evidence": "secondary",
       "summary": "“Built another sunset predictor out. I don't think I've seen an app like this... Also if you're using AI app builders, you can easily come up with 20+ ideas and just see which one is most distribution-friendly” (17 Jun 2026, 57 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-17"
     },
     {
       "id": "e525b867ddd0d701",
@@ -62,7 +68,8 @@
       "type": "x",
       "evidence": "secondary",
       "summary": "Garage-rave anecdote → quick sky/stars + zodiac analysis MVP in 5 min on Superapp + Claude: “My drunk ass thought it was a genius idea LOL especially in the astrology niche... You can make the design way better for distribution.” (17 Jul 2026, 73 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-17"
     },
     {
       "id": "c06a6245536330a0",
@@ -71,7 +78,8 @@
       "type": "x",
       "evidence": "secondary",
       "summary": "“I built my 4th app and got 100K users in 44 days. No influencers, paid ads or UGCs.” (2 Mar 2026, 290 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-02"
     },
     {
       "id": "fd46b454404ac046",
@@ -80,7 +88,8 @@
       "type": "x",
       "evidence": "secondary",
       "summary": "“Creating IOS apps has never been so easy😭 Been using Superapp on mac/browser for building apps, might post some new ideas out + distribution strat” (22 Jul 2026, 64 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-22"
     },
     {
       "id": "0b40242038711d29",
@@ -89,7 +98,8 @@
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-22"
     },
     {
       "id": "9e8d42bd0a309629",
@@ -107,7 +117,8 @@
       "type": "x",
       "evidence": "secondary",
       "summary": "“Can't understand why influencer marketing is still hype” (27 Jul",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-07-27"
     },
     {
       "id": "73b3ee536fd233f0",
@@ -116,7 +127,8 @@
       "type": "x",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-27"
     },
     {
       "id": "ae3198b730837e95",
@@ -125,7 +137,8 @@
       "type": "x",
       "evidence": "secondary",
       "summary": "“Almost hit 9M views today, also A/B/C testing pricing rn, will lyk what works best!” (5 Apr 2026, 28 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-04-05"
     },
     {
       "id": "c50fe3d6b346b506",
@@ -134,7 +147,8 @@
       "type": "x",
       "evidence": "secondary",
       "summary": "% organic on 500K downloads in 5 months; seeking ads / AI UGC / affiliate killers (7 Jun 2026, 184 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-06-07"
     },
     {
       "id": "037326f7e31e0da0",
@@ -143,7 +157,8 @@
       "type": "x",
       "evidence": "secondary",
       "summary": "Playbook drop: “This is how I got 1M users in 6 months. Finally dropping it! It's 60 pages lol [tally]. If you repost & follow, I'll send you some extra sauce🌶️” (24 Mar 2026, 1717 likes",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-24"
     },
     {
       "id": "3f0b1418e666ea30",

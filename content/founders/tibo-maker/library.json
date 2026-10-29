@@ -17,7 +17,8 @@
       "type": "x",
       "evidence": "curated",
       "summary": "His website, checked October 28, states $1M MRR across products. That is a self-reported portfolio snapshot, not audited revenue or profit and not a single app's performance. His March 9 original post also reports crossing $1M/month. The website and public posts/profile give inconsistent exit dates or amounts for Tweet Hunter/Taplio. Keep the acquisition qualitative; do not resolve differing figures by guessing earn-outs, personal proceeds or valuation.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-09"
     },
     {
       "id": "98974af79b4eea9e",
@@ -26,7 +27,8 @@
       "type": "x",
       "evidence": "curated",
       "summary": "In his May 4, 2026 post, Tibo describes a three-stage SEO sequence: establish the site's foundations, build subject coverage, then improve queries already appearing around positions 8–20 in Search Console. It is a proposed workflow from his experience, not a promise that search engines will reward a new site within ninety days. The linked sprint sheet was not reviewed; do not invent its weekly tasks.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-04"
     },
     {
       "id": "961a80db43db3b93",
@@ -35,7 +37,8 @@
       "type": "x",
       "evidence": "curated",
       "summary": "In his August 22 post, Tibo describes raising Tweet Hunter from $9 to $49 over roughly a year while improving the product. He associates that period with lower churn and a different customer mix. He advocates gradual changes, useful product improvements, grandfathering existing customers and comparing cohorts by price. This is not a controlled experiment: price, product quality, customers and timing changed together. He explicitly distinguishes retention caused by an old discounted plan from genuine product fit. Higher prices cannot rescue a weak product. Avoid stereotyping every low-budget customer as a bad customer.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-08-22"
     },
     {
       "id": "353a166dfbe98d75",

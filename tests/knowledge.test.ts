@@ -62,3 +62,13 @@ test('the actual chat route supplies relevant new notes only for the chosen pers
   assert.ok(!payload.includes('An internal agent experiment initially made ARPU worse'));
  } finally { globalThis.fetch = original; }
 });
+
+test('recent notes outrank equally relevant old ones and are flagged in the rules', async () => {
+  const { recencyWeight, retrieveKnowledge } = await import('../src/lib/knowledge');
+  const now = Date.parse('2026-10-29');
+  assert.ok(recencyWeight('2026-06-01', now) > recencyWeight('2025-06-01', now));
+  assert.ok(recencyWeight('2025-06-01', now) > recencyWeight('2023-06-01', now));
+  assert.equal(recencyWeight(undefined, now), 1);
+  const note = (id: string, publishedAt: string) => ({ id, title: 'Paywall pricing test', url: `https://x.com/a/status/${id}`, type: 'x' as const, evidence: 'verified' as const, checkedAt: '2026-10-29', publishedAt, summary: 'How to test paywall pricing.' });
+  assert.equal(retrieveKnowledge([note('1', '2023-01-01'), note('2', '2026-09-01')], 'paywall pricing')[0].id, '2');
+});

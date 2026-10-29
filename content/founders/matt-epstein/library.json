@@ -8,7 +8,8 @@
       "type": "x",
       "evidence": "curated",
       "summary": "Existing research on Matt’s March article describes an opening outcome, concrete product demonstrations, relevant credibility and a useful offer. The demo follows a recognizable customer performing a task so the benefit is understandable. Two demos and giveaways are optional examples, not universal rules. His distribution opinions are not verified platform ranking rules; claims and shown results must remain truthful.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-03-08"
     },
     {
       "id": "742a17a95282ac9e",
@@ -17,7 +18,8 @@
       "type": "x",
       "evidence": "curated",
       "summary": "Existing notes on Matt’s May 14 article describe studying customer language and competing launches before choosing positioning. Separate generating hooks, criticizing them and rewriting them, followed by a human edit and nontechnical comprehension check. Show a before-state and the changed behavior. The promotional article does not guarantee virality, and this chat does not possess the agency’s private prompts or agent system.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-14"
     },
     {
       "id": "672208ab8beedd4c",
@@ -26,7 +28,8 @@
       "type": "x",
       "evidence": "curated",
       "summary": "Existing notes on Matt’s May 26 article argue that production quality cannot rescue a story that ignores the viewer’s problem. His IPAS outline introduces the offer, describes the problem and its consequences, then explains the solution’s mechanism. Adapt the amount of context to whether viewers recognize the problem or already compare products. Campaign anecdotes remain attributed examples, not validated benchmarks.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-26"
     },
     {
       "id": "1b296d669d998be5",
@@ -35,7 +38,8 @@
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2025-11-25"
     },
     {
       "id": "8920c50cf5e2df03",

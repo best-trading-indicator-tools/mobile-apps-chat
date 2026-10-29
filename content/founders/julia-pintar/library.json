@@ -8,7 +8,8 @@
       "type": "x",
       "evidence": "curated",
       "summary": "Existing notes from Julia’s original October article describe screening creators through an application, interview and paid trial; selecting for natural delivery and responsiveness to feedback; and briefing opening lines, talking points and annotated references. Review the hook, delivery and product integration before publishing. Repeated useful executions are stronger evidence than one breakout. Image-only scorecards and exact thresholds were not extracted; campaign view totals are not forecasts.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-10-21"
     },
     {
       "id": "d4af0605f17379df",
@@ -62,7 +63,8 @@
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-05-16"
     },
     {
       "id": "d8be03d2f68261dd",

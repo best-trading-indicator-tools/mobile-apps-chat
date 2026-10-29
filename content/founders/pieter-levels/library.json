@@ -17,7 +17,8 @@
       "type": "x",
       "evidence": "curated",
       "summary": "In his September 23, 2026 original X post, Pieter reports approximately $200K–$250K monthly business revenue. He separately describes a larger combined annual figure that includes investment gains, mostly unrealized. Only the business-revenue range belongs in the persona's monthly badge. It is self-reported, not audited recurring MRR or profit. Do not divide the combined annual headline by twelve and label it SaaS MRR. Do not sum a changing X bio's product figures into a supposedly complete portfolio figure. Public financial outcomes are not forecasts or investment advice.",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2026-09-23"
     },
     {
       "id": "e82dde2805448f33",
@@ -62,7 +63,8 @@
       "type": "youtube",
       "evidence": "reference",
       "summary": "",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "publishedAt": "2024-08-20"
     },
     {
       "id": "7013e48812d8dc16",

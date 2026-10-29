@@ -1,4 +1,4 @@
-import { type KnowledgeQuery, type KnowledgeDocument } from '../knowledge';
+import { type KnowledgeQuery, type KnowledgeDocument, recencyWeight } from '../knowledge';
 import { researchTerms } from '../context-selection';
 import type { Passage } from './corpus';
 
@@ -31,6 +31,7 @@ export function hybridSelect(passages: Passage[], slug: string, query: Knowledge
     .filter(x => x.score >= 0.3));
   const scores = new Map<string, number>();
   for (const list of [lexical, semantic]) list.forEach(({p}, i) => scores.set(p.id, (scores.get(p.id) || 0) + 1 / (60 + i + 1)));
+  for (const p of corpus) if (scores.has(p.id) && p.document) scores.set(p.id, scores.get(p.id)! * recencyWeight(p.document.publishedAt));
   const ranked = corpus.filter(p => scores.has(p.id)).sort((a,b) => scores.get(b.id)! - scores.get(a.id)! || a.id.localeCompare(b.id));
   let research = '', noteSize = 0;
   const notes: KnowledgeDocument[] = [], urls = new Set<string>(), textSeen = new Set<string>();
