@@ -1,7 +1,7 @@
 import 'server-only';
 import { type Founder, isAdaptyExpert, isPaywallExpert } from './founders';
 import { getMode } from './modes';
-import { personaPrompt, modePrompt } from './prompt';
+import { personaPrompt, modePrompt, modeDeliveryReminder } from './prompt';
 import { PERSONAS } from '@/data/personas.generated';
 import { KNOWLEDGE } from '@/data/knowledge.generated';
 import { knowledgeQuery, retrieveKnowledge, knowledgeContext } from './knowledge';
@@ -34,11 +34,12 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
     + knowledgeContext(selected?.notes ?? retrieveKnowledge(KNOWLEDGE[founder.slug] || [], query, 8000))
     + (hasVisuals ? visualReviewPrompt(founder) : '')
     + paywallReference(founder, query, hasVisuals)
-    + appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals }) + "\n" + APPLE_POLICY_PRIORITY;
+    + appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals })
+    + '\n' + modeDeliveryReminder(m) + "\n" + APPLE_POLICY_PRIORITY;
   return {
     persona: stable,
     context,
-    mode: modePrompt(m, isAdaptyExpert(founder)) + "\nMode changes voice only. The writing-style rules, evidence standards and REVIEW JUDGMENT override any mode or source template that demands criticism, invented fixes or a fixed number of tests." + mentorRoundPrompt(founder.slug, participants)
+    mode: modePrompt(m, isAdaptyExpert(founder)) + "\nMode changes delivery and depth, not the evidence or verdict. The writing-style rules, evidence standards and REVIEW JUDGMENT override any mode or source template that demands criticism, invented fixes or a fixed number of tests." + mentorRoundPrompt(founder.slug, participants)
       + (hasVisuals ? ' For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested.' : ''),
     effort: m.effort,
   };

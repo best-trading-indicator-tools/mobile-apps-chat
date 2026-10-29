@@ -30,12 +30,15 @@ test('review judgment reaches founders and independent experts after their templ
         assert.ok(system.includes(REVIEW_JUDGMENT), `${slug}: ${mode.id}`);
         assert.ok(system.includes(REPLY_STYLE), `${slug}: ${mode.id} natural voice`);
         assert.ok(system.includes(replyStyle(slug)), `${slug}: own casing rules reach provider`);
+        assert.ok(system.includes(mode.instructions), `${slug}: ${mode.id} full mode reaches provider without an expert downgrade`);
+        const deliveryCue = system.indexOf(`CURRENT REPLY DELIVERY: ${mode.label}.`);
+        assert.ok(deliveryCue > system.indexOf(mode.instructions), `${slug}: current delivery is reinforced after the full mode`);
         assert.equal((system.match(/PERSONA WRITING STYLE:/g) ?? []).length, 1, `${slug}: no voice leakage`);
         assert.ok(system.indexOf(REPLY_STYLE) < system.lastIndexOf('Current conversation mode:'), 'Writing rules stay in the stable cache prefix');
         assert.ok(system.indexOf(REPLY_STYLE) < system.indexOf(REVIEW_JUDGMENT));
-        assert.ok(system.indexOf('Mode changes voice only.') > system.lastIndexOf('Current conversation mode:'), 'Dynamic mode explicitly defers to stable evidence and writing rules');
+        assert.ok(system.indexOf('Mode changes delivery and depth, not the evidence or verdict.') > system.lastIndexOf('Current conversation mode:'), 'Dynamic mode preserves evidence and verdict while allowing explanatory depth');
         assert.ok(system.endsWith(APPLE_POLICY_PRIORITY));
-        if (index % 2) assert.ok(system.includes('VISUAL REVIEW GUIDANCE'));
+        if (index % 2) assert.ok(deliveryCue > system.indexOf('VISUAL REVIEW GUIDANCE') && system.includes('VISUAL REVIEW GUIDANCE'), 'Current mode survives the appended visual context');
         if (slug === 'adapty') assert.ok(system.indexOf(REVIEW_JUDGMENT) > system.indexOf('=== END SKILL ==='));
         if (slug === 'adapty-subscriptions') assert.ok(system.indexOf(REVIEW_JUDGMENT) > system.indexOf('=== END SOURCE SKILL ==='));
       }

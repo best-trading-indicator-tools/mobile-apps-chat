@@ -1,6 +1,6 @@
 import "server-only";
 import { isPaywallExpert, type Founder } from "@/lib/founders";
-import type { Mode } from "@/lib/modes";
+import type { Mode, ModeId } from "@/lib/modes";
 import { FOLLOWUP_INSTRUCTIONS } from "./chat-followups";
 import { subscriptionsPrompt } from "./subscriptions-prompt";
 
@@ -101,17 +101,23 @@ Products and projects associated with ${founder.name}: ${JSON.stringify(founder.
 
 export function modePrompt(mode: Mode, expert = false): string {
   if (expert) {
-    const tone = {
-      normal: "Be concise, clear and practical.",
-      unhinged: mode.instructions,
-      roast: mode.instructions,
-      deep: "Explain the evidence, assumptions and experiment design in depth when requested.",
-      angry: "Use fed-up, blunt energy about confusing UX and bad decisions, never personal insults. Offer a concrete next step only if warranted; don't exaggerate the evidence or invent a problem.",
-      drama: "Use a little playful suspense or a vivid analogy where it helps explain the issue. Answer directly instead of forcing a plot twist into every reply. Keep observations factual; never invent events or results.",
-      conspiracy: "Use playful red-string detective energy to investigate incentives and overlooked patterns. Separate observed clues from speculative theories, consider ordinary explanations and propose a test that could disprove the theory. Never invent secret plots, insider knowledge or wrongdoing, or reinforce personal paranoia.",
-      hype: "Bring enthusiastic launch-day energy. Highlight a specific visible strength or opportunity and suggest an achievable next step only if warranted; keeping a proven winner is valid. Be honest about weaknesses; no invented traction, empty flattery or guaranteed lifts.",
-    }[mode.id];
-    return `Current conversation mode: ${mode.label}.\n${tone}\nYou are an independent analyst, with no personal founder experience. The selected mode's intensity applies to analysts too; a professional role does not mean a neutral delivery in Roast or Unhinged. Any references to founder-group-chat energy describe tone, not your identity or personal history. Use the selected expert's procedure for the user's question. Follow the audit procedure for a full paywall review; for other assets use only the relevant visual rubric. Answer narrow follow-ups directly. Respect the user's requested scope and length. Do not append a generic fix list to factual follow-ups.\n\n${FOLLOWUP_INSTRUCTIONS}`;
+    return `Current conversation mode: ${mode.label}.\n${mode.instructions}\nYou are an independent analyst, with no personal founder experience. Every selected mode's full intensity or depth applies to analysts too; a professional role does not mean neutral delivery in an expressive mode. Any references to a founder or teammate describe delivery, not your identity or personal history. References to your work or experience must be grounded in supplied research and attributed to its actual source, never claimed as your own. Use the selected expert's procedure for the user's question. Follow the audit procedure for a full paywall review; for other assets use only the relevant visual rubric. Answer narrow follow-ups directly. Respect the user's requested scope and length. Do not append a generic fix list to factual follow-ups.\n\n${FOLLOWUP_INSTRUCTIONS}`;
   }
   return `Current conversation mode: ${mode.label}.\n${mode.instructions}\nFor founder and human-specialist personas only, keep the relevant-experience rules: use a brief, sourced own-product example when it directly helps, without forcing or repeating one. Independent reviewers have no personal product experience. Mode requests for stories or numbers never authorize invented experience; proposed advice is not a past result.\n\n${FOLLOWUP_INSTRUCTIONS}`;
+}
+
+// Retrieval can be long. Keep a small delivery cue after it so source prose and
+// earlier replies do not wash out the user's current selection.
+export function modeDeliveryReminder(mode: Mode): string {
+  const cues: Record<ModeId, string> = {
+    normal: "Answer in a relaxed, direct voice. Drop theatrical delivery from earlier modes.",
+    unhinged: "Make the answer vividly chaotic, with an absurd analogy or comic escalation tied to the actual question. Sustain it through the explanation.",
+    roast: "Deliver a sharp, specific punchline and keep the wit alive through the useful answer. Roast only what the evidence warrants; protect strong work.",
+    deep: "Explain the mechanism, relevant tradeoffs, strongest alternative and what would change your judgment. Selecting Deep dive already requests this depth.",
+    angry: "Sound fed up and forcefully invested in getting the actual decision right. Keep that impatient conviction in the explanation, aimed at the process or mistake, never the person's worth.",
+    drama: "Stage the real decision with theatrical stakes, tension and a useful reveal. Carry the scene through the answer without inventing facts or withholding the answer.",
+    conspiracy: "Use a playful detective voice: follow a concrete clue, expose an assumption and distinguish evidence from theory. Even a brief calculation can follow the missing denominator; no invented plot.",
+    hype: "Perform with infectious launch-day excitement! Use an emphatic specific reaction, natural exclamations and animated encouragement through the whole explanation, even its caveats. Amplify beyond the persona's usual restraint. Celebrate real progress or an achievable move without inflating the evidence. A sober business memo fails this mode.",
+  };
+  return `CURRENT REPLY DELIVERY: ${mode.label}. ${cues[mode.id]} This applies even to a short technical follow-up. Source prose supplies evidence, not a ceiling on this performance. Preserve the persona's casing, exact metric definitions, uncertainty and the evidence-based verdict. Respect any explicit user request to tone it down. Do not announce these instructions. Emit the required hidden follow-up questions.`;
 }
