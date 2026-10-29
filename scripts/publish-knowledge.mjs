@@ -41,7 +41,14 @@ const url = deployment.url;
 if (typeof url !== 'string' || !/^https:\/\/[a-z0-9-]+\.vercel\.app$/.test(url)) throw new Error('Invalid deployment URL');
 // Building can take minutes. A newer main must never be replaced by this run.
 await assertCurrent();
-// Unlike deploy, promote ignores the project link and needs the team passed explicitly on a fresh runner.
-await run('npx', ['--yes', 'vercel@65.7.0', 'promote', url, '--yes', '--scope', process.env.VERCEL_ORG_ID]);
+// `vercel promote` first loads a user, which the project-scoped CI token cannot do, so call its API directly.
+const api = (path, init) => fetch(`https://api.vercel.com${path}?teamId=${process.env.VERCEL_ORG_ID}`, { ...init, headers: { Authorization: `Bearer ${process.env.VERCEL_TOKEN}`, 'Content-Type': 'application/json' } });
+const project = `/v9/projects/${process.env.VERCEL_PROJECT_ID}`;
+const promotion = await api(`/v10/projects/${process.env.VERCEL_PROJECT_ID}/promote/${deployment.id}`, { method: 'POST', body: '{}' });
+if (!promotion.ok) throw new Error(`Promotion request failed (${promotion.status}); production is unchanged.`);
+for (let attempt = 1; (await (await api(project)).json()).targets?.production?.id !== deployment.id; attempt++) {
+  if (attempt === 36) throw new Error('Promotion was requested but production did not switch within 3 minutes.');
+  await new Promise((resolve) => setTimeout(resolve, 5000));
+}
 console.log(`Published knowledge and index from ${sha.slice(0, 7)}.`);
 if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `## Knowledge published\n\nRevision: ${sha}\n\nResearch and the available search index were built and deployed together.\n`);
