@@ -185,10 +185,10 @@ export default function Home() {
         <p className="text-[11px] uppercase tracking-[0.18em] text-sauce">Show it. Get feedback.</p>
         <h2 id="uploads-title" className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Your app. Your content. A fresh pair of eyes.</h2>
         <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted">Upload images or videos to any persona. The review follows what you share, the persona’s expertise and your selected mode — Normal, Roast, Deep dive and more. Get what to keep, what to change and why.</p>
-        <div className="mt-6 rounded-2xl border border-[#684632] bg-sauce-soft p-5 sm:p-6">
+        <div className="mt-6 rounded-2xl border border-line bg-panel p-5 sm:p-6">
           <h3 className="text-lg font-semibold">Review the onboarding, from the first screen to the paywall.</h3>
-          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted">Upload screenshots in the order users see them, or a screen recording showing the onboarding sequence. Get feedback on the flow, copy, confusing steps, permission timing and transition to the paywall, through your chosen persona and mode.</p>
-          <p className="mt-3 text-xs leading-relaxed text-dim">Upload a full screen flow. Pictures are resized to fit. For a longer sequence, use a video up to 5 minutes. Sauce reviews what you upload; it doesn’t open or navigate your app. Video reviews use sampled frames, so brief screens or interactions can be missed.</p>
+          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-zinc-300">Upload screenshots in the order users see them, or a screen recording showing the onboarding sequence. Get feedback on the flow, copy, confusing steps, permission timing and transition to the paywall, through your chosen persona and mode.</p>
+          <p className="mt-3 text-xs leading-relaxed text-zinc-400">Upload a full screen flow. Pictures are resized to fit. For a longer sequence, use a video up to 5 minutes. Sauce reviews what you upload; it doesn’t open or navigate your app. Video reviews use sampled frames, so brief screens or interactions can be missed.</p>
         </div>
         <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {UPLOAD_EXAMPLES.map(item => <Link key={item.id} href={`/chat/${item.slug}`} className="group rounded-2xl border border-line bg-panel p-5 transition hover:border-sauce hover:bg-panel-strong">
