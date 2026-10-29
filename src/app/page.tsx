@@ -87,8 +87,6 @@ export default function Home() {
         </div>
       </section>
 
-      <WhySauce />
-
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
         <Link href="/chat/adapty?mode=roast" className="group surface-panel flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#59456b] transition hover:border-[#8b72aa]">
           <Avatar src="/avatars/adapty.svg" name="Adapty" size={60} accent="#a78bfa" ring />
@@ -180,6 +178,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <WhySauce />
 
       {/* Modes */}
       <section id="modes" className="relative z-10 mx-auto max-w-6xl scroll-mt-10 px-4 sm:px-6 pb-24">
