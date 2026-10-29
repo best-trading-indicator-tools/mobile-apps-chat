@@ -1,12 +1,12 @@
 # Sauce in another AI assistant
 
-Setup page: https://sauce-peach.vercel.app/connect
+Setup page: https://gimmethesauce.com/connect
 
 ## MCP
 
 Add a remote **Streamable HTTP** MCP connection:
 
-- URL: `https://sauce-peach.vercel.app/mcp`
+- URL: `https://gimmethesauce.com/mcp`
 - Authentication: none
 - Server: `sauce`
 

@@ -3,7 +3,7 @@ import { SAUCE_ORIGIN } from './catalog';
 export function allowedOrigin(request: Request): string | null {
   const origin = request.headers.get('origin');
   if (!origin) return null;
-  const origins = new Set([SAUCE_ORIGIN, 'https://chatgpt.com', 'https://claude.ai',
+  const origins = new Set([SAUCE_ORIGIN, 'https://sauce-peach.vercel.app', 'https://chatgpt.com', 'https://claude.ai',
     ...(process.env.SAUCE_MCP_ALLOWED_ORIGINS || '').split(',').map(s => s.trim()).filter(Boolean)]);
   const url = new URL(request.url);
   if (['localhost', '127.0.0.1', '[::1]'].includes(url.hostname)) origins.add(url.origin);

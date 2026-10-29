@@ -190,4 +190,4 @@ Focused coverage: `node --conditions=react-server --import tsx --test tests/app-
 
 ## Use Sauce in another AI
 
-Connect the public MCP server at `https://sauce-peach.vercel.app/mcp`, or download the portable Sauce Mentors skill from [the setup page](https://sauce-peach.vercel.app/connect). The host model uses Sauce’s persona research, voice guidance and source links to answer. No Sauce API key is needed; browser-saved chats and app profiles are not synced. See [integration setup, scope and HTTP fallback](docs/integrations.md).
+Connect the public MCP server at `https://gimmethesauce.com/mcp`, or download the portable Sauce Mentors skill from [the setup page](https://gimmethesauce.com/connect). The host model uses Sauce’s persona research, voice guidance and source links to answer. No Sauce API key is needed; browser-saved chats and app profiles are not synced. See [integration setup, scope and HTTP fallback](docs/integrations.md).

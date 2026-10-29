@@ -19,7 +19,7 @@ export async function POST(request: Request) {
 }
 
 export function GET(request: Request) {
-  return integrationGuard(request) || Response.json({ error: 'Use an MCP client to POST here. Setup: https://sauce-peach.vercel.app/connect' }, {
+  return integrationGuard(request) || Response.json({ error: 'Use an MCP client to POST here. Setup: https://gimmethesauce.com/connect' }, {
     status: 405, headers: { ...integrationHeaders(allowedOrigin(request)), Allow: 'POST, OPTIONS' },
   });
 }

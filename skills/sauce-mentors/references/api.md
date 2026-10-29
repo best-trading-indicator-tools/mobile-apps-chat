@@ -1,6 +1,6 @@
 # Connection and HTTP fallback
 
-Remote MCP endpoint: `https://sauce-peach.vercel.app/mcp`
+Remote MCP endpoint: `https://gimmethesauce.com/mcp`
 
 Transport: Streamable HTTP. Authentication: none. Supports modern MCP requests and older initialize-based Streamable HTTP clients. Legacy SSE-only clients need a compatible bridge. The server only returns public research/context; your host model generates answers under its own usage plan.
 
@@ -20,7 +20,7 @@ Run from this skill’s directory, or use the script’s absolute path. Argument
 The same operations work with any HTTP tool:
 
 ```http
-POST https://sauce-peach.vercel.app/api/integrations
+POST https://gimmethesauce.com/api/integrations
 Content-Type: application/json
 
 {"tool":"get_persona_context","arguments":{"slug":"julia-pintar","question":"creator compensation","mode":"normal"}}

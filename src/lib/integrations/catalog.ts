@@ -1,7 +1,7 @@
 import { PERSONA_ROSTER, personaExpertise, type Founder } from '@/lib/founders';
 import { MODES } from '@/lib/modes';
 
-export const SAUCE_ORIGIN = 'https://sauce-peach.vercel.app';
+export const SAUCE_ORIGIN = 'https://gimmethesauce.com';
 export const SAUCE_MCP_URL = `${SAUCE_ORIGIN}/mcp`;
 
 export function personaCard(persona: Founder) {

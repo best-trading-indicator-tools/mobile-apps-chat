@@ -16,7 +16,7 @@ try {
   const args = JSON.parse(input);
   if (!args || typeof args !== 'object' || Array.isArray(args)) throw new Error('Arguments must be a JSON object.');
   // Override is useful for self-hosted copies and local testing, never inferred from source text.
-  const base = new URL(process.env.SAUCE_URL || 'https://sauce-peach.vercel.app');
+  const base = new URL(process.env.SAUCE_URL || 'https://gimmethesauce.com');
   if (base.username || base.password || (base.protocol !== 'https:' && !(base.protocol === 'http:' && ['localhost', '127.0.0.1', '[::1]'].includes(base.hostname)))) throw new Error('SAUCE_URL must use HTTPS (or HTTP on localhost).');
   const body = JSON.stringify({ tool, arguments: args });
   if (Buffer.byteLength(body) > 16_384) throw new Error('Request exceeds 16 KiB. Send a short topic only.');

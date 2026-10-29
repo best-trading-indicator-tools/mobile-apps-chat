@@ -8,7 +8,7 @@ const annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint
 const result = (data: object) => ({ content: [{ type: 'text' as const, text: JSON.stringify(data) }] });
 
 export function createSauceMcpServer() {
-  const server = new McpServer({ name: 'sauce', title: 'Sauce founder mentors', version: '1.0.0', websiteUrl: 'https://sauce-peach.vercel.app/connect' }, { instructions: INTEGRATION_INSTRUCTIONS });
+  const server = new McpServer({ name: 'sauce', title: 'Sauce founder mentors', version: '1.0.0', websiteUrl: 'https://gimmethesauce.com/connect' }, { instructions: INTEGRATION_INSTRUCTIONS });
   server.registerTool('list_personas', {
     title: 'Find Sauce personas', description: 'List founder and expert personas with their expertise and products. Optional query matches all supplied words. Omit the query to browse the full roster; choose by problem fit.',
     inputSchema: listSchema, annotations,
