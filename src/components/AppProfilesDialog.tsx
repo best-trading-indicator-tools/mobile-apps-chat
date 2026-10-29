@@ -1,7 +1,7 @@
 'use client';
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef, useState } from 'react';
-import { cleanListing, emptyAppProfile, parseStoreUrl, storeCountryFromUrl, type AppProfile } from '@/lib/app-profile';
+import { cleanListing, emptyAppProfile, parseStoreUrl, storeCountryFromUrl, withStoreListing, type AppProfile } from '@/lib/app-profile';
 import { getAppProfiles, useAppProfiles, type OpenAppsOptions } from './app-profile-store';
 import { trapDialogFocus } from './dialog-focus';
 import { StoreAppSearch } from './StoreAppSearch';
@@ -15,6 +15,7 @@ export function AppProfilesDialog() {
   const callback = useRef<OpenAppsOptions['onSelect']>(undefined);
   const importAbort = useRef<AbortController | null>(null);
   const [open, setOpen] = useState(false);
+  const [quickSelect, setQuickSelect] = useState(false);
   const [draft, setDraft] = useState<AppProfile | null>(null);
   const [url, setUrl] = useState('');
   const [country, setCountry] = useState('US');
@@ -27,7 +28,8 @@ export function AppProfilesDialog() {
       const options = (event as CustomEvent<OpenAppsOptions>).detail;
       const apps = getAppProfiles().getSnapshot().profiles;
       callback.current = options?.onSelect;
-      setDraft(options?.id ? apps.find(p => p.id === options.id) || null : apps.length ? null : emptyAppProfile());
+      setQuickSelect(!!options?.quickSelect && !options?.id);
+      setDraft(options?.id ? apps.find(p => p.id === options.id) || null : options?.quickSelect ? emptyAppProfile() : apps.length ? null : emptyAppProfile());
       setUrl(''); setCountry('US'); setImportMode('search'); setError(''); setOpen(true);
     };
     window.addEventListener('sauce:open-apps', show);
@@ -52,24 +54,26 @@ export function AppProfilesDialog() {
     } catch (e) { setError((e as Error).message); }
   }
   async function importLink(link = url) {
-    if (!draft || busy || !link.trim()) return;
+    if (!draft || busy || importAbort.current || !link.trim()) return;
     const ctrl = new AbortController(); importAbort.current = ctrl;
     setBusy(true); setError('');
     try {
+      if (quickSelect) {
+        const target = parseStoreUrl(link, country);
+        const existing = getAppProfiles().getSnapshot().profiles.find(p => p.listings.some(l => l.platform === target.platform && l.appId === target.appId));
+        if (existing) { chooseApp(existing.id); return; }
+      }
       const res = await fetch('/api/app-profile/import', { method: 'POST', signal: ctrl.signal, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url: link, country }) });
       const data = await res.json();
       ctrl.signal.throwIfAborted();
       if (!res.ok) throw new Error(data.error || 'This listing could not be imported. You can still fill in the profile yourself.');
       const listing = cleanListing(data.listing);
-      setDraft(current => {
-        if (!current) return current;
-        const previous = current.listings.find(l => l.platform === listing.platform);
-        const listings = [...current.listings.filter(l => l.platform !== listing.platform), listing];
-        const allowed = new Set(listings.flatMap(l => l.screenshots));
-        const kept = current.selectedScreenshots.filter(s => allowed.has(s));
-        const selectedScreenshots = previous || current.selectedScreenshots.length ? kept : listing.screenshots.slice(0, 4);
-        return { ...current, name: current.name || listing.name, listings, selectedScreenshots };
-      });
+      if (quickSelect) {
+        const profile = getAppProfiles().save(withStoreListing(draft, listing));
+        chooseApp(profile.id);
+        return;
+      }
+      setDraft(current => current ? withStoreListing(current, listing) : current);
       setUrl('');
     } catch (e) { if (!ctrl.signal.aborted) setError((e as Error).message); }
     finally { if (importAbort.current === ctrl) { setBusy(false); importAbort.current = null; } }
@@ -84,7 +88,7 @@ export function AppProfilesDialog() {
   return <dialog ref={dialog} aria-labelledby="apps-title" onCancel={event => { event.preventDefault(); close(); }} onKeyDown={trapDialogFocus}
     className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto rounded-3xl border border-line-strong bg-[#111114] p-5 text-text shadow-2xl backdrop:bg-black/75 sm:p-7">
     <div className="mb-5 flex items-start justify-between gap-4">
-      <div><p className="eyebrow mb-2 text-sauce">YOUR APP CONTEXT</p><h2 id="apps-title" className="text-2xl font-semibold">{draft ? 'Tell us once.' : 'My apps'}</h2><p className="mt-2 text-sm text-muted">Save your app details. Bring them into any persona chat.</p></div>
+      <div><p className="eyebrow mb-2 text-sauce">YOUR APP CONTEXT</p><h2 id="apps-title" className="text-2xl font-semibold">{quickSelect ? 'Choose your app.' : draft ? 'Tell us once.' : 'My apps'}</h2><p className="mt-2 text-sm text-muted">{quickSelect ? 'Select one app. We’ll save its public listing and return to your brief.' : 'Save your app details. Bring them into any persona chat.'}</p></div>
       <button onClick={close} className="rounded-lg px-2 py-1 text-xl text-muted" aria-label="Close app profiles">×</button>
     </div>
     {(error || library.error) && <p role="alert" className="mb-4 rounded-xl border border-red-400/20 p-3 text-sm text-red-200">{error || library.error}</p>}
@@ -92,7 +96,7 @@ export function AppProfilesDialog() {
       <div className="space-y-2">{library.profiles.map(profile => <div key={profile.id} className="flex items-center gap-3 rounded-xl border border-line p-3">
         {profile.listings[0]?.icon && <img src={profile.listings[0].icon} alt="" referrerPolicy="no-referrer" className="h-10 w-10 rounded-xl object-cover" />}
         <div className="min-w-0 flex-1"><p className="truncate font-medium">{profile.name}</p><p className="text-xs text-dim">{library.defaultId === profile.id ? 'Default for new chats' : `${profile.listings.length} linked stores`}</p></div>
-        <button className={button} onClick={() => { setDraft(profile); setError(''); }}>Edit</button>
+        <button className={button} onClick={() => { setDraft(profile); setQuickSelect(false); setError(''); }}>Edit</button>
         <button className={button} onClick={() => chooseApp(profile.id)}>Use</button>
       </div>)}</div>
       <div className="mt-5 flex flex-wrap gap-3"><button className={button} onClick={() => { setDraft(emptyAppProfile()); setError(''); }}>+ Add app</button><button className={button} onClick={() => chooseApp(null)}>Use no app context</button></div>
@@ -102,10 +106,10 @@ export function AppProfilesDialog() {
           <button type="button" aria-pressed={importMode === 'search'} disabled={busy} onClick={() => setImportMode('search')} className={`${button} ${importMode === 'search' ? '!border-sauce/40 !text-sauce bg-sauce/10' : ''}`}>Search by name</button>
           <button type="button" aria-pressed={importMode === 'url'} disabled={busy} onClick={() => setImportMode('url')} className={`${button} ${importMode === 'url' ? '!border-sauce/40 !text-sauce bg-sauce/10' : ''}`}>Paste URL</button>
         </div>
-        {importMode === 'search' ? <StoreAppSearch country={country} onCountry={setCountry} listings={draft.listings} disabled={busy} onSelect={link => void importLink(link)} /> : <>
+        {importMode === 'search' ? <StoreAppSearch country={country} onCountry={setCountry} listings={draft.listings} disabled={busy} quickSelect={quickSelect} onSelect={link => void importLink(link)} /> : <>
         <label htmlFor="app-store-url" className="mb-2 block text-sm font-medium">Import an App Store or Google Play link</label>
         <div className="flex flex-wrap gap-2"><input id="app-store-url" type="url" value={url} onChange={e => setUrl(e.target.value)} onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); void importLink(); } }} placeholder="https://apps.apple.com/… or https://play.google.com/…" className={`${field} min-w-0 flex-1 basis-64`} disabled={busy} maxLength={2000} />
-          <button className={button} disabled={busy || !url.trim()} onClick={() => void importLink()}>{busy ? 'Importing…' : 'Import'}</button></div>
+          <button className={button} disabled={busy || !url.trim()} onClick={() => void importLink()}>{busy ? 'Importing…' : quickSelect ? 'Use app' : 'Import'}</button></div>
         {importRegion && (importRegion.fromUrl
           ? <p className="mt-2 text-xs text-dim">Country detected from link: {importRegion.country}</p>
           : <details key={url} className="mt-2 text-xs text-dim">
@@ -117,8 +121,9 @@ export function AppProfilesDialog() {
           </details>)}
         </>}
         {busy && importMode === 'search' && <p role="status" className="mt-3 text-xs text-sauce">Importing the selected app…</p>}
-        <p className="mt-2 text-xs leading-relaxed text-dim">Add both stores to the same profile, or fill it in yourself. Importing a link fetches its public listing through Sauce. Review the details before saving.</p>
+        <p className="mt-2 text-xs leading-relaxed text-dim">{quickSelect ? 'Choosing a result saves one app and closes this picker. Use Edit app afterward to add details or link its other store listing.' : 'Add the iOS and Android listings of the same app to one profile. Importing fills this editor; Save & use app below confirms your changes.'}</p>
       </div>
+      {quickSelect ? <div className="flex flex-wrap gap-4 text-sm"><button disabled={busy} className="text-sauce disabled:opacity-40" onClick={() => setQuickSelect(false)}>Enter details manually</button>{library.profiles.length > 0 && <button disabled={busy} className="text-muted disabled:opacity-40" onClick={() => setDraft(null)}>Choose a saved app</button>}</div> : <>
       <label className="block text-sm">App name<input className={`${field} mt-2`} value={draft.name} maxLength={160} onChange={e => update({ name: e.target.value })} placeholder="Your app or product" /></label>
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="block text-sm">Stage<select className={`${field} mt-2`} value={draft.stage || ''} onChange={e => update({ stage: e.target.value as AppProfile['stage'] || undefined })}><option value="">Not specified</option>{APP_STAGES.map(stage => <option key={stage} value={stage}>{stage}</option>)}</select></label>
@@ -159,6 +164,7 @@ export function AppProfilesDialog() {
         <button disabled={busy} onClick={() => { setDraft(null); setError(''); }} className={button}>Back</button>
         {library.profiles.some(p => p.id === draft.id) && <button disabled={busy} className="ml-auto text-xs text-dim hover:text-red-300" onClick={() => { try { getAppProfiles().remove(draft.id); setRemoved(draft); setDraft(null); } catch (e) { setError((e as Error).message); } }}>Remove profile</button>}
       </div>
+      </>}
     </div>}
     {removed && <p role="status" className="mt-4 text-sm text-muted">Removed {removed.name}. <button className="text-sauce underline" onClick={() => { try { getAppProfiles().save(removed); setRemoved(null); } catch (e) { setError((e as Error).message); } }}>Undo</button></p>}
     <p className="mt-5 text-xs leading-relaxed text-dim">Saved in this browser, with no Sauce account or cross-device sync. The selected profile is sent to your AI provider with your messages, including invited mentors. Earlier chats keep the context used at the time. Only add information you want to share with that provider.</p>

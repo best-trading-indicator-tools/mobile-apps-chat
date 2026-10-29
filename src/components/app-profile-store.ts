@@ -14,5 +14,5 @@ export function getAppProfiles() {
 const subscribe = (listener: () => void) => getAppProfiles().subscribe(listener);
 const read = () => getAppProfiles().getSnapshot();
 export function useAppProfiles() { return useSyncExternalStore(subscribe, read, () => EMPTY_APPS); }
-export type OpenAppsOptions = { id?: string; onSelect?: (id: string | null) => void };
+export type OpenAppsOptions = { id?: string; quickSelect?: boolean; onSelect?: (id: string | null) => void };
 export function openAppProfiles(options?: OpenAppsOptions) { window.dispatchEvent(new CustomEvent('sauce:open-apps', { detail: options })); }

@@ -101,3 +101,12 @@ export function appContextText(context: AppContext, current = true) {
 export function emptyAppProfile(): AppProfile {
   return { id: crypto.randomUUID(), name: '', audience: '', goals: '', notes: '', listings: [], selectedScreenshots: [], includeScreenshots: true, updatedAt: new Date().toISOString() };
 }
+
+export function withStoreListing(profile: AppProfile, listing: StoreListing): AppProfile {
+  const previous = profile.listings.find(l => l.platform === listing.platform);
+  const listings = [...profile.listings.filter(l => l.platform !== listing.platform), listing];
+  const allowed = new Set(listings.flatMap(l => l.screenshots));
+  const kept = profile.selectedScreenshots.filter(s => allowed.has(s));
+  return { ...profile, name: profile.name || listing.name, listings,
+    selectedScreenshots: previous || profile.selectedScreenshots.length ? kept : listing.screenshots.slice(0, 4) };
+}

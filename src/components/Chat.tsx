@@ -479,7 +479,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 {appProfileId && !appProfile && <option value={appProfileId}>Removed profile</option>}
                 {apps.profiles.map(profile => <option key={profile.id} value={profile.id}>{profile.name}</option>)}
               </select>
-              <button disabled={streaming} onClick={() => openAppProfiles({ id: appProfile?.id, onSelect: setAppProfileId })} className="text-sauce disabled:opacity-40">{appProfile ? 'Edit app' : '+ Add app'}</button>
+              <button disabled={streaming} onClick={() => openAppProfiles({ id: appProfile?.id, quickSelect: !appProfile, onSelect: setAppProfileId })} className="text-sauce disabled:opacity-40">{appProfile ? 'Edit app' : '+ Add app'}</button>
               {appProfile && <button disabled={streaming} onClick={() => openAppMemory(appProfile.id)} className="text-sauce disabled:opacity-40">App memory{appProfile.memories?.length ? ` (${appProfile.memories.length})` : ''}</button>}
               {appProfile && <span className="text-dim">Shared with all mentors{appProfile.includeScreenshots && appProfile.selectedScreenshots.length > 0 ? ` · ${!conn ? `${appProfile.selectedScreenshots.length} ASO images with a vision model` : supportsImages(conn.provider, conn.model) ? `${appProfile.selectedScreenshots.length} ASO images when space allows` : 'text only with this model'}` : ''}</span>}
             </div>
