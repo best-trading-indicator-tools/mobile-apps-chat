@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sauce mentors"
+  short_description: "Founder research and expert feedback in your AI"
+  default_prompt: "Use $sauce-mentors to find relevant mentors and review my app idea."

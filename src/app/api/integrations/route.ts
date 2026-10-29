@@ -1,0 +1,31 @@
+import { z } from 'zod';
+import { executeIntegrationTool } from '@/lib/integrations/context';
+import { listPersonas, SAUCE_MCP_URL } from '@/lib/integrations/catalog';
+import { allowedOrigin, integrationGuard, integrationHeaders } from '@/lib/integrations/http';
+import { smallJson } from '@/lib/small-json';
+
+export const maxDuration = 20;
+const callSchema = z.object({ tool: z.string().max(40), arguments: z.record(z.string(), z.unknown()).default({}) }).strict();
+
+export function GET(request: Request) {
+  return integrationGuard(request) || Response.json({ mcp: SAUCE_MCP_URL, ...listPersonas() }, { headers: integrationHeaders(allowedOrigin(request)) });
+}
+
+export async function POST(request: Request) {
+  const blocked = integrationGuard(request);
+  if (blocked) return blocked;
+  const headers = integrationHeaders(allowedOrigin(request));
+  if (!request.headers.get('content-type')?.includes('application/json')) return Response.json({ error: 'Use application/json.' }, { status: 415, headers });
+  try {
+    const call = callSchema.parse(await smallJson(request, 16_384));
+    return Response.json(await executeIntegrationTool(call.tool, call.arguments, request.signal), { headers });
+  } catch (error) {
+    const message = error instanceof z.ZodError ? 'Invalid arguments. See /connect for the tool schemas.'
+      : error instanceof Error && /^(Unknown |Request is too large|Invalid request)/.test(error.message) ? error.message : 'Unable to read this request.';
+    return Response.json({ error: message }, { status: 400, headers });
+  }
+}
+
+export function OPTIONS(request: Request) {
+  return integrationGuard(request) || new Response(null, { status: 204, headers: integrationHeaders(allowedOrigin(request)) });
+}
