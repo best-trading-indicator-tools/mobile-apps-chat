@@ -1,37 +1,44 @@
 # Sponsorship billing and placements
 
 `/advertise` is linked from the homepage, footer, sidebar and in-chat house card.
-Enquiries open an email draft to `daveatt.attias@gmail.com`. The owner reviews the
-brand, creative and destination before issuing a private seven-day checkout link.
-There is no automatic email send or public campaign-approval endpoint.
+Every “Request a slot” CTA opens a Stripe subscription checkout directly. Stripe
+collects the advertiser's email, website and payment details. Billing starts at
+purchase; the page and checkout disclose that creative is reviewed afterwards.
+After verified payment, the confirmation page offers a prefilled email to
+`daveatt.attias@gmail.com` with the subscription reference and requested creative.
+Payment alone never publishes unreviewed content. No email is sent automatically.
+Legacy private pre-approved checkout links remain supported.
 
 ## Pricing and authoritative state
 
 The approved rate is US$399/month plus US$200 for each distinct advertiser whose
 first payment succeeded, with no business cap. Renewals, free invoices, unpaid
 invoices, manual out-of-band payments and sandbox payments do not raise the live
-rate. A distinct advertiser is its approved website hostname, lowercased without
+rate. A distinct advertiser is its website hostname entered at checkout (or approved for a legacy campaign), lowercased without
 `www.`; multiple domains for one company must be reconciled by the owner before
 approval. Historical paid advertisers still count after cancellation or refund.
 
 Stripe is the durable ledger. The backend paginates paid invoices, reads the
 invoice's subscription metadata snapshot and verifies its PaymentIntent succeeded.
-Only the `gimmethesauce-v1` program counts. No browser callback, success URL or
+Only the `gimmethesauce-v1` program counts. Direct purchases resolve their completed Checkout Session by subscription and use its frozen website field for deduplication, so payment raises the price before creative approval. Invalid website input falls back to the Stripe Customer ID until operator reconciliation. No browser callback, success URL or
 visit increments the price. This implementation reads current Stripe state and
 does not require a webhook or a separate database. Incomplete data fails closed.
 At more than 10,000 records per list, reconcile/migrate the ledger before scaling.
 
-Checkout recalculates and validates the displayed rate. A changed rate requires
+Checkout recalculates and validates the displayed rate. Public CTAs without a displayed quote use the current server rate, which Stripe shows before payment. A changed rate requires
 the advertiser to refresh and confirm. Open checkouts hold their price for 45–60
 minutes; concurrent customers can finish previously opened quotes at the same
 rate. The public page discloses this. Existing customer subscriptions are never
 repriced. Cancelling and rejoining uses the then-current rate.
 
-Retries reuse an open matching checkout. Old quotes are expired before replacing
-them. Concurrent creation uses the same Stripe idempotency key, including across
-time/price boundaries; parameter conflicts fail closed. A customer with an active,
-incomplete, past-due or unpaid program subscription is sent to billing management.
-Stripe's one-subscription protection is enabled as an additional live dashboard safeguard.
+Private checkout retries reuse an open matching checkout and expire stale quotes
+before replacing them. Concurrent private creation shares an idempotency key,
+including across time/price boundaries; parameter conflicts fail closed. The
+private flow blocks another checkout for an active, incomplete, past-due or unpaid
+program subscription. Public retries use a browser request UUID, rate and time
+bucket as their Stripe idempotency key; earlier public quotes expire naturally.
+Stripe's one-subscription protection is enabled for live checkout and directs
+recognized existing subscribers to billing management.
 
 ## Server configuration
 
@@ -67,8 +74,11 @@ node --conditions=react-server --import tsx scripts/sponsor-campaign.mts pause p
 ```
 
 Campaign JSON: brand, email, headline, description, HTTPS url and optional HTTPS
-logo. Limits are 70/100/220 characters for brand/headline/description. The command
-creates or reuses one Stripe Customer and Product per hostname and stores approved
+logo. For a direct paid booking, include `subscription: "sub_..."` from the
+payment confirmation or Stripe dashboard. Approval verifies the paid direct
+subscription and matching website, binds the creative to its existing customer,
+and does not create a second subscription or another payment link. Limits are 70/100/220 characters for brand/headline/description. The command
+creates or reuses one Stripe Customer and Product per hostname for private pre-approved bookings; direct paid creative uses a Product tied to the paid subscription and stores approved
 creative in Product metadata. Share the private checkout link only with that
 advertiser; it is a bearer approval link and expires in seven days. Rotating the
 approval secret invalidates all outstanding approval links.
@@ -113,3 +123,11 @@ ledger data suppress the card. A hidden tab cannot claim a placement. Clearing
 browser data resets local caps. Placement reservations are conservative; these
 are not measured impressions and must not be reported to sponsors as delivery.
 No analytics or third-party advertising scripts are introduced.
+
+## Public checkout product
+
+`prod_sauce_public_sponsorship` is the recurring sponsorship product in each
+Stripe environment. It is not approved ad creative. Each checkout supplies a
+server-verified inline monthly price. The completion page checks Stripe payment
+state before showing the creative handoff. Public paid subscriptions with no
+approved creative remain invisible in chat without suppressing other sponsors.

@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { SPONSOR_PRICE, SPONSOR_PRICE_STEP, SPONSOR_REQUEST_URL } from '@/lib/sponsorship';
+import { SPONSOR_PRICE, SPONSOR_PRICE_STEP } from '@/lib/sponsorship';
+import { SponsorPayButton } from './SponsorPayButton';
 import type { SponsorQuote } from '@/lib/sponsors/types';
 
 export function SponsorOffer() {
@@ -21,8 +22,8 @@ export function SponsorOffer() {
     <h2 className="mt-5 text-xl font-medium">Your sponsor placement</h2>
     <p className="mt-4 text-xs text-[#b5a697]">{live ? 'Current rate for new advertisers' : 'Starting monthly rate'}</p>
     <p className="mt-2 flex items-baseline gap-2"><span className="text-sm text-[#b5a697]">US$</span><span className="text-6xl font-medium tracking-tight">{price.toLocaleString('en-US')}</span><span className="text-sm text-[#b5a697]">/ month</span></p>
-    <a href={SPONSOR_REQUEST_URL} className="mt-5 flex min-h-12 items-center justify-center rounded-full bg-[#f4ede1] px-5 py-3 text-sm font-semibold text-[#17110d] hover:bg-white">Request a slot <span className="ml-3" aria-hidden="true">↗</span></a>
-    <p className="mt-3 text-center text-xs text-[#a99a8b]">Approve the creative first. Then pay securely through Stripe.</p>
+    <SponsorPayButton monthlyPrice={live ? price : undefined} className="mt-5" />
+    <p className="mt-3 text-center text-xs text-[#a99a8b]">Opens secure Stripe checkout. Send your ad details after payment.</p>
     <div className="mt-5 border-y border-[#403329] py-4">
       <p className="text-sm font-medium text-[#ffab84]">Earlier sponsors keep the better rate.</p>
       <p className="mt-2 text-xs leading-relaxed text-[#c5b4a3]">Each new advertiser’s first successful payment raises the rate for new checkouts by US${SPONSOR_PRICE_STEP}/month. No cap. Renewals don’t raise it.</p>
@@ -30,7 +31,7 @@ export function SponsorOffer() {
       <p className="mt-2 text-xs leading-relaxed text-[#a99a8b]">Keep your rate while continuously subscribed. An enquiry doesn’t reserve a price; an opened checkout holds its quote for up to one hour.</p>
     </div>
     <ul className="mt-6 space-y-3 text-sm text-[#d3c5b7]"><li>↗ Your logo, headline, short copy and link</li><li>↗ Labeled placements after completed replies</li><li>↗ Shared rotation with frequency limits</li></ul>
-    <p className="mt-5 border-t border-[#403329] pt-4 text-xs leading-relaxed text-[#a99a8b]">{live ? 'Approved placements join the rotation after Stripe confirms payment. Cancel future renewals in the billing portal. No guaranteed impressions or clicks.' : 'We’ll confirm availability and your current rate before payment. Checkout opens only when Stripe’s live-payment connection is ready.'}</p>
+    <p className="mt-5 border-t border-[#403329] pt-4 text-xs leading-relaxed text-[#a99a8b]">{live ? 'Billing starts when you pay. Submit your creative afterwards; reviewed placements join the rotation. Cancel future renewals in the billing portal. No guaranteed impressions or clicks.' : 'We’ll confirm availability and your current rate before payment. Checkout opens only when Stripe’s live-payment connection is ready.'}</p>
     {live && quote.portalUrl && <a href={quote.portalUrl} className="mt-4 inline-block text-xs text-[#ffab84] underline">Manage billing or cancel ↗</a>}
   </div>;
 }

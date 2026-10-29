@@ -1,12 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { activeSponsorAds, approvalToken, checkApproval, createSponsorCheckout, currentQuote, paidAdvertisers, SPONSOR_PROGRAM, type Invoice, type Product, type Subscription } from '../src/lib/sponsors/service';
+import { activeSponsorAds, approvalToken, checkApproval, createSponsorCheckout, createPublicSponsorCheckout, directCampaignId, currentQuote, paidAdvertisers, SPONSOR_PROGRAM, type Invoice, type Product, type Subscription } from '../src/lib/sponsors/service';
 import { allStripe, type BillingConfig, type StripeRequest } from '../src/lib/sponsors/stripe';
 
 const now = 1800000000000;
 const config: BillingConfig = { key: 'rk_test_fixture', account: 'acct_fixture', live: false, approvalSecret: 'a'.repeat(64), origin: 'http://localhost:3159', portalUrl: 'https://billing.stripe.com/p/login/test_fixture' };
 const product: Product = { id: 'prod_fixture', active: true, livemode: false, name: 'Sponsor', metadata: { sauce_program: SPONSOR_PROGRAM, sauce_approved: 'yes', sauce_advertiser: 'example.com', sauce_customer: 'cus_fixture', sauce_brand: 'Example', sauce_headline: 'Make better apps.', sauce_copy: 'Useful tools for app builders.', sauce_url: 'https://example.com/' } };
-const invoice = (id: string, advertiser = 'example.com', overrides: Partial<Invoice> = {}): Invoice => ({ id, livemode: false, status: 'paid', amount_paid: 39900, paid_out_of_band: false, payment_intent: `pi_${id}`, subscription: 'sub_fixture', subscription_details: { metadata: { sauce_program: SPONSOR_PROGRAM, sauce_advertiser: advertiser } }, ...overrides });
+const invoice = (id: string, advertiser = 'example.com', overrides: Partial<Invoice> = {}): Invoice => ({ id, livemode: false, status: 'paid', amount_paid: 39900, paid_out_of_band: false, payment_intent: `pi_${id}`, subscription: advertiser === 'example.com' ? 'sub_fixture' : `sub_${advertiser.replace(/[^a-z]/g, '')}`, subscription_details: { metadata: { sauce_program: SPONSOR_PROGRAM, sauce_advertiser: advertiser } }, ...overrides });
 const subscription: Subscription = { id: 'sub_fixture', customer: 'cus_fixture', livemode: false, status: 'active', current_period_end: now / 1000 + 86400, metadata: { ...product.metadata, sauce_campaign: product.id }, latest_invoice: invoice('in_latest') };
 type Call = { path: string; fields?: Record<string, string>; key?: string };
 function fixture(options: { invoices?: Invoice[]; subscriptions?: Subscription[]; products?: Product; refund?: boolean; disputed?: boolean; sessions?: unknown[]; paymentStatus?: string; chargesEnabled?: boolean } = {}) {
@@ -18,6 +18,7 @@ function fixture(options: { invoices?: Invoice[]; subscriptions?: Subscription[]
     else if (path.startsWith('/invoices?')) data = { data: options.invoices || [], has_more: false };
     else if (path.startsWith('/payment_intents/')) data = { id: 'pi_test', livemode: false, status: options.paymentStatus || 'succeeded', amount_received: 39900, latest_charge: { refunded: !!options.refund, disputed: !!options.disputed, amount_refunded: options.refund ? 39900 : 0 } };
     else if (path.startsWith('/subscriptions?')) data = { data: options.subscriptions || [], has_more: false };
+    else if (path.startsWith('/products?')) data = { data: options.products ? [options.products] : [], has_more: false };
     else if (path.startsWith('/products/')) data = options.products || product;
     else if (path.startsWith('/checkout/sessions?')) data = { data: options.sessions || [], has_more: false };
     else if (path.endsWith('/expire') && fields) data = { status: 'expired' };
@@ -106,4 +107,40 @@ test('concurrent initial attempts share a key across time buckets and retire sta
   const reuse = fixture({ sessions: [old] });
   assert.equal((await createSponsorCheckout(reuse.api, config, input, now)).url, old.url);
   assert.ok(!reuse.calls.some(c => c.fields));
+});
+
+
+test('public checkout opens Stripe without an approval link and collects the advertiser website', async () => {
+  const { api, calls } = fixture();
+  const result = await createPublicSponsorCheckout(api, config, { requestId: '11111111-1111-4111-8111-111111111111', monthlyPrice: 399 }, now);
+  assert.equal(result.monthlyPrice, 399);
+  const create = calls.find(c => c.path === '/checkout/sessions')!;
+  assert.equal(create.fields?.['subscription_data[metadata][sauce_flow]'], 'direct');
+  assert.equal(create.fields?.['custom_fields[0][key]'], 'website');
+  assert.equal(create.fields?.['line_items[0][price_data][unit_amount]'], '39900');
+  assert.equal(create.fields?.customer, undefined);
+  assert.equal(create.fields?.cancel_url, config.origin + '/advertise');
+  assert.match(create.fields?.['custom_text[submit][message]'] || '', /billing starts today/);
+  assert.ok(!calls.some(c => c.path.startsWith('/subscriptions/') && c.fields));
+  await assert.rejects(createPublicSponsorCheckout(api, config, { requestId: '11111111-1111-4111-8111-111111111111', monthlyPrice: 599 }, now), /rate changed/);
+});
+
+test('direct paid sponsors are counted before creative approval, with domain and renewal deduplication', async () => {
+  const directInvoice = (key: string, subscriptionId: string) => invoice(key, '', { subscription: subscriptionId, subscription_details: { metadata: { sauce_program: SPONSOR_PROGRAM, sauce_flow: 'direct' } } });
+  const invoices = [directInvoice('in_one', 'sub_one'), directInvoice('in_renewal', 'sub_one'), directInvoice('in_rejoin', 'sub_rejoin'), directInvoice('in_two', 'sub_two')];
+  const base = fixture({ invoices });
+  const api: StripeRequest = async <T>(path: string, fields?: Record<string, string>, key?: string) => {
+    if (path.startsWith('/checkout/sessions?subscription=')) {
+      const sub = new URL('https://stripe.example' + path).searchParams.get('subscription');
+      return { data: [{ id: 'cs_test_' + sub, subscription: sub, customer: 'cus_' + sub, livemode: false, status: 'complete', payment_status: 'paid', metadata: { sauce_program: SPONSOR_PROGRAM, sauce_flow: 'direct' }, custom_fields: [{ key: 'website', text: { value: sub === 'sub_two' ? 'https://other.example' : 'www.example.com' } }] }], has_more: false } as T;
+    }
+    return base.api<T>(path, fields, key);
+  };
+  assert.deepEqual([...await paidAdvertisers(api, false)], ['example.com', 'other.example']);
+  assert.equal((await currentQuote(api, config)).monthlyPrice, 799);
+  const directSub = { ...subscription, metadata: { sauce_program: SPONSOR_PROGRAM, sauce_flow: 'direct' } };
+  assert.deepEqual(await activeSponsorAds(fixture({ subscriptions: [directSub] }).api, config, now), []);
+  const paidProduct = { ...product, id: directCampaignId(directSub.id) };
+  assert.equal((await activeSponsorAds(fixture({ subscriptions: [directSub], products: paidProduct }).api, config, now)).length, 1);
+  assert.deepEqual(await activeSponsorAds(fixture({ subscriptions: [directSub], products: paidProduct, refund: true }).api, config, now), []);
 });

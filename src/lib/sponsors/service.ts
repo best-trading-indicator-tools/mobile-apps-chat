@@ -1,16 +1,18 @@
 import 'server-only';
-import { createHmac, timingSafeEqual } from 'node:crypto';
+import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 import { sponsorMonthlyPrice } from '../sponsorship';
 import { allStripe, assertBillingReady, type BillingConfig, type StripeRequest } from './stripe';
 import { advertiserIdentity, publicHttpsUrl, type SponsorAd } from './types';
 
 export const SPONSOR_PROGRAM = 'gimmethesauce-v1';
+export const DIRECT_SPONSOR_PRODUCT = 'prod_sauce_public_sponsorship';
+export const directCampaignId = (subscription: string) => `prod_sauce_paid_${createHash('sha256').update(subscription).digest('hex').slice(0, 24)}`;
 type Metadata = Record<string, string>;
 export type Product = { id: string; active: boolean; livemode: boolean; name: string; metadata: Metadata };
 export type Invoice = { id: string; livemode: boolean; status: string; amount_paid: number; paid_out_of_band?: boolean; payment_intent: string | { id: string } | null; subscription: string | null; subscription_details?: { metadata?: Metadata } | null };
 type Intent = { id: string; livemode: boolean; status: string; amount_received: number; latest_charge?: { refunded: boolean; disputed: boolean; amount_refunded: number } | null };
 export type Subscription = { id: string; customer: string; livemode: boolean; status: string; current_period_end: number; metadata: Metadata; latest_invoice: string | Invoice | null };
-export type Checkout = { id: string; livemode: boolean; status: string; payment_status: string; url: string | null; expires_at: number; amount_total: number; subscription: string | null; metadata: Metadata };
+export type Checkout = { id: string; livemode: boolean; status: string; payment_status: string; url: string | null; expires_at: number; amount_total: number; subscription: string | null; customer?: string | null; custom_fields?: { key: string; text?: { value?: string } }[]; metadata: Metadata };
 
 const id = (value: string | { id: string } | null | undefined) => typeof value === 'string' ? value : value?.id;
 function campaignAd(product: Product, live: boolean): SponsorAd | null {
@@ -23,17 +25,57 @@ function campaignAd(product: Product, live: boolean): SponsorAd | null {
   } catch { return null; }
 }
 
-/** Stripe's historical paid invoices are the durable ledger. Renewals are deduplicated by advertiser. */
+export function checkoutAdvertiser(session: Checkout): string {
+  const website = session.custom_fields?.find(field => field.key === 'website')?.text?.value?.trim() || '';
+  try { return advertiserIdentity(/^https?:\/\//i.test(website) ? website.replace(/^http:/i, 'https:') : `https://${website}`); }
+  catch { if (session.customer) return `customer:${session.customer}`; throw new Error('Missing paid advertiser identity.'); }
+}
+
+/** Invoice/payment state is authoritative; completed Checkout fields identify public buyers. */
 export async function paidAdvertisers(api: StripeRequest, live: boolean): Promise<Set<string>> {
   const invoices = await allStripe<Invoice>(api, '/invoices?status=paid');
-  const paid = new Set<string>();
+  const paid = new Set<string>(), verifiedSubscriptions = new Set<string>();
   for (const invoice of invoices) {
     const m = invoice.subscription_details?.metadata;
-    if (!m || m.sauce_program !== SPONSOR_PROGRAM || !m.sauce_advertiser || paid.has(m.sauce_advertiser) || !invoice.subscription || !invoice.payment_intent || invoice.livemode !== live || invoice.status !== 'paid' || invoice.amount_paid <= 0 || invoice.paid_out_of_band) continue;
+    if (!m || m.sauce_program !== SPONSOR_PROGRAM || !invoice.subscription || verifiedSubscriptions.has(invoice.subscription) || !invoice.payment_intent || invoice.livemode !== live || invoice.status !== 'paid' || invoice.amount_paid <= 0 || invoice.paid_out_of_band) continue;
     const payment = await api<Intent>(`/payment_intents/${id(invoice.payment_intent)}`);
-    if (payment.livemode === live && payment.status === 'succeeded' && payment.amount_received > 0) paid.add(m.sauce_advertiser);
+    if (payment.livemode !== live || payment.status !== 'succeeded' || payment.amount_received <= 0) continue;
+    let advertiser = m.sauce_advertiser;
+    if (m.sauce_flow === 'direct') {
+      const sessions = await allStripe<Checkout>(api, `/checkout/sessions?subscription=${invoice.subscription}`);
+      const session = sessions.find(s => s.subscription === invoice.subscription && s.livemode === live && s.status === 'complete' && s.payment_status === 'paid' && s.metadata?.sauce_program === SPONSOR_PROGRAM && s.metadata.sauce_flow === 'direct');
+      if (!session) throw new Error('Could not reconcile a paid sponsorship. Please retry.');
+      advertiser = checkoutAdvertiser(session);
+    }
+    if (advertiser) { paid.add(advertiser); verifiedSubscriptions.add(invoice.subscription); }
   }
   return paid;
+}
+
+/** Public CTA opens Stripe directly; ad approval happens after the purchase. */
+export async function createPublicSponsorCheckout(api: StripeRequest, config: BillingConfig, input: { requestId: string; monthlyPrice?: number }, now = Date.now()) {
+  if (!/^[a-f0-9-]{36}$/i.test(input.requestId)) throw new Error('Refresh the page and try again.');
+  const quote = await currentQuote(api, config);
+  if (input.monthlyPrice !== undefined && input.monthlyPrice !== quote.monthlyPrice) throw new Error('The sponsor rate changed. Refresh this page to review the current price.');
+  const bucket = Math.floor(now / 900_000), expiresAt = (bucket + 4) * 900;
+  const fields: Record<string, string> = {
+    mode: 'subscription', 'payment_method_types[0]': 'card',
+    'line_items[0][price_data][currency]': 'usd', 'line_items[0][price_data][product]': DIRECT_SPONSOR_PRODUCT,
+    'line_items[0][price_data][unit_amount]': String(quote.monthlyPrice * 100),
+    'line_items[0][price_data][recurring][interval]': 'month', 'line_items[0][quantity]': '1',
+    'metadata[sauce_program]': SPONSOR_PROGRAM, 'metadata[sauce_flow]': 'direct', 'metadata[sauce_rate]': String(quote.monthlyPrice),
+    'subscription_data[metadata][sauce_program]': SPONSOR_PROGRAM, 'subscription_data[metadata][sauce_flow]': 'direct',
+    'subscription_data[metadata][sauce_rate]': String(quote.monthlyPrice),
+    'custom_fields[0][key]': 'website', 'custom_fields[0][label][type]': 'custom',
+    'custom_fields[0][label][custom]': 'Advertiser website (example.com)', 'custom_fields[0][type]': 'text',
+    'custom_fields[0][text][minimum_length]': '4', 'custom_fields[0][text][maximum_length]': '200',
+    'custom_text[submit][message]': 'Monthly billing starts today. Submit your ad details after payment; creative is reviewed before publication. Shared rotation, no guaranteed views or clicks. Keep your rate while subscribed. Cancel future renewals in the billing portal.',
+    expires_at: String(expiresAt), success_url: `${config.origin}/advertise/complete?session_id={CHECKOUT_SESSION_ID}`,
+    cancel_url: `${config.origin}/advertise`,
+  };
+  const session = await api<Checkout>('/checkout/sessions', fields, `public-sponsor-${input.requestId}-${quote.monthlyPrice}-${bucket}`);
+  if (session.livemode !== config.live || !session.url?.startsWith('https://checkout.stripe.com/')) throw new Error('Stripe could not open checkout. Please retry.');
+  return { url: session.url, expiresAt: session.expires_at, monthlyPrice: quote.monthlyPrice };
 }
 
 export async function currentQuote(api: StripeRequest, config: BillingConfig) {
@@ -99,15 +141,19 @@ export async function createSponsorCheckout(api: StripeRequest, config: BillingC
 export async function activeSponsorAds(api: StripeRequest, config: BillingConfig, now = Date.now()): Promise<SponsorAd[]> {
   const subscriptions = await allStripe<Subscription>(api, '/subscriptions?status=active');
   const result = new Map<string, SponsorAd>();
+  const directProducts = subscriptions.some(s => s.metadata?.sauce_flow === 'direct') ? new Map((await allStripe<Product>(api, '/products')).map(p => [p.id, p])) : new Map<string, Product>();
   for (const s of subscriptions) {
-    if (s.livemode !== config.live || s.status !== 'active' || s.current_period_end * 1000 <= now || s.metadata?.sauce_program !== SPONSOR_PROGRAM || !/^prod_[A-Za-z0-9_]+$/.test(s.metadata.sauce_campaign || '') || !s.latest_invoice) continue;
+    if (s.livemode !== config.live || s.status !== 'active' || s.current_period_end * 1000 <= now || s.metadata?.sauce_program !== SPONSOR_PROGRAM || !s.latest_invoice) continue;
+    const direct = s.metadata.sauce_flow === 'direct';
+    const directProduct = direct ? directProducts.get(directCampaignId(s.id)) : null;
+    if (direct ? !directProduct || !campaignAd(directProduct, config.live) : !/^prod_[A-Za-z0-9_]+$/.test(s.metadata.sauce_campaign || '')) continue;
     const invoice = typeof s.latest_invoice === 'string' ? await api<Invoice>(`/invoices/${s.latest_invoice}`) : s.latest_invoice;
     if (invoice.livemode !== config.live || invoice.status !== 'paid' || invoice.amount_paid <= 0 || invoice.paid_out_of_band || !invoice.payment_intent || invoice.subscription !== s.id) continue;
     const payment = await api<Intent>(`/payment_intents/${id(invoice.payment_intent)}?expand[]=latest_charge`);
     if (payment.livemode !== config.live || payment.status !== 'succeeded' || !payment.latest_charge || payment.latest_charge.refunded || payment.latest_charge.disputed || payment.latest_charge.amount_refunded > 0) continue;
-    const product = await api<Product>(`/products/${s.metadata.sauce_campaign}`);
+    const product = directProduct || await api<Product>(`/products/${s.metadata.sauce_campaign}`);
     const ad = campaignAd(product, config.live);
-    if (ad && ad.id === s.metadata.sauce_advertiser && product.metadata.sauce_customer === s.customer) result.set(ad.id, ad);
+    if (ad && (direct || ad.id === s.metadata.sauce_advertiser) && product.metadata.sauce_customer === s.customer) result.set(ad.id, ad);
   }
   return [...result.values()];
 }

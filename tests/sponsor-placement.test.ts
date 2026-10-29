@@ -2,7 +2,6 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import type { HistoryMessage as Message } from '../src/lib/chat-history';
 import { canShowSponsor, claimSponsor, completedSponsorRounds, emptySponsorLedger, readSponsorLedger, recordSponsorProgress, SPONSOR_DAY, SPONSOR_TIME_GAP } from '../src/lib/sponsor-placement';
-import { SPONSOR_EMAIL, SPONSOR_REQUEST_URL } from '../src/lib/sponsorship';
 
 const turn = (mentors = 1, status: Message['replyStatus'] = 'complete'): Message[] => [
   { role: 'user', content: 'Help my app grow.' },
@@ -70,12 +69,4 @@ test('progress storage is bounded and pruned chats establish a fresh baseline', 
   const total = s.rounds;
   assert.equal(recordSponsorProgress(s, 'chat:0', 1, 1, 100), 0);
   assert.equal(s.rounds, total);
-});
-
-test('request CTA addresses the approved public email with price and approval context', () => {
-  const url = new URL(SPONSOR_REQUEST_URL);
-  assert.equal(url.protocol, 'mailto:');
-  assert.equal(url.pathname, SPONSOR_EMAIL);
-  assert.match(url.searchParams.get('body')!, /US\$399\/month/);
-  assert.match(url.searchParams.get('body')!, /before sending checkout/);
 });

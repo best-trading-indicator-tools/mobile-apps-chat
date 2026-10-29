@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SauceLogo } from '@/components/SauceLogo';
 import { SponsorCard } from '@/components/SponsorCard';
-import { SPONSOR_EMAIL, SPONSOR_REQUEST_URL } from '@/lib/sponsorship';
+import { SPONSOR_EMAIL } from '@/lib/sponsorship';
+import { SponsorPayButton } from '@/components/SponsorPayButton';
 import { SponsorOffer } from '@/components/SponsorOffer';
 
 export const metadata: Metadata = {
@@ -20,9 +21,9 @@ export const metadata: Metadata = {
 };
 
 const steps = [
-  ['Tell us what you make.', 'Send your brand, website and preferred start date. We’ll confirm whether your product and our available placements are a fit.'],
-  ['Agree on the details.', 'We review your logo, headline, short description and destination link together, then confirm the campaign dates.'],
-  ['Pay through Stripe.', 'Once your campaign is approved, we send your private checkout link. Stripe confirms payment before the approved placement joins the rotation.'],
+  ['Book through Stripe.', 'Choose “Request a slot” to open secure checkout at the current monthly rate. Add your website and payment details there.'],
+  ['Send your ad details.', 'After payment, send your logo, headline, short description and destination link using the link on your confirmation page.'],
+  ['Join the rotation.', 'We review your creative for relevance before publication. Your approved placement joins the shared rotation while your paid subscription is active.'],
 ];
 
 export default function AdvertisePage() {
@@ -37,7 +38,7 @@ export default function AdvertisePage() {
           <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-[#ff9468]">For brands building for builders</p>
           <h1 id="advertise-heading" className="mt-6 text-[43px] font-medium leading-[1.04] tracking-[-0.035em] sm:text-[64px]">Be part of their<br /><span className="font-serif text-[1.15em] font-normal italic text-[#ff7644]">next move.</span></h1>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-[#bdb3aa] sm:text-lg">Your product, in the workspace where app builders think through growth, monetization and what to build next.</p>
-          <a href={SPONSOR_REQUEST_URL} className="mt-6 inline-flex min-h-11 items-center rounded-full bg-[#f4ede1] px-5 py-3 text-sm font-semibold text-[#17110d] lg:hidden">Request a sponsor slot <span className="ml-2" aria-hidden="true">↗</span></a>
+          <SponsorPayButton className="mt-6 lg:hidden" />
           <p className="mt-5 hidden max-w-lg text-sm leading-relaxed text-[#8e857e] lg:block">A clearly labeled placement between chat rounds. A direct link to your product. Advice stays independent.</p>
         </div>
         <SponsorOffer />
@@ -63,16 +64,16 @@ export default function AdvertisePage() {
           {[
             ['Who is this for?', 'Tools, services and products that help people build, launch, monetize or grow apps. Think developer tools, analytics, design, subscription infrastructure and creator services. Every creative is reviewed for relevance.'],
             ['How often do placements appear?', 'The first invitation can appear after six completed chat rounds. Three mentors answering one question count as one round. Further placements need at least ten more rounds and twenty minutes, with a maximum of two in a rolling 24 hours per browser. The same brand appears at most once in that window. Users can dismiss the card.'],
-            ['Is the spot exclusive?', 'No. This is a shared, frequency-limited placement. We’ll confirm availability, rotation and campaign dates with you before checkout. The monthly plan does not guarantee a number of views or clicks.'],
+            ['Is the spot exclusive?', 'No. This is a shared, frequency-limited placement. The monthly plan does not guarantee a number of views or clicks.'],
             ['How does the rising price work?', 'The first advertiser starts at US$399/month. After each new advertiser’s first successful payment, the rate for new advertisers goes up by US$200, with no cap: US$599, US$799, US$999, and so on. Renewals, failed payments, free trials and enquiries do not raise the price. Your rate stays the same while continuously subscribed. If you cancel and later return, the then-current rate applies. The current rate is checked again when checkout opens. Opened checkouts hold that quote for up to one hour; concurrent checkouts opened earlier can retain an earlier quote.'],
-            ['How do billing and cancellation work?', 'Monthly billing through Stripe starts after campaign approval. Cancel future renewals; the current paid period continues. Requesting a slot does not charge you or start a subscription. After approval, checkout confirms your rate before payment.'],
+            ['How do billing and cancellation work?', '“Request a slot” opens Stripe checkout directly. Billing starts when you complete payment. Send your ad details afterwards; creative is reviewed before publication. Opening checkout does not charge you. Cancel future renewals in the billing portal; the current paid period continues.'],
             ['Do advertisers see conversations or influence answers?', 'No. The placement is outside the chat messages sent to the AI. We don’t share private chats or API keys with advertisers. Payment does not buy mentor recommendations, rankings or founder endorsements.'],
           ].map(([question, answer]) => <details key={question} className="group py-5 first:pt-0"><summary className="flex cursor-pointer list-none items-center justify-between gap-5 text-sm font-medium"><span>{question}</span><span aria-hidden="true" className="text-[#ff9468] group-open:rotate-45">+</span></summary><p className="mt-4 max-w-xl text-sm leading-relaxed text-[#a99e94]">{answer}</p></details>)}
         </div>
       </section>
       <section className="flex flex-col justify-between gap-6 rounded-3xl border border-[#3e3127] bg-[#191511] p-6 sm:flex-row sm:items-center sm:p-8">
-        <div><h2 className="text-2xl font-medium tracking-tight">Make something they should know about?</h2><p className="mt-2 text-sm text-[#b7a697]">Tell Dave about it. We’ll work out the fit and timing.</p></div>
-        <a href={SPONSOR_REQUEST_URL} className="shrink-0 text-sm text-[#ffab84] underline decoration-[#74513b] underline-offset-4 hover:decoration-current">{SPONSOR_EMAIL} ↗</a>
+        <div><h2 className="text-2xl font-medium tracking-tight">Make something they should know about?</h2><p className="mt-2 text-sm text-[#b7a697]">Book your monthly placement through Stripe. Questions? Email Dave.</p></div>
+        <div className="shrink-0"><SponsorPayButton /><a href={`mailto:${SPONSOR_EMAIL}`} className="mt-3 block text-center text-xs text-[#ffab84] underline">Questions? Contact Dave</a></div>
       </section>
     </main>
     <footer className="mx-auto flex max-w-6xl flex-wrap justify-between gap-4 border-t border-[#33302c] px-5 py-6 text-xs text-[#8e857e] sm:px-8"><Link href="/" className="hover:text-white">← Back to GimmeTheSauce</Link><span>Independent AI personas. Independent advice.</span></footer>

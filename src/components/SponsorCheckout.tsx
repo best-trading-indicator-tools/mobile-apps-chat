@@ -12,7 +12,7 @@ export function SponsorCheckout({ complete = false }: { complete?: boolean }) {
   const campaign = params.get('campaign') || '', token = params.get('token') || '', expires = Number(params.get('expires'));
   const session = params.get('session_id') || '';
   const [quote, setQuote] = useState<(SponsorQuote & { ad?: SponsorAd }) | null>(null);
-  const [receipt, setReceipt] = useState<{ paid: boolean; active: boolean; live: boolean; portalUrl: string } | null>(null);
+  const [receipt, setReceipt] = useState<{ paid: boolean; active: boolean; live: boolean; portalUrl: string; detailsUrl?: string } | null>(null);
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const [refresh, setRefresh] = useState(0);
@@ -54,7 +54,8 @@ export function SponsorCheckout({ complete = false }: { complete?: boolean }) {
           <button onClick={checkout} disabled={busy || !quote.available} className="mt-6 w-full rounded-full bg-[#f4ede1] px-5 py-3.5 text-sm font-semibold text-[#17110d] disabled:opacity-50">{busy ? 'Opening Stripe…' : `Continue to ${quote.live ? 'secure' : 'test'} checkout →`}</button>
           <p className="mt-3 text-xs leading-relaxed text-[#a99a8b]">We check the rate again before opening Stripe. Your checkout quote is held until its expiry, for up to one hour. New checkouts use the current rate.</p>
         </>}
-        {complete && receipt && <p className="mt-5 text-sm leading-relaxed text-[#bdb3aa]">{receipt.paid ? receipt.live ? receipt.active ? 'Your approved placement is eligible for the sponsor rotation. Stripe will email your receipt. Use the billing portal below to manage your subscription.' : 'Stripe confirms payment. Contact Dave if your subscription needs attention.' : 'Test payment verified. This has not activated a public ad or changed the live sponsor price.' : 'Stripe has not confirmed payment yet. You have not been added to the sponsor rotation.'}</p>}
+        {complete && receipt && <p className="mt-5 text-sm leading-relaxed text-[#bdb3aa]">{receipt.paid ? receipt.live ? receipt.active ? 'Your approved placement is eligible for the sponsor rotation. Stripe will email your receipt. Use the billing portal below to manage your subscription.' : receipt.detailsUrl ? 'Your payment is confirmed. Send your logo, headline, short description and destination link below. We’ll review the creative before publishing your placement.' : 'Stripe confirms payment. Contact Dave if your subscription needs attention.' : 'Test payment verified. This has not activated a public ad or changed the live sponsor price.' : 'Stripe has not confirmed payment yet. You have not been added to the sponsor rotation.'}</p>}
+        {complete && receipt?.paid && receipt.detailsUrl && !receipt.active && <a href={receipt.detailsUrl} className="mt-6 flex min-h-12 items-center justify-center rounded-full bg-[#f4ede1] px-5 py-3 text-sm font-semibold text-[#17110d]">Send your ad details →</a>}
         {!complete && !quote && !error && <p role="status" className="mt-5 text-sm text-[#bdb3aa]">Checking your approved campaign and current rate…</p>}
         {!complete && quote && !quote.available && <p className="mt-5 text-sm text-[#bdb3aa]">Payment setup is being completed. Contact Dave for an updated checkout link.</p>}
         {error && <p role="alert" className="mt-5 rounded-xl border border-[#7a4234] bg-[#301c17] p-3 text-sm text-[#ffb59a]">{error}</p>}
