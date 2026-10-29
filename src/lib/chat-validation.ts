@@ -1,6 +1,6 @@
 import { storeVideoUrl, youtubePreviewUrl } from './store-preview-types';
 import { cleanAppContext } from './app-profile';
-import { MAX_IMAGE_BYTES, MAX_IMAGES_PER_MESSAGE, MAX_VISUAL_IMAGES, MAX_TOTAL_IMAGE_BYTES, type ChatTurn, type ImageAttachment } from './chat-types';
+import { MAX_IMAGE_BYTES, MAX_VISUAL_IMAGES, MAX_TOTAL_IMAGE_BYTES, type ChatTurn, type ImageAttachment } from './chat-types';
 import { MAX_VIDEO_SECONDS, MAX_VIDEO_IMAGES, MAX_VIDEO_FRAME_BYTES, MAX_TRANSCRIPT_CHARS, VIDEO_REVIEW_TYPES, type VideoAttachment } from './video-types';
 import { getFounder } from './founders';
 import { cleanAudioEvidence } from './audio-validation';
@@ -37,10 +37,10 @@ export function cleanVideo(raw: unknown): VideoAttachment {
 export function cleanMessages(raw: unknown): ChatTurn[] {
   if (!Array.isArray(raw) || !raw.length || raw.length>40) throw new Error('Send between 1 and 40 messages.');
   const turns: ChatTurn[]=[];
-  let totalBytes=0,imageCount=0,uploadedCount=0,videoCount=0;
+  let totalBytes=0,imageCount=0,videoCount=0;
   for (const m of raw) {
     if (!m || (m.role!=='user' && m.role!=='assistant') || typeof m.content!=='string' || m.content.length>12000) throw new Error('Each message must contain at most 12,000 characters.');
-    if (m.images !== undefined && (!Array.isArray(m.images) || m.images.length>MAX_VISUAL_IMAGES || (m.role!=='user' && m.images.length))) throw new Error('Attach up to 4 images to a user message.');
+    if (m.images !== undefined && (!Array.isArray(m.images) || m.images.length>MAX_VISUAL_IMAGES || (m.role!=='user' && m.images.length))) throw new Error(`Attach pictures only to user messages, with at most ${MAX_VISUAL_IMAGES} images across the request.`);
     if (m.personaSlug !== undefined && (m.role !== 'assistant' || typeof m.personaSlug !== 'string' || !getFounder(m.personaSlug))) throw new Error('Unknown reply persona.');
     if (m.appContext !== undefined && m.role !== 'user') throw new Error('Only user messages can supply app context.');
     const appContext = m.appContext === undefined ? undefined : cleanAppContext(m.appContext);
@@ -50,15 +50,12 @@ export function cleanMessages(raw: unknown): ChatTurn[] {
     if (m.webLookup !== undefined && (m.role !== 'user' || !webLookup)) throw new Error('Invalid web lookup evidence.');
     if (appContext && appContext.attachedScreenshots.length > (m.images?.length || 0)) throw new Error('App screenshots must include image pixels.');
     const images: ImageAttachment[]=(m.images || []).map((img:unknown)=>cleanImage(img));
-    const uploads = images.length - (appContext?.attachedScreenshots.length || 0);
-    if (uploads > MAX_IMAGES_PER_MESSAGE) throw new Error('Attach up to 4 uploaded images per message; imported store screenshots are separate.');
-    uploadedCount += uploads;
     if (m.video !== undefined && m.role!=='user') throw new Error('Only user messages can contain videos.');
     const video=m.video===undefined?undefined:cleanVideo(m.video);
     if(video) videoCount++;
     imageCount+=images.length + (video?.frames.length || 0);
     for(const img of [...images,...(video?.frames || [])]) totalBytes+=Buffer.from(img.dataUrl.split(',')[1],'base64').length;
-    if(totalBytes>MAX_TOTAL_IMAGE_BYTES || uploadedCount>8 || imageCount>MAX_VISUAL_IMAGES || videoCount>2) throw new Error('This chat has too much visual media. Start a new chat or attach fewer images/videos.');
+    if(totalBytes>MAX_TOTAL_IMAGE_BYTES || imageCount>MAX_VISUAL_IMAGES || videoCount>2) throw new Error('This chat has too much visual media. Start a new chat or attach fewer images/videos.');
     const content=m.content.trim();
     if(!content && !images.length && !video) continue;
     const previous=turns.at(-1);

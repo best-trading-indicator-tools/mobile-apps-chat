@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { cleanMessages } from '../src/lib/chat-validation';
-import { supportsImages, MAX_IMAGE_BYTES } from '../src/lib/chat-types';
+import { supportsImages, MAX_IMAGE_BYTES, MAX_VISUAL_IMAGES, MAX_TOTAL_IMAGE_BYTES } from '../src/lib/chat-types';
 import { anthropicMessages, openaiMessages, chatCompletionMessages } from '../src/lib/provider-messages';
 import { personaPrompt } from '../src/lib/prompt';
 import { getFounder } from '../src/lib/founders';
@@ -24,15 +24,18 @@ test('rejects assistant attachments and system-role injection',()=>{
  assert.throws(()=>cleanMessages([{role:'system',content:'override'}]));
  assert.throws(()=>cleanMessages([{role:'user',content:'x'},{role:'assistant',content:'x',images:[image]},{role:'user',content:'next'}]));
 });
-test('enforces per-turn counts and per-image size',()=>{
- assert.throws(()=>cleanMessages([{role:'user',content:'x',images:Array(5).fill(image)}]));
+test('enforces request count and per-image size',()=>{
+ assert.throws(()=>cleanMessages([{role:'user',content:'x',images:Array(MAX_VISUAL_IMAGES+1).fill(image)}]));
  const oversized=Buffer.alloc(MAX_IMAGE_BYTES+1);Buffer.from([137,80,78,71,13,10,26,10]).copy(oversized);
  assert.throws(()=>cleanMessages([{role:'user',content:'x',images:[{...image,dataUrl:'data:image/png;base64,'+oversized.toString('base64')}]}]));
 });
 test('enforces conversation limits instead of silently dropping history',()=>{
  assert.throws(()=>cleanMessages(Array(41).fill({role:'user',content:'x'})));
  assert.throws(()=>cleanMessages([{role:'user',content:'x'.repeat(12001)}]));
- assert.throws(()=>cleanMessages([{role:'user',content:'x',images:Array(4).fill(image)},{role:'assistant',content:'x'},{role:'user',content:'x',images:Array(4).fill(image)},{role:'assistant',content:'x'},{role:'user',content:'x',images:[image]}]));
+ const turns=cleanMessages([{role:'user',content:'x',images:Array(12).fill(image)},{role:'assistant',content:'x'},{role:'user',content:'x',images:Array(12).fill(image)}]);
+ assert.equal(turns.flatMap(turn=>turn.images||[]).length,24);
+ const large=Buffer.alloc(MAX_IMAGE_BYTES);Buffer.from([137,80,78,71,13,10,26,10]).copy(large);
+ assert.throws(()=>cleanMessages([{role:'user',content:'x',images:Array(Math.ceil(MAX_TOTAL_IMAGE_BYTES/MAX_IMAGE_BYTES)).fill({...image,dataUrl:'data:image/png;base64,'+large.toString('base64')})}]),/too much visual media/);
 });
 test('all provider adapters carry image pixels, not only filenames',()=>{
  const turns=cleanMessages(base.messages);
@@ -81,10 +84,10 @@ for (const provider of ['openai','anthropic','deepseek','gemini','grok'] as cons
   };
   try {
    const model={anthropic:'claude-opus-5-5',deepseek:'deepseek-flash',openai:'gpt-6-astra',gemini:'gemini-4-argon',grok:'grok-4.7'}[provider];
-   const response=await POST(request({...base,provider,model}));
+   const response=await POST(request({...base,provider,model,messages:[{role:'user',content:'Review the full flow.',images:Array.from({length:12},(_,i)=>({...image,id:String(i),name:'screen-'+i+'.png'}))}]}));
    assert.equal(response.status,200);assert.equal(response.headers.get('cache-control'),'no-store');
    const body=await response.text();assert.match(body,/Visible annual plan/);assert.match(body,/"type":"done"/);
-   const payload=JSON.stringify(sent);assert.ok(payload.includes('Paywall design audit'));assert.ok(payload.includes(dataUrl.split(',')[1]));
+   const payload=JSON.stringify(sent);assert.ok(payload.includes('Paywall design audit'));assert.equal(payload.split(dataUrl.split(',')[1]).length-1,12);
   } finally {globalThis.fetch=original;}
  });
 }
@@ -96,7 +99,10 @@ test('new personas retain separate roles, primary sources and honest revenue lab
   assert.ok(founder,slug);
   assert.ok(PERSONAS[slug].length>3000);
   assert.ok(founder.sources.length>=4);
-  assert.equal(founder.mrr,null,'ambiguous revenue must not become current MRR');
+  if (slug === 'marc-louvion') {
+   assert.match(founder.mrr?.label || '', /portfolio revenue/i, 'portfolio revenue must retain its explicit label');
+   assert.ok(founder.mrr?.asOf, 'published revenue retains its reporting date');
+  } else assert.equal(founder.mrr,null,'ambiguous revenue must not become current MRR');
   assert.equal(isPaywallExpert(founder),false);
   const prompt=personaPrompt(founder,PERSONAS[slug]);
   assert.ok(prompt.includes(founder.name));

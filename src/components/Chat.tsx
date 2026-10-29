@@ -23,8 +23,8 @@ import { StorePreviewList } from './StorePreviewList';
 import { prepareVideo } from "@/lib/videos";
 import { reviewVideoAudio } from "@/lib/video-audio-review";
 import { type PreparedVideo } from "@/lib/video-types";
-import { prepareImage } from "@/lib/images";
-import { MAX_IMAGES_PER_MESSAGE, supportsImages, type ImageAttachment } from "@/lib/chat-types";
+import { prepareChatImages } from "@/lib/chat-images";
+import { supportsImages, type ImageAttachment } from "@/lib/chat-types";
 
 import { getChatHistory, useChatHistory } from "@/components/chat-history-store";
 import { HistoryIcon, PersonaSidebar } from "@/components/PersonaSidebar";
@@ -193,18 +193,24 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
     if (!files.length || preparingRef.current || sendingRef.current || transcribing) return;
     const videoFiles = files.filter(f => f.type.startsWith("video/") || /\.(mp4|mov|m4v|webm)$/i.test(f.name));
     const imageFiles = files.filter(f => !videoFiles.includes(f));
-    if (images.length + imageFiles.length > MAX_IMAGES_PER_MESSAGE) { setError("Attach up to 4 pictures per message."); return; }
     if (videoFiles.length + (video ? 1 : 0) > 1) { setError("Attach one video per message. Remove the current video to replace it."); return; }
     preparingRef.current = true;
     setPreparing(true); setPrepareStatus("Preparing pictures…"); setError(null);
     const controller = new AbortController(); prepareAbort.current = controller;
+    let clip: PreparedVideo | null = null;
     try {
-      const prepared = await Promise.all(imageFiles.map(file => prepareImage(file)));
-      const clip = videoFiles[0] ? await prepareVideo(videoFiles[0], controller.signal, setPrepareStatus) : null;
+      clip = videoFiles[0] ? await prepareVideo(videoFiles[0], controller.signal, setPrepareStatus) : null;
+      const prepared = await prepareChatImages([...images, ...imageFiles], {
+        history: messages, video: clip || video, signal: controller.signal, onProgress: setPrepareStatus,
+        reservedScreenshots: appProfile?.includeScreenshots ? appProfile.selectedScreenshots.length : 0,
+      });
       controller.signal.throwIfAborted();
-      setImages(previous => [...previous, ...prepared]);
+      setImages(prepared);
       if (clip) { videoUrls.current.add(clip.previewUrl); setVideo(clip); }
-    } catch (e) { if (!controller.signal.aborted) setError((e as Error).message); }
+    } catch (e) {
+      if (clip) for (const url of [clip.previewUrl, clip.audioPreviewUrl]) if (url) URL.revokeObjectURL(url);
+      if (!controller.signal.aborted) setError((e as Error).message);
+    }
     finally { preparingRef.current = false; setPreparing(false); prepareAbort.current = null; }
   }
 
@@ -337,6 +343,15 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
       abortRef.current = ctrl;
       let preparedVideo = video;
       try {
+        // Recheck after app selection or a store-video import changes the available space.
+        if (images.length) {
+          const prepared = await prepareChatImages(images, {
+            history: messages, video, signal: ctrl.signal, onProgress: setAudioStatus,
+            reservedScreenshots: appProfile?.includeScreenshots ? appProfile.selectedScreenshots.length : 0,
+          });
+          history[history.length - 1] = { ...history[history.length - 1], images: prepared };
+          setMessages([...history, ...queued]); setAudioStatus("");
+        }
         if (appProfile) {
           setAudioStatus("Preparing saved app context…");
           const context = await prepareAppContext(appProfile, history, conn, ctrl.signal);
@@ -532,11 +547,12 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             <p className="mb-2.5 text-[11px] text-dim">{activeMode.blurb}</p>
             <input ref={fileRef} type="file" accept="image/png,image/jpeg,image/webp,video/mp4,video/quicktime,video/webm,.mov,.m4v" multiple className="hidden" aria-label="Choose pictures or video" onChange={e => { void addMedia(Array.from(e.target.files || [])); e.target.value = ""; }} />
             <div className="max-h-[40dvh] overflow-y-auto">
-            {images.length > 0 && <div className="mb-3 flex flex-wrap gap-2">{images.map(image => <div key={image.id} className="relative rounded-xl border border-line bg-panel p-1">
+            {images.length > 0 && <><p className="mb-1 text-xs text-muted">{images.length} picture{images.length === 1 ? '' : 's'} attached · sent in this order</p><div className="mb-2 flex gap-2 overflow-x-auto px-1 py-2">{images.map((image, index) => <div key={image.id} className="relative shrink-0 rounded-xl border border-line bg-panel p-1">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={image.dataUrl} alt={image.name} className="h-20 w-20 rounded-lg object-contain" />
-              <button type="button" aria-label={`Remove ${image.name}`} onClick={() => setImages(current => current.filter(i => i.id !== image.id))} className="absolute -right-1 -top-1 grid h-6 w-6 place-items-center rounded-full bg-white text-black">×</button>
-            </div>)}</div>}
+              <span className="absolute bottom-1 left-1 rounded bg-panel px-1.5 text-[10px] text-muted">{index + 1}</span>
+              <button type="button" disabled={preparing || streaming} aria-label={`Remove ${image.name}`} onClick={() => setImages(current => current.filter(i => i.id !== image.id))} className="absolute -right-1 -top-1 grid h-6 w-6 place-items-center rounded-full bg-white text-black disabled:opacity-40">×</button>
+            </div>)}</div></>}
             {video && <VideoAttachmentEditor key={video.id} video={video} onChange={setVideo} onRemove={removeVideo} onBusy={setTranscribing} provider={conn?.provider} />}
             {audioStatus && <p role="status" className="mb-2 text-xs text-muted">{audioStatus}</p>}
             {preparing && <div className="mb-2 flex items-center gap-3 text-xs text-muted"><p role="status">{prepareStatus}</p><button type="button" className="text-sauce" onClick={() => prepareAbort.current?.abort()}>Cancel</button></div>}
@@ -655,7 +671,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
               )}
             </form>
             </div>
-            <p className="mt-2 text-center text-[10px] text-dim">4 pictures (PNG/JPEG/WebP) + 1 video (MP4/MOV/WebM, 5 min, 250 MB) · {listening ? "Listening — tap the mic to finish" : voiceSupported ? "Dictation uses your browser’s speech service; review before sending" : "Voice needs a browser with speech recognition, such as Chrome"}</p>
+            <p className="mt-2 text-center text-[10px] text-dim">Pictures (PNG/JPEG/WebP, 15 MB each) + 1 video (MP4/MOV/WebM, 5 min, 250 MB) · {listening ? "Listening — tap the mic to finish" : voiceSupported ? "Dictation uses your browser’s speech service; review before sending" : "Voice needs a browser with speech recognition, such as Chrome"}</p>
             <p className="mt-2 text-center text-[11px] text-dim">
               {conn ? (
                 <>

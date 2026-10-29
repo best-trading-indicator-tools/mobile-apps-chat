@@ -135,7 +135,7 @@ export function WelcomeTour() {
         </div>
         <p className="mt-4 text-xs leading-relaxed text-muted">The asset sets the review focus. Your persona brings their area of expertise; your chat mode sets the tone. Choose Normal for constructive notes or Roast for a sharper take. Either way: <span className="text-text">what to keep, what to change and why.</span></p>
         <p className="mt-3 text-xs leading-relaxed text-muted">For onboarding, upload screenshots in the order users see them or a screen recording of the sequence. Show the first screen through to the paywall to get feedback on the flow, copy, friction and permission timing.</p>
-        <p className="mt-3 text-[11px] leading-relaxed text-dim">Up to 4 images and 1 video per message (5 minutes / 250 MB). Speech is detected and transcribed automatically when present. OpenAI and Gemini add sound and voice feedback when you send; other providers receive local level checks. Video visuals use sampled frames, so brief actions may be missed. A vision-capable model is required.</p>
+        <p className="mt-3 text-[11px] leading-relaxed text-dim">Multiple pictures and 1 video per message (5 minutes / 250 MB). Pictures are resized to fit. Speech is detected and transcribed automatically when present. OpenAI and Gemini add sound and voice feedback when you send; other providers receive local level checks. Video visuals use sampled frames, so brief actions may be missed. A vision-capable model is required.</p>
       </>}
 
       {step === 2 && <>

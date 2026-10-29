@@ -18,8 +18,7 @@ export type ChatTurn = {
   video?: import("./video-types").VideoAttachment;
 };
 
-export const MAX_IMAGES_PER_MESSAGE = 4;
-// Keep combined screenshots and sampled video frames within the smallest supported vision request.
+// Shared request allowance for uploads, store screenshots and sampled video frames.
 export const MAX_VISUAL_IMAGES = 100;
 export const MAX_IMAGE_BYTES = 450_000;
 export const MAX_TOTAL_IMAGE_BYTES = 2_400_000;

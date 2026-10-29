@@ -2,8 +2,8 @@ import { cleanAppProfile, type AppContext, type AppProfile } from './app-profile
 import { MAX_IMAGE_BYTES, MAX_VISUAL_IMAGES, MAX_TOTAL_IMAGE_BYTES, supportsImages, type ImageAttachment } from './chat-types';
 import type { HistoryMessage } from './chat-history';
 import { prepareImage } from './images';
+import { imageBytes } from './chat-images';
 
-const imageBytes = (image: ImageAttachment) => Math.ceil((image.dataUrl.split(',')[1]?.length || 0) * 0.75);
 /** Include every selected screenshot in store order. Fail visibly instead of quietly dropping evidence. */
 export async function prepareAppContext(raw: AppProfile, history: HistoryMessage[], connection: { provider: string; model: string }, signal: AbortSignal,
   request: typeof fetch = fetch, resize: typeof prepareImage = prepareImage): Promise<{ appContext: AppContext; appImages: ImageAttachment[] }> {
