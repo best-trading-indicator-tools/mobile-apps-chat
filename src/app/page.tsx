@@ -73,14 +73,16 @@ export default function Home() {
           </a>
           <Link
             href={`/chat/${RANKED[0]?.slug ?? ""}?mode=roast`}
-            className="rounded-full bg-sauce px-6 py-3 text-sm font-semibold text-black transition hover:bg-[#ff8450]"
+            className="rounded-full border border-sauce bg-sauce-soft px-6 py-3 text-sm font-semibold text-text transition hover:bg-[#4a2c1d]"
           >
             🌶️ Get my app roasted
           </Link>
         </div>
         <div className="rise mt-9 flex justify-center -space-x-5 sm:-space-x-3">
           {featuredFounders.map((f) => (
-            <Avatar key={f.slug} src={f.avatar} name={f.name} size={42} accent="#07070a" ring eager />
+            <span key={f.slug} className="relative rounded-full transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:z-10 hover:-translate-y-1 hover:scale-115 motion-reduce:transition-none">
+              <Avatar src={f.avatar} name={f.name} size={42} accent="#07070a" ring eager />
+            </span>
           ))}
         </div>
       </section>
