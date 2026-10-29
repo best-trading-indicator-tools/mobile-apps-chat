@@ -1,0 +1,82 @@
+name: Update knowledge index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/roster.json'
+      - 'content/founders/**'
+      - 'content/search/index.json'
+      - 'src/data/personas.generated.ts'
+      - 'src/data/knowledge.generated.ts'
+      - 'src/lib/search/corpus.ts'
+      - 'src/lib/search/embeddings.ts'
+      - 'src/lib/search/indexing.ts'
+      - 'src/lib/context-selection.ts'
+      - 'src/lib/knowledge.ts'
+      - 'scripts/build-founders.mjs'
+      - 'scripts/index-knowledge.mts'
+      - 'scripts/publish-knowledge.mjs'
+      - '.github/workflows/knowledge-index.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: knowledge-index-main
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  index-and-publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm run founders
+      - name: Check retrieval and indexing behavior without paid API calls
+        run: node --conditions=react-server --import tsx --test tests/indexing.test.ts tests/hybrid-search.test.ts tests/search-abuse.test.ts
+      - name: Recover previously completed batches
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: .cache/knowledge-index
+          key: knowledge-index-v1-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: knowledge-index-v1-${{ runner.os }}-
+      - name: Index only new or changed knowledge
+        id: index
+        continue-on-error: true
+        env:
+          SAUCE_EMBEDDING_API_KEY: ${{ secrets.SAUCE_EMBEDDING_API_KEY }}
+          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+        run: |
+          test -n "$SAUCE_EMBEDDING_API_KEY" && test -n "$BLOB_READ_WRITE_TOKEN"
+          npm run knowledge:index
+      - name: Preserve completed batches, including on a partial failure
+        if: always() && hashFiles('.cache/knowledge-index/index.json') != ''
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: .cache/knowledge-index
+          key: knowledge-index-v1-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Build the research and index together
+        run: npm run build
+      - name: Commit derived files and publish the current main revision
+        env:
+          VERCEL_TOKEN: ${{ secrets.SAUCE_VERCEL_DEPLOY_TOKEN }}
+          VERCEL_PROJECT_ID: ${{ vars.SAUCE_VERCEL_PROJECT_ID }}
+          VERCEL_ORG_ID: ${{ vars.SAUCE_VERCEL_ORG_ID }}
+        run: node scripts/publish-knowledge.mjs
+      - name: Report indexing failure while leaving keyword search available
+        if: always() && steps.index.outcome == 'failure'
+        run: |
+          echo '::error::Semantic indexing was incomplete. Existing vectors were retained; missing passages use keyword search. Successful batches are cached for a manual rerun or the next knowledge update. Check the indexing step before retrying.'
+          echo '## Indexing needs attention' >> "$GITHUB_STEP_SUMMARY"
+          echo 'The previous index was retained on failed batches. Missing passages use keyword search. Check the spending cap, rate-expiry date, credentials and provider/storage availability. Deployment status is shown separately above.' >> "$GITHUB_STEP_SUMMARY"
+          exit 1

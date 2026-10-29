@@ -26,6 +26,8 @@ The browser gets source metadata, not the note bodies. The dossier defaults to s
 
 ## Updating
 
+Automatic publication (29 October 2026): approved persona/roster knowledge changes pushed to `main` now trigger the **Update knowledge index** workflow. It embeds only new/changed passages, reuses the existing index, and deploys both together. Wait for the workflow before reporting an update live. Failures preserve the existing index and use keyword fallback for missing passages; check the run summary. See `docs/context-retrieval.md` for current hybrid retrieval, budgets and retry instructions; the counts and retrieval description above are the earlier research snapshot.
+
 Edit a persona's `library.json`, keeping one document per canonical URL, then run `npm run founders`. New checked notes should contain a faithful short paraphrase, exact URL, content type, check date, reliable publication date when available, and attribution/metric caveats. Use `reference` or `secondary` if content has not been extracted. Do not copy full third-party articles into this library. Do not treat Grok summaries as first-person quotations. The build validates IDs, URLs, dates and evidence types and generates public metadata plus the server-only knowledge module.
 
 ## Coverage at this snapshot

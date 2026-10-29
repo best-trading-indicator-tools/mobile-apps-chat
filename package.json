@@ -9,6 +9,7 @@
     "lint": "eslint",
     "founders": "node scripts/build-founders.mjs",
     "knowledge:index": "node --conditions=react-server --import tsx scripts/index-knowledge.mts",
+    "knowledge:check": "node scripts/build-founders.mjs && node --conditions=react-server --import tsx scripts/index-knowledge.mts --check",
     "guidelines:refresh": "node --import tsx scripts/refresh-apple-guidelines.mts",
     "prebuild": "node scripts/build-founders.mjs && node scripts/prepare-speech.mjs",
     "predev": "node scripts/build-founders.mjs && node scripts/prepare-speech.mjs",

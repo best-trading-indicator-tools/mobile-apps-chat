@@ -1,41 +1,42 @@
-// Explicit operator action only. Builds never make paid embedding calls.
-import { readFile, writeFile, rename } from 'node:fs/promises';
+// The knowledge-update workflow calls this. Builds and chat never index content.
+import { readFile, writeFile, rename, mkdir } from 'node:fs/promises';
 import { PERSONAS } from '../src/data/personas.generated';
 import { KNOWLEDGE } from '../src/data/knowledge.generated';
-import { personaPassages, embeddingText, type SearchIndex } from '../src/lib/search/corpus';
-import { EMBEDDING_MODEL, EMBEDDING_DIMENSIONS, embeddingTokens, embed, validVector } from '../src/lib/search/embeddings';
-import { ledgerPath, blobBudgetStore, MONTHLY_CAP, PRICE_VALID_UNTIL } from '../src/lib/search/budget';
+import { personaPassages, type SearchIndex } from '../src/lib/search/corpus';
+import { embed } from '../src/lib/search/embeddings';
+import { planIndex, updateIndex } from '../src/lib/search/indexing';
+import { ledgerPath, blobBudgetStore, MONTHLY_CAP, PRICE_VALID_UNTIL, NANODOLLARS_PER_TOKEN } from '../src/lib/search/budget';
 
 const path = new URL('../content/search/index.json', import.meta.url);
+const checkpointPath = new URL('../.cache/knowledge-index/index.json', import.meta.url);
+const atomicSave = async (target: URL, value: SearchIndex) => {
+  await mkdir(new URL('.', target), { recursive: true });
+  const temporary = new URL(`./index-${process.pid}.tmp`, target);
+  await writeFile(temporary, JSON.stringify(value)); await rename(temporary, target);
+};
 if (process.argv.includes('--status')) {
   const state = await blobBudgetStore.read(ledgerPath(Date.now()));
   const value = state?.value as { reserved?: number; calls?: number } | undefined;
   console.log(JSON.stringify({ month: ledgerPath(Date.now()), reservedUSD: (value?.reserved || 0) / 1e9,
     capUSD: MONTHLY_CAP / 1e9, calls: value?.calls || 0, rateValidUntil: new Date(PRICE_VALID_UNTIL).toISOString() }, null, 2));
 } else {
-  if (!process.env.SAUCE_EMBEDDING_API_KEY || !process.env.BLOB_READ_WRITE_TOKEN) throw new Error('Set the server embedding key and private budget-store token first.');
   const old = JSON.parse(await readFile(path, 'utf8')) as SearchIndex;
-  if (old.model !== EMBEDDING_MODEL || old.dimensions !== EMBEDDING_DIMENSIONS) throw new Error('Embedding model changed. Plan and budget an explicit reindex first.');
   const entries = Object.keys(PERSONAS).flatMap(slug => personaPassages(slug, PERSONAS[slug], KNOWLEDGE[slug] || []));
-  const next: SearchIndex = { version: 1, model: EMBEDDING_MODEL, dimensions: EMBEDDING_DIMENSIONS, updatedAt: new Date().toISOString(), vectors: {} };
-  const missing: { id: string; tokens: number[] }[] = [];
-  let skipped = 0, billedTokens = 0, reused = 0;
-  for (const entry of entries) {
-    if (validVector(old.vectors[entry.id])) { next.vectors[entry.id] = old.vectors[entry.id]; reused++; continue; }
-    const tokens = embeddingTokens(embeddingText(entry));
-    if (!tokens.length || tokens.length > 8191) { skipped++; continue; }
-    missing.push({ id: entry.id, tokens });
+  if (process.argv.includes('--check')) {
+    const plan = planIndex(entries, old);
+    console.log(JSON.stringify({ passages: entries.length, indexed: plan.reused, missing: plan.missing.length, removed: plan.removed, oversizedUsingKeywordFallback: plan.skipped }, null, 2));
+  } else {
+    let checkpoint: SearchIndex | undefined;
+    try { checkpoint = JSON.parse(await readFile(checkpointPath, 'utf8')); } catch { /* Missing or corrupt cache is optional. */ }
+    const result = await updateIndex(entries, old, { checkpoint, embed, saveCheckpoint: index => atomicSave(checkpointPath, index) });
+    if (result.changed) await atomicSave(path, result.index);
+    const report = { complete: result.complete, changed: result.changed, indexed: result.indexed,
+      reused: result.reused, recovered: result.recovered, skipped: result.skipped, removed: result.removed,
+      pending: result.pending, billedTokens: result.billedTokens };
+    console.log(JSON.stringify({ ...report, successfulEmbeddingUSD: result.billedTokens * NANODOLLARS_PER_TOKEN / 1e9 }, null, 2));
+    if (!result.complete) {
+      console.error('Indexing incomplete: budget, credentials, provider, storage or oversized passages need attention. Existing index retained on a failed batch. Chat uses keyword fallback for missing passages.');
+      process.exitCode = 1;
+    }
   }
-  const save = async () => { await writeFile(new URL('./index.tmp', path), JSON.stringify(next)); await rename(new URL('./index.tmp', path), path); };
-  while (missing.length) {
-    const batch = [missing.shift()!]; let tokens = batch[0].tokens.length;
-    while (missing.length && batch.length < 64 && tokens + missing[0].tokens.length <= 32000) { const entry = missing.shift()!; batch.push(entry); tokens += entry.tokens.length; }
-    const vectors = await embed(batch.map(x => x.tokens));
-    if (!vectors) { await save(); throw new Error('Indexing paused safely: budget, provider or storage unavailable. Existing vectors are saved; retry resumes.'); }
-    batch.forEach((entry, i) => { next.vectors[entry.id] = vectors[i]; }); billedTokens += tokens;
-    await save();
-  }
-  await save();
-  console.log(JSON.stringify({ indexed: Object.keys(next.vectors).length, reused, oversizedUsingKeywordFallback: skipped,
-    billedTokens, embeddingUSD: billedTokens * .02 / 1e6, model: EMBEDDING_MODEL }, null, 2));
 }

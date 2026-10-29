@@ -6,6 +6,15 @@
 - Never create, open or propose a pull request. Do not force-push or overwrite unrelated work.
 - Keep API keys, environment files, deployment credentials and local build artifacts out of commits.
 
+## Knowledge publication
+
+- Knowledge changes pushed to `main` trigger the **Update knowledge index** workflow. It rebuilds source modules, embeds only changed or new passages, commits derived files directly to `main`, and deploys the knowledge and index together to the existing Sauce project.
+- After a knowledge update, wait for that workflow and inspect its result before reporting publication. Do not race it with a manual index run or deployment. Code-only changes outside its path filters keep the normal publishing workflow.
+- Use `npm run knowledge:check` for a free local coverage check. Routine builds and chats never re-index the library.
+- On a failed index batch, the workflow retains the working index, caches completed batches for retry, and publishes validated research with keyword fallback. The run is marked failed so the missing semantic coverage is visible. A build, push or deployment failure may prevent publication; verify the actual steps.
+- Retry through `gh workflow run knowledge-index.yml --ref main`, then wait for the run. Keep the $10 monthly budget, pricing expiry and evidence checks intact. Never raise the cap or repeatedly retry a blocked provider call automatically.
+- Do not force-push or promote a workflow build after `main` has advanced. Re-run against the current main revision if its concurrency guard stops publication.
+
 ## Interface styling
 
 - Use opaque, solid backgrounds for cards, buttons, inputs, menus, side panels and modal backdrops. Do not introduce glass effects, translucent fills, backdrop blur or decorative grain.
