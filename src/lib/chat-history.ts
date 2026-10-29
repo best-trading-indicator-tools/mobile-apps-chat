@@ -1,3 +1,4 @@
+import { storeVideoUrl, youtubePreviewUrl } from './store-preview-types';
 import { cleanAppContext, type AppContext } from "./app-profile";
 import { MODES, type ModeId } from "./modes";
 import type { ImageAttachment } from "./chat-types";
@@ -17,8 +18,9 @@ export type HistoryMessage = {
   appImages?: ImageAttachment[];
   images?: ImageAttachment[];
   imageNames?: string[];
-  video?: import("./video-types").VideoAttachment & { previewUrl?: string };
+  video?: import("./video-types").VideoAttachment & { previewUrl?: string; audioPreviewUrl?: string };
   videoName?: string;
+  videoSourceUrl?: string;
   applePolicy?: ApplePolicyCheck;
 };
 
@@ -74,6 +76,7 @@ export function savedMessages(value: unknown): HistoryMessage[] {
       ...(validMode(message.mode) ? { mode: message.mode } : {}),
       ...(message.role === "assistant" && cleanApplePolicyCheck(message.applePolicy) ? { applePolicy: cleanApplePolicyCheck(message.applePolicy) } : {}),
       ...(typeof message.video?.name === "string" ? { videoName: message.video.name.slice(0,160) } : typeof message.videoName === "string" ? { videoName: message.videoName.slice(0,160) } : {}),
+      ...(storeVideoUrl(message.video?.storePreviewUrl || message.videoSourceUrl) || youtubePreviewUrl(message.video?.storePreviewUrl || message.videoSourceUrl) ? { videoSourceUrl: storeVideoUrl(message.video?.storePreviewUrl || message.videoSourceUrl) || youtubePreviewUrl(message.video?.storePreviewUrl || message.videoSourceUrl) } : {}),
       imageNames: (Array.isArray(message.images) ? message.images.map((image: ImageAttachment) => image?.name) : Array.isArray(message.imageNames) ? message.imageNames : []).filter((name: unknown): name is string => typeof name === "string"),
     }))
     .filter(message => message.content.length > 0 || message.imageNames.length > 0 || !!message.videoName || !!message.replyStatus);

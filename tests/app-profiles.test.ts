@@ -118,11 +118,10 @@ test('image preparation honors text-only models, upload budget, failures and abo
  const textOnly = await prepareAppContext(profile, history, { ...conn, model: 'deepseek-v4-pro' }, signal(), fetchImage, async () => image);
  assert.equal(calls, 0); assert.match(textOnly.appContext.screenshotNote, /Text context only/);
  const full = await prepareAppContext(profile, [{ ...history[0], images: [image, image, image, image] }], conn, signal(), fetchImage, async () => image);
- assert.equal(calls, 0); assert.equal(full.appImages.length, 0);
+ assert.equal(calls, 1); assert.equal(full.appImages.length, 1);
  const ready = await prepareAppContext(profile, history, conn, signal(), fetchImage, async () => image);
  assert.equal(ready.appImages.length, 1); assert.deepEqual(ready.appContext.attachedScreenshots, [screen]);
- const failed = await prepareAppContext(profile, history, conn, signal(), async () => new Response(null, { status: 502 }), async () => image);
- assert.match(failed.appContext.screenshotNote, /1 could not be loaded/); assert.equal(failed.appContext.name, profile.name);
+ await assert.rejects(prepareAppContext(profile, history, conn, signal(), async () => new Response(null, { status: 502 }), async () => image), /Nothing has been sent/);
  const ctrl = new AbortController(); ctrl.abort();
  await assert.rejects(prepareAppContext(profile, history, conn, ctrl.signal, fetchImage, async () => image));
 });

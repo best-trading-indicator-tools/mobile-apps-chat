@@ -1,5 +1,6 @@
 import 'server-only';
 import { load } from 'cheerio';
+import { applePageMedia, googlePagePreviews, mergeStoreScreenshots } from './store-page-media';
 import { cleanListing, parseStoreUrl, storeAssetUrl, type StoreListing } from './app-profile';
 
 const USER_AGENT = 'Mozilla/5.0 (compatible; SauceAppProfile/1.0)';
@@ -56,8 +57,9 @@ export function parseAppleListing(raw: unknown, html: string, link: ReturnType<t
   const purchases = $('dt').filter((_, el) => $(el).text().trim() === 'In-App Purchases').next('dd').find('li').map((_, el) => {
     const spans = $(el).find('span'); return spans.length >= 2 ? `${spans.first().text().trim()}: ${spans.last().text().trim()}` : '';
   }).get().filter(Boolean);
-  const screenshots = [...(Array.isArray(app.screenshotUrls) ? app.screenshotUrls : []), ...(Array.isArray(app.ipadScreenshotUrls) ? app.ipadScreenshotUrls : [])];
-  return cleanListing({ ...link, language: 'Store locale; English requested', fetchedAt: now, name: str(app.trackName), developer: str(app.sellerName || app.artistName), description: str(app.description), category: str(app.primaryGenreName), icon: app.artworkUrl512 || app.artworkUrl100, screenshots,
+  const pageMedia = applePageMedia(html, link.appId);
+  const screenshots = mergeStoreScreenshots(pageMedia.screenshots, ...[app.screenshotUrls, app.ipadScreenshotUrls, app.appletvScreenshotUrls].map(value => Array.isArray(value) ? value.filter((v): v is string => typeof v === 'string') : []));
+  return cleanListing({ ...link, language: 'Store locale; English requested', fetchedAt: now, name: str(app.trackName), developer: str(app.sellerName || app.artistName), description: str(app.description), category: str(app.primaryGenreName), icon: app.artworkUrl512 || app.artworkUrl100, screenshots, previews: pageMedia.previews,
     downloadPrice: `${str(app.formattedPrice) || str(app.price) || 'Not exposed'}${app.currency ? ` (${app.currency})` : ''}`,
     purchases, pricingNote: 'Download price and publicly listed in-app purchases only. Offers may differ by user, region or date. Billing periods, active trials and the live paywall require confirmation.',
     rating: app.averageUserRating ? `${app.averageUserRating}/5 (${app.userRatingCount} ratings)` : '', version: str(app.version),
@@ -77,7 +79,7 @@ export function parseGoogleListing(html: string, link: ReturnType<typeof parseSt
   }).get().filter(Boolean);
   const body = $('body').clone(); body.find('script,style').remove();
   const iap = body.text().includes('In-app purchases');
-  return cleanListing({ ...link, language: 'en', fetchedAt: now, name: str(app.name), developer: str(author?.name), description, category: str(app.applicationCategory), icon: app.image, screenshots,
+  return cleanListing({ ...link, language: 'en', fetchedAt: now, name: str(app.name), developer: str(author?.name), description, category: str(app.applicationCategory), icon: app.image, screenshots, previews: googlePagePreviews(html),
     downloadPrice: offers?.price !== undefined ? `${Number(offers.price) === 0 ? 'Free' : str(offers.price)}${offers.priceCurrency ? ` (${offers.priceCurrency})` : ''}` : 'Not exposed', purchases: [],
     pricingNote: iap ? 'In-app purchases are advertised. Google Play did not expose individual subscription plans or trials in the public structured listing. Confirm current prices with the app owner or a paywall screenshot.' : 'Public download price only. Absence of listed purchases does not prove that the app has no subscriptions or paid plans.',
     rating: rating?.ratingValue ? `${Number(rating.ratingValue).toFixed(1)}/5 (${str(rating.ratingCount)} ratings)` : '', version: '',

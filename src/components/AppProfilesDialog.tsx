@@ -145,18 +145,19 @@ export function AppProfilesDialog() {
           <p className="mt-2 text-xs">{[listing.rating, listing.version && `Version ${listing.version}`].filter(Boolean).join(' · ')}</p>
         </details>
         {listing.warnings.map(w => <p key={w} className="mt-2 text-xs text-amber-200/80">{w}</p>)}
-        {!!listing.screenshots.length && <div className="mt-4"><p className="mb-2 text-xs text-muted">ASO screenshots · Select up to 4 across both stores for chat context</p>
+        {!!listing.screenshots.length && <div className="mt-4"><div className="mb-2 flex flex-wrap items-center gap-3 text-xs"><p className="text-muted">ASO screenshots · {listing.screenshots.filter(src => draft.selectedScreenshots.includes(src)).length}/{listing.screenshots.length} selected</p><button type="button" className="text-sauce" onClick={() => update({ selectedScreenshots: [...new Set([...draft.selectedScreenshots, ...listing.screenshots])] })}>Select all</button><button type="button" className="text-muted" onClick={() => update({ selectedScreenshots: draft.selectedScreenshots.filter(src => !listing.screenshots.includes(src)) })}>Deselect all</button></div>
           <div className="flex gap-2 overflow-x-auto pb-2">{listing.screenshots.map((src, i) => {
             const selected = draft.selectedScreenshots.includes(src);
-            return <button key={src} aria-label={`${listing.platform === 'apple' ? 'App Store' : 'Google Play'} screenshot ${i + 1}`} aria-pressed={selected} disabled={!selected && draft.selectedScreenshots.length >= 4}
+            return <button key={src} aria-label={`${listing.platform === 'apple' ? 'App Store' : 'Google Play'} screenshot ${i + 1}`} aria-pressed={selected}
               onClick={() => update({ selectedScreenshots: selected ? draft.selectedScreenshots.filter(s => s !== src) : [...draft.selectedScreenshots, src] })}
               className={`relative h-36 w-20 shrink-0 overflow-hidden rounded-lg border-2 ${selected ? 'border-sauce' : 'border-transparent opacity-60'} disabled:opacity-30`}>
               <img src={src} alt={`Store screenshot ${i + 1}`} loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-contain" />
               {selected && <span className="absolute right-0 top-0 rounded-bl-md bg-sauce px-1.5 text-xs text-black">✓</span>}
             </button>;
           })}</div></div>}
+        {!!listing.previews?.length && <div className="mt-4 rounded-xl border border-line bg-[#18181d] p-3"><p className="text-sm font-medium">Store previews · {listing.previews.length}</p>{listing.previews.map(preview => <div key={preview.url} className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs"><a href={preview.url} target="_blank" rel="noreferrer" className="text-sauce">{preview.label} ↗</a><span className="text-muted">Linked · review in chat</span></div>)}<p className="mt-2 text-xs text-dim">Review previews in chat using sampled frames and available audio. Google Play may expose only a short clip; upload the full YouTube video for a complete review.</p></div>}
       </section>)}
-      {!!draft.listings.length && <label className="flex items-start gap-2 text-sm text-muted"><input type="checkbox" className="mt-1 accent-orange-500" checked={draft.includeScreenshots} onChange={e => update({ includeScreenshots: e.target.checked })} /><span>Include selected screenshots with vision-capable models<span className="mt-1 block text-xs text-dim">Your own uploads take priority. Store images are ASO assets, not a recording of the onboarding.</span></span></label>}
+      {!!draft.listings.length && <label className="flex items-start gap-2 text-sm text-muted"><input type="checkbox" className="mt-1 accent-orange-500" checked={draft.includeScreenshots} onChange={e => update({ includeScreenshots: e.target.checked })} /><span>Include selected screenshots with vision-capable models<span className="mt-1 block text-xs text-dim">All selected screenshots are included in store order and compressed to fit. Store images are ASO assets, not a recording of the onboarding.</span></span></label>}
       {draft.listings.some(listing => listing.description.trim()) ? <div className="rounded-xl border border-line bg-[#18181d] p-4">
         <p className="text-sm font-medium">Audience from your store listing</p>
         <p className="mt-1 text-xs leading-relaxed text-muted">Your mentors will use the app description to understand who it’s for. No need to fill this in again.</p>

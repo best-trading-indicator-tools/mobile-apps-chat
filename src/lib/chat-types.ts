@@ -19,6 +19,8 @@ export type ChatTurn = {
 };
 
 export const MAX_IMAGES_PER_MESSAGE = 4;
+// Keep combined screenshots and sampled video frames within the smallest supported vision request.
+export const MAX_VISUAL_IMAGES = 100;
 export const MAX_IMAGE_BYTES = 450_000;
 export const MAX_TOTAL_IMAGE_BYTES = 2_400_000;
 export const MAX_REQUEST_BYTES = 4_000_000;

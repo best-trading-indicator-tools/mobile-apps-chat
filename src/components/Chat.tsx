@@ -12,7 +12,11 @@ import { SettingsButton } from "@/components/SettingsDialog";
 import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
 import { isAdaptyExpert, isPaywallExpert, personaSubtitle, personaProfile, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/modes";
+import { VideoPlayer } from './VideoPlayer';
 import { VideoAttachmentEditor } from "@/components/VideoAttachmentEditor";
+import { prepareStorePreview } from '@/lib/store-preview-client';
+import type { StorePreview } from '@/lib/store-preview-types';
+import { StorePreviewList } from './StorePreviewList';
 import { prepareVideo } from "@/lib/videos";
 import { reviewVideoAudio } from "@/lib/video-audio-review";
 import { type PreparedVideo } from "@/lib/video-types";
@@ -191,7 +195,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
     setPreparing(true); setPrepareStatus("Preparing pictures…"); setError(null);
     const controller = new AbortController(); prepareAbort.current = controller;
     try {
-      const prepared = await Promise.all(imageFiles.map(prepareImage));
+      const prepared = await Promise.all(imageFiles.map(file => prepareImage(file)));
       const clip = videoFiles[0] ? await prepareVideo(videoFiles[0], controller.signal, setPrepareStatus) : null;
       controller.signal.throwIfAborted();
       setImages(previous => [...previous, ...prepared]);
@@ -200,8 +204,21 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
     finally { preparingRef.current = false; setPreparing(false); prepareAbort.current = null; }
   }
 
+  async function addStorePreview(preview: StorePreview) {
+    if (!appProfile || preparingRef.current || sendingRef.current || transcribing) return;
+    if (video) { setError("Remove or send the current video before reviewing another preview."); return; }
+    preparingRef.current = true; setPreparing(true); setError(null);
+    const controller = new AbortController(); prepareAbort.current = controller;
+    try {
+      const clip = await prepareStorePreview(preview, appProfile.name, controller.signal, setPrepareStatus);
+      videoUrls.current.add(clip.previewUrl); if (clip.audioPreviewUrl) videoUrls.current.add(clip.audioPreviewUrl); setVideo(clip);
+      if (!input.trim()) setInput("Review my store preview alongside the screenshots. What should I keep, change, or test first?");
+    } catch (e) { if (!controller.signal.aborted) setError((e as Error).message); }
+    finally { preparingRef.current = false; setPreparing(false); prepareAbort.current = null; }
+  }
+
   function removeVideo() {
-    if (video) { URL.revokeObjectURL(video.previewUrl); videoUrls.current.delete(video.previewUrl); }
+    if (video) { for (const url of [video.previewUrl, video.audioPreviewUrl]) if (url) { URL.revokeObjectURL(url); videoUrls.current.delete(url); } }
     setVideo(null); setTranscribing(false);
   }
   useEffect(() => {
@@ -481,8 +498,9 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
               </select>
               <button disabled={streaming} onClick={() => openAppProfiles({ id: appProfile?.id, quickSelect: !appProfile, onSelect: setAppProfileId })} className="text-sauce disabled:opacity-40">{appProfile ? 'Edit app' : '+ Add app'}</button>
               {appProfile && <button disabled={streaming} onClick={() => openAppMemory(appProfile.id)} className="text-sauce disabled:opacity-40">App memory{appProfile.memories?.length ? ` (${appProfile.memories.length})` : ''}</button>}
-              {appProfile && <span className="text-dim">Shared with all mentors{appProfile.includeScreenshots && appProfile.selectedScreenshots.length > 0 ? ` · ${!conn ? `${appProfile.selectedScreenshots.length} ASO images with a vision model` : supportsImages(conn.provider, conn.model) ? `${appProfile.selectedScreenshots.length} ASO images when space allows` : 'text only with this model'}` : ''}</span>}
+              {appProfile && <span className="text-dim">Shared with all mentors{appProfile.includeScreenshots && appProfile.selectedScreenshots.length > 0 ? ` · ${!conn ? `${appProfile.selectedScreenshots.length} ASO images with a vision model` : supportsImages(conn.provider, conn.model) ? `${appProfile.selectedScreenshots.length} ASO images included` : 'text only with this model'}` : ''}</span>}
             </div>
+            {appProfile && <StorePreviewList profile={appProfile} messages={messages} preparedUrl={video?.storePreviewUrl} disabled={streaming || preparing || transcribing || !!video} onReview={addStorePreview} onUpload={() => fileRef.current?.click()} />}
             <div role="group" aria-label="Chat mode" className="mb-2 flex flex-wrap items-center gap-1.5">
               {MODES.map((m) => (
                 <button
@@ -709,7 +727,7 @@ function Message({ msg, founder, pending, onRetry, retryDisabled }: { msg: Msg; 
             <img src={image.dataUrl} alt={image.name} className="max-h-64 max-w-full w-36 rounded-xl object-contain bg-black/20" />
           </a>)}</div> : msg.imageNames?.length ? <p className="mb-2 text-xs text-muted">{msg.imageNames.length} earlier screenshot(s). Reattach to include them in this conversation.</p> : null}
           {msg.video ? <div className="mb-3">
-            {msg.video.previewUrl && <video src={msg.video.previewUrl} controls playsInline preload="metadata" aria-label={`Attached video ${msg.video.name}`} className="mb-2 max-h-64 max-w-full rounded-xl" />}
+            {msg.video.previewUrl && <VideoPlayer src={msg.video.previewUrl} audioSrc={msg.video.audioPreviewUrl} label={`Attached video ${msg.video.name}`} className="mb-2 max-h-64 max-w-full rounded-xl" />}
             <p className="text-xs text-muted">{msg.video.name} · {msg.video.times.length} sampled frames · {msg.video.transcript ? "speech transcript included" : msg.video.audio?.speech === 'not-detected' ? "no speech detected" : "no transcript"}{msg.video.audio?.listening ? " · listening notes included" : msg.video.audio?.metrics ? " · audio level checks included" : ""}</p>
             {msg.video.audio?.listeningFailed && <p className="mt-1 text-xs text-sauce">Sound review could not finish. Feedback uses available frames, speech text and level checks{msg.video.audio.listening ? ", plus the audio intervals that completed" : ""}.</p>}
           </div> : msg.videoName ? <p className="mb-2 text-xs text-muted">Earlier video: {msg.videoName}. Reattach to include its frames and speech transcript.</p> : null}

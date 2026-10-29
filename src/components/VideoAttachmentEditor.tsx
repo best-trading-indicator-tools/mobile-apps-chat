@@ -1,5 +1,7 @@
 "use client";
 
+import { youtubePreviewUrl } from '@/lib/store-preview-types';
+import { VideoPlayer } from './VideoPlayer';
 import { useEffect, useRef, useState } from 'react';
 import { analyzeVideoAudio } from '@/lib/video-transcription';
 import { supportsAudioReview } from '@/lib/audio-types';
@@ -17,7 +19,7 @@ export function VideoAttachmentEditor({video,onChange,onRemove,onBusy,provider}:
     const controller=new AbortController();abort.current=controller;
     setBusy(true);setWarning('');notify.current(true);
     try {
-      const {warning:issue,...result}=await analyzeVideoAudio(current.current.file,controller.signal,setStatus);
+      const {warning:issue,...result}=await analyzeVideoAudio(current.current.audioFile || current.current.file,controller.signal,setStatus);
       if(!controller.signal.aborted) {
         change.current({...current.current,...result});
         setWarning(issue || '');
@@ -33,10 +35,11 @@ export function VideoAttachmentEditor({video,onChange,onRemove,onBusy,provider}:
   const summary = video.transcript ? `${video.transcriptSource === 'provided' ? 'Speech transcript' : 'Speech transcribed automatically'} · included in your review` : video.audio?.speech === 'not-detected' ? 'No speech detected · no transcript needed' : 'No transcript available · you can still get feedback';
   return <div className="mb-3 rounded-2xl border border-line bg-panel p-3 text-xs">
     <div className="flex items-start gap-3">
-      <video src={video.previewUrl} controls playsInline preload="metadata" className="max-h-40 w-32 shrink-0 rounded-lg bg-black" aria-label={`Preview ${video.name}`} />
+      <VideoPlayer src={video.previewUrl} audioSrc={video.audioPreviewUrl} label={`Preview ${video.name}`} className="max-h-40 w-32 shrink-0 rounded-lg bg-black" />
       <div className="min-w-0 flex-1">
         <p className="truncate font-medium" title={video.name}>{video.name}</p>
         <p className="mt-1 text-dim">{videoTime(video.duration)} · {video.width} × {video.height}</p>
+        <p className="mt-2 text-muted">{youtubePreviewUrl(video.storePreviewUrl) ? "Store clip ready · full YouTube video not included. Send to analyze this excerpt." : video.storePreviewUrl ? "Store preview ready · sampled frames. Send to analyze." : "Ready to review."}</p>
         <p className="mt-2 text-muted">Feedback on what to keep, what to change and why.</p>
       </div>
       <button type="button" onClick={()=>{abort.current?.abort();onRemove();}} aria-label={`Remove video ${video.name}`} className="rounded px-2 py-1 text-muted hover:bg-white/10">×</button>
