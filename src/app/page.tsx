@@ -6,6 +6,7 @@ import { WelcomeButton } from "@/components/WelcomeTour";
 import { formatMonthlyRevenue, personaExpertise, RANKED, PERSONA_ROSTER, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/modes";
 import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
+import { WhySauce } from "@/components/WhySauce";
 
 const MODE_SAMPLES: Record<ModeId, string> = {
   normal: "Post 3 slideshows a day on 5 fresh accounts for 30 days before you touch paid. Most of you quit on day 9.",
@@ -85,6 +86,8 @@ export default function Home() {
           <Link href="/chat/apple-reviewer" className="rounded-full border border-emerald-300/20 bg-emerald-300/5 px-4 py-2 text-emerald-200 hover:bg-emerald-300/10">Apple’s guidelines built into mobile app advice ↗</Link>
         </div>
       </section>
+
+      <WhySauce />
 
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
         <Link href="/chat/adapty?mode=roast" className="group glass flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-violet-400/20 transition hover:border-violet-400/40">
