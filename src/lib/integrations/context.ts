@@ -11,7 +11,9 @@ import { APPLE_GUIDELINES_URL } from '@/lib/apple-policy-types';
 import { personaPrompt, modePrompt } from '@/lib/prompt';
 import { FOLLOWUP_INSTRUCTIONS } from '@/lib/chat-followups';
 // Web-chat button metadata the host is told to ignore anyway: no need to send it.
-const withoutChatUi = (text: string) => text.split(FOLLOWUP_INSTRUCTIONS).join('');
+const withoutChatUi = (text: string) => text.split(FOLLOWUP_INSTRUCTIONS).join('')
+  .replace(/\n*After (?:every|each) reply,? (?:on a new line, add exactly one block|add three short questions)[\s\S]*?<\/followups>\n*/g, '\n\n')
+  .replace(/ Still emit the required hidden <followups> block exactly as instructed;[^.]*\./g, '');
 import { replyStyle } from '@/lib/reply-style';
 import { REVIEW_JUDGMENT } from '@/lib/review-judgment';
 import { appleGuidelinesContext, currentAppleGuidelines } from '@/lib/apple-guidelines';
