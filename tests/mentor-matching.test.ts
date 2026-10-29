@@ -68,17 +68,21 @@ test('matching handles a stuck body, an HTML gateway error, cancellation, and a 
   } finally { globalThis.fetch = original; }
 });
 
-test('fast JSON is limited to matching and does not turn off thinking for normal DeepSeek chat', async () => {
+test('fast JSON is limited to matching; DeepSeek thinks only for medium-effort chat and reports it', async () => {
   const original = globalThis.fetch;
   let sent: Record<string, unknown> = {};
   globalThis.fetch = async (_url, init) => {
     sent = JSON.parse(String(init?.body));
-    return new Response('data: {"choices":[{"delta":{"content":"hello"}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+    return new Response('data: {"choices":[{"delta":{"reasoning_content":"hmm"}}]}\n\ndata: {"choices":[{"delta":{"content":"hello"}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
   };
   try {
     for await (const text of streamChat('deepseek', { apiKey: 'test-key', model: 'deepseek-v4-pro', persona: 'Test', mode: 'Normal', effort: 'low', messages: [{ role: 'user', content: 'Hello' }] })) assert.equal(text, 'hello');
-    assert.equal(sent.thinking, undefined);
+    assert.deepEqual(sent.thinking, { type: 'disabled' });
     assert.equal(sent.response_format, undefined);
+    let thinking = 0;
+    for await (const text of streamChat('deepseek', { apiKey: 'test-key', model: 'deepseek-v4-pro', persona: 'Test', mode: 'Deep dive', effort: 'medium', onThinking: () => thinking++, messages: [{ role: 'user', content: 'Hello' }] })) assert.equal(text, 'hello');
+    assert.equal(sent.thinking, undefined);
+    assert.equal(thinking, 1);
   } finally { globalThis.fetch = original; }
 });
 

@@ -22,6 +22,8 @@ export type HistoryMessage = {
   videoName?: string;
   videoSourceUrl?: string;
   applePolicy?: ApplePolicyCheck;
+  // Live only, never saved: when a reasoning model started thinking on this pending reply.
+  thinkingSince?: number;
 };
 
 export type Conversation = {

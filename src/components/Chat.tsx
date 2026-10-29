@@ -771,6 +771,15 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
   );
 }
 
+function ThinkingTime({ since }: { since: number }) {
+  const [now, setNow] = useState(since);
+  useEffect(() => {
+    const timer = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(timer);
+  }, []);
+  return <span className="text-xs text-dim" role="status">Thinking… {Math.max(0, Math.round((now - since) / 1000))}s</span>;
+}
+
 function Message({ msg, founder, pending, waiting, onRetry, retryDisabled }: { msg: Msg; founder: Founder; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean }) {
   if (msg.role === "user") {
     return (
@@ -819,10 +828,13 @@ function Message({ msg, founder, pending, waiting, onRetry, retryDisabled }: { m
             </ReactMarkdown>
           </div>
         ) : pending ? (
-          <div className="typing flex gap-1 pt-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-muted" />
-            <span className="h-1.5 w-1.5 rounded-full bg-muted" />
-            <span className="h-1.5 w-1.5 rounded-full bg-muted" />
+          <div className="flex items-center gap-3 pt-2">
+            <div className="typing flex gap-1">
+              <span className="h-1.5 w-1.5 rounded-full bg-muted" />
+              <span className="h-1.5 w-1.5 rounded-full bg-muted" />
+              <span className="h-1.5 w-1.5 rounded-full bg-muted" />
+            </div>
+            {msg.thinkingSince && <ThinkingTime since={msg.thinkingSince} />}
           </div>
         ) : null}
         {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">{waiting ? "Waiting for their turn…" : "Preparing context…"}</p>}

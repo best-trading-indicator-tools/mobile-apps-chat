@@ -21,6 +21,8 @@ export type ChatRequest = {
   backgroundTask?: boolean;
   messages: ChatTurn[];
   signal?: AbortSignal;
+  // Called once when the model starts reasoning, so callers can show progress before any text.
+  onThinking?: () => void;
 };
 
 type CompatibleProvider = Exclude<ProviderId, "anthropic">;
@@ -125,13 +127,16 @@ async function* streamCompletions(provider: "deepseek" | "gemini", req: ChatRequ
     ],
     max_tokens: req.maxOutputTokens ?? MAX_MENTOR_OUTPUT_TOKENS,
     ...(provider === "gemini" ? { reasoning_effort: req.effort } : {}),
-    ...((req.fastJson || req.backgroundTask) && provider === "deepseek" ? { thinking: { type: "disabled" } } : {}),
+    // DeepSeek ignores effort and thinks at high effort for minutes, so low-effort modes skip thinking.
+    ...((req.fastJson || req.backgroundTask || req.effort === "low") && provider === "deepseek" ? { thinking: { type: "disabled" } } : {}),
     ...(req.fastJson && provider === "deepseek" ? { response_format: { type: "json_object" as const } } : {}),
     stream: true,
   }, { signal: req.signal });
+  let thinking = false;
   for await (const chunk of stream) {
-    const text = chunk.choices[0]?.delta?.content;
-    if (text) yield text;
+    const delta = chunk.choices[0]?.delta as { content?: string | null; reasoning_content?: string | null } | undefined;
+    if (delta?.reasoning_content && !thinking) { thinking = true; req.onThinking?.(); }
+    if (delta?.content) yield delta.content;
   }
 }
 

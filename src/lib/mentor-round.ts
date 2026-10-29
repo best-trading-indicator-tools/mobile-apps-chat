@@ -94,6 +94,7 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
         if (event.type === 'error') throw new Error(event.message);
         if (event.type === 'done') completed = true;
         if (event.type === 'delta' && typeof event.text === 'string') reply = { ...reply, content: reply.content + event.text };
+        if (event.type === 'thinking') reply = { ...reply, thinkingSince: Date.now() };
         if (event.type === 'apple-policy') reply = { ...reply, applePolicy: cleanApplePolicyCheck(event.check) };
         if (event.type === 'retrieval-context' && typeof event.token === 'string' && event.token.length <= 24000) retrievalToken = event.token;
       };

@@ -70,11 +70,16 @@ export async function POST(request: Request) {
   const conversation = mentorContext(messages, slug, body.hostSlug || slug);
   const actors = body.hybridSearch === false || process.env.SAUCE_HYBRID_SEARCH !== 'enabled' ? null : await authorizeSearch(request, provider, apiKey);
   const retrieval = actors ? await retrieveHybrid(slug, messages, participants, apiKey, body.retrievalToken, abort.signal, actors) : {};
+  let markThinking = () => {};
+  const thinking = new Promise<"thinking">(resolve => { markThinking = () => resolve("thinking"); });
   const deltas = streamChat(provider, {
     apiKey, model, ...buildChatPrompt(founder, messages, typeof mode === "string" ? mode : undefined, participants, apple, false, retrieval.selection), messages: conversation, signal: abort.signal,
+    onThinking: () => markThinking(),
   });
-  let first: IteratorResult<string>;
-  try { first = await deltas.next(); }
+  // Reasoning can take minutes. Once it starts the provider has accepted the request, so stream progress now.
+  const first = deltas.next();
+  let started: IteratorResult<string> | "thinking";
+  try { started = await Promise.race([first, thinking]); }
   catch (err) { cleanup(); const detail = describeError(err); return error(detail.message, detail.status); }
   const encoder = new TextEncoder();
   const encode = (event: object) => encoder.encode(JSON.stringify(event) + "\n");
@@ -83,10 +88,11 @@ export async function POST(request: Request) {
     start(controller) {
       controller.enqueue(encode({ type: "apple-policy", check: apple.check }));
       if (retrieval.token) controller.enqueue(encode({ type: 'retrieval-context', token: retrieval.token }));
+      if (started === "thinking") controller.enqueue(encode({ type: "thinking" }));
     },
     async pull(controller) {
       try {
-        const chunk = firstPending ? first : await deltas.next();
+        const chunk = firstPending ? await first : await deltas.next();
         firstPending = false;
         if (chunk.done) {
           controller.enqueue(encode({ type: "done" })); controller.close(); cleanup();
