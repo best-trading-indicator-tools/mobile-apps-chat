@@ -7,6 +7,7 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { remarkChatLayout, withoutEmDashes } from "@/lib/chat-markdown";
 import { SourceLibrary } from "@/components/SourceLibrary";
+import { useChatScroll } from './use-chat-scroll';
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
@@ -151,9 +152,8 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   const [streaming, setStreaming] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const abortRef = useRef<AbortController | null>(null);
-  const scrollRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
-  const stickRef = useRef(true);
+  const { scrollRef, following, jumpToLatest, scrollEvents } = useChatScroll(messages, error, streaming);
   const [listening, setListening] = useState(false);
   const voiceSupported = useSyncExternalStore(noopSubscribe, () => !!getRecognition(), () => false);
   const recognitionRef = useRef<Recognition | null>(null);
@@ -300,11 +300,6 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
     return () => { window.removeEventListener("pagehide", flush); flush(); };
   }, [onSave]);
 
-  useEffect(() => {
-    const el = scrollRef.current;
-    if (el && stickRef.current) el.scrollTop = el.scrollHeight;
-  }, [messages, error, streaming]);
-
   const send = useCallback(
     async (text: string) => {
       const content = text.trim();
@@ -330,7 +325,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
       sendingRef.current = true;
       setMentionDismissed(true);
       setInput(""); setImages([]); setVideo(null);
-      stickRef.current = true;
+      jumpToLatest();
       const history: Msg[] = [...messages, { role: "user", content: content || (video ? "Review this video." : "Review these pictures."), ...(images.length ? { images } : {}), ...(video ? { video } : {}) }];
       const queued: Msg[] = participants.map(slug => ({ role: "assistant", personaSlug: slug, content: "", mode, replyStatus: "queued" }));
       setMessages([...history, ...queued]);
@@ -371,10 +366,10 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         setMessages(messages); setInput(text); setImages(images); setVideo(preparedVideo);
       } finally {
         setAudioStatus(""); setStreaming(false); sendingRef.current = false; abortRef.current = null;
-        inputRef.current?.focus();
+        inputRef.current?.focus({ preventScroll: true });
       }
     },
-    [conn, founder.slug, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings],
+    [conn, founder.slug, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, jumpToLatest],
   );
 
   async function retryReply(index: number) {
@@ -432,11 +427,11 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
 
         <div
           ref={scrollRef}
-          onScroll={(e) => {
-            const el = e.currentTarget;
-            stickRef.current = el.scrollHeight - el.scrollTop - el.clientHeight < 80;
-          }}
-          className="relative flex-1 overflow-y-auto"
+          {...scrollEvents}
+          role="region"
+          aria-label="Conversation messages"
+          tabIndex={0}
+          className="relative min-h-0 flex-1 overflow-y-auto outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-sauce"
         >
           <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-10 pt-8">
             <Link href="/start" className="mb-5 inline-flex rounded-full border border-line px-3 py-2 text-xs text-muted hover:text-text">Find the right mentors for a problem ↗</Link>
@@ -486,6 +481,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
 
         {/* Composer */}
         <div className="relative z-10 border-t border-line bg-bg/80 backdrop-blur-xl">
+          {!following && messages.length > 0 && <button type="button" onClick={jumpToLatest} className="absolute bottom-full left-1/2 mb-3 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#45454d] bg-[#25252c] px-4 py-2 text-xs font-medium text-text shadow-lg hover:bg-[#33333c]">↓ Jump to latest</button>}
           <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pt-3 pb-4">
             <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
               <label htmlFor="chat-app-context" className="text-dim">App context</label>
