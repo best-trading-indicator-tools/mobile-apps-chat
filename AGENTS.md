@@ -6,6 +6,11 @@
 - Never create, open or propose a pull request. Do not force-push or overwrite unrelated work.
 - Keep API keys, environment files, deployment credentials and local build artifacts out of commits.
 
+## Interface styling
+
+- Use opaque, solid backgrounds for cards, buttons, inputs, menus, side panels and modal backdrops. Do not introduce glass effects, translucent fills, backdrop blur or decorative grain.
+- Keep the dark palette, clear borders and distinct hover/selected states. Transparent pixels in icons and image assets are fine.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

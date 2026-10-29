@@ -3,16 +3,16 @@
 :root {
   --bg: #07070a;
   --bg-2: #0c0c10;
-  --panel: rgba(255, 255, 255, 0.035);
-  --panel-strong: rgba(255, 255, 255, 0.06);
-  --line: rgba(255, 255, 255, 0.08);
-  --line-strong: rgba(255, 255, 255, 0.14);
+  --panel: #19191f;
+  --panel-strong: #27272f;
+  --line: #32323a;
+  --line-strong: #4a4a55;
   --text: #f5f5f4;
   --muted: #a8a29e;
   --dim: #78716c;
   --sauce: #ff6a2b;
   --sauce-2: #ff2e63;
-  --sauce-soft: rgba(255, 106, 43, 0.14);
+  --sauce-soft: #342219;
   --good: #4ade80;
   color-scheme: dark;
 }
@@ -29,6 +29,7 @@
   --color-dim: var(--dim);
   --color-sauce: var(--sauce);
   --color-sauce-2: var(--sauce-2);
+  --color-sauce-soft: var(--sauce-soft);
   --color-good: var(--good);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
@@ -48,19 +49,8 @@ body {
 }
 
 ::selection {
-  background: rgba(255, 106, 43, 0.35);
+  background: #873d23;
   color: #fff;
-}
-
-/* Soft film grain over everything for a printed, premium texture */
-.grain::before {
-  content: "";
-  position: fixed;
-  inset: -50%;
-  z-index: 60;
-  pointer-events: none;
-  opacity: 0.035;
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
 }
 
 .sauce-text {
@@ -78,12 +68,12 @@ body {
   box-shadow: inset 0 0 0 1px var(--line);
 }
 
-.glass {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
-  box-shadow:
-    inset 0 0 0 1px var(--line),
-    0 20px 60px -30px rgba(0, 0, 0, 0.8);
-  backdrop-filter: blur(18px);
+/* Opaque surfaces keep content separate from the page beneath it. */
+@layer components {
+  .surface-panel {
+    background-color: var(--panel);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
 }
 
 .scrollbar-none::-webkit-scrollbar {
@@ -95,11 +85,9 @@ body {
 
 @keyframes rise {
   from {
-    opacity: 0;
     transform: translateY(8px);
   }
   to {
-    opacity: 1;
     transform: none;
   }
 }
@@ -187,7 +175,7 @@ body {
 .prose-chat code {
   font-family: var(--font-geist-mono), ui-monospace, monospace;
   font-size: 0.88em;
-  background: transparent;
+  background: var(--bg);
   padding: 0.12em 0.35em;
   border-radius: 6px;
 }
@@ -199,7 +187,7 @@ body {
   overflow-x: auto;
 }
 .prose-chat pre code {
-  background: none;
+  background: var(--bg-2);
   padding: 0;
 }
 .prose-chat blockquote {

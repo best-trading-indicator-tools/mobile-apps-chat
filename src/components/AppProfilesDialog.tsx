@@ -8,7 +8,7 @@ import { StoreAppSearch } from './StoreAppSearch';
 import { StorePlatformIcon } from './StorePlatformIcon';
 import { APP_STAGES, BUSINESS_MODELS } from '@/lib/app-memory';
 const field = 'w-full rounded-xl border border-line-strong bg-bg px-3 py-2.5 text-sm outline-none focus:border-sauce';
-const button = 'rounded-xl border border-line-strong px-3 py-2 text-sm text-muted hover:text-text hover:bg-white/5 disabled:opacity-40';
+const button = 'bg-panel rounded-xl border border-line-strong px-3 py-2 text-sm text-muted hover:text-text hover:bg-panel-strong disabled:opacity-40';
 
 export function AppProfilesDialog() {
   const library = useAppProfiles();
@@ -87,14 +87,14 @@ export function AppProfilesDialog() {
   } catch { /* Wait for a valid store link before showing region options. */ }
   if (!open) return null;
   return <dialog ref={dialog} aria-labelledby="apps-title" onCancel={event => { event.preventDefault(); close(); }} onKeyDown={trapDialogFocus}
-    className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto rounded-3xl border border-line-strong bg-[#111114] p-5 text-text shadow-2xl backdrop:bg-black/75 sm:p-7">
+    className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto rounded-3xl border border-line-strong bg-[#111114] p-5 text-text shadow-2xl backdrop:bg-bg sm:p-7">
     <div className="mb-5 flex items-start justify-between gap-4">
       <div><p className="eyebrow mb-2 text-sauce">YOUR APP CONTEXT</p><h2 id="apps-title" className="text-2xl font-semibold">{quickSelect ? 'Choose your app.' : draft ? 'Tell us once.' : 'My apps'}</h2><p className="mt-2 text-sm text-muted">{quickSelect ? 'Select one app. We’ll save its public listing and return to your brief.' : 'Save your app details. Bring them into any persona chat.'}</p></div>
       <button onClick={close} className="rounded-lg px-2 py-1 text-xl text-muted" aria-label="Close app profiles">×</button>
     </div>
-    {(error || library.error) && <p role="alert" className="mb-4 rounded-xl border border-red-400/20 p-3 text-sm text-red-200">{error || library.error}</p>}
+    {(error || library.error) && <p role="alert" className="mb-4 rounded-xl border border-[#65343c] p-3 text-sm text-red-200 bg-panel">{error || library.error}</p>}
     {!draft ? <>
-      <div className="space-y-2">{library.profiles.map(profile => <div key={profile.id} className="flex items-center gap-3 rounded-xl border border-line p-3">
+      <div className="space-y-2">{library.profiles.map(profile => <div key={profile.id} className="flex items-center gap-3 rounded-xl border border-line p-3 bg-panel">
         {profile.listings[0]?.icon && <img src={profile.listings[0].icon} alt="" referrerPolicy="no-referrer" className="h-10 w-10 rounded-xl object-cover" />}
         <div className="min-w-0 flex-1"><p className="flex items-center gap-1.5"><span className="truncate font-medium">{profile.name}</span>{profile.listings.map(listing => <StorePlatformIcon key={listing.platform} platform={listing.platform} />)}</p><p className="text-xs text-dim">{library.defaultId === profile.id ? 'Default for new chats' : `${profile.listings.length} linked stores`}</p></div>
         <button className={button} onClick={() => { setDraft(profile); setQuickSelect(false); setError(''); }}>Edit</button>
@@ -102,10 +102,10 @@ export function AppProfilesDialog() {
       </div>)}</div>
       <div className="mt-5 flex flex-wrap gap-3"><button className={button} onClick={() => { setDraft(emptyAppProfile()); setError(''); }}>+ Add app</button><button className={button} onClick={() => chooseApp(null)}>Use no app context</button></div>
     </> : <div className="space-y-5">
-      <div className="rounded-2xl border border-line p-4">
+      <div className="rounded-2xl border border-line p-4 bg-panel">
         <div role="group" aria-label="Find your app" className="mb-4 flex gap-2">
-          <button type="button" aria-pressed={importMode === 'search'} disabled={busy} onClick={() => setImportMode('search')} className={`${button} ${importMode === 'search' ? '!border-sauce/40 !text-sauce bg-sauce/10' : ''}`}>Search by name</button>
-          <button type="button" aria-pressed={importMode === 'url'} disabled={busy} onClick={() => setImportMode('url')} className={`${button} ${importMode === 'url' ? '!border-sauce/40 !text-sauce bg-sauce/10' : ''}`}>Paste URL</button>
+          <button type="button" aria-pressed={importMode === 'search'} disabled={busy} onClick={() => setImportMode('search')} className={`${button} ${importMode === 'search' ? '!border-sauce !text-sauce !bg-sauce-soft' : ''}`}>Search by name</button>
+          <button type="button" aria-pressed={importMode === 'url'} disabled={busy} onClick={() => setImportMode('url')} className={`${button} ${importMode === 'url' ? '!border-sauce !text-sauce !bg-sauce-soft' : ''}`}>Paste URL</button>
         </div>
         {importMode === 'search' ? <StoreAppSearch country={country} onCountry={setCountry} listings={draft.listings} disabled={busy} quickSelect={quickSelect} onSelect={link => void importLink(link)} /> : <>
         <label htmlFor="app-store-url" className="mb-2 block text-sm font-medium">Import an App Store or Google Play link</label>
@@ -130,7 +130,7 @@ export function AppProfilesDialog() {
         <label className="block text-sm">Stage<select className={`${field} mt-2`} value={draft.stage || ''} onChange={e => update({ stage: e.target.value as AppProfile['stage'] || undefined })}><option value="">Not specified</option>{APP_STAGES.map(stage => <option key={stage} value={stage}>{stage}</option>)}</select></label>
         <label className="block text-sm">Business model<select className={`${field} mt-2`} value={draft.businessModel || ''} onChange={e => update({ businessModel: e.target.value as AppProfile['businessModel'] || undefined })}><option value="">Not specified</option>{BUSINESS_MODELS.map(model => <option key={model} value={model}>{model}</option>)}</select></label>
       </div>
-      {draft.listings.map(listing => <section key={listing.platform} className="rounded-2xl border border-line p-4">
+      {draft.listings.map(listing => <section key={listing.platform} className="rounded-2xl border border-line p-4 bg-panel">
         <div className="flex items-start gap-3">
           {listing.icon && <img src={listing.icon} alt={`${listing.name} logo`} referrerPolicy="no-referrer" className="h-12 w-12 rounded-xl object-cover" />}
           <div className="min-w-0 flex-1"><a href={listing.url} target="_blank" rel="noreferrer" className="inline-flex max-w-full items-center gap-1.5 text-sm font-medium text-sauce"><span className="min-w-0">{listing.name}</span><StorePlatformIcon platform={listing.platform} /><span aria-hidden="true">↗</span></a><p className="mt-1 text-xs text-dim">{listing.platform === 'apple' ? 'App Store' : 'Google Play'} · {listing.country.toUpperCase()} · Imported {new Date(listing.fetchedAt).toLocaleDateString()}</p><p className="mt-1 text-xs text-muted">{listing.developer} · {listing.category}</p></div>

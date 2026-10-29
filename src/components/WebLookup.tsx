@@ -42,7 +42,7 @@ export function WebSearchSettings({ settings, disabled }: { settings: Settings; 
 export function WebLookupSources({ lookup }: { lookup?: WebLookup }) {
   if (!lookup || lookup.status === 'off' || lookup.status === 'skipped') return null;
   if (lookup.status !== 'searched') return <p role="status" className="mt-3 text-xs text-muted">{lookup.note || 'Web lookup unavailable. Answers use existing context.'}</p>;
-  return <details className="mt-4 rounded-xl border border-line px-4 py-3 text-xs text-muted">
+  return <details className="mt-4 rounded-xl border border-line px-4 py-3 text-xs text-muted bg-panel">
     <summary className="cursor-pointer text-text">{lookup.sources.length} web source{lookup.sources.length === 1 ? '' : 's'} · shared with all mentors</summary>
     <p className="mt-2 text-[11px] text-dim">{lookup.provider && PROVIDERS[lookup.provider].label} · checked {new Date(lookup.checkedAt).toLocaleString()}</p>
     <ul className="mt-3 space-y-2">{lookup.sources.map(source => <li key={source.url}>

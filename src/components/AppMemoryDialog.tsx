@@ -6,7 +6,7 @@ import { trapDialogFocus } from './dialog-focus';
 
 export function openAppMemory(id: string) { window.dispatchEvent(new CustomEvent('sauce:open-memory', { detail: id })); }
 const field = 'mt-2 w-full rounded-xl border border-line-strong bg-bg px-3 py-2.5 text-sm outline-none focus:border-sauce';
-const button = 'rounded-xl border border-line px-3 py-2 text-sm text-muted hover:bg-white/5 hover:text-text disabled:opacity-40';
+const button = 'rounded-xl border border-line px-3 py-2 text-sm text-muted hover:bg-panel-strong hover:text-text disabled:opacity-40';
 export function AppMemoryDialog() {
   const apps = useAppProfiles();
   const [appId, setAppId] = useState<string | null>(null);
@@ -52,7 +52,7 @@ export function AppMemoryDialog() {
   }
   if (!appId) return null;
   return <dialog ref={dialog} aria-labelledby="memory-title" onCancel={e => { e.preventDefault(); setAppId(null); }} onKeyDown={trapDialogFocus}
-    className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-3xl border border-line-strong bg-[#111114] p-5 text-text shadow-2xl backdrop:bg-black/75 sm:p-7">
+    className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-3xl border border-line-strong bg-[#111114] p-5 text-text shadow-2xl backdrop:bg-bg sm:p-7">
     <div className="flex items-start justify-between gap-3"><div><p className="eyebrow text-sauce">{profile?.name || 'App unavailable'}</p><h2 id="memory-title" className="mt-2 text-2xl font-semibold">App memory</h2><p className="mt-2 text-sm leading-relaxed text-muted">Keep track of decisions, tests and what actually happened. You review every record before it is saved.</p></div><button aria-label="Close app memory" onClick={() => setAppId(null)} className="px-2 text-xl text-muted">×</button></div>
     {error && <p role="alert" className="mt-4 text-sm text-red-200">{error}</p>}
     {notice && <p role="status" className="mt-4 text-sm text-emerald-200">{notice}</p>}
@@ -68,13 +68,13 @@ export function AppMemoryDialog() {
       <div className="flex gap-3"><button type="submit" className="rounded-full bg-text px-5 py-2.5 text-sm font-medium text-bg">Confirm & save</button><button type="button" className={button} onClick={() => { setDraft(null); setError(''); }}>Cancel</button></div>
     </form> : <>
       <div className="mt-5 flex flex-wrap gap-2">{(['decision', 'experiment', 'result'] as const).map(kind => <button key={kind} disabled={(profile.memories?.length || 0) >= MAX_APP_MEMORIES} className={button} onClick={() => start(kind)}>+ {kind === 'experiment' ? 'Test' : kind === 'result' ? 'Result' : 'Decision'}</button>)}</div>
-      <div className="mt-5 space-y-3">{[...(profile.memories || [])].sort((a, b) => b.confirmedAt.localeCompare(a.confirmedAt)).map(record => <article key={record.id} className="rounded-2xl border border-line p-4">
+      <div className="mt-5 space-y-3">{[...(profile.memories || [])].sort((a, b) => b.confirmedAt.localeCompare(a.confirmedAt)).map(record => <article key={record.id} className="rounded-2xl border border-line p-4 bg-panel">
         <p className="text-xs text-sauce">{record.kind}{record.kind === 'experiment' ? ` · ${record.status}` : ''}{record.observedOn ? ` · ${record.observedOn}` : ''}</p><h3 className="mt-1 font-medium">{record.title}</h3>
         {record.detail && <p className="mt-2 whitespace-pre-wrap text-sm text-muted">{record.detail}</p>}{record.outcome && <p className="mt-2 whitespace-pre-wrap text-sm"><span className="text-emerald-200">Reported outcome: </span>{record.outcome}</p>}
         {record.evidence && <p className="mt-2 whitespace-pre-wrap text-xs text-dim">Evidence: {record.evidence}</p>}
         <div className="mt-3 flex gap-4 text-xs"><button className="text-muted" aria-label={`Edit ${record.title}`} onClick={() => { setDraft(record); setEditingVersion(record.confirmedAt); setError(''); setNotice(''); }}>Edit</button><button className="text-dim hover:text-red-300" aria-label={`Remove ${record.title}`} onClick={() => { try { persist(records => records.filter(m => m.id !== record.id)); setRemoved(record); setNotice(''); } catch (e) { setError((e as Error).message); } }}>Remove</button></div>
       </article>)}</div>
-      {!profile.memories?.length && <p className="mt-6 rounded-2xl border border-dashed border-line p-5 text-sm leading-relaxed text-muted">Nothing saved yet. Start with a decision you made, a test you are running, or a result you want your mentors to remember.</p>}
+      {!profile.memories?.length && <p className="mt-6 rounded-2xl border border-dashed border-line p-5 text-sm leading-relaxed text-muted bg-panel">Nothing saved yet. Start with a decision you made, a test you are running, or a result you want your mentors to remember.</p>}
       <p className="mt-3 text-xs text-dim">{profile.memories?.length || 0} / {MAX_APP_MEMORIES} records</p>
     </>}
     {removed && <p role="status" className="mt-4 text-sm text-muted">Record removed. <button className="text-sauce underline" onClick={() => { try { persist(records => records.some(m => m.id === removed.id) ? records : [...records, removed]); setRemoved(null); } catch (e) { setError((e as Error).message); } }}>Undo</button></p>}

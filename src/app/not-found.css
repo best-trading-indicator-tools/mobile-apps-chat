@@ -117,7 +117,7 @@
 }
 
 .not-found-primary:hover { background: #ffd7c4; }
-.not-found-secondary { border-color: var(--line-strong); color: var(--text); }
+.not-found-secondary { background: var(--panel); border-color: var(--line-strong); color: var(--text); }
 .not-found-secondary:hover { background: var(--panel-strong); border-color: var(--muted); }
 
 .not-found-page a:focus-visible {

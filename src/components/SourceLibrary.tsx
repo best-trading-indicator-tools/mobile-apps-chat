@@ -32,8 +32,8 @@ export function SourceLibrary({ founder }: { founder: Founder }) {
         <p className="mt-2 text-text"><strong>{notes}</strong> with notes <span className="text-dim">· {sources.length} indexed</span></p>
         <p className="mt-1 text-[11px] leading-relaxed text-dim">{founder.specialty === "app-review" ? "The full official guidelines are fetched before replies. This dated source note is background; each reply shows the actual check time." : "Posts, articles and interviews. Relevant notes inform replies. Counts are distinct links, not transcript sections."}</p>
       </div>
-      <input aria-label="Search sources" placeholder="Search sources or topics…" value={query} onChange={event => { setQuery(event.target.value); setLimit(6); }} className="w-full min-w-0 rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2 text-xs text-text outline-none focus:border-white/30" />
-      <select aria-label="Source coverage" value={scope} onChange={event => { setScope(event.target.value); setLimit(6); }} className="w-full rounded-xl border border-white/10 bg-bg px-3 py-2 text-xs text-muted">
+      <input aria-label="Search sources" placeholder="Search sources or topics…" value={query} onChange={event => { setQuery(event.target.value); setLimit(6); }} className="w-full min-w-0 rounded-xl border border-line bg-panel px-3 py-2 text-xs text-text outline-none focus:border-line-strong" />
+      <select aria-label="Source coverage" value={scope} onChange={event => { setScope(event.target.value); setLimit(6); }} className="w-full rounded-xl border border-line bg-bg px-3 py-2 text-xs text-muted">
         <option value="notes">With notes ({notes})</option>
         <option value="all">All links ({sources.length})</option>
       </select>
@@ -47,7 +47,7 @@ export function SourceLibrary({ founder }: { founder: Founder }) {
       {!filtered.length && <p className="text-xs text-dim">No matching sources. Try another topic or select all links.</p>}
       <div className="flex items-center justify-between gap-2 text-xs">
         <span className="text-dim" aria-live="polite">{Math.min(limit, filtered.length)} of {filtered.length}</span>
-        {limit < filtered.length ? <button className="rounded-lg border border-white/10 px-3 py-2 text-muted hover:text-text" onClick={() => setLimit(filtered.length)}>Show all {filtered.length}</button> : limit > 6 && <button className="rounded-lg border border-white/10 px-3 py-2 text-muted hover:text-text" onClick={() => setLimit(6)}>Show fewer</button>}
+        {limit < filtered.length ? <button className="rounded-lg border border-line px-3 py-2 text-muted hover:text-text hover:bg-panel-strong bg-panel" onClick={() => setLimit(filtered.length)}>Show all {filtered.length}</button> : limit > 6 && <button className="rounded-lg border border-line px-3 py-2 text-muted hover:text-text hover:bg-panel-strong bg-panel" onClick={() => setLimit(6)}>Show fewer</button>}
       </div>
     </section>
   );

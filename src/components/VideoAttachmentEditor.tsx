@@ -42,7 +42,7 @@ export function VideoAttachmentEditor({video,onChange,onRemove,onBusy,provider}:
         <p className="mt-2 text-muted">{youtubePreviewUrl(video.storePreviewUrl) ? "Store clip ready · full YouTube video not included. Send to analyze this excerpt." : video.storePreviewUrl ? "Store preview ready · sampled frames. Send to analyze." : "Ready to review."}</p>
         <p className="mt-2 text-muted">Feedback on what to keep, what to change and why.</p>
       </div>
-      <button type="button" onClick={()=>{abort.current?.abort();onRemove();}} aria-label={`Remove video ${video.name}`} className="rounded px-2 py-1 text-muted hover:bg-white/10">×</button>
+      <button type="button" onClick={()=>{abort.current?.abort();onRemove();}} aria-label={`Remove video ${video.name}`} className="rounded px-2 py-1 text-muted hover:bg-panel-strong">×</button>
     </div>
     <label className="mt-3 block text-muted">Review focus<select aria-label="Video review focus" value={video.reviewType} onChange={e=>onChange({...video,reviewType:e.target.value as VideoReviewType})} className="mt-1 block w-full rounded border border-line bg-bg px-2 py-1.5 text-text">{VIDEO_REVIEW_TYPES.map(type=><option key={type} value={type}>{VIDEO_REVIEW_LABELS[type]}</option>)}</select></label>
     <p role="status" className="mt-3 text-muted">{busy ? status : summary}</p>
@@ -52,7 +52,7 @@ export function VideoAttachmentEditor({video,onChange,onRemove,onBusy,provider}:
     {!busy && (video.transcript || video.audio?.speech === 'detected') && <details className="mt-3">
       <summary className="cursor-pointer text-muted">Transcript (optional to view or correct)</summary>
       <p className="mt-2 text-[11px] text-dim">{video.transcript ? 'Already included automatically. No review or confirmation needed; speech recognition can make mistakes.' : 'The automatic transcript is unavailable. Adding spoken lines here is optional; you can still send for feedback.'}</p>
-      <textarea aria-label="Video speech transcript" value={video.transcript} maxLength={MAX_TRANSCRIPT_CHARS} onChange={e=>onChange({...video,transcript:e.target.value,transcriptSource:e.target.value?'provided':'none'})} placeholder="Spoken words, if you want to correct them." rows={3} className="mt-2 w-full resize-y rounded-lg border border-line bg-bg p-2 text-text outline-none focus:border-sauce/50" />
+      <textarea aria-label="Video speech transcript" value={video.transcript} maxLength={MAX_TRANSCRIPT_CHARS} onChange={e=>onChange({...video,transcript:e.target.value,transcriptSource:e.target.value?'provided':'none'})} placeholder="Spoken words, if you want to correct them." rows={3} className="mt-2 w-full resize-y rounded-lg border border-line bg-bg p-2 text-text outline-none focus:border-sauce" />
     </details>}
   </div>;
 }

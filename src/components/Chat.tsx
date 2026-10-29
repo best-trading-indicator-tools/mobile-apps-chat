@@ -439,11 +439,11 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             <p className="truncate text-[15px] font-semibold leading-tight">{founder.name}</p>
             <p className="truncate text-xs text-dim" title={personaSubtitle(founder)}>{thread.title}</p>
           </div>
-          <button onClick={onNew} aria-label="Start a new conversation" title="New chat" className="rounded-lg p-2 text-dim hover:bg-white/5 hover:text-text"><HistoryIcon name="edit" /></button>
+          <button onClick={onNew} aria-label="Start a new conversation" title="New chat" className="rounded-lg p-2 text-dim hover:bg-panel-strong hover:text-text"><HistoryIcon name="edit" /></button>
           <SettingsButton compact />
           <button ref={dossierToggleRef} type="button" onClick={() => setDossierExpanded(!dossierExpanded)}
             aria-expanded={dossierExpanded} aria-controls="persona-dossier"
-            className="hidden xl:inline-flex items-center gap-2 rounded-lg px-2.5 py-2 text-xs text-muted hover:bg-white/5 hover:text-text focus-visible:outline-2 focus-visible:outline-sauce"
+            className="hidden xl:inline-flex items-center gap-2 rounded-lg px-2.5 py-2 text-xs text-muted hover:bg-panel-strong hover:text-text focus-visible:outline-2 focus-visible:outline-sauce"
             title={dossierExpanded ? "Hide persona details and sources" : "Show persona details and sources"}>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6"><rect x="3" y="4" width="18" height="16" rx="3" /><path d="M15 4v16" /></svg>
             {dossierExpanded ? "Hide details" : "Show details"}
@@ -459,8 +459,8 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
           className="relative min-h-0 flex-1 overflow-y-auto [overflow-anchor:none] outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-sauce"
         >
           <div ref={contentRef} className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-10 pt-8">
-            <Link href="/start" className="mb-5 inline-flex rounded-full border border-line px-3 py-2 text-xs text-muted hover:text-text">Find the right mentors for a problem ↗</Link>
-            {historyWarning && <p role="alert" className="mb-5 rounded-xl border border-amber-500/20 bg-amber-500/10 px-4 py-3 text-xs text-amber-200">{historyWarning}</p>}
+            <Link href="/start" className="mb-5 inline-flex rounded-full border border-line px-3 py-2 text-xs text-muted hover:text-text hover:bg-panel-strong bg-panel">Find the right mentors for a problem ↗</Link>
+            {historyWarning && <p role="alert" className="mb-5 rounded-xl border border-[#5d492f] bg-[#322819] px-4 py-3 text-xs text-amber-200">{historyWarning}</p>}
             {messages.length === 0 ? (
               <EmptyState founder={founder} onPick={send} onUpload={() => fileRef.current?.click()} />
             ) : (
@@ -482,7 +482,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             <ChatSponsorPlacement conversationId={`${founder.slug}/${thread.id}`} messages={messages} streaming={streaming} />
 
             {error && (
-              <div role="alert" className="mt-6 rounded-2xl bg-red-500/10 px-4 py-3 text-sm text-red-200 hairline">
+              <div role="alert" className="mt-6 rounded-2xl bg-[#361f24] px-4 py-3 text-sm text-red-200 hairline">
                 {error}{" "}
                 {/key|Settings/i.test(error) && (
                   <button onClick={() => openSettings()} className="underline underline-offset-4">
@@ -498,7 +498,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                   <button
                     key={q}
                     onClick={() => send(suggestionPersona.slug === founder.slug ? q : `@${suggestionPersona.slug} ${q}`)}
-                    className="rise rounded-full border border-line px-3.5 py-2 text-left text-[13px] text-muted transition hover:border-line-strong hover:text-text"
+                    className="rise rounded-full border border-line px-3.5 py-2 text-left text-[13px] text-muted transition hover:border-line-strong hover:text-text hover:bg-panel-strong bg-panel"
                   >
                     {suggestionPersona.slug !== founder.slug && <span className="mr-1.5 text-sauce">@{suggestionPersona.name.split(" ")[0]}</span>}{withoutEmDashes(q)}
                   </button>
@@ -510,7 +510,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         </div>
 
         {/* Composer */}
-        <div className="relative z-10 border-t border-line bg-bg/80 backdrop-blur-xl">
+        <div className="relative z-10 border-t border-line bg-bg">
           {!following && messages.length > 0 && <button type="button" onClick={jumpToLatest} className="absolute bottom-full left-1/2 mb-3 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#45454d] bg-[#25252c] px-4 py-2 text-xs font-medium text-text shadow-lg hover:bg-[#33333c]">↓ Jump to latest</button>}
           <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pt-3 pb-4">
             <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
@@ -536,7 +536,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                   aria-pressed={mode === m.id}
                   title={m.blurb}
                   className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-medium transition ${
-                    mode === m.id ? "bg-white text-black" : "bg-white/[0.04] text-muted hairline hover:text-text"
+                    mode === m.id ? "bg-white text-black" : "bg-panel text-muted hairline hover:text-text"
                   }`}
                 >
                   <span className="mr-1">{m.emoji}</span>
@@ -559,7 +559,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             </div>
             <div className="mb-2 flex flex-wrap items-center gap-2" aria-label="Mentors for this message">
               <button type="button" onClick={openMentors} disabled={streaming || listening} className="rounded-lg px-1 py-1 text-xs text-muted hover:text-text disabled:opacity-40">@ Invite mentors</button>
-              {guests.map(persona => <button key={persona.slug} type="button" disabled={streaming || listening} onClick={() => { setMentorSlugs(slugs => slugs.filter(slug => slug !== persona.slug)); setInput(removeMention(input, persona)); setMentionDismissed(true); }} aria-label={`Remove ${persona.name} from this ${mentorSlugs.includes(persona.slug) ? 'chat' : 'message'}`} className="flex items-center gap-1.5 rounded-full border border-line px-2 py-1 text-xs text-muted hover:text-text disabled:opacity-40">
+              {guests.map(persona => <button key={persona.slug} type="button" disabled={streaming || listening} onClick={() => { setMentorSlugs(slugs => slugs.filter(slug => slug !== persona.slug)); setInput(removeMention(input, persona)); setMentionDismissed(true); }} aria-label={`Remove ${persona.name} from this ${mentorSlugs.includes(persona.slug) ? 'chat' : 'message'}`} className="flex items-center gap-1.5 rounded-full border border-line px-2 py-1 text-xs text-muted hover:text-text disabled:opacity-40 bg-panel">
                 <Avatar src={persona.avatar} name={persona.name} size={18} />{persona.name}{mentorSlugs.includes(persona.slug) && <span className="text-[10px] text-dim">In this chat</span>}<span aria-hidden="true">×</span>
               </button>)}
             </div>
@@ -575,9 +575,9 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 e.preventDefault();
                 send(input);
               }}
-              className={`glass flex items-end gap-1 sm:gap-2 rounded-3xl p-2 focus-within:ring-2 focus-within:ring-sauce/30 ${dragging ? "ring-2 ring-sauce" : ""}`}
+              className={`surface-panel flex items-end gap-1 sm:gap-2 rounded-3xl p-2 focus-within:ring-2 focus-within:ring-sauce/30 ${dragging ? "ring-2 ring-sauce" : ""}`}
             >
-              <button type="button" onClick={() => fileRef.current?.click()} disabled={streaming || preparing || transcribing} aria-label="Upload pictures or video" title="Upload pictures or a video, or drop files here" className="grid h-10 w-9 shrink-0 place-items-center rounded-full text-muted hover:bg-white/10 disabled:opacity-30"><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" strokeWidth="1.6"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><path d="m4 17 5-5 4 4 3-3 5 5" stroke="currentColor" strokeWidth="1.6"/></svg></button>
+              <button type="button" onClick={() => fileRef.current?.click()} disabled={streaming || preparing || transcribing} aria-label="Upload pictures or video" title="Upload pictures or a video, or drop files here" className="grid h-10 w-9 shrink-0 place-items-center rounded-full text-muted hover:bg-panel-strong disabled:opacity-30"><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" strokeWidth="1.6"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><path d="m4 17 5-5 4 4 3-3 5 5" stroke="currentColor" strokeWidth="1.6"/></svg></button>
               <textarea
                 ref={inputRef}
                 value={input}
@@ -630,20 +630,20 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                     ? "Ask Rob about growing on X…"
                     : `Ask ${founder.name.split(" ")[0]} about your app…`
                 }
-                className="min-w-0 max-h-[200px] flex-1 resize-none bg-transparent py-2.5 text-[15px] outline-none placeholder:text-dim"
+                className="min-w-0 max-h-[200px] flex-1 resize-none bg-panel py-2.5 text-[15px] outline-none placeholder:text-dim"
               />
               {!streaming && (
                 <button
                   type="button"
                   onClick={toggleVoice}
                   className={`relative grid h-10 w-10 shrink-0 place-items-center rounded-full transition ${
-                    listening ? "bg-red-500/90 text-white" : "text-muted hover:bg-white/[0.08] hover:text-text"
+                    listening ? "bg-red-600 text-white" : "text-muted hover:bg-panel-strong hover:text-text"
                   }`}
                   aria-label={listening ? "Stop voice input" : "Speak your message"}
                   aria-pressed={listening}
                   title={listening ? "Stop dictation" : "Voice: speak instead of typing"}
                 >
-                  {listening && <span className="absolute inset-0 animate-ping rounded-full bg-red-500/40" />}
+                  {listening && <span className="absolute inset-0 animate-ping rounded-full bg-[#361f24]" />}
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" className="relative">
                     <rect x="9" y="3" width="6" height="11" rx="3" stroke="currentColor" strokeWidth="1.8" />
                     <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
@@ -654,7 +654,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 <button
                   type="button"
                   onClick={stop}
-                  className="grid h-10 w-10 place-items-center rounded-full bg-white/10 text-text hover:bg-white/15"
+                  className="grid h-10 w-10 place-items-center rounded-full bg-panel-strong text-text hover:bg-panel-strong"
                   aria-label="Stop"
                 >
                   <span className="h-3 w-3 rounded-[3px] bg-current" />
@@ -692,7 +692,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
       </main>
 
       {/* Dossier */}
-      <aside id="persona-dossier" aria-label="Persona details" className={dossierExpanded ? "hidden xl:block w-[300px] shrink-0 overflow-y-auto scrollbar-none border-l border-line bg-bg-2/60 p-6" : "hidden"}>
+      <aside id="persona-dossier" aria-label="Persona details" className={dossierExpanded ? "hidden xl:block w-[300px] shrink-0 overflow-y-auto scrollbar-none border-l border-line bg-bg-2 p-6" : "hidden"}>
         <Dossier founder={founder} onClose={() => { dossierToggleRef.current?.focus(); setDossierExpanded(false); }} />
       </aside>
     </>
@@ -706,7 +706,7 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
       <h1 className="mt-5 text-3xl font-semibold tracking-tight sm:text-4xl">{founder.name}</h1>
       <p className="mt-1.5 text-sm text-muted">{founder.headline}</p>
       {founder.mrr && (
-        <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/[0.04] hairline px-3 py-1 text-xs text-muted">
+        <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-panel hairline px-3 py-1 text-xs text-muted">
           <span className="h-1.5 w-1.5 rounded-full bg-good" />
           {founder.mrr.label} · claimed {founder.mrr.asOf}
         </p>
@@ -717,7 +717,7 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
           <button
             key={q}
             onClick={() => onPick(q)}
-            className="group rounded-2xl bg-white/[0.03] hairline px-4 py-3.5 text-left text-sm text-muted transition hover:bg-white/[0.06] hover:text-text"
+            className="group rounded-2xl bg-panel hairline px-4 py-3.5 text-left text-sm text-muted transition hover:bg-panel-strong hover:text-text"
           >
             <span className="mr-2 opacity-50 group-hover:opacity-100" style={{ color: founder.accent }}>
               ↗
@@ -728,12 +728,12 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
       </div>
       <div className="mt-5 flex items-center gap-3 text-sm">
         <span className="text-dim">or</span>
-        <button type="button" onClick={onUpload} className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-muted transition hover:border-line-strong hover:text-text focus-visible:outline-2 focus-visible:outline-sauce">
+        <button type="button" onClick={onUpload} className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-muted transition hover:border-line-strong hover:text-text focus-visible:outline-2 focus-visible:outline-sauce bg-panel">
           <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="3" width="18" height="18" rx="4" /><circle cx="8" cy="8" r="1.5" /><path d="m4 17 5-5 4 4 3-3 5 5" /></svg>
           Upload images or a video
         </button>
       </div>
-      <details className="xl:hidden mt-7 w-full rounded-2xl border border-line p-4 text-left">
+      <details className="xl:hidden mt-7 w-full rounded-2xl border border-line p-4 text-left bg-panel">
         <summary className="cursor-pointer text-sm text-muted">About this persona & sources</summary>
         <div className="mt-5"><Dossier founder={founder} /></div>
       </details>
@@ -749,7 +749,7 @@ function Message({ msg, founder, pending, waiting, onRetry, retryDisabled }: { m
         <div className="max-w-[85%] whitespace-pre-wrap rounded-2xl border border-line bg-bg-2 px-4 py-3 text-[15px] leading-relaxed">
           {msg.images?.length ? <div className="mb-2 flex flex-wrap gap-2">{msg.images.map(image => <a key={image.id} href={image.dataUrl} download={image.name} aria-label={`Download ${image.name}`}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={image.dataUrl} alt={image.name} className="max-h-64 max-w-full w-36 rounded-xl object-contain bg-black/20" />
+            <img src={image.dataUrl} alt={image.name} className="max-h-64 max-w-full w-36 rounded-xl object-contain bg-bg" />
           </a>)}</div> : msg.imageNames?.length ? <p className="mb-2 text-xs text-muted">{msg.imageNames.length} earlier screenshot(s). Reattach to include them in this conversation.</p> : null}
           {msg.video ? <div className="mb-3">
             {msg.video.previewUrl && <VideoPlayer src={msg.video.previewUrl} audioSrc={msg.video.audioPreviewUrl} label={`Attached video ${msg.video.name}`} className="mb-2 max-h-64 max-w-full rounded-xl" />}
@@ -818,7 +818,7 @@ function Dossier({ founder, onClose }: { founder: Founder; onClose?: () => void 
       <div>
         <div className="flex items-center justify-between gap-3">
           <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Dossier</p>
-          {onClose && <button type="button" onClick={onClose} aria-label="Collapse persona details" title="Collapse persona details" className="-my-2 -mr-2 rounded-lg p-2 text-dim hover:bg-white/5 hover:text-text focus-visible:outline-2 focus-visible:outline-sauce">
+          {onClose && <button type="button" onClick={onClose} aria-label="Collapse persona details" title="Collapse persona details" className="-my-2 -mr-2 rounded-lg p-2 text-dim hover:bg-panel-strong hover:text-text focus-visible:outline-2 focus-visible:outline-sauce">
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="m9 5 7 7-7 7" /></svg>
           </button>}
         </div>
@@ -871,7 +871,7 @@ function Dossier({ founder, onClose }: { founder: Founder; onClose?: () => void 
       {founder.tags.length > 0 && (
         <div className="flex flex-wrap gap-1.5">
           {founder.tags.map((t) => (
-            <span key={t} className="rounded-full bg-white/[0.04] hairline px-2.5 py-1 text-[11px] text-muted">
+            <span key={t} className="rounded-full bg-panel hairline px-2.5 py-1 text-[11px] text-muted">
               {t}
             </span>
           ))}

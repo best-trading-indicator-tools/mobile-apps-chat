@@ -25,12 +25,7 @@ export default function Home() {
   const featuredFounders = PERSONA_ROSTER.filter(founder => founder.kind !== "expert").slice(0, 12);
   return (
     <div className="relative overflow-x-clip">
-      <div
-        className="pointer-events-none absolute left-1/2 top-[-280px] h-[720px] w-[1100px] -translate-x-1/2 rounded-full opacity-30 blur-3xl"
-        style={{ background: "radial-gradient(50% 50% at 50% 50%, #ff6a2b 0%, #ff2e63 40%, transparent 70%)" }}
-      />
-
-      <header className="relative z-10 mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 py-5 mix-blend-lighten">
+      <header className="relative z-10 mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 py-5">
         <Link href="/" aria-label="Sauce home" className="shrink-0">
           <SauceLogo />
         </Link>
@@ -64,13 +59,13 @@ export default function Home() {
         <div className="rise mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Link
             href="/start"
-            className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-white/90"
+            className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-[#e6e6e5]"
           >
             Find the right mentors
           </Link>
           <Link
             href={`/chat/${RANKED[0]?.slug ?? ""}?mode=roast`}
-            className="rounded-full bg-white/[0.06] hairline px-6 py-3 text-sm font-semibold transition hover:bg-white/[0.1]"
+            className="rounded-full bg-panel hairline px-6 py-3 text-sm font-semibold transition hover:bg-panel-strong"
           >
             🌶️ Get my app roasted
           </Link>
@@ -81,57 +76,57 @@ export default function Home() {
           ))}
         </div>
         <div className="rise mx-auto mt-7 flex flex-wrap justify-center gap-2 text-xs text-muted">
-          <Link href="/chat/julia-pintar?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Roast my UGC video</Link>
-          <Link href="/chat/adapty?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Review my onboarding screens or video</Link>
-          <Link href="/chat/matt-epstein" className="rounded-full border border-line px-4 py-2 hover:text-text">↑ Review my launch video</Link>
-          <Link href="/chat/apple-reviewer" className="rounded-full border border-emerald-300/20 bg-emerald-300/5 px-4 py-2 text-emerald-200 hover:bg-emerald-300/10">Apple’s guidelines built into mobile app advice ↗</Link>
+          <Link href="/chat/julia-pintar?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text hover:bg-panel-strong bg-panel">↑ Roast my UGC video</Link>
+          <Link href="/chat/adapty?mode=roast" className="rounded-full border border-line px-4 py-2 hover:text-text hover:bg-panel-strong bg-panel">↑ Review my onboarding screens or video</Link>
+          <Link href="/chat/matt-epstein" className="rounded-full border border-line px-4 py-2 hover:text-text hover:bg-panel-strong bg-panel">↑ Review my launch video</Link>
+          <Link href="/chat/apple-reviewer" className="rounded-full border border-[#31584a] bg-[#18312b] px-4 py-2 text-emerald-200 hover:bg-[#24443a]">Apple’s guidelines built into mobile app advice ↗</Link>
         </div>
       </section>
 
       <WhySauce />
 
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
-        <Link href="/chat/adapty?mode=roast" className="group glass flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-violet-400/20 transition hover:border-violet-400/40">
+        <Link href="/chat/adapty?mode=roast" className="group surface-panel flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#59456b] transition hover:border-[#8b72aa]">
           <Avatar src="/avatars/adapty.svg" name="Adapty" size={60} accent="#a78bfa" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Meet your paywall expert</p><h2 className="mt-2 text-2xl font-semibold">A little roast. A lot of data.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload paywall pictures or an onboarding screen recording. Get a scorecard, what to keep and changes worth testing—if the evidence calls for them.</p></div>
-          <span className="shrink-0 rounded-full bg-violet-400/15 px-5 py-3 text-sm font-medium text-violet-200">Roast my paywall ↗</span>
+          <span className="shrink-0 rounded-full bg-[#2b253f] px-5 py-3 text-sm font-medium text-violet-200">Roast my paywall ↗</span>
         </Link>
-        <div className="glass mt-4 rounded-[28px] border border-emerald-300/20 p-6 sm:p-8">
+        <div className="surface-panel mt-4 rounded-[28px] border border-[#31584a] p-6 sm:p-8">
           <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
             <Avatar src="/avatars/apple-reviewer.svg" name="Apple App Review" size={60} accent="#6ee7b7" ring />
             <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-emerald-200">Apple App Review · Independent AI reviewer</p><h2 className="mt-2 text-2xl font-semibold">Build for growth. Check the rules.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Spot App Store review and developer-account risks in your app, paywall, onboarding, store assets or rejection notice. Get the relevant guideline, what needs evidence and what to change.</p></div>
-            <Link href="/chat/apple-reviewer" className="shrink-0 rounded-full bg-emerald-300/10 px-5 py-3 text-sm font-medium text-emerald-200 hover:bg-emerald-300/20">Check my app ↗</Link>
+            <Link href="/chat/apple-reviewer" className="shrink-0 rounded-full bg-[#18312b] px-5 py-3 text-sm font-medium text-emerald-200 hover:bg-[#24443a]">Check my app ↗</Link>
           </div>
-          <div className="mt-6 border-t border-white/10 pt-5 text-sm leading-relaxed text-muted"><p><span className="font-medium text-text">Guidelines across every mobile app conversation.</span> Apple’s official rules are supplied to all personas, so growth recommendations can flag review risks and offer alternatives. Sauce checks the official page before each reply and shows when it was checked.</p></div>
+          <div className="mt-6 border-t border-line pt-5 text-sm leading-relaxed text-muted"><p><span className="font-medium text-text">Guidelines across every mobile app conversation.</span> Apple’s official rules are supplied to all personas, so growth recommendations can flag review risks and offer alternatives. Sauce checks the official page before each reply and shows when it was checked.</p></div>
         </div>
-        <Link href="/chat/ilias-ism" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-cyan-400/20 transition hover:border-cyan-400/40">
+        <Link href="/chat/ilias-ism" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#355963] transition hover:border-[#4c8795]">
           <Avatar src="/avatars/ilias-ism.jpg" name="Ilias Ism" size={60} accent="#22d3ee" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-cyan-300">Ilias Ism · SEO expert · GEO / AEO</p><h2 className="mt-2 text-2xl font-semibold">Get found. Get cited. Get customers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask about technical SEO, content that converts, and visibility in AI answers. Bring page copy, screenshots or analytics for a practical review.</p></div>
-          <span className="shrink-0 rounded-full bg-cyan-400/15 px-5 py-3 text-sm font-medium text-cyan-200">Talk search with Ilias ↗</span>
+          <span className="shrink-0 rounded-full bg-[#152e35] px-5 py-3 text-sm font-medium text-cyan-200">Talk search with Ilias ↗</span>
         </Link>
-        <Link href="/chat/julia-pintar" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-pink-400/20 transition hover:border-pink-400/40">
+        <Link href="/chat/julia-pintar" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#5e3f55] transition hover:border-[#976489]">
           <Avatar src="/avatars/julia-pintar.jpg" name="Julia Pintar" size={60} accent="#f472b6" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-pink-300">Julia Pintar · UGC & creator growth</p><h2 className="mt-2 text-2xl font-semibold">Better hooks. Better briefs. Better UGC.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask anything about UGC, from finding creators and writing scripts to measuring installs and scaling campaigns. Upload your UGC video or pictures to review the hook, script, lighting, camera framing and product moment. Bring results to discuss performance.</p></div>
-          <span className="shrink-0 rounded-full bg-pink-400/15 px-5 py-3 text-sm font-medium text-pink-200">Talk UGC with Julia ↗</span>
+          <span className="shrink-0 rounded-full bg-[#352333] px-5 py-3 text-sm font-medium text-pink-200">Talk UGC with Julia ↗</span>
         </Link>
-        <Link href="/chat/adapty-subscriptions" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-line transition hover:bg-white/[0.04]">
+        <Link href="/chat/adapty-subscriptions" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-line transition hover:bg-panel-strong">
           <Avatar src="/avatars/adapty.svg" name="Adapty Subscriptions Expert" size={60} accent="#a78bfa" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-muted">Adapty Subscriptions Expert · Pricing, LTV & retention</p><h2 className="mt-2 text-2xl font-semibold">Make sense of your subscription numbers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Compare your pricing, trial funnel and retention with the State of In-App Subscriptions 2026 report. Bring your metrics to explore acquisition payback and decide what to test next.</p></div>
-          <span className="shrink-0 rounded-full bg-white/[0.06] px-5 py-3 text-sm font-medium">Talk subscriptions ↗</span>
+          <span className="shrink-0 rounded-full bg-panel px-5 py-3 text-sm font-medium">Talk subscriptions ↗</span>
         </Link>
-        <Link href="/chat/matt-epstein" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-amber-400/20 transition hover:border-amber-400/40">
+        <Link href="/chat/matt-epstein" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#5d492f] transition hover:border-[#987442]">
           <Avatar src="/avatars/matt-epstein.jpg" name="Matt Epstein" size={60} accent="#fbbf24" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-amber-300">Matt Epstein · Launch videos</p><h2 className="mt-2 text-2xl font-semibold">Make your next launch worth watching.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload a launch video or product pictures for feedback on the hook, story, demo and call to action. Find out what to keep, what to change and why.</p></div>
-          <span className="shrink-0 rounded-full bg-amber-400/15 px-5 py-3 text-sm font-medium text-amber-200">Plan a launch with Matt ↗</span>
+          <span className="shrink-0 rounded-full bg-[#322819] px-5 py-3 text-sm font-medium text-amber-200">Plan a launch with Matt ↗</span>
         </Link>
-        <Link href="/chat/rob-hallam" className="group glass mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-blue-400/20 transition hover:border-blue-400/40">
+        <Link href="/chat/rob-hallam" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#3a506e] transition hover:border-[#6383b0]">
           <Avatar src="/avatars/rob-hallam.png" name="Rob Hallam" size={60} accent="#60a5fa" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-blue-300">Rob Hallam · X growth & virality</p><h2 className="mt-2 text-2xl font-semibold">Earn attention. Give people a reason to follow.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Sharpen your posts, hooks, replies and launch stories. Upload X profile screenshots or a founder video for feedback, and learn how to turn reach into relevant followers and customers.</p></div>
-          <span className="shrink-0 rounded-full bg-blue-400/15 px-5 py-3 text-sm font-medium text-blue-200">Talk X with Rob ↗</span>
+          <span className="shrink-0 rounded-full bg-[#1b293d] px-5 py-3 text-sm font-medium text-blue-200">Talk X with Rob ↗</span>
         </Link>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {RANKED.filter(f => ["vahe-baghdasaryan", "tibo-maker", "pieter-levels", "lino-leighton", "hunter-isaacson", "josh-mohrer", "jesse-venticinque", "guillem-ros", "patrick-stuart-constant", "anada-lakra", "luke-martin-fuller", "yves-benchimol", "alex-vech"].includes(f.slug)).map(f => (
-            <Link key={f.slug} href={`/chat/${f.slug}`} className="glass flex items-center gap-4 rounded-2xl p-5 transition hover:bg-white/[0.06]">
+            <Link key={f.slug} href={`/chat/${f.slug}`} className="surface-panel flex items-center gap-4 rounded-2xl p-5 transition hover:bg-panel-strong">
               <Avatar src={f.avatar} name={f.name} size={40} />
               <div className="min-w-0 flex-1"><p className="text-[10px] uppercase tracking-[0.16em] text-dim">New to Sauce</p><p className="mt-1 font-semibold">{f.name}</p><p className="mt-1 text-xs text-muted">{personaExpertise(f)}</p></div>
               <span aria-hidden="true" className="text-muted">↗</span>
@@ -174,11 +169,11 @@ export default function Home() {
         </h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {MODES.map((m) => (
-            <div key={m.id} className="glass rounded-3xl p-5">
+            <div key={m.id} className="surface-panel rounded-3xl p-5">
               <p className="text-2xl">{m.emoji}</p>
               <p className="mt-3 font-semibold">{m.label}</p>
               <p className="mt-1 text-sm text-dim">{m.blurb}</p>
-              <p className="mt-4 border-l-2 border-sauce/60 pl-3 text-[13px] leading-relaxed text-muted">
+              <p className="mt-4 border-l-2 border-sauce pl-3 text-[13px] leading-relaxed text-muted">
                 “{MODE_SAMPLES[m.id]}”
               </p>
             </div>
@@ -190,13 +185,13 @@ export default function Home() {
         <p className="text-[11px] uppercase tracking-[0.18em] text-sauce">Show it. Get feedback.</p>
         <h2 id="uploads-title" className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Your app. Your content. A fresh pair of eyes.</h2>
         <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted">Upload images or videos to any persona. The review follows what you share, the persona’s expertise and your selected mode — Normal, Roast, Deep dive and more. Get what to keep, what to change and why.</p>
-        <div className="mt-6 rounded-2xl border border-sauce/25 bg-sauce/5 p-5 sm:p-6">
+        <div className="mt-6 rounded-2xl border border-[#684632] bg-sauce-soft p-5 sm:p-6">
           <h3 className="text-lg font-semibold">Review the onboarding, from the first screen to the paywall.</h3>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted">Upload screenshots in the order users see them, or a screen recording showing the onboarding sequence. Get feedback on the flow, copy, confusing steps, permission timing and transition to the paywall, through your chosen persona and mode.</p>
           <p className="mt-3 text-xs leading-relaxed text-dim">Upload a full screen flow. Pictures are resized to fit. For a longer sequence, use a video up to 5 minutes. Sauce reviews what you upload; it doesn’t open or navigate your app. Video reviews use sampled frames, so brief screens or interactions can be missed.</p>
         </div>
         <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {UPLOAD_EXAMPLES.map(item => <Link key={item.id} href={`/chat/${item.slug}`} className="group rounded-2xl border border-line bg-white/[0.025] p-5 transition hover:border-sauce/40 hover:bg-white/[0.05]">
+          {UPLOAD_EXAMPLES.map(item => <Link key={item.id} href={`/chat/${item.slug}`} className="group rounded-2xl border border-line bg-panel p-5 transition hover:border-sauce hover:bg-panel-strong">
             <h3 className="flex items-center justify-between gap-3 text-sm font-semibold">{item.title}<span aria-hidden="true" className="text-muted group-hover:text-sauce">↗</span></h3>
             <p className="mt-2 text-sm leading-relaxed text-muted">{item.description}</p>
           </Link>)}
@@ -205,13 +200,13 @@ export default function Home() {
       </section>
 
       <section aria-labelledby="honest-feedback-title" className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
-        <div className="glass grid gap-6 rounded-[28px] border border-emerald-300/20 p-6 sm:p-8 md:grid-cols-[1.3fr_1fr] md:items-center">
+        <div className="surface-panel grid gap-6 rounded-[28px] border border-[#31584a] p-6 sm:p-8 md:grid-cols-[1.3fr_1fr] md:items-center">
           <div>
             <p className="text-[11px] uppercase tracking-[0.18em] text-emerald-200">Honest feedback. No yes-men.</p>
             <h2 id="honest-feedback-title" className="mt-2 text-2xl font-semibold sm:text-3xl">Already printing? Don’t break it.</h2>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted">Personas challenge weak ideas and can tell you to keep a winner. No made-up fixes to fill a checklist. Even in Roast mode.</p>
           </div>
-          <div className="border-l-2 border-emerald-300/40 pl-5">
+          <div className="border-l-2 border-[#31584a] pl-5">
             <p className="text-lg leading-relaxed text-text">“Based on what you’ve shown, I’d keep this as is.”</p>
             <p className="mt-3 text-xs leading-relaxed text-dim">A valid verdict. Bring results for context; screenshots alone can’t prove performance.</p>
           </div>
@@ -220,7 +215,7 @@ export default function Home() {
 
       {/* BYOK */}
       <section id="byok" className="relative z-10 mx-auto max-w-6xl scroll-mt-10 px-4 sm:px-6 pb-24">
-        <div className="glass grid gap-8 rounded-[32px] p-7 sm:p-10 md:grid-cols-[1.2fr_1fr]">
+        <div className="surface-panel grid gap-8 rounded-[32px] p-7 sm:p-10 md:grid-cols-[1.2fr_1fr]">
           <div>
             <p className="text-[11px] uppercase tracking-[0.18em] text-dim">Bring your own key</p>
             <h2 className="mt-2 text-3xl font-semibold tracking-tight">
@@ -245,7 +240,7 @@ export default function Home() {
               ["Gemini · Google", "Gemini 4 Argon → 3.8 Flash"],
               ["Grok · xAI", "Grok 4.7"],
             ].map(([p, m]) => (
-              <li key={p} className="flex items-center justify-between rounded-2xl bg-white/[0.03] hairline px-4 py-3.5">
+              <li key={p} className="flex items-center justify-between rounded-2xl bg-panel hairline px-4 py-3.5">
                 <span className="font-medium">{p}</span>
                 <span className="text-xs text-dim">{m}</span>
               </li>
@@ -289,7 +284,7 @@ function PodiumCard({ founder, rank }: { founder: Founder; rank: number }) {
   return (
     <Link
       href={`/chat/${founder.slug}`}
-      className="group glass relative overflow-hidden rounded-[28px] p-6 transition hover:-translate-y-0.5"
+      className="group surface-panel relative overflow-hidden rounded-[28px] p-6 transition hover:-translate-y-0.5"
     >
       <div
         className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full opacity-25 blur-3xl transition group-hover:opacity-45"
@@ -307,7 +302,7 @@ function PodiumCard({ founder, rank }: { founder: Founder; rank: number }) {
       <p className="relative mt-1 text-[11px] text-dim">{founder.mrr ? `${founder.mrr.label} · ${founder.mrr.asOf}` : founder.exit}</p>
       <div className="relative mt-5 flex flex-wrap gap-1.5">
         {founder.tags.slice(0, 3).map((t) => (
-          <span key={t} className="rounded-full bg-white/[0.05] px-2.5 py-1 text-[11px] text-muted">
+          <span key={t} className="rounded-full bg-panel px-2.5 py-1 text-[11px] text-muted">
             {t}
           </span>
         ))}
@@ -321,7 +316,7 @@ function FounderRow({ founder, rank }: { founder: Founder; rank: number }) {
   return (
     <Link
       href={`/chat/${founder.slug}`}
-      className="group flex items-center gap-4 rounded-2xl bg-white/[0.025] hairline p-4 transition hover:bg-white/[0.05]"
+      className="group flex items-center gap-4 rounded-2xl bg-panel hairline p-4 transition hover:bg-panel-strong"
     >
       <span className="w-6 font-mono text-xs text-dim">{String(rank).padStart(2, "0")}</span>
       <Avatar src={founder.avatar} name={founder.name} size={44} />

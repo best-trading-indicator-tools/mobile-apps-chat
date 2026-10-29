@@ -15,7 +15,7 @@ export function MentorPicker({ options, active, limitReached, onPick, onClose }:
       {limitReached ? <p className="px-3 py-4 text-sm text-muted">Up to 3 guests per message. Remove one to invite someone else.</p>
         : options.length ? options.map((persona, index) => <button key={persona.slug} id={`mentor-option-${persona.slug}`} type="button" role="option" aria-selected={index === active} tabIndex={-1}
           onMouseDown={event => event.preventDefault()} onClick={() => onPick(persona)}
-          className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left ${index === active ? 'bg-white/[0.08]' : 'hover:bg-white/[0.04]'}`}>
+          className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left ${index === active ? 'bg-panel-strong' : 'hover:bg-panel-strong'}`}>
           <Avatar src={persona.avatar} name={persona.name} size={30} />
           <span className="min-w-0 flex-1"><span className="block truncate text-sm text-text">{persona.name}</span><span className="block truncate text-xs text-dim">{personaExpertise(persona)}</span></span>
           <span className="text-xs text-muted">+</span>

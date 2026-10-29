@@ -83,15 +83,15 @@ export function WelcomeTour() {
   return <dialog ref={dialog} aria-labelledby="welcome-title" aria-describedby="welcome-description"
     onKeyDown={trapDialogFocus}
     onCancel={event => { event.preventDefault(); finish(); }}
-    className="m-auto w-[calc(100%-24px)] max-w-[620px] max-h-[calc(100dvh-24px)] overflow-hidden rounded-[28px] border border-white/10 bg-[#0e0e12] p-0 text-text shadow-2xl backdrop:bg-black/75 backdrop:backdrop-blur-md open:flex open:flex-col">
+    className="m-auto w-[calc(100%-24px)] max-w-[620px] max-h-[calc(100dvh-24px)] overflow-hidden rounded-[28px] border border-line bg-[#0e0e12] p-0 text-text shadow-2xl backdrop:bg-bg open:flex open:flex-col">
     <div className="shrink-0 px-5 pt-5 sm:px-8 sm:pt-7">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <SauceLogo compact />
-        <div className="flex shrink-0 items-center gap-1 whitespace-nowrap"><button onClick={() => { finish(); router.push('/start'); }} className="rounded-full px-3 py-2 text-xs text-sauce hover:bg-white/5">Find my mentors</button><button onClick={finish} className="rounded-full px-3 py-2 text-xs text-muted hover:bg-white/5 hover:text-text">Skip tour</button></div>
+        <div className="flex shrink-0 items-center gap-1 whitespace-nowrap"><button onClick={() => { finish(); router.push('/start'); }} className="rounded-full px-3 py-2 text-xs text-sauce hover:bg-panel-strong">Find my mentors</button><button onClick={finish} className="rounded-full px-3 py-2 text-xs text-muted hover:bg-panel-strong hover:text-text">Skip tour</button></div>
       </div>
       <ol aria-label="Getting started progress" className="mt-6 flex gap-2">
         {STEPS.map((label, index) => <li key={label} aria-current={step === index ? "step" : undefined} className="min-w-0 flex-1">
-          <div className={`h-1 rounded-full ${index <= step ? "sauce-bg" : "bg-white/10"}`} />
+          <div className={`h-1 rounded-full ${index <= step ? "sauce-bg" : "bg-panel-strong"}`} />
           <p className={`mt-2 text-[10px] sm:text-[11px] ${step === index ? "text-text" : "text-dim"}`}><span className="mr-1.5 font-mono">0{index + 1}</span>{label}</p>
         </li>)}
       </ol>
@@ -108,13 +108,13 @@ export function WelcomeTour() {
       {step === 0 && <>
         <p className="mt-5 text-xs font-medium text-text">What would you like to work on?</p>
         <div className="mt-3 space-y-2" role="group" aria-label="Choose a starting point">
-          {GOALS.map((item, index) => <button key={item.slug} aria-pressed={goal === index} onClick={() => setGoal(index)} className={`flex w-full items-center gap-3 rounded-2xl border p-3.5 text-left transition ${goal === index ? "border-sauce/50 bg-sauce/[0.07]" : "border-line bg-white/[0.02] hover:bg-white/5"}`}>
-            <span aria-hidden="true" className={`grid h-10 w-10 shrink-0 place-items-center rounded-xl text-xl ${goal === index ? "bg-sauce/15 text-sauce" : "bg-white/5 text-muted"}`}>{item.icon}</span>
+          {GOALS.map((item, index) => <button key={item.slug} aria-pressed={goal === index} onClick={() => setGoal(index)} className={`flex w-full items-center gap-3 rounded-2xl border p-3.5 text-left transition ${goal === index ? "border-sauce bg-sauce-soft" : "border-line bg-panel hover:bg-panel-strong"}`}>
+            <span aria-hidden="true" className={`grid h-10 w-10 shrink-0 place-items-center rounded-xl text-xl ${goal === index ? "bg-sauce-soft text-sauce" : "bg-panel text-muted"}`}>{item.icon}</span>
             <span className="min-w-0 flex-1"><span className="block text-sm font-medium">{item.title}</span><span className="mt-0.5 block text-xs leading-relaxed text-muted">{item.description}</span></span>
-            <span aria-hidden="true" className={`grid h-4 w-4 shrink-0 place-items-center rounded-full border text-[10px] ${goal === index ? "border-sauce bg-sauce text-black" : "border-white/20"}`}>{goal === index ? "✓" : ""}</span>
+            <span aria-hidden="true" className={`grid h-4 w-4 shrink-0 place-items-center rounded-full border text-[10px] ${goal === index ? "border-sauce bg-sauce text-black" : "border-line-strong"}`}>{goal === index ? "✓" : ""}</span>
           </button>)}
         </div>
-        <div aria-live="polite" className="mt-4 rounded-xl bg-white/[0.03] px-4 py-3 text-xs leading-relaxed">
+        <div aria-live="polite" className="mt-4 rounded-xl bg-panel px-4 py-3 text-xs leading-relaxed">
           <p className="text-muted">Try asking {choice.persona}</p>
           <p className="mt-1 text-text">“{choice.prompt}”</p>
         </div>
@@ -124,12 +124,12 @@ export function WelcomeTour() {
 
       {step === 1 && <>
         <div className="mt-5 grid gap-2 sm:grid-cols-2" role="group" aria-label="Explore upload types">
-          {UPLOAD_EXAMPLES.map((item, index) => <button key={item.id} aria-pressed={asset === index} onClick={() => setAsset(index)} className={`rounded-2xl border p-3.5 text-left transition ${asset === index ? "border-sauce/50 bg-sauce/[0.07]" : "border-line bg-white/[0.02] hover:bg-white/5"}`}>
+          {UPLOAD_EXAMPLES.map((item, index) => <button key={item.id} aria-pressed={asset === index} onClick={() => setAsset(index)} className={`rounded-2xl border p-3.5 text-left transition ${asset === index ? "border-sauce bg-sauce-soft" : "border-line bg-panel hover:bg-panel-strong"}`}>
             <span className="block text-sm font-medium">{item.title}</span>
             <span className="mt-1 block text-xs leading-relaxed text-muted">{item.description}</span>
           </button>)}
         </div>
-        <div aria-live="polite" className="mt-4 rounded-xl bg-white/[0.03] px-4 py-3 text-xs leading-relaxed">
+        <div aria-live="polite" className="mt-4 rounded-xl bg-panel px-4 py-3 text-xs leading-relaxed">
           <p className="text-muted">Try this with {choice.persona}</p>
           <p className="mt-1 text-text">“{upload.prompt}”</p>
         </div>
@@ -139,15 +139,15 @@ export function WelcomeTour() {
       </>}
 
       {step === 2 && <>
-        <div className="mt-5 rounded-2xl border border-sauce/20 bg-sauce/[0.06] p-4">
+        <div className="mt-5 rounded-2xl border border-[#684632] bg-sauce-soft p-4">
           <p className="text-sm font-semibold">Sauce is free. AI usage may cost money.</p>
           <p className="mt-1.5 text-xs leading-relaxed text-muted">No Sauce subscription or markup. Your provider’s API pricing and limits apply, including chat replies and automatic chat titles.</p>
         </div>
         <p className="mt-5 text-xs font-medium">Choose your AI provider</p>
         <div className="mt-3 grid grid-cols-3 gap-1.5 sm:grid-cols-5" role="group" aria-label="Choose an AI provider">
-          {PROVIDER_ORDER.map(id => <button key={id} aria-pressed={provider === id} onClick={() => setProvider(id)} className={`rounded-xl border px-2 py-2.5 text-xs font-medium transition ${provider === id ? "border-sauce/50 bg-sauce/10 text-text" : "border-line text-muted hover:bg-white/5"}`}>{PROVIDERS[id].label}</button>)}
+          {PROVIDER_ORDER.map(id => <button key={id} aria-pressed={provider === id} onClick={() => setProvider(id)} className={`rounded-xl border px-2 py-2.5 text-xs font-medium transition ${provider === id ? "border-sauce bg-sauce-soft text-text" : "border-line bg-panel text-muted hover:bg-panel-strong"}`}>{PROVIDERS[id].label}</button>)}
         </div>
-        <div className="mt-4 rounded-2xl border border-line bg-white/[0.02] p-4">
+        <div className="mt-4 rounded-2xl border border-line bg-panel p-4">
           <ol className="space-y-3 text-xs leading-relaxed text-muted">
             <li className="flex gap-3"><span className="text-sauce">01</span><span>Open your provider’s console and create an API key.<br /><a href={info.keyUrl} target="_blank" rel="noreferrer" className="mt-1 inline-block font-medium text-text underline underline-offset-4">Get {provider === "openai" ? "an" : "a"} {info.label} API key ↗</a></span></li>
             <li className="flex gap-3"><span className="text-sauce">02</span><span>Check API billing or available credits with {info.label}.</span></li>
@@ -158,7 +158,7 @@ export function WelcomeTour() {
       </>}
 
       {step === 3 && <>
-        <div className="mt-5 rounded-2xl border border-line bg-white/[0.025] p-4">
+        <div className="mt-5 rounded-2xl border border-line bg-panel p-4">
           <p className="text-xs font-semibold">Saved here, on this browser</p>
           <dl className="mt-3 space-y-3 text-xs leading-relaxed text-muted">
             <div><dt className="inline font-medium text-text">App profiles. </dt><dd className="inline">Import App Store or Google Play links in My apps. Save listing details and your own notes once, then select the app in any persona chat. Selected context is shared with your AI provider.</dd></div>
@@ -168,10 +168,10 @@ export function WelcomeTour() {
             <div><dt className="inline font-medium text-text">Pictures & videos. </dt><dd className="inline">Kept in memory while you’re in that chat; cleared when you leave or reload. Filenames remain in history. Video frames, audio samples, listening notes and automatic speech transcripts are prepared in memory and clear too.</dd></div>
           </dl>
         </div>
-        <div className="mt-3 rounded-2xl border border-line p-4">
+        <div className="mt-3 rounded-2xl border border-line p-4 bg-panel">
           <p className="text-xs font-semibold">When you ask a question</p>
           <div aria-label={`Your browser, through Sauce’s server, to ${info.label}`} className="mt-3 flex items-center gap-2 text-[10px] sm:text-xs">
-            <span className="flex-1 rounded-lg bg-white/5 px-2 py-2 text-center">Your browser</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-white/5 px-2 py-2 text-center">Sauce server</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-sauce/10 px-2 py-2 text-center text-sauce">{info.label}</span>
+            <span className="flex-1 rounded-lg bg-panel px-2 py-2 text-center">Your browser</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-panel px-2 py-2 text-center">Sauce server</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-sauce-soft px-2 py-2 text-center text-sauce">{info.label}</span>
           </div>
           <p className="mt-3 text-xs leading-relaxed text-muted">Your key, conversation context, pictures, sampled video frames, any speech transcript and derived audio for OpenAI/Gemini sound reviews pass through our server over HTTPS to your provider. Sauce doesn’t save API keys or chat contents on the server, or log request contents.</p>
         </div>
@@ -186,7 +186,7 @@ export function WelcomeTour() {
 
     <footer className="shrink-0 border-t border-line bg-[#0e0e12] px-5 py-4 sm:px-8 sm:py-5">
       <div className="flex items-center gap-3">
-        {step > 0 ? <button onClick={() => setStep(value => value - 1)} className="rounded-xl px-3 py-3 text-sm text-muted hover:bg-white/5 hover:text-text">Back</button> : <span className="text-[11px] text-dim">No sign-up needed</span>}
+        {step > 0 ? <button onClick={() => setStep(value => value - 1)} className="rounded-xl px-3 py-3 text-sm text-muted hover:bg-panel-strong hover:text-text">Back</button> : <span className="text-[11px] text-dim">No sign-up needed</span>}
         <button onClick={() => step < STEPS.length - 1 ? setStep(value => value + 1) : start(true)} className="ml-auto rounded-xl sauce-bg px-5 py-3 text-sm font-semibold text-white transition hover:brightness-110">
           {step === 0 ? "What can I upload? →" : step === 1 ? "Your API key →" : step === 2 ? "Your data →" : connected ? "Start chatting →" : `Connect ${info.label} →`}
         </button>
@@ -197,5 +197,5 @@ export function WelcomeTour() {
 }
 
 export function WelcomeButton() {
-  return <button onClick={openWelcome} className="rounded-full px-3 py-2 text-xs text-muted hover:bg-white/5 hover:text-text">Getting started</button>;
+  return <button onClick={openWelcome} className="rounded-full px-3 py-2 text-xs text-muted hover:bg-panel-strong hover:text-text">Getting started</button>;
 }

@@ -26,7 +26,7 @@ export default function ConnectPage() {
       </div>
 
       <div className="grid gap-5 md:grid-cols-2">
-        <section aria-labelledby="mcp-heading" className="rounded-3xl border border-sauce/30 bg-panel p-6 sm:p-7">
+        <section aria-labelledby="mcp-heading" className="rounded-3xl border border-[#684632] bg-panel p-6 sm:p-7">
           <div className="flex items-center justify-between"><span className="font-mono text-xs text-dim">01 / CONNECT</span><span className="rounded-full bg-sauce-soft px-3 py-1 text-[10px] uppercase tracking-wider text-sauce">MCP</span></div>
           <h2 id="mcp-heading" className="mt-6 text-2xl font-semibold tracking-tight">One URL. All the sauce.</h2>
           <p className="mt-3 text-sm leading-relaxed text-muted">Add a remote MCP server in your assistant’s tools or connectors settings.</p>
@@ -39,10 +39,10 @@ export default function ConnectPage() {
           <p className="mt-5 text-xs leading-relaxed text-muted">Save the connection, enable its tools, then ask your assistant to use Sauce. Availability depends on your AI app’s connector support.</p>
         </section>
         <section aria-labelledby="skill-heading" className="rounded-3xl border border-line-strong bg-panel p-6 sm:p-7">
-          <div className="flex items-center justify-between"><span className="font-mono text-xs text-dim">02 / INSTALL</span><span className="rounded-full border border-line px-3 py-1 text-[10px] uppercase tracking-wider text-muted">Agent Skill</span></div>
+          <div className="flex items-center justify-between"><span className="font-mono text-xs text-dim">02 / INSTALL</span><span className="rounded-full border border-line px-3 py-1 text-[10px] uppercase tracking-wider text-muted bg-panel">Agent Skill</span></div>
           <h2 id="skill-heading" className="mt-6 text-2xl font-semibold tracking-tight">A mentor workflow to keep.</h2>
           <p className="mt-3 text-sm leading-relaxed text-muted">The skill teaches your assistant how to pick mentors, use their research, preserve their voice and give feedback worth acting on.</p>
-          <a href="/api/integrations/skill" download="sauce-mentors.zip" className="mt-6 inline-flex min-h-12 items-center rounded-full bg-white px-5 py-3 text-sm font-semibold text-black hover:bg-white/90">Download skill ↓</a>
+          <a href="/api/integrations/skill" download="sauce-mentors.zip" className="mt-6 inline-flex min-h-12 items-center rounded-full bg-white px-5 py-3 text-sm font-semibold text-black hover:bg-[#e6e6e5]">Download skill ↓</a>
           <p className="mt-5 text-sm leading-relaxed text-muted">Upload the ZIP in a skills-enabled app, or extract <code className="text-xs text-text">sauce-mentors</code> into your coding assistant’s skills directory.</p>
           <p className="mt-3 text-xs leading-relaxed text-dim">Uses the MCP connection when available. Includes an HTTP fallback for assistants with web tools or Node.js 18+. Research is fetched when needed, so the download doesn’t freeze a copy of the library.</p>
           <div className="mt-5 text-xs text-muted"><a href="/api/integrations/skill?format=markdown" className="underline underline-offset-4 hover:text-text">Read the skill ↗</a></div>
@@ -52,7 +52,7 @@ export default function ConnectPage() {
       <section className="mt-14" aria-labelledby="try-heading">
         <h2 id="try-heading" className="text-2xl font-semibold tracking-tight">Start with something real.</h2>
         <p className="mt-2 text-sm text-muted">Paste one into your connected assistant, then add your context.</p>
-        <div className="mt-5 divide-y divide-line rounded-2xl border border-line px-5">{examples.map(example => <div key={example} className="flex flex-col items-start gap-4 py-5 sm:flex-row sm:items-center sm:justify-between"><p className="max-w-2xl text-sm leading-relaxed text-muted">{example}</p><CopyConnection text={example} label="Copy prompt" /></div>)}</div>
+        <div className="mt-5 divide-y divide-line rounded-2xl border border-line px-5 bg-panel">{examples.map(example => <div key={example} className="flex flex-col items-start gap-4 py-5 sm:flex-row sm:items-center sm:justify-between"><p className="max-w-2xl text-sm leading-relaxed text-muted">{example}</p><CopyConnection text={example} label="Copy prompt" /></div>)}</div>
       </section>
 
       <section className="mt-12 grid gap-8 border-t border-line pt-8 sm:grid-cols-2">

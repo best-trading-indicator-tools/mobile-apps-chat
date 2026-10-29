@@ -53,12 +53,12 @@ export function StoreAppSearch({ country, onCountry, listings, disabled, onSelec
       {current?.data && !current.data.unavailable.length && !current.data.results.length && <p>No apps found. Try another name, change the search country or paste the store link.</p>}
       {!!current?.data?.results.length && <p>{current.data.results.length} matches · {quickSelect ? 'Choose one app to use in this brief.' : 'Choose a listing to add to this app profile.'}</p>}
     </div>
-    {!!current?.data?.results.length && <ul aria-label="Matching apps" className="mt-2 max-h-80 space-y-1 overflow-y-auto rounded-xl border border-line p-1">
+    {!!current?.data?.results.length && <ul aria-label="Matching apps" className="mt-2 max-h-80 space-y-1 overflow-y-auto rounded-xl border border-line p-1 bg-panel">
       {current.data.results.map(app => {
         const added = listings.some(listing => listing.platform === app.platform && listing.appId === app.appId);
-        return <li key={`${app.platform}/${app.appId}`} className="flex items-center gap-1 rounded-lg hover:bg-white/[0.04]">
+        return <li key={`${app.platform}/${app.appId}`} className="flex items-center gap-1 rounded-lg hover:bg-panel-strong">
           <button type="button" disabled={disabled || added} aria-label={`${quickSelect ? 'Use' : 'Import'} ${app.name} from ${stores[app.platform]}`} onClick={() => onSelect(app.url)} className="flex min-w-0 flex-1 items-center gap-3 p-2.5 text-left disabled:opacity-50">
-            {app.icon ? <img src={app.icon} alt="" loading="lazy" referrerPolicy="no-referrer" className="h-10 w-10 shrink-0 rounded-xl object-cover" /> : <span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-line text-muted">{app.name[0]}</span>}
+            {app.icon ? <img src={app.icon} alt="" loading="lazy" referrerPolicy="no-referrer" className="h-10 w-10 shrink-0 rounded-xl object-cover" /> : <span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-line text-muted bg-panel">{app.name[0]}</span>}
             <span className="min-w-0 flex-1"><span className="flex items-center gap-1.5"><span className="truncate text-sm font-medium" title={app.name}>{app.name}</span><StorePlatformIcon platform={app.platform} /></span><span className="mt-0.5 block truncate text-xs text-muted">{app.developer || 'Developer not listed'}{app.category ? ` · ${app.category}` : ''}</span><span className="mt-1 block text-[10px] text-dim">{stores[app.platform]} · {app.country.toUpperCase()}</span></span>
             <span className="shrink-0 text-xs text-sauce">{added ? 'Added ✓' : quickSelect ? 'Use app' : 'Import'}</span>
           </button>

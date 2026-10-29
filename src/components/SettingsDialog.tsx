@@ -108,7 +108,7 @@ export function SettingsDialog() {
   return (
     <dialog
       ref={dialog}
-      className="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none items-end justify-center border-0 bg-transparent p-0 text-text sm:items-center sm:p-6 backdrop:bg-black/60 backdrop:backdrop-blur-sm open:flex"
+      className="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none items-end justify-center border-0 bg-bg p-0 text-text sm:items-center sm:p-6 backdrop:bg-bg open:flex"
       onMouseDown={(e) => e.target === e.currentTarget && close()}
       onCancel={(e) => { e.preventDefault(); close(); }}
       onKeyDown={trapDialogFocus}
@@ -124,7 +124,7 @@ export function SettingsDialog() {
           </div>
           <button
             onClick={close}
-            className="rounded-full p-2 text-muted hover:text-text hover:bg-white/5"
+            className="rounded-full p-2 text-muted hover:text-text hover:bg-panel-strong"
             aria-label="Close settings"
           >
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
@@ -133,7 +133,7 @@ export function SettingsDialog() {
 
         {forSearch && <p className="mt-3 text-sm text-muted">Web research uses a connected OpenAI, Claude or Grok key. Your chat provider stays the same.</p>}
 
-        <div className="mt-5 grid grid-cols-3 sm:grid-cols-5 gap-1 rounded-2xl bg-white/[0.04] p-1 hairline">
+        <div className="mt-5 grid grid-cols-3 sm:grid-cols-5 gap-1 rounded-2xl bg-panel p-1 hairline">
           {ORDER.filter(p => !forSearch || isSearchProvider(p)).map((p) => {
             const connected = !!settings.keys[p];
             return (
@@ -148,7 +148,7 @@ export function SettingsDialog() {
                   setReveal(false);
                 }}
                 className={`relative rounded-xl px-2 py-2.5 text-sm font-medium transition disabled:opacity-50 ${
-                  tab === p ? "bg-white/[0.09] text-text" : "text-muted hover:text-text"
+                  tab === p ? "bg-panel-strong text-text" : "text-muted hover:text-text"
                 }`}
               >
                 {PROVIDER_INFO[p].label}
@@ -161,7 +161,7 @@ export function SettingsDialog() {
         <div className="mt-5 space-y-3">
           {savedKey ? (
             <>
-              <div className="flex items-center justify-between rounded-2xl bg-white/[0.03] hairline px-4 py-3">
+              <div className="flex items-center justify-between rounded-2xl bg-panel hairline px-4 py-3">
                 <div className="min-w-0">
                   <p className="text-sm font-medium">{info.label} connected</p>
                   <p className="font-mono text-xs text-dim truncate">
@@ -177,7 +177,7 @@ export function SettingsDialog() {
                 <select
                   value={model}
                   onChange={(e) => writeSettings({ ...settings, model: { ...settings.model, [tab]: e.target.value } })}
-                  className="mt-1.5 w-full appearance-none rounded-2xl bg-white/[0.04] hairline px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-sauce/40"
+                  className="mt-1.5 w-full appearance-none rounded-2xl bg-panel hairline px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-sauce/40"
                 >
                   {models.map((m, i) => (
                     <option key={m} value={m} className="bg-[#0e0e12]">
@@ -214,7 +214,7 @@ export function SettingsDialog() {
                     disabled={busy}
                     autoComplete="off"
                     spellCheck={false}
-                    className="w-full rounded-2xl bg-white/[0.04] hairline px-4 py-3 pr-14 font-mono text-sm outline-none placeholder:text-dim focus:ring-2 focus:ring-sauce/40"
+                    className="w-full rounded-2xl bg-panel hairline px-4 py-3 pr-14 font-mono text-sm outline-none placeholder:text-dim focus:ring-2 focus:ring-sauce/40"
                   />
                   <button
                     onClick={() => setReveal((r) => !r)}
@@ -240,7 +240,7 @@ export function SettingsDialog() {
               </p>
             </>
           )}
-          {error && <p role="alert" className="rounded-xl bg-red-500/10 px-3 py-2 text-xs text-red-300">{error}</p>}
+          {error && <p role="alert" className="rounded-xl bg-[#361f24] px-3 py-2 text-xs text-red-300">{error}</p>}
         </div>
 
         <details open={forSearch} className="mt-5 rounded-2xl border border-line bg-[#141419] p-4">
@@ -248,7 +248,7 @@ export function SettingsDialog() {
           <div className="mt-4"><WebSearchSettings settings={settings} disabled={busy} /></div>
         </details>
 
-        <div className="mt-6 rounded-2xl bg-white/[0.03] hairline p-4 text-xs leading-relaxed text-muted">
+        <div className="mt-6 rounded-2xl bg-panel hairline p-4 text-xs leading-relaxed text-muted">
           <p className="font-medium text-text">🔒 Your key stays in tab memory.</p>
           <p className="mt-1.5">
             Your key is cleared on reload. Requests pass through Sauce’s server over HTTPS to your
@@ -279,7 +279,7 @@ export function SettingsButton({ compact = false }: { compact?: boolean }) {
     <button
       onClick={() => window.dispatchEvent(new Event("sauce:open-settings"))}
       aria-label="API key settings"
-      className="group inline-flex items-center gap-2 rounded-full bg-white/[0.05] hairline px-3.5 py-2 text-sm text-muted transition hover:bg-white/[0.08] hover:text-text"
+      className="group inline-flex items-center gap-2 rounded-full bg-panel hairline px-3.5 py-2 text-sm text-muted transition hover:bg-panel-strong hover:text-text"
     >
       <span className={`h-1.5 w-1.5 rounded-full ${connected ? "bg-good" : "bg-sauce animate-pulse"}`} />
       {compact && connected ? null : <span className={compact ? "hidden sm:inline" : ""}>{label}</span>}
