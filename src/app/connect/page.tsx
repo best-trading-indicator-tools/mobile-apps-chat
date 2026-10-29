@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { SauceLogo } from '@/components/SauceLogo';
 import { CopyConnection } from '@/components/CopyConnection';
 import { SAUCE_MCP_URL } from '@/lib/integrations/catalog';
 
@@ -13,7 +14,7 @@ const examples = [
 export default function ConnectPage() {
   return <div className="mx-auto w-full max-w-5xl px-5 pb-16 sm:px-8">
     <header className="flex items-center justify-between py-7">
-      <Link href="/" aria-label="Sauce home" className="font-serif text-[32px] italic sauce-text">sauce</Link>
+      <Link href="/" aria-label="Sauce home" className="shrink-0"><SauceLogo /></Link>
       <Link href="/start" className="text-sm text-muted hover:text-text">Open Sauce ↗</Link>
     </header>
     <main>

@@ -8,6 +8,7 @@ import { dismissWelcome, needsWelcome, openWelcome } from "./onboarding-store";
 import { PROVIDERS, PROVIDER_ORDER, type ProviderId } from "@/lib/provider-catalog";
 import { trapDialogFocus } from "./dialog-focus";
 import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
+import { SauceLogo } from "./SauceLogo";
 
 const GOALS = [
   { title: "Launch & grow", description: "Ideas, first customers and better products.", persona: "Marc Louvion", slug: "marc-louvion", icon: "↗", prompt: "How would you find the first 10 customers for my app?" },
@@ -85,7 +86,7 @@ export function WelcomeTour() {
     className="m-auto w-[calc(100%-24px)] max-w-[620px] max-h-[calc(100dvh-24px)] overflow-hidden rounded-[28px] border border-white/10 bg-[#0e0e12] p-0 text-text shadow-2xl backdrop:bg-black/75 backdrop:backdrop-blur-md open:flex open:flex-col">
     <div className="shrink-0 px-5 pt-5 sm:px-8 sm:pt-7">
       <div className="flex items-center justify-between">
-        <span className="font-serif text-[28px] italic leading-none sauce-text">sauce</span>
+        <SauceLogo compact />
         <div className="flex items-center gap-1"><button onClick={() => { finish(); router.push('/start'); }} className="rounded-full px-3 py-2 text-xs text-sauce hover:bg-white/5">Find my mentors</button><button onClick={finish} className="rounded-full px-3 py-2 text-xs text-muted hover:bg-white/5 hover:text-text">Skip tour</button></div>
       </div>
       <ol aria-label="Getting started progress" className="mt-6 flex gap-2">

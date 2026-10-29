@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { SauceLogo } from "./SauceLogo";
 import { openAppProfiles } from "./app-profile-store";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Avatar } from "./Avatar";
@@ -178,7 +179,7 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
     <aside ref={panelRef} aria-label="Persona chat history" role={mobileOpen ? "dialog" : undefined} aria-modal={mobileOpen || undefined}
       className={`${mobileOpen ? "flex" : "hidden"} fixed inset-y-0 left-0 z-40 w-[300px] max-w-[88vw] flex-col border-r border-line bg-[#0c0c10] lg:static lg:flex lg:w-[292px] lg:shrink-0`}>
       <div className="flex items-center justify-between px-5 pt-5 pb-4">
-        <Link href="/" aria-label="Sauce home" className="font-serif text-[28px] italic sauce-text">sauce</Link>
+        <Link href="/" aria-label="Sauce home" className="shrink-0"><SauceLogo /></Link>
         <button onClick={onClose} aria-label="Close chat history" className="rounded-lg p-2 text-muted hover:bg-white/5 lg:hidden"><HistoryIcon name="close" /></button>
         <span className="hidden rounded-md border border-line px-1.5 py-0.5 font-mono text-[10px] tracking-wide text-dim lg:block">WORKSPACE</span>
       </div>

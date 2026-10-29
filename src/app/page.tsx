@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SauceLogo } from "@/components/SauceLogo";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { WelcomeButton } from "@/components/WelcomeTour";
@@ -29,8 +30,8 @@ export default function Home() {
       />
 
       <header className="relative z-10 mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 py-5">
-        <Link href="/" className="font-serif italic text-[28px] leading-none sauce-text">
-          sauce
+        <Link href="/" aria-label="Sauce home" className="shrink-0">
+          <SauceLogo />
         </Link>
         <nav className="flex items-center gap-1 sm:gap-2 text-sm text-muted">
           <a href="#founders" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
