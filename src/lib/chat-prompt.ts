@@ -7,7 +7,7 @@ import { KNOWLEDGE } from '@/data/knowledge.generated';
 import { knowledgeQuery, retrieveKnowledge, knowledgeContext } from './knowledge';
 import { personaCore, relevantResearch } from './context-selection';
 import { paywallReference, PAYWALL_REFERENCE_PRIORITY } from './paywall-reference';
-import { appleGuidelinesContext, APPLE_POLICY_PRIORITY } from './apple-guidelines';
+import { appleGuidelinesContext, APPLE_POLICY_PRIORITY, marketingClaimsCheck } from './apple-guidelines';
 import { visualReviewPrompt } from './visual-review';
 import { replyStyle } from './reply-style';
 import { REVIEW_JUDGMENT } from './review-judgment';
@@ -20,7 +20,8 @@ import type { SelectedResearch } from './search/hybrid';
 
 // Shared by generation and the no-provider cost preview. Library size does not
 // determine prompt size: whole relevant passages compete for fixed budgets.
-export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: string | undefined, participants: string[], apple: { policy: AppleGuidelines; check: ApplePolicyCheck }, visualsOverride = false, selected?: SelectedResearch) {
+// Pass apple as null when appleRulesApply() is false: no Apple rules or claims check enter the prompt.
+export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: string | undefined, participants: string[], apple: { policy: AppleGuidelines; check: ApplePolicyCheck } | null, visualsOverride = false, selected?: SelectedResearch) {
   const raw = PERSONAS[founder.slug];
   const query = knowledgeQuery(messages);
   for (const slug of participants) query.focus = query.focus.replaceAll(`@${slug}`, "");
@@ -34,8 +35,8 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
     + knowledgeContext(selected?.notes ?? retrieveKnowledge(KNOWLEDGE[founder.slug] || [], query, 8000))
     + (hasVisuals ? visualReviewPrompt(founder) : '')
     + paywallReference(founder, query, hasVisuals)
-    + appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals })
-    + '\n' + modeDeliveryReminder(m) + "\n" + APPLE_POLICY_PRIORITY;
+    + (apple ? appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals }) + marketingClaimsCheck(founder, messages) : '')
+    + '\n' + modeDeliveryReminder(m) + (apple ? "\n" + APPLE_POLICY_PRIORITY : '');
   return {
     persona: stable,
     context,

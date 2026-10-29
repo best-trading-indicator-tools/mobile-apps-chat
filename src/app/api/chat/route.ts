@@ -4,7 +4,7 @@ import { describeError, isProvider, streamChat, PROVIDERS } from "@/lib/provider
 import { cleanMessages } from "@/lib/chat-validation";
 import { MAX_REQUEST_BYTES, supportsImages } from "@/lib/chat-types";
 import { PERSONAS } from "@/data/personas.generated";
-import { currentAppleGuidelines } from "@/lib/apple-guidelines";
+import { appleRulesApply, currentAppleGuidelines } from "@/lib/apple-guidelines";
 import { mentorParticipants, mentorContext } from "@/lib/mentor-context";
 import { retrieveHybrid } from '@/lib/search/retrieval';
 import { authorizeSearch } from '@/lib/search/access';
@@ -64,8 +64,9 @@ export async function POST(request: Request) {
   request.signal.addEventListener("abort", onAbort, { once: true });
   if (request.signal.aborted) abort.abort();
   const cleanup = () => request.signal.removeEventListener("abort", onAbort);
-  let apple;
-  try { apple = await currentAppleGuidelines(abort.signal); }
+  // Only App Store topics pay for the live Apple check, its prompt context and the reply footer.
+  let apple = null;
+  try { if (appleRulesApply(founder, messages)) apple = await currentAppleGuidelines(abort.signal); }
   catch { cleanup(); return error("Request cancelled.", 499); }
   const conversation = mentorContext(messages, slug, body.hostSlug || slug);
   const actors = body.hybridSearch === false || process.env.SAUCE_HYBRID_SEARCH !== 'enabled' ? null : await authorizeSearch(request, provider, apiKey);
@@ -86,7 +87,7 @@ export async function POST(request: Request) {
   let firstPending = true;
   const stream = new ReadableStream<Uint8Array>({
     start(controller) {
-      controller.enqueue(encode({ type: "apple-policy", check: apple.check }));
+      if (apple) controller.enqueue(encode({ type: "apple-policy", check: apple.check }));
       if (retrieval.token) controller.enqueue(encode({ type: 'retrieval-context', token: retrieval.token }));
       if (started === "thinking") controller.enqueue(encode({ type: "thinking" }));
     },

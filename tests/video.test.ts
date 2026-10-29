@@ -100,7 +100,11 @@ for(const provider of ['anthropic','openai','deepseek','gemini','grok'] as const
     const name={'julia-pintar':'Julia Pintar',adapty:'Adapty Paywall Roaster','matt-epstein':'Matt Epstein'}[slug]!;assert.ok(payload.includes(name));assert.ok(payload.includes(`Current conversation mode: ${mode.label}`));
     for(const rubric of ['ASO / STORE LISTING review','INFLUENCER CONTENT review','APP SCREENSHOTS / WALKTHROUGH review','APP ONBOARDING / PAYWALL review']) assert.ok(payload.includes(rubric));
     assert.equal(payload.includes('SHARED PAYWALL BACKGROUND'),slug!=='adapty');
-    assert.ok(payload.includes('APPLE APP REVIEW — SHARED POLICY CONTEXT'));
+    // A launch video with no sign of an App Store app skips Apple; app, store and UGC reviews keep it.
+    const apple=slug!=='matt-epstein'||!['auto','general'].includes(reviewType);
+    assert.equal(payload.includes('APPLE APP REVIEW — SHARED POLICY CONTEXT'),apple,`${provider}/${slug}/${reviewType}`);
+    const marketing=['ugc','influencer'].includes(reviewType)||(slug!=='adapty'&&!['onboarding','app','aso'].includes(reviewType));
+    assert.equal(payload.includes('MARKETING CLAIMS CHECK'),apple&&marketing,`${provider}/${slug}/${reviewType}: claims check`);
     assert.ok(payload.includes('constraints take precedence over persona anecdotes'));
     if(slug==='adapty') assert.ok(payload.includes('STATE OF PAYWALLS 2026 SKILL'));
     else assert.ok(!payload.includes('STATE OF PAYWALLS 2026 SKILL'));

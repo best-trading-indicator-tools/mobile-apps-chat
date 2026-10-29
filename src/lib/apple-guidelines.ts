@@ -4,7 +4,9 @@ import { parseAppleGuidelines, type AppleGuidelines } from "./apple-policy-parse
 import { APPLE_GUIDELINES_URL, type ApplePolicyCheck } from "./apple-policy-types";
 
 import { selectAppleSections, queryText } from "./context-selection";
-import type { KnowledgeQuery } from "./knowledge";
+import { knowledgeQuery, type KnowledgeQuery } from "./knowledge";
+import { isAdaptyExpert, type Founder } from "./founders";
+import type { ChatTurn } from "./chat-types";
 
 const MAX_PAGE_BYTES = 1_000_000;
 let lastGood: AppleGuidelines = snapshot;
@@ -56,4 +58,46 @@ This is a selection from the full current source. Missing sections are unknown, 
 <apple_guidelines_source>
 ${JSON.stringify({ url: policy.url, sourceDate: policy.sourceDate, introduction: process ? policy.introduction : undefined, beforeSubmission: process ? policy.beforeSubmission : undefined, sections: sections.map(s => ({ ...s, url: `${APPLE_GUIDELINES_URL}#${s.anchor}` })), afterSubmission: process ? policy.afterSubmission : undefined }).replace(/</g, "\\u003c")}
 </apple_guidelines_source>\n`;
+}
+
+// Apple's rules apply to App Store apps: the product itself and how it is marketed, on or off the store.
+const APPLE_SPECIFIC = /app.?store|apps\.apple\.com|\bios\b|iphone|ipad|testflight|storekit|in.app.purchase|\biap\b|app.review|\batt\b|tracking.transparency|\baso\b/i;
+const APP_TOPIC = /paywall|subscription|free.trial|onboard/i;
+const APP_PRODUCT_TOPIC = /feature|pricing|price|purchase|refund|permission|privacy|account.delet|login|sign.in|notification|widget|screenshot|metadata|store.listing|reject|rating/i;
+const MARKETING_TOPIC = /\bugc\b|\bads?\b|advert|creative|influencer|creator|promo|campaign|launch.video|testimonial|claims?\b/i;
+const NOT_AN_APP = /\bsaas\b|website|web.?app|landing.page|(chrome|browser).extension/i;
+
+function appleTopics(founder: Founder, messages: ChatTurn[]) {
+  const query = knowledgeQuery(messages);
+  const said = `${query.focus}\n${query.previous}`;
+  const latest = messages.findLast(m => m.role === "user");
+  const media = !!(latest?.images?.length || latest?.video);
+  const reviewType = latest?.video?.reviewType;
+  // A video the user labels as onboarding, walkthrough or store preview is the product, not an ad.
+  const appVideo = reviewType === "onboarding" || reviewType === "app" || reviewType === "aso";
+  const ugc = reviewType === "ugc" || reviewType === "influencer" || (!appVideo && (founder.specialty === "ugc" || /\bugc\b/i.test(said)));
+  return {
+    said, ugc, appVideo, platforms: latest?.appContext?.listings.map(l => l.platform) ?? [],
+    hasApp: !!query.app || /\bapps?\b/i.test(said),
+    marketing: !appVideo && (MARKETING_TOPIC.test(said) || ugc || (media && founder.specialty === "launch")),
+  };
+}
+
+export function appleRulesApply(founder: Founder, messages: ChatTurn[]): boolean {
+  if (founder.specialty === "app-review" || isAdaptyExpert(founder)) return true;
+  const { said, ugc, platforms, hasApp, appVideo, marketing } = appleTopics(founder, messages);
+  if (APPLE_SPECIFIC.test(said)) return true;
+  const onApple = platforms.includes("apple");
+  // An Android-only listing or a web product is outside Apple's rules unless iOS comes up.
+  if (!onApple && (platforms.length || NOT_AN_APP.test(said))) return false;
+  if (appVideo) return true;
+  // UGC is assumed to promote an app; launch videos and ads need a sign that the product is one.
+  if (marketing) return onApple || hasApp || ugc;
+  // Sauce is for app makers: paywalls, subscriptions and onboarding default to an app.
+  return APP_TOPIC.test(said) || ((onApple || hasApp) && APP_PRODUCT_TOPIC.test(said));
+}
+
+export function marketingClaimsCheck(founder: Founder, messages: ChatTurn[]): string {
+  return appleTopics(founder, messages).marketing ? `\nMARKETING CLAIMS CHECK
+Guideline 2.3.1 also covers misleading marketing outside the App Store, including UGC, ads and launch videos. You cannot run or verify the app. Compare what this asset claims (features, price or "free", results, rankings, user counts, association with Apple) with the attached store listing: description, download price and in-app purchase prices. Raise it only when a claim contradicts the listing or is risky by nature: guaranteed or health results, "#1", "Apple-approved", or UI the app does not show. Then add at most three short lines at the end, phrased as what to verify and citing 2.3.1. Never call the asset misleading without a concrete contradiction. If nothing qualifies, do not mention this check.\n` : "";
 }

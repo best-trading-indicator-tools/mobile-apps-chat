@@ -118,7 +118,7 @@ export function WelcomeTour() {
           <p className="text-muted">Try asking {choice.persona}</p>
           <p className="mt-1 text-text">“{choice.prompt}”</p>
         </div>
-        <p className="mt-4 text-xs leading-relaxed text-muted">Apple’s official guidelines inform mobile app advice across all personas. Checked before each reply, with a dated warning if the check fails. This helps flag risks; it cannot guarantee approval or protect an account from termination.</p>
+        <p className="mt-4 text-xs leading-relaxed text-muted">Apple’s official guidelines inform advice about your App Store app, its paywall, onboarding, store listing and marketing claims, across all personas. Checked before those replies, with a dated warning if the check fails. This helps flag risks; it cannot guarantee approval or protect an account from termination.</p>
         <p className="mt-3 text-[11px] leading-relaxed text-dim">Independent AI personas, not the real people or official company representatives. Answers can be wrong. Upload pictures or videos, or dictate a question, and keep separate chats under each persona.</p>
       </>}
 

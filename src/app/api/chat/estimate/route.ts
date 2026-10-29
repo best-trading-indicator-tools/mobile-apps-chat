@@ -3,6 +3,7 @@ import { isProvider, PROVIDERS } from '@/lib/provider-catalog';
 import { cleanMessages } from '@/lib/chat-validation';
 import { mentorParticipants, mentorContext } from '@/lib/mentor-context';
 import { buildChatPrompt } from '@/lib/chat-prompt';
+import { appleRulesApply } from '@/lib/apple-guidelines';
 import { getFounder } from '@/lib/founders';
 import { estimateTextReply, totalCost, PRICE_CHECKED_AT, PRICE_SOURCE } from '@/lib/request-cost';
 import snapshot from '../../../../../content/policies/apple-review.json';
@@ -22,7 +23,7 @@ export async function POST(request: Request) {
     const apple = { policy: snapshot, check: { status: 'fallback' as const, checkedAt: snapshot.fetchedAt, fetchedAt: snapshot.fetchedAt, sourceDate: snapshot.sourceDate } };
     const rows = participants.map(slug => {
       const founder = getFounder(slug)!;
-      const prompt = buildChatPrompt(founder, messages, body.mode as string, participants, apple, (body.mediaCount as number) > 0);
+      const prompt = buildChatPrompt(founder, messages, body.mode as string, participants, appleRulesApply(founder, messages) ? apple : null, (body.mediaCount as number) > 0);
       const history = mentorContext(messages, slug, body.hostSlug as string);
       return { slug, name: founder.name, ...estimateTextReply(body.provider as string, body.model as string, prompt.persona, prompt.mode + prompt.context + JSON.stringify(history)) };
     });

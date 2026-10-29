@@ -41,7 +41,7 @@ test('launch chat streams Matt research and preserves its specialty across all e
       }));
       assert.equal(response.status, 200, mode.id);
       const events = (await response.text()).trim().split('\n').map(line => JSON.parse(line));
-      assert.equal(events[0].type, 'apple-policy');
+      assert.ok(!events.some(event => event.type === 'apple-policy'), 'a service launch is not an App Store app, so no Apple check');
       assert.equal(events.find(event => event.type === 'delta')?.text, 'Here is a proposed launch concept.');
       assert.equal(events.at(-1).type, 'done');
       const system = payload!.messages.find(m => m.role === 'system')!.content;
