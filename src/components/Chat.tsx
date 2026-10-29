@@ -31,7 +31,6 @@ import { HistoryIcon, PersonaSidebar } from "@/components/PersonaSidebar";
 import { personaConversations, type Conversation, type ConversationChanges, type HistoryMessage as Msg } from "@/lib/chat-history";
 import { generateChatTitle, type TitleConnection } from "@/components/generate-chat-title";
 import { splitReply, followupSuggestions } from "@/lib/chat-followups";
-import { personaUploadQuestions } from "@/lib/upload-examples";
 import { APPLE_GUIDELINES_URL } from "@/lib/apple-policy-types";
 
 import { MentorPicker } from "@/components/MentorPicker";
@@ -448,7 +447,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             <Link href="/start" className="mb-5 inline-flex rounded-full border border-line px-3 py-2 text-xs text-muted hover:text-text">Find the right mentors for a problem ↗</Link>
             {historyWarning && <p role="alert" className="mb-5 rounded-xl border border-amber-500/20 bg-amber-500/10 px-4 py-3 text-xs text-amber-200">{historyWarning}</p>}
             {messages.length === 0 ? (
-              <EmptyState founder={founder} onPick={send} onUpload={prompt => { setInput(prompt); fileRef.current?.click(); }} />
+              <EmptyState founder={founder} onPick={send} onUpload={() => fileRef.current?.click()} />
             ) : (
               <div className="space-y-7">
                 {messages.map((m, i) => (
@@ -684,7 +683,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   );
 }
 
-function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (q: string) => void; onUpload: (q:string) => void }) {
+function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (q: string) => void; onUpload: () => void }) {
   return (
     <div className="rise flex flex-col items-center pt-6 text-center">
       <Avatar src={founder.avatar} name={founder.name} size={88} accent={founder.accent} ring eager />
@@ -697,16 +696,6 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
         </p>
       )}
       {founder.bio && <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted">{founder.bio}</p>}
-      <p className="mt-5 max-w-lg text-sm text-muted">Upload pictures or a video for feedback from {founder.specialty === "app-review" ? "this independent reviewer" : founder.name.split(" ")[0]}. Your chosen mode shapes the review.</p>
-      <div className="mt-4 grid w-full gap-2.5 sm:grid-cols-2">
-        {personaUploadQuestions(founder).map(item => <button key={item.question} onClick={() => onUpload(item.prompt)} className="rounded-2xl border border-sauce/25 bg-sauce/5 px-4 py-3.5 text-left text-sm text-text hover:bg-sauce/10">
-          <span className="block">↑ {item.question}</span>
-          <span className="mt-2 block text-xs leading-relaxed text-muted">{item.formats}</span>
-        </button>)}
-      </div>
-      <p className="mt-3 text-xs leading-relaxed text-muted">For onboarding, upload up to 4 screenshots in sequence or a screen recording showing the flow. Include the path to the paywall if you want it reviewed.</p>
-      <p className="mt-2 text-[11px] text-dim">Speech is detected and transcribed automatically. OpenAI or Gemini can also review sound and voice; other providers get local audio level checks. A vision-capable model is required.</p>
-      <p className="mt-3 max-w-xl text-xs leading-relaxed text-muted"><a href={APPLE_GUIDELINES_URL} target="_blank" rel="noreferrer" className="underline underline-offset-4">Apple’s official guidelines</a> inform mobile app advice across personas. Checked before each reply; a failed check is labeled. AI guidance cannot guarantee approval or account safety.</p>
       <div className="mt-5 grid w-full gap-2.5 sm:grid-cols-2">
         {founder.starters.slice(0, 6).map((q) => (
           <button
@@ -720,6 +709,13 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
             {q}
           </button>
         ))}
+      </div>
+      <div className="mt-5 flex items-center gap-3 text-sm">
+        <span className="text-dim">or</span>
+        <button type="button" onClick={onUpload} className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-muted transition hover:border-line-strong hover:text-text focus-visible:outline-2 focus-visible:outline-sauce">
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="3" width="18" height="18" rx="4" /><circle cx="8" cy="8" r="1.5" /><path d="m4 17 5-5 4 4 3-3 5 5" /></svg>
+          Upload images or a video
+        </button>
       </div>
       <details className="xl:hidden mt-7 w-full rounded-2xl border border-line p-4 text-left">
         <summary className="cursor-pointer text-sm text-muted">About this persona & sources</summary>

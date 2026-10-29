@@ -56,7 +56,7 @@ export function useChatScroll(messages: readonly unknown[], error: string | null
     } else {
       if (round) roundRef.current = null; // Preparation failed and the unsent turn was restored.
       space.style.height = '0px';
-      if (followingRef.current) el.scrollTop = el.scrollHeight;
+      if (followingRef.current) el.scrollTop = content.querySelector('[data-chat-message]') ? el.scrollHeight : 0;
     }
     previousTop.current = el.scrollTop;
   }, []);
