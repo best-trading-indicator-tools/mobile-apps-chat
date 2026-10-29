@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { PROBLEM_TOPICS, detectProblemTopics, inferProblemProduct, recommendMentors, problemBriefDraft, cleanProblemRoute, type ProblemBrief } from '../src/lib/problem-brief';
 import { PERSONA_ROSTER } from '../src/lib/founders';
 import { cleanAppMemories, type AppMemory } from '../src/lib/app-memory';
-import { cleanAppContext, cleanAppProfile, appContextText, type AppProfile } from '../src/lib/app-profile';
+import { cleanAppContext, cleanAppProfile, cleanListing, withStoreListing, appContextText, type AppProfile } from '../src/lib/app-profile';
 import { AppProfileLibrary } from '../src/lib/app-profile-library';
 import { ChatHistory } from '../src/lib/chat-history';
 import { mentorRequestHistory } from '../src/lib/mentor-round';
@@ -15,6 +15,10 @@ const date = '2026-10-29T10:00:00.000Z';
 const profile: AppProfile = { id: 'fitness', name: 'Fitness', audience: 'New lifters', goals: 'Reduce churn', notes: 'Two weeks available; no paid acquisition budget.', listings: [], selectedScreenshots: [], includeScreenshots: false, stage: 'launched', businessModel: 'subscription', updatedAt: date };
 const record: AppMemory = { id: 'trial-test', kind: 'experiment', title: 'Longer free trial', detail: 'Compare the existing trial with a longer trial.', status: 'completed', outcome: 'No clear improvement.', evidence: 'Small sample; 120 people, Oct 1–14.', observedOn: '2026-10-14', confirmedAt: date };
 const brief: ProblemBrief = { topicId: 'paywall', secondaryTopicId: 'onboarding', problem: 'People leave before paying.', outcome: 'Decide what to change.', constraints: 'No redesign budget.', stage: 'launched', product: 'mobile', team: true };
+const audienceListings = [
+  cleanListing({ platform: 'apple', appId: '123456789', url: 'https://apps.apple.com/us/app/id123456789', fetchedAt: date, name: 'Fitness', category: 'Health & Fitness', description: 'Workout tracking for beginners learning strength training.' }),
+  cleanListing({ platform: 'google', appId: 'com.example.fitness', url: 'https://play.google.com/store/apps/details?id=com.example.fitness', fetchedAt: date, name: 'Fitness', category: 'Health & Fitness', description: 'Plan strength training and log your gym workouts.' }),
+];
 function storage() { const map = new Map<string, string>(); return { get length() { return map.size; }, key: (i: number) => [...map.keys()][i] || null, getItem: (key: string) => map.get(key) || null, setItem: (key: string, value: string) => { map.set(key, value); }, removeItem: (key: string) => { map.delete(key); } }; }
 
 test('routing covers the live roster, distinguishes unknown problems and picks relevant complements', () => {
@@ -49,7 +53,28 @@ test('actual AI routing endpoint bounds input, forwards selected app context, an
     assert.deepEqual((await response.json()).route, route);
     assert.match(payload, /New lifters/); assert.match(payload, /No clear improvement/); assert.match(payload, /funnel sequence/);
     assert.doesNotMatch(payload, /test-only/); assert.equal(JSON.parse(payload).max_tokens, 2048);
+    const importedApp = { ...profile, audience: '', listings: audienceListings };
+    assert.equal((await POST(request({ app: importedApp }))).status, 200);
+    const supplied = JSON.parse(JSON.parse(payload).messages.at(-1).content).app;
+    assert.equal(supplied.audience, '');
+    assert.deepEqual(supplied.storeListings.map((l: { description: string }) => l.description), audienceListings.map(l => l.description));
+    assert.equal(supplied.storeListings[0].storefrontCountry, 'us');
+    assert.match(payload, /Infer the intended audience/);
+    assert.match(payload, /storefront, not proof of a target market/);
   } finally { globalThis.fetch = original; }
+});
+test('listing audience context reaches chat and source lookup without overwriting owner refinements', () => {
+  const imported = { ...profile, audience: '', listings: audienceListings };
+  const context = cleanAppContext({ ...imported, attachedScreenshots: [], screenshotNote: '' });
+  const chatContext = appContextText(context);
+  for (const listing of audienceListings) assert.ok(chatContext.includes(listing.description));
+  assert.match(chatContext, /explicit refinement and takes priority/);
+  assert.match(knowledgeQuery([{ role: 'user', content: 'What would help my app?', appContext: context }]).app, /beginners learning strength training/);
+  const refined = withStoreListing({ ...imported, audience: 'Experienced coaches managing their clients' }, audienceListings[0]);
+  assert.equal(cleanAppProfile(refined).audience, refined.audience);
+  const refinedQuery = knowledgeQuery([{ role: 'user', content: 'What would help my app?', appContext: { ...context, audience: refined.audience } }]);
+  assert.match(refinedQuery.app, /Experienced coaches/); assert.doesNotMatch(refinedQuery.app, /beginners/);
+  assert.equal(cleanAppProfile(imported).audience, '');
 });
 test('solo, mixed problem and SaaS teams stay bounded and do not use revenue ranks', () => {
   assert.deepEqual(recommendMentors({ ...brief, team: false }, PERSONA_ROSTER).map(m => m.slug), ['adapty']);

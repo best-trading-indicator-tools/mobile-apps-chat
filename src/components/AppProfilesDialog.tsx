@@ -157,7 +157,15 @@ export function AppProfilesDialog() {
           })}</div></div>}
       </section>)}
       {!!draft.listings.length && <label className="flex items-start gap-2 text-sm text-muted"><input type="checkbox" className="mt-1 accent-orange-500" checked={draft.includeScreenshots} onChange={e => update({ includeScreenshots: e.target.checked })} /><span>Include selected screenshots with vision-capable models<span className="mt-1 block text-xs text-dim">Your own uploads take priority. Store images are ASO assets, not a recording of the onboarding.</span></span></label>}
-      <label className="block text-sm">Who is it for?<textarea className={`${field} mt-2`} rows={2} maxLength={2000} value={draft.audience} onChange={e => update({ audience: e.target.value })} placeholder="Target users, countries, the problem you solve…" /></label>
+      {draft.listings.some(listing => listing.description.trim()) ? <div className="rounded-xl border border-line bg-[#18181d] p-4">
+        <p className="text-sm font-medium">Audience from your store listing</p>
+        <p className="mt-1 text-xs leading-relaxed text-muted">Your mentors will use the app description to understand who it’s for. No need to fill this in again.</p>
+        <details className="mt-3" open={draft.audience.trim() ? true : undefined}>
+          <summary className="cursor-pointer text-xs text-sauce">Refine audience (optional)</summary>
+          <label className="mt-3 block text-sm">Your audience details<textarea className={`${field} mt-2`} rows={2} maxLength={2000} value={draft.audience} onChange={e => update({ audience: e.target.value })} placeholder="Only add what the listing doesn’t say, or correct its positioning…" /></label>
+          <p className="mt-2 text-xs text-dim">Your details take priority. Leave blank to use the store description.</p>
+        </details>
+      </div> : <label className="block text-sm">Who is it for? <span className="text-dim">(optional)</span><textarea className={`${field} mt-2`} rows={2} maxLength={2000} value={draft.audience} onChange={e => update({ audience: e.target.value })} placeholder="Target users and the problem you solve—or import a store listing above." /></label>}
       <label className="block text-sm">What are you working on?<textarea className={`${field} mt-2`} rows={2} maxLength={2000} value={draft.goals} onChange={e => update({ goals: e.target.value })} placeholder="Current stage, goals, what you want help with…" /></label>
       <label className="block text-sm">What else should your mentors know?<textarea className={`${field} mt-2`} rows={4} maxLength={5000} value={draft.notes} onChange={e => update({ notes: e.target.value })} placeholder="Current pricing, revenue, conversion rates, constraints, what you've already tried. Include dates for metrics." /></label>
       <div className="flex flex-wrap items-center gap-3 border-t border-line pt-4">
