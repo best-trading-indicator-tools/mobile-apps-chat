@@ -44,7 +44,7 @@ export default function ConnectPage() {
           <a href="/api/integrations/skill" download="sauce-mentors.zip" className="mt-6 inline-flex min-h-12 items-center rounded-full bg-white px-5 py-3 text-sm font-semibold text-black hover:bg-white/90">Download skill ↓</a>
           <p className="mt-5 text-sm leading-relaxed text-muted">Upload the ZIP in a skills-enabled app, or extract <code className="text-xs text-text">sauce-mentors</code> into your coding assistant’s skills directory.</p>
           <p className="mt-3 text-xs leading-relaxed text-dim">Uses the MCP connection when available. Includes an HTTP fallback for assistants with web tools or Node.js 18+. Research is fetched when needed, so the download doesn’t freeze a copy of the library.</p>
-          <div className="mt-5 flex flex-wrap gap-5 text-xs text-muted"><a href="/api/integrations/skill?format=markdown" className="underline underline-offset-4 hover:text-text">Read the skill ↗</a><a href="https://github.com/best-trading-indicator-tools/mobile-apps-chat/tree/main/skills/sauce-mentors" className="underline underline-offset-4 hover:text-text">View on GitHub ↗</a></div>
+          <div className="mt-5 text-xs text-muted"><a href="/api/integrations/skill?format=markdown" className="underline underline-offset-4 hover:text-text">Read the skill ↗</a></div>
         </section>
       </div>
 

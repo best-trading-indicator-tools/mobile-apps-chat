@@ -1,6 +1,7 @@
 # Repository workflow
 
 - Canonical repository: https://github.com/best-trading-indicator-tools/mobile-apps-chat
+- Keep this repository private. Do not link to it from public-facing pages or downloadable assets.
 - After completing each new feature, run the relevant checks, commit the completed changes and push directly to `main`.
 - Never create, open or propose a pull request. Do not force-push or overwrite unrelated work.
 - Keep API keys, environment files, deployment credentials and local build artifacts out of commits.
