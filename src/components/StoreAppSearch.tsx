@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import type { StoreListing } from '@/lib/app-profile';
 import type { StoreSearchFilter, StoreSearchResponse } from '@/lib/store-search-types';
+import { StorePlatformIcon } from './StorePlatformIcon';
 
 const stores = { apple: 'App Store', google: 'Google Play' };
 export function StoreAppSearch({ country, onCountry, listings, disabled, onSelect, quickSelect = false }: {
@@ -58,7 +59,7 @@ export function StoreAppSearch({ country, onCountry, listings, disabled, onSelec
         return <li key={`${app.platform}/${app.appId}`} className="flex items-center gap-1 rounded-lg hover:bg-white/[0.04]">
           <button type="button" disabled={disabled || added} aria-label={`${quickSelect ? 'Use' : 'Import'} ${app.name} from ${stores[app.platform]}`} onClick={() => onSelect(app.url)} className="flex min-w-0 flex-1 items-center gap-3 p-2.5 text-left disabled:opacity-50">
             {app.icon ? <img src={app.icon} alt="" loading="lazy" referrerPolicy="no-referrer" className="h-10 w-10 shrink-0 rounded-xl object-cover" /> : <span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-line text-muted">{app.name[0]}</span>}
-            <span className="min-w-0 flex-1"><span className="block truncate text-sm font-medium" title={app.name}>{app.name}</span><span className="mt-0.5 block truncate text-xs text-muted">{app.developer || 'Developer not listed'}{app.category ? ` · ${app.category}` : ''}</span><span className="mt-1 block text-[10px] text-dim">{stores[app.platform]} · {app.country.toUpperCase()}</span></span>
+            <span className="min-w-0 flex-1"><span className="flex items-center gap-1.5"><span className="truncate text-sm font-medium" title={app.name}>{app.name}</span><StorePlatformIcon platform={app.platform} /></span><span className="mt-0.5 block truncate text-xs text-muted">{app.developer || 'Developer not listed'}{app.category ? ` · ${app.category}` : ''}</span><span className="mt-1 block text-[10px] text-dim">{stores[app.platform]} · {app.country.toUpperCase()}</span></span>
             <span className="shrink-0 text-xs text-sauce">{added ? 'Added ✓' : quickSelect ? 'Use app' : 'Import'}</span>
           </button>
           <a href={app.url} target="_blank" rel="noreferrer" aria-label={`View ${app.name} on ${stores[app.platform]}`} className="rounded-lg p-2 text-muted hover:text-text">↗</a>

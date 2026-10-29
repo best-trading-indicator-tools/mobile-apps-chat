@@ -5,6 +5,7 @@ import { cleanListing, emptyAppProfile, parseStoreUrl, storeCountryFromUrl, with
 import { getAppProfiles, useAppProfiles, type OpenAppsOptions } from './app-profile-store';
 import { trapDialogFocus } from './dialog-focus';
 import { StoreAppSearch } from './StoreAppSearch';
+import { StorePlatformIcon } from './StorePlatformIcon';
 import { APP_STAGES, BUSINESS_MODELS } from '@/lib/app-memory';
 const field = 'w-full rounded-xl border border-line-strong bg-bg px-3 py-2.5 text-sm outline-none focus:border-sauce';
 const button = 'rounded-xl border border-line-strong px-3 py-2 text-sm text-muted hover:text-text hover:bg-white/5 disabled:opacity-40';
@@ -95,7 +96,7 @@ export function AppProfilesDialog() {
     {!draft ? <>
       <div className="space-y-2">{library.profiles.map(profile => <div key={profile.id} className="flex items-center gap-3 rounded-xl border border-line p-3">
         {profile.listings[0]?.icon && <img src={profile.listings[0].icon} alt="" referrerPolicy="no-referrer" className="h-10 w-10 rounded-xl object-cover" />}
-        <div className="min-w-0 flex-1"><p className="truncate font-medium">{profile.name}</p><p className="text-xs text-dim">{library.defaultId === profile.id ? 'Default for new chats' : `${profile.listings.length} linked stores`}</p></div>
+        <div className="min-w-0 flex-1"><p className="flex items-center gap-1.5"><span className="truncate font-medium">{profile.name}</span>{profile.listings.map(listing => <StorePlatformIcon key={listing.platform} platform={listing.platform} />)}</p><p className="text-xs text-dim">{library.defaultId === profile.id ? 'Default for new chats' : `${profile.listings.length} linked stores`}</p></div>
         <button className={button} onClick={() => { setDraft(profile); setQuickSelect(false); setError(''); }}>Edit</button>
         <button className={button} onClick={() => chooseApp(profile.id)}>Use</button>
       </div>)}</div>
@@ -132,7 +133,7 @@ export function AppProfilesDialog() {
       {draft.listings.map(listing => <section key={listing.platform} className="rounded-2xl border border-line p-4">
         <div className="flex items-start gap-3">
           {listing.icon && <img src={listing.icon} alt={`${listing.name} logo`} referrerPolicy="no-referrer" className="h-12 w-12 rounded-xl object-cover" />}
-          <div className="min-w-0 flex-1"><a href={listing.url} target="_blank" rel="noreferrer" className="text-sm font-medium text-sauce">{listing.name} ↗</a><p className="mt-1 text-xs text-dim">{listing.platform === 'apple' ? 'App Store' : 'Google Play'} · {listing.country.toUpperCase()} · Imported {new Date(listing.fetchedAt).toLocaleDateString()}</p><p className="mt-1 text-xs text-muted">{listing.developer} · {listing.category}</p></div>
+          <div className="min-w-0 flex-1"><a href={listing.url} target="_blank" rel="noreferrer" className="inline-flex max-w-full items-center gap-1.5 text-sm font-medium text-sauce"><span className="min-w-0">{listing.name}</span><StorePlatformIcon platform={listing.platform} /><span aria-hidden="true">↗</span></a><p className="mt-1 text-xs text-dim">{listing.platform === 'apple' ? 'App Store' : 'Google Play'} · {listing.country.toUpperCase()} · Imported {new Date(listing.fetchedAt).toLocaleDateString()}</p><p className="mt-1 text-xs text-muted">{listing.developer} · {listing.category}</p></div>
           <button className="text-xs text-muted disabled:opacity-40" disabled={busy} onClick={() => void importLink(listing.url)}>Refresh</button>
           <button aria-label={`Remove ${listing.platform === 'apple' ? 'App Store' : 'Google Play'} listing`} disabled={busy} className="text-muted" onClick={() => update({ listings: draft.listings.filter(l => l.platform !== listing.platform), selectedScreenshots: draft.selectedScreenshots.filter(s => !listing.screenshots.includes(s)) })}>×</button>
         </div>
