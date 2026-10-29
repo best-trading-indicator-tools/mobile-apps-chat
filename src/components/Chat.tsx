@@ -394,6 +394,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
           setAudioStatus("");
         }
         await runMentorRound({ history, hostSlug: founder.slug, participants, connection: conn, mode, signal: ctrl.signal,
+          hybridSearch: settings.hybridSearch !== false,
           lookup: { mode: webMode(settings.webMode), connection: searchConnection(settings) },
           onLookupStatus: setAudioStatus,
           onLookup: lookup => {
@@ -442,6 +443,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         setAudioStatus("");
       }
       await runMentorRound({ history, hostSlug: founder.slug, participants, respondents: [slug], connection: conn, mode: original.mode || mode, signal: ctrl.signal,
+        hybridSearch: settings.hybridSearch !== false,
         onReply: (_, reply) => setMessages(previous => previous.map((message, i) => i === index ? reply : message)),
       });
     } catch (e) { if (!ctrl.signal.aborted) setError((e as Error).message); } finally { setAudioStatus(""); sendingRef.current = false; setStreaming(false); abortRef.current = null; }

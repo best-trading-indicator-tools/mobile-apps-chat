@@ -6,6 +6,7 @@ import { MAX_REQUEST_BYTES, supportsImages } from "@/lib/chat-types";
 import { PERSONAS } from "@/data/personas.generated";
 import { currentAppleGuidelines } from "@/lib/apple-guidelines";
 import { mentorParticipants, mentorContext } from "@/lib/mentor-context";
+import { retrieveHybrid } from '@/lib/search/retrieval';
 
 export const maxDuration = 300;
 function error(message: string, status: number) {
@@ -66,8 +67,9 @@ export async function POST(request: Request) {
   try { apple = await currentAppleGuidelines(abort.signal); }
   catch { cleanup(); return error("Request cancelled.", 499); }
   const conversation = mentorContext(messages, slug, body.hostSlug || slug);
+  const retrieval = body.hybridSearch === false ? {} : await retrieveHybrid(slug, messages, participants, apiKey, body.retrievalToken, abort.signal);
   const deltas = streamChat(provider, {
-    apiKey, model, ...buildChatPrompt(founder, messages, typeof mode === "string" ? mode : undefined, participants, apple), messages: conversation, signal: abort.signal,
+    apiKey, model, ...buildChatPrompt(founder, messages, typeof mode === "string" ? mode : undefined, participants, apple, false, retrieval.selection), messages: conversation, signal: abort.signal,
   });
   let first: IteratorResult<string>;
   try { first = await deltas.next(); }
@@ -76,7 +78,10 @@ export async function POST(request: Request) {
   const encode = (event: object) => encoder.encode(JSON.stringify(event) + "\n");
   let firstPending = true;
   const stream = new ReadableStream<Uint8Array>({
-    start(controller) { controller.enqueue(encode({ type: "apple-policy", check: apple.check })); },
+    start(controller) {
+      controller.enqueue(encode({ type: "apple-policy", check: apple.check }));
+      if (retrieval.token) controller.enqueue(encode({ type: 'retrieval-context', token: retrieval.token }));
+    },
     async pull(controller) {
       try {
         const chunk = firstPending ? first : await deltas.next();

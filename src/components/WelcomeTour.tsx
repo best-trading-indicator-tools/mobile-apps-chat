@@ -173,7 +173,8 @@ export function WelcomeTour() {
           <div aria-label={`Your browser, through Sauce’s server, to ${info.label}`} className="mt-3 flex items-center gap-2 text-[10px] sm:text-xs">
             <span className="flex-1 rounded-lg bg-panel px-2 py-2 text-center">Your browser</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-panel px-2 py-2 text-center">Sauce server</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-sauce-soft px-2 py-2 text-center text-sauce">{info.label}</span>
           </div>
-          <p className="mt-3 text-xs leading-relaxed text-muted">Your key, conversation context, pictures, sampled video frames, any speech transcript and derived audio for OpenAI/Gemini sound reviews pass through our server over HTTPS to your provider. Sauce doesn’t save API keys or chat contents on the server, or log request contents.</p>
+          <p className="mt-3 text-xs leading-relaxed text-muted">Your key, conversation context, pictures, sampled video frames, any speech transcript and derived audio for OpenAI/Gemini sound reviews pass through our server over HTTPS to your provider. Sauce doesn’t save your API keys or chat contents on the server, or log request contents.</p>
+          <p className="mt-2 text-xs leading-relaxed text-muted">Knowledge search can send a short excerpt of your current and recent questions to OpenAI to match mentor research. Sauce pays for that search. Uploads and saved app profiles are excluded. You can switch to keyword-only search in Settings.</p>
         </div>
         <details className="mt-4 text-[11px] leading-relaxed text-muted">
           <summary className="cursor-pointer rounded-lg py-1 text-text">More about privacy & voice</summary>

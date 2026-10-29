@@ -13,6 +13,7 @@ export type Settings = {
   model: Partial<Record<ProviderId, string>>;
   webMode?: WebMode;
   searchProvider?: SearchProvider | 'auto';
+  hybridSearch?: boolean;
 };
 
 const STORAGE_KEY = "sauce.settings.v1";
@@ -28,7 +29,7 @@ function read(): Settings {
     const stored = raw ? JSON.parse(raw) : {};
     // Upgrade old settings without retaining previously persisted credentials.
     cache = { ...EMPTY, provider: stored.provider ?? null, models: stored.models ?? {}, model: stored.model ?? {}, keys: {},
-      webMode: webMode(stored.webMode), searchProvider: isSearchProvider(stored.searchProvider) ? stored.searchProvider : 'auto' };
+      webMode: webMode(stored.webMode), searchProvider: isSearchProvider(stored.searchProvider) ? stored.searchProvider : 'auto', hybridSearch: stored.hybridSearch !== false };
     localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...cache, keys: {} }));
   } catch {
     cache = EMPTY;

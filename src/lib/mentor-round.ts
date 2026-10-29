@@ -45,6 +45,7 @@ type RoundOptions = {
   respondents?: string[];
   connection: { provider: ProviderId; model: string; apiKey: string };
   mode: ModeId;
+  hybridSearch?: boolean;
   signal: AbortSignal;
   onReply: (slug: string, message: HistoryMessage) => void;
   lookup?: { mode: WebMode; connection: WebConnection | null };
@@ -54,7 +55,7 @@ type RoundOptions = {
 };
 
 /** Stream opinions in display order from one input snapshot, with independent reply state. */
-export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
+export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, hybridSearch = true, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
   const history = originalHistory.slice();
   if (lookup) {
     onLookupStatus?.(lookup.mode !== 'off' && lookup.connection ? 'Checking the web for this question…' : '');
@@ -66,12 +67,13 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
     } finally { onLookupStatus?.(''); }
   }
   const messages = mentorRequestHistory(history);
+  let retrievalToken: string | undefined;
   for (const slug of respondents) {
     let reply: HistoryMessage = { role: 'assistant', personaSlug: slug, content: '', mode, replyStatus: 'pending' };
     if (signal.aborted) { onReply(slug, { ...reply, replyStatus: 'stopped' }); continue; }
     onReply(slug, reply);
     try {
-      const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages });
+      const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch });
       if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new Error('This chat is too large. Start a new chat or use fewer pictures/videos.');
       const res = await request('/api/chat', {
         method: 'POST', signal, headers: { 'Content-Type': 'application/json', 'x-sauce-key': connection.apiKey }, body,
@@ -92,6 +94,7 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
         if (event.type === 'done') completed = true;
         if (event.type === 'delta' && typeof event.text === 'string') reply = { ...reply, content: reply.content + event.text };
         if (event.type === 'apple-policy') reply = { ...reply, applePolicy: cleanApplePolicyCheck(event.check) };
+        if (event.type === 'retrieval-context' && typeof event.token === 'string' && event.token.length <= 24000) retrievalToken = event.token;
       };
       try {
         while (true) {

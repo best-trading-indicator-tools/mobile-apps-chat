@@ -16,10 +16,11 @@ import { mentorRoundPrompt } from './mentor-context';
 import type { ChatTurn } from './chat-types';
 import type { AppleGuidelines } from './apple-policy-parser';
 import type { ApplePolicyCheck } from './apple-policy-types';
+import type { SelectedResearch } from './search/hybrid';
 
 // Shared by generation and the no-provider cost preview. Library size does not
 // determine prompt size: whole relevant passages compete for fixed budgets.
-export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: string | undefined, participants: string[], apple: { policy: AppleGuidelines; check: ApplePolicyCheck }, visualsOverride = false) {
+export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: string | undefined, participants: string[], apple: { policy: AppleGuidelines; check: ApplePolicyCheck }, visualsOverride = false, selected?: SelectedResearch) {
   const raw = PERSONAS[founder.slug];
   const query = knowledgeQuery(messages);
   for (const slug of participants) query.focus = query.focus.replaceAll(`@${slug}`, "");
@@ -28,9 +29,9 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
   const stable = personaPrompt(founder, personaCore(raw)) + '\n' + replyStyle(founder.slug) + '\n' + REVIEW_JUDGMENT
     + '\n' + APPLE_POLICY_PRIORITY + (isPaywallExpert(founder) ? '' : '\n' + PAYWALL_REFERENCE_PRIORITY) + WEB_EVIDENCE_RULES
     + '\nResearch is retrieved from the full source library for this question. Only selected passages follow. Missing evidence is unknown: do not invent examples, numbers or rules. Ask a specific follow-up if the supplied passages do not support an answer.';
-  const research = relevantResearch(raw, query, 12000, true);
+  const research = selected?.research ?? relevantResearch(raw, query, 12000, true);
   const context = (research ? '\nRELEVANT PERSONA SOURCE SECTIONS\n' + research : '')
-    + knowledgeContext(retrieveKnowledge(KNOWLEDGE[founder.slug] || [], query, 8000))
+    + knowledgeContext(selected?.notes ?? retrieveKnowledge(KNOWLEDGE[founder.slug] || [], query, 8000))
     + (hasVisuals ? visualReviewPrompt(founder) : '')
     + paywallReference(founder, query, hasVisuals)
     + appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals }) + "\n" + APPLE_POLICY_PRIORITY;

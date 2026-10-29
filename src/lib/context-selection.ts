@@ -48,7 +48,7 @@ export function researchSections(markdown: string): ResearchSection[] {
   return sections;
 }
 const CORE = /identity|who (he|she|they) is|voice|style guide|boundaries|evidence limits|how to advise|methodology|how to (answer|respond)|paywall design audit|benchmarking\)/i;
-function isCore(section: ResearchSection) {
+export function isCore(section: ResearchSection) {
   return section.index === 0 || section.heading.split(' > ').at(-1) === 'Data appendix' || (!/public.post research|research, frameworks/i.test(section.heading) && CORE.test(section.heading));
 }
 export function personaCore(markdown: string): string {

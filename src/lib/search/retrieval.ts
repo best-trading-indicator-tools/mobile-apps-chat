@@ -1,0 +1,67 @@
+import 'server-only';
+import { createHmac, timingSafeEqual } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { PERSONAS } from '@/data/personas.generated';
+import { KNOWLEDGE } from '@/data/knowledge.generated';
+import { knowledgeQuery } from '../knowledge';
+import type { ChatTurn } from '../chat-types';
+import { contentId, personaPassages, type Passage, type SearchIndex } from './corpus';
+import { EMBEDDING_DIMENSIONS, EMBEDDING_MODEL, embed, embeddingTokens, validVector } from './embeddings';
+import { hybridSelect, type SelectedResearch } from './hybrid';
+
+let index: SearchIndex | undefined;
+function searchIndex(): SearchIndex | undefined {
+  try {
+    index ??= JSON.parse(readFileSync(join(process.cwd(), 'content/search/index.json'), 'utf8')) as SearchIndex;
+    return index;
+  } catch { return undefined; }
+}
+const passages = new Map<string, Passage[]>();
+function corpus(slug: string) {
+  if (!passages.has(slug)) passages.set(slug, personaPassages(slug, PERSONAS[slug], KNOWLEDGE[slug] || []));
+  return passages.get(slug)!;
+}
+const signature = (data: string, secret: string) => createHmac('sha256', secret).update(data).digest('base64url');
+export function mintSearchToken(vector: number[], hash: string, secret: string, now = Date.now()): string {
+  const data = Buffer.from(JSON.stringify({ model: EMBEDDING_MODEL, hash, expires: now + 600_000, vector })).toString('base64url');
+  return `${data}.${signature(data, secret)}`;
+}
+export function readSearchToken(token: unknown, hash: string, secret: string, now = Date.now()): number[] | null {
+  if (typeof token !== 'string' || token.length > 24_000) return null;
+  try {
+    const [data, sig, extra] = token.split('.'), expected = signature(data, secret);
+    if (extra || !sig || sig.length !== expected.length || !timingSafeEqual(Buffer.from(sig), Buffer.from(expected))) return null;
+    const value = JSON.parse(Buffer.from(data, 'base64url').toString());
+    if (value.hash !== hash || value.model !== EMBEDDING_MODEL || !Number.isSafeInteger(value.expires) || value.expires <= now || value.expires > now + 600_000 || !validVector(value.vector)) return null;
+    return value.vector;
+  } catch { return null; }
+}
+export async function retrieveHybrid(slug: string, messages: ChatTurn[], participants: string[], userKey: string, token: unknown, signal?: AbortSignal): Promise<{ selection?: SelectedResearch; token?: string }> {
+  const secret = process.env.SAUCE_RETRIEVAL_SECRET;
+  if (process.env.SAUCE_HYBRID_SEARCH !== 'enabled' || !secret || !process.env.SAUCE_EMBEDDING_API_KEY || !PERSONAS[slug]) return {};
+  const index = searchIndex();
+  if (!index || index.model !== EMBEDDING_MODEL || index.dimensions !== EMBEDDING_DIMENSIONS || !index.vectors) return {};
+  const candidates = corpus(slug);
+  if (!candidates.some(p => index.vectors[p.id])) return {};
+  const query = knowledgeQuery(messages);
+  for (const participant of participants) query.focus = query.focus.replaceAll(`@${participant}`, '');
+  const tokens = queryTokens(query.focus, query.previous);
+  if (!tokens.length) return {};
+  const hash = contentId(`${contentId(userKey)}\n${JSON.stringify(tokens)}`);
+  try {
+    let vector = readSearchToken(token, hash, secret);
+    if (!vector) vector = (await embed([tokens], { signal }))?.[0] || null;
+    if (!vector) return {};
+    return { selection: hybridSelect(candidates, slug, query, vector, index.vectors), token: mintSearchToken(vector, hash, secret) };
+  } catch { return {}; }
+}
+
+export function queryTokens(focus: string, previous: string): number[] {
+  // Strip application-added attachment/profile annotations. Never include
+  // uploads, transcripts, assistant replies or saved app profile fields.
+  const clean = (text: string) => text.replace(/\n\[(?:App discussed in this turn:|Earlier video is no longer attached:|Earlier screenshots are no longer attached:|No saved app profile is selected)[^\n]*\]/g, '').trim();
+  const question = clean(focus);
+  if (!question) return [];
+  return embeddingTokens(`${question.slice(0, 4000)}\nRecent questions: ${clean(previous).slice(0, 1000)}`).slice(0, 512);
+}

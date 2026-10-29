@@ -248,11 +248,21 @@ export function SettingsDialog() {
           <div className="mt-4"><WebSearchSettings settings={settings} disabled={busy} /></div>
         </details>
 
+        <div className="mt-4 rounded-2xl border border-line bg-[#141419] p-4">
+          <label className="flex items-center justify-between gap-4 text-sm text-text">
+            Search mentor knowledge by meaning
+            <input type="checkbox" checked={settings.hybridSearch !== false}
+              onChange={event => writeSettings({ ...settings, hybridSearch: event.target.checked })}
+              className="h-4 w-4 accent-orange-500" />
+          </label>
+          <p className="mt-2 text-xs leading-relaxed text-muted">Sauce covers this search. A short excerpt of your current and recent questions goes to OpenAI to find relevant research, even if your replies use another provider. Uploads and your saved app profile are not included. Turn this off to use keyword search only.</p>
+        </div>
+
         <div className="mt-6 rounded-2xl bg-panel hairline p-4 text-xs leading-relaxed text-muted">
           <p className="font-medium text-text">🔒 Your key stays in tab memory.</p>
           <p className="mt-1.5">
             Your key is cleared on reload. Requests pass through Sauce’s server over HTTPS to your
-            chosen provider; Sauce does not save keys or chat contents on the server, or log request contents. Text history
+            chosen provider; Sauce does not save your keys or chat contents on the server, or log request contents. Text history
             is saved only in your browser. Pictures, video frames, audio samples, listening notes and speech transcripts stay in memory until you leave or reload. Videos are processed locally. Sampled frames and any transcript are sent for analysis; OpenAI/Gemini also receive derived audio for sound feedback, with additional API charges. Your provider’s
             data policies and API charges apply.
           </p>
