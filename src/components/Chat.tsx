@@ -2,6 +2,7 @@
 
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from 'next/link';
+import { ChatSponsorPlacement } from './ChatSponsorPlacement';
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -461,6 +462,8 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 ))}
               </div>
             )}
+
+            <ChatSponsorPlacement conversationId={`${founder.slug}/${thread.id}`} messages={messages} streaming={streaming} />
 
             {error && (
               <div role="alert" className="mt-6 rounded-2xl bg-red-500/10 px-4 py-3 text-sm text-red-200 hairline">

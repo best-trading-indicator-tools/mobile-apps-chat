@@ -46,6 +46,7 @@ export default function Home() {
           </a>
           <WelcomeButton />
           <Link href="/connect" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">MCP & skill</Link>
+          <Link href="/advertise" className="hidden lg:inline rounded-full px-3 py-2 hover:text-text">Advertise</Link>
           <SettingsButton />
         </nav>
       </header>
@@ -260,6 +261,7 @@ export default function Home() {
             <span className="font-serif italic text-base sauce-text">sauce</span> · AI personas built from public posts
             and interviews.
             <Link href="/connect" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Use Sauce in your AI: MCP & skill ↗</Link>
+            <Link href="/advertise" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Advertise on GimmeTheSauce ↗</Link>
           </p>
           <p className="max-w-xl sm:text-right">
             Independent project, not affiliated with or endorsed by the founders featured. Revenue figures are

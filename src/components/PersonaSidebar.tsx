@@ -243,6 +243,7 @@ export function PersonaSidebar({ roster, founder, snapshot, activeId, mobileOpen
         {deleted && <div role="status" className="mb-3 flex items-center justify-between rounded-lg bg-white/5 px-3 py-2 text-xs text-muted">Chat deleted<button onClick={() => { onRestore(deleted); setDeleted(null); }} className="text-sauce">Undo</button></div>}
         <button onClick={() => { setTrash(value => !value); setMenu(null); }} className="mb-2 flex w-full items-center gap-2 rounded-lg px-2 py-1.5 text-xs text-dim hover:bg-white/5 hover:text-muted"><HistoryIcon name="trash" size={14} />Recently deleted{deletedChats.length > 0 && <span className="ml-auto">{deletedChats.length}</span>}</button>
         <p className="px-2 text-[10px] leading-relaxed text-dim">Saved in this browser · private to this device</p>
+        <Link href="/advertise" target="_blank" rel="noopener noreferrer" className="mt-3 flex items-center justify-between rounded-lg border border-[#3a3028] bg-[#191511] px-3 py-2.5 text-xs text-[#d7b99b] hover:border-[#73543c]">Advertise on Sauce <span aria-hidden="true">↗</span><span className="sr-only"> (opens in a new tab)</span></Link>
       </div>
     </aside>
   </>;
