@@ -1,10 +1,12 @@
 import type { Metadata, Viewport } from "next";
+import { Suspense } from "react";
 import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import { SettingsDialog } from "@/components/SettingsDialog";
 import { WelcomeTour } from "@/components/WelcomeTour";
 import { AppProfilesDialog } from "@/components/AppProfilesDialog";
 import { AppMemoryDialog } from "@/components/AppMemoryDialog";
 import "./globals.css";
+import "./not-found.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -55,7 +57,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SettingsDialog />
         <AppProfilesDialog />
         <AppMemoryDialog />
-        <WelcomeTour />
+        <Suspense fallback={null}><WelcomeTour /></Suspense>
       </body>
     </html>
   );

@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
+import roster from "../../content/roster.json";
 import { activeConnection, openSettings, useSettings } from "./settings-store";
 import { dismissWelcome, needsWelcome, openWelcome } from "./onboarding-store";
 import { PROVIDERS, PROVIDER_ORDER, type ProviderId } from "@/lib/provider-catalog";
@@ -16,9 +17,12 @@ const GOALS = [
   { title: "Get found in search", description: "SEO, AI answers and content that gets noticed.", persona: "Ilias Ism", slug: "ilias-ism", icon: "◎", prompt: "How can my product show up in search and AI answers?" },
 ];
 const STEPS = ["Meet Sauce", "Uploads", "Your API key", "Your data"];
+// Only invite first-time visitors on real entry pages, never on a broken link.
+const WELCOME_PATHS = new Set(["/", ...roster.map(persona => `/chat/${persona.slug}`)]);
 
 export function WelcomeTour() {
   const router = useRouter();
+  const pathname = usePathname();
   const settings = useSettings();
   const [open, setOpen] = useState(false);
   const [step, setStep] = useState(0);
@@ -39,10 +43,13 @@ export function WelcomeTour() {
       setProvider(settings.provider ?? "anthropic");
       setOpen(true);
     };
-    const timer = window.setTimeout(() => { if (needsWelcome() && window.location.pathname !== '/start') show(); }, 0);
+    const timer = window.setTimeout(() => {
+      if (WELCOME_PATHS.has(pathname) && needsWelcome()) show();
+      else if (!WELCOME_PATHS.has(pathname)) setOpen(false);
+    }, 0);
     window.addEventListener("sauce:open-welcome", show);
     return () => { window.clearTimeout(timer); window.removeEventListener("sauce:open-welcome", show); };
-  }, [settings.provider]);
+  }, [settings.provider, pathname]);
 
   useEffect(() => {
     if (!open) return;
