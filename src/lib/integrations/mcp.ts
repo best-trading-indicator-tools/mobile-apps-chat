@@ -22,7 +22,7 @@ export function createSauceMcpServer() {
     inputSchema: sourcesSchema, annotations,
   }, async input => result(searchSources(input)));
   server.registerTool('get_review_guidance', {
-    title: 'Get Apple or paywall guidance', description: 'For apple: check current official Apple review guidelines, with explicit dated fallback if unavailable. For paywalls: retrieve dated iOS subscription benchmarks, adapted to the selected persona. Only the fixed official Apple URL is fetched.',
+    title: 'Get Apple or paywall guidance', description: 'Pass question (a short topic) to receive only the relevant parts. Call apple only for App Store app topics. For apple: check current official Apple review guidelines, with explicit dated fallback if unavailable. For paywalls: retrieve dated iOS subscription benchmarks, adapted to the selected persona. Only the fixed official Apple URL is fetched.',
     inputSchema: guidanceSchema, annotations: { ...annotations, openWorldHint: true },
   }, async (input, context) => result(await reviewGuidance(input, context.mcpReq.signal)));
   server.registerResource('personas', 'sauce://personas', { title: 'Sauce persona directory', mimeType: 'application/json' }, async uri => ({ contents: [{ uri: uri.href, text: JSON.stringify(listPersonas()) }] }));
