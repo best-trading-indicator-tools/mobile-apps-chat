@@ -1,4 +1,5 @@
 import { describeError, isProvider, listModels } from "@/lib/providers";
+import { issueSearchAccess } from '@/lib/search/access';
 
 // Validates a user's key and returns the models it can use, most capable first.
 export async function POST(request: Request) {
@@ -14,7 +15,7 @@ export async function POST(request: Request) {
   try {
     const models = await listModels(provider, apiKey);
     if (!models.length) return Response.json({ error: "No chat models found for this key." }, { status: 404 });
-    return Response.json({ models }, { headers: { "Cache-Control": "no-store" } });
+    return Response.json({ models, searchAccess: issueSearchAccess(provider, apiKey) }, { headers: { "Cache-Control": "no-store" } });
   } catch (err) {
     const { status, message } = describeError(err);
     return Response.json({ error: message }, { status });

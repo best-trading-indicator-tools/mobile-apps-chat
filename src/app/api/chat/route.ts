@@ -7,6 +7,7 @@ import { PERSONAS } from "@/data/personas.generated";
 import { currentAppleGuidelines } from "@/lib/apple-guidelines";
 import { mentorParticipants, mentorContext } from "@/lib/mentor-context";
 import { retrieveHybrid } from '@/lib/search/retrieval';
+import { authorizeSearch } from '@/lib/search/access';
 
 export const maxDuration = 300;
 function error(message: string, status: number) {
@@ -32,7 +33,7 @@ async function readBody(request: Request) {
   return JSON.parse(text + decoder.decode());
 }
 export async function POST(request: Request) {
-  const apiKey = request.headers.get("x-sauce-key")?.trim();
+  const apiKey = (request.headers.get('authorization')?.match(/^Bearer (.+)$/i)?.[1] || request.headers.get("x-sauce-key"))?.trim();
   if (!apiKey || apiKey.length > 512) return error("Add your API key in Settings to start chatting.", 401);
   let body;
   try { body = await readBody(request); }
@@ -67,7 +68,8 @@ export async function POST(request: Request) {
   try { apple = await currentAppleGuidelines(abort.signal); }
   catch { cleanup(); return error("Request cancelled.", 499); }
   const conversation = mentorContext(messages, slug, body.hostSlug || slug);
-  const retrieval = body.hybridSearch === false ? {} : await retrieveHybrid(slug, messages, participants, apiKey, body.retrievalToken, abort.signal);
+  const actors = body.hybridSearch === false || process.env.SAUCE_HYBRID_SEARCH !== 'enabled' ? null : await authorizeSearch(request, provider, apiKey);
+  const retrieval = actors ? await retrieveHybrid(slug, messages, participants, apiKey, body.retrievalToken, abort.signal, actors) : {};
   const deltas = streamChat(provider, {
     apiKey, model, ...buildChatPrompt(founder, messages, typeof mode === "string" ? mode : undefined, participants, apple, false, retrieval.selection), messages: conversation, signal: abort.signal,
   });

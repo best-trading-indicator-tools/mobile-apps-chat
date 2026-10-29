@@ -9,6 +9,8 @@ import type { ChatTurn } from '../chat-types';
 import { contentId, personaPassages, type Passage, type SearchIndex } from './corpus';
 import { EMBEDDING_DIMENSIONS, EMBEDDING_MODEL, embed, embeddingTokens, validVector } from './embeddings';
 import { hybridSelect, type SelectedResearch } from './hybrid';
+import { reserveEmbeddingTokens, blobBudgetStore, type SearchActors } from './budget';
+import { queryEmbeddingCache } from './query-cache';
 
 let index: SearchIndex | undefined;
 function searchIndex(): SearchIndex | undefined {
@@ -37,9 +39,9 @@ export function readSearchToken(token: unknown, hash: string, secret: string, no
     return value.vector;
   } catch { return null; }
 }
-export async function retrieveHybrid(slug: string, messages: ChatTurn[], participants: string[], userKey: string, token: unknown, signal?: AbortSignal): Promise<{ selection?: SelectedResearch; token?: string }> {
+export async function retrieveHybrid(slug: string, messages: ChatTurn[], participants: string[], userKey: string, token: unknown, signal?: AbortSignal, actors?: SearchActors): Promise<{ selection?: SelectedResearch; token?: string }> {
   const secret = process.env.SAUCE_RETRIEVAL_SECRET;
-  if (process.env.SAUCE_HYBRID_SEARCH !== 'enabled' || !secret || !process.env.SAUCE_EMBEDDING_API_KEY || !PERSONAS[slug]) return {};
+  if (process.env.SAUCE_HYBRID_SEARCH !== 'enabled' || !secret || !process.env.SAUCE_EMBEDDING_API_KEY || !PERSONAS[slug] || !actors) return {};
   const index = searchIndex();
   if (!index || index.model !== EMBEDDING_MODEL || index.dimensions !== EMBEDDING_DIMENSIONS || !index.vectors) return {};
   const candidates = corpus(slug);
@@ -51,7 +53,8 @@ export async function retrieveHybrid(slug: string, messages: ChatTurn[], partici
   const hash = contentId(`${contentId(userKey)}\n${JSON.stringify(tokens)}`);
   try {
     let vector = readSearchToken(token, hash, secret);
-    if (!vector) vector = (await embed([tokens], { signal }))?.[0] || null;
+    if (!vector) vector = await queryEmbeddingCache.get(hash, async () => (await embed([tokens], { signal,
+      reserve: count => reserveEmbeddingTokens(count, blobBudgetStore, Date.now(), actors) }))?.[0] || null);
     if (!vector) return {};
     return { selection: hybridSelect(candidates, slug, query, vector, index.vectors), token: mintSearchToken(vector, hash, secret) };
   } catch { return {}; }

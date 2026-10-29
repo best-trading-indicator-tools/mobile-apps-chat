@@ -8,6 +8,7 @@ import { mintSearchToken, readSearchToken, queryTokens, retrieveHybrid } from '.
 import { runMentorRound } from '../src/lib/mentor-round';
 import type { KnowledgeDocument } from '../src/lib/knowledge';
 import { POST } from '../src/app/api/chat/route';
+import { issueSearchAccess, browserCheck } from '../src/lib/search/access';
 
 const now = Date.parse('2026-10-29T12:00:00Z');
 const vector = Array.from({ length: EMBEDDING_DIMENSIONS }, (_, i) => i === 0 ? 1 : 0);
@@ -126,8 +127,9 @@ test('invited mentors reuse the transient retrieval token without saving it as h
   const participants = ['marc-louvion', 'pieter-levels']; const bodies: Record<string, unknown>[] = [];
   const saved: unknown[] = [];
   await runMentorRound({ history: [{ role: 'user', content: 'How do we get first customers?' }], participants, hostSlug: participants[0],
-    connection: { provider: 'deepseek', model: 'deepseek-flash', apiKey: 'synthetic' }, mode: 'normal', hybridSearch: true, signal: new AbortController().signal,
+    connection: { provider: 'deepseek', model: 'deepseek-flash', apiKey: 'synthetic', searchAccess: 'access-proof' }, mode: 'normal', hybridSearch: true, signal: new AbortController().signal,
     onReply: (_slug, message) => saved.push(message), request: async (_url, init) => {
+      assert.equal(new Headers(init?.headers).get('x-sauce-search-access'), 'access-proof');
       bodies.push(JSON.parse(String(init?.body)));
       return new Response([{ type: 'retrieval-context', token: 'signed-transient-token' }, { type: 'delta', text: 'A useful reply.' }, { type: 'done' }].map(x => JSON.stringify(x)).join('\n'));
     } });
@@ -137,10 +139,11 @@ test('invited mentors reuse the transient retrieval token without saving it as h
 });
 
 test('chat route uses the owner key only for embeddings, reuses one vector, and survives opt-out or budget exhaustion', async t => {
-  const names = ['SAUCE_HYBRID_SEARCH', 'SAUCE_RETRIEVAL_SECRET', 'SAUCE_EMBEDDING_API_KEY'] as const;
+  const names = ['SAUCE_HYBRID_SEARCH', 'SAUCE_RETRIEVAL_SECRET', 'SAUCE_EMBEDDING_API_KEY', 'VERCEL'] as const;
   const old = names.map(name => process.env[name]);
-  Object.assign(process.env, { SAUCE_HYBRID_SEARCH: 'enabled', SAUCE_RETRIEVAL_SECRET: 'synthetic-secret', SAUCE_EMBEDDING_API_KEY: 'owner-embedding-only' });
+  Object.assign(process.env, { SAUCE_HYBRID_SEARCH: 'enabled', SAUCE_RETRIEVAL_SECRET: 'synthetic-secret', SAUCE_EMBEDDING_API_KEY: 'owner-embedding-only', VERCEL: '1' });
   t.mock.method(Date, 'now', () => now);
+  t.mock.method(browserCheck, 'verify', async () => ({ isHuman: true, isBot: false, isVerifiedBot: false, bypassed: false }));
   const state = memoryStore(initial());
   t.mock.method(blobBudgetStore, 'read', state.store.read); t.mock.method(blobBudgetStore, 'write', state.store.write);
   let embeddings = 0, answers = 0;
@@ -161,7 +164,8 @@ test('chat route uses the owner key only for embeddings, reuses one vector, and 
     return new Response('', { status: 503 }); // Apple fallback, no real network.
   });
   const call = async (slug: string, extra: object = {}) => {
-    const response = await POST(new Request('http://localhost/api/chat', { method: 'POST', headers: { 'content-type': 'application/json', 'x-sauce-key': 'user-answer-only' },
+    const response = await POST(new Request('http://localhost/api/chat', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer user-answer-only',
+      'x-sauce-search-access': issueSearchAccess('deepseek', 'user-answer-only')!, 'x-vercel-forwarded-for': '203.0.113.1' },
       body: JSON.stringify({ provider: 'deepseek', model: 'deepseek-v4-pro', slug, hostSlug: 'julia-pintar', participants: ['julia-pintar', 'marc-louvion'], mode: 'normal',
         messages: [{ role: 'user', content: 'How do I find customers with creator UGC?' }], ...extra }) }));
     assert.equal(response.status, 200);
@@ -176,7 +180,7 @@ test('chat route uses the owner key only for embeddings, reuses one vector, and 
     const optedOut = await call('julia-pintar', { hybridSearch: false });
     assert.ok(!optedOut.some(e => e.type === 'retrieval-context')); assert.equal(embeddings, 1);
     t.mock.method(blobBudgetStore, 'read', memoryStore(initial(MONTHLY_CAP)).store.read);
-    const exhausted = await call('julia-pintar');
+    const exhausted = await call('julia-pintar', { messages: [{ role: 'user', content: 'A new question about pricing and retention.' }] });
     assert.ok(!exhausted.some(e => e.type === 'retrieval-context')); assert.equal(embeddings, 1);
     assert.equal(answers, 4);
   } finally { names.forEach((name, i) => { if (old[i] === undefined) delete process.env[name]; else process.env[name] = old[i]; }); }

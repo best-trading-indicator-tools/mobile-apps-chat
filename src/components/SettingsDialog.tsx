@@ -87,6 +87,7 @@ export function SettingsDialog() {
         provider: forSearch ? settings.provider : tab,
         ...(forSearch && isSearchProvider(tab) ? { searchProvider: tab } : {}),
         keys: { ...settings.keys, [tab]: key },
+        searchAccess: { ...settings.searchAccess, [tab]: data.searchAccess },
         models: { ...settings.models, [tab]: data.models },
         model: { ...settings.model, [tab]: data.models[0] },
       });
@@ -100,9 +101,11 @@ export function SettingsDialog() {
 
   function disconnect() {
     const keys = { ...settings.keys };
+    const searchAccess = { ...settings.searchAccess };
     delete keys[tab];
+    delete searchAccess[tab];
     const nextProvider = settings.provider === tab ? (ORDER.find((p) => p !== tab && keys[p]) ?? null) : settings.provider;
-    writeSettings({ ...settings, keys, provider: nextProvider });
+    writeSettings({ ...settings, keys, searchAccess, provider: nextProvider });
   }
 
   return (
@@ -256,6 +259,7 @@ export function SettingsDialog() {
               className="h-4 w-4 accent-orange-500" />
           </label>
           <p className="mt-2 text-xs leading-relaxed text-muted">Sauce covers this search. A short excerpt of your current and recent questions goes to OpenAI to find relevant research, even if your replies use another provider. Uploads and your saved app profile are not included. Turn this off to use keyword search only.</p>
+          <p className="mt-2 text-xs leading-relaxed text-muted">Bot checks and anonymous daily counters protect the free search allowance. If a limit is reached, chat continues with keyword search.</p>
         </div>
 
         <div className="mt-6 rounded-2xl bg-panel hairline p-4 text-xs leading-relaxed text-muted">

@@ -22,8 +22,8 @@ Configuration, all server-only:
 
 - `SAUCE_HYBRID_SEARCH=enabled` enables hybrid search. Removing it disables paid search.
 - `SAUCE_EMBEDDING_API_KEY` is the owner's embedding credential, stored as a Vercel production Secret. It is never used for mentor replies or helper models.
-- `SAUCE_RETRIEVAL_SECRET` signs transient query vectors. Keep it private and rotate by replacing the secret.
-- `BLOB_READ_WRITE_TOKEN` accesses the private `sauce-search-budget` store. No source documents, chat text, private vectors or keys are written there, only monthly spending reservations and call counts.
+- `SAUCE_RETRIEVAL_SECRET` signs transient query vectors and API-key verification proofs. Keep it private and rotate by replacing the secret.
+- `BLOB_READ_WRITE_TOKEN` accesses the private `sauce-search-budget` store. No source documents, chat text, private vectors, raw IP addresses or keys are written there. It holds spending reservations, call counts and daily anonymous anti-abuse counters.
 
 The $10 calendar-month cap covers embedding requests for both indexing and questions, across all users. The month resets at midnight on the first in Asia/Dubai. Before every provider request, an ETag conditional write atomically reserves the exact input-token cost. Failed or uncertain calls retain their reservation conservatively. No provider retries or automatic reindexing happen in builds. There is also a global 120 embedding-call/minute ceiling. Concurrent conflicts, unavailable/corrupt storage, provider failures, missing configuration, expired pricing or an exhausted budget all fall back to keyword search. Normal paid BYOK replies still work.
 
@@ -34,6 +34,30 @@ After a research update, explicitly run `npm run knowledge:index` in an authoriz
 Embedding model and rate: https://developers.openai.com/api/docs/models/text-embedding-3-small
 Storage concurrency and consistency: https://vercel.com/docs/vercel-blob/using-blob-sdk
 Storage operation charges: https://vercel.com/docs/vercel-blob/usage-and-pricing
+
+## Abuse protection
+
+Paid query embeddings require a valid user API key, verified by the provider's model-list endpoint when the user connects. A signed proof binds that provider and key for 24 hours and stays in tab memory alongside the key; neither is saved in browser storage. Missing, forged or expired proofs use keyword search without reading the spending ledger or calling the embedding API. Reconnecting renews the proof. Revoking a key at the provider does not instantly revoke an already-issued proof, so quotas and bot checks still apply.
+
+Vercel BotID Basic checks browser requests before owner-funded retrieval. Both client and server explicitly select **Basic**, which is free; do not enable billable Deep Analysis. Bots, bypassed checks, verified crawlers and failed checks get keyword search. This safeguard does not block MCP or require an account/CAPTCHA flow. In development, a bypassed check also falls back to keywords; tests mock an explicit human verdict.
+
+Every new query embedding atomically reserves all of these limits in the same private Blob ledger:
+
+- 10 per minute and 200 per Dubai calendar day per verified provider key.
+- 30 per minute and 500 per day per IP. IPv6 privacy addresses share a /64 quota.
+- $0.50 per day for all query embeddings combined, inside the existing $10 monthly embedding cap.
+- The existing global 120 embedding requests per minute ceiling.
+
+Daily HMAC identifiers prevent storing raw keys/IPs and change each day. Production trusts only Vercel's overwritten `x-vercel-forwarded-for` header, not client-provided forwarding headers. Daily counters are replaced on the next day's request; the ledger preserves the month's spend. At most 4,000 daily actor entries are accepted; filling this bound falls back to keywords rather than evicting active quotas. Operator indexing is covered by the monthly cap but not visitor quotas or the daily query cap.
+
+Repeated queries for the same key share in-flight work and a bounded ten-minute per-instance vector cache. Failures back off for ten seconds. The signed vector also avoids repeat charges across invited mentors and server instances. Cache hits cost no embeddings, including after a spending cap is reached. Durable quotas cover cold starts and multiple instances; the cache itself is an optimization, not the security boundary.
+
+The Vercel project firewall limits combined `POST /api/chat` and `POST /api/models` traffic to 60 requests per minute per IP before application execution. An exceeded edge limit returns HTTP 429; it does not call the app. Other paths, including integrations, are unchanged. The rule is project infrastructure configured with `vercel firewall`, not part of a deployment's code. Review the staged diff before publishing firewall changes. Keep any unrelated rules.
+
+These controls bound embedding spend at the configured token rate. They do not make the service immune to distributed abuse: attackers can exhaust shared search capacity and force keyword fallback, and Vercel/Blob traffic costs are separate. Monitor those costs and tighten/challenge abusive traffic at the edge if necessary. No provider secret is exposed to the client, and indexing cannot be triggered by a public request.
+
+BotID Basic: https://vercel.com/docs/botid
+Rate limiting and pricing: https://vercel.com/docs/vercel-firewall/vercel-waf/rate-limiting
 
 ## Caching and helper models
 

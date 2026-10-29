@@ -14,6 +14,7 @@ export type Settings = {
   webMode?: WebMode;
   searchProvider?: SearchProvider | 'auto';
   hybridSearch?: boolean;
+  searchAccess?: Partial<Record<ProviderId, string>>;
 };
 
 const STORAGE_KEY = "sauce.settings.v1";
@@ -30,7 +31,7 @@ function read(): Settings {
     // Upgrade old settings without retaining previously persisted credentials.
     cache = { ...EMPTY, provider: stored.provider ?? null, models: stored.models ?? {}, model: stored.model ?? {}, keys: {},
       webMode: webMode(stored.webMode), searchProvider: isSearchProvider(stored.searchProvider) ? stored.searchProvider : 'auto', hybridSearch: stored.hybridSearch !== false };
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...cache, keys: {} }));
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...cache, keys: {}, searchAccess: {} }));
   } catch {
     cache = EMPTY;
   }
@@ -40,7 +41,7 @@ function read(): Settings {
 export function writeSettings(next: Settings) {
   cache = next;
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...next, keys: {} }));
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...next, keys: {}, searchAccess: {} }));
   } catch {
     // Private mode or blocked storage: settings live for this tab only.
   }
@@ -73,7 +74,7 @@ export function activeConnection(s: Settings) {
   const apiKey = s.keys[provider];
   const model = s.model[provider] ?? s.models[provider]?.[0];
   if (!apiKey || !model) return null;
-  return { provider, apiKey, model };
+  return { provider, apiKey, model, searchAccess: s.searchAccess?.[provider] };
 }
 
 // Fires an app-wide request to open the settings dialog (e.g. when chatting without a key).

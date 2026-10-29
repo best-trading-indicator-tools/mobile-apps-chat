@@ -92,7 +92,8 @@ test('one round sends independent, identical context with media to every mentor,
   onReply: (slug, reply) => replies.set(slug, reply),
   request: async (_url, init) => {
    const body = JSON.parse(String(init?.body)); requests.push(body);
-   assert.equal(new Headers(init?.headers).get('x-sauce-key'), connection.apiKey);
+   assert.equal(new Headers(init?.headers).get('authorization'), `Bearer ${connection.apiKey}`);
+   assert.equal(new Headers(init?.headers).has('x-sauce-key'), false);
    return body.slug === 'marc-louvion' ? Response.json({ error: 'Test provider unavailable' }, { status: 503 }) : replyResponse(`Opinion from ${body.slug}`);
   },
  });
