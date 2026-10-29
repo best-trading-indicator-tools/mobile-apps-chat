@@ -94,7 +94,7 @@ test('source and saved evidence validation reject executable links, private addr
  assert.throws(() => cleanMessages([{ role: 'user', content: 'x', webLookup: { ...evidence, sources: [] } }]));
 });
 
-test('one lookup finishes before parallel replies and every mentor gets identical findings', async () => {
+test('one lookup finishes before ordered replies and every mentor gets identical findings', async () => {
  let finishLookup!: (r: Response) => void;
  const calls: string[] = []; const payloads: Record<string, unknown>[] = []; let shared: WebLookup | undefined;
  const round = runMentorRound({ history, hostSlug: participants[0], participants, connection, mode: 'roast', signal: new AbortController().signal,

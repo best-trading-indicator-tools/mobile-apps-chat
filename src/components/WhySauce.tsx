@@ -11,7 +11,7 @@ const DIFFERENCES = [
   },
   {
     title: "One question. A room of mentors.",
-    body: "Find the right expertise for your problem, then invite other personas with @. They respond to the same brief in parallel, so you can compare their takes in one place.",
+    body: "Find the right expertise for your problem, then invite other personas with @. They work from the same brief, so you can compare their takes in one place.",
     detail: "Growth, product, pricing. Together.",
   },
 ];

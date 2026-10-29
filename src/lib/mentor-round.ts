@@ -53,7 +53,7 @@ type RoundOptions = {
   request?: typeof fetch;
 };
 
-/** Stream all opinions concurrently from one input snapshot, with independent reply state. */
+/** Stream opinions in display order from one input snapshot, with independent reply state. */
 export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
   const history = originalHistory.slice();
   if (lookup) {
@@ -66,9 +66,9 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
     } finally { onLookupStatus?.(''); }
   }
   const messages = mentorRequestHistory(history);
-  await Promise.all(respondents.map(async slug => {
+  for (const slug of respondents) {
     let reply: HistoryMessage = { role: 'assistant', personaSlug: slug, content: '', mode, replyStatus: 'pending' };
-    if (signal.aborted) { onReply(slug, { ...reply, replyStatus: 'stopped' }); return; }
+    if (signal.aborted) { onReply(slug, { ...reply, replyStatus: 'stopped' }); continue; }
     onReply(slug, reply);
     try {
       const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages });
@@ -118,5 +118,5 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
         ...(!signal.aborted ? { replyError: error instanceof Error ? error.message : 'This reply could not finish.' } : {}),
       });
     }
-  }));
+  }
 }

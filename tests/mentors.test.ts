@@ -43,7 +43,7 @@ test('mentions resolve exact slugs and X handles once, exclude the host and igno
  assert.deepEqual(mentionedMentors('@marc-louvion @marclou @julia-pintar @wickedguro test@marc-louvion @not-a-person', PERSONA_ROSTER, host).map(p => p.slug), ['marc-louvion', 'julia-pintar']);
  assert.deepEqual(mentionAtCaret('ask @jul please', 8), { start: 4, end: 8, query: 'jul' });
  assert.equal(mentionAtCaret('test@example', 12), null);
- assert.ok(mentorMatches(PERSONA_ROSTER, 'UGC', [host]).some(p => p.slug === 'julia-pintar'));
+ assert.ok(mentorMatches([getFounder(host)!, getFounder('julia-pintar')!], 'UGC', [host]).some(p => p.slug === 'julia-pintar'));
  assert.equal(removeMention('@marc-louvion @marclou thoughts?', getFounder('marc-louvion')!), 'thoughts?');
  assert.deepEqual(mentionedMentors('@marc-louvion-extra', PERSONA_ROSTER, host), []);
 });
@@ -106,7 +106,7 @@ test('one round sends independent, identical context with media to every mentor,
  assert.ok(!JSON.stringify(requests).includes(connection.apiKey));
 });
 
-test('every mentor starts together and streams independently, even when guests finish before the host or fail', async () => {
+test('mentors stream in display order and a failed opinion does not block the next mentor', async () => {
  const ctrl = new AbortController();
  const replies = new Map<string, HistoryMessage>();
  const controlled = controlledResponses(); let settled = false;
@@ -114,33 +114,38 @@ test('every mentor starts together and streams independently, even when guests f
   onReply: (slug, reply) => replies.set(slug, reply), request: controlled.request,
  }).then(() => { settled = true; });
  try {
-  // No response has sent a single byte yet: a sequential loop cannot start the guests here.
-  assert.deepEqual([...controlled.streams.keys()], participants);
-  assert.deepEqual([...replies.values()].map(r => r.replyStatus), ['pending', 'pending', 'pending']);
-  controlled.emit('julia-pintar', { type: 'delta', text: 'Julia first. ' });
+  assert.deepEqual([...controlled.streams.keys()], [host]);
+  assert.deepEqual([...replies.values()].map(r => r.replyStatus), ['pending']);
   controlled.emit(host, { type: 'delta', text: 'Nevo partial. ' });
   await nextTurn();
-  assert.equal(replies.get('julia-pintar')?.content, 'Julia first. ');
+  assert.deepEqual([...controlled.streams.keys()], [host]);
   assert.equal(replies.get(host)?.content, 'Nevo partial. ');
-  controlled.emit('marc-louvion', { type: 'delta', text: 'Marc partial.' });
-  controlled.emit('marc-louvion', { type: 'error', message: 'Provider unavailable' });
-  controlled.finish('julia-pintar');
+  controlled.emit(host, { type: 'delta', text: 'Nevo finished.' });
+  controlled.finish(host);
   await nextTurn();
-  assert.equal(replies.get('julia-pintar')?.replyStatus, 'complete');
+  assert.equal(replies.get(host)?.content, 'Nevo partial. Nevo finished.');
+  assert.equal(replies.get(host)?.replyStatus, 'complete');
+  assert.deepEqual([...controlled.streams.keys()], [host, 'marc-louvion']);
+  assert.equal(replies.get('marc-louvion')?.replyStatus, 'pending');
+  controlled.emit('marc-louvion', { type: 'delta', text: 'Marc partial.' });
+  await nextTurn();
+  assert.equal(controlled.streams.has('julia-pintar'), false);
+  controlled.emit('marc-louvion', { type: 'error', message: 'Provider unavailable' });
+  await nextTurn();
   assert.equal(replies.get('marc-louvion')?.replyStatus, 'error');
   assert.equal(replies.get('marc-louvion')?.content, 'Marc partial.');
   assert.equal(replies.get('marc-louvion')?.replyError, 'Provider unavailable');
-  assert.equal(replies.get(host)?.replyStatus, 'pending');
+  assert.equal(replies.get('julia-pintar')?.replyStatus, 'pending');
   assert.equal(settled, false);
-  controlled.emit(host, { type: 'delta', text: 'Nevo finished.' });
-  controlled.finish(host);
+  controlled.emit('julia-pintar', { type: 'delta', text: 'Julia last.' });
+  controlled.finish('julia-pintar');
   await round;
-  assert.equal(replies.get(host)?.content, 'Nevo partial. Nevo finished.');
-  assert.equal(replies.get(host)?.replyStatus, 'complete');
+  assert.equal(replies.get('julia-pintar')?.replyStatus, 'complete');
+  assert.deepEqual([...controlled.streams.keys()], participants);
  } finally { ctrl.abort(); await round; }
 });
 
-test('stop cancels all active streams, retains partial text and leaves completed opinions intact', async () => {
+test('stop cancels the active stream, never starts queued guests and retains completed opinions', async () => {
  const ctrl = new AbortController();
  const replies = new Map<string, HistoryMessage>();
  const controlled = controlledResponses();
@@ -148,21 +153,22 @@ test('stop cancels all active streams, retains partial text and leaves completed
   onReply: (slug, reply) => replies.set(slug, reply), request: controlled.request,
  });
  try {
-  assert.deepEqual([...controlled.streams.keys()], participants);
-  assert.ok(controlled.signals.every(signal => signal === ctrl.signal));
-  controlled.emit('julia-pintar', { type: 'delta', text: 'Julia complete.' });
-  controlled.finish('julia-pintar');
-  controlled.emit(host, { type: 'delta', text: 'Partial text' });
+  controlled.emit(host, { type: 'delta', text: 'Host complete.' });
+  controlled.finish(host);
+  await nextTurn();
+  controlled.emit('marc-louvion', { type: 'delta', text: 'Partial text' });
   await nextTurn();
   ctrl.abort();
   await round;
-  assert.equal(replies.get(host)?.content, 'Partial text');
-  assert.equal(replies.get(host)?.replyStatus, 'stopped');
+  assert.deepEqual([...controlled.streams.keys()], [host, 'marc-louvion']);
+  assert.ok(controlled.signals.every(signal => signal === ctrl.signal));
+  assert.equal(replies.get(host)?.content, 'Host complete.');
+  assert.equal(replies.get(host)?.replyStatus, 'complete');
   assert.equal(replies.get('marc-louvion')?.replyStatus, 'stopped');
-  assert.equal(replies.get('marc-louvion')?.content, '');
-  assert.equal(replies.get('julia-pintar')?.replyStatus, 'complete');
-  assert.equal(replies.get('julia-pintar')?.content, 'Julia complete.');
-  assert.deepEqual(controlled.cancelled.sort(), [host, 'marc-louvion'].sort());
+  assert.equal(replies.get('marc-louvion')?.content, 'Partial text');
+  assert.equal(replies.get('julia-pintar')?.replyStatus, 'stopped');
+  assert.equal(replies.get('julia-pintar')?.content, '');
+  assert.deepEqual(controlled.cancelled, ['marc-louvion']);
  } finally { ctrl.abort(); await round; }
 });
 

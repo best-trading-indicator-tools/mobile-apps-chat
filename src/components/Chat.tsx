@@ -157,7 +157,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   const [error, setError] = useState<string | null>(null);
   const abortRef = useRef<AbortController | null>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
-  const { scrollRef, following, jumpToLatest, scrollEvents } = useChatScroll(messages, error, streaming);
+  const { scrollRef, contentRef, replySpaceRef, following, beginReply, jumpToLatest, scrollEvents } = useChatScroll(messages, error, streaming);
   const [listening, setListening] = useState(false);
   const voiceSupported = useSyncExternalStore(noopSubscribe, () => !!getRecognition(), () => false);
   const recognitionRef = useRef<Recognition | null>(null);
@@ -329,7 +329,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
       sendingRef.current = true;
       setMentionDismissed(true);
       setInput(""); setImages([]); setVideo(null);
-      jumpToLatest();
+      beginReply(messages.length + 1);
       const history: Msg[] = [...messages, { role: "user", content: content || (video ? "Review this video." : "Review these pictures."), ...(images.length ? { images } : {}), ...(video ? { video } : {}) }];
       const queued: Msg[] = participants.map(slug => ({ role: "assistant", personaSlug: slug, content: "", mode, replyStatus: "queued" }));
       setMessages([...history, ...queued]);
@@ -373,7 +373,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         inputRef.current?.focus({ preventScroll: true });
       }
     },
-    [conn, founder.slug, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, jumpToLatest],
+    [conn, founder.slug, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply],
   );
 
   async function retryReply(index: number) {
@@ -442,9 +442,9 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
           role="region"
           aria-label="Conversation messages"
           tabIndex={0}
-          className="relative min-h-0 flex-1 overflow-y-auto outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-sauce"
+          className="relative min-h-0 flex-1 overflow-y-auto [overflow-anchor:none] outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-sauce"
         >
-          <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-10 pt-8">
+          <div ref={contentRef} className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-10 pt-8">
             <Link href="/start" className="mb-5 inline-flex rounded-full border border-line px-3 py-2 text-xs text-muted hover:text-text">Find the right mentors for a problem ↗</Link>
             {historyWarning && <p role="alert" className="mb-5 rounded-xl border border-amber-500/20 bg-amber-500/10 px-4 py-3 text-xs text-amber-200">{historyWarning}</p>}
             {messages.length === 0 ? (
@@ -452,13 +452,15 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             ) : (
               <div className="space-y-7">
                 {messages.map((m, i) => (
-                  <Message
-                    key={i}
-                    msg={m}
-                    founder={roster.find(persona => persona.slug === m.personaSlug) || founder}
-                    pending={streaming && m.replyStatus === "pending"}
-                    onRetry={() => retryReply(i)} retryDisabled={streaming || preparing || transcribing}
-                  />
+                  <div key={i} data-chat-message={i}>
+                    <Message
+                      msg={m}
+                      founder={roster.find(persona => persona.slug === m.personaSlug) || founder}
+                      pending={streaming && m.replyStatus === "pending"}
+                      waiting={i > messages.findLastIndex(message => message.role === "user") + 1}
+                      onRetry={() => retryReply(i)} retryDisabled={streaming || preparing || transcribing}
+                    />
+                  </div>
                 ))}
               </div>
             )}
@@ -489,6 +491,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 ))}
               </div>
             )}
+            <div ref={replySpaceRef} aria-hidden="true" />
           </div>
         </div>
 
@@ -545,7 +548,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 <Avatar src={persona.avatar} name={persona.name} size={18} />{persona.name}{mentorSlugs.includes(persona.slug) && <span className="text-[10px] text-dim">In this chat</span>}<span aria-hidden="true">×</span>
               </button>)}
             </div>
-            {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">{founder.name} + {guests.length} guest{guests.length === 1 ? '' : 's'} · {guests.length + 1} AI replies using your API key. {mentorSlugs.length ? 'Your chosen team stays for follow-ups. Extra @mentions join one message.' : 'Guests are invited for this message.'}</p>}
+            {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">{founder.name} + {guests.length} guest{guests.length === 1 ? '' : 's'} · {guests.length + 1} AI replies, one at a time, using your API key. {mentorSlugs.length ? 'Your chosen team stays for follow-ups. Extra @mentions join one message.' : 'Guests are invited for this message.'}</p>}
             <WebLookupStatus settings={settings} disabled={streaming} />
             <div className="relative">
             {mention && !streaming && !listening && <MentorPicker options={mentorOptions} active={activeMentionIndex} limitReached={guests.length >= MAX_GUEST_MENTORS} onPick={pickMentor} onClose={() => setMentionDismissed(true)} />}
@@ -726,7 +729,7 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
   );
 }
 
-function Message({ msg, founder, pending, onRetry, retryDisabled }: { msg: Msg; founder: Founder; pending: boolean; onRetry: () => void; retryDisabled: boolean }) {
+function Message({ msg, founder, pending, waiting, onRetry, retryDisabled }: { msg: Msg; founder: Founder; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean }) {
   if (msg.role === "user") {
     return (
       <div className="rise">
@@ -780,7 +783,7 @@ function Message({ msg, founder, pending, onRetry, retryDisabled }: { msg: Msg; 
             <span className="h-1.5 w-1.5 rounded-full bg-muted" />
           </div>
         ) : null}
-        {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">Preparing context…</p>}
+        {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">{waiting ? "Waiting for their turn…" : "Preparing context…"}</p>}
         {(msg.replyStatus === "error" || msg.replyStatus === "stopped") && <div className="mt-2 text-xs text-muted" role="status">
           <p>{msg.replyStatus === "stopped" ? "Reply stopped." : msg.replyError || "This reply could not finish."}</p>
           <button type="button" disabled={retryDisabled} onClick={onRetry} className="mt-2 text-sauce underline underline-offset-4 disabled:opacity-40">{text ? "Retry this opinion" : "Get this opinion"}</button>
