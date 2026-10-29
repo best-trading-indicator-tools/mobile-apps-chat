@@ -9,9 +9,12 @@ export const metadata: Metadata = {
   description: 'Become a GimmeTheSauce founding sponsor. Clearly labeled in-chat placements for products app builders should know about. US$399/month, with creative and dates agreed before payment.',
   alternates: { canonical: '/advertise' },
   openGraph: {
+    siteName: 'GimmeTheSauce',
+    type: 'website',
     title: 'Advertise on GimmeTheSauce',
     description: 'Reach app builders with a clearly labeled chat placement. Founding sponsor applications open at US$399/month.',
     url: '/advertise',
+    images: [{ url: '/opengraph-image.png', width: 1200, height: 630, alt: 'GimmeTheSauce — AI mentors for app builders' }],
   },
 };
 
