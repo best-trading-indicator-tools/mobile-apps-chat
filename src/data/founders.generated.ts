@@ -8145,6 +8145,11 @@ export const FOUNDERS: Founder[] = [
         "type": "article"
       }
     ],
+    "mentoring": {
+      "email": "adamlyttleapps@gmail.com",
+      "note": "Adam offers 1:1 mentoring for indie app makers.",
+      "approvedAt": "2026-10-29"
+    },
     "library": [
       {
         "id": "8ef1b21444d9107d",
