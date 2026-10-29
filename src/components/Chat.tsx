@@ -426,7 +426,6 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   const lastAnswer = messages.findLast(message => message.role === "assistant" && message.content && !["error", "stopped"].includes(message.replyStatus || ""));
   const suggestionPersona = roster.find(persona => persona.slug === lastAnswer?.personaSlug) || founder;
   const suggestions = streaming || error ? [] : followupSuggestions(messages.filter(message => !["error", "stopped"].includes(message.replyStatus || "")), suggestionPersona.tags);
-  const activeMode = MODES.find((m) => m.id === mode)!;
 
   return (
     <>
@@ -544,7 +543,6 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 </button>
               ))}
             </div>
-            <p className="mb-2.5 text-[11px] text-dim">{activeMode.blurb}</p>
             <input ref={fileRef} type="file" accept="image/png,image/jpeg,image/webp,video/mp4,video/quicktime,video/webm,.mov,.m4v" multiple className="hidden" aria-label="Choose pictures or video" onChange={e => { void addMedia(Array.from(e.target.files || [])); e.target.value = ""; }} />
             <div className="max-h-[40dvh] overflow-y-auto">
             {images.length > 0 && <><p className="mb-1 text-xs text-muted">{images.length} picture{images.length === 1 ? '' : 's'} attached · sent in this order</p><div className="mb-2 flex gap-2 overflow-x-auto px-1 py-2">{images.map((image, index) => <div key={image.id} className="relative shrink-0 rounded-xl border border-line bg-panel p-1">
