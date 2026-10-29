@@ -37,7 +37,7 @@ import { runMentorRound } from "@/lib/mentor-round";
 import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
 import { prepareAppContext } from "@/lib/app-profile-media";
 import { searchConnection, webMode } from '@/lib/web-lookup';
-import { WebLookupControls, WebLookupSources } from './WebLookup';
+import { WebLookupStatus, WebLookupSources } from './WebLookup';
 import { openAppMemory } from './AppMemoryDialog';
 
 // Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
@@ -537,7 +537,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
               </button>)}
             </div>
             {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">{founder.name} + {guests.length} guest{guests.length === 1 ? '' : 's'} · {guests.length + 1} AI replies using your API key. {mentorSlugs.length ? 'Your chosen team stays for follow-ups. Extra @mentions join one message.' : 'Guests are invited for this message.'}</p>}
-            <WebLookupControls settings={settings} disabled={streaming} />
+            <WebLookupStatus settings={settings} disabled={streaming} />
             <div className="relative">
             {mention && !streaming && !listening && <MentorPicker options={mentorOptions} active={activeMentionIndex} limitReached={guests.length >= MAX_GUEST_MENTORS} onPick={pickMentor} onClose={() => setMentionDismissed(true)} />}
             <form

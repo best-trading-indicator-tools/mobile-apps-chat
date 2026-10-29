@@ -14,6 +14,7 @@ import { PROVIDER_ORDER as ORDER } from "@/lib/provider-catalog";
 import { openWelcome } from "./onboarding-store";
 import { trapDialogFocus } from "./dialog-focus";
 import { isSearchProvider } from '@/lib/web-lookup';
+import { WebSearchSettings } from './WebLookup';
 
 export function SettingsDialog() {
   const router = useRouter();
@@ -118,7 +119,7 @@ export function SettingsDialog() {
           <div>
             <p className="text-[11px] uppercase tracking-[0.18em] text-dim">Settings</p>
             <h2 className="mt-1 text-2xl font-semibold tracking-tight">
-              Bring your <span className="font-serif italic font-normal sauce-text">own key</span>
+              {forSearch ? 'Web search' : <>Bring your <span className="font-serif italic font-normal sauce-text">own key</span></>}
             </h2>
           </div>
           <button
@@ -130,7 +131,7 @@ export function SettingsDialog() {
           </button>
         </div>
 
-        {forSearch && <p className="mt-3 text-sm text-muted">Connect a key for shared web research. Your chat provider stays the same.</p>}
+        {forSearch && <p className="mt-3 text-sm text-muted">Web research uses a connected OpenAI, Claude or Grok key. Your chat provider stays the same.</p>}
 
         <div className="mt-5 grid grid-cols-3 sm:grid-cols-5 gap-1 rounded-2xl bg-white/[0.04] p-1 hairline">
           {ORDER.filter(p => !forSearch || isSearchProvider(p)).map((p) => {
@@ -242,6 +243,11 @@ export function SettingsDialog() {
           {error && <p role="alert" className="rounded-xl bg-red-500/10 px-3 py-2 text-xs text-red-300">{error}</p>}
         </div>
 
+        <details open={forSearch} className="mt-5 rounded-2xl border border-line bg-[#141419] p-4">
+          <summary className="cursor-pointer text-sm text-muted">Advanced web settings</summary>
+          <div className="mt-4"><WebSearchSettings settings={settings} disabled={busy} /></div>
+        </details>
+
         <div className="mt-6 rounded-2xl bg-white/[0.03] hairline p-4 text-xs leading-relaxed text-muted">
           <p className="font-medium text-text">🔒 Your key stays in tab memory.</p>
           <p className="mt-1.5">
@@ -252,7 +258,7 @@ export function SettingsDialog() {
           </p>
         </div>
         {savedKey && <button onClick={() => {
-          if (settings.provider !== tab) writeSettings({ ...settings, provider: tab });
+          if (!forSearch && settings.provider !== tab) writeSettings({ ...settings, provider: tab });
           close();
           if (startChat) router.push(`/chat/${startChat}`);
         }} className="mt-5 w-full rounded-2xl sauce-bg px-4 py-3 text-sm font-semibold text-white">{startChat ? "Start chatting →" : "Done"}</button>}

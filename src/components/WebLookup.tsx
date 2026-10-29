@@ -4,33 +4,43 @@ import { PROVIDERS } from '@/lib/provider-catalog';
 import { SEARCH_PROVIDERS, searchConnection, webMode, type SearchProvider, type WebLookup } from '@/lib/web-lookup';
 import { openSettings, writeSettings, type Settings } from './settings-store';
 
-export function WebLookupControls({ settings, disabled }: { settings: Settings; disabled: boolean }) {
+export function WebLookupStatus({ settings, disabled }: { settings: Settings; disabled: boolean }) {
   const mode = webMode(settings.webMode);
   const connection = searchConnection(settings);
-  return <div className="mb-2 text-[11px] text-dim">
-    <div className="flex flex-wrap items-center gap-2">
-      <label className="flex items-center gap-1.5">Web
-        <select aria-label="Web search mode" disabled={disabled} value={mode} onChange={e => writeSettings({ ...settings, webMode: webMode(e.target.value) })} className="rounded-lg border border-line bg-bg px-2 py-1 text-muted disabled:opacity-40">
-          <option value="auto">Auto</option><option value="always">Always</option><option value="off">Off</option>
-        </select>
-      </label>
-      {mode !== 'off' && <>
-        <select aria-label="Web search provider" disabled={disabled} value={settings.searchProvider || 'auto'} onChange={e => writeSettings({ ...settings, searchProvider: e.target.value as SearchProvider | 'auto' })} className="max-w-full rounded-lg border border-line bg-bg px-2 py-1 text-muted disabled:opacity-40">
-          <option value="auto">{connection ? `Auto · ${PROVIDERS[connection.provider].label}` : 'Choose a search key'}</option>
-          {SEARCH_PROVIDERS.map(provider => <option key={provider} value={provider}>{PROVIDERS[provider].label}{settings.keys[provider] ? '' : ' · connect key'}</option>)}
-        </select>
-        {!connection && <button type="button" disabled={disabled} onClick={() => openSettings({ provider: settings.searchProvider && settings.searchProvider !== 'auto' ? settings.searchProvider : 'openai', forSearch: true })} className="text-sauce underline underline-offset-4">Connect search key</button>}
-      </>}
-    </div>
-    {mode !== 'off' && <p className="mt-1 leading-relaxed">{connection
-      ? `One shared lookup via ${PROVIDERS[connection.provider].label}. Relevant question text goes to its search service; provider charges apply.`
-      : 'Connect OpenAI, Claude or Grok for shared web search, even when chatting with DeepSeek or Gemini.'}</p>}
+  const label = mode === 'off' ? 'Web search off' : !connection ? 'Web search not connected' : mode === 'always' ? 'Web search on' : 'Web search automatic';
+  return <div className="mb-2 flex flex-wrap items-center gap-2 text-[11px] text-dim">
+    <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.2"><circle cx="8" cy="8" r="6" /><ellipse cx="8" cy="8" rx="2.5" ry="6" /><path d="M2 8h12" /></svg>
+    <span>{label}</span>
+    <button type="button" disabled={disabled} onClick={() => openSettings({ provider: connection?.provider || (settings.searchProvider && settings.searchProvider !== 'auto' ? settings.searchProvider : 'openai'), forSearch: true })} aria-label={mode !== 'off' && !connection ? 'Connect web search' : 'Web search settings'} className="text-muted underline underline-offset-4 hover:text-text disabled:opacity-40">{mode !== 'off' && !connection ? 'Connect' : 'Settings'}</button>
   </div>;
 }
 
+export function WebSearchSettings({ settings, disabled }: { settings: Settings; disabled: boolean }) {
+  const mode = webMode(settings.webMode);
+  const connection = searchConnection(settings);
+  return <fieldset disabled={disabled} className="space-y-3 text-xs text-muted disabled:opacity-40">
+    <p className="leading-relaxed">Sauce searches automatically when your question needs outside evidence. All mentors share the same sources.</p>
+    <label className="block">Search behavior
+      <select aria-label="Web search mode" value={mode} onChange={e => writeSettings({ ...settings, webMode: webMode(e.target.value) })} className="mt-1.5 w-full rounded-xl border border-line bg-[#19191f] px-3 py-2.5 text-text">
+        <option value="auto">Automatic (recommended)</option><option value="always">Search every message</option><option value="off">Off</option>
+      </select>
+    </label>
+    {mode !== 'off' && <>
+      <label className="block">Search provider
+        <select aria-label="Web search provider" value={settings.searchProvider || 'auto'} onChange={e => writeSettings({ ...settings, searchProvider: e.target.value as SearchProvider | 'auto' })} className="mt-1.5 w-full rounded-xl border border-line bg-[#19191f] px-3 py-2.5 text-text">
+          <option value="auto">{connection ? `Automatic · ${PROVIDERS[connection.provider].label}` : 'Automatic · use a connected key'}</option>
+          {SEARCH_PROVIDERS.map(provider => <option key={provider} value={provider}>{PROVIDERS[provider].label}{settings.keys[provider] ? '' : ' · connect key'}</option>)}
+        </select>
+      </label>
+      <p className="leading-relaxed">{connection
+        ? `Relevant question text goes to ${PROVIDERS[connection.provider].label} for shared research. Provider charges apply. Searching every message can add time and cost.`
+        : 'Connect OpenAI, Claude or Grok above to enable web research, including when your chat uses DeepSeek or Gemini.'}</p>
+    </>}
+  </fieldset>;
+}
+
 export function WebLookupSources({ lookup }: { lookup?: WebLookup }) {
-  if (!lookup || lookup.status === 'off') return null;
-  if (lookup.status === 'skipped') return <p className="mt-3 text-[11px] text-dim">Web auto: no lookup needed for this message.</p>;
+  if (!lookup || lookup.status === 'off' || lookup.status === 'skipped') return null;
   if (lookup.status !== 'searched') return <p role="status" className="mt-3 text-xs text-muted">{lookup.note || 'Web lookup unavailable. Answers use existing context.'}</p>;
   return <details className="mt-4 rounded-xl border border-line px-4 py-3 text-xs text-muted">
     <summary className="cursor-pointer text-text">{lookup.sources.length} web source{lookup.sources.length === 1 ? '' : 's'} · shared with all mentors</summary>
