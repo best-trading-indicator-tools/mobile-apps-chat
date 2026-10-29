@@ -5,6 +5,7 @@ import { cleanMessages } from "@/lib/chat-validation";
 import { MAX_REQUEST_BYTES, supportsImages } from "@/lib/chat-types";
 import { PERSONAS } from "@/data/personas.generated";
 import { appleRulesApply, currentAppleGuidelines } from "@/lib/apple-guidelines";
+import { FREE_MAX_OUTPUT_TOKENS, FREE_MODEL, FREE_PROVIDER, freeRoastKey, reserveFreeRoast } from "@/lib/free-roast";
 import { mentorParticipants, mentorContext } from "@/lib/mentor-context";
 import { retrieveHybrid } from '@/lib/search/retrieval';
 import { authorizeSearch } from '@/lib/search/access';
@@ -33,14 +34,19 @@ async function readBody(request: Request) {
   return JSON.parse(text + decoder.decode());
 }
 export async function POST(request: Request) {
-  const apiKey = (request.headers.get('authorization')?.match(/^Bearer (.+)$/i)?.[1] || request.headers.get("x-sauce-key"))?.trim();
-  if (!apiKey || apiKey.length > 512) return error("Add your API key in Settings to start chatting.", 401);
+  const userKey = (request.headers.get('authorization')?.match(/^Bearer (.+)$/i)?.[1] || request.headers.get("x-sauce-key"))?.trim();
+  if (userKey && userKey.length > 512) return error("Add your API key in Settings to start chatting.", 401);
   let body;
   try { body = await readBody(request); }
   catch (e) { return error(e instanceof SyntaxError ? "Invalid request." : (e as Error).message, 400); }
   if (!body || typeof body !== "object") return error("Invalid request.", 400);
-  const { provider, model, slug, mode } = body;
-  if (!isProvider(provider) || typeof model !== "string" || !PROVIDERS[provider].preferred.includes(model) || typeof slug !== "string") {
+  // Without a key, a visitor's first message can use the owner-funded free roast.
+  const free = !userKey && body.free === true;
+  if (!userKey && !free) return error("Add your API key in Settings to start chatting.", 401);
+  const apiKey = userKey || freeRoastKey() || "";
+  const provider = free ? FREE_PROVIDER : body.provider, model = free ? FREE_MODEL : body.model;
+  const { slug, mode } = body;
+  if (!isProvider(provider) || typeof model !== "string" || (!free && !PROVIDERS[provider].preferred.includes(model)) || typeof slug !== "string") {
     return error("Choose a supported chat model in Settings.", 400);
   }
   const founder = getFounder(slug);
@@ -53,7 +59,10 @@ export async function POST(request: Request) {
     messages = cleanMessages(body.messages);
   }
   catch (e) { return error((e as Error).message, 400); }
-  if (messages.some(m => m.images?.length || m.video) && !supportsImages(provider, model)) {
+  if (free && (participants.length > 1 || messages.length !== 1 || messages[0].role !== "user" || messages[0].video)) {
+    return error("The free roast covers one first message with text or screenshots. Add your API key in Settings to keep chatting.", 402);
+  }
+  if (messages.some(m => m.images?.length || m.video) && !free && !supportsImages(provider, model)) {
     return error("This model cannot read images or video frames. Choose a vision-capable model in Settings.", 400);
   }
   if (provider === "grok" && messages.some(m => m.images?.some(image => image.mediaType === "image/webp"))) {
@@ -69,12 +78,25 @@ export async function POST(request: Request) {
   try { if (appleRulesApply(founder, messages)) apple = await currentAppleGuidelines(abort.signal); }
   catch { cleanup(); return error("Request cancelled.", 499); }
   const conversation = mentorContext(messages, slug, body.hostSlug || slug);
-  const actors = body.hybridSearch === false || process.env.SAUCE_HYBRID_SEARCH !== 'enabled' ? null : await authorizeSearch(request, provider, apiKey);
+  const actors = free || body.hybridSearch === false || process.env.SAUCE_HYBRID_SEARCH !== 'enabled' ? null : await authorizeSearch(request, provider, apiKey);
   const retrieval = actors ? await retrieveHybrid(slug, messages, participants, apiKey, body.retrievalToken, abort.signal, actors) : {};
   let markThinking = () => {};
   const thinking = new Promise<"thinking">(resolve => { markThinking = () => resolve("thinking"); });
+  const prompt = buildChatPrompt(founder, messages, typeof mode === "string" ? mode : undefined, participants, apple, false, retrieval.selection);
+  if (free) {
+    // Worst-case cost: bytes / 2 per token, plus 1,500 tokens per screenshot.
+    const inputTokens = Math.ceil(new TextEncoder().encode(prompt.persona + prompt.mode + (prompt.context || "") + JSON.stringify(conversation.map(m => m.content))).length / 2)
+      + 1500 * (messages[0].images?.length || 0);
+    const result = await reserveFreeRoast(request, inputTokens);
+    if (result !== "ok") {
+      cleanup();
+      return error(result === "used" ? "You've used today's free roast. Add your API key in Settings to keep chatting. Sauce is free; you only pay your AI provider."
+        : "Free roasts are unavailable right now. Add your API key in Settings to chat. Sauce is free; you only pay your AI provider.", 402);
+    }
+  }
   const deltas = streamChat(provider, {
-    apiKey, model, ...buildChatPrompt(founder, messages, typeof mode === "string" ? mode : undefined, participants, apple, false, retrieval.selection), messages: conversation, signal: abort.signal,
+    apiKey, model, ...prompt, messages: conversation, signal: abort.signal,
+    ...(free ? { maxOutputTokens: FREE_MAX_OUTPUT_TOKENS } : {}),
     onThinking: () => markThinking(),
   });
   // Reasoning can take minutes. Once it starts the provider has accepted the request, so stream progress now.

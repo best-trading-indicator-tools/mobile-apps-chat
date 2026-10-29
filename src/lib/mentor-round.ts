@@ -43,7 +43,8 @@ type RoundOptions = {
   participants: string[];
   // A retry can request just the failed guest while retaining the original round context.
   respondents?: string[];
-  connection: { provider: ProviderId; model: string; apiKey: string; searchAccess?: string };
+  // free: the keyless first roast. The server picks the model and pays for it.
+  connection: { provider: ProviderId; model: string; apiKey: string; searchAccess?: string; free?: boolean };
   mode: ModeId;
   hybridSearch?: boolean;
   signal: AbortSignal;
@@ -73,10 +74,10 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
     if (signal.aborted) { onReply(slug, { ...reply, replyStatus: 'stopped' }); continue; }
     onReply(slug, reply);
     try {
-      const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch });
+      const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch, ...(connection.free ? { free: true } : {}) });
       if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new Error('This chat is too large. Start a new chat or use fewer pictures/videos.');
       const res = await request('/api/chat', {
-        method: 'POST', signal, headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${connection.apiKey}`,
+        method: 'POST', signal, headers: { 'Content-Type': 'application/json', ...(connection.free ? {} : { Authorization: `Bearer ${connection.apiKey}` }),
           ...(connection.searchAccess ? { 'x-sauce-search-access': connection.searchAccess } : {}) }, body,
       });
       if (!res.ok || !res.body) {

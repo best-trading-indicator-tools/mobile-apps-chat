@@ -1,0 +1,79 @@
+import 'server-only';
+import { createHmac } from 'node:crypto';
+import { get, put, BlobPreconditionFailedError } from '@vercel/blob';
+import { budgetDay } from './search/budget';
+import { browserCheck, networkIdentity } from './search/access';
+
+// One owner-funded reply per visitor per day, so newcomers can try Sauce before adding a key.
+export const FREE_PROVIDER = 'openai';
+export const FREE_MODEL = 'gpt-6.1-sol';
+export const FREE_MAX_OUTPUT_TOKENS = 2500;
+// gpt-6.1-sol: $2 input / $10 output per 1M tokens, checked 2026-10-29. Integer nanodollars per token.
+const INPUT_RATE = 2000, OUTPUT_RATE = 10000;
+export const FREE_DAILY_CAP = 5_000_000_000; // $5/day across all visitors
+const MAX_VISITORS = 2000;
+
+type FreeLedger = { version: 1; day: string; spent: number; roasts: number; visitors: Record<string, number> };
+export type FreeStore = {
+  read: (path: string, signal: AbortSignal) => Promise<{ value: unknown; etag: string } | null>;
+  write: (path: string, value: FreeLedger, etag: string | undefined, signal: AbortSignal) => Promise<boolean>;
+};
+export type FreeRoastResult = 'ok' | 'used' | 'unavailable';
+
+export const freeRoastKey = () => process.env.SAUCE_FREE_ROAST_API_KEY || process.env.SAUCE_EMBEDDING_API_KEY;
+export const freeRoastCost = (inputTokens: number) => inputTokens * INPUT_RATE + FREE_MAX_OUTPUT_TOKENS * OUTPUT_RATE;
+
+const blobStore: FreeStore = {
+  async read(path, signal) {
+    const result = await get(path, { access: 'private', useCache: false, abortSignal: signal });
+    if (!result) return null;
+    if (result.statusCode !== 200 || result.blob.size > 300_000) throw new Error('Invalid free roast ledger');
+    return { value: await new Response(result.stream).json(), etag: result.blob.etag };
+  },
+  async write(path, value, etag, signal) {
+    try {
+      await put(path, JSON.stringify(value), { access: 'private', addRandomSuffix: false,
+        allowOverwrite: !!etag, ...(etag ? { ifMatch: etag } : {}), contentType: 'application/json', abortSignal: signal });
+      return true;
+    } catch (error) {
+      if (error instanceof BlobPreconditionFailedError) return false;
+      throw error;
+    }
+  },
+};
+
+function visitorId(headers: Headers, day: string, secret = process.env.SAUCE_RETRIEVAL_SECRET): string | null {
+  // Only Vercel's overwritten client-IP header is trusted in production.
+  const ip = process.env.VERCEL === '1' ? networkIdentity(headers.get('x-vercel-forwarded-for') || '')
+    : process.env.NODE_ENV !== 'production' ? 'local-development' : null;
+  return ip && secret ? createHmac('sha256', secret).update(`${day}:free:${ip}`).digest('hex') : null;
+}
+
+function validLedger(value: unknown, day: string): value is FreeLedger {
+  const x = value as FreeLedger | null;
+  return !!x && x.version === 1 && x.day === day && Number.isSafeInteger(x.spent) && x.spent >= 0 && Number.isSafeInteger(x.roasts)
+    && !!x.visitors && typeof x.visitors === 'object' && Object.keys(x.visitors).length <= MAX_VISITORS;
+}
+
+/** Reserves the worst-case cost of one free reply. Bots, repeat visitors, storage errors and a spent cap all fail closed. */
+export async function reserveFreeRoast(request: Request, inputTokens: number, store = blobStore, now = Date.now(), bots = browserCheck): Promise<FreeRoastResult> {
+  if (!freeRoastKey() || !Number.isSafeInteger(inputTokens) || inputTokens <= 0 || inputTokens > 200_000) return 'unavailable';
+  const day = budgetDay(now);
+  const visitor = visitorId(request.headers, day);
+  if (!visitor) return 'unavailable';
+  try {
+    const bot = await bots.verify();
+    if (!bot.isHuman || bot.isBot || bot.isVerifiedBot || bot.bypassed) return 'unavailable';
+    const path = `free-roast/v1/${day}.json`, signal = AbortSignal.timeout(6000), cost = freeRoastCost(inputTokens);
+    for (let attempt = 0; attempt < 4; attempt++) {
+      const current = await store.read(path, signal);
+      if (current && !validLedger(current.value, day)) return 'unavailable';
+      const ledger: FreeLedger = current ? current.value as FreeLedger : { version: 1, day, spent: 0, roasts: 0, visitors: {} };
+      if (ledger.visitors[visitor]) return 'used';
+      if (ledger.spent + cost > FREE_DAILY_CAP || Object.keys(ledger.visitors).length >= MAX_VISITORS) return 'unavailable';
+      const next = { ...ledger, spent: ledger.spent + cost, roasts: ledger.roasts + 1, visitors: { ...ledger.visitors, [visitor]: 1 } };
+      if (await store.write(path, next, current?.etag, signal)) return 'ok';
+    }
+  } catch { /* fail closed */ }
+  return 'unavailable';
+}

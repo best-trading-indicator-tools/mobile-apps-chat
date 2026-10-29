@@ -78,6 +78,7 @@ export default function Home() {
             🌶️ Get my app roasted
           </Link>
         </div>
+        <p className="rise mt-4 text-xs text-dim">Free to use · Your first roast needs no API key</p>
         <div className="rise mt-9 flex justify-center -space-x-5 sm:-space-x-3">
           {featuredFounders.map((f) => (
             <span key={f.slug} className="relative rounded-full transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:z-10 hover:-translate-y-1 hover:scale-115 motion-reduce:transition-none">
@@ -88,12 +89,7 @@ export default function Home() {
       </section>
 
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
-        <Link href="/chat/adapty?mode=roast" className="group surface-panel flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#59456b] transition hover:border-[#8b72aa]">
-          <Avatar src="/avatars/adapty.svg" name="Adapty" size={60} accent="#a78bfa" ring />
-          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Meet your paywall expert</p><h2 className="mt-2 text-2xl font-semibold">A little roast. A lot of data.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload paywall pictures or an onboarding screen recording. Get a scorecard, what to keep and changes worth testing—if the evidence calls for them.</p></div>
-          <span className="shrink-0 rounded-full bg-[#2b253f] px-5 py-3 text-sm font-medium text-violet-200">Roast my paywall ↗</span>
-        </Link>
-        <div className="surface-panel mt-4 rounded-[28px] border border-[#31584a] p-6 sm:p-8">
+        <div className="surface-panel rounded-[28px] border border-[#31584a] p-6 sm:p-8">
           <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
             <Avatar src="/avatars/apple-reviewer.svg" name="Apple App Review" size={60} accent="#6ee7b7" ring />
             <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-emerald-200">Apple App Review · Independent AI reviewer</p><h2 className="mt-2 text-2xl font-semibold">Build for growth. Check the rules.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Spot App Store review and developer-account risks in your app, paywall, onboarding, store assets or rejection notice. Get the relevant guideline, what needs evidence and what to change.</p></div>
@@ -111,11 +107,6 @@ export default function Home() {
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-pink-300">Julia Pintar · UGC & creator growth</p><h2 className="mt-2 text-2xl font-semibold">Better hooks. Better briefs. Better UGC.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask anything about UGC, from finding creators and writing scripts to measuring installs and scaling campaigns. Upload your UGC video or pictures to review the hook, script, lighting, camera framing and product moment. Bring results to discuss performance.</p></div>
           <span className="shrink-0 rounded-full bg-[#352333] px-5 py-3 text-sm font-medium text-pink-200">Talk UGC with Julia ↗</span>
         </Link>
-        <Link href="/chat/adapty-subscriptions" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-line transition hover:bg-panel-strong">
-          <Avatar src="/avatars/adapty.svg" name="Adapty Subscriptions Expert" size={60} accent="#a78bfa" ring />
-          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-muted">Adapty Subscriptions Expert · Pricing, LTV & retention</p><h2 className="mt-2 text-2xl font-semibold">Make sense of your subscription numbers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Compare your pricing, trial funnel and retention with the State of In-App Subscriptions 2026 report. Bring your metrics to explore acquisition payback and decide what to test next.</p></div>
-          <span className="shrink-0 rounded-full bg-panel px-5 py-3 text-sm font-medium">Talk subscriptions ↗</span>
-        </Link>
         <Link href="/chat/matt-epstein" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#5d492f] transition hover:border-[#987442]">
           <Avatar src="/avatars/matt-epstein.jpg" name="Matt Epstein" size={60} accent="#fbbf24" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-amber-300">Matt Epstein · Launch videos</p><h2 className="mt-2 text-2xl font-semibold">Make your next launch worth watching.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload a launch video or product pictures for feedback on the hook, story, demo and call to action. Find out what to keep, what to change and why.</p></div>
@@ -125,6 +116,16 @@ export default function Home() {
           <Avatar src="/avatars/rob-hallam.png" name="Rob Hallam" size={60} accent="#60a5fa" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-blue-300">Rob Hallam · X growth & virality</p><h2 className="mt-2 text-2xl font-semibold">Earn attention. Give people a reason to follow.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Sharpen your posts, hooks, replies and launch stories. Upload X profile screenshots or a founder video for feedback, and learn how to turn reach into relevant followers and customers.</p></div>
           <span className="shrink-0 rounded-full bg-[#1b293d] px-5 py-3 text-sm font-medium text-blue-200">Talk X with Rob ↗</span>
+        </Link>
+        <Link href="/chat/adapty?mode=roast" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#59456b] transition hover:border-[#8b72aa]">
+          <Avatar src="/avatars/adapty.svg" name="Adapty" size={60} accent="#a78bfa" ring />
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-violet-300">Meet your paywall expert</p><h2 className="mt-2 text-2xl font-semibold">A little roast. A lot of data.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload paywall pictures or an onboarding screen recording. Get a scorecard, what to keep and changes worth testing—if the evidence calls for them.</p></div>
+          <span className="shrink-0 rounded-full bg-[#2b253f] px-5 py-3 text-sm font-medium text-violet-200">Roast my paywall ↗</span>
+        </Link>
+        <Link href="/chat/adapty-subscriptions" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-line transition hover:bg-panel-strong">
+          <Avatar src="/avatars/adapty.svg" name="Adapty Subscriptions Expert" size={60} accent="#a78bfa" ring />
+          <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-muted">Adapty Subscriptions Expert · Pricing, LTV & retention</p><h2 className="mt-2 text-2xl font-semibold">Make sense of your subscription numbers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Compare your pricing, trial funnel and retention with the State of In-App Subscriptions 2026 report. Bring your metrics to explore acquisition payback and decide what to test next.</p></div>
+          <span className="shrink-0 rounded-full bg-panel px-5 py-3 text-sm font-medium">Talk subscriptions ↗</span>
         </Link>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {RANKED.filter(f => ["vahe-baghdasaryan", "tibo-maker", "pieter-levels", "lino-leighton", "hunter-isaacson", "josh-mohrer", "jesse-venticinque", "guillem-ros", "patrick-stuart-constant", "anada-lakra", "luke-martin-fuller", "yves-benchimol", "alex-vech"].includes(f.slug)).map(f => (
@@ -237,12 +238,13 @@ export default function Home() {
       <section id="byok" className="relative z-10 mx-auto max-w-6xl scroll-mt-10 px-4 sm:px-6 pb-24">
         <div className="surface-panel grid gap-8 rounded-[32px] p-7 sm:p-10 md:grid-cols-[1.2fr_1fr]">
           <div>
-            <p className="text-[11px] uppercase tracking-[0.18em] text-dim">Bring your own key</p>
+            <p className="text-[11px] uppercase tracking-[0.18em] text-dim">Free · Bring your own key</p>
             <h2 className="mt-2 text-3xl font-semibold tracking-tight">
               Your key. Your models. <span className="font-serif italic font-normal sauce-text">Your control.</span>
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-muted">
-              Connect a Claude, OpenAI, DeepSeek, Google Gemini or Grok API key. Sauce recommends an available
+              Sauce is free. Your first roast is on us, no key needed (it runs on OpenAI through Sauce’s own key).
+              After that, connect a Claude, OpenAI, DeepSeek, Google Gemini or Grok API key. Sauce recommends an available
               model from our supported list. Your key stays in tab memory and is forwarded through our server
               for each request. Sauce does not save keys or chat contents on the server. Text history stays in your
               browser; media and video transcripts are cleared when you leave the chat or reload. Videos are sampled locally; frames and any speech transcript are sent for analysis. OpenAI/Gemini sound reviews also send derived audio and incur additional API charges. Your provider’s charges and data policies apply.

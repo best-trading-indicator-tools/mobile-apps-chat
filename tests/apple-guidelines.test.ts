@@ -76,7 +76,7 @@ test('only validated policy provenance survives history, without document conten
 });
 
 test('App Review is pinned under Adapty and discoverable without polluting unrelated filters',()=>{
- assert.deepEqual(PERSONA_ROSTER.slice(0,3).map(p=>p.slug),['adapty','apple-reviewer','pieter-levels']);
+ assert.deepEqual(PERSONA_ROSTER.slice(0,2).map(p=>p.slug),['apple-reviewer','pieter-levels']);
  assert.equal(getFounder('apple-reviewer')!.mrr,null);
  const list=PERSONA_ROSTER.map(discoveryPersona);
  assert.deepEqual(filterPersonas(list,{...DEFAULT_PERSONA_FILTERS,topic:'app-review'}).map(p=>p.slug),['apple-reviewer']);

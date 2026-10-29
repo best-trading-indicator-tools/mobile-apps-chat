@@ -133,6 +133,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   const appProfile = apps.profiles.find(p => p.id === appProfileId);
   const conn = activeConnection(settings);
   const [messages, setMessages] = useState<Msg[]>(thread.messages);
+  const [freeRoastDone, setFreeRoastDone] = useState(false);
   const [mode, setMode] = useState<ModeId>(thread.mode);
   const [input, setInput] = useState(thread.draft);
   const [caret, setCaret] = useState(thread.draft.length);
@@ -324,17 +325,20 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
       const content = text.trim();
       if ((!content && !images.length && !video) || sendingRef.current || preparingRef.current || transcribing) return;
       if (appProfileId && !appProfile) { setError("This app profile was removed. Choose another app or No app context before sending."); return; }
-      if (!conn) {
+      // A keyless visitor's first message in a new chat is the free roast.
+      const freeRoast = !conn && !messages.length && !video && !freeRoastUsed();
+      const connection = conn ?? (freeRoast ? FREE_CONNECTION : null);
+      if (!connection) {
         openSettings();
         return;
       }
-      if ((images.length || video || messages.some(m => m.images?.length || m.video)) && !supportsImages(conn.provider, conn.model)) {
+      if ((images.length || video || messages.some(m => m.images?.length || m.video)) && !supportsImages(connection.provider, connection.model)) {
         setError("This model cannot read pictures or video frames. Choose a vision-capable model in Settings.");
         return;
       }
       const invited = conversationMentors(text, roster, founder.slug, mentorSlugs);
       if (invited.length > MAX_GUEST_MENTORS) { setError("Invite up to 3 guest mentors per message."); return; }
-      const participants = [founder.slug, ...invited.map(p => p.slug)];
+      const participants = freeRoast ? [founder.slug] : [founder.slug, ...invited.map(p => p.slug)];
       if (messages.length + 1 + participants.length > 40) { setError("This conversation is full. Start a new chat to keep going."); return; }
       if (recognitionRef.current) {
         recognitionRef.current.onresult = null;
@@ -349,7 +353,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
           ...(images.length ? { images } : {}), ...(video ? { video } : {}),
           ...(appProfile ? { appContext: { ...appProfile, attachedScreenshots: [], screenshotNote: 'Selected store screenshots will be attached when sent.' } } : {}),
         }];
-        void estimateMentorCost({ history: estimateHistory, participants, hostSlug: founder.slug, provider: conn.provider, model: conn.model, mode,
+        void estimateMentorCost({ history: estimateHistory, participants, hostSlug: founder.slug, provider: connection.provider, model: connection.model, mode,
           savedImageCount: appProfile?.includeScreenshots ? appProfile.selectedScreenshots.length : 0,
           signal: AbortSignal.any([controller.signal, AbortSignal.timeout(15000)]),
         }).then(cost => { if (!controller.signal.aborted) setCostPreview({ cost, loading: false, error: null }); })
@@ -382,18 +386,18 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         }
         if (appProfile) {
           setAudioStatus("Preparing saved app context…");
-          const context = await prepareAppContext(appProfile, history, conn, ctrl.signal);
+          const context = await prepareAppContext(appProfile, history, connection, ctrl.signal);
           history[history.length - 1] = { ...history[history.length - 1], ...context };
           setMessages([...history, ...queued]); setAudioStatus("");
         }
         if (video) {
-          preparedVideo = await reviewVideoAudio(video, conn, ctrl.signal, setAudioStatus);
+          preparedVideo = await reviewVideoAudio(video, connection, ctrl.signal, setAudioStatus);
           ctrl.signal.throwIfAborted();
           history[history.length - 1] = { ...history[history.length - 1], video: preparedVideo };
           setMessages([...history, ...queued]);
           setAudioStatus("");
         }
-        await runMentorRound({ history, hostSlug: founder.slug, participants, connection: conn, mode, signal: ctrl.signal,
+        await runMentorRound({ history, hostSlug: founder.slug, participants, connection, mode, signal: ctrl.signal,
           hybridSearch: settings.hybridSearch !== false,
           lookup: { mode: webMode(settings.webMode), connection: searchConnection(settings) },
           onLookupStatus: setAudioStatus,
@@ -407,6 +411,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             return next;
           }),
         });
+        if (freeRoast) { markFreeRoastUsed(); setFreeRoastDone(true); }
       } catch (e) {
         if (!ctrl.signal.aborted) setError((e as Error).message);
         // Context or audio preparation failed before any mentor request; restore the unsent material.
@@ -509,6 +514,13 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             )}
 
             <ChatSponsorPlacement conversationId={`${founder.slug}/${thread.id}`} messages={messages} streaming={streaming} />
+
+            {freeRoastDone && !conn && (
+              <div role="status" className="mt-6 rounded-2xl border border-sauce bg-sauce-soft px-4 py-3 text-sm text-text">
+                That was your free roast 🌶️ Sauce is free to use: add your own API key to keep chatting. You only pay your AI provider.{" "}
+                <button onClick={() => openSettings()} className="font-semibold underline underline-offset-4">Add your API key</button>
+              </div>
+            )}
 
             {error && (
               <div role="alert" className="mt-6 rounded-2xl bg-[#361f24] px-4 py-3 text-sm text-red-200 hairline">
@@ -709,10 +721,11 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 </>
               ) : (
                 <>
+                  {messages.length === 0 && <span className="text-muted">Your first roast is free, no key needed · </span>}
                   <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">
                     Add your API key
                   </button>{" "}
-                  to start ·{" "}
+                  {messages.length === 0 ? "for more" : "to keep chatting"} ·{" "}
                 </>
               )}
               {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : isAdaptyExpert(founder) ? "Independent AI analyst · not affiliated with Adapty" : `AI persona, not the real ${founder.name.split(" ")[0]}`}
@@ -770,6 +783,12 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
     </div>
   );
 }
+
+const FREE_ROAST_FLAG = "sauce-free-roast-used";
+// The server picks and pays for the free model; this one only drives client-side capability checks.
+const FREE_CONNECTION = { provider: "openai" as const, model: "gpt-6.1-sol", apiKey: "", free: true };
+function freeRoastUsed() { try { return localStorage.getItem(FREE_ROAST_FLAG) === "1"; } catch { return false; } }
+function markFreeRoastUsed() { try { localStorage.setItem(FREE_ROAST_FLAG, "1"); } catch { /* still limited server-side */ } }
 
 function ThinkingTime({ since }: { since: number }) {
   const [now, setNow] = useState(since);

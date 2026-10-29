@@ -96,10 +96,8 @@ export function filterPersonas(personas: DiscoverablePersona[], filters: Persona
     return terms.every(term => search.includes(term));
   });
   if (filters.sort === "name") results.sort((a, b) => a.name.localeCompare(b.name));
-  // Keep these experts in order only when they match the user's filters.
-  for (const slug of ["apple-reviewer", "adapty"]) {
-    const pin = results.findIndex(persona => persona.slug === slug);
-    if (pin > 0) results.unshift(...results.splice(pin, 1));
-  }
+  // Keep App Review first only when it matches the user's filters. Adapty experts are not pinned.
+  const pin = results.findIndex(persona => persona.slug === "apple-reviewer");
+  if (pin > 0) results.unshift(...results.splice(pin, 1));
   return results;
 }

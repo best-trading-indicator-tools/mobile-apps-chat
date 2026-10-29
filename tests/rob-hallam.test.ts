@@ -27,8 +27,8 @@ test('Rob is an X specialist discoverable by handle, product and topic without c
   for (const product of ['mobile', 'saas'] as const) {
     assert.deepEqual(filterPersonas(personas, { ...DEFAULT_PERSONA_FILTERS, topic: 'x-growth', product, kind: 'expert' }).map(p => p.slug), ['rob-hallam']);
   }
-  assert.deepEqual(PERSONA_ROSTER.slice(0, 2).map(p => p.slug), ['adapty', 'apple-reviewer']);
-  assert.equal(PERSONA_ROSTER.at(-1)?.slug, 'ilias-ism');
+  assert.deepEqual(PERSONA_ROSTER.slice(0, 2).map(p => p.slug), ['apple-reviewer', 'pieter-levels']);
+  assert.equal(PERSONA_ROSTER.at(-3)?.slug, 'ilias-ism');
 });
 
 test('Rob research retrieves relevant original notes and preserves attribution and evidence limits', () => {
@@ -68,7 +68,7 @@ test('Rob text, image and video chats preserve X expertise, all modes and shared
       }));
       assert.equal(response.status, 200, mode.id);
       const events = (await response.text()).trim().split('\n').map(line => JSON.parse(line));
-      assert.equal(events[0].type, 'apple-policy');
+      assert.ok(!events.some(event => event.type === 'apple-policy'), 'an X post review is not an App Store topic');
       assert.equal(events.at(-1).type, 'done');
       const system = payload!.messages.filter(m => m.role === 'system').map(m => m.content).join('\n');
       for (const term of ['KNOWLEDGE PACK: Rob Hallam', 'Your specialty is X growth, attention and virality', `Current conversation mode: ${mode.label}`, 'No guaranteed virality', 'no continuous video playback, audio listening, browsing', 'Apple guideline constraints take precedence', 'Do not name, link or cite Adapty, State of Paywalls', '<followups>']) assert.ok(system.includes(term), term);

@@ -16,10 +16,10 @@ test('discovery covers the roster without exposing full research or losing defau
   }
   const all = filterPersonas(personas, defaults);
   assert.deepEqual(all.map(persona => persona.slug), PERSONA_ROSTER.map(persona => persona.slug));
-  assert.equal(all[0].slug, 'adapty');
-  assert.equal(all[1].slug, 'apple-reviewer');
-  assert.equal(all[2].slug, 'pieter-levels');
-  assert.equal(all.at(-1)?.slug, 'ilias-ism');
+  assert.equal(all[0].slug, 'apple-reviewer');
+  assert.equal(all[1].slug, 'pieter-levels');
+  // SEO, then the Adapty experts close the list so Sauce does not read as an Adapty ad.
+  assert.deepEqual(all.slice(-3).map(persona => persona.slug).sort(), ['adapty', 'adapty-subscriptions', 'ilias-ism']);
 });
 test('expertise, product and type filters combine and never force an irrelevant pinned persona', () => {
   const seoExpert = filterPersonas(personas, { ...defaults, topic:'search', product:'saas', kind:'expert' });
@@ -27,7 +27,7 @@ test('expertise, product and type filters combine and never force an irrelevant 
   const creators = filterPersonas(personas, {...defaults, topic:'creators', kind:'expert', product:'mobile'});
   assert.deepEqual(creators.map(persona => persona.slug), ['joseph-choi', 'julia-pintar']);
   const paywalls = filterPersonas(personas, {...defaults, topic:'paywalls', product:'mobile'});
-  assert.equal(paywalls[0].slug, 'adapty');
+  assert.ok(paywalls.some(persona => persona.slug === 'adapty'));
   assert.ok(paywalls.some(persona => persona.slug === 'jake-mor'));
   assert.ok(!paywalls.some(persona => persona.slug === 'marc-louvion'));
   assert.equal(filterPersonas(personas, {...defaults, topic:'search', q:'Fitbod'}).length, 0);
@@ -45,9 +45,9 @@ test('malformed filter preferences fall back and sorting never mutates the roste
   assert.equal(normalizePersonaFilters({q:'a'.repeat(200)}).q.length,120);
   const before = personas.map(persona => persona.slug);
   const alphabetical = filterPersonas(personas, {...defaults,sort:'name'});
-  assert.equal(alphabetical[0].slug,'adapty');
-  assert.equal(alphabetical[1].slug,'apple-reviewer');
-  assert.equal(alphabetical[2].name,'Aaron Paul');
+  assert.equal(alphabetical[0].slug,'apple-reviewer');
+  // Alphabetical order is not overridden for Adapty; only App Review stays pinned.
+  assert.equal(alphabetical[1].name,'Aaron Paul');
   assert.deepEqual(personas.map(persona => persona.slug),before);
 });
 

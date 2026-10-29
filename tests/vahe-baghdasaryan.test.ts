@@ -24,8 +24,8 @@ test('Vahe is discoverable for monetization and retention without taking the pin
   for (const topic of ['paywalls', 'retention', 'ads'] as const) {
     assert.ok(filterPersonas(personas, { ...DEFAULT_PERSONA_FILTERS, topic, product: 'mobile', kind: 'founder' }).some(p => p.slug === vahe.slug));
   }
-  assert.deepEqual(PERSONA_ROSTER.slice(0, 2).map(p => p.slug), ['adapty', 'apple-reviewer']);
-  assert.equal(PERSONA_ROSTER.at(-1)?.slug, 'ilias-ism');
+  assert.deepEqual(PERSONA_ROSTER.slice(0, 2).map(p => p.slug), ['apple-reviewer', 'pieter-levels']);
+  assert.equal(PERSONA_ROSTER.at(-3)?.slug, 'ilias-ism');
   assert.match(personaUploadQuestions(vahe)[1].prompt, /onboarding.*paywall.*screenshots in order.*screen recording/);
 });
 

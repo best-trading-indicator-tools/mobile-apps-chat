@@ -30,13 +30,13 @@ export const RANKED: Founder[] = FOUNDERS.filter(f => f.kind !== "expert").sort(
   (a, b) => (b.mrr?.monthly ?? -1) - (a.mrr?.monthly ?? -1),
 );
 
-// Adapty stays first, followed by App Review; founders use recognition order.
-// Keep the SEO specialist at the end as requested. Revenue rankings are separate.
+// App Review first, then founders in recognition order. The SEO specialist and the
+// Adapty experts come last so Sauce does not read as an Adapty ad. Revenue rankings are separate.
 export const PERSONA_ROSTER: Founder[] = [
-  ...FOUNDERS.filter(f => f.specialty === "paywalls"),
   ...FOUNDERS.filter(f => f.specialty === "app-review"),
-  ...FOUNDERS.filter(f => !["paywalls", "app-review", "search"].includes(f.specialty || "")).sort(compareRecognition),
+  ...FOUNDERS.filter(f => !["paywalls", "subscriptions", "app-review", "search"].includes(f.specialty || "")).sort(compareRecognition),
   ...FOUNDERS.filter(f => f.specialty === "search"),
+  ...FOUNDERS.filter(f => f.specialty === "paywalls" || f.specialty === "subscriptions"),
 ];
 
 export function personaExpertise(founder: Founder): string {
