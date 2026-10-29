@@ -7,6 +7,7 @@ import { formatMonthlyRevenue, personaExpertise, RANKED, PERSONA_ROSTER, type Fo
 import { MODES, type ModeId } from "@/lib/modes";
 import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 import { WhySauce } from "@/components/WhySauce";
+import { DemoVideo } from "@/components/DemoVideo";
 
 const MODE_SAMPLES: Record<ModeId, string> = {
   normal: "Post 3 slideshows a day on 5 fresh accounts for 30 days before you touch paid. Most of you quit on day 9.",
@@ -63,6 +64,13 @@ export default function Home() {
           >
             Find the right mentors
           </Link>
+          <a
+            href="#demo"
+            className="inline-flex items-center gap-2 rounded-full bg-panel hairline px-6 py-3 text-sm font-semibold transition hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5.5a1 1 0 0 1 1.5-.87l10 6.5a1 1 0 0 1 0 1.74l-10 6.5A1 1 0 0 1 8 18.5z" /></svg>
+            Watch the demo
+          </a>
           <Link
             href={`/chat/${RANKED[0]?.slug ?? ""}?mode=roast`}
             className="rounded-full bg-panel hairline px-6 py-3 text-sm font-semibold transition hover:bg-panel-strong"
@@ -133,6 +141,22 @@ export default function Home() {
             </Link>
           ))}
         </div>
+      </section>
+
+      <section id="demo" aria-labelledby="demo-title" className="relative z-10 mx-auto max-w-6xl scroll-mt-8 px-4 pb-24 sm:px-6">
+        <div className="mb-7 flex flex-col gap-4 sm:mb-9 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
+          <div>
+            <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-sauce">The 57-second tour</p>
+            <h2 id="demo-title" className="mt-3 text-3xl font-semibold leading-[1.12] tracking-tight sm:text-5xl">
+              See the <span className="font-serif font-normal italic sauce-text">sauce</span> in action.
+            </h2>
+          </div>
+          <p id="demo-description" className="max-w-md text-sm leading-relaxed text-muted sm:text-base">
+            Pick an app. Get three mentor perspectives. Then ask David Attias for an ASO roast. See the whole flow in under a minute.
+          </p>
+        </div>
+        <DemoVideo />
+        <p className="mt-4 text-center text-xs text-muted">Cal AI · Three mentors · One focused roast</p>
       </section>
 
       {/* Leaderboard */}

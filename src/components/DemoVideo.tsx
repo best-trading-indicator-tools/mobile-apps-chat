@@ -1,0 +1,67 @@
+"use client";
+
+import { useRef, useState } from "react";
+
+const DEMO_SRC = "/demo/gimme-the-sauce-demo-v1.mp4";
+
+export function DemoVideo() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [started, setStarted] = useState(false);
+  const [playbackError, setPlaybackError] = useState(false);
+
+  async function playDemo() {
+    const video = videoRef.current;
+    if (!video) return;
+    setPlaybackError(false);
+    try {
+      await video.play();
+      video.focus();
+    } catch {
+      setPlaybackError(true);
+    }
+  }
+
+  return (
+    <div>
+      <div className="relative overflow-hidden rounded-2xl border border-line bg-bg sm:rounded-[28px]">
+        <video
+          ref={videoRef}
+          width={1920}
+          height={1080}
+          controls={started}
+          playsInline
+          preload="none"
+          poster="/demo/gimme-the-sauce-demo-v1.webp"
+          aria-label="GimmeTheSauce demo: app setup, three mentor answers and an ASO roast"
+          aria-describedby="demo-description"
+          tabIndex={started ? 0 : -1}
+          className="block aspect-video w-full bg-bg focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-sauce"
+          onPlay={() => setStarted(true)}
+          onError={() => setPlaybackError(true)}
+        >
+          <source src={DEMO_SRC} type="video/mp4" />
+          Your browser cannot play this video. <a href={DEMO_SRC}>Open the demo</a>.
+        </video>
+        {!started && (
+          <div className="pointer-events-none absolute inset-0 grid place-items-center">
+            <button
+              type="button"
+              onClick={playDemo}
+              aria-label="Play the 57-second demo with sound"
+              className="pointer-events-auto inline-flex items-center gap-3 rounded-full border border-[#ff985d] bg-sauce px-5 py-3 text-sm font-semibold text-black transition hover:bg-[#ff8b54] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:px-7 sm:py-4 sm:text-base"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5.5a1 1 0 0 1 1.5-.87l10 6.5a1 1 0 0 1 0 1.74l-10 6.5A1 1 0 0 1 8 18.5z" /></svg>
+              Play demo
+              <span className="border-l border-[#a03d12] pl-3 text-xs font-medium sm:text-sm">57 sec</span>
+            </button>
+          </div>
+        )}
+      </div>
+      {playbackError && (
+        <p role="status" className="mt-3 text-sm text-muted">
+          The video couldn’t play. Try again or <a href={DEMO_SRC} className="text-text underline underline-offset-4">open the video directly</a>.
+        </p>
+      )}
+    </div>
+  );
+}
