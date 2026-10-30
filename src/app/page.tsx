@@ -26,11 +26,11 @@ export default function Home() {
   const featuredFounders = PERSONA_ROSTER.filter(founder => founder.kind !== "expert").slice(0, 12);
   return (
     <div className="relative overflow-x-clip">
-      <header className="relative z-10 mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 py-5">
+      <header className="relative z-10 mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-y-3 px-4 sm:px-6 py-5">
         <Link href="/" aria-label="Sauce home" className="shrink-0">
           <SauceLogo />
         </Link>
-        <nav className="flex items-center gap-1 sm:gap-2 text-sm text-muted">
+        <nav aria-label="Main navigation" className="flex w-full items-center justify-between gap-1 sm:w-auto sm:justify-start sm:gap-2 text-sm text-muted">
           <a href="#founders" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
             Founders
           </a>
@@ -41,7 +41,7 @@ export default function Home() {
             Your key
           </a>
           <WelcomeButton />
-          <Link href="/connect" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">MCP & skill</Link>
+          <Link href="/connect" className="rounded-full border border-line bg-panel px-3 py-2 text-text hover:bg-panel-strong">MCP & skill</Link>
           <Link href="/advertise" className="hidden lg:inline rounded-full px-3 py-2 hover:text-text">Advertise</Link>
           <SettingsButton />
         </nav>
