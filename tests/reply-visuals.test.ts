@@ -1,0 +1,91 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { unified } from 'unified';
+import remarkParse from 'remark-parse';
+import remarkGfm from 'remark-gfm';
+import type { Nodes, Root } from 'mdast';
+import { remarkReplyMedia } from '../src/lib/remark-reply-media';
+import { parseReplyVisual, publicMediaUrl, youtubeReference, VISUAL_REPLY_GUIDANCE, WEBSITE_VISUAL_FORMAT } from '../src/lib/reply-visuals';
+import { buildChatPrompt } from '../src/lib/chat-prompt';
+import { getFounder } from '../src/lib/founders';
+import { personaContext } from '../src/lib/integrations/context';
+
+const video = 'M7lc1UVf-VE';
+const parse = (text: string, pending = false) => {
+  const parser = unified().use(remarkParse).use(remarkGfm).use(remarkReplyMedia, { pending });
+  return parser.runSync(parser.parse(text)) as Root;
+};
+const descendants = (node: Nodes): Nodes[] => [node, ...('children' in node ? node.children.flatMap(descendants) : [])];
+const cards = (tree: Root) => descendants(tree).flatMap(node => {
+  const raw = node.data?.hProperties?.['data-reply-media'];
+  return typeof raw === 'string' ? [JSON.parse(raw)] : [];
+});
+
+test('YouTube URLs accept watch, short, mobile, Shorts, live and embed forms, preserving valid timestamps only', () => {
+  for (const url of [`https://youtube.com/watch?v=${video}`, `https://youtu.be/${video}`, `https://m.youtube.com/watch?v=${video}`, `https://www.youtube.com/shorts/${video}`, `https://www.youtube.com/live/${video}`, `https://www.youtube-nocookie.com/embed/${video}`]) assert.equal(youtubeReference(url)?.id, video);
+  assert.equal(youtubeReference(`https://youtu.be/${video}?t=1h2m3s&si=tracking`)?.start, 3723);
+  assert.equal(youtubeReference(`https://youtube.com/watch?v=${video}#t=90`)?.url, `https://www.youtube.com/watch?v=${video}&t=90s`);
+  assert.equal(youtubeReference(`https://youtube.com/watch?v=${video}&start=99999999999999999`)?.start, 0);
+  for (const url of [`https://youtube.com.evil.example/watch?v=${video}`, `https://youtube.com@evil.example/watch?v=${video}`, `https://youtube.com/playlist?list=${video}`, 'https://youtube.com/watch?v=invalid', `https://youtu.be/${video}/extra`, `https://youtube.com:444/watch?v=${video}`]) assert.equal(youtubeReference(url), null, url);
+});
+
+test('media rejects credentialed, script, data, local network and non-HTTPS URLs', () => {
+  for (const url of ['javascript:alert(1)', 'data:image/svg+xml,test', 'file:///etc/passwd', '//images.example/a.jpg', 'http://images.example/a.jpg', 'https://localhost/a.png', 'https://machine.local/a.png', 'https://a.internal./x', 'https://127.0.0.1/a', 'https://0x7f000001/a', 'https://[::1]/a', 'https://user:secret@images.example/a', 'https://images.example:3000/a', 'https://x.invalid/a']) assert.equal(publicMediaUrl(url), null, url);
+  assert.equal(publicMediaUrl('https://images.example/a.png?size=600'), 'https://images.example/a.png?size=600');
+});
+
+test('media previews preserve prose and citation links, resolve reference links and deduplicate videos', () => {
+  const tree = parse(`Watch [the interview](https://youtu.be/${video}?t=90).\n\nAgain: https://www.youtube.com/watch?v=${video}\n\n[The same interview][interview]\n\n[interview]: https://youtu.be/${video}`);
+  assert.equal(cards(tree).length, 1);
+  assert.equal(cards(tree)[0].label, 'the interview');
+  assert.equal(cards(tree)[0].url, `https://www.youtube.com/watch?v=${video}&t=90s`);
+  assert.equal(descendants(tree).filter(n => n.type === 'link' || n.type === 'linkReference').length, 3);
+  assert.equal(cards(parse(`[An interview][clip]\n\n[clip]: https://youtu.be/${video}`)).length, 1);
+});
+
+test('code, raw HTML, image alt links and incomplete streamed replies never create live media embeds', () => {
+  const tree = parse(`\`https://youtu.be/${video}\`\n\n\`\`\`js\nconst u = "https://youtu.be/${video}";\n\`\`\`\n\n<iframe src="https://evil.example"></iframe>\n\n![https://youtu.be/${video}](javascript:alert)`);
+  assert.equal(cards(tree).length, 0);
+  const streamed = parse(`[Interview](https://youtu.be/${video})\n\n![Product](https://images.example/product.png)`, true);
+  assert.equal(cards(streamed).length, 0);
+  assert.equal(descendants(streamed).filter(n => n.type === 'image').length, 0);
+});
+
+test('image references become explicit-load cards and repeated or excess media stays linked', () => {
+  const tree = parse('![Product](https://images.example/a.png)\n\n![Same](https://images.example/a.png)\n\n![Other][image]\n\n![Third](https://images.example/c.png)\n\n[image]: https://images.example/b.png');
+  assert.equal(cards(tree).length, 2);
+  assert.equal(descendants(tree).filter(n => n.type === 'image' || n.type === 'imageReference').length, 0);
+  assert.equal(descendants(tree).filter(n => n.type === 'link').length, 4);
+  const many = parse(Array.from({ length: 6 }, (_, i) => `[Video ${i}](https://youtu.be/M7lc1UVf-V${i})`).join('\n\n'));
+  assert.equal(cards(many).length, 2);
+});
+
+test('native charts require finite, bounded values and an explicit basis; source charts require a safe citation', () => {
+  const chart = { type: 'bars', title: 'Trials', unit: 'people', basis: 'source', source: 'https://example.com/report', items: [{ label: 'January', value: 50 }, { label: 'February', value: 100 }] };
+  assert.equal(parseReplyVisual(JSON.stringify(chart))?.type, 'bars');
+  for (const change of [{ source: undefined }, { source: 'javascript:alert(1)' }, { basis: undefined }, { items: [{ label: 'X', value: -1 }, { label: 'Y', value: 2 }] }, { items: [{ label: 'X', value: 1e20 }, { label: 'Y', value: 2 }] }, { items: Array(9).fill({ label: 'X', value: 2 }) }, { html: '<script>alert(1)</script>' }]) assert.equal(parseReplyVisual(JSON.stringify({ ...chart, ...change })), null);
+  assert.ok(parseReplyVisual(JSON.stringify({ ...chart, basis: 'illustrative', source: undefined })));
+  assert.equal(parseReplyVisual('{"type":"bars"'), null);
+  assert.equal(parseReplyVisual(' '.repeat(6001)), null);
+});
+
+test('flow diagrams are bounded plain data and extra visual blocks are collapsed', () => {
+  const flow = { type: 'flow', title: 'Activation', steps: [{ label: 'Useful result' }, { label: 'Return visit', detail: 'A reason to return' }] };
+  assert.equal(parseReplyVisual(JSON.stringify(flow))?.type, 'flow');
+  assert.equal(parseReplyVisual(JSON.stringify({ ...flow, steps: Array(7).fill({ label: 'Step' }) })), null);
+  const block = '```sauce-visual\n' + JSON.stringify(flow) + '\n```';
+  const codes = descendants(parse([block, block, block].join('\n\n'))).filter(n => n.type === 'code');
+  assert.equal(codes[0].data?.hProperties?.['data-visual-limit'], undefined);
+  assert.equal(codes[2].data?.hProperties?.['data-visual-limit'], true);
+});
+
+test('website and MCP share relevance and evidence rules, with renderer-specific instructions', () => {
+  const founder = getFounder('david-park')!;
+  const prompt = buildChatPrompt(founder, [{ role: 'user', content: 'Explain my activation funnel' }], 'normal', [founder.slug], null);
+  assert.ok(prompt.persona.includes(VISUAL_REPLY_GUIDANCE));
+  assert.ok(prompt.persona.includes(WEBSITE_VISUAL_FORMAT));
+  const host = personaContext({ slug: founder.slug, question: 'Explain my activation funnel', mode: 'normal' });
+  assert.ok(host.voice.includes(VISUAL_REPLY_GUIDANCE));
+  assert.ok(!host.voice.includes(WEBSITE_VISUAL_FORMAT));
+  assert.match(host.hostAdapter, /Do not emit website-only sauce-visual blocks/);
+});

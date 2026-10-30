@@ -206,3 +206,44 @@ body {
   padding: 0.4em 0.5em;
   text-align: left;
 }
+
+/* Bounded reply visuals use native elements; model output never supplies styles or HTML. */
+.reply-content { container-type: inline-size; overflow-wrap: anywhere; min-width: 0; }
+.reply-content > table { display: block; overflow-x: auto; }
+.reply-visual, .reply-media { margin: 1.25rem 0; border: 1px solid var(--line); border-radius: 18px; background: var(--panel); overflow: hidden; }
+.reply-visual { padding: 20px; }
+.reply-visual-title { color: var(--text); font-size: 15px; font-weight: 600; line-height: 1.4; }
+.reply-visual-note { display: block; margin-top: 12px; font-size: 12px; line-height: 1.5; color: var(--muted); }
+.prose-chat .reply-flow { display: flex; flex-direction: column; gap: 24px; margin-top: 22px; padding: 0; list-style: none; }
+.prose-chat .reply-flow li { position: relative; display: flex; gap: 12px; align-items: flex-start; margin: 0; min-width: 0; }
+.reply-step-number { flex-shrink: 0; display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid #684632; border-radius: 10px; background: var(--sauce-soft); color: #ffb08a; font: 12px var(--font-geist-mono), monospace; }
+.reply-step-label { font-size: 13px; color: var(--text); font-weight: 600; padding-top: 5px; }
+.reply-step-detail { margin-top: 4px; font-size: 12px; color: var(--muted); line-height: 1.5; }
+.reply-flow-arrow { position: absolute; left: 12px; top: calc(100% + 1px); font-size: 17px; color: var(--sauce); line-height: 22px; }
+.prose-chat .reply-bars { list-style: none; padding: 0; margin: 20px 0 0; }
+.prose-chat .reply-bars li + li { margin-top: 16px; }
+.reply-bar-label { display: flex; justify-content: space-between; gap: 16px; font-size: 12px; margin-bottom: 6px; }
+.reply-bar-label > span:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.reply-bar-track { height: 14px; border-radius: 5px; background: var(--bg); overflow: hidden; }
+.reply-bar-track > div { height: 100%; background: #ed8654; border-radius: 5px; }
+.reply-bars li:nth-child(even) .reply-bar-track > div { background: #9ebcaa; }
+.reply-video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; background: var(--bg); }
+.reply-video-frame iframe, .reply-video-play { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.reply-video-play { cursor: pointer; display: grid; place-items: center; }
+.reply-video-play img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.reply-play-icon { z-index: 1; display: grid; place-items: center; width: 58px; height: 42px; border-radius: 12px; background: #c32c29; color: white; font-size: 20px; box-shadow: 0 2px 15px #000; }
+.reply-video-play:hover .reply-play-icon { background: #ee3530; }
+.reply-video-play:focus-visible { outline: 3px solid var(--sauce); outline-offset: -3px; }
+.reply-thumbnail-fallback { position: absolute; bottom: 22px; font-size: 13px; color: var(--muted); }
+.reply-media-caption { display: grid; gap: 5px; padding: 14px 18px; font-size: 13px; line-height: 1.5; }
+.reply-media-kind { font-size: 10px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--dim); }
+.reply-media-help { font-size: 11px; color: var(--muted); }
+.reply-reference-image { display: block; max-height: 480px; width: 100%; object-fit: contain; background: var(--bg); }
+.reply-image-placeholder { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 24px 18px; background: var(--bg); color: var(--muted); text-align: center; font-size: 13px; }
+.reply-image-placeholder button { border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; background: var(--panel); color: var(--text); cursor: pointer; font-size: 12px; }
+.reply-image-placeholder button:hover { background: var(--panel-strong); }
+@container (min-width: 580px) {
+  .prose-chat .reply-flow-short { flex-direction: row; gap: 28px; }
+  .prose-chat .reply-flow-short li { flex: 1; flex-direction: column; gap: 8px; }
+  .reply-flow-short .reply-flow-arrow { left: calc(100% + 7px); top: 6px; transform: rotate(-90deg); }
+}

@@ -7,9 +7,8 @@ import { useRouter, useSearchParams } from "next/navigation";
 import Link from 'next/link';
 import { ChatSponsorPlacement } from './ChatSponsorPlacement';
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
-import ReactMarkdown from "react-markdown";
-import remarkGfm from "remark-gfm";
-import { remarkChatLayout, withoutEmDashes } from "@/lib/chat-markdown";
+import { ReplyContent } from './ReplyContent';
+import { withoutEmDashes } from "@/lib/chat-markdown";
 import { SourceLibrary } from "@/components/SourceLibrary";
 import { useChatScroll } from './use-chat-scroll';
 import { useDossierPanel } from './use-dossier-panel';
@@ -847,14 +846,7 @@ function Message({ msg, founder, pending, waiting, onRetry, retryDisabled }: { m
           )}
         </p>
         {text ? (
-          <div className="prose-chat overflow-x-auto">
-            <ReactMarkdown
-              remarkPlugins={[remarkGfm, [remarkChatLayout, { splitLongParagraphs: !pending }]]}
-              components={{ a: (props) => <a {...props} target="_blank" rel="noreferrer" /> }}
-            >
-              {text}
-            </ReactMarkdown>
-          </div>
+          <ReplyContent text={text} pending={pending} />
         ) : pending ? (
           <div className="flex items-center gap-3 pt-2">
             <div className="typing flex gap-1">

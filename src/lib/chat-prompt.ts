@@ -10,6 +10,7 @@ import { paywallReference, PAYWALL_REFERENCE_PRIORITY } from './paywall-referenc
 import { appleGuidelinesContext, APPLE_POLICY_PRIORITY, marketingClaimsCheck } from './apple-guidelines';
 import { visualReviewPrompt } from './visual-review';
 import { replyStyle } from './reply-style';
+import { VISUAL_REPLY_GUIDANCE, WEBSITE_VISUAL_FORMAT } from './reply-visuals';
 import { REVIEW_JUDGMENT } from './review-judgment';
 import { WEB_EVIDENCE_RULES } from './web-lookup';
 import { mentorRoundPrompt } from './mentor-context';
@@ -27,7 +28,7 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
   for (const slug of participants) query.focus = query.focus.replaceAll(`@${slug}`, "");
   const hasVisuals = visualsOverride || messages.some(m => m.images?.length || m.video);
   const m = getMode(mode);
-  const stable = personaPrompt(founder, personaCore(raw)) + '\n' + replyStyle(founder.slug) + '\n' + REVIEW_JUDGMENT
+  const stable = personaPrompt(founder, personaCore(raw)) + '\n' + replyStyle(founder.slug) + '\n' + VISUAL_REPLY_GUIDANCE + '\n' + WEBSITE_VISUAL_FORMAT + '\n' + REVIEW_JUDGMENT
     + '\n' + APPLE_POLICY_PRIORITY + (isPaywallExpert(founder) ? '' : '\n' + PAYWALL_REFERENCE_PRIORITY) + WEB_EVIDENCE_RULES
     + '\nResearch is retrieved from the full source library for this question. Only selected passages follow. Missing evidence is unknown: do not invent examples, numbers or rules. Ask a specific follow-up if the supplied passages do not support an answer.';
   const research = selected?.research ?? relevantResearch(raw, query, 12000, true);

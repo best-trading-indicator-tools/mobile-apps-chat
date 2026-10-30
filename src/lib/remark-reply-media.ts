@@ -1,0 +1,50 @@
+import type { Nodes, Root, RootContent, Paragraph } from 'mdast';
+import { publicMediaUrl, youtubeReference } from './reply-visuals';
+
+export type ReplyMedia = { type: 'youtube'; url: string; label: string } | { type: 'image'; url: string; label: string };
+const plainText = (node: Nodes): string => 'value' in node ? node.value : 'children' in node ? node.children.map(plainText).join('') : '';
+
+/** Keep source links intact, adding bounded cards beside the paragraphs that cite them. */
+export function remarkReplyMedia({ pending = false }: { pending?: boolean } = {}) {
+  return (tree: Root) => {
+    const definitions = new Map(tree.children.filter(n => n.type === 'definition').map(n => [n.identifier.toLowerCase(), n.url]));
+    const seen = new Set<string>();
+    let videos = 0, images = 0, visuals = 0;
+    function visit(node: Nodes, cards: ReplyMedia[]): void {
+      if (node.type === 'code') {
+        if (node.lang === 'sauce-visual' && ++visuals > 2) node.data = { hProperties: { 'data-visual-limit': true } };
+        return;
+      }
+      if (node.type === 'inlineCode' || node.type === 'html') return;
+      const url = 'url' in node ? node.url : 'identifier' in node ? definitions.get(node.identifier.toLowerCase()) : undefined;
+      if (node.type === 'image' || node.type === 'imageReference') {
+        const safe = publicMediaUrl(url);
+        const label = (node.alt || 'Image reference').slice(0, 200);
+        // No model-selected image makes a network request until the viewer chooses to load it.
+        Object.assign(node, { type: 'link', url: safe || '', children: [{ type: 'text', value: label }], data: undefined });
+        if (!pending && safe && images < 2 && seen.size < 4 && !seen.has(safe)) {
+          seen.add(safe); images++; cards.push({ type: 'image', url: safe, label });
+        }
+        return;
+      }
+      if (node.type === 'link' || node.type === 'linkReference') {
+        const video = youtubeReference(url);
+        if (!pending && video && videos < 2 && seen.size < 4 && !seen.has(video.id)) {
+          seen.add(video.id); videos++;
+          const label = plainText(node).slice(0, 200);
+          cards.push({ type: 'youtube', url: video.url, label: label && label !== url ? label : 'Referenced YouTube video' });
+        }
+      }
+      if ('children' in node) node.children.forEach(child => visit(child, cards));
+    }
+    tree.children = tree.children.flatMap<RootContent>(node => {
+      // Definitions are metadata, never citations on their own.
+      if (node.type === 'definition') return [node];
+      const cards: ReplyMedia[] = [];
+      visit(node, cards);
+      return [node, ...cards.map(media => ({ type: 'paragraph', children: [], data: {
+        hName: 'div', hProperties: { 'data-reply-media': JSON.stringify(media) },
+      } } as Paragraph))];
+    });
+  };
+}

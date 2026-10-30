@@ -1,4 +1,4 @@
-name: Check MCP, skill and key security
+name: Check integrations, reply visuals and key security
 on:
   push:
     branches: [main]
@@ -19,3 +19,4 @@ jobs:
       - run: npm run founders
       - run: npm run integrations:check
       - run: npm run security:check
+      - run: npm run replies:check

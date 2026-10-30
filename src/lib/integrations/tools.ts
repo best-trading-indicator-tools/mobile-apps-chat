@@ -44,6 +44,9 @@ export async function integrationCapabilities() {
     instructions: INTEGRATION_INSTRUCTIONS,
     privacy: { url: `${SAUCE_ORIGIN}/trust`, providerKeyRequired: false,
       note: 'MCP and the skill retrieve public research; the host generates answers. Never send a provider API key to these tools. Topic text passes through Sauce; its hosting metadata and the host assistant’s policies still apply.' },
+    richReplies: { website: ['Native flow diagrams', 'Bar charts with labeled data basis', 'YouTube preview cards and click-to-play videos', 'Image references with click-to-load viewing'],
+      host: 'Use the host assistant’s supported diagrams, charts and media previews. Sauce provides research and guidance, not rendered images or video playback through MCP. Never emit website-only sauce-visual blocks in a host reply.',
+      selection: 'Only when relevant. Use known media URLs, cite source figures and label hypothetical examples.' },
     scope: { research: 'Shared with the website’s canonical roster, source notes and modes.', websiteOnly: ['Browser-saved chats and app profiles', 'Free first roast', 'API-key billing and team cost preview'], hostProvided: ['Conversation and app context', 'Media inspection and transcription', 'Live web search'], authentication: 'No Sauce API key or account required.' } };
 }
 
