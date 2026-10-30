@@ -51,11 +51,14 @@ test('code, raw HTML, image alt links and incomplete streamed replies never crea
   assert.equal(descendants(streamed).filter(n => n.type === 'image').length, 0);
 });
 
-test('image references become explicit-load cards and repeated or excess media stays linked', () => {
+test('image references become validated inline cards and repeated or excess media stays linked', () => {
   const tree = parse('![Product](https://images.example/a.png)\n\n![Same](https://images.example/a.png)\n\n![Other][image]\n\n![Third](https://images.example/c.png)\n\n[image]: https://images.example/b.png');
   assert.equal(cards(tree).length, 2);
   assert.equal(descendants(tree).filter(n => n.type === 'image' || n.type === 'imageReference').length, 0);
-  assert.equal(descendants(tree).filter(n => n.type === 'link').length, 4);
+  assert.equal(descendants(tree).filter(n => n.type === 'link').length, 2);
+  const inline = parse('See this example: ![Product](https://images.example/a.png) for context.');
+  assert.equal(cards(inline).length, 1);
+  assert.equal(descendants(inline).filter(n => n.type === 'text').map(n => n.value).join(''), 'See this example: Product for context.');
   const many = parse(Array.from({ length: 6 }, (_, i) => `[Video ${i}](https://youtu.be/M7lc1UVf-V${i})`).join('\n\n'));
   assert.equal(cards(many).length, 2);
 });
@@ -72,6 +75,8 @@ test('native charts require finite, bounded values and an explicit basis; source
 test('flow diagrams are bounded plain data and extra visual blocks are collapsed', () => {
   const flow = { type: 'flow', title: 'Activation', steps: [{ label: 'Useful result' }, { label: 'Return visit', detail: 'A reason to return' }] };
   assert.equal(parseReplyVisual(JSON.stringify(flow))?.type, 'flow');
+  assert.ok(parseReplyVisual(JSON.stringify({ ...flow, steps: flow.steps.map(step => ({ ...step, icon: 'target' })) })));
+  assert.equal(parseReplyVisual(JSON.stringify({ ...flow, steps: flow.steps.map(step => ({ ...step, icon: '<svg>' })) })), null);
   assert.equal(parseReplyVisual(JSON.stringify({ ...flow, steps: Array(7).fill({ label: 'Step' }) })), null);
   const block = '```sauce-visual\n' + JSON.stringify(flow) + '\n```';
   const codes = descendants(parse([block, block, block].join('\n\n'))).filter(n => n.type === 'code');

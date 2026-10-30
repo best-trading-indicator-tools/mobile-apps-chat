@@ -32,7 +32,7 @@ export function youtubeReference(value: unknown): YoutubeReference | null {
 const text = (max: number) => z.string().trim().min(1).max(max);
 const common = { title: text(120), caption: text(300).optional() };
 const flow = z.object({ type: z.literal('flow'), ...common,
-  steps: z.array(z.object({ label: text(60), detail: text(160).optional() }).strict()).min(2).max(6),
+  steps: z.array(z.object({ label: text(60), detail: text(160).optional(), icon: z.enum(['target', 'browser', 'cursor', 'message', 'spark', 'flag']).optional() }).strict()).min(2).max(6),
 }).strict();
 const bars = z.object({ type: z.literal('bars'), ...common, unit: text(24),
   basis: z.enum(['user', 'source', 'illustrative']), source: text(2048).optional(),
@@ -55,5 +55,5 @@ export const WEBSITE_VISUAL_FORMAT = `WEBSITE VISUAL FORMAT
 The website renders two optional native visuals from a fenced code block whose language is sauce-visual. Use valid JSON, no HTML, scripts or styling. Maximum two visual blocks per reply. Formats:
 Flow: {"type":"flow","title":"Activation path","steps":[{"label":"First useful result","detail":"Help them complete one meaningful action."},{"label":"Return visit","detail":"Give them a reason to come back."}]}
 Bar chart: {"type":"bars","title":"Illustrative funnel","unit":"people","basis":"illustrative","items":[{"label":"Visits","value":1000},{"label":"Trials","value":100},{"label":"Paid","value":20}],"caption":"Example numbers, not measured results."}
-Flows take 2–6 steps (label and optional detail). Bar charts take 2–8 non-negative values in one unit. Set basis to user for user-supplied numbers, source for sourced figures (also include source with the exact HTTPS citation URL), or illustrative for an explicitly hypothetical example. Titles, labels and captions are plain text. Prefer a Markdown table when numbers are negative or units differ. Keep all essential conclusions in prose too.
-Use ordinary Markdown image syntax ![descriptive caption](exact HTTPS image URL) for a known image reference. The viewer can load it inline. Ordinary YouTube links become preview cards automatically. Use these supported formats, not Mermaid, HTML iframes, ASCII art or raw SVG. If none fits, use clear prose or a Markdown table.`;
+Flows take 2–6 steps (label, optional detail and optional icon: target, browser, cursor, message, spark or flag). Choose an icon only when it fits the step. Bar charts take 2–8 non-negative values in one unit. Set basis to user for user-supplied numbers, source for sourced figures (also include source with the exact HTTPS citation URL), or illustrative for an explicitly hypothetical example. Titles, labels and captions are plain text. Prefer a Markdown table when numbers are negative or units differ. Keep all essential conclusions in prose too.
+Use ordinary Markdown image syntax ![descriptive caption](exact HTTPS image URL) for a known image reference. Known public HTTPS images display inline automatically after the reply finishes. Ordinary YouTube links become preview cards automatically. Use these supported formats, not Mermaid, HTML iframes, ASCII art or raw SVG. If none fits, use clear prose or a Markdown table.`;

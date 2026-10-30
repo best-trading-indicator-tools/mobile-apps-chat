@@ -7,21 +7,34 @@ import { remarkChatLayout } from '@/lib/chat-markdown';
 import { remarkReplyMedia, type ReplyMedia } from '@/lib/remark-reply-media';
 import { parseReplyVisual, publicMediaUrl, youtubeReference, type ReplyVisualSpec } from '@/lib/reply-visuals';
 
+function StepIcon({ name }: { name?: string }) {
+  const paths: Record<string, React.ReactNode> = {
+    target: <><circle cx="12" cy="12" r="8" /><circle cx="12" cy="12" r="4" /><circle cx="12" cy="12" r=".8" fill="currentColor" /></>,
+    browser: <><rect x="3" y="4" width="18" height="16" rx="3" /><path d="M3 9h18M7 6.5h.01M10 6.5h.01M7 13h5M7 16h9" /></>,
+    cursor: <path d="m5 3 14 9-7 1-3 7-4-17ZM14 16l4 4" />,
+    message: <><path d="M7 19 3 21V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7Z" /><path d="M7 8h10M7 12h7" /></>,
+    spark: <path d="m12 2 2.8 7.2L22 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8L12 2Z" />,
+    flag: <path d="M5 21V3h14l-3 4 3 4H5" />,
+  };
+  return <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name || ''] || <><rect x="4" y="4" width="16" height="16" rx="5" /><path d="M8 12h8m-3-3 3 3-3 3" /></>}</svg>;
+}
+
 function NativeVisual({ spec }: { spec: ReplyVisualSpec }) {
   const max = spec.type === 'bars' ? Math.max(...spec.items.map(item => item.value)) || 1 : 1;
   return <figure className="reply-visual" aria-label={spec.title}>
+    <div className="reply-visual-eyebrow"><span>{spec.type === 'flow' ? 'The path forward' : 'By the numbers'}</span><span>{spec.type === 'flow' ? `${spec.steps.length} steps` : spec.unit}</span></div>
     <figcaption className="reply-visual-title">{spec.title}</figcaption>
-    {spec.type === 'flow' ? <ol className={`reply-flow ${spec.steps.length <= 4 ? 'reply-flow-short' : ''}`}>
-      {spec.steps.map((step, index) => <li key={index}>
-        <span className="reply-step-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-        <div><p className="reply-step-label">{step.label}</p>{step.detail && <p className="reply-step-detail">{step.detail}</p>}</div>
-        {index < spec.steps.length - 1 && <span className="reply-flow-arrow" aria-hidden="true">↓</span>}
+    {spec.type === 'flow' ? <ol className="reply-flow">
+      {spec.steps.map((step, index) => <li key={index} className={`reply-step ${index === spec.steps.length - 1 ? 'reply-step-final' : ''}`}>
+        <div className="reply-step-heading"><span className="reply-step-icon"><StepIcon name={step.icon} /></span><span className="reply-step-number">{String(index + 1).padStart(2, '0')}</span></div>
+        <p className="reply-step-label">{step.label}</p>{step.detail && <p className="reply-step-detail">{step.detail}</p>}
+        {index < spec.steps.length - 1 && <span className="reply-flow-connector" aria-hidden="true"><svg viewBox="0 0 28 12"><path d="M0 6h26m-5-4 5 4-5 4" /></svg></span>}
       </li>)}
     </ol> : <>
-      <p className="reply-visual-note">{spec.basis === 'illustrative' ? 'Illustrative example · ' : spec.basis === 'user' ? 'Your figures · ' : 'Source figures · '}{spec.unit}</p>
+      <p className="reply-chart-basis">{spec.basis === 'illustrative' ? 'Illustrative example' : spec.basis === 'user' ? 'Your figures' : 'Source figures'}</p>
       <ul className="reply-bars" aria-label={`${spec.title}, in ${spec.unit}`}>
         {spec.items.map((item, index) => <li key={index}>
-          <div className="reply-bar-label"><span>{item.label}</span><span>{new Intl.NumberFormat('en', { maximumFractionDigits: 4 }).format(item.value)} <span className="text-dim">{spec.unit}</span></span></div>
+          <div className="reply-bar-label"><span>{item.label}</span><span>{new Intl.NumberFormat('en', { maximumFractionDigits: 4 }).format(item.value)}</span></div>
           <div className="reply-bar-track" aria-hidden="true"><div style={{ width: `${item.value / max * 100}%` }} /></div>
         </li>)}
       </ul>
@@ -63,21 +76,16 @@ function YoutubeCard({ url, label }: { url: string; label: string }) {
 }
 
 function ImageCard({ url, label }: { url: string; label: string }) {
-  const [loaded, setLoaded] = useState(false);
   const [failed, setFailed] = useState(false);
   const safe = publicMediaUrl(url);
   if (!safe) return null;
   const host = new URL(safe).hostname;
   return <figure className="reply-media" aria-label={label}>
-    {loaded && !failed ? <a href={safe} target="_blank" rel="noreferrer">
+    {!failed ? <a href={safe} target="_blank" rel="noreferrer" className="reply-image-link">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img className="reply-reference-image" src={safe} alt={label} loading="lazy" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
-    </a> : <div className="reply-image-placeholder">
-      <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4"><rect x="3" y="3" width="18" height="18" rx="4" /><circle cx="8" cy="8" r="1.5" /><path d="m4 17 5-5 4 4 3-3 5 5" /></svg>
-      <span>{failed ? 'This image could not be loaded.' : label}</span>
-      {!failed && <button type="button" onClick={() => setLoaded(true)}>Load image from {host}</button>}
-    </div>}
-    <figcaption className="reply-media-caption"><a href={safe} target="_blank" rel="noreferrer">{label} ↗</a><span className="reply-media-help">Image hosted by {host}</span></figcaption>
+    </a> : <p className="reply-image-error" role="status">The source couldn’t deliver this image. <a href={safe} target="_blank" rel="noreferrer">Open original ↗</a></p>}
+    <figcaption className="reply-media-caption"><a href={safe} target="_blank" rel="noreferrer">{label} ↗</a><span className="reply-media-help">{host}</span></figcaption>
   </figure>;
 }
 

@@ -20,7 +20,7 @@ export function remarkReplyMedia({ pending = false }: { pending?: boolean } = {}
       if (node.type === 'image' || node.type === 'imageReference') {
         const safe = publicMediaUrl(url);
         const label = (node.alt || 'Image reference').slice(0, 200);
-        // No model-selected image makes a network request until the viewer chooses to load it.
+        // Validate and bound image references before the renderer loads them automatically.
         Object.assign(node, { type: 'link', url: safe || '', children: [{ type: 'text', value: label }], data: undefined });
         if (!pending && safe && images < 2 && seen.size < 4 && !seen.has(safe)) {
           seen.add(safe); images++; cards.push({ type: 'image', url: safe, label });
@@ -40,9 +40,12 @@ export function remarkReplyMedia({ pending = false }: { pending?: boolean } = {}
     tree.children = tree.children.flatMap<RootContent>(node => {
       // Definitions are metadata, never citations on their own.
       if (node.type === 'definition') return [node];
+      const standaloneImage = node.type === 'paragraph' && node.children.length === 1
+        && (node.children[0].type === 'image' || node.children[0].type === 'imageReference');
       const cards: ReplyMedia[] = [];
       visit(node, cards);
-      return [node, ...cards.map(media => ({ type: 'paragraph', children: [], data: {
+      // The image card already includes its source link; avoid a duplicate caption above it.
+      return [...(standaloneImage && cards.some(card => card.type === 'image') ? [] : [node]), ...cards.map(media => ({ type: 'paragraph', children: [], data: {
         hName: 'div', hProperties: { 'data-reply-media': JSON.stringify(media) },
       } } as Paragraph))];
     });

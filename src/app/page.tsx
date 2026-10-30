@@ -149,7 +149,7 @@ export default function Home() {
             </h2>
           </div>
           <p id="demo-description" className="max-w-md text-sm leading-relaxed text-muted sm:text-base">
-            Explore one app idea with the AI personas of Marc Lou, Matt Epstein and Zach from Cal AI. Then ask Zach for an ASO roast—all in under a minute.
+            See an example conversation with the AI personas of Marc Lou, Matt Epstein and Zach from Cal AI—with diagrams, images, charts and playable YouTube references.
           </p>
         </div>
         <DemoVideo />
