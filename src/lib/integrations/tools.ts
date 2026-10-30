@@ -47,7 +47,7 @@ export async function integrationCapabilities() {
     richReplies: { website: ['Native flow diagrams', 'Bar charts with labeled data basis', 'YouTube preview cards and click-to-play videos', 'Image references displayed automatically inline'],
       host: 'Use the host assistant’s supported diagrams, charts and media previews. Sauce provides research and guidance, not rendered images or video playback through MCP. Never emit website-only sauce-visual blocks in a host reply.',
       selection: 'Visuals support reasoned advice; they do not replace the explanation, its connection to the user’s situation or a concrete next action. Include them when relevant. Use known media URLs, cite source figures and label hypothetical examples.' },
-    scope: { research: 'Shared with the website’s canonical roster, source notes and modes.', websiteOnly: ['Browser-saved chats and app profiles', 'Free first roast', 'API-key connections for website replies'], hostProvided: ['Conversation and app context', 'Media inspection and transcription', 'Live web search'], authentication: 'No Sauce API key or account required.' } };
+    scope: { research: 'Shared with the website’s canonical roster, source notes and modes.', websiteOnly: ['Browser-saved chats and app profiles', 'Free first roast', 'API-key connections for website replies', 'Shareable reply image cards'], hostProvided: ['Conversation and app context', 'Media inspection and transcription', 'Live web search'], authentication: 'No Sauce API key or account required.' } };
 }
 
 export async function executeIntegrationTool(name: string, args: unknown, signal?: AbortSignal) {

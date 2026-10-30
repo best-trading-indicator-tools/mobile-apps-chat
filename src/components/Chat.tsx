@@ -38,6 +38,8 @@ import { runMentorRound } from "@/lib/mentor-round";
 import { countUsage } from "@/lib/usage";
 import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
 import { prepareAppContext } from "@/lib/app-profile-media";
+import type { AppContext } from "@/lib/app-profile";
+import { ShareReplyButton } from "@/components/ShareReplyCard";
 import { searchConnection, webMode } from '@/lib/web-lookup';
 import { WebLookupStatus, WebLookupSources } from './WebLookup';
 import { openAppMemory } from './AppMemoryDialog';
@@ -492,6 +494,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                       pending={streaming && m.replyStatus === "pending"}
                       waiting={i > messages.findLastIndex(message => message.role === "user") + 1}
                       onRetry={() => retryReply(i)} retryDisabled={streaming || preparing || transcribing}
+                      app={messages.slice(0, i).findLast(message => message.role === "user")?.appContext}
                     />
                   </div>
                 ))}
@@ -794,7 +797,7 @@ function ThinkingTime({ since }: { since: number }) {
   return <span className="text-xs text-dim" role="status">Thinking… {Math.max(0, Math.round((now - since) / 1000))}s</span>;
 }
 
-function Message({ msg, founder, pending, waiting, onRetry, retryDisabled }: { msg: Msg; founder: Founder; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean }) {
+function Message({ msg, founder, pending, waiting, onRetry, retryDisabled, app }: { msg: Msg; founder: Founder; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean; app?: AppContext }) {
   if (msg.role === "user") {
     return (
       <div className="rise">
@@ -844,6 +847,7 @@ function Message({ msg, founder, pending, waiting, onRetry, retryDisabled }: { m
             {msg.thinkingSince && <ThinkingTime since={msg.thinkingSince} />}
           </div>
         ) : null}
+        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <ShareReplyButton founder={founder} text={text} mode={msg.mode} app={app} />}
         {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">{waiting ? "Waiting for their turn…" : "Preparing context…"}</p>}
         {(msg.replyStatus === "error" || msg.replyStatus === "stopped") && <div className="mt-2 text-xs text-muted" role="status">
           <p>{msg.replyStatus === "stopped" ? "Reply stopped." : msg.replyError || "This reply could not finish."}</p>

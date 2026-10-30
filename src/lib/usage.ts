@@ -12,7 +12,9 @@ export type UsageEvent =
   | { name: 'Sponsor Shown'; props: { brand: string } }
   | { name: 'Sponsor Click'; props: { brand: string } }
   | { name: 'Sponsor Checkout'; props?: undefined }
-  | { name: 'Connection Copied'; props: { item: string } };
+  | { name: 'Connection Copied'; props: { item: string } }
+  | { name: 'Share Opened'; props: { persona: string; mode: string } }
+  | { name: 'Reply Shared'; props: { persona: string; action: 'download' | 'share' | 'copy' | 'x' } };
 
 export function countUsage(event: UsageEvent) {
   try { track(event.name, event.props); } catch { /* Counting never interrupts the product. */ }
