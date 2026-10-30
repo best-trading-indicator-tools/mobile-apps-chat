@@ -9,6 +9,8 @@ import { executeIntegrationTool } from '../src/lib/integrations/tools';
 import { MODES } from '../src/lib/modes';
 import { detectProblemTopics, recommendMentors } from '../src/lib/problem-brief';
 import { POST } from '../src/app/api/chat/route';
+import { retrieveKnowledge } from '../src/lib/knowledge';
+import deepening from '../content/research/mentor-deepening-2026-10-30.json';
 
 const additions = [
   ['david-park', 'David Park', 'Jenni', 'influencer partnerships'],
@@ -49,6 +51,51 @@ test('matching recommends the new specialist for each concrete problem while kee
     assert.ok(team.length <= 3);
     if (slug === 'oliver-brocato') assert.ok(!team.some(p => p.slug === 'apple-reviewer'));
   }
+});
+
+const deeperQuestions = [
+  ['david-park', 'Which confusing features did Jenni remove before finding academic product market fit?', 'unicorn-pmf', 'autocomplete'],
+  ['matt-gittleson', 'How do I test whether a UGC format works across creators and integrates the product?', 'ugc-operating-guide', 'removing the product'],
+  ['jake-motyl', 'What went wrong with the early event and how did Jake handle cold outreach and event logistics?', 'personal-ipo-operations', 'ice storm'],
+  ['oliver-brocato', 'Why did customers ignore the dashboard and what quality checks were missing when a legitimate competitor was reported?', 'outcomes-over-dashboard', 'legitimate competitor'],
+  ['shamus-madan', 'How did the live LinkedIn workshop rewrite hooks and clarify the lead magnet?', 'personal-ipo-workshop', 'distracting biography'],
+  ['david-im', 'How does the Remix technical workflow preserve timing through frame padding?', 'remix-technical-report', 'low-motion frame padding'],
+] as const;
+
+for (const [slug, question, sourceId, detail] of deeperQuestions) {
+  test(`${slug}: deeper case research reaches website retrieval and the shared MCP/skill context`, async () => {
+    const websiteNotes = retrieveKnowledge(KNOWLEDGE[slug], question);
+    const pack = await executeIntegrationTool('get_persona_context', { slug, question, mode: 'normal' }) as {
+      persona: { sourceCount: number }; sourceNotes: { id: string; summary: string; url: string }[];
+    };
+    for (const notes of [websiteNotes, pack.sourceNotes]) {
+      const note = notes.find(d => d.id === sourceId);
+      assert.ok(note, `${sourceId} should be retrievable for a concrete question`);
+      assert.ok(note.summary.includes(detail));
+      assert.ok(getFounder(slug)!.sources.some(source => source.url === note.url));
+    }
+    assert.equal(pack.persona.sourceCount, KNOWLEDGE[slug].length);
+  });
+}
+
+test('research provenance follows canonical sources without counting mirrors or replacing access limits', () => {
+  const urls = new Set<string>();
+  for (const persona of deepening.personas) {
+    const documents = KNOWLEDGE[persona.slug];
+    assert.equal(persona.sourceCount, documents.length);
+    assert.deepEqual(persona.sources.map(d => d.id).sort(), documents.map(d => d.id).sort());
+    for (const source of persona.sources) {
+      const document = documents.find(d => d.id === source.id)!;
+      assert.equal(source.url, document.url);
+      assert.equal(source.evidence, document.evidence);
+      assert.ok(source.reviewMethod);
+      assert.ok(!urls.has(source.url), 'one canonical URL per counted source');
+      urls.add(source.url);
+    }
+  }
+  assert.equal(deepening.sourceCount, urls.size);
+  assert.ok(!KNOWLEDGE['matt-gittleson'].some(d => d.id === 'superwall-description'));
+  assert.ok(!retrieveKnowledge(KNOWLEDGE['shamus-madan'], 'Tom Alder EVC metric conflict views calls').some(d => d.id === 'evc-metric-conflict'), 'an unresolved secondhand metric must not become factual retrieval');
 });
 
 test('each new persona keeps its own identity, research and selected mode through MCP and the chat API', async () => {

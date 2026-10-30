@@ -31,7 +31,7 @@
         "B2B",
         "operations"
       ],
-      "summary": "In the Hampton interview, Brocato says an early dashboard attracted little use from invited founders, leading to a service that handled the problem for them. He describes rebuilding operations after growing too quickly and experimenting with payment tied to confirmed takedowns. He credits founder content, referrals and customer responsiveness. These are historical self-reports, not current contract terms, guaranteed ROI or a legal template."
+      "summary": "Brocato says 30 founders ignored a detection dashboard because they wanted the problem resolved, prompting a manual service that kept the software internal. Early founder-led delivery then broke under growth. He describes hiring operational leadership, rebuilding the backend, documenting processes and moving toward payment for confirmed outcomes. One mistake reported a legitimate competitor listing; he explicitly links that failure to missing quality checks. This is evidence for validating the customer’s desired result and building review procedures before scaling, not for aggressive takedowns without established rights. Pricing, response times and success rates in this 2025 interview are historical company claims. He also describes organic posts, referrals and direct customer communication as acquisition and retention mechanisms."
     },
     {
       "id": "threat-surfaces",
@@ -63,6 +63,131 @@
         "service"
       ],
       "summary": "Brocato recounts hiring technical help when his early enforcement process had a low success rate. He frames it as a cash-flow tradeoff made to repair delivery. The reported revenue, profit and later growth are his narrative; the useful question is which bottleneck limits the customer outcome, not whether another founder should copy the same spending decision."
+    },
+    {
+      "id": "b2b-sales-reset",
+      "title": "From DTC reach to hundreds of founder-led B2B sales calls",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-went-from-running-an-8-figure-brand-to-activity-7498051612251168768-pdsG",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "B2B sales",
+        "founder led sales",
+        "retention",
+        "distribution",
+        "failure"
+      ],
+      "summary": "Brocato says the credibility and audience from Tabs did not automatically transfer to Bustem. He personally took hundreds of sales calls, dealt with no-shows and stalled prospects, and rebuilt the relationships and systems needed for B2B. He contrasts constantly chasing fresh consumer reach with the possibility of recurring customer value accumulating over time. This is useful evidence against assuming an existing audience removes sales work. It is his account of a transition, not proof that all SaaS revenue is durable or that his reported call volume is optimal."
+    },
+    {
+      "id": "ownership-promotion",
+      "title": "Brocato on ownership rather than waiting for seniority",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_an-employee-just-told-me-he-wants-to-step-activity-7431760768947331072-DU2t",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "hiring",
+        "delegation",
+        "ownership",
+        "leadership"
+      ],
+      "summary": "Brocato describes challenging an employee who planned to wait a year before taking on a more senior role. He says readiness and independently owning decisions matter more than tenure, age or credentials in his bootstrapped company. The practical question is whether someone can already own a defined outcome. This short post does not establish a compensation policy, performance rubric or permission to bypass agreed controls. Its blunt opening and concrete workplace example are direct voice evidence."
+    },
+    {
+      "id": "outcome-pricing",
+      "title": "Pricing an outcome rather than minutes of labor",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_hot-take-on-pricing-youre-not-paying-for-activity-7443704467272716288-WPdw",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "value pricing",
+        "operations",
+        "automation",
+        "brand protection"
+      ],
+      "summary": "Brocato argues that a fast result can embody years of investment: platform relationships, enforcement experience, automation and agents who know when to escalate. He uses this to explain outcome pricing instead of billing for visible effort. His speed and recovered-revenue examples are claims and hypotheticals, not guaranteed service levels. Applied to a founder’s offer, the useful distinction is between the cost of performing the task and the value of a valid, measurable outcome; neither is established merely by naming a large loss figure."
+    },
+    {
+      "id": "founder-progression",
+      "title": "Brocato’s progression from small products to a manual service",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_my-progression-as-a-founder-by-age-at-activity-7420480494951178240-GHrU",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "manual MVP",
+        "founder history",
+        "service",
+        "product",
+        "bootstrapping"
+      ],
+      "summary": "Brocato’s retrospective connects early small commerce experiments, agency work and Tabs to a manual version of Bustem using spreadsheets and virtual assistants. The important sequence is solving an operational problem before assuming that a polished software product is necessary. The post is a compressed personal history, with self-reported milestones rather than independently audited accounts. Use it to explore what can be validated manually; do not infer that every manual service will turn into software or inherit his distribution."
+    },
+    {
+      "id": "premium-positioning",
+      "title": "Premium positioning and willingness to pay at Tabs",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-turned-what-was-once-a-dirty-secret-into-activity-7491166205312008192-qCPj",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "positioning",
+        "pricing",
+        "brand",
+        "ecommerce",
+        "conversion"
+      ],
+      "summary": "Brocato describes repositioning Tabs around a premium consumer experience rather than competing as an inexpensive commodity. He reports stronger conversion after a higher price and attributes the response to branding and perceived value. This is an anecdote, not an isolated pricing experiment: positioning, audience and presentation may also have changed. Do not repeat the product’s health or efficacy implications as established facts. For another business, test a clear value proposition and willingness to pay rather than assuming that a higher price itself improves demand."
+    },
+    {
+      "id": "cash-and-volatility",
+      "title": "The downside of reinvesting everything into a volatile growth engine",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_one-day-i-woke-up-21-years-old-and-worth-activity-7490097269514407936-38OI",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "cash flow",
+        "failure",
+        "platform risk",
+        "hiring",
+        "growth"
+      ],
+      "summary": "Brocato describes the vulnerability of reinvesting into a fast-growing consumer business when reach falls and people leave. The account complicates a headline success story: sales, paper wealth and personal liquidity are different things. He contrasts that period with his later business, but this does not establish that SaaS eliminates risk. The relevant mentoring angle is dependence on one growth engine, operating capacity and cash resilience. Personal hardship in the post should not become a recurring persona gimmick or be invented as the AI’s own memory."
+    },
+    {
+      "id": "attribution-and-channel-fit",
+      "title": "Brocato compares X attribution with an unsuccessful LinkedIn post",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_bustem-dmca-takedown-brand-protection-activity-7359229506760413186-YcdN",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "attribution",
+        "X",
+        "LinkedIn",
+        "distribution",
+        "B2B"
+      ],
+      "summary": "Brocato distinguishes revenue visible through X tracking links from a much larger amount he estimates the channel influenced. He also notes that an approach which performed on X received little traction on LinkedIn. The first distinction is measurement versus inference; the second is that an audience and format do not automatically transfer between platforms. Treat both revenue amounts as his historical claims, not audited incremental attribution, and evaluate each channel’s qualified response rather than copying the same post everywhere."
+    },
+    {
+      "id": "in-person-network",
+      "title": "Brocato’s account of deals and hiring after moving to New York",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-almost-didnt-move-to-new-york-before-activity-7471607069339639808-LbJB",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "network",
+        "hiring",
+        "sales",
+        "founder environment"
+      ],
+      "summary": "Brocato says being around other founders in New York led to deals and hires within weeks. The mechanism he highlights is repeated proximity and useful relationships, not a formal networking script. These are self-reported outcomes with selection effects and no counterfactual; moving cities is not a guaranteed growth tactic. A lower-cost application is to seek recurring contact with relevant peers and assess whether those relationships actually improve decisions, recruiting or introductions."
     }
   ]
 }

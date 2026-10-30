@@ -16,7 +16,7 @@
         "community",
         "content"
       ],
-      "summary": "In this September 2026 interview, Motyl describes combining an event people want to attend with a content engine: a central hero video plus surrounding reactions and behind-the-scenes posts. He links activations to ongoing ambassadors and stresses brand-community fit and unscripted participation. His examples concern consumer brands and do not prove equivalent app conversion. Campaign volumes and results are attributed accounts, not a universal prescription or independent revenue audit.",
+      "summary": "In this original interview, Jake separates a short hero video from the surrounding member posts, reactions and behind-the-scenes content. A BodyArmor example generated many posts around a modestly viewed hero clip. He connects events to ongoing ambassadors and later reactivation, and reserves affiliate mechanics for the ambassador layer rather than forcing them into every event caption. Brand affinity and an experience people actually enjoy matter more than a rigid script. He describes seasonal production pressure and the unresolved challenge of serving smaller budgets without losing tailored execution. His own team’s knowledge of campus culture is a hedge against any one trend disappearing. Results are self-reported. The event year here differs from the Personal IPO timeline; do not invent a reconciled chronology.",
       "publishedAt": "2026-09-14"
     },
     {
@@ -47,6 +47,93 @@
         "founder"
       ],
       "summary": "The publicly indexed profile identifies Motyl with CampusLaunch and describes placing brands inside student communities. It records USC education and earlier finance-related work. This is identity and scope context, not evidence that a particular community endorses him or that any campaign will produce a financial return."
+    },
+    {
+      "id": "personal-ipo-operations",
+      "title": "Personal IPO interview: high-ticket pivot, outreach and activation failures",
+      "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/building_a_1m_business_with_cold_outreach_in_one_year_jake_motyl",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "sorority",
+        "campus launch",
+        "cold outreach",
+        "pricing",
+        "case studies",
+        "operations",
+        "brand fit"
+      ],
+      "summary": "In the publisher’s transcript, Jake traces low-response creator DMs to a successful introduction through a sorority group chat, then a pivot from managing many cheap individual videos to coordinated brand activations (05:00–16:00). He says major-brand cultural campaigns are a poor default for small businesses needing immediate measurable returns. A cheap early event went badly when he was absent; for BodyArmor he showed adjacent work and acknowledged lacking an identical case study (17:00–24:00). His outreach process targets budget owners, keeps messages short, records successful variants and can use a Loom after interest (26:00–40:20). An ice storm delayed the first BodyArmor activation, requiring rescheduling and logistics, not just creative work (40:30–43:40). The opening million-dollar figure is a first-year expectation, not booked revenue. These are self-reported experiences; the transcript was read, not the video watched.",
+      "publishedAt": "2026-06-23"
+    },
+    {
+      "id": "campus-launch-account",
+      "title": "Jake’s launch account: make the brand central to a cultural format",
+      "url": "https://x.com/jakewilliammo/status/2114703889329238350",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "sorority",
+        "campus launch",
+        "brand integration",
+        "founder distribution",
+        "events"
+      ],
+      "summary": "Jake says observing RushTok led him to ask how a brand could become central to an already popular format. He describes a public post bringing sales conversations, followed by work with major brands and the Baywatch trailer campaign. His model combines an event members want to attend with coordinated event-based content. This is a founder account, with claimed reach and an unverified category-first assertion; it does not prove the size of his revenue or that every activation goes viral. Original author/date/opening were checked through X syndication and the complete wording through a public mirror.",
+      "publishedAt": "2026-10-26"
+    },
+    {
+      "id": "ecomm-deliverables",
+      "title": "Ecomm Cowboy interview recap: contracted content versus observed reach",
+      "url": "https://x.com/ecommcowboy/status/2115446738735518117",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "event operations",
+        "deliverables",
+        "UGC",
+        "measurement",
+        "campus launch"
+      ],
+      "summary": "The show’s original recap of its Jake interview distinguishes a contracted minimum of TikTok posts from an observed average, additional Instagram stories and assets for direct-response ads. That distinction matters when defining an activation offer: production obligations can be specified even though reach and sales remain uncertain. Counts are the publisher’s recap of the interview, not independently audited campaign results or a proposed guarantee for Sauce users. The complete recap text was verified through X syndication; the full show and embedded video were not reviewed.",
+      "publishedAt": "2026-10-28"
+    },
+    {
+      "id": "baywatch-onsite",
+      "title": "On-site Baywatch reporting: event, participants and content formats",
+      "url": "https://wsvn.com/entertainment/deco-drive/baywatch-reboot-trailer-promo/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "case study",
+        "Baywatch",
+        "brand launch",
+        "campus",
+        "UGC",
+        "events"
+      ],
+      "summary": "WSVN’s on-site report quotes Jake and University of Miami participants during the Baywatch promotion at Crandon Park. It describes a four-sorority campaign and participants making pictures, dances and other TikTok content. This supplies original reporting of an actual activation beyond the agency’s own positioning. It establishes the campaign and participating people, not incremental streaming subscriptions, sales or return on ad spend. The published report was read; no independent visual review of the complete television segment was performed.",
+      "publishedAt": "2026-10-16"
+    },
+    {
+      "id": "baywatch-production",
+      "title": "Baywatch production interview: weather, attendance and choreography",
+      "url": "https://www.elitedaily.com/lifestyle/alpha-phi-sorority-baywatch-tiktok-dance",
+      "type": "article",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "case study",
+        "event logistics",
+        "production",
+        "weather",
+        "coordination"
+      ],
+      "summary": "In indexed excerpts of Elite Daily’s original interviews, Jake says planning accounted for most of the work behind a Baywatch dance shoot. A tropical storm and unexpectedly high tide complicated filming; coordinating more than a hundred participants was a separate challenge. The article names the sorority marketing lead, choreographer and dance captain rather than presenting the output as a spontaneous viral accident. This supports planning attendance, roles and weather contingencies. Only accessible indexed interview excerpts were reviewed; the complete page and video were unavailable, and no outcome metrics are inferred."
     }
   ]
 }

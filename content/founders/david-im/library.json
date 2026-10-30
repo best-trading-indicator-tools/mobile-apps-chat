@@ -31,7 +31,7 @@
         "validation",
         "customer"
       ],
-      "summary": "In a joint interview, David describes short build-and-launch cycles informed by an initial understanding of the customer. The article distinguishes David’s statements from Chase’s and describes learning to constrain their rapid experimentation. Treat the sprint length as an example of their working style, not a universal rule or justification to skip reliability and user feedback."
+      "summary": "EO’s joint interview describes David and Chase repeatedly testing products, gaining attention without strong retention, then restricting experiments to the AI-video domain. David acknowledges that early user growth and fundraising did not establish product-market fit; the initial audience partly came from an open-source base. He describes the value of a narrower boundary after too many unrelated experiments. The later avatar product is positioned for people unable to afford conventional ad production, with reported organic growth but no audited retention proof. Keep speakers separate: the Reddit-account/IP-ban anecdote and some rapid-iteration remarks belong to Chase, not David. Neither deceptive demos nor ban evasion should become advice. The July interview predates October’s API and Remix launches."
     },
     {
       "id": "sume-pricing-position",
@@ -64,6 +64,111 @@
         "AI"
       ],
       "summary": "Sume’s company page republishes David’s account of early avatar and Clawra launches. He describes shipping quickly, social discovery and a largely developer audience, then the challenge of reaching less technical users. Adoption and impression counts are self-reports. The practical distinction is between initial distribution and making a product accessible to its intended customer."
+    },
+    {
+      "id": "api-launch-thesis",
+      "title": "David’s API launch: commodity infrastructure and application value",
+      "url": "https://x.com/davidim/status/2113316147512897982",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "AI growth",
+        "API",
+        "positioning",
+        "launch",
+        "pricing",
+        "moat"
+      ],
+      "summary": "David launches Sume API around a zero-markup claim and argues that merely routing models is weak differentiation, while applications can create workflow value. The extended launch copy compares named providers, but those comparisons are his own, specification-dependent claims, not independently verified current prices. This is a clear challenger-positioning example: name a concrete customer frustration and make the proposed difference legible. Original author and timestamp were checked through X syndication; the complete long-post wording was read on a public mirror. Do not repeat accusations about competitors as established facts.",
+      "publishedAt": "2026-10-22"
+    },
+    {
+      "id": "pricing-business-model",
+      "title": "David explains the business behind zero-markup model access",
+      "url": "https://x.com/davidim/status/2113757979740909569",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "pricing",
+        "gross margin",
+        "business model",
+        "workflow",
+        "trust",
+        "API"
+      ],
+      "summary": "David says model access is intended to attract users, with a separate subscription for marketing workflows planned later. He invites users to report mismatches against foundation-model prices and says the API offer is not loss-making. That is his claim and roadmap, not published unit economics or proof the future subscription exists. The useful distinction is between an acquisition hook and the product expected to monetize retained use. Original author/date/preview were verified on X; extended wording was reviewed on a public mirror. His explanations of competitors’ motives remain conjecture.",
+      "publishedAt": "2026-10-23"
+    },
+    {
+      "id": "velocity-and-nrr",
+      "title": "David connects launch velocity with workflow retention",
+      "url": "https://x.com/davidim/status/2115478546630295600",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "retention",
+        "NRR",
+        "AI growth",
+        "workflow",
+        "run rate",
+        "launch"
+      ],
+      "summary": "David reports reaching a $1M annualized revenue run rate six days after launch and states that growth must be followed by becoming part of marketers’ daily work. He proposes shipping weekly to find sticky workflows and explicitly names net revenue retention. Six days extrapolated into a run rate is not a year of earned recurring revenue or evidence of durable retention. The much larger future figure in the post is rhetoric, not a forecast to repeat. Original author/date/preview were checked on X; extended text was reviewed on a public mirror.",
+      "publishedAt": "2026-10-28"
+    },
+    {
+      "id": "remix-launch",
+      "title": "Sume Remix launch: a familiar workflow and explicit entry offer",
+      "url": "https://x.com/davidim/status/2114764093425119289",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "product demo",
+        "positioning",
+        "AI video",
+        "pricing",
+        "launch"
+      ],
+      "summary": "David’s Remix announcement presents a familiar video workflow with a pay-as-you-go entry offer and a direct competitor comparison. This is evidence of his concise, confrontational launch style and preference for a tangible product use case. The quoted savings are dated marketing claims tied to the offered configuration; API costs, web subscriptions and temporary discounts are different comparisons. The post does not verify how a competitor’s internal model works or establish permission to clone third-party content. Complete original post text was checked through X’s public syndication endpoint.",
+      "publishedAt": "2026-10-26"
+    },
+    {
+      "id": "feature-demand-prompt",
+      "title": "David asks the audience which incumbent feature to build next",
+      "url": "https://x.com/davidim/status/2114428835966157219",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "customer research",
+        "feature prioritization",
+        "challenger positioning",
+        "AI growth"
+      ],
+      "summary": "David publicly asks which Higgsfield feature people want Sume to release under its zero-markup positioning. This small but concrete research move turns a broad challenger claim into a request for specific workflow demand. Responses would still need validation through usage and willingness to pay; the question alone does not establish which feature won or what users retained. It is an observed founder tactic, not permission to copy proprietary implementation. Complete original wording and date were verified through X syndication.",
+      "publishedAt": "2026-10-25"
+    },
+    {
+      "id": "remix-technical-report",
+      "title": "David’s technical launch article: solving a concrete workflow defect",
+      "url": "https://x.com/davidim/status/2114814166498525244",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "AI video",
+        "workflow",
+        "technical differentiation",
+        "demo",
+        "pricing",
+        "product"
+      ],
+      "summary": "David’s authored article describes Sume Remix using low-motion frame padding before generation, then removing added frames to preserve timing and restore the original audio. This is a specific workflow-improvement claim behind the cheaper-tool positioning. The pack has not reproduced the implementation or visually verified the examples. Similar public specifications do not prove a competitor’s internal architecture, and the article’s accusations should remain attributed hypotheses. Its price table is explicitly dated, configuration-specific and excludes some discounts; it also differs from other launch copy. Compare current equivalent configurations before quoting savings. The full article text was read through a public mirror, not a full video or code review.",
+      "publishedAt": "2026-10-26"
     }
   ]
 }

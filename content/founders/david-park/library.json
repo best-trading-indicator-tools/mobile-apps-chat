@@ -50,6 +50,146 @@
       ],
       "summary": "Digital Science announced the acquisition on October 29, 2026. The buyer says Jenni will remain a standalone product with its existing name, team, pricing and plans, and plans integration with Dimensions research data. The announcement quotes Park on assisting researchers and identifies him and Henry Mao as founders. No purchase price or personal proceeds are disclosed; do not invent a valuation or treat user counts as paying subscribers.",
       "publishedAt": "2026-10-29"
+    },
+    {
+      "id": "eo-failures-focus",
+      "title": "EO interview: failed products, simplification and execution",
+      "url": "https://www.eomag.io/article/jenni-ai-david-park",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "failure",
+        "product",
+        "customer research",
+        "MVP",
+        "focus",
+        "founder mindset"
+      ],
+      "summary": "Park describes unsuccessful clothing, social-networking and dating products before Jenni. His diagnosis is not simply insufficient effort: he lacked distribution knowledge and made product choices without understanding users. The useful shift was combining ambition with humility about his own assumptions. Jenni moved from an overcomplicated writing product toward an assistant built around what users actually needed. This interview connects repeated customer learning with removing features and doing repetitive execution, rather than treating an exciting AI model as validation. Historical valuation and growth figures in the headline are publisher/founder claims, not a current appraisal. The published interview text was reviewed; the associated video was not watched.",
+      "publishedAt": "2023-12-14"
+    },
+    {
+      "id": "unicorn-pmf",
+      "title": "Product-market fit interview: removing features and finding academic power users",
+      "url": "https://www.unicorngrowth.io/p/jenni-ai-product-market-fit",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "product market fit",
+        "activation",
+        "academic",
+        "conversion",
+        "feature removal",
+        "positioning",
+        "AI"
+      ],
+      "summary": "In Brian Bourque’s interview, Park explains that the early agency still needed human writers because GPT-2 output was poor. The SaaS then stalled: a complex document that regenerated itself confused customers. Removing keyword tools and other panels barely changed conversion; autocomplete was the valuable core. He describes improving conversion before a lucky viral thread brought distribution, and warns that traffic geography changes aggregate conversion. Slowing generation so users had to read and participate reportedly helped conversion, although accepted-generation counts alone were weak predictors. Graduate students converted better than undergraduates in this historical account. Academic citations and workflow specialization offered differentiation from general writing tools. These are attributed observations, not controlled experiments or present-day conversion benchmarks.",
+      "publishedAt": "2023-02-18"
+    },
+    {
+      "id": "decade-of-pivots",
+      "title": "Park’s own timeline: agency, SaaS, academic pivot and runway",
+      "url": "https://www.linkedin.com/posts/davidjpark96_we-had-10-years-of-failure-before-any-semblance-activity-7205340923675746304-xIK0",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "pivot",
+        "failure",
+        "customer research",
+        "runway",
+        "academic",
+        "distribution"
+      ],
+      "summary": "Park’s retrospective traces repeated failed products before the writing agency, the SEO-oriented AI product and the academic focus. He describes finding the right users through conversations, cutting costs by moving to Asia when runway was tight, and experimenting with TikTok and Instagram distribution. This is evidence for asking which customers repeatedly benefit before committing to a pivot, and for treating runway as a constraint on experimentation. The eventual outcome does not prove that persistence alone makes an idea viable. The post is a retrospective founder account, with historical self-reported milestones."
+    },
+    {
+      "id": "summer-seasonality",
+      "title": "EdTech seasonality: country mix, pauses and summer experiments",
+      "url": "https://www.linkedin.com/posts/davidjpark96_last-year-we-grew-6937-over-summer-break-activity-7201310204167139329-DPfL",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "seasonality",
+        "churn",
+        "retention",
+        "geography",
+        "promotions",
+        "growth planning"
+      ],
+      "summary": "Park describes adapting Jenni’s summer marketing to countries whose academic calendars differed from the US, reducing emphasis on organic content, and using pauses, specials and promotions to limit seasonal churn. He compares two historical summer revenue snapshots but explicitly distinguishes the next summer’s ambitious target from an achieved result. The concrete lesson is to segment an education product by calendar and audience before interpreting a dip as product failure. A previous seasonal growth rate should not be projected onto a larger business without new evidence."
+    },
+    {
+      "id": "three-million-arr-paths",
+      "title": "Three products, different starting points and time to revenue",
+      "url": "https://www.linkedin.com/posts/davidjpark96_weve-now-passed-1m-arr-with-3-separate-activity-7401714490813431808-1fMy",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "portfolio",
+        "acquisition",
+        "learning",
+        "ARR",
+        "launch"
+      ],
+      "summary": "Park compares three routes to a self-reported $1M ARR milestone: a long first build, a faster new product, and an acquired product that already had substantial revenue. The acquisition started around $600K ARR, so its elapsed time is not comparable to starting from zero. This post supports discussing accumulated experience and distribution advantages without presenting a universal launch timetable. It does not disclose margins, investment or personal proceeds, and annualized recurring revenue is not cash collected in a year."
+    },
+    {
+      "id": "growth-plateau",
+      "title": "Park on spending over a year around the same revenue level",
+      "url": "https://www.linkedin.com/posts/davidjpark96_10m-arr-so-happy-this-activity-7404925177999876097-t-l3",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "plateau",
+        "growth",
+        "expectations",
+        "founder voice"
+      ],
+      "summary": "Park celebrates a self-reported $10M ARR milestone while saying the business had remained around $8M–$9M ARR for over a year. The useful counterexample is the plateau inside a story often presented as uninterrupted growth. The post does not explain the intervention that broke the plateau; do not manufacture one from commenters’ suggestions. Its next target is an aspiration, not achieved revenue. The exuberant, informal writing is a voice sample, not evidence that every advisory response should sound celebratory."
+    },
+    {
+      "id": "growth-channel-playbook",
+      "title": "Park’s long-form playbook: repeatable series, channel sequence and hiring",
+      "url": "https://x.com/Davidjpark96/status/1789773192435060737",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "growth playbook",
+        "UGC",
+        "influencer",
+        "SEO",
+        "paid ads",
+        "LTV",
+        "CAC",
+        "hiring",
+        "distribution"
+      ],
+      "summary": "Park describes turning successful short videos into repeatable series, adapting them across platforms and languages, then restarting experimentation when a format tires. For influencers he starts from existing users’ interests, checks geography and past sponsored work, and spreads risk across partnerships. He reports examples where fewer views produced more conversions. SEO begins once power users are understood, despite its slower feedback; branded search should not all be credited to SEO. Paid acquisition follows useful audience and creative data, with historical LTV/CAC and payback gates rather than a fixed spend target. Once a channel works, he documents it and hires for speed and resilience to take it over. His numerical results, platform explanations and thresholds are dated self-reports, not current guarantees. The full authored text was read through a public mirror, not a logged-in X session.",
+      "publishedAt": "2024-05-12"
+    },
+    {
+      "id": "superhuman-growth-channels",
+      "title": "Superhuman interview notes: expanding channels after initial traction",
+      "url": "https://www.superhuman.ai/p/david-park-beat-cancer-grew-jenni-ai-3-million-users",
+      "type": "article",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "growth channels",
+        "AI product",
+        "UX",
+        "distribution",
+        "retention"
+      ],
+      "summary": "The interviewer’s substantive published notes describe Jenni moving from organic social into SEO, affiliates, paid acquisition and influencer marketing. Park’s advice in the notes favors demonstrating product value, using available AI APIs and improving user experience over building unnecessary model infrastructure. The initial viral event is presented alongside sustained work afterward, rather than as a repeatable launch button. These are publisher-written interview takeaways, not a review of the full audio. The 2024 revenue and user numbers are historical claims; the page’s celebratory account of delaying treatment should not be turned into health or work advice.",
+      "publishedAt": "2024-08-25"
     }
   ]
 }

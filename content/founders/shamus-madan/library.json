@@ -49,6 +49,90 @@
         "AI"
       ],
       "summary": "The publisher’s episode notes cover inbound acquisition, founder networks, content formats and how AI changes writing work. The timestamps distinguish LinkedIn client acquisition from general entrepreneurship. Only the notes were reviewed, not the entire recording; they do not establish a daily-posting rule as optimal or support verbatim interview quotations."
+    },
+    {
+      "id": "personal-ipo-workshop",
+      "title": "LinkedIn workshop: hooks, failed posts, voice memos and buyer intent",
+      "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/the_3_step_formula_to_making_millions_on_linkedin_shamus_madan",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "copywriting",
+        "LinkedIn",
+        "hooks",
+        "EVC",
+        "voice memo",
+        "CTA",
+        "pipeline",
+        "content strategy"
+      ],
+      "summary": "The publisher transcript demonstrates a hook built around emotion, implied value and credibility; a CTA names the buyer, benefit and action. Shamus contrasts a widely viewed flight post that produced one unclosed call with a narrower Boston post that produced meetings. He separates tactical posts, personal stories and timely opinions, and uses images only when they add evidence or context. His drafting process is a detailed voice memo plus an example, followed by specific editorial feedback, not a one-line AI prompt. In the live rewrite he removes distracting biography, answers the hook’s question earlier and clarifies the lead magnet. These are demonstrated editorial judgments, not a verified algorithm formula. The model preference and posting times are his dated practices, not universal advice; no full video review is claimed.",
+      "publishedAt": "2026-01-20"
+    },
+    {
+      "id": "pipeline-capacity",
+      "title": "Product demonstration generated demand the client could not handle",
+      "url": "https://www.linkedin.com/posts/shamus-madan_i-just-got-fired-for-generating-12m-in-activity-7485368154764865539-xTmS",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "product demo",
+        "CTA",
+        "pipeline",
+        "sales capacity",
+        "retention",
+        "copywriting"
+      ],
+      "summary": "Shamus describes using a sped-up product recording to show a concrete customer result, followed by a single comment-based call to action. He reports 48 demos and a full sales calendar, then says the client canceled because inbound demand exceeded what the founder could handle. The claimed $1.2M is pipeline, not closed revenue. The client is unnamed and the causal account is unverified. Beyond the hook, the useful operational question is whether qualification, follow-up and delivery capacity can absorb the campaign’s response."
+    },
+    {
+      "id": "client-distribution-account",
+      "title": "A client’s account of founder referrals and delegated X writing",
+      "url": "https://www.linkedin.com/posts/marcbaghadjian_last-year-a-19-year-old-dropout-snuck-into-activity-7513253665483206659-e3vz",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "customer trust",
+        "LinkedIn",
+        "distribution",
+        "case study"
+      ],
+      "summary": "Marc Baghadjian says referrals from founders he trusted reduced his skepticism about Shamus’s service. He then authorized a writer to work on his X account and reports 750K impressions across three posts in the first week. This is a client’s attributed experience, not Shamus’s own account or an independent audit. It illustrates transferred trust, delegated writing and a cross-platform example. The post does not disclose conversion or revenue from those impressions. Do not label this particular outcome a LinkedIn campaign or imply that Marc endorses the Sauce persona."
+    },
+    {
+      "id": "college-to-customers",
+      "title": "Shamus on early revenue without profit and learning from operators",
+      "url": "https://www.linkedin.com/posts/shamus-madan_carnegie-mellon-rejected-me-twice-14-months-activity-7491196836972662786-nj1N",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "founder history",
+        "profitability",
+        "sales",
+        "mentors",
+        "failure"
+      ],
+      "summary": "Shamus describes an early period earning revenue but no profit, borrowing for rent and struggling with outbound before meeting experienced media operators in New York. His account credits practical help from Nathan May, Josh Suggs and Matt Epstein with improving the business. The useful distinction is between a revenue headline and a sustainable operation, and between collecting advice and working closely with people who can improve execution. His retrospective about leaving college is not evidence that dropping out causes business success or a recommendation for another person to do so."
+    },
+    {
+      "id": "evc-metric-conflict",
+      "title": "Tom Alder’s EVC account: useful framework, unresolved result discrepancy",
+      "url": "https://www.linkedin.com/posts/tom-alder_i-just-met-a-20-year-old-who-makes-2myr-activity-7455221490939125761-5kZ3",
+      "type": "article",
+      "evidence": "secondary",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "EVC",
+        "copywriting",
+        "credibility",
+        "attribution",
+        "conflicting evidence"
+      ],
+      "summary": "Alder reports seeing Shamus’s work and summarizes emotion, value and credibility as the writing framework. His 24K-versus-2.1M-view comparison attributes more sales calls to the more viral example. Shamus’s Personal IPO interview instead describes a roughly two-million-view flight post producing one unclosed call, while a narrower Boston post produced meetings. It is not established that Alder is discussing identical posts or measurement windows. Preserve the discrepancy rather than merging the examples into one success story. Use the demonstrated hook framework while treating the outcome comparison as unresolved, secondhand case evidence."
     }
   ]
 }

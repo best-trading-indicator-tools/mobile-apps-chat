@@ -50,20 +50,124 @@
       "summary": "In his announcement and accompanying public transcript, Matt frames content volume and distribution operations as the bottleneck after content creation. He distinguishes the Jenni experience from HardLaunch’s own business. The service’s ARR claim is not Jenni revenue or personal income. The transcript is evidence of his stated positioning, not a complete video review or endorsement of automated account creation."
     },
     {
-      "id": "superwall-description",
-      "title": "Superwall interview: creator selection and training (episode description)",
-      "url": "https://open.spotify.com/episode/1J1lAyWp8VY84iMMfwuA4B",
+      "id": "superwall-interview",
+      "title": "Superwall interview: creator coaching, format research and conversion",
+      "url": "https://www.youtube.com/watch?v=Ca_VnMTosRo",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "UGC",
+        "camera charisma",
+        "creator coaching",
+        "founder content",
+        "format research",
+        "conversion",
+        "acquisition"
+      ],
+      "summary": "Automatic-caption sections on creator selection and coaching (05:40–18:50) describe recruiting for expressive delivery, appealing framing and storytelling, then teaching missing skills. One creator needed 25 videos before exceeding 10K views; that is an anecdote, not a mandatory trial length. In format research (20:00–27:50), Matt recommends studying inside and outside a niche, including failures, and improving a format rather than copying frame by frame. Near-identical videos can have radically different reach, so he resists invented causal explanations. The Jenni examples (28:00–38:50) distinguish attention from product intent: a clearer reason to use the app may beat the most-viewed clip. Founder experience matters because someone who has sold their own app has faced conversion pressure. Reviewed caption text, not a visual inspection; transcription can miss names.",
+      "publishedAt": "2025-11-23"
+    },
+    {
+      "id": "hardlaunch-campaign-outcomes",
+      "title": "Matt separates views, downloads, trials and revenue in campaign reporting",
+      "url": "https://www.linkedin.com/posts/matthew-gittleson_we-launched-a-ugc-agency-hardlaunch-in-stealth-activity-7475999292856434688-UVIE",
       "type": "article",
-      "evidence": "curated",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "UGC",
+        "measurement",
+        "downloads",
+        "trials",
+        "creator operations"
+      ],
+      "summary": "Matt reports different outcomes for several unnamed HardLaunch clients: views for one, measured downloads for another, increased trials for a study tool, and a revenue milestone for a B2B/prosumer product. He attributes execution to app-growth experience, creator coaching and repeatable operations. These are promotional, unaudited case claims. They should prompt a campaign brief with an explicit business KPI and attribution method, not a promise that a given view count produces the same installs or revenue for another app. The clients and denominators are not all disclosed."
+    },
+    {
+      "id": "creator-pipeline",
+      "title": "Matt on creator sourcing as an ongoing operating bottleneck",
+      "url": "https://x.com/mattgittleson/status/2105329656568443390",
+      "type": "x",
+      "evidence": "verified",
       "checkedAt": "2026-10-30",
       "topics": [
         "creator hiring",
+        "sourcing",
         "UGC",
-        "coaching",
-        "camera charisma"
+        "operations"
       ],
-      "summary": "The publisher’s episode description explains that Matt recruited for camera charisma in beauty and lifestyle niches and trained creators rather than choosing only large follower counts. It describes a growing creator program and learning through repeated attempts. Only the publicly indexed episode description was reviewed, not the full 57-minute interview; do not invent detailed quotes, compensation terms or an exact training curriculum.",
-      "publishedAt": "2025-12-30"
+      "summary": "Matt warns that an empty creator-sourcing pipeline constrains rotation, reach and campaign growth. The point is to maintain recruiting capacity while existing creators are producing, rather than treating hiring as a one-time setup task. His post promotes a marketplace; its advertised creator count is not proof of fit or quality. The original post text and author were verified through X’s public syndication endpoint. It does not provide a tested hiring ratio or response-rate benchmark.",
+      "publishedAt": "2026-09-30"
+    },
+    {
+      "id": "critique-conversion",
+      "title": "A public app critique that keeps working creative intact",
+      "url": "https://x.com/mattgittleson/status/2105270837125497207",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "creative review",
+        "conversion",
+        "scaling",
+        "UGC"
+      ],
+      "summary": "Replying to a cat-app creator, Matt declines to invent faults: he likes the app and content, considers the format and comments promising, then asks whether scaling is the actual problem. This is a concrete example of diagnosing the bottleneck before rewriting creative. His impression of conversion is inferred from public creative and comments, not access to the app’s analytics. The persona should likewise distinguish promising signals from measured installs, paid conversion and retention.",
+      "publishedAt": "2026-09-30"
+    },
+    {
+      "id": "ai-creator-talent",
+      "title": "Matt’s thesis on AI content and the value of creator judgment",
+      "url": "https://x.com/mattgittleson/status/2104634946849812744",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "AI content",
+        "creator hiring",
+        "creative quality",
+        "strategy"
+      ],
+      "summary": "Matt predicts that AI will increase the gap between interchangeable creative and exceptional creators, making strong judgment and execution more valuable. This is a forward-looking opinion, not measured labor-market evidence. In a campaign discussion it can motivate testing whether the constraint is production volume or the quality of ideas, performance and product integration. It does not establish that synthetic content always outperforms humans or authorize copying other creators’ footage or identities.",
+      "publishedAt": "2026-09-28"
+    },
+    {
+      "id": "ugc-operating-guide",
+      "title": "Matt’s full UGC guide: product integration, portfolio testing and delegation",
+      "url": "https://x.com/mattgittleson/status/2107530746923823444",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "UGC",
+        "product demo",
+        "creative testing",
+        "portfolio",
+        "delegation",
+        "creator fit",
+        "conversion"
+      ],
+      "summary": "Matt starts with a business KPI: does removing the product leave the story unchanged? Film yourself, recruit credible creators and adapt mechanisms from unrelated content. Test formats across performers. Balance proven work, variations and experiments; avoid account concentration. Delegate production operations while retaining strategy and final creative judgment. Exact allocations and algorithm explanations are personal heuristics, not validated platform rules. Do not adopt disguised comment seeding or undisclosed promotion. The complete article body was read through a public mirror; its identity and title were verified through X.",
+      "publishedAt": "2026-10-06"
+    },
+    {
+      "id": "downloads-not-views",
+      "title": "Matt’s UGC download case and the missing attribution denominator",
+      "url": "https://x.com/mattgittleson/status/2073083921890242592",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "UGC",
+        "measurement",
+        "downloads",
+        "creator fit",
+        "product demo",
+        "testing"
+      ],
+      "summary": "Matt reports 350K downloads from 27M views in four weeks and identifies creator fit, demo-led content, angle testing and distribution across three platforms as the campaign’s priorities. The division is about 1.3%, but it is a claimed campaign ratio, not a controlled incremental conversion rate or a normal benchmark. The app, attribution window details and counterfactual are not supplied. The public post was reviewed; the comment-gated breakdown was not requested or accessed. Original identity, date and numerical opening were verified on X, with the complete text read on a public mirror.",
+      "publishedAt": "2026-07-03"
     }
   ]
 }

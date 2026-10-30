@@ -16154,6 +16154,46 @@ export const FOUNDERS: Founder[] = [
         "title": "Digital Science announces the Jenni AI acquisition",
         "url": "https://www.digital-science.com/press-releases/digital-science-acquires-jenni-ai/",
         "type": "article"
+      },
+      {
+        "title": "EO interview: failed products, simplification and execution",
+        "url": "https://www.eomag.io/article/jenni-ai-david-park",
+        "type": "article"
+      },
+      {
+        "title": "Product-market fit interview: removing features and finding academic power users",
+        "url": "https://www.unicorngrowth.io/p/jenni-ai-product-market-fit",
+        "type": "article"
+      },
+      {
+        "title": "Park’s own timeline: agency, SaaS, academic pivot and runway",
+        "url": "https://www.linkedin.com/posts/davidjpark96_we-had-10-years-of-failure-before-any-semblance-activity-7205340923675746304-xIK0",
+        "type": "article"
+      },
+      {
+        "title": "EdTech seasonality: country mix, pauses and summer experiments",
+        "url": "https://www.linkedin.com/posts/davidjpark96_last-year-we-grew-6937-over-summer-break-activity-7201310204167139329-DPfL",
+        "type": "article"
+      },
+      {
+        "title": "Three products, different starting points and time to revenue",
+        "url": "https://www.linkedin.com/posts/davidjpark96_weve-now-passed-1m-arr-with-3-separate-activity-7401714490813431808-1fMy",
+        "type": "article"
+      },
+      {
+        "title": "Park on spending over a year around the same revenue level",
+        "url": "https://www.linkedin.com/posts/davidjpark96_10m-arr-so-happy-this-activity-7404925177999876097-t-l3",
+        "type": "article"
+      },
+      {
+        "title": "Park’s long-form playbook: repeatable series, channel sequence and hiring",
+        "url": "https://x.com/Davidjpark96/status/1789773192435060737",
+        "type": "x"
+      },
+      {
+        "title": "Superhuman interview notes: expanding channels after initial traction",
+        "url": "https://www.superhuman.ai/p/david-park-beat-cancer-grew-jenni-ai-3-million-users",
+        "type": "article"
       }
     ],
     "library": [
@@ -16204,6 +16244,158 @@ export const FOUNDERS: Founder[] = [
           "product",
           "research",
           "pricing"
+        ]
+      },
+      {
+        "id": "eo-failures-focus",
+        "title": "EO interview: failed products, simplification and execution",
+        "url": "https://www.eomag.io/article/jenni-ai-david-park",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2023-12-14",
+        "topics": [
+          "failure",
+          "product",
+          "customer research",
+          "MVP",
+          "focus",
+          "founder mindset",
+          "distribution",
+          "ai"
+        ]
+      },
+      {
+        "id": "unicorn-pmf",
+        "title": "Product-market fit interview: removing features and finding academic power users",
+        "url": "https://www.unicorngrowth.io/p/jenni-ai-product-market-fit",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2023-02-18",
+        "topics": [
+          "product market fit",
+          "activation",
+          "academic",
+          "conversion",
+          "feature removal",
+          "positioning",
+          "AI",
+          "distribution"
+        ]
+      },
+      {
+        "id": "decade-of-pivots",
+        "title": "Park’s own timeline: agency, SaaS, academic pivot and runway",
+        "url": "https://www.linkedin.com/posts/davidjpark96_we-had-10-years-of-failure-before-any-semblance-activity-7205340923675746304-xIK0",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "pivot",
+          "failure",
+          "customer research",
+          "runway",
+          "academic",
+          "distribution",
+          "seo",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "summer-seasonality",
+        "title": "EdTech seasonality: country mix, pauses and summer experiments",
+        "url": "https://www.linkedin.com/posts/davidjpark96_last-year-we-grew-6937-over-summer-break-activity-7201310204167139329-DPfL",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "seasonality",
+          "churn",
+          "retention",
+          "geography",
+          "promotions",
+          "growth planning",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "three-million-arr-paths",
+        "title": "Three products, different starting points and time to revenue",
+        "url": "https://www.linkedin.com/posts/davidjpark96_weve-now-passed-1m-arr-with-3-separate-activity-7401714490813431808-1fMy",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "portfolio",
+          "acquisition",
+          "learning",
+          "ARR",
+          "launch",
+          "product",
+          "revenue",
+          "distribution"
+        ]
+      },
+      {
+        "id": "growth-plateau",
+        "title": "Park on spending over a year around the same revenue level",
+        "url": "https://www.linkedin.com/posts/davidjpark96_10m-arr-so-happy-this-activity-7404925177999876097-t-l3",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "plateau",
+          "growth",
+          "expectations",
+          "founder voice",
+          "revenue"
+        ]
+      },
+      {
+        "id": "growth-channel-playbook",
+        "title": "Park’s long-form playbook: repeatable series, channel sequence and hiring",
+        "url": "https://x.com/Davidjpark96/status/1789773192435060737",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2024-05-12",
+        "topics": [
+          "growth playbook",
+          "UGC",
+          "influencer",
+          "SEO",
+          "paid ads",
+          "LTV",
+          "CAC",
+          "hiring",
+          "distribution",
+          "seo",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "superhuman-growth-channels",
+        "title": "Superhuman interview notes: expanding channels after initial traction",
+        "url": "https://www.superhuman.ai/p/david-park-beat-cancer-grew-jenni-ai-3-million-users",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2024-08-25",
+        "topics": [
+          "growth channels",
+          "AI product",
+          "UX",
+          "distribution",
+          "retention",
+          "seo",
+          "acquisition",
+          "product",
+          "ai",
+          "launch",
+          "revenue"
         ]
       }
     ]
@@ -16266,9 +16458,39 @@ export const FOUNDERS: Founder[] = [
         "type": "article"
       },
       {
-        "title": "Superwall interview: creator selection and training (episode description)",
-        "url": "https://open.spotify.com/episode/1J1lAyWp8VY84iMMfwuA4B",
+        "title": "Superwall interview: creator coaching, format research and conversion",
+        "url": "https://www.youtube.com/watch?v=Ca_VnMTosRo",
+        "type": "youtube"
+      },
+      {
+        "title": "Matt separates views, downloads, trials and revenue in campaign reporting",
+        "url": "https://www.linkedin.com/posts/matthew-gittleson_we-launched-a-ugc-agency-hardlaunch-in-stealth-activity-7475999292856434688-UVIE",
         "type": "article"
+      },
+      {
+        "title": "Matt on creator sourcing as an ongoing operating bottleneck",
+        "url": "https://x.com/mattgittleson/status/2105329656568443390",
+        "type": "x"
+      },
+      {
+        "title": "A public app critique that keeps working creative intact",
+        "url": "https://x.com/mattgittleson/status/2105270837125497207",
+        "type": "x"
+      },
+      {
+        "title": "Matt’s thesis on AI content and the value of creator judgment",
+        "url": "https://x.com/mattgittleson/status/2104634946849812744",
+        "type": "x"
+      },
+      {
+        "title": "Matt’s full UGC guide: product integration, portfolio testing and delegation",
+        "url": "https://x.com/mattgittleson/status/2107530746923823444",
+        "type": "x"
+      },
+      {
+        "title": "Matt’s UGC download case and the missing attribution denominator",
+        "url": "https://x.com/mattgittleson/status/2073083921890242592",
+        "type": "x"
       }
     ],
     "library": [
@@ -16326,19 +16548,130 @@ export const FOUNDERS: Founder[] = [
         ]
       },
       {
-        "id": "superwall-description",
-        "title": "Superwall interview: creator selection and training (episode description)",
-        "url": "https://open.spotify.com/episode/1J1lAyWp8VY84iMMfwuA4B",
-        "type": "article",
-        "evidence": "curated",
+        "id": "superwall-interview",
+        "title": "Superwall interview: creator coaching, format research and conversion",
+        "url": "https://www.youtube.com/watch?v=Ca_VnMTosRo",
+        "type": "youtube",
+        "evidence": "verified",
         "checkedAt": "2026-10-30",
-        "publishedAt": "2025-12-30",
+        "publishedAt": "2025-11-23",
+        "topics": [
+          "UGC",
+          "camera charisma",
+          "creator coaching",
+          "founder content",
+          "format research",
+          "conversion",
+          "acquisition",
+          "creator",
+          "product"
+        ]
+      },
+      {
+        "id": "hardlaunch-campaign-outcomes",
+        "title": "Matt separates views, downloads, trials and revenue in campaign reporting",
+        "url": "https://www.linkedin.com/posts/matthew-gittleson_we-launched-a-ugc-agency-hardlaunch-in-stealth-activity-7475999292856434688-UVIE",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "UGC",
+          "measurement",
+          "downloads",
+          "trials",
+          "creator operations",
+          "revenue",
+          "product",
+          "creator"
+        ]
+      },
+      {
+        "id": "creator-pipeline",
+        "title": "Matt on creator sourcing as an ongoing operating bottleneck",
+        "url": "https://x.com/mattgittleson/status/2105329656568443390",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-09-30",
         "topics": [
           "creator hiring",
+          "sourcing",
           "UGC",
-          "coaching",
-          "camera charisma",
-          "creator"
+          "operations",
+          "creator",
+          "hiring"
+        ]
+      },
+      {
+        "id": "critique-conversion",
+        "title": "A public app critique that keeps working creative intact",
+        "url": "https://x.com/mattgittleson/status/2105270837125497207",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-09-30",
+        "topics": [
+          "creative review",
+          "conversion",
+          "scaling",
+          "UGC",
+          "creator",
+          "retention"
+        ]
+      },
+      {
+        "id": "ai-creator-talent",
+        "title": "Matt’s thesis on AI content and the value of creator judgment",
+        "url": "https://x.com/mattgittleson/status/2104634946849812744",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-09-28",
+        "topics": [
+          "AI content",
+          "creator hiring",
+          "creative quality",
+          "strategy",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "ugc-operating-guide",
+        "title": "Matt’s full UGC guide: product integration, portfolio testing and delegation",
+        "url": "https://x.com/mattgittleson/status/2107530746923823444",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-10-06",
+        "topics": [
+          "UGC",
+          "product demo",
+          "creative testing",
+          "portfolio",
+          "delegation",
+          "creator fit",
+          "conversion",
+          "product"
+        ]
+      },
+      {
+        "id": "downloads-not-views",
+        "title": "Matt’s UGC download case and the missing attribution denominator",
+        "url": "https://x.com/mattgittleson/status/2073083921890242592",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-07-03",
+        "topics": [
+          "UGC",
+          "measurement",
+          "downloads",
+          "creator fit",
+          "product demo",
+          "testing",
+          "creator",
+          "distribution"
         ]
       }
     ]
@@ -16390,6 +16723,31 @@ export const FOUNDERS: Founder[] = [
         "title": "Jake Motyl’s professional profile",
         "url": "https://www.linkedin.com/in/jake-motyl",
         "type": "article"
+      },
+      {
+        "title": "Personal IPO interview: high-ticket pivot, outreach and activation failures",
+        "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/building_a_1m_business_with_cold_outreach_in_one_year_jake_motyl",
+        "type": "article"
+      },
+      {
+        "title": "Jake’s launch account: make the brand central to a cultural format",
+        "url": "https://x.com/jakewilliammo/status/2114703889329238350",
+        "type": "x"
+      },
+      {
+        "title": "Ecomm Cowboy interview recap: contracted content versus observed reach",
+        "url": "https://x.com/ecommcowboy/status/2115446738735518117",
+        "type": "x"
+      },
+      {
+        "title": "On-site Baywatch reporting: event, participants and content formats",
+        "url": "https://wsvn.com/entertainment/deco-drive/baywatch-reboot-trailer-promo/",
+        "type": "article"
+      },
+      {
+        "title": "Baywatch production interview: weather, attendance and choreography",
+        "url": "https://www.elitedaily.com/lifestyle/alpha-phi-sorority-baywatch-tiktok-dance",
+        "type": "article"
       }
     ],
     "library": [
@@ -16408,8 +16766,7 @@ export const FOUNDERS: Founder[] = [
           "ambassador",
           "community",
           "content",
-          "brand",
-          "revenue"
+          "brand"
         ]
       },
       {
@@ -16439,6 +16796,94 @@ export const FOUNDERS: Founder[] = [
           "campus",
           "community",
           "founder"
+        ]
+      },
+      {
+        "id": "personal-ipo-operations",
+        "title": "Personal IPO interview: high-ticket pivot, outreach and activation failures",
+        "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/building_a_1m_business_with_cold_outreach_in_one_year_jake_motyl",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-06-23",
+        "topics": [
+          "sorority",
+          "campus launch",
+          "cold outreach",
+          "pricing",
+          "case studies",
+          "operations",
+          "brand fit",
+          "creator",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "campus-launch-account",
+        "title": "Jake’s launch account: make the brand central to a cultural format",
+        "url": "https://x.com/jakewilliammo/status/2114703889329238350",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "sorority",
+          "campus launch",
+          "brand integration",
+          "founder distribution",
+          "events",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ecomm-deliverables",
+        "title": "Ecomm Cowboy interview recap: contracted content versus observed reach",
+        "url": "https://x.com/ecommcowboy/status/2115446738735518117",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-10-28",
+        "topics": [
+          "event operations",
+          "deliverables",
+          "UGC",
+          "measurement",
+          "campus launch",
+          "ads"
+        ]
+      },
+      {
+        "id": "baywatch-onsite",
+        "title": "On-site Baywatch reporting: event, participants and content formats",
+        "url": "https://wsvn.com/entertainment/deco-drive/baywatch-reboot-trailer-promo/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-10-16",
+        "topics": [
+          "case study",
+          "Baywatch",
+          "brand launch",
+          "campus",
+          "UGC",
+          "events"
+        ]
+      },
+      {
+        "id": "baywatch-production",
+        "title": "Baywatch production interview: weather, attendance and choreography",
+        "url": "https://www.elitedaily.com/lifestyle/alpha-phi-sorority-baywatch-tiktok-dance",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "case study",
+          "event logistics",
+          "production",
+          "weather",
+          "coordination"
         ]
       }
     ]
@@ -16502,6 +16947,46 @@ export const FOUNDERS: Founder[] = [
         "title": "Oliver on hiring to solve an operational bottleneck",
         "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-wired-thousands-of-dollars-into-my-company-activity-7501313073966632960-vZJT",
         "type": "article"
+      },
+      {
+        "title": "From DTC reach to hundreds of founder-led B2B sales calls",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-went-from-running-an-8-figure-brand-to-activity-7498051612251168768-pdsG",
+        "type": "article"
+      },
+      {
+        "title": "Brocato on ownership rather than waiting for seniority",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_an-employee-just-told-me-he-wants-to-step-activity-7431760768947331072-DU2t",
+        "type": "article"
+      },
+      {
+        "title": "Pricing an outcome rather than minutes of labor",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_hot-take-on-pricing-youre-not-paying-for-activity-7443704467272716288-WPdw",
+        "type": "article"
+      },
+      {
+        "title": "Brocato’s progression from small products to a manual service",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_my-progression-as-a-founder-by-age-at-activity-7420480494951178240-GHrU",
+        "type": "article"
+      },
+      {
+        "title": "Premium positioning and willingness to pay at Tabs",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-turned-what-was-once-a-dirty-secret-into-activity-7491166205312008192-qCPj",
+        "type": "article"
+      },
+      {
+        "title": "The downside of reinvesting everything into a volatile growth engine",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_one-day-i-woke-up-21-years-old-and-worth-activity-7490097269514407936-38OI",
+        "type": "article"
+      },
+      {
+        "title": "Brocato compares X attribution with an unsuccessful LinkedIn post",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_bustem-dmca-takedown-brand-protection-activity-7359229506760413186-YcdN",
+        "type": "article"
+      },
+      {
+        "title": "Brocato’s account of deals and hiring after moving to New York",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-almost-didnt-move-to-new-york-before-activity-7471607069339639808-LbJB",
+        "type": "article"
       }
     ],
     "library": [
@@ -16534,7 +17019,9 @@ export const FOUNDERS: Founder[] = [
           "pricing",
           "retention",
           "B2B",
-          "operations"
+          "operations",
+          "hiring",
+          "acquisition"
         ]
       },
       {
@@ -16565,6 +17052,131 @@ export const FOUNDERS: Founder[] = [
           "cash flow",
           "service",
           "revenue"
+        ]
+      },
+      {
+        "id": "b2b-sales-reset",
+        "title": "From DTC reach to hundreds of founder-led B2B sales calls",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-went-from-running-an-8-figure-brand-to-activity-7498051612251168768-pdsG",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "B2B sales",
+          "founder led sales",
+          "retention",
+          "distribution",
+          "failure",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ownership-promotion",
+        "title": "Brocato on ownership rather than waiting for seniority",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_an-employee-just-told-me-he-wants-to-step-activity-7431760768947331072-DU2t",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "hiring",
+          "delegation",
+          "ownership",
+          "leadership"
+        ]
+      },
+      {
+        "id": "outcome-pricing",
+        "title": "Pricing an outcome rather than minutes of labor",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_hot-take-on-pricing-youre-not-paying-for-activity-7443704467272716288-WPdw",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "value pricing",
+          "operations",
+          "automation",
+          "brand protection",
+          "pricing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "founder-progression",
+        "title": "Brocato’s progression from small products to a manual service",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_my-progression-as-a-founder-by-age-at-activity-7420480494951178240-GHrU",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "manual MVP",
+          "founder history",
+          "service",
+          "product",
+          "bootstrapping",
+          "distribution"
+        ]
+      },
+      {
+        "id": "premium-positioning",
+        "title": "Premium positioning and willingness to pay at Tabs",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-turned-what-was-once-a-dirty-secret-into-activity-7491166205312008192-qCPj",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "positioning",
+          "pricing",
+          "brand",
+          "ecommerce",
+          "conversion",
+          "experiment",
+          "product"
+        ]
+      },
+      {
+        "id": "cash-and-volatility",
+        "title": "The downside of reinvesting everything into a volatile growth engine",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_one-day-i-woke-up-21-years-old-and-worth-activity-7490097269514407936-38OI",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "cash flow",
+          "failure",
+          "platform risk",
+          "hiring",
+          "growth",
+          "ai"
+        ]
+      },
+      {
+        "id": "attribution-and-channel-fit",
+        "title": "Brocato compares X attribution with an unsuccessful LinkedIn post",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_bustem-dmca-takedown-brand-protection-activity-7359229506760413186-YcdN",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "attribution",
+          "X",
+          "LinkedIn",
+          "distribution",
+          "B2B",
+          "revenue"
+        ]
+      },
+      {
+        "id": "in-person-network",
+        "title": "Brocato’s account of deals and hiring after moving to New York",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-almost-didnt-move-to-new-york-before-activity-7471607069339639808-LbJB",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "network",
+          "hiring",
+          "sales",
+          "founder environment"
         ]
       }
     ]
@@ -16619,6 +17231,31 @@ export const FOUNDERS: Founder[] = [
         "title": "Shamus on LinkedIn acquisition (publisher episode notes)",
         "url": "https://www.buzzsprout.com/1966570/episodes/19528560-the-new-york-post-called-him-a-gen-z-digital-mogul-shamus-madan?t=0",
         "type": "article"
+      },
+      {
+        "title": "LinkedIn workshop: hooks, failed posts, voice memos and buyer intent",
+        "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/the_3_step_formula_to_making_millions_on_linkedin_shamus_madan",
+        "type": "article"
+      },
+      {
+        "title": "Product demonstration generated demand the client could not handle",
+        "url": "https://www.linkedin.com/posts/shamus-madan_i-just-got-fired-for-generating-12m-in-activity-7485368154764865539-xTmS",
+        "type": "article"
+      },
+      {
+        "title": "A client’s account of founder referrals and delegated X writing",
+        "url": "https://www.linkedin.com/posts/marcbaghadjian_last-year-a-19-year-old-dropout-snuck-into-activity-7513253665483206659-e3vz",
+        "type": "article"
+      },
+      {
+        "title": "Shamus on early revenue without profit and learning from operators",
+        "url": "https://www.linkedin.com/posts/shamus-madan_carnegie-mellon-rejected-me-twice-14-months-activity-7491196836972662786-nj1N",
+        "type": "article"
+      },
+      {
+        "title": "Tom Alder’s EVC account: useful framework, unresolved result discrepancy",
+        "url": "https://www.linkedin.com/posts/tom-alder_i-just-met-a-20-year-old-who-makes-2myr-activity-7455221490939125761-5kZ3",
+        "type": "article"
       }
     ],
     "library": [
@@ -16671,6 +17308,90 @@ export const FOUNDERS: Founder[] = [
           "AI",
           "acquisition",
           "ai"
+        ]
+      },
+      {
+        "id": "personal-ipo-workshop",
+        "title": "LinkedIn workshop: hooks, failed posts, voice memos and buyer intent",
+        "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/the_3_step_formula_to_making_millions_on_linkedin_shamus_madan",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-01-20",
+        "topics": [
+          "copywriting",
+          "LinkedIn",
+          "hooks",
+          "EVC",
+          "voice memo",
+          "CTA",
+          "pipeline",
+          "content strategy",
+          "ai"
+        ]
+      },
+      {
+        "id": "pipeline-capacity",
+        "title": "Product demonstration generated demand the client could not handle",
+        "url": "https://www.linkedin.com/posts/shamus-madan_i-just-got-fired-for-generating-12m-in-activity-7485368154764865539-xTmS",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "product demo",
+          "CTA",
+          "pipeline",
+          "sales capacity",
+          "retention",
+          "copywriting",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "client-distribution-account",
+        "title": "A client’s account of founder referrals and delegated X writing",
+        "url": "https://www.linkedin.com/posts/marcbaghadjian_last-year-a-19-year-old-dropout-snuck-into-activity-7513253665483206659-e3vz",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "customer trust",
+          "LinkedIn",
+          "distribution",
+          "case study",
+          "revenue"
+        ]
+      },
+      {
+        "id": "college-to-customers",
+        "title": "Shamus on early revenue without profit and learning from operators",
+        "url": "https://www.linkedin.com/posts/shamus-madan_carnegie-mellon-rejected-me-twice-14-months-activity-7491196836972662786-nj1N",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "founder history",
+          "profitability",
+          "sales",
+          "mentors",
+          "failure",
+          "revenue"
+        ]
+      },
+      {
+        "id": "evc-metric-conflict",
+        "title": "Tom Alder’s EVC account: useful framework, unresolved result discrepancy",
+        "url": "https://www.linkedin.com/posts/tom-alder_i-just-met-a-20-year-old-who-makes-2myr-activity-7455221490939125761-5kZ3",
+        "type": "article",
+        "evidence": "secondary",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "EVC",
+          "copywriting",
+          "credibility",
+          "attribution",
+          "conflicting evidence"
         ]
       }
     ]
@@ -16731,6 +17452,36 @@ export const FOUNDERS: Founder[] = [
         "title": "David’s early launch account, reposted by Sume",
         "url": "https://www.linkedin.com/company/sumelabs",
         "type": "article"
+      },
+      {
+        "title": "David’s API launch: commodity infrastructure and application value",
+        "url": "https://x.com/davidim/status/2113316147512897982",
+        "type": "x"
+      },
+      {
+        "title": "David explains the business behind zero-markup model access",
+        "url": "https://x.com/davidim/status/2113757979740909569",
+        "type": "x"
+      },
+      {
+        "title": "David connects launch velocity with workflow retention",
+        "url": "https://x.com/davidim/status/2115478546630295600",
+        "type": "x"
+      },
+      {
+        "title": "Sume Remix launch: a familiar workflow and explicit entry offer",
+        "url": "https://x.com/davidim/status/2114764093425119289",
+        "type": "x"
+      },
+      {
+        "title": "David asks the audience which incumbent feature to build next",
+        "url": "https://x.com/davidim/status/2114428835966157219",
+        "type": "x"
+      },
+      {
+        "title": "David’s technical launch article: solving a concrete workflow defect",
+        "url": "https://x.com/davidim/status/2114814166498525244",
+        "type": "x"
       }
     ],
     "library": [
@@ -16762,7 +17513,9 @@ export const FOUNDERS: Founder[] = [
           "shipping",
           "validation",
           "customer",
-          "launch"
+          "retention",
+          "ai",
+          "product"
         ]
       },
       {
@@ -16795,6 +17548,110 @@ export const FOUNDERS: Founder[] = [
           "AI",
           "distribution",
           "product"
+        ]
+      },
+      {
+        "id": "api-launch-thesis",
+        "title": "David’s API launch: commodity infrastructure and application value",
+        "url": "https://x.com/davidim/status/2113316147512897982",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "AI growth",
+          "API",
+          "positioning",
+          "launch",
+          "pricing",
+          "moat"
+        ]
+      },
+      {
+        "id": "pricing-business-model",
+        "title": "David explains the business behind zero-markup model access",
+        "url": "https://x.com/davidim/status/2113757979740909569",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-10-23",
+        "topics": [
+          "pricing",
+          "gross margin",
+          "business model",
+          "workflow",
+          "trust",
+          "API",
+          "acquisition",
+          "product"
+        ]
+      },
+      {
+        "id": "velocity-and-nrr",
+        "title": "David connects launch velocity with workflow retention",
+        "url": "https://x.com/davidim/status/2115478546630295600",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-10-28",
+        "topics": [
+          "retention",
+          "NRR",
+          "AI growth",
+          "workflow",
+          "run rate",
+          "launch",
+          "revenue"
+        ]
+      },
+      {
+        "id": "remix-launch",
+        "title": "Sume Remix launch: a familiar workflow and explicit entry offer",
+        "url": "https://x.com/davidim/status/2114764093425119289",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "product demo",
+          "positioning",
+          "AI video",
+          "pricing",
+          "launch",
+          "product"
+        ]
+      },
+      {
+        "id": "feature-demand-prompt",
+        "title": "David asks the audience which incumbent feature to build next",
+        "url": "https://x.com/davidim/status/2114428835966157219",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-10-25",
+        "topics": [
+          "customer research",
+          "feature prioritization",
+          "challenger positioning",
+          "AI growth"
+        ]
+      },
+      {
+        "id": "remix-technical-report",
+        "title": "David’s technical launch article: solving a concrete workflow defect",
+        "url": "https://x.com/davidim/status/2114814166498525244",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "AI video",
+          "workflow",
+          "technical differentiation",
+          "demo",
+          "pricing",
+          "product",
+          "launch"
         ]
       }
     ]

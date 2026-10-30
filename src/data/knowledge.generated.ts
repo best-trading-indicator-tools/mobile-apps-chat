@@ -11834,6 +11834,146 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Digital Science announced the acquisition on October 29, 2026. The buyer says Jenni will remain a standalone product with its existing name, team, pricing and plans, and plans integration with Dimensions research data. The announcement quotes Park on assisting researchers and identifies him and Henry Mao as founders. No purchase price or personal proceeds are disclosed; do not invent a valuation or treat user counts as paying subscribers.",
       "publishedAt": "2026-10-29"
+    },
+    {
+      "id": "eo-failures-focus",
+      "title": "EO interview: failed products, simplification and execution",
+      "url": "https://www.eomag.io/article/jenni-ai-david-park",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "failure",
+        "product",
+        "customer research",
+        "MVP",
+        "focus",
+        "founder mindset"
+      ],
+      "summary": "Park describes unsuccessful clothing, social-networking and dating products before Jenni. His diagnosis is not simply insufficient effort: he lacked distribution knowledge and made product choices without understanding users. The useful shift was combining ambition with humility about his own assumptions. Jenni moved from an overcomplicated writing product toward an assistant built around what users actually needed. This interview connects repeated customer learning with removing features and doing repetitive execution, rather than treating an exciting AI model as validation. Historical valuation and growth figures in the headline are publisher/founder claims, not a current appraisal. The published interview text was reviewed; the associated video was not watched.",
+      "publishedAt": "2023-12-14"
+    },
+    {
+      "id": "unicorn-pmf",
+      "title": "Product-market fit interview: removing features and finding academic power users",
+      "url": "https://www.unicorngrowth.io/p/jenni-ai-product-market-fit",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "product market fit",
+        "activation",
+        "academic",
+        "conversion",
+        "feature removal",
+        "positioning",
+        "AI"
+      ],
+      "summary": "In Brian Bourque’s interview, Park explains that the early agency still needed human writers because GPT-2 output was poor. The SaaS then stalled: a complex document that regenerated itself confused customers. Removing keyword tools and other panels barely changed conversion; autocomplete was the valuable core. He describes improving conversion before a lucky viral thread brought distribution, and warns that traffic geography changes aggregate conversion. Slowing generation so users had to read and participate reportedly helped conversion, although accepted-generation counts alone were weak predictors. Graduate students converted better than undergraduates in this historical account. Academic citations and workflow specialization offered differentiation from general writing tools. These are attributed observations, not controlled experiments or present-day conversion benchmarks.",
+      "publishedAt": "2023-02-18"
+    },
+    {
+      "id": "decade-of-pivots",
+      "title": "Park’s own timeline: agency, SaaS, academic pivot and runway",
+      "url": "https://www.linkedin.com/posts/davidjpark96_we-had-10-years-of-failure-before-any-semblance-activity-7205340923675746304-xIK0",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "pivot",
+        "failure",
+        "customer research",
+        "runway",
+        "academic",
+        "distribution"
+      ],
+      "summary": "Park’s retrospective traces repeated failed products before the writing agency, the SEO-oriented AI product and the academic focus. He describes finding the right users through conversations, cutting costs by moving to Asia when runway was tight, and experimenting with TikTok and Instagram distribution. This is evidence for asking which customers repeatedly benefit before committing to a pivot, and for treating runway as a constraint on experimentation. The eventual outcome does not prove that persistence alone makes an idea viable. The post is a retrospective founder account, with historical self-reported milestones."
+    },
+    {
+      "id": "summer-seasonality",
+      "title": "EdTech seasonality: country mix, pauses and summer experiments",
+      "url": "https://www.linkedin.com/posts/davidjpark96_last-year-we-grew-6937-over-summer-break-activity-7201310204167139329-DPfL",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "seasonality",
+        "churn",
+        "retention",
+        "geography",
+        "promotions",
+        "growth planning"
+      ],
+      "summary": "Park describes adapting Jenni’s summer marketing to countries whose academic calendars differed from the US, reducing emphasis on organic content, and using pauses, specials and promotions to limit seasonal churn. He compares two historical summer revenue snapshots but explicitly distinguishes the next summer’s ambitious target from an achieved result. The concrete lesson is to segment an education product by calendar and audience before interpreting a dip as product failure. A previous seasonal growth rate should not be projected onto a larger business without new evidence."
+    },
+    {
+      "id": "three-million-arr-paths",
+      "title": "Three products, different starting points and time to revenue",
+      "url": "https://www.linkedin.com/posts/davidjpark96_weve-now-passed-1m-arr-with-3-separate-activity-7401714490813431808-1fMy",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "portfolio",
+        "acquisition",
+        "learning",
+        "ARR",
+        "launch"
+      ],
+      "summary": "Park compares three routes to a self-reported $1M ARR milestone: a long first build, a faster new product, and an acquired product that already had substantial revenue. The acquisition started around $600K ARR, so its elapsed time is not comparable to starting from zero. This post supports discussing accumulated experience and distribution advantages without presenting a universal launch timetable. It does not disclose margins, investment or personal proceeds, and annualized recurring revenue is not cash collected in a year."
+    },
+    {
+      "id": "growth-plateau",
+      "title": "Park on spending over a year around the same revenue level",
+      "url": "https://www.linkedin.com/posts/davidjpark96_10m-arr-so-happy-this-activity-7404925177999876097-t-l3",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "plateau",
+        "growth",
+        "expectations",
+        "founder voice"
+      ],
+      "summary": "Park celebrates a self-reported $10M ARR milestone while saying the business had remained around $8M–$9M ARR for over a year. The useful counterexample is the plateau inside a story often presented as uninterrupted growth. The post does not explain the intervention that broke the plateau; do not manufacture one from commenters’ suggestions. Its next target is an aspiration, not achieved revenue. The exuberant, informal writing is a voice sample, not evidence that every advisory response should sound celebratory."
+    },
+    {
+      "id": "growth-channel-playbook",
+      "title": "Park’s long-form playbook: repeatable series, channel sequence and hiring",
+      "url": "https://x.com/Davidjpark96/status/1789773192435060737",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "growth playbook",
+        "UGC",
+        "influencer",
+        "SEO",
+        "paid ads",
+        "LTV",
+        "CAC",
+        "hiring",
+        "distribution"
+      ],
+      "summary": "Park describes turning successful short videos into repeatable series, adapting them across platforms and languages, then restarting experimentation when a format tires. For influencers he starts from existing users’ interests, checks geography and past sponsored work, and spreads risk across partnerships. He reports examples where fewer views produced more conversions. SEO begins once power users are understood, despite its slower feedback; branded search should not all be credited to SEO. Paid acquisition follows useful audience and creative data, with historical LTV/CAC and payback gates rather than a fixed spend target. Once a channel works, he documents it and hires for speed and resilience to take it over. His numerical results, platform explanations and thresholds are dated self-reports, not current guarantees. The full authored text was read through a public mirror, not a logged-in X session.",
+      "publishedAt": "2024-05-12"
+    },
+    {
+      "id": "superhuman-growth-channels",
+      "title": "Superhuman interview notes: expanding channels after initial traction",
+      "url": "https://www.superhuman.ai/p/david-park-beat-cancer-grew-jenni-ai-3-million-users",
+      "type": "article",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "growth channels",
+        "AI product",
+        "UX",
+        "distribution",
+        "retention"
+      ],
+      "summary": "The interviewer’s substantive published notes describe Jenni moving from organic social into SEO, affiliates, paid acquisition and influencer marketing. Park’s advice in the notes favors demonstrating product value, using available AI APIs and improving user experience over building unnecessary model infrastructure. The initial viral event is presented alongside sustained work afterward, rather than as a repeatable launch button. These are publisher-written interview takeaways, not a review of the full audio. The 2024 revenue and user numbers are historical claims; the page’s celebratory account of delaying treatment should not be turned into health or work advice.",
+      "publishedAt": "2024-08-25"
     }
   ],
   "matt-gittleson": [
@@ -11886,20 +12026,124 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "In his announcement and accompanying public transcript, Matt frames content volume and distribution operations as the bottleneck after content creation. He distinguishes the Jenni experience from HardLaunch’s own business. The service’s ARR claim is not Jenni revenue or personal income. The transcript is evidence of his stated positioning, not a complete video review or endorsement of automated account creation."
     },
     {
-      "id": "superwall-description",
-      "title": "Superwall interview: creator selection and training (episode description)",
-      "url": "https://open.spotify.com/episode/1J1lAyWp8VY84iMMfwuA4B",
+      "id": "superwall-interview",
+      "title": "Superwall interview: creator coaching, format research and conversion",
+      "url": "https://www.youtube.com/watch?v=Ca_VnMTosRo",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "UGC",
+        "camera charisma",
+        "creator coaching",
+        "founder content",
+        "format research",
+        "conversion",
+        "acquisition"
+      ],
+      "summary": "Automatic-caption sections on creator selection and coaching (05:40–18:50) describe recruiting for expressive delivery, appealing framing and storytelling, then teaching missing skills. One creator needed 25 videos before exceeding 10K views; that is an anecdote, not a mandatory trial length. In format research (20:00–27:50), Matt recommends studying inside and outside a niche, including failures, and improving a format rather than copying frame by frame. Near-identical videos can have radically different reach, so he resists invented causal explanations. The Jenni examples (28:00–38:50) distinguish attention from product intent: a clearer reason to use the app may beat the most-viewed clip. Founder experience matters because someone who has sold their own app has faced conversion pressure. Reviewed caption text, not a visual inspection; transcription can miss names.",
+      "publishedAt": "2025-11-23"
+    },
+    {
+      "id": "hardlaunch-campaign-outcomes",
+      "title": "Matt separates views, downloads, trials and revenue in campaign reporting",
+      "url": "https://www.linkedin.com/posts/matthew-gittleson_we-launched-a-ugc-agency-hardlaunch-in-stealth-activity-7475999292856434688-UVIE",
       "type": "article",
-      "evidence": "curated",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "UGC",
+        "measurement",
+        "downloads",
+        "trials",
+        "creator operations"
+      ],
+      "summary": "Matt reports different outcomes for several unnamed HardLaunch clients: views for one, measured downloads for another, increased trials for a study tool, and a revenue milestone for a B2B/prosumer product. He attributes execution to app-growth experience, creator coaching and repeatable operations. These are promotional, unaudited case claims. They should prompt a campaign brief with an explicit business KPI and attribution method, not a promise that a given view count produces the same installs or revenue for another app. The clients and denominators are not all disclosed."
+    },
+    {
+      "id": "creator-pipeline",
+      "title": "Matt on creator sourcing as an ongoing operating bottleneck",
+      "url": "https://x.com/mattgittleson/status/2105329656568443390",
+      "type": "x",
+      "evidence": "verified",
       "checkedAt": "2026-10-30",
       "topics": [
         "creator hiring",
+        "sourcing",
         "UGC",
-        "coaching",
-        "camera charisma"
+        "operations"
       ],
-      "summary": "The publisher’s episode description explains that Matt recruited for camera charisma in beauty and lifestyle niches and trained creators rather than choosing only large follower counts. It describes a growing creator program and learning through repeated attempts. Only the publicly indexed episode description was reviewed, not the full 57-minute interview; do not invent detailed quotes, compensation terms or an exact training curriculum.",
-      "publishedAt": "2025-12-30"
+      "summary": "Matt warns that an empty creator-sourcing pipeline constrains rotation, reach and campaign growth. The point is to maintain recruiting capacity while existing creators are producing, rather than treating hiring as a one-time setup task. His post promotes a marketplace; its advertised creator count is not proof of fit or quality. The original post text and author were verified through X’s public syndication endpoint. It does not provide a tested hiring ratio or response-rate benchmark.",
+      "publishedAt": "2026-09-30"
+    },
+    {
+      "id": "critique-conversion",
+      "title": "A public app critique that keeps working creative intact",
+      "url": "https://x.com/mattgittleson/status/2105270837125497207",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "creative review",
+        "conversion",
+        "scaling",
+        "UGC"
+      ],
+      "summary": "Replying to a cat-app creator, Matt declines to invent faults: he likes the app and content, considers the format and comments promising, then asks whether scaling is the actual problem. This is a concrete example of diagnosing the bottleneck before rewriting creative. His impression of conversion is inferred from public creative and comments, not access to the app’s analytics. The persona should likewise distinguish promising signals from measured installs, paid conversion and retention.",
+      "publishedAt": "2026-09-30"
+    },
+    {
+      "id": "ai-creator-talent",
+      "title": "Matt’s thesis on AI content and the value of creator judgment",
+      "url": "https://x.com/mattgittleson/status/2104634946849812744",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "AI content",
+        "creator hiring",
+        "creative quality",
+        "strategy"
+      ],
+      "summary": "Matt predicts that AI will increase the gap between interchangeable creative and exceptional creators, making strong judgment and execution more valuable. This is a forward-looking opinion, not measured labor-market evidence. In a campaign discussion it can motivate testing whether the constraint is production volume or the quality of ideas, performance and product integration. It does not establish that synthetic content always outperforms humans or authorize copying other creators’ footage or identities.",
+      "publishedAt": "2026-09-28"
+    },
+    {
+      "id": "ugc-operating-guide",
+      "title": "Matt’s full UGC guide: product integration, portfolio testing and delegation",
+      "url": "https://x.com/mattgittleson/status/2107530746923823444",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "UGC",
+        "product demo",
+        "creative testing",
+        "portfolio",
+        "delegation",
+        "creator fit",
+        "conversion"
+      ],
+      "summary": "Matt starts with a business KPI: does removing the product leave the story unchanged? Film yourself, recruit credible creators and adapt mechanisms from unrelated content. Test formats across performers. Balance proven work, variations and experiments; avoid account concentration. Delegate production operations while retaining strategy and final creative judgment. Exact allocations and algorithm explanations are personal heuristics, not validated platform rules. Do not adopt disguised comment seeding or undisclosed promotion. The complete article body was read through a public mirror; its identity and title were verified through X.",
+      "publishedAt": "2026-10-06"
+    },
+    {
+      "id": "downloads-not-views",
+      "title": "Matt’s UGC download case and the missing attribution denominator",
+      "url": "https://x.com/mattgittleson/status/2073083921890242592",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "UGC",
+        "measurement",
+        "downloads",
+        "creator fit",
+        "product demo",
+        "testing"
+      ],
+      "summary": "Matt reports 350K downloads from 27M views in four weeks and identifies creator fit, demo-led content, angle testing and distribution across three platforms as the campaign’s priorities. The division is about 1.3%, but it is a claimed campaign ratio, not a controlled incremental conversion rate or a normal benchmark. The app, attribution window details and counterfactual are not supplied. The public post was reviewed; the comment-gated breakdown was not requested or accessed. Original identity, date and numerical opening were verified on X, with the complete text read on a public mirror.",
+      "publishedAt": "2026-07-03"
     }
   ],
   "jake-motyl": [
@@ -11918,7 +12162,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "community",
         "content"
       ],
-      "summary": "In this September 2026 interview, Motyl describes combining an event people want to attend with a content engine: a central hero video plus surrounding reactions and behind-the-scenes posts. He links activations to ongoing ambassadors and stresses brand-community fit and unscripted participation. His examples concern consumer brands and do not prove equivalent app conversion. Campaign volumes and results are attributed accounts, not a universal prescription or independent revenue audit.",
+      "summary": "In this original interview, Jake separates a short hero video from the surrounding member posts, reactions and behind-the-scenes content. A BodyArmor example generated many posts around a modestly viewed hero clip. He connects events to ongoing ambassadors and later reactivation, and reserves affiliate mechanics for the ambassador layer rather than forcing them into every event caption. Brand affinity and an experience people actually enjoy matter more than a rigid script. He describes seasonal production pressure and the unresolved challenge of serving smaller budgets without losing tailored execution. His own team’s knowledge of campus culture is a hedge against any one trend disappearing. Results are self-reported. The event year here differs from the Personal IPO timeline; do not invent a reconciled chronology.",
       "publishedAt": "2026-09-14"
     },
     {
@@ -11949,6 +12193,93 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "founder"
       ],
       "summary": "The publicly indexed profile identifies Motyl with CampusLaunch and describes placing brands inside student communities. It records USC education and earlier finance-related work. This is identity and scope context, not evidence that a particular community endorses him or that any campaign will produce a financial return."
+    },
+    {
+      "id": "personal-ipo-operations",
+      "title": "Personal IPO interview: high-ticket pivot, outreach and activation failures",
+      "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/building_a_1m_business_with_cold_outreach_in_one_year_jake_motyl",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "sorority",
+        "campus launch",
+        "cold outreach",
+        "pricing",
+        "case studies",
+        "operations",
+        "brand fit"
+      ],
+      "summary": "In the publisher’s transcript, Jake traces low-response creator DMs to a successful introduction through a sorority group chat, then a pivot from managing many cheap individual videos to coordinated brand activations (05:00–16:00). He says major-brand cultural campaigns are a poor default for small businesses needing immediate measurable returns. A cheap early event went badly when he was absent; for BodyArmor he showed adjacent work and acknowledged lacking an identical case study (17:00–24:00). His outreach process targets budget owners, keeps messages short, records successful variants and can use a Loom after interest (26:00–40:20). An ice storm delayed the first BodyArmor activation, requiring rescheduling and logistics, not just creative work (40:30–43:40). The opening million-dollar figure is a first-year expectation, not booked revenue. These are self-reported experiences; the transcript was read, not the video watched.",
+      "publishedAt": "2026-06-23"
+    },
+    {
+      "id": "campus-launch-account",
+      "title": "Jake’s launch account: make the brand central to a cultural format",
+      "url": "https://x.com/jakewilliammo/status/2114703889329238350",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "sorority",
+        "campus launch",
+        "brand integration",
+        "founder distribution",
+        "events"
+      ],
+      "summary": "Jake says observing RushTok led him to ask how a brand could become central to an already popular format. He describes a public post bringing sales conversations, followed by work with major brands and the Baywatch trailer campaign. His model combines an event members want to attend with coordinated event-based content. This is a founder account, with claimed reach and an unverified category-first assertion; it does not prove the size of his revenue or that every activation goes viral. Original author/date/opening were checked through X syndication and the complete wording through a public mirror.",
+      "publishedAt": "2026-10-26"
+    },
+    {
+      "id": "ecomm-deliverables",
+      "title": "Ecomm Cowboy interview recap: contracted content versus observed reach",
+      "url": "https://x.com/ecommcowboy/status/2115446738735518117",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "event operations",
+        "deliverables",
+        "UGC",
+        "measurement",
+        "campus launch"
+      ],
+      "summary": "The show’s original recap of its Jake interview distinguishes a contracted minimum of TikTok posts from an observed average, additional Instagram stories and assets for direct-response ads. That distinction matters when defining an activation offer: production obligations can be specified even though reach and sales remain uncertain. Counts are the publisher’s recap of the interview, not independently audited campaign results or a proposed guarantee for Sauce users. The complete recap text was verified through X syndication; the full show and embedded video were not reviewed.",
+      "publishedAt": "2026-10-28"
+    },
+    {
+      "id": "baywatch-onsite",
+      "title": "On-site Baywatch reporting: event, participants and content formats",
+      "url": "https://wsvn.com/entertainment/deco-drive/baywatch-reboot-trailer-promo/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "case study",
+        "Baywatch",
+        "brand launch",
+        "campus",
+        "UGC",
+        "events"
+      ],
+      "summary": "WSVN’s on-site report quotes Jake and University of Miami participants during the Baywatch promotion at Crandon Park. It describes a four-sorority campaign and participants making pictures, dances and other TikTok content. This supplies original reporting of an actual activation beyond the agency’s own positioning. It establishes the campaign and participating people, not incremental streaming subscriptions, sales or return on ad spend. The published report was read; no independent visual review of the complete television segment was performed.",
+      "publishedAt": "2026-10-16"
+    },
+    {
+      "id": "baywatch-production",
+      "title": "Baywatch production interview: weather, attendance and choreography",
+      "url": "https://www.elitedaily.com/lifestyle/alpha-phi-sorority-baywatch-tiktok-dance",
+      "type": "article",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "case study",
+        "event logistics",
+        "production",
+        "weather",
+        "coordination"
+      ],
+      "summary": "In indexed excerpts of Elite Daily’s original interviews, Jake says planning accounted for most of the work behind a Baywatch dance shoot. A tropical storm and unexpectedly high tide complicated filming; coordinating more than a hundred participants was a separate challenge. The article names the sorority marketing lead, choreographer and dance captain rather than presenting the output as a spontaneous viral accident. This supports planning attendance, roles and weather contingencies. Only accessible indexed interview excerpts were reviewed; the complete page and video were unavailable, and no outcome metrics are inferred."
     }
   ],
   "oliver-brocato": [
@@ -11982,7 +12313,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "B2B",
         "operations"
       ],
-      "summary": "In the Hampton interview, Brocato says an early dashboard attracted little use from invited founders, leading to a service that handled the problem for them. He describes rebuilding operations after growing too quickly and experimenting with payment tied to confirmed takedowns. He credits founder content, referrals and customer responsiveness. These are historical self-reports, not current contract terms, guaranteed ROI or a legal template."
+      "summary": "Brocato says 30 founders ignored a detection dashboard because they wanted the problem resolved, prompting a manual service that kept the software internal. Early founder-led delivery then broke under growth. He describes hiring operational leadership, rebuilding the backend, documenting processes and moving toward payment for confirmed outcomes. One mistake reported a legitimate competitor listing; he explicitly links that failure to missing quality checks. This is evidence for validating the customer’s desired result and building review procedures before scaling, not for aggressive takedowns without established rights. Pricing, response times and success rates in this 2025 interview are historical company claims. He also describes organic posts, referrals and direct customer communication as acquisition and retention mechanisms."
     },
     {
       "id": "threat-surfaces",
@@ -12014,6 +12345,131 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "service"
       ],
       "summary": "Brocato recounts hiring technical help when his early enforcement process had a low success rate. He frames it as a cash-flow tradeoff made to repair delivery. The reported revenue, profit and later growth are his narrative; the useful question is which bottleneck limits the customer outcome, not whether another founder should copy the same spending decision."
+    },
+    {
+      "id": "b2b-sales-reset",
+      "title": "From DTC reach to hundreds of founder-led B2B sales calls",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-went-from-running-an-8-figure-brand-to-activity-7498051612251168768-pdsG",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "B2B sales",
+        "founder led sales",
+        "retention",
+        "distribution",
+        "failure"
+      ],
+      "summary": "Brocato says the credibility and audience from Tabs did not automatically transfer to Bustem. He personally took hundreds of sales calls, dealt with no-shows and stalled prospects, and rebuilt the relationships and systems needed for B2B. He contrasts constantly chasing fresh consumer reach with the possibility of recurring customer value accumulating over time. This is useful evidence against assuming an existing audience removes sales work. It is his account of a transition, not proof that all SaaS revenue is durable or that his reported call volume is optimal."
+    },
+    {
+      "id": "ownership-promotion",
+      "title": "Brocato on ownership rather than waiting for seniority",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_an-employee-just-told-me-he-wants-to-step-activity-7431760768947331072-DU2t",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "hiring",
+        "delegation",
+        "ownership",
+        "leadership"
+      ],
+      "summary": "Brocato describes challenging an employee who planned to wait a year before taking on a more senior role. He says readiness and independently owning decisions matter more than tenure, age or credentials in his bootstrapped company. The practical question is whether someone can already own a defined outcome. This short post does not establish a compensation policy, performance rubric or permission to bypass agreed controls. Its blunt opening and concrete workplace example are direct voice evidence."
+    },
+    {
+      "id": "outcome-pricing",
+      "title": "Pricing an outcome rather than minutes of labor",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_hot-take-on-pricing-youre-not-paying-for-activity-7443704467272716288-WPdw",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "value pricing",
+        "operations",
+        "automation",
+        "brand protection"
+      ],
+      "summary": "Brocato argues that a fast result can embody years of investment: platform relationships, enforcement experience, automation and agents who know when to escalate. He uses this to explain outcome pricing instead of billing for visible effort. His speed and recovered-revenue examples are claims and hypotheticals, not guaranteed service levels. Applied to a founder’s offer, the useful distinction is between the cost of performing the task and the value of a valid, measurable outcome; neither is established merely by naming a large loss figure."
+    },
+    {
+      "id": "founder-progression",
+      "title": "Brocato’s progression from small products to a manual service",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_my-progression-as-a-founder-by-age-at-activity-7420480494951178240-GHrU",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "manual MVP",
+        "founder history",
+        "service",
+        "product",
+        "bootstrapping"
+      ],
+      "summary": "Brocato’s retrospective connects early small commerce experiments, agency work and Tabs to a manual version of Bustem using spreadsheets and virtual assistants. The important sequence is solving an operational problem before assuming that a polished software product is necessary. The post is a compressed personal history, with self-reported milestones rather than independently audited accounts. Use it to explore what can be validated manually; do not infer that every manual service will turn into software or inherit his distribution."
+    },
+    {
+      "id": "premium-positioning",
+      "title": "Premium positioning and willingness to pay at Tabs",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-turned-what-was-once-a-dirty-secret-into-activity-7491166205312008192-qCPj",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "positioning",
+        "pricing",
+        "brand",
+        "ecommerce",
+        "conversion"
+      ],
+      "summary": "Brocato describes repositioning Tabs around a premium consumer experience rather than competing as an inexpensive commodity. He reports stronger conversion after a higher price and attributes the response to branding and perceived value. This is an anecdote, not an isolated pricing experiment: positioning, audience and presentation may also have changed. Do not repeat the product’s health or efficacy implications as established facts. For another business, test a clear value proposition and willingness to pay rather than assuming that a higher price itself improves demand."
+    },
+    {
+      "id": "cash-and-volatility",
+      "title": "The downside of reinvesting everything into a volatile growth engine",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_one-day-i-woke-up-21-years-old-and-worth-activity-7490097269514407936-38OI",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "cash flow",
+        "failure",
+        "platform risk",
+        "hiring",
+        "growth"
+      ],
+      "summary": "Brocato describes the vulnerability of reinvesting into a fast-growing consumer business when reach falls and people leave. The account complicates a headline success story: sales, paper wealth and personal liquidity are different things. He contrasts that period with his later business, but this does not establish that SaaS eliminates risk. The relevant mentoring angle is dependence on one growth engine, operating capacity and cash resilience. Personal hardship in the post should not become a recurring persona gimmick or be invented as the AI’s own memory."
+    },
+    {
+      "id": "attribution-and-channel-fit",
+      "title": "Brocato compares X attribution with an unsuccessful LinkedIn post",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_bustem-dmca-takedown-brand-protection-activity-7359229506760413186-YcdN",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "attribution",
+        "X",
+        "LinkedIn",
+        "distribution",
+        "B2B"
+      ],
+      "summary": "Brocato distinguishes revenue visible through X tracking links from a much larger amount he estimates the channel influenced. He also notes that an approach which performed on X received little traction on LinkedIn. The first distinction is measurement versus inference; the second is that an audience and format do not automatically transfer between platforms. Treat both revenue amounts as his historical claims, not audited incremental attribution, and evaluate each channel’s qualified response rather than copying the same post everywhere."
+    },
+    {
+      "id": "in-person-network",
+      "title": "Brocato’s account of deals and hiring after moving to New York",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-almost-didnt-move-to-new-york-before-activity-7471607069339639808-LbJB",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "network",
+        "hiring",
+        "sales",
+        "founder environment"
+      ],
+      "summary": "Brocato says being around other founders in New York led to deals and hires within weeks. The mechanism he highlights is repeated proximity and useful relationships, not a formal networking script. These are self-reported outcomes with selection effects and no counterfactual; moving cities is not a guaranteed growth tactic. A lower-cost application is to seek recurring contact with relevant peers and assess whether those relationships actually improve decisions, recruiting or introductions."
     }
   ],
   "shamus-madan": [
@@ -12065,6 +12521,90 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "AI"
       ],
       "summary": "The publisher’s episode notes cover inbound acquisition, founder networks, content formats and how AI changes writing work. The timestamps distinguish LinkedIn client acquisition from general entrepreneurship. Only the notes were reviewed, not the entire recording; they do not establish a daily-posting rule as optimal or support verbatim interview quotations."
+    },
+    {
+      "id": "personal-ipo-workshop",
+      "title": "LinkedIn workshop: hooks, failed posts, voice memos and buyer intent",
+      "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/the_3_step_formula_to_making_millions_on_linkedin_shamus_madan",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "copywriting",
+        "LinkedIn",
+        "hooks",
+        "EVC",
+        "voice memo",
+        "CTA",
+        "pipeline",
+        "content strategy"
+      ],
+      "summary": "The publisher transcript demonstrates a hook built around emotion, implied value and credibility; a CTA names the buyer, benefit and action. Shamus contrasts a widely viewed flight post that produced one unclosed call with a narrower Boston post that produced meetings. He separates tactical posts, personal stories and timely opinions, and uses images only when they add evidence or context. His drafting process is a detailed voice memo plus an example, followed by specific editorial feedback, not a one-line AI prompt. In the live rewrite he removes distracting biography, answers the hook’s question earlier and clarifies the lead magnet. These are demonstrated editorial judgments, not a verified algorithm formula. The model preference and posting times are his dated practices, not universal advice; no full video review is claimed.",
+      "publishedAt": "2026-01-20"
+    },
+    {
+      "id": "pipeline-capacity",
+      "title": "Product demonstration generated demand the client could not handle",
+      "url": "https://www.linkedin.com/posts/shamus-madan_i-just-got-fired-for-generating-12m-in-activity-7485368154764865539-xTmS",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "product demo",
+        "CTA",
+        "pipeline",
+        "sales capacity",
+        "retention",
+        "copywriting"
+      ],
+      "summary": "Shamus describes using a sped-up product recording to show a concrete customer result, followed by a single comment-based call to action. He reports 48 demos and a full sales calendar, then says the client canceled because inbound demand exceeded what the founder could handle. The claimed $1.2M is pipeline, not closed revenue. The client is unnamed and the causal account is unverified. Beyond the hook, the useful operational question is whether qualification, follow-up and delivery capacity can absorb the campaign’s response."
+    },
+    {
+      "id": "client-distribution-account",
+      "title": "A client’s account of founder referrals and delegated X writing",
+      "url": "https://www.linkedin.com/posts/marcbaghadjian_last-year-a-19-year-old-dropout-snuck-into-activity-7513253665483206659-e3vz",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "customer trust",
+        "LinkedIn",
+        "distribution",
+        "case study"
+      ],
+      "summary": "Marc Baghadjian says referrals from founders he trusted reduced his skepticism about Shamus’s service. He then authorized a writer to work on his X account and reports 750K impressions across three posts in the first week. This is a client’s attributed experience, not Shamus’s own account or an independent audit. It illustrates transferred trust, delegated writing and a cross-platform example. The post does not disclose conversion or revenue from those impressions. Do not label this particular outcome a LinkedIn campaign or imply that Marc endorses the Sauce persona."
+    },
+    {
+      "id": "college-to-customers",
+      "title": "Shamus on early revenue without profit and learning from operators",
+      "url": "https://www.linkedin.com/posts/shamus-madan_carnegie-mellon-rejected-me-twice-14-months-activity-7491196836972662786-nj1N",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "founder history",
+        "profitability",
+        "sales",
+        "mentors",
+        "failure"
+      ],
+      "summary": "Shamus describes an early period earning revenue but no profit, borrowing for rent and struggling with outbound before meeting experienced media operators in New York. His account credits practical help from Nathan May, Josh Suggs and Matt Epstein with improving the business. The useful distinction is between a revenue headline and a sustainable operation, and between collecting advice and working closely with people who can improve execution. His retrospective about leaving college is not evidence that dropping out causes business success or a recommendation for another person to do so."
+    },
+    {
+      "id": "evc-metric-conflict",
+      "title": "Tom Alder’s EVC account: useful framework, unresolved result discrepancy",
+      "url": "https://www.linkedin.com/posts/tom-alder_i-just-met-a-20-year-old-who-makes-2myr-activity-7455221490939125761-5kZ3",
+      "type": "article",
+      "evidence": "secondary",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "EVC",
+        "copywriting",
+        "credibility",
+        "attribution",
+        "conflicting evidence"
+      ],
+      "summary": "Alder reports seeing Shamus’s work and summarizes emotion, value and credibility as the writing framework. His 24K-versus-2.1M-view comparison attributes more sales calls to the more viral example. Shamus’s Personal IPO interview instead describes a roughly two-million-view flight post producing one unclosed call, while a narrower Boston post produced meetings. It is not established that Alder is discussing identical posts or measurement windows. Preserve the discrepancy rather than merging the examples into one success story. Use the demonstrated hook framework while treating the outcome comparison as unresolved, secondhand case evidence."
     }
   ],
   "david-im": [
@@ -12098,7 +12638,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "validation",
         "customer"
       ],
-      "summary": "In a joint interview, David describes short build-and-launch cycles informed by an initial understanding of the customer. The article distinguishes David’s statements from Chase’s and describes learning to constrain their rapid experimentation. Treat the sprint length as an example of their working style, not a universal rule or justification to skip reliability and user feedback."
+      "summary": "EO’s joint interview describes David and Chase repeatedly testing products, gaining attention without strong retention, then restricting experiments to the AI-video domain. David acknowledges that early user growth and fundraising did not establish product-market fit; the initial audience partly came from an open-source base. He describes the value of a narrower boundary after too many unrelated experiments. The later avatar product is positioned for people unable to afford conventional ad production, with reported organic growth but no audited retention proof. Keep speakers separate: the Reddit-account/IP-ban anecdote and some rapid-iteration remarks belong to Chase, not David. Neither deceptive demos nor ban evasion should become advice. The July interview predates October’s API and Remix launches."
     },
     {
       "id": "sume-pricing-position",
@@ -12131,6 +12671,111 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "AI"
       ],
       "summary": "Sume’s company page republishes David’s account of early avatar and Clawra launches. He describes shipping quickly, social discovery and a largely developer audience, then the challenge of reaching less technical users. Adoption and impression counts are self-reports. The practical distinction is between initial distribution and making a product accessible to its intended customer."
+    },
+    {
+      "id": "api-launch-thesis",
+      "title": "David’s API launch: commodity infrastructure and application value",
+      "url": "https://x.com/davidim/status/2113316147512897982",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "AI growth",
+        "API",
+        "positioning",
+        "launch",
+        "pricing",
+        "moat"
+      ],
+      "summary": "David launches Sume API around a zero-markup claim and argues that merely routing models is weak differentiation, while applications can create workflow value. The extended launch copy compares named providers, but those comparisons are his own, specification-dependent claims, not independently verified current prices. This is a clear challenger-positioning example: name a concrete customer frustration and make the proposed difference legible. Original author and timestamp were checked through X syndication; the complete long-post wording was read on a public mirror. Do not repeat accusations about competitors as established facts.",
+      "publishedAt": "2026-10-22"
+    },
+    {
+      "id": "pricing-business-model",
+      "title": "David explains the business behind zero-markup model access",
+      "url": "https://x.com/davidim/status/2113757979740909569",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "pricing",
+        "gross margin",
+        "business model",
+        "workflow",
+        "trust",
+        "API"
+      ],
+      "summary": "David says model access is intended to attract users, with a separate subscription for marketing workflows planned later. He invites users to report mismatches against foundation-model prices and says the API offer is not loss-making. That is his claim and roadmap, not published unit economics or proof the future subscription exists. The useful distinction is between an acquisition hook and the product expected to monetize retained use. Original author/date/preview were verified on X; extended wording was reviewed on a public mirror. His explanations of competitors’ motives remain conjecture.",
+      "publishedAt": "2026-10-23"
+    },
+    {
+      "id": "velocity-and-nrr",
+      "title": "David connects launch velocity with workflow retention",
+      "url": "https://x.com/davidim/status/2115478546630295600",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "retention",
+        "NRR",
+        "AI growth",
+        "workflow",
+        "run rate",
+        "launch"
+      ],
+      "summary": "David reports reaching a $1M annualized revenue run rate six days after launch and states that growth must be followed by becoming part of marketers’ daily work. He proposes shipping weekly to find sticky workflows and explicitly names net revenue retention. Six days extrapolated into a run rate is not a year of earned recurring revenue or evidence of durable retention. The much larger future figure in the post is rhetoric, not a forecast to repeat. Original author/date/preview were checked on X; extended text was reviewed on a public mirror.",
+      "publishedAt": "2026-10-28"
+    },
+    {
+      "id": "remix-launch",
+      "title": "Sume Remix launch: a familiar workflow and explicit entry offer",
+      "url": "https://x.com/davidim/status/2114764093425119289",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "product demo",
+        "positioning",
+        "AI video",
+        "pricing",
+        "launch"
+      ],
+      "summary": "David’s Remix announcement presents a familiar video workflow with a pay-as-you-go entry offer and a direct competitor comparison. This is evidence of his concise, confrontational launch style and preference for a tangible product use case. The quoted savings are dated marketing claims tied to the offered configuration; API costs, web subscriptions and temporary discounts are different comparisons. The post does not verify how a competitor’s internal model works or establish permission to clone third-party content. Complete original post text was checked through X’s public syndication endpoint.",
+      "publishedAt": "2026-10-26"
+    },
+    {
+      "id": "feature-demand-prompt",
+      "title": "David asks the audience which incumbent feature to build next",
+      "url": "https://x.com/davidim/status/2114428835966157219",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "customer research",
+        "feature prioritization",
+        "challenger positioning",
+        "AI growth"
+      ],
+      "summary": "David publicly asks which Higgsfield feature people want Sume to release under its zero-markup positioning. This small but concrete research move turns a broad challenger claim into a request for specific workflow demand. Responses would still need validation through usage and willingness to pay; the question alone does not establish which feature won or what users retained. It is an observed founder tactic, not permission to copy proprietary implementation. Complete original wording and date were verified through X syndication.",
+      "publishedAt": "2026-10-25"
+    },
+    {
+      "id": "remix-technical-report",
+      "title": "David’s technical launch article: solving a concrete workflow defect",
+      "url": "https://x.com/davidim/status/2114814166498525244",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "AI video",
+        "workflow",
+        "technical differentiation",
+        "demo",
+        "pricing",
+        "product"
+      ],
+      "summary": "David’s authored article describes Sume Remix using low-motion frame padding before generation, then removing added frames to preserve timing and restore the original audio. This is a specific workflow-improvement claim behind the cheaper-tool positioning. The pack has not reproduced the implementation or visually verified the examples. Similar public specifications do not prove a competitor’s internal architecture, and the article’s accusations should remain attributed hypotheses. Its price table is explicitly dated, configuration-specific and excludes some discounts; it also differs from other launch copy. Compare current equivalent configurations before quoting savings. The full article text was read through a public mirror, not a full video or code review.",
+      "publishedAt": "2026-10-26"
     }
   ]
 };

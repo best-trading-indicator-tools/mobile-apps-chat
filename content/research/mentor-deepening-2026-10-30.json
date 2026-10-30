@@ -1,0 +1,531 @@
+{
+  "checkedAt": "2026-10-30",
+  "supersedes": "The 21-source snapshot in mentor-expansion-2026-10-30.json remains the initial release record; this file records the deeper follow-up.",
+  "scope": "Six public mentor packs, shared by website chat, MCP and HTTP/portable-skill clients.",
+  "previousSourceCount": 21,
+  "sourceCount": 59,
+  "counting": "One note per canonical source URL. Replaced the Superwall episode-description link with caption research from the same interview; it is counted once. Interview sections and mirrors are not additional sources.",
+  "evidenceMeaning": "verified means original text or captions checked, not audited business claims; curated marks indirect/partial access or publisher takeaways; secondary is an unresolved lead excluded from factual retrieval.",
+  "reviewLimits": [
+    "No full video or podcast is claimed to have been watched. Transcript and automatic-caption review is identified per source.",
+    "Public mirrors and indexed excerpts are disclosed. No private course, gated attachment or unpublished material was accessed.",
+    "Source count is a coverage measure, not a quality score. Revenue, causal claims and voice fidelity are not established by software tests."
+  ],
+  "unresolved": [
+    "Jake: first BodyArmor activation year differs across interviews.",
+    "Shamus: Tom Alder and Personal IPO comparisons do not establish matching posts or attribution windows.",
+    "David Im: dated price comparisons depend on configuration, and launch run rates do not establish retention.",
+    "David Park: the growth-plateau post does not identify the intervention that ended it."
+  ],
+  "personas": [
+    {
+      "slug": "david-park",
+      "previousSourceCount": 3,
+      "sourceCount": 11,
+      "substantialSourceIds": [
+        "influencer-portfolio",
+        "eo-failures-focus",
+        "unicorn-pmf",
+        "growth-channel-playbook"
+      ],
+      "sources": [
+        {
+          "id": "influencer-portfolio",
+          "url": "https://sacra.com/research/david-park-jenni-ai-prosumer-gen-ai/",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "jenni-product",
+          "url": "https://jenni.ai/about",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "digital-science-acquisition",
+          "url": "https://www.digital-science.com/press-releases/digital-science-acquires-jenni-ai/",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "eo-failures-focus",
+          "url": "https://www.eomag.io/article/jenni-ai-david-park",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "unicorn-pmf",
+          "url": "https://www.unicorngrowth.io/p/jenni-ai-product-market-fit",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "decade-of-pivots",
+          "url": "https://www.linkedin.com/posts/davidjpark96_we-had-10-years-of-failure-before-any-semblance-activity-7205340923675746304-xIK0",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "summer-seasonality",
+          "url": "https://www.linkedin.com/posts/davidjpark96_last-year-we-grew-6937-over-summer-break-activity-7201310204167139329-DPfL",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "three-million-arr-paths",
+          "url": "https://www.linkedin.com/posts/davidjpark96_weve-now-passed-1m-arr-with-3-separate-activity-7401714490813431808-1fMy",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "growth-plateau",
+          "url": "https://www.linkedin.com/posts/davidjpark96_10m-arr-so-happy-this-activity-7404925177999876097-t-l3",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "growth-channel-playbook",
+          "url": "https://x.com/Davidjpark96/status/1789773192435060737",
+          "evidence": "curated",
+          "action": "added",
+          "reviewMethod": "Complete authored long post read via FxTwitter public mirror; date and original URL cross-checked with indexed original attribution",
+          "mirrors": [
+            "https://api.fxtwitter.com/status/1789773192435060737",
+            "https://superx.so/creators/Davidjpark96"
+          ]
+        },
+        {
+          "id": "superhuman-growth-channels",
+          "url": "https://www.superhuman.ai/p/david-park-beat-cancer-grew-jenni-ai-3-million-users",
+          "evidence": "curated",
+          "action": "added",
+          "reviewMethod": "Publisher’s written interview takeaways read; full audio/video not reviewed"
+        }
+      ]
+    },
+    {
+      "slug": "matt-gittleson",
+      "previousSourceCount": 4,
+      "sourceCount": 10,
+      "substantialSourceIds": [
+        "superwall-interview",
+        "ugc-operating-guide"
+      ],
+      "sources": [
+        {
+          "id": "citesure-jenni",
+          "url": "https://www.linkedin.com/posts/matthew-gittleson_202526-update-i-became-an-exited-founder-activity-7415022463933186048-O42W",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "hardlaunch-program",
+          "url": "https://hardlaunch.com/",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "hardlaunch-launch",
+          "url": "https://www.linkedin.com/posts/matthew-gittleson_incredibly-proud-to-announce-that-hardlaunch-activity-7470502963137048577-MxHU",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "superwall-interview",
+          "url": "https://www.youtube.com/watch?v=Ca_VnMTosRo",
+          "evidence": "verified",
+          "action": "replaced description with transcript research",
+          "reviewMethod": "YouTube automatic English captions; substantive sections 05:40–38:50 read. Video upload date checked as November 23, 2025; the earlier Spotify listing used December 30.",
+          "replaces": {
+            "id": "superwall-description",
+            "url": "https://open.spotify.com/episode/1J1lAyWp8VY84iMMfwuA4B"
+          }
+        },
+        {
+          "id": "hardlaunch-campaign-outcomes",
+          "url": "https://www.linkedin.com/posts/matthew-gittleson_we-launched-a-ugc-agency-hardlaunch-in-stealth-activity-7475999292856434688-UVIE",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "creator-pipeline",
+          "url": "https://x.com/mattgittleson/status/2105329656568443390",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Complete original X text and timestamp checked via public syndication endpoint"
+        },
+        {
+          "id": "critique-conversion",
+          "url": "https://x.com/mattgittleson/status/2105270837125497207",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Complete original X reply and timestamp checked via public syndication endpoint"
+        },
+        {
+          "id": "ai-creator-talent",
+          "url": "https://x.com/mattgittleson/status/2104634946849812744",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Complete original X post and timestamp checked via public syndication endpoint"
+        },
+        {
+          "id": "ugc-operating-guide",
+          "url": "https://x.com/mattgittleson/status/2107530746923823444",
+          "evidence": "curated",
+          "action": "added",
+          "reviewMethod": "Full X article body read via FxTwitter; article identity/title verified through official X syndication",
+          "mirrors": [
+            "https://api.fxtwitter.com/status/2107530746923823444"
+          ]
+        },
+        {
+          "id": "downloads-not-views",
+          "url": "https://x.com/mattgittleson/status/2073083921890242592",
+          "evidence": "curated",
+          "action": "added",
+          "reviewMethod": "Official X syndication preview verified; complete public post read via FxTwitter; gated attachment not accessed",
+          "mirrors": [
+            "https://api.fxtwitter.com/status/2073083921890242592"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "jake-motyl",
+      "previousSourceCount": 3,
+      "sourceCount": 8,
+      "substantialSourceIds": [
+        "campus-two-layer",
+        "personal-ipo-operations"
+      ],
+      "sources": [
+        {
+          "id": "campus-two-layer",
+          "url": "https://www.netinfluencer.com/how-campuslaunch-turns-sororities-into-brand-distribution-networks-for-gen-z/",
+          "evidence": "verified",
+          "action": "expanded existing note",
+          "reviewMethod": "Full original written interview read, including event-to-ambassador loop, commerce layer and scaling limitations"
+        },
+        {
+          "id": "campus-company",
+          "url": "https://www.linkedin.com/company/campuslaunchhq",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "jake-background",
+          "url": "https://www.linkedin.com/in/jake-motyl",
+          "evidence": "curated",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "personal-ipo-operations",
+          "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/building_a_1m_business_with_cold_outreach_in_one_year_jake_motyl",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Publisher transcript sections 05:00–24:00 and 26:00–43:40 read"
+        },
+        {
+          "id": "campus-launch-account",
+          "url": "https://x.com/jakewilliammo/status/2114703889329238350",
+          "evidence": "curated",
+          "action": "added",
+          "reviewMethod": "Official X author/date/preview verified; full public post read via FxTwitter",
+          "mirrors": [
+            "https://api.fxtwitter.com/status/2114703889329238350"
+          ]
+        },
+        {
+          "id": "ecomm-deliverables",
+          "url": "https://x.com/ecommcowboy/status/2115446738735518117",
+          "evidence": "curated",
+          "action": "added",
+          "reviewMethod": "Complete original publisher recap checked via X syndication; full episode not reviewed"
+        },
+        {
+          "id": "baywatch-onsite",
+          "url": "https://wsvn.com/entertainment/deco-drive/baywatch-reboot-trailer-promo/",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original broadcaster report with on-site interviews read"
+        },
+        {
+          "id": "baywatch-production",
+          "url": "https://www.elitedaily.com/lifestyle/alpha-phi-sorority-baywatch-tiktok-dance",
+          "evidence": "curated",
+          "action": "added",
+          "reviewMethod": "Indexed excerpts of original publisher interviews; full page unavailable"
+        }
+      ]
+    },
+    {
+      "slug": "oliver-brocato",
+      "previousSourceCount": 4,
+      "sourceCount": 12,
+      "substantialSourceIds": [
+        "outcomes-over-dashboard"
+      ],
+      "sources": [
+        {
+          "id": "bustem-identity",
+          "url": "https://bustem.com/about/oliver",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "outcomes-over-dashboard",
+          "url": "https://joinhampton.com/blog/oliver-brocato-bustem",
+          "evidence": "verified",
+          "action": "expanded existing note",
+          "reviewMethod": "Complete original Hampton interview read, including operational failure and quality-control admission"
+        },
+        {
+          "id": "threat-surfaces",
+          "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_bustem-dmca-takedown-brand-protection-activity-7436817346335436800-y8ZG",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "operating-bottleneck",
+          "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-wired-thousands-of-dollars-into-my-company-activity-7501313073966632960-vZJT",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "b2b-sales-reset",
+          "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-went-from-running-an-8-figure-brand-to-activity-7498051612251168768-pdsG",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "ownership-promotion",
+          "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_an-employee-just-told-me-he-wants-to-step-activity-7431760768947331072-DU2t",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "outcome-pricing",
+          "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_hot-take-on-pricing-youre-not-paying-for-activity-7443704467272716288-WPdw",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "founder-progression",
+          "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_my-progression-as-a-founder-by-age-at-activity-7420480494951178240-GHrU",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "premium-positioning",
+          "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-turned-what-was-once-a-dirty-secret-into-activity-7491166205312008192-qCPj",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "cash-and-volatility",
+          "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_one-day-i-woke-up-21-years-old-and-worth-activity-7490097269514407936-38OI",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "attribution-and-channel-fit",
+          "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_bustem-dmca-takedown-brand-protection-activity-7359229506760413186-YcdN",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "in-person-network",
+          "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-almost-didnt-move-to-new-york-before-activity-7471607069339639808-LbJB",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        }
+      ]
+    },
+    {
+      "slug": "shamus-madan",
+      "previousSourceCount": 3,
+      "sourceCount": 8,
+      "substantialSourceIds": [
+        "six-posts",
+        "personal-ipo-workshop"
+      ],
+      "sources": [
+        {
+          "id": "dealroom-method",
+          "url": "https://dealroom.media/",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "six-posts",
+          "url": "https://www.linkedin.com/pulse/i-closed-12m-business-from-six-linkedin-posts-shamus-madan-nu4sc",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "content-interview",
+          "url": "https://www.buzzsprout.com/1966570/episodes/19528560-the-new-york-post-called-him-a-gen-z-digital-mogul-shamus-madan?t=0",
+          "evidence": "curated",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "personal-ipo-workshop",
+          "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/the_3_step_formula_to_making_millions_on_linkedin_shamus_madan",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Publisher transcript read, including workshop sections 02:40–30:48 and 31:52–49:16"
+        },
+        {
+          "id": "pipeline-capacity",
+          "url": "https://www.linkedin.com/posts/shamus-madan_i-just-got-fired-for-generating-12m-in-activity-7485368154764865539-xTmS",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "client-distribution-account",
+          "url": "https://www.linkedin.com/posts/marcbaghadjian_last-year-a-19-year-old-dropout-snuck-into-activity-7513253665483206659-e3vz",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Complete original client/collaborator post read; X account distinguished from LinkedIn publishing platform"
+        },
+        {
+          "id": "college-to-customers",
+          "url": "https://www.linkedin.com/posts/shamus-madan_carnegie-mellon-rejected-me-twice-14-months-activity-7491196836972662786-nj1N",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Original public article or authored post read"
+        },
+        {
+          "id": "evc-metric-conflict",
+          "url": "https://www.linkedin.com/posts/tom-alder_i-just-met-a-20-year-old-who-makes-2myr-activity-7455221490939125761-5kZ3",
+          "evidence": "secondary",
+          "action": "added",
+          "reviewMethod": "Original collaborator post read and compared with founder interview transcript"
+        }
+      ]
+    },
+    {
+      "slug": "david-im",
+      "previousSourceCount": 4,
+      "sourceCount": 10,
+      "substantialSourceIds": [
+        "fast-experiments",
+        "remix-technical-report"
+      ],
+      "sources": [
+        {
+          "id": "sume-founder",
+          "url": "https://f.inc/portfolio/sume/",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "fast-experiments",
+          "url": "https://www.eomag.io/article/sume-david-chase",
+          "evidence": "verified",
+          "action": "expanded existing note",
+          "reviewMethod": "Full original joint interview read with speaker attribution checked"
+        },
+        {
+          "id": "sume-pricing-position",
+          "url": "https://www.sume.com/",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "early-launches",
+          "url": "https://www.linkedin.com/company/sumelabs",
+          "evidence": "verified",
+          "action": "retained from initial release",
+          "reviewMethod": "Initial release source check; access limits are in the canonical library note"
+        },
+        {
+          "id": "api-launch-thesis",
+          "url": "https://x.com/davidim/status/2113316147512897982",
+          "evidence": "curated",
+          "action": "added",
+          "reviewMethod": "Original X author/date/preview verified; extended post read on public mirror",
+          "mirrors": [
+            "https://teapawt.org/davidim/status/2113316147512897982"
+          ]
+        },
+        {
+          "id": "pricing-business-model",
+          "url": "https://x.com/davidim/status/2113757979740909569",
+          "evidence": "curated",
+          "action": "added",
+          "reviewMethod": "Original X author/date/preview verified; extended post read on public mirror",
+          "mirrors": [
+            "https://teapawt.org/davidim/status/2113757979740909569"
+          ]
+        },
+        {
+          "id": "velocity-and-nrr",
+          "url": "https://x.com/davidim/status/2115478546630295600",
+          "evidence": "curated",
+          "action": "added",
+          "reviewMethod": "Original X author/date/preview verified; extended post read on public mirror",
+          "mirrors": [
+            "https://teapawt.org/davidim/status/2115478546630295600"
+          ]
+        },
+        {
+          "id": "remix-launch",
+          "url": "https://x.com/davidim/status/2114764093425119289",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Complete original X post and timestamp checked via public syndication endpoint"
+        },
+        {
+          "id": "feature-demand-prompt",
+          "url": "https://x.com/davidim/status/2114428835966157219",
+          "evidence": "verified",
+          "action": "added",
+          "reviewMethod": "Complete original X post and timestamp checked via public syndication endpoint"
+        },
+        {
+          "id": "remix-technical-report",
+          "url": "https://x.com/davidim/status/2114814166498525244",
+          "evidence": "curated",
+          "action": "added",
+          "reviewMethod": "Complete authored X article read through FxTwitter public mirror; implementation and embedded clips not tested",
+          "mirrors": [
+            "https://api.fxtwitter.com/status/2114814166498525244"
+          ]
+        }
+      ]
+    }
+  ]
+}
