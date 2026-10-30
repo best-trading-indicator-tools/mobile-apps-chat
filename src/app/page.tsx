@@ -23,7 +23,8 @@ const MODE_SAMPLES: Record<ModeId, string> = {
 export default function Home() {
   const podium = RANKED.slice(0, 3);
   const rest = RANKED.slice(3);
-  const featuredFounders = PERSONA_ROSTER.filter(founder => founder.kind !== "expert").slice(0, 12);
+  const featuredFounders = PERSONA_ROSTER.filter(founder => founder.kind !== "expert").slice(0, 24);
+  const founderRows = [featuredFounders.slice(0, 12), featuredFounders.slice(12)];
   return (
     <div className="relative overflow-x-clip">
       <header className="relative z-10 mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-y-3 px-4 sm:px-6 py-5">
@@ -79,13 +80,13 @@ export default function Home() {
           </Link>
         </div>
         <p className="rise mt-4 text-sm text-text">Your first roast is on us · Then bring your own AI key</p>
-        <div className="rise mt-9 flex justify-center -space-x-5 sm:-space-x-3">
-          {featuredFounders.map((f) => (
-            <span key={f.slug} className="relative rounded-full transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:z-10 hover:-translate-y-1 hover:scale-115 motion-reduce:transition-none">
+        <nav aria-label="Featured founder chats" className="rise mt-9 flex flex-col items-center justify-center gap-y-3 lg:flex-row lg:-space-x-3">
+          {founderRows.map((row, index) => <div key={index} className="flex justify-center -space-x-5 sm:-space-x-3">
+            {row.map((f) => <Link key={f.slug} href={`/chat/${f.slug}`} aria-label={`Chat with ${f.name}`} title={f.name} className="relative rounded-full transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:z-10 hover:-translate-y-1 hover:scale-115 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none">
               <Avatar src={f.avatar} name={f.name} size={42} accent="#07070a" ring eager />
-            </span>
-          ))}
-        </div>
+            </Link>)}
+          </div>)}
+        </nav>
       </section>
 
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
