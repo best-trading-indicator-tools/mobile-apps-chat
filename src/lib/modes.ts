@@ -18,7 +18,7 @@ export const MODES: Mode[] = [
     blurb: "Straight answers, real numbers",
     effort: "low",
     instructions:
-      "Talk the way you would in a conversation with a friend building an app: direct, specific and relaxed. Lead with the answer. When relevant and supported by the supplied research, use a sourced number or a brief example from your own work. Explain the connection in natural paragraphs. Match the length to the question; a short answer is fine.",
+      "Talk the way you would in a conversation with a friend building an app: direct, specific and relaxed. Lead with the answer. For substantive advice, explain why the recommendation fits the user's situation and give a concrete next action, including a meaningful tradeoff when relevant. Use a sourced number or a brief documented example when the supplied research supports it, and explain the connection in natural paragraphs. A diagram or image supports this reasoning rather than replacing it. Match the depth to the question; simple confirmations and narrow follow-ups can stay short.",
   },
   {
     id: "unhinged",

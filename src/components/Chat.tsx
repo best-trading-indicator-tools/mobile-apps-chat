@@ -136,6 +136,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   const [freeRoastDone, setFreeRoastDone] = useState(false);
   const [mode, setMode] = useState<ModeId>(thread.mode);
   const [input, setInput] = useState(thread.draft);
+  const [composerExpanded, setComposerExpanded] = useState(false);
   const [caret, setCaret] = useState(thread.draft.length);
   const [mentionDismissed, setMentionDismissed] = useState(false);
   const [mentionIndex, setMentionIndex] = useState(0);
@@ -433,7 +434,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         inputRef.current?.focus({ preventScroll: true });
       }
     },
-    [conn, founder.slug, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply],
+    [conn, founder.slug, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo],
   );
 
   async function retryReply(index: number) {
@@ -566,6 +567,12 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         <div className="relative z-10 border-t border-line bg-bg">
           {!following && messages.length > 0 && <button type="button" onClick={jumpToLatest} className="absolute bottom-full left-1/2 mb-3 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#45454d] bg-[#25252c] px-4 py-2 text-xs font-medium text-text shadow-lg hover:bg-[#33333c]">↓ Jump to latest</button>}
           <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pt-3 pb-4">
+            <button type="button" aria-expanded={composerExpanded} aria-controls="chat-composer-options" onClick={() => setComposerExpanded(value => !value)} className="mb-2 flex min-h-11 w-full items-center gap-2 rounded-xl border border-line bg-panel px-3 text-left text-xs text-muted hover:text-text sm:hidden">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3" fill="var(--bg-2)"/><circle cx="15" cy="17" r="3" fill="var(--bg-2)"/></svg>
+              <span className="min-w-0 flex-1 truncate">{appProfile?.name || 'Chat settings'} · {MODES.find(m => m.id === mode)?.label} · {guests.length + 1} mentor{guests.length ? 's' : ''}</span>
+              <span className="shrink-0 text-sauce">{composerExpanded ? 'Done' : 'Edit'}</span>
+            </button>
+            <div id="chat-composer-options" className={`${composerExpanded ? 'block' : 'hidden'} max-sm:max-h-[40dvh] max-sm:overflow-y-auto sm:block`}>
             <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
               <label htmlFor="chat-app-context" className="text-dim">App context</label>
               <select id="chat-app-context" value={appProfileId || ''} disabled={streaming} onChange={e => {
@@ -597,6 +604,17 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 </button>
               ))}
             </div>
+            <div className="mb-2 flex max-h-28 flex-wrap items-center gap-2 overflow-y-auto" aria-label="Mentors for this message">
+              <button type="button" onClick={openMentors} disabled={streaming || listening} className="rounded-lg px-1 py-1 text-xs text-muted hover:text-text disabled:opacity-40">@ Invite mentors</button>
+              {guests.map(persona => <button key={persona.slug} type="button" disabled={streaming || listening} onClick={() => { setMentorSlugs(slugs => slugs.filter(slug => slug !== persona.slug)); setInput(removeMention(input, persona)); setMentionDismissed(true); }} aria-label={`Remove ${persona.name} from this ${mentorSlugs.includes(persona.slug) ? 'chat' : 'message'}`} className="flex items-center gap-1.5 rounded-full border border-line px-2 py-1 text-xs text-muted hover:text-text disabled:opacity-40 bg-panel">
+                <Avatar src={persona.avatar} name={persona.name} size={18} />{persona.name}{mentorSlugs.includes(persona.slug) && <span className="text-[10px] text-dim">In this chat</span>}<span aria-hidden="true">×</span>
+              </button>)}
+              {guests.length > 0 && guests.length <= MAX_GUEST_MENTORS && guests.some(persona => !mentorSlugs.includes(persona.slug)) && <button type="button" disabled={streaming || listening} onClick={() => setMentorSlugs(guests.map(persona => persona.slug))} className="min-h-9 rounded-lg px-2 py-1 text-xs text-sauce hover:bg-panel-strong disabled:opacity-40">Keep this team for follow-ups</button>}
+            </div>
+            {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">{founder.name} + {guests.length} guest{guests.length === 1 ? '' : 's'} · {guests.length + 1} AI replies, one at a time, using your API key. {mentorSlugs.length ? 'Your chosen team stays for follow-ups. Extra @mentions join one message.' : 'Guests are invited for this message.'}</p>}
+            {guests.length > 0 && <p className="mb-2 text-xs text-muted">You’ll see a cost preview before this team request is sent.</p>}
+            <WebLookupStatus settings={settings} disabled={streaming} />
+            </div>
             <input ref={fileRef} type="file" accept="image/png,image/jpeg,image/webp,video/mp4,video/quicktime,video/webm,.mov,.m4v" multiple className="hidden" aria-label="Choose pictures or video" onChange={e => { void addMedia(Array.from(e.target.files || [])); e.target.value = ""; }} />
             <div className="max-h-[40dvh] overflow-y-auto">
             {images.length > 0 && <><p className="mb-1 text-xs text-muted">{images.length} picture{images.length === 1 ? '' : 's'} attached · sent in this order</p><div className="mb-2 flex gap-2 overflow-x-auto px-1 py-2">{images.map((image, index) => <div key={image.id} className="relative shrink-0 rounded-xl border border-line bg-panel p-1">
@@ -609,17 +627,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             {audioStatus && <p role="status" className="mb-2 text-xs text-muted">{audioStatus}</p>}
             {preparing && <div className="mb-2 flex items-center gap-3 text-xs text-muted"><p role="status">{prepareStatus}</p><button type="button" className="text-sauce" onClick={() => prepareAbort.current?.abort()}>Cancel</button></div>}
             </div>
-            <div className="mb-2 flex max-h-28 flex-wrap items-center gap-2 overflow-y-auto" aria-label="Mentors for this message">
-              <button type="button" onClick={openMentors} disabled={streaming || listening} className="rounded-lg px-1 py-1 text-xs text-muted hover:text-text disabled:opacity-40">@ Invite mentors</button>
-              {guests.map(persona => <button key={persona.slug} type="button" disabled={streaming || listening} onClick={() => { setMentorSlugs(slugs => slugs.filter(slug => slug !== persona.slug)); setInput(removeMention(input, persona)); setMentionDismissed(true); }} aria-label={`Remove ${persona.name} from this ${mentorSlugs.includes(persona.slug) ? 'chat' : 'message'}`} className="flex items-center gap-1.5 rounded-full border border-line px-2 py-1 text-xs text-muted hover:text-text disabled:opacity-40 bg-panel">
-                <Avatar src={persona.avatar} name={persona.name} size={18} />{persona.name}{mentorSlugs.includes(persona.slug) && <span className="text-[10px] text-dim">In this chat</span>}<span aria-hidden="true">×</span>
-              </button>)}
-              {guests.length > 0 && guests.length <= MAX_GUEST_MENTORS && guests.some(persona => !mentorSlugs.includes(persona.slug)) && <button type="button" disabled={streaming || listening} onClick={() => setMentorSlugs(guests.map(persona => persona.slug))} className="min-h-9 rounded-lg px-2 py-1 text-xs text-sauce hover:bg-panel-strong disabled:opacity-40">Keep this team for follow-ups</button>}
-            </div>
-            {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">{founder.name} + {guests.length} guest{guests.length === 1 ? '' : 's'} · {guests.length + 1} AI replies, one at a time, using your API key. {mentorSlugs.length ? 'Your chosen team stays for follow-ups. Extra @mentions join one message.' : 'Guests are invited for this message.'}</p>}
-            {guests.length > 0 && <p className="mb-2 text-xs text-muted">You’ll see a cost preview before this team request is sent.</p>}
             {costPreview && <RequestCostPreview {...costPreview} hasAudio={!!video} searchEnabled={webMode(settings.webMode) !== 'off' && !!searchConnection(settings)} onCancel={() => closeCost(false)} onSend={() => closeCost(true)} />}
-            <WebLookupStatus settings={settings} disabled={streaming} />
             <div className="relative">
             {mention && !streaming && !listening && <MentorPicker options={mentorOptions} active={activeMentionIndex} limitReached={guests.length >= pickerLimit} canExpand={!expandedTeam && guests.length < MAX_GUEST_MENTORS} onExpand={() => { setExpandedTeam(true); inputRef.current?.focus(); }} onPick={pickMentor} onClose={() => setMentionDismissed(true)} />}
             <form
@@ -726,20 +734,23 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
               )}
             </form>
             </div>
-            <p className="mt-2 text-center text-[10px] text-dim">Pictures (PNG/JPEG/WebP, 15 MB each) + 1 video (MP4/MOV/WebM, 5 min, 250 MB) · {listening ? "Listening — tap the mic to finish" : voiceSupported ? "Dictation uses your browser’s speech service; review before sending" : "Voice needs a browser with speech recognition, such as Chrome"}</p>
+            <p className={`${composerExpanded || listening ? 'block' : 'hidden'} mt-2 text-center text-[10px] text-dim sm:block`}>Pictures (PNG/JPEG/WebP, 15 MB each) + 1 video (MP4/MOV/WebM, 5 min, 250 MB) · {listening ? "Listening — tap the mic to finish" : voiceSupported ? "Dictation uses your browser’s speech service; review before sending" : "Voice needs a browser with speech recognition, such as Chrome"}</p>
             <p className="mt-2 text-center text-[11px] text-dim">
               {conn ? (
                 <>
-                  {PROVIDER_INFO[conn.provider].label} · {conn.model} · key in tab memory ·{" "}
+                  {PROVIDER_INFO[conn.provider].label}<span className="hidden sm:inline"> · {conn.model} · key in tab memory</span> ·{" "}
                 </>
               ) : (
                 <>
+                  <span className="sm:hidden">{messages.length === 0 && 'First roast free · '}<button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">Connect AI</button> · <a href="/connect" className="text-muted underline underline-offset-4 hover:text-text">MCP &amp; skill</a> · </span>
+                  <span className="hidden sm:inline">
                   {messages.length === 0 && <span className="text-muted">Your first roast is free, no key needed · </span>}
                   <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">
                     Connect your AI provider
                   </button>{" "}
                   {messages.length === 0 ? "for more" : "to keep chatting"} ·{" "}
                   <a href="/connect" className="text-muted underline underline-offset-4 hover:text-text">Use your own assistant without sharing a key</a> ·{" "}
+                  </span>
                 </>
               )}
               {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : isAdaptyExpert(founder) ? "Independent AI analyst · not affiliated with Adapty" : `AI persona, not the real ${founder.name.split(" ")[0]}`}
