@@ -1,14 +1,15 @@
 import type { Nodes, Paragraph, PhrasingContent, Root } from 'mdast';
 
 // Display only. Saved messages, source URLs and provider context stay untouched.
-export function withoutEmDashes(text: string): string {
+export function withoutEmDashes(text: string, atStart = true): string {
   // Keep literal quotations and URLs exact; new replies are prompted to paraphrase
   // rather than quote an em dash. Inline/fenced code is excluded by the AST walker.
+  // A text node that follows bold text or a link is mid-sentence: keep its leading comma.
   return text.split(/(“[^”]*”|"[^"]*"|https?:\/\/[^\s]+)/g).map((part, index) => index % 2 ? part : part
     .replace(/(\d)\s*—\s*(?=[$€£]?\d)/g, '$1 to ')
     .replace(/[ \t]*—+[ \t]*/g, ', ')
     .replace(/([,;:.!?])[ \t]*,[ \t]*/g, '$1 ')
-    .replace(/^, /, '')).join('');
+    .replace(/^, /, index === 0 && atStart ? '' : ', ')).join('');
 }
 
 function visibleText(node: Nodes): string {
@@ -16,12 +17,12 @@ function visibleText(node: Nodes): string {
   return 'children' in node ? node.children.map(visibleText).join('') : '';
 }
 
-function cleanPunctuation(node: Nodes) {
+function cleanPunctuation(node: Nodes, position = 0) {
   if (node.type === 'blockquote' || node.type === 'code' || node.type === 'inlineCode') return;
   // Autolinks display the actual URL, which must remain exact.
   if (node.type === 'link' && visibleText(node) === node.url) return;
-  if (node.type === 'text') node.value = withoutEmDashes(node.value);
-  if ('children' in node) node.children.forEach(cleanPunctuation);
+  if (node.type === 'text') node.value = withoutEmDashes(node.value, position === 0);
+  if ('children' in node) node.children.forEach((child, index) => cleanPunctuation(child, index));
 }
 
 function splitParagraph(node: Paragraph): Paragraph[] {

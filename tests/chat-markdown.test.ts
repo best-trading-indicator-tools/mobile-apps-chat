@@ -47,6 +47,10 @@ test('removes prose em dashes but preserves literal code, exact quotes and URL d
   assert.match(content(tree), /“Quoted—exactly\.”/);
   assert.equal(content(nodes(tree, 'blockquote')[0]), 'A verbatim quote — preserved.');
   assert.equal(withoutEmDashes('What next — and why?'), 'What next, and why?');
+  // An em dash right after bold text or a link must not glue the words together.
+  assert.equal(content(renderTree('A **28.1% median across regions**—measured within 30 days.')), 'A 28.1% median across regions, measured within 30 days.');
+  assert.equal(content(renderTree('See [the report](https://example.com) — then decide.')), 'See the report, then decide.');
+  assert.equal(content(renderTree('— Opening dash.')), 'Opening dash.');
 });
 
 test('streaming does not reshuffle paragraphs; completed replies format deterministically', () => {
