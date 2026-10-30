@@ -10,7 +10,7 @@ export function mentorParticipants(raw: unknown, targetSlug: string, hostSlug: u
   if (typeof hostSlug !== 'string' || !getFounder(hostSlug) || !Array.isArray(raw) || !raw.length
     || raw.length > MAX_GUEST_MENTORS + 1 || raw.some(slug => typeof slug !== 'string' || !getFounder(slug))
     || new Set(raw).size !== raw.length || raw[0] !== hostSlug || !raw.includes(targetSlug)) {
-    throw new Error('Choose the chat persona and up to 3 guest mentors.');
+    throw new Error(`Choose the chat persona and up to ${MAX_GUEST_MENTORS} guest mentors.`);
   }
   return raw;
 }

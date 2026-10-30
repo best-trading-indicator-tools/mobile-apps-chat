@@ -1,6 +1,7 @@
 import type { Founder } from './founders';
 
-export const MAX_GUEST_MENTORS = 3;
+export const DEFAULT_MENTOR_TEAM_SIZE = 3;
+export const MAX_GUEST_MENTORS = 7;
 const TOKEN = /(^|[\s(])@([a-z0-9][a-z0-9_-]*)/gi;
 
 export function mentionedMentors(text: string, roster: Founder[], hostSlug: string): Founder[] {

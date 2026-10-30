@@ -37,7 +37,7 @@ import { splitReply, followupSuggestions } from "@/lib/chat-followups";
 import { APPLE_GUIDELINES_URL } from "@/lib/apple-policy-types";
 
 import { MentorPicker } from "@/components/MentorPicker";
-import { mentionAtCaret, conversationMentors, mentorMatches, removeMention, MAX_GUEST_MENTORS } from "@/lib/mentor-mentions";
+import { mentionAtCaret, conversationMentors, mentorMatches, removeMention, MAX_GUEST_MENTORS, DEFAULT_MENTOR_TEAM_SIZE } from "@/lib/mentor-mentions";
 import { runMentorRound } from "@/lib/mentor-round";
 import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
 import { prepareAppContext } from "@/lib/app-profile-media";
@@ -141,6 +141,8 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   const [mentionIndex, setMentionIndex] = useState(0);
   const [mentorSlugs, setMentorSlugs] = useState(thread.mentorSlugs || []);
   const guests = conversationMentors(input, roster, founder.slug, mentorSlugs);
+  const [expandedTeam, setExpandedTeam] = useState(() => guests.length >= DEFAULT_MENTOR_TEAM_SIZE);
+  const pickerLimit = expandedTeam ? MAX_GUEST_MENTORS : DEFAULT_MENTOR_TEAM_SIZE - 1;
   const mention = !mentionDismissed ? mentionAtCaret(input, caret) : null;
   const mentorOptions = mentorMatches(roster, mention?.query || '', [founder.slug, ...guests.map(p => p.slug)]);
   const activeMentionIndex = Math.min(mentionIndex, Math.max(0, mentorOptions.length - 1));
@@ -184,7 +186,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   }
 
   function pickMentor(persona: Founder) {
-    if (!mention || guests.length >= MAX_GUEST_MENTORS) return;
+    if (!mention || guests.length >= pickerLimit) return;
     const before = input.slice(0, mention.start);
     const insertion = `@${persona.slug} `;
     updateInput(before + insertion + input.slice(mention.end), before.length + insertion.length);
@@ -338,7 +340,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         return;
       }
       const invited = conversationMentors(text, roster, founder.slug, mentorSlugs);
-      if (invited.length > MAX_GUEST_MENTORS) { setError("Invite up to 3 guest mentors per message."); return; }
+      if (invited.length > MAX_GUEST_MENTORS) { setError(`Invite up to ${MAX_GUEST_MENTORS + 1} mentors including your host.`); return; }
       const participants = freeRoast ? [founder.slug] : [founder.slug, ...invited.map(p => p.slug)];
       if (messages.length + 1 + participants.length > 40) { setError("This conversation is full. Start a new chat to keep going."); return; }
       if (recognitionRef.current) {
@@ -602,18 +604,19 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             {audioStatus && <p role="status" className="mb-2 text-xs text-muted">{audioStatus}</p>}
             {preparing && <div className="mb-2 flex items-center gap-3 text-xs text-muted"><p role="status">{prepareStatus}</p><button type="button" className="text-sauce" onClick={() => prepareAbort.current?.abort()}>Cancel</button></div>}
             </div>
-            <div className="mb-2 flex flex-wrap items-center gap-2" aria-label="Mentors for this message">
+            <div className="mb-2 flex max-h-28 flex-wrap items-center gap-2 overflow-y-auto" aria-label="Mentors for this message">
               <button type="button" onClick={openMentors} disabled={streaming || listening} className="rounded-lg px-1 py-1 text-xs text-muted hover:text-text disabled:opacity-40">@ Invite mentors</button>
               {guests.map(persona => <button key={persona.slug} type="button" disabled={streaming || listening} onClick={() => { setMentorSlugs(slugs => slugs.filter(slug => slug !== persona.slug)); setInput(removeMention(input, persona)); setMentionDismissed(true); }} aria-label={`Remove ${persona.name} from this ${mentorSlugs.includes(persona.slug) ? 'chat' : 'message'}`} className="flex items-center gap-1.5 rounded-full border border-line px-2 py-1 text-xs text-muted hover:text-text disabled:opacity-40 bg-panel">
                 <Avatar src={persona.avatar} name={persona.name} size={18} />{persona.name}{mentorSlugs.includes(persona.slug) && <span className="text-[10px] text-dim">In this chat</span>}<span aria-hidden="true">×</span>
               </button>)}
+              {guests.length > 0 && guests.length <= MAX_GUEST_MENTORS && guests.some(persona => !mentorSlugs.includes(persona.slug)) && <button type="button" disabled={streaming || listening} onClick={() => setMentorSlugs(guests.map(persona => persona.slug))} className="min-h-9 rounded-lg px-2 py-1 text-xs text-sauce hover:bg-panel-strong disabled:opacity-40">Keep this team for follow-ups</button>}
             </div>
             {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">{founder.name} + {guests.length} guest{guests.length === 1 ? '' : 's'} · {guests.length + 1} AI replies, one at a time, using your API key. {mentorSlugs.length ? 'Your chosen team stays for follow-ups. Extra @mentions join one message.' : 'Guests are invited for this message.'}</p>}
             {guests.length > 0 && <p className="mb-2 text-xs text-muted">You’ll see a cost preview before this team request is sent.</p>}
             {costPreview && <RequestCostPreview {...costPreview} hasAudio={!!video} searchEnabled={webMode(settings.webMode) !== 'off' && !!searchConnection(settings)} onCancel={() => closeCost(false)} onSend={() => closeCost(true)} />}
             <WebLookupStatus settings={settings} disabled={streaming} />
             <div className="relative">
-            {mention && !streaming && !listening && <MentorPicker options={mentorOptions} active={activeMentionIndex} limitReached={guests.length >= MAX_GUEST_MENTORS} onPick={pickMentor} onClose={() => setMentionDismissed(true)} />}
+            {mention && !streaming && !listening && <MentorPicker options={mentorOptions} active={activeMentionIndex} limitReached={guests.length >= pickerLimit} canExpand={!expandedTeam && guests.length < MAX_GUEST_MENTORS} onExpand={() => { setExpandedTeam(true); inputRef.current?.focus(); }} onPick={pickMentor} onClose={() => setMentionDismissed(true)} />}
             <form
               onDragOver={e => { if (e.dataTransfer.types.includes("Files")) { e.preventDefault(); setDragging(true); } }}
               onDragLeave={() => setDragging(false)}
@@ -632,7 +635,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 onSelect={e => setCaret(e.currentTarget.selectionStart)}
                 aria-autocomplete="list"
                 aria-controls={mention && !streaming ? "mentor-options" : undefined}
-                aria-activedescendant={mention && !streaming && guests.length < MAX_GUEST_MENTORS && mentorOptions[activeMentionIndex] ? `mentor-option-${mentorOptions[activeMentionIndex].slug}` : undefined}
+                aria-activedescendant={mention && !streaming && guests.length < pickerLimit && mentorOptions[activeMentionIndex] ? `mentor-option-${mentorOptions[activeMentionIndex].slug}` : undefined}
                 readOnly={listening}
                 maxLength={12000}
                 aria-label="Your message"
@@ -641,7 +644,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                   if (e.nativeEvent.isComposing) return;
                   if (mention && !streaming && !listening) {
                     if (e.key === "Escape") { e.preventDefault(); setMentionDismissed(true); return; }
-                    if (mentorOptions.length && guests.length < MAX_GUEST_MENTORS) {
+                    if (mentorOptions.length && guests.length < pickerLimit) {
                       if (e.key === "ArrowDown" || e.key === "ArrowUp") {
                         e.preventDefault();
                         const next = (activeMentionIndex + (e.key === "ArrowDown" ? 1 : -1) + mentorOptions.length) % mentorOptions.length;

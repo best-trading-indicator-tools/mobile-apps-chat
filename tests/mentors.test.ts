@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { setImmediate as nextTurn } from 'node:timers/promises';
-import { mentionedMentors, mentionAtCaret, mentorMatches, removeMention } from '../src/lib/mentor-mentions';
+import { mentionedMentors, mentionAtCaret, mentorMatches, removeMention, MAX_GUEST_MENTORS } from '../src/lib/mentor-mentions';
 import { mentorContext, mentorParticipants } from '../src/lib/mentor-context';
 import { runMentorRound, mentorRequestHistory } from '../src/lib/mentor-round';
 import { getFounder, PERSONA_ROSTER } from '../src/lib/founders';
@@ -50,10 +50,30 @@ test('mentions resolve exact slugs and X handles once, exclude the host and igno
 
 test('server rejects fabricated identities, duplicate guests and oversized cohorts', () => {
  assert.deepEqual(mentorParticipants(participants, 'julia-pintar', host), participants);
- for (const list of [[host, host], [host, 'fake'], [...participants, 'adapty', 'apple-reviewer'], ['marc-louvion', host]]) assert.throws(() => mentorParticipants(list, host, host));
+ const expanded = [host, ...PERSONA_ROSTER.filter(p => p.slug !== host).slice(0, MAX_GUEST_MENTORS).map(p => p.slug)];
+ assert.deepEqual(mentorParticipants(expanded, expanded.at(-1)!, host), expanded);
+ for (const list of [[host, host], [host, 'fake'], [...expanded, PERSONA_ROSTER.find(p => !expanded.includes(p.slug))!.slug], ['marc-louvion', host]]) assert.throws(() => mentorParticipants(list, host, host));
  assert.throws(() => mentorParticipants([host], 'julia-pintar', host));
  assert.throws(() => cleanMessages([{ role: 'user', content: 'x' }, { role: 'assistant', content: 'x', personaSlug: 'fake' }, { role: 'user', content: 'next' }]));
  assert.throws(() => cleanMessages([{ role: 'user', content: 'x', personaSlug: host }]));
+});
+
+test('an eight-mentor team persists and streams every reply once in invitation order', async () => {
+ const team = [host, ...PERSONA_ROSTER.filter(p => p.slug !== host).slice(0, 7).map(p => p.slug)];
+ const data = new Map<string, string>();
+ const storage = { get length() { return data.size; }, key: (i: number) => [...data.keys()][i] || null, getItem: (k: string) => data.get(k) || null, setItem: (k: string, v: string) => { data.set(k, v); }, removeItem: (k: string) => { data.delete(k); } };
+ const repo = new ChatHistory(storage, team);
+ const chat = repo.create(host, 'normal');
+ repo.update(host, chat.id, { messages: [], draft: 'Brainstorm my launch', mode: 'normal', mentorSlugs: team.slice(1) });
+ const restored = new ChatHistory(storage, team).getSnapshot().conversations[0];
+ assert.deepEqual(restored.mentorSlugs, team.slice(1));
+ const called: string[] = [], completed: string[] = [];
+ await runMentorRound({ history: [{ role: 'user', content: restored.draft }], hostSlug: host, participants: team, connection,
+  mode: 'normal', signal: new AbortController().signal,
+  request: async (_url, init) => { const body = JSON.parse(String(init?.body)); called.push(body.slug); assert.deepEqual(body.participants, team); return replyResponse(); },
+  onReply: (slug, message) => { if (message.replyStatus === 'complete') completed.push(slug); } });
+ assert.deepEqual(called, team);
+ assert.deepEqual(completed, team);
 });
 
 test('history preserves guest identities and keeps other mentors out of the target assistant role', () => {

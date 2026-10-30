@@ -5,6 +5,7 @@ import type { ImageAttachment } from "./chat-types";
 import { cleanGeneratedTitle, fallbackTitle, hasTitleContext } from "./chat-titles";
 import { cleanApplePolicyCheck, type ApplePolicyCheck } from "./apple-policy-types";
 import { cleanWebLookup, type WebLookup } from './web-lookup';
+import { MAX_GUEST_MENTORS } from './mentor-mentions';
 
 export type HistoryMessage = {
   role: "user" | "assistant";
@@ -88,7 +89,7 @@ export function savedMessages(value: unknown): HistoryMessage[] {
 export const conversationTitle = fallbackTitle;
 
 function savedMentors(value: unknown, host: string, slugs: Set<string>): string[] {
-  return Array.isArray(value) ? [...new Set(value.filter((slug): slug is string => typeof slug === 'string' && slug !== host && slugs.has(slug)))].slice(0, 2) : [];
+  return Array.isArray(value) ? [...new Set(value.filter((slug): slug is string => typeof slug === 'string' && slug !== host && slugs.has(slug)))].slice(0, MAX_GUEST_MENTORS) : [];
 }
 
 function parseConversation(raw: string | null, slugs: Set<string>): Conversation | null {
