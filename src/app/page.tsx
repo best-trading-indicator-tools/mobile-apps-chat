@@ -149,11 +149,11 @@ export default function Home() {
             </h2>
           </div>
           <p id="demo-description" className="max-w-md text-sm leading-relaxed text-muted sm:text-base">
-            Pick an app. Get three mentor perspectives. Then ask David Attias for an ASO roast. See the whole flow in under a minute.
+            Explore one app idea with the AI personas of Marc Lou, Matt Epstein and Zach from Cal AI. Then ask Zach for an ASO roast—all in under a minute.
           </p>
         </div>
         <DemoVideo />
-        <p className="mt-4 text-center text-xs text-muted">Cal AI · Three mentors · One focused roast</p>
+        <p className="mt-4 text-center text-xs text-muted">Marc Lou · Matt Epstein · Zach from Cal AI</p>
       </section>
 
       {/* Leaderboard */}

@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 
-const DEMO_SRC = "/demo/gimme-the-sauce-demo-v1.mp4";
+const DEMO_SRC = "/demo/gimme-the-sauce-demo-v2.mp4";
 
 export function DemoVideo() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -31,8 +31,8 @@ export function DemoVideo() {
           controls={started}
           playsInline
           preload="none"
-          poster="/demo/gimme-the-sauce-demo-v1.webp"
-          aria-label="GimmeTheSauce demo: app setup, three mentor answers and an ASO roast"
+          poster="/demo/gimme-the-sauce-demo-v2.webp"
+          aria-label="GimmeTheSauce demo: Marc Louvion, Matt Epstein and Zach Yadegari’s AI personas, followed by an ASO roast"
           aria-describedby="demo-description"
           tabIndex={started ? 0 : -1}
           className="block aspect-video w-full bg-bg focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-sauce"
