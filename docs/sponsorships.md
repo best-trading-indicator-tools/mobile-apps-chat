@@ -99,7 +99,9 @@ The completion page verifies payment and eligibility with Stripe. It does not
 activate ads itself. Public endpoints return approved creative only, never billing
 PII, API keys, customer records or chat content. External advertiser logos load in
 the browser with no referrer; normal image requests still disclose the viewer's
-IP to that image host. There are no advertiser tracking scripts or click analytics.
+IP to that image host. There are no advertiser tracking scripts. Sauce's own cookieless
+Vercel Web Analytics counts `Sponsor Shown` and `Sponsor Click` events by brand, plus
+`Sponsor Checkout` starts. These are aggregate counts, not per-person tracking.
 
 ## Chat placement frequency
 
@@ -121,8 +123,10 @@ The browser-local ledger stores chat IDs, counts and frequency timestamps only.
 Web Locks serialize claims across tabs. Missing locks, blocked storage or corrupt
 ledger data suppress the card. A hidden tab cannot claim a placement. Clearing
 browser data resets local caps. Placement reservations are conservative; these
-are not measured impressions and must not be reported to sponsors as delivery.
-No analytics or third-party advertising scripts are introduced.
+are not measured impressions. Report delivery to sponsors only from the `Sponsor Shown`
+and `Sponsor Click` counts in Vercel Web Analytics, and say they are aggregate,
+cookieless counts (ad blockers can suppress them). No third-party advertising scripts
+are introduced.
 
 ## Public checkout product
 

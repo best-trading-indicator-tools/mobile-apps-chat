@@ -1,6 +1,7 @@
 'use client';
 
 import { useRef, useState } from 'react';
+import { countUsage } from '@/lib/usage';
 
 export function SponsorPayButton({ monthlyPrice, className = '' }: { monthlyPrice?: number; className?: string }) {
   const requestId = useRef('');
@@ -9,6 +10,7 @@ export function SponsorPayButton({ monthlyPrice, className = '' }: { monthlyPric
   async function checkout() {
     if (busy) return;
     setBusy(true); setError('');
+    countUsage({ name: 'Sponsor Checkout' });
     requestId.current ||= crypto.randomUUID();
     try {
       const response = await fetch('/api/sponsorship/public-checkout', {

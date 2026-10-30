@@ -1,11 +1,14 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { zipSync, strToU8 } from 'fflate';
+import { countServerUsage } from '@/lib/usage-server';
 
 export async function GET(request: Request) {
   const root = join(process.cwd(), 'skills/sauce-mentors');
   const skill = await readFile(join(root, 'SKILL.md'), 'utf8');
-  if (new URL(request.url).searchParams.get('format') === 'markdown') {
+  const markdown = new URL(request.url).searchParams.get('format') === 'markdown';
+  countServerUsage(request, 'Skill Download', { format: markdown ? 'markdown' : 'zip' });
+  if (markdown) {
     return new Response(skill, { headers: { 'Content-Type': 'text/markdown; charset=utf-8', 'Cache-Control': 'public, max-age=300', 'X-Content-Type-Options': 'nosniff' } });
   }
   // Literal file paths let Next's file tracer include the complete downloadable skill.

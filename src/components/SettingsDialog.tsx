@@ -16,6 +16,7 @@ import { openWelcome } from "./onboarding-store";
 import { trapDialogFocus } from "./dialog-focus";
 import { isSearchProvider } from '@/lib/web-lookup';
 import { WebSearchSettings } from './WebLookup';
+import { countUsage } from '@/lib/usage';
 
 export function SettingsDialog() {
   const router = useRouter();
@@ -106,6 +107,7 @@ export function SettingsDialog() {
         models: { ...current.models, [tab]: data.models },
         model: { ...current.model, [tab]: data.models[0] },
       });
+      countUsage({ name: 'Key Connected', props: { provider: tab, purpose: forSearch ? 'search' : 'chat' } });
       setDraft("");
     } catch (e) {
       if (!check.signal.aborted && connectionCheck.current === check) setError(e instanceof Error ? e.message : "Couldn't verify that key.");

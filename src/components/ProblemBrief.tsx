@@ -11,6 +11,7 @@ import { getChatHistory } from './chat-history-store';
 import { useAppProfiles, openAppProfiles } from './app-profile-store';
 import { activeConnection, openSettings, useSettings } from './settings-store';
 import { requestMentorMatch } from '@/lib/mentor-match-request';
+import { countUsage } from '@/lib/usage';
 
 const field = 'w-full rounded-xl border border-line-strong bg-[#0b0b0e] px-3 py-2.5 text-sm outline-none focus:border-sauce';
 export function ProblemBrief({ roster }: { roster: Founder[] }) {
@@ -50,6 +51,7 @@ export function ProblemBrief({ roster }: { roster: Founder[] }) {
       const mentors = recommendMentors({ ...brief, topicId: main.id, secondaryTopicId: related?.id, team: true }, roster);
       setError(''); setSelection(null);
       setAnalysis({ key: inputKey, source: 'local', route: { topicId: main.id, secondaryTopicId: related?.id || null, reasoning: main.description, clarification: null, mentors } });
+      countUsage({ name: 'Mentors Matched', props: { mentors: mentors.length, source: 'local' } });
       return true;
   }
   function cancelMatch() {
@@ -66,7 +68,9 @@ export function ProblemBrief({ roster }: { roster: Founder[] }) {
     try {
       const matched = await requestMentorMatch({ provider: connection.provider, model: connection.model, problem, stage: brief.stage, product, app }, connection.apiKey, ctrl.signal);
       ctrl.signal.throwIfAborted();
-      setAnalysis({ key: inputKey, source: 'ai', route: cleanProblemRoute(matched, roster) });
+      const matchedRoute = cleanProblemRoute(matched, roster);
+      setAnalysis({ key: inputKey, source: 'ai', route: matchedRoute });
+      countUsage({ name: 'Mentors Matched', props: { mentors: matchedRoute.mentors.length, source: 'ai' } });
     } catch (e) { if (!ctrl.signal.aborted) setError((e as Error).message); }
     finally { if (analysisAbort.current === ctrl) { analysisAbort.current = null; setBusy(null); } }
   }

@@ -1,9 +1,10 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type MouseEvent } from 'react';
 import type { HistoryMessage } from '@/lib/chat-history';
 import { claimSponsor, completedSponsorRounds, FIRST_SPONSOR_ROUND, HOUSE_SPONSOR_ID, readSponsorLedger, recordSponsorProgress, SPONSOR_STORAGE_KEY } from '@/lib/sponsor-placement';
 import { SponsorCard } from './SponsorCard';
+import { countUsage } from '@/lib/usage';
 import type { SponsorAd } from '@/lib/sponsors/types';
 
 async function offerPlacement(key: string, baseline: number, completed: number, cancelled: () => boolean): Promise<SponsorAd | 'house' | null> {
@@ -43,11 +44,18 @@ export function ChatSponsorPlacement({ conversationId, messages, streaming }: { 
     if (streaming || completed <= baseline.current) return;
     let cancelled = false;
     void offerPlacement(`chat:${conversationId}`, baseline.current, completed, () => cancelled).then(placement => {
-      if (placement && !cancelled) { setAd(placement === 'house' ? undefined : placement); setPlacementLength(messages.length); }
+      if (placement && !cancelled) {
+        setAd(placement === 'house' ? undefined : placement); setPlacementLength(messages.length);
+        countUsage({ name: 'Sponsor Shown', props: { brand: placement === 'house' ? 'house' : placement.brand } });
+      }
     });
     return () => { cancelled = true; };
   }, [completed, conversationId, messages.length, streaming]);
   // It leaves when a new round starts; it never follows streaming answers down the page.
   if (streaming || placementLength !== messages.length) return null;
-  return <div className="mt-7"><SponsorCard ad={ad} onDismiss={() => setPlacementLength(null)} /></div>;
+  // Counts link opens only; the dismiss button is not a click-through.
+  const countClick = (event: MouseEvent) => {
+    if ((event.target as Element).closest('a')) countUsage({ name: 'Sponsor Click', props: { brand: ad?.brand ?? 'house' } });
+  };
+  return <div className="mt-7" onClickCapture={countClick} onAuxClick={countClick}><SponsorCard ad={ad} onDismiss={() => setPlacementLength(null)} /></div>;
 }

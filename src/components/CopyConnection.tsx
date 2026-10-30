@@ -1,12 +1,13 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
+import { countUsage } from '@/lib/usage';
 
 export function CopyConnection({ text, label = 'Copy' }: { text: string; label?: string }) {
   const [status, setStatus] = useState<'idle' | 'copied' | 'failed'>('idle');
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
   async function copy() {
-    try { await navigator.clipboard.writeText(text); setStatus('copied'); }
+    try { await navigator.clipboard.writeText(text); setStatus('copied'); countUsage({ name: 'Connection Copied', props: { item: label } }); }
     catch { setStatus('failed'); }
     if (timer.current) clearTimeout(timer.current);
     timer.current = setTimeout(() => setStatus('idle'), 3000);

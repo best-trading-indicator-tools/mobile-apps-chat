@@ -38,6 +38,7 @@ import { APPLE_GUIDELINES_URL } from "@/lib/apple-policy-types";
 import { MentorPicker } from "@/components/MentorPicker";
 import { mentionAtCaret, conversationMentors, mentorMatches, removeMention, MAX_GUEST_MENTORS, DEFAULT_MENTOR_TEAM_SIZE } from "@/lib/mentor-mentions";
 import { runMentorRound } from "@/lib/mentor-round";
+import { countUsage } from "@/lib/usage";
 import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
 import { prepareAppContext } from "@/lib/app-profile-media";
 import { searchConnection, webMode } from '@/lib/web-lookup';
@@ -365,6 +366,8 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         if (!approved) return;
       }
       setError(null);
+      countUsage({ name: 'Message Sent', props: { persona: founder.slug, mode } });
+      countUsage({ name: 'Mentor Round', props: { mentors: participants.length, attachment: video ? 'video' : images.length ? 'images' : 'none' } });
       sendingRef.current = true;
       setMentionDismissed(true);
       setInput(""); setImages([]); setVideo(null);
@@ -417,7 +420,10 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
           },
         });
         // The server enforces the limit; locally, only an answered free roast shows the "that was it" note.
-        if (freeRoast) { markFreeRoastUsed(); setFreeRoastDone(freeAnswered); }
+        if (freeRoast) {
+          markFreeRoastUsed(); setFreeRoastDone(freeAnswered);
+          countUsage({ name: 'Free Roast', props: { persona: founder.slug, answered: freeAnswered } });
+        }
       } catch (e) {
         if (!ctrl.signal.aborted) setError((e as Error).message);
         // Context or audio preparation failed before any mentor request; restore the unsent material.

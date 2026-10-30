@@ -1,0 +1,24 @@
+import 'server-only';
+import { after } from 'next/server';
+import { track } from '@vercel/analytics/server';
+
+// Server-side aggregate counts (tool names, download format), never arguments or
+// request bodies. Only Vercel deployments send them, after the response is finished.
+export function countServerUsage(request: Request, name: string, props: Record<string, string>) {
+  if (process.env.VERCEL !== '1') return;
+  after(() => track(name, props, { request }).catch(() => {}));
+}
+
+// Reads tool names from an MCP JSON-RPC request (single or batch) without consuming it.
+export async function mcpToolNames(request: Request, known: Record<string, unknown>): Promise<string[]> {
+  const size = Number(request.headers.get('content-length'));
+  if (!size || size > 16_384) return [];
+  try {
+    const body: unknown = await request.clone().json();
+    return (Array.isArray(body) ? body : [body]).flatMap(call => {
+      const name = (call as { method?: unknown; params?: { name?: unknown } })?.method === 'tools/call'
+        ? (call as { params?: { name?: unknown } }).params?.name : undefined;
+      return typeof name === 'string' && Object.hasOwn(known, name) ? [name] : [];
+    });
+  } catch { return []; }
+}

@@ -5,6 +5,7 @@ import { SettingsDialog } from "@/components/SettingsDialog";
 import { WelcomeTour } from "@/components/WelcomeTour";
 import { AppProfilesDialog } from "@/components/AppProfilesDialog";
 import { AppMemoryDialog } from "@/components/AppMemoryDialog";
+import { SiteAnalytics } from "@/components/SiteAnalytics";
 import "./globals.css";
 import "./not-found.css";
 
@@ -62,6 +63,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <AppProfilesDialog />
         <AppMemoryDialog />
         <Suspense fallback={null}><WelcomeTour /></Suspense>
+        <SiteAnalytics />
       </body>
     </html>
   );

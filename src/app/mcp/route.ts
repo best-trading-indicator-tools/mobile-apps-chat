@@ -1,6 +1,8 @@
 import { createMcpHandler } from '@modelcontextprotocol/server';
 import { createSauceMcpServer } from '@/lib/integrations/mcp';
 import { allowedOrigin, integrationGuard, integrationHeaders } from '@/lib/integrations/http';
+import { INTEGRATION_TOOLS } from '@/lib/integrations/tools';
+import { countServerUsage, mcpToolNames } from '@/lib/usage-server';
 
 export const maxDuration = 20;
 
@@ -12,7 +14,9 @@ const handler = createMcpHandler(createSauceMcpServer, {
 export async function POST(request: Request) {
   const blocked = integrationGuard(request);
   if (blocked) return blocked;
+  const tools = await mcpToolNames(request, INTEGRATION_TOOLS);
   const response = await handler.fetch(request);
+  if (response.ok) for (const tool of tools) countServerUsage(request, 'Integration Tool', { tool, via: 'mcp' });
   const headers = new Headers(response.headers);
   for (const [key, value] of Object.entries(integrationHeaders(allowedOrigin(request)))) headers.set(key, value);
   return new Response(response.body, { status: response.status, headers });
