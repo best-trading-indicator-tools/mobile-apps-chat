@@ -13601,7 +13601,7 @@ export const FOUNDERS: Founder[] = [
         "url": "https://www.youtube.com/watch?v=5JjbKYdFccs",
         "type": "youtube",
         "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2025-11-25",
         "topics": [
           "product launches",

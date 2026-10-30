@@ -10362,7 +10362,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "verified",
       "summary": "Epstein describes coordinating niche-relevant creators around a launch so their established audiences encounter it close together. He separates production and campaign-management fees from money paid directly to influencers, and explains that creator rates vary by niche. His campaign reach estimate combines the main launch and creator posts, while acknowledging incomplete LinkedIn impression data. That total is not unique people or product revenue. The interview presents large-budget agency work; the useful mechanism is audience relevance and coordinated execution, not a requirement for indie founders to spend similarly.",
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-10-30",
       "publishedAt": "2025-11-25",
       "topics": [
         "product launches",
