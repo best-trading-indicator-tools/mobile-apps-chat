@@ -12,9 +12,9 @@ Add a remote **Streamable HTTP** MCP connection:
 
 The server uses the official [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk), supporting the current per-request protocol and older initialize-based Streamable HTTP clients. An SSE-only client is not compatible directly. MCP support depends on the host application, not the underlying model.
 
-Four read-only tools are exposed: `list_personas`, `get_persona_context`, `search_sources` and `get_review_guidance`. The directory is also available as the `sauce://personas` resource. The host model generates the answer; Sauce makes no paid LLM calls and does not accept provider keys through these tools.
+Discover the current read-only tools with `get_capabilities` or `GET /api/integrations`. MCP discovery, HTTP dispatch and the skill’s generated API reference use the same registry, including targeted Apple guideline retrieval. The directory is also available as the `sauce://personas` resource. The host model generates the answer; Sauce makes no paid LLM calls and does not accept provider keys through these tools.
 
-Choose relevant personas, retrieve each persona’s own context, and retain source attribution in a multi-mentor answer. Source notes are bounded and exclude unverified leads/reference-only links. Apple guidance checks the fixed official source on request and reports a dated fallback when unavailable. Paywall benchmarks stay dated and secondary to persona expertise outside the dedicated Adapty expert. Existing research updates appear automatically after building/deploying the app.
+Choose relevant personas, retrieve each persona’s own context, and retain source attribution in a multi-mentor answer. Source notes are bounded and exclude unverified leads/reference-only links. Apple guidance checks the fixed official source on request and reports a dated fallback when unavailable. Paywall benchmarks stay dated and secondary to persona expertise outside the dedicated Adapty expert. Existing research updates appear automatically after building/deploying the app. Start a new integration session with a capability check and fresh mentor retrieval. Installed skill files require a new download when workflow instructions change; the live skill revision makes that detectable.
 
 ## Agent Skill
 
@@ -43,3 +43,7 @@ The focused tests use the official client to exercise both modern and legacy pro
 ```sh
 SAUCE_URL=http://localhost:3000 node skills/sauce-mentors/scripts/sauce.mjs list_personas '{"query":"UGC"}'
 ```
+
+## Keeping feature support current
+
+For every SaaS feature, update shared retrieval or record the website/host boundary in `get_capabilities`. Maintain `SKILL.md` when the workflow changes. Run `npm run integrations:sync`, then `npm run integrations:check`. Builds and the main-branch integration workflow reject stale tool references. The downloaded ZIP is built from these maintained sources. No paid model calls or automatic browser-data sync are added.

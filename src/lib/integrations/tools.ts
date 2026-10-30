@@ -1,0 +1,51 @@
+import 'server-only';
+import { z } from 'zod';
+import { createHash } from 'node:crypto';
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { listPersonas, SAUCE_ORIGIN, SAUCE_MCP_URL } from './catalog';
+import { DEFAULT_MENTOR_TEAM_SIZE, MAX_GUEST_MENTORS } from '../mentor-mentions';
+import { INTEGRATION_INSTRUCTIONS, listSchema, personaSchema, sourcesSchema, guidanceSchema, sectionSchema,
+  appleSection, personaContext, searchSources, reviewGuidance } from './context';
+
+function tool<S extends z.ZodObject>(title: string, description: string, schema: S,
+  handler: (input: z.infer<S>, signal?: AbortSignal) => object | Promise<object>, external = false) {
+  return { title, description, schema: schema as z.ZodObject, external,
+    run: (input: unknown, signal?: AbortSignal): object | Promise<object> => handler(schema.parse(input), signal) };
+}
+
+// MCP discovery, HTTP dispatch and the downloadable API reference share this registry.
+export const INTEGRATION_TOOLS: Record<string, ReturnType<typeof tool>> = {
+  get_capabilities: tool('Check current Sauce capabilities', 'Call at the start of a new Sauce session to discover current tools, modes, limits, integration instructions and skill revision. Public metadata only; no model calls.', z.object({}).strict(), () => integrationCapabilities()),
+  list_personas: tool('Find Sauce personas', 'List founder and expert personas with their expertise and products. Optional query matches all supplied words. Omit the query to browse the full roster; choose by problem fit.', listSchema, input => listPersonas(input.query, input.kind)),
+  get_persona_context: tool('Get a persona’s research and voice', 'Retrieve each selected AI persona’s voice, mode and relevant sourced notes. Reuse for follow-ups; refresh when topic or mode changes or a new session begins. Send only a short topic, never secrets or private metrics. The host model answers.', personaSchema, input => personaContext(input)),
+  search_sources: tool('Find sourced examples', 'Search one persona’s public research for relevant examples, with exact links, evidence labels and dates. Does not browse the web or watch videos.', sourcesSchema, input => searchSources(input)),
+  get_review_guidance: tool('Get Apple or paywall guidance', 'Pass a short question to select relevant guidance. Apple topics check the fixed official App Review guidelines with an explicit dated fallback. Paywalls returns dated iOS subscription benchmarks adapted to the selected persona.', guidanceSchema, reviewGuidance, true),
+  get_apple_section: tool('Read one Apple guideline in full', 'Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.', sectionSchema, appleSection, true),
+};
+
+export function integrationToolCatalog() {
+  return Object.entries(INTEGRATION_TOOLS).map(([name, entry]) => ({ name, title: entry.title, description: entry.description, inputSchema: z.toJSONSchema(entry.schema), readOnly: true }));
+}
+
+export async function integrationCapabilities() {
+  const tools = integrationToolCatalog();
+  const files = await Promise.all([
+    readFile(join(process.cwd(), 'skills/sauce-mentors/SKILL.md'), 'utf8'),
+    readFile(join(process.cwd(), 'skills/sauce-mentors/references/api.md'), 'utf8'),
+    readFile(join(process.cwd(), 'skills/sauce-mentors/scripts/sauce.mjs'), 'utf8'),
+    readFile(join(process.cwd(), 'skills/sauce-mentors/agents/openai.yaml'), 'utf8'),
+  ]);
+  const catalog = listPersonas();
+  const skillRevision = createHash('sha256').update(JSON.stringify({ tools, modes: catalog.modes, instructions: INTEGRATION_INSTRUCTIONS, files })).digest('hex').slice(0, 16);
+  return { mcp: SAUCE_MCP_URL, tools, modes: catalog.modes, personaCount: catalog.total,
+    team: { recommended: DEFAULT_MENTOR_TEAM_SIZE, websiteMaximum: MAX_GUEST_MENTORS + 1, hostLimit: 'Host assistants may retrieve more mentors on request; keep answers useful and account for the host’s context and usage limits.' },
+    skill: { revision: skillRevision, download: `${SAUCE_ORIGIN}/api/integrations/skill`, entrypoint: `${SAUCE_ORIGIN}/api/integrations/skill?format=markdown`, update: 'Research and tools are live. Installed skill files are not overwritten automatically; compare the revision and reinstall when workflow instructions change.' },
+    instructions: INTEGRATION_INSTRUCTIONS,
+    scope: { research: 'Shared with the website’s canonical roster, source notes and modes.', websiteOnly: ['Browser-saved chats and app profiles', 'Free first roast', 'API-key billing and team cost preview'], hostProvided: ['Conversation and app context', 'Media inspection and transcription', 'Live web search'], authentication: 'No Sauce API key or account required.' } };
+}
+
+export async function executeIntegrationTool(name: string, args: unknown, signal?: AbortSignal) {
+  if (!Object.hasOwn(INTEGRATION_TOOLS, name)) throw new Error('Unknown tool. Use get_capabilities to discover available tools.');
+  return INTEGRATION_TOOLS[name as keyof typeof INTEGRATION_TOOLS].run(args, signal);
+}

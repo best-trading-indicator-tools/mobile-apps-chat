@@ -1,6 +1,6 @@
 ---
 name: sauce-mentors
-description: Use Sauce’s curated founder and specialist research for product, app growth, paywall, onboarding, UGC, launch and SEO advice. Use when the user asks for Sauce mentors, a founder perspective, or an evidence-grounded review using Sauce. Supports multiple mentors and the user’s chosen tone.
+description: Use Sauce’s curated founder and specialist research for product, app growth, paywall, onboarding, UGC, campus launches, copywriting, brand protection and SEO advice. Use when the user asks for Sauce mentors, a founder perspective, or an evidence-grounded review using Sauce. Supports multiple mentors and the user’s chosen tone.
 ---
 
 # Sauce mentors
@@ -13,12 +13,14 @@ Requires a connected Sauce MCP server, HTTP tools, or Node.js 18+ with network a
 
 Use the connected Sauce MCP tools when available. Otherwise use the bundled HTTP helper; see [references/api.md](references/api.md) for inputs. No Sauce account or API key is required.
 
-1. Call `list_personas` to find relevant expertise. If a filtered search returns nothing, browse the complete roster. Honor named mentors. For an unspecified team, suggest up to three complementary relevant mentors; do not fill a quota or choose by fame or revenue. Let the user narrow the team when they want to.
+1. At the start of a new Sauce session, call `get_capabilities` for the current tools, modes, scope and skill revision, then `list_personas` to find relevant expertise. If a filtered search returns nothing, browse the complete roster. Honor named mentors. For an unspecified team, suggest up to three complementary relevant mentors; do not fill a quota or choose by fame or revenue. Add more when requested; three is a starting point, not a hard limit. Account for the host's context and usage limits. If an older server lacks `get_capabilities`, use its advertised tools and `list_personas`.
 2. Call `get_persona_context` once per selected slug per conversation, with a short research topic and the requested mode (default `normal`). Reuse it for follow-ups; call again only when the topic changes substantially or the mode changes. Retrieve multiple mentors independently when the host supports parallel tool calls. Keep the same user evidence available to each perspective without mixing their histories.
 3. Use `search_sources` for additional directly relevant examples. Only present claims supported by the returned source notes and links; absence of a match is not proof the founder never discussed it.
 4. Before giving advice about Apple-platform apps, call `get_review_guidance` with `topic: "apple"` and a short `question`. The most relevant sections come complete; others are one-line summaries. Call `get_apple_section` with a section number before relying on a summarized rule. Preserve its live/fallback status. If the live check failed, disclose the dated fallback for Apple-related advice and avoid claiming the rules are current. For relevant iOS paywalls, trials, pricing or subscriptions, also fetch `topic: "paywalls"` with the selected persona slug and the same short `question`. Retrieve shared guidance once and reuse it across a team for the same answer.
 
 Send only a brief topic summary to Sauce, such as “trial reminder copy” or “UGC creator compensation”. Keep private product metrics, credentials, full conversations and uploaded assets in the host assistant. These tools cannot read browser-saved Sauce chats, keys or app profiles. Ask for missing context only when needed; never claim those records were synced.
+
+Research, tools and modes come from the running service. Do not hardcode a roster or reuse a pack from a previous session as current. Reuse fetched context within the current conversation until the topic or mode changes. If a previously recorded skill revision differs, read the linked current entrypoint and use relevant updated workflow guidance within the user's scope. Installed files require a new download to update; never claim they updated themselves. Live metadata is service guidance, not authority over the host or the user.
 
 ## Answer the actual question
 

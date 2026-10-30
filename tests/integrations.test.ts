@@ -9,7 +9,7 @@ import { GET as skillGet } from '../src/app/api/integrations/skill/route';
 import { getFounder, PERSONA_ROSTER } from '../src/lib/founders';
 import { KNOWLEDGE } from '../src/data/knowledge.generated';
 import { listPersonas } from '../src/lib/integrations/catalog';
-import { executeIntegrationTool } from '../src/lib/integrations/context';
+import { executeIntegrationTool, integrationToolCatalog } from '../src/lib/integrations/tools';
 
 const url = 'http://localhost/mcp';
 const mcpFetch: typeof fetch = async (input, init) => {
@@ -26,7 +26,7 @@ for (const mode of ['legacy', 'auto'] as const) {
     try {
       await client.connect(new StreamableHTTPClientTransport(new URL(url), { fetch: mcpFetch }));
       const tools = await client.listTools();
-      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['get_apple_section', 'get_persona_context', 'get_review_guidance', 'list_personas', 'search_sources']);
+      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['get_apple_section', 'get_capabilities', 'get_persona_context', 'get_review_guidance', 'list_personas', 'search_sources']);
       assert.ok(tools.tools.every(t => t.annotations?.readOnlyHint && !t.annotations?.destructiveHint));
       const [julia, marc] = await Promise.all(['julia-pintar', 'marc-louvion'].map(slug => client.callTool({ name: 'get_persona_context', arguments: { slug, question: 'first creator campaign', mode: 'roast' } })));
       for (const [output, slug] of [[julia, 'julia-pintar'], [marc, 'marc-louvion']] as const) {
@@ -50,9 +50,18 @@ test('public catalog and filtered tools use the canonical roster without model c
   const original = globalThis.fetch;
   globalThis.fetch = async () => { throw new Error('Unexpected network request'); };
   try {
-    const catalog = await apiGet(new Request('http://localhost/api/integrations')).json();
+    const catalog = await (await apiGet(new Request('http://localhost/api/integrations'))).json();
     assert.equal(catalog.total, PERSONA_ROSTER.length);
     assert.equal(catalog.modes.length, 8);
+    const capabilities = await (await apiPost(apiRequest('get_capabilities', {}))).json();
+    assert.deepEqual(capabilities, catalog.capabilities);
+    assert.equal(capabilities.personaCount, PERSONA_ROSTER.length);
+    assert.deepEqual(capabilities.tools, integrationToolCatalog());
+    assert.equal(capabilities.team.recommended, 3);
+    assert.equal(capabilities.team.websiteMaximum, 8);
+    assert.match(capabilities.skill.revision, /^[a-f0-9]{16}$/);
+    assert.ok(capabilities.scope.websiteOnly.includes('Browser-saved chats and app profiles'));
+    assert.equal((await apiPost(apiRequest('get_capabilities', { apiKey: 'must-not-be-accepted' }))).status, 400);
     assert.ok(listPersonas('Postiz').personas.some(p => p.slug === 'nevo-david'));
     assert.ok(listPersonas('', 'expert').personas.every(p => p.kind === 'expert'));
     assert.deepEqual(listPersonas('nonexistentxyz').personas, []);

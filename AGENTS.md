@@ -15,6 +15,12 @@
 - Retry through `gh workflow run knowledge-index.yml --ref main`, then wait for the run. Keep the $10 monthly budget, pricing expiry and evidence checks intact. Never raise the cap or repeatedly retry a blocked provider call automatically.
 - Do not force-push or promote a workflow build after `main` has advanced. Re-run against the current main revision if its concurrency guard stops publication.
 
+## MCP and skill feature parity
+
+- For every feature, check the website, MCP and portable skill together. Reuse canonical persona, research, mode and team data. If a feature depends on browser storage or the host assistant's tools, record that boundary in `get_capabilities` rather than promising unsupported access.
+- Define tools in `src/lib/integrations/tools.ts`; MCP and HTTP use that registry. Update `skills/sauce-mentors/SKILL.md` when the workflow changes, run `npm run integrations:sync`, and include `npm run integrations:check` in feature validation. Builds reject stale generated tool references.
+- The live service supplies current research and a skill revision. Installed skill files are not silently replaced; direct users to a fresh download for workflow changes.
+
 ## Interface styling
 
 - Use opaque, solid backgrounds for cards, buttons, inputs, menus, side panels and modal backdrops. Do not introduce glass effects, translucent fills, backdrop blur or decorative grain.

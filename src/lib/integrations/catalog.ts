@@ -1,5 +1,6 @@
 import { PERSONA_ROSTER, personaExpertise, type Founder } from '@/lib/founders';
 import { MODES } from '@/lib/modes';
+import { DEFAULT_PERSONA_FILTERS, discoveryPersona, filterPersonas } from '@/lib/persona-discovery';
 
 export const SAUCE_ORIGIN = 'https://gimmethesauce.com';
 export const SAUCE_MCP_URL = `${SAUCE_ORIGIN}/mcp`;
@@ -19,13 +20,12 @@ export function personaCard(persona: Founder) {
 }
 
 export function listPersonas(query = '', kind?: 'founder' | 'expert') {
-  const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
-  const personas = PERSONA_ROSTER.filter(persona => {
-    if (kind && (persona.kind || 'founder') !== kind) return false;
-    const searchable = [persona.name, persona.slug, persona.handle, personaExpertise(persona), persona.bio,
-      ...persona.tags, ...persona.apps.map(app => app.name)].join(' ').toLowerCase();
-    return terms.every(term => searchable.includes(term));
-  }).map(personaCard);
+  const directory = PERSONA_ROSTER.map(persona => {
+    const entry = discoveryPersona(persona);
+    return { ...entry, bestFor: `${entry.bestFor} ${persona.bio} ${persona.slug}` };
+  });
+  const matches = new Set(filterPersonas(directory, { ...DEFAULT_PERSONA_FILTERS, q: query, kind: kind || 'all' }).map(persona => persona.slug));
+  const personas = PERSONA_ROSTER.filter(persona => matches.has(persona.slug)).map(personaCard);
   return {
     personas,
     total: personas.length,

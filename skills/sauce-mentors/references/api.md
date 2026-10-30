@@ -7,6 +7,7 @@ Transport: Streamable HTTP. Authentication: none. Supports modern MCP requests a
 The Node helper needs no npm packages:
 
 ```sh
+node scripts/sauce.mjs get_capabilities '{}'
 node scripts/sauce.mjs list_personas '{}'
 node scripts/sauce.mjs list_personas '{"query":"UGC"}'
 node scripts/sauce.mjs get_persona_context '{"slug":"julia-pintar","question":"creator compensation","mode":"normal"}'
@@ -27,14 +28,188 @@ Content-Type: application/json
 {"tool":"get_persona_context","arguments":{"slug":"julia-pintar","question":"creator compensation","mode":"normal"}}
 ```
 
-`GET /api/integrations` returns the public directory and supported modes. Request bodies are limited to 16 KiB. Extra/invalid arguments are rejected.
+`GET /api/integrations` returns the public directory, supported modes and live capabilities (including tool schemas and a skill revision). Request bodies are limited to 16 KiB. Extra/invalid arguments are rejected.
 
-| Tool | Arguments |
-| --- | --- |
-| `list_personas` | Optional `query` (up to 200 characters), `kind` (`founder` or `expert`). Omit both for the full directory. |
-| `get_persona_context` | Required `slug`, `question` (1–1,000 characters, topic summary only); optional `mode`. |
-| `search_sources` | Required `slug`, `query` (1–1,000 characters); optional `limit` (1–8, default 5). |
-| `get_review_guidance` | Required `topic` (`apple` or `paywalls`); optional `persona` slug for paywalls (defaults to the Adapty expert). |
+<!-- BEGIN GENERATED TOOL REFERENCE -->
+
+### `get_capabilities`
+
+Call at the start of a new Sauce session to discover current tools, modes, limits, integration instructions and skill revision. Public metadata only; no model calls.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {},
+  "additionalProperties": false
+}
+```
+
+### `list_personas`
+
+List founder and expert personas with their expertise and products. Optional query matches all supplied words. Omit the query to browse the full roster; choose by problem fit.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "founder",
+        "expert"
+      ]
+    }
+  },
+  "additionalProperties": false
+}
+```
+
+### `get_persona_context`
+
+Retrieve each selected AI persona’s voice, mode and relevant sourced notes. Reuse for follow-ups; refresh when topic or mode changes or a new session begins. Send only a short topic, never secrets or private metrics. The host model answers.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "slug": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "mode": {
+      "default": "normal",
+      "type": "string",
+      "enum": [
+        "normal",
+        "unhinged",
+        "roast",
+        "deep",
+        "angry",
+        "drama",
+        "conspiracy",
+        "hype"
+      ]
+    }
+  },
+  "required": [
+    "slug",
+    "question",
+    "mode"
+  ],
+  "additionalProperties": false
+}
+```
+
+### `search_sources`
+
+Search one persona’s public research for relevant examples, with exact links, evidence labels and dates. Does not browse the web or watch videos.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "slug": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "query": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "limit": {
+      "default": 5,
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 8
+    }
+  },
+  "required": [
+    "slug",
+    "query",
+    "limit"
+  ],
+  "additionalProperties": false
+}
+```
+
+### `get_review_guidance`
+
+Pass a short question to select relevant guidance. Apple topics check the fixed official App Review guidelines with an explicit dated fallback. Paywalls returns dated iOS subscription benchmarks adapted to the selected persona.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "topic": {
+      "type": "string",
+      "enum": [
+        "apple",
+        "paywalls"
+      ]
+    },
+    "persona": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "full": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "topic"
+  ],
+  "additionalProperties": false
+}
+```
+
+### `get_apple_section`
+
+Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "number": {
+      "type": "string",
+      "pattern": "^[1-5](\\.\\d{1,2}){0,3}(\\([a-z]{1,3}\\))?$"
+    }
+  },
+  "required": [
+    "number"
+  ],
+  "additionalProperties": false
+}
+```
+
+<!-- END GENERATED TOOL REFERENCE -->
 
 Modes: `normal`, `unhinged`, `roast`, `deep`, `angry`, `drama`, `conspiracy`, `hype`.
 

@@ -8,6 +8,7 @@ export const metadata: Metadata = { title: 'Use Sauce in your AI', description: 
 const examples = [
   'Use Sauce to find three relevant mentors for my app idea. Help me decide whose perspective I need.',
   'Ask Julia Pintar and Marc Louvion to review my creator strategy. Give me their distinct perspectives and sourced examples.',
+  'Build my indie-hacker Shark Tank: start with three relevant mentors, then add David Park and Matt Gittleson to challenge the growth plan.',
   'Review these onboarding screenshots with Sauce in Roast mode. Tell me what to keep and only change what the evidence supports.',
 ];
 
@@ -45,6 +46,7 @@ export default function ConnectPage() {
           <a href="/api/integrations/skill" download="sauce-mentors.zip" className="mt-6 inline-flex min-h-12 items-center rounded-full bg-white px-5 py-3 text-sm font-semibold text-black hover:bg-[#e6e6e5]">Download skill ↓</a>
           <p className="mt-5 text-sm leading-relaxed text-muted">Upload the ZIP in a skills-enabled app, or extract <code className="text-xs text-text">sauce-mentors</code> into your coding assistant’s skills directory.</p>
           <p className="mt-3 text-xs leading-relaxed text-dim">Uses the MCP connection when available. Includes an HTTP fallback for assistants with web tools or Node.js 18+. Research is fetched when needed, so the download doesn’t freeze a copy of the library.</p>
+          <p className="mt-3 text-xs leading-relaxed text-muted">The skill checks current capabilities when a new session starts. New research is available through the connection; download the skill again when its workflow changes.</p>
           <div className="mt-5 text-xs text-muted"><a href="/api/integrations/skill?format=markdown" className="underline underline-offset-4 hover:text-text">Read the skill ↗</a></div>
         </section>
       </div>
