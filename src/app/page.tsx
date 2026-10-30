@@ -149,7 +149,7 @@ export default function Home() {
             </h2>
           </div>
           <p id="demo-description" className="max-w-md text-sm leading-relaxed text-muted sm:text-base">
-            A prepared example conversation with the AI personas of Marc Lou, Matt Epstein and Zach from Cal AI, showing sourced advice, diagrams, images and video.
+            Invite Matt Epstein and Zach from Cal AI into Marc Lou’s chat, then ask all three AI personas one question. A prepared example with sourced advice, diagrams, images and video.
           </p>
         </div>
         <DemoVideo />

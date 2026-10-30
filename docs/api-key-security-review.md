@@ -24,7 +24,7 @@ Basic anti-framing, content-type and referrer headers were also added. The Conte
 ## Data and billing boundaries
 
 - **Settings keys:** tab memory and server request-processing memory. Credentials are authentication headers, not URLs or prompt fields. Model-list validation does not generate an answer.
-- **Billable requests:** website replies, one reply per mentor, mentor matching, automatic chat titles, optional web lookup and supported audio reviews use the corresponding connected key. The existing cost preview is an estimate, not a provider-enforced cap.
+- **Billable requests:** website replies, one reply per mentor, mentor matching, automatic chat titles, optional web lookup and supported audio reviews use the corresponding connected key. Send starts the selected mentor round directly, without a cost-confirmation screen. Provider spending limits must be configured with the provider.
 - **Saved content:** browser history includes text, app context, web findings and attachment names. Raw media and transcript fields are excluded, but generated text may repeat upload information. Deleting local history does not erase provider records.
 - **Research search:** when enabled, at most 512 tokens derived from current/recent question text go to OpenAI using Sauce's embedding key. Uploads and saved profile fields are excluded. Query vectors and hashes can be reused in process memory. Keyword-only mode avoids that embedding request.
 - **Abuse controls:** durable ledgers contain counters and keyed hashes derived from key/network identifiers. They are pseudonymous operational data, not raw API keys or chat content. Bot protection and infrastructure metadata still matter.

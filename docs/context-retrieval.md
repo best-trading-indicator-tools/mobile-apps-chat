@@ -73,11 +73,11 @@ GPT-5.6 and GPT-6 requests use one explicit 30-minute cache breakpoint after sta
 
 OpenAI titles and shared web lookup use GPT-6 Luna, regardless of the selected answer model. Gemini titles use 2.5 Flash Lite, DeepSeek titles use the canonical Flash alias and Claude helpers use Sonnet 5.5. Grok retains its selected model. If a helper is unavailable, report failure or retain the fallback title; never retry on an expensive answer model. Mentor answer model selection and billing settings are unchanged.
 
-## Cost preview
+## Cost estimation endpoint
 
-Team requests show a preview before any audio, web lookup or mentor call. Closing it preserves the draft and attachments. It needs no API key and calls no provider. It uses the same prompt builder and local Apple snapshot, UTF-8 text-size estimates, fresh cache-write rates and a 512–16,000 output-token range including reasoning. Standard OpenAI rates are dated and become unavailable after 30 days unless refreshed. Unknown rates are not displayed as zero.
+Website Send starts the selected mentor round directly. There is no cost-confirmation screen or pre-send estimation request. The standalone `/api/chat/estimate` endpoint remains available for explicit estimates; it is not part of the composer flow. It needs no API key and calls no provider. It uses the same prompt builder and local Apple snapshot, UTF-8 text-size estimates, fresh cache-write rates and a 512–16,000 output-token range including reasoning. Standard OpenAI rates are dated and become unavailable after 30 days unless refreshed. Unknown rates are not returned as zero.
 
-The preview explicitly excludes media input charges, audio analysis, web lookup and its new findings, title helper calls, retries and tax/surcharges. It runs keyword retrieval without calling the embedding provider; actual semantic matches may change the input size within the fixed research budget. It is a text-reply estimate, not a total quote or enforced spending cap. Price and token details are returned; keys, prompt contents and source dossiers are not returned by the estimate endpoint.
+The estimate excludes media input charges, audio analysis, web lookup and its new findings, title helper calls, retries and tax/surcharges. It runs keyword retrieval without calling the embedding provider; actual semantic matches may change the input size within the fixed research budget. It is a text-reply estimate, not a total quote or enforced spending cap. Price and token details are returned; keys, prompt contents and source dossiers are not returned by the estimate endpoint.
 
 Pricing source: https://developers.openai.com/api/docs/pricing
 Cache protocol: https://developers.openai.com/api/docs/guides/prompt-caching
