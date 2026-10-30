@@ -22,7 +22,7 @@ export async function prepareWebLookup(history: HistoryMessage[], mode: WebMode,
   if (!connection) return { ...base, status: 'unavailable', note: 'No search key connected. Connect OpenAI, Claude or Grok for web lookup. Answers use existing context.' };
   try {
     const response = await request('/api/web-lookup', { method: 'POST', signal,
-      headers: { 'Content-Type': 'application/json', 'x-sauce-key': connection.apiKey },
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${connection.apiKey}` },
       body: JSON.stringify({ provider: connection.provider, model: connection.model, mode, ...lookupQuestion(history) }),
     });
     if (!response.ok) throw new Error('Lookup unavailable');

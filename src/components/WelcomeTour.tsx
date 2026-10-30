@@ -145,7 +145,7 @@ export function WelcomeTour() {
       {step === 2 && <>
         <div className="mt-5 rounded-2xl border border-sauce bg-panel p-4">
           <p className="text-sm font-semibold">In your AI assistant: MCP or skill</p>
-          <p className="mt-2 text-xs leading-relaxed text-muted">Use the same mentor research and modes in a compatible assistant. No API key to paste into Sauce. Your assistant generates the answers under its own plan.</p>
+          <p className="mt-2 text-xs leading-relaxed text-muted">Keep your provider key out of Sauce. Your assistant retrieves public mentor research, then generates the answers under its own plan. Sauce receives the research topic you send, not your assistant’s credentials.</p>
           <button onClick={() => { finish(); router.push('/connect'); }} className="mt-3 inline-flex min-h-11 items-center rounded-xl sauce-bg px-4 py-2 text-sm font-semibold text-white">Set up MCP or download the skill →</button>
         </div>
         <div className="mt-5 rounded-2xl border border-[#684632] bg-sauce-soft p-4">
@@ -160,12 +160,13 @@ export function WelcomeTour() {
         </div>
         <div className="mt-4 rounded-2xl border border-line bg-panel p-4">
           <ol className="space-y-3 text-xs leading-relaxed text-muted">
-            <li className="flex gap-3"><span className="text-sauce">01</span><span>Open your provider’s console and create an API key.<br /><a href={info.keyUrl} target="_blank" rel="noreferrer" className="mt-1 inline-block font-medium text-text underline underline-offset-4">Get {provider === "openai" ? "an" : "a"} {info.label} API key ↗</a></span></li>
-            <li className="flex gap-3"><span className="text-sauce">02</span><span>Check API billing or available credits with {info.label}.</span></li>
-            <li className="flex gap-3"><span className="text-sauce">03</span><span>Paste the key into Sauce’s settings. We’ll check it and show the models you can use.</span></li>
+            <li className="flex gap-3"><span className="text-sauce">01</span><span>Create a dedicated key, separate from production, with only the permissions you need.<br /><a href={info.keyUrl} target="_blank" rel="noreferrer" className="mt-1 inline-block font-medium text-text underline underline-offset-4">Get {provider === "openai" ? "an" : "a"} {info.label} API key ↗</a></span></li>
+            <li className="flex gap-3"><span className="text-sauce">02</span><span>Check billing and enforced spending controls with {info.label}. An alert alone does not stop charges.</span></li>
+            <li className="flex gap-3"><span className="text-sauce">03</span><span>Connect it for this tab. Sauce receives the key over HTTPS to check models and process your requests; it is cleared from browser memory on reload.</span></li>
           </ol>
         </div>
         <p className="mt-4 text-[11px] leading-relaxed text-dim">Use an API key, not your account password. A subscription to a provider’s chat app doesn’t automatically include API access or credits. You can explore Sauce before connecting.</p>
+        <a href="/trust" target="_blank" rel="noreferrer" className="mt-3 inline-block text-xs text-text underline underline-offset-4">Read the key-handling review and browser checks ↗</a>
         </details>
       </>}
 
@@ -185,7 +186,7 @@ export function WelcomeTour() {
           <div aria-label={`Your browser, through Sauce’s server, to ${info.label}`} className="mt-3 flex items-center gap-2 text-[10px] sm:text-xs">
             <span className="flex-1 rounded-lg bg-panel px-2 py-2 text-center">Your browser</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-panel px-2 py-2 text-center">Sauce server</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-sauce-soft px-2 py-2 text-center text-sauce">{info.label}</span>
           </div>
-          <p className="mt-3 text-xs leading-relaxed text-muted">Your key, conversation context, pictures, sampled video frames, any speech transcript and derived audio for OpenAI/Gemini sound reviews pass through our server over HTTPS to your provider. Sauce doesn’t save your API keys or chat contents on the server, or log request contents.</p>
+          <p className="mt-3 text-xs leading-relaxed text-muted">Your key and selected conversation context pass through Sauce’s server over HTTPS to your provider, including supplied pictures, video frames, transcripts and derived audio for OpenAI/Gemini sound reviews. The application does not save keys or chat contents on the server; provider SDK request logging is disabled. This still requires trusting Sauce and its hosting infrastructure.</p>
           <p className="mt-2 text-xs leading-relaxed text-muted">Knowledge search can send a short excerpt of your current and recent questions to OpenAI to match mentor research. Sauce pays for that search. Uploads and saved app profiles are excluded. You can switch to keyword-only search in Settings.</p>
         </div>
         <details className="mt-4 text-[11px] leading-relaxed text-muted">
@@ -200,11 +201,11 @@ export function WelcomeTour() {
     <footer className="shrink-0 border-t border-line bg-[#0e0e12] px-5 py-4 sm:px-8 sm:py-5">
       <div className="flex items-center gap-3">
         {step > 0 ? <button onClick={() => setStep(value => value - 1)} className="rounded-xl px-3 py-3 text-sm text-muted hover:bg-panel-strong hover:text-text">Back</button> : <span className="text-[11px] text-dim">No sign-up needed</span>}
-        <button onClick={() => step < STEPS.length - 1 ? setStep(value => value + 1) : start(true)} className="ml-auto rounded-xl sauce-bg px-5 py-3 text-sm font-semibold text-white transition hover:brightness-110">
-          {step === 0 ? "What can I upload? →" : step === 1 ? "Ways to use Sauce →" : step === 2 ? "Your data →" : connected ? "Start chatting →" : `Connect ${info.label} →`}
+        <button onClick={() => step < STEPS.length - 1 ? setStep(value => value + 1) : start(false)} className="ml-auto rounded-xl sauce-bg px-5 py-3 text-sm font-semibold text-white transition hover:brightness-110">
+          {step === 0 ? "What can I upload? →" : step === 1 ? "Ways to use Sauce →" : step === 2 ? "Your data →" : connected ? "Start chatting →" : "Explore Sauce →"}
         </button>
       </div>
-      {step === 3 && <button onClick={() => start(false)} className="mt-3 w-full rounded-lg py-1 text-xs text-muted hover:text-text">Explore first — connect a key later</button>}
+      {step === 3 && !connected && <button onClick={() => start(true)} className="mt-3 w-full rounded-lg py-1 text-xs text-muted hover:text-text">Ready to use your provider? Connect {info.label}</button>}
     </footer>
   </dialog>;
 }

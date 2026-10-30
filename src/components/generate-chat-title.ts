@@ -12,7 +12,7 @@ export async function generateChatTitle(repository: ChatHistory, slug: string, i
   try {
     const response = await request("/api/chat/title", {
       method: "POST",
-      headers: { "Content-Type": "application/json", "x-sauce-key": connection.apiKey },
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${connection.apiKey}` },
       body: JSON.stringify({ provider: connection.provider, model: connection.model, messages: titleContext(pending.messages) }),
       signal: AbortSignal.timeout(25_000),
     });

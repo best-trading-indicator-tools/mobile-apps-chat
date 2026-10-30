@@ -42,6 +42,8 @@ export async function integrationCapabilities() {
     team: { recommended: DEFAULT_MENTOR_TEAM_SIZE, websiteMaximum: MAX_GUEST_MENTORS + 1, hostLimit: 'Host assistants may retrieve more mentors on request; keep answers useful and account for the host’s context and usage limits.' },
     skill: { revision: skillRevision, download: `${SAUCE_ORIGIN}/api/integrations/skill`, entrypoint: `${SAUCE_ORIGIN}/api/integrations/skill?format=markdown`, update: 'Research and tools are live. Installed skill files are not overwritten automatically; compare the revision and reinstall when workflow instructions change.' },
     instructions: INTEGRATION_INSTRUCTIONS,
+    privacy: { url: `${SAUCE_ORIGIN}/trust`, providerKeyRequired: false,
+      note: 'MCP and the skill retrieve public research; the host generates answers. Never send a provider API key to these tools. Topic text passes through Sauce; its hosting metadata and the host assistant’s policies still apply.' },
     scope: { research: 'Shared with the website’s canonical roster, source notes and modes.', websiteOnly: ['Browser-saved chats and app profiles', 'Free first roast', 'API-key billing and team cost preview'], hostProvided: ['Conversation and app context', 'Media inspection and transcription', 'Live web search'], authentication: 'No Sauce API key or account required.' } };
 }
 

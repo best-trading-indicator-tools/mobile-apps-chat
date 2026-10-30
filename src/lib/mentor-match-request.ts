@@ -4,7 +4,7 @@ export async function requestMentorMatch(body: object, apiKey: string, signal: A
   try {
     return await withDeadline(async requestSignal => {
       const response = await fetch('/api/advice-route', {
-        method: 'POST', headers: { 'Content-Type': 'application/json', 'x-sauce-key': apiKey },
+        method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${apiKey}` },
         body: JSON.stringify(body), signal: requestSignal,
       });
       let data;

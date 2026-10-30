@@ -8,6 +8,7 @@ import {
   type OpenSettingsOptions,
   useSettings,
   writeSettings,
+  getSettings,
 } from "@/components/settings-store";
 
 import { PROVIDER_ORDER as ORDER } from "@/lib/provider-catalog";
@@ -19,6 +20,7 @@ import { WebSearchSettings } from './WebLookup';
 export function SettingsDialog() {
   const router = useRouter();
   const dialog = useRef<HTMLDialogElement>(null);
+  const connectionCheck = useRef<AbortController | null>(null);
   const settings = useSettings();
   const [open, setOpen] = useState(false);
   const [tab, setTab] = useState<ProviderId>("anthropic");
@@ -31,6 +33,9 @@ export function SettingsDialog() {
 
   useEffect(() => {
     const show = (event: Event) => {
+      connectionCheck.current?.abort();
+      connectionCheck.current = null;
+      setBusy(false);
       const options = (event as CustomEvent<OpenSettingsOptions | undefined>).detail;
       setOpen(true);
       setError(null);
@@ -40,11 +45,13 @@ export function SettingsDialog() {
       setForSearch(options?.forSearch === true);
       setTab(options?.provider ?? settings.provider ?? "anthropic");
     };
-    const hide = () => { dialog.current?.close(); setOpen(false); setDraft(""); };
+    const hide = () => { connectionCheck.current?.abort(); connectionCheck.current = null; setBusy(false); dialog.current?.close(); setOpen(false); setDraft(""); };
     window.addEventListener("sauce:open-settings", show);
     window.addEventListener("sauce:open-welcome", hide);
     return () => { window.removeEventListener("sauce:open-settings", show); window.removeEventListener("sauce:open-welcome", hide); };
   }, [settings.provider]);
+
+  useEffect(() => () => { connectionCheck.current?.abort(); }, []);
 
   useEffect(() => {
     if (!open) return;
@@ -63,6 +70,9 @@ export function SettingsDialog() {
   const model = settings.model[tab] ?? models[0];
 
   function close() {
+    connectionCheck.current?.abort();
+    connectionCheck.current = null;
+    setBusy(false);
     dialog.current?.close();
     setOpen(false);
     setDraft("");
@@ -72,30 +82,35 @@ export function SettingsDialog() {
   async function connect() {
     const key = draft.trim();
     if (!key || busy) return;
+    const check = new AbortController();
+    connectionCheck.current = check;
     setBusy(true);
     setError(null);
     try {
       const res = await fetch("/api/models", {
         method: "POST",
-        headers: { "Content-Type": "application/json", "x-sauce-key": key },
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
         body: JSON.stringify({ provider: tab }),
+        signal: check.signal,
       });
       const data = await res.json();
+      if (check.signal.aborted || connectionCheck.current !== check) return;
       if (!res.ok) throw new Error(data.error || "Couldn't verify that key.");
+      const current = getSettings();
       writeSettings({
-        ...settings,
-        provider: forSearch ? settings.provider : tab,
+        ...current,
+        provider: forSearch ? current.provider : tab,
         ...(forSearch && isSearchProvider(tab) ? { searchProvider: tab } : {}),
-        keys: { ...settings.keys, [tab]: key },
-        searchAccess: { ...settings.searchAccess, [tab]: data.searchAccess },
-        models: { ...settings.models, [tab]: data.models },
-        model: { ...settings.model, [tab]: data.models[0] },
+        keys: { ...current.keys, [tab]: key },
+        searchAccess: { ...current.searchAccess, [tab]: data.searchAccess },
+        models: { ...current.models, [tab]: data.models },
+        model: { ...current.model, [tab]: data.models[0] },
       });
       setDraft("");
     } catch (e) {
-      setError(e instanceof Error ? e.message : "Couldn't verify that key.");
+      if (!check.signal.aborted && connectionCheck.current === check) setError(e instanceof Error ? e.message : "Couldn't verify that key.");
     } finally {
-      setBusy(false);
+      if (connectionCheck.current === check) { connectionCheck.current = null; setBusy(false); }
     }
   }
 
@@ -122,7 +137,7 @@ export function SettingsDialog() {
           <div>
             <p className="text-[11px] uppercase tracking-[0.18em] text-dim">Settings</p>
             <h2 className="mt-1 text-2xl font-semibold tracking-tight">
-              {forSearch ? 'Web search' : <>Bring your <span className="font-serif italic font-normal sauce-text">own key</span></>}
+              {forSearch ? 'Web search' : <>Connect your <span className="font-serif italic font-normal sauce-text">AI provider</span></>}
             </h2>
           </div>
           <button
@@ -135,6 +150,15 @@ export function SettingsDialog() {
         </div>
 
         {forSearch && <p className="mt-3 text-sm text-muted">Web research uses a connected OpenAI, Claude or Grok key. Your chat provider stays the same.</p>}
+
+        <div className="mt-4 rounded-2xl border border-line bg-panel p-4 text-xs leading-relaxed text-muted">
+          <p className="font-medium text-text">You can use Sauce without sharing a provider key.</p>
+          <p className="mt-1.5">Try a free first roast, or use the mentors in your own assistant through MCP or the skill.</p>
+          <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+            <button onClick={() => { close(); router.push('/chat/jesse-venticinque?mode=roast'); }} className="text-sauce underline underline-offset-4">Try the free roast</button>
+            <button onClick={() => { close(); router.push('/connect'); }} className="text-text underline underline-offset-4">Use MCP or the skill →</button>
+          </div>
+        </div>
 
         <div className="mt-5 grid grid-cols-3 sm:grid-cols-5 gap-1 rounded-2xl bg-panel p-1 hairline">
           {ORDER.filter(p => !forSearch || isSearchProvider(p)).map((p) => {
@@ -172,7 +196,7 @@ export function SettingsDialog() {
                   </p>
                 </div>
                 <button onClick={disconnect} className="text-xs text-muted hover:text-text underline underline-offset-4">
-                  Remove
+                  Remove from this tab
                 </button>
               </div>
               <label className="block">
@@ -205,10 +229,12 @@ export function SettingsDialog() {
             </>
           ) : (
             <>
+              <p id="key-handling" className="text-xs leading-relaxed text-muted">For website chats, Sauce receives this key over HTTPS and forwards requests to {info.label}. The key is kept in this tab’s memory, not browser storage. <a href="/trust" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">How to check ↗</a></p>
               <div className="flex gap-2">
                 <div className="relative min-w-0 flex-1">
                   <input
                     aria-label={`${info.label} API key`}
+                    aria-describedby="key-handling"
                     type={reveal ? "text" : "password"}
                     value={draft}
                     onChange={(e) => setDraft(e.target.value)}
@@ -242,8 +268,8 @@ export function SettingsDialog() {
                 </a>
               </p>
               <p className="text-xs text-muted">
-                Safest: create a key just for GimmeTheSauce, give it a small spending limit (e.g. $5/month) in your {info.label} dashboard, and revoke it anytime.{" "}
-                <a href="/trust" target="_blank" className="underline underline-offset-4 hover:text-text">How we handle your key ↗</a>
+                Use a dedicated key, separate from production. Restrict its permissions and configure an enforced spending limit where available. A spending alert alone does not stop charges.{" "}
+                <a href="/trust#limits" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-text">Provider controls ↗</a>
               </p>
             </>
           )}
@@ -258,23 +284,21 @@ export function SettingsDialog() {
         <div className="mt-4 rounded-2xl border border-line bg-[#141419] p-4">
           <label className="flex items-center justify-between gap-4 text-sm text-text">
             Search mentor knowledge by meaning
-            <input type="checkbox" checked={settings.hybridSearch !== false}
+            <input type="checkbox" disabled={busy} checked={settings.hybridSearch !== false}
               onChange={event => writeSettings({ ...settings, hybridSearch: event.target.checked })}
               className="h-4 w-4 accent-orange-500" />
           </label>
           <p className="mt-2 text-xs leading-relaxed text-muted">Sauce covers this search. A short excerpt of your current and recent questions goes to OpenAI to find relevant research, even if your replies use another provider. Uploads and your saved app profile are not included. Turn this off to use keyword search only.</p>
-          <p className="mt-2 text-xs leading-relaxed text-muted">Bot checks and anonymous daily counters protect the free search allowance. If a limit is reached, chat continues with keyword search.</p>
+          <p className="mt-2 text-xs leading-relaxed text-muted">Bot checks and daily counters using hashed identifiers protect the free search allowance. If a limit is reached, chat continues with keyword search.</p>
         </div>
 
         <div className="mt-6 rounded-2xl bg-panel hairline p-4 text-xs leading-relaxed text-muted">
-          <p className="font-medium text-text">🔒 Your key stays in tab memory.</p>
+          <p className="font-medium text-text">Kept for this tab. Used through our server.</p>
           <p className="mt-1.5">
-            Your key is cleared on reload. Requests pass through GimmeTheSauce’s server over HTTPS to your
-            chosen provider; GimmeTheSauce does not save your keys or chat contents on the server, or log request contents. Text history
-            is saved only in your browser. Pictures, video frames, audio samples, listening notes and speech transcripts stay in memory until you leave or reload. Videos are processed locally. Sampled frames and any transcript are sent for analysis; OpenAI/Gemini also receive derived audio for sound feedback, with additional API charges. Your provider’s
-            data policies and API charges apply.{" "}
-            <a href="/trust" target="_blank" className="text-text underline underline-offset-4">Details ↗</a>
+            Your browser keeps the key in memory until reload or removal. Sauce receives it over HTTPS and uses it to contact {info.label}. The application does not save the key or chat contents on the server; provider SDK request logging is disabled. This still requires trusting Sauce and its hosting infrastructure.{" "}
+            <a href="/trust" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">See the key flow, checks and limits ↗</a>
           </p>
+          <p className="mt-2">Removing a key here does not revoke it at {info.label}. Already-sent requests may finish. Revoke the key in your provider dashboard if you want to disable it there.</p>
         </div>
         {savedKey && <button onClick={() => {
           if (!forSearch && settings.provider !== tab) writeSettings({ ...settings, provider: tab });
@@ -293,7 +317,7 @@ export function SettingsDialog() {
 export function SettingsButton({ compact = false }: { compact?: boolean }) {
   const settings = useSettings();
   const connected = settings.provider && settings.keys[settings.provider];
-  const label = connected ? PROVIDER_INFO[settings.provider!].label : "Add API key";
+  const label = connected ? PROVIDER_INFO[settings.provider!].label : "Connect AI";
   return (
     <button
       onClick={() => window.dispatchEvent(new Event("sauce:open-settings"))}

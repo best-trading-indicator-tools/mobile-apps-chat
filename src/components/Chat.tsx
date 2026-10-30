@@ -731,9 +731,10 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 <>
                   {messages.length === 0 && <span className="text-muted">Your first roast is free, no key needed · </span>}
                   <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">
-                    Add your API key
+                    Connect your AI provider
                   </button>{" "}
                   {messages.length === 0 ? "for more" : "to keep chatting"} ·{" "}
+                  <a href="/connect" className="text-muted underline underline-offset-4 hover:text-text">Use your own assistant without sharing a key</a> ·{" "}
                 </>
               )}
               {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : isAdaptyExpert(founder) ? "Independent AI analyst · not affiliated with Adapty" : `AI persona, not the real ${founder.name.split(" ")[0]}`}

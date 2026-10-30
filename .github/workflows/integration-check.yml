@@ -1,4 +1,4 @@
-name: Check MCP and portable skill
+name: Check MCP, skill and key security
 on:
   push:
     branches: [main]
@@ -18,3 +18,4 @@ jobs:
       - run: npm ci
       - run: npm run founders
       - run: npm run integrations:check
+      - run: npm run security:check

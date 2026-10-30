@@ -1,4 +1,5 @@
-import OpenAI from 'openai';
+import { requestKey, rejectCrossOrigin } from '@/lib/key-request';
+import { openaiClient } from '@/lib/provider-transport';
 import { supportsAudioReview, MAX_AUDIO_WAV_BYTES } from '@/lib/audio-types';
 import { validateAudioWav } from '@/lib/audio-validation';
 import { describeError } from '@/lib/providers';
@@ -23,7 +24,9 @@ async function readAudioRequest(request: Request) {
 }
 
 export async function POST(request: Request) {
-  const key = request.headers.get('x-sauce-key')?.trim();
+  const rejected = rejectCrossOrigin(request);
+  if (rejected) return rejected;
+  const key = requestKey(request);
   if (!key || key.length > 512) return json({ error: 'Connect OpenAI or Gemini for sound feedback.' }, 401);
   let data;
   try {
@@ -34,7 +37,7 @@ export async function POST(request: Request) {
     data = { provider: body.provider, start: body.start as number, audio };
   } catch { return json({ error: 'Invalid or oversized audio. Reattach the video and try again.' }, 400); }
   const model = data.provider === 'openai' ? 'gpt-audio-1.5' : 'gemini-3.8-flash';
-  const client = new OpenAI({ apiKey: key, ...(data.provider === 'gemini' ? { baseURL: 'https://generativelanguage.googleapis.com/v1beta/openai/' } : {}), maxRetries: 0 });
+  const client = openaiClient(data.provider, key, 0);
   try {
     const reply = await client.chat.completions.create({
       model, max_tokens: 1800,

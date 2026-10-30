@@ -23,7 +23,7 @@ const EMPTY: Settings = { provider: null, keys: {}, models: {}, model: {} };
 let cache: Settings | null = null;
 const listeners = new Set<() => void>();
 
-function read(): Settings {
+export function getSettings(): Settings {
   if (cache) return cache;
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -31,17 +31,24 @@ function read(): Settings {
     // Upgrade old settings without retaining previously persisted credentials.
     cache = { ...EMPTY, provider: stored.provider ?? null, models: stored.models ?? {}, model: stored.model ?? {}, keys: {},
       webMode: webMode(stored.webMode), searchProvider: isSearchProvider(stored.searchProvider) ? stored.searchProvider : 'auto', hybridSearch: stored.hybridSearch !== false };
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...cache, keys: {}, searchAccess: {} }));
+    localStorage.setItem(STORAGE_KEY, preferences(cache));
   } catch {
     cache = EMPTY;
   }
   return cache!;
 }
 
+function preferences(settings: Settings): string {
+  // An allowlist keeps any future credential-bearing state out of persisted preferences.
+  return JSON.stringify({ provider: settings.provider, models: settings.models, model: settings.model,
+    webMode: settings.webMode, searchProvider: settings.searchProvider, hybridSearch: settings.hybridSearch,
+    keys: {}, searchAccess: {} });
+}
+
 export function writeSettings(next: Settings) {
   cache = next;
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...next, keys: {}, searchAccess: {} }));
+    localStorage.setItem(STORAGE_KEY, preferences(next));
   } catch {
     // Private mode or blocked storage: settings live for this tab only.
   }
@@ -64,7 +71,7 @@ function subscribe(listener: () => void) {
 }
 
 export function useSettings(): Settings {
-  return useSyncExternalStore(subscribe, read, () => EMPTY);
+  return useSyncExternalStore(subscribe, getSettings, () => EMPTY);
 }
 
 // The provider/key/model a chat request should use, or null if nothing is connected yet.

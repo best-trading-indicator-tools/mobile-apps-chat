@@ -1,3 +1,4 @@
+import { requestKey, rejectCrossOrigin } from '@/lib/key-request';
 import { utilityModel } from "@/lib/utility-model";
 import { cleanGeneratedTitle, TITLE_INSTRUCTIONS } from "@/lib/chat-titles";
 import { describeError, isProvider, PROVIDERS, streamChat } from "@/lib/providers";
@@ -24,7 +25,9 @@ async function bodyJson(request: Request) {
 }
 
 export async function POST(request: Request) {
-  const apiKey = request.headers.get("x-sauce-key")?.trim();
+  const rejected = rejectCrossOrigin(request);
+  if (rejected) return rejected;
+  const apiKey = requestKey(request);
   if (!apiKey || apiKey.length > 512) return Response.json({ error: "Missing API key." }, { status: 401, headers });
   let body;
   try { body = await bodyJson(request); } catch { return Response.json({ error: "Invalid title request." }, { status: 400, headers }); }

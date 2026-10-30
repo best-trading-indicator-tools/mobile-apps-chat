@@ -14,7 +14,7 @@ export async function reviewVideoAudio(video: PreparedVideo, connection: { provi
     let binary = '';
     for (let i = 0; i < bytes.length; i += 8192) binary += String.fromCharCode(...bytes.subarray(i, i + 8192));
     try {
-      const response = await fetch('/api/audio-review', { method: 'POST', signal, headers: { 'Content-Type': 'application/json', 'x-sauce-key': connection.apiKey }, body: JSON.stringify({ provider: connection.provider, start: offset / AUDIO_SAMPLE_RATE, audio: btoa(binary) }) });
+      const response = await fetch('/api/audio-review', { method: 'POST', signal, headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${connection.apiKey}` }, body: JSON.stringify({ provider: connection.provider, start: offset / AUDIO_SAMPLE_RATE, audio: btoa(binary) }) });
       if (!response.ok) throw new Error('Sound review unavailable.');
       const data = await response.json();
       if (typeof data.notes !== 'string' || !data.notes || data.notes.length > 6000 || typeof data.model !== 'string') throw new Error('Incomplete sound review.');

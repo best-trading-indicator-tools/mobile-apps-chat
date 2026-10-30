@@ -1,3 +1,4 @@
+import { requestKey, rejectCrossOrigin } from '@/lib/key-request';
 import { utilityModel } from "@/lib/utility-model";
 import { PROVIDERS } from '@/lib/provider-catalog';
 import { smallJson } from '@/lib/small-json';
@@ -8,7 +9,9 @@ export const maxDuration = 120;
 const headers = { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' };
 
 export async function POST(request: Request) {
-  const apiKey = request.headers.get('x-sauce-key')?.trim();
+  const rejected = rejectCrossOrigin(request);
+  if (rejected) return rejected;
+  const apiKey = requestKey(request);
   if (!apiKey || apiKey.length > 512) return Response.json({ error: 'Connect a search provider key.' }, { status: 401, headers });
   let body, question;
   try { body = await smallJson(request, 24000); question = cleanLookupQuestion(body); }

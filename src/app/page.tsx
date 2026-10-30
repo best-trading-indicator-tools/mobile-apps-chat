@@ -39,7 +39,7 @@ export default function Home() {
             Modes
           </a>
           <a href="#byok" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
-            Your key
+            Ways to use
           </a>
           <WelcomeButton />
           <Link href="/connect" className="rounded-full border border-line bg-panel px-3 py-2 text-text hover:bg-panel-strong">MCP & skill</Link>
@@ -79,7 +79,8 @@ export default function Home() {
             🌶️ Get my app roasted
           </Link>
         </div>
-        <p className="rise mt-4 text-sm text-text">Your first roast is on us · Then bring your own AI key</p>
+        <p className="rise mt-4 text-sm text-text">Try a free first roast, no API key needed.</p>
+        <p className="rise mt-2 text-xs text-muted"><Link href="/connect" className="underline underline-offset-4 hover:text-text">Use your own assistant with MCP or the skill</Link> · <Link href="/trust" className="underline underline-offset-4 hover:text-text">How keys and data are handled</Link></p>
         <nav aria-label="Featured founder chats" className="rise mt-9 flex flex-col items-center justify-center gap-y-3 lg:flex-row lg:-space-x-3">
           {founderRows.map((row, index) => <div key={index} className="flex justify-center -space-x-5 sm:-space-x-3">
             {row.map((f) => <Link key={f.slug} href={`/chat/${f.slug}`} aria-label={`Chat with ${f.name}`} title={f.name} className="relative rounded-full transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:z-10 hover:-translate-y-1 hover:scale-115 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none">
@@ -239,18 +240,16 @@ export default function Home() {
       <section id="byok" className="relative z-10 mx-auto max-w-6xl scroll-mt-10 px-4 sm:px-6 pb-24">
         <div className="surface-panel grid gap-8 rounded-[32px] p-7 sm:p-10 md:grid-cols-[1.2fr_1fr]">
           <div>
-            <p className="text-[11px] uppercase tracking-[0.18em] text-dim">Free · Bring your own key</p>
+            <p className="text-[11px] uppercase tracking-[0.18em] text-dim">Three ways to use Sauce</p>
             <h2 className="mt-2 text-3xl font-semibold tracking-tight">
-              Your key. Your models. <span className="font-serif italic font-normal sauce-text">Your control.</span>
+              Try it first. <span className="font-serif italic font-normal sauce-text">Connect on your terms.</span>
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-muted">
-              Sauce is free. Your first roast is on us, no key needed (it runs on OpenAI through Sauce’s own key).
-              After that, connect a Claude, OpenAI, DeepSeek, Google Gemini or Grok API key. Sauce recommends an available
-              model from our supported list. Your key stays in tab memory and is forwarded through our server
-              for each request. Sauce does not save keys or chat contents on the server. Text history stays in your
-              browser; media and video transcripts are cleared when you leave the chat or reload. Videos are sampled locally; frames and any speech transcript are sent for analysis. OpenAI/Gemini sound reviews also send derived audio and incur additional API charges. Your provider’s charges and data policies apply.
+              Start with a free first roast. Keep using the mentors in your own AI assistant through MCP or the skill, without sharing a provider key with Sauce.
             </p>
-            <a href="/trust" className="mt-4 inline-block text-sm text-text underline underline-offset-4">How we handle your key →</a>
+            <p className="mt-3 text-sm leading-relaxed text-muted">For ongoing website chats, connect a dedicated provider key. It stays out of saved browser settings, but passes through Sauce’s server over HTTPS to your provider. The application does not save raw keys on the server. Your provider bills the requests; Sauce adds no subscription or markup.</p>
+            <Link href="/connect" className="mt-4 inline-block text-sm text-sauce underline underline-offset-4">Use MCP or the skill →</Link><br />
+            <a href="/trust" className="mt-4 inline-block text-sm text-text underline underline-offset-4">See the key flow and security checks →</a>
             <div className="mt-6">
               <SettingsButton />
             </div>

@@ -1,3 +1,4 @@
+import { requestKey, rejectCrossOrigin } from '@/lib/key-request';
 import { smallJson } from '@/lib/small-json';
 import { APP_AUDIENCE_RULES, cleanAppProfile } from '@/lib/app-profile';
 import { PROBLEM_TOPICS, cleanProblemRoute } from '@/lib/problem-brief';
@@ -15,7 +16,9 @@ Infer product type and relevant constraints from the description and saved app c
 Return JSON only: {"topicId":string|null,"secondaryTopicId":string|null,"reasoning":string,"clarification":string|null,"mentors":[{"slug":string,"reason":string}]}. Use the user's language for reasoning, reasons and clarification. Keep reasoning under 500 characters and each mentor reason under 300. Do not answer the full business question yet.`;
 
 export async function POST(request: Request) {
-  const apiKey = request.headers.get('x-sauce-key')?.trim();
+  const rejected = rejectCrossOrigin(request);
+  if (rejected) return rejected;
+  const apiKey = requestKey(request);
   if (!apiKey || apiKey.length > 512) return Response.json({ error: 'Connect an AI provider to match mentors from your description.' }, { status: 401, headers });
   let body;
   try { body = await smallJson(request, 110_000); } catch { return Response.json({ error: 'Invalid problem brief.' }, { status: 400, headers }); }

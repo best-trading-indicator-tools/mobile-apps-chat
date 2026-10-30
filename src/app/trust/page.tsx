@@ -2,67 +2,116 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SauceLogo } from '@/components/SauceLogo';
 
-export const metadata: Metadata = { title: 'How GimmeTheSauce handles your API key', description: 'Where your API key goes, what is never stored, and how to limit the risk with a dedicated key and a spending cap.' };
+export const metadata: Metadata = {
+  title: 'Your API key: the route, controls and checks',
+  description: 'Try Sauce without a provider key. See how website keys are handled, what you can verify, and the limits of our application review.',
+};
 
-const steps = [
-  { label: 'Your browser', detail: 'Holds the key in tab memory only. Cleared when you reload or close the tab.' },
-  { label: 'GimmeTheSauce server', detail: 'Adds the mentor’s research to your question and forwards it over HTTPS. Never saves the key, never logs request contents.' },
-  { label: 'Your AI provider', detail: 'Claude, OpenAI, DeepSeek, Gemini or Grok answers and bills your account at its own rates.' },
+const flow = [
+  ['Your browser', 'Holds the key in this tab’s memory. It is excluded from saved settings and chat history. Reload the page to reconnect from scratch.'],
+  ['Sauce’s server', 'Receives the key over HTTPS and uses it to authenticate requests to the selected provider. Our application does not save the raw key or deliberately log request contents.'],
+  ['Your AI provider', 'Receives the request and bills your account. Provider retention, usage and access policies apply. Sauce does not set or guarantee your spending cap.'],
 ];
-const stored = [
-  ['Your API key', 'Tab memory only. Not in storage, cookies, our database or logs.'],
-  ['Chat history (text)', 'Your browser only. Delete a chat and it is gone.'],
-  ['Screenshots, video frames, transcripts', 'Memory only, sent for analysis, cleared when you leave or reload.'],
-  ['Our hosting logs (Vercel)', 'Request metadata such as time and status. Not your key or your messages.'],
+const controls = [
+  ['Memory-only key storage', 'Settings persist provider/model preferences with empty credential fields. Old saved credentials are discarded. Closing an unfinished connection check cancels it.'],
+  ['Fixed provider destinations', 'Provider calls use explicit HTTPS API hosts. The transport rejects other origins and redirects, so SDK endpoint environment overrides cannot reroute a key.'],
+  ['Separate credentials and prompts', 'Keys travel in authentication headers, not request URLs or model prompts. Provider SDK logging is disabled. Public errors use generic messages rather than raw provider errors.'],
+  ['Bounded browser requests', 'Website key endpoints reject cross-origin browser requests. Responses are marked no-store, including model-check errors. Request sizes and model choices are bounded.'],
+];
+const storage = [
+  ['Provider keys', 'Browser tab and request-processing memory. Not written to browser storage, cookies, the application database or application logs. Removing a key here does not revoke it at the provider. Already-sent requests may finish.'],
+  ['Chats, drafts and app profiles', 'Saved in your browser profile. Relevant selected context is sent to your provider when used. Anyone with access to this browser profile may see it. Deleting local history does not erase provider-side records.'],
+  ['Images and video', 'Media is prepared in memory. Pictures, sampled frames and transcripts are sent for review; OpenAI/Gemini sound review also sends derived audio. The original video is processed locally. Attachment names and replies that discuss the content can remain in saved history.'],
+  ['Mentor research search', 'When enabled, a short excerpt of current/recent questions goes to OpenAI using Sauce’s key, even when chat uses another provider. Uploads and saved profile fields are excluded. Query vectors may be reused in server memory. Switch to keyword search in Settings to avoid this request.'],
+  ['Web lookup and chat titles', 'Web lookup sends relevant question text and selected public app identifiers to a connected search provider. Titles use a short conversation excerpt. These can incur API charges. Web lookup can be switched off.'],
+  ['Abuse controls and infrastructure', 'Free-roast and research-search counters persist keyed hashes derived from network/key identifiers, not raw provider keys or message text. Hosting and bot-protection services process operational data. Their configuration and retention are outside this application-code review.'],
 ];
 
 export default function TrustPage() {
   return <div className="mx-auto w-full max-w-4xl px-5 pb-16 sm:px-8">
     <header className="flex items-center justify-between py-7">
       <Link href="/" aria-label="GimmeTheSauce home" className="shrink-0"><SauceLogo /></Link>
-      <Link href="/start" className="text-sm text-muted hover:text-text">Open GimmeTheSauce ↗</Link>
+      <Link href="/start" className="text-sm text-muted hover:text-text">Find your mentors ↗</Link>
     </header>
     <main>
-      <div className="max-w-2xl pb-10 pt-10 sm:pt-16">
-        <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.18em] text-sauce">Your key, your control</p>
-        <h1 className="text-[40px] font-semibold leading-[1.06] tracking-tight sm:text-6xl">How we handle your <span className="font-serif font-normal italic sauce-text">API key.</span></h1>
-        <p className="mt-6 text-base leading-relaxed text-muted sm:text-lg">GimmeTheSauce is free. You bring your own AI key and pay your provider directly. Here is exactly where that key goes, and how to make sure it can never cost you more than you decide.</p>
+      <div className="max-w-2xl pb-9 pt-9 sm:pt-14">
+        <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.18em] text-sauce">A clear choice, before you connect</p>
+        <h1 className="text-[38px] font-semibold leading-[1.08] tracking-tight sm:text-6xl">Try the sauce.<br /><span className="font-serif font-normal italic sauce-text">Keep control of your key.</span></h1>
+        <p className="mt-6 text-base leading-relaxed text-muted sm:text-lg">You don’t need to hand over a provider key to try Sauce. If you choose website chats with your own key, you should know where it goes and what you’re trusting.</p>
       </div>
 
-      <section aria-labelledby="flow" className="rounded-3xl border border-line bg-panel p-6 sm:p-8">
-        <h2 id="flow" className="text-2xl font-semibold tracking-tight">Where your key goes</h2>
-        <ol className="mt-6 grid gap-3 md:grid-cols-3">
-          {steps.map((step, i) => <li key={step.label} className="rounded-2xl border border-line-strong bg-bg p-5">
-            <p className="font-mono text-[11px] text-dim">0{i + 1}{i < steps.length - 1 ? ' →' : ''}</p>
-            <p className="mt-2 font-semibold">{step.label}</p>
-            <p className="mt-2 text-sm leading-relaxed text-muted">{step.detail}</p>
-          </li>)}
-        </ol>
+      <section aria-label="Ways to use Sauce" className="grid gap-4 sm:grid-cols-2">
+        <Link href="/chat/jesse-venticinque?mode=roast" className="rounded-3xl border border-[#684632] bg-sauce-soft p-6 transition hover:border-sauce">
+          <p className="text-xs font-medium text-sauce">No provider key needed</p><h2 className="mt-2 text-xl font-semibold">Try a free first roast ↗</h2>
+          <p className="mt-3 text-sm leading-relaxed text-muted">One reply with text or screenshots, paid for by Sauce through OpenAI. Availability and abuse limits apply.</p>
+        </Link>
+        <Link href="/connect" className="rounded-3xl border border-line bg-panel p-6 transition hover:border-line-strong">
+          <p className="text-xs font-medium text-sauce">Keep your provider key out of Sauce</p><h2 className="mt-2 text-xl font-semibold">Use MCP or the skill ↗</h2>
+          <p className="mt-3 text-sm leading-relaxed text-muted">Your assistant fetches public mentor research and generates the answer. Sauce receives the research topic, not your provider credentials. Your assistant’s plan and policies apply.</p>
+        </Link>
       </section>
 
-      <section aria-labelledby="safest" className="mt-5 rounded-3xl border border-sauce bg-sauce-soft p-6 sm:p-8">
-        <h2 id="safest" className="text-2xl font-semibold tracking-tight">The safest setup: you don’t have to trust us</h2>
-        <ol className="mt-5 list-decimal space-y-2 pl-5 text-[15px] leading-relaxed">
-          <li><span className="font-semibold">Create a key just for GimmeTheSauce.</span> Never reuse your main production key.</li>
-          <li><span className="font-semibold">Give it a small spending limit,</span> for example $5 a month. OpenAI project budgets and Anthropic workspace limits both do this.</li>
-          <li><span className="font-semibold">Revoke it whenever you want</span> from your provider’s dashboard. It stops working instantly.</li>
+      <section aria-labelledby="flow" className="mt-8 rounded-3xl border border-line bg-panel p-6 sm:p-8">
+        <h2 id="flow" className="text-2xl font-semibold tracking-tight">If you connect a key on the website</h2>
+        <p className="mt-3 text-sm leading-relaxed text-muted">This is a server-proxied connection. Sauce’s server can access the key while handling a request. HTTPS protects transport; it does not hide the key from Sauce.</p>
+        <ol className="mt-6 grid gap-3 md:grid-cols-3">
+          {flow.map(([label, detail], i) => <li key={label} className="rounded-2xl border border-line-strong bg-bg p-5">
+            <p className="font-mono text-[11px] text-dim">0{i + 1}{i < flow.length - 1 ? ' →' : ''}</p>
+            <p className="mt-2 font-semibold">{label}</p><p className="mt-2 text-sm leading-relaxed text-muted">{detail}</p>
+          </li>)}
         </ol>
-        <p className="mt-4 text-sm text-muted">Even in the worst case, a limited key can only spend what you allowed.</p>
+        <p className="mt-5 text-sm leading-relaxed text-muted">Connecting checks available models. Later requests can include mentor replies, matching mentors, automatic titles, web lookup and sound reviews. Each mentor produces a separate reply. Removing the key from Settings stops future use from this tab; revoke it with the provider to disable the credential itself.</p>
+      </section>
+
+      <section id="limits" aria-labelledby="limit-heading" className="mt-5 scroll-mt-6 rounded-3xl border border-line bg-panel p-6 sm:p-8">
+        <h2 id="limit-heading" className="text-2xl font-semibold tracking-tight">Reduce what a key can access or spend</h2>
+        <ol className="mt-5 list-decimal space-y-3 pl-5 text-sm leading-relaxed text-muted">
+          <li><span className="font-medium text-text">Create a dedicated key.</span> Keep production keys and sensitive production resources separate. Restrict permissions and model access where your provider supports it.</li>
+          <li><span className="font-medium text-text">Choose an enforced limit, not just an alert.</span> Check your provider’s current controls and watch usage. An email notification does not stop requests. Even enforced limits can have a reporting or enforcement delay.</li>
+          <li><span className="font-medium text-text">Revoke the key when finished.</span> Removing it from Sauce or closing the tab clears local access; it does not delete the key at your provider or reverse incurred charges.</li>
+        </ol>
+        <div className="mt-5 grid gap-4 text-xs leading-relaxed text-muted sm:grid-cols-2">
+          <p><span className="font-medium text-text">OpenAI:</span> project/organization spend alerts and hard limits are different controls. Enable the hard-limit option if you want enforcement; recorded spend can slightly exceed it. <a href="https://developers.openai.com/api/docs/guides/spend-limits" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">Official spend controls ↗</a></p>
+          <p><span className="font-medium text-text">Claude:</span> use a dedicated workspace-scoped key and configure its spend limits. Check which controls your workspace supports. <a href="https://platform.claude.com/docs/en/manage-claude/workspaces" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">Official workspace controls ↗</a></p>
+        </div>
+      </section>
+
+      <section id="review" aria-labelledby="review-heading" className="mt-5 scroll-mt-6 rounded-3xl border border-line bg-panel p-6 sm:p-8">
+        <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Application review · October 30, 2026</p>
+        <h2 id="review-heading" className="mt-2 text-2xl font-semibold tracking-tight">What the implementation checks</h2>
+        <p className="mt-3 text-sm leading-relaxed text-muted">This is Sauce’s own code review with automated checks using synthetic credentials. It is not an independent security audit or proof of the hosting provider’s behavior.</p>
+        <dl className="mt-5 divide-y divide-line">
+          {controls.map(([label, detail]) => <div key={label} className="py-4"><dt className="font-medium">{label}</dt><dd className="mt-1.5 text-sm leading-relaxed text-muted">{detail}</dd></div>)}
+        </dl>
+        <details className="mt-4 rounded-2xl border border-line bg-bg p-4 text-sm leading-relaxed text-muted">
+          <summary className="cursor-pointer font-medium text-text">Technical scope of the checks</summary>
+          <p className="mt-3">The regression suite exercises model validation across all five providers, destination restrictions, disabled SDK logging, safe error responses, cancellation, storage exclusions, cross-origin rejection and the credential-free MCP path. Transport checks use mocked provider responses; they do not spend on an API account.</p>
+          <p className="mt-3">Website endpoints reviewed: model checks, chat, chat titles, mentor matching, web lookup and audio review. Supported provider hosts: api.openai.com, api.anthropic.com, api.deepseek.com, generativelanguage.googleapis.com and api.x.ai.</p>
+          <p className="mt-3">A request’s key is not part of the mentor prompt. This does not protect a secret that you type into a chat yourself. Provider-side storage settings do not override the provider’s retention policies. Browser extensions, compromised devices, deployment changes and infrastructure logging remain outside these tests.</p>
+        </details>
+      </section>
+
+      <section id="verify" aria-labelledby="verify-heading" className="mt-5 scroll-mt-6 rounded-3xl border border-line bg-panel p-6 sm:p-8">
+        <h2 id="verify-heading" className="text-2xl font-semibold tracking-tight">Checks you can make in your browser</h2>
+        <ol className="mt-5 list-decimal space-y-3 pl-5 text-sm leading-relaxed text-muted">
+          <li><span className="font-medium text-text">Inspect the connection request.</span> In Developer Tools → Network, connecting calls <code>/api/models</code>. The key is an Authorization header, not a URL parameter or a JSON field. A model check does not generate a chat answer.</li>
+          <li><span className="font-medium text-text">Inspect saved settings.</span> In Application → Local Storage, <code>sauce.settings.v1</code> saves preferences with empty <code>keys</code> and <code>searchAccess</code> objects. The actual key should not be in Local Storage, Session Storage or cookies.</li>
+          <li><span className="font-medium text-text">Reload.</span> The provider must be connected again. You can also remove its key in Settings, then inspect usage and revoke it in the provider’s dashboard.</li>
+        </ol>
+        <p className="mt-4 text-xs leading-relaxed text-muted">Network headers contain your key: don’t share a HAR export or an unredacted screenshot. These checks verify browser behavior. They cannot independently prove what happens on a remote server. Use MCP or the skill if you prefer not to send Sauce a provider key.</p>
       </section>
 
       <section aria-labelledby="stored" className="mt-5 rounded-3xl border border-line bg-panel p-6 sm:p-8">
-        <h2 id="stored" className="text-2xl font-semibold tracking-tight">What is stored, and where</h2>
+        <h2 id="stored" className="text-2xl font-semibold tracking-tight">Other data that matters</h2>
         <dl className="mt-5 divide-y divide-line">
-          {stored.map(([what, where]) => <div key={what} className="grid gap-1 py-3 sm:grid-cols-[1fr_2fr] sm:gap-6">
-            <dt className="font-medium">{what}</dt><dd className="text-sm leading-relaxed text-muted">{where}</dd>
-          </div>)}
+          {storage.map(([what, where]) => <div key={what} className="grid gap-2 py-4 sm:grid-cols-[1fr_2fr] sm:gap-6"><dt className="font-medium">{what}</dt><dd className="text-sm leading-relaxed text-muted">{where}</dd></div>)}
         </dl>
-        <p className="mt-5 text-sm leading-relaxed text-muted">Two features use our own keys, never yours: your free first roast runs on OpenAI through GimmeTheSauce’s key, and mentor-knowledge search sends a short excerpt of your question to OpenAI to find relevant research. You can turn search off in Settings.</p>
+        <p className="mt-4 text-xs leading-relaxed text-muted">Voice dictation uses your browser’s speech service, which may process audio remotely. Video transcription runs locally after downloading a model on first use. The promises here concern API keys entered in Settings and the application paths reviewed; they do not cover a key pasted into ordinary chat text.</p>
       </section>
 
       <section aria-labelledby="who" className="mt-5 rounded-3xl border border-line bg-panel p-6 sm:p-8">
-        <h2 id="who" className="text-2xl font-semibold tracking-tight">Who is behind it</h2>
-        <p className="mt-3 text-[15px] leading-relaxed text-muted">GimmeTheSauce is built by David Attias. Questions or concerns about your data? Ask me directly on X: <a href="https://x.com/david_attisaas" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">@david_attisaas ↗</a></p>
+        <h2 id="who" className="text-2xl font-semibold tracking-tight">Built by David Attias</h2>
+        <p className="mt-3 text-sm leading-relaxed text-muted">Questions about a request or something that looks wrong? Contact <a href="https://x.com/david_attisaas" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">@david_attisaas ↗</a>. Send the request path and time, with credentials and private content removed.</p>
       </section>
     </main>
   </div>;

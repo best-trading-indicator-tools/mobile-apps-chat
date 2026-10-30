@@ -6,6 +6,7 @@ import type { ChatTurn } from "./chat-types";
 import { anthropicMessages, openaiMessages, chatCompletionMessages } from "./provider-messages";
 
 import { PROVIDERS, type ProviderId } from "./provider-catalog";
+import { openaiClient, anthropicClient } from './provider-transport';
 export { PROVIDERS, isProvider, type ProviderId } from "./provider-catalog";
 
 export type ChatRequest = {
@@ -25,27 +26,15 @@ export type ChatRequest = {
   onThinking?: () => void;
 };
 
-type CompatibleProvider = Exclude<ProviderId, "anthropic">;
-const BASE_URLS: Record<CompatibleProvider, string | undefined> = {
-  openai: undefined,
-  deepseek: "https://api.deepseek.com",
-  gemini: "https://generativelanguage.googleapis.com/v1beta/openai/",
-  grok: "https://api.x.ai/v1",
-};
-
-function openaiClient(provider: CompatibleProvider, apiKey: string) {
-  return new OpenAI({ apiKey, baseURL: BASE_URLS[provider], maxRetries: 1 });
-}
-
 // Lists supported models available to this key, in recommendation order. Doubles as key validation.
-export async function listModels(provider: ProviderId, apiKey: string): Promise<string[]> {
+export async function listModels(provider: ProviderId, apiKey: string, signal?: AbortSignal): Promise<string[]> {
   const ids: string[] = [];
   if (provider === "anthropic") {
-    const client = new Anthropic({ apiKey, maxRetries: 1 });
-    for await (const m of client.models.list({ limit: 100 })) ids.push(m.id);
+    const client = anthropicClient(apiKey);
+    for await (const m of client.models.list({ limit: 100 }, { signal })) ids.push(m.id);
   } else {
     const client = openaiClient(provider, apiKey);
-    for await (const m of client.models.list()) ids.push(provider === "gemini" ? m.id.replace(/^models\//, "") : m.id);
+    for await (const m of client.models.list({ signal })) ids.push(provider === "gemini" ? m.id.replace(/^models\//, "") : m.id);
   }
   const available = new Set(ids);
   const ranked = PROVIDERS[provider].preferred.filter((id) => available.has(id));
@@ -61,7 +50,7 @@ export async function* streamChat(provider: ProviderId, req: ChatRequest): Async
 }
 
 async function* streamAnthropic(req: ChatRequest): AsyncGenerator<string> {
-  const client = new Anthropic({ apiKey: req.apiKey, maxRetries: 1 });
+  const client = anthropicClient(req.apiKey);
   const stream = client.beta.messages.stream({
     model: req.model,
     max_tokens: req.maxOutputTokens ?? MAX_MENTOR_OUTPUT_TOKENS,

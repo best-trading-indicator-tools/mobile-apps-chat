@@ -1,3 +1,4 @@
+import { requestKey, rejectCrossOrigin } from '@/lib/key-request';
 import { buildChatPrompt } from "@/lib/chat-prompt";
 import { getFounder } from "@/lib/founders";
 import { describeError, isProvider, streamChat, PROVIDERS } from "@/lib/providers";
@@ -34,7 +35,9 @@ async function readBody(request: Request) {
   return JSON.parse(text + decoder.decode());
 }
 export async function POST(request: Request) {
-  const userKey = (request.headers.get('authorization')?.match(/^Bearer (.+)$/i)?.[1] || request.headers.get("x-sauce-key"))?.trim();
+  const rejected = rejectCrossOrigin(request);
+  if (rejected) return rejected;
+  const userKey = requestKey(request);
   if (userKey && userKey.length > 512) return error("Add your API key in Settings to start chatting.", 401);
   let body;
   try { body = await readBody(request); }

@@ -59,6 +59,8 @@ test('public catalog and filtered tools use the canonical roster without model c
     assert.deepEqual(capabilities.tools, integrationToolCatalog());
     assert.equal(capabilities.team.recommended, 3);
     assert.equal(capabilities.team.websiteMaximum, 8);
+    assert.equal(capabilities.privacy.providerKeyRequired, false);
+    assert.equal(capabilities.privacy.url, 'https://gimmethesauce.com/trust');
     assert.match(capabilities.skill.revision, /^[a-f0-9]{16}$/);
     assert.ok(capabilities.scope.websiteOnly.includes('Browser-saved chats and app profiles'));
     assert.equal((await apiPost(apiRequest('get_capabilities', { apiKey: 'must-not-be-accepted' }))).status, 400);
