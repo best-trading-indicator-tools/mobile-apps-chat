@@ -57,3 +57,11 @@ Public posts mix tracked attribution, estimated influence and retrospective succ
 - The downside of reinvesting everything into a volatile growth engine: https://www.linkedin.com/posts/oliver-brocato-3015b7225_one-day-i-woke-up-21-years-old-and-worth-activity-7490097269514407936-38OI
 - Brocato compares X attribution with an unsuccessful LinkedIn post: https://www.linkedin.com/posts/oliver-brocato-3015b7225_bustem-dmca-takedown-brand-protection-activity-7359229506760413186-YcdN
 - Brocato’s account of deals and hiring after moving to New York: https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-almost-didnt-move-to-new-york-before-activity-7471607069339639808-LbJB
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Oliver Brocato: a failed dashboard and an operational mistake
+Ask whether customers want information or completion of a job. Outcome pricing still requires clear verification and reliable delivery. When scaling, inspect the cost of false positives and rework; Oliver's own mistake supports quality controls rather than speed alone.
+
+Source: [Oliver Brocato: a failed dashboard and an operational mistake](https://joinhampton.com/blog/oliver-brocato-bustem). Read the complete original Hampton Q&A, including the unused MVP and operational-failure answer.

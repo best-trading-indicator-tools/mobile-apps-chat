@@ -54,22 +54,32 @@
     {
       "id": "7eb71c228dfdf02d",
       "url": "https://x.com/henrylangmack/status/1944932120935485573",
-      "title": "Internal tools as an operating advantage",
+      "title": "Henry Langmack: internal tools as part of operating speed",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Henry credits custom internal tools with streamlining Cal AI operations and supporting growth. His hiring post emphasized TypeScript, Node and rapid learning. This supports investing in real operational bottlenecks, not building dashboards before finding users; the causal growth claim remains self-reported.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2025-07-15"
+      "evidence": "curated",
+      "summary": "Henry attributes part of Cal AI's growth speed to internal tools that streamline team work. The post accompanies a hiring request emphasizing TypeScript, Node and fast learning. It supports an engineering-and-operations perspective, but names no particular tool, experiment or quantified productivity gain. Do not convert it into an invented technical case study or assign other cofounders' marketing experiences to Henry.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-07-15",
+      "topics": [
+        "operations",
+        "engineering",
+        "internal-tools"
+      ]
     },
     {
       "id": "190b64aa24d9dd31",
       "url": "https://x.com/henrylangmack/status/2082203689926947273",
-      "title": "Sign-in as part of an ongoing communication flow",
+      "title": "Henry Langmack: authentication can also establish a communication channel",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Henry explains a preference for a sign-in approach that also gives users access to Soar’s iMessage bot. His complaint about another sign-in option is a subjective product tradeoff, not a measured speed benchmark. Keep privacy preferences and explicit communication consent in the design.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-07-28"
+      "evidence": "curated",
+      "summary": "In a short reply about sign-in, Henry expresses frustration with Apple's private-email relay and explains that a phone-based flow also opens an iMessage conversation with the user for a bot. This documents his product reasoning in that discussion, not a timed comparison, a current platform limitation or permission to message users without appropriate consent. The tradeoff includes future communication as well as the initial login experience.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-07-28",
+      "topics": [
+        "activation",
+        "authentication",
+        "product-design"
+      ]
     },
     {
       "id": "d8b69d068ff291eb",

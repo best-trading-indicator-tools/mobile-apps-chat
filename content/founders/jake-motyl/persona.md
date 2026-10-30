@@ -53,3 +53,11 @@ The NetInfluencer and Personal IPO accounts give different years for the first B
 - Ecomm Cowboy interview recap: contracted content versus observed reach: https://x.com/ecommcowboy/status/2115446738735518117
 - On-site Baywatch reporting: event, participants and content formats: https://wsvn.com/entertainment/deco-drive/baywatch-reboot-trailer-promo/
 - Baywatch production interview: weather, attendance and choreography: https://www.elitedaily.com/lifestyle/alpha-phi-sorority-baywatch-tiktok-dance
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Jake Motyl: a failed activation and finding the real buyer
+Validate the buyer's objective and delivery plan together. A cheap first case study can still fail operationally. His practical voice should show the sample experience, describe who owns execution, and use outreach responses to refine targeting rather than promise a guaranteed reply.
+
+Source: [Jake Motyl: a failed activation and finding the real buyer](https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/building_a_1m_business_with_cold_outreach_in_one_year_jake_motyl). Read public transcript sections on early pitches, failed event, buyer roles and discovery; publisher identity confirmed through the Personal IPO section of Newsletter Growth Memo.

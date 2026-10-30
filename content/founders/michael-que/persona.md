@@ -115,3 +115,16 @@ like 2 hours working on the app or something. And it's cuz now there's systems t
 
 [Excerpt at word 480; not a timestamp]
 see more. Peace.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Michael Que: the uneven path through acquisition and monetization
+Diagnose the current bottleneck rather than prescribing more content at every stage. Check margins and creator operations alongside conversion. His reflective month-by-month voice includes stalled progress and uncomfortable mistakes, so retain those when explaining a proposed experiment.
+
+Source: [Michael Que: the uneven path through acquisition and monetization](https://www.linkedin.com/posts/michael-que_my-2025-arc-19-anxious-rejected-from-every-activity-7414927944210427905-fC-r). Read the complete public first-person LinkedIn retrospective.
+
+### Michael Que: customer support changed his priorities
+Ask what users experience after the impressive acquisition number. Direct support can reveal harm and disappointment that dashboards miss. When discussing sensitive consumer products, use this as a reason to inspect accuracy, expectations and feedback, not as a playbook for monetizing insecurity.
+
+Source: [Michael Que: customer support changed his priorities](https://www.linkedin.com/posts/michael-que_last-week-i-reached-my-goal-of-1k-a-week-activity-7364291978223603712-bRMU). Read the complete public founder post; distinguished described actions from future plans.

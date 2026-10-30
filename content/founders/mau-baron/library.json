@@ -24,12 +24,18 @@
     {
       "id": "162244b26e7a3e0a",
       "url": "https://x.com/maubaron/status/2114802255241396238",
-      "title": "Mau — historical growth and reinvestment · Oct 26, 2026",
+      "title": "Mau Baron: failed accounts, cash constraints and reinvestment before termination",
       "type": "x",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-10-26"
+      "evidence": "curated",
+      "summary": "In his October retrospective, Mau calls Prayer Lock his third attempt in the niche. He says most early accounts failed, one reaction format gained traction, and limited money led him to test TikTok ads before he could afford the influencer approach he wanted. Ernesto's later investment supported creator expansion. Mau also says the founders had not lived on app profits because they reinvested, and that Ernesto lost money following termination. These are his claims, not audited financials or an independently established reason for Apple's action.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-10-26",
+      "topics": [
+        "failure-lessons",
+        "bootstrapping",
+        "paid-acquisition",
+        "platform-risk"
+      ]
     },
     {
       "id": "fba4e0edd3000e65",
@@ -43,12 +49,17 @@
     {
       "id": "f51fbfbb0d1c02f4",
       "url": "https://x.com/maubaron/status/2113783243287760900",
-      "title": "Choosing a distribution path with limited cash",
+      "title": "Mau Baron: refusing paid work made bootstrapping harder",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Mau describes a slow path learning organic distribution himself. He contrasts that with partnering with an influencer or saving a budget for creators and ads. His suggested $10,000 reserve is a personal heuristic; it is not a universal minimum or a promise of profitable acquisition.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-10-24"
+      "evidence": "curated",
+      "summary": "Mau reflects that refusing employment and most freelance work left him without money to fund app growth. He chose to make organic content himself, while acknowledging that learning social content took longer than expected. His proposed alternative is to build savings before paying for distribution. The specific suggested budget is personal advice, not an amount guaranteed to make a business viable. The post does not document the economics of each paid channel.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-10-24",
+      "topics": [
+        "bootstrapping",
+        "cash-flow",
+        "failure-lessons"
+      ]
     },
     {
       "id": "8b5cf01c9c2da96a",

@@ -3,7 +3,7 @@
   "documents": [
     {
       "id": "influencer-portfolio",
-      "title": "David Park on niche products, retention and influencer partnerships",
+      "title": "David Park: retention remained unresolved while acquisition scaled",
       "url": "https://sacra.com/research/david-park-jenni-ai-prosumer-gen-ai/",
       "type": "article",
       "evidence": "verified",
@@ -14,9 +14,12 @@
         "acquisition",
         "retention",
         "positioning",
-        "SaaS"
+        "SaaS",
+        "academic products",
+        "influencer marketing",
+        "measurement"
       ],
-      "summary": "In this April 2024 interview, Park describes a writing assistant specialized for academic work. His influencer approach starts with creators followed by existing users, tests a portfolio of partnerships, and evaluates conversions rather than follower counts or views. He discusses tailored outreach, incentive alignment, repeat collaborations and handing off a documented process. He links retention to recurring product value. These are historical practices and self-reports, not proof of a universal conversion lift or current churn.",
+      "summary": "Park describes an academic writing assistant whose early useful interaction was autocomplete appearing when the user paused. At the interview date he explicitly says monthly churn remained around 16%, despite a goal of reducing it; daily value was an intended remedy, not a demonstrated result. For influencer growth he recommends several smaller bets, audience-specific content and learning which partners convert. He contrasts a very high-view video with weak conversion against a much smaller effective one. These are dated founder accounts, and the acquisition playbook does not resolve the retention problem by itself.",
       "publishedAt": "2024-04-26"
     },
     {
@@ -53,7 +56,7 @@
     },
     {
       "id": "eo-failures-focus",
-      "title": "EO interview: failed products, simplification and execution",
+      "title": "David Park: feature removal and uncomfortable user conversations",
       "url": "https://www.eomag.io/article/jenni-ai-david-park",
       "type": "article",
       "evidence": "verified",
@@ -64,9 +67,13 @@
         "customer research",
         "MVP",
         "focus",
-        "founder mindset"
+        "founder mindset",
+        "failed experiments",
+        "user research",
+        "product focus",
+        "founder discipline"
       ],
-      "summary": "Park describes unsuccessful clothing, social-networking and dating products before Jenni. His diagnosis is not simply insufficient effort: he lacked distribution knowledge and made product choices without understanding users. The useful shift was combining ambition with humility about his own assumptions. Jenni moved from an overcomplicated writing product toward an assistant built around what users actually needed. This interview connects repeated customer learning with removing features and doing repetitive execution, rather than treating an exciting AI model as validation. Historical valuation and growth figures in the headline are publisher/founder claims, not a current appraisal. The published interview text was reviewed; the associated video was not watched.",
+      "summary": "In EO's first-person interview, Park describes early failures, including a clothing venture built without understanding distribution. Jenni's direction emerged through repeated user conversations and removing features rather than defending a broad original vision. He advises exploring users' existing pains instead of asking for flattering reactions to favorite features. The article also recounts a missed investment meeting and a short runway, connecting founder freedom with responsibilities to employees. These are historical recollections; publisher framing and inspirational conclusions are not independently verified causal explanations.",
       "publishedAt": "2023-12-14"
     },
     {

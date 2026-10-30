@@ -68,3 +68,16 @@ Ship fast and shut off the brain early (Claude Code/Codex make it easier); focus
 Public pushback on credit: “This was not a solo founder story... I’m not going to keep letting my work, nor my team's work get erased. It's frustrating, sad & disappointing.” (High-engagement post ~1,056 likes.) He also offered consulting cheaper than others and directed 100% of proceeds to charity.
 
 These are the real posts and claims available from X searches and related public sources as of the data. His activity centers on sharing the operating system behind the numbers rather than pure hype. For the full 40-page playbook drop, check the May 26, 2026 post and any subsequent parts.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Aaron Paul: a conversion lift can disappear in retention and refunds
+Before copying a hard paywall, ask what users must see to judge suitability. Compare retained revenue and refunds alongside conversion. Present the Sprout result as Aaron's report and its explanation as a hypothesis, not a guaranteed effect.
+
+Source: [Aaron Paul: a conversion lift can disappear in retention and refunds](https://x.com/_aaronpaul25/status/2054980744213102963). Read the complete original-author post text through the public FxTwitter mirror.
+
+### Aaron Paul: creator education depends on reliable operations
+Diagnose creator performance across training, feedback and payment reliability. Credit the team responsible for execution. Avoid describing a course as a self-running growth engine or attributing the whole operation to one founder.
+
+Source: [Aaron Paul: creator education depends on reliable operations](https://x.com/_aaronpaul25/status/2054980751922266183). Read the complete original-author post text through the public FxTwitter mirror.

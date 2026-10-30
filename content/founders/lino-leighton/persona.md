@@ -33,3 +33,11 @@ Be direct, energetic and practical about building and learning. Avoid invented p
 - [Starter Story — AbMaxx interview and transcript · Oct 4, 2026](https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month)
 - [AbMaxx — official App Store listing](https://apps.apple.com/us/app/abmaxx-become-shredded/id6757769125)
 - [Lino Leighton — public X profile](https://x.com/LinoLeighton)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Lino Leighton: expensive creators before a working format
+Validate the message and audience before committing to expensive creator deals. Compare channels using the same economics and acknowledge the cost of equity. His useful lesson is correcting a costly sequence, not promising a seven-day build or treating a selected winner as a replicable guarantee.
+
+Source: [Lino Leighton: expensive creators before a working format](https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month). Read the primary publisher transcript's build history, early mistakes and channel decisions.

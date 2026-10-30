@@ -77,6 +77,37 @@
       "summary": "Patrick distinguishes visual artifacts from generic concepts as two forms of audience fatigue. He argues that AI production needs people who choose new angles, concepts and video formats, supported by tooling and experiments. He describes expanding a creative team while holding output volume steady to improve quality. This is his reported operating experience, not proof that doubling staff produces a predictable CTR lift or that synthetic testimonials are acceptable.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-04-28"
+    },
+    {
+      "id": "depth-afb85867aa4b",
+      "title": "Sociaaal: core-result quality and contextual test winners",
+      "url": "https://www.revenuecat.com/blog/growth/celebs-ai-app-retention",
+      "topics": [
+        "retention",
+        "AI product quality",
+        "onboarding",
+        "experimentation"
+      ],
+      "summary": "This original interview-based report covers Patrick and product lead Pablo Sanchez. Patrick stresses moving users quickly from an ad to the core experience, and revisiting past losing tests after the surrounding app changes. The team discarded sophisticated matching approaches when behavior did not improve, then refined a promising replacement over months. Users receive an initial result before the paywall. Several detailed product observations are Pablo's or the reporter's, not Patrick's direct speech. The study's retention ranking applies to its sample and period, not a universal novelty-app benchmark.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-10-19"
+    },
+    {
+      "id": "depth-9256580f6072",
+      "title": "Sociaaal: evaluating a channel beyond day-one return",
+      "url": "https://www.getbraavo.com/blog/braavo-x-snapchat-a-new-growth-opportunity-for-app-founders/",
+      "topics": [
+        "paid acquisition",
+        "cohort retention",
+        "creative adaptation",
+        "cash flow"
+      ],
+      "summary": "In Braavo's promotional interview report, Patrick describes Snapchat as an extension of an existing Gen Z audience and says converted subscribers retained well relative to other channels. The article describes adapting TikTok-style creative and testing optimization events; detailed campaign guidance comes from acquisition lead Samrat Singh or the publisher. It also sells an ad-credit partnership, an incentive to keep visible when interpreting the claims. No audited cohort tables establish a general Snapchat advantage. Suggested test budgets are contextual, not a minimum every founder should spend.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30"
     }
   ]
 }

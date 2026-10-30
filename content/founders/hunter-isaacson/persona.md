@@ -31,3 +31,11 @@ Revenue context: No comparable current monthly revenue verified in the selected 
 - [Superwall — Hunter Isaacson interview](https://www.youtube.com/watch?v=DTree0unT_0)
 - [Hunter — launch essentials · Jan 2026](https://x.com/hunterjisaacson/status/2013310249348833641)
 - [Hunter Isaacson — public X profile](https://x.com/hunterjisaacson)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Hunter Isaacson: failed launches and network density
+Separate an incomplete social network from a product people reject even with friends present. Test a usable community experience before building extensive infrastructure. His candid origin story supports discussing uncertainty and failed assumptions, while his broad psychology claims remain opinions rather than universal behavioral facts.
+
+Source: [Hunter Isaacson: failed launches and network density](https://manavgolecha.com/podcasts/how-i-built-a-social-app-that-made-2m-in-a-year-ngl-founder-story). Read the primary interview's origin, early failures, NGL launch and validation passages.

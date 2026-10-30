@@ -124,12 +124,17 @@
     {
       "id": "f1c62f48083b9f53",
       "url": "https://x.com/_aaronpaul25/status/2054980751922266183",
-      "title": "Creator operations beyond a training course",
+      "title": "Aaron Paul: creator education depends on reliable operations",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Aaron says Sprout’s creator program depends on sourcing, one-to-one coaching, content research, payment operations and reliability, not a course alone. He emphasizes paying on time and honoring agreed bonuses and credits cofounder Dillon Mendes and the coaching team. The reach claim remains self-reported; do not attribute the whole operating system to Aaron alone.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-05-14"
+      "evidence": "curated",
+      "summary": "Aaron says a creator course is only one component of the system. He includes sourcing, individual coaching, research and dependable payment, and stresses honoring promised bonuses. He explicitly credits cofounder Dillon Mendes and coaches Bailee and Riyaj. This is a short firsthand operating explanation, not a documented causal test of a training program or evidence that Aaron personally built every component.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-05-14",
+      "topics": [
+        "ugc",
+        "creator-management",
+        "operations"
+      ]
     },
     {
       "id": "cdf5ebe917d43233",
@@ -144,12 +149,18 @@
     {
       "id": "753df1784a28512a",
       "url": "https://x.com/_aaronpaul25/status/2054980744213102963",
-      "title": "Why a lower conversion rate can produce more revenue",
+      "title": "Aaron Paul: a conversion lift can disappear in retention and refunds",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Aaron says Glam Up benefited from a hard paywall, but Sprout improved retention and revenue after letting users inspect real jobs before gating an action. Conversion fell slightly. His hypothesis is that users who see relevant value are less likely to cancel than users paying from fear of missing out. Measure revenue and retention alongside conversion; this dated comparison is not a universal rule.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-05-14"
+      "evidence": "curated",
+      "summary": "Aaron contrasts GlamUp's hard-paywall experience with Sprout. In his account, Sprout moved payment later so people could inspect actual jobs first. Initial conversion fell slightly, while retention and revenue improved. His explanation is a hypothesis: people buying before seeing suitable jobs could later cancel or seek refunds, reducing realized revenue per user. The post provides a product-specific counterexample to optimizing only the first purchase; it does not disclose sample size, experimental assignment or complete cohort data.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-05-14",
+      "topics": [
+        "paywall",
+        "retention",
+        "activation",
+        "unit-economics"
+      ]
     },
     {
       "id": "82c471e3739bc09a",

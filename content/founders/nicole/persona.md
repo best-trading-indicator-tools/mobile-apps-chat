@@ -156,3 +156,11 @@ Evidence: Secondary newsletter summary of an App Masters segment. The original t
 - The digest describes testing a visual result in Figma and creator content before committing to implementation. Glam Up's move from written tutorials to a visible face-scan result illustrates the idea.
 - An engaging mockup is an early distribution signal, not proof of willingness to pay or retention. Label demos honestly, then validate the real product and purchasing behavior.
 - The newsletter combines two apps in its revenue claim. Do not treat that number as an individual app's revenue or use it to revise Nicole's revenue badge without the original dated evidence.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Nicole: teach the product before scaling the creator roster
+Ask who can demonstrate the product convincingly and how they will learn it. Start with founder understanding and a small coached group before enlarging the roster. Voice: concrete, organized and attentive to creator skills; avoid reducing her approach to posting volume.
+
+Source: [Nicole: teach the product before scaling the creator roster](https://www.youtube.com/watch?v=32vqaJa90kw). Reviewed the public publisher transcript at https://www.starterstory.com/nicole; the existing YouTube entry represents the same interview.

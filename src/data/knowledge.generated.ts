@@ -27,12 +27,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "21b0fbfafa641f39",
       "url": "https://www.youtube.com/watch?v=5fQ-JyHggBI",
-      "title": "Zach Yadegari: Selling Cal Ai for millions at 18-years-old",
+      "title": "Zach Yadegari: acquisition saturation and paid creative",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-03-02"
+      "evidence": "curated",
+      "summary": "In this interview, Zach describes diminishing incremental reach after working with overlapping fitness audiences, followed by broader creators and performance ads. He reports replacing an agency-led setup after difficulty scaling spend, then using creators to make paid-ad-specific material because subtle organic integrations did not translate well. Attribution remained uncertain: links, codes, revenue changes and channel-off tests were considered together. He declines to disclose Cal AI's exact renewal rate; the nearby 30% figure is his industry estimate, not Cal AI data. Reviewed through an automatic third-party transcript, so wording and numbers require caution.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-03-02",
+      "topics": [
+        "influencer marketing",
+        "attribution",
+        "paid acquisition",
+        "failed experiments"
+      ]
     },
     {
       "id": "f1570a0980f28a02",
@@ -622,22 +628,32 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "7eb71c228dfdf02d",
       "url": "https://x.com/henrylangmack/status/1944932120935485573",
-      "title": "Internal tools as an operating advantage",
+      "title": "Henry Langmack: internal tools as part of operating speed",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Henry credits custom internal tools with streamlining Cal AI operations and supporting growth. His hiring post emphasized TypeScript, Node and rapid learning. This supports investing in real operational bottlenecks, not building dashboards before finding users; the causal growth claim remains self-reported.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2025-07-15"
+      "evidence": "curated",
+      "summary": "Henry attributes part of Cal AI's growth speed to internal tools that streamline team work. The post accompanies a hiring request emphasizing TypeScript, Node and fast learning. It supports an engineering-and-operations perspective, but names no particular tool, experiment or quantified productivity gain. Do not convert it into an invented technical case study or assign other cofounders' marketing experiences to Henry.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-07-15",
+      "topics": [
+        "operations",
+        "engineering",
+        "internal-tools"
+      ]
     },
     {
       "id": "190b64aa24d9dd31",
       "url": "https://x.com/henrylangmack/status/2082203689926947273",
-      "title": "Sign-in as part of an ongoing communication flow",
+      "title": "Henry Langmack: authentication can also establish a communication channel",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Henry explains a preference for a sign-in approach that also gives users access to Soar’s iMessage bot. His complaint about another sign-in option is a subjective product tradeoff, not a measured speed benchmark. Keep privacy preferences and explicit communication consent in the design.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-07-28"
+      "evidence": "curated",
+      "summary": "In a short reply about sign-in, Henry expresses frustration with Apple's private-email relay and explains that a phone-based flow also opens an iMessage conversation with the user for a bot. This documents his product reasoning in that discussion, not a timed comparison, a current platform limitation or permission to message users without appropriate consent. The tradeoff includes future communication as well as the initial login experience.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-07-28",
+      "topics": [
+        "activation",
+        "authentication",
+        "product-design"
+      ]
     },
     {
       "id": "d8b69d068ff291eb",
@@ -684,12 +700,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "7ebe2373bea7fc5f",
       "url": "https://www.youtube.com/watch?v=5u9u8yzPEpA",
-      "title": "He Made $10M with 3 iPhone Apps",
+      "title": "Blake Anderson: weak first promotions, niche immersion and profitable iteration",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2024-12-29"
+      "evidence": "verified",
+      "summary": "In Starter Story's interview, Blake describes a rough first RizGPT release and initial promotions that produced little traction, followed by inexpensive creator collaborations that he says performed much better. His validation method involves immersing himself in the target niche's content before deciding what to build. He distinguishes paying an existing influencer from creating content through product-specific accounts. He argues for repeated tests and expanding what earns returns relative to time or money. The initial windfall and later revenue plateau are his historical account, not a normal return expectation or proof that a poor product will succeed.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2024-12-29",
+      "topics": [
+        "validation",
+        "influencers",
+        "experimentation",
+        "early-failures"
+      ]
     },
     {
       "id": "ce3fb0a83de41aa3",
@@ -1567,6 +1589,36 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Matt introduces Rollcall as a way to connect with real friends, emphasizing a different experience from generated content and endless feeds. The post establishes design intent and positioning; it does not prove the feature caused any particular retention lift.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2025-10-09"
+    },
+    {
+      "id": "depth-f2a6a2ff282d",
+      "title": "Matt Moss: building Locket around a real relationship",
+      "url": "https://www.collabs.io/mag/locket/",
+      "topics": [
+        "product validation",
+        "social design",
+        "founder learning"
+      ],
+      "summary": "In this founder Q&A, Moss describes building Locket for his long-distance relationship, then observing six months of repeated use before the public launch. Friends asked to join after seeing the experience. He intentionally limited connections to 20 to prioritize close relationships over collecting contacts. The unexpected launch forced him to learn hiring, fundraising and management quickly. This is an early founder account, not proof that a small-network design guarantees growth; the historical usage and launch figures are his reports.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "depth-d683e7955c0f",
+      "title": "Matt Moss: growth without losing intimacy",
+      "url": "https://asseenonbyochuko.substack.com/p/gen-alphas-post-algorithm-social",
+      "topics": [
+        "network effects",
+        "brand partnerships",
+        "product evolution",
+        "voice"
+      ],
+      "summary": "In this direct interview, Moss says new Apple surfaces repeatedly inspired his projects: face tracking for accessibility, then widgets for Locket. Six months of everyday use by his partner was an early signal. He argues small friend groups can still spread through word of mouth and identifies keeping the product fresh as a larger long-term challenge. He describes entertainment partnerships combining backstage content with expressive filters, while rejecting promotions that add little user enjoyment. His demographic and scale observations are self-reported, and cultural predictions remain hypotheses.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-04-10"
     }
   ],
   "jake-mor": [
@@ -1583,12 +1635,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "583c2f0faaa364e2",
       "url": "https://www.youtube.com/watch?v=ZuA_DU0wLEw",
-      "title": "Mobile App King: 2 Lines of Code Make Him $3.6 Million Per Year",
+      "title": "Jake Mor: learning from failed paywall experiments",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2025-06-19"
+      "evidence": "verified",
+      "summary": "In the publisher's interview transcript, Mor explains why conversion work falls between product and acquisition priorities. As paid acquisition scales, the audience can change, making pricing and paywall assumptions worth retesting. Superwall's higher-touch plan begins with four weeks of experiments to demonstrate value; he emphasizes knowing many failed tests rather than knowing which future test will win. He distinguishes average customer revenue from the much lower median, illustrating skew. The conversation describes negotiated service-heavy plans alongside self-serve software. These are historical company practices and founder claims, not guaranteed lifts.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-06-19",
+      "topics": [
+        "paywall testing",
+        "pricing",
+        "customer success",
+        "voice"
+      ]
     },
     {
       "id": "f1baabbdb868e534",
@@ -2637,6 +2695,21 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "startup",
         "launch"
       ]
+    },
+    {
+      "id": "depth-f3310dcdee6e",
+      "title": "Roy Lee: viral reach still leaves an activation and retention problem",
+      "url": "https://www.pmf.show/episodes/ep-62-he-got-kicked-out-of-harvard-then-grew-to-5m-arr-in-just-3-months-roy-lee-co-fou",
+      "topics": [
+        "activation",
+        "retention",
+        "distribution",
+        "operations"
+      ],
+      "summary": "In the Product Market Fit Show interview, Roy calls retention a central unresolved challenge. He says users who reach a meeting quickly retain better, while an unfamiliar overlay interface prevents others from using the product effectively. He also describes an in-house production sequence from launch idea through writing, props, filming and editing, taking roughly two weeks. These passages distinguish repeatable marketing production from product adoption. Revenue and enterprise-contract assertions elsewhere in the interview are self-reported and are not needed to support this note. Product integrations and actions discussed afterward were a vision at the interview date.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30"
     }
   ],
   "alex-slater": [
@@ -3322,6 +3395,20 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "building",
         "founder"
       ]
+    },
+    {
+      "id": "depth-56c67a47a879",
+      "title": "QUITTR discussion: product and pricing affect apparent marketing performance",
+      "url": "https://www.youtube.com/watch?v=a3zjBMLzNUM",
+      "topics": [
+        "product",
+        "pricing",
+        "activation"
+      ],
+      "summary": "The founders' Q&A connects weak conversion with product quality, pricing and trust, rather than assuming every shortfall is a marketing failure. It describes community activity as an unexpected product signal. Unlabelled dialogue is treated as a joint account, not an Alex quotation.",
+      "type": "youtube",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30"
     }
   ],
   "connor-mclaren": [
@@ -3338,12 +3425,17 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "56c67a47a879e9dd",
       "url": "https://www.youtube.com/watch?v=a3zjBMLzNUM",
-      "title": "Scaling Beyond Influencers: From Rags to Riches w/ Alex Slater and Co-Founder Connor McLaren",
+      "title": "QUITTR discussion: complementary founders and relevant creators",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2024-10-31"
+      "evidence": "curated",
+      "summary": "In the shared Q&A, Connor contrasts his sales and marketing strengths with Alex's development strengths. The discussion emphasizes creators whose audiences fit the product and early feedback before expanding promotion. Unlabelled passages remain joint observations, not personal quotations.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2024-10-31",
+      "topics": [
+        "cofounders",
+        "influencers",
+        "distribution"
+      ]
     },
     {
       "id": "8ca660ea095a2546",
@@ -4122,6 +4214,21 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Sarah argues that founders can hide behind product perfectionism while avoiding public distribution tests. She favors evaluating work by potential leverage, such as testing a short video. Her illustrative user-growth numbers are hypothetical, not a documented result or proof that every stalled app has a mindset problem.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-09-05"
+    },
+    {
+      "id": "depth-6b32a120bfda",
+      "title": "Sarah Perl: turn an audience practice into a product people recognize",
+      "url": "https://www.youtube.com/watch?v=2TkA-ybvdtY",
+      "topics": [
+        "creator-founders",
+        "audience",
+        "product-discovery",
+        "distribution"
+      ],
+      "summary": "In her interview with Rory Garton-Smith, Sarah traces Stella to her existing practice of writing imagined future-life stories and experimenting with AI-generated versions. She entered apps with an established audience and experience selling digital products, which changed her distribution and financing constraints. She describes early growth before paid ads and says the team had only begun trying them at the time. These are historical first-person claims. Her beliefs about manifestation are personal beliefs, not evidence of health benefits or business causation; audience trust also does not guarantee demand for any product.",
+      "type": "youtube",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30"
     }
   ],
   "nicole": [
@@ -4148,12 +4255,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "094ab854d9a0a65c",
       "url": "https://www.youtube.com/watch?v=32vqaJa90kw",
-      "title": "My Two Apps Make $150K/Month Each",
+      "title": "Nicole: teach the product before scaling the creator roster",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-05-17"
+      "evidence": "verified",
+      "summary": "In her Starter Story interview, Nicole connects product choice to a demonstrable content format and an audience able to pay. She describes testing a strategy for several weeks with variations, rather than discarding a channel after one post. Founders first need to understand content themselves; an initial small creator group can then learn through product-specific lessons, quizzes, feedback and coaching. She distinguishes talking-head skills from reaction performance when recruiting. This is her operating account, not controlled evidence that any course or posting schedule causes growth. Automatic transcript revenue labels are inconsistent, so this note does not rely on them.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-05-17",
+      "topics": [
+        "ugc",
+        "creator-training",
+        "distribution",
+        "experimentation"
+      ]
     },
     {
       "id": "2b97a5310fedca52",
@@ -4779,12 +4892,17 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "f96b364bb857a95d",
       "url": "https://x.com/lukecarry_/status/2109935188885286971",
-      "title": "Learn a content format before automating it",
+      "title": "Lucas Carry: learn a content format before automating it",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Lucas argues that founders should manually publish, iterate and learn why a format converts before building automation around it. He contrasts actual distribution work with premature dashboards and infrastructure. His broad AI criticism is rhetorical; the useful principle is to validate the workflow first. Do not recommend platform evasion, phone farms or deceptive accounts.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-10-13"
+      "evidence": "curated",
+      "summary": "Lucas argues against building slideshow automation and account-management systems before learning to make content manually. He proposes starting with a few accounts, varying formats and understanding the response, then using AI to amplify a working process. His claims about other apps' success are unnamed anecdotes, not verified cases. The useful distinction is between automating learned work and spending development time before finding a distribution signal.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-10-13",
+      "topics": [
+        "automation",
+        "distribution",
+        "experimentation"
+      ]
     },
     {
       "id": "433e39364539ca91",
@@ -4839,12 +4957,17 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "ba05c50cfffd980d",
       "url": "https://x.com/lukecarry_/status/1961446712402403577",
-      "title": "Creator coaching should optimize conversion, not only reach",
+      "title": "Lucas Carry: giving a first creator freedom did not ensure conversion",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Lucas says creators may produce viral formats that fail to convert for a specific app. He recommends reviewing work, identifying proven formats and giving clear feedback. Only this post in the thread is covered; do not invent the other lessons.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2025-08-29"
+      "evidence": "curated",
+      "summary": "Thirty days after hiring his first UGC creator, Lucas describes assuming a younger, more platform-native creator would know what to make. He says that freedom could produce viral formats that failed to convert for the app, leading him toward more review, training and specific feedback. Only this first lesson is visible in the reviewed post; its reference to five lessons does not justify inventing the other four. No conversion figures or controlled comparison are provided.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-08-29",
+      "topics": [
+        "ugc",
+        "creator-coaching",
+        "failure-lessons"
+      ]
     }
   ],
   "aaron-paul": [
@@ -4971,12 +5094,17 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "f1c62f48083b9f53",
       "url": "https://x.com/_aaronpaul25/status/2054980751922266183",
-      "title": "Creator operations beyond a training course",
+      "title": "Aaron Paul: creator education depends on reliable operations",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Aaron says Sprout’s creator program depends on sourcing, one-to-one coaching, content research, payment operations and reliability, not a course alone. He emphasizes paying on time and honoring agreed bonuses and credits cofounder Dillon Mendes and the coaching team. The reach claim remains self-reported; do not attribute the whole operating system to Aaron alone.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-05-14"
+      "evidence": "curated",
+      "summary": "Aaron says a creator course is only one component of the system. He includes sourcing, individual coaching, research and dependable payment, and stresses honoring promised bonuses. He explicitly credits cofounder Dillon Mendes and coaches Bailee and Riyaj. This is a short firsthand operating explanation, not a documented causal test of a training program or evidence that Aaron personally built every component.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-05-14",
+      "topics": [
+        "ugc",
+        "creator-management",
+        "operations"
+      ]
     },
     {
       "id": "cdf5ebe917d43233",
@@ -4991,12 +5119,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "753df1784a28512a",
       "url": "https://x.com/_aaronpaul25/status/2054980744213102963",
-      "title": "Why a lower conversion rate can produce more revenue",
+      "title": "Aaron Paul: a conversion lift can disappear in retention and refunds",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Aaron says Glam Up benefited from a hard paywall, but Sprout improved retention and revenue after letting users inspect real jobs before gating an action. Conversion fell slightly. His hypothesis is that users who see relevant value are less likely to cancel than users paying from fear of missing out. Measure revenue and retention alongside conversion; this dated comparison is not a universal rule.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-05-14"
+      "evidence": "curated",
+      "summary": "Aaron contrasts GlamUp's hard-paywall experience with Sprout. In his account, Sprout moved payment later so people could inspect actual jobs first. Initial conversion fell slightly, while retention and revenue improved. His explanation is a hypothesis: people buying before seeing suitable jobs could later cancel or seek refunds, reducing realized revenue per user. The post provides a product-specific counterexample to optimizing only the first purchase; it does not disclose sample size, experimental assignment or complete cohort data.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-05-14",
+      "topics": [
+        "paywall",
+        "retention",
+        "activation",
+        "unit-economics"
+      ]
     },
     {
       "id": "82c471e3739bc09a",
@@ -5309,6 +5443,36 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Ernesto describes running a large creator program with Mau using operating systems rather than relying on creators to self-manage. He connects live customer support to faster product decisions and recommends repeated experiments across acquisition, onboarding and monetization. The stated onboarding change from 65% to 94% is a self-reported before/after, not an independently verified causal effect. Do not equate content volume with profitable demand.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-09-24"
+    },
+    {
+      "id": "depth-bb8f0e0fa429",
+      "title": "Ernesto Lopez: validate the niche and its distribution before building",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2014110519913857122",
+      "topics": [
+        "validation",
+        "distribution",
+        "onboarding",
+        "bootstrapping"
+      ],
+      "summary": "In his long first-person app-building guide, Ernesto describes checking existing spending, examining competitors' onboarding and studying how creators distribute similar products before building a small initial version. He treats store screenshots and onboarding as parts of the acquisition funnel. The guide also makes sweeping claims about passive income and universally superior hard paywalls; those are promotional opinions, not established results. Competitor revenue estimates cannot prove demand for a particular new app, and borrowing a structure does not justify copying protected assets or text.",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "depth-ff9b1e62230d",
+      "title": "Ernesto Lopez: Prayer Lock's stalled acquisition and creator expansion",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2106079377129685305",
+      "topics": [
+        "ugc",
+        "paid-acquisition",
+        "operations",
+        "growth-plateaus"
+      ],
+      "summary": "Ernesto's Prayer Lock retrospective says growth stalled while the team relied on TikTok Spark Ads, then expanded through organic creator formats and promotion of successful videos. He describes a small founding team coordinating support, product work, ads and a large creator roster. The article is explicitly sponsored: its automation-product recommendation must not be treated as independent evidence or as the system used throughout earlier growth. Financial and output figures are founder claims, not audited outcomes. Organic performance can suggest an ad candidate but does not establish paid conversion or profitability.",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30"
     }
   ],
   "jay-raavi": [
@@ -5325,12 +5489,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "5cec0fa11826b979",
       "url": "https://www.youtube.com/watch?v=RVnnqTrSKZY",
-      "title": "Copy This UGC Strategy, It'll Make Your App Go Viral",
+      "title": "Jay Raavi: founder participation keeps a creator program grounded",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-02-23"
+      "evidence": "curated",
+      "summary": "In his Superwall interview, Jay describes learning content through his own videos before expanding Nomadtable's creator network. He continues posting alongside creators, using both a group conversation and individual feedback to explain what works. He allows some experimentation even when many attempts fail, partly to keep creators engaged and uncover new formats. The demonstrated content connects a reaction hook to a concrete travel activity inside the product. These are operating observations from his app; retention percentages or suggested hook rules should not become universal benchmarks. The reviewed automatic transcript does not consistently label speakers.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-02-23",
+      "topics": [
+        "ugc",
+        "creator-management",
+        "creative-testing",
+        "distribution"
+      ]
     },
     {
       "id": "b484730fbc76e396",
@@ -5842,18 +6012,54 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Michael asks how to handle creators whose audience now immediately recognizes repetitive promotion. He is posing an unresolved question, not publishing a tested solution. Use this to explore creative fatigue, audience trust and new formats; do not fabricate his answer.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-10-06"
+    },
+    {
+      "id": "depth-47cda20a276b",
+      "title": "Michael Que: the uneven path through acquisition and monetization",
+      "url": "https://www.linkedin.com/posts/michael-que_my-2025-arc-19-anxious-rejected-from-every-activity-7414927944210427905-fC-r",
+      "topics": [
+        "failed experiments",
+        "UGC operations",
+        "monetization",
+        "retention"
+      ],
+      "summary": "In his first-person 2025 retrospective, Que describes unsuccessful paid and organic attempts before finding a repeatable content format. Early revenue still left poor economics after costs and cofounder splits. He then improved monetization, learned creator negotiation and management, and found better-converting formats. Later both UGC and paywall improvements plateaued; a redesign, paid acquisition and reported retention improvement coincided with another step up. The sequence does not isolate which change caused growth. Historical revenue claims are not personal income, profit or current run rate.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "depth-0fb99345cc7b",
+      "title": "Michael Que: customer support changed his priorities",
+      "url": "https://www.linkedin.com/posts/michael-que_last-week-i-reached-my-goal-of-1k-a-week-activity-7364291978223603712-bRMU",
+      "topics": [
+        "user research",
+        "product responsibility",
+        "failed assumptions",
+        "voice"
+      ],
+      "summary": "Que writes that reaching an early revenue goal with GoTall did not mean he had built a good product. Handling support exposed how inaccurate height predictions affected young users' confidence. He says this changed his focus from views and revenue toward responsibility for the experience, and he created a Discord channel for user conversations. Planned improvements in the post are not evidence they shipped or solved the problem. This is a direct founder account of a product failure, not validation of height-prediction or health claims.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30"
     }
   ],
   "nikita-bier": [
     {
       "id": "bd6c8c609f6d96f6",
       "url": "https://www.youtube.com/watch?v=bhnfZhJWCWY",
-      "title": "How to consistently go viral: Nikita Bier’s playbook for winning at consumer apps",
+      "title": "Nikita Bier: failed apps, latent demand and dense networks",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2024-08-25"
+      "evidence": "curated",
+      "summary": "Bier recounts 15 consumer app attempts before TBH, then focusing on an audience with dense existing social connections. He describes noticing people using awkward anonymous tools to seek validation and replacing free-form messages with authored positive polls. Seeding an entire school was intended to test value with friends already present, rather than confuse an empty network with product failure. Live support supplied concrete user feedback. These are his historical heuristics, not proof adults cannot adopt apps. The reviewed third-party transcript is not an independently authenticated recording.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2024-08-25",
+      "topics": [
+        "consumer product",
+        "network effects",
+        "user research",
+        "failed experiments"
+      ]
     },
     {
       "id": "2edd42bc1f950d19",
@@ -6436,6 +6642,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Jack announced a couples app, described using it with his fiancée, and set a $5,000 monthly revenue target for the end of 2025. The post supports founder use and public goal-setting; the target must not be restated as actual recurring revenue.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2025-10-20"
+    },
+    {
+      "id": "depth-ad998b337915",
+      "title": "Jack Friks: simplicity in a crowded market",
+      "url": "https://tbf.fm/episodes/396-jack-friks-building-tools-that-empower-without-overwhelming/transcript",
+      "topics": [
+        "product scope",
+        "bootstrapping",
+        "founder market fit",
+        "automation"
+      ],
+      "summary": "In this publisher transcript, Friks explains building PostBridge because existing scheduling tools felt expensive and overloaded for his own cross-posting work. His differentiation was useful scope, fair pricing and daily use by the builder, initially serving mobile app founders like himself. He admits he does not monitor every platform's engagement and rejects robotic replies as a substitute for genuine interaction. This is a tradeoff in a small operator's workflow, not evidence all engagement can be ignored. The transcript's malformed introductory revenue number is excluded.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-06-18"
     }
   ],
   "adam-lyttle": [
@@ -6696,6 +6918,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Adam says his approach evolved from ASO into broader experimentation, with many attempts failing and occasional useful discoveries. The practical takeaway is to follow evidence and maintain a learning loop rather than claiming a permanently solved marketing formula.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-10-19"
+    },
+    {
+      "id": "depth-2619cb76e5f5",
+      "title": "Adam Lyttle: acquisition was working; monetization was not",
+      "url": "https://launchedfm.com/episode/86-swipe-the-cat-adam-lyttle",
+      "topics": [
+        "founder failure",
+        "ASO",
+        "conversion",
+        "portfolio building"
+      ],
+      "summary": "In the publisher transcript, Lyttle describes returning to app development after his agency collapsed, initially using a monthly shipping cadence to learn and create. Later he recognized that App Store discovery and usage were already working while monetization lagged. A paywall change accompanied a large reported revenue increase. The interview supports diagnosing an existing funnel before chasing more traffic, but the before-and-after account does not independently establish causality or specify a universal paywall design. His portfolio approach grew from personal circumstances and repeated practice, not a guaranteed launch formula.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-02-25"
     }
   ],
   "george-lampropoulos": [
@@ -7097,6 +7335,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "George reports spending $700 on a boxing app campaign with favorable upstream metrics but no conversions. The post is a dated anecdote and does not identify a proven cause. Investigate audience fit, events, offer and downstream conversion rather than celebrating platform engagement metrics alone.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-09-07"
+    },
+    {
+      "id": "depth-a3a18d56a8f1",
+      "title": "Vidpros interview: repeated content failures, creator fit and the retention problem",
+      "url": "https://www.buzzsprout.com/2595683/episodes/19607589-george-lampropoulos-on-building-wrestleai-without-knowing-how-to-code",
+      "topics": [
+        "failure",
+        "creator",
+        "retention",
+        "product decisions",
+        "AI",
+        "distribution"
+      ],
+      "summary": "George describes hundreds of TikToks yielding very few viral results. He changed the question from posting more to identifying where wrestlers already gathered and which creators they watched. Match analysis offered an immediately demonstrable benefit but limited reasons to return daily; he says adding nutrition-related utility helped retention. That is his product account, not independent evidence of health benefits. At 19:31 he explains the value of a demo understandable without narration; at 12:31 he emphasizes initiative and self-reflection in hiring. The publisher’s automatic transcript was reviewed around these sections, not the complete audiovisual recording. Numerical outcomes and causal interpretations remain self-reported.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30"
     }
   ],
   "max-hirsch": [
@@ -7175,12 +7430,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "c3788f5b967da6ba",
       "url": "https://www.youtube.com/watch?v=aLidq3_FwW0",
-      "title": "Starter Story — I Make $13K/Month From This Simple App",
+      "title": "Max Hirsch: make the first creatives yourself, then scale the winners",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-10-07"
+      "evidence": "curated",
+      "summary": "In this Starter Story interview, Max describes abandoning an earlier food-review idea when he could not build it, then using AI coding for a lifting app based on a problem he understood. He initially considered free access with ads; an experienced builder encouraged a paid plan. With little budget for a large creator program, he made frequent videos himself, examined viewing behavior and promoted promising creatives before gradually expanding spend and hiring creators. The transcript is a third-party automatic rendering. Historical sales in a recent time window are not necessarily recurring monthly revenue, and his channel attribution is self-reported.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-10-07",
+      "topics": [
+        "bootstrapping",
+        "creative-testing",
+        "paid-acquisition",
+        "pricing"
+      ]
     },
     {
       "id": "b5acbc477cebb872",
@@ -8899,6 +9160,37 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "id": "8720072390c5992a",
       "evidence": "verified",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "depth-53f024294859",
+      "title": "Marc Lou: ten years of failures and product choices",
+      "url": "https://newsletter.marclou.com/p/i-ve-made-3m-with-my-36-startups",
+      "topics": [
+        "failed experiments",
+        "retention",
+        "founder market fit",
+        "bootstrapping"
+      ],
+      "summary": "Marc's first-person retrospective describes a year building a sports app without a working signup or business model, an unsuccessful funded AI venture, and unsold physical inventory. Selling VirallyBot before building finally produced a paying customer, but customers who did not use it churned; annual billing did not fix that problem. GameWidget reduced the work customers needed to do. Later, Habits Garden attracted users but limited revenue, and MakeLanding was a market he did not care about. He contrasts sudden ShipFast demand with slower DataFast growth and reports many failures. Revenue figures are historical founder claims.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-09-08"
+    },
+    {
+      "id": "depth-10638b25d97c",
+      "title": "Marc Lou: learning ad structure through experiments",
+      "url": "https://newsletter.marclou.com/p/watch-more-ads",
+      "topics": [
+        "advertising",
+        "creative testing",
+        "distribution"
+      ],
+      "summary": "Marc explains that avoiding marketing left his early products unseen. He studies ads that catch his attention and describes adapting a restaurant ad format for CodeFast. He reports that version produced revenue and a positive return, while many DataFast marketing experiments failed. His sequence is a hook, specific problem, product solution, proof and one next step. The results are self-reported; seeing an ad does not establish profitability, and a successful format does not guarantee performance in another market.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-07-12"
     }
   ],
   "mau-baron": [
@@ -8925,12 +9217,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "162244b26e7a3e0a",
       "url": "https://x.com/maubaron/status/2114802255241396238",
-      "title": "Mau — historical growth and reinvestment · Oct 26, 2026",
+      "title": "Mau Baron: failed accounts, cash constraints and reinvestment before termination",
       "type": "x",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-10-26"
+      "evidence": "curated",
+      "summary": "In his October retrospective, Mau calls Prayer Lock his third attempt in the niche. He says most early accounts failed, one reaction format gained traction, and limited money led him to test TikTok ads before he could afford the influencer approach he wanted. Ernesto's later investment supported creator expansion. Mau also says the founders had not lived on app profits because they reinvested, and that Ernesto lost money following termination. These are his claims, not audited financials or an independently established reason for Apple's action.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-10-26",
+      "topics": [
+        "failure-lessons",
+        "bootstrapping",
+        "paid-acquisition",
+        "platform-risk"
+      ]
     },
     {
       "id": "fba4e0edd3000e65",
@@ -8944,12 +9242,17 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "f51fbfbb0d1c02f4",
       "url": "https://x.com/maubaron/status/2113783243287760900",
-      "title": "Choosing a distribution path with limited cash",
+      "title": "Mau Baron: refusing paid work made bootstrapping harder",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Mau describes a slow path learning organic distribution himself. He contrasts that with partnering with an influencer or saving a budget for creators and ads. His suggested $10,000 reserve is a personal heuristic; it is not a universal minimum or a promise of profitable acquisition.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-10-24"
+      "evidence": "curated",
+      "summary": "Mau reflects that refusing employment and most freelance work left him without money to fund app growth. He chose to make organic content himself, while acknowledging that learning social content took longer than expected. His proposed alternative is to build savings before paying for distribution. The specific suggested budget is personal advice, not an amount guaranteed to make a business viable. The post does not document the economics of each paid channel.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-10-24",
+      "topics": [
+        "bootstrapping",
+        "cash-flow",
+        "failure-lessons"
+      ]
     },
     {
       "id": "8b5cf01c9c2da96a",
@@ -9104,11 +9407,16 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "b41955459e7b4fbc",
       "url": "https://il.ly/blog/google-signin",
-      "title": "Interpret the social-login experiment carefully",
+      "title": "Ilias: what the GenPPT login experiment actually measured",
       "type": "article",
       "evidence": "verified",
-      "summary": "Ilias reports a GenPPT experiment with a visible Google sign-in button plus a sticky modal, compared with a control lacking that presentation. He reports trial-start conversion moving from 7.48% to 15.50%, approximately 107% relative growth, not 107 percentage points. Multiple elements changed, and the reported funnel ends at trial start rather than paid revenue. Treat the result as a dated self-report and test the relevant signup friction locally instead of promising the same lift.",
-      "checkedAt": "2026-10-28"
+      "summary": "Ilias reports a GenPPT test comparing a standard trial flow with a Google sign-in button in the hero plus a scroll-triggered modal. The measured endpoint was reaching the app, called a trial start, rather than a paid subscription. He reports 7.48% versus 15.50%. Because both visibility and authentication changed, this does not isolate Google's effect alone; the published account does not provide enough sample-size or uncertainty detail to independently establish reliability. It is useful as a hypothesis about reducing friction and making the next step visible.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "experimentation",
+        "onboarding",
+        "measurement"
+      ]
     },
     {
       "id": "a50c4d493112e7b0",
@@ -9122,11 +9430,17 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "efd220f0cfa3990f",
       "url": "https://il.ly/blog/outputmaxxing",
-      "title": "Turn insights into useful outputs",
+      "title": "Ilias: a referral collapse changed his product priorities",
       "type": "article",
       "evidence": "verified",
-      "summary": "Ilias describes discovering that an external comparison article accounted for unusually valuable referrals and that its declining visibility affected revenue. He argues analytics products should help produce a useful next action or artifact, not merely report a problem. His cross-product revenue comparisons are observational and do not establish causation. Outreach and publishing still need the user’s authorization and honest disclosure; the article is not permission to send messages or post promotional comments.",
-      "checkedAt": "2026-10-28"
+      "summary": "Ilias describes investigating a GenPPT revenue decline by channel, landing page and plan. A third-party comparison article had sent unusually high-converting traffic, then referrals collapsed as its ranking fell. His own dashboards had not monitored that external dependency. He connects this to a product thesis: tools should help complete work after detecting a problem. The article includes portfolio comparisons and planned integrations, not a controlled experiment proving output tools outperform analytics. Separate shipped behavior from the proposed next version and treat figures as his account.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "retention",
+        "attribution",
+        "product strategy",
+        "failed assumptions"
+      ]
     }
   ],
   "hunter-isaacson": [
@@ -9217,6 +9531,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Hunter recommends a simple, compelling experience that makes the app’s purpose clear very quickly. His preference is a short onboarding with an early valuable moment. Compare this with his later paywall-funnel advice: test completion and activation rather than assuming a fixed number of screens is universally best.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2025-12-03"
+    },
+    {
+      "id": "depth-f032c4bf48a2",
+      "title": "Hunter Isaacson: failed launches and network density",
+      "url": "https://manavgolecha.com/podcasts/how-i-built-a-social-app-that-made-2m-in-a-year-ngl-founder-story",
+      "topics": [
+        "failed experiments",
+        "network effects",
+        "MVP",
+        "distribution"
+      ],
+      "summary": "Isaacson recounts spending two and a half years failing, including a location-based app disrupted by COVID after using its funding. Zoom University began with meeting links and community distribution before a fuller app. For NGL, he describes responding to Instagram opening link sharing to more users, then enduring months with little traction before friend clusters activated. He says he lacks a formal validation formula and looks at onboarding, retention and monetization. These are his historical explanations, not proof that every weak launch only needs more persistence or a prediction of safe social-product outcomes.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-04-04"
     }
   ],
   "josh-mohrer": [
@@ -9232,12 +9562,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "ddc3641fac00e92a",
       "url": "https://www.youtube.com/watch?v=39FSZVeIo2E",
-      "title": "Adapty — 40K paid subscribers, solo builder interview · Oct 2026",
+      "title": "Josh Mohrer: keeping the customer feedback loop while automating",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-10-19"
+      "evidence": "curated",
+      "summary": "In the interview transcript hosted on Wave's domain, Mohrer describes using AI across engineering and operations while keeping customer support manual longest because direct feedback mattered. He contrasts managing real-world Uber operations with delegating software tasks, retaining the need for direction and follow-up. For Wave, reliable audio capture across devices and fast responses to less technical users are part of execution, beyond summarization itself. He recognizes competition while distinguishing a growing market from exhausted demand. Figures are his historical account; the automatic transcript is not independent verification.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "solo operations",
+        "customer support",
+        "product quality",
+        "AI development"
+      ]
     },
     {
       "id": "2bbaf9b06faf8337",
@@ -9317,22 +9653,38 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "2f3c82e9fafad443",
       "url": "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod",
-      "title": "Prioritize the constraint and interview non-converters",
+      "title": "Fitbod interview: the tracker pivot, retention layers and interviewing non-buyers",
       "type": "article",
       "evidence": "verified",
-      "summary": "Jesse describes identifying the ideal customer segment, then prioritizing the constraint on acquisition, activation or retention. Instead of assuming engaged users reveal why others leave, he recruits non-converters for targeted interviews. He probes the gap between the user’s problem and the product, tests whether a proposed feature would change willingness to pay, and distinguishes understanding a mockup from wanting it. This is a research method, not proof that stated intent predicts purchase. Paid marketing is described as accelerating an already healthy product.",
-      "checkedAt": "2026-10-28"
+      "summary": "In the publisher’s transcript, Jesse describes moving the beta from an advanced tracker to recommended workouts. He separates paid renewals, cancellation intent and actual workout activity: inactive customers can renew, obscuring product disengagement. Fitbod used three monthly workouts as an operational engagement threshold, not a universal fitness benchmark. The six-workout referral offer initially instrumented each sharing step to locate the bottleneck. For activation, he recruits non-converters and asks what problem remains unsolved, including whether a proposed feature would justify the price. Understanding a mockup is not willingness to buy. These are historical operating choices and founder observations, not causal estimates. Decision and research passages reviewed; hosts’ commentary is not attributed to Jesse.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "product decisions",
+        "pivot",
+        "retention",
+        "activation",
+        "research",
+        "referrals"
+      ]
     }
   ],
   "guillem-ros": [
     {
       "id": "ef87da7367ed2497",
       "url": "https://subclub.com/episode/cultivating-organic-growth-with-viral-loops-guillem-ros-salvador-hevy",
-      "title": "Give a social fitness product standalone utility",
+      "title": "Hevy interview: unsuccessful games, the COVID decision and pricing for referrals",
       "type": "article",
-      "evidence": "curated",
-      "summary": "The existing Hevy-specific interview notes describe three pillars: workout tracking, analytics and social connection. Guillem discusses early organic growth, store discovery, user feedback and a small team’s focus. Pricing is considered alongside accessibility and word of mouth. The unrelated meditation/family-plan takeaway block on the publisher page is excluded; audience size does not establish revenue.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Guillem describes earning very little across years of game projects, then joining 8fit to develop skills before building Hevy. Gym closures interrupted momentum just after an Apple feature. The founders kept improving their gym product rather than pivoting to home workouts, betting that gyms would return; the outcome does not make that choice universally correct. He explicitly trades aggressive price experimentation against trust and an easy recommendation between friends. Early cheap pricing began as uncertainty about value, then became part of the social growth proposition. Read his answers rather than the page’s generic paywall takeaways, which can refer to other speakers. Historical interview claims; selected transcript passages reviewed.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "failure",
+        "product decisions",
+        "pricing",
+        "word of mouth",
+        "bootstrapping",
+        "fitness"
+      ]
     },
     {
       "id": "6d9f3583bc12f0f0",
@@ -9459,17 +9811,56 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Patrick distinguishes visual artifacts from generic concepts as two forms of audience fatigue. He argues that AI production needs people who choose new angles, concepts and video formats, supported by tooling and experiments. He describes expanding a creative team while holding output volume steady to improve quality. This is his reported operating experience, not proof that doubling staff produces a predictable CTR lift or that synthetic testimonials are acceptable.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-04-28"
+    },
+    {
+      "id": "depth-afb85867aa4b",
+      "title": "Sociaaal: core-result quality and contextual test winners",
+      "url": "https://www.revenuecat.com/blog/growth/celebs-ai-app-retention",
+      "topics": [
+        "retention",
+        "AI product quality",
+        "onboarding",
+        "experimentation"
+      ],
+      "summary": "This original interview-based report covers Patrick and product lead Pablo Sanchez. Patrick stresses moving users quickly from an ad to the core experience, and revisiting past losing tests after the surrounding app changes. The team discarded sophisticated matching approaches when behavior did not improve, then refined a promising replacement over months. Users receive an initial result before the paywall. Several detailed product observations are Pablo's or the reporter's, not Patrick's direct speech. The study's retention ranking applies to its sample and period, not a universal novelty-app benchmark.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-10-19"
+    },
+    {
+      "id": "depth-9256580f6072",
+      "title": "Sociaaal: evaluating a channel beyond day-one return",
+      "url": "https://www.getbraavo.com/blog/braavo-x-snapchat-a-new-growth-opportunity-for-app-founders/",
+      "topics": [
+        "paid acquisition",
+        "cohort retention",
+        "creative adaptation",
+        "cash flow"
+      ],
+      "summary": "In Braavo's promotional interview report, Patrick describes Snapchat as an extension of an existing Gen Z audience and says converted subscribers retained well relative to other channels. The article describes adapting TikTok-style creative and testing optimization events; detailed campaign guidance comes from acquisition lead Samrat Singh or the publisher. It also sells an ad-credit partnership, an incentive to keep visible when interpreting the claims. No audited cohort tables establish a general Snapchat advantage. Suggested test budgets are contextual, not a minimum every founder should spend.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30"
     }
   ],
   "anada-lakra": [
     {
       "id": "2b2ee8bd0826d679",
       "url": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra",
-      "title": "Judge paywall tests after refunds and mature cohorts",
+      "title": "BoldVoice interview: failed recruiting startup, misleading paywall wins and product-led acquisition",
       "type": "article",
-      "evidence": "curated",
-      "summary": "Existing interview notes describe charging early for professional users, recurring interviews involving every employee, and a hard-paywall experiment whose trial-start advantage disappeared after refunds. Evaluate mature cohorts and net receipts. Accent Oracle illustrates a discovery funnel, but a viral audience does not prove subscription demand. Revenue and team size are dated interview claims.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Anada says her earlier recruiting startup over-focused on its solution before understanding customers and was eventually closed. BoldVoice began with a simple paid model and trial so the team could prioritize onboarding and product quality. Later, a non-dismissible paywall and a forced discount increased trial starts but produced refunds that outweighed the gain. She describes restoring a limited day-one experience, including assessment results, before requiring a trial for continued lessons. Accent Oracle illustrates another tradeoff: shareable novelty can acquire attention, but humorous viral audiences need not have paid-acquisition intent. Publisher transcript passages on origin, experiments and acquisition reviewed. Outcomes and historical prices are attributed observations, not benchmarks.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "failure",
+        "paywall",
+        "refunds",
+        "activation",
+        "product decisions",
+        "customer research"
+      ]
     },
     {
       "id": "83f665ee64a6c457",
@@ -9553,11 +9944,19 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "7fa1ebe36f3e964b",
       "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
-      "title": "Screen for customer fit before optimizing checkout",
+      "title": "Visible interview: why existing wearables failed the intended experience",
       "type": "article",
-      "evidence": "curated",
-      "summary": "Existing RevenueCat interview notes describe Luke discussing an extended free-product phase, screening out unsuitable customers, compensating actual customers for ad participation, and a hardware-shaped web purchase journey. Visible’s reported growth without paywall tests does not establish that testing is ineffective. Separate Luke’s role from CEO Harry Leeming and business outcomes from clinical evidence.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Luke explains why simply importing existing wearable data did not meet Visible’s needs: sampling frequency, synchronization delays and running two apps undermined timely feedback and added cognitive effort. Working with Polar increased hardware, Bluetooth, firmware, inventory and fulfillment complexity, but enabled the intended experience. He says the company sold the band without hardware profit and charged for the software value; quoted prices are historical. This is a specific alternative rejected against a user requirement, not evidence that subscription apps generally need hardware. Selected publisher transcript passages on the hardware decision and business model were read. These product observations do not establish medical effectiveness.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "hardware",
+        "product decisions",
+        "tradeoffs",
+        "accessibility",
+        "subscriptions",
+        "customer fit"
+      ]
     },
     {
       "id": "05297b45921b05d4",
@@ -9600,11 +9999,19 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "bf64674668eba13b",
       "url": "https://subclub.com/episode/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward",
-      "title": "Measure the user outcome and localize organic distribution",
+      "title": "WeWard interview: abandoning attractive technology and choosing a measurable behavior",
       "type": "article",
-      "evidence": "curated",
-      "summary": "Existing interview notes describe years of press and organic growth before Meta/Google ads, direct affiliate partnerships and choosing walking activity rather than time in app as the desired outcome. PR retainers still cost money. Country expansion requires local adaptation. The episode title and conversation use different audience snapshots, and rewards paid to users are not company revenue.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Yves describes leaving a complex, competitive B2B business, then choosing walking because the desired behavior could be measured with existing devices. An early Ethereum-based reward system created transaction costs, delays and scaling work unrelated to motivating walking. After several months, the team removed that complexity. He also discusses press-led early distribution, affiliate commissions and selecting partners consistent with the product’s lifestyle positioning. The later US expansion required local credibility rather than simply reusing French positioning. His account distinguishes fascination with technology from the customer’s outcome. Selected publisher transcript passages reviewed; growth and business outcomes remain historical self-reports.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "pivot",
+        "failure",
+        "product decisions",
+        "monetization",
+        "distribution",
+        "localization"
+      ]
     },
     {
       "id": "c88e2cbda070e35d",
@@ -9702,6 +10109,21 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Alex points out that a competitor’s funnel can begin on the web with a product preview, offer or purchase before installation. Audit the complete acquisition journey, rather than treating the first native screen as the entire onboarding. The post does not establish the performance of every funnel shown in his library.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-10-24"
+    },
+    {
+      "id": "depth-be24984959e5",
+      "title": "Alex Vech: paid acquisition requires both creative learning and working capital",
+      "url": "https://www.youtube.com/watch?v=iYCPvl0jipE",
+      "topics": [
+        "paid-acquisition",
+        "cash-flow",
+        "ltv",
+        "experimentation"
+      ],
+      "summary": "In App Masters' interview, Alex explains that paid growth can require a period of creative learning before returns appear. He favors understanding hooks, angles and calls to action over drowning a small team in campaign terminology. His team built a dashboard connecting trial cost, trial-to-paid conversion and expected subscription duration. He stresses that lifetime value is a projection: acquisition is paid now while subscription receipts arrive later. His quoted spend levels, payout timing and platform-credit arrangements are historical circumstances, not current rules or a recommendation that every founder commit the same budget.",
+      "type": "youtube",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30"
     }
   ],
   "lino-leighton": [
@@ -9718,11 +10140,17 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "bcd792864b45e4e0",
       "url": "https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month",
-      "title": "Validate creative before committing to expensive creators",
+      "title": "Lino Leighton: expensive creators before a working format",
       "type": "article",
-      "evidence": "curated",
-      "summary": "The existing Starter Story transcript notes describe Lino choosing a narrow fitness audience, rebuilding an early prototype and spending on large creators before finding a successful format. He later partnered with a fitness creator through an equity arrangement and amplified effective creative. Test interest and smaller creator executions first. This is one founder’s experience; equity is not free advertising, and the transcript contains errors in names and tool spellings.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Leighton says his first build took months and was discarded before a rebuild. Early large influencer deals preceded any proven content format and left thin margins. He describes concentrating on one creator partner with equity, then scaling paid ads behind that person's content while ending other deals. The same creative performed differently across Meta and TikTok, which he attributes to audience fit. This is a founder account with historical, self-reported returns; equity has a cost, ads are not free, and the interview does not establish channel-wide performance benchmarks.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "failed experiments",
+        "creator partnerships",
+        "paid acquisition",
+        "unit economics"
+      ]
     },
     {
       "id": "b5433dd9cf537ba3",
@@ -9787,11 +10215,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "d4af0605f17379df",
       "url": "https://playkit.substack.com/p/playkits-august-recap-its-time-to",
-      "title": "Build community relevance and invest in creator training",
+      "title": "Julia Pintar: fewer videos and stronger creator support",
       "type": "article",
-      "evidence": "curated",
-      "summary": "The existing September newsletter notes describe Playkit publishing fewer videos alongside stronger comment engagement, emphasizing recognizable community context, training and creator retention. This is an observational company account. It does not isolate lower volume as the cause of improvement or establish an ideal posting cadence for every product.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "In Playkit's August recap, Pintar reports posting fewer videos while comments per video rose sharply. She connects the change to giving creators more time and making content fit specific communities, citing BookTok experience. She also describes competition for creators and the need for differentiated community support and training rather than leaving recruits unsupported. These are agency observations across campaigns, not randomized evidence that lower volume causes revenue growth. Engagement changes are not paid-conversion or retention results.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "UGC operations",
+        "creator retention",
+        "creative quality",
+        "audience fit"
+      ],
+      "publishedAt": "2026-09-09"
     },
     {
       "id": "5683ae1b0242f261",
@@ -9923,12 +10358,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "1b296d669d998be5",
       "url": "https://www.youtube.com/watch?v=5JjbKYdFccs",
-      "title": "Personal IPO — Matt Epstein on product launches · Nov 2025",
+      "title": "Matt Epstein: the economics and limits of coordinated launches",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "verified",
+      "summary": "Epstein describes coordinating niche-relevant creators around a launch so their established audiences encounter it close together. He separates production and campaign-management fees from money paid directly to influencers, and explains that creator rates vary by niche. His campaign reach estimate combines the main launch and creator posts, while acknowledging incomplete LinkedIn impression data. That total is not unique people or product revenue. The interview presents large-budget agency work; the useful mechanism is audience relevance and coordinated execution, not a requirement for indie founders to spend similarly.",
       "checkedAt": "2026-10-28",
-      "publishedAt": "2025-11-25"
+      "publishedAt": "2025-11-25",
+      "topics": [
+        "product launches",
+        "influencer selection",
+        "campaign budgets",
+        "measurement"
+      ]
     },
     {
       "id": "8920c50cf5e2df03",
@@ -10049,11 +10490,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "ddd810319e6efcdf",
       "url": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
-      "title": "Tibo — paid acquisition and attribution · Oct 1, 2026",
+      "title": "Tibo: changing his mind about paid acquisition",
       "type": "article",
-      "evidence": "curated",
-      "summary": "His October 1 article describes adding ads after organic demand, testing meaningfully different creative and examining attribution carefully. His examples include inflated conversion reporting and overlap between acquisition channels. The general lesson is to compare actual paying customers and acquisition economics with platform claims. Organic traction and affordable experimentation can reduce risk, but his preferred stage for starting ads is a personal heuristic, not a mandatory revenue threshold.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Tibo describes starting paid acquisition after organic traction and profitability, reinvesting only what ads generate, and stopping channels he cannot make work. He explicitly allows that other founders may validate with ads earlier. His team tests distinct creative concepts with variants, then promotes winners. Tracking needed repeated repairs: platforms claimed overlapping credit, YouTube views counted as conversions, and affiliates ran search ads. He therefore emphasizes paying customers while acknowledging direct traffic can hide earlier ad exposure. Historical acquisition costs and payback describe his portfolio, not mobile subscription benchmarks.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "paid acquisition",
+        "cash management",
+        "attribution",
+        "creative testing"
+      ],
+      "publishedAt": "2026-10-01"
     },
     {
       "id": "bb008fbb95fe307f",
@@ -10163,11 +10611,17 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "71f2f1efbcf07aeb",
       "url": "https://lexfridman.com/pieter-levels-transcript/",
-      "title": "Lex Fridman #440 — first-party transcript · Aug 20, 2024",
+      "title": "Pieter Levels: scope, monetization and operating constraints",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Levels recalls a Gmail-based music project that attracted users and press but had no payment mechanism. In discussing monthly launches, he emphasizes deciding what to omit and planning how relevant users will discover the product. Later he explains automating Nomad List meetups because he wanted to avoid the management burden of a large team: members create events, and software coordinates notifications. These are personal operating choices, not proof that every startup should avoid hiring. Historical shortcuts in authentication are not recommendations for present-day security.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "MVP",
+        "failed assumptions",
+        "automation",
+        "bootstrapping"
+      ]
     },
     {
       "id": "6b23681d670367b8",
@@ -10557,19 +11011,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "views-customers",
-      "title": "7,400,000 views. 1 customer.",
+      "title": "Rob Hallam: viral reach that failed to sell",
       "url": "https://robhallam.beehiiv.com/p/7-400-000-views-1-customer",
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-10-30",
       "topics": [
         "x",
         "analytics",
         "conversion",
         "customers",
-        "revenue"
+        "revenue",
+        "audience fit",
+        "failed experiments",
+        "voice"
       ],
-      "summary": "Rob reports that a meme with 7.4 million views produced one customer, while a much smaller product-focused MCP post produced roughly twenty customers. The subtitle and body disagree on the smaller post's view count, so that number should not be presented as settled. These are self-reported attribution anecdotes, not audited experiments. The useful distinction is between broad entertainment reach and attention from people likely to need the product; creator payouts are also different from customer revenue.",
+      "summary": "Hallam reports that a football meme received 7.4 million views but brought only one SuperX customer, despite a product reply. A much smaller MCP announcement brought roughly 20 customers. The body reports 17,000 views for that announcement, while the subtitle says 14,000; do not present either as audited precision. His explanation is interest alignment: people enjoying a football joke did not necessarily want a creator tool. This is a self-reported comparison of different posts, not a controlled attribution study. Creator payouts are a separate revenue stream from product sales.",
       "publishedAt": "2026-07-21"
     },
     {
@@ -10854,11 +11311,11 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "qonversion-interview",
-      "title": "Qonversion interview — pricing, onboarding, paywalls and retention (full published transcript)",
+      "title": "Vahe: stated willingness to pay is an experiment input",
       "url": "https://qonversion.io/blog/subscription-app-monetization-lessons",
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-10-30",
       "publishedAt": "2023-07-03",
       "topics": [
         "pricing",
@@ -10867,9 +11324,13 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "onboarding",
         "paywall",
         "retention",
-        "podcast"
+        "podcast",
+        "pricing research",
+        "segmentation",
+        "localized pricing",
+        "experimentation"
       ],
-      "summary": "In the full published interview transcript, then-CoinStats growth manager Vahe describes auditing plan mix, surveying different segments and using survey results to design broad price tests rather than setting a price from stated preferences alone. He separates activation experiments from paywall experiments, discusses exposure and meaningful product demonstrations, and uses lifecycle cohorts to investigate churn. A simple feature recording reportedly beat a polished promotional paywall video in one test. These are historical CoinStats examples, not universal results. The transcript has transcription errors; use attributed paraphrases instead of fragile verbatim quotations."
+      "summary": "Vahe describes auditing CoinStats plan mix and surveying segments across web, mobile, engagement and geography. Pricing survey responses inform live tests rather than dictate the price. Localization reportedly helped markets with low subscription adoption but became operationally complex. He separates activation from paywall experiments and investigates churn with lifecycle cohorts. A simple feature recording reportedly beat a polished promotional video in one test. Annual cash collection can help fund acquisition without making annual plans universally superior. These are historical, self-reported experiments; transcript errors make paraphrase preferable to fragile quotations."
     },
     {
       "id": "superwall-interview-notes",
@@ -11015,11 +11476,11 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "mixergy-agents",
-      "title": "Mixergy interview transcript: making Postiz useful to AI agents",
+      "title": "Nevo David: removing friction for agent users",
       "url": "https://mixergy.com/interviews/revenue-jumped-when-he-sold-to-ai-agents/",
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-10-29",
+      "checkedAt": "2026-10-30",
       "topics": [
         "podcast",
         "AI agents",
@@ -11027,9 +11488,14 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "MCP",
         "documentation",
         "OpenClaw",
-        "retention"
+        "retention",
+        "developer experience",
+        "distribution",
+        "product plateau",
+        "agent tools"
       ],
-      "summary": "In the publisher's interview transcript, Nevo describes finding a technical audience in a crowded scheduling category, then supporting automation and agents. He wrapped API operations in short CLI commands and documented them in a skill so an agent could inspect integrations, act and retry with less verbose context. He relates automation to more consistent use. A third party's Larry/OpenClaw article helped expose Postiz to new users; that creator's TikTok results are not Nevo's own campaign results. Transcript passages were read, not the video watched. The page's roughly $45K monthly figure is an older interview-stage claim, not today's revenue."
+      "summary": "In the publisher transcript, Nevo describes Postiz plateauing, then adding agent-friendly access around an existing API. An MCP integration alone preceded the later CLI and concise skill. The CLI shortened repeated operations and recovery instructions; it did not eliminate the underlying API. A user's workflow article brought attention, but Nevo explicitly says he does not know why that user chose Postiz over alternatives. The reported revenue jump is historical and cannot isolate the contribution of CLI design from publicity or wider demand.",
+      "publishedAt": "2026-03-11"
     },
     {
       "id": "trial-conversion",
@@ -11287,11 +11753,11 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "creator-agency-vetting",
-      "title": "Joseph: how to evaluate an organic UGC agency",
+      "title": "Joseph Choi: evaluate a UGC agency by its operating process",
       "url": "https://x.com/JosephKChoi/status/1940137476359635290",
       "type": "x",
-      "evidence": "verified",
-      "checkedAt": "2026-10-29",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
       "topics": [
         "UGC",
         "agency",
@@ -11299,27 +11765,34 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "briefs",
         "coaching",
         "compensation",
-        "testing"
+        "testing",
+        "ugc",
+        "agency-selection",
+        "creator-coaching",
+        "experimentation"
       ],
-      "summary": "Expanded original pinned post read in Chrome. Joseph describes a small initial creator group, interviews and audience fit, retainers with performance incentives, researched formats and active creative feedback. He warns against paying for a volume of posts without coaching or learning. A proven founder-tested format can help new creators start with useful context. His agency budget and production-volume figures were July 2025 observations, not current quotes or required minimums. Do not copy account-evasion or supposed anti-shadowban practices. Assess delivered work, creator fit and downstream economics, with clear rights and transparent compensation.",
+      "summary": "Joseph's detailed agency-selection post emphasizes a small initial creator group, audience fit, aligned compensation, interviews, format testing and continued coaching. He distinguishes an operator who can explain a repeatable process from a promise to find someone who will go viral. He also describes the referral market as changing as people are hired or agencies take on more clients. Quoted budgets and output levels are historical opinions, not guaranteed returns or current pricing. The post promotes his membership offering, which is relevant context when evaluating its recommendations.",
       "publishedAt": "2025-07-01"
     },
     {
       "id": "three-creative-levels",
-      "title": "Joseph: three levels of creative strategy",
+      "title": "Joseph Choi: progress from imitation to isolated tests and new formats",
       "url": "https://x.com/JosephKChoi/status/1907172006111445046",
       "type": "x",
-      "evidence": "verified",
-      "checkedAt": "2026-10-29",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
       "topics": [
         "creative strategy",
         "hooks",
         "CTA",
         "testing",
         "referential concepting",
-        "distribution"
+        "distribution",
+        "creative-strategy",
+        "experimentation",
+        "differentiation"
       ],
-      "summary": "Original post read in Chrome. Joseph distinguishes learning from existing formats, testing one creative variable while holding others steady, and transferring a concept from another niche to develop an original format. He contrasts copying with developing a repeatable distribution model. His attached revenue tiers are rhetorical descriptions of patterns, not evidence that mastering a level produces that income. For a user's ad, name the specific variable and hypothesis, then judge the relevant conversion result. Adapt structure and insight while creating original assets; do not tell the user to steal scripts, footage or testimonials.",
+      "summary": "Joseph offers a three-stage creative framework: learn from existing formats, isolate variables such as a hook or visual, then transfer mechanisms from other categories into original formats. He links these stages to illustrative revenue levels, but supplies no dataset establishing those thresholds or causal progression. The framework can guide experiment design; it is not evidence that a particular creative technique moves an app to a given revenue tier.",
       "publishedAt": "2025-04-01"
     },
     {
@@ -11554,11 +12027,11 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "instagram-format-work",
-      "title": "Jacob’s own Instagram format-selection process",
+      "title": "Jacob Rodri: his own format-selection and posting process",
       "url": "https://x.com/jacobrodri_/status/2098821354858356797",
       "type": "x",
-      "evidence": "verified",
-      "checkedAt": "2026-10-29",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
       "publishedAt": "2026-09-12",
       "topics": [
         "organic",
@@ -11566,9 +12039,12 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "formats",
         "content",
         "hooks",
-        "product demo"
+        "product demo",
+        "organic-growth",
+        "creative-research",
+        "experimentation"
       ],
-      "summary": "Original post read. Jacob describes his own approach to organic Instagram: look at successful formats from competitors or other niches, study the sequence and product-placement moment, then publish multiple variations frequently. He claims a product can reach millions without paid ad spend; this is not independently verified conversion or zero production cost. Use this as his documented process when relevant, without attributing an unnamed campaign to AppKittie or inventing its sales. Adapt the mechanism with original scripts and assets rather than copying footage or testimonials. Frequency creates more tests but does not guarantee reach or paying users."
+      "summary": "Jacob describes his Instagram process as finding a successful format, preserving its structural role for the product and publishing multiple variations. He reports substantial reach, but the post supplies no app-specific conversion, revenue or cost accounting. This is evidence of his stated distribution process, not proof that every app he analyzes is his own business or that imitation guarantees a sale. Adapt an underlying mechanism with original execution rather than copying another creator's protected footage or script."
     },
     {
       "id": "travel-reaction-demo",
@@ -11590,20 +12066,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "own-calorie-app",
-      "title": "Historical calorie-tracker sale listing",
+      "title": "Jacob Rodri: an app sale listing is not a completed exit",
       "url": "https://x.com/jacobrodri_/status/1987176937639358942",
       "type": "x",
-      "evidence": "verified",
-      "checkedAt": "2026-10-29",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
       "publishedAt": "2025-11-08",
       "topics": [
         "own app",
         "calorie tracker",
         "organic",
         "revenue",
-        "exit"
+        "exit",
+        "exits",
+        "revenue-quality",
+        "organic-growth"
       ],
-      "summary": "Original post read. Jacob offered an unnamed calorie-tracker app for sale, reporting $6,200 revenue in the preceding month, a launch six months earlier and mostly organic growth. He asked $99,000. This is a dated, self-reported listing, not audited MRR, profit, a completed sale or his current total income. The app name was not given in the checked post. It supports an attributed example that he has worked on an app promoted organically, without inventing its name, exact acquisition strategy, exit or later performance."
+      "summary": "In this public listing, Jacob offers a calorie-tracker app for sale, reports $6,200 in the previous month, describes mostly organic growth and asks $99,000. Those are seller statements and an asking price, not verified accounts, recurring revenue or a completed transaction. No profitability, subscriber quality, retention or accepted sale price is supplied."
     },
     {
       "id": "competitor-workflow",
@@ -11782,12 +12261,28 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Adapty"
       ],
       "summary": "Public X profile read in Chrome on October 29, 2026. It identifies David Attias as @david_attisaas, DevRel at Adapty, and a maker of STOPPR. The profile self-reports a peak French store ranking; no current revenue or independently audited ranking was established for this pack. The profile portrait was downloaded from its publicly displayed photo. The persona is an AI simulation; it does not speak for David or Adapty."
+    },
+    {
+      "id": "depth-cd36e3c0f395",
+      "title": "David Attias: niche research and the costs behind STOPPR",
+      "url": "https://www.starterstory.com/stories/i-found-a-successful-app-made-it-1-different-and-now-make-12k-month-stoppr",
+      "topics": [
+        "market research",
+        "localization",
+        "unit economics",
+        "founder experience"
+      ],
+      "summary": "In the publisher transcript, Attias describes checking a search trend against recurring social content before building for a different audience and region. He worked with French influencers and later tried paid promotion. He also reports a roughly 35% margin at the interview date, making the revenue headline materially different from take-home profit. His account includes copying another app's screens; that is historical behavior, not a recommendation or evidence of permission. Search interest and competitor estimates are directional demand signals, not paid validation. The automatic transcript contains product-name errors.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-10-30"
     }
   ],
   "david-park": [
     {
       "id": "influencer-portfolio",
-      "title": "David Park on niche products, retention and influencer partnerships",
+      "title": "David Park: retention remained unresolved while acquisition scaled",
       "url": "https://sacra.com/research/david-park-jenni-ai-prosumer-gen-ai/",
       "type": "article",
       "evidence": "verified",
@@ -11798,9 +12293,12 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "acquisition",
         "retention",
         "positioning",
-        "SaaS"
+        "SaaS",
+        "academic products",
+        "influencer marketing",
+        "measurement"
       ],
-      "summary": "In this April 2024 interview, Park describes a writing assistant specialized for academic work. His influencer approach starts with creators followed by existing users, tests a portfolio of partnerships, and evaluates conversions rather than follower counts or views. He discusses tailored outreach, incentive alignment, repeat collaborations and handing off a documented process. He links retention to recurring product value. These are historical practices and self-reports, not proof of a universal conversion lift or current churn.",
+      "summary": "Park describes an academic writing assistant whose early useful interaction was autocomplete appearing when the user paused. At the interview date he explicitly says monthly churn remained around 16%, despite a goal of reducing it; daily value was an intended remedy, not a demonstrated result. For influencer growth he recommends several smaller bets, audience-specific content and learning which partners convert. He contrasts a very high-view video with weak conversion against a much smaller effective one. These are dated founder accounts, and the acquisition playbook does not resolve the retention problem by itself.",
       "publishedAt": "2024-04-26"
     },
     {
@@ -11837,7 +12335,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "eo-failures-focus",
-      "title": "EO interview: failed products, simplification and execution",
+      "title": "David Park: feature removal and uncomfortable user conversations",
       "url": "https://www.eomag.io/article/jenni-ai-david-park",
       "type": "article",
       "evidence": "verified",
@@ -11848,9 +12346,13 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "customer research",
         "MVP",
         "focus",
-        "founder mindset"
+        "founder mindset",
+        "failed experiments",
+        "user research",
+        "product focus",
+        "founder discipline"
       ],
-      "summary": "Park describes unsuccessful clothing, social-networking and dating products before Jenni. His diagnosis is not simply insufficient effort: he lacked distribution knowledge and made product choices without understanding users. The useful shift was combining ambition with humility about his own assumptions. Jenni moved from an overcomplicated writing product toward an assistant built around what users actually needed. This interview connects repeated customer learning with removing features and doing repetitive execution, rather than treating an exciting AI model as validation. Historical valuation and growth figures in the headline are publisher/founder claims, not a current appraisal. The published interview text was reviewed; the associated video was not watched.",
+      "summary": "In EO's first-person interview, Park describes early failures, including a clothing venture built without understanding distribution. Jenni's direction emerged through repeated user conversations and removing features rather than defending a broad original vision. He advises exploring users' existing pains instead of asking for flattering reactions to favorite features. The article also recounts a missed investment meeting and a short runway, connecting founder freedom with responsibilities to employees. These are historical recollections; publisher framing and inspirational conclusions are not independently verified causal explanations.",
       "publishedAt": "2023-12-14"
     },
     {
@@ -12110,7 +12612,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "ugc-operating-guide",
-      "title": "Matt’s full UGC guide: product integration, portfolio testing and delegation",
+      "title": "Matt Gittleson: a viral video can produce no business result",
       "url": "https://x.com/mattgittleson/status/2107530746923823444",
       "type": "x",
       "evidence": "curated",
@@ -12122,9 +12624,12 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "portfolio",
         "delegation",
         "creator fit",
-        "conversion"
+        "conversion",
+        "ugc",
+        "creative-strategy",
+        "failure-lessons"
       ],
-      "summary": "Matt starts with a business KPI: does removing the product leave the story unchanged? Film yourself, recruit credible creators and adapt mechanisms from unrelated content. Test formats across performers. Balance proven work, variations and experiments; avoid account concentration. Delegate production operations while retaining strategy and final creative judgment. Exact allocations and algorithm explanations are personal heuristics, not validated platform rules. Do not adopt disguised comment seeding or undisclosed promotion. The complete article body was read through a public mirror; its identity and title were verified through X.",
+      "summary": "Matt describes finally getting a widely viewed video that produced no signup or trial. His product-integration test asks whether removing the product leaves the story unchanged. He recommends testing a format across creators, balancing proven work with variations and experiments, and avoiding account concentration. Delegate production and management while retaining strategy and final creative review. The guide markets his agency; revenue and reach are self-reports, not incremental attribution. Account-algorithm explanations are heuristics, and disguised comment seeding or undisclosed promotion should not become advice.",
       "publishedAt": "2026-10-06"
     },
     {
@@ -12196,7 +12701,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "personal-ipo-operations",
-      "title": "Personal IPO interview: high-ticket pivot, outreach and activation failures",
+      "title": "Jake Motyl: a failed activation and finding the real buyer",
       "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/building_a_1m_business_with_cold_outreach_in_one_year_jake_motyl",
       "type": "article",
       "evidence": "verified",
@@ -12208,9 +12713,12 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pricing",
         "case studies",
         "operations",
-        "brand fit"
+        "brand fit",
+        "customer discovery",
+        "event execution",
+        "failed experiments"
       ],
-      "summary": "In the publisher’s transcript, Jake traces low-response creator DMs to a successful introduction through a sorority group chat, then a pivot from managing many cheap individual videos to coordinated brand activations (05:00–16:00). He says major-brand cultural campaigns are a poor default for small businesses needing immediate measurable returns. A cheap early event went badly when he was absent; for BodyArmor he showed adjacent work and acknowledged lacking an identical case study (17:00–24:00). His outreach process targets budget owners, keeps messages short, records successful variants and can use a Loom after interest (26:00–40:20). An ice storm delayed the first BodyArmor activation, requiring rescheduling and logistics, not just creative work (40:30–43:40). The opening million-dollar figure is a first-year expectation, not booked revenue. These are self-reported experiences; the transcript was read, not the video watched.",
+      "summary": "Motyl traces low-response creator outreach to a sorority introduction and coordinated brand activations. An inexpensive early event disappointed when he was absent. For BodyArmor he showed adjacent work and acknowledged lacking an identical case study; an ice storm then required rescheduling and logistics. His outreach targets budget owners and tests concise messages, while discovery checks whether cultural exposure fits the client's goals. He says major-brand campaigns are a poor default for small businesses needing immediate measurable returns. Exact chronology conflicts with another account; the opening million-dollar figure is an expectation, not booked revenue.",
       "publishedAt": "2026-06-23"
     },
     {
@@ -12300,7 +12808,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "outcomes-over-dashboard",
-      "title": "Oliver on turning detection into a customer outcome",
+      "title": "Oliver Brocato: a failed dashboard and an operational mistake",
       "url": "https://joinhampton.com/blog/oliver-brocato-bustem",
       "type": "article",
       "evidence": "verified",
@@ -12311,9 +12819,12 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pricing",
         "retention",
         "B2B",
-        "operations"
+        "operations",
+        "product market fit",
+        "service operations",
+        "failed experiments"
       ],
-      "summary": "Brocato says 30 founders ignored a detection dashboard because they wanted the problem resolved, prompting a manual service that kept the software internal. Early founder-led delivery then broke under growth. He describes hiring operational leadership, rebuilding the backend, documenting processes and moving toward payment for confirmed outcomes. One mistake reported a legitimate competitor listing; he explicitly links that failure to missing quality checks. This is evidence for validating the customer’s desired result and building review procedures before scaling, not for aggressive takedowns without established rights. Pricing, response times and success rates in this 2025 interview are historical company claims. He also describes organic posts, referrals and direct customer communication as acquisition and retention mechanisms."
+      "summary": "Brocato says 30 founders ignored Bustem's detection dashboard because they wanted removal handled for them. Manual delivery then strained under growth, prompting operations leadership, engineering, documented processes and outcome-based payment. He recounts mistakenly reporting a legitimate competitor listing before adequate quality checks existed. Organic posts, referrals and direct customer communication were reported acquisition and retention mechanisms. These are historical company accounts, not legal validation, independently audited success rates or permission to pursue takedowns without established rights."
     },
     {
       "id": "threat-surfaces",
@@ -12524,7 +13035,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "personal-ipo-workshop",
-      "title": "LinkedIn workshop: hooks, failed posts, voice memos and buyer intent",
+      "title": "Shamus Madan: credible hooks and visuals that add evidence",
       "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/the_3_step_formula_to_making_millions_on_linkedin_shamus_madan",
       "type": "article",
       "evidence": "verified",
@@ -12537,9 +13048,12 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "voice memo",
         "CTA",
         "pipeline",
-        "content strategy"
+        "content strategy",
+        "founder voice",
+        "content critique",
+        "visual storytelling"
       ],
-      "summary": "The publisher transcript demonstrates a hook built around emotion, implied value and credibility; a CTA names the buyer, benefit and action. Shamus contrasts a widely viewed flight post that produced one unclosed call with a narrower Boston post that produced meetings. He separates tactical posts, personal stories and timely opinions, and uses images only when they add evidence or context. His drafting process is a detailed voice memo plus an example, followed by specific editorial feedback, not a one-line AI prompt. In the live rewrite he removes distracting biography, answers the hook’s question earlier and clarifies the lead magnet. These are demonstrated editorial judgments, not a verified algorithm formula. The model preference and posting times are his dated practices, not universal advice; no full video review is claimed.",
+      "summary": "Madan demonstrates hooks combining emotion, implied value and credibility, with a CTA naming the buyer, benefit and action. He contrasts broad views with a narrower post that generated meetings. In the live rewrite he removes distracting biography, answers the hook earlier and clarifies the lead magnet. Images should add evidence or context; AI drafting needs detailed source material and editorial feedback. These are demonstrated editorial choices and attributed campaign anecdotes, not universal algorithm rules, verified revenue attribution or proof that pipeline became revenue.",
       "publishedAt": "2026-01-20"
     },
     {
@@ -12626,7 +13140,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "fast-experiments",
-      "title": "Sume founders on rapid experiments and customer focus",
+      "title": "David Im: rapid launches did not equal product-market fit",
       "url": "https://www.eomag.io/article/sume-david-chase",
       "type": "article",
       "evidence": "verified",
@@ -12636,9 +13150,13 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "experiment",
         "shipping",
         "validation",
-        "customer"
+        "customer",
+        "rapid experimentation",
+        "retention",
+        "founder roles",
+        "failed assumptions"
       ],
-      "summary": "EO’s joint interview describes David and Chase repeatedly testing products, gaining attention without strong retention, then restricting experiments to the AI-video domain. David acknowledges that early user growth and fundraising did not establish product-market fit; the initial audience partly came from an open-source base. He describes the value of a narrower boundary after too many unrelated experiments. The later avatar product is positioned for people unable to afford conventional ad production, with reported organic growth but no audited retention proof. Keep speakers separate: the Reddit-account/IP-ban anecdote and some rapid-iteration remarks belong to Chase, not David. Neither deceptive demos nor ban evasion should become advice. The July interview predates October’s API and Remix launches."
+      "summary": "EO's joint interview describes repeated launches that gained attention without strong retention, then a narrower focus on AI video. David says early growth and fundraising did not establish product-market fit; an initial audience partly came from an open-source base. He separates his product instincts from Chase Huh's technical execution. The later avatar proposition targets people unable to afford conventional production, without audited retention evidence. Chase's Reddit-account/IP-ban story and some iteration remarks must not become David's memories. Deceptive demos and ban evasion are not recommended practices; this July interview predates October API and Remix launches."
     },
     {
       "id": "sume-pricing-position",

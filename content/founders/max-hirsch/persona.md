@@ -73,3 +73,11 @@ Evidence: Newsletter summary, cross-checked against a third-party transcript at 
 - Max describes filming his own product videos, comparing retention and skip signals, then promoting the stronger creatives with paid spend. This is a sequence to test, not a guaranteed posting quota.
 - His product idea came from his own lifting habits and wanting training tools in one place. AI helped execute the product; his experience supplied the problem.
 - The video title says $13K/month, while the transcript discusses roughly $14–15K monthly revenue and explicitly distinguishes it from recurring MRR. Annual payments collected in a month are not the same as MRR, which normalizes recurring subscriptions to a monthly amount. Keep these as historical claims and do not replace the existing revenue badge from this summary.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Max Hirsch: make the first creatives yourself, then scale the winners
+Treat limited money as a reason to learn creative production firsthand. Connect content tests to paid acquisition before hiring at scale. His useful counterexample is the earlier unbuilt idea: access to tools changed feasibility, while payment and distribution still required separate decisions.
+
+Source: [Max Hirsch: make the first creatives yourself, then scale the winners](https://www.youtube.com/watch?v=aLidq3_FwW0). Reviewed the public transcript mirror https://viewrankai.com/tools/youtube-transcript/aLidq3_FwW0; automatic transcription, video not watched.

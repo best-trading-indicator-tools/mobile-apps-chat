@@ -650,6 +650,21 @@
         "startup",
         "launch"
       ]
+    },
+    {
+      "id": "depth-f3310dcdee6e",
+      "title": "Roy Lee: viral reach still leaves an activation and retention problem",
+      "url": "https://www.pmf.show/episodes/ep-62-he-got-kicked-out-of-harvard-then-grew-to-5m-arr-in-just-3-months-roy-lee-co-fou",
+      "topics": [
+        "activation",
+        "retention",
+        "distribution",
+        "operations"
+      ],
+      "summary": "In the Product Market Fit Show interview, Roy calls retention a central unresolved challenge. He says users who reach a meeting quickly retain better, while an unfamiliar overlay interface prevents others from using the product effectively. He also describes an in-house production sequence from launch idea through writing, props, filming and editing, taking roughly two weeks. These passages distinguish repeatable marketing production from product adoption. Revenue and enterprise-contract assertions elsewhere in the interview are self-reported and are not needed to support this note. Product integrations and actions discussed afterward were a vision at the interview date.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30"
     }
   ]
 }

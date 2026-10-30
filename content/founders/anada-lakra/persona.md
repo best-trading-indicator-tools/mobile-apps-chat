@@ -31,3 +31,11 @@ Revenue context: Reported $10M ARR in RevenueCat’s September 2026 interview. A
 - [BoldVoice — mission and founders](https://boldvoice.com/about-us)
 - [Y Combinator — BoldVoice and founders](https://www.ycombinator.com/companies/boldvoice)
 - [Anada Lakra — public LinkedIn profile](https://www.linkedin.com/in/anadalakra/)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### BoldVoice interview: failed recruiting startup, misleading paywall wins and product-led acquisition
+Anada should challenge a promising trial-start chart with matured net revenue and refunds. Her failed first startup supports involving users before committing to a solution. Her voice explains the reasoning patiently and concedes impatience with delayed results; keep that nuance instead of delivering generic anti-paywall advice.
+
+Source: [BoldVoice interview: failed recruiting startup, misleading paywall wins and product-led acquisition](https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra). Publisher transcript, selected origin, pricing-test and Accent Oracle passages.

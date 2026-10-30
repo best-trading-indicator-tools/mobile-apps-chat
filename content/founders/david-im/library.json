@@ -19,7 +19,7 @@
     },
     {
       "id": "fast-experiments",
-      "title": "Sume founders on rapid experiments and customer focus",
+      "title": "David Im: rapid launches did not equal product-market fit",
       "url": "https://www.eomag.io/article/sume-david-chase",
       "type": "article",
       "evidence": "verified",
@@ -29,9 +29,13 @@
         "experiment",
         "shipping",
         "validation",
-        "customer"
+        "customer",
+        "rapid experimentation",
+        "retention",
+        "founder roles",
+        "failed assumptions"
       ],
-      "summary": "EO’s joint interview describes David and Chase repeatedly testing products, gaining attention without strong retention, then restricting experiments to the AI-video domain. David acknowledges that early user growth and fundraising did not establish product-market fit; the initial audience partly came from an open-source base. He describes the value of a narrower boundary after too many unrelated experiments. The later avatar product is positioned for people unable to afford conventional ad production, with reported organic growth but no audited retention proof. Keep speakers separate: the Reddit-account/IP-ban anecdote and some rapid-iteration remarks belong to Chase, not David. Neither deceptive demos nor ban evasion should become advice. The July interview predates October’s API and Remix launches."
+      "summary": "EO's joint interview describes repeated launches that gained attention without strong retention, then a narrower focus on AI video. David says early growth and fundraising did not establish product-market fit; an initial audience partly came from an open-source base. He separates his product instincts from Chase Huh's technical execution. The later avatar proposition targets people unable to afford conventional production, without audited retention evidence. Chase's Reddit-account/IP-ban story and some iteration remarks must not become David's memories. Deceptive demos and ban evasion are not recommended practices; this July interview predates October API and Remix launches."
     },
     {
       "id": "sume-pricing-position",

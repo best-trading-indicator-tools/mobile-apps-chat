@@ -4,11 +4,19 @@
     {
       "id": "bf64674668eba13b",
       "url": "https://subclub.com/episode/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward",
-      "title": "Measure the user outcome and localize organic distribution",
+      "title": "WeWard interview: abandoning attractive technology and choosing a measurable behavior",
       "type": "article",
-      "evidence": "curated",
-      "summary": "Existing interview notes describe years of press and organic growth before Meta/Google ads, direct affiliate partnerships and choosing walking activity rather than time in app as the desired outcome. PR retainers still cost money. Country expansion requires local adaptation. The episode title and conversation use different audience snapshots, and rewards paid to users are not company revenue.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Yves describes leaving a complex, competitive B2B business, then choosing walking because the desired behavior could be measured with existing devices. An early Ethereum-based reward system created transaction costs, delays and scaling work unrelated to motivating walking. After several months, the team removed that complexity. He also discusses press-led early distribution, affiliate commissions and selecting partners consistent with the product’s lifestyle positioning. The later US expansion required local credibility rather than simply reusing French positioning. His account distinguishes fascination with technology from the customer’s outcome. Selected publisher transcript passages reviewed; growth and business outcomes remain historical self-reports.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "pivot",
+        "failure",
+        "product decisions",
+        "monetization",
+        "distribution",
+        "localization"
+      ]
     },
     {
       "id": "c88e2cbda070e35d",

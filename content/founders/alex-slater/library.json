@@ -683,6 +683,20 @@
         "building",
         "founder"
       ]
+    },
+    {
+      "id": "depth-56c67a47a879",
+      "title": "QUITTR discussion: product and pricing affect apparent marketing performance",
+      "url": "https://www.youtube.com/watch?v=a3zjBMLzNUM",
+      "topics": [
+        "product",
+        "pricing",
+        "activation"
+      ],
+      "summary": "The founders' Q&A connects weak conversion with product quality, pricing and trust, rather than assuming every shortfall is a marketing failure. It describes community activity as an unexpected product signal. Unlabelled dialogue is treated as a joint account, not an Alex quotation.",
+      "type": "youtube",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30"
     }
   ]
 }

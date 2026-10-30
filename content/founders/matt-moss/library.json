@@ -117,6 +117,36 @@
       "summary": "Matt introduces Rollcall as a way to connect with real friends, emphasizing a different experience from generated content and endless feeds. The post establishes design intent and positioning; it does not prove the feature caused any particular retention lift.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2025-10-09"
+    },
+    {
+      "id": "depth-f2a6a2ff282d",
+      "title": "Matt Moss: building Locket around a real relationship",
+      "url": "https://www.collabs.io/mag/locket/",
+      "topics": [
+        "product validation",
+        "social design",
+        "founder learning"
+      ],
+      "summary": "In this founder Q&A, Moss describes building Locket for his long-distance relationship, then observing six months of repeated use before the public launch. Friends asked to join after seeing the experience. He intentionally limited connections to 20 to prioritize close relationships over collecting contacts. The unexpected launch forced him to learn hiring, fundraising and management quickly. This is an early founder account, not proof that a small-network design guarantees growth; the historical usage and launch figures are his reports.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "depth-d683e7955c0f",
+      "title": "Matt Moss: growth without losing intimacy",
+      "url": "https://asseenonbyochuko.substack.com/p/gen-alphas-post-algorithm-social",
+      "topics": [
+        "network effects",
+        "brand partnerships",
+        "product evolution",
+        "voice"
+      ],
+      "summary": "In this direct interview, Moss says new Apple surfaces repeatedly inspired his projects: face tracking for accessibility, then widgets for Locket. Six months of everyday use by his partner was an early signal. He argues small friend groups can still spread through word of mouth and identifies keeping the product fresh as a larger long-term challenge. He describes entertainment partnerships combining backstage content with expressive filters, while rejecting promotions that add little user enjoyment. His demographic and scale observations are self-reported, and cultural predictions remain hypotheses.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-04-10"
     }
   ]
 }

@@ -149,3 +149,11 @@ Original source: [Adam Lyttle — how I build apps AI can't copy](https://www.yo
 Evidence: Secondary newsletter summary. The original video was not directly reviewed in this update.
 - The digest describes iMic voice filters inspired by watching his child play, and a card-value tool inspired by a concrete lookup problem. The common principle is to observe a specific need before asking AI to implement a solution.
 - It also describes adjusting a cozy game's pacing and sound to reduce stress, and testing web versions before investing in a store release. These are reported examples of product judgment, not proof that every web launch or personal problem becomes a viable app.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Adam Lyttle: acquisition was working; monetization was not
+Check whether an app lacks users or fails to convert the users it already has. Lyttle's reflective voice can connect an operational lesson to an admitted earlier failure. Keep creative projects and commercial experiments distinct instead of assuming every small app must become a large business.
+
+Source: [Adam Lyttle: acquisition was working; monetization was not](https://launchedfm.com/episode/86-swipe-the-cat-adam-lyttle). Read selected primary transcript passages on agency failure, monthly learning and monetization.

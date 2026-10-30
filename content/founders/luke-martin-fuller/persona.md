@@ -31,3 +31,11 @@ Revenue context: Historical interview claim of $10M subscription ARR in August 2
 - [Visible — product and team](https://www.makevisible.com/about)
 - [Calm/Storm — Luke Martin-Fuller, co-founder and COO](https://www.calmstorm.vc/founders/luke-martin-fuller)
 - [Luke Martin-Fuller — public LinkedIn profile](https://www.linkedin.com/in/luke-martin-fuller/)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Visible interview: why existing wearables failed the intended experience
+Luke’s distinctive starting point is what a low-energy user can reliably do. Compare an easier integration against the required experience before recommending custom hardware, then include its operational burden. His explanatory voice ties technical choices to user needs; preserve that reasoning without making health-outcome promises.
+
+Source: [Visible interview: why existing wearables failed the intended experience](https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible). Publisher transcript, selected wearable integration, Polar partnership and business-model passages.

@@ -4,11 +4,19 @@
     {
       "id": "7fa1ebe36f3e964b",
       "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
-      "title": "Screen for customer fit before optimizing checkout",
+      "title": "Visible interview: why existing wearables failed the intended experience",
       "type": "article",
-      "evidence": "curated",
-      "summary": "Existing RevenueCat interview notes describe Luke discussing an extended free-product phase, screening out unsuitable customers, compensating actual customers for ad participation, and a hardware-shaped web purchase journey. Visible’s reported growth without paywall tests does not establish that testing is ineffective. Separate Luke’s role from CEO Harry Leeming and business outcomes from clinical evidence.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Luke explains why simply importing existing wearable data did not meet Visible’s needs: sampling frequency, synchronization delays and running two apps undermined timely feedback and added cognitive effort. Working with Polar increased hardware, Bluetooth, firmware, inventory and fulfillment complexity, but enabled the intended experience. He says the company sold the band without hardware profit and charged for the software value; quoted prices are historical. This is a specific alternative rejected against a user requirement, not evidence that subscription apps generally need hardware. Selected publisher transcript passages on the hardware decision and business model were read. These product observations do not establish medical effectiveness.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "hardware",
+        "product decisions",
+        "tradeoffs",
+        "accessibility",
+        "subscriptions",
+        "customer fit"
+      ]
     },
     {
       "id": "05297b45921b05d4",

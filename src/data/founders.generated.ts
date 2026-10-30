@@ -133,13 +133,21 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "21b0fbfafa641f39",
-        "title": "Zach Yadegari: Selling Cal Ai for millions at 18-years-old",
+        "title": "Zach Yadegari: acquisition saturation and paid creative",
         "url": "https://www.youtube.com/watch?v=5fQ-JyHggBI",
         "type": "youtube",
-        "evidence": "reference",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2026-03-02",
-        "topics": []
+        "topics": [
+          "influencer marketing",
+          "attribution",
+          "paid acquisition",
+          "failed experiments",
+          "ads",
+          "revenue",
+          "ai"
+        ]
       },
       {
         "id": "f1570a0980f28a02",
@@ -767,26 +775,33 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "7eb71c228dfdf02d",
-        "title": "Internal tools as an operating advantage",
+        "title": "Henry Langmack: internal tools as part of operating speed",
         "url": "https://x.com/henrylangmack/status/1944932120935485573",
         "type": "x",
-        "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2025-07-15",
         "topics": [
+          "operations",
+          "engineering",
+          "internal-tools",
           "ai",
-          "hiring"
+          "hiring",
+          "experiment"
         ]
       },
       {
         "id": "190b64aa24d9dd31",
-        "title": "Sign-in as part of an ongoing communication flow",
+        "title": "Henry Langmack: authentication can also establish a communication channel",
         "url": "https://x.com/henrylangmack/status/2082203689926947273",
         "type": "x",
-        "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2026-07-28",
         "topics": [
+          "activation",
+          "authentication",
+          "product-design",
           "product"
         ]
       },
@@ -942,13 +957,21 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "7ebe2373bea7fc5f",
-        "title": "He Made $10M with 3 iPhone Apps",
+        "title": "Blake Anderson: weak first promotions, niche immersion and profitable iteration",
         "url": "https://www.youtube.com/watch?v=5u9u8yzPEpA",
         "type": "youtube",
-        "evidence": "reference",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2024-12-29",
-        "topics": []
+        "topics": [
+          "validation",
+          "influencers",
+          "experimentation",
+          "early-failures",
+          "creator",
+          "product",
+          "revenue"
+        ]
       },
       {
         "id": "ce3fb0a83de41aa3",
@@ -1857,6 +1880,37 @@ export const FOUNDERS: Founder[] = [
         "topics": [
           "retention"
         ]
+      },
+      {
+        "id": "depth-f2a6a2ff282d",
+        "title": "Matt Moss: building Locket around a real relationship",
+        "url": "https://www.collabs.io/mag/locket/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "product validation",
+          "social design",
+          "founder learning",
+          "launch",
+          "hiring"
+        ]
+      },
+      {
+        "id": "depth-d683e7955c0f",
+        "title": "Matt Moss: growth without losing intimacy",
+        "url": "https://asseenonbyochuko.substack.com/p/gen-alphas-post-algorithm-social",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-04-10",
+        "topics": [
+          "network effects",
+          "brand partnerships",
+          "product evolution",
+          "voice",
+          "product"
+        ]
       }
     ]
   },
@@ -1983,13 +2037,22 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "583c2f0faaa364e2",
-        "title": "Mobile App King: 2 Lines of Code Make Him $3.6 Million Per Year",
+        "title": "Jake Mor: learning from failed paywall experiments",
         "url": "https://www.youtube.com/watch?v=ZuA_DU0wLEw",
         "type": "youtube",
-        "evidence": "reference",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2025-06-19",
-        "topics": []
+        "topics": [
+          "paywall testing",
+          "pricing",
+          "customer success",
+          "voice",
+          "product",
+          "acquisition",
+          "paywall",
+          "revenue"
+        ]
       },
       {
         "id": "f1baabbdb868e534",
@@ -3161,6 +3224,23 @@ export const FOUNDERS: Founder[] = [
           "startup",
           "launch"
         ]
+      },
+      {
+        "id": "depth-f3310dcdee6e",
+        "title": "Roy Lee: viral reach still leaves an activation and retention problem",
+        "url": "https://www.pmf.show/episodes/ep-62-he-got-kicked-out-of-harvard-then-grew-to-5m-arr-in-just-3-months-roy-lee-co-fou",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "activation",
+          "retention",
+          "distribution",
+          "operations",
+          "product",
+          "launch",
+          "revenue"
+        ]
       }
     ]
   },
@@ -3897,6 +3977,19 @@ export const FOUNDERS: Founder[] = [
           "building",
           "founder"
         ]
+      },
+      {
+        "id": "depth-56c67a47a879",
+        "title": "QUITTR discussion: product and pricing affect apparent marketing performance",
+        "url": "https://www.youtube.com/watch?v=a3zjBMLzNUM",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "product",
+          "pricing",
+          "activation"
+        ]
       }
     ]
   },
@@ -3993,13 +4086,18 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "56c67a47a879e9dd",
-        "title": "Scaling Beyond Influencers: From Rags to Riches w/ Alex Slater and Co-Founder Connor McLaren",
+        "title": "QUITTR discussion: complementary founders and relevant creators",
         "url": "https://www.youtube.com/watch?v=a3zjBMLzNUM",
         "type": "youtube",
-        "evidence": "reference",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2024-10-31",
-        "topics": []
+        "topics": [
+          "cofounders",
+          "influencers",
+          "distribution",
+          "product"
+        ]
       },
       {
         "id": "8ca660ea095a2546",
@@ -4896,6 +4994,23 @@ export const FOUNDERS: Founder[] = [
           "product",
           "distribution"
         ]
+      },
+      {
+        "id": "depth-6b32a120bfda",
+        "title": "Sarah Perl: turn an audience practice into a product people recognize",
+        "url": "https://www.youtube.com/watch?v=2TkA-ybvdtY",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "creator-founders",
+          "audience",
+          "product-discovery",
+          "distribution",
+          "ai",
+          "ads",
+          "product"
+        ]
       }
     ]
   },
@@ -5020,13 +5135,21 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "094ab854d9a0a65c",
-        "title": "My Two Apps Make $150K/Month Each",
+        "title": "Nicole: teach the product before scaling the creator roster",
         "url": "https://www.youtube.com/watch?v=32vqaJa90kw",
         "type": "youtube",
-        "evidence": "reference",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2026-05-17",
-        "topics": []
+        "topics": [
+          "ugc",
+          "creator-training",
+          "distribution",
+          "experimentation",
+          "product",
+          "creator",
+          "revenue"
+        ]
       },
       {
         "id": "2b97a5310fedca52",
@@ -5800,14 +5923,16 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "f96b364bb857a95d",
-        "title": "Learn a content format before automating it",
+        "title": "Lucas Carry: learn a content format before automating it",
         "url": "https://x.com/lukecarry_/status/2109935188885286971",
         "type": "x",
-        "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2026-10-13",
         "topics": [
+          "automation",
           "distribution",
+          "experimentation",
           "ai"
         ]
       },
@@ -5880,13 +6005,19 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "ba05c50cfffd980d",
-        "title": "Creator coaching should optimize conversion, not only reach",
+        "title": "Lucas Carry: giving a first creator freedom did not ensure conversion",
         "url": "https://x.com/lukecarry_/status/1961446712402403577",
         "type": "x",
-        "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2025-08-29",
-        "topics": []
+        "topics": [
+          "ugc",
+          "creator-coaching",
+          "failure-lessons",
+          "hiring",
+          "creator"
+        ]
       }
     ]
   },
@@ -6104,13 +6235,16 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "f1c62f48083b9f53",
-        "title": "Creator operations beyond a training course",
+        "title": "Aaron Paul: creator education depends on reliable operations",
         "url": "https://x.com/_aaronpaul25/status/2054980751922266183",
         "type": "x",
-        "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2026-05-14",
         "topics": [
+          "ugc",
+          "creator-management",
+          "operations",
           "creator"
         ]
       },
@@ -6128,16 +6262,19 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "753df1784a28512a",
-        "title": "Why a lower conversion rate can produce more revenue",
+        "title": "Aaron Paul: a conversion lift can disappear in retention and refunds",
         "url": "https://x.com/_aaronpaul25/status/2054980744213102963",
         "type": "x",
-        "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2026-05-14",
         "topics": [
           "paywall",
           "retention",
-          "revenue"
+          "activation",
+          "unit-economics",
+          "revenue",
+          "product"
         ]
       },
       {
@@ -6588,6 +6725,39 @@ export const FOUNDERS: Founder[] = [
           "acquisition",
           "onboarding"
         ]
+      },
+      {
+        "id": "depth-bb8f0e0fa429",
+        "title": "Ernesto Lopez: validate the niche and its distribution before building",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2014110519913857122",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "validation",
+          "distribution",
+          "onboarding",
+          "bootstrapping",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "depth-ff9b1e62230d",
+        "title": "Ernesto Lopez: Prayer Lock's stalled acquisition and creator expansion",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2106079377129685305",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "ugc",
+          "paid-acquisition",
+          "operations",
+          "growth-plateaus",
+          "ads",
+          "creator",
+          "product"
+        ]
       }
     ]
   },
@@ -6666,13 +6836,21 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "5cec0fa11826b979",
-        "title": "Copy This UGC Strategy, It'll Make Your App Go Viral",
+        "title": "Jay Raavi: founder participation keeps a creator program grounded",
         "url": "https://www.youtube.com/watch?v=RVnnqTrSKZY",
         "type": "youtube",
-        "evidence": "reference",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2026-02-23",
-        "topics": []
+        "topics": [
+          "ugc",
+          "creator-management",
+          "creative-testing",
+          "distribution",
+          "creator",
+          "product",
+          "retention"
+        ]
       },
       {
         "id": "b484730fbc76e396",
@@ -7335,6 +7513,41 @@ export const FOUNDERS: Founder[] = [
         "checkedAt": "2026-10-28",
         "publishedAt": "2026-10-06",
         "topics": []
+      },
+      {
+        "id": "depth-47cda20a276b",
+        "title": "Michael Que: the uneven path through acquisition and monetization",
+        "url": "https://www.linkedin.com/posts/michael-que_my-2025-arc-19-anxious-rejected-from-every-activity-7414927944210427905-fC-r",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "failed experiments",
+          "UGC operations",
+          "monetization",
+          "retention",
+          "revenue",
+          "creator",
+          "ugc",
+          "paywall",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "depth-0fb99345cc7b",
+        "title": "Michael Que: customer support changed his priorities",
+        "url": "https://www.linkedin.com/posts/michael-que_last-week-i-reached-my-goal-of-1k-a-week-activity-7364291978223603712-bRMU",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "user research",
+          "product responsibility",
+          "failed assumptions",
+          "voice",
+          "revenue",
+          "product"
+        ]
       }
     ]
   },
@@ -7427,13 +7640,19 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "bd6c8c609f6d96f6",
-        "title": "How to consistently go viral: Nikita Bier’s playbook for winning at consumer apps",
+        "title": "Nikita Bier: failed apps, latent demand and dense networks",
         "url": "https://www.youtube.com/watch?v=bhnfZhJWCWY",
         "type": "youtube",
-        "evidence": "reference",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2024-08-25",
-        "topics": []
+        "topics": [
+          "consumer product",
+          "network effects",
+          "user research",
+          "failed experiments",
+          "product"
+        ]
       },
       {
         "id": "2edd42bc1f950d19",
@@ -8045,6 +8264,23 @@ export const FOUNDERS: Founder[] = [
         "topics": [
           "revenue"
         ]
+      },
+      {
+        "id": "depth-ad998b337915",
+        "title": "Jack Friks: simplicity in a crowded market",
+        "url": "https://tbf.fm/episodes/396-jack-friks-building-tools-that-empower-without-overwhelming/transcript",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2025-06-18",
+        "topics": [
+          "product scope",
+          "bootstrapping",
+          "founder market fit",
+          "automation",
+          "pricing",
+          "revenue"
+        ]
       }
     ]
   },
@@ -8447,6 +8683,24 @@ export const FOUNDERS: Founder[] = [
         "checkedAt": "2026-10-28",
         "publishedAt": "2026-10-19",
         "topics": []
+      },
+      {
+        "id": "depth-2619cb76e5f5",
+        "title": "Adam Lyttle: acquisition was working; monetization was not",
+        "url": "https://launchedfm.com/episode/86-swipe-the-cat-adam-lyttle",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-02-25",
+        "topics": [
+          "founder failure",
+          "ASO",
+          "conversion",
+          "portfolio building",
+          "paywall",
+          "revenue",
+          "launch"
+        ]
       }
     ]
   },
@@ -9006,6 +9260,24 @@ export const FOUNDERS: Founder[] = [
         "checkedAt": "2026-10-28",
         "publishedAt": "2026-09-07",
         "topics": []
+      },
+      {
+        "id": "depth-a3a18d56a8f1",
+        "title": "Vidpros interview: repeated content failures, creator fit and the retention problem",
+        "url": "https://www.buzzsprout.com/2595683/episodes/19607589-george-lampropoulos-on-building-wrestleai-without-knowing-how-to-code",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "failure",
+          "creator",
+          "retention",
+          "product decisions",
+          "AI",
+          "distribution",
+          "product",
+          "hiring"
+        ]
       }
     ]
   },
@@ -9166,13 +9438,23 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "c3788f5b967da6ba",
-        "title": "Starter Story — I Make $13K/Month From This Simple App",
+        "title": "Max Hirsch: make the first creatives yourself, then scale the winners",
         "url": "https://www.youtube.com/watch?v=aLidq3_FwW0",
         "type": "youtube",
-        "evidence": "reference",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2026-10-07",
-        "topics": []
+        "topics": [
+          "bootstrapping",
+          "creative-testing",
+          "paid-acquisition",
+          "pricing",
+          "ai",
+          "ads",
+          "creator",
+          "hiring",
+          "revenue"
+        ]
       },
       {
         "id": "b5acbc477cebb872",
@@ -11064,6 +11346,40 @@ export const FOUNDERS: Founder[] = [
           "product",
           "revenue"
         ]
+      },
+      {
+        "id": "depth-53f024294859",
+        "title": "Marc Lou: ten years of failures and product choices",
+        "url": "https://newsletter.marclou.com/p/i-ve-made-3m-with-my-36-startups",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-09-08",
+        "topics": [
+          "failed experiments",
+          "retention",
+          "founder market fit",
+          "bootstrapping",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "depth-10638b25d97c",
+        "title": "Marc Lou: learning ad structure through experiments",
+        "url": "https://newsletter.marclou.com/p/watch-more-ads",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2025-07-12",
+        "topics": [
+          "advertising",
+          "creative testing",
+          "distribution",
+          "ads",
+          "revenue",
+          "product"
+        ]
       }
     ]
   },
@@ -11148,13 +11464,20 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "162244b26e7a3e0a",
-        "title": "Mau — historical growth and reinvestment · Oct 26, 2026",
+        "title": "Mau Baron: failed accounts, cash constraints and reinvestment before termination",
         "url": "https://x.com/maubaron/status/2114802255241396238",
         "type": "x",
-        "evidence": "reference",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2026-10-26",
-        "topics": []
+        "topics": [
+          "failure-lessons",
+          "bootstrapping",
+          "paid-acquisition",
+          "platform-risk",
+          "ads",
+          "creator"
+        ]
       },
       {
         "id": "fba4e0edd3000e65",
@@ -11167,16 +11490,17 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "f51fbfbb0d1c02f4",
-        "title": "Choosing a distribution path with limited cash",
+        "title": "Mau Baron: refusing paid work made bootstrapping harder",
         "url": "https://x.com/maubaron/status/2113783243287760900",
         "type": "x",
-        "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2026-10-24",
         "topics": [
-          "distribution",
-          "ads",
-          "acquisition"
+          "bootstrapping",
+          "cash-flow",
+          "failure-lessons",
+          "distribution"
         ]
       },
       {
@@ -11440,14 +11764,15 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "b41955459e7b4fbc",
-        "title": "Interpret the social-login experiment carefully",
+        "title": "Ilias: what the GenPPT login experiment actually measured",
         "url": "https://il.ly/blog/google-signin",
         "type": "article",
         "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-10-30",
         "topics": [
-          "experiment",
-          "revenue"
+          "experimentation",
+          "onboarding",
+          "measurement"
         ]
       },
       {
@@ -11463,14 +11788,19 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "efd220f0cfa3990f",
-        "title": "Turn insights into useful outputs",
+        "title": "Ilias: a referral collapse changed his product priorities",
         "url": "https://il.ly/blog/outputmaxxing",
         "type": "article",
         "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-10-30",
         "topics": [
+          "retention",
+          "attribution",
+          "product strategy",
+          "failed assumptions",
           "revenue",
-          "product"
+          "product",
+          "experiment"
         ]
       }
     ]
@@ -11634,6 +11964,25 @@ export const FOUNDERS: Founder[] = [
           "onboarding",
           "paywall"
         ]
+      },
+      {
+        "id": "depth-f032c4bf48a2",
+        "title": "Hunter Isaacson: failed launches and network density",
+        "url": "https://manavgolecha.com/podcasts/how-i-built-a-social-app-that-made-2m-in-a-year-ngl-founder-story",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2025-04-04",
+        "topics": [
+          "failed experiments",
+          "network effects",
+          "MVP",
+          "distribution",
+          "onboarding",
+          "retention",
+          "launch",
+          "product"
+        ]
       }
     ]
   },
@@ -11715,13 +12064,19 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "ddc3641fac00e92a",
-        "title": "Adapty — 40K paid subscribers, solo builder interview · Oct 2026",
+        "title": "Josh Mohrer: keeping the customer feedback loop while automating",
         "url": "https://www.youtube.com/watch?v=39FSZVeIo2E",
         "type": "youtube",
-        "evidence": "reference",
-        "checkedAt": "2026-10-28",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2026-10-19",
-        "topics": []
+        "topics": [
+          "solo operations",
+          "customer support",
+          "product quality",
+          "AI development",
+          "ai"
+        ]
       },
       {
         "id": "2bbaf9b06faf8337",
@@ -11864,14 +12219,18 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "2f3c82e9fafad443",
-        "title": "Prioritize the constraint and interview non-converters",
+        "title": "Fitbod interview: the tracker pivot, retention layers and interviewing non-buyers",
         "url": "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod",
         "type": "article",
         "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-10-30",
         "topics": [
-          "acquisition",
+          "product decisions",
+          "pivot",
           "retention",
+          "activation",
+          "research",
+          "referrals",
           "product"
         ]
       }
@@ -11933,14 +12292,20 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "ef87da7367ed2497",
-        "title": "Give a social fitness product standalone utility",
+        "title": "Hevy interview: unsuccessful games, the COVID decision and pricing for referrals",
         "url": "https://subclub.com/episode/cultivating-organic-growth-with-viral-loops-guillem-ros-salvador-hevy",
         "type": "article",
-        "evidence": "curated",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
         "topics": [
+          "failure",
+          "product decisions",
           "pricing",
-          "revenue"
+          "word of mouth",
+          "bootstrapping",
+          "fitness",
+          "product",
+          "paywall"
         ]
       },
       {
@@ -12160,6 +12525,38 @@ export const FOUNDERS: Founder[] = [
         "topics": [
           "ai"
         ]
+      },
+      {
+        "id": "depth-afb85867aa4b",
+        "title": "Sociaaal: core-result quality and contextual test winners",
+        "url": "https://www.revenuecat.com/blog/growth/celebs-ai-app-retention",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "retention",
+          "AI product quality",
+          "onboarding",
+          "experimentation",
+          "product",
+          "paywall"
+        ]
+      },
+      {
+        "id": "depth-9256580f6072",
+        "title": "Sociaaal: evaluating a channel beyond day-one return",
+        "url": "https://www.getbraavo.com/blog/braavo-x-snapchat-a-new-growth-opportunity-for-app-founders/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "paid acquisition",
+          "cohort retention",
+          "creative adaptation",
+          "cash flow",
+          "acquisition"
+        ]
       }
     ]
   },
@@ -12230,15 +12627,21 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "2b2ee8bd0826d679",
-        "title": "Judge paywall tests after refunds and mature cohorts",
+        "title": "BoldVoice interview: failed recruiting startup, misleading paywall wins and product-led acquisition",
         "url": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra",
         "type": "article",
-        "evidence": "curated",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
         "topics": [
+          "failure",
           "paywall",
-          "experiment",
-          "revenue"
+          "refunds",
+          "activation",
+          "product decisions",
+          "customer research",
+          "onboarding",
+          "product",
+          "acquisition"
         ]
       },
       {
@@ -12396,14 +12799,19 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "7fa1ebe36f3e964b",
-        "title": "Screen for customer fit before optimizing checkout",
+        "title": "Visible interview: why existing wearables failed the intended experience",
         "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
         "type": "article",
-        "evidence": "curated",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
         "topics": [
-          "product",
-          "paywall"
+          "hardware",
+          "product decisions",
+          "tradeoffs",
+          "accessibility",
+          "subscriptions",
+          "customer fit",
+          "product"
         ]
       },
       {
@@ -12505,14 +12913,19 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "bf64674668eba13b",
-        "title": "Measure the user outcome and localize organic distribution",
+        "title": "WeWard interview: abandoning attractive technology and choosing a measurable behavior",
         "url": "https://subclub.com/episode/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward",
         "type": "article",
-        "evidence": "curated",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
         "topics": [
-          "ads",
-          "revenue"
+          "pivot",
+          "failure",
+          "product decisions",
+          "monetization",
+          "distribution",
+          "localization",
+          "product"
         ]
       },
       {
@@ -12690,6 +13103,21 @@ export const FOUNDERS: Founder[] = [
           "acquisition",
           "onboarding"
         ]
+      },
+      {
+        "id": "depth-be24984959e5",
+        "title": "Alex Vech: paid acquisition requires both creative learning and working capital",
+        "url": "https://www.youtube.com/watch?v=iYCPvl0jipE",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "paid-acquisition",
+          "cash-flow",
+          "ltv",
+          "experimentation",
+          "acquisition"
+        ]
       }
     ]
   },
@@ -12767,13 +13195,18 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "bcd792864b45e4e0",
-        "title": "Validate creative before committing to expensive creators",
+        "title": "Lino Leighton: expensive creators before a working format",
         "url": "https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month",
         "type": "article",
-        "evidence": "curated",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
         "topics": [
-          "creator"
+          "failed experiments",
+          "creator partnerships",
+          "paid acquisition",
+          "unit economics",
+          "creator",
+          "ads"
         ]
       },
       {
@@ -12928,15 +13361,19 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "d4af0605f17379df",
-        "title": "Build community relevance and invest in creator training",
+        "title": "Julia Pintar: fewer videos and stronger creator support",
         "url": "https://playkit.substack.com/p/playkits-august-recap-its-time-to",
         "type": "article",
-        "evidence": "curated",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-09-09",
         "topics": [
-          "creator",
-          "retention",
-          "product"
+          "UGC operations",
+          "creator retention",
+          "creative quality",
+          "audience fit",
+          "revenue",
+          "retention"
         ]
       },
       {
@@ -13160,13 +13597,22 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "1b296d669d998be5",
-        "title": "Personal IPO — Matt Epstein on product launches · Nov 2025",
+        "title": "Matt Epstein: the economics and limits of coordinated launches",
         "url": "https://www.youtube.com/watch?v=5JjbKYdFccs",
         "type": "youtube",
-        "evidence": "reference",
+        "evidence": "verified",
         "checkedAt": "2026-10-28",
         "publishedAt": "2025-11-25",
-        "topics": []
+        "topics": [
+          "product launches",
+          "influencer selection",
+          "campaign budgets",
+          "measurement",
+          "launch",
+          "creator",
+          "product",
+          "revenue"
+        ]
       },
       {
         "id": "8920c50cf5e2df03",
@@ -13436,15 +13882,19 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "ddd810319e6efcdf",
-        "title": "Tibo — paid acquisition and attribution · Oct 1, 2026",
+        "title": "Tibo: changing his mind about paid acquisition",
         "url": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
         "type": "article",
-        "evidence": "curated",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-10-01",
         "topics": [
-          "ads",
+          "paid acquisition",
+          "cash management",
+          "attribution",
+          "creative testing",
           "acquisition",
-          "revenue"
+          "ads"
         ]
       },
       {
@@ -13675,12 +14125,19 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "71f2f1efbcf07aeb",
-        "title": "Lex Fridman #440 — first-party transcript · Aug 20, 2024",
+        "title": "Pieter Levels: scope, monetization and operating constraints",
         "url": "https://lexfridman.com/pieter-levels-transcript/",
         "type": "article",
-        "evidence": "reference",
-        "checkedAt": "2026-10-28",
-        "topics": []
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "MVP",
+          "failed assumptions",
+          "automation",
+          "bootstrapping",
+          "product",
+          "hiring"
+        ]
       },
       {
         "id": "6b23681d670367b8",
@@ -14280,11 +14737,11 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "views-customers",
-        "title": "7,400,000 views. 1 customer.",
+        "title": "Rob Hallam: viral reach that failed to sell",
         "url": "https://robhallam.beehiiv.com/p/7-400-000-views-1-customer",
         "type": "article",
         "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2026-07-21",
         "topics": [
           "x",
@@ -14292,6 +14749,9 @@ export const FOUNDERS: Founder[] = [
           "conversion",
           "customers",
           "revenue",
+          "audience fit",
+          "failed experiments",
+          "voice",
           "product",
           "creator"
         ]
@@ -14687,11 +15147,11 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "qonversion-interview",
-        "title": "Qonversion interview — pricing, onboarding, paywalls and retention (full published transcript)",
+        "title": "Vahe: stated willingness to pay is an experiment input",
         "url": "https://qonversion.io/blog/subscription-app-monetization-lessons",
         "type": "article",
         "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2023-07-03",
         "topics": [
           "pricing",
@@ -14701,7 +15161,11 @@ export const FOUNDERS: Founder[] = [
           "paywall",
           "retention",
           "podcast",
-          "product"
+          "pricing research",
+          "segmentation",
+          "localized pricing",
+          "experimentation",
+          "acquisition"
         ]
       },
       {
@@ -15015,11 +15479,12 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "mixergy-agents",
-        "title": "Mixergy interview transcript: making Postiz useful to AI agents",
+        "title": "Nevo David: removing friction for agent users",
         "url": "https://mixergy.com/interviews/revenue-jumped-when-he-sold-to-ai-agents/",
         "type": "article",
         "evidence": "verified",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-03-11",
         "topics": [
           "podcast",
           "AI agents",
@@ -15028,7 +15493,10 @@ export const FOUNDERS: Founder[] = [
           "documentation",
           "OpenClaw",
           "retention",
-          "creator",
+          "developer experience",
+          "distribution",
+          "product plateau",
+          "agent tools",
           "revenue"
         ]
       },
@@ -15422,11 +15890,11 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "creator-agency-vetting",
-        "title": "Joseph: how to evaluate an organic UGC agency",
+        "title": "Joseph Choi: evaluate a UGC agency by its operating process",
         "url": "https://x.com/JosephKChoi/status/1940137476359635290",
         "type": "x",
-        "evidence": "verified",
-        "checkedAt": "2026-10-29",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2025-07-01",
         "topics": [
           "UGC",
@@ -15436,16 +15904,21 @@ export const FOUNDERS: Founder[] = [
           "coaching",
           "compensation",
           "testing",
-          "creator"
+          "ugc",
+          "agency-selection",
+          "creator-coaching",
+          "experimentation",
+          "creator",
+          "pricing"
         ]
       },
       {
         "id": "three-creative-levels",
-        "title": "Joseph: three levels of creative strategy",
+        "title": "Joseph Choi: progress from imitation to isolated tests and new formats",
         "url": "https://x.com/JosephKChoi/status/1907172006111445046",
         "type": "x",
-        "evidence": "verified",
-        "checkedAt": "2026-10-29",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2025-04-01",
         "topics": [
           "creative strategy",
@@ -15454,7 +15927,11 @@ export const FOUNDERS: Founder[] = [
           "testing",
           "referential concepting",
           "distribution",
-          "revenue"
+          "creative-strategy",
+          "experimentation",
+          "differentiation",
+          "revenue",
+          "experiment"
         ]
       },
       {
@@ -15805,11 +16282,11 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "instagram-format-work",
-        "title": "Jacob’s own Instagram format-selection process",
+        "title": "Jacob Rodri: his own format-selection and posting process",
         "url": "https://x.com/jacobrodri_/status/2098821354858356797",
         "type": "x",
-        "evidence": "verified",
-        "checkedAt": "2026-10-29",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2026-09-12",
         "topics": [
           "organic",
@@ -15818,7 +16295,13 @@ export const FOUNDERS: Founder[] = [
           "content",
           "hooks",
           "product demo",
-          "product"
+          "organic-growth",
+          "creative-research",
+          "experimentation",
+          "product",
+          "revenue",
+          "distribution",
+          "creator"
         ]
       },
       {
@@ -15843,11 +16326,11 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "own-calorie-app",
-        "title": "Historical calorie-tracker sale listing",
+        "title": "Jacob Rodri: an app sale listing is not a completed exit",
         "url": "https://x.com/jacobrodri_/status/1987176937639358942",
         "type": "x",
-        "evidence": "verified",
-        "checkedAt": "2026-10-29",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
         "publishedAt": "2025-11-08",
         "topics": [
           "own app",
@@ -15855,8 +16338,10 @@ export const FOUNDERS: Founder[] = [
           "organic",
           "revenue",
           "exit",
-          "launch",
-          "acquisition"
+          "exits",
+          "revenue-quality",
+          "organic-growth",
+          "retention"
         ]
       },
       {
@@ -16103,6 +16588,23 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "ai"
         ]
+      },
+      {
+        "id": "depth-cd36e3c0f395",
+        "title": "David Attias: niche research and the costs behind STOPPR",
+        "url": "https://www.starterstory.com/stories/i-found-a-successful-app-made-it-1-different-and-now-make-12k-month-stoppr",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2025-10-30",
+        "topics": [
+          "market research",
+          "localization",
+          "unit economics",
+          "founder experience",
+          "revenue",
+          "product"
+        ]
       }
     ]
   },
@@ -16199,7 +16701,7 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "influencer-portfolio",
-        "title": "David Park on niche products, retention and influencer partnerships",
+        "title": "David Park: retention remained unresolved while acquisition scaled",
         "url": "https://sacra.com/research/david-park-jenni-ai-prosumer-gen-ai/",
         "type": "article",
         "evidence": "verified",
@@ -16212,7 +16714,9 @@ export const FOUNDERS: Founder[] = [
           "retention",
           "positioning",
           "SaaS",
-          "product"
+          "academic products",
+          "influencer marketing",
+          "measurement"
         ]
       },
       {
@@ -16248,7 +16752,7 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "eo-failures-focus",
-        "title": "EO interview: failed products, simplification and execution",
+        "title": "David Park: feature removal and uncomfortable user conversations",
         "url": "https://www.eomag.io/article/jenni-ai-david-park",
         "type": "article",
         "evidence": "verified",
@@ -16261,8 +16765,11 @@ export const FOUNDERS: Founder[] = [
           "MVP",
           "focus",
           "founder mindset",
-          "distribution",
-          "ai"
+          "failed experiments",
+          "user research",
+          "product focus",
+          "founder discipline",
+          "distribution"
         ]
       },
       {
@@ -16638,7 +17145,7 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "ugc-operating-guide",
-        "title": "Matt’s full UGC guide: product integration, portfolio testing and delegation",
+        "title": "Matt Gittleson: a viral video can produce no business result",
         "url": "https://x.com/mattgittleson/status/2107530746923823444",
         "type": "x",
         "evidence": "curated",
@@ -16652,7 +17159,11 @@ export const FOUNDERS: Founder[] = [
           "delegation",
           "creator fit",
           "conversion",
-          "product"
+          "ugc",
+          "creative-strategy",
+          "failure-lessons",
+          "product",
+          "revenue"
         ]
       },
       {
@@ -16800,7 +17311,7 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "personal-ipo-operations",
-        "title": "Personal IPO interview: high-ticket pivot, outreach and activation failures",
+        "title": "Jake Motyl: a failed activation and finding the real buyer",
         "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/building_a_1m_business_with_cold_outreach_in_one_year_jake_motyl",
         "type": "article",
         "evidence": "verified",
@@ -16814,6 +17325,9 @@ export const FOUNDERS: Founder[] = [
           "case studies",
           "operations",
           "brand fit",
+          "customer discovery",
+          "event execution",
+          "failed experiments",
           "creator",
           "brand",
           "revenue"
@@ -17008,7 +17522,7 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "outcomes-over-dashboard",
-        "title": "Oliver on turning detection into a customer outcome",
+        "title": "Oliver Brocato: a failed dashboard and an operational mistake",
         "url": "https://joinhampton.com/blog/oliver-brocato-bustem",
         "type": "article",
         "evidence": "verified",
@@ -17020,7 +17534,9 @@ export const FOUNDERS: Founder[] = [
           "retention",
           "B2B",
           "operations",
-          "hiring",
+          "product market fit",
+          "service operations",
+          "failed experiments",
           "acquisition"
         ]
       },
@@ -17312,7 +17828,7 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "personal-ipo-workshop",
-        "title": "LinkedIn workshop: hooks, failed posts, voice memos and buyer intent",
+        "title": "Shamus Madan: credible hooks and visuals that add evidence",
         "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/the_3_step_formula_to_making_millions_on_linkedin_shamus_madan",
         "type": "article",
         "evidence": "verified",
@@ -17327,7 +17843,11 @@ export const FOUNDERS: Founder[] = [
           "CTA",
           "pipeline",
           "content strategy",
-          "ai"
+          "founder voice",
+          "content critique",
+          "visual storytelling",
+          "ai",
+          "revenue"
         ]
       },
       {
@@ -17502,7 +18022,7 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "fast-experiments",
-        "title": "Sume founders on rapid experiments and customer focus",
+        "title": "David Im: rapid launches did not equal product-market fit",
         "url": "https://www.eomag.io/article/sume-david-chase",
         "type": "article",
         "evidence": "verified",
@@ -17513,7 +18033,10 @@ export const FOUNDERS: Founder[] = [
           "shipping",
           "validation",
           "customer",
+          "rapid experimentation",
           "retention",
+          "founder roles",
+          "failed assumptions",
           "ai",
           "product"
         ]

@@ -68,6 +68,22 @@
         "Adapty"
       ],
       "summary": "Public X profile read in Chrome on October 29, 2026. It identifies David Attias as @david_attisaas, DevRel at Adapty, and a maker of STOPPR. The profile self-reports a peak French store ranking; no current revenue or independently audited ranking was established for this pack. The profile portrait was downloaded from its publicly displayed photo. The persona is an AI simulation; it does not speak for David or Adapty."
+    },
+    {
+      "id": "depth-cd36e3c0f395",
+      "title": "David Attias: niche research and the costs behind STOPPR",
+      "url": "https://www.starterstory.com/stories/i-found-a-successful-app-made-it-1-different-and-now-make-12k-month-stoppr",
+      "topics": [
+        "market research",
+        "localization",
+        "unit economics",
+        "founder experience"
+      ],
+      "summary": "In the publisher transcript, Attias describes checking a search trend against recurring social content before building for a different audience and region. He worked with French influencers and later tried paid promotion. He also reports a roughly 35% margin at the interview date, making the revenue headline materially different from take-home profit. His account includes copying another app's screens; that is historical behavior, not a recommendation or evidence of permission. Search interest and competitor estimates are directional demand signals, not paid validation. The automatic transcript contains product-name errors.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-10-30"
     }
   ]
 }

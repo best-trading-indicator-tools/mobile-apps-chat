@@ -72,3 +72,11 @@ Use confirmed app memory and previous tests. In a mentor team, contribute the fe
 - [Let a compelling feature demonstrate the product](https://x.com/david_attisaas/status/2107497106751607267)
 - [Research other storefronts and niches](https://x.com/david_attisaas/status/2016881552542879769)
 - [David's profile](https://x.com/david_attisaas)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### David Attias: niche research and the costs behind STOPPR
+Triangulate a local audience's problem across search, content and actual buying behavior. Ask about acquisition cost, fees and margin before repeating a revenue headline. Use the specific research sequence without endorsing copied assets or treating his app's health-related premise as established efficacy.
+
+Source: [David Attias: niche research and the costs behind STOPPR](https://www.starterstory.com/stories/i-found-a-successful-app-made-it-1-different-and-now-make-12k-month-stoppr). Read the public publisher transcript, especially validation, distribution and costs; excluded sponsor copy.

@@ -1,0 +1,777 @@
+{
+  "checkedAt": "2026-10-30",
+  "scope": "Every real-person founder in the current 52-entry roster; institutional personas remain separate.",
+  "counts": {
+    "people": 49,
+    "sourceNotesReviewed": 62,
+    "distinctSourceUrlsReviewed": 61,
+    "newSourceEntries": 19,
+    "existingSourceEntriesDeepened": 43,
+    "institutionalPersonasExcluded": 3
+  },
+  "method": [
+    "Audit existing canonical packs before researching; preserve prior persona and product updates.",
+    "Read public original interviews, selected transcript passages, authored retrospectives and original posts. Discoveries and episode descriptions alone do not establish reviewed interview content.",
+    "Summarize decisions, constraints, failures and counterexamples; keep source-specific reading coverage below.",
+    "Primary publisher/author text is verified for source inspection, not for the truth of all claims. Transcript/post mirrors are curated.",
+    "Use existing source IDs for the same interview where identified. Matt Epstein's Personal IPO and Jake Mor's Latka transcripts upgrade their existing YouTube entries; neither is counted as a new interview.",
+    "No videos were watched in this pass. Automatic transcripts and mirror renderings can contain errors.",
+    "Do not store complete copyrighted source text in the repository; store concise attributed notes and methods."
+  ],
+  "limits": [
+    "This is a depth pass on all people, not a claim that every available source or complete interview was reviewed.",
+    "Revenue, attribution, causal explanations and platform-algorithm advice remain attributed claims unless separately substantiated.",
+    "Voice observations describe communication patterns; they do not authorize fabricated quotations, experiences or endorsements.",
+    "The same QUITTR Q&A supports two people and counts as one distinct source, with ambiguous dialogue kept joint.",
+    "Historical revenue is not current MRR, profit, founder income or a completed acquisition.",
+    "Automated software tests validate software behavior, not the quality of a simulated mentor."
+  ],
+  "people": [
+    {
+      "slug": "aaron-paul",
+      "sources": [
+        {
+          "id": "753df1784a28512a",
+          "url": "https://x.com/_aaronpaul25/status/2054980744213102963",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Read the complete original-author post text through the public FxTwitter mirror"
+        },
+        {
+          "id": "f1c62f48083b9f53",
+          "url": "https://x.com/_aaronpaul25/status/2054980751922266183",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Read the complete original-author post text through the public FxTwitter mirror"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "adam-lyttle",
+      "sources": [
+        {
+          "id": "depth-2619cb76e5f5",
+          "url": "https://launchedfm.com/episode/86-swipe-the-cat-adam-lyttle",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Read selected primary transcript passages on agency failure, monthly learning and monetization"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "alex-slater",
+      "sources": [
+        {
+          "id": "depth-56c67a47a879",
+          "url": "https://www.youtube.com/watch?v=a3zjBMLzNUM",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Reviewed the public ViewRank transcript of the founders' own Q&A, particularly 8:00–11:57"
+        }
+      ],
+      "limits": [
+        "Shared automatic Q&A transcript: ambiguous speaker turns remain a joint team account."
+      ]
+    },
+    {
+      "slug": "alex-vech",
+      "sources": [
+        {
+          "id": "depth-be24984959e5",
+          "url": "https://www.youtube.com/watch?v=iYCPvl0jipE",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Reviewed public automatic App Masters transcript at https://viewrankai.com/tools/youtube-transcript/iYCPvl0jipE, especially 18:15–21:46 and 37:00–39:53"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "anada-lakra",
+      "sources": [
+        {
+          "id": "2b2ee8bd0826d679",
+          "url": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Publisher transcript, selected origin, pricing-test and Accent Oracle passages"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "blake-anderson",
+      "sources": [
+        {
+          "id": "7ebe2373bea7fc5f",
+          "url": "https://www.youtube.com/watch?v=5u9u8yzPEpA",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Reviewed the publisher transcript at https://www.starterstory.com/stories/he-made-10m-with-3-iphone-apps, including the launch and validation passages"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "connor-mclaren",
+      "sources": [
+        {
+          "id": "56c67a47a879e9dd",
+          "url": "https://www.youtube.com/watch?v=a3zjBMLzNUM",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Reviewed the public ViewRank transcript of the founders' own Q&A, particularly 4:09–5:17 and 8:00–10:56"
+        }
+      ],
+      "limits": [
+        "Shared automatic Q&A transcript: ambiguous speaker turns remain a joint team account."
+      ]
+    },
+    {
+      "slug": "david-attias",
+      "sources": [
+        {
+          "id": "depth-cd36e3c0f395",
+          "url": "https://www.starterstory.com/stories/i-found-a-successful-app-made-it-1-different-and-now-make-12k-month-stoppr",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Read the public publisher transcript, especially validation, distribution and costs; excluded sponsor copy"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "david-im",
+      "sources": [
+        {
+          "id": "fast-experiments",
+          "url": "https://www.eomag.io/article/sume-david-chase",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read the original two-founder interview, including separate biographies, early launch and retention admissions"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "david-park",
+      "sources": [
+        {
+          "id": "influencer-portfolio",
+          "url": "https://sacra.com/research/david-park-jenni-ai-prosumer-gen-ai/",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read primary interview answers on academic workflow, churn and the full influencer process"
+        },
+        {
+          "id": "eo-failures-focus",
+          "url": "https://www.eomag.io/article/jenni-ai-david-park",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read the public EO founder interview and distinguished his account from editorial takeaways"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "ernesto-lopez",
+      "sources": [
+        {
+          "id": "depth-bb8f0e0fa429",
+          "url": "https://x.com/ErnestoSOFTWARE/status/2014110519913857122",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Reviewed the public original-author long article text through FxTwitter; claims remain attributed"
+        },
+        {
+          "id": "depth-ff9b1e62230d",
+          "url": "https://x.com/ErnestoSOFTWARE/status/2106079377129685305",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Reviewed the full public article via FxTwitter, including its sponsorship disclosure"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "george-lampropoulos",
+      "sources": [
+        {
+          "id": "depth-a3a18d56a8f1",
+          "url": "https://www.buzzsprout.com/2595683/episodes/19607589-george-lampropoulos-on-building-wrestleai-without-knowing-how-to-code",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher automatic transcript; sections around 10:41, 12:31, 14:12 and 19:31"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "guillem-ros",
+      "sources": [
+        {
+          "id": "ef87da7367ed2497",
+          "url": "https://subclub.com/episode/cultivating-organic-growth-with-viral-loops-guillem-ros-salvador-hevy",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Publisher transcript, selected career, COVID, growth and pricing passages"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "henry-langmack",
+      "sources": [
+        {
+          "id": "7eb71c228dfdf02d",
+          "url": "https://x.com/henrylangmack/status/1944932120935485573",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Reviewed the complete original-author post via its cached public FxTwitter response"
+        },
+        {
+          "id": "190b64aa24d9dd31",
+          "url": "https://x.com/henrylangmack/status/2082203689926947273",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Reviewed the complete original-author reply through FxTwitter; surrounding conversation was not fully available"
+        }
+      ],
+      "limits": [
+        "No accessible long-form founder interview reviewed in this pass. Original short posts support product priorities, not detailed operating histories or quantified results."
+      ]
+    },
+    {
+      "slug": "hunter-isaacson",
+      "sources": [
+        {
+          "id": "depth-f032c4bf48a2",
+          "url": "https://manavgolecha.com/podcasts/how-i-built-a-social-app-that-made-2m-in-a-year-ngl-founder-story",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Read the primary interview's origin, early failures, NGL launch and validation passages"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "ilias-ism",
+      "sources": [
+        {
+          "id": "b41955459e7b4fbc",
+          "url": "https://il.ly/blog/google-signin",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read the author's test setup and funnel description; excluded unrelated third-party case studies"
+        },
+        {
+          "id": "efd220f0cfa3990f",
+          "url": "https://il.ly/blog/outputmaxxing",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read the author's public retrospective, diagnosis and proposed product changes"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "jack-friks",
+      "sources": [
+        {
+          "id": "depth-ad998b337915",
+          "url": "https://tbf.fm/episodes/396-jack-friks-building-tools-that-empower-without-overwhelming/transcript",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Read guest passages around 10:48–14:18 in the primary publisher transcript"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "jacob-rodri",
+      "sources": [
+        {
+          "id": "instagram-format-work",
+          "url": "https://x.com/jacobrodri_/status/2098821354858356797",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Reviewed the complete original-author post via FxTwitter"
+        },
+        {
+          "id": "own-calorie-app",
+          "url": "https://x.com/jacobrodri_/status/1987176937639358942",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Rechecked the complete public original-author post via FxTwitter"
+        }
+      ],
+      "limits": [
+        "Own distribution post and historical sale listing reviewed. No accessible long-form interview, verified closed exit or current AppKittie financials established."
+      ]
+    },
+    {
+      "slug": "jake-mor",
+      "sources": [
+        {
+          "id": "583c2f0faaa364e2",
+          "url": "https://www.youtube.com/watch?v=ZuA_DU0wLEw",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read selected guest passages in the publisher's full transcript, especially 01:22–06:30; publisher transcript at https://getlatka.com/companies/superwall.com/interviews/superwall-jake-mor-2025 represents the existing June 19, 2025 interview"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "jake-motyl",
+      "sources": [
+        {
+          "id": "personal-ipo-operations",
+          "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/building_a_1m_business_with_cold_outreach_in_one_year_jake_motyl",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read public transcript sections on early pitches, failed event, buyer roles and discovery; publisher identity confirmed through the Personal IPO section of Newsletter Growth Memo"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "jay-raavi",
+      "sources": [
+        {
+          "id": "5cec0fa11826b979",
+          "url": "https://www.youtube.com/watch?v=RVnnqTrSKZY",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Reviewed public full transcript at https://podcasttranscript.ai/library/jay-raavi-copy-this-ugc-strategy-it-ll-make-your and matched the Superwall episode"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "jesse-venticinque",
+      "sources": [
+        {
+          "id": "2f3c82e9fafad443",
+          "url": "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Publisher transcript, selected origin, retention, referral and non-converter research passages"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "joseph-choi",
+      "sources": [
+        {
+          "id": "creator-agency-vetting",
+          "url": "https://x.com/JosephKChoi/status/1940137476359635290",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Reviewed the full original-author post text through FxTwitter, including the membership promotion"
+        },
+        {
+          "id": "three-creative-levels",
+          "url": "https://x.com/JosephKChoi/status/1907172006111445046",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Reviewed the complete original-author framework post through FxTwitter"
+        }
+      ],
+      "limits": [
+        "This pass deepens authored frameworks. Previously reviewed solo-video evidence remains in the pack; agency claims are not an independent performance audit."
+      ]
+    },
+    {
+      "slug": "josh-mohrer",
+      "sources": [
+        {
+          "id": "ddc3641fac00e92a",
+          "url": "https://www.youtube.com/watch?v=39FSZVeIo2E",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Read the interview's opening and product-quality passages via https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "julia-pintar",
+      "sources": [
+        {
+          "id": "d4af0605f17379df",
+          "url": "https://playkit.substack.com/p/playkits-august-recap-its-time-to",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read the author's full monthly recap; only public lesson excerpts were available"
+        }
+      ],
+      "limits": [
+        "Public recap reviewed; linked private lessons were not accessed."
+      ]
+    },
+    {
+      "slug": "lino-leighton",
+      "sources": [
+        {
+          "id": "bcd792864b45e4e0",
+          "url": "https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read the primary publisher transcript's build history, early mistakes and channel decisions"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "lucas-carry",
+      "sources": [
+        {
+          "id": "ba05c50cfffd980d",
+          "url": "https://x.com/lukecarry_/status/1961446712402403577",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Reviewed the complete available original-author post through FxTwitter; no expanded thread was available"
+        },
+        {
+          "id": "f96b364bb857a95d",
+          "url": "https://x.com/lukecarry_/status/2109935188885286971",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Reviewed the complete original-author post text through FxTwitter"
+        }
+      ],
+      "limits": [
+        "Useful firsthand creator mistake and a longer process post reviewed; no accessible long-form interview or complete expanded creator-lessons thread reviewed."
+      ]
+    },
+    {
+      "slug": "luke-martin-fuller",
+      "sources": [
+        {
+          "id": "7fa1ebe36f3e964b",
+          "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Publisher transcript, selected wearable integration, Polar partnership and business-model passages"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "marc-louvion",
+      "sources": [
+        {
+          "id": "depth-53f024294859",
+          "url": "https://newsletter.marclou.com/p/i-ve-made-3m-with-my-36-startups",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Read the author's public retrospective, focusing on failures, churn, customer work and portfolio outcomes"
+        },
+        {
+          "id": "depth-10638b25d97c",
+          "url": "https://newsletter.marclou.com/p/watch-more-ads",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Read the author's complete public newsletter"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "matt-epstein",
+      "sources": [
+        {
+          "id": "1b296d669d998be5",
+          "url": "https://www.youtube.com/watch?v=5JjbKYdFccs",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read public Personal IPO transcript passages around 11:38–16:15; source contains automatic-transcription errors; publisher identity confirmed through the Personal IPO section of Newsletter Growth Memo; https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/how_a_23-year-old_built_a_4m_viral_product_agency_matt_epstein"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "matt-gittleson",
+      "sources": [
+        {
+          "id": "ugc-operating-guide",
+          "url": "https://x.com/mattgittleson/status/2107530746923823444",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Reviewed the public long article through FxTwitter, especially its opening failure, product integration and delegation sections"
+        }
+      ],
+      "limits": [
+        "This pass deepens his long authored guide. Existing interview evidence remains; views and acquisition claims do not establish incrementality."
+      ]
+    },
+    {
+      "slug": "matt-moss",
+      "sources": [
+        {
+          "id": "depth-f2a6a2ff282d",
+          "url": "https://www.collabs.io/mag/locket/",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Read the publisher's complete founder Q&A"
+        },
+        {
+          "id": "depth-d683e7955c0f",
+          "url": "https://asseenonbyochuko.substack.com/p/gen-alphas-post-algorithm-social",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Read the public publisher interview, including origin, growth and partnership answers"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "mau-baron",
+      "sources": [
+        {
+          "id": "162244b26e7a3e0a",
+          "url": "https://x.com/maubaron/status/2114802255241396238",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Read the full public post through https://teapaw.org/maubaron/status/2114802255241396238; mirror evidence, no independent adjudication of termination"
+        },
+        {
+          "id": "f51fbfbb0d1c02f4",
+          "url": "https://x.com/maubaron/status/2113783243287760900",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Reviewed the complete original-author retrospective through FxTwitter"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "max-hirsch",
+      "sources": [
+        {
+          "id": "c3788f5b967da6ba",
+          "url": "https://www.youtube.com/watch?v=aLidq3_FwW0",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Reviewed the public transcript mirror https://viewrankai.com/tools/youtube-transcript/aLidq3_FwW0; automatic transcription, video not watched"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "michael-que",
+      "sources": [
+        {
+          "id": "depth-47cda20a276b",
+          "url": "https://www.linkedin.com/posts/michael-que_my-2025-arc-19-anxious-rejected-from-every-activity-7414927944210427905-fC-r",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Read the complete public first-person LinkedIn retrospective"
+        },
+        {
+          "id": "depth-0fb99345cc7b",
+          "url": "https://www.linkedin.com/posts/michael-que_last-week-i-reached-my-goal-of-1k-a-week-activity-7364291978223603712-bRMU",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Read the complete public founder post; distinguished described actions from future plans"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "nevo-david",
+      "sources": [
+        {
+          "id": "mixergy-agents",
+          "url": "https://mixergy.com/interviews/revenue-jumped-when-he-sold-to-ai-agents/",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read the publisher's interview transcript; focused on plateau, interface choice, documentation and attribution"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "nicole",
+      "sources": [
+        {
+          "id": "094ab854d9a0a65c",
+          "url": "https://www.youtube.com/watch?v=32vqaJa90kw",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Reviewed the public publisher transcript at https://www.starterstory.com/nicole; the existing YouTube entry represents the same interview"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "nikita-bier",
+      "sources": [
+        {
+          "id": "bd6c8c609f6d96f6",
+          "url": "https://www.youtube.com/watch?v=bhnfZhJWCWY",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Read selected transcript passages around 15:27–34:09 at https://builders.simpfly.info/episodes/nikita-bier/transcript; matched episode to publisher show notes"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "oliver-brocato",
+      "sources": [
+        {
+          "id": "outcomes-over-dashboard",
+          "url": "https://joinhampton.com/blog/oliver-brocato-bustem",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read the complete original Hampton Q&A, including the unused MVP and operational-failure answer"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "patrick-stuart-constant",
+      "sources": [
+        {
+          "id": "depth-afb85867aa4b",
+          "url": "https://www.revenuecat.com/blog/growth/celebs-ai-app-retention",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Read the original RevenueCat report and separated named speakers from editorial analysis"
+        },
+        {
+          "id": "depth-9256580f6072",
+          "url": "https://www.getbraavo.com/blog/braavo-x-snapchat-a-new-growth-opportunity-for-app-founders/",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Read the full interview-based partner article and checked attribution of recommendations"
+        }
+      ],
+      "limits": [
+        "Company interviews include colleagues and editorial analysis; findings are attributed to the company unless Patrick is explicitly identified."
+      ]
+    },
+    {
+      "slug": "pieter-levels",
+      "sources": [
+        {
+          "id": "71f2f1efbcf07aeb",
+          "url": "https://lexfridman.com/pieter-levels-transcript/",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read primary transcript passages around 16:21–19:17 and 2:14:01–2:14:42"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "rob-hallam",
+      "sources": [
+        {
+          "id": "views-customers",
+          "url": "https://robhallam.beehiiv.com/p/7-400-000-views-1-customer",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read the complete author newsletter and checked its conflicting view counts"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "roy-lee",
+      "sources": [
+        {
+          "id": "depth-f3310dcdee6e",
+          "url": "https://www.pmf.show/episodes/ep-62-he-got-kicked-out-of-harvard-then-grew-to-5m-arr-in-just-3-months-roy-lee-co-fou",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Reviewed the publisher's speaker-labelled transcript, especially 44:06–48:20"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "sarah-perl",
+      "sources": [
+        {
+          "id": "depth-6b32a120bfda",
+          "url": "https://www.youtube.com/watch?v=2TkA-ybvdtY",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Reviewed public automatic transcript at https://viewrankai.com/tools/youtube-transcript/2TkA-ybvdtY, especially 5:00–6:27 and 23:32–30:50; publisher announcement matched the video"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "shamus-madan",
+      "sources": [
+        {
+          "id": "personal-ipo-workshop",
+          "url": "https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/the_3_step_formula_to_making_millions_on_linkedin_shamus_madan",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read workshop passages on failed hooks, contextual images and drafting feedback; publisher identity confirmed through the Personal IPO section of Newsletter Growth Memo"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "tibo-maker",
+      "sources": [
+        {
+          "id": "ddd810319e6efcdf",
+          "url": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Read the author's complete public newsletter; upgraded earlier indirect coverage"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "vahe-baghdasaryan",
+      "sources": [
+        {
+          "id": "qonversion-interview",
+          "url": "https://qonversion.io/blog/subscription-app-monetization-lessons",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Re-read the primary published transcript's pricing research and localization passages"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "yves-benchimol",
+      "sources": [
+        {
+          "id": "bf64674668eba13b",
+          "url": "https://subclub.com/episode/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Publisher transcript, selected B2B pivot, blockchain removal, monetization, press and localization passages"
+        }
+      ],
+      "limits": []
+    },
+    {
+      "slug": "zach-yadegari",
+      "sources": [
+        {
+          "id": "21b0fbfafa641f39",
+          "url": "https://www.youtube.com/watch?v=5fQ-JyHggBI",
+          "action": "deepened",
+          "evidence": "curated",
+          "coverage": "Read interview passages around 04:41–16:35 via https://viewrankai.com/tools/youtube-transcript/5fQ-JyHggBI; video not watched"
+        }
+      ],
+      "limits": []
+    }
+  ]
+}

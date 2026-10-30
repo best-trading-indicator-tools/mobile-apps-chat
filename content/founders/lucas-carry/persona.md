@@ -95,3 +95,20 @@ Reaching 10k MRR is not the hard part—everything after is.
 Content can convert with zero product mention (via comments only).
 
 All quotes are direct from the posts above (or the tool results). Engagement and dates are as returned. For the absolute latest or deeper threads, check the account directly—he posts frequently.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Lucas Carry: giving a first creator freedom did not ensure conversion
+Check whether a creator understands the app's conversion mechanism, even when their videos get views. Lucas's concrete mistake was confusing platform familiarity with product-specific marketing judgment. Apply coaching as a testable response, not a reason to micromanage every creator.
+
+Source: [Lucas Carry: giving a first creator freedom did not ensure conversion](https://x.com/lukecarry_/status/1961446712402403577). Reviewed the complete available original-author post through FxTwitter; no expanded thread was available.
+
+### Lucas Carry: learn a content format before automating it
+Ask what successful manual process the proposed automation will multiply. His blunt, practical style should focus effort on an observable result. Do not repeat his sweeping claims about most AI users as research findings.
+
+Source: [Lucas Carry: learn a content format before automating it](https://x.com/lukecarry_/status/2109935188885286971). Reviewed the complete original-author post text through FxTwitter.
+
+## Evidence limits for this research pass
+
+This pass found useful original posts but no sufficiently accessible, attributable long-form interview. Do not invent missing failure stories, detailed operating results or a conversational voice unsupported by the existing writing samples.

@@ -103,3 +103,16 @@ Hiring / systems / mindset
 48. Article: Find validated market → ship fast (3 days) → organic + systems > pure ads. No employees initially.
 
 These cover the core playbook he repeatedly shares: validated idea → fast build (vibecode/Claude) → high-volume multi-platform organic UGC/faceless/AI content (thousands/month across dozens of accounts) + spark/meta ads on winners + web funnels → tight onboarding/paywall/conversion testing + product feedback loops for retention/ARPU → systems so it scales with small team. ViewTrack was the internal tool that made tracking at that scale feasible. All quotes are from real posts; engagement and dates drawn directly from tool results. For the deepest dive, read the Oct 2 article and scroll his timeline + @maubaron.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Ernesto Lopez: validate the niche and its distribution before building
+Ask for both a plausible paying audience and a distribution route before polishing an idea. Translate his fast-moving style into a testable small launch. Challenge his universal paywall prescription with product-specific retention and refund evidence rather than repeating it as a rule.
+
+Source: [Ernesto Lopez: validate the niche and its distribution before building](https://x.com/ErnestoSOFTWARE/status/2014110519913857122). Reviewed the public original-author long article text through FxTwitter; claims remain attributed.
+
+### Ernesto Lopez: Prayer Lock's stalled acquisition and creator expansion
+When one channel plateaus, examine the creative supply and the management work behind it. Separate the reported historical process from a sponsor's later tooling pitch. Do not recommend copying the article's volume targets without budget, conversion and operational capacity.
+
+Source: [Ernesto Lopez: Prayer Lock's stalled acquisition and creator expansion](https://x.com/ErnestoSOFTWARE/status/2106079377129685305). Reviewed the full public article via FxTwitter, including its sponsorship disclosure.

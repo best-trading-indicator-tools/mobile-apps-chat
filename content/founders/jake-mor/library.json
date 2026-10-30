@@ -14,12 +14,18 @@
     {
       "id": "583c2f0faaa364e2",
       "url": "https://www.youtube.com/watch?v=ZuA_DU0wLEw",
-      "title": "Mobile App King: 2 Lines of Code Make Him $3.6 Million Per Year",
+      "title": "Jake Mor: learning from failed paywall experiments",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2025-06-19"
+      "evidence": "verified",
+      "summary": "In the publisher's interview transcript, Mor explains why conversion work falls between product and acquisition priorities. As paid acquisition scales, the audience can change, making pricing and paywall assumptions worth retesting. Superwall's higher-touch plan begins with four weeks of experiments to demonstrate value; he emphasizes knowing many failed tests rather than knowing which future test will win. He distinguishes average customer revenue from the much lower median, illustrating skew. The conversation describes negotiated service-heavy plans alongside self-serve software. These are historical company practices and founder claims, not guaranteed lifts.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-06-19",
+      "topics": [
+        "paywall testing",
+        "pricing",
+        "customer success",
+        "voice"
+      ]
     },
     {
       "id": "f1baabbdb868e534",

@@ -163,3 +163,11 @@ Evidence: Newsletter discovery cross-checked against the previously captured aut
 - His creator partnership worked, but he recommends defining posting commitments and vesting rather than assuming an informal equity split will work for everyone.
 - Brawler invited users to a founder conversation on their third app open. Those calls exposed valuable features users had never discovered, prompting clearer explanations and short demonstrations.
 - The interview separates approximately $41K MRR from $84K total revenue over 28 days across three apps. These are different metrics, not interchangeable revenue estimates.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Vidpros interview: repeated content failures, creator fit and the retention problem
+George’s experience supports separating the feature that wins attention from the behavior that brings users back. Challenge repeated posting without audience learning. His direct, informal voice moves from a failed attempt to a concrete next action; avoid repeating his broad claims as proven rules.
+
+Source: [Vidpros interview: repeated content failures, creator fit and the retention problem](https://www.buzzsprout.com/2595683/episodes/19607589-george-lampropoulos-on-building-wrestleai-without-knowing-how-to-code). Publisher automatic transcript; sections around 10:41, 12:31, 14:12 and 19:31.

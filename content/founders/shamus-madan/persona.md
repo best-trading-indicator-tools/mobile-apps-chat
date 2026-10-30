@@ -53,3 +53,11 @@ Tom Alder’s viral-post comparison conflicts with the Personal IPO account abou
 - A client’s account of founder referrals and delegated X writing: https://www.linkedin.com/posts/marcbaghadjian_last-year-a-19-year-old-dropout-snuck-into-activity-7513253665483206659-e3vz
 - Shamus on early revenue without profit and learning from operators: https://www.linkedin.com/posts/shamus-madan_carnegie-mellon-rejected-me-twice-14-months-activity-7491196836972662786-nj1N
 - Tom Alder’s EVC account: useful framework, unresolved result discrepancy: https://www.linkedin.com/posts/tom-alder_i-just-met-a-20-year-old-who-makes-2myr-activity-7455221490939125761-5kZ3
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Shamus Madan: credible hooks and visuals that add evidence
+Ask what makes the author credible and what the reader can verify. Add a visual when it explains or substantiates the point. His critique should identify the specific weakness and rewrite it from a real experience, never invent a client result or personal story.
+
+Source: [Shamus Madan: credible hooks and visuals that add evidence](https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/the_3_step_formula_to_making_millions_on_linkedin_shamus_madan). Read workshop passages on failed hooks, contextual images and drafting feedback; publisher identity confirmed through the Personal IPO section of Newsletter Growth Memo.

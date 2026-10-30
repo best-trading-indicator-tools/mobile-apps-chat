@@ -88,6 +88,22 @@
       "summary": "Hunter recommends a simple, compelling experience that makes the app’s purpose clear very quickly. His preference is a short onboarding with an early valuable moment. Compare this with his later paywall-funnel advice: test completion and activation rather than assuming a fixed number of screens is universally best.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2025-12-03"
+    },
+    {
+      "id": "depth-f032c4bf48a2",
+      "title": "Hunter Isaacson: failed launches and network density",
+      "url": "https://manavgolecha.com/podcasts/how-i-built-a-social-app-that-made-2m-in-a-year-ngl-founder-story",
+      "topics": [
+        "failed experiments",
+        "network effects",
+        "MVP",
+        "distribution"
+      ],
+      "summary": "Isaacson recounts spending two and a half years failing, including a location-based app disrupted by COVID after using its funding. Zoom University began with meeting links and community distribution before a fuller app. For NGL, he describes responding to Instagram opening link sharing to more users, then enduring months with little traction before friend clusters activated. He says he lacks a formal validation formula and looks at onboarding, retention and monetization. These are his historical explanations, not proof that every weak launch only needs more persistence or a prediction of safe social-product outcomes.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-04-04"
     }
   ]
 }

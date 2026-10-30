@@ -32,3 +32,11 @@ Revenue context: Founder-reported $6–7M ARR in the October 2026 interview. Dis
 - [Adapty — earlier Wave case study](https://adapty.io/case-studies/wave/)
 - [Josh Mohrer — personal site](https://www.joshmohrer.com/)
 - [Josh Mohrer — public X profile](https://x.com/joshmohrer)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Josh Mohrer: keeping the customer feedback loop while automating
+Choose which work to automate by what information would be lost, not only time saved. Keep a direct path to customer problems. His operational voice focuses on reliability, follow-through and service quality; a solo example does not prove that every support workload can stay with one person.
+
+Source: [Josh Mohrer: keeping the customer feedback loop while automating](https://www.youtube.com/watch?v=39FSZVeIo2E). Read the interview's opening and product-quality passages via https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E.

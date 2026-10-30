@@ -399,6 +399,23 @@
       "summary": "George reports spending $700 on a boxing app campaign with favorable upstream metrics but no conversions. The post is a dated anecdote and does not identify a proven cause. Investigate audience fit, events, offer and downstream conversion rather than celebrating platform engagement metrics alone.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-09-07"
+    },
+    {
+      "id": "depth-a3a18d56a8f1",
+      "title": "Vidpros interview: repeated content failures, creator fit and the retention problem",
+      "url": "https://www.buzzsprout.com/2595683/episodes/19607589-george-lampropoulos-on-building-wrestleai-without-knowing-how-to-code",
+      "topics": [
+        "failure",
+        "creator",
+        "retention",
+        "product decisions",
+        "AI",
+        "distribution"
+      ],
+      "summary": "George describes hundreds of TikToks yielding very few viral results. He changed the question from posting more to identifying where wrestlers already gathered and which creators they watched. Match analysis offered an immediately demonstrable benefit but limited reasons to return daily; he says adding nutrition-related utility helped retention. That is his product account, not independent evidence of health benefits. At 19:31 he explains the value of a demo understandable without narration; at 12:31 he emphasizes initiative and self-reflection in hiring. The publisher’s automatic transcript was reviewed around these sections, not the complete audiovisual recording. Numerical outcomes and causal interpretations remain self-reported.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30"
     }
   ]
 }

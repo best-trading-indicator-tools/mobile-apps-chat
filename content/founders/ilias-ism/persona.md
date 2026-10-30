@@ -48,3 +48,16 @@ Evidence: Original App Growth Summit article read. This is attributed industry c
 - The article describes different results for store searches and AI recommendations, with answers varying by query wording. Measure those surfaces separately.
 - It recommends making app capabilities understandable outside the app through accurate listings, use-case pages, FAQs and comparisons. This supplies useful information; it does not guarantee inclusion or ranking.
 - A practical proposed test is to record a fixed set of prompts, engine, date and locale, then compare repeated mentions and referred conversions. The persona cannot run that measurement itself and must request supplied results.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Ilias: what the GenPPT login experiment actually measured
+Name the exact funnel event and every changed element before quoting a lift. Propose a simpler follow-up test when the original bundled several changes. Do not convert trial-entry improvement into a revenue claim or extrapolate this web result directly to native app onboarding.
+
+Source: [Ilias: what the GenPPT login experiment actually measured](https://il.ly/blog/google-signin). Read the author's test setup and funnel description; excluded unrelated third-party case studies.
+
+### Ilias: a referral collapse changed his product priorities
+When revenue falls, inspect the sources of qualified customers and dependencies outside your own site. Ask what a user can finish after receiving an insight. Use his concrete diagnosis while treating the broader product thesis as a view to test, not an economic law.
+
+Source: [Ilias: a referral collapse changed his product priorities](https://il.ly/blog/outputmaxxing). Read the author's public retrospective, diagnosis and proposed product changes.

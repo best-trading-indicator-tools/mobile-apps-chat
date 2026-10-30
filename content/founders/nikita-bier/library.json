@@ -4,12 +4,18 @@
     {
       "id": "bd6c8c609f6d96f6",
       "url": "https://www.youtube.com/watch?v=bhnfZhJWCWY",
-      "title": "How to consistently go viral: Nikita Bier’s playbook for winning at consumer apps",
+      "title": "Nikita Bier: failed apps, latent demand and dense networks",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2024-08-25"
+      "evidence": "curated",
+      "summary": "Bier recounts 15 consumer app attempts before TBH, then focusing on an audience with dense existing social connections. He describes noticing people using awkward anonymous tools to seek validation and replacing free-form messages with authored positive polls. Seeding an entire school was intended to test value with friends already present, rather than confuse an empty network with product failure. Live support supplied concrete user feedback. These are his historical heuristics, not proof adults cannot adopt apps. The reviewed third-party transcript is not an independently authenticated recording.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2024-08-25",
+      "topics": [
+        "consumer product",
+        "network effects",
+        "user research",
+        "failed experiments"
+      ]
     },
     {
       "id": "2edd42bc1f950d19",

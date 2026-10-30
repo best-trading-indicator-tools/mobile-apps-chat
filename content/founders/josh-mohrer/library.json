@@ -13,12 +13,18 @@
     {
       "id": "ddc3641fac00e92a",
       "url": "https://www.youtube.com/watch?v=39FSZVeIo2E",
-      "title": "Adapty — 40K paid subscribers, solo builder interview · Oct 2026",
+      "title": "Josh Mohrer: keeping the customer feedback loop while automating",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-10-19"
+      "evidence": "curated",
+      "summary": "In the interview transcript hosted on Wave's domain, Mohrer describes using AI across engineering and operations while keeping customer support manual longest because direct feedback mattered. He contrasts managing real-world Uber operations with delegating software tasks, retaining the need for direction and follow-up. For Wave, reliable audio capture across devices and fast responses to less technical users are part of execution, beyond summarization itself. He recognizes competition while distinguishing a growing market from exhausted demand. Figures are his historical account; the automatic transcript is not independent verification.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-10-19",
+      "topics": [
+        "solo operations",
+        "customer support",
+        "product quality",
+        "AI development"
+      ]
     },
     {
       "id": "2bbaf9b06faf8337",

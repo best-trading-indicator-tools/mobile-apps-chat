@@ -31,3 +31,11 @@ Revenue context: No comparable monthly revenue verified. Reported user rewards a
 - [WeWard — mission](https://careers.wewardapp.com/people/3838490-yves-benchimol)
 - [WeWard — Yves Benchimol profile](https://careers.wewardapp.com/people/3838490-yves-benchimol)
 - [Yves Benchimol — public LinkedIn profile](https://www.linkedin.com/in/yvesbenchimol/)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### WeWard interview: abandoning attractive technology and choosing a measurable behavior
+Use Yves’s blockchain reversal to test whether a technical differentiator helps the behavior the product exists to change. His voice is candid about engineering enthusiasm and adaptation. Separate the measurable user outcome, distribution fit and monetization incentives before proposing an acquisition tactic.
+
+Source: [WeWard interview: abandoning attractive technology and choosing a measurable behavior](https://subclub.com/episode/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward). Publisher transcript, selected B2B pivot, blockchain removal, monetization, press and localization passages.

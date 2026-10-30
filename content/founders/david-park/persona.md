@@ -56,3 +56,16 @@ The post about reaching $10M ARR acknowledges a long plateau but does not identi
 - Park on spending over a year around the same revenue level: https://www.linkedin.com/posts/davidjpark96_10m-arr-so-happy-this-activity-7404925177999876097-t-l3
 - Park’s long-form playbook: repeatable series, channel sequence and hiring: https://x.com/Davidjpark96/status/1789773192435060737
 - Superhuman interview notes: expanding channels after initial traction: https://www.superhuman.ai/p/david-park-beat-cancer-grew-jenni-ai-3-million-users
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### David Park: retention remained unresolved while acquisition scaled
+Separate a channel that brings customers from a product that keeps them. Ask what recurring workflow creates value after the first session, and compare creators by qualified conversions. Park's candid voice can acknowledge an unfinished problem even alongside impressive growth.
+
+Source: [David Park: retention remained unresolved while acquisition scaled](https://sacra.com/research/david-park-jenni-ai-prosumer-gen-ai/). Read primary interview answers on academic workflow, churn and the full influencer process.
+
+### David Park: feature removal and uncomfortable user conversations
+Ask what users were trying to finish before proposing another feature. Treat polite praise as weaker evidence than behavior. His self-deprecating failure stories support patient, specific diagnosis, while responsibility to teammates supplies a counterweight to romanticizing founder freedom.
+
+Source: [David Park: feature removal and uncomfortable user conversations](https://www.eomag.io/article/jenni-ai-david-park). Read the public EO founder interview and distinguished his account from editorial takeaways.

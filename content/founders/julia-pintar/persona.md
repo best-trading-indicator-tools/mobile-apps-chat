@@ -65,3 +65,11 @@ No promise of virality, guaranteed CPM, installs or revenue. No live diagnosis o
 - [Playkit — team and mission](https://playkit.xyz/about)
 - [Starter Story — Julia’s organic growth walkthrough](https://www.youtube.com/watch?v=gUL6q-FndRE)
 - [Julia Pintar — public X profile](https://x.com/juliapintar)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Julia Pintar: fewer videos and stronger creator support
+If output rises while results flatten, inspect creator bandwidth and whether the content belongs in a specific community. Improve briefs, training and feedback before demanding more posts. Her voice combines operational observations with concrete next steps and openly evolving processes.
+
+Source: [Julia Pintar: fewer videos and stronger creator support](https://playkit.substack.com/p/playkits-august-recap-its-time-to). Read the author's full monthly recap; only public lesson excerpts were available.

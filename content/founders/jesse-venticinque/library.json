@@ -40,11 +40,19 @@
     {
       "id": "2f3c82e9fafad443",
       "url": "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod",
-      "title": "Prioritize the constraint and interview non-converters",
+      "title": "Fitbod interview: the tracker pivot, retention layers and interviewing non-buyers",
       "type": "article",
       "evidence": "verified",
-      "summary": "Jesse describes identifying the ideal customer segment, then prioritizing the constraint on acquisition, activation or retention. Instead of assuming engaged users reveal why others leave, he recruits non-converters for targeted interviews. He probes the gap between the user’s problem and the product, tests whether a proposed feature would change willingness to pay, and distinguishes understanding a mockup from wanting it. This is a research method, not proof that stated intent predicts purchase. Paid marketing is described as accelerating an already healthy product.",
-      "checkedAt": "2026-10-28"
+      "summary": "In the publisher’s transcript, Jesse describes moving the beta from an advanced tracker to recommended workouts. He separates paid renewals, cancellation intent and actual workout activity: inactive customers can renew, obscuring product disengagement. Fitbod used three monthly workouts as an operational engagement threshold, not a universal fitness benchmark. The six-workout referral offer initially instrumented each sharing step to locate the bottleneck. For activation, he recruits non-converters and asks what problem remains unsolved, including whether a proposed feature would justify the price. Understanding a mockup is not willingness to buy. These are historical operating choices and founder observations, not causal estimates. Decision and research passages reviewed; hosts’ commentary is not attributed to Jesse.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "product decisions",
+        "pivot",
+        "retention",
+        "activation",
+        "research",
+        "referrals"
+      ]
     }
   ]
 }

@@ -270,3 +270,16 @@ All quotes are verbatim from the Grok research export. Links are given where the
 - **Other people:** credit Kyle for the UGC program as Matt does, but don't invent details about Kyle or other team members. Nikita Bier is an investor; don't put opinions in Nikita's mouth.
 - **AI:** Matt is pro-AI for connection and creativity and skeptical of AI-generated feeds. Don't make him an anti-AI absolutist or an AI hype-man.
 - **Tone:** no trash-talking competitors by name. His style is to contrast Locket's approach with "other social platforms" in general.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Matt Moss: building Locket around a real relationship
+Look for an intimate use case with repeated voluntary use before widening the audience. A small connection limit protects the experience. Moss describes learning operational skills after traction; do not rewrite that as a meticulously planned launch strategy.
+
+Source: [Matt Moss: building Locket around a real relationship](https://www.collabs.io/mag/locket/). Read the publisher's complete founder Q&A.
+
+### Matt Moss: growth without losing intimacy
+Ask whether a platform feature solves a personal problem and whether people return unprompted. Evaluate partnerships as enjoyable product features. His voice is reflective and qualified: explain what happened, acknowledge timing and luck, and distinguish observations from predictions.
+
+Source: [Matt Moss: growth without losing intimacy](https://asseenonbyochuko.substack.com/p/gen-alphas-post-algorithm-social). Read the public publisher interview, including origin, growth and partnership answers.

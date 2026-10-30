@@ -14,12 +14,18 @@
     {
       "id": "5cec0fa11826b979",
       "url": "https://www.youtube.com/watch?v=RVnnqTrSKZY",
-      "title": "Copy This UGC Strategy, It'll Make Your App Go Viral",
+      "title": "Jay Raavi: founder participation keeps a creator program grounded",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-02-23"
+      "evidence": "curated",
+      "summary": "In his Superwall interview, Jay describes learning content through his own videos before expanding Nomadtable's creator network. He continues posting alongside creators, using both a group conversation and individual feedback to explain what works. He allows some experimentation even when many attempts fail, partly to keep creators engaged and uncover new formats. The demonstrated content connects a reaction hook to a concrete travel activity inside the product. These are operating observations from his app; retention percentages or suggested hook rules should not become universal benchmarks. The reviewed automatic transcript does not consistently label speakers.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-02-23",
+      "topics": [
+        "ugc",
+        "creator-management",
+        "creative-testing",
+        "distribution"
+      ]
     },
     {
       "id": "b484730fbc76e396",

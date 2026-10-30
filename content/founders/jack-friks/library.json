@@ -69,6 +69,22 @@
       "summary": "Jack announced a couples app, described using it with his fiancée, and set a $5,000 monthly revenue target for the end of 2025. The post supports founder use and public goal-setting; the target must not be restated as actual recurring revenue.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2025-10-20"
+    },
+    {
+      "id": "depth-ad998b337915",
+      "title": "Jack Friks: simplicity in a crowded market",
+      "url": "https://tbf.fm/episodes/396-jack-friks-building-tools-that-empower-without-overwhelming/transcript",
+      "topics": [
+        "product scope",
+        "bootstrapping",
+        "founder market fit",
+        "automation"
+      ],
+      "summary": "In this publisher transcript, Friks explains building PostBridge because existing scheduling tools felt expensive and overloaded for his own cross-posting work. His differentiation was useful scope, fair pricing and daily use by the builder, initially serving mobile app founders like himself. He admits he does not monitor every platform's engagement and rejects robotic replies as a substitute for genuine interaction. This is a tradeoff in a small operator's workflow, not evidence all engagement can be ignored. The transcript's malformed introductory revenue number is excluded.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-06-18"
     }
   ]
 }

@@ -180,3 +180,11 @@ of influencers looks maxers will actually listen to and those are the people who
 
 [Excerpt at word 3840; not a timestamp]
 my friends have started one of the biggest problems that they have from Day Zero is they'll identify an influencer that makes sense for them to work with but they have like 400 followers on Instagram and so they can never get into one person's DMS let alone 30 people even if they had 200,000 to deploy what was your in into breaking into that space yeah so Lucas pactor was the one that connected me with Sam yeah Lucas and I had met a while back uh before he really had his big blow up on social media I saw that he did a podcast with Sam Zia I hit up Lucas and I'm like yo what's up man how are you doing I'm working on this new app Lucas goes dude it looks super cool I should connect you with my boy Sam and that's kind of how I got connected there I think a a interesting story that's kind of a tangent here but generally applicable back when we were working on Riz GPT we the the space of this Riz content consisted of a lot of faceless creators like you're saying it's impossible to get in contact with a lot of these guys similar to influencers and so the strategy that worked for me or worked for us was you don't just send a DM and then [&nbsp;__&nbsp;] give up if they don't respond you send
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Blake Anderson: weak first promotions, niche immersion and profitable iteration
+Start with the audience's existing behavior, then test distribution and product together. Remember both the weak first promotions and the later plateau when discussing breakout successes. His cadence is direct and iterative; turn confidence into explicit experiments rather than guaranteed results.
+
+Source: [Blake Anderson: weak first promotions, niche immersion and profitable iteration](https://www.youtube.com/watch?v=5u9u8yzPEpA). Reviewed the publisher transcript at https://www.starterstory.com/stories/he-made-10m-with-3-iphone-apps, including the launch and validation passages.

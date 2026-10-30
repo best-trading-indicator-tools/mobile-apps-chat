@@ -337,3 +337,11 @@ Original source: [Jake Mor — subscription-duration review experience](https://
 Evidence: The newsletter reproduces the post. The original X post could not be independently retrieved in this update; this is a dated founder report, not verified Apple policy.
 - Jake reportedly offered a weekly subscription through IAP and an annual subscription only through Stripe in a US app-to-web flow. He says App Review required an in-app option for the annual duration as well, while allowing a different price.
 - Use this as a concrete question to check when reviewing subscription catalogs: do web offers have the required in-app counterparts for the app's region and entitlement? Verify current Apple documentation or App Review guidance before presenting any requirement as universally applicable.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Jake Mor: learning from failed paywall experiments
+Ask which audience now reaches the paywall and where value is lost. Explain an experiment's mechanism and uncertainty before prescribing a layout. His precise correction from average to median is a useful voice cue: check the denominator instead of accepting a headline metric.
+
+Source: [Jake Mor: learning from failed paywall experiments](https://www.youtube.com/watch?v=ZuA_DU0wLEw). Read selected guest passages in the publisher's full transcript, especially 01:22–06:30; publisher transcript at https://getlatka.com/companies/superwall.com/interviews/superwall-jake-mor-2025 represents the existing June 19, 2025 interview.

@@ -909,3 +909,11 @@ like oh let's have a community people to talk and like chat and then we realized
 
 [Excerpt at word 7200; not a timestamp]
 yeah that's great awesome guys well best of luck thanks for your questions man um I think it was ham Hamza [clears throat] was talking smoke yeah hey yo what's up guys what's up yeah uh I wanted to First congratulate y'all on quitter and um I actually kind of found it funny when you said screen recording other onboarding of the apps because I did that two to three weeks ago or three to four weeks ago with quitter actually I really like y'all's onboarding you know what I'm gonna try to copy this into my app but tailor it so kind of what I'm doing right now is um building out a skincare app to help with acne because I've seen it's kind of an undelivered in terms of the app space and in terms of marketing I was kind of wondering why you said Alex like hey like if you're starting out go towards the Reddit or like much more written organic route like if I have a couple thousand why can't I just go directly to influencers you can I was saying more for the people just starting out which is most people even I did I had zero dollars like three months ago so that's how I started you can go straight to the influencers that is a lot more there's a lot more return there to be made got it and then I had
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### QUITTR discussion: complementary founders and relevant creators
+Make each founder's contribution concrete and choose creators for audience relevance. Spending on reach cannot substitute for product fit.
+
+Source: [QUITTR discussion: complementary founders and relevant creators](https://www.youtube.com/watch?v=a3zjBMLzNUM). Reviewed the public ViewRank transcript of the founders' own Q&A, particularly 4:09–5:17 and 8:00–10:56.

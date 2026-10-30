@@ -123,3 +123,11 @@ no one wants to see that type of content anymore. But still, I can learn a lot i
 
 [Excerpt at word 9840; not a timestamp]
 like reinvest the money that Lovely has made and like back into the app. I haven't done that before. Usually I don't reinvest the money like and hire people to kind of scale marketing and just see what works. But my mindset's basically the same. It's just like being curious, trying things, doing things myself, and trying to learn as much as I can and trying to have fun along the way and be profitable. Like profitability is everything I think especially for at least me as a I want to stay solo. I want to stay very small. So profitability is like the number one metric to be able to keep going and that's still the mindset I've put in from like 3 years ago to now. You said something that made me want to ask about this a little bit. So you're reinvesting in marketing to scale. So you're at 4K a month right now with Lovely and you want to reinvest to do even more distribution and just double down. And so like what are your plans for that? &gt;&gt; So the app's premium right now. So paid ads don't really make sense. Like maybe they do. I've never really used paid ads. Um maybe I'm silly. Um so don't take that to heart. But reinvesting money into Lovely basically right now means hiring some people to help me post that format that's winning right now. Instead
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Jack Friks: simplicity in a crowded market
+Ask which repeated task the founder personally understands and which complexity can be removed. A crowded category can still contain an underserved workflow. His calm, candid voice acknowledges finite attention; distinguish automating distribution from automating relationships.
+
+Source: [Jack Friks: simplicity in a crowded market](https://tbf.fm/episodes/396-jack-friks-building-tools-that-empower-without-overwhelming/transcript). Read guest passages around 10:48–14:18 in the primary publisher transcript.

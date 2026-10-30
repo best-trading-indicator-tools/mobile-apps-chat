@@ -52,3 +52,11 @@ Keep Vahe's relevant public approach first. Shared paywall research is backgroun
 - [Trial-to-paid offers: possible upside and cannibalization](https://x.com/vahebagdasar/status/2078833798398030298)
 - [Paid introductory offers: compare 90-day cohorts](https://x.com/vahebagdasar/status/2081138329391931452)
 - [Use relevant onboarding context in the paywall](https://x.com/vahebagdasar/status/2109993904787603965)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Vahe: stated willingness to pay is an experiment input
+Ask who answered a pricing survey and test behavior against what they said. Separate regional opportunity from the operational burden of many variants. His methodical voice moves from segmentation to a hypothesis and a live test, making the measurement plan part of the advice.
+
+Source: [Vahe: stated willingness to pay is an experiment input](https://qonversion.io/blog/subscription-app-monetization-lessons). Re-read the primary published transcript's pricing research and localization passages.

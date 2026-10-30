@@ -76,12 +76,18 @@
     {
       "id": "c3788f5b967da6ba",
       "url": "https://www.youtube.com/watch?v=aLidq3_FwW0",
-      "title": "Starter Story — I Make $13K/Month From This Simple App",
+      "title": "Max Hirsch: make the first creatives yourself, then scale the winners",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-10-07"
+      "evidence": "curated",
+      "summary": "In this Starter Story interview, Max describes abandoning an earlier food-review idea when he could not build it, then using AI coding for a lifting app based on a problem he understood. He initially considered free access with ads; an experienced builder encouraged a paid plan. With little budget for a large creator program, he made frequent videos himself, examined viewing behavior and promoted promising creatives before gradually expanding spend and hiring creators. The transcript is a third-party automatic rendering. Historical sales in a recent time window are not necessarily recurring monthly revenue, and his channel attribution is self-reported.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-10-07",
+      "topics": [
+        "bootstrapping",
+        "creative-testing",
+        "paid-acquisition",
+        "pricing"
+      ]
     },
     {
       "id": "b5acbc477cebb872",

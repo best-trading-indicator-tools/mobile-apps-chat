@@ -454,12 +454,17 @@
     {
       "id": "f96b364bb857a95d",
       "url": "https://x.com/lukecarry_/status/2109935188885286971",
-      "title": "Learn a content format before automating it",
+      "title": "Lucas Carry: learn a content format before automating it",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Lucas argues that founders should manually publish, iterate and learn why a format converts before building automation around it. He contrasts actual distribution work with premature dashboards and infrastructure. His broad AI criticism is rhetorical; the useful principle is to validate the workflow first. Do not recommend platform evasion, phone farms or deceptive accounts.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-10-13"
+      "evidence": "curated",
+      "summary": "Lucas argues against building slideshow automation and account-management systems before learning to make content manually. He proposes starting with a few accounts, varying formats and understanding the response, then using AI to amplify a working process. His claims about other apps' success are unnamed anecdotes, not verified cases. The useful distinction is between automating learned work and spending development time before finding a distribution signal.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-10-13",
+      "topics": [
+        "automation",
+        "distribution",
+        "experimentation"
+      ]
     },
     {
       "id": "433e39364539ca91",
@@ -514,12 +519,17 @@
     {
       "id": "ba05c50cfffd980d",
       "url": "https://x.com/lukecarry_/status/1961446712402403577",
-      "title": "Creator coaching should optimize conversion, not only reach",
+      "title": "Lucas Carry: giving a first creator freedom did not ensure conversion",
       "type": "x",
-      "evidence": "verified",
-      "summary": "Lucas says creators may produce viral formats that fail to convert for a specific app. He recommends reviewing work, identifying proven formats and giving clear feedback. Only this post in the thread is covered; do not invent the other lessons.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2025-08-29"
+      "evidence": "curated",
+      "summary": "Thirty days after hiring his first UGC creator, Lucas describes assuming a younger, more platform-native creator would know what to make. He says that freedom could produce viral formats that failed to convert for the app, leading him toward more review, training and specific feedback. Only this first lesson is visible in the reviewed post; its reference to five lessons does not justify inventing the other four. No conversion figures or controlled comparison are provided.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-08-29",
+      "topics": [
+        "ugc",
+        "creator-coaching",
+        "failure-lessons"
+      ]
     }
   ]
 }

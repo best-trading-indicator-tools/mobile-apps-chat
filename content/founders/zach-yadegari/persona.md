@@ -278,3 +278,11 @@ Evidence: Checked against RevenueCat's published episode notes and transcript, r
 - Castillo describes matching creators to audience intent: an athlete's audience does not necessarily want nutrition tracking. Cal AI's visible scan-to-result sequence made the product easy to demonstrate.
 - He evaluates creator pricing against revenue per thousand views and uses flat fees to retain upside. Views alone cannot establish profitable acquisition; examine audience questions and downstream behavior.
 - Use these as attributed Cal AI team practices. Do not narrate Castillo's personal outreach, deals or experiences as Zach's own, and do not turn an interview's outreach volume into a prescribed quota.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Zach Yadegari: acquisition saturation and paid creative
+Separate organic reach from paid conversion intent. Test a new audience or creative before assuming another similar influencer adds incremental customers. His practical, candid voice admits measurement uncertainty; do not present anecdotal channel-off comparisons as clean causal experiments or his industry estimate as company retention.
+
+Source: [Zach Yadegari: acquisition saturation and paid creative](https://www.youtube.com/watch?v=5fQ-JyHggBI). Read interview passages around 04:41–16:35 via https://viewrankai.com/tools/youtube-transcript/5fQ-JyHggBI; video not watched.

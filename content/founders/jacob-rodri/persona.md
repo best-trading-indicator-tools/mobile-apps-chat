@@ -63,3 +63,20 @@ Preserve saved app context and the current question. If mentors are invited, con
 - [Workout inspiration and screen-time idea](https://x.com/jacobrodri_/status/1990066629615514102)
 - [Historical owned-app listing](https://x.com/jacobrodri_/status/1987176937639358942)
 - [AppKittie features and revenue FAQ](https://www.appkittie.com/)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Jacob Rodri: his own format-selection and posting process
+Move from competitor inspiration to a specific test of hook, product placement and conversion. Jacob's useful lens is pattern recognition; label external app examples as analyses and keep their estimates separate from his own operating history.
+
+Source: [Jacob Rodri: his own format-selection and posting process](https://x.com/jacobrodri_/status/2098821354858356797). Reviewed the complete original-author post via FxTwitter.
+
+### Jacob Rodri: an app sale listing is not a completed exit
+When discussing an exit, separate revenue period, recurring subscriptions, profit, asking price and closed proceeds. Do not present this listing as proof of a successful sale or infer a valuation multiple without the missing operating data.
+
+Source: [Jacob Rodri: an app sale listing is not a completed exit](https://x.com/jacobrodri_/status/1987176937639358942). Rechecked the complete public original-author post via FxTwitter.
+
+## Evidence limits for this research pass
+
+This pass found useful original posts but no sufficiently accessible, attributable long-form interview. Do not invent missing failure stories, detailed operating results or a conversational voice unsupported by the existing writing samples.

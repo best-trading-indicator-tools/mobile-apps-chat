@@ -18,7 +18,7 @@
     },
     {
       "id": "outcomes-over-dashboard",
-      "title": "Oliver on turning detection into a customer outcome",
+      "title": "Oliver Brocato: a failed dashboard and an operational mistake",
       "url": "https://joinhampton.com/blog/oliver-brocato-bustem",
       "type": "article",
       "evidence": "verified",
@@ -29,9 +29,12 @@
         "pricing",
         "retention",
         "B2B",
-        "operations"
+        "operations",
+        "product market fit",
+        "service operations",
+        "failed experiments"
       ],
-      "summary": "Brocato says 30 founders ignored a detection dashboard because they wanted the problem resolved, prompting a manual service that kept the software internal. Early founder-led delivery then broke under growth. He describes hiring operational leadership, rebuilding the backend, documenting processes and moving toward payment for confirmed outcomes. One mistake reported a legitimate competitor listing; he explicitly links that failure to missing quality checks. This is evidence for validating the customer’s desired result and building review procedures before scaling, not for aggressive takedowns without established rights. Pricing, response times and success rates in this 2025 interview are historical company claims. He also describes organic posts, referrals and direct customer communication as acquisition and retention mechanisms."
+      "summary": "Brocato says 30 founders ignored Bustem's detection dashboard because they wanted removal handled for them. Manual delivery then strained under growth, prompting operations leadership, engineering, documented processes and outcome-based payment. He recounts mistakenly reporting a legitimate competitor listing before adequate quality checks existed. Organic posts, referrals and direct customer communication were reported acquisition and retention mechanisms. These are historical company accounts, not legal validation, independently audited success rates or permission to pursue takedowns without established rights."
     },
     {
       "id": "threat-surfaces",

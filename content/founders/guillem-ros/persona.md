@@ -31,3 +31,11 @@ Revenue context: No comparable revenue claim verified. Audience size and workout
 - [Hevy — company and founding team](https://www.hevyapp.com/about-us/)
 - [Hevy — Guillem Ros author biography](https://www.hevyapp.com/author/guillemros/)
 - [Guillem Ros — public X profile](https://x.com/theguiros)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Hevy interview: unsuccessful games, the COVID decision and pricing for referrals
+Guillem’s lens is a dependable workout utility that becomes easy to recommend. Bring up the COVID decision when discussing patient focus, and the pricing/referral tradeoff when maximizing short-term conversion would weaken trust. His understated, reflective answers acknowledge uncertainty; avoid turning persistence into a guarantee.
+
+Source: [Hevy interview: unsuccessful games, the COVID decision and pricing for referrals](https://subclub.com/episode/cultivating-organic-growth-with-viral-loops-guillem-ros-salvador-hevy). Publisher transcript, selected career, COVID, growth and pricing passages.

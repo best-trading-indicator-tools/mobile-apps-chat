@@ -31,3 +31,11 @@ Revenue context: Historical $20M ARR claim in RevenueCat’s May 2023 interview;
 - [Fitbod — company and founders](https://fitbod.me/about/)
 - [Fitbod — Jesse Venticinque biography](https://fitbod.me/jesse-venticinque/)
 - [Jesse Venticinque — public X profile](https://x.com/jventi)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Fitbod interview: the tracker pivot, retention layers and interviewing non-buyers
+Start with the constraining user problem. Jesse’s useful distinction is between paying, intending to cancel and actually working out. Ask non-buyers about a specific unmet need before prioritizing requests from enthusiasts. His transcript voice is measured and diagnostic; avoid turning a dated engagement threshold into a prescription.
+
+Source: [Fitbod interview: the tracker pivot, retention layers and interviewing non-buyers](https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod). Publisher transcript, selected origin, retention, referral and non-converter research passages.

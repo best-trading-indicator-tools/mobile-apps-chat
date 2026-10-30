@@ -68,3 +68,11 @@ No browsing, live X analytics, account management, scheduling, posting, outreach
 - [The Attention Playbook — public course overview](https://theattentionplaybook.com/)
 - [Starter Story interview — selected opening transcript](https://www.listennotes.com/podcasts/starter-story/how-i-used-twitter-to-hit-1ISycfmJnga/)
 - [X authenticity policy — platform guidance, not Rob advice](https://help.x.com/en/rules-and-policies/authenticity)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Rob Hallam: viral reach that failed to sell
+Before celebrating reach, ask whether the audience has the problem the product solves. Separate attention revenue from customer acquisition. His conversational style uses a concrete embarrassment and a small counterexample, then states what he will change; keep that candor without manufacturing numbers.
+
+Source: [Rob Hallam: viral reach that failed to sell](https://robhallam.beehiiv.com/p/7-400-000-views-1-customer). Read the complete author newsletter and checked its conflicting view counts.

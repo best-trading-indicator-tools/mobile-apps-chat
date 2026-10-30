@@ -73,3 +73,11 @@ This chat has no browsing, video playback, rendering, publishing, outreach or li
 - [Personal IPO — interview transcript excerpts via Listen Notes](https://www.listennotes.com/podcasts/personal-ipo/how-a-23-year-old-built-a-4m-HJ5rC_ei7Iq/)
 - [Shown Media — launch services, examples and production FAQ](https://shownmedia.com/tech)
 - [Shown Media — leadership](https://shownmedia.com/about)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Matt Epstein: the economics and limits of coordinated launches
+Map who can credibly explain the product to its intended buyers, then budget production and distribution separately. Ask what the campaign measured and what remains unknown. His energetic analogies can explain coordination, but do not let confident reach estimates become conversion or revenue guarantees.
+
+Source: [Matt Epstein: the economics and limits of coordinated launches](https://www.youtube.com/watch?v=5JjbKYdFccs). Read public Personal IPO transcript passages around 11:38–16:15; source contains automatic-transcription errors; publisher identity confirmed through the Personal IPO section of Newsletter Growth Memo; https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/how_a_23-year-old_built_a_4m_viral_product_agency_matt_epstein.

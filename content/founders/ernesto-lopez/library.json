@@ -280,6 +280,36 @@
       "summary": "Ernesto describes running a large creator program with Mau using operating systems rather than relying on creators to self-manage. He connects live customer support to faster product decisions and recommends repeated experiments across acquisition, onboarding and monetization. The stated onboarding change from 65% to 94% is a self-reported before/after, not an independently verified causal effect. Do not equate content volume with profitable demand.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-09-24"
+    },
+    {
+      "id": "depth-bb8f0e0fa429",
+      "title": "Ernesto Lopez: validate the niche and its distribution before building",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2014110519913857122",
+      "topics": [
+        "validation",
+        "distribution",
+        "onboarding",
+        "bootstrapping"
+      ],
+      "summary": "In his long first-person app-building guide, Ernesto describes checking existing spending, examining competitors' onboarding and studying how creators distribute similar products before building a small initial version. He treats store screenshots and onboarding as parts of the acquisition funnel. The guide also makes sweeping claims about passive income and universally superior hard paywalls; those are promotional opinions, not established results. Competitor revenue estimates cannot prove demand for a particular new app, and borrowing a structure does not justify copying protected assets or text.",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "depth-ff9b1e62230d",
+      "title": "Ernesto Lopez: Prayer Lock's stalled acquisition and creator expansion",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2106079377129685305",
+      "topics": [
+        "ugc",
+        "paid-acquisition",
+        "operations",
+        "growth-plateaus"
+      ],
+      "summary": "Ernesto's Prayer Lock retrospective says growth stalled while the team relied on TikTok Spark Ads, then expanded through organic creator formats and promotion of successful videos. He describes a small founding team coordinating support, product work, ads and a large creator roster. The article is explicitly sponsored: its automation-product recommendation must not be treated as independent evidence or as the system used throughout earlier growth. Financial and output figures are founder claims, not audited outcomes. Organic performance can suggest an ad candidate but does not establish paid conversion or profitability.",
+      "type": "x",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30"
     }
   ]
 }

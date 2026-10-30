@@ -122,11 +122,16 @@
     {
       "id": "b41955459e7b4fbc",
       "url": "https://il.ly/blog/google-signin",
-      "title": "Interpret the social-login experiment carefully",
+      "title": "Ilias: what the GenPPT login experiment actually measured",
       "type": "article",
       "evidence": "verified",
-      "summary": "Ilias reports a GenPPT experiment with a visible Google sign-in button plus a sticky modal, compared with a control lacking that presentation. He reports trial-start conversion moving from 7.48% to 15.50%, approximately 107% relative growth, not 107 percentage points. Multiple elements changed, and the reported funnel ends at trial start rather than paid revenue. Treat the result as a dated self-report and test the relevant signup friction locally instead of promising the same lift.",
-      "checkedAt": "2026-10-28"
+      "summary": "Ilias reports a GenPPT test comparing a standard trial flow with a Google sign-in button in the hero plus a scroll-triggered modal. The measured endpoint was reaching the app, called a trial start, rather than a paid subscription. He reports 7.48% versus 15.50%. Because both visibility and authentication changed, this does not isolate Google's effect alone; the published account does not provide enough sample-size or uncertainty detail to independently establish reliability. It is useful as a hypothesis about reducing friction and making the next step visible.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "experimentation",
+        "onboarding",
+        "measurement"
+      ]
     },
     {
       "id": "a50c4d493112e7b0",
@@ -140,11 +145,17 @@
     {
       "id": "efd220f0cfa3990f",
       "url": "https://il.ly/blog/outputmaxxing",
-      "title": "Turn insights into useful outputs",
+      "title": "Ilias: a referral collapse changed his product priorities",
       "type": "article",
       "evidence": "verified",
-      "summary": "Ilias describes discovering that an external comparison article accounted for unusually valuable referrals and that its declining visibility affected revenue. He argues analytics products should help produce a useful next action or artifact, not merely report a problem. His cross-product revenue comparisons are observational and do not establish causation. Outreach and publishing still need the user’s authorization and honest disclosure; the article is not permission to send messages or post promotional comments.",
-      "checkedAt": "2026-10-28"
+      "summary": "Ilias describes investigating a GenPPT revenue decline by channel, landing page and plan. A third-party comparison article had sent unusually high-converting traffic, then referrals collapsed as its ranking fell. His own dashboards had not monitored that external dependency. He connects this to a product thesis: tools should help complete work after detecting a problem. The article includes portfolio comparisons and planned integrations, not a controlled experiment proving output tools outperform analytics. Separate shipped behavior from the proposed next version and treat figures as his account.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "retention",
+        "attribution",
+        "product strategy",
+        "failed assumptions"
+      ]
     }
   ]
 }

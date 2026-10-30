@@ -76,11 +76,11 @@
     },
     {
       "id": "instagram-format-work",
-      "title": "Jacob’s own Instagram format-selection process",
+      "title": "Jacob Rodri: his own format-selection and posting process",
       "url": "https://x.com/jacobrodri_/status/2098821354858356797",
       "type": "x",
-      "evidence": "verified",
-      "checkedAt": "2026-10-29",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
       "publishedAt": "2026-09-12",
       "topics": [
         "organic",
@@ -88,9 +88,12 @@
         "formats",
         "content",
         "hooks",
-        "product demo"
+        "product demo",
+        "organic-growth",
+        "creative-research",
+        "experimentation"
       ],
-      "summary": "Original post read. Jacob describes his own approach to organic Instagram: look at successful formats from competitors or other niches, study the sequence and product-placement moment, then publish multiple variations frequently. He claims a product can reach millions without paid ad spend; this is not independently verified conversion or zero production cost. Use this as his documented process when relevant, without attributing an unnamed campaign to AppKittie or inventing its sales. Adapt the mechanism with original scripts and assets rather than copying footage or testimonials. Frequency creates more tests but does not guarantee reach or paying users."
+      "summary": "Jacob describes his Instagram process as finding a successful format, preserving its structural role for the product and publishing multiple variations. He reports substantial reach, but the post supplies no app-specific conversion, revenue or cost accounting. This is evidence of his stated distribution process, not proof that every app he analyzes is his own business or that imitation guarantees a sale. Adapt an underlying mechanism with original execution rather than copying another creator's protected footage or script."
     },
     {
       "id": "travel-reaction-demo",
@@ -112,20 +115,23 @@
     },
     {
       "id": "own-calorie-app",
-      "title": "Historical calorie-tracker sale listing",
+      "title": "Jacob Rodri: an app sale listing is not a completed exit",
       "url": "https://x.com/jacobrodri_/status/1987176937639358942",
       "type": "x",
-      "evidence": "verified",
-      "checkedAt": "2026-10-29",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
       "publishedAt": "2025-11-08",
       "topics": [
         "own app",
         "calorie tracker",
         "organic",
         "revenue",
-        "exit"
+        "exit",
+        "exits",
+        "revenue-quality",
+        "organic-growth"
       ],
-      "summary": "Original post read. Jacob offered an unnamed calorie-tracker app for sale, reporting $6,200 revenue in the preceding month, a launch six months earlier and mostly organic growth. He asked $99,000. This is a dated, self-reported listing, not audited MRR, profit, a completed sale or his current total income. The app name was not given in the checked post. It supports an attributed example that he has worked on an app promoted organically, without inventing its name, exact acquisition strategy, exit or later performance."
+      "summary": "In this public listing, Jacob offers a calorie-tracker app for sale, reports $6,200 in the previous month, describes mostly organic growth and asks $99,000. Those are seller statements and an asking price, not verified accounts, recurring revenue or a completed transaction. No profitability, subscriber quality, retention or accepted sale price is supplied."
     },
     {
       "id": "competitor-workflow",

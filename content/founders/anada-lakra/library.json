@@ -4,11 +4,19 @@
     {
       "id": "2b2ee8bd0826d679",
       "url": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra",
-      "title": "Judge paywall tests after refunds and mature cohorts",
+      "title": "BoldVoice interview: failed recruiting startup, misleading paywall wins and product-led acquisition",
       "type": "article",
-      "evidence": "curated",
-      "summary": "Existing interview notes describe charging early for professional users, recurring interviews involving every employee, and a hard-paywall experiment whose trial-start advantage disappeared after refunds. Evaluate mature cohorts and net receipts. Accent Oracle illustrates a discovery funnel, but a viral audience does not prove subscription demand. Revenue and team size are dated interview claims.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Anada says her earlier recruiting startup over-focused on its solution before understanding customers and was eventually closed. BoldVoice began with a simple paid model and trial so the team could prioritize onboarding and product quality. Later, a non-dismissible paywall and a forced discount increased trial starts but produced refunds that outweighed the gain. She describes restoring a limited day-one experience, including assessment results, before requiring a trial for continued lessons. Accent Oracle illustrates another tradeoff: shareable novelty can acquire attention, but humorous viral audiences need not have paid-acquisition intent. Publisher transcript passages on origin, experiments and acquisition reviewed. Outcomes and historical prices are attributed observations, not benchmarks.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "failure",
+        "paywall",
+        "refunds",
+        "activation",
+        "product decisions",
+        "customer research"
+      ]
     },
     {
       "id": "83f665ee64a6c457",

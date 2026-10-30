@@ -163,19 +163,22 @@
     },
     {
       "id": "views-customers",
-      "title": "7,400,000 views. 1 customer.",
+      "title": "Rob Hallam: viral reach that failed to sell",
       "url": "https://robhallam.beehiiv.com/p/7-400-000-views-1-customer",
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-10-30",
       "topics": [
         "x",
         "analytics",
         "conversion",
         "customers",
-        "revenue"
+        "revenue",
+        "audience fit",
+        "failed experiments",
+        "voice"
       ],
-      "summary": "Rob reports that a meme with 7.4 million views produced one customer, while a much smaller product-focused MCP post produced roughly twenty customers. The subtitle and body disagree on the smaller post's view count, so that number should not be presented as settled. These are self-reported attribution anecdotes, not audited experiments. The useful distinction is between broad entertainment reach and attention from people likely to need the product; creator payouts are also different from customer revenue.",
+      "summary": "Hallam reports that a football meme received 7.4 million views but brought only one SuperX customer, despite a product reply. A much smaller MCP announcement brought roughly 20 customers. The body reports 17,000 views for that announcement, while the subtitle says 14,000; do not present either as audited precision. His explanation is interest alignment: people enjoying a football joke did not necessarily want a creator tool. This is a self-reported comparison of different posts, not a controlled attribution study. Creator payouts are a separate revenue stream from product sales.",
       "publishedAt": "2026-07-21"
     },
     {

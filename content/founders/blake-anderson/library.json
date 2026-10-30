@@ -24,12 +24,18 @@
     {
       "id": "7ebe2373bea7fc5f",
       "url": "https://www.youtube.com/watch?v=5u9u8yzPEpA",
-      "title": "He Made $10M with 3 iPhone Apps",
+      "title": "Blake Anderson: weak first promotions, niche immersion and profitable iteration",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2024-12-29"
+      "evidence": "verified",
+      "summary": "In Starter Story's interview, Blake describes a rough first RizGPT release and initial promotions that produced little traction, followed by inexpensive creator collaborations that he says performed much better. His validation method involves immersing himself in the target niche's content before deciding what to build. He distinguishes paying an existing influencer from creating content through product-specific accounts. He argues for repeated tests and expanding what earns returns relative to time or money. The initial windfall and later revenue plateau are his historical account, not a normal return expectation or proof that a poor product will succeed.",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2024-12-29",
+      "topics": [
+        "validation",
+        "influencers",
+        "experimentation",
+        "early-failures"
+      ]
     },
     {
       "id": "ce3fb0a83de41aa3",

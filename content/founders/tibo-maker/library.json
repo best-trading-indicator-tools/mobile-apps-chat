@@ -61,11 +61,18 @@
     {
       "id": "ddd810319e6efcdf",
       "url": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
-      "title": "Tibo — paid acquisition and attribution · Oct 1, 2026",
+      "title": "Tibo: changing his mind about paid acquisition",
       "type": "article",
-      "evidence": "curated",
-      "summary": "His October 1 article describes adding ads after organic demand, testing meaningfully different creative and examining attribution carefully. His examples include inflated conversion reporting and overlap between acquisition channels. The general lesson is to compare actual paying customers and acquisition economics with platform claims. Organic traction and affordable experimentation can reduce risk, but his preferred stage for starting ads is a personal heuristic, not a mandatory revenue threshold.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Tibo describes starting paid acquisition after organic traction and profitability, reinvesting only what ads generate, and stopping channels he cannot make work. He explicitly allows that other founders may validate with ads earlier. His team tests distinct creative concepts with variants, then promotes winners. Tracking needed repeated repairs: platforms claimed overlapping credit, YouTube views counted as conversions, and affiliates ran search ads. He therefore emphasizes paying customers while acknowledging direct traffic can hide earlier ad exposure. Historical acquisition costs and payback describe his portfolio, not mobile subscription benchmarks.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "paid acquisition",
+        "cash management",
+        "attribution",
+        "creative testing"
+      ],
+      "publishedAt": "2026-10-01"
     },
     {
       "id": "bb008fbb95fe307f",

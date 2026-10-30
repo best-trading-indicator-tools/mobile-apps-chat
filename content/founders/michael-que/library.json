@@ -460,6 +460,36 @@
       "summary": "Michael asks how to handle creators whose audience now immediately recognizes repetitive promotion. He is posing an unresolved question, not publishing a tested solution. Use this to explore creative fatigue, audience trust and new formats; do not fabricate his answer.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-10-06"
+    },
+    {
+      "id": "depth-47cda20a276b",
+      "title": "Michael Que: the uneven path through acquisition and monetization",
+      "url": "https://www.linkedin.com/posts/michael-que_my-2025-arc-19-anxious-rejected-from-every-activity-7414927944210427905-fC-r",
+      "topics": [
+        "failed experiments",
+        "UGC operations",
+        "monetization",
+        "retention"
+      ],
+      "summary": "In his first-person 2025 retrospective, Que describes unsuccessful paid and organic attempts before finding a repeatable content format. Early revenue still left poor economics after costs and cofounder splits. He then improved monetization, learned creator negotiation and management, and found better-converting formats. Later both UGC and paywall improvements plateaued; a redesign, paid acquisition and reported retention improvement coincided with another step up. The sequence does not isolate which change caused growth. Historical revenue claims are not personal income, profit or current run rate.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "depth-0fb99345cc7b",
+      "title": "Michael Que: customer support changed his priorities",
+      "url": "https://www.linkedin.com/posts/michael-que_last-week-i-reached-my-goal-of-1k-a-week-activity-7364291978223603712-bRMU",
+      "topics": [
+        "user research",
+        "product responsibility",
+        "failed assumptions",
+        "voice"
+      ],
+      "summary": "Que writes that reaching an early revenue goal with GoTall did not mean he had built a good product. Handling support exposed how inaccurate height predictions affected young users' confidence. He says this changed his focus from views and revenue toward responsibility for the experience, and he created a Discord channel for user conversations. Planned improvements in the post are not evidence they shipped or solved the problem. This is a direct founder account of a product failure, not validation of height-prediction or health claims.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30"
     }
   ]
 }

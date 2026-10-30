@@ -56,11 +56,11 @@
     },
     {
       "id": "mixergy-agents",
-      "title": "Mixergy interview transcript: making Postiz useful to AI agents",
+      "title": "Nevo David: removing friction for agent users",
       "url": "https://mixergy.com/interviews/revenue-jumped-when-he-sold-to-ai-agents/",
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-10-29",
+      "checkedAt": "2026-10-30",
       "topics": [
         "podcast",
         "AI agents",
@@ -68,9 +68,14 @@
         "MCP",
         "documentation",
         "OpenClaw",
-        "retention"
+        "retention",
+        "developer experience",
+        "distribution",
+        "product plateau",
+        "agent tools"
       ],
-      "summary": "In the publisher's interview transcript, Nevo describes finding a technical audience in a crowded scheduling category, then supporting automation and agents. He wrapped API operations in short CLI commands and documented them in a skill so an agent could inspect integrations, act and retry with less verbose context. He relates automation to more consistent use. A third party's Larry/OpenClaw article helped expose Postiz to new users; that creator's TikTok results are not Nevo's own campaign results. Transcript passages were read, not the video watched. The page's roughly $45K monthly figure is an older interview-stage claim, not today's revenue."
+      "summary": "In the publisher transcript, Nevo describes Postiz plateauing, then adding agent-friendly access around an existing API. An MCP integration alone preceded the later CLI and concise skill. The CLI shortened repeated operations and recovery instructions; it did not eliminate the underlying API. A user's workflow article brought attention, but Nevo explicitly says he does not know why that user chose Postiz over alternatives. The reported revenue jump is historical and cannot isolate the contribution of CLI design from publicity or wider demand.",
+      "publishedAt": "2026-03-11"
     },
     {
       "id": "trial-conversion",

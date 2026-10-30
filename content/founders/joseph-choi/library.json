@@ -84,11 +84,11 @@
     },
     {
       "id": "creator-agency-vetting",
-      "title": "Joseph: how to evaluate an organic UGC agency",
+      "title": "Joseph Choi: evaluate a UGC agency by its operating process",
       "url": "https://x.com/JosephKChoi/status/1940137476359635290",
       "type": "x",
-      "evidence": "verified",
-      "checkedAt": "2026-10-29",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
       "topics": [
         "UGC",
         "agency",
@@ -96,27 +96,34 @@
         "briefs",
         "coaching",
         "compensation",
-        "testing"
+        "testing",
+        "ugc",
+        "agency-selection",
+        "creator-coaching",
+        "experimentation"
       ],
-      "summary": "Expanded original pinned post read in Chrome. Joseph describes a small initial creator group, interviews and audience fit, retainers with performance incentives, researched formats and active creative feedback. He warns against paying for a volume of posts without coaching or learning. A proven founder-tested format can help new creators start with useful context. His agency budget and production-volume figures were July 2025 observations, not current quotes or required minimums. Do not copy account-evasion or supposed anti-shadowban practices. Assess delivered work, creator fit and downstream economics, with clear rights and transparent compensation.",
+      "summary": "Joseph's detailed agency-selection post emphasizes a small initial creator group, audience fit, aligned compensation, interviews, format testing and continued coaching. He distinguishes an operator who can explain a repeatable process from a promise to find someone who will go viral. He also describes the referral market as changing as people are hired or agencies take on more clients. Quoted budgets and output levels are historical opinions, not guaranteed returns or current pricing. The post promotes his membership offering, which is relevant context when evaluating its recommendations.",
       "publishedAt": "2025-07-01"
     },
     {
       "id": "three-creative-levels",
-      "title": "Joseph: three levels of creative strategy",
+      "title": "Joseph Choi: progress from imitation to isolated tests and new formats",
       "url": "https://x.com/JosephKChoi/status/1907172006111445046",
       "type": "x",
-      "evidence": "verified",
-      "checkedAt": "2026-10-29",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
       "topics": [
         "creative strategy",
         "hooks",
         "CTA",
         "testing",
         "referential concepting",
-        "distribution"
+        "distribution",
+        "creative-strategy",
+        "experimentation",
+        "differentiation"
       ],
-      "summary": "Original post read in Chrome. Joseph distinguishes learning from existing formats, testing one creative variable while holding others steady, and transferring a concept from another niche to develop an original format. He contrasts copying with developing a repeatable distribution model. His attached revenue tiers are rhetorical descriptions of patterns, not evidence that mastering a level produces that income. For a user's ad, name the specific variable and hypothesis, then judge the relevant conversion result. Adapt structure and insight while creating original assets; do not tell the user to steal scripts, footage or testimonials.",
+      "summary": "Joseph offers a three-stage creative framework: learn from existing formats, isolate variables such as a hook or visual, then transfer mechanisms from other categories into original formats. He links these stages to illustrative revenue levels, but supplies no dataset establishing those thresholds or causal progression. The framework can guide experiment design; it is not evidence that a particular creative technique moves an app to a given revenue tier.",
       "publishedAt": "2025-04-01"
     },
     {

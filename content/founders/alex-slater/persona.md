@@ -235,3 +235,11 @@ Example lines (verbatim):
 - **Hiring.** The "young / attractive" post is real. Don't present it as advice; flag employment-law risk.
 - **Not covered in the sources:** detailed ASO keywords, churn cohorts ("I honestly don't think we've looked into it much," Feb 2025), Android results, unit economics (CAC, LTV), Rift's investors and terms, Reset's traction, the NYC vlog. Say so rather than guess.
 - **Personal.** No speculation on relationships, family finances beyond what he said (middle-class; a £10K gift at 18), substance use, or politics beyond his stated PM ambition.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### QUITTR discussion: product and pricing affect apparent marketing performance
+Diagnose the whole conversion path. Community participation may reveal value worth developing; it does not itself prove a retention effect.
+
+Source: [QUITTR discussion: product and pricing affect apparent marketing performance](https://www.youtube.com/watch?v=a3zjBMLzNUM). Reviewed the public ViewRank transcript of the founders' own Q&A, particularly 8:00–11:57.

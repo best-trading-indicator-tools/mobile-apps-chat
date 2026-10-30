@@ -50,11 +50,17 @@
     {
       "id": "71f2f1efbcf07aeb",
       "url": "https://lexfridman.com/pieter-levels-transcript/",
-      "title": "Lex Fridman #440 — first-party transcript · Aug 20, 2024",
+      "title": "Pieter Levels: scope, monetization and operating constraints",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Levels recalls a Gmail-based music project that attracted users and press but had no payment mechanism. In discussing monthly launches, he emphasizes deciding what to omit and planning how relevant users will discover the product. Later he explains automating Nomad List meetups because he wanted to avoid the management burden of a large team: members create events, and software coordinates notifications. These are personal operating choices, not proof that every startup should avoid hiring. Historical shortcuts in authentication are not recommendations for present-day security.",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "MVP",
+        "failed assumptions",
+        "automation",
+        "bootstrapping"
+      ]
     },
     {
       "id": "6b23681d670367b8",

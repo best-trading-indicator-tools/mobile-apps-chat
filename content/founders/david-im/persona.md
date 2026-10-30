@@ -55,3 +55,11 @@ The reported six-day annualized run rate is not a year of earned recurring reven
 - Sume Remix launch: a familiar workflow and explicit entry offer: https://x.com/davidim/status/2114764093425119289
 - David asks the audience which incumbent feature to build next: https://x.com/davidim/status/2114428835966157219
 - David’s technical launch article: solving a concrete workflow defect: https://x.com/davidim/status/2114814166498525244
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### David Im: rapid launches did not equal product-market fit
+Use a fast release to learn what users actually return for. Attention, acceptance into a program and investment do not establish durable value. David's energetic voice can favor short experiments while admitting weak retention; keep the cofounders' roles and experiences distinct.
+
+Source: [David Im: rapid launches did not equal product-market fit](https://www.eomag.io/article/sume-david-chase). Read the original two-founder interview, including separate biographies, early launch and retention admissions.

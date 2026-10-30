@@ -37,7 +37,7 @@ test('Rob research retrieves relevant original notes and preserves attribution a
   assert.equal(new Set(docs.map(d => d.url)).size, docs.length);
   for (const doc of docs) {
     assert.ok(doc.summary.length > 100);
-    assert.equal(doc.checkedAt, '2026-10-28');
+    assert.equal(doc.checkedAt, doc.id === 'views-customers' ? '2026-10-30' : '2026-10-28');
     assert.ok(PERSONAS['rob-hallam'].includes(doc.url));
   }
   assert.ok(retrieveKnowledge(docs, 'Roast this tweet').some(d => d.id === 'study-hooks'));

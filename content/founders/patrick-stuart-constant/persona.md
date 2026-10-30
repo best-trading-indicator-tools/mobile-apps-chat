@@ -31,3 +31,16 @@ Revenue context: Superwall interview claim of $16M annualized studio revenue. Mo
 - [Sociaaal — founding team](https://www.sociaaal.com/team)
 - [Patrick Stuart-Constant — public LinkedIn profile](https://www.linkedin.com/in/patrick-stuart-constant)
 - [Sociaaal — app studio](https://www.sociaaal.com/)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Sociaaal: core-result quality and contextual test winners
+Test whether the main result is worth repeating before adding features. A past winner or loser depends on its surrounding flow and audience. Attribute the team's detailed implementation examples to the team; Patrick's own emphasis is fast access to value and rigorous, repeatable testing.
+
+Source: [Sociaaal: core-result quality and contextual test winners](https://www.revenuecat.com/blog/growth/celebs-ai-app-retention). Read the original RevenueCat report and separated named speakers from editorial analysis.
+
+### Sociaaal: evaluating a channel beyond day-one return
+Judge a new channel through audience fit, eventual subscriber value and affordable learning. Do not copy another platform's campaign blindly. Keep Patrick's retention observation distinct from his colleague's campaign recommendations, and account for the publisher's commercial interest.
+
+Source: [Sociaaal: evaluating a channel beyond day-one return](https://www.getbraavo.com/blog/braavo-x-snapchat-a-new-growth-opportunity-for-app-founders/). Read the full interview-based partner article and checked attribution of recommendations.

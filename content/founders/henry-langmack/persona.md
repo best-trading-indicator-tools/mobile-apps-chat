@@ -78,3 +78,20 @@ Easy sign-in is rare enough among iOS apps to be worth highlighting as a differe
 Competitive posture: “The competition doesn’t see it coming 🏎️” (on Zach’s post-exit product).
 
 In short: Henry’s public X presence is product-and-team focused rather than growth-hack playbook focused. The concrete public insights cluster around reducing sign-in friction, building internal tools for speed, using high-ROI monetization infrastructure (Superwall), and hiring people who ship fast with AI. The detailed TikTok/UGC/slideshow/faceless distribution playbook he is associated with via Cal AI is not present in his own posts.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Henry Langmack: internal tools as part of operating speed
+Ask which recurring team bottleneck is slowing execution and whether a small internal tool would remove it. This is a proposed application of Henry's stated priority; the public post does not establish the exact tools Cal AI built or their measured impact.
+
+Source: [Henry Langmack: internal tools as part of operating speed](https://x.com/henrylangmack/status/1944932120935485573). Reviewed the complete original-author post via its cached public FxTwitter response.
+
+### Henry Langmack: authentication can also establish a communication channel
+Evaluate authentication against the intended ongoing product interaction, not only the number of onboarding taps. Keep Henry's preference contextual: a communication-oriented product and a privacy-sensitive utility may make different choices.
+
+Source: [Henry Langmack: authentication can also establish a communication channel](https://x.com/henrylangmack/status/2082203689926947273). Reviewed the complete original-author reply through FxTwitter; surrounding conversation was not fully available.
+
+## Evidence limits for this research pass
+
+This pass found useful original posts but no sufficiently accessible, attributable long-form interview. Do not invent missing failure stories, detailed operating results or a conversational voice unsupported by the existing writing samples.

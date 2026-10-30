@@ -34,12 +34,18 @@
     {
       "id": "1b296d669d998be5",
       "url": "https://www.youtube.com/watch?v=5JjbKYdFccs",
-      "title": "Personal IPO — Matt Epstein on product launches · Nov 2025",
+      "title": "Matt Epstein: the economics and limits of coordinated launches",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
+      "evidence": "verified",
+      "summary": "Epstein describes coordinating niche-relevant creators around a launch so their established audiences encounter it close together. He separates production and campaign-management fees from money paid directly to influencers, and explains that creator rates vary by niche. His campaign reach estimate combines the main launch and creator posts, while acknowledging incomplete LinkedIn impression data. That total is not unique people or product revenue. The interview presents large-budget agency work; the useful mechanism is audience relevance and coordinated execution, not a requirement for indie founders to spend similarly.",
       "checkedAt": "2026-10-28",
-      "publishedAt": "2025-11-25"
+      "publishedAt": "2025-11-25",
+      "topics": [
+        "product launches",
+        "influencer selection",
+        "campaign budgets",
+        "measurement"
+      ]
     },
     {
       "id": "8920c50cf5e2df03",

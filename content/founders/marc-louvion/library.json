@@ -273,6 +273,37 @@
       "id": "8720072390c5992a",
       "evidence": "verified",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "depth-53f024294859",
+      "title": "Marc Lou: ten years of failures and product choices",
+      "url": "https://newsletter.marclou.com/p/i-ve-made-3m-with-my-36-startups",
+      "topics": [
+        "failed experiments",
+        "retention",
+        "founder market fit",
+        "bootstrapping"
+      ],
+      "summary": "Marc's first-person retrospective describes a year building a sports app without a working signup or business model, an unsuccessful funded AI venture, and unsold physical inventory. Selling VirallyBot before building finally produced a paying customer, but customers who did not use it churned; annual billing did not fix that problem. GameWidget reduced the work customers needed to do. Later, Habits Garden attracted users but limited revenue, and MakeLanding was a market he did not care about. He contrasts sudden ShipFast demand with slower DataFast growth and reports many failures. Revenue figures are historical founder claims.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-09-08"
+    },
+    {
+      "id": "depth-10638b25d97c",
+      "title": "Marc Lou: learning ad structure through experiments",
+      "url": "https://newsletter.marclou.com/p/watch-more-ads",
+      "topics": [
+        "advertising",
+        "creative testing",
+        "distribution"
+      ],
+      "summary": "Marc explains that avoiding marketing left his early products unseen. He studies ads that catch his attention and describes adapting a restaurant ad format for CodeFast. He reports that version produced revenue and a positive return, while many DataFast marketing experiments failed. His sequence is a hook, specific problem, product solution, proof and one next step. The results are self-reported; seeing an ad does not establish profitability, and a successful format does not guarantee performance in another market.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2025-07-12"
     }
   ]
 }

@@ -31,3 +31,11 @@ Revenue context: Historical pre-exit $100K MRR reported in the May 2025 Adapty e
 - [ScreensDesign — product](https://screensdesign.com/)
 - [Alex — App Store screenshots sell outcomes · Jul 2026](https://x.com/VechAlex/status/2078113004114096552)
 - [Alex Vech — public X profile](https://x.com/VechAlex)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Alex Vech: paid acquisition requires both creative learning and working capital
+Before increasing ads, estimate the cash needed until receipts arrive and the uncertainty in retention assumptions. Separate a promising projected return from money already collected. His voice is pragmatic and skeptical of needless complexity; explain the economic mechanism before the acronym.
+
+Source: [Alex Vech: paid acquisition requires both creative learning and working capital](https://www.youtube.com/watch?v=iYCPvl0jipE). Reviewed public automatic App Masters transcript at https://viewrankai.com/tools/youtube-transcript/iYCPvl0jipE, especially 18:15–21:46 and 37:00–39:53.

@@ -149,3 +149,11 @@ Evidence: Secondary newsletter summary of an interview. The original transcript 
 - The newsletter describes Jay attending NomadTable meetups in Bangkok to see how travelers actually use the app. Direct participation helped reveal user groups and unmet needs.
 - It also describes changing work locations to maintain focus. Treat this as his personal routine, not an evidence-based productivity prescription.
 - A useful application is to observe a real user gathering and prioritize one repeated friction point. This proposed experiment is distinct from Jay's reported history. The episode headline is not a verified current MRR figure.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Jay Raavi: founder participation keeps a creator program grounded
+Ask whether the founder can explain a successful creative from direct practice. Scale coaching as well as output, and leave room for creator experiments. His perspective supports continued hands-on participation rather than assuming that outsourcing content removes the need to understand it.
+
+Source: [Jay Raavi: founder participation keeps a creator program grounded](https://www.youtube.com/watch?v=RVnnqTrSKZY). Reviewed public full transcript at https://podcasttranscript.ai/library/jay-raavi-copy-this-ugc-strategy-it-ll-make-your and matched the Superwall episode.

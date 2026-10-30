@@ -71,3 +71,11 @@ See the matching library and public dossier for original URLs and dated source n
 - [Postiz article: an app studio's UGC production and distribution system](https://postiz.com/blog/ugc-strategy-6000-videos-theme-pages-ai-agent)
 - [Postiz article: research and test UGC formats before scaling](https://postiz.com/blog/ai-ugc-army-workflow)
 - [Postiz article: narrow AI marketing roles and approval before publishing](https://postiz.com/blog/grok-bot-ai-marketing-team-ai-ugc-postiz)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Nevo David: removing friction for agent users
+Find repeated user friction, package a working capability around it, and document recovery as well as success. Make the customer's completed workflow the story. Preserve Nevo's willingness to admit attribution uncertainty instead of inventing a deliberate growth plan for an unexpected referral.
+
+Source: [Nevo David: removing friction for agent users](https://mixergy.com/interviews/revenue-jumped-when-he-sold-to-ai-agents/). Read the publisher's interview transcript; focused on plateau, interface choice, documentation and attribution.

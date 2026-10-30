@@ -258,6 +258,22 @@
       "summary": "Adam says his approach evolved from ASO into broader experimentation, with many attempts failing and occasional useful discoveries. The practical takeaway is to follow evidence and maintain a learning loop rather than claiming a permanently solved marketing formula.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-10-19"
+    },
+    {
+      "id": "depth-2619cb76e5f5",
+      "title": "Adam Lyttle: acquisition was working; monetization was not",
+      "url": "https://launchedfm.com/episode/86-swipe-the-cat-adam-lyttle",
+      "topics": [
+        "founder failure",
+        "ASO",
+        "conversion",
+        "portfolio building"
+      ],
+      "summary": "In the publisher transcript, Lyttle describes returning to app development after his agency collapsed, initially using a monthly shipping cadence to learn and create. Later he recognized that App Store discovery and usage were already working while monetization lagged. A paywall change accompanied a large reported revenue increase. The interview supports diagnosing an existing funnel before chasing more traffic, but the before-and-after account does not independently establish causality or specify a universal paywall design. His portfolio approach grew from personal circumstances and repeated practice, not a guaranteed launch formula.",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "publishedAt": "2026-02-25"
     }
   ]
 }

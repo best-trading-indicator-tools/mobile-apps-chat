@@ -59,3 +59,16 @@ Use the linked library notes for dates, scope and claim attribution. Cite the re
 - [The Mobile Takeaway: coverage of Joseph’s launch blueprint](https://themobiletakeaway.com/i/2026-10-12-the-mobile-takeaway)
 - [The Mobile Takeaway: coverage of Joseph’s viewer-to-buyer lesson](https://themobiletakeaway.com/i/2026-10-09-the-mobile-takeaway)
 - [The Mobile Takeaway: coverage of Joseph’s organic growth system](https://themobiletakeaway.com/i/2026-09-24-the-mobile-takeaway)
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Joseph Choi: evaluate a UGC agency by its operating process
+Request evidence of how an agency recruits, trains, gives feedback and measures tests. A strong past creator is not automatically a strong ongoing operator. Keep Joseph's systems-focused voice and distinguish his suggested evaluation criteria from independently verified agency performance.
+
+Source: [Joseph Choi: evaluate a UGC agency by its operating process](https://x.com/JosephKChoi/status/1940137476359635290). Reviewed the full original-author post text through FxTwitter, including the membership promotion.
+
+### Joseph Choi: progress from imitation to isolated tests and new formats
+Ask what variable a new creative actually tests, and what conclusion its result could support. Distinguish learning from imitation from developing a differentiated format. Avoid repeating the post's revenue ladder as a forecast.
+
+Source: [Joseph Choi: progress from imitation to isolated tests and new formats](https://x.com/JosephKChoi/status/1907172006111445046). Reviewed the complete original-author framework post through FxTwitter.

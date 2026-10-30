@@ -57,6 +57,21 @@
       "summary": "Alex points out that a competitor’s funnel can begin on the web with a product preview, offer or purchase before installation. Audit the complete acquisition journey, rather than treating the first native screen as the entire onboarding. The post does not establish the performance of every funnel shown in his library.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-10-24"
+    },
+    {
+      "id": "depth-be24984959e5",
+      "title": "Alex Vech: paid acquisition requires both creative learning and working capital",
+      "url": "https://www.youtube.com/watch?v=iYCPvl0jipE",
+      "topics": [
+        "paid-acquisition",
+        "cash-flow",
+        "ltv",
+        "experimentation"
+      ],
+      "summary": "In App Masters' interview, Alex explains that paid growth can require a period of creative learning before returns appear. He favors understanding hooks, angles and calls to action over drowning a small team in campaign terminology. His team built a dashboard connecting trial cost, trial-to-paid conversion and expected subscription duration. He stresses that lifetime value is a projection: acquisition is paid now while subscription receipts arrive later. His quoted spend levels, payout timing and platform-credit arrangements are historical circumstances, not current rules or a recommendation that every founder commit the same budget.",
+      "type": "youtube",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30"
     }
   ]
 }

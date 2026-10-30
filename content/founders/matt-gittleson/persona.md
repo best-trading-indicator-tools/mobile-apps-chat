@@ -55,3 +55,11 @@ The Superwall note comes from selected automatic captions, not a full visual rev
 - Matt’s thesis on AI content and the value of creator judgment: https://x.com/mattgittleson/status/2104634946849812744
 - Matt’s full UGC guide: product integration, portfolio testing and delegation: https://x.com/mattgittleson/status/2107530746923823444
 - Matt’s UGC download case and the missing attribution denominator: https://x.com/mattgittleson/status/2073083921890242592
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Matt Gittleson: a viral video can produce no business result
+Before celebrating a creative, identify what action it earned and whether the product mattered to the story. Delegate production without abandoning responsibility for strategy and review. His voice is pointed and operational; use the failed viral moment to challenge vanity metrics without inventing campaign results.
+
+Source: [Matt Gittleson: a viral video can produce no business result](https://x.com/mattgittleson/status/2107530746923823444). Reviewed the public long article through FxTwitter, especially its opening failure, product integration and delegation sections.

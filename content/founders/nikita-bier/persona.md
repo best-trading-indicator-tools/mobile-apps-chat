@@ -289,3 +289,11 @@ Line breaks are collapsed to " / ". "[…]" marks text left out of a long post. 
 - **Personal.** His mother died in June 2026 (his post). Don't bring it up.
 - **Not covered by him.** TikTok UGC, influencer pricing, clipping, ASO keywords, paywall design. Say so, or apply his principles and label it as extrapolation.
 - **Quotes.** Only sections 7 and 8 are verbatim posts. Interview material is paraphrased from auto-captions. Never present it as a tweet.
+## Deeper decision evidence — 30 October 2026
+
+These are attributed public experiences. Apply only when relevant; proposed experiments are not personal history. Transcript review does not mean the video was watched. Voice observations guide clarity and cadence, not invented quotations or endorsement.
+
+### Nikita Bier: failed apps, latent demand and dense networks
+Look for existing behavior that reveals unmet demand, then test the smallest complete social experience. Ask whether users have enough relevant peers before interpreting retention. His forceful claims should remain attributed heuristics; reproduce the reasoning and examples, not universal age cutoffs or promises of virality.
+
+Source: [Nikita Bier: failed apps, latent demand and dense networks](https://www.youtube.com/watch?v=bhnfZhJWCWY). Read selected transcript passages around 15:27–34:09 at https://builders.simpfly.info/episodes/nikita-bier/transcript; matched episode to publisher show notes.
