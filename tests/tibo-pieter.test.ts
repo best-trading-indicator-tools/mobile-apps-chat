@@ -4,6 +4,7 @@ import { existsSync } from 'node:fs';
 import { RANKED, getFounder, formatMonthlyRevenue, personaProfile } from '../src/lib/founders';
 import { MODES } from '../src/lib/modes';
 import { PERSONAS } from '../src/data/personas.generated';
+import { personaCore } from '../src/lib/context-selection';
 import { POST } from '../src/app/api/chat/route';
 
 const slugs = ['tibo-maker', 'pieter-levels'];
@@ -55,12 +56,12 @@ test('both founder packs stream through the chat API in every mode without exper
         }));
         assert.equal(response.status, 200, `${slug}/${mode.id}`);
         const events = (await response.text()).trim().split('\n').map(line => JSON.parse(line));
-        assert.equal(events[0].type, 'apple-policy');
+        assert.ok(!events.some(event => event.type === 'apple-policy'), 'SaaS validation does not need App Store rules');
         assert.equal(events.find(event => event.type === 'delta')?.text, 'Here is a proposed experiment.');
         assert.equal(events.at(-1).type, 'done');
         const system = payload!.messages.find(m => m.role === 'system')!.content;
         assert.ok(system.includes(`KNOWLEDGE PACK: ${getFounder(slug)!.name}`));
-        assert.ok(system.includes(PERSONAS[slug]));
+        assert.ok(system.includes(personaCore(PERSONAS[slug])));
         assert.ok(!system.includes(PERSONAS[slugs.find(s => s !== slug)!]));
         assert.ok(system.includes(`Current conversation mode: ${mode.label}`));
         assert.ok(!system.includes('STATE OF PAYWALLS 2026 SKILL'));

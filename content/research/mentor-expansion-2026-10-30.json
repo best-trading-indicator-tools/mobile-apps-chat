@@ -1,0 +1,384 @@
+{
+  "checkedAt": "2026-10-30",
+  "scope": "Six additional personas; existing Matt Epstein retained and refreshed separately.",
+  "method": "Read original public company/investor pages, authored posts and published interviews. Episode descriptions and indexed profile excerpts are explicitly labeled curated. No full source videos or private material reviewed.",
+  "revenue": "The user-supplied $1M/$15M/$7M/$3M figures were discovery leads, not copied into verified revenue badges.",
+  "personas": [
+    {
+      "slug": "david-park",
+      "sources": [
+        {
+          "id": "influencer-portfolio",
+          "title": "David Park on niche products, retention and influencer partnerships",
+          "url": "https://sacra.com/research/david-park-jenni-ai-prosumer-gen-ai/",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "influencer",
+            "creator",
+            "acquisition",
+            "retention",
+            "positioning",
+            "SaaS"
+          ],
+          "summary": "In this April 2024 interview, Park describes a writing assistant specialized for academic work. His influencer approach starts with creators followed by existing users, tests a portfolio of partnerships, and evaluates conversions rather than follower counts or views. He discusses tailored outreach, incentive alignment, repeat collaborations and handing off a documented process. He links retention to recurring product value. These are historical practices and self-reports, not proof of a universal conversion lift or current churn.",
+          "publishedAt": "2024-04-26"
+        },
+        {
+          "id": "jenni-product",
+          "title": "Jenni’s current research product and team",
+          "url": "https://jenni.ai/about",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "AI",
+            "product",
+            "positioning",
+            "research"
+          ],
+          "summary": "Jenni’s official page identifies David Park as CEO and positions the product around reducing research and academic-writing friction. Its stated values include lean execution and evidence-led decisions. Product marketing establishes the company’s own positioning, not independent proof of research quality, user outcomes or David’s personal writing habits."
+        },
+        {
+          "id": "digital-science-acquisition",
+          "title": "Digital Science announces the Jenni AI acquisition",
+          "url": "https://www.digital-science.com/press-releases/digital-science-acquires-jenni-ai/",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "exit",
+            "acquisition",
+            "AI",
+            "product",
+            "research"
+          ],
+          "summary": "Digital Science announced the acquisition on October 29, 2026. The buyer says Jenni will remain a standalone product with its existing name, team, pricing and plans, and plans integration with Dimensions research data. The announcement quotes Park on assisting researchers and identifies him and Henry Mao as founders. No purchase price or personal proceeds are disclosed; do not invent a valuation or treat user counts as paying subscribers.",
+          "publishedAt": "2026-10-29"
+        }
+      ]
+    },
+    {
+      "slug": "matt-gittleson",
+      "sources": [
+        {
+          "id": "citesure-jenni",
+          "title": "Matt announces CiteSure’s acquisition and Jenni UGC work",
+          "url": "https://www.linkedin.com/posts/matthew-gittleson_202526-update-i-became-an-exited-founder-activity-7415022463933186048-O42W",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "Jenni",
+            "UGC",
+            "founder",
+            "exit",
+            "creator"
+          ],
+          "summary": "Gittleson’s own update says Jenni AI acquired his bootstrapped AI education product CiteSure and describes working with David Park’s team on its UGC program. View and CPM figures in the post are his claims, not audited incremental revenue. The post does not establish the acquisition price."
+        },
+        {
+          "id": "hardlaunch-program",
+          "title": "HardLaunch’s creator program and measurement",
+          "url": "https://hardlaunch.com/",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "UGC",
+            "creator",
+            "coaching",
+            "product demo",
+            "installs",
+            "measurement"
+          ],
+          "summary": "HardLaunch describes creator selection for each product, a dedicated campaign manager, weekly coaching, daily draft review and ongoing format iteration. It emphasizes including the product in creator content and choosing a business KPI such as installs, signups or mindshare. Anonymous case studies report views, installs and revenue as different outcomes. They are company claims and do not isolate causality. Do not turn its reported CPM or CPI into a benchmark or copy its comment-seeding claims into deceptive social proof."
+        },
+        {
+          "id": "hardlaunch-launch",
+          "title": "Matt’s HardLaunch announcement and public video transcript",
+          "url": "https://www.linkedin.com/posts/matthew-gittleson_incredibly-proud-to-announce-that-hardlaunch-activity-7470502963137048577-MxHU",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "distribution",
+            "UGC",
+            "operations",
+            "automation"
+          ],
+          "summary": "In his announcement and accompanying public transcript, Matt frames content volume and distribution operations as the bottleneck after content creation. He distinguishes the Jenni experience from HardLaunch’s own business. The service’s ARR claim is not Jenni revenue or personal income. The transcript is evidence of his stated positioning, not a complete video review or endorsement of automated account creation."
+        },
+        {
+          "id": "superwall-description",
+          "title": "Superwall interview: creator selection and training (episode description)",
+          "url": "https://open.spotify.com/episode/1J1lAyWp8VY84iMMfwuA4B",
+          "type": "article",
+          "evidence": "curated",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "creator hiring",
+            "UGC",
+            "coaching",
+            "camera charisma"
+          ],
+          "summary": "The publisher’s episode description explains that Matt recruited for camera charisma in beauty and lifestyle niches and trained creators rather than choosing only large follower counts. It describes a growing creator program and learning through repeated attempts. Only the publicly indexed episode description was reviewed, not the full 57-minute interview; do not invent detailed quotes, compensation terms or an exact training curriculum.",
+          "publishedAt": "2025-12-30"
+        }
+      ]
+    },
+    {
+      "slug": "jake-motyl",
+      "sources": [
+        {
+          "id": "campus-two-layer",
+          "title": "Jake’s campus activation and ambassador approach",
+          "url": "https://www.netinfluencer.com/how-campuslaunch-turns-sororities-into-brand-distribution-networks-for-gen-z/",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "campus",
+            "sorority",
+            "launch",
+            "ambassador",
+            "community",
+            "content"
+          ],
+          "summary": "In this September 2026 interview, Motyl describes combining an event people want to attend with a content engine: a central hero video plus surrounding reactions and behind-the-scenes posts. He links activations to ongoing ambassadors and stresses brand-community fit and unscripted participation. His examples concern consumer brands and do not prove equivalent app conversion. Campaign volumes and results are attributed accounts, not a universal prescription or independent revenue audit.",
+          "publishedAt": "2026-09-14"
+        },
+        {
+          "id": "campus-company",
+          "title": "CampusLaunch’s official company profile",
+          "url": "https://www.linkedin.com/company/campuslaunchhq",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "campus",
+            "sorority",
+            "operations",
+            "marketing"
+          ],
+          "summary": "The company profile identifies CampusLaunch as a New York marketing business specializing in campus and sorority marketing, and names Jake Motyl among its team. Public hiring includes campaign management and creative production, consistent with an operational service. No annual revenue figure is established by this profile."
+        },
+        {
+          "id": "jake-background",
+          "title": "Jake Motyl’s professional profile",
+          "url": "https://www.linkedin.com/in/jake-motyl",
+          "type": "article",
+          "evidence": "curated",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "campus",
+            "community",
+            "founder"
+          ],
+          "summary": "The publicly indexed profile identifies Motyl with CampusLaunch and describes placing brands inside student communities. It records USC education and earlier finance-related work. This is identity and scope context, not evidence that a particular community endorses him or that any campaign will produce a financial return."
+        }
+      ]
+    },
+    {
+      "slug": "oliver-brocato",
+      "sources": [
+        {
+          "id": "bustem-identity",
+          "title": "Bustem’s Oliver Brocato profile",
+          "url": "https://bustem.com/about/oliver",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "brand protection",
+            "copycat",
+            "founder",
+            "product"
+          ],
+          "summary": "Bustem identifies Brocato as founder and CEO and describes his earlier consumer-brand and StudyBuddy experience. It positions Bustem as combining detection technology with human enforcement. This supports product and career context; the site’s business-performance statements are company claims, not audited revenue or legal findings."
+        },
+        {
+          "id": "outcomes-over-dashboard",
+          "title": "Oliver on turning detection into a customer outcome",
+          "url": "https://joinhampton.com/blog/oliver-brocato-bustem",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "validation",
+            "service",
+            "pricing",
+            "retention",
+            "B2B",
+            "operations"
+          ],
+          "summary": "In the Hampton interview, Brocato says an early dashboard attracted little use from invited founders, leading to a service that handled the problem for them. He describes rebuilding operations after growing too quickly and experimenting with payment tied to confirmed takedowns. He credits founder content, referrals and customer responsiveness. These are historical self-reports, not current contract terms, guaranteed ROI or a legal template."
+        },
+        {
+          "id": "threat-surfaces",
+          "title": "Oliver’s public lessons on copycat detection",
+          "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_bustem-dmca-takedown-brand-protection-activity-7436817346335436800-y8ZG",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "copycat",
+            "brand protection",
+            "evidence",
+            "impersonation",
+            "reporting"
+          ],
+          "summary": "Brocato describes multiple threat surfaces, including copied creative, cloned sites, impersonation and marketplace listings. He argues that one reporting method does not fit every problem and mentions platform, hosting and registrar processes. The post is founder perspective, not legal authority. A report needs substantiated ownership and a relevant violation; lawful competition alone is not grounds for removal."
+        },
+        {
+          "id": "operating-bottleneck",
+          "title": "Oliver on hiring to solve an operational bottleneck",
+          "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-wired-thousands-of-dollars-into-my-company-activity-7501313073966632960-vZJT",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "hiring",
+            "operations",
+            "cash flow",
+            "service"
+          ],
+          "summary": "Brocato recounts hiring technical help when his early enforcement process had a low success rate. He frames it as a cash-flow tradeoff made to repair delivery. The reported revenue, profit and later growth are his narrative; the useful question is which bottleneck limits the customer outcome, not whether another founder should copy the same spending decision."
+        }
+      ]
+    },
+    {
+      "slug": "shamus-madan",
+      "sources": [
+        {
+          "id": "dealroom-method",
+          "title": "Dealroom’s interview-to-content workflow",
+          "url": "https://dealroom.media/",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "copywriting",
+            "LinkedIn",
+            "interviews",
+            "voice",
+            "pipeline"
+          ],
+          "summary": "Dealroom describes a four-stage service: interview founders for ideas, write in their voice, publish and track post performance, and connect relevant attention to pipeline. Its positioning is B2B LinkedIn content, not generic virality. Displayed client results and revenue generated for clients should not be relabeled as the agency’s annual revenue."
+        },
+        {
+          "id": "six-posts",
+          "title": "Shamus’s authored breakdown of LinkedIn posts and referrals",
+          "url": "https://www.linkedin.com/pulse/i-closed-12m-business-from-six-linkedin-posts-shamus-madan-nu4sc",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "copywriting",
+            "hooks",
+            "LinkedIn",
+            "voice memo",
+            "AI writing",
+            "referrals"
+          ],
+          "summary": "In this July 30, 2026 article, Madan describes combining an emotionally meaningful hook, credible specifics and a useful implication for the reader. He emphasizes delivering on the hook quickly and sustaining interest through the body. He describes recording a voice memo, using AI for a draft and editing the hook himself, alongside authorized referral posts. Revenue and attribution are self-reported and internally mix different measures; do not turn the headline into an audited ARR badge or promise.",
+          "publishedAt": "2026-07-30"
+        },
+        {
+          "id": "content-interview",
+          "title": "Shamus on LinkedIn acquisition (publisher episode notes)",
+          "url": "https://www.buzzsprout.com/1966570/episodes/19528560-the-new-york-post-called-him-a-gen-z-digital-mogul-shamus-madan?t=0",
+          "type": "article",
+          "evidence": "curated",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "LinkedIn",
+            "copywriting",
+            "client acquisition",
+            "AI"
+          ],
+          "summary": "The publisher’s episode notes cover inbound acquisition, founder networks, content formats and how AI changes writing work. The timestamps distinguish LinkedIn client acquisition from general entrepreneurship. Only the notes were reviewed, not the entire recording; they do not establish a daily-posting rule as optimal or support verbatim interview quotations."
+        }
+      ]
+    },
+    {
+      "slug": "david-im",
+      "sources": [
+        {
+          "id": "sume-founder",
+          "title": "Founders, Inc. on Sume’s founder team and positioning",
+          "url": "https://f.inc/portfolio/sume/",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "AI",
+            "positioning",
+            "pricing",
+            "workflow",
+            "retention"
+          ],
+          "summary": "Sume’s investor identifies David Im and Chase Huh as founders and describes low-markup model access as an entry point toward an ad-production workflow. It frames customer context and repeated workflow use as a longer-term source of value. This is the investor’s description, not independent confirmation of every competitor price or evidence that switching costs already guarantee retention."
+        },
+        {
+          "id": "fast-experiments",
+          "title": "Sume founders on rapid experiments and customer focus",
+          "url": "https://www.eomag.io/article/sume-david-chase",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "growth",
+            "experiment",
+            "shipping",
+            "validation",
+            "customer"
+          ],
+          "summary": "In a joint interview, David describes short build-and-launch cycles informed by an initial understanding of the customer. The article distinguishes David’s statements from Chase’s and describes learning to constrain their rapid experimentation. Treat the sprint length as an example of their working style, not a universal rule or justification to skip reliability and user feedback."
+        },
+        {
+          "id": "sume-pricing-position",
+          "title": "Sume’s current comparative product positioning",
+          "url": "https://www.sume.com/",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "pricing",
+            "challenger",
+            "comparison",
+            "video",
+            "AI"
+          ],
+          "summary": "The official homepage positions Sume against Higgsfield and emphasizes model access, remix workflows and a low starting spend. These are Sume’s own marketing claims. Comparisons need current official rate cards, matching models, duration, resolution and billing terms; do not treat cheaper as proof of better output or repeat the claim as an independent benchmark."
+        },
+        {
+          "id": "early-launches",
+          "title": "David’s early launch account, reposted by Sume",
+          "url": "https://www.linkedin.com/company/sumelabs",
+          "type": "article",
+          "evidence": "verified",
+          "checkedAt": "2026-10-30",
+          "topics": [
+            "launch",
+            "growth",
+            "audience",
+            "activation",
+            "AI"
+          ],
+          "summary": "Sume’s company page republishes David’s account of early avatar and Clawra launches. He describes shipping quickly, social discovery and a largely developer audience, then the challenge of reaching less technical users. Adoption and impression counts are self-reports. The practical distinction is between initial distribution and making a product accessible to its intended customer."
+        }
+      ]
+    }
+  ],
+  "portraits": {
+    "david-park": "https://unavatar.io/twitter/Davidjpark96",
+    "david-im": "https://framerusercontent.com/images/S3Zfmd3TJBKoelkQOLILgur4Dis.jpeg?width=800&height=800",
+    "oliver-brocato": "https://framerusercontent.com/images/1k79I2zlGAOoZy6kZCEMRTHUgY.png?height=717&width=704",
+    "matt-gittleson": "https://pbs.twimg.com/profile_images/1950204404755296256/CKtgdyAt_400x400.jpg",
+    "jake-motyl": "https://unavatar.io/twitter/jakewilliammo",
+    "shamus-madan": "https://unavatar.io/twitter/shamusmadan"
+  },
+  "portraitNotes": "Company/team and investor portraits where available. Matt: original X syndication user profile. David Park, Jake and Shamus: public X avatars retrieved through unavatar; not AI-generated."
+}

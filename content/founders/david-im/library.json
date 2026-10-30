@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "sume-founder",
+      "title": "Founders, Inc. on Sume’s founder team and positioning",
+      "url": "https://f.inc/portfolio/sume/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "AI",
+        "positioning",
+        "pricing",
+        "workflow",
+        "retention"
+      ],
+      "summary": "Sume’s investor identifies David Im and Chase Huh as founders and describes low-markup model access as an entry point toward an ad-production workflow. It frames customer context and repeated workflow use as a longer-term source of value. This is the investor’s description, not independent confirmation of every competitor price or evidence that switching costs already guarantee retention."
+    },
+    {
+      "id": "fast-experiments",
+      "title": "Sume founders on rapid experiments and customer focus",
+      "url": "https://www.eomag.io/article/sume-david-chase",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "growth",
+        "experiment",
+        "shipping",
+        "validation",
+        "customer"
+      ],
+      "summary": "In a joint interview, David describes short build-and-launch cycles informed by an initial understanding of the customer. The article distinguishes David’s statements from Chase’s and describes learning to constrain their rapid experimentation. Treat the sprint length as an example of their working style, not a universal rule or justification to skip reliability and user feedback."
+    },
+    {
+      "id": "sume-pricing-position",
+      "title": "Sume’s current comparative product positioning",
+      "url": "https://www.sume.com/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "pricing",
+        "challenger",
+        "comparison",
+        "video",
+        "AI"
+      ],
+      "summary": "The official homepage positions Sume against Higgsfield and emphasizes model access, remix workflows and a low starting spend. These are Sume’s own marketing claims. Comparisons need current official rate cards, matching models, duration, resolution and billing terms; do not treat cheaper as proof of better output or repeat the claim as an independent benchmark."
+    },
+    {
+      "id": "early-launches",
+      "title": "David’s early launch account, reposted by Sume",
+      "url": "https://www.linkedin.com/company/sumelabs",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "launch",
+        "growth",
+        "audience",
+        "activation",
+        "AI"
+      ],
+      "summary": "Sume’s company page republishes David’s account of early avatar and Clawra launches. He describes shipping quickly, social discovery and a largely developer audience, then the challenge of reaching less technical users. Adoption and impression counts are self-reports. The practical distinction is between initial distribution and making a product accessible to its intended customer."
+    }
+  ]
+}

@@ -113,7 +113,7 @@ for(const provider of ['anthropic','openai','deepseek','gemini','grok'] as const
  });
 }
 
-test('screenshots and text-only chats both receive secondary paywall context without changing persona',async()=>{
+test('paywall screenshots and text-only pricing questions receive secondary context without changing persona',async()=>{
  const original=globalThis.fetch;let payload='';
  globalThis.fetch=async(_url,init)=>{
   payload=String(init?.body);
@@ -121,7 +121,7 @@ test('screenshots and text-only chats both receive secondary paywall context wit
  };
  try {
   for(const images of [[image],undefined]) {
-   const response=await POST(request({provider:'deepseek',model:'deepseek-flash',slug:'marc-louvion',mode:'roast',messages:[{role:'user',content:'What should I change?',images}]}));
+   const response=await POST(request({provider:'deepseek',model:'deepseek-flash',slug:'marc-louvion',mode:'roast',messages:[{role:'user',content:'What should I change about my subscription pricing?',images}]}));
    assert.equal(response.status,200);await response.text();
    assert.ok(payload.includes('SHARED PAYWALL BACKGROUND'));
    assert.ok(payload.includes('documented expertise and approach lead recommendations'));

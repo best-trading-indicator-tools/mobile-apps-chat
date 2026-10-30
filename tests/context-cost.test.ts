@@ -58,11 +58,11 @@ test('selected Apple rules retain parents, storefront exceptions, deletion and d
 });
 
 test('OpenAI explicit cache ends before changing context, while answer model stays selected', async () => {
-  const original = globalThis.fetch; const sent: Record<string, any>[] = [];
+  const original = globalThis.fetch; const sent: { model: string; store: boolean; instructions: string; prompt_cache_options?: object; input: { content: { prompt_cache_breakpoint: { mode: string } }[] }[] }[] = [];
   globalThis.fetch = async (_url, init) => { sent.push(JSON.parse(String(init?.body))); return events(); };
   try {
     for (const context of ['Evidence A / checked yesterday', 'Evidence B / checked today']) {
-      for await (const _ of streamChat('openai', { apiKey: 'synthetic', model: 'gpt-6-astra', persona: 'Stable persona', context, mode: 'Normal', effort: 'low', messages: [{ role: 'user', content: context }] })) { /* consume */ }
+      for await (const event of streamChat('openai', { apiKey: 'synthetic', model: 'gpt-6-astra', persona: 'Stable persona', context, mode: 'Normal', effort: 'low', messages: [{ role: 'user', content: context }] })) { void event; }
     }
     assert.deepEqual(sent[0].input[0], sent[1].input[0]);
     assert.deepEqual(sent[0].prompt_cache_options, { mode: 'explicit', ttl: '30m' });
@@ -71,14 +71,14 @@ test('OpenAI explicit cache ends before changing context, while answer model sta
     assert.equal(sent[0].model, 'gpt-6-astra');
     assert.equal(sent[0].store, false);
     assert.equal(JSON.stringify(sent[0]).match(/prompt_cache_breakpoint/g)?.length, 1);
-    for await (const _ of streamChat('openai', { apiKey: 'synthetic', model: 'gpt-5.2', persona: 'Stable persona', context: 'Relevant context', mode: 'Normal', effort: 'low', messages: [{ role: 'user', content: 'Hi' }] })) { /* consume */ }
+    for await (const event of streamChat('openai', { apiKey: 'synthetic', model: 'gpt-5.2', persona: 'Stable persona', context: 'Relevant context', mode: 'Normal', effort: 'low', messages: [{ role: 'user', content: 'Hi' }] })) { void event; }
     assert.equal(sent[2].prompt_cache_options, undefined);
     assert.ok(sent[2].instructions.includes('Relevant context'));
   } finally { globalThis.fetch = original; }
 });
 
 test('OpenAI title and search endpoints force Luna without expensive fallback', async () => {
-  const original = globalThis.fetch; const sent: Record<string, any>[] = [];
+  const original = globalThis.fetch; const sent: { model: string }[] = [];
   globalThis.fetch = async (_url, init) => { sent.push(JSON.parse(String(init?.body))); return events(); };
   try {
     const response = await title(request({ provider: 'openai', model: 'gpt-6-astra', messages: [{ role: 'user', content: 'How should I price annual subscriptions?' }, { role: 'assistant', content: 'Test pricing with revenue guardrails.' }] }, 'synthetic'));

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "dealroom-method",
+      "title": "Dealroom’s interview-to-content workflow",
+      "url": "https://dealroom.media/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "copywriting",
+        "LinkedIn",
+        "interviews",
+        "voice",
+        "pipeline"
+      ],
+      "summary": "Dealroom describes a four-stage service: interview founders for ideas, write in their voice, publish and track post performance, and connect relevant attention to pipeline. Its positioning is B2B LinkedIn content, not generic virality. Displayed client results and revenue generated for clients should not be relabeled as the agency’s annual revenue."
+    },
+    {
+      "id": "six-posts",
+      "title": "Shamus’s authored breakdown of LinkedIn posts and referrals",
+      "url": "https://www.linkedin.com/pulse/i-closed-12m-business-from-six-linkedin-posts-shamus-madan-nu4sc",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "copywriting",
+        "hooks",
+        "LinkedIn",
+        "voice memo",
+        "AI writing",
+        "referrals"
+      ],
+      "summary": "In this July 30, 2026 article, Madan describes combining an emotionally meaningful hook, credible specifics and a useful implication for the reader. He emphasizes delivering on the hook quickly and sustaining interest through the body. He describes recording a voice memo, using AI for a draft and editing the hook himself, alongside authorized referral posts. Revenue and attribution are self-reported and internally mix different measures; do not turn the headline into an audited ARR badge or promise.",
+      "publishedAt": "2026-07-30"
+    },
+    {
+      "id": "content-interview",
+      "title": "Shamus on LinkedIn acquisition (publisher episode notes)",
+      "url": "https://www.buzzsprout.com/1966570/episodes/19528560-the-new-york-post-called-him-a-gen-z-digital-mogul-shamus-madan?t=0",
+      "type": "article",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "LinkedIn",
+        "copywriting",
+        "client acquisition",
+        "AI"
+      ],
+      "summary": "The publisher’s episode notes cover inbound acquisition, founder networks, content formats and how AI changes writing work. The timestamps distinguish LinkedIn client acquisition from general entrepreneurship. Only the notes were reviewed, not the entire recording; they do not establish a daily-posting rule as optimal or support verbatim interview quotations."
+    }
+  ]
+}

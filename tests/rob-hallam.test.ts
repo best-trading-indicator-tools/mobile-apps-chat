@@ -71,7 +71,8 @@ test('Rob text, image and video chats preserve X expertise, all modes and shared
       assert.ok(!events.some(event => event.type === 'apple-policy'), 'an X post review is not an App Store topic');
       assert.equal(events.at(-1).type, 'done');
       const system = payload!.messages.filter(m => m.role === 'system').map(m => m.content).join('\n');
-      for (const term of ['KNOWLEDGE PACK: Rob Hallam', 'Your specialty is X growth, attention and virality', `Current conversation mode: ${mode.label}`, 'No guaranteed virality', 'no continuous video playback, audio listening, browsing', 'Apple guideline constraints take precedence', 'Do not name, link or cite Adapty, State of Paywalls', '<followups>']) assert.ok(system.includes(term), term);
+      for (const term of ['KNOWLEDGE PACK: Rob Hallam', 'Your specialty is X growth, attention and virality', `Current conversation mode: ${mode.label}`, 'No guaranteed virality', 'no continuous video playback, audio listening, browsing', 'Apple guideline constraints take precedence', '<followups>']) assert.ok(system.includes(term), term);
+      assert.equal(system.includes('SHARED PAYWALL BACKGROUND'), 'images' in attachment || 'video' in attachment, 'text-only X launch copy skips secondary paywall data');
       assert.ok(!system.includes('You are the Adapty Paywall Roaster'));
       assert.ok(!system.includes('Your specialty is launch videos'));
       if ('images' in attachment || 'video' in attachment) {

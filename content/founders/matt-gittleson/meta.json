@@ -1,0 +1,58 @@
+{
+  "name": "Matt Gittleson",
+  "headline": "Jenni AI & HardLaunch · UGC systems that convert",
+  "bio": "Built UGC at Jenni AI and now builds HardLaunch. Focus on creator selection, product-led video formats, coaching, campaign operations and measuring qualified demand.",
+  "apps": [
+    {
+      "name": "Jenni AI",
+      "note": "UGC experience"
+    },
+    {
+      "name": "HardLaunch"
+    },
+    {
+      "name": "CiteSure",
+      "note": "Acquired by Jenni AI"
+    }
+  ],
+  "tags": [
+    "UGC operations",
+    "Creator coaching",
+    "Product demos",
+    "Organic growth",
+    "Campaign measurement"
+  ],
+  "starters": [
+    "Help me build my first repeatable UGC program.",
+    "What should I look for when hiring creators beyond follower count?",
+    "Review whether this video makes the product worth trying.",
+    "How should I coach a creator whose first videos are underperforming?",
+    "Design a weekly creative review and reporting process.",
+    "My UGC gets views but no installs. What would you diagnose first?"
+  ],
+  "mrr": null,
+  "exit": null,
+  "revenueNote": "Included for relevant public experience. No audited current revenue badge is assigned; views, ARR, annual revenue, pipeline, client results and personal income are different measures.",
+  "sources": [
+    {
+      "title": "Matt announces CiteSure’s acquisition and Jenni UGC work",
+      "url": "https://www.linkedin.com/posts/matthew-gittleson_202526-update-i-became-an-exited-founder-activity-7415022463933186048-O42W",
+      "type": "article"
+    },
+    {
+      "title": "HardLaunch’s creator program and measurement",
+      "url": "https://hardlaunch.com/",
+      "type": "article"
+    },
+    {
+      "title": "Matt’s HardLaunch announcement and public video transcript",
+      "url": "https://www.linkedin.com/posts/matthew-gittleson_incredibly-proud-to-announce-that-hardlaunch-activity-7470502963137048577-MxHU",
+      "type": "article"
+    },
+    {
+      "title": "Superwall interview: creator selection and training (episode description)",
+      "url": "https://open.spotify.com/episode/1J1lAyWp8VY84iMMfwuA4B",
+      "type": "article"
+    }
+  ]
+}

@@ -1,6 +1,9 @@
 import type { Founder } from "./founders";
 
 export const PERSONA_TOPICS = [
+  { id: "campus", label: "Campus & community launches", keywords: "campus sorority college ambassador activation experiential" },
+  { id: "brand-protection", label: "Copycats & brand protection", keywords: "copycat counterfeit impersonation stolen assets brand protection takedown" },
+  { id: "copywriting", label: "Copywriting & LinkedIn", keywords: "copywriting linkedin ghostwriting founder story pipeline hooks" },
   { id: "app-review", label: "App Review & guidelines", keywords: "apple ios app store review compliance rejection termination privacy guidelines" },
   { id: "build", label: "Validate & build", keywords: "idea validation mvp coding shipping bootstrapping" },
   { id: "paywalls", label: "Paywalls & pricing", keywords: "monetization subscriptions conversion ab tests pricing paywall onboarding" },
@@ -20,6 +23,12 @@ type Discovery = { topics: TopicId[]; products: ProductFocus[]; bestFor: string;
 // Editorial matches to the existing research packs, not inferred from revenue or fame.
 // Multiple product focuses mean the persona has relevant material for either.
 export const PERSONA_DISCOVERY: Record<string, Discovery> = {
+  "david-park": { topics: ["creators", "organic", "retention", "build"], products: ["saas", "mobile"], bestFor: "Find audience-fit influencers, measure conversion, and build an AI product around a specific recurring need.", aliases: ["Davidjpark96", "Jenni", "Jenni AI", "Jenny AI", "Digital Science"] },
+  "matt-gittleson": { topics: ["creators", "organic", "operations"], products: ["mobile", "saas"], bestFor: "Build a repeatable UGC program with creator selection, coaching, product demos and campaign measurement.", aliases: ["mattgittleson", "Matthew Gittleson", "Jenni UGC", "HardLaunch", "CiteSure"] },
+  "jake-motyl": { topics: ["campus", "launch", "creators", "organic"], products: ["mobile", "saas"], bestFor: "Assess campus fit and plan sorority activations, community experiences and ambassador programs.", aliases: ["jakewilliammo", "CampusLaunch", "sorority launches", "college marketing", "Hook Street Media"] },
+  "oliver-brocato": { topics: ["brand-protection", "build", "operations", "organic"], products: ["mobile", "saas"], bestFor: "Organize evidence of copied assets or impersonation, and build a service around a real customer outcome.", aliases: ["oliverbrocato", "Bustem", "Tabs", "StudyBuddy", "copycat takedown"] },
+  "shamus-madan": { topics: ["copywriting", "organic", "launch"], products: ["saas", "mobile"], bestFor: "Write credible founder stories and sharper LinkedIn hooks that connect audience attention to qualified pipeline.", aliases: ["shamusmadan", "Dealroom Media", "Clock Speed", "ghostwriting", "copy writing"] },
+  "david-im": { topics: ["build", "launch", "organic", "retention"], products: ["saas", "mobile"], bestFor: "Test challenger positioning, AI-product demos and growth experiments that lead to recurring workflow value.", aliases: ["davidim", "David lm", "Sume", "sumelabs", "Clawra", "growth hacker", "Higgsfield alternative"] },
   adapty: { topics: ["paywalls"], products: ["mobile"], bestFor: "Review a paywall screenshot, compare benchmarks, and choose your next A/B test." },
   "adapty-subscriptions": { topics: ["paywalls", "retention", "ads"], products: ["mobile"], bestFor: "Benchmark subscription pricing, trials, churn and refunds, or model LTV, CAC and acquisition payback.", aliases: ["Adapty subscriptions report", "State of In-App Subscriptions 2026", "iOS monetization expert", "growth expert"] },
   "apple-reviewer": { topics: ["app-review", "paywalls", "build"], products: ["mobile"], bestFor: "Check app concepts, screenshots, store assets, privacy and rejection notices against Apple's official guidelines.", aliases: ["apple reviewer", "app store review", "account termination", "compliance"] },

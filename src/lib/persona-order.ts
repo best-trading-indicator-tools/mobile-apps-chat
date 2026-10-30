@@ -7,6 +7,7 @@ export const RECOGNITION_ORDER = [
   "marc-louvion",
   "tibo-maker",
   "roy-lee",
+  "david-park",
   "zach-yadegari",
   "blake-anderson",
   "matt-moss",
@@ -25,8 +26,13 @@ export const RECOGNITION_ORDER = [
   "alex-slater",
   "connor-mclaren",
   "matt-epstein",
+  "matt-gittleson",
+  "jake-motyl",
+  "oliver-brocato",
+  "shamus-madan",
+  "david-im",
   "rob-hallam",
-  // Deliberately midway through the roster, away from the pinned paywall expert.
+  // Specialty placement in founders.ts keeps subscription experts at the end.
   "adapty-subscriptions",
   "jesse-venticinque",
   "guillem-ros",

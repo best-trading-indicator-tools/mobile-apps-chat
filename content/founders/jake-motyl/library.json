@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "campus-two-layer",
+      "title": "Jake’s campus activation and ambassador approach",
+      "url": "https://www.netinfluencer.com/how-campuslaunch-turns-sororities-into-brand-distribution-networks-for-gen-z/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "campus",
+        "sorority",
+        "launch",
+        "ambassador",
+        "community",
+        "content"
+      ],
+      "summary": "In this September 2026 interview, Motyl describes combining an event people want to attend with a content engine: a central hero video plus surrounding reactions and behind-the-scenes posts. He links activations to ongoing ambassadors and stresses brand-community fit and unscripted participation. His examples concern consumer brands and do not prove equivalent app conversion. Campaign volumes and results are attributed accounts, not a universal prescription or independent revenue audit.",
+      "publishedAt": "2026-09-14"
+    },
+    {
+      "id": "campus-company",
+      "title": "CampusLaunch’s official company profile",
+      "url": "https://www.linkedin.com/company/campuslaunchhq",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "campus",
+        "sorority",
+        "operations",
+        "marketing"
+      ],
+      "summary": "The company profile identifies CampusLaunch as a New York marketing business specializing in campus and sorority marketing, and names Jake Motyl among its team. Public hiring includes campaign management and creative production, consistent with an operational service. No annual revenue figure is established by this profile."
+    },
+    {
+      "id": "jake-background",
+      "title": "Jake Motyl’s professional profile",
+      "url": "https://www.linkedin.com/in/jake-motyl",
+      "type": "article",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "campus",
+        "community",
+        "founder"
+      ],
+      "summary": "The publicly indexed profile identifies Motyl with CampusLaunch and describes placing brands inside student communities. It records USC education and earlier finance-related work. This is identity and scope context, not evidence that a particular community endorses him or that any campaign will produce a financial return."
+    }
+  ]
+}

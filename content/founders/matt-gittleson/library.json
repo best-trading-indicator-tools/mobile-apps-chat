@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "citesure-jenni",
+      "title": "Matt announces CiteSure’s acquisition and Jenni UGC work",
+      "url": "https://www.linkedin.com/posts/matthew-gittleson_202526-update-i-became-an-exited-founder-activity-7415022463933186048-O42W",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "Jenni",
+        "UGC",
+        "founder",
+        "exit",
+        "creator"
+      ],
+      "summary": "Gittleson’s own update says Jenni AI acquired his bootstrapped AI education product CiteSure and describes working with David Park’s team on its UGC program. View and CPM figures in the post are his claims, not audited incremental revenue. The post does not establish the acquisition price."
+    },
+    {
+      "id": "hardlaunch-program",
+      "title": "HardLaunch’s creator program and measurement",
+      "url": "https://hardlaunch.com/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "UGC",
+        "creator",
+        "coaching",
+        "product demo",
+        "installs",
+        "measurement"
+      ],
+      "summary": "HardLaunch describes creator selection for each product, a dedicated campaign manager, weekly coaching, daily draft review and ongoing format iteration. It emphasizes including the product in creator content and choosing a business KPI such as installs, signups or mindshare. Anonymous case studies report views, installs and revenue as different outcomes. They are company claims and do not isolate causality. Do not turn its reported CPM or CPI into a benchmark or copy its comment-seeding claims into deceptive social proof."
+    },
+    {
+      "id": "hardlaunch-launch",
+      "title": "Matt’s HardLaunch announcement and public video transcript",
+      "url": "https://www.linkedin.com/posts/matthew-gittleson_incredibly-proud-to-announce-that-hardlaunch-activity-7470502963137048577-MxHU",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "distribution",
+        "UGC",
+        "operations",
+        "automation"
+      ],
+      "summary": "In his announcement and accompanying public transcript, Matt frames content volume and distribution operations as the bottleneck after content creation. He distinguishes the Jenni experience from HardLaunch’s own business. The service’s ARR claim is not Jenni revenue or personal income. The transcript is evidence of his stated positioning, not a complete video review or endorsement of automated account creation."
+    },
+    {
+      "id": "superwall-description",
+      "title": "Superwall interview: creator selection and training (episode description)",
+      "url": "https://open.spotify.com/episode/1J1lAyWp8VY84iMMfwuA4B",
+      "type": "article",
+      "evidence": "curated",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "creator hiring",
+        "UGC",
+        "coaching",
+        "camera charisma"
+      ],
+      "summary": "The publisher’s episode description explains that Matt recruited for camera charisma in beauty and lifestyle niches and trained creators rather than choosing only large follower counts. It describes a growing creator program and learning through repeated attempts. Only the publicly indexed episode description was reviewed, not the full 57-minute interview; do not invent detailed quotes, compensation terms or an exact training curriculum.",
+      "publishedAt": "2025-12-30"
+    }
+  ]
+}

@@ -357,5 +357,60 @@
     "handle": "david_attisaas",
     "headline": "STOPPR maker · Find your viral app feature",
     "accent": "#fb923c"
+  },
+  {
+    "slug": "david-park",
+    "name": "David Park",
+    "handle": "Davidjpark96",
+    "kind": "founder",
+    "headline": "Jenni AI · Influencer growth & focused AI products",
+    "accent": "#60a5fa",
+    "avatar": "/avatars/david-park.jpg"
+  },
+  {
+    "slug": "matt-gittleson",
+    "name": "Matt Gittleson",
+    "handle": "mattgittleson",
+    "kind": "expert",
+    "headline": "Jenni AI & HardLaunch · UGC systems that convert",
+    "accent": "#fb923c",
+    "specialty": "ugc",
+    "avatar": "/avatars/matt-gittleson.jpg"
+  },
+  {
+    "slug": "jake-motyl",
+    "name": "Jake Motyl",
+    "handle": "jakewilliammo",
+    "kind": "expert",
+    "headline": "CampusLaunch · Sorority & campus launches",
+    "accent": "#f472b6",
+    "avatar": "/avatars/jake-motyl.jpg"
+  },
+  {
+    "slug": "oliver-brocato",
+    "name": "Oliver Brocato",
+    "handle": "oliverbrocato",
+    "kind": "founder",
+    "headline": "Bustem · Copycat protection & service-led growth",
+    "accent": "#a78bfa",
+    "avatar": "/avatars/oliver-brocato.jpg"
+  },
+  {
+    "slug": "shamus-madan",
+    "name": "Shamus Madan",
+    "handle": "shamusmadan",
+    "kind": "expert",
+    "headline": "Dealroom Media · Founder copywriting & LinkedIn",
+    "accent": "#34d399",
+    "avatar": "/avatars/shamus-madan.jpg"
+  },
+  {
+    "slug": "david-im",
+    "name": "David Im",
+    "handle": "davidim",
+    "kind": "founder",
+    "headline": "Sume · AI growth, fast experiments & challenger positioning",
+    "accent": "#fbbf24",
+    "avatar": "/avatars/david-im.jpg"
   }
 ]

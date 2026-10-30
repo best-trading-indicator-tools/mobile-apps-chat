@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "bustem-identity",
+      "title": "Bustem’s Oliver Brocato profile",
+      "url": "https://bustem.com/about/oliver",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "brand protection",
+        "copycat",
+        "founder",
+        "product"
+      ],
+      "summary": "Bustem identifies Brocato as founder and CEO and describes his earlier consumer-brand and StudyBuddy experience. It positions Bustem as combining detection technology with human enforcement. This supports product and career context; the site’s business-performance statements are company claims, not audited revenue or legal findings."
+    },
+    {
+      "id": "outcomes-over-dashboard",
+      "title": "Oliver on turning detection into a customer outcome",
+      "url": "https://joinhampton.com/blog/oliver-brocato-bustem",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "validation",
+        "service",
+        "pricing",
+        "retention",
+        "B2B",
+        "operations"
+      ],
+      "summary": "In the Hampton interview, Brocato says an early dashboard attracted little use from invited founders, leading to a service that handled the problem for them. He describes rebuilding operations after growing too quickly and experimenting with payment tied to confirmed takedowns. He credits founder content, referrals and customer responsiveness. These are historical self-reports, not current contract terms, guaranteed ROI or a legal template."
+    },
+    {
+      "id": "threat-surfaces",
+      "title": "Oliver’s public lessons on copycat detection",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_bustem-dmca-takedown-brand-protection-activity-7436817346335436800-y8ZG",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "copycat",
+        "brand protection",
+        "evidence",
+        "impersonation",
+        "reporting"
+      ],
+      "summary": "Brocato describes multiple threat surfaces, including copied creative, cloned sites, impersonation and marketplace listings. He argues that one reporting method does not fit every problem and mentions platform, hosting and registrar processes. The post is founder perspective, not legal authority. A report needs substantiated ownership and a relevant violation; lawful competition alone is not grounds for removal."
+    },
+    {
+      "id": "operating-bottleneck",
+      "title": "Oliver on hiring to solve an operational bottleneck",
+      "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-wired-thousands-of-dollars-into-my-company-activity-7501313073966632960-vZJT",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "hiring",
+        "operations",
+        "cash flow",
+        "service"
+      ],
+      "summary": "Brocato recounts hiring technical help when his early enforcement process had a low success rate. He frames it as a cash-flow tradeoff made to repair delivery. The reported revenue, profit and later growth are his narrative; the useful question is which bottleneck limits the customer outcome, not whether another founder should copy the same spending decision."
+    }
+  ]
+}

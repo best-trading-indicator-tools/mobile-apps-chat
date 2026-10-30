@@ -14,7 +14,7 @@ const slug = 'adapty-subscriptions';
 const founder = getFounder(slug)!;
 const report = 'https://adapty.io/state-of-in-app-subscriptions-report/';
 
-test('subscriptions expert is discoverable midway through the roster without becoming a pinned roaster or ranked founder', () => {
+test('subscriptions expert is discoverable at the end of the roster without becoming a pinned roaster or ranked founder', () => {
   assert.equal(founder.kind, 'expert');
   assert.equal(isPaywallExpert(founder), false);
   assert.equal(founder.mrr, null);
@@ -23,8 +23,8 @@ test('subscriptions expert is discoverable midway through the roster without bec
   assert.match(personaSubtitle(founder), /State of In-App Subscriptions 2026/);
   assert.ok(existsSync(new URL(`../public${founder.avatar}`, import.meta.url)));
   const index = PERSONA_ROSTER.findIndex(p => p.slug === slug);
-  assert.ok(Math.abs(index - PERSONA_ROSTER.length / 2) <= 2);
-  assert.deepEqual(PERSONA_ROSTER.slice(0, 2).map(p => p.slug), ['adapty', 'apple-reviewer']);
+  assert.ok(index >= PERSONA_ROSTER.length - 2);
+  assert.deepEqual(PERSONA_ROSTER.slice(0, 2).map(p => p.slug), ['apple-reviewer', 'pieter-levels']);
   const personas = PERSONA_ROSTER.map(discoveryPersona);
   for (const topic of ['paywalls', 'retention', 'ads'] as const) {
     assert.ok(filterPersonas(personas, { ...DEFAULT_PERSONA_FILTERS, topic, product: 'mobile', kind: 'expert' }).some(p => p.slug === slug));

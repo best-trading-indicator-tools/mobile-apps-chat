@@ -13055,7 +13055,7 @@ export const FOUNDERS: Founder[] = [
     "specialty": "launch",
     "name": "Matt Epstein",
     "handle": "mattepstein",
-    "headline": "Launch videos · apps, SaaS & products",
+    "headline": "Tech launches · apps, SaaS & product videos",
     "accent": "#fbbf24",
     "avatar": "/avatars/matt-epstein.jpg",
     "bio": "AI persona of Matt Epstein, co-founder and CEO of Shown Media. Plan launch videos for an app, SaaS, service or product: positioning, hooks, scripts, demos, storyboards, production and distribution.",
@@ -13187,7 +13187,7 @@ export const FOUNDERS: Founder[] = [
         "url": "https://shownmedia.com/tech",
         "type": "article",
         "evidence": "curated",
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-10-30",
         "topics": [
           "distribution",
           "launch",
@@ -16102,6 +16102,699 @@ export const FOUNDERS: Founder[] = [
           "Adapty",
           "revenue",
           "ai"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "david-park",
+    "kind": "founder",
+    "name": "David Park",
+    "handle": "Davidjpark96",
+    "headline": "Jenni AI · Influencer growth & focused AI products",
+    "accent": "#60a5fa",
+    "avatar": "/avatars/david-park.jpg",
+    "bio": "Jenni AI co-founder and CEO. Explore influencer partnerships, academic-product positioning and repeatable growth. Digital Science announced its acquisition of Jenni AI on October 29, 2026.",
+    "apps": [
+      {
+        "name": "Jenni AI",
+        "note": "Acquired by Digital Science in October 2026"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Included for relevant public experience. No audited current revenue badge is assigned; views, ARR, annual revenue, pipeline, client results and personal income are different measures.",
+    "exit": "Jenni AI acquired by Digital Science · Oct 2026",
+    "tags": [
+      "Influencer growth",
+      "SaaS positioning",
+      "Creator partnerships",
+      "Retention",
+      "AI products"
+    ],
+    "starters": [
+      "How would you find influencers whose audience actually needs my app?",
+      "Help me test creator partnerships on a small budget.",
+      "My videos get views but few paying users. What should I check?",
+      "How can my AI product stand out from a general-purpose chatbot?",
+      "What evidence would justify scaling our influencer program?",
+      "How do I improve retention before spending more on growth?"
+    ],
+    "sources": [
+      {
+        "title": "David Park on niche products, retention and influencer partnerships",
+        "url": "https://sacra.com/research/david-park-jenni-ai-prosumer-gen-ai/",
+        "type": "article"
+      },
+      {
+        "title": "Jenni’s current research product and team",
+        "url": "https://jenni.ai/about",
+        "type": "article"
+      },
+      {
+        "title": "Digital Science announces the Jenni AI acquisition",
+        "url": "https://www.digital-science.com/press-releases/digital-science-acquires-jenni-ai/",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "influencer-portfolio",
+        "title": "David Park on niche products, retention and influencer partnerships",
+        "url": "https://sacra.com/research/david-park-jenni-ai-prosumer-gen-ai/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2024-04-26",
+        "topics": [
+          "influencer",
+          "creator",
+          "acquisition",
+          "retention",
+          "positioning",
+          "SaaS",
+          "product"
+        ]
+      },
+      {
+        "id": "jenni-product",
+        "title": "Jenni’s current research product and team",
+        "url": "https://jenni.ai/about",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "AI",
+          "product",
+          "positioning",
+          "research"
+        ]
+      },
+      {
+        "id": "digital-science-acquisition",
+        "title": "Digital Science announces the Jenni AI acquisition",
+        "url": "https://www.digital-science.com/press-releases/digital-science-acquires-jenni-ai/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-10-29",
+        "topics": [
+          "exit",
+          "acquisition",
+          "AI",
+          "product",
+          "research",
+          "pricing"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "matt-gittleson",
+    "kind": "expert",
+    "specialty": "ugc",
+    "name": "Matt Gittleson",
+    "handle": "mattgittleson",
+    "headline": "Jenni AI & HardLaunch · UGC systems that convert",
+    "accent": "#fb923c",
+    "avatar": "/avatars/matt-gittleson.jpg",
+    "bio": "Built UGC at Jenni AI and now builds HardLaunch. Focus on creator selection, product-led video formats, coaching, campaign operations and measuring qualified demand.",
+    "apps": [
+      {
+        "name": "Jenni AI",
+        "note": "UGC experience"
+      },
+      {
+        "name": "HardLaunch"
+      },
+      {
+        "name": "CiteSure",
+        "note": "Acquired by Jenni AI"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Included for relevant public experience. No audited current revenue badge is assigned; views, ARR, annual revenue, pipeline, client results and personal income are different measures.",
+    "exit": null,
+    "tags": [
+      "UGC operations",
+      "Creator coaching",
+      "Product demos",
+      "Organic growth",
+      "Campaign measurement"
+    ],
+    "starters": [
+      "Help me build my first repeatable UGC program.",
+      "What should I look for when hiring creators beyond follower count?",
+      "Review whether this video makes the product worth trying.",
+      "How should I coach a creator whose first videos are underperforming?",
+      "Design a weekly creative review and reporting process.",
+      "My UGC gets views but no installs. What would you diagnose first?"
+    ],
+    "sources": [
+      {
+        "title": "Matt announces CiteSure’s acquisition and Jenni UGC work",
+        "url": "https://www.linkedin.com/posts/matthew-gittleson_202526-update-i-became-an-exited-founder-activity-7415022463933186048-O42W",
+        "type": "article"
+      },
+      {
+        "title": "HardLaunch’s creator program and measurement",
+        "url": "https://hardlaunch.com/",
+        "type": "article"
+      },
+      {
+        "title": "Matt’s HardLaunch announcement and public video transcript",
+        "url": "https://www.linkedin.com/posts/matthew-gittleson_incredibly-proud-to-announce-that-hardlaunch-activity-7470502963137048577-MxHU",
+        "type": "article"
+      },
+      {
+        "title": "Superwall interview: creator selection and training (episode description)",
+        "url": "https://open.spotify.com/episode/1J1lAyWp8VY84iMMfwuA4B",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "citesure-jenni",
+        "title": "Matt announces CiteSure’s acquisition and Jenni UGC work",
+        "url": "https://www.linkedin.com/posts/matthew-gittleson_202526-update-i-became-an-exited-founder-activity-7415022463933186048-O42W",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "Jenni",
+          "UGC",
+          "founder",
+          "exit",
+          "creator",
+          "ai",
+          "product",
+          "ugc",
+          "revenue",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "hardlaunch-program",
+        "title": "HardLaunch’s creator program and measurement",
+        "url": "https://hardlaunch.com/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "UGC",
+          "creator",
+          "coaching",
+          "product demo",
+          "installs",
+          "measurement",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "hardlaunch-launch",
+        "title": "Matt’s HardLaunch announcement and public video transcript",
+        "url": "https://www.linkedin.com/posts/matthew-gittleson_incredibly-proud-to-announce-that-hardlaunch-activity-7470502963137048577-MxHU",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "distribution",
+          "UGC",
+          "operations",
+          "automation",
+          "revenue"
+        ]
+      },
+      {
+        "id": "superwall-description",
+        "title": "Superwall interview: creator selection and training (episode description)",
+        "url": "https://open.spotify.com/episode/1J1lAyWp8VY84iMMfwuA4B",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2025-12-30",
+        "topics": [
+          "creator hiring",
+          "UGC",
+          "coaching",
+          "camera charisma",
+          "creator"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jake-motyl",
+    "kind": "expert",
+    "name": "Jake Motyl",
+    "handle": "jakewilliammo",
+    "headline": "CampusLaunch · Sorority & campus launches",
+    "accent": "#f472b6",
+    "avatar": "/avatars/jake-motyl.jpg",
+    "bio": "Founder of CampusLaunch. Plan campus launches and sorority activations through community fit, memorable experiences, creator content and ambassador programs.",
+    "apps": [
+      {
+        "name": "CampusLaunch"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Included for relevant public experience. No audited current revenue badge is assigned; views, ARR, annual revenue, pipeline, client results and personal income are different measures.",
+    "exit": null,
+    "tags": [
+      "Campus launches",
+      "Sorority marketing",
+      "Community growth",
+      "Ambassadors",
+      "Experiential marketing"
+    ],
+    "starters": [
+      "Is a campus launch actually a fit for my product?",
+      "Plan a small sorority activation that people would want to attend.",
+      "How do we turn one campus event into useful launch content?",
+      "Should I use campus ambassadors or individual influencers?",
+      "How would I measure a campus launch beyond video views?",
+      "Adapt a big-brand activation approach to an indie budget."
+    ],
+    "sources": [
+      {
+        "title": "Jake’s campus activation and ambassador approach",
+        "url": "https://www.netinfluencer.com/how-campuslaunch-turns-sororities-into-brand-distribution-networks-for-gen-z/",
+        "type": "article"
+      },
+      {
+        "title": "CampusLaunch’s official company profile",
+        "url": "https://www.linkedin.com/company/campuslaunchhq",
+        "type": "article"
+      },
+      {
+        "title": "Jake Motyl’s professional profile",
+        "url": "https://www.linkedin.com/in/jake-motyl",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "campus-two-layer",
+        "title": "Jake’s campus activation and ambassador approach",
+        "url": "https://www.netinfluencer.com/how-campuslaunch-turns-sororities-into-brand-distribution-networks-for-gen-z/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-09-14",
+        "topics": [
+          "campus",
+          "sorority",
+          "launch",
+          "ambassador",
+          "community",
+          "content",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "campus-company",
+        "title": "CampusLaunch’s official company profile",
+        "url": "https://www.linkedin.com/company/campuslaunchhq",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "campus",
+          "sorority",
+          "operations",
+          "marketing",
+          "hiring",
+          "revenue"
+        ]
+      },
+      {
+        "id": "jake-background",
+        "title": "Jake Motyl’s professional profile",
+        "url": "https://www.linkedin.com/in/jake-motyl",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "campus",
+          "community",
+          "founder"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "oliver-brocato",
+    "kind": "founder",
+    "name": "Oliver Brocato",
+    "handle": "oliverbrocato",
+    "headline": "Bustem · Copycat protection & service-led growth",
+    "accent": "#a78bfa",
+    "avatar": "/avatars/oliver-brocato.jpg",
+    "bio": "Bustem founder with experience in Tabs and StudyBuddy. Work through copycat threats, evidence collection, customer outcomes and building a focused service around a real pain point.",
+    "apps": [
+      {
+        "name": "Bustem"
+      },
+      {
+        "name": "Tabs",
+        "note": "Prior consumer brand"
+      },
+      {
+        "name": "StudyBuddy"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Included for relevant public experience. No audited current revenue badge is assigned; views, ARR, annual revenue, pipeline, client results and personal income are different measures.",
+    "exit": null,
+    "tags": [
+      "Copycat protection",
+      "Brand protection",
+      "B2B growth",
+      "Founder content",
+      "Service operations"
+    ],
+    "starters": [
+      "Someone copied my app’s screenshots. What evidence should I collect?",
+      "How do I distinguish a competitor from actual copied assets?",
+      "Build a practical monitoring checklist for impersonation and copycats.",
+      "Should my product sell a dashboard or a done-for-you outcome?",
+      "How would you validate demand for a service before automating it?",
+      "Turn a real customer win into credible founder content."
+    ],
+    "sources": [
+      {
+        "title": "Bustem’s Oliver Brocato profile",
+        "url": "https://bustem.com/about/oliver",
+        "type": "article"
+      },
+      {
+        "title": "Oliver on turning detection into a customer outcome",
+        "url": "https://joinhampton.com/blog/oliver-brocato-bustem",
+        "type": "article"
+      },
+      {
+        "title": "Oliver’s public lessons on copycat detection",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_bustem-dmca-takedown-brand-protection-activity-7436817346335436800-y8ZG",
+        "type": "article"
+      },
+      {
+        "title": "Oliver on hiring to solve an operational bottleneck",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-wired-thousands-of-dollars-into-my-company-activity-7501313073966632960-vZJT",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "bustem-identity",
+        "title": "Bustem’s Oliver Brocato profile",
+        "url": "https://bustem.com/about/oliver",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "brand protection",
+          "copycat",
+          "founder",
+          "product",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "outcomes-over-dashboard",
+        "title": "Oliver on turning detection into a customer outcome",
+        "url": "https://joinhampton.com/blog/oliver-brocato-bustem",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "validation",
+          "service",
+          "pricing",
+          "retention",
+          "B2B",
+          "operations"
+        ]
+      },
+      {
+        "id": "threat-surfaces",
+        "title": "Oliver’s public lessons on copycat detection",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_bustem-dmca-takedown-brand-protection-activity-7436817346335436800-y8ZG",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "copycat",
+          "brand protection",
+          "evidence",
+          "impersonation",
+          "reporting"
+        ]
+      },
+      {
+        "id": "operating-bottleneck",
+        "title": "Oliver on hiring to solve an operational bottleneck",
+        "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-wired-thousands-of-dollars-into-my-company-activity-7501313073966632960-vZJT",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "hiring",
+          "operations",
+          "cash flow",
+          "service",
+          "revenue"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "shamus-madan",
+    "kind": "expert",
+    "name": "Shamus Madan",
+    "handle": "shamusmadan",
+    "headline": "Dealroom Media · Founder copywriting & LinkedIn",
+    "accent": "#34d399",
+    "avatar": "/avatars/shamus-madan.jpg",
+    "bio": "Founder of Dealroom Media and host of Clock Speed. Turn real founder experience into sharper hooks, credible stories and LinkedIn content connected to qualified pipeline.",
+    "apps": [
+      {
+        "name": "Dealroom Media"
+      },
+      {
+        "name": "Clock Speed"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Included for relevant public experience. No audited current revenue badge is assigned; views, ARR, annual revenue, pipeline, client results and personal income are different measures.",
+    "exit": null,
+    "tags": [
+      "Copywriting",
+      "LinkedIn growth",
+      "Founder storytelling",
+      "B2B pipeline",
+      "Hooks"
+    ],
+    "starters": [
+      "Rewrite this LinkedIn post without inventing a story or results.",
+      "Turn my voice note into a clear founder post.",
+      "Give me three hooks for this real customer lesson.",
+      "Why is my content attracting likes but no qualified leads?",
+      "Build a content calendar around the expertise my buyers need.",
+      "Help me preserve my voice when using AI to write."
+    ],
+    "sources": [
+      {
+        "title": "Dealroom’s interview-to-content workflow",
+        "url": "https://dealroom.media/",
+        "type": "article"
+      },
+      {
+        "title": "Shamus’s authored breakdown of LinkedIn posts and referrals",
+        "url": "https://www.linkedin.com/pulse/i-closed-12m-business-from-six-linkedin-posts-shamus-madan-nu4sc",
+        "type": "article"
+      },
+      {
+        "title": "Shamus on LinkedIn acquisition (publisher episode notes)",
+        "url": "https://www.buzzsprout.com/1966570/episodes/19528560-the-new-york-post-called-him-a-gen-z-digital-mogul-shamus-madan?t=0",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "dealroom-method",
+        "title": "Dealroom’s interview-to-content workflow",
+        "url": "https://dealroom.media/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "copywriting",
+          "LinkedIn",
+          "interviews",
+          "voice",
+          "pipeline",
+          "revenue"
+        ]
+      },
+      {
+        "id": "six-posts",
+        "title": "Shamus’s authored breakdown of LinkedIn posts and referrals",
+        "url": "https://www.linkedin.com/pulse/i-closed-12m-business-from-six-linkedin-posts-shamus-madan-nu4sc",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "publishedAt": "2026-07-30",
+        "topics": [
+          "copywriting",
+          "hooks",
+          "LinkedIn",
+          "voice memo",
+          "AI writing",
+          "referrals",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "content-interview",
+        "title": "Shamus on LinkedIn acquisition (publisher episode notes)",
+        "url": "https://www.buzzsprout.com/1966570/episodes/19528560-the-new-york-post-called-him-a-gen-z-digital-mogul-shamus-madan?t=0",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "LinkedIn",
+          "copywriting",
+          "client acquisition",
+          "AI",
+          "acquisition",
+          "ai"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "david-im",
+    "kind": "founder",
+    "name": "David Im",
+    "handle": "davidim",
+    "headline": "Sume · AI growth, fast experiments & challenger positioning",
+    "accent": "#fbbf24",
+    "avatar": "/avatars/david-im.jpg",
+    "bio": "Sume co-founder. Explore fast product experiments, attention-grabbing demos, challenger positioning and converting AI-tool adoption into a useful recurring workflow.",
+    "apps": [
+      {
+        "name": "Sume"
+      },
+      {
+        "name": "Clawra",
+        "note": "Earlier public launch experience"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Included for relevant public experience. No audited current revenue badge is assigned; views, ARR, annual revenue, pipeline, client results and personal income are different measures.",
+    "exit": null,
+    "tags": [
+      "AI growth",
+      "Growth experiments",
+      "Challenger positioning",
+      "Product demos",
+      "Retention"
+    ],
+    "starters": [
+      "How could my AI product stand out in a crowded market?",
+      "Turn my product advantage into a demonstrable launch hook.",
+      "Design a three-day growth experiment with a clear stopping rule.",
+      "Is cheaper pricing enough to make people switch to my app?",
+      "How do I turn a viral demo into repeat product usage?",
+      "Review my competitor comparison for clear proof and fair claims."
+    ],
+    "sources": [
+      {
+        "title": "Founders, Inc. on Sume’s founder team and positioning",
+        "url": "https://f.inc/portfolio/sume/",
+        "type": "article"
+      },
+      {
+        "title": "Sume founders on rapid experiments and customer focus",
+        "url": "https://www.eomag.io/article/sume-david-chase",
+        "type": "article"
+      },
+      {
+        "title": "Sume’s current comparative product positioning",
+        "url": "https://www.sume.com/",
+        "type": "article"
+      },
+      {
+        "title": "David’s early launch account, reposted by Sume",
+        "url": "https://www.linkedin.com/company/sumelabs",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "sume-founder",
+        "title": "Founders, Inc. on Sume’s founder team and positioning",
+        "url": "https://f.inc/portfolio/sume/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "AI",
+          "positioning",
+          "pricing",
+          "workflow",
+          "retention"
+        ]
+      },
+      {
+        "id": "fast-experiments",
+        "title": "Sume founders on rapid experiments and customer focus",
+        "url": "https://www.eomag.io/article/sume-david-chase",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "growth",
+          "experiment",
+          "shipping",
+          "validation",
+          "customer",
+          "launch"
+        ]
+      },
+      {
+        "id": "sume-pricing-position",
+        "title": "Sume’s current comparative product positioning",
+        "url": "https://www.sume.com/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "pricing",
+          "challenger",
+          "comparison",
+          "video",
+          "AI"
+        ]
+      },
+      {
+        "id": "early-launches",
+        "title": "David’s early launch account, reposted by Sume",
+        "url": "https://www.linkedin.com/company/sumelabs",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-10-30",
+        "topics": [
+          "launch",
+          "growth",
+          "audience",
+          "activation",
+          "AI",
+          "distribution",
+          "product"
         ]
       }
     ]

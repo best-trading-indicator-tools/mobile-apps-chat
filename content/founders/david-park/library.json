@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "influencer-portfolio",
+      "title": "David Park on niche products, retention and influencer partnerships",
+      "url": "https://sacra.com/research/david-park-jenni-ai-prosumer-gen-ai/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "influencer",
+        "creator",
+        "acquisition",
+        "retention",
+        "positioning",
+        "SaaS"
+      ],
+      "summary": "In this April 2024 interview, Park describes a writing assistant specialized for academic work. His influencer approach starts with creators followed by existing users, tests a portfolio of partnerships, and evaluates conversions rather than follower counts or views. He discusses tailored outreach, incentive alignment, repeat collaborations and handing off a documented process. He links retention to recurring product value. These are historical practices and self-reports, not proof of a universal conversion lift or current churn.",
+      "publishedAt": "2024-04-26"
+    },
+    {
+      "id": "jenni-product",
+      "title": "Jenni’s current research product and team",
+      "url": "https://jenni.ai/about",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "AI",
+        "product",
+        "positioning",
+        "research"
+      ],
+      "summary": "Jenni’s official page identifies David Park as CEO and positions the product around reducing research and academic-writing friction. Its stated values include lean execution and evidence-led decisions. Product marketing establishes the company’s own positioning, not independent proof of research quality, user outcomes or David’s personal writing habits."
+    },
+    {
+      "id": "digital-science-acquisition",
+      "title": "Digital Science announces the Jenni AI acquisition",
+      "url": "https://www.digital-science.com/press-releases/digital-science-acquires-jenni-ai/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-10-30",
+      "topics": [
+        "exit",
+        "acquisition",
+        "AI",
+        "product",
+        "research"
+      ],
+      "summary": "Digital Science announced the acquisition on October 29, 2026. The buyer says Jenni will remain a standalone product with its existing name, team, pricing and plans, and plans integration with Dimensions research data. The announcement quotes Park on assisting researchers and identifies him and Henry Mao as founders. No purchase price or personal proceeds are disclosed; do not invent a valuation or treat user counts as paying subscribers.",
+      "publishedAt": "2026-10-29"
+    }
+  ]
+}

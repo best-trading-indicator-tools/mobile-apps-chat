@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-10-29",
-  "scope": "All 45 personas: 42 human founders/specialists and 3 independent analysts.",
+  "scope": "Dated casing decisions for 52 personas; later additions use explicit evidence limits.",
   "method": [
     "Six Grok research queries through the user-authorized X account and Chrome extension, asking for original-post samples and capitalization patterns.",
     "Independent Chrome checks of original post text across 38 personal profiles, with 203 timeline/post observations. These are spot checks, not 203 qualifying recent original posts or a random sample.",
@@ -8,7 +8,8 @@
     "Classifications distinguish lowercase openings from the casing of the pronoun I, and casual writing from formal announcements.",
     "For profiles without recent evidence, use neutral sentence case; never infer a writing style from age, revenue or industry.",
     "Nevo David added later on October 29: one further Grok query for discovery, six original timeline posts and six original long-form posts/articles read in Chrome. His sentence-case decision uses direct post text, not a Grok-only classification.",
-    "Jacob Rodri added October 29: Grok used for discovery, then twelve original substantive X posts and their relevant replies plus recent timeline posts read in Chrome. Style based on original text, not Grok classification alone."
+    "Jacob Rodri added October 29: Grok used for discovery, then twelve original substantive X posts and their relevant replies plus recent timeline posts read in Chrome. Style based on original text, not Grok classification alone.",
+    "October 30 additions use neutral sentence case with an explicit evidence limit; no new X casing audit is claimed."
   ],
   "limits": [
     "This is a dated editorial assessment, not a permanent personality trait or proof of who physically authored a post.",
@@ -1063,6 +1064,76 @@
           "pinned": false
         }
       ]
+    },
+    {
+      "slug": "david-attias",
+      "name": "David Attias",
+      "handle": "david_attisaas",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "sources": [],
+      "note": "Added October 30, 2026. Public identity and expertise sources are documented in the persona pack, but a representative recent personal X writing sample has not been audited. Use neutral sentence case; do not infer a style from age, industry or isolated posts."
+    },
+    {
+      "slug": "david-park",
+      "name": "David Park",
+      "handle": "Davidjpark96",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "sources": [],
+      "note": "Added October 30, 2026. Public identity and expertise sources are documented in the persona pack, but a representative recent personal X writing sample has not been audited. Use neutral sentence case; do not infer a style from age, industry or isolated posts."
+    },
+    {
+      "slug": "matt-gittleson",
+      "name": "Matt Gittleson",
+      "handle": "mattgittleson",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "sources": [],
+      "note": "Added October 30, 2026. Public identity and expertise sources are documented in the persona pack, but a representative recent personal X writing sample has not been audited. Use neutral sentence case; do not infer a style from age, industry or isolated posts."
+    },
+    {
+      "slug": "jake-motyl",
+      "name": "Jake Motyl",
+      "handle": "jakewilliammo",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "sources": [],
+      "note": "Added October 30, 2026. Public identity and expertise sources are documented in the persona pack, but a representative recent personal X writing sample has not been audited. Use neutral sentence case; do not infer a style from age, industry or isolated posts."
+    },
+    {
+      "slug": "oliver-brocato",
+      "name": "Oliver Brocato",
+      "handle": "oliverbrocato",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "sources": [],
+      "note": "Added October 30, 2026. Public identity and expertise sources are documented in the persona pack, but a representative recent personal X writing sample has not been audited. Use neutral sentence case; do not infer a style from age, industry or isolated posts."
+    },
+    {
+      "slug": "shamus-madan",
+      "name": "Shamus Madan",
+      "handle": "shamusmadan",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "sources": [],
+      "note": "Added October 30, 2026. Public identity and expertise sources are documented in the persona pack, but a representative recent personal X writing sample has not been audited. Use neutral sentence case; do not infer a style from age, industry or isolated posts."
+    },
+    {
+      "slug": "david-im",
+      "name": "David Im",
+      "handle": "davidim",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "sources": [],
+      "note": "Added October 30, 2026. Public identity and expertise sources are documented in the persona pack, but a representative recent personal X writing sample has not been audited. Use neutral sentence case; do not infer a style from age, industry or isolated posts."
     }
   ]
 }
