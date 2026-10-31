@@ -45,6 +45,38 @@ Call at the start of a new Sauce session to discover current tools, modes, limit
 }
 ```
 
+### `list_prompt_examples`
+
+Get ready-to-use prompts for one, two or three mentors from the website’s shared library. Filter by topic or request three-mentor teams. Templates only; the host retrieves each selected persona’s context to answer.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "enum": [
+        "validate",
+        "launch",
+        "growth",
+        "product",
+        "retention"
+      ]
+    },
+    "threeMentorsOnly": {
+      "type": "boolean"
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 24
+    }
+  },
+  "additionalProperties": false
+}
+```
+
 ### `list_personas`
 
 List founder and expert personas with their expertise and products. Optional query matches all supplied words. Omit the query to browse the full roster; choose by problem fit.

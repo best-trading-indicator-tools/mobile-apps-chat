@@ -26,8 +26,13 @@ for (const mode of ['legacy', 'auto'] as const) {
     try {
       await client.connect(new StreamableHTTPClientTransport(new URL(url), { fetch: mcpFetch }));
       const tools = await client.listTools();
-      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['get_apple_section', 'get_capabilities', 'get_persona_context', 'get_review_guidance', 'list_personas', 'search_sources']);
+      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['get_apple_section', 'get_capabilities', 'get_persona_context', 'get_review_guidance', 'list_personas', 'list_prompt_examples', 'search_sources']);
       assert.ok(tools.tools.every(t => t.annotations?.readOnlyHint && !t.annotations?.destructiveHint));
+      const prompts = await client.callTool({ name: 'list_prompt_examples', arguments: { category: 'growth', threeMentorsOnly: true, limit: 2 } });
+      assert.ok(!prompts.isError);
+      const promptData = JSON.parse((prompts.content as { text: string }[])[0].text);
+      assert.equal(promptData.examples.length, 2);
+      assert.ok(promptData.examples.every((example: { category: string; mentors: string[] }) => example.category === 'growth' && example.mentors.length === 3));
       const [julia, marc] = await Promise.all(['julia-pintar', 'marc-louvion'].map(slug => client.callTool({ name: 'get_persona_context', arguments: { slug, question: 'first creator campaign', mode: 'roast' } })));
       for (const [output, slug] of [[julia, 'julia-pintar'], [marc, 'marc-louvion']] as const) {
         assert.ok(!output.isError);
@@ -58,6 +63,21 @@ test('public catalog and filtered tools use the canonical roster without model c
     assert.equal(capabilities.personaCount, PERSONA_ROSTER.length);
     assert.deepEqual(capabilities.tools, integrationToolCatalog());
     assert.equal(capabilities.team.recommended, 3);
+    assert.equal(capabilities.promptExamples.tool, 'list_prompt_examples');
+    const prompts = await (await apiPost(apiRequest('list_prompt_examples', { limit: 24 }))).json();
+    assert.equal(prompts.total, capabilities.promptExamples.total);
+    assert.equal(prompts.examples.length, prompts.total);
+    assert.equal(new Set(prompts.examples.map((example: { id: string }) => example.id)).size, prompts.total);
+    for (const example of prompts.examples) {
+      assert.ok(prompts.categories.some((category: { id: string }) => category.id === example.category));
+      for (const slug of example.mentors) {
+        assert.ok(getFounder(slug), `Missing example mentor: ${slug}`);
+        assert.ok(example.text.includes(getFounder(slug)!.name), `Prompt does not name ${slug}`);
+      }
+    }
+    for (const args of [{ category: 'invented' }, { limit: 25 }, { threeMentorsOnly: 'yes' }, { apiKey: 'must-not-be-accepted' }]) {
+      assert.equal((await apiPost(apiRequest('list_prompt_examples', args))).status, 400);
+    }
     assert.equal(capabilities.team.websiteMaximum, 8);
     assert.equal(capabilities.privacy.providerKeyRequired, false);
     assert.equal(capabilities.privacy.url, 'https://gimmethesauce.com/trust');

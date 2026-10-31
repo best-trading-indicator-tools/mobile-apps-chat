@@ -16,6 +16,10 @@ Discover the current read-only tools with `get_capabilities` or `GET /api/integr
 
 Choose relevant personas, retrieve each persona’s own context, and retain source attribution in a multi-mentor answer. Source notes are bounded and exclude unverified leads/reference-only links. Apple guidance checks the fixed official source on request and reports a dated fallback when unavailable. Paywall benchmarks stay dated and secondary to persona expertise outside the dedicated Adapty expert. Existing research updates appear automatically after building/deploying the app. Start a new integration session with a capability check and fresh mentor retrieval. Installed skill files require a new download when workflow instructions change; the live skill revision makes that detectable.
 
+## Prompt library
+
+The connect page and `list_prompt_examples` share `src/lib/integrations/prompt-examples.ts`. Browse 24 templates across validation, launch, growth, product and retention; use `threeMentorsOnly: true` for teams with separate assignments. The tool returns six examples by default, with a maximum `limit` of 24 and a total matching count. Templates are public data, not model-generated advice. The skill can help users select one and retrieve each mentor's context. Only compact display metadata from the canonical roster reaches the website's client component.
+
 ## Agent Skill
 
 The portable [Agent Skill](https://agentskills.io/specification) lives in [`skills/sauce-mentors`](../skills/sauce-mentors). Download the complete ZIP from `/api/integrations/skill`, upload it to a skills-enabled host, or extract the `sauce-mentors` directory into the host’s skill directory. Client-specific installation locations vary. `/api/integrations/skill?format=markdown` previews the entrypoint.

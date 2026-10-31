@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { listPersonas, SAUCE_ORIGIN, SAUCE_MCP_URL } from './catalog';
+import { PROMPT_CATEGORIES, PROMPT_EXAMPLES, selectPromptExamples } from './prompt-examples';
 import { DEFAULT_MENTOR_TEAM_SIZE, MAX_GUEST_MENTORS } from '../mentor-mentions';
 import { INTEGRATION_INSTRUCTIONS, listSchema, personaSchema, sourcesSchema, guidanceSchema, sectionSchema,
   appleSection, personaContext, searchSources, reviewGuidance } from './context';
@@ -17,6 +18,10 @@ function tool<S extends z.ZodObject>(title: string, description: string, schema:
 // MCP discovery, HTTP dispatch and the downloadable API reference share this registry.
 export const INTEGRATION_TOOLS: Record<string, ReturnType<typeof tool>> = {
   get_capabilities: tool('Check current Sauce capabilities', 'Call at the start of a new Sauce session to discover current tools, modes, limits, integration instructions and skill revision. Public metadata only; no model calls.', z.object({}).strict(), () => integrationCapabilities()),
+  list_prompt_examples: tool('Browse Sauce prompt examples', 'Get ready-to-use prompts for one, two or three mentors from the website’s shared library. Filter by topic or request three-mentor teams. Templates only; the host retrieves each selected persona’s context to answer.', z.object({ category: z.enum(PROMPT_CATEGORIES.map(category => category.id)).optional(), threeMentorsOnly: z.boolean().optional(), limit: z.number().int().min(1).max(24).optional() }).strict(), input => {
+    const examples = selectPromptExamples(input.category, input.threeMentorsOnly);
+    return { categories: PROMPT_CATEGORIES, total: examples.length, examples: examples.slice(0, input.limit ?? 6), url: `${SAUCE_ORIGIN}/connect#prompts`, note: 'Replace [add context] in the host assistant. These are prompt templates, not founder quotations, endorsements or completed advice. Keep private context in the host; retrieve each named persona separately.' };
+  }),
   list_personas: tool('Find Sauce personas', 'List founder and expert personas with their expertise and products. Optional query matches all supplied words. Omit the query to browse the full roster; choose by problem fit.', listSchema, input => listPersonas(input.query, input.kind)),
   get_persona_context: tool('Get a persona’s research and voice', 'Retrieve each selected AI persona’s voice, mode and relevant sourced notes. Reuse for follow-ups; refresh when topic or mode changes or a new session begins. Send only a short topic, never secrets or private metrics. The host model answers.', personaSchema, input => personaContext(input)),
   search_sources: tool('Find sourced examples', 'Search one persona’s public research for relevant examples, with exact links, evidence labels and dates. Does not browse the web or watch videos.', sourcesSchema, input => searchSources(input)),
@@ -39,6 +44,7 @@ export async function integrationCapabilities() {
   const catalog = listPersonas();
   const skillRevision = createHash('sha256').update(JSON.stringify({ tools, modes: catalog.modes, instructions: INTEGRATION_INSTRUCTIONS, files })).digest('hex').slice(0, 16);
   return { mcp: SAUCE_MCP_URL, tools, modes: catalog.modes, personaCount: catalog.total,
+    promptExamples: { tool: 'list_prompt_examples', url: `${SAUCE_ORIGIN}/connect#prompts`, total: PROMPT_EXAMPLES.length, categories: PROMPT_CATEGORIES, note: 'Shared website, MCP and skill templates, including three-mentor teams with distinct assignments.' },
     team: { recommended: DEFAULT_MENTOR_TEAM_SIZE, websiteMaximum: MAX_GUEST_MENTORS + 1, hostLimit: 'Host assistants may retrieve more mentors on request; keep answers useful and account for the host’s context and usage limits.' },
     skill: { revision: skillRevision, download: `${SAUCE_ORIGIN}/api/integrations/skill`, entrypoint: `${SAUCE_ORIGIN}/api/integrations/skill?format=markdown`, update: 'Research and tools are live. Installed skill files are not overwritten automatically; compare the revision and reinstall when workflow instructions change.' },
     instructions: INTEGRATION_INSTRUCTIONS,

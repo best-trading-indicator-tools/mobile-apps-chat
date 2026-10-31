@@ -2,25 +2,17 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SauceLogo } from '@/components/SauceLogo';
 import { CopyConnection } from '@/components/CopyConnection';
-import { Avatar } from '@/components/Avatar';
+import { ConnectionPromptLibrary } from '@/components/ConnectionPromptLibrary';
+import { PROMPT_CATEGORIES, PROMPT_EXAMPLES } from '@/lib/integrations/prompt-examples';
 import { getFounder } from '@/lib/founders';
 import { SAUCE_MCP_URL } from '@/lib/integrations/catalog';
 
 export const metadata: Metadata = { title: 'Use Sauce in your AI', description: 'Connect Sauce founder mentors and sourced research to your AI assistant with MCP or an Agent Skill.' };
-const examples: { label: string; text: string; mentors: string[]; icon?: string }[] = [
-  { label: 'Find your mentors', icon: '✦', mentors: [], text: 'Use Sauce to find three relevant mentors for my app idea. Help me decide whose perspective I need.' },
-  { label: 'Creator strategy', mentors: ['julia-pintar', 'marc-louvion'], text: 'Ask Julia Pintar and Marc Louvion to review my creator strategy. Give me their distinct perspectives and sourced examples.' },
-  { label: 'Indie Shark Tank', mentors: ['david-park', 'matt-gittleson'], text: 'Build my indie-hacker Shark Tank: start with three relevant mentors, then add David Park and Matt Gittleson to challenge the growth plan.' },
-  { label: 'Onboarding roast', icon: '🌶️', mentors: [], text: 'Review these onboarding screenshots with Sauce in Roast mode. Tell me what to keep and only change what the evidence supports.' },
-];
-
-// Named mentors read as the point of the prompt, so they get full contrast.
-function PromptText({ text, names }: { text: string; names: string[] }) {
-  const pattern = names.length ? new RegExp(`(${[...names, 'Roast mode'].join('|')})`) : /(Roast mode)/;
-  return <>{text.split(pattern).map((part, index) => index % 2 ? <span key={index} className="font-medium text-text">{part}</span> : part)}</>;
-}
-
 export default function ConnectPage() {
+  const examples = PROMPT_EXAMPLES.map(example => ({ ...example, people: example.mentors.flatMap(slug => {
+    const person = getFounder(slug);
+    return person ? [{ slug: person.slug, name: person.name, avatar: person.avatar, accent: person.accent }] : [];
+  }) }));
   return <div className="mx-auto w-full max-w-5xl px-5 pb-16 sm:px-8">
     <header className="flex items-center justify-between py-7">
       <Link href="/" aria-label="Sauce home" className="shrink-0"><SauceLogo /></Link>
@@ -59,27 +51,11 @@ export default function ConnectPage() {
         </section>
       </div>
 
-      <section className="mt-16" aria-labelledby="try-heading">
+      <section id="prompts" className="mt-16 scroll-mt-8" aria-labelledby="try-heading">
         <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.18em] text-sauce">03 / Ask</p>
         <h2 id="try-heading" className="text-3xl font-semibold tracking-tight">Start with something <span className="font-serif font-normal italic sauce-text">real.</span></h2>
-        <p className="mt-3 text-sm text-muted">Paste one into your connected assistant, then add your context.</p>
-        <ul className="mt-7 grid gap-4 sm:grid-cols-2">{examples.map(example => {
-          const mentors = example.mentors.map(slug => getFounder(slug)).filter(founder => founder !== undefined);
-          return <li key={example.label} className="flex flex-col rounded-3xl border border-line-strong bg-panel p-6 transition-colors hover:border-[#684632]">
-            <div className="flex items-center gap-3">
-              {mentors.length ? <span className="flex -space-x-2">{mentors.map(founder => <Avatar key={founder.slug} src={founder.avatar} name={founder.name} size={34} accent={founder.accent} ring />)}</span>
-                : <span aria-hidden="true" className="grid h-[34px] w-[34px] place-items-center rounded-full border border-[#684632] bg-sauce-soft text-sm text-sauce">{example.icon}</span>}
-              <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-dim">{example.label}</span>
-            </div>
-            <p className="mt-5 flex-1 text-[15px] leading-relaxed text-muted">
-              <span aria-hidden="true" className="mr-1 font-serif text-2xl leading-none text-sauce">“</span><PromptText text={example.text} names={mentors.map(founder => founder.name)} />
-            </p>
-            <div className="mt-6 flex items-center justify-between gap-3 border-t border-line pt-4">
-              <span className="text-xs text-dim">Claude · ChatGPT · Cursor</span>
-              <CopyConnection text={example.text} label="Copy prompt" />
-            </div>
-          </li>;
-        })}</ul>
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">{examples.length} ways to put your mentors to work. Go deep with one, compare two, or give three mentors a different job. Copy a prompt into your connected assistant and make it yours.</p>
+        <ConnectionPromptLibrary examples={examples} categories={PROMPT_CATEGORIES} />
       </section>
 
       <section className="mt-12 grid gap-8 border-t border-line pt-8 sm:grid-cols-2">
