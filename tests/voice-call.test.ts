@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { MentorCall, type CallState, type SpokenReply } from '../src/lib/voice-call';
+import { captionChars, isNonQuestion, MentorCall, type CallState, type SpokenReply } from '../src/lib/voice-call';
 import { getFounder } from '../src/lib/founders';
 import type { HistoryMessage } from '../src/lib/chat-history';
 import { decode, encode } from '@msgpack/msgpack';
@@ -159,6 +159,69 @@ test('pausing freezes the mentor mid-reply without ending the turn; cutting in c
     assert.equal(finished, true); assert.equal(env.state.suspends, 1); assert.equal(env.state.sourceStops, 0);
     await session.setPaused(true); session.interrupt();
     assert.deepEqual(pauses, [true, false, true, false]);
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+test('captions re-anchor on the pause after each sentence instead of drifting with an estimated rate', () => {
+  // Two sentences; the voice is slower (8 chars/s) than the estimate (10). A short comma pause sits inside sentence one.
+  const reply: SpokenReply = { index: 1, text: 'x'.repeat(50), complete: false, rate: 10, buffers: [{ start: 0, duration: 7 }],
+    ends: [20, 50], pauses: [{ start: 1.4, end: 1.6 }, { start: 2.5, end: 3 }], firstSound: 0 };
+  assert.equal(captionChars(reply, 1.25), 10);
+  assert.equal(captionChars(reply, 2.7), 20);
+  assert.equal(captionChars(reply, 3), 20);
+  assert.equal(captionChars(reply, 4), 29);
+  reply.complete = true; reply.lastSound = 6;
+  assert.equal(captionChars(reply, 4.5), 35);
+  assert.equal(captionChars(reply, 6.2), 50);
+  reply.stoppedAt = 1;
+  assert.equal(captionChars(reply, 5), 8);
+});
+
+test('pauses in the voice are detected while its audio is scheduled', async () => {
+  const env = environment(), original = globalThis.fetch;
+  const pcm = (seconds: number, loud: boolean) => { const view = new DataView(new ArrayBuffer(Math.round(seconds * 24000) * 2)); for (let i = 0; i < view.byteLength / 2; i++) view.setInt16(i * 2, loud ? (i % 2 ? 9000 : -9000) : 0, true); return new Uint8Array(view.buffer); };
+  const audio = new Uint8Array([...pcm(0.1, false), ...pcm(0.5, true), ...pcm(0.4, false), ...pcm(0.5, true)]);
+  globalThis.fetch = async input => {
+    if (String(input) === '/api/chat') return new Response(JSON.stringify({ type: 'delta', text: 'Short one. Then go.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n');
+    if (String(input) === '/api/voice/speak') return new Response(audio);
+    throw new Error('Unexpected request');
+  };
+  const replies: SpokenReply[] = []; let speaking = false;
+  const session = new MentorCall({ founder: getFounder('marc-louvion')!, mode: 'normal', history: [], settings: {
+    provider: 'openai', keys: { openai: 'synthetic-chat-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', hybridSearch: false,
+    mentorVoices: { 'marc-louvion': { id: 'marc-louvion', title: 'Marc', kind: 'prepared' } },
+  }, onState: next => { if (next === 'speaking') speaking = true; }, onMessages: () => {}, onError: () => {}, onLevel: () => {}, onUsage: () => {}, onSpoken: reply => replies.push(reply) });
+  try {
+    await session.start(); const sending = session.send('What first?');
+    for (let i = 0; i < 200 && !speaking; i++) await new Promise(resolve => setTimeout(resolve, 5));
+    const reply = replies[0];
+    // Both short sentences arrive as one phrase, so one audio response holds the pause between them.
+    assert.deepEqual(reply.ends, [10, 19]);
+    assert.ok(Math.abs(reply.firstSound! - reply.buffers[0].start - 0.1) < 0.02);
+    assert.equal(reply.pauses.length, 1);
+    assert.ok(Math.abs(reply.pauses[0].end - reply.pauses[0].start - 0.4) < 0.02);
+    session.interrupt(); await sending;
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+test('filler-only turns from silence or noise never reach the mentor', async () => {
+  assert.ok(['Mm-hmm.', 'Hmm…', 'Uh, um.', 'Euh', 'mhm', 'Oh.'].every(isNonQuestion));
+  assert.ok(!['Hmm, what about pricing?', 'Yes', 'OK', 'Non'].some(isNonQuestion));
+  const env = environment(), original = globalThis.fetch; let requests = 0;
+  globalThis.fetch = async () => { requests++; return new Response(JSON.stringify({ type: 'delta', text: 'Start small.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n'); };
+  const session = new MentorCall({ founder: getFounder('marc-louvion')!, mode: 'normal', history: [], settings: {
+    provider: 'openai', keys: { openai: 'synthetic-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', callTranscription: 'fish',
+    mentorVoices: { 'marc-louvion': { id: 'voice-id', title: 'Marc' } },
+  }, onState: () => {}, onMessages: () => {}, onError: () => {}, onLevel: () => {}, onUsage: () => {} });
+  try {
+    await session.start(); const asr = env.sockets[0];
+    asr.receive({ type: 'user_turn_taken', turn_index: 0 });
+    asr.receive({ type: 'eager_end_of_turn', turn_index: 0, text: 'Mm-hmm.' });
+    asr.receive({ type: 'committed', turn_index: 0, user_turn: true, text: 'Mm-hmm.' });
+    await new Promise(resolve => setTimeout(resolve, 20)); assert.equal(requests, 0);
+    asr.receive({ type: 'user_turn_taken', turn_index: 1 });
+    asr.receive({ type: 'committed', turn_index: 1, user_turn: true, text: 'Hmm, what about pricing?' });
+    await new Promise(resolve => setTimeout(resolve, 20)); assert.equal(requests, 1);
   } finally { session.stop(); globalThis.fetch = original; env.restore(); }
 });
 

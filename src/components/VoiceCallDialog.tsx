@@ -7,7 +7,7 @@ import type { AppProfile } from '@/lib/app-profile';
 import { Avatar } from './Avatar';
 import { activeConnection, useSettings } from './settings-store';
 import { FishVoiceSetup } from './FishVoiceSetup';
-import { MentorCall, type CallState, type CallTiming, type SpokenReply } from '@/lib/voice-call';
+import { captionChars, MentorCall, type CallState, type CallTiming, type SpokenReply } from '@/lib/voice-call';
 import { trapDialogFocus } from './dialog-focus';
 import { CallIcon } from './CallIcon';
 import { spokenText } from '@/lib/voice';
@@ -57,18 +57,15 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   }, []);
   useEffect(() => { if (!connected) return; const timer = setInterval(() => setSeconds(Math.floor((Date.now() - started.current) / 1000)), 1000); return () => clearInterval(timer); }, [connected]);
   useEffect(() => { if (captions && scroll.current) scroll.current.scrollTop = scroll.current.scrollHeight; }, [messages, captions]);
-  // Reveal the reply at the pace its audio actually plays, pausing with gaps and freezing on interruption.
+  // Reveal the reply as its audio plays, re-anchored on the pause after every sentence; freezes when paused or interrupted.
   useEffect(() => {
     if (!spoken) return;
     let frame = 0;
     const tick = () => {
       const call = session.current; if (!call) return;
-      const now = Math.min(call.audioTime(), spoken.stoppedAt ?? Infinity);
-      let played = 0, total = 0, end = 0;
-      for (const buffer of spoken.buffers) { total += buffer.duration; end = Math.max(end, buffer.start + buffer.duration); played += Math.min(buffer.duration, Math.max(0, now - buffer.start)); }
-      const rate = spoken.complete && total > 0 ? spoken.text.length / total : spoken.rate;
-      const chars = Math.min(spoken.text.length, Math.round(played * rate));
+      const now = call.audioTime(), chars = captionChars(spoken, now);
       setRevealed(previous => Math.max(previous, chars));
+      const end = spoken.buffers.reduce((latest, buffer) => Math.max(latest, buffer.start + buffer.duration), 0);
       if (spoken.stoppedAt === undefined && !(spoken.complete && now >= end)) frame = requestAnimationFrame(tick);
     };
     frame = requestAnimationFrame(tick);
@@ -125,6 +122,8 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   const replying = ['thinking', 'synthesizing', 'speaking'].includes(state);
   const latest = messages.length > callHistoryStart ? messages.at(-1) : undefined;
   // A reply whose voice failed shows its full text instead of a frozen partial caption.
+  // The caption takes the space left under the portrait, so short screens still show what's being said.
+  const showCaption = captions && !setup && !!(draft || latest) && connected;
   const following = spoken && latest?.role === 'assistant' && latest.replyStatus !== 'error' && spoken.index === messages.length - 1 ? spoken : null;
   const captionText = draft || (following ? following.text.slice(0, revealed) : spokenText(latest?.content || ''));
   useEffect(() => { const element = caption.current; if (element && followCaption.current) element.scrollTop = element.scrollHeight; }, [captionText]);
@@ -153,7 +152,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
     </div>
     <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
       <main className={`${setup ? 'hidden' : 'flex'} min-h-0 min-w-0 flex-1 flex-col`}>
-        <div className="flex min-h-0 flex-1 flex-col items-center justify-center-safe overflow-y-auto px-6 py-5 sm:py-12">
+        <div className="flex min-h-0 flex-1 flex-col items-center justify-center-safe overflow-y-auto px-6 py-5 sm:py-8">
           <div className="mb-4 flex min-h-8 items-center gap-2.5 rounded-full border border-[#29292e] bg-[#151517] px-3.5 py-1.5 sm:mb-9">
             {connected && <div className="flex h-3.5 items-center gap-[3px]" aria-hidden="true">{[0.5, 0.9, 1, 0.65, 0.45].map((scale, index) => <span key={index} className="w-[2px] rounded-full bg-[#d4d4d8] transition-[height] duration-100" style={{ height: 3 + level * scale * 11 }} />)}</div>}
             <p role="status" className="text-[11px] font-medium text-[#b8b8c0]">{status}</p>
@@ -161,7 +160,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
           </div>
           {people.length > 1 && <div className="mb-4 flex w-full max-w-xl shrink-0 gap-2 overflow-x-auto pb-1 sm:mb-7 sm:flex-wrap sm:justify-center" role="group" aria-label="Who should answer next?">{people.map(person => <button key={person.slug} type="button" onClick={() => chooseRecipient(person.slug)} aria-pressed={recipient === person.slug} aria-label={`Ask ${person.name} next`} className={`flex shrink-0 items-center gap-2 rounded-xl border px-3 py-2 text-xs transition-colors ${speakingSlug === person.slug ? 'border-zinc-400 bg-[#252529] text-white' : recipient === person.slug ? 'border-zinc-500 bg-[#202023] text-white' : 'border-[#29292e] bg-[#151517] text-zinc-400 hover:border-zinc-500'}`}><Avatar src={person.avatar} name={person.name} size={28} /><span>{person.name}<span className="mt-0.5 block text-[10px]">{speakingSlug === person.slug ? state === 'speaking' ? 'Speaking' : 'Preparing reply' : recipient === person.slug ? 'Next question' : 'In the call'}</span></span></button>)}</div>}
           <div className="flex shrink-0 items-center gap-4 sm:flex-col sm:gap-0">
-            <Avatar src={featured.avatar} name={featured.name} size={people.length > 1 ? 104 : 152} className="max-sm:size-20!" eager />
+            <Avatar src={featured.avatar} name={featured.name} size={people.length > 1 ? 104 : 152} className={`max-sm:size-20! ${showCaption ? '[@media(max-height:900px)]:size-24!' : ''}`} eager />
             <div><h2 className="text-[25px] font-medium tracking-[-0.035em] sm:mt-7 sm:text-center sm:text-[34px]">{featured.name}</h2>
               <p className="mt-2 text-[11px] text-[#85858f] sm:text-center sm:text-xs">AI simulation · {mentorVoiceFor(featured.slug, settings.mentorVoices)?.kind === 'prepared' || mentorVoiceFor(featured.slug, settings.mentorVoices)?.kind === 'sample' ? 'Cloned voice' : mentorVoiceFor(featured.slug, settings.mentorVoices)?.kind === 'generic' ? 'Generic AI voice' : 'Selected voice'}</p></div>
           </div>
@@ -171,9 +170,9 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
           </div>}
           {state === 'connecting' && <p className="mt-7 max-w-sm text-center text-xs leading-relaxed text-[#a1a1aa]">{detail}<br /><span className="text-[#85858f]">{settings.callTranscription === 'fish' ? 'Live transcription uses your Fish account.' : 'The first call downloads a speech model to your device.'}</span></p>}
           {state === 'synthesizing' && <p className="mt-5 max-w-sm text-center text-xs leading-relaxed text-muted">The reply is ready to speak. Fish’s free tier can have variable wait times.</p>}
-          {captions && !setup && (draft || latest) && connected && <div className="mt-5 w-full max-w-[640px] text-center sm:mt-9">
+          {showCaption && <div className="mt-5 flex min-h-[7rem] w-full max-w-[640px] flex-1 flex-col text-center sm:mt-6">
             <p className="mb-2 text-[10px] font-medium uppercase tracking-[0.16em] text-[#85858f]">{draft ? 'You · live' : speaker(latest!)}</p>
-            <div ref={caption} onScroll={event => { const element = event.currentTarget; followCaption.current = element.scrollHeight - element.scrollTop - element.clientHeight < 24; }} className="max-h-[34vh] overflow-y-auto overscroll-contain px-1">
+            <div ref={caption} onScroll={event => { const element = event.currentTarget; followCaption.current = element.scrollHeight - element.scrollTop - element.clientHeight < 24; }} className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-1">
               <p className="text-base leading-[1.75] tracking-[-0.01em] text-[#e4e4e7] sm:text-lg">{captionText || '…'}</p>
             </div>
           </div>}

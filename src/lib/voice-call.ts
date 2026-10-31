@@ -17,7 +17,44 @@ import type { AppProfile } from './app-profile';
 export type CallState = 'connecting' | 'listening' | 'hearing' | 'transcribing' | 'thinking' | 'synthesizing' | 'speaking' | 'ended';
 export type CallTiming = { recognitionMs: number; replyMs: number; speechMs: number; totalMs: number };
 /** The text sent to the voice and when its audio plays, so captions can follow the speech. */
-export type SpokenReply = { index: number; text: string; buffers: { start: number; duration: number }[]; complete: boolean; stoppedAt?: number; rate: number };
+export type SpokenReply = {
+  index: number; text: string; complete: boolean; stoppedAt?: number; rate: number;
+  buffers: { start: number; duration: number }[];
+  /** Character offsets where each spoken sentence ends. */
+  ends: number[];
+  /** Quiet stretches heard between sounds, the anchors that keep captions on the right sentence. */
+  pauses: { start: number; end: number }[];
+  firstSound?: number; lastSound?: number;
+};
+const QUIET_RMS = 0.015, MIN_PAUSE_SECONDS = 0.22, FRAME_SECONDS = 0.01;
+
+/**
+ * How many characters of a reply have been spoken at audio time `now`. Each sentence is matched to the
+ * longest pause near where its estimated duration ends, so captions re-anchor at every sentence instead of drifting.
+ */
+export function captionChars(reply: SpokenReply, now: number) {
+  if (reply.firstSound === undefined || !reply.ends.length) return 0;
+  const clock = Math.min(now, reply.stoppedAt ?? Infinity);
+  let start = reply.firstSound, chars = 0, rate = reply.rate, cursor = 0;
+  for (let i = 0; i < reply.ends.length; i++) {
+    const length = reply.ends[i] - chars, expected = Math.max(0.3, length / rate), last = i === reply.ends.length - 1;
+    while (cursor < reply.pauses.length && reply.pauses[cursor].start < start + expected * 0.6) cursor++;
+    let pause: SpokenReply['pauses'][number] | undefined, pick = cursor;
+    for (let j = cursor; j < reply.pauses.length && reply.pauses[j].start <= start + expected * 1.5; j++) {
+      if (!pause || reply.pauses[j].end - reply.pauses[j].start > pause.end - pause.start) { pause = reply.pauses[j]; pick = j; }
+    }
+    const end = pause ? pause.start : last && reply.complete && reply.lastSound !== undefined ? reply.lastSound : start + expected;
+    if (clock < end) return Math.min(reply.ends[i], chars + Math.round(length * Math.max(0, clock - start) / Math.max(0.2, end - start)));
+    chars = reply.ends[i];
+    if (pause) {
+      // A matched sentence teaches this voice's real pace for the sentences after it.
+      rate = rate * 0.5 + (length / Math.max(0.3, pause.start - start)) * 0.5;
+      start = pause.end; cursor = pick + 1;
+      if (clock < start) return chars;
+    } else start = end;
+  }
+  return chars;
+}
 // Typical synthesized speech rate until a voice's first reply teaches the real one.
 const DEFAULT_CHARS_PER_SECOND = 17;
 // Measured rates per voice, so captions keep pace from the first reply of later calls.
@@ -28,6 +65,14 @@ function loadSpeechRates() {
     return new Map(Object.entries(saved).filter((entry): entry is [string, number] => typeof entry[1] === 'number' && entry[1] > 5 && entry[1] < 40).slice(-200));
   } catch { return new Map<string, number>(); }
 }
+/** Recognizers turn breathing, room noise and backchannels into "Mm-hmm." or "Euh"; none of these asks anything. */
+export function isNonQuestion(text: string) {
+  const words = text.toLowerCase().replace(/[^\p{L}\s-]/gu, ' ').replace(/-/g, '').split(/\s+/).filter(Boolean);
+  return words.every(word => /^(?:m+h*m*|h+m+|u+h+|u+m+|uhhuh|a+h+|o+h+|e+r+m*|euh+|hein|bah|ben)$/.test(word));
+}
+// Whisper's well-known captions for silence.
+const SILENCE_HALLUCINATION = /^\s*(?:\[(?:blank_audio|music|silence)\]|thanks? (?:you )?for watching[.!]*|sous-titres.*amara\.org.*|subtitles by .*)\s*$/i;
+
 function saveSpeechRates(rates: Map<string, number>) {
   try { localStorage.setItem(SPEECH_RATES_KEY, JSON.stringify(Object.fromEntries([...rates].slice(-200)))); } catch { /* Captions fall back to the default rate. */ }
 }
@@ -207,6 +252,7 @@ export class MentorCall {
       this.history.splice(this.eager.historyLength); this.publish();
       this.eager = undefined; this.answered.delete(turn); this.state('hearing');
     } else if ((event.type === 'eager_end_of_turn' || (event.type === 'committed' && event.user_turn)) && event.text?.trim() && !this.answered.has(turn)) {
+      if (isNonQuestion(event.text)) { this.options.onDraft?.(''); if (this.status === 'hearing') this.state('listening'); return; }
       this.answered.add(turn); this.options.onDraft?.('');
       if (event.type === 'eager_end_of_turn') this.eager = { turn, historyLength: this.history.length };
       void this.send(event.text, 0, performance.now(), true);
@@ -251,7 +297,7 @@ export class MentorCall {
     try {
       const text = (await this.transcriber!.transcribe(audio.slice(0, 45 * 16000))).trim();
       if (this.ended || this.muted || epoch !== this.epoch) return;
-      if (!text || /^\s*\[(?:blank_audio|music|silence)\]\s*$/i.test(text)) { this.state('listening'); return; }
+      if (!text || SILENCE_HALLUCINATION.test(text) || isNonQuestion(text)) { this.state('listening'); return; }
       await this.send(text, performance.now() - turnStarted, turnStarted);
     } catch (error) { if (!this.ended && epoch === this.epoch) { this.options.onError((error as Error).message); this.state('listening'); } }
     finally { if (epoch === this.epoch) this.transcribing = false; }
@@ -297,9 +343,25 @@ export class MentorCall {
     const history = this.history.slice(), index = history.length;
     this.history.push({ role: 'assistant', personaSlug: slug, content: '', mode: this.options.mode, replyStatus: 'pending' });
     this.options.onSpeaker?.(slug); this.publish(); this.state('thinking');
-    const spoken: SpokenReply = { index, text: '', buffers: [], complete: false, rate: this.speechRates.get(voice.id) ?? DEFAULT_CHARS_PER_SECOND };
+    const spoken: SpokenReply = { index, text: '', buffers: [], ends: [], pauses: [], complete: false, rate: this.speechRates.get(voice.id) ?? DEFAULT_CHARS_PER_SECOND };
     this.spoken = spoken; this.options.onSpoken?.(spoken);
-    const scheduled = (start: number, duration: number) => { spoken.buffers.push({ start, duration }); };
+    let quietSince: number | undefined, audioEnd: number | undefined;
+    const scheduled = (start: number, duration: number, samples: Float32Array) => {
+      spoken.buffers.push({ start, duration });
+      // A gap between buffers is silence as well.
+      if (audioEnd !== undefined && start - audioEnd > 0.02) quietSince ??= audioEnd;
+      const frame = Math.max(1, Math.round(samples.length / duration * FRAME_SECONDS));
+      for (let offset = 0; offset < samples.length; offset += frame) {
+        let energy = 0; const size = Math.min(frame, samples.length - offset);
+        for (let i = 0; i < size; i++) energy += samples[offset + i] ** 2;
+        const time = start + offset / samples.length * duration;
+        if (Math.sqrt(energy / size) < QUIET_RMS) { quietSince ??= time; continue; }
+        if (spoken.firstSound === undefined) spoken.firstSound = time;
+        else if (quietSince !== undefined && time - quietSince >= MIN_PAUSE_SECONDS) spoken.pauses.push({ start: quietSince, end: time });
+        quietSince = undefined; spoken.lastSound = time + size / samples.length * duration;
+      }
+      audioEnd = start + duration;
+    };
     const costId = crypto.randomUUID();
     this.options.onCost?.(costId, { ...unknownCost, basis: 'estimated', model: connection.model });
     let spokenOffset = 0, pending = '', voiceError: Error | undefined, replyError: string | undefined;
@@ -318,7 +380,11 @@ export class MentorCall {
     }
     const enqueue = (chunk: string) => {
       if (controller.signal.aborted || voiceError) return;
+      const offset = spoken.text ? spoken.text.length + 1 : 0;
       spoken.text += (spoken.text ? ' ' : '') + chunk;
+      // Every sentence end inside the phrase is an alignment point.
+      for (const match of chunk.matchAll(/[.!?…]+["”')\]]*(?=\s|$)/g)) spoken.ends.push(offset + match.index + match[0].length);
+      if (spoken.ends.at(-1) !== spoken.text.length) spoken.ends.push(spoken.text.length);
       if (this.streaming) {
         if (firstSpeechRequest === undefined) { firstSpeechRequest = performance.now(); this.state('synthesizing'); }
         queue = queue.then(() => liveSpeaker!.text(chunk)).catch(error => { if (!controller.signal.aborted) voiceError = error; });
