@@ -1,5 +1,5 @@
 /* global self */
-import { pipeline, env, Tensor } from './speech/transformers.min.js';
+import { pipeline, env } from './speech/transformers.min.js';
 env.allowLocalModels = false;
 env.backends.onnx.wasm.wasmPaths = '/speech/';
 env.backends.onnx.wasm.numThreads = 1;
@@ -11,48 +11,61 @@ async function ready() {
     device: 'wasm', dtype: 'q8', progress_callback: p => {
       if (p.status === 'progress') self.postMessage({ type: 'progress', text: `Preparing local speech recognition… ${Math.round(p.progress || 0)}%` });
     },
-  }).then(result => { model = result; return result; });
+  }).then(async result => {
+    model = result;
+    self.postMessage({ type: 'progress', text: 'Warming up local speech recognition before you speak…' });
+    // Compile the first encoder/decoder run before announcing that we are listening.
+    // One generated token is enough; never surface the silence probe as user speech.
+    await model(new Float32Array(16000), { language: 'en', task: 'transcribe', max_new_tokens: 1 });
+    return result;
+  });
   return loading;
 }
 async function handle(data) {
   try {
     await ready();
     if (data.type === 'init') { self.postMessage({ type: 'ready' }); return; }
-    const language = await detectLanguage(data.audio);
-    const result = await model(data.audio, { chunk_length_s: 30, stride_length_s: 5, task: 'transcribe', language });
+    const config = model.model.generation_config;
+    let language;
+    const result = await model(data.audio, {
+      chunk_length_s: 30, stride_length_s: 5,
+      decoder_input_ids: [config.decoder_start_token_id],
+      begin_suppress_tokens: null,
+      logits_processor: [transcriptionPrefix(config, detected => { language = detected; })],
+    });
     self.postMessage({ type: 'transcript', id: data.id, text: result.text || '', language });
   } catch { self.postMessage({ type: 'error', id: data.id, text: 'Local speech recognition could not finish. Try again or use the call text box.' }); }
 }
 
 // Transformers.js 4.3 defaults to English when language is omitted (its detector
-// is still a TODO). Use Whisper's first decoder step, restricted to language
-// tokens, then explicitly transcribe in that language. Detect each new turn so
-// switching languages does not keep the previous turn's language locked in.
-async function detectLanguage(audio) {
-  const config = model.model.generation_config;
-  const inputs = await model.processor(audio.subarray(0, 30 * 16000));
-  const prefix = new Tensor('int64', [BigInt(config.decoder_start_token_id)], [1, 1]);
-  let output;
-  try {
-    output = await model.model({ ...inputs, decoder_input_ids: prefix });
-    const scores = output.logits.data;
-    let best = -Infinity, language;
-    for (const [token, id] of Object.entries(config.lang_to_id)) {
-      if (scores[id] > best) { best = scores[id]; language = token.slice(2, -2); }
+// is still a TODO). Generate the language → transcribe → no-timestamps prefix
+// in the SAME decoder run as the text. A separate detection pass re-encodes the
+// entire 30-second window and adds several seconds on CPU. Each turn/chunk
+// starts fresh, so switching languages never locks in the previous language.
+function transcriptionPrefix(config, onLanguage) {
+  return (inputIds, logits) => {
+    for (let batch = 0; batch < inputIds.length; batch++) {
+      const scores = logits.data.subarray(batch * logits.dims[1], (batch + 1) * logits.dims[1]);
+      const length = inputIds[batch].length;
+      let forced;
+      if (length === 1) {
+        let best = -Infinity, language;
+        for (const [token, id] of Object.entries(config.lang_to_id)) {
+          if (scores[id] > best) { best = scores[id]; forced = id; language = token.slice(2, -2); }
+        }
+        if (!language) throw new Error('Could not identify the spoken language.');
+        onLanguage(language);
+      } else if (length === 2) forced = config.task_to_id.transcribe;
+      else if (length === 3) forced = config.no_timestamps_token_id;
+      else if (length === 4) {
+        // Apply Whisper's beginning-of-text suppression after our three tokens,
+        // rather than at the language token where generate() would apply it.
+        for (const token of config.begin_suppress_tokens || []) scores[token] = -Infinity;
+      }
+      if (forced !== undefined) { scores.fill(-Infinity); scores[forced] = 0; }
     }
-    if (!language) throw new Error('Could not identify the spoken language.');
-    return language;
-  } finally {
-    // The one-step detection cache is separate from the transcription cache.
-    const seen = new Set();
-    const dispose = value => {
-      if (!value || typeof value !== 'object' || seen.has(value)) return;
-      seen.add(value);
-      if (value instanceof Tensor) value.dispose();
-      else for (const item of Object.values(value)) dispose(item);
-    };
-    dispose(output); dispose(inputs); dispose(prefix);
-  }
+    return logits;
+  };
 }
 // Never run two ONNX inferences against the shared model at once.
 let queue = Promise.resolve();

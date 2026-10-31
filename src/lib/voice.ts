@@ -8,7 +8,7 @@ export const MAX_VOICE_UPLOAD_BYTES = 1_100_000;
 export const isVoiceId = (value: unknown): value is string => typeof value === 'string' && /^[a-zA-Z0-9_-]{1,128}$/.test(value);
 export const isFishModel = (value: unknown): value is FishModel => FISH_MODELS.includes(value as FishModel);
 
-export const CALL_DELIVERY = `VOICE CALL DELIVERY: This is a clearly labeled AI mentor simulation. Speak naturally in the selected persona and tone using the same research and evidence standards. The user is listening in a live conversation. Reply in the language of the latest user message, unless the user explicitly requests another language. French input gets a French reply. If the user switches languages, follow that switch; the voice reference and source research language must not dictate the answer language. Answer in two to four short sentences, usually under 90 words; offer to expand a complex answer. No markdown, lists, tables, diagrams, visual blocks, followups tags or stage directions. Do not read URLs aloud. You may name a source naturally without inventing one. Do not pretend the real person is on the call. This spoken format overrides written formatting instructions, not factual accuracy or the user's needs.`;
+export const CALL_DELIVERY = `VOICE CALL DELIVERY: This is a clearly labeled AI mentor simulation. Speak naturally in the selected persona and tone using the same research and evidence standards. The user is listening in a live back-and-forth conversation. Reply in the language of the latest user message, unless the user explicitly requests another language. French input gets a French reply. If the user switches languages, follow that switch; the voice reference and source research language must not dictate the answer language. Give one useful point in two or three short sentences, at most 60 words per turn. Start directly with a short, complete sentence, not a greeting or a long preamble. For a broad question, give one concrete starting point and ask one focused question, then let the user answer. For a detailed request, explain one part at a time through the conversation. Do not repeat the app profile, deliver an essay, or imitate a long earlier text reply. No markdown, lists, tables, diagrams, visual blocks, followups tags or stage directions. Do not read URLs aloud. You may name a source naturally without inventing one. Do not pretend the real person is on the call. These call rules override written-format templates, lengthy mode examples and source-profile formatting instructions, not factual accuracy or evidence limits.`;
 
 /** Keep markup and hidden follow-up payloads out of synthesized speech. */
 export function spokenText(text: string): string {
@@ -27,7 +27,7 @@ export function speechChunks(text: string, final = false): { chunks: string[]; r
     let match: RegExpExecArray | null, end = 0;
     while ((match = boundary.exec(rest))) {
       const candidate = rest.slice(0, match.index + match[0].length);
-      if (candidate.length >= 45 && !candidate.includes('```') && !candidate.includes('<followups>')) { end = candidate.length; break; }
+      if (candidate.length >= 20 && !candidate.includes('```') && !candidate.includes('<followups>')) { end = candidate.length; break; }
     }
     if (!end) break;
     const chunk = spokenText(rest.slice(0, end));

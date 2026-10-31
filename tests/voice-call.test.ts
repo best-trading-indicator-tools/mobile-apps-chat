@@ -68,3 +68,34 @@ test('interrupting streamed speech stops scheduled audio and preserves an interr
     session.stop(); await new Promise(resolve => setTimeout(resolve, 0));
   } finally { globalThis.fetch = original; env.restore(); }
 });
+
+test('short first sentence speaks before the LLM finishes and only one following phrase is prefetched', async () => {
+  const env = environment(), original = globalThis.fetch;
+  const encoder = new TextEncoder();
+  let chat!: ReadableStreamDefaultController<Uint8Array>, firstAudio!: ReadableStreamDefaultController<Uint8Array>;
+  const requests: { text: string; signal?: AbortSignal | null }[] = [];
+  const event = (value: object) => encoder.encode(JSON.stringify(value) + '\n');
+  globalThis.fetch = async (input, init) => {
+    if (String(input) === '/api/chat') return new Response(new ReadableStream({ start(controller) { chat = controller; controller.enqueue(event({ type: 'delta', text: 'Commence par ton prix. ' })); } }));
+    if (String(input) === '/api/voice/speak') {
+      requests.push({ text: JSON.parse(String(init?.body)).text, signal: init?.signal });
+      if (requests.length === 1) return new Response(new ReadableStream({ start(controller) { firstAudio = controller; controller.enqueue(new Uint8Array(480)); } }));
+      return new Response(new Uint8Array(480));
+    }
+    throw new Error('Unexpected request');
+  };
+  const until = async (condition: () => boolean) => { for (let i = 0; i < 100; i++) { if (condition()) return; await new Promise(resolve => setTimeout(resolve, 5)); } assert.fail('Call did not reach the expected state'); };
+  let state: CallState = 'connecting'; const session = call(next => { state = next; });
+  try {
+    await session.start(); const sending = session.send('Comment gagner plus ?');
+    await until(() => state === 'speaking');
+    assert.equal(requests[0].text, 'Commence par ton prix.');
+    chat.enqueue(event({ type: 'delta', text: 'Regarde ensuite ton activation. Puis mesure la conversion.' }));
+    chat.enqueue(event({ type: 'done' })); chat.close();
+    await until(() => requests.length === 2);
+    await new Promise(resolve => setTimeout(resolve, 15)); assert.equal(requests.length, 2);
+    firstAudio.close(); await sending;
+    assert.equal(requests.length, 3); assert.equal(state, 'listening');
+    assert.ok(requests.every(request => request.signal?.aborted));
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});

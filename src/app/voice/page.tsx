@@ -14,9 +14,10 @@ export const metadata: Metadata = {
 };
 
 const steps = [
-  { title: 'Open a mentor’s chat.', description: 'Choose Call at the top of the conversation. The call uses that mentor’s research, your selected tone and the context already in the chat. Calls are one to one, including when the text chat has invited guests.' },
-  { title: 'Connect your two keys.', description: 'Your chat provider generates the answers; Fish Audio turns them into speech. Add your own key for each in call setup. Choose S2.1 Pro Free for the current free speech option. No Sauce account is needed.' },
-  { title: 'Choose a voice. Start talking.', description: 'Use a prepared reference where available, upload a clear 10–30 second speaking excerpt, or connect an existing Fish voice ID. Press Start call and allow microphone access. Your first call downloads a local speech-recognition model.' },
+  { title: 'Connect the AI provider.', description: 'Choose Call in a mentor’s chat. The first step explains the LLM key and lets you connect your provider right there. It writes the replies using the mentor’s research and your chat context. Existing connections are reused.' },
+  { title: 'Connect Fish Audio.', description: 'The next step explains the separate Fish key, which turns the replies into speech. Choose S2.1 Pro Free for the current free speech option. Your AI provider’s charges are separate.' },
+  { title: 'Choose a voice.', description: 'Use a prepared reference where available, upload a clear 10–30 second speaking excerpt, or connect an existing Fish voice ID. Preview and select the voice before continuing.' },
+  { title: 'Enable the microphone.', description: 'Review your setup, press Start call and allow microphone access. Sauce prepares local speech recognition before showing Listening to you. Your microphone stays off until you start. The first call needs a model download.' },
 ];
 
 export default function VoicePage() {
@@ -49,12 +50,12 @@ export default function VoicePage() {
       </section>
 
       <section id="setup" aria-labelledby="setup-heading" className="scroll-mt-8 border-t border-zinc-800 py-12 sm:py-16">
-        <p className="text-[11px] uppercase tracking-[0.14em] text-zinc-500">Getting connected</p><h2 id="setup-heading" className="mt-3 text-3xl font-medium tracking-tight sm:text-4xl">Your first call, in three steps.</h2>
-        <ol className="mt-9 grid gap-8 md:grid-cols-3">{steps.map((step, index) => <li key={step.title}>
+        <p className="text-[11px] uppercase tracking-[0.14em] text-zinc-500">Getting connected</p><h2 id="setup-heading" className="mt-3 text-3xl font-medium tracking-tight sm:text-4xl">One step at a time.</h2>
+        <ol className="mt-9 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">{steps.map((step, index) => <li key={step.title}>
           <span className="font-mono text-xs text-zinc-500">0{index + 1}</span><h3 className="mt-4 text-lg font-medium">{step.title}</h3><p className="mt-3 text-sm leading-relaxed text-zinc-400">{step.description}</p>
           {index === 1 && <a href={fish.keyUrl} target="_blank" rel="noreferrer" className="mt-4 inline-block text-sm text-zinc-200 underline underline-offset-4 hover:text-white">Get your Fish Audio API key ↗</a>}
         </li>)}</ol>
-        <p className="mt-8 text-xs leading-relaxed text-zinc-500">Use a current browser with microphone support. Headphones help prevent the mentor’s audio from being picked up as your speech. You can also type during a call.</p>
+        <p className="mt-8 text-xs leading-relaxed text-zinc-500">Use a current browser with microphone support. Headphones help prevent the mentor’s audio from being picked up as your speech. You can also type during a call. Calls are one to one, including when the text chat has invited guests. No Sauce account is needed.</p>
       </section>
 
       <section id="costs" aria-labelledby="costs-heading" className="scroll-mt-8 rounded-2xl border border-zinc-800 bg-[#111113] p-6 sm:p-9">

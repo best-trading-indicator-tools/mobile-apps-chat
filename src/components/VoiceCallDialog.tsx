@@ -7,20 +7,21 @@ import type { AppProfile } from '@/lib/app-profile';
 import { Avatar } from './Avatar';
 import { activeConnection, useSettings } from './settings-store';
 import { FishVoiceSetup } from './FishVoiceSetup';
-import { MentorCall, type CallState } from '@/lib/voice-call';
+import { MentorCall, type CallState, type CallTiming } from '@/lib/voice-call';
 import { trapDialogFocus } from './dialog-focus';
 import { CallIcon } from './CallIcon';
 import { spokenText } from '@/lib/voice';
 import './voice-call.css';
 
-const labels: Record<CallState, string> = { connecting: 'Connecting', listening: 'Listening to you', hearing: 'You’re speaking', transcribing: 'Hearing you', thinking: 'Thinking', speaking: 'Speaking', ended: 'Call ended' };
+const labels: Record<CallState, string> = { connecting: 'Preparing the call', listening: 'Listening to you', hearing: 'You’re speaking', transcribing: 'Transcribing on your device', thinking: 'Preparing a reply', synthesizing: 'Waiting for Fish Audio', speaking: 'Speaking', ended: 'Call ended' };
 export function VoiceCallDialog({ founder, roster, mode, history, appProfile, onMessages, onClose }: {
   founder: Founder; roster: Founder[]; mode: ModeId; history: HistoryMessage[]; appProfile?: AppProfile;
   onMessages: (messages: HistoryMessage[]) => void; onClose: () => void;
 }) {
   const settings = useSettings(), ready = !!activeConnection(settings) && !!settings.fishKey && !!settings.mentorVoices?.[founder.slug];
   const [state, setState] = useState<CallState | 'idle'>('idle'), [detail, setDetail] = useState('');
-  const [setup, setSetup] = useState(!ready), [captions, setCaptions] = useState(true), [muted, setMuted] = useState(false);
+  const [setup, setSetup] = useState(true), [captions, setCaptions] = useState(true), [muted, setMuted] = useState(false);
+  const [timing, setTiming] = useState<CallTiming>();
   const [error, setError] = useState(''), [level, setLevel] = useState(0), [seconds, setSeconds] = useState(0), [bytes, setBytes] = useState(0);
   const [text, setText] = useState(''), [messages, setMessages] = useState(history);
   const dialog = useRef<HTMLDialogElement>(null), session = useRef<MentorCall | null>(null), started = useRef(0), scroll = useRef<HTMLDivElement>(null);
@@ -36,10 +37,10 @@ export function VoiceCallDialog({ founder, roster, mode, history, appProfile, on
   useEffect(() => { if (captions && scroll.current) scroll.current.scrollTop = scroll.current.scrollHeight; }, [messages, captions]);
   function start() {
     if (!ready || active) { if (!ready) setSetup(true); return; }
-    setError(''); setSetup(false); setMuted(false); setBytes(0); setSeconds(0); started.current = 0;
+    setError(''); setSetup(false); setMuted(false); setBytes(0); setSeconds(0); setTiming(undefined); started.current = 0;
     const call = new MentorCall({ founder, mode, settings, history: messages, appProfile,
       onState: (next, message) => { setState(next); setDetail(message || ''); if (next === 'listening' && !started.current) started.current = Date.now(); },
-      onMessages: next => { setMessages(next); change.current(next); }, onError: setError, onLevel: setLevel, onUsage: amount => setBytes(value => value + amount),
+      onMessages: next => { setMessages(next); change.current(next); }, onError: setError, onLevel: setLevel, onUsage: amount => setBytes(value => value + amount), onTiming: setTiming,
     });
     session.current = call; void call.start();
   }
@@ -62,7 +63,7 @@ export function VoiceCallDialog({ founder, roster, mode, history, appProfile, on
       </div>
     </header>
     <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
-      <main className={`${setup ? 'hidden lg:flex' : 'flex'} min-h-0 min-w-0 flex-1 flex-col`}>
+      <main className={`${setup ? 'hidden' : 'flex'} min-h-0 min-w-0 flex-1 flex-col`}>
         <div className="flex min-h-0 flex-1 flex-col items-center justify-center overflow-y-auto px-6 py-8 sm:py-12">
           <div className="mb-9 flex min-h-8 items-center gap-2.5 rounded-full border border-[#29292e] bg-[#151517] px-3.5 py-1.5">
             {connected && <div className="flex h-3.5 items-center gap-[3px]" aria-hidden="true">{[0.5, 0.9, 1, 0.65, 0.45].map((scale, index) => <span key={index} className="w-[2px] rounded-full bg-[#d4d4d8] transition-[height] duration-100" style={{ height: 3 + level * scale * 11 }} />)}</div>}
@@ -73,11 +74,12 @@ export function VoiceCallDialog({ founder, roster, mode, history, appProfile, on
           <h2 className="mt-7 text-center text-[28px] font-medium tracking-[-0.035em] sm:text-[34px]">{founder.name}</h2>
           <p className="mt-2 text-center text-xs text-[#85858f]">AI simulation · {settings.mentorVoices?.[founder.slug] ? settings.mentorVoices[founder.slug].kind ? 'Cloned voice' : 'Selected voice' : 'Voice setup needed'}</p>
           {state === 'connecting' && <p className="mt-7 max-w-sm text-center text-xs leading-relaxed text-[#a1a1aa]">{detail}<br /><span className="text-[#85858f]">The first call downloads a speech model to your device.</span></p>}
+          {state === 'synthesizing' && <p className="mt-5 max-w-sm text-center text-xs leading-relaxed text-muted">The reply is ready to speak. Fish’s free tier can have variable wait times.</p>}
           {captions && !setup && latest && connected && <div className="mt-9 max-w-[540px] text-center">
             <p className="mb-2 text-[10px] font-medium uppercase tracking-[0.16em] text-[#85858f]">{speaker(latest)}</p>
             <p className="line-clamp-4 text-base leading-[1.75] tracking-[-0.01em] text-[#e4e4e7] sm:text-lg">{spokenText(latest.content) || '…'}</p>
           </div>}
-          {connected && <div className="mt-5 h-9">{['speaking', 'thinking'].includes(state) && <button aria-label="Interrupt mentor" onClick={() => session.current?.interrupt()} className="h-9 rounded-full border border-[#35353c] bg-[#151517] px-4 text-xs text-[#b8b8c0] transition-colors hover:border-[#71717a] hover:text-white">Let me jump in</button>}</div>}
+          {connected && <div className="mt-5 h-9">{['speaking', 'thinking', 'synthesizing'].includes(state) && <button aria-label="Interrupt mentor" onClick={() => session.current?.interrupt()} className="h-9 rounded-full border border-[#35353c] bg-[#151517] px-4 text-xs text-[#b8b8c0] transition-colors hover:border-[#71717a] hover:text-white">Let me jump in</button>}</div>}
           {!active && <p className="mt-6 max-w-sm text-center text-sm leading-relaxed text-[#a1a1aa]">{state === 'ended' ? 'Your conversation is saved in the chat.' : 'Talk through your next move.'}</p>}
           {error && <p role="alert" className="mt-6 max-w-xl rounded-xl border border-[#65333a] bg-[#26161b] px-4 py-3 text-sm text-[#fda4af]">{error}</p>}
         </div>
@@ -96,11 +98,11 @@ export function VoiceCallDialog({ founder, roster, mode, history, appProfile, on
           </form>}
           <p className="mx-auto mt-4 max-w-lg text-center text-[10px] leading-relaxed text-[#85858f]">{active ? 'Pause for a reply · Headphones recommended · Leaving this tab ends the call' : 'Your microphone stays off until you start.'}</p>
           {bytes > 0 && <p className="mt-1.5 text-center text-[10px] text-[#85858f]">Fish speech {cost} · AI provider billed separately</p>}
+          {timing && <details className="mx-auto mt-3 max-w-lg text-center text-[10px] text-dim"><summary className="cursor-pointer">Last reply started in {(timing.totalMs / 1000).toFixed(1)}s</summary><p className="mt-2">Recognition {(timing.recognitionMs / 1000).toFixed(1)}s · AI to first spoken phrase {(timing.replyMs / 1000).toFixed(1)}s · Fish audio {(timing.speechMs / 1000).toFixed(1)}s</p></details>}
         </div>
       </main>
-      {setup ? <aside aria-label="Voice call setup" className="mx-3 mb-3 min-h-0 flex-1 overflow-y-auto rounded-2xl border border-[#29292e] bg-[#111113] p-5 text-text lg:ml-0 lg:mr-5 lg:w-[380px] lg:flex-none lg:p-6">
-        <FishVoiceSetup founder={founder} onCloseForSettings={close} />
-        <button onClick={ready ? start : () => setSetup(false)} className="mt-5 w-full rounded-xl bg-[#f4f4f5] px-4 py-3 text-sm font-semibold text-[#18181b] hover:bg-white">{ready ? 'Start call' : 'Back to call'}</button>
+      {setup ? <aside aria-label="Voice call setup" className="mx-auto mb-5 min-h-0 w-[calc(100%-24px)] max-w-[560px] overflow-y-auto rounded-2xl border border-[#29292e] bg-[#111113] p-5 text-text sm:mb-8 sm:p-8">
+        <FishVoiceSetup founder={founder} onStart={start} onCancel={close} />
       </aside>
         : captions && <aside className="mb-5 mr-5 hidden w-[320px] shrink-0 flex-col rounded-2xl border border-[#29292e] bg-[#111113] lg:flex" aria-label="Call transcript">
           <div className="flex items-center justify-between border-b border-[#242428] px-5 py-5"><div><h3 className="text-[13px] font-medium">Transcript</h3><p className="mt-1 text-[11px] text-[#85858f]">Saved to this chat</p></div><span className="text-[#85858f]"><CallIcon name="captions" size={17} /></span></div>

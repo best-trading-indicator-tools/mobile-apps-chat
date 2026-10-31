@@ -2,6 +2,8 @@
 
 The public setup guide is `/voice`, linked from the landing page, call setup and the Voice mode onboarding step. Provider facts for those surfaces live in `src/lib/voice-info.ts`. Keep the dated free window and separate chat-provider costs clear; Sauce is not affiliated with Fish Audio.
 
+Call setup is a four-step wizard: connect the AI provider inline, connect Fish Audio, select a voice, then review microphone access and start. Existing connections resume at the first missing step. No microphone permission is requested before Start call.
+
 The Call button in a mentor chat opens a one-to-one audio call. It uses the same persona research, selected tone, conversation and app context as text chat. A separate voice delivery instruction keeps replies speakable. The call is always labeled an AI simulation. There is no camera or simulated live video of the real person.
 
 The browser uses Silero VAD v6 to find turns and Whisper Base to transcribe locally. The first call downloads the speech model. Recognition preserves the spoken language rather than translating it. The call prompt follows the latest user message’s language (unless the user requests another), so French input receives a French answer; the same Fish reference can speak supported languages. Fish Audio receives the mentor's reply text and a voice reference, and streams 24 kHz PCM back through Sauce. Users bring both their chat-provider key and Fish key; neither is persisted. The default is `s2.1-pro-free`; the paid model is an explicit selection. There is no automatic paid fallback.
@@ -40,3 +42,9 @@ Browser validation used synthetic microphone audio with the real local recognize
 References: [Fish API pricing](https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits), [TTS request schema](https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech), [Voice cloning](https://docs.fish.audio/features/voice-cloning).
 
 MCP and the portable skill continue serving the same canonical mentor context. They do not start microphone sessions, access browser settings or accept Fish keys. `get_capabilities` records this boundary.
+
+## Call responsiveness
+
+Calls use a dedicated short spoken delivery prompt without the written-response or visual-renderer style blocks. A short complete sentence can start synthesis while the model continues writing; at most one following phrase is prefetched. Interrupting or ending the call cancels both playback and pending speech requests. The local recognizer warms up and the selected app context is prepared before Listening, rather than waiting for the first spoken question. Whisper detects the language and transcribes in a single decoder run, avoiding a second full audio encoding on each turn. The prefix explicitly selects transcription, so French is not translated to English; language detection starts fresh for every turn/chunk.
+
+The call distinguishes local transcription, AI response preparation and waiting for Fish Audio. A local timing disclosure measures end-of-utterance to first scheduled audio, split into recognition, AI-to-first-spoken-phrase (including any request preparation), and Fish synthesis. These timings are not sent to analytics and contain no credentials or transcript. They exclude the speech-end silence window and do not claim a latency guarantee for Fish’s free tier.

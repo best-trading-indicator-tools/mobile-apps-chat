@@ -18,17 +18,19 @@ import type { ChatTurn } from './chat-types';
 import type { AppleGuidelines } from './apple-policy-parser';
 import type { ApplePolicyCheck } from './apple-policy-types';
 import type { SelectedResearch } from './search/hybrid';
+import { CALL_DELIVERY } from './voice';
 
 // Shared by generation and the no-provider cost preview. Library size does not
 // determine prompt size: whole relevant passages compete for fixed budgets.
 // Pass apple as null when appleRulesApply() is false: no Apple rules or claims check enter the prompt.
-export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: string | undefined, participants: string[], apple: { policy: AppleGuidelines; check: ApplePolicyCheck } | null, visualsOverride = false, selected?: SelectedResearch) {
+export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: string | undefined, participants: string[], apple: { policy: AppleGuidelines; check: ApplePolicyCheck } | null, visualsOverride = false, selected?: SelectedResearch, delivery?: 'voice') {
   const raw = PERSONAS[founder.slug];
   const query = knowledgeQuery(messages);
   for (const slug of participants) query.focus = query.focus.replaceAll(`@${slug}`, "");
   const hasVisuals = visualsOverride || messages.some(m => m.images?.length || m.video);
   const m = getMode(mode);
-  const stable = personaPrompt(founder, personaCore(raw)) + '\n' + replyStyle(founder.slug) + '\n' + VISUAL_REPLY_GUIDANCE + '\n' + WEBSITE_VISUAL_FORMAT + '\n' + REVIEW_JUDGMENT
+  const voice = delivery === 'voice';
+  const stable = personaPrompt(founder, personaCore(raw)) + '\n' + (voice ? CALL_DELIVERY : replyStyle(founder.slug) + '\n' + VISUAL_REPLY_GUIDANCE + '\n' + WEBSITE_VISUAL_FORMAT) + '\n' + REVIEW_JUDGMENT
     + '\n' + APPLE_POLICY_PRIORITY + (isPaywallExpert(founder) ? '' : '\n' + PAYWALL_REFERENCE_PRIORITY) + WEB_EVIDENCE_RULES
     + '\nResearch is retrieved from the full source library for this question. Only selected passages follow. Missing evidence is unknown: do not invent examples, numbers or rules. Ask a specific follow-up if the supplied passages do not support an answer.';
   const research = selected?.research ?? relevantResearch(raw, query, 12000, true);
@@ -37,12 +39,12 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
     + (hasVisuals ? visualReviewPrompt(founder) : '')
     + paywallReference(founder, query, hasVisuals)
     + (apple ? appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals }) + marketingClaimsCheck(founder, messages) : '')
-    + '\n' + modeDeliveryReminder(m) + (apple ? "\n" + APPLE_POLICY_PRIORITY : '');
+    + '\n' + (voice ? CALL_DELIVERY : modeDeliveryReminder(m)) + (apple ? "\n" + APPLE_POLICY_PRIORITY : '');
   return {
     persona: stable,
     context,
-    mode: modePrompt(m, isAdaptyExpert(founder)) + "\nMode changes delivery and depth, not the evidence or verdict. The writing-style rules, evidence standards and REVIEW JUDGMENT override any mode or source template that demands criticism, invented fixes or a fixed number of tests." + mentorRoundPrompt(founder.slug, participants)
+    mode: (voice ? `Selected tone: ${m.label}. ${m.instructions}\n${CALL_DELIVERY}` : modePrompt(m, isAdaptyExpert(founder))) + "\nMode changes delivery and depth, not the evidence or verdict. The writing-style rules, evidence standards and REVIEW JUDGMENT override any mode or source template that demands criticism, invented fixes or a fixed number of tests." + mentorRoundPrompt(founder.slug, participants)
       + (hasVisuals ? ' For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested.' : ''),
-    effort: m.effort,
+    effort: voice ? 'low' as const : m.effort,
   };
 }

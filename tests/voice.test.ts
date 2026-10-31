@@ -8,6 +8,10 @@ import { POST as model } from '../src/app/api/voice/model/route';
 import { POST as clone } from '../src/app/api/voice/clone/route';
 import { POST as speak } from '../src/app/api/voice/speak/route';
 import { getSettings, writeSettings } from '../src/components/settings-store';
+import { buildChatPrompt } from '../src/lib/chat-prompt';
+import { getFounder } from '../src/lib/founders';
+import { replyStyle } from '../src/lib/reply-style';
+import { WEBSITE_VISUAL_FORMAT } from '../src/lib/reply-visuals';
 
 const key = 'synthetic-fish-test-key';
 const headers = { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' };
@@ -119,4 +123,20 @@ test('speech splitting preserves decimals and words, excludes hidden payloads an
   const split = speechChunks(input); assert.deepEqual(split.chunks, ['A useful first sentence includes the price of $3.99.']); assert.equal(split.rest, 'Another sentence is still');
   assert.equal(spokenText('**Try this** [source](https://example.com) <followups>secret</followups>'), 'Try this source');
   assert.deepEqual(speechChunks('A short finish.', true).chunks, ['A short finish.']);
+  assert.deepEqual(speechChunks('Commence par ton prix. La suite').chunks, ['Commence par ton prix.']);
+});
+
+test('call prompts keep evidence and tone but exclude long written-reply and visual-renderer instructions', () => {
+  const founder = getFounder('marc-louvion')!;
+  const messages = [{ role: 'user' as const, content: "Salut Marc, comment je peux faire plus d’argent ?" }];
+  const call = buildChatPrompt(founder, messages, 'roast', [founder.slug], null, false, undefined, 'voice');
+  const written = buildChatPrompt(founder, messages, 'roast', [founder.slug], null);
+  assert.ok(!call.persona.includes(replyStyle(founder.slug)));
+  assert.ok(!call.persona.includes(WEBSITE_VISUAL_FORMAT));
+  assert.ok(written.persona.includes(replyStyle(founder.slug)));
+  assert.match(call.mode, /Selected tone: Roast/);
+  assert.match(call.context, /at most 60 words per turn/);
+  assert.match(call.context, /French input gets a French reply/);
+  assert.match(call.persona, /never invent/i);
+  assert.equal(call.effort, 'low');
 });

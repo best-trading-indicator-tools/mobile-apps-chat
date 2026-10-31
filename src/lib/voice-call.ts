@@ -10,7 +10,8 @@ import { speechChunks } from './voice';
 import { prepareAppContext } from './app-profile-media';
 import type { AppProfile } from './app-profile';
 
-export type CallState = 'connecting' | 'listening' | 'hearing' | 'transcribing' | 'thinking' | 'speaking' | 'ended';
+export type CallState = 'connecting' | 'listening' | 'hearing' | 'transcribing' | 'thinking' | 'synthesizing' | 'speaking' | 'ended';
+export type CallTiming = { recognitionMs: number; replyMs: number; speechMs: number; totalMs: number };
 type VadModule = { MicVAD: typeof MicVADType };
 let vadLoading: Promise<VadModule> | undefined;
 function script(src: string) {
@@ -37,6 +38,7 @@ type Options = {
   onError: (message: string) => void;
   onLevel: (level: number) => void;
   onUsage: (bytes: number) => void;
+  onTiming?: (timing: CallTiming) => void;
 };
 
 /** One session owns every microphone track, worker, request and playback source. */
@@ -55,6 +57,8 @@ export class MentorCall {
   private levelTime = 0;
   private status: CallState = 'connecting';
   private transcribing = false;
+  private preparation = new AbortController();
+  private appContext?: Awaited<ReturnType<typeof prepareAppContext>>;
   private onHide = () => { if (document.hidden) this.stop(); };
   constructor(private options: Options) {
     // Created directly from the Start call gesture to unlock browser audio playback.
@@ -77,7 +81,10 @@ export class MentorCall {
         stream.getAudioTracks().forEach(track => track.addEventListener('ended', () => { if (!this.ended) { this.options.onError('The microphone disconnected. Start another call to reconnect.'); this.stop(); } }));
         return stream;
       });
-      const [, module] = await Promise.all([microphone, loadVad(), this.transcriber.ready]);
+      const connection = activeConnection(this.options.settings);
+      const prepareApp = this.options.appProfile && connection
+        ? prepareAppContext(this.options.appProfile, this.history, connection, this.preparation.signal).then(context => { this.appContext = context; }) : Promise.resolve();
+      const [, module] = await Promise.all([microphone, loadVad(), this.transcriber.ready, prepareApp]);
       if (this.ended) return;
       const vad = await module.MicVAD.new({ model: 'v6', baseAssetPath: '/speech/', onnxWASMBasePath: '/speech/', audioContext: this.context, startOnLoad: false,
         getStream: async () => this.stream!, pauseStream: async () => {}, resumeStream: async () => this.stream!,
@@ -130,16 +137,17 @@ export class MentorCall {
   }
   private async hear(audio: Float32Array) {
     this.interrupt(); const epoch = this.epoch;
+    const turnStarted = performance.now();
     this.transcribing = true; this.state('transcribing');
     try {
       const text = (await this.transcriber!.transcribe(audio.slice(0, 45 * 16000))).trim();
       if (this.ended || this.muted || epoch !== this.epoch) return;
       if (!text || /^\s*\[(?:blank_audio|music|silence)\]\s*$/i.test(text)) { this.state('listening'); return; }
-      await this.send(text);
+      await this.send(text, performance.now() - turnStarted, turnStarted);
     } catch (error) { if (!this.ended && epoch === this.epoch) { this.options.onError((error as Error).message); this.state('listening'); } }
     finally { if (epoch === this.epoch) this.transcribing = false; }
   }
-  async send(text: string) {
+  async send(text: string, recognitionMs = 0, turnStarted = performance.now()) {
     text = text.trim(); if (!text || this.ended || text.length > 12000) return;
     this.interrupt(); const epoch = this.epoch;
     // Re-enable interruption as soon as recognition has completed.
@@ -153,22 +161,37 @@ export class MentorCall {
     const history = this.history.slice(), index = history.length;
     this.history.push({ role: 'assistant', personaSlug: this.options.founder.slug, content: '', mode: this.options.mode, replyStatus: 'pending' }); this.publish(); this.state('thinking');
     let spokenOffset = 0, pending = '', voiceError: Error | undefined, replyError: string | undefined;
-    let queue = Promise.resolve();
+    let queue = Promise.resolve(), fetchWindow = Promise.resolve();
+    let firstSpeechRequest: number | undefined, speechStarted = false;
     const enqueue = (chunk: string) => {
-      queue = queue.then(async () => {
-        if (controller.signal.aborted || voiceError) return;
+      // Prepare at most one phrase ahead while the current audio is playing.
+      // Attach a rejection handler immediately, including for prefetched errors.
+      const prepared = fetchWindow.then(async () => {
+        if (controller.signal.aborted || voiceError) return null;
+        if (firstSpeechRequest === undefined) { firstSpeechRequest = performance.now(); this.state('synthesizing'); }
         const response = await fetch('/api/voice/speak', { method: 'POST', signal: controller.signal,
           headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${this.options.settings.fishKey}` },
           body: JSON.stringify({ text: chunk, voice, model: this.options.settings.fishModel || 's2.1-pro-free' }) });
         if (!response.ok) { const data = await response.json().catch(() => ({})); throw new Error(data.error || 'The spoken reply could not be generated.'); }
         this.options.onUsage(new TextEncoder().encode(chunk).length);
-        await player.play(response, controller.signal, () => { if (epoch === this.epoch) this.state('speaking'); });
+        return response;
+      }).then(response => ({ response, error: undefined }), error => ({ response: null, error }));
+      fetchWindow = queue;
+      queue = queue.then(async () => {
+        const result = await prepared;
+        if (controller.signal.aborted || voiceError) { await result.response?.body?.cancel().catch(() => {}); return; }
+        if (result.error) throw result.error;
+        if (!result.response) return;
+        await player.play(result.response, controller.signal, () => {
+          if (epoch !== this.epoch || speechStarted) return;
+          speechStarted = true; const now = performance.now(); this.state('speaking');
+          this.options.onTiming?.({ recognitionMs, replyMs: firstSpeechRequest! - turnStarted - recognitionMs, speechMs: now - firstSpeechRequest!, totalMs: now - turnStarted });
+        });
       }).catch(error => { if (!controller.signal.aborted) { voiceError = error; player.stop(); } });
     };
     try {
-      if (this.options.appProfile) {
-        const context = await prepareAppContext(this.options.appProfile, history, connection, controller.signal);
-        history[history.length - 1] = { ...history[history.length - 1], ...context }; this.history[index - 1] = history[history.length - 1]; this.publish();
+      if (this.appContext) {
+        history[history.length - 1] = { ...history[history.length - 1], ...this.appContext }; this.history[index - 1] = history[history.length - 1]; this.publish();
       }
       await runMentorRound({ history, hostSlug: this.options.founder.slug, participants: [this.options.founder.slug], connection,
         mode: this.options.mode, delivery: 'voice', hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
@@ -190,11 +213,11 @@ export class MentorCall {
         this.options.onError((error as Error).message);
         this.history[index] = { ...this.history[index], replyStatus: 'error', replyError: (error as Error).message }; this.publish();
       }
-    } finally { if (!this.ended && epoch === this.epoch) { this.controller = undefined; this.state('listening'); } }
+    } finally { controller.abort(); if (!this.ended && epoch === this.epoch) { this.controller = undefined; this.state('listening'); } }
   }
   stop() {
     if (this.ended) return;
-    this.ended = true; this.interrupt(); clearTimeout(this.speechTimer);
+    this.ended = true; this.interrupt(); this.preparation.abort(); clearTimeout(this.speechTimer);
     document.removeEventListener('visibilitychange', this.onHide); window.removeEventListener('pagehide', this.onHidePage);
     this.stream?.getTracks().forEach(track => track.stop()); this.transcriber?.dispose();
     const close = () => { void this.context.close().catch(() => {}); };
