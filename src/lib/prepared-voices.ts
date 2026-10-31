@@ -26,12 +26,12 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
     "audio": "/voices/alex-slater.wav",
     "source": "https://www.youtube.com/watch?v=a3zjBMLzNUM&t=97",
     "title": "Alex Slater — Alex Slater",
-    "interval": "1:37.58–1:55.15",
-    "transcript": "So I don't think we pay per thousand views. We actually are about to test $1 or $2 per thousand views, but we usually just pay a creator a retainer fee, so about $1,000 a month to make four videos or one video a week. And we kind of just trust that process to work itself out.",
+    "interval": "1:37.58–1:52.60",
+    "transcript": "So I don't think we pay per thousand views. We actually are about to test $1 or $2 per thousand views, but we usually just pay a creator a retainer fee, so about $1,000 a month to make four videos or one video a week.",
     "cleanup": {
       "method": "htdemucs-vocals",
       "checkedOn": "2026-10-31",
-      "audioSha256": "2e3926a64c16cd92acaf9f0776ae406c1f28353c2b951e5cba310c584f14ad1b"
+      "audioSha256": "aade3a31747f55be9888da15cc1ad2343b8d71d63c5d1925906093700ce43da9"
     }
   },
   "alex-vech": {
@@ -50,12 +50,12 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
     "audio": "/voices/anada-lakra.wav",
     "source": "https://www.youtube.com/watch?v=OoM62vPOt_o&t=61",
     "title": "NY Seed Round — Anada Lakra",
-    "interval": "1:01.40–1:16.70",
-    "transcript": "And yeah, after that, I went to business school. And then after that, started Bold Voice. In one user interview, I asked a user to describe Bold Voice for me and what she was getting from it. Bold Voice makes me feel different and unique, but not because of my accent.",
+    "interval": "1:01.40–1:24.82",
+    "transcript": "And yeah, after that, I went to business school. And then after that, started Bold Voice. In one user interview, I asked a user to describe Bold Voice for me and what she was getting from it. Bold Voice makes me feel different and unique, but not because of my accent, and it really captured this idea that what we're helping people with is their confidence to be themselves.",
     "cleanup": {
       "method": "htdemucs-vocals",
       "checkedOn": "2026-10-31",
-      "audioSha256": "4f0181a7734094ebcbb3c88b208c9e3ebda1c6dc7fdd0a7e99ad146d2367ef8f"
+      "audioSha256": "2ec2aadb21f7931bd27a77bbd498af689c6ad66bd63bedc1a412a7d29e6da9c5"
     }
   },
   "blake-anderson": {
@@ -98,12 +98,12 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
     "audio": "/voices/david-im.wav",
     "source": "https://www.youtube.com/watch?v=HSpG63Ryk_U&t=2125",
     "title": "This Week in Startups — David Im",
-    "interval": "35:25.00–35:36.46",
-    "transcript": "Right now, you know, debugging right now is like prompting the videos again and again to get the right results because it's unpredictable because, you know, video generation models are stochastic.",
+    "interval": "35:25.00–35:45.59",
+    "transcript": "Right now, you know, debugging right now is like prompting the videos again and again to get the right results because it's unpredictable because, you know, video generation models are stochastic, so what we're trying to do is make an API that is basically a wrapper of, like, let's say five or six models to get the production results.",
     "cleanup": {
       "method": "htdemucs-vocals",
       "checkedOn": "2026-10-31",
-      "audioSha256": "c9a354ca2ab2912d69a8a38b325135356d91be50f441948bc4d281ec4a1ad5ea"
+      "audioSha256": "37f0b149c802adb1ee9d9e53ab4a702f16423d10e50b8faace0a45333fb1d611"
     }
   },
   "david-park": {
@@ -159,12 +159,12 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
     "audio": "/voices/hunter-isaacson.wav",
     "source": "https://www.youtube.com/watch?v=8uPPeyh5u4g&t=97",
     "title": "The Manav Podcast — Hunter Isaacson",
-    "interval": "1:37.20–2:06.10",
-    "transcript": "You know, I didn't think it would be as hard as it was when I started, I'll be honest with you. I was 18. I had just graduated high school. I had an idea for an app like most 18-year-old kids do. And I honestly thought that it would be easy. I thought, oh, this will take me six months maybe to build. And, you know, I'll, you know, be a billionaire by 21, right? Just the classic, you know, young person. You think it's going to be easier. And then I spent two and a half years failing. And during those first two and a half years, I did realize, okay, I am way over my head on this. I'm like, I don't know what I'm doing.",
+    "interval": "1:37.20–2:00.37",
+    "transcript": "You know, I didn't think it would be as hard as it was when I started, I'll be honest with you. I was 18. I had just graduated high school. I had an idea for an app like most 18-year-old kids do. And I honestly thought that it would be easy. I thought, oh, this will take me six months maybe to build. And, you know, I'll, you know, be a billionaire by 21, right? Just the classic, you know, young person. You think it's going to be easier. And then I spent two and a half years failing.",
     "cleanup": {
       "method": "htdemucs-vocals",
       "checkedOn": "2026-10-31",
-      "audioSha256": "9c3331f90b76e8a45869c50604246493905d3eace1113a528c013e5f0f06f686",
+      "audioSha256": "4287f70e1b627ed2e99cbbe878dda03e4385a2accb53b4d54fcec977788040fe",
       "speechDenoiser": "dns64"
     }
   },
@@ -172,12 +172,12 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
     "audio": "/voices/ilias-ism.wav",
     "source": "https://www.youtube.com/watch?v=5NRS4ibsMKg&t=49",
     "title": "Edward Sturm — Ilias Ism",
-    "interval": "0:49.40–1:07.56",
-    "transcript": "But I really didn't like working with people that much. So what I wanted at that time was to go more in the solo route. So like indie hacking and so on. You see all these people out there just building stuff online, traveling the world. And that excited me.",
+    "interval": "0:49.40–1:05.11",
+    "transcript": "But I really didn't like working with people that much. So what I wanted at that time was to go more in the solo route. So like indie hacking and so on. You see all these people out there just building stuff online, traveling the world.",
     "cleanup": {
       "method": "htdemucs-vocals",
       "checkedOn": "2026-10-31",
-      "audioSha256": "948ef56f25314ec3f9c6915a3921391f91cba8000042fe1a797a5976fed14468"
+      "audioSha256": "15a72968aeb522dc68b5c91b4dfde43dd0abb0176990cd443d7bca287f8c1eb0"
     }
   },
   "jack-friks": {
@@ -208,12 +208,12 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
     "audio": "/voices/jake-motyl.wav",
     "source": "https://www.youtube.com/watch?v=E19d5ZSkwEU&t=111",
     "title": "Personal IPO Podcast — Jake Motyl",
-    "interval": "1:51.90–2:11.80",
-    "transcript": "And he's been my best friend since growing up. So we were from the same hometown. He's always been this eccentric, outgoing dude. Always. Always had a huge vision. Since we were kids, he would be talking about this type of thing. And yeah, that's when we first met. I was still working that corporate finance job.",
+    "interval": "1:51.90–2:21.30",
+    "transcript": "And he's been my best friend since growing up. So we were from the same hometown. He's always been this eccentric, outgoing dude. Always. Always had a huge vision. Since we were kids, he would be talking about this type of thing. And yeah, that's when we first met. I was still working that corporate finance job, and Josh has a way of, like, almost, I feel like it's a form of brainwash where he's like, dude, quit your job, quit your job. Corporate America is horrible.",
     "cleanup": {
       "method": "htdemucs-vocals",
       "checkedOn": "2026-10-31",
-      "audioSha256": "7840c3d66650e22142bba82f37d50e2a7438795a3bb0d3d201882dee43a8ed2c"
+      "audioSha256": "84c06b588870aec2acc7108ff5cd1f455f34d42ae7b0082f2de8b16dd4596bb5"
     }
   },
   "jay-raavi": {
@@ -256,12 +256,12 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
     "audio": "/voices/josh-mohrer.wav",
     "source": "https://www.youtube.com/watch?v=39FSZVeIo2E&t=87",
     "title": "App Leaders by Adapty — Josh Mohrer",
-    "interval": "1:27.18–1:40.70",
-    "transcript": "And I started kind of hacking on some ideas and I built a couple of things. And one of them was sort of a very basic thing that would summarize audio. So you would record for a bit. It would take that speech and bring it to text.",
+    "interval": "1:27.18–1:50.37",
+    "transcript": "And I started kind of hacking on some ideas and I built a couple of things. And one of them was sort of a very basic thing that would summarize audio. So you would record for a bit. It would take that speech and bring it to text and then take that text and summarize it. What sort of struck me in the ChatGPT release, you know, that kind of blew everyone's mind.",
     "cleanup": {
       "method": "htdemucs-vocals",
       "checkedOn": "2026-10-31",
-      "audioSha256": "de95356ed34542df1ac0b47bb45a87a70c49b28bd118e5973a49f0fadfba83f8"
+      "audioSha256": "ed7fd52609df16f1afb3624b92893532ac115f44c56641a94bf935622ed5ff7e"
     }
   },
   "julia-pintar": {
@@ -303,12 +303,12 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
       "audio": "/voices/marc-louvion-fr.wav",
       "source": "https://www.youtube.com/watch?v=-AeFu1XBvwM&t=380",
       "title": "Sans Permission — Marc Lou (français)",
-      "interval": "6:20.45–6:39.20",
-      "transcript": "Ça donne rien du tout. Mon premier projet, c'est une app où l'idée, c'était un espèce de Tinder pour les sportifs. Genre, tu veux un partenaire de tennis, bah tu le trouves sur l'app. L'idée, elle est pas dégueu, mais le problème, c'est que l'exécution, elle est terrible. Je sais pas coder. Donc je fais une app avec des bouts de code rapatriés de GitHub. Y'a rien qui marche, c'est même pas utilisable.",
+      "interval": "6:20.45–6:44.25",
+      "transcript": "Ça donne rien du tout. Mon premier projet, c'est une app où l'idée, c'était un espèce de Tinder pour les sportifs. Genre, tu veux un partenaire de tennis, bah tu le trouves sur l'app. L'idée, elle est pas dégueu, mais le problème, c'est que l'exécution, elle est terrible. Je sais pas coder. Donc je fais une app avec des bouts de code rapatriés de GitHub. Y'a rien qui marche, c'est même pas utilisable, et le pire, c'est qu'en fait je fais exactement l'opposé de tout ce que dit Oussama dans les vidéos.",
       "cleanup": {
         "method": "htdemucs-vocals",
         "checkedOn": "2026-10-31",
-        "audioSha256": "2a1dd9ef402be36b0a0348e3e026f046065e2cbdf8cea47520408705045e0892"
+        "audioSha256": "8bf9318559a7963a87e336c193107567e81fea516d53b8b6419d0359b203b0a4"
       }
     }
   },
@@ -316,24 +316,24 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
     "audio": "/voices/matt-epstein.wav",
     "source": "https://www.youtube.com/watch?v=5JjbKYdFccs&t=211",
     "title": "Personal IPO Podcast — Matt Epstein",
-    "interval": "3:31.32–3:48.00",
-    "transcript": "So if you're a software company and you want to launch or you want to make a major announcement, we will help you make this viral announcement, make this viral launch on Twitter and LinkedIn. And there's a couple pieces to it. One is this main hero cinematic launch video.",
+    "interval": "3:31.32–3:54.36",
+    "transcript": "So if you're a software company and you want to launch or you want to make a major announcement, we will help you make this viral announcement, make this viral launch on Twitter and LinkedIn. And there's a couple pieces to it. One is this main hero cinematic launch video, and then the other piece to it is getting that video distributed and, like, getting that video out there and getting that video millions of views.",
     "cleanup": {
       "method": "htdemucs-vocals",
       "checkedOn": "2026-10-31",
-      "audioSha256": "9da6a850afb7963c4087eaa7d8c647a0343ce81ce4cbf5bfc6b2f78e83a29160"
+      "audioSha256": "6544f14873117477798d32cd9e3d5e820cf0770fe91e9a13180d38fefd2ac412"
     }
   },
   "matt-gittleson": {
     "audio": "/voices/matt-gittleson.wav",
     "source": "https://www.youtube.com/watch?v=Ca_VnMTosRo&t=180",
     "title": "Superwall — Matt Gittleson",
-    "interval": "3:00.58–3:17.13",
-    "transcript": "I think one of the interesting things about Jenni and its growth is that it's actually quite product-led in lots of ways. So on the growth side, I'm kind of distinct from the product team, but they're deeply technical. It's a team of ML engineers that the head of product is incredibly talented.",
+    "interval": "3:00.58–3:27.02",
+    "transcript": "I think one of the interesting things about Jenni and its growth is that it's actually quite product-led in lots of ways. So on the growth side, I'm kind of distinct from the product team, but they're deeply technical. It's a team of ML engineers that the head of product is incredibly talented, I've met him, so the product kind of goes really deep and that allows the kind of growth to be really sticky in that when you kind of acquire a customer, they stick around.",
     "cleanup": {
       "method": "htdemucs-vocals",
       "checkedOn": "2026-10-31",
-      "audioSha256": "00b0bfb1a289600cbf4fc415c7a5473694cf1b307bcf013e91590de17aa7d861",
+      "audioSha256": "89c50c735c573f934befe0b1ba486d01d02a7e2841ae19355e4b2649e3c036ee",
       "speechDenoiser": "dns64"
     }
   },
@@ -503,36 +503,36 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
     "audio": "/voices/shamus-madan.wav",
     "source": "https://www.youtube.com/watch?v=gBm-yTbml6E&t=74",
     "title": "Millionaire University  — Shamus Madan",
-    "interval": "1:14.88–1:33.50",
-    "transcript": "So when I was 15 years old, I decided to start a business news podcast where I would pull content from CNBC, Wall Street Journal, and the New York Times and push it out into like three minute business news episodes. I literally bought a mic off Amazon, went in my closet, recorded the first episode, pushed it live on Spotify and Apple Podcasts, thought it would go viral and literally zero people listened to it.",
+    "interval": "1:14.88–1:36.67",
+    "transcript": "So when I was 15 years old, I decided to start a business news podcast where I would pull content from CNBC, Wall Street Journal, and the New York Times and push it out into like three minute business news episodes. I literally bought a mic off Amazon, went in my closet, recorded the first episode, pushed it live on Spotify and Apple Podcasts, thought it would go viral and literally zero people listened to it, and I was like, all right, no worries. They just got to keep pumping out content.",
     "cleanup": {
       "method": "htdemucs-vocals",
       "checkedOn": "2026-10-31",
-      "audioSha256": "004adea6cf8ad3b77c9c0cfd58c25e9ece08304b148b6e77cec61935dba05a51"
+      "audioSha256": "da59fc31b46b4c14e9f64f78ea2664e017fee91952d21ae24cfa306f3c2ccb3a"
     }
   },
   "tibo-maker": {
     "audio": "/voices/tibo-maker.wav",
     "source": "https://www.youtube.com/watch?v=0UnZnonMN9o&t=97",
     "title": "Peter Yang — Tibo Maker",
-    "interval": "1:37.03–1:59.97",
-    "transcript": "Pretty much everything here is related to AI. I basically started like two years ago, a little bit more than two years ago. I acquired a small product called Typeframe. It was about making product videos. And it took some time for me to notice about that. But making product videos is something that you rarely do.",
+    "interval": "1:37.03–1:51.97",
+    "transcript": "Pretty much everything here is related to AI. I basically started like two years ago, a little bit more than two years ago. I acquired a small product called Typeframe. It was about making product videos.",
     "cleanup": {
       "method": "htdemucs-vocals",
       "checkedOn": "2026-10-31",
-      "audioSha256": "a87082e096aab6c038fccba59ffa6ac7a5eb29f54cb77c245392f2ca8336c190"
+      "audioSha256": "710691775bb7d3fb70bfa3b2dc3a735ee8a05003b56a1bd5c386a8dfc10b0b7c"
     }
   },
   "vahe-baghdasaryan": {
     "audio": "/voices/vahe-baghdasaryan.wav",
     "source": "https://www.youtube.com/watch?v=HLcj8adnknM&t=71",
     "title": "Sub Club by RevenueCat — Vahe Baghdasaryan",
-    "interval": "1:11.06–1:31.00",
-    "transcript": "For those who don't know me, I run a monetization consultant called Tangent, where we work with consumer apps and help them to optimize their paywalls, pricing, and everything that has to do with monetization. Since starting the company, we work close to probably 150 apps, but currently actively working about like 40-50.",
+    "interval": "1:11.06–1:35.17",
+    "transcript": "For those who don't know me, I run a monetization consultant called Tangent, where we work with consumer apps and help them to optimize their paywalls, pricing, and everything that has to do with monetization. Since starting the company, we work close to probably 150 apps, but currently actively working about like 40-50, and yeah, just doing paywalls all day.",
     "cleanup": {
       "method": "htdemucs-vocals",
       "checkedOn": "2026-10-31",
-      "audioSha256": "c6d9dddea819db78bab79f78bcaf0abec5581f1c09278d72a604806cbf813cfd"
+      "audioSha256": "e92062c6fd281af2986997ed4e702bb8ba6e1ac17a3ee84ad576d35638b554ba"
     }
   },
   "yves-benchimol": {

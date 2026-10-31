@@ -28,4 +28,16 @@ Two Marc synthesis requests used the explicitly selected free model (123 and 149
 
 Marc keeps his English reference by default. When the latest user message in a call reads as French (`isFrenchText`), his reply uses a French reference instead (`callVoiceFor`, `voice.language = 'fr'`). Other mentors and voices the user picked are unchanged. The server accepts only `fr` and falls back to the usual reference when a mentor has no French recording.
 
-The French reference is the original French track of Sans Permission `-AeFu1XBvwM`, 6:20.45–6:39.20 (Marc answering about his first project, not the hosts). It was cut from the original-language audio, converted to mono 16 kHz PCM, about 18.75 seconds, and cleaned with local HTDemucs vocal extraction. Local Whisper large-v3 confirmed the transcript and the clean start and end: it begins on “Ça donne rien du tout” and ends after “c’est même pas utilisable”, with no host speech. No Fish synthesis was run for this check, and no human listening approval is recorded here.
+The French reference is the original French track of Sans Permission `-AeFu1XBvwM`, 6:20.45–6:39.20 (Marc answering about his first project, not the hosts). It was later extended to 6:44.25 (see “Falling sentence endings” below). It was cut from the original-language audio, converted to mono 16 kHz PCM, about 18.75 seconds, and cleaned with local HTDemucs vocal extraction. Local Whisper large-v3 confirmed the transcript and the clean start and end: it begins on “Ça donne rien du tout” and ends after “c’est même pas utilisable”, with no host speech. No Fish synthesis was run for this check, and no human listening approval is recorded here.
+
+## Falling sentence endings, 31 October 2026
+
+Fish continues straight on from the reference audio, which made some mentors sound unfinished at the end of their sentences. Many excerpts were cut while the speaker was still mid-thought, so the last sentence ends on a rising pitch while the transcript puts a full stop there. Each reference should now end on a sentence whose last word falls in pitch, with the transcript ending at that word.
+
+Measurement: local Whisper word timings aligned to the stored transcript, Praat (parselmouth) pitch in semitones relative to the speaker’s median, and the last 400 ms of voicing before the cut. A falling end means at least 1.5 semitones below the median, without rising over that stretch. These are automated pitch measurements, not human listening approval.
+
+- Trimmed to an earlier falling sentence end inside the existing clip: Alex Slater, Hunter Isaacson, Ilias Ism, Tibo Maker.
+- Extended from the same source and start to the speaker’s next falling sentence end (same HTDemucs cleanup, plus DNS64 for Matt Gittleson as before; host speech excluded): Anada Lakra, David Im, Jake Motyl, Josh Mohrer, Marc Lou (French), Matt Epstein, Matt Gittleson, Shamus Madan, Vahe Baghdasaryan. Matt Gittleson now ends flat to slightly falling rather than rising.
+- Unchanged: Guillem Ros, Jay Raavi, Nicole, Patrick Stuart-Constant and Yves Benchimol end almost every sentence high in their sources, so no falling end exists within 30 seconds of their excerpts. Alex Vech’s transcript has no full stops.
+
+Every other reference already ends falling. `docs/voice-library-checks.json` records each re-cut (`endingRecut`, previous hash and duration). Its `generated` synthesis scores were measured on the previous cuts. No Fish synthesis was run for this change.

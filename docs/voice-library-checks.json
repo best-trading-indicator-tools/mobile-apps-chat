@@ -52,8 +52,8 @@
       "slug": "alex-slater",
       "source": "https://www.youtube.com/watch?v=a3zjBMLzNUM&t=97",
       "startSeconds": 97.58,
-      "durationSeconds": 17.5690625,
-      "audioSha256": "2e3926a64c16cd92acaf9f0776ae406c1f28353c2b951e5cba310c584f14ad1b",
+      "durationSeconds": 15.02,
+      "audioSha256": "aade3a31747f55be9888da15cc1ad2343b8d71d63c5d1925906093700ce43da9",
       "cleanup": "htdemucs-vocals",
       "speechDenoiser": null,
       "referenceMusicScore": 0.00329,
@@ -68,7 +68,13 @@
           "music": 0.0055,
           "similarity": 1.0
         }
-      ]
+      ],
+      "endingRecut": {
+        "checkedOn": "2026-10-31",
+        "method": "trimmed",
+        "previousSha256": "2e3926a64c16cd92acaf9f0776ae406c1f28353c2b951e5cba310c584f14ad1b",
+        "previousDurationSeconds": 17.5690625
+      }
     },
     {
       "slug": "alex-vech",
@@ -96,8 +102,8 @@
       "slug": "anada-lakra",
       "source": "https://www.youtube.com/watch?v=OoM62vPOt_o&t=61",
       "startSeconds": 61.4,
-      "durationSeconds": 15.3,
-      "audioSha256": "4f0181a7734094ebcbb3c88b208c9e3ebda1c6dc7fdd0a7e99ad146d2367ef8f",
+      "durationSeconds": 23.42,
+      "audioSha256": "2ec2aadb21f7931bd27a77bbd498af689c6ad66bd63bedc1a412a7d29e6da9c5",
       "cleanup": "htdemucs-vocals",
       "speechDenoiser": null,
       "referenceMusicScore": 0.011298,
@@ -112,7 +118,13 @@
           "music": 0.0016,
           "similarity": 1.0
         }
-      ]
+      ],
+      "endingRecut": {
+        "checkedOn": "2026-10-31",
+        "method": "extended",
+        "previousSha256": "4f0181a7734094ebcbb3c88b208c9e3ebda1c6dc7fdd0a7e99ad146d2367ef8f",
+        "previousDurationSeconds": 15.3
+      }
     },
     {
       "slug": "blake-anderson",
@@ -184,8 +196,8 @@
       "slug": "david-im",
       "source": "https://www.youtube.com/watch?v=HSpG63Ryk_U&t=2125",
       "startSeconds": 2125.0,
-      "durationSeconds": 11.46,
-      "audioSha256": "c9a354ca2ab2912d69a8a38b325135356d91be50f441948bc4d281ec4a1ad5ea",
+      "durationSeconds": 20.59,
+      "audioSha256": "37f0b149c802adb1ee9d9e53ab4a702f16423d10e50b8faace0a45333fb1d611",
       "cleanup": "htdemucs-vocals",
       "speechDenoiser": null,
       "referenceMusicScore": 0.004795,
@@ -200,7 +212,13 @@
           "music": 0.004,
           "similarity": 0.96
         }
-      ]
+      ],
+      "endingRecut": {
+        "checkedOn": "2026-10-31",
+        "method": "extended",
+        "previousSha256": "c9a354ca2ab2912d69a8a38b325135356d91be50f441948bc4d281ec4a1ad5ea",
+        "previousDurationSeconds": 11.46
+      }
     },
     {
       "slug": "david-park",
@@ -294,8 +312,8 @@
       "slug": "hunter-isaacson",
       "source": "https://www.youtube.com/watch?v=8uPPeyh5u4g&t=97",
       "startSeconds": 97.2,
-      "durationSeconds": 28.8990625,
-      "audioSha256": "9c3331f90b76e8a45869c50604246493905d3eace1113a528c013e5f0f06f686",
+      "durationSeconds": 23.17,
+      "audioSha256": "4287f70e1b627ed2e99cbbe878dda03e4385a2accb53b4d54fcec977788040fe",
       "cleanup": "htdemucs-vocals",
       "speechDenoiser": "dns64",
       "referenceMusicScore": 0.013254,
@@ -310,14 +328,20 @@
           "music": 0.0088,
           "similarity": 0.975
         }
-      ]
+      ],
+      "endingRecut": {
+        "checkedOn": "2026-10-31",
+        "method": "trimmed",
+        "previousSha256": "9c3331f90b76e8a45869c50604246493905d3eace1113a528c013e5f0f06f686",
+        "previousDurationSeconds": 28.8990625
+      }
     },
     {
       "slug": "ilias-ism",
       "source": "https://www.youtube.com/watch?v=5NRS4ibsMKg&t=49",
       "startSeconds": 49.4,
-      "durationSeconds": 18.1590625,
-      "audioSha256": "948ef56f25314ec3f9c6915a3921391f91cba8000042fe1a797a5976fed14468",
+      "durationSeconds": 15.71,
+      "audioSha256": "15a72968aeb522dc68b5c91b4dfde43dd0abb0176990cd443d7bca287f8c1eb0",
       "cleanup": "htdemucs-vocals",
       "speechDenoiser": null,
       "referenceMusicScore": 0.005073,
@@ -332,7 +356,13 @@
           "music": 0.002,
           "similarity": 0.993
         }
-      ]
+      ],
+      "endingRecut": {
+        "checkedOn": "2026-10-31",
+        "method": "trimmed",
+        "previousSha256": "948ef56f25314ec3f9c6915a3921391f91cba8000042fe1a797a5976fed14468",
+        "previousDurationSeconds": 18.1590625
+      }
     },
     {
       "slug": "jack-friks",
@@ -382,8 +412,8 @@
       "slug": "jake-motyl",
       "source": "https://www.youtube.com/watch?v=E19d5ZSkwEU&t=111",
       "startSeconds": 111.9,
-      "durationSeconds": 19.8990625,
-      "audioSha256": "7840c3d66650e22142bba82f37d50e2a7438795a3bb0d3d201882dee43a8ed2c",
+      "durationSeconds": 29.4,
+      "audioSha256": "84c06b588870aec2acc7108ff5cd1f455f34d42ae7b0082f2de8b16dd4596bb5",
       "cleanup": "htdemucs-vocals",
       "speechDenoiser": null,
       "referenceMusicScore": 0.001105,
@@ -398,7 +428,13 @@
           "music": 0.0052,
           "similarity": 1.0
         }
-      ]
+      ],
+      "endingRecut": {
+        "checkedOn": "2026-10-31",
+        "method": "extended",
+        "previousSha256": "7840c3d66650e22142bba82f37d50e2a7438795a3bb0d3d201882dee43a8ed2c",
+        "previousDurationSeconds": 19.8990625
+      }
     },
     {
       "slug": "jay-raavi",
@@ -470,8 +506,8 @@
       "slug": "josh-mohrer",
       "source": "https://www.youtube.com/watch?v=39FSZVeIo2E&t=87",
       "startSeconds": 87.18,
-      "durationSeconds": 13.5190625,
-      "audioSha256": "de95356ed34542df1ac0b47bb45a87a70c49b28bd118e5973a49f0fadfba83f8",
+      "durationSeconds": 23.19,
+      "audioSha256": "ed7fd52609df16f1afb3624b92893532ac115f44c56641a94bf935622ed5ff7e",
       "cleanup": "htdemucs-vocals",
       "speechDenoiser": null,
       "referenceMusicScore": 0.003382,
@@ -486,7 +522,13 @@
           "music": 0.0023,
           "similarity": 0.993
         }
-      ]
+      ],
+      "endingRecut": {
+        "checkedOn": "2026-10-31",
+        "method": "extended",
+        "previousSha256": "de95356ed34542df1ac0b47bb45a87a70c49b28bd118e5973a49f0fadfba83f8",
+        "previousDurationSeconds": 13.5190625
+      }
     },
     {
       "slug": "julia-pintar",
@@ -536,8 +578,8 @@
       "slug": "matt-epstein",
       "source": "https://www.youtube.com/watch?v=5JjbKYdFccs&t=211",
       "startSeconds": 211.32,
-      "durationSeconds": 16.6790625,
-      "audioSha256": "9da6a850afb7963c4087eaa7d8c647a0343ce81ce4cbf5bfc6b2f78e83a29160",
+      "durationSeconds": 23.04,
+      "audioSha256": "6544f14873117477798d32cd9e3d5e820cf0770fe91e9a13180d38fefd2ac412",
       "cleanup": "htdemucs-vocals",
       "speechDenoiser": null,
       "referenceMusicScore": 0.005863,
@@ -552,14 +594,20 @@
           "music": 0.0053,
           "similarity": 1.0
         }
-      ]
+      ],
+      "endingRecut": {
+        "checkedOn": "2026-10-31",
+        "method": "extended",
+        "previousSha256": "9da6a850afb7963c4087eaa7d8c647a0343ce81ce4cbf5bfc6b2f78e83a29160",
+        "previousDurationSeconds": 16.6790625
+      }
     },
     {
       "slug": "matt-gittleson",
       "source": "https://www.youtube.com/watch?v=Ca_VnMTosRo&t=180",
       "startSeconds": 180.58,
-      "durationSeconds": 16.5490625,
-      "audioSha256": "00b0bfb1a289600cbf4fc415c7a5473694cf1b307bcf013e91590de17aa7d861",
+      "durationSeconds": 26.44,
+      "audioSha256": "89c50c735c573f934befe0b1ba486d01d02a7e2841ae19355e4b2649e3c036ee",
       "cleanup": "htdemucs-vocals",
       "speechDenoiser": "dns64",
       "referenceMusicScore": 0.008572,
@@ -574,7 +622,13 @@
           "music": 0.0035,
           "similarity": 0.993
         }
-      ]
+      ],
+      "endingRecut": {
+        "checkedOn": "2026-10-31",
+        "method": "extended",
+        "previousSha256": "00b0bfb1a289600cbf4fc415c7a5473694cf1b307bcf013e91590de17aa7d861",
+        "previousDurationSeconds": 16.5490625
+      }
     },
     {
       "slug": "matt-moss",
@@ -866,8 +920,8 @@
       "slug": "shamus-madan",
       "source": "https://www.youtube.com/watch?v=gBm-yTbml6E&t=74",
       "startSeconds": 74.88,
-      "durationSeconds": 18.6190625,
-      "audioSha256": "004adea6cf8ad3b77c9c0cfd58c25e9ece08304b148b6e77cec61935dba05a51",
+      "durationSeconds": 21.79,
+      "audioSha256": "da59fc31b46b4c14e9f64f78ea2664e017fee91952d21ae24cfa306f3c2ccb3a",
       "cleanup": "htdemucs-vocals",
       "speechDenoiser": null,
       "referenceMusicScore": 0.006387,
@@ -882,14 +936,20 @@
           "music": 0.0064,
           "similarity": 1.0
         }
-      ]
+      ],
+      "endingRecut": {
+        "checkedOn": "2026-10-31",
+        "method": "extended",
+        "previousSha256": "004adea6cf8ad3b77c9c0cfd58c25e9ece08304b148b6e77cec61935dba05a51",
+        "previousDurationSeconds": 18.6190625
+      }
     },
     {
       "slug": "tibo-maker",
       "source": "https://www.youtube.com/watch?v=0UnZnonMN9o&t=97",
       "startSeconds": 97.03,
-      "durationSeconds": 22.9390625,
-      "audioSha256": "a87082e096aab6c038fccba59ffa6ac7a5eb29f54cb77c245392f2ca8336c190",
+      "durationSeconds": 14.94,
+      "audioSha256": "710691775bb7d3fb70bfa3b2dc3a735ee8a05003b56a1bd5c386a8dfc10b0b7c",
       "cleanup": "htdemucs-vocals",
       "speechDenoiser": null,
       "referenceMusicScore": 0.005599,
@@ -904,14 +964,20 @@
           "music": 0.0028,
           "similarity": 0.975
         }
-      ]
+      ],
+      "endingRecut": {
+        "checkedOn": "2026-10-31",
+        "method": "trimmed",
+        "previousSha256": "a87082e096aab6c038fccba59ffa6ac7a5eb29f54cb77c245392f2ca8336c190",
+        "previousDurationSeconds": 22.9390625
+      }
     },
     {
       "slug": "vahe-baghdasaryan",
       "source": "https://www.youtube.com/watch?v=HLcj8adnknM&t=71",
       "startSeconds": 71.06,
-      "durationSeconds": 19.9390625,
-      "audioSha256": "c6d9dddea819db78bab79f78bcaf0abec5581f1c09278d72a604806cbf813cfd",
+      "durationSeconds": 24.11,
+      "audioSha256": "e92062c6fd281af2986997ed4e702bb8ba6e1ac17a3ee84ad576d35638b554ba",
       "cleanup": "htdemucs-vocals",
       "speechDenoiser": null,
       "referenceMusicScore": 0.003392,
@@ -926,7 +992,13 @@
           "music": 0.0015,
           "similarity": 0.954
         }
-      ]
+      ],
+      "endingRecut": {
+        "checkedOn": "2026-10-31",
+        "method": "extended",
+        "previousSha256": "c6d9dddea819db78bab79f78bcaf0abec5581f1c09278d72a604806cbf813cfd",
+        "previousDurationSeconds": 19.9390625
+      }
     },
     {
       "slug": "yves-benchimol",
