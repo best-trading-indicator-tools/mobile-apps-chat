@@ -8,6 +8,7 @@ import { MODES, type ModeId } from "@/lib/modes";
 import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 import { WhySauce } from "@/components/WhySauce";
 import { DemoVideo } from "@/components/DemoVideo";
+import { VoiceModeSection } from '@/components/VoiceModeSection';
 
 const MODE_SAMPLES: Record<ModeId, string> = {
   normal: "Post 3 slideshows a day on 5 fresh accounts for 30 days before you touch paid. Most of you quit on day 9.",
@@ -80,7 +81,7 @@ export default function Home() {
           </Link>
         </div>
         <p className="rise mt-4 text-sm text-text">Try a free first roast, no API key needed.</p>
-        <p className="rise mt-2 text-xs text-muted"><Link href="/connect" className="underline underline-offset-4 hover:text-text">Use your own assistant with MCP or the skill</Link> · <Link href="/trust" className="underline underline-offset-4 hover:text-text">How keys and data are handled</Link></p>
+        <p className="rise mt-2 text-xs leading-relaxed text-muted"><Link href="/voice" className="underline underline-offset-4 hover:text-text">Talk with voice mode</Link> · <Link href="/connect" className="underline underline-offset-4 hover:text-text">Use your own assistant with MCP or the skill</Link> · <Link href="/trust" className="underline underline-offset-4 hover:text-text">How keys and data are handled</Link></p>
         <nav aria-label="Featured founder chats" className="rise mt-9 flex flex-col items-center justify-center gap-y-3 lg:flex-row lg:-space-x-3">
           {founderRows.map((row, index) => <div key={index} className="flex justify-center -space-x-5 sm:-space-x-3">
             {row.map((f) => <Link key={f.slug} href={`/chat/${f.slug}`} aria-label={`Chat with ${f.name}`} title={f.name} className="relative rounded-full transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:z-10 hover:-translate-y-1 hover:scale-115 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none">
@@ -89,6 +90,8 @@ export default function Home() {
           </div>)}
         </nav>
       </section>
+
+      <VoiceModeSection />
 
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
         <div className="surface-panel rounded-[28px] border border-[#31584a] p-6 sm:p-8">
@@ -279,6 +282,7 @@ export default function Home() {
             <span className="font-serif italic text-base sauce-text">sauce</span> · AI personas built from public posts
             and interviews.
             <Link href="/connect" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Use Sauce in your AI: MCP & skill ↗</Link>
+            <Link href="/voice" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Voice mode, Fish Audio & setup ↗</Link>
             <Link href="/advertise" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Advertise on GimmeTheSauce ↗</Link>
             <Link href="/trust" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">How we handle your API key ↗</Link>
           </p>

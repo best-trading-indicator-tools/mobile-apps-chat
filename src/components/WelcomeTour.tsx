@@ -9,6 +9,7 @@ import { PROVIDERS, PROVIDER_ORDER, type ProviderId } from "@/lib/provider-catal
 import { trapDialogFocus } from "./dialog-focus";
 import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 import { SauceLogo } from "./SauceLogo";
+import { FISH_VOICE_INFO as fish } from '@/lib/voice-info';
 
 const GOALS = [
   { title: "Launch & grow", description: "Ideas, first customers and better products.", persona: "Marc Louvion", slug: "marc-louvion", icon: "↗", prompt: "How would you find the first 10 customers for my app?" },
@@ -17,7 +18,7 @@ const GOALS = [
   { title: "Review a UGC video", description: "Hook, script, lighting and framing: what to keep or change.", persona: "Julia Pintar", slug: "julia-pintar", icon: "▷", prompt: "Review my UGC video: what should I keep or change, and why?" },
   { title: "Get found in search", description: "SEO, AI answers and content that gets noticed.", persona: "Ilias Ism", slug: "ilias-ism", icon: "◎", prompt: "How can my product show up in search and AI answers?" },
 ];
-const STEPS = ["Meet Sauce", "Uploads", "Ways to use", "Your data"];
+const STEPS = ["Meet Sauce", "Uploads", "Ways to use", "Voice mode", "Your data"];
 // Only invite first-time visitors on real entry pages, never on a broken link.
 const WELCOME_PATHS = new Set(["/", ...roster.map(persona => `/chat/${persona.slug}`)]);
 
@@ -92,17 +93,17 @@ export function WelcomeTour() {
       <ol aria-label="Getting started progress" className="mt-6 flex gap-2">
         {STEPS.map((label, index) => <li key={label} aria-current={step === index ? "step" : undefined} className="min-w-0 flex-1">
           <div className={`h-1 rounded-full ${index <= step ? "sauce-bg" : "bg-panel-strong"}`} />
-          <p className={`mt-2 text-[10px] sm:text-[11px] ${step === index ? "text-text" : "text-dim"}`}><span className="mr-1.5 font-mono">0{index + 1}</span>{label}</p>
+          <p className={`mt-2 text-[10px] sm:text-[11px] ${step === index ? "text-text" : "text-dim"}`}><span className="mr-1.5 hidden font-mono sm:inline">0{index + 1}</span>{label}</p>
         </li>)}
       </ol>
     </div>
 
     <div ref={content} className="min-h-0 overflow-y-auto px-5 pt-7 pb-5 sm:px-8 sm:pt-8">
       <h2 ref={heading} id="welcome-title" tabIndex={-1} className="text-[28px] font-semibold leading-tight tracking-tight outline-none sm:text-[34px]">
-        {step === 0 ? <>Your indie-hacker <span className="font-serif font-normal italic sauce-text">Shark Tank.</span></> : step === 1 ? <>Show it. Get <span className="font-serif font-normal italic sauce-text">feedback.</span></> : step === 2 ? <>Your favorite AI. Same <span className="font-serif font-normal italic sauce-text">sauce.</span></> : <>Your data, <span className="font-serif font-normal italic sauce-text">explained.</span></>}
+        {step === 0 ? <>Your indie-hacker <span className="font-serif font-normal italic sauce-text">Shark Tank.</span></> : step === 1 ? <>Show it. Get <span className="font-serif font-normal italic sauce-text">feedback.</span></> : step === 2 ? <>Your favorite AI. Same <span className="font-serif font-normal italic sauce-text">sauce.</span></> : step === 3 ? <>Talk it <span className="font-serif font-normal italic">through.</span></> : <>Your data, <span className="font-serif font-normal italic sauce-text">explained.</span></>}
       </h2>
       <p id="welcome-description" className="mt-3 text-sm leading-relaxed text-muted">
-        {step === 0 ? "Bring a cohort of AI founder personas into one chat to brainstorm, challenge ideas and give feedback grounded in their documented experiences." : step === 1 ? "Upload images or videos to any persona. Pick an example below to see what you can ask about — or just chat without uploading anything." : step === 2 ? "Connect Sauce to the assistant you already use with MCP or a skill, or chat here with your own provider API key." : "The Sauce website saves your workspace in this browser. MCP and the skill bring public mentor research into your own assistant; its usage and data policies apply."}
+        {step === 0 ? "Bring a cohort of AI founder personas into one chat to brainstorm, challenge ideas and give feedback grounded in their documented experiences." : step === 1 ? "Upload images or videos to any persona. Pick an example below to see what you can ask about — or just chat without uploading anything." : step === 2 ? "Connect Sauce to the assistant you already use with MCP or a skill, or chat here with your own provider API key." : step === 3 ? "Call an AI mentor in a selected cloned voice. Speak naturally, interrupt, switch languages and keep the transcript in your chat." : "The Sauce website saves your workspace in this browser. MCP and the skill bring public mentor research into your own assistant; its usage and data policies apply."}
       </p>
 
       {step === 0 && <>
@@ -171,6 +172,22 @@ export function WelcomeTour() {
       </>}
 
       {step === 3 && <>
+        <ol className="mt-5 space-y-4 text-xs leading-relaxed text-muted">
+          <li><span className="font-medium text-text">1. Open a chat and choose Call.</span> Marc Lou has the first prepared voice reference. Other mentors can use your own speaking clip or an existing Fish voice ID.</li>
+          <li><span className="font-medium text-text">2. Bring two keys.</span> Your AI provider generates the replies; Fish Audio speaks them. Add your own keys in call setup. <a href={fish.keyUrl} target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">Get a Fish API key ↗</a></li>
+          <li><span className="font-medium text-text">3. Start when you’re ready.</span> Your microphone stays off until you start. The first call downloads a local speech model. French in, French out; your selected voice stays the same.</li>
+        </ol>
+        <div className="mt-5 rounded-2xl border border-zinc-700 bg-[#19191d] p-4">
+          <p className="text-sm font-medium">Free speech. Separate AI-provider billing.</p>
+          <p className="mt-2 text-xs leading-relaxed text-muted">Fish’s {fish.freeModel} API is currently free through {fish.freeThrough}, subject to fair use and its terms. Choose it in call setup. Your chat provider still charges for generating replies.</p>
+          <a href={fish.freeTierUrl} target="_blank" rel="noreferrer" className="mt-3 inline-block text-xs text-text underline underline-offset-4">Current Fish free-tier terms ↗</a>
+        </div>
+        <p className="mt-4 text-[11px] leading-relaxed text-muted">{fish.independent}</p>
+        <button onClick={() => { finish(); router.push('/voice'); }} className="mt-4 text-sm font-medium text-text underline underline-offset-4">Read the voice-mode guide →</button>
+        <p className="mt-3 text-[11px] leading-relaxed text-dim">AI simulation, not the real founder. Calls work on the website; MCP and the skill do not start microphone sessions.</p>
+      </>}
+
+      {step === 4 && <>
         <div className="mt-5 rounded-2xl border border-line bg-panel p-4">
           <p className="text-xs font-semibold">Saved here, on this browser</p>
           <dl className="mt-3 space-y-3 text-xs leading-relaxed text-muted">
@@ -178,6 +195,7 @@ export function WelcomeTour() {
             <div><dt className="inline font-medium text-text">Chats & drafts. </dt><dd className="inline">Saved locally, grouped by persona. No account or cloud sync. Clearing browser data removes them.</dd></div>
             <div><dt className="inline font-medium text-text">Web research. </dt><dd className="inline">Auto lookup can check unfamiliar products and current information. One source brief is shared with all invited mentors and saved with your chat. Choose Auto, Always or Off. Search uses a connected OpenAI, Claude or Grok key, with additional provider charges; relevant question text goes to that provider and its search service.</dd></div>
             <div><dt className="inline font-medium text-text">Your API key. </dt><dd className="inline">Kept in this tab’s memory, cleared on reload. Reconnect when you come back.</dd></div>
+            <div><dt className="inline font-medium text-text">Voice calls. </dt><dd className="inline">Microphone speech is transcribed locally. Transcript text goes to your AI provider; reply text and the voice reference go to Fish through Sauce. Your Fish key and uploaded voice samples clear on reload. Call transcripts stay in this browser’s chat history.</dd></div>
             <div><dt className="inline font-medium text-text">Pictures & videos. </dt><dd className="inline">Kept in memory while you’re in that chat; cleared when you leave or reload. Filenames remain in history. Video frames, audio samples, listening notes and automatic speech transcripts are prepared in memory and clear too.</dd></div>
           </dl>
         </div>
@@ -191,7 +209,7 @@ export function WelcomeTour() {
         </div>
         <details className="mt-4 text-[11px] leading-relaxed text-muted">
           <summary className="cursor-pointer rounded-lg py-1 text-text">More about privacy & voice</summary>
-          <p className="mt-2">Your provider processes requests under its own data and retention policies. Hosting infrastructure may keep operational logs, such as request metadata. Voice dictation uses your browser’s speech service, which may process audio remotely. Videos are checked for speech on your device. When speech is detected, the transcription model downloads from Hugging Face on first use; no manual transcript check is required. With OpenAI or Gemini, sending a video also sends derived audio for listening feedback in up to five 60-second parts, with additional API charges. The original video stays on your device.</p>
+          <p className="mt-2">Your provider processes requests under its own data and retention policies. Hosting infrastructure may keep operational logs, such as request metadata. Composer dictation uses your browser’s speech service, which may process audio remotely. Voice calls use local transcription; Fish applies its own policies to speech-generation requests. Videos are checked for speech on your device. When speech is detected, the transcription model downloads from Hugging Face on first use; no manual transcript check is required. With OpenAI or Gemini, sending a video also sends derived audio for listening feedback in up to five 60-second parts, with additional API charges. The original video stays on your device.</p>
           <p className="mt-2">Anyone using the same browser profile can see its saved chats. Private browsing or blocked storage may prevent history and this tour preference from being saved.</p>
         </details>
         <p className="mt-4 text-xs text-muted">Your starting point: <span className="font-medium text-text">{choice.persona}</span>. You can switch anytime.</p>
@@ -202,10 +220,10 @@ export function WelcomeTour() {
       <div className="flex items-center gap-3">
         {step > 0 ? <button onClick={() => setStep(value => value - 1)} className="rounded-xl px-3 py-3 text-sm text-muted hover:bg-panel-strong hover:text-text">Back</button> : <span className="text-[11px] text-dim">No sign-up needed</span>}
         <button onClick={() => step < STEPS.length - 1 ? setStep(value => value + 1) : start(false)} className="ml-auto rounded-xl sauce-bg px-5 py-3 text-sm font-semibold text-white transition hover:brightness-110">
-          {step === 0 ? "What can I upload? →" : step === 1 ? "Ways to use Sauce →" : step === 2 ? "Your data →" : connected ? "Start chatting →" : "Explore Sauce →"}
+          {step === 0 ? "What can I upload? →" : step === 1 ? "Ways to use Sauce →" : step === 2 ? "Voice mode →" : step === 3 ? "Your data →" : connected ? "Start chatting →" : "Explore Sauce →"}
         </button>
       </div>
-      {step === 3 && !connected && <button onClick={() => start(true)} className="mt-3 w-full rounded-lg py-1 text-xs text-muted hover:text-text">Ready to use your provider? Connect {info.label}</button>}
+      {step === 4 && !connected && <button onClick={() => start(true)} className="mt-3 w-full rounded-lg py-1 text-xs text-muted hover:text-text">Ready to use your provider? Connect {info.label}</button>}
     </footer>
   </dialog>;
 }

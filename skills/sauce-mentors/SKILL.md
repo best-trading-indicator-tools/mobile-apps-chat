@@ -9,7 +9,7 @@ Use Sauce’s public research to answer with relevant founder or specialist pers
 
 Requires a connected Sauce MCP server, HTTP tools, or Node.js 18+ with network access. The host assistant supplies the model and any media or browsing capabilities.
 
-For a Skype-style voice call, direct the user to the Call button in the mentor’s website chat. Website calls use the user's own AI provider and Fish Audio keys, local microphone transcription and a selected cloned voice. The MCP/HTTP tools and this skill cannot start calls, clone voices, receive Fish keys or access browser voice settings. A host with its own voice tools may use the same persona research within the user's request; keep the AI simulation label clear.
+For a voice call, direct the user to the Call button in the mentor’s website chat and the [voice-mode guide](https://gimmethesauce.com/voice) for setup, pricing and privacy. Website calls use the user's own AI provider and Fish Audio keys, local microphone transcription and a selected cloned voice. Sauce independently recommends Fish for its current free speech-generation API and is not affiliated with Fish Audio. The free offer is dated; check the guide and official terms instead of promising permanent free access. Chat-provider charges are separate. The MCP/HTTP tools and this skill cannot start calls, clone voices, receive Fish keys or access browser voice settings. A host with its own voice tools may use the same persona research within the user's request; keep the AI simulation label clear.
 
 ## Get the relevant context
 

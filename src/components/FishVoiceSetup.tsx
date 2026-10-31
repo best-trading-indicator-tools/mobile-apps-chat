@@ -6,6 +6,7 @@ import { activeConnection, getSettings, openSettings, useSettings, writeSettings
 import { decodeVoiceFile, LocalCallTranscriber, voiceClip } from '@/lib/voice-audio';
 import { PREPARED_VOICES } from '@/lib/prepared-voices';
 import type { FishModel, MentorVoice } from '@/lib/voice';
+import { FISH_VOICE_INFO as fish } from '@/lib/voice-info';
 
 const field = 'mt-2 w-full rounded-xl border border-line-strong bg-bg px-3 py-2.5 text-sm text-text outline-none focus:border-sauce';
 export function FishVoiceSetup({ founder, onCloseForSettings }: { founder: Founder; onCloseForSettings: () => void }) {
@@ -71,7 +72,7 @@ export function FishVoiceSetup({ founder, onCloseForSettings }: { founder: Found
         <p className="mt-2 text-xs leading-relaxed text-dim">Held in this tab’s memory and forwarded through Sauce to Fish. <a href="https://fish.audio/app/api-keys" target="_blank" rel="noreferrer" className="text-muted underline underline-offset-4">Get a key ↗</a></p>
       </>}
       <label className="mt-3 block text-xs text-muted">Speech model<select value={settings.fishModel || 's2.1-pro-free'} disabled={!!busy} onChange={event => writeSettings({ ...getSettings(), fishModel: event.target.value as FishModel })} className={field}><option value="s2.1-pro-free">S2.1 Pro Free · $0 speech generation</option><option value="s2.1-pro">S2.1 Pro · paid, priority performance</option></select></label>
-      <p className="mt-2 text-[11px] leading-relaxed text-dim">Currently free through November 30, 2026, with no latency guarantee. Paid speech: $15 per million UTF-8 bytes. Local microphone transcription is free. <a href="https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits" target="_blank" rel="noreferrer" className="underline underline-offset-4">Current Fish pricing ↗</a></p>
+      <p className="mt-2 text-[11px] leading-relaxed text-dim">Currently free through {fish.freeThrough}, with no latency guarantee. Paid speech: $15 per million UTF-8 bytes. Local microphone transcription is free. <a href={fish.pricingUrl} target="_blank" rel="noreferrer" className="underline underline-offset-4">Current Fish pricing ↗</a></p>
     </section>
     <section className="rounded-2xl border border-line bg-panel p-4">
       <div className="flex items-center justify-between gap-3"><h4 className="text-sm font-semibold">3. {founder.name}’s voice</h4>{voice && <span className="text-xs text-good">Ready</span>}</div>
@@ -103,6 +104,7 @@ export function FishVoiceSetup({ founder, onCloseForSettings }: { founder: Found
         <details><summary className="cursor-pointer text-sm text-muted">Already have a Fish voice?</summary><label className="mt-3 block text-xs text-muted">Voice ID<input aria-label="Fish voice ID" value={voiceId} onChange={event => setVoiceId(event.target.value)} className={field} placeholder="Paste the voice ID from Fish" /></label><button disabled={!settings.fishKey || !voiceId.trim() || !!busy} onClick={() => void task('Checking your voice…', async () => saveVoice(await request('model', { id: voiceId.trim() }))) } className="mt-3 text-sm text-sauce underline underline-offset-4 disabled:opacity-40">Connect voice</button></details>
       </div>}
     </section>
+    <p className="text-[11px] leading-relaxed text-dim">Independent recommendation; Sauce is not affiliated with Fish Audio. <a href="/voice" target="_blank" rel="noreferrer" className="text-muted underline underline-offset-4">Voice-mode guide, free tier & privacy ↗</a></p>
     {busy && <p role="status" className="text-sm text-muted">{busy}</p>}
     {error && <p role="alert" className="rounded-xl border border-[#65333a] bg-[#26161b] p-3 text-xs leading-relaxed text-[#fda4af]">{error}</p>}
   </div>;

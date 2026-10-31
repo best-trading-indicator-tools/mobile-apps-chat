@@ -1,5 +1,7 @@
 # AI mentor calls
 
+The public setup guide is `/voice`, linked from the landing page, call setup and the Voice mode onboarding step. Provider facts for those surfaces live in `src/lib/voice-info.ts`. Keep the dated free window and separate chat-provider costs clear; Sauce is not affiliated with Fish Audio.
+
 The Call button in a mentor chat opens a one-to-one audio call. It uses the same persona research, selected tone, conversation and app context as text chat. A separate voice delivery instruction keeps replies speakable. The call is always labeled an AI simulation. There is no camera or simulated live video of the real person.
 
 The browser uses Silero VAD v6 to find turns and Whisper Base to transcribe locally. The first call downloads the speech model. Recognition preserves the spoken language rather than translating it. The call prompt follows the latest user message’s language (unless the user requests another), so French input receives a French answer; the same Fish reference can speak supported languages. Fish Audio receives the mentor's reply text and a voice reference, and streams 24 kHz PCM back through Sauce. Users bring both their chat-provider key and Fish key; neither is persisted. The default is `s2.1-pro-free`; the paid model is an explicit selection. There is no automatic paid fallback.
