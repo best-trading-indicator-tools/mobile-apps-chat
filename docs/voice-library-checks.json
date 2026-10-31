@@ -1,0 +1,976 @@
+{
+  "checkedOn": "2026-10-31",
+  "newReferences": 43,
+  "totalReferencesIncludingMarc": 44,
+  "scope": "Automated local audio-event checks plus transcription checks of live Fish synthesis in English and French. Speaker/source selection was checked against source metadata, frames and transcript context. No human listening approval or voice-similarity measurement is recorded.",
+  "classifier": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "classifierLimit": "Music scores are comparison signals, not calibrated probabilities or proof of absence.",
+  "testCost": {
+    "model": "s2.1-pro-free",
+    "requestsIncludingRetries": 88,
+    "submittedUtf8Bytes": 11994,
+    "estimatedUsd": 0,
+    "basis": "Explicitly free model under terms checked 2026-10-31; no paid fallback. Request-level invoice unavailable. Local preparation and local ASR/classification use no paid service.",
+    "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+    "retries": [
+      "vahe-baghdasaryan/fr",
+      "shamus-madan/fr"
+    ],
+    "excludes": "Marc and generic voice tests from earlier work."
+  },
+  "genericFounderFallbacks": [
+    "jacob-rodri",
+    "aaron-paul",
+    "lino-leighton",
+    "henry-langmack",
+    "lucas-carry"
+  ],
+  "references": [
+    {
+      "slug": "adam-lyttle",
+      "source": "https://www.youtube.com/watch?v=TLvNdp44bZ8&t=20",
+      "startSeconds": 20.73,
+      "durationSeconds": 11.7690625,
+      "audioSha256": "010b69b99d4f9b5f15d7a812378ddfc0eb1de77760177b7314f216464ffcc19a",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.006605,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0062,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0028,
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "slug": "alex-slater",
+      "source": "https://www.youtube.com/watch?v=a3zjBMLzNUM&t=97",
+      "startSeconds": 97.58,
+      "durationSeconds": 17.5690625,
+      "audioSha256": "2e3926a64c16cd92acaf9f0776ae406c1f28353c2b951e5cba310c584f14ad1b",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.00329,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0036,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0055,
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "slug": "alex-vech",
+      "source": "https://www.youtube.com/watch?v=iYCPvl0jipE&t=249",
+      "startSeconds": 249.4,
+      "durationSeconds": 13.369,
+      "audioSha256": "0e2c1d3efa14d7b7d48613579911846a8b96ccc47bfc9a1da9dd3bbce6fea75e",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.00911,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0065,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0052,
+          "similarity": 0.982
+        }
+      ]
+    },
+    {
+      "slug": "anada-lakra",
+      "source": "https://www.youtube.com/watch?v=OoM62vPOt_o&t=61",
+      "startSeconds": 61.4,
+      "durationSeconds": 15.3,
+      "audioSha256": "4f0181a7734094ebcbb3c88b208c9e3ebda1c6dc7fdd0a7e99ad146d2367ef8f",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.011298,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0021,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0016,
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "slug": "blake-anderson",
+      "source": "https://www.youtube.com/watch?v=5u9u8yzPEpA&t=73",
+      "startSeconds": 73.4,
+      "durationSeconds": 20.7590625,
+      "audioSha256": "5915149dd6b141726c3632edfac99d54ee93268b7c2102259ff92810497fa992",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.031955,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0025,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0025,
+          "similarity": 0.979
+        }
+      ]
+    },
+    {
+      "slug": "connor-mclaren",
+      "source": "https://www.youtube.com/watch?v=a3zjBMLzNUM&t=41",
+      "startSeconds": 41.38,
+      "durationSeconds": 23.3190625,
+      "audioSha256": "872f1b82d5cf986f6d7e130371ba1ac3b890fec9e220d7275b691a719d62660e",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.000767,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.003,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0047,
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "slug": "david-attias",
+      "source": "https://www.youtube.com/watch?v=orYTlk_BhW8&t=69",
+      "startSeconds": 69.2,
+      "durationSeconds": 12.9990625,
+      "audioSha256": "b191a2fc844ad3b9c027ac4d81b1d49f419a957847e0e8a442b6aee5ba327e6f",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.020885,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0059,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0033,
+          "similarity": 0.975
+        }
+      ]
+    },
+    {
+      "slug": "david-im",
+      "source": "https://www.youtube.com/watch?v=HSpG63Ryk_U&t=2125",
+      "startSeconds": 2125.0,
+      "durationSeconds": 11.46,
+      "audioSha256": "c9a354ca2ab2912d69a8a38b325135356d91be50f441948bc4d281ec4a1ad5ea",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.004795,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0049,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.004,
+          "similarity": 0.96
+        }
+      ]
+    },
+    {
+      "slug": "david-park",
+      "source": "https://www.youtube.com/watch?v=YN7DT39f_Ak&t=31",
+      "startSeconds": 31.95,
+      "durationSeconds": 20.1490625,
+      "audioSha256": "8fb13644b117b790b1402c37c4ee4419b580794eac70c9d6d4d5b9ec9fdce96c",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.007665,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0054,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0064,
+          "similarity": 0.982
+        }
+      ]
+    },
+    {
+      "slug": "ernesto-lopez",
+      "source": "https://www.youtube.com/watch?v=WoeSRCKt_Jc&t=88",
+      "startSeconds": 88,
+      "durationSeconds": 20.1990625,
+      "audioSha256": "8fd494eef2b5881f4be4e132ffc3c0a29dd7d695bc066fbc28ee15ddcac56b62",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.00542,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0026,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0027,
+          "similarity": 0.945
+        }
+      ]
+    },
+    {
+      "slug": "george-lampropoulos",
+      "source": "https://www.youtube.com/watch?v=7yLgHeYeQAE&t=216",
+      "startSeconds": 216.4,
+      "durationSeconds": 11.4190625,
+      "audioSha256": "b3357e13939b1fe0fcf8d964507518458700e78fd6ae2dc290eaaccec74ab232",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": "dns64",
+      "referenceMusicScore": 0.010213,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0026,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0044,
+          "similarity": 0.982
+        }
+      ]
+    },
+    {
+      "slug": "guillem-ros",
+      "source": "https://subclub.com/episode/cultivating-organic-growth-with-viral-loops-guillem-ros-salvador-hevy",
+      "startSeconds": 126,
+      "durationSeconds": 20.55,
+      "audioSha256": "b589119b665270e261c91614d91c0cb70a4b09c989d48235ece1d6ec52d76f7f",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.005265,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0053,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.002,
+          "similarity": 0.967
+        }
+      ]
+    },
+    {
+      "slug": "hunter-isaacson",
+      "source": "https://www.youtube.com/watch?v=8uPPeyh5u4g&t=97",
+      "startSeconds": 97.2,
+      "durationSeconds": 28.8990625,
+      "audioSha256": "9c3331f90b76e8a45869c50604246493905d3eace1113a528c013e5f0f06f686",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": "dns64",
+      "referenceMusicScore": 0.013254,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0041,
+          "similarity": 0.996
+        },
+        {
+          "language": "fr",
+          "music": 0.0088,
+          "similarity": 0.975
+        }
+      ]
+    },
+    {
+      "slug": "ilias-ism",
+      "source": "https://www.youtube.com/watch?v=5NRS4ibsMKg&t=49",
+      "startSeconds": 49.4,
+      "durationSeconds": 18.1590625,
+      "audioSha256": "948ef56f25314ec3f9c6915a3921391f91cba8000042fe1a797a5976fed14468",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.005073,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0048,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.002,
+          "similarity": 0.993
+        }
+      ]
+    },
+    {
+      "slug": "jack-friks",
+      "source": "https://tbf.fm/episodes/396-jack-friks-building-tools-that-empower-without-overwhelming",
+      "startSeconds": 730,
+      "durationSeconds": 20.3,
+      "audioSha256": "33aab8b1a3943dd717c53d9a77ffbfbb38ce510f12c5fe5e645152ee0efe2424",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.002457,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0035,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0043,
+          "similarity": 0.986
+        }
+      ]
+    },
+    {
+      "slug": "jake-mor",
+      "source": "https://www.youtube.com/watch?v=ZuA_DU0wLEw&t=84",
+      "startSeconds": 84.03,
+      "durationSeconds": 15.3190625,
+      "audioSha256": "35885817ca31a19c07a8a4992eb6920b8ca6c5e1006a289eaac7326c0d933949",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.034326,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0066,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0017,
+          "similarity": 0.924
+        }
+      ]
+    },
+    {
+      "slug": "jake-motyl",
+      "source": "https://www.youtube.com/watch?v=E19d5ZSkwEU&t=111",
+      "startSeconds": 111.9,
+      "durationSeconds": 19.8990625,
+      "audioSha256": "7840c3d66650e22142bba82f37d50e2a7438795a3bb0d3d201882dee43a8ed2c",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.001105,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0041,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0052,
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "slug": "jay-raavi",
+      "source": "https://www.youtube.com/watch?v=uqPC51SGYdo&t=131",
+      "startSeconds": 131.84,
+      "durationSeconds": 20.7790625,
+      "audioSha256": "26c7fe17859f84be5383b5d02aa8335f71c33c64747473a73a26c81414b5d6b5",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.019463,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0061,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.011,
+          "similarity": 0.965
+        }
+      ]
+    },
+    {
+      "slug": "jesse-venticinque",
+      "source": "https://www.youtube.com/watch?v=DOFg_sop8DA&t=20",
+      "startSeconds": 20.9,
+      "durationSeconds": 28.1990625,
+      "audioSha256": "09573dcbf2c8fee0171d80745b14b597a8148de5a6cb2cd234e63db03b36bd48",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.011016,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0036,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0039,
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "slug": "joseph-choi",
+      "source": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U&t=0",
+      "startSeconds": 0,
+      "durationSeconds": 24.8490625,
+      "audioSha256": "14ac589d93440ea2561774dc3afa1c5e67dfa1eccf6a8aae1855af11bd070486",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.041768,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0105,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0153,
+          "similarity": 0.982
+        }
+      ]
+    },
+    {
+      "slug": "josh-mohrer",
+      "source": "https://www.youtube.com/watch?v=39FSZVeIo2E&t=87",
+      "startSeconds": 87.18,
+      "durationSeconds": 13.5190625,
+      "audioSha256": "de95356ed34542df1ac0b47bb45a87a70c49b28bd118e5973a49f0fadfba83f8",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.003382,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0015,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0023,
+          "similarity": 0.993
+        }
+      ]
+    },
+    {
+      "slug": "julia-pintar",
+      "source": "https://www.youtube.com/watch?v=gUL6q-FndRE&t=53",
+      "startSeconds": 53.05,
+      "durationSeconds": 15.5490625,
+      "audioSha256": "2224dc24d7208579beea702049015f5690db5f92dd926d11d459dc696bcb2884",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.045684,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0055,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0044,
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "slug": "luke-martin-fuller",
+      "source": "https://www.youtube.com/watch?v=DnzG2OvRflI&t=112",
+      "startSeconds": 112.6,
+      "durationSeconds": 14.8990625,
+      "audioSha256": "9fc506c3e6ed95adbfdfb01620fd4d40a5919fa51d2a63ec7a9a1c68dfa6316e",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.001439,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0032,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.007,
+          "similarity": 0.975
+        }
+      ]
+    },
+    {
+      "slug": "matt-epstein",
+      "source": "https://www.youtube.com/watch?v=5JjbKYdFccs&t=211",
+      "startSeconds": 211.32,
+      "durationSeconds": 16.6790625,
+      "audioSha256": "9da6a850afb7963c4087eaa7d8c647a0343ce81ce4cbf5bfc6b2f78e83a29160",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.005863,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0046,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0053,
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "slug": "matt-gittleson",
+      "source": "https://www.youtube.com/watch?v=Ca_VnMTosRo&t=180",
+      "startSeconds": 180.58,
+      "durationSeconds": 16.5490625,
+      "audioSha256": "00b0bfb1a289600cbf4fc415c7a5473694cf1b307bcf013e91590de17aa7d861",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": "dns64",
+      "referenceMusicScore": 0.008572,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0019,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0035,
+          "similarity": 0.993
+        }
+      ]
+    },
+    {
+      "slug": "matt-moss",
+      "source": "https://www.youtube.com/watch?v=2GwdRCnC0Ow&t=112",
+      "startSeconds": 112.6,
+      "durationSeconds": 22.0990625,
+      "audioSha256": "9a16282de6e3b4fd251087227a269c1e06ab7ef1459428a2d04d33e8f3a5378e",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.007684,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0067,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0075,
+          "similarity": 0.982
+        }
+      ]
+    },
+    {
+      "slug": "mau-baron",
+      "source": "https://www.youtube.com/watch?v=yBjcmMhXSDk&t=71",
+      "startSeconds": 71.1,
+      "durationSeconds": 11.8,
+      "audioSha256": "70c3ae838cf861aba1475d77905b002d8338578b62cad31cb2fb75cb59dfa6d0",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": "dns64",
+      "referenceMusicScore": 0.033916,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0054,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0043,
+          "similarity": 0.982
+        }
+      ]
+    },
+    {
+      "slug": "max-hirsch",
+      "source": "https://www.youtube.com/watch?v=aLidq3_FwW0&t=89",
+      "startSeconds": 89.03,
+      "durationSeconds": 15.7990625,
+      "audioSha256": "7e9b2d1483d09f3801c07bf917fb47e55c17933dca1bf318956c6fc1bffd30bf",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.008939,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0042,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0043,
+          "similarity": 0.934
+        }
+      ]
+    },
+    {
+      "slug": "michael-que",
+      "source": "https://www.youtube.com/watch?v=FVkUs264EXU&t=7",
+      "startSeconds": 7.1,
+      "durationSeconds": 23.7990625,
+      "audioSha256": "e84c2bfe47b96191e9ed93895690f7f97802d7f21ca153826d6f99204addb41e",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.0084,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0024,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0042,
+          "similarity": 0.982
+        }
+      ]
+    },
+    {
+      "slug": "nevo-david",
+      "source": "https://www.youtube.com/watch?v=Ul2LaZIPqMY&t=50",
+      "startSeconds": 50.1,
+      "durationSeconds": 22.94,
+      "audioSha256": "f34aa739dcfeea35f4bcbb8b80674160a05a121b16189349de7cab1a93e75983",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.00121,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0009,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.001,
+          "similarity": 0.993
+        }
+      ]
+    },
+    {
+      "slug": "nicole",
+      "source": "https://www.youtube.com/watch?v=32vqaJa90kw&t=73",
+      "startSeconds": 73.02,
+      "durationSeconds": 19.6790625,
+      "audioSha256": "21718f8b32b46f7c2e8013a59c8b3ac7fc61072704b1313602d7bd03c6cc5559",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": "dns64",
+      "referenceMusicScore": 0.021724,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0038,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0029,
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "slug": "nikita-bier",
+      "source": "https://www.youtube.com/watch?v=bhnfZhJWCWY&t=59",
+      "startSeconds": 59.2,
+      "durationSeconds": 21.7990625,
+      "audioSha256": "c1ada493af25d3456a4b3c47301eb846c069c61535ce50b161c16d712b501668",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": "dns64",
+      "referenceMusicScore": 0.008872,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0042,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.006,
+          "similarity": 0.969
+        }
+      ]
+    },
+    {
+      "slug": "oliver-brocato",
+      "source": "https://www.youtube.com/watch?v=N-0y0GW9eDI&t=140",
+      "startSeconds": 140.9,
+      "durationSeconds": 22.0990625,
+      "audioSha256": "f1d8f556df0c852e1747204de1f2bab25094f0e571f1780bd5abc1f83d3527af",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.002973,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0024,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0035,
+          "similarity": 0.993
+        }
+      ]
+    },
+    {
+      "slug": "patrick-stuart-constant",
+      "source": "https://www.youtube.com/watch?v=oxr_Dz1vhdU&t=223",
+      "startSeconds": 223.8,
+      "durationSeconds": 19.75,
+      "audioSha256": "b6bcf317396699dd5b53aa01f46cf793b320dd641bf4ec2af9af99aacc786999",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": "dns64",
+      "referenceMusicScore": 0.004365,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0043,
+          "similarity": 0.979
+        },
+        {
+          "language": "fr",
+          "music": 0.0021,
+          "similarity": 0.971
+        }
+      ]
+    },
+    {
+      "slug": "pieter-levels",
+      "source": "https://www.youtube.com/watch?v=oFtjKbXKqbg&t=133",
+      "startSeconds": 133.9,
+      "durationSeconds": 21.7990625,
+      "audioSha256": "7790234a85727a557cec3ce936d571fb8e7fd39d1b12543fd05c5f7d02954e80",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.002057,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0035,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0026,
+          "similarity": 0.979
+        }
+      ]
+    },
+    {
+      "slug": "rob-hallam",
+      "source": "https://www.youtube.com/watch?v=VYT-ip21P08&t=83",
+      "startSeconds": 83.9,
+      "durationSeconds": 22.7990625,
+      "audioSha256": "7171a562f4ad7e0fcad6c4b780279d9b26093ffe1a04741e6ca5ae6a7351f0bb",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": "dns64",
+      "referenceMusicScore": 0.033512,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.006,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0059,
+          "similarity": 0.993
+        }
+      ]
+    },
+    {
+      "slug": "roy-lee",
+      "source": "https://www.youtube.com/watch?v=KHSI0Qu4ovQ&t=32",
+      "startSeconds": 32.3,
+      "durationSeconds": 22.1990625,
+      "audioSha256": "b9391ccb5fd1f665a090a47a8c5d937757fbd54bab96eca6519d784030946a3c",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": "dns64",
+      "referenceMusicScore": 0.045548,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0015,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0038,
+          "similarity": 0.993
+        }
+      ]
+    },
+    {
+      "slug": "sarah-perl",
+      "source": "https://www.youtube.com/watch?v=2TkA-ybvdtY&t=90",
+      "startSeconds": 90.94,
+      "durationSeconds": 11.4590625,
+      "audioSha256": "b3d3549ccc5419620b5a85fb6ad75e75c1f7bb12de2e9f843ce75ec0eded2f4f",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.003681,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0037,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0027,
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "slug": "shamus-madan",
+      "source": "https://www.youtube.com/watch?v=gBm-yTbml6E&t=74",
+      "startSeconds": 74.88,
+      "durationSeconds": 18.6190625,
+      "audioSha256": "004adea6cf8ad3b77c9c0cfd58c25e9ece08304b148b6e77cec61935dba05a51",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.006387,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0076,
+          "similarity": 0.983
+        },
+        {
+          "language": "fr",
+          "music": 0.0064,
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "slug": "tibo-maker",
+      "source": "https://www.youtube.com/watch?v=0UnZnonMN9o&t=97",
+      "startSeconds": 97.03,
+      "durationSeconds": 22.9390625,
+      "audioSha256": "a87082e096aab6c038fccba59ffa6ac7a5eb29f54cb77c245392f2ca8336c190",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.005599,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0042,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0028,
+          "similarity": 0.975
+        }
+      ]
+    },
+    {
+      "slug": "vahe-baghdasaryan",
+      "source": "https://www.youtube.com/watch?v=HLcj8adnknM&t=71",
+      "startSeconds": 71.06,
+      "durationSeconds": 19.9390625,
+      "audioSha256": "c6d9dddea819db78bab79f78bcaf0abec5581f1c09278d72a604806cbf813cfd",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.003392,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0056,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0015,
+          "similarity": 0.954
+        }
+      ]
+    },
+    {
+      "slug": "yves-benchimol",
+      "source": "https://www.youtube.com/watch?v=pSeDXuo_qFQ&t=190",
+      "startSeconds": 190.24,
+      "durationSeconds": 18.8090625,
+      "audioSha256": "abed7a01e89c20142f7499e990fd67a49cc77cf59e2a431f4a5977f7b7a7df83",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.007017,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.0037,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0067,
+          "similarity": 0.971
+        }
+      ]
+    },
+    {
+      "slug": "zach-yadegari",
+      "source": "https://www.youtube.com/watch?v=t0U3UREdjmo&t=110",
+      "startSeconds": 110.74,
+      "durationSeconds": 19.2890625,
+      "audioSha256": "d58aa77dcd023e2273d8154ae98e38d858cc9d67be32dc8639cca4e7fc329e1e",
+      "cleanup": "htdemucs-vocals",
+      "speechDenoiser": null,
+      "referenceMusicScore": 0.003487,
+      "generated": [
+        {
+          "language": "en",
+          "music": 0.003,
+          "similarity": 1.0
+        },
+        {
+          "language": "fr",
+          "music": 0.0033,
+          "similarity": 0.993
+        }
+      ]
+    }
+  ]
+}

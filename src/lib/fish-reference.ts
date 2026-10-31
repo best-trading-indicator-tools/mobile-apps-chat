@@ -1,7 +1,7 @@
 import 'server-only';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { PREPARED_VOICES } from './prepared-voices';
+import { PREPARED_VOICES, GENERIC_REFERENCE } from './prepared-voices';
 import { isVoiceId, validateVoiceWav } from './voice';
 import { FishError } from './fish-audio';
 
@@ -9,6 +9,7 @@ import { FishError } from './fish-audio';
 export async function fishReference(value: unknown) {
   const voice = value as { id?: unknown; kind?: unknown; audio?: unknown; transcript?: unknown } | undefined;
   if (!voice || !isVoiceId(voice.id)) throw new FishError('Choose a voice first.', 400);
+  if (voice.kind === 'generic' && voice.id === 'generic') return { references: [{ audio: new Uint8Array(await readFile(join(process.cwd(), 'public', GENERIC_REFERENCE.audio))), text: GENERIC_REFERENCE.transcript }] };
   if (voice.kind === 'prepared') {
     const sample = Object.hasOwn(PREPARED_VOICES, voice.id) ? PREPARED_VOICES[voice.id] : undefined;
     if (!sample) throw new FishError('That prepared voice sample is unavailable.', 400);

@@ -47,8 +47,8 @@ export function getSettings(): Settings {
 
 function cleanVoices(raw: unknown): Record<string, MentorVoice> {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {};
-  return Object.fromEntries(Object.entries(raw).filter(([slug, voice]) => /^[a-z0-9-]{1,100}$/.test(slug) && voice && isVoiceId(voice.id) && typeof voice.title === 'string' && [undefined, 'model', 'prepared'].includes(voice.kind))
-    .slice(0, 100).map(([slug, voice]) => [slug, { id: voice.id, title: voice.title.slice(0, 120), ...(voice.kind === 'prepared' ? { kind: 'prepared' as const } : {}) }]));
+  return Object.fromEntries(Object.entries(raw).filter(([slug, voice]) => /^[a-z0-9-]{1,100}$/.test(slug) && voice && isVoiceId(voice.id) && typeof voice.title === 'string' && [undefined, 'model', 'prepared', 'generic'].includes(voice.kind))
+    .slice(0, 100).map(([slug, voice]) => [slug, { id: voice.id, title: voice.title.slice(0, 120), ...(['prepared', 'generic'].includes(voice.kind) ? { kind: voice.kind as 'prepared' | 'generic' } : {}) }]));
 }
 
 function preferences(settings: Settings): string {

@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import type { HistoryMessage } from '@/lib/chat-history';
 import type { AppProfile } from '@/lib/app-profile';
 import type { Settings } from './settings-store';
@@ -8,26 +8,29 @@ import { estimateMentorCost } from '@/lib/estimate-mentor-cost';
 import { costLabel, unknownCost, VOICE_PRICE_SOURCES, type UsdEstimate } from '@/lib/voice-cost';
 import { FISH_VOICE_INFO } from '@/lib/voice-info';
 
-export function CallCostPreview({ settings, history, slug, mode, appProfile }: { settings: Settings; history: HistoryMessage[]; slug: string; mode: string; appProfile?: AppProfile }) {
+export function CallCostPreview({ settings, history, slug, participants, mode, appProfile }: { settings: Settings; history: HistoryMessage[]; slug: string; participants?: string[]; mode: string; appProfile?: AppProfile }) {
   const connection = activeConnection(settings), provider = connection?.provider, model = connection?.model;
-  const [estimate, setEstimate] = useState<UsdEstimate>(), [loading, setLoading] = useState(true);
+  const teamKey = [...new Set([slug, ...(participants || [])])].join(',');
+  const requestKey = useMemo(() => ({ provider, model, history, slug, mode, appProfile, teamKey }), [provider, model, history, slug, mode, appProfile, teamKey]);
+  const [result, setResult] = useState<{ key: object; one: UsdEstimate; team?: UsdEstimate }>();
+  const loading = result?.key !== requestKey, estimate = loading ? undefined : result?.one, teamEstimate = loading ? undefined : result?.team;
   useEffect(() => {
     if (!provider || !model) return;
     const controller = new AbortController();
     const question: HistoryMessage = { role: 'user', content: 'What should I focus on next to get my first customers?',
       ...(appProfile ? { appContext: { ...appProfile, attachedScreenshots: [], screenshotNote: 'Preview only.' } } : {}) };
-    estimateMentorCost({ history: [...history, question], hostSlug: slug, participants: [slug], provider, model, mode,
-      savedImageCount: appProfile?.includeScreenshots ? appProfile.selectedScreenshots.length : 0, signal: controller.signal, delivery: 'voice' })
-      .then(value => { if (!controller.signal.aborted) setEstimate(value); })
-      .catch(() => { if (!controller.signal.aborted) setEstimate(unknownCost); })
-      .finally(() => { if (!controller.signal.aborted) setLoading(false); });
+    const preview = (people: string[]) => estimateMentorCost({ history: [...history, question], hostSlug: slug, participants: people, provider, model, mode, savedImageCount: appProfile?.includeScreenshots ? appProfile.selectedScreenshots.length : 0, signal: controller.signal, delivery: 'voice' });
+    Promise.all([preview([slug]), teamKey.includes(',') ? preview(teamKey.split(',')) : Promise.resolve(undefined)])
+      .then(([one, team]) => { if (!controller.signal.aborted) { setResult({ key: requestKey, one, team }); } })
+      .catch(() => { if (!controller.signal.aborted) setResult({ key: requestKey, one: unknownCost, team: unknownCost }); });
     return () => controller.abort();
-  }, [provider, model, history, slug, mode, appProfile]);
+  }, [provider, model, history, slug, mode, appProfile, teamKey, requestKey]);
   return <div className="mt-5 rounded-xl border border-line bg-bg p-4">
     <p className="text-sm font-medium">Before you start · USD</p>
     <p className="mt-2 text-xs leading-relaxed text-muted">{FISH_VOICE_INFO.billingDisclosure} Your AI provider bills its replies separately.</p>
     <dl className="mt-3 space-y-2 text-xs">
-      <div className="flex justify-between gap-4"><dt className="text-muted">AI reply, estimated</dt><dd>{loading ? 'Estimating…' : costLabel(estimate || unknownCost)}</dd></div>
+      <div className="flex justify-between gap-4"><dt className="text-muted">One mentor, estimated</dt><dd>{loading ? 'Estimating…' : costLabel(estimate || unknownCost)}</dd></div>
+      {teamKey.includes(',') && <div className="flex justify-between gap-4"><dt className="text-muted">Whole team, if asked</dt><dd>{loading ? 'Estimating…' : costLabel(teamEstimate || unknownCost)}</dd></div>}
       <div className="flex justify-between gap-4"><dt className="text-muted">Microphone transcription</dt><dd>{settings.callTranscription === 'fish' ? '$0.006 / minute' : '$0 · on your device'}</dd></div>
       <div className="flex justify-between gap-4"><dt className="text-muted">Spoken reply</dt><dd>{settings.fishModel === 's2.1-pro' ? '$15 / million text bytes' : '$0 · current free tier'}</dd></div>
     </dl>

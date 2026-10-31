@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 const steps = [
   { title: 'Connect the AI provider.', description: 'Choose Call in a mentor’s chat. The first step explains the LLM key and lets you connect your provider right there. It writes the replies using the mentor’s research and your chat context. Existing connections are reused.' },
   { title: 'Connect Fish Audio.', description: 'The next step explains the separate Fish key, which turns the replies into speech. Choose S2.1 Pro Free for free speech generation under the current terms. To use Fast transcription, you also need available Fish API credit: top up in Fish if your balance is empty. Your AI provider’s charges are separate.' },
-  { title: 'Choose a voice.', description: 'Use a prepared reference where available, upload a clear 10–30 second speaking excerpt, or connect an existing Fish voice ID. Preview and select the voice before continuing.' },
+  { title: 'Meet your call team.', description: 'The host and invited chat mentors each get a prepared founder voice where available, or a labeled generic AI voice. Change a voice, upload a clear 10–30 second excerpt, or connect a Fish voice ID.' },
   { title: 'Enable the microphone.', description: 'Choose Fast for live transcription, or Local for free on-device transcription. Review the estimated costs, press Start call and allow microphone access. Your microphone stays off until you start.' },
 ];
 
@@ -34,18 +34,18 @@ export default function VoicePage() {
         <div>
           <p className="flex items-center gap-2.5 text-xs font-medium text-zinc-400"><CallIcon size={16} /> Optional · Voice mode</p>
           <h1 id="voice-heading" className="mt-5 text-5xl font-medium leading-[1.04] tracking-[-0.045em] sm:text-7xl">Think<br /><span className="font-serif font-normal italic">out loud.</span></h1>
-          <p className="mt-6 max-w-lg text-base leading-relaxed text-zinc-400 sm:text-lg">Talk through your next move with an AI mentor. Same founder research and chat context, spoken in a selected cloned voice.</p>
+          <p className="mt-6 max-w-lg text-base leading-relaxed text-zinc-400 sm:text-lg">Talk through your next move with one AI mentor or your whole team. Same founder research and chat context, spoken in a selected cloned voice.</p>
           <p className="mt-3 max-w-lg text-sm leading-relaxed text-zinc-400">Ask a follow-up, interrupt, or switch from English to French. The conversation follows your language. Voice mode is optional; text chat works without Fish Audio.</p>
           <div className="mt-7 flex flex-wrap items-center gap-5"><Link href={`/chat/${marc.slug}`} className="inline-flex h-11 items-center gap-2 rounded-full bg-zinc-100 px-5 text-sm font-medium text-zinc-900 hover:bg-white"><CallIcon size={16} /> Open Marc’s chat</Link><a href="#setup" className="text-sm text-zinc-300 underline underline-offset-4 hover:text-white">How to start a call</a></div>
           <p className="mt-4 text-xs text-zinc-500">Choose Call in the chat header. AI simulation, not a call with the real founder.</p>
         </div>
         <aside aria-label="Marc Lou voice reference" className="rounded-2xl border border-zinc-800 bg-[#111113] p-6 sm:p-7">
-          <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-zinc-500">First prepared voice</p>
+          <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-zinc-500">Voice reference</p>
           <div className="mt-6 flex items-center gap-4"><Avatar src={marc.avatar} name={marc.name} size={64} eager /><div><h2 className="text-xl font-medium tracking-tight">{marc.name}</h2><p className="mt-1 text-xs text-zinc-400">Original video reference</p></div></div>
           <p className="mt-6 text-sm leading-relaxed text-zinc-400">Hear the short source clip used to create Marc’s AI voice. It’s an excerpt from his video, not a generated answer.</p>
           <audio controls preload="none" src={reference.audio} aria-label="Listen to Marc Lou’s original voice reference" className="mt-5 h-10 w-full" />
           <a href={reference.source} target="_blank" rel="noreferrer" className="mt-4 inline-block text-xs text-zinc-400 underline underline-offset-4 hover:text-white">{reference.title} · {reference.interval} ↗</a>
-          <p className="mt-6 border-t border-zinc-800 pt-4 text-xs leading-relaxed text-zinc-500">Other mentors can use your own recording or an accessible Fish voice ID. Prepared voices are available only where a sample is listed.</p>
+          <p className="mt-6 border-t border-zinc-800 pt-4 text-xs leading-relaxed text-zinc-500">Prepared founder recordings are selected automatically. Where a usable recording is unavailable, a labeled generic AI voice keeps the call available. You can change any voice in setup.</p>
         </aside>
       </section>
 
@@ -55,7 +55,25 @@ export default function VoicePage() {
           <span className="font-mono text-xs text-zinc-500">0{index + 1}</span><h3 className="mt-4 text-lg font-medium">{step.title}</h3><p className="mt-3 text-sm leading-relaxed text-zinc-400">{step.description}</p>
           {index === 1 && <a href={fish.keyUrl} target="_blank" rel="noreferrer" className="mt-4 inline-block text-sm text-zinc-200 underline underline-offset-4 hover:text-white">Get your Fish Audio API key ↗</a>}
         </li>)}</ol>
-        <p className="mt-8 text-xs leading-relaxed text-zinc-500">Use a current browser with microphone support. Headphones help prevent the mentor’s audio from being picked up as your speech. You can also type during a call. Calls are one to one, including when the text chat has invited guests. No Sauce account is needed.</p>
+        <p className="mt-8 text-xs leading-relaxed text-zinc-500">Use a current browser with microphone support. Headphones help prevent the mentor’s audio from being picked up as your speech. You can also type during a call. Invited chat mentors join the call, up to eight people. Each has a separate voice. No Sauce account is needed.</p>
+      </section>
+
+      <section aria-labelledby="team-heading" className="border-t border-zinc-800 py-12 sm:py-16">
+        <p className="text-[11px] uppercase tracking-[0.14em] text-zinc-500">Group calls</p>
+        <h2 id="team-heading" className="mt-3 text-3xl font-medium tracking-tight">One question. The right person.</h2>
+        <p className="mt-5 max-w-2xl text-sm leading-relaxed text-zinc-400">Invite mentors into your chat, then choose Call. The host answers first. Follow-ups stay with the current mentor; say another name or select their tile to switch. Ask the whole team when you want everyone’s perspective.</p>
+        <div className="mt-8 grid gap-6 sm:grid-cols-3">{[
+          ['“How should I launch?”', 'One mentor answers in their own voice.'],
+          ['“Julia, what about creators?”', 'Julia answers and takes the follow-ups.'],
+          ['“Everyone, review my plan.”', 'Each mentor takes a short turn. Interrupting cancels the remaining replies.'],
+        ].map(([question, answer]) => <div key={question} className="border-l border-zinc-700 pl-5"><p className="text-sm font-medium">{question}</p><p className="mt-3 text-sm leading-relaxed text-zinc-400">{answer}</p></div>)}</div>
+        <p className="mt-7 text-xs leading-relaxed text-zinc-500">One Fish key and one transcription session for the group. Each mentor who answers adds AI usage and, if you selected paid speech, speech usage. Setup shows estimates for one reply and the whole team.</p>
+      </section>
+
+      <section id="voices" aria-labelledby="voices-heading" className="border-t border-zinc-800 py-12 sm:py-16">
+        <h2 id="voices-heading" className="text-2xl font-medium tracking-tight">{Object.keys(PREPARED_VOICES).length} founder voice references.</h2>
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-zinc-400">Short excerpts from public videos and podcasts, used as references for generated speech. Other mentors use a generic AI voice until a usable reference is available. Generated replies are AI simulations, not statements by the real founders.</p>
+        <details className="mt-6"><summary className="cursor-pointer text-sm text-zinc-200">Browse recordings and original sources</summary><div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{Object.entries(PREPARED_VOICES).map(([slug, sample]) => <div key={slug} className="rounded-xl border border-zinc-800 bg-[#111113] p-4"><Link href={`/chat/${slug}`} className="text-sm font-medium">{getFounder(slug)!.name} ↗</Link><audio controls preload="none" src={sample.audio} aria-label={`${getFounder(slug)!.name} original reference`} className="mt-4 h-9 w-full" /><a href={sample.source} target="_blank" rel="noreferrer" className="mt-3 block text-xs leading-relaxed text-zinc-400 underline underline-offset-4">{sample.title} · {sample.interval} ↗</a></div>)}</div></details>
       </section>
 
       <section id="costs" aria-labelledby="costs-heading" className="scroll-mt-8 rounded-2xl border border-zinc-800 bg-[#111113] p-6 sm:p-9">

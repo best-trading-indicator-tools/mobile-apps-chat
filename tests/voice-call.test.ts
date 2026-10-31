@@ -185,3 +185,82 @@ test('fast replies play before completion through one TTS socket and release it 
     session.stop(); assert.ok(env.sockets.every(socket => socket.readyState === 3));
   } finally { session.stop(); globalThis.fetch = original; env.restore(); }
 });
+
+function groupCall(callbacks: Partial<ConstructorParameters<typeof MentorCall>[0]> = {}, voices = ['marc-louvion', 'julia-pintar', 'david-park']) {
+  return new MentorCall({ founder: getFounder('marc-louvion')!, participants: ['julia-pintar', 'david-park'].map(slug => getFounder(slug)!), mode: 'normal', history: [], settings: {
+    provider: 'openai', keys: { openai: 'synthetic-chat-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', hybridSearch: false,
+    mentorVoices: Object.fromEntries(voices.map(id => [id, { id: `voice-${id}`, title: id }])),
+  }, onState: () => {}, onMessages: () => {}, onError: message => assert.fail(message), onLevel: () => {}, onUsage: () => {}, ...callbacks });
+}
+
+test('group calls route one reply by default, switch by name and serialize team voices with shared history', async () => {
+  const env = environment(), original = globalThis.fetch;
+  const requests: { slug: string; participants: string[]; messages: HistoryMessage[] }[] = [], voices: string[] = [], costs: string[] = [], speakers: (string | null)[] = [];
+  let history: HistoryMessage[] = [];
+  globalThis.fetch = async (input, init) => {
+    const body = JSON.parse(String(init?.body));
+    if (String(input) === '/api/chat') {
+      requests.push(body);
+      return new Response(JSON.stringify({ type: 'delta', text: `A useful suggestion from ${body.slug}.` }) + '\n' + JSON.stringify({ type: 'done' }) + '\n');
+    }
+    if (String(input) === '/api/voice/speak') { voices.push(body.voice.id); return new Response(new Uint8Array(480)); }
+    throw new Error('Unexpected request');
+  };
+  const session = groupCall({ onMessages: value => { history = value; }, onSpeaker: slug => speakers.push(slug), onCost: id => costs.push(id) });
+  try {
+    await session.start();
+    await session.send('How do I launch?');
+    assert.deepEqual(requests.map(r => r.slug), ['marc-louvion']);
+    await session.send('Julia, what about creators?');
+    await session.send('And my budget?');
+    assert.deepEqual(requests.map(r => r.slug), ['marc-louvion', 'julia-pintar', 'julia-pintar']);
+    session.setRecipient('team');
+    await session.send('Give me a launch review.');
+    assert.deepEqual(requests.slice(3).map(r => r.slug), ['marc-louvion', 'julia-pintar', 'david-park']);
+    assert.deepEqual(voices.slice(3), ['voice-marc-louvion', 'voice-julia-pintar', 'voice-david-park']);
+    assert.equal(requests[5].messages.at(-1)?.personaSlug, 'julia-pintar');
+    assert.ok(requests.every(r => r.participants.length === 3));
+    assert.equal(history.filter(m => m.role === 'user').length, 4);
+    assert.equal(new Set(costs).size, 6);
+    assert.equal(speakers.at(-1), null);
+    await session.send('One follow-up.');
+    assert.equal(requests.at(-1)?.slug, 'julia-pintar');
+    assert.equal(requests.length, 7);
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+test('interrupting a team round cancels later mentors and records only the interrupted speaker', async () => {
+  const env = environment(), original = globalThis.fetch;
+  const requested: string[] = []; let history: HistoryMessage[] = [];
+  globalThis.fetch = async (input, init) => {
+    if (String(input) === '/api/chat') { requested.push(JSON.parse(String(init?.body)).slug); return new Response(JSON.stringify({ type: 'delta', text: 'Start by asking a few potential customers about their problem.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n'); }
+    return new Response(new Uint8Array(240000));
+  };
+  const session = groupCall({ onMessages: next => { history = next; }, onState: next => { if (next === 'speaking') queueMicrotask(() => session.interrupt()); } });
+  try {
+    await session.start(); await session.send('Whole team, how should I launch?');
+    assert.deepEqual(requested, ['marc-louvion']);
+    assert.equal(history.length, 2); assert.equal(history.at(-1)?.replyStatus, 'stopped');
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+test('Fast group calls share one ASR connection and open one correctly selected TTS stream per mentor', async () => {
+  const env = environment(), original = globalThis.fetch;
+  const slugs: string[] = [];
+  globalThis.fetch = async (_input, init) => {
+    slugs.push(JSON.parse(String(init?.body)).slug);
+    return new Response(JSON.stringify({ type: 'delta', text: 'Talk to five potential customers before building more.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n');
+  };
+  const session = groupCall({ settings: { provider: 'openai', keys: { openai: 'test' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'test', callTranscription: 'fish', hybridSearch: false, mentorVoices: { 'david-park': { id: 'generic', title: 'Generic AI voice', kind: 'generic' } } } });
+  try {
+    await session.start(); await session.send('Everyone, what should I do next?');
+    assert.deepEqual(slugs, ['marc-louvion', 'julia-pintar', 'david-park']);
+    assert.equal(env.sockets.filter(socket => socket.mode === 'asr').length, 1);
+    const speech = env.sockets.filter(socket => socket.mode === 'tts');
+    assert.equal(speech.length, 3);
+    assert.equal((speech[0].sent[0].voice as { id: string }).id, 'marc-louvion');
+    assert.equal((speech[2].sent[0].voice as { kind: string }).kind, 'generic');
+    assert.ok(speech.every(socket => socket.readyState === 3));
+    session.stop(); assert.ok(env.sockets.every(socket => socket.readyState === 3));
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});

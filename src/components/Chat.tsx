@@ -456,7 +456,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   return (
     <>
       {/* Conversation */}
-      {callOpen && <VoiceCallDialog founder={founder} roster={roster} mode={mode} history={messages} appProfile={appProfile} onMessages={setMessages} onClose={() => setCallOpen(false)} />}
+      {callOpen && <VoiceCallDialog founder={founder} roster={roster} participants={guests} mode={mode} history={messages} appProfile={appProfile} onMessages={setMessages} onClose={() => setCallOpen(false)} />}
       <main className="relative flex min-w-0 flex-1 flex-col bg-bg">
         <header className="relative z-10 flex items-center gap-3 border-b border-line px-4 py-3 sm:px-6">
           <button onClick={onOpenHistory} className="lg:hidden rounded-lg p-1.5 text-muted hover:text-text" aria-label="Open chat history"><HistoryIcon name="sidebar" /></button>

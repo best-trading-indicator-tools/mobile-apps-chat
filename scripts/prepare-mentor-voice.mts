@@ -6,7 +6,7 @@ import { resolve, join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { encodeVoiceWav, validateVoiceWav } from '../src/lib/voice';
 
-const { values } = parseArgs({ options: { slug: { type: 'string' }, url: { type: 'string' }, start: { type: 'string' }, duration: { type: 'string', default: '20' }, 'transcript-file': { type: 'string' }, output: { type: 'string' } } });
+const { values } = parseArgs({ options: { slug: { type: 'string' }, url: { type: 'string' }, start: { type: 'string' }, duration: { type: 'string', default: '20' }, 'transcript-file': { type: 'string' }, output: { type: 'string' }, 'speech-denoise': { type: 'boolean', default: false } } });
 if (!values.slug || !/^[a-z0-9-]{1,100}$/.test(values.slug) || !values.url || values.start === undefined) throw new Error('Usage: npm run voice:prepare -- --slug marc-louvion --url YOUTUBE_URL --start 67.4 --duration 10.4 --transcript-file transcript.txt');
 const url = new URL(values.url), start = Number(values.start), duration = Number(values.duration);
 if (!['www.youtube.com', 'youtube.com', 'youtu.be'].includes(url.hostname) || url.protocol !== 'https:' || url.username || url.password || url.port) throw new Error('Use a public HTTPS YouTube video URL.');
@@ -23,7 +23,7 @@ try {
   validateVoiceWav(audio);
   await writeFile(join(temp, 'raw.wav'), audio);
   console.log('Removing background music and non-vocal audio locally…');
-  await execute('uv', ['run', '--python', '3.11', '--with', 'demucs==4.0.1', '--with', 'scipy', 'python', resolve('scripts/clean-voice-reference.py'), '--input', join(temp, 'raw.wav'), '--output', join(temp, 'clean.wav')], { timeout: 300_000, maxBuffer: 2_000_000 });
+  await execute('uv', ['run', '--python', '3.11', '--with', 'demucs==4.0.1', '--with', 'scipy', 'python', resolve('scripts/clean-voice-reference.py'), '--input', join(temp, 'raw.wav'), '--output', join(temp, 'clean.wav'), ...(values['speech-denoise'] ? ['--speech-denoise'] : [])], { timeout: 300_000, maxBuffer: 2_000_000 });
   const cleaned = new Uint8Array(await readFile(join(temp, 'clean.wav')));
   const actualDuration = validateVoiceWav(cleaned);
   const transcript = values['transcript-file'] ? (await readFile(resolve(values['transcript-file']), 'utf8')).trim() : '';

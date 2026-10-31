@@ -1,10 +1,10 @@
 "use client";
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Founder } from '@/lib/founders';
 import { activeConnection, getSettings, useSettings, writeSettings } from './settings-store';
 import { decodeVoiceFile, LocalCallTranscriber, voiceClip } from '@/lib/voice-audio';
-import { PREPARED_VOICES } from '@/lib/prepared-voices';
+import { PREPARED_VOICES, mentorVoiceFor, GENERIC_VOICE } from '@/lib/prepared-voices';
 import type { FishModel, MentorVoice } from '@/lib/voice';
 import { FISH_VOICE_INFO as fish } from '@/lib/voice-info';
 import { CallProviderStep } from './CallProviderStep';
@@ -12,12 +12,17 @@ import { CallCostPreview } from './CallCostPreview';
 import type { HistoryMessage } from '@/lib/chat-history';
 import type { AppProfile } from '@/lib/app-profile';
 import { PROVIDERS } from '@/lib/provider-catalog';
+import { Avatar } from './Avatar';
 
 const field = 'mt-2 w-full rounded-xl border border-line-strong bg-bg px-3 py-2.5 text-sm text-text outline-none focus:border-sauce';
-export function FishVoiceSetup({ founder, history, mode, appProfile, onStart, onCancel }: { founder: Founder; history: HistoryMessage[]; mode: string; appProfile?: AppProfile; onStart: () => void; onCancel: () => void }) {
-  const settings = useSettings(), voice = settings.mentorVoices?.[founder.slug], prepared = PREPARED_VOICES[founder.slug];
+export function FishVoiceSetup({ founder: host, participants, history, mode, appProfile, onStart, onCancel }: { founder: Founder; participants?: Founder[]; history: HistoryMessage[]; mode: string; appProfile?: AppProfile; onStart: () => void; onCancel: () => void }) {
+  const people = useMemo(() => [host, ...(participants || [])].filter((person, index, all) => all.findIndex(p => p.slug === person.slug) === index).slice(0, 8), [host, participants]);
+  const [selectedSlug, setSelectedSlug] = useState(host.slug);
+  const founder = people.find(person => person.slug === selectedSlug) || host;
+  const settings = useSettings(), voice = mentorVoiceFor(founder.slug, settings.mentorVoices), prepared = PREPARED_VOICES[founder.slug];
+  const missing = people.filter(person => !mentorVoiceFor(person.slug, settings.mentorVoices));
   const connection = activeConnection(settings);
-  const [step, setStep] = useState(() => !connection ? 0 : !settings.fishKey ? 1 : !voice ? 2 : 3);
+  const [step, setStep] = useState(() => !connection ? 0 : !settings.fishKey ? 1 : missing.length || people.length > 1 ? 2 : 3);
   const heading = useRef<HTMLDivElement>(null);
   useEffect(() => { heading.current?.focus(); heading.current?.scrollIntoView({ block: 'nearest' }); }, [step]);
   const [key, setKey] = useState(''), [voiceId, setVoiceId] = useState(voice?.id || ''), [error, setError] = useState('');
@@ -94,8 +99,13 @@ export function FishVoiceSetup({ founder, history, mode, appProfile, onStart, on
       {settings.fishKey && <button onClick={() => setStep(2)} disabled={!!busy} className="mt-6 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900">Continue to voice →</button>}
     </section>}
     {step === 2 && <section>
-      <div className="flex items-center justify-between gap-3"><h3 className="text-2xl font-medium tracking-tight">Choose the voice.</h3>{voice && <span className="text-xs text-good">Ready</span>}</div>
-      {voice && <div className="mt-3"><p className="text-sm text-muted">{voice.title}</p><button onClick={() => setShowEditor(!showEditor)} disabled={!!busy} className="mt-2 text-xs text-sauce underline underline-offset-4">{showEditor ? 'Keep this voice' : 'Change voice'}</button></div>}
+      {people.length > 1 && <div className="mb-6">
+        <h3 className="text-2xl font-medium tracking-tight">Meet your call team.</h3>
+        <p className="mt-3 text-sm leading-relaxed text-muted">One mentor answers by default. Say a name to switch, or ask the whole team to hear everyone in turn. Each person uses their own voice and your one Fish connection.</p>
+        <div role="group" aria-label="Team voice setup" className="mt-4 space-y-2">{people.map(person => <button type="button" key={person.slug} disabled={!!busy} aria-pressed={founder.slug === person.slug} onClick={() => { generation.current++; abort.current?.abort(); abort.current = null; setSelectedSlug(person.slug); setVoiceId(mentorVoiceFor(person.slug, settings.mentorVoices)?.id || ''); setShowEditor(false); setAudio(undefined); setFilename(''); setTranscript(''); setPreview(''); setError(''); }} className={`flex w-full items-center justify-between gap-3 rounded-xl border p-3 text-left text-sm ${founder.slug === person.slug ? 'border-zinc-500 bg-[#202023]' : 'border-line bg-bg'}`}><span className="flex min-w-0 items-center gap-3"><Avatar src={person.avatar} name={person.name} size={36} /><span className="min-w-0">{person.name}</span></span><span className="shrink-0 text-xs text-muted">{mentorVoiceFor(person.slug, settings.mentorVoices)?.kind === 'generic' ? 'Generic voice' : 'Voice ready'}</span></button>)}</div>
+      </div>}
+      <div className="flex items-center justify-between gap-3"><h3 className="text-2xl font-medium tracking-tight">{people.length > 1 ? founder.name : 'Choose the voice.'}</h3>{voice && <span className="text-xs text-good">Ready</span>}</div>
+      {voice && <div className="mt-3"><p className="text-sm text-muted">{voice.title}</p>{voice.kind === 'generic' && <p className="mt-2 text-xs leading-relaxed text-dim">A generic AI voice is ready. A usable founder recording isn’t available here yet; this does not imitate {founder.name}’s voice.</p>}<button onClick={() => setShowEditor(!showEditor)} disabled={!!busy} className="mt-2 text-xs text-sauce underline underline-offset-4">{showEditor ? 'Keep this voice' : 'Change voice'}</button></div>}
       {(!voice || showEditor) && <div className="mt-3 space-y-4">
         {prepared && <div className="rounded-xl border border-[#36363d] bg-[#1b1b1f] p-3">
           <p className="text-sm font-medium text-[#f4f4f5]">A sample from {founder.name}’s real voice</p>
@@ -120,12 +130,13 @@ export function FishVoiceSetup({ founder, history, mode, appProfile, onStart, on
             <p className="text-[11px] leading-relaxed text-dim">This clip stays in tab memory and is sent to Fish with each spoken reply for instant cloning. Reloading clears uploaded clips. Fish’s processing and retention policies apply.</p>
           </div>}
         </details>
-        <details><summary className="cursor-pointer text-sm text-muted">Already have a Fish voice?</summary><label className="mt-3 block text-xs text-muted">Voice ID<input aria-label="Fish voice ID" value={voiceId} onChange={event => setVoiceId(event.target.value)} className={field} placeholder="Paste the voice ID from Fish" /></label><button disabled={!settings.fishKey || !voiceId.trim() || !!busy} onClick={() => void task('Checking your voice…', async () => saveVoice(await request('model', { id: voiceId.trim() }))) } className="mt-3 text-sm text-sauce underline underline-offset-4 disabled:opacity-40">Connect voice</button></details>
+        <button type="button" disabled={!!busy} onClick={() => saveVoice(GENERIC_VOICE)} className="text-xs text-muted underline underline-offset-4">Use a generic AI voice</button><details><summary className="cursor-pointer text-sm text-muted">Already have a Fish voice?</summary><label className="mt-3 block text-xs text-muted">Voice ID<input aria-label="Fish voice ID" value={voiceId} onChange={event => setVoiceId(event.target.value)} className={field} placeholder="Paste the voice ID from Fish" /></label><button disabled={!settings.fishKey || !voiceId.trim() || !!busy} onClick={() => void task('Checking your voice…', async () => saveVoice(await request('model', { id: voiceId.trim() }))) } className="mt-3 text-sm text-sauce underline underline-offset-4 disabled:opacity-40">Connect voice</button></details>
       </div>}
-      {voice && <button onClick={() => setStep(3)} disabled={!!busy} className="mt-6 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900">Continue to microphone →</button>}
+      {missing.length > 0 && people.length > 1 && <p className="mt-4 text-xs text-muted">Add a voice for {missing.map(person => person.name).join(', ')} to continue. Prepared samples are selected automatically where available.</p>}
+      {missing.length === 0 && <button onClick={() => setStep(3)} disabled={!!busy} className="mt-6 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900">Continue to microphone →</button>}
     </section>}
     {step === 3 && <section>
-      <h3 className="text-2xl font-medium tracking-tight">You’re ready to talk.</h3>
+      <h3 className="text-2xl font-medium tracking-tight">{people.length > 1 ? 'Your team is ready.' : 'You’re ready to talk.'}</h3>
       <p className="mt-3 text-sm leading-relaxed text-muted">Choose shorter pauses with Fast, or keep transcription on your device with Local.</p>
       <fieldset className="mt-5 grid gap-2 sm:grid-cols-2"><legend className="mb-3 text-sm font-medium">Conversation speed</legend>
         {([{ id: 'fish', title: 'Fast · paid transcription', detail: 'Transcribes as you speak. Billed directly by Fish Audio · $0.36 / hour connected.' }, { id: 'local', title: 'Local · free transcription', detail: 'No transcription credit needed. Audio stays on your device; replies take longer.' }] as const).map(option => <label key={option.id} className={`flex cursor-pointer items-start gap-3 rounded-xl border p-4 ${(settings.callTranscription || 'local') === option.id ? 'border-zinc-500 bg-[#202023]' : 'border-line bg-bg'}`}>
@@ -136,10 +147,10 @@ export function FishVoiceSetup({ founder, history, mode, appProfile, onStart, on
       <details className="mt-4 text-xs text-muted"><summary className="cursor-pointer">Your connections · {connection ? PROVIDERS[connection.provider].label : 'AI provider'} + Fish Audio</summary><dl className="mt-2 divide-y divide-line text-xs">
         <div className="flex justify-between gap-4 py-3"><dt className="text-muted">AI provider</dt><dd>{connection ? PROVIDERS[connection.provider].label : 'Not connected'}</dd></div>
         <div className="flex justify-between gap-4 py-3"><dt className="text-muted">Speech</dt><dd>{settings.fishModel === 's2.1-pro' ? 'Fish S2.1 Pro · paid' : 'Fish S2.1 Pro Free'}</dd></div>
-        <div className="py-3"><dt className="text-muted">Selected voice</dt><dd className="mt-1">{voice?.title || 'Choose a voice first'}</dd></div>
+        <div className="py-3"><dt className="text-muted">Voices</dt><dd className="mt-1">{people.map(person => `${person.name}: ${mentorVoiceFor(person.slug, settings.mentorVoices)?.title || 'Not set'}`).join(' · ')}</dd></div>
       </dl></details>
-      <CallCostPreview key={`${connection?.provider}:${connection?.model}`} settings={settings} history={history} slug={founder.slug} mode={mode} appProfile={appProfile} />
-      <button onClick={onStart} disabled={!connection || !settings.fishKey || !voice} className="mt-6 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900 disabled:opacity-40">{settings.callTranscription === 'fish' ? 'Start Fast call · billed by Fish' : 'Start call & enable microphone'}</button>
+      <CallCostPreview key={`${connection?.provider}:${connection?.model}`} settings={settings} history={history} slug={host.slug} participants={people.map(person => person.slug)} mode={mode} appProfile={appProfile} />
+      <button onClick={onStart} disabled={!connection || !settings.fishKey || missing.length > 0} className="mt-6 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900 disabled:opacity-40">{settings.callTranscription === 'fish' ? 'Start Fast call · billed by Fish' : 'Start call & enable microphone'}</button>
       <p className="mt-3 text-xs leading-relaxed text-dim">Allow microphone access when prompted. Headphones recommended. AI simulation; leaving this tab ends the call.</p>
     </section>}
     <div className="flex items-center justify-between border-t border-line pt-4">

@@ -1,11 +1,559 @@
-// Only add a sample after checking its source, speaker and selected interval.
-export const PREPARED_VOICES: Record<string, { audio: string; source: string; title: string; interval: string; transcript: string; cleanup: { method: 'htdemucs-vocals'; checkedOn: string } }> = {
-  'marc-louvion': {
-    audio: '/voices/marc-louvion.wav',
-    source: 'https://www.youtube.com/watch?v=m11x-jMoEnE&t=145',
-    title: '1of10 Podcast — Marc Lou', interval: '2:25.46–2:48.60',
-    cleanup: { method: 'htdemucs-vocals', checkedOn: '2026-10-31' },
-    transcript: "I never thought I would be a YouTuber and I never even dreamed of being a YouTuber. And actually, to this point, I don't introduce myself as a YouTuber. I would say more YouTube as a place where I can share stories of what I do. So my stuff, the things I really like is to create things. And mostly I create apps like little softwares, little websites, free tools that I put on the Internet.",
-  },
+import type { MentorVoice } from './voice';
+
+type PreparedVoice = {
+  audio: string; source: string; title: string; interval: string; transcript: string;
+  cleanup: { method: 'htdemucs-vocals'; checkedOn: string; audioSha256: string; speechDenoiser?: 'dns64' };
 };
 
+// Source intervals and automated checks: docs/voice-library-checks.json.
+// A classifier/transcription check does not establish perfect voice similarity.
+export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "adam-lyttle": {
+    "audio": "/voices/adam-lyttle.wav",
+    "source": "https://www.youtube.com/watch?v=TLvNdp44bZ8&t=20",
+    "title": "Adam Lyttle — Adam Lyttle",
+    "interval": "0:20.73–0:32.50",
+    "transcript": "There's no secret formula. There's no hidden insights. It's just about staying in the game long enough to survive. This is how I played the indie app game and won. And I'll break it down by level.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "010b69b99d4f9b5f15d7a812378ddfc0eb1de77760177b7314f216464ffcc19a"
+    }
+  },
+  "alex-slater": {
+    "audio": "/voices/alex-slater.wav",
+    "source": "https://www.youtube.com/watch?v=a3zjBMLzNUM&t=97",
+    "title": "Alex Slater — Alex Slater",
+    "interval": "1:37.58–1:55.15",
+    "transcript": "So I don't think we pay per thousand views. We actually are about to test $1 or $2 per thousand views, but we usually just pay a creator a retainer fee, so about $1,000 a month to make four videos or one video a week. And we kind of just trust that process to work itself out.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "2e3926a64c16cd92acaf9f0776ae406c1f28353c2b951e5cba310c584f14ad1b"
+    }
+  },
+  "alex-vech": {
+    "audio": "/voices/alex-vech.wav",
+    "source": "https://www.youtube.com/watch?v=iYCPvl0jipE&t=249",
+    "title": "App Masters — Alex Vech",
+    "interval": "4:09.40–4:22.77",
+    "transcript": "uh back in the day we had to optimize everything in order to make because we we do not we did not have that we did not have equity we we had to make it from ground zero and uh and in order to do that we had to optimize all the onboarding and the paywalls",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "0e2c1d3efa14d7b7d48613579911846a8b96ccc47bfc9a1da9dd3bbce6fea75e"
+    }
+  },
+  "anada-lakra": {
+    "audio": "/voices/anada-lakra.wav",
+    "source": "https://www.youtube.com/watch?v=OoM62vPOt_o&t=61",
+    "title": "NY Seed Round — Anada Lakra",
+    "interval": "1:01.40–1:16.70",
+    "transcript": "And yeah, after that, I went to business school. And then after that, started Bold Voice. In one user interview, I asked a user to describe Bold Voice for me and what she was getting from it. Bold Voice makes me feel different and unique, but not because of my accent.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "4f0181a7734094ebcbb3c88b208c9e3ebda1c6dc7fdd0a7e99ad146d2367ef8f"
+    }
+  },
+  "blake-anderson": {
+    "audio": "/voices/blake-anderson.wav",
+    "source": "https://www.youtube.com/watch?v=5u9u8yzPEpA&t=73",
+    "title": "Starter Story — Blake Anderson",
+    "interval": "1:13.40–1:34.16",
+    "transcript": "My name is Blake Anderson. In one year, I taught myself how to code with AI. The first app that I built was called RizzGPT. It's at $2.5 million in annual revenue. The second app that I built was called Umax. Once again, came up with the idea, designed and built the application, and led the majority of the marketing.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "5915149dd6b141726c3632edfac99d54ee93268b7c2102259ff92810497fa992"
+    }
+  },
+  "connor-mclaren": {
+    "audio": "/voices/connor-mclaren.wav",
+    "source": "https://www.youtube.com/watch?v=a3zjBMLzNUM&t=41",
+    "title": "Alex Slater — Connor McLaren",
+    "interval": "0:41.38–1:04.70",
+    "transcript": "I also think a big thing that Alex didn't mention is that when something's free, people act like it's free. Our user retention and activity drastically skyrockets when people pay for something because you actually use it. The other apps that I've gotten free that I don't use versus the ones I pay for that I know I need to use are drastically different. So we realize we'd rather lose customers and have them pay.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "872f1b82d5cf986f6d7e130371ba1ac3b890fec9e220d7275b691a719d62660e"
+    }
+  },
+  "david-attias": {
+    "audio": "/voices/david-attias.wav",
+    "source": "https://www.youtube.com/watch?v=orYTlk_BhW8&t=69",
+    "title": "Starter Story — David Attias",
+    "interval": "1:09.20–1:22.20",
+    "transcript": "My name is David. I made an app that makes $12,000 per month. I built that app five months ago, and to find the idea for my app, I cloned a very successful app, and in the first month of revenue, I made $5,000.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "b191a2fc844ad3b9c027ac4d81b1d49f419a957847e0e8a442b6aee5ba327e6f"
+    }
+  },
+  "david-im": {
+    "audio": "/voices/david-im.wav",
+    "source": "https://www.youtube.com/watch?v=HSpG63Ryk_U&t=2125",
+    "title": "This Week in Startups — David Im",
+    "interval": "35:25.00–35:36.46",
+    "transcript": "Right now, you know, debugging right now is like prompting the videos again and again to get the right results because it's unpredictable because, you know, video generation models are stochastic.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "c9a354ca2ab2912d69a8a38b325135356d91be50f441948bc4d281ec4a1ad5ea"
+    }
+  },
+  "david-park": {
+    "audio": "/voices/david-park.wav",
+    "source": "https://www.youtube.com/watch?v=YN7DT39f_Ak&t=31",
+    "title": "EO — David Park",
+    "interval": "0:31.95–0:52.10",
+    "transcript": "Hi, my name is David. I'm 27 years old. I'm the CEO of Jenni AI. Jenni AI is an academic AI assistant. Helps you with research, writing, and everything in between. So we've raised from Jason Calacanis. We also have the AI grant, which is Nat Friedman and Daniel Gross. We grow about 15 to 20% per month continuously for the last 10 months.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "8fb13644b117b790b1402c37c4ee4419b580794eac70c9d6d4d5b9ec9fdce96c"
+    }
+  },
+  "ernesto-lopez": {
+    "audio": "/voices/ernesto-lopez.wav",
+    "source": "https://www.youtube.com/watch?v=WoeSRCKt_Jc&t=88",
+    "title": "Rob Hallam — Ernesto Lopez",
+    "interval": "1:28.00–1:48.20",
+    "transcript": "That's a great question. I would say the main thing you're going to learn in this call is how to scale your app. Past a number that is going to give you financial freedom for yourself and your family through UGC, through influencer marketing, and through all the methods that I've personally used to scale my apps and be able to retire my mother.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "8fd494eef2b5881f4be4e132ffc3c0a29dd7d695bc066fbc28ee15ddcac56b62"
+    }
+  },
+  "george-lampropoulos": {
+    "audio": "/voices/george-lampropoulos.wav",
+    "source": "https://www.youtube.com/watch?v=7yLgHeYeQAE&t=216",
+    "title": "Superwall — George Lampropoulos",
+    "interval": "3:36.40–3:47.82",
+    "transcript": "So originally I created an app called Fight AI and that was essentially an MMA app that did any martial arts. You could upload a video of your training and it would tell you what you did right and what you did wrong in the training.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "b3357e13939b1fe0fcf8d964507518458700e78fd6ae2dc290eaaccec74ab232",
+      "speechDenoiser": "dns64"
+    }
+  },
+  "guillem-ros": {
+    "audio": "/voices/guillem-ros.wav",
+    "source": "https://subclub.com/episode/cultivating-organic-growth-with-viral-loops-guillem-ros-salvador-hevy",
+    "title": "Sub Club — Guillem Ros",
+    "interval": "2:06.00–2:26.55",
+    "transcript": "So I think the first main thing was that I was around like 16 years old and I just wanted to build something. And the first thing that came to mind was building physical products, but building physical products as a 16 year old, like it's pretty inaccessible and super expensive. So I was like, Hey, these apps are a new thing. Maybe I can start playing around with that.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "b589119b665270e261c91614d91c0cb70a4b09c989d48235ece1d6ec52d76f7f"
+    }
+  },
+  "hunter-isaacson": {
+    "audio": "/voices/hunter-isaacson.wav",
+    "source": "https://www.youtube.com/watch?v=8uPPeyh5u4g&t=97",
+    "title": "The Manav Podcast — Hunter Isaacson",
+    "interval": "1:37.20–2:06.10",
+    "transcript": "You know, I didn't think it would be as hard as it was when I started, I'll be honest with you. I was 18. I had just graduated high school. I had an idea for an app like most 18-year-old kids do. And I honestly thought that it would be easy. I thought, oh, this will take me six months maybe to build. And, you know, I'll, you know, be a billionaire by 21, right? Just the classic, you know, young person. You think it's going to be easier. And then I spent two and a half years failing. And during those first two and a half years, I did realize, okay, I am way over my head on this. I'm like, I don't know what I'm doing.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "9c3331f90b76e8a45869c50604246493905d3eace1113a528c013e5f0f06f686",
+      "speechDenoiser": "dns64"
+    }
+  },
+  "ilias-ism": {
+    "audio": "/voices/ilias-ism.wav",
+    "source": "https://www.youtube.com/watch?v=5NRS4ibsMKg&t=49",
+    "title": "Edward Sturm — Ilias Ism",
+    "interval": "0:49.40–1:07.56",
+    "transcript": "But I really didn't like working with people that much. So what I wanted at that time was to go more in the solo route. So like indie hacking and so on. You see all these people out there just building stuff online, traveling the world. And that excited me.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "948ef56f25314ec3f9c6915a3921391f91cba8000042fe1a797a5976fed14468"
+    }
+  },
+  "jack-friks": {
+    "audio": "/voices/jack-friks.wav",
+    "source": "https://tbf.fm/episodes/396-jack-friks-building-tools-that-empower-without-overwhelming",
+    "title": "The Bootstrapped Founder — Jack Friks",
+    "interval": "12:10.00–12:30.30",
+    "transcript": "Yeah, so I originally built the tool because you're posting, say you have a mobile app. I had mine. It's called Curiosity Quench. It was at like 60,000 downloads and I was getting a lot of downloads through organic videos. So I make a six second video and I would post it to Instagram, TikTok, YouTube shorts, Twitter, threads, blue sky, like everywhere.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "33aab8b1a3943dd717c53d9a77ffbfbb38ce510f12c5fe5e645152ee0efe2424"
+    }
+  },
+  "jake-mor": {
+    "audio": "/voices/jake-mor.wav",
+    "source": "https://www.youtube.com/watch?v=ZuA_DU0wLEw&t=84",
+    "title": "Top Founders with Nathan Latka — Jake Mor",
+    "interval": "1:24.03–1:39.35",
+    "transcript": "Superwall is the easiest way for mobile apps to add subscriptions so that they can start making money. So if you're just starting out, you can add Superwall in two lines of code. So two lines of code, you get a paywall, start accepting payments.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "35885817ca31a19c07a8a4992eb6920b8ca6c5e1006a289eaac7326c0d933949"
+    }
+  },
+  "jake-motyl": {
+    "audio": "/voices/jake-motyl.wav",
+    "source": "https://www.youtube.com/watch?v=E19d5ZSkwEU&t=111",
+    "title": "Personal IPO Podcast — Jake Motyl",
+    "interval": "1:51.90–2:11.80",
+    "transcript": "And he's been my best friend since growing up. So we were from the same hometown. He's always been this eccentric, outgoing dude. Always. Always had a huge vision. Since we were kids, he would be talking about this type of thing. And yeah, that's when we first met. I was still working that corporate finance job.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "7840c3d66650e22142bba82f37d50e2a7438795a3bb0d3d201882dee43a8ed2c"
+    }
+  },
+  "jay-raavi": {
+    "audio": "/voices/jay-raavi.wav",
+    "source": "https://www.youtube.com/watch?v=uqPC51SGYdo&t=131",
+    "title": "rookieSDR — Jay Raavi",
+    "interval": "2:11.84–2:32.62",
+    "transcript": "You know, I graduated from college about like three and a half years ago and no, four years ago. Yeah. And since then, I've been just working at Amazon as a software engineer. And yeah, I did software in school and it was cool.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "26c7fe17859f84be5383b5d02aa8335f71c33c64747473a73a26c81414b5d6b5"
+    }
+  },
+  "jesse-venticinque": {
+    "audio": "/voices/jesse-venticinque.wav",
+    "source": "https://www.youtube.com/watch?v=DOFg_sop8DA&t=20",
+    "title": "Founder University — Jesse Venticinque",
+    "interval": "0:20.90–0:49.10",
+    "transcript": "There are many user problems worth solving. However, there are likely only a small number of features that are actually leveraged next steps towards growing a business. And at FitBod, we raise confidence in any given feature by first sizing the opportunity. There are three ways that we do this. First, prioritize features within a strategic framework. Second is identify areas of leverage within our product. And lastly, to uncover need gaps as fast as possible.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "09573dcbf2c8fee0171d80745b14b597a8148de5a6cb2cd234e63db03b36bd48"
+    }
+  },
+  "joseph-choi": {
+    "audio": "/voices/joseph-choi.wav",
+    "source": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U&t=0",
+    "title": "Superwall — Joseph Choi",
+    "interval": "0:00.00–0:24.85",
+    "transcript": "If you gave me a laptop and told me to start a consumer app from zero, I know what I would do first. I've talked to over a thousand app founders to understand how they grow. I've helped more than 700 work on their positioning and creative strategy, and I've built organic growth systems inside consumer app businesses that brought in over $6 million in revenue. So I've seen the difference between an app that sounds good in a pitch and one that people actually find, download, and pay for.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "14ac589d93440ea2561774dc3afa1c5e67dfa1eccf6a8aae1855af11bd070486"
+    }
+  },
+  "josh-mohrer": {
+    "audio": "/voices/josh-mohrer.wav",
+    "source": "https://www.youtube.com/watch?v=39FSZVeIo2E&t=87",
+    "title": "App Leaders by Adapty — Josh Mohrer",
+    "interval": "1:27.18–1:40.70",
+    "transcript": "And I started kind of hacking on some ideas and I built a couple of things. And one of them was sort of a very basic thing that would summarize audio. So you would record for a bit. It would take that speech and bring it to text.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "de95356ed34542df1ac0b47bb45a87a70c49b28bd118e5973a49f0fadfba83f8"
+    }
+  },
+  "julia-pintar": {
+    "audio": "/voices/julia-pintar.wav",
+    "source": "https://www.youtube.com/watch?v=gUL6q-FndRE&t=53",
+    "title": "Starter Story Build — Julia Pintar",
+    "interval": "0:53.05–1:08.60",
+    "transcript": "I'm Julia. I'm one of the co-founders at Playkit. We run TechUGC campaigns for companies like Substack, Quizlet, Cash App, and Flo Health. Over the last 18 months, we've done over 1 billion views in more than 12 million app downloads for some of the best companies in consumer.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "2224dc24d7208579beea702049015f5690db5f92dd926d11d459dc696bcb2884"
+    }
+  },
+  "luke-martin-fuller": {
+    "audio": "/voices/luke-martin-fuller.wav",
+    "source": "https://www.youtube.com/watch?v=DnzG2OvRflI&t=112",
+    "title": "Sub Club by RevenueCat — Luke Martin-Fuller",
+    "interval": "1:52.60–2:07.50",
+    "transcript": "Going all the way back, my background is probably pretty unusual for a consumer app founder. I'm a recovering lawyer. I studied law at university and then went off to become a lawyer at a big law firm. But I realised pretty quickly that that wasn't for me.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "9fc506c3e6ed95adbfdfb01620fd4d40a5919fa51d2a63ec7a9a1c68dfa6316e"
+    }
+  },
+  "marc-louvion": {
+    "audio": "/voices/marc-louvion.wav",
+    "source": "https://www.youtube.com/watch?v=m11x-jMoEnE&t=145",
+    "title": "1of10 Podcast — Marc Lou",
+    "interval": "2:25.46–2:48.60",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "5a664fff8611faad9468bbd74f80f195b50193ec8d90f88132fcc2e849668bb6"
+    },
+    "transcript": "I never thought I would be a YouTuber and I never even dreamed of being a YouTuber. And actually, to this point, I don't introduce myself as a YouTuber. I would say more YouTube as a place where I can share stories of what I do. So my stuff, the things I really like is to create things. And mostly I create apps like little softwares, little websites, free tools that I put on the Internet."
+  },
+  "matt-epstein": {
+    "audio": "/voices/matt-epstein.wav",
+    "source": "https://www.youtube.com/watch?v=5JjbKYdFccs&t=211",
+    "title": "Personal IPO Podcast — Matt Epstein",
+    "interval": "3:31.32–3:48.00",
+    "transcript": "So if you're a software company and you want to launch or you want to make a major announcement, we will help you make this viral announcement, make this viral launch on Twitter and LinkedIn. And there's a couple pieces to it. One is this main hero cinematic launch video.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "9da6a850afb7963c4087eaa7d8c647a0343ce81ce4cbf5bfc6b2f78e83a29160"
+    }
+  },
+  "matt-gittleson": {
+    "audio": "/voices/matt-gittleson.wav",
+    "source": "https://www.youtube.com/watch?v=Ca_VnMTosRo&t=180",
+    "title": "Superwall — Matt Gittleson",
+    "interval": "3:00.58–3:17.13",
+    "transcript": "I think one of the interesting things about Jenni and its growth is that it's actually quite product-led in lots of ways. So on the growth side, I'm kind of distinct from the product team, but they're deeply technical. It's a team of ML engineers that the head of product is incredibly talented.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "00b0bfb1a289600cbf4fc415c7a5473694cf1b307bcf013e91590de17aa7d861",
+      "speechDenoiser": "dns64"
+    }
+  },
+  "matt-moss": {
+    "audio": "/voices/matt-moss.wav",
+    "source": "https://www.youtube.com/watch?v=2GwdRCnC0Ow&t=112",
+    "title": "On The Margin — Matt Moss",
+    "interval": "1:52.60–2:14.70",
+    "transcript": "Yeah, so I mean, I think we definitely feel all of those things. And I think at the end of the day, like, there's nothing better than getting to, like, share an authentic moment from your life with the people you actually care about and know in real life. Like, everyone loves to do that. You love to see what your friends are up to. You love to share moments from your life. But it feels like all the products that are out there these days have kind of, like, completely left that behind.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "9a16282de6e3b4fd251087227a269c1e06ab7ef1459428a2d04d33e8f3a5378e"
+    }
+  },
+  "mau-baron": {
+    "audio": "/voices/mau-baron.wav",
+    "source": "https://www.youtube.com/watch?v=yBjcmMhXSDk&t=71",
+    "title": "Starter Story — Mau Baron",
+    "interval": "1:11.10–1:22.90",
+    "transcript": "My name is Mau Baron and I built a Christian app that makes over 20k a month. In only six months, I've accumulated over 58k downloads, 6.7k reviews, and a 4.9 star rating on the App Store.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "70c3ae838cf861aba1475d77905b002d8338578b62cad31cb2fb75cb59dfa6d0",
+      "speechDenoiser": "dns64"
+    }
+  },
+  "max-hirsch": {
+    "audio": "/voices/max-hirsch.wav",
+    "source": "https://www.youtube.com/watch?v=aLidq3_FwW0&t=89",
+    "title": "Starter Story — Max Hirsch",
+    "interval": "1:29.03–1:44.83",
+    "transcript": "Maxed AI is really your all-in-one health and fitness coach. It knows exactly how much you slept last night. It builds a workout program tailored just for you and your goals. It allows you to track your lifts, track your nutrition, and even track all your supplement and peptide protocols.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "7e9b2d1483d09f3801c07bf917fb47e55c17933dca1bf318956c6fc1bffd30bf"
+    }
+  },
+  "michael-que": {
+    "audio": "/voices/michael-que.wav",
+    "source": "https://www.youtube.com/watch?v=FVkUs264EXU&t=7",
+    "title": "Michael Que — Michael Que",
+    "interval": "0:07.10–0:30.90",
+    "transcript": "But to give my backstory for people watching for the first time, I studied finance and over the summer I quit my internship a week in to do a startup. And I didn't even know what the idea was at the time. But I just knew I needed to leave. Eventually we settled on making a height prediction app that's targeted towards teenage boys.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "e84c2bfe47b96191e9ed93895690f7f97802d7f21ca153826d6f99204addb41e"
+    }
+  },
+  "nevo-david": {
+    "audio": "/voices/nevo-david.wav",
+    "source": "https://www.youtube.com/watch?v=Ul2LaZIPqMY&t=50",
+    "title": "notJust․dev — Nevo David",
+    "interval": "0:50.10–1:13.04",
+    "transcript": "back like I think two and a half years ago I had a consultation. I consulted founders in open source, how to grow their open source project in general, how to do marketing for open source and using that also to increase their whole company revenue and so on. And it worked really well.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "f34aa739dcfeea35f4bcbb8b80674160a05a121b16189349de7cab1a93e75983"
+    }
+  },
+  "nicole": {
+    "audio": "/voices/nicole.wav",
+    "source": "https://www.youtube.com/watch?v=32vqaJa90kw&t=73",
+    "title": "Starter Story — Nicole",
+    "interval": "1:13.02–1:32.70",
+    "transcript": "My name is Nicole and I've built four apps in the past two years. My first app, Glamour, got a million users in six months and we were at peak 150k mrr and my second app, Sprout, previously PrepAI, I grew it to around 250k mrr in eight months and in the past three months I've built two more apps.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "21718f8b32b46f7c2e8013a59c8b3ac7fc61072704b1313602d7bd03c6cc5559",
+      "speechDenoiser": "dns64"
+    }
+  },
+  "nikita-bier": {
+    "audio": "/voices/nikita-bier.wav",
+    "source": "https://www.youtube.com/watch?v=bhnfZhJWCWY&t=59",
+    "title": "Lenny's Podcast — Nikita Bier",
+    "interval": "0:59.20–1:21.00",
+    "transcript": "The thing I didn't realize as a product manager in a large tech company is there is very little product management that you do. They're mainly just writing documents and then kind of being the team secretary and running around getting approvals. But products live and die in the pixels. You should be designing the hierarchy, the pixels, the flows, everything. That's on you.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "c1ada493af25d3456a4b3c47301eb846c069c61535ce50b161c16d712b501668",
+      "speechDenoiser": "dns64"
+    }
+  },
+  "oliver-brocato": {
+    "audio": "/voices/oliver-brocato.wav",
+    "source": "https://www.youtube.com/watch?v=N-0y0GW9eDI&t=140",
+    "title": "Danny Miranda — Oliver Brocato",
+    "interval": "2:20.90–2:43.00",
+    "transcript": "Dude, I was beat up, man. It was a really, really tough time for me. It was a really, really tough time for me. I had just left school. I was studying business at the University of Michigan. I was studying at Ross. And my business had just been taking off like a rocket ship.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "f1d8f556df0c852e1747204de1f2bab25094f0e571f1780bd5abc1f83d3527af"
+    }
+  },
+  "patrick-stuart-constant": {
+    "audio": "/voices/patrick-stuart-constant.wav",
+    "source": "https://www.youtube.com/watch?v=oxr_Dz1vhdU&t=223",
+    "title": "Superwall — Patrick Stuart-Constant",
+    "interval": "3:43.80–4:03.55",
+    "transcript": "Yeah, of course. We're at 16 million annualized revenue. We're profitable. We're three years old. We only raised 1 million in equity for our pre-seed, and we haven't raised any equity since, so we're basically pre-seed strapping. We actually hit 11 million annualized revenue with only 11 people in the team.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "b6bcf317396699dd5b53aa01f46cf793b320dd641bf4ec2af9af99aacc786999",
+      "speechDenoiser": "dns64"
+    }
+  },
+  "pieter-levels": {
+    "audio": "/voices/pieter-levels.wav",
+    "source": "https://www.youtube.com/watch?v=oFtjKbXKqbg&t=133",
+    "title": "Lex Fridman — Pieter Levels",
+    "interval": "2:13.90–2:35.70",
+    "transcript": "I think my philosophy is very different than most people in startups, because most people in startups, they build a company and they raise money, right? And they hire people and then they build a product and they find something that makes money. And I don't really raise money. I don't use VC funding. I do everything myself. I'm a designer. I'm the developer. I make everything. I make the logo. So for me, I'm much more scrappy.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "7790234a85727a557cec3ce936d571fb8e7fd39d1b12543fd05c5f7d02954e80"
+    }
+  },
+  "rob-hallam": {
+    "audio": "/voices/rob-hallam.wav",
+    "source": "https://www.youtube.com/watch?v=VYT-ip21P08&t=83",
+    "title": "Starter Story — Rob Hallam",
+    "interval": "1:23.90–1:46.70",
+    "transcript": "My name's Rob Hallam. I built SuperX, which is a platform that helps you grow on X the right way. I launched it publicly four months ago. And since then we've gone from 1000 to over $13,000 in monthly recurring revenue, now growing at 25% month over month. And the crazy thing is I built the entire business on X itself using SuperX to grow SuperX. Living proof this system works because I've gone from zero to over 34,000 followers.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "7171a562f4ad7e0fcad6c4b780279d9b26093ffe1a04741e6ca5ae6a7351f0bb",
+      "speechDenoiser": "dns64"
+    }
+  },
+  "roy-lee": {
+    "audio": "/voices/roy-lee.wav",
+    "source": "https://www.youtube.com/watch?v=KHSI0Qu4ovQ&t=32",
+    "title": "EO — Roy Lee",
+    "interval": "0:32.30–0:54.50",
+    "transcript": "I was a pretty wild kid. I got in a lot of trouble. I was pretty smart. I think I was pretty good at math. I did a bit of math competition when I was younger. I was on the debate team. I played some cello. I love girls. Every year I had a new girlfriend. My mom made me do a lot of studying. I hated studying. I was always trying to go out and have fun, play with my friends. I've always been very competitive when I was a kid.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "b9391ccb5fd1f665a090a47a8c5d937757fbd54bab96eca6519d784030946a3c",
+      "speechDenoiser": "dns64"
+    }
+  },
+  "sarah-perl": {
+    "audio": "/voices/sarah-perl.wav",
+    "source": "https://www.youtube.com/watch?v=2TkA-ybvdtY&t=90",
+    "title": "THOSE WHO BUILD - with Rory Garton-Smith — Sarah Perl",
+    "interval": "1:30.94–1:42.40",
+    "transcript": "I feel like I've been side quest maxing and but like accidentally succeeding kind of so like, but yeah, like Twitter randomly like popping off on there and then like in memes, I feel like I'm everywhere.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "b3d3549ccc5419620b5a85fb6ad75e75c1f7bb12de2e9f843ce75ec0eded2f4f"
+    }
+  },
+  "shamus-madan": {
+    "audio": "/voices/shamus-madan.wav",
+    "source": "https://www.youtube.com/watch?v=gBm-yTbml6E&t=74",
+    "title": "Millionaire University  — Shamus Madan",
+    "interval": "1:14.88–1:33.50",
+    "transcript": "So when I was 15 years old, I decided to start a business news podcast where I would pull content from CNBC, Wall Street Journal, and the New York Times and push it out into like three minute business news episodes. I literally bought a mic off Amazon, went in my closet, recorded the first episode, pushed it live on Spotify and Apple Podcasts, thought it would go viral and literally zero people listened to it.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "004adea6cf8ad3b77c9c0cfd58c25e9ece08304b148b6e77cec61935dba05a51"
+    }
+  },
+  "tibo-maker": {
+    "audio": "/voices/tibo-maker.wav",
+    "source": "https://www.youtube.com/watch?v=0UnZnonMN9o&t=97",
+    "title": "Peter Yang — Tibo Maker",
+    "interval": "1:37.03–1:59.97",
+    "transcript": "Pretty much everything here is related to AI. I basically started like two years ago, a little bit more than two years ago. I acquired a small product called Typeframe. It was about making product videos. And it took some time for me to notice about that. But making product videos is something that you rarely do.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "a87082e096aab6c038fccba59ffa6ac7a5eb29f54cb77c245392f2ca8336c190"
+    }
+  },
+  "vahe-baghdasaryan": {
+    "audio": "/voices/vahe-baghdasaryan.wav",
+    "source": "https://www.youtube.com/watch?v=HLcj8adnknM&t=71",
+    "title": "Sub Club by RevenueCat — Vahe Baghdasaryan",
+    "interval": "1:11.06–1:31.00",
+    "transcript": "For those who don't know me, I run a monetization consultant called Tangent, where we work with consumer apps and help them to optimize their paywalls, pricing, and everything that has to do with monetization. Since starting the company, we work close to probably 150 apps, but currently actively working about like 40-50.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "c6d9dddea819db78bab79f78bcaf0abec5581f1c09278d72a604806cbf813cfd"
+    }
+  },
+  "yves-benchimol": {
+    "audio": "/voices/yves-benchimol.wav",
+    "source": "https://www.youtube.com/watch?v=pSeDXuo_qFQ&t=190",
+    "title": "Method to scale Podcast — Yves Benchimol",
+    "interval": "3:10.24–3:29.05",
+    "transcript": "Alors moi j'ai démarré en 2019, j'ai été diplômé de Polytechnique et Berkeley, j'ai fini mes études en 2015, j'ai monté une première boîte qui était une plateforme B2B d'analyse de données pour la grande distribution, que j'ai arrêtée en 2019, donc c'est une boîte qui j'appelais ça un peu un lifestyle business, qui marchait mais qui n'a pas vraiment scalé.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "abed7a01e89c20142f7499e990fd67a49cc77cf59e2a431f4a5977f7b7a7df83"
+    }
+  },
+  "zach-yadegari": {
+    "audio": "/voices/zach-yadegari.wav",
+    "source": "https://www.youtube.com/watch?v=t0U3UREdjmo&t=110",
+    "title": "Brett Malinowski — Zach Yadegari",
+    "interval": "1:50.74–2:10.03",
+    "transcript": "UMax and RizzGPT both had totaled a few million downloads. And so I started speaking to him about his growth strategies and we worked out a partnership where he would essentially help with the high level strategies, come on as a co-founder with Cal AI. Henry and I would lead the day-to-day operations, making the app and growing it.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-10-31",
+      "audioSha256": "d58aa77dcd023e2273d8154ae98e38d858cc9d67be32dc8639cca4e7fc329e1e"
+    }
+  }
+};
+
+export const GENERIC_REFERENCE = {
+  "audio": "/voices/generic.wav",
+  "transcript": "Let us start with the problem you want to solve. Tell me who the app is for, what they do today, and where they get stuck. We can choose one small experiment, see what people actually use, and decide the next step from there."
+};
+
+export const GENERIC_VOICE: MentorVoice = { id: 'generic', title: 'Generic AI voice', kind: 'generic' };
+
+export function mentorVoiceFor(slug: string, overrides?: Record<string, MentorVoice>): MentorVoice {
+  return overrides?.[slug] || (PREPARED_VOICES[slug] ? { id: slug, title: PREPARED_VOICES[slug].title, kind: 'prepared' } : GENERIC_VOICE);
+}

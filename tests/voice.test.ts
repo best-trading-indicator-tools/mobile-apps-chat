@@ -140,3 +140,16 @@ test('call prompts keep evidence and tone but exclude long written-reply and vis
   assert.match(call.persona, /never invent/i);
   assert.equal(call.effort, 'low');
 });
+
+test('generic voice uses a stable synthetic reference without a false founder identity', async () => {
+  const original = globalThis.fetch;
+  globalThis.fetch = async (_url, init) => {
+    const body = decode(new Uint8Array(init?.body as ArrayBuffer)) as { reference_id?: string; references: { audio: Uint8Array; text: string }[] };
+    assert.equal(new Headers(init?.headers).get('model'), 's2.1-pro-free');
+    assert.equal(body.reference_id, undefined); assert.equal(body.references.length, 1);
+    assert.ok(body.references[0].audio); assert.match(body.references[0].text, /Let us start with the problem/);
+    return new Response(new Uint8Array([0, 0]));
+  };
+  try { assert.equal((await speak(request({ model: 's2.1-pro-free', text: 'Hello there.', voice: { id: 'generic', kind: 'generic' } }))).status, 200); }
+  finally { globalThis.fetch = original; }
+});

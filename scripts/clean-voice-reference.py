@@ -3,6 +3,8 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import subprocess
+import tempfile
 import wave
 
 import numpy as np
@@ -14,6 +16,7 @@ from demucs.apply import apply_model
 parser = argparse.ArgumentParser()
 parser.add_argument('--input', required=True)
 parser.add_argument('--output', required=True)
+parser.add_argument('--speech-denoise', action='store_true', help='Apply DNS64 after vocal separation for residual background noise.')
 args = parser.parse_args()
 source, target = Path(args.input), Path(args.output)
 if target.exists():
@@ -37,6 +40,16 @@ with torch.no_grad():
     stems = apply_model(model, ((mix - mean) / std)[None], device=device, shifts=0, split=True, overlap=0.25)[0]
     vocals = (stems[model.sources.index('vocals')].cpu() * std + mean).mean(0).numpy()
 vocals = resample_poly(vocals, 16000, model.samplerate)
+if args.speech_denoise:
+    # Demucs and DNS64 require incompatible Hydra/OmegaConf versions.
+    # Keep their dependency environments separate, with only PCM exchanged.
+    with tempfile.TemporaryDirectory(prefix='sauce-dns64-') as temp:
+        raw, cleaned = Path(temp) / 'input.npy', Path(temp) / 'output.npy'
+        np.save(raw, vocals)
+        subprocess.run(['uv', 'run', '--python', '3.11', '--with', 'denoiser==0.1.5',
+                        'python', str(Path(__file__).with_name('denoise-voice-reference.py')),
+                        str(raw), str(cleaned)], check=True, timeout=180)
+        vocals = np.load(cleaned, allow_pickle=False)
 if not np.isfinite(vocals).all() or np.sqrt(np.mean(vocals ** 2)) < 0.0001:
     raise SystemExit('Cleanup produced unusable audio; choose a different source.')
 peak = float(np.max(np.abs(vocals)))
@@ -57,6 +70,7 @@ record = {
     'sourceSha256': hashlib.sha256(source.read_bytes()).hexdigest(),
     'outputSha256': hashlib.sha256(target.read_bytes()).hexdigest(),
     'duration': len(vocals) / 16000,
+    'speechDenoiser': 'dns64' if args.speech_denoise else None,
     'review': 'Candidate only. Check identity, complete words, transcript, residual music/other voices and separation artifacts. Then test generated speech. Do not publish an unsuitable reference.',
 }
 target.with_suffix('.processing.json').write_text(json.dumps(record, indent=2))

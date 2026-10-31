@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Founder } from '@/lib/founders';
 import type { HistoryMessage } from '@/lib/chat-history';
 import type { ModeId } from '@/lib/modes';
@@ -13,14 +13,20 @@ import { CallIcon } from './CallIcon';
 import { spokenText } from '@/lib/voice';
 import { FISH_VOICE_INFO } from '@/lib/voice-info';
 import { asrCost, fishSpeechCost, sumCosts, costLabel, type CallReplyCost } from '@/lib/voice-cost';
+import { mentorVoiceFor } from '@/lib/prepared-voices';
+import type { CallRecipient } from '@/lib/call-routing';
 import './voice-call.css';
 
 const labels: Record<CallState, string> = { connecting: 'Preparing the call', listening: 'Listening to you', hearing: 'You’re speaking', transcribing: 'Transcribing on your device', thinking: 'Preparing a reply', synthesizing: 'Waiting for Fish Audio', speaking: 'Speaking', ended: 'Call ended' };
-export function VoiceCallDialog({ founder, roster, mode, history, appProfile, onMessages, onClose }: {
-  founder: Founder; roster: Founder[]; mode: ModeId; history: HistoryMessage[]; appProfile?: AppProfile;
+export function VoiceCallDialog({ founder, roster, participants, mode, history, appProfile, onMessages, onClose }: {
+  founder: Founder; roster: Founder[]; participants?: Founder[]; mode: ModeId; history: HistoryMessage[]; appProfile?: AppProfile;
   onMessages: (messages: HistoryMessage[]) => void; onClose: () => void;
 }) {
-  const settings = useSettings(), ready = !!activeConnection(settings) && !!settings.fishKey && !!settings.mentorVoices?.[founder.slug];
+  const people = useMemo(() => [founder, ...(participants || [])].filter((person, index, all) => all.findIndex(p => p.slug === person.slug) === index).slice(0, 8), [founder, participants]);
+  const settings = useSettings(), ready = !!activeConnection(settings) && !!settings.fishKey && people.every(person => !!mentorVoiceFor(person.slug, settings.mentorVoices));
+  const [speakingSlug, setSpeakingSlug] = useState<string | null>(null), [focusedSlug, setFocusedSlug] = useState(founder.slug);
+  const [recipient, setRecipient] = useState<CallRecipient>('auto');
+  const featured = people.find(person => person.slug === (speakingSlug || focusedSlug)) || founder;
   const [state, setState] = useState<CallState | 'idle'>('idle'), [detail, setDetail] = useState('');
   const [setup, setSetup] = useState(true), [captions, setCaptions] = useState(true), [muted, setMuted] = useState(false);
   const [draft, setDraft] = useState('');
@@ -49,10 +55,10 @@ export function VoiceCallDialog({ founder, roster, mode, history, appProfile, on
   function start() {
     if (!ready || active) { if (!ready) setSetup(true); return; }
     asrClock.current = { start: 0, elapsed: 0 }; setAsrSeconds(0); setReplyCosts({}); setDraft('');
-    setError(''); setSetup(false); setMuted(false); setBytes(0); setSeconds(0); setTiming(undefined); started.current = 0;
-    const call = new MentorCall({ founder, mode, settings, history: messages, appProfile,
+    setError(''); setSetup(false); setFocusedSlug(founder.slug); setSpeakingSlug(null); setMuted(false); setBytes(0); setSeconds(0); setTiming(undefined); started.current = 0;
+    const call = new MentorCall({ founder, participants: people, mode, settings, history: messages, appProfile,
       onState: (next, message) => { setState(next); setDetail(message || ''); if (next === 'listening' && !started.current) started.current = Date.now(); },
-      onDraft: setDraft,
+      onDraft: setDraft, onSpeaker: setSpeakingSlug, onFocus: setFocusedSlug, onRecipientUsed: () => setRecipient('auto'),
       onCost: (id, cost) => setReplyCosts(previous => ({ ...previous, [id]: cost })),
       onAsrBilling: active => {
         const clock = asrClock.current;
@@ -62,20 +68,21 @@ export function VoiceCallDialog({ founder, roster, mode, history, appProfile, on
       },
       onMessages: next => { setMessages(next); change.current(next); }, onError: setError, onLevel: setLevel, onUsage: amount => setBytes(value => value + amount), onTiming: setTiming,
     });
-    session.current = call; void call.start();
+    session.current = call; call.setRecipient(recipient); void call.start();
   }
+  function chooseRecipient(next: CallRecipient) { setRecipient(next); session.current?.setRecipient(next); }
   function close() { session.current?.stop(); onClose(); }
   const status = state === 'idle' ? ready ? 'Ready when you are' : 'Set up your first call' : muted && state === 'listening' ? 'Your microphone is muted' : labels[state];
   const latest = messages.at(-1), time = `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
   const speaker = (message: HistoryMessage) => message.role === 'user' ? 'You' : roster.find(persona => persona.slug === (message.personaSlug || founder.slug))?.name || founder.name;
   const llmCost = sumCosts(Object.values(replyCosts)), speechCost = fishSpeechCost(settings.fishModel, bytes), recognitionCost = asrCost(asrSeconds);
   const total = sumCosts([llmCost, speechCost, recognitionCost]);
-  return <dialog ref={dialog} onCancel={event => { event.preventDefault(); close(); }} onKeyDown={trapDialogFocus} aria-label={`AI voice call with ${founder.name}`}
+  return <dialog ref={dialog} onCancel={event => { event.preventDefault(); close(); }} onKeyDown={trapDialogFocus} aria-label={`AI voice call with ${people.map(person => person.name).join(', ')}`}
     className="voice-call fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none border-0 bg-[#0c0c0e] p-0 text-[#f4f4f5] backdrop:bg-[#0c0c0e] open:flex open:flex-col">
     <header className="flex h-[76px] shrink-0 items-center justify-between gap-4 px-5 sm:px-8">
       <div className="flex items-center gap-3">
         <span className="grid h-9 w-9 place-items-center rounded-xl border border-[#29292e] bg-[#151517] text-[#d4d4d8]"><CallIcon size={16} /></span>
-        <div><p className="text-[13px] font-medium">Voice call</p><p className="mt-0.5 text-[11px] text-[#85858f]">{founder.name} · AI mentor</p></div>
+        <div><p className="text-[13px] font-medium">Voice call</p><p className="mt-0.5 text-[11px] text-[#85858f]">{people.length > 1 ? `${people.length} AI mentors · group call` : `${founder.name} · AI mentor`}</p></div>
       </div>
       <div className="flex items-center gap-1 sm:gap-2">
         <button onClick={() => setCaptions(!captions)} aria-label="Toggle call transcript" aria-pressed={captions} title="Transcript" className={`flex h-9 items-center gap-2 rounded-lg px-2.5 text-xs transition-colors hover:bg-[#222225] ${captions ? 'bg-[#202023] text-[#e4e4e7]' : 'bg-[#0c0c0e] text-[#a1a1aa]'}`}><CallIcon name="captions" size={17} /><span className="hidden sm:inline">Transcript</span></button>
@@ -85,15 +92,20 @@ export function VoiceCallDialog({ founder, roster, mode, history, appProfile, on
     </header>
     <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
       <main className={`${setup ? 'hidden' : 'flex'} min-h-0 min-w-0 flex-1 flex-col`}>
-        <div className="flex min-h-0 flex-1 flex-col items-center justify-center overflow-y-auto px-6 py-8 sm:py-12">
+        <div className="flex min-h-0 flex-1 flex-col items-center justify-center-safe overflow-y-auto px-6 py-8 sm:py-12">
           <div className="mb-9 flex min-h-8 items-center gap-2.5 rounded-full border border-[#29292e] bg-[#151517] px-3.5 py-1.5">
             {connected && <div className="flex h-3.5 items-center gap-[3px]" aria-hidden="true">{[0.5, 0.9, 1, 0.65, 0.45].map((scale, index) => <span key={index} className="w-[2px] rounded-full bg-[#d4d4d8] transition-[height] duration-100" style={{ height: 3 + level * scale * 11 }} />)}</div>}
             <p role="status" className="text-[11px] font-medium text-[#b8b8c0]">{status}</p>
             {connected && <span className="border-l border-[#35353a] pl-2.5 font-mono text-[11px] tabular-nums text-[#85858f]">{time}</span>}
           </div>
-          <Avatar src={founder.avatar} name={founder.name} size={152} eager />
-          <h2 className="mt-7 text-center text-[28px] font-medium tracking-[-0.035em] sm:text-[34px]">{founder.name}</h2>
-          <p className="mt-2 text-center text-xs text-[#85858f]">AI simulation · {settings.mentorVoices?.[founder.slug] ? settings.mentorVoices[founder.slug].kind ? 'Cloned voice' : 'Selected voice' : 'Voice setup needed'}</p>
+          {people.length > 1 && <div className="mb-7 flex w-full max-w-xl flex-wrap justify-center gap-2" role="group" aria-label="Who should answer next?">{people.map(person => <button key={person.slug} type="button" onClick={() => chooseRecipient(person.slug)} aria-pressed={recipient === person.slug} aria-label={`Ask ${person.name} next`} className={`flex items-center gap-2 rounded-xl border px-3 py-2 text-xs transition-colors ${speakingSlug === person.slug ? 'border-zinc-400 bg-[#252529] text-white' : recipient === person.slug ? 'border-zinc-500 bg-[#202023] text-white' : 'border-[#29292e] bg-[#151517] text-zinc-400 hover:border-zinc-500'}`}><Avatar src={person.avatar} name={person.name} size={28} /><span>{person.name}<span className="mt-0.5 block text-[10px]">{speakingSlug === person.slug ? state === 'speaking' ? 'Speaking' : 'Preparing reply' : recipient === person.slug ? 'Next question' : 'In the call'}</span></span></button>)}</div>}
+          <Avatar src={featured.avatar} name={featured.name} size={people.length > 1 ? 104 : 152} eager />
+          <h2 className="mt-7 text-center text-[28px] font-medium tracking-[-0.035em] sm:text-[34px]">{featured.name}</h2>
+          <p className="mt-2 text-center text-xs text-[#85858f]">AI simulation · {mentorVoiceFor(featured.slug, settings.mentorVoices)?.kind === 'prepared' || mentorVoiceFor(featured.slug, settings.mentorVoices)?.kind === 'sample' ? 'Cloned voice' : mentorVoiceFor(featured.slug, settings.mentorVoices)?.kind === 'generic' ? 'Generic AI voice' : 'Selected voice'}</p>
+          {people.length > 1 && <div className="mt-5 text-center">
+            <div className="flex justify-center gap-2"><button type="button" onClick={() => chooseRecipient('auto')} aria-pressed={recipient === 'auto'} className={`rounded-full border px-3 py-2 text-xs ${recipient === 'auto' ? 'border-zinc-500 bg-[#252529] text-white' : 'border-[#29292e] bg-[#151517] text-zinc-400'}`}>One mentor</button><button type="button" onClick={() => chooseRecipient('team')} aria-pressed={recipient === 'team'} className={`rounded-full border px-3 py-2 text-xs ${recipient === 'team' ? 'border-zinc-500 bg-[#252529] text-white' : 'border-[#29292e] bg-[#151517] text-zinc-400'}`}>Ask the whole team next</button></div>
+            <p className="mt-3 max-w-sm text-[11px] leading-relaxed text-zinc-500">{recipient === 'team' ? `Next question: ${people.length} replies, spoken in turn. Each reply adds AI usage.` : `Say a name to switch. Otherwise ${people.find(person => person.slug === focusedSlug)?.name || founder.name} answers. You can interrupt at any time.`}</p>
+          </div>}
           {state === 'connecting' && <p className="mt-7 max-w-sm text-center text-xs leading-relaxed text-[#a1a1aa]">{detail}<br /><span className="text-[#85858f]">{settings.callTranscription === 'fish' ? 'Live transcription uses your Fish account.' : 'The first call downloads a speech model to your device.'}</span></p>}
           {state === 'synthesizing' && <p className="mt-5 max-w-sm text-center text-xs leading-relaxed text-muted">The reply is ready to speak. Fish’s free tier can have variable wait times.</p>}
           {captions && !setup && (draft || latest) && connected && <div className="mt-9 max-w-[540px] text-center">
@@ -132,7 +144,7 @@ export function VoiceCallDialog({ founder, roster, mode, history, appProfile, on
         </div>
       </main>
       {setup ? <aside aria-label="Voice call setup" className="mx-auto mb-5 min-h-0 w-[calc(100%-24px)] max-w-[560px] overflow-y-auto rounded-2xl border border-[#29292e] bg-[#111113] p-5 text-text sm:mb-8 sm:p-8">
-        <FishVoiceSetup founder={founder} history={messages} mode={mode} appProfile={appProfile} onStart={start} onCancel={close} />
+        <FishVoiceSetup founder={founder} participants={people} history={messages} mode={mode} appProfile={appProfile} onStart={start} onCancel={close} />
       </aside>
         : captions && <aside className="mb-5 mr-5 hidden w-[320px] shrink-0 flex-col rounded-2xl border border-[#29292e] bg-[#111113] lg:flex" aria-label="Call transcript">
           <div className="flex items-center justify-between border-b border-[#242428] px-5 py-5"><div><h3 className="text-[13px] font-medium">Transcript</h3><p className="mt-1 text-[11px] text-[#85858f]">Saved to this chat</p></div><span className="text-[#85858f]"><CallIcon name="captions" size={17} /></span></div>

@@ -6,6 +6,16 @@ Every prepared reference must use the original speaker’s audio track, not an a
 
 Do not publish raw YouTube/podcast audio directly. Review the cleaned reference for remaining music, other voices and separation artifacts; vocal extraction cannot guarantee their absence. Check its exact transcript and a generated reply. Prefer another clean source, or the labeled generic fallback, if the result is unsuitable. Add the cleanup method/date to the catalog; the prepared-voice test requires them. Keep candidate downloads and API test outputs outside Git.
 
+For residual background sound, `--speech-denoise` applies local DNS64 speech enhancement after HTDemucs. It is optional because stronger cleanup can damage speech. Recheck the result and replace the source if cleanup remains unsuitable. Direct podcast downloads can be converted to a selected mono PCM excerpt with `ffmpeg` and passed through the same `scripts/clean-voice-reference.py` helper. Never substitute a different speaker or an automatically dubbed track.
+
+## Library expansion, 31 October 2026
+
+Added 43 references: 41 YouTube excerpts and two original podcast excerpts, making 44 with Marc. All new references use HTDemucs; nine also use DNS64. Source changes were needed for Jack Friks, Hunter Isaacson, Nevo David and David Im. Host interjections and incomplete endings were removed from selected excerpts. The catalog records source intervals and the SHA-256 of each final WAV; tests reject unreviewed asset replacements.
+
+All 43 new references were checked with local transcription and an AudioSet AST classifier, then used for live Fish S2.1 Pro Free synthesis in English and French. Final reference and generated-speech music scores were below 0.05. Known-language retranscription resolved several automatic language-detection errors. Two French requests were regenerated after weak transcription matches. The 86 final replies matched the intended test sentences with normalized text similarity of at least 0.92. These thresholds are automated screening signals, not proof of music-free sound, natural accent or correct voice identity. No human listening approval is recorded.
+
+The credential-free record is `docs/voice-library-checks.json`. It includes all 88 synthesis requests in this expansion, including two discarded French attempts: 11,994 UTF-8 bytes on the explicitly free model, estimated $0 under the checked terms. No paid fallback was used. Marc and generic-reference generation from earlier work are excluded from this incremental total. The five founders without an attributable usable recording retain the labeled generic fallback.
+
 ## Marc Lou, 31 October 2026
 
 Replaced the music-backed `eqgUjOByexc` recording with the original English track from the 1of10 Podcast interview `m11x-jMoEnE`, 2:25.46–2:48.60. The source interval starts after the interviewer’s question and ends after Marc says “internet.” The published file is mono 16 kHz PCM, about 23.14 seconds, with local HTDemucs vocal extraction. Its transcript was rechecked with local Whisper after cleanup.

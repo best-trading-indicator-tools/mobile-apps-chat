@@ -9,6 +9,8 @@ import { LocalCallTranscriber, VoicePlayer } from './voice-audio';
 import { StreamingTranscriber, StreamingSpeaker, type FishStreamEvent } from './voice-stream';
 import { unknownCost, type CallReplyCost } from './voice-cost';
 import { speechChunks } from './voice';
+import { mentorVoiceFor } from './prepared-voices';
+import { callRespondents, type CallRecipient } from './call-routing';
 import { prepareAppContext } from './app-profile-media';
 import type { AppProfile } from './app-profile';
 
@@ -34,7 +36,7 @@ async function loadVad() {
 }
 
 type Options = {
-  founder: Founder; mode: ModeId; settings: Settings; history: HistoryMessage[]; appProfile?: AppProfile;
+  founder: Founder; participants?: Founder[]; mode: ModeId; settings: Settings; history: HistoryMessage[]; appProfile?: AppProfile;
   onState: (state: CallState, detail?: string) => void;
   onMessages: (messages: HistoryMessage[]) => void;
   onError: (message: string) => void;
@@ -44,11 +46,17 @@ type Options = {
   onAsrBilling?: (active: boolean) => void;
   onCost?: (id: string, cost: CallReplyCost) => void;
   onTiming?: (timing: CallTiming) => void;
+  onSpeaker?: (slug: string | null) => void;
+  onFocus?: (slug: string) => void;
+  onRecipientUsed?: () => void;
 };
 
 /** One session owns every microphone track, worker, request and playback source. */
 export class MentorCall {
   private context: AudioContext;
+  private people: Founder[];
+  private focused: string;
+  private recipient: CallRecipient = 'auto';
   private stream?: MediaStream;
   private vad?: MicVADType;
   private transcriber?: LocalCallTranscriber;
@@ -71,10 +79,13 @@ export class MentorCall {
   private onHide = () => { if (document.hidden) this.stop(); };
   constructor(private options: Options) {
     // Created directly from the Start call gesture to unlock browser audio playback.
+    this.people = [options.founder, ...(options.participants || [])].filter((person, index, all) => all.findIndex(p => p.slug === person.slug) === index).slice(0, 8);
+    this.focused = options.founder.slug;
     this.context = new AudioContext();
     void this.context.resume().catch(() => {});
     this.history = options.history.slice();
   }
+  setRecipient(recipient: CallRecipient) { this.recipient = recipient; }
   private state(state: CallState, detail?: string) { if (!this.ended || state === 'ended') { this.status = state; this.options.onState(state, detail); } }
   private publish() { this.options.onMessages(this.history.slice()); }
   async start() {
@@ -177,6 +188,7 @@ export class MentorCall {
     if (last?.role === 'assistant' && (last.replyStatus === 'pending' || this.status === 'speaking')) {
       this.history[this.history.length - 1] = { ...last, replyStatus: 'stopped' }; this.publish();
     }
+    this.options.onSpeaker?.(null);
     if (!this.ended) this.state('listening');
   }
   private async hear(audio: Float32Array) {
@@ -197,14 +209,33 @@ export class MentorCall {
     this.interrupt(); const epoch = this.epoch;
     // Re-enable interruption as soon as recognition has completed.
     this.transcribing = false;
-    const connection = activeConnection(this.options.settings), voice = this.options.settings.mentorVoices?.[this.options.founder.slug];
-    if (!connection || !voice || !this.options.settings.fishKey) { this.options.onError('Reconnect your AI provider, Fish Audio and mentor voice.'); return; }
-    if (this.history.length + 2 > 40) { this.options.onError('This conversation is full. End this call and start a new chat.'); return; }
+    const connection = activeConnection(this.options.settings);
+    const respondents = callRespondents(text, this.people, this.focused, this.recipient);
+    this.recipient = 'auto'; this.options.onRecipientUsed?.();
+    if (!connection || !this.options.settings.fishKey) { this.options.onError('Reconnect your AI provider and Fish Audio.'); return; }
+    const missing = this.people.filter(person => respondents.includes(person.slug) && !mentorVoiceFor(person.slug, this.options.settings.mentorVoices));
+    if (missing.length) { this.options.onError(`Set up a voice for ${missing.map(person => person.name).join(', ')} before asking them to speak.`); return; }
+    if (this.history.length + 1 + respondents.length > 40) { this.options.onError('This conversation is full. End this call and start a new chat.'); return; }
     const controller = new AbortController(); this.controller = controller;
+    this.history.push({ role: 'user', content: text, ...(this.appContext || {}) }); this.publish();
+    if (respondents.length === 1) { this.focused = respondents[0]; this.options.onFocus?.(this.focused); }
+    try {
+      for (const slug of respondents) {
+        if (this.ended || epoch !== this.epoch || controller.signal.aborted) break;
+        const complete = await this.reply(slug, connection, controller, epoch, recognitionMs, turnStarted);
+        if (!complete) break;
+      }
+    } finally {
+      controller.abort();
+      if (!this.ended && epoch === this.epoch) { this.streaming?.speaking(false); this.controller = undefined; this.options.onSpeaker?.(null); this.state('listening'); }
+    }
+  }
+  private async reply(slug: string, connection: NonNullable<ReturnType<typeof activeConnection>>, controller: AbortController, epoch: number, recognitionMs: number, turnStarted: number) {
+    const voice = mentorVoiceFor(slug, this.options.settings.mentorVoices)!;
     this.player = new VoicePlayer(this.context); const player = this.player;
-    this.history.push({ role: 'user', content: text });
     const history = this.history.slice(), index = history.length;
-    this.history.push({ role: 'assistant', personaSlug: this.options.founder.slug, content: '', mode: this.options.mode, replyStatus: 'pending' }); this.publish(); this.state('thinking');
+    this.history.push({ role: 'assistant', personaSlug: slug, content: '', mode: this.options.mode, replyStatus: 'pending' });
+    this.options.onSpeaker?.(slug); this.publish(); this.state('thinking');
     const costId = crypto.randomUUID();
     this.options.onCost?.(costId, { ...unknownCost, basis: 'estimated', model: connection.model });
     let spokenOffset = 0, pending = '', voiceError: Error | undefined, replyError: string | undefined;
@@ -250,10 +281,7 @@ export class MentorCall {
       }).catch(error => { if (!controller.signal.aborted) { voiceError = error; player.stop(); } });
     };
     try {
-      if (this.appContext) {
-        history[history.length - 1] = { ...history[history.length - 1], ...this.appContext }; this.history[index - 1] = history[history.length - 1]; this.publish();
-      }
-      await runMentorRound({ history, hostSlug: this.options.founder.slug, participants: [this.options.founder.slug], connection,
+      await runMentorRound({ history, hostSlug: this.options.founder.slug, participants: this.people.map(person => person.slug), respondents: [slug], connection,
         mode: this.options.mode, delivery: 'voice', onCost: cost => this.options.onCost?.(costId, cost), hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
         onReply: (_slug, reply) => {
           if (this.ended || epoch !== this.epoch) return;
@@ -271,12 +299,14 @@ export class MentorCall {
       await player.drain(controller.signal);
       if (voiceError) throw voiceError;
       if (replyError) throw new Error(replyError);
+      return !controller.signal.aborted && epoch === this.epoch;
     } catch (error) {
       if (!this.ended && epoch === this.epoch && !controller.signal.aborted) {
         this.options.onError((error as Error).message);
         this.history[index] = { ...this.history[index], replyStatus: 'error', replyError: (error as Error).message }; this.publish();
       }
-    } finally { controller.abort(); liveSpeaker?.close(); if (!this.ended && epoch === this.epoch) { this.streaming?.speaking(false); this.controller = undefined; this.state('listening'); } }
+      return false;
+    } finally { liveSpeaker?.close(); if (epoch === this.epoch) this.streaming?.speaking(false); }
   }
   stop() {
     if (this.ended) return;
