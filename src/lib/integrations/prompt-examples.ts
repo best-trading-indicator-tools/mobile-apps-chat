@@ -4,6 +4,7 @@ export const PROMPT_CATEGORIES = [
   { id: 'growth', label: 'Growth & creators' },
   { id: 'product', label: 'Onboarding & pricing' },
   { id: 'retention', label: 'Retention & focus' },
+  { id: 'data', label: 'With your data' },
 ] as const;
 
 export type PromptCategory = typeof PROMPT_CATEGORIES[number]['id'];
@@ -14,7 +15,33 @@ export type PromptExample = {
   mentors: string[];
   text: string;
   icon?: string;
+  /** Data tools the user connects in their own assistant, by DATA_SOURCES id. */
+  sources?: DataSourceId[];
 };
+
+// Third-party connections live in the user's assistant. Sauce never receives their data, only a short topic.
+export const DATA_SOURCES = [
+  { id: 'subscriptions', label: 'Subscriptions', gives: 'Trials, trial-to-paid conversion, churn and revenue by offering.', status: 'Official MCP',
+    links: [{ name: 'RevenueCat', url: 'https://www.revenuecat.com/docs/tools/mcp' }] },
+  { id: 'analytics', label: 'Product analytics', gives: 'Onboarding funnels, activation and retention cohorts.', status: 'Official MCPs',
+    links: [{ name: 'PostHog', url: 'https://posthog.com/docs/model-context-protocol' }, { name: 'Mixpanel', url: 'https://docs.mixpanel.com/docs/mcp' }, { name: 'Amplitude', url: 'https://amplitude.com/docs/amplitude-ai/amplitude-mcp' }] },
+  { id: 'payments', label: 'Payments', gives: 'MRR, failed payments and refunds for web apps.', status: 'Official MCP',
+    links: [{ name: 'Stripe', url: 'https://docs.stripe.com/mcp' }] },
+  { id: 'app-store', label: 'App Store Connect', gives: 'Impressions, product page conversion, downloads and ratings.', status: 'Community servers only',
+    links: [], caution: 'Apple has no official MCP server. Review a community server’s code before giving it an App Store Connect API key.' },
+] as const;
+export type DataSourceId = typeof DATA_SOURCES[number]['id'];
+
+// Saved once in the host's project or custom instructions so every mentor starts from the user's app.
+export const APP_CONTEXT_TEMPLATE = `My app context for Sauce mentors
+App: [name, platform, what it does in one sentence]
+Audience: [who pays and where they find the app]
+Business model: [price, trial length, plans]
+Current numbers: [MRR, trial-to-paid, day 1 and day 7 retention, store conversion]
+Goal this month: [one metric and its target]
+Already tried: [tests and what happened]
+Data tools connected here: [for example RevenueCat, PostHog, App Store Connect]
+How to use them: when my question depends on numbers, read fresh figures from these tools for a stated period, keep them in this conversation, and send Sauce only a short topic.`;
 
 // One library for the website, MCP and the portable skill. These are user prompts,
 // not quotations or endorsements from the people whose AI personas are named.
@@ -114,6 +141,26 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
   {
     id: 'weekly-founder-board', label: 'Your weekly founder board', category: 'retention', mentors: ['marc-louvion', 'david-park', 'vahe-baghdasaryan'],
     text: 'Run my weekly review with three Sauce mentors. Marc Louvion: shipping and customer conversations. David Park: acquisition and positioning. Vahe Baghdasaryan: monetization and retention. Each should identify one supported observation and one next action. Finish with three priorities I can actually fit into next week. My update: [add context].',
+  },
+  {
+    id: 'paywall-revenue-data', label: 'Paywall check with real revenue', category: 'data', mentors: ['jake-mor', 'vahe-baghdasaryan'], sources: ['subscriptions'],
+    text: 'Pull my last 30 days from RevenueCat: trial starts, trial-to-paid conversion, refunds and churn by offering and country. Keep those numbers in this conversation and send Sauce only a short topic. Then use Sauce with Jake Mor (offer and paywall conversion) and Vahe Baghdasaryan (pricing and lifecycle). Each should point to the figure that matters most and propose one experiment with a guardrail metric. My app and current offer: [add context].',
+  },
+  {
+    id: 'onboarding-leak-data', label: 'Find the onboarding leak', category: 'data', mentors: ['jesse-venticinque', 'zach-yadegari', 'guillem-ros'], sources: ['analytics'],
+    text: 'Use my connected analytics (PostHog, Mixpanel or Amplitude) to build my onboarding funnel for the last 14 days, step by step, split by platform and acquisition source. Keep the figures here and send Sauce only a short topic. Then ask three Sauce mentors. Jesse Venticinque: where users miss the first moment of value. Zach Yadegari: whether each screen makes the benefit obvious. Guillem Ros: clarity and trust. Each names the step they would fix first; then help me pick one change to test this week. My onboarding flow: [add context].',
+  },
+  {
+    id: 'stripe-revenue-check', label: 'Revenue reality check', category: 'data', mentors: ['marc-louvion', 'pieter-levels'], sources: ['payments'],
+    text: 'Read my Stripe data for the last 90 days: new MRR, churned MRR, failed payments, refunds and revenue by plan. Keep the figures in this conversation and send Sauce only a short topic. Then use Sauce with Marc Louvion (offer, pricing and first customers) and Pieter Levels (staying simple and profitable). Each should say what the numbers show, what they would change first and what they would stop doing. My product and plans: [add context].',
+  },
+  {
+    id: 'store-page-data', label: 'Store page with real numbers', category: 'data', mentors: ['adam-lyttle', 'zach-yadegari', 'apple-reviewer'], sources: ['app-store'],
+    text: 'Pull my App Store Connect numbers for the last 28 days: impressions, product page views, conversion rate, downloads by source and recent ratings. Keep them here and send Sauce only a short topic. Then review my store page with three Sauce perspectives. Adam Lyttle: search intent and keywords. Zach Yadegari: whether the first screenshots sell the benefit. Apple App Review: metadata and screenshot guideline risks. Rank the changes and say which figure each one should move. My listing: [add context].',
+  },
+  {
+    id: 'monday-board-data', label: 'Monday board with live numbers', category: 'data', mentors: ['marc-louvion', 'david-park', 'vahe-baghdasaryan'], sources: ['subscriptions', 'analytics', 'app-store'],
+    text: 'Run my Monday review with live numbers. From my connected tools, compare last week with the week before: revenue, trials, activation, retention and store conversion. Keep the figures in this conversation and send Sauce only a short topic. Then three Sauce mentors. Marc Louvion: shipping and customer conversations. David Park: acquisition and positioning. Vahe Baghdasaryan: monetization and retention. Each names one change in the numbers that matters and one action. Finish with three priorities for this week. What the numbers don’t show: [add context].',
   },
 ];
 

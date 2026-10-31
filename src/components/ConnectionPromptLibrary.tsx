@@ -2,11 +2,11 @@
 
 import { useState } from 'react';
 import type { Founder } from '@/lib/founders';
-import type { PromptCategory, PromptExample } from '@/lib/integrations/prompt-examples';
+import { DATA_SOURCES, type PromptCategory, type PromptExample } from '@/lib/integrations/prompt-examples';
 import { Avatar } from './Avatar';
 import { CopyConnection } from './CopyConnection';
 
-type Example = PromptExample & { people: Pick<Founder, 'slug' | 'name' | 'avatar' | 'accent'>[] };
+export type Example = PromptExample & { people: Pick<Founder, 'slug' | 'name' | 'avatar' | 'accent'>[] };
 const PAGE_SIZE = 8;
 
 function PromptText({ text, names }: { text: string; names: string[] }) {
@@ -36,19 +36,24 @@ export function ConnectionPromptLibrary({ examples, categories }: {
         3 mentors <span className="tabular-nums">({trioCount})</span>
       </button>
     </div>
-    <ul aria-label="Example prompts" className="mt-4 grid gap-4 sm:grid-cols-2">{shown.map(example => <li key={example.id} className="flex flex-col rounded-3xl border border-line-strong bg-panel p-5 transition-colors hover:border-[#684632] sm:p-6">
-      <div className="flex min-h-10 items-center gap-3">
-        {example.people.length ? <span className="flex shrink-0 -space-x-2">{example.people.map(person => <Avatar key={person.slug} src={person.avatar} name={person.name} size={30} accent={person.accent} ring />)}</span>
-          : <span aria-hidden="true" className="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-full border border-[#684632] bg-sauce-soft text-sm text-sauce">{example.icon}</span>}
-        <h3 className="font-mono text-[10px] uppercase leading-relaxed tracking-[0.13em] text-dim sm:text-[11px]">{example.label}</h3>
-      </div>
-      <p className="mt-5 flex-1 text-[15px] leading-relaxed text-muted"><span aria-hidden="true" className="mr-1 font-serif text-2xl leading-none text-sauce">“</span><PromptText text={example.text} names={example.people.map(person => person.name)} /></p>
-      <div className="mt-6 flex items-center justify-between gap-3 border-t border-line pt-4">
-        <span className="text-xs text-dim">{example.people.length ? `${example.people.length} ${example.people.length === 1 ? 'mentor' : 'mentors'}` : 'Choose your team'}</span>
-        <CopyConnection text={example.text} label="Copy prompt" />
-      </div>
-    </li>)}</ul>
+    <ul aria-label="Example prompts" className="mt-4 grid gap-4 sm:grid-cols-2">{shown.map(example => <PromptCard key={example.id} example={example} />)}</ul>
     {visible < matches.length && <div className="mt-7 text-center"><button type="button" onClick={() => setVisible(visible + PAGE_SIZE)} className="min-h-11 rounded-full border border-line-strong bg-panel px-5 py-3 text-sm font-medium text-text transition-colors hover:border-sauce hover:text-sauce focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce">Show {Math.min(PAGE_SIZE, matches.length - visible)} more prompts <span aria-hidden="true">↓</span></button></div>}
     <p className="mt-5 text-xs leading-relaxed text-dim">Replace [add context] with your own details. Attach media in your assistant if it supports it. Mentor replies are AI perspectives based on public research.</p>
   </div>;
+}
+
+export function PromptCard({ example }: { example: Example }) {
+  return <li className="flex flex-col rounded-3xl border border-line-strong bg-panel p-5 transition-colors hover:border-[#684632] sm:p-6">
+    <div className="flex min-h-10 items-center gap-3">
+      {example.people.length ? <span className="flex shrink-0 -space-x-2">{example.people.map(person => <Avatar key={person.slug} src={person.avatar} name={person.name} size={30} accent={person.accent} ring />)}</span>
+        : <span aria-hidden="true" className="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-full border border-[#684632] bg-sauce-soft text-sm text-sauce">{example.icon}</span>}
+      <h3 className="font-mono text-[10px] uppercase leading-relaxed tracking-[0.13em] text-dim sm:text-[11px]">{example.label}</h3>
+    </div>
+    {example.sources?.length ? <p className="mt-4 flex flex-wrap gap-2">{example.sources.map(id => <span key={id} className="rounded-full border border-[#684632] bg-sauce-soft px-2.5 py-1 text-[11px] text-[#ffb08a]">Connect: {DATA_SOURCES.find(source => source.id === id)?.label}</span>)}</p> : null}
+    <p className="mt-5 flex-1 text-[15px] leading-relaxed text-muted"><span aria-hidden="true" className="mr-1 font-serif text-2xl leading-none text-sauce">“</span><PromptText text={example.text} names={example.people.map(person => person.name)} /></p>
+    <div className="mt-6 flex items-center justify-between gap-3 border-t border-line pt-4">
+      <span className="text-xs text-dim">{example.people.length ? `${example.people.length} ${example.people.length === 1 ? 'mentor' : 'mentors'}` : 'Choose your team'}</span>
+      <CopyConnection text={example.text} label="Copy prompt" />
+    </div>
+  </li>;
 }

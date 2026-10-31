@@ -67,7 +67,7 @@ test('public catalog and filtered tools use the canonical roster without model c
     assert.equal(capabilities.sponsorship.maximumPerConversation, 1);
     assert.equal(capabilities.sponsorship.frequencyOwner, 'host');
     assert.equal(capabilities.promptExamples.tool, 'list_prompt_examples');
-    const prompts = await (await apiPost(apiRequest('list_prompt_examples', { limit: 24 }))).json();
+    const prompts = await (await apiPost(apiRequest('list_prompt_examples', { limit: 40 }))).json();
     assert.equal(prompts.total, capabilities.promptExamples.total);
     assert.equal(prompts.examples.length, prompts.total);
     assert.equal(new Set(prompts.examples.map((example: { id: string }) => example.id)).size, prompts.total);
@@ -78,7 +78,14 @@ test('public catalog and filtered tools use the canonical roster without model c
         assert.ok(example.text.includes(getFounder(slug)!.name), `Prompt does not name ${slug}`);
       }
     }
-    for (const args of [{ category: 'invented' }, { limit: 25 }, { threeMentorsOnly: 'yes' }, { apiKey: 'must-not-be-accepted' }]) {
+    const dataPrompts = prompts.examples.filter((example: { category: string }) => example.category === 'data');
+    assert.ok(dataPrompts.length >= 5);
+    for (const example of dataPrompts) {
+      assert.ok(example.sources?.length && example.sources.every((id: string) => prompts.dataSources.some((source: { id: string }) => source.id === id)), `Unknown data source in ${example.id}`);
+      assert.match(example.text, /send Sauce only a short topic/);
+    }
+    assert.match(prompts.contextTemplate, /send Sauce only a short topic/);
+    for (const args of [{ category: 'invented' }, { limit: 41 }, { threeMentorsOnly: 'yes' }, { apiKey: 'must-not-be-accepted' }]) {
       assert.equal((await apiPost(apiRequest('list_prompt_examples', args))).status, 400);
     }
     assert.equal(capabilities.team.websiteMaximum, 8);
