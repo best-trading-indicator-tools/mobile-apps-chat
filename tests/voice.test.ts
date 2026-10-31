@@ -146,6 +146,16 @@ test('speech splitting preserves decimals and words, excludes hidden payloads an
   assert.deepEqual(speechChunks('Commence par ton prix. La suite').chunks, ['Commence par ton prix.']);
 });
 
+test('speech keeps quoted questions inside their sentence and speaks mid-sentence punctuation as commas', () => {
+  // A quoted "?" followed by a lowercase word is not a sentence end.
+  const quoted = speechChunks('Show both: the recognizable "what did I just eat?" moment, and the breakdown on screen. That');
+  assert.deepEqual(quoted.chunks, ['Show both, the recognizable what did I just eat moment, and the breakdown on screen.']);
+  assert.equal(quoted.rest, 'That');
+  assert.deepEqual(speechChunks('Show the recognizable "what did I just eat?"').chunks, []);
+  assert.equal(spokenText('Yes—let’s pick one batch—time-pressed people (no medical promises).'), 'Yes, let’s pick one batch, time-pressed people, no medical promises.');
+  assert.equal(spokenText('Ça coûte 10–20 € — pas plus ; rendez-vous à 10:30 : on verra.'), 'Ça coûte 10–20 €, pas plus, rendez-vous à 10:30, on verra.');
+});
+
 test('call prompts keep evidence and tone but exclude long written-reply and visual-renderer instructions', () => {
   const founder = getFounder('marc-louvion')!;
   const messages = [{ role: 'user' as const, content: "Salut Marc, comment je peux faire plus d’argent ?" }];

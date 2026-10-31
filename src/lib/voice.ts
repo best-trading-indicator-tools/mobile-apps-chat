@@ -8,7 +8,7 @@ export const MAX_VOICE_UPLOAD_BYTES = 1_100_000;
 export const isVoiceId = (value: unknown): value is string => typeof value === 'string' && /^[a-zA-Z0-9_-]{1,128}$/.test(value);
 export const isFishModel = (value: unknown): value is FishModel => FISH_MODELS.includes(value as FishModel);
 
-export const CALL_DELIVERY = `VOICE CALL DELIVERY: This is a clearly labeled AI mentor simulation. Speak naturally in the selected persona and tone using the same research and evidence standards. The user is listening in a live back-and-forth conversation. Reply in the language of the latest user message, unless the user explicitly requests another language. French input gets a French reply. If the user switches languages, follow that switch; the voice reference and source research language must not dictate the answer language. Give one useful point in two or three short sentences, at most 60 words per turn. Start directly with a short, complete sentence, not a greeting or a long preamble. For a broad question, give one concrete starting point and ask one focused question, then let the user answer. For a detailed request, explain one part at a time through the conversation. Do not repeat the app profile, deliver an essay, or imitate a long earlier text reply. When other mentors are in the call, speak only as yourself. Build on earlier replies where useful without repeating them or inventing a consensus. The app handles whose turn it is; do not answer for another mentor or stage a dialogue. No markdown, lists, tables, diagrams, visual blocks, followups tags or stage directions. Do not read URLs aloud. You may name a source naturally without inventing one. Do not pretend the real person is on the call. These call rules override written-format templates, lengthy mode examples and source-profile formatting instructions, not factual accuracy or evidence limits.`;
+export const CALL_DELIVERY = `VOICE CALL DELIVERY: This is a clearly labeled AI mentor simulation. Speak naturally in the selected persona and tone using the same research and evidence standards. The user is listening in a live back-and-forth conversation. Reply in the language of the latest user message, unless the user explicitly requests another language. French input gets a French reply. If the user switches languages, follow that switch; the voice reference and source research language must not dictate the answer language. Give one useful point in two or three short sentences, at most 60 words per turn. Start directly with a short, complete sentence, not a greeting or a long preamble. For a broad question, give one concrete starting point and ask one focused question, then let the user answer. For a detailed request, explain one part at a time through the conversation. Do not repeat the app profile, deliver an essay, or imitate a long earlier text reply. When other mentors are in the call, speak only as yourself. Build on earlier replies where useful without repeating them or inventing a consensus. The app handles whose turn it is; do not answer for another mentor or stage a dialogue. No markdown, lists, tables, diagrams, visual blocks, followups tags or stage directions. Do not read URLs aloud. Write for the ear: short sentences that end with a period or question mark, with commas inside them, and no dashes, colons, semicolons, parentheses or quotation marks. You may name a source naturally without inventing one. Do not pretend the real person is on the call. These call rules override written-format templates, lengthy mode examples and source-profile formatting instructions, not factual accuracy or evidence limits.`;
 
 // Words that are common in spoken French and rare in English; accents count as a hint, not proof.
 const FRENCH_WORDS = /^(?:je|j|tu|il|elle|nous|vous|ils|elles|le|la|les|des|du|une|et|est|c|ça|ca|que|qu|qui|quoi|pas|ne|n|mais|avec|pour|dans|sur|mon|ma|mes|ton|ta|tes|sa|ses|notre|votre|leur|leurs|ce|cette|ces|comment|pourquoi|quand|combien|oui|non|merci|bonjour|salut|bonsoir|très|bien|aussi|alors|donc|parce|faire|fait|faut|avoir|être|suis|sont|veux|peux|ou|où|ai|as|avez|fais|dis|moi|toi|lui|eux|cela|ici|déjà|encore|toujours|beaucoup|peu|trop|rien|tout|tous|plus|moins)$/;
@@ -32,7 +32,12 @@ export function spokenText(text: string): string {
     .replace(/\s*\[(?:sources?|src|ref|reference|link|here|\d{1,3})\]\([^)]*\)/gi, '')
     .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
     .replace(/https?:\/\/\S+/g, '').replace(/<[^>]*>/g, '').replace(/[*_`#|]/g, '')
-    .replace(/^\s*[-•]\s+/gm, '').replace(/\s+/g, ' ').replace(/\s+([.,;:!?])/g, '$1').trim();
+    .replace(/^\s*[-•]\s+/gm, '')
+    // Fish voices dashes, colons, semicolons and brackets like sentence ends (falling pitch, long pause)
+    // mid-sentence, so speak them as commas. Hyphenated words, number ranges and clock times stay.
+    .replace(/(?<!\d)\s*[—–]\s*(?!\d)|\s+-\s+/g, ', ').replace(/[:;](?=\s)/g, ',')
+    .replace(/\s*\(\s*/g, ', ').replace(/\s*\)/g, ',').replace(/["“”«»]/g, '').replace(/[!?]+(?=\s+\p{Ll})/gu, '')
+    .replace(/\s+/g, ' ').replace(/\s+([.,;:!?])/g, '$1').replace(/,+(?=[.!?])/g, '').replace(/([,.!?])(?:\s*,)+/g, '$1').replace(/^[\s,]+|[\s,]+$/g, '');
 }
 
 /** Only release complete sentences; retain incomplete markdown and decimal numbers. */
@@ -40,7 +45,9 @@ export function speechChunks(text: string, final = false): { chunks: string[]; r
   const chunks: string[] = [];
   let rest = text;
   for (;;) {
-    const boundary = /[.!?](?:["”'])?(?=\s)/g;
+    // A lowercase next word continues the sentence, so a quoted question ("what did I just eat?"
+    // moment) isn't sent to Fish as two separate utterances. Trailing space still releases early.
+    const boundary = /[.!?](?:["”'»])?(?=\s+(?:[^\s\p{Ll}]|$))/gu;
     let match: RegExpExecArray | null, end = 0;
     while ((match = boundary.exec(rest))) {
       const candidate = rest.slice(0, match.index + match[0].length);
