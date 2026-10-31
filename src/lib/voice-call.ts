@@ -9,7 +9,7 @@ import { LocalCallTranscriber, VoicePlayer } from './voice-audio';
 import { StreamingTranscriber, StreamingSpeaker, type FishStreamEvent } from './voice-stream';
 import { unknownCost, type CallReplyCost } from './voice-cost';
 import { speechChunks } from './voice';
-import { mentorVoiceFor } from './prepared-voices';
+import { callVoiceFor, mentorVoiceFor } from './prepared-voices';
 import { callRespondents, type CallRecipient } from './call-routing';
 import { prepareAppContext } from './app-profile-media';
 import type { AppProfile } from './app-profile';
@@ -338,12 +338,14 @@ export class MentorCall {
     }
   }
   private async reply(slug: string, participants: string[], connection: NonNullable<ReturnType<typeof activeConnection>>, controller: AbortController, epoch: number, recognitionMs: number, turnStarted: number) {
-    const voice = mentorVoiceFor(slug, this.options.settings.mentorVoices)!;
+    // Match the reference to the language the mentor is about to answer in.
+    const lastUser = this.history.findLast(message => message.role === 'user')?.content || '';
+    const voice = callVoiceFor(slug, this.options.settings.mentorVoices, lastUser), rateKey = voice.language ? `${voice.id}:${voice.language}` : voice.id;
     this.player = new VoicePlayer(this.output); const player = this.player;
     const history = this.history.slice(), index = history.length;
     this.history.push({ role: 'assistant', personaSlug: slug, content: '', mode: this.options.mode, replyStatus: 'pending' });
     this.options.onSpeaker?.(slug); this.publish(); this.state('thinking');
-    const spoken: SpokenReply = { index, text: '', buffers: [], ends: [], pauses: [], complete: false, rate: this.speechRates.get(voice.id) ?? DEFAULT_CHARS_PER_SECOND };
+    const spoken: SpokenReply = { index, text: '', buffers: [], ends: [], pauses: [], complete: false, rate: this.speechRates.get(rateKey) ?? DEFAULT_CHARS_PER_SECOND };
     this.spoken = spoken; this.options.onSpoken?.(spoken);
     let quietSince: number | undefined, audioEnd: number | undefined;
     const scheduled = (start: number, duration: number, samples: Float32Array) => {
@@ -432,8 +434,8 @@ export class MentorCall {
         spoken.complete = true;
         const seconds = spoken.buffers.reduce((sum, buffer) => sum + buffer.duration, 0);
         if (seconds > 1 && spoken.text.length) {
-          const measured = spoken.text.length / seconds, previous = this.speechRates.get(voice.id);
-          this.speechRates.set(voice.id, previous ? (previous + measured) / 2 : measured); saveSpeechRates(this.speechRates);
+          const measured = spoken.text.length / seconds, previous = this.speechRates.get(rateKey);
+          this.speechRates.set(rateKey, previous ? (previous + measured) / 2 : measured); saveSpeechRates(this.speechRates);
         }
       }
       await player.drain(controller.signal);

@@ -23,3 +23,9 @@ Replaced the music-backed `eqgUjOByexc` recording with the original English trac
 Live Fish S2.1 Pro Free tests produced English and French replies. Local transcription recovered the intended test sentences. An AudioSet AST classifier flagged music in the old reference (scores 0.546–0.568), compared with 0.003–0.006 in the replacement and 0.006–0.009 in generated test replies. These are automated comparison scores, not calibrated probabilities or proof of perfect audio. The French generated preview was supplied to the user for listening. No human listening approval is recorded here.
 
 Two Marc synthesis requests used the explicitly selected free model (123 and 149 UTF-8 bytes). Estimated speech API cost: $0 under the dated free-tier terms; no paid fallback was used. Voice similarity is not established by transcription or an HTTP success response.
+
+## Marc Lou in French, 31 October 2026
+
+Marc keeps his English reference by default. When the latest user message in a call reads as French (`isFrenchText`), his reply uses a French reference instead (`callVoiceFor`, `voice.language = 'fr'`). Other mentors and voices the user picked are unchanged. The server accepts only `fr` and falls back to the usual reference when a mentor has no French recording.
+
+The French reference is the original French track of Sans Permission `-AeFu1XBvwM`, 6:20.45–6:39.20 (Marc answering about his first project, not the hosts). It was cut from the original-language audio, converted to mono 16 kHz PCM, about 18.75 seconds, and cleaned with local HTDemucs vocal extraction. Local Whisper large-v3 confirmed the transcript and the clean start and end: it begins on “Ça donne rien du tout” and ends after “c’est même pas utilisable”, with no host speech. No Fish synthesis was run for this check, and no human listening approval is recorded here.

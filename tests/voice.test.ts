@@ -63,6 +63,21 @@ test('instant cloning sends actual reference bytes via MessagePack, without crea
   } finally { globalThis.fetch = original; }
 });
 
+test('a French turn sends Marc’s French recording, an English turn keeps his English one', async () => {
+  const original = globalThis.fetch, sent: string[] = [];
+  globalThis.fetch = async (_url, init) => {
+    sent.push((decode(init!.body as Uint8Array) as { references: { text: string }[] }).references[0].text);
+    return new Response(new Uint8Array([0, 0]));
+  };
+  try {
+    const marc = { id: 'marc-louvion', title: 'Marc', kind: 'prepared' };
+    assert.equal((await speak(request({ model: 's2.1-pro-free', text: 'Salut.', voice: { ...marc, language: 'fr' } }))).status, 200);
+    assert.equal((await speak(request({ model: 's2.1-pro-free', text: 'Hello.', voice: marc }))).status, 200);
+    assert.match(sent[0], /Tinder pour les sportifs/); assert.match(sent[1], /YouTuber/);
+    assert.equal((await speak(request({ model: 's2.1-pro-free', text: 'Hola.', voice: { ...marc, language: 'es' } }))).status, 400);
+  } finally { globalThis.fetch = original; }
+});
+
 test('voice validation prevents model fallbacks, path traversal, oversized samples and raw error leaks', async () => {
   const original = globalThis.fetch; let calls = 0;
   globalThis.fetch = async () => { calls++; return Response.json({ message: `Provider echoed ${key}` }, { status: 401 }); };

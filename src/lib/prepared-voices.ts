@@ -1,9 +1,11 @@
-import type { MentorVoice } from './voice';
+import { isFrenchText, type MentorVoice } from './voice';
 
-type PreparedVoice = {
+type PreparedReference = {
   audio: string; source: string; title: string; interval: string; transcript: string;
   cleanup: { method: 'htdemucs-vocals'; checkedOn: string; audioSha256: string; speechDenoiser?: 'dns64' };
 };
+// A mentor recorded speaking French gets that reference for French turns; English stays the default.
+type PreparedVoice = PreparedReference & { french?: PreparedReference };
 
 // Source intervals and automated checks: docs/voice-library-checks.json.
 // A classifier/transcription check does not establish perfect voice similarity.
@@ -296,7 +298,19 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
       "checkedOn": "2026-10-31",
       "audioSha256": "5a664fff8611faad9468bbd74f80f195b50193ec8d90f88132fcc2e849668bb6"
     },
-    "transcript": "I never thought I would be a YouTuber and I never even dreamed of being a YouTuber. And actually, to this point, I don't introduce myself as a YouTuber. I would say more YouTube as a place where I can share stories of what I do. So my stuff, the things I really like is to create things. And mostly I create apps like little softwares, little websites, free tools that I put on the Internet."
+    "transcript": "I never thought I would be a YouTuber and I never even dreamed of being a YouTuber. And actually, to this point, I don't introduce myself as a YouTuber. I would say more YouTube as a place where I can share stories of what I do. So my stuff, the things I really like is to create things. And mostly I create apps like little softwares, little websites, free tools that I put on the Internet.",
+    "french": {
+      "audio": "/voices/marc-louvion-fr.wav",
+      "source": "https://www.youtube.com/watch?v=-AeFu1XBvwM&t=380",
+      "title": "Sans Permission — Marc Lou (français)",
+      "interval": "6:20.45–6:39.20",
+      "transcript": "Ça donne rien du tout. Mon premier projet, c'est une app où l'idée, c'était un espèce de Tinder pour les sportifs. Genre, tu veux un partenaire de tennis, bah tu le trouves sur l'app. L'idée, elle est pas dégueu, mais le problème, c'est que l'exécution, elle est terrible. Je sais pas coder. Donc je fais une app avec des bouts de code rapatriés de GitHub. Y'a rien qui marche, c'est même pas utilisable.",
+      "cleanup": {
+        "method": "htdemucs-vocals",
+        "checkedOn": "2026-10-31",
+        "audioSha256": "2a1dd9ef402be36b0a0348e3e026f046065e2cbdf8cea47520408705045e0892"
+      }
+    }
   },
   "matt-epstein": {
     "audio": "/voices/matt-epstein.wav",
@@ -556,4 +570,11 @@ export const GENERIC_VOICE: MentorVoice = { id: 'generic', title: 'Generic AI vo
 
 export function mentorVoiceFor(slug: string, overrides?: Record<string, MentorVoice>): MentorVoice {
   return overrides?.[slug] || (PREPARED_VOICES[slug] ? { id: slug, title: PREPARED_VOICES[slug].title, kind: 'prepared' } : GENERIC_VOICE);
+}
+
+/** The voice for one call reply: a prepared mentor's French recording answers a French message. */
+export function callVoiceFor(slug: string, overrides: Record<string, MentorVoice> | undefined, userText: string): MentorVoice {
+  const voice = mentorVoiceFor(slug, overrides);
+  const french = voice.kind === 'prepared' && Object.hasOwn(PREPARED_VOICES, voice.id) ? PREPARED_VOICES[voice.id].french : undefined;
+  return french && isFrenchText(userText) ? { ...voice, title: french.title, language: 'fr' } : voice;
 }

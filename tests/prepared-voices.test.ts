@@ -15,7 +15,29 @@ test('every published voice has a known mentor, a valid sample and source attrib
     const audio = await readFile(join(process.cwd(), 'public', sample.audio));
     assert.ok(validateVoiceWav(audio) >= 10);
     assert.equal(createHash('sha256').update(audio).digest('hex'), sample.cleanup.audioSha256, `${slug}: reviewed reference changed`);
+    if (!sample.french) continue;
+    const french = sample.french;
+    assert.equal(french.audio, `/voices/${slug}-fr.wav`); assert.equal(new URL(french.source).protocol, 'https:');
+    assert.ok(french.title && french.interval && french.transcript.trim()); assert.equal(french.cleanup.method, 'htdemucs-vocals');
+    const frenchAudio = await readFile(join(process.cwd(), 'public', french.audio));
+    assert.ok(validateVoiceWav(frenchAudio) >= 10);
+    assert.equal(createHash('sha256').update(frenchAudio).digest('hex'), french.cleanup.audioSha256, `${slug}: reviewed French reference changed`);
   }
+});
+
+test('a French message switches Marc to his French recording, and nothing else changes', async () => {
+  const { callVoiceFor } = await import('../src/lib/prepared-voices');
+  const { isFrenchText } = await import('../src/lib/voice');
+  for (const text of ['Salut Marc, comment tu trouves tes idées ?', "C'est quoi le plus dur quand on lance une app ?", 'Je veux faire une app de fitness', 'Merci !', 'Ça marche'])
+    assert.equal(isFrenchText(text), true, text);
+  for (const text of ['How do you find your ideas?', 'What would you do with a paywall like mine?', 'Thanks!', 'I want a fitness app', 'ok', ''])
+    assert.equal(isFrenchText(text), false, text);
+  assert.equal(callVoiceFor('marc-louvion', undefined, 'Salut Marc, tu fais comment pour tes idées ?').language, 'fr');
+  assert.equal(callVoiceFor('marc-louvion', undefined, 'How do you find ideas?').language, undefined);
+  assert.equal(callVoiceFor('marc-louvion', { 'marc-louvion': { id: 'marc-louvion', title: 'Marc', kind: 'prepared' } }, 'Comment tu trouves tes idées ?').language, 'fr');
+  // Mentors without a French recording and voices the user chose keep their usual reference.
+  assert.equal(callVoiceFor('adam-lyttle', undefined, 'Comment tu trouves tes idées ?').language, undefined);
+  assert.equal(callVoiceFor('marc-louvion', { 'marc-louvion': { id: 'custom', title: 'Mine' } }, 'Comment tu trouves tes idées ?').language, undefined);
 });
 
 test('prepared voices are automatic, generic fallback is labeled and explicit choices win', async () => {
