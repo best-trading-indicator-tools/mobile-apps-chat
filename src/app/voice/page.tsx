@@ -31,10 +31,10 @@ export default function VoicePage() {
     <main>
       <section className="grid items-center gap-10 pb-16 pt-12 sm:pb-24 sm:pt-20 lg:grid-cols-[1.25fr_0.75fr] lg:gap-20" aria-labelledby="voice-heading">
         <div>
-          <p className="flex items-center gap-2.5 text-xs font-medium text-zinc-400"><CallIcon size={16} /> Voice mode</p>
+          <p className="flex items-center gap-2.5 text-xs font-medium text-zinc-400"><CallIcon size={16} /> Optional · Voice mode</p>
           <h1 id="voice-heading" className="mt-5 text-5xl font-medium leading-[1.04] tracking-[-0.045em] sm:text-7xl">Think<br /><span className="font-serif font-normal italic">out loud.</span></h1>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-zinc-400 sm:text-lg">Talk through your next move with an AI mentor. Same founder research and chat context, spoken in a selected cloned voice.</p>
-          <p className="mt-3 max-w-lg text-sm leading-relaxed text-zinc-400">Ask a follow-up, interrupt, or switch from English to French. The conversation follows your language.</p>
+          <p className="mt-3 max-w-lg text-sm leading-relaxed text-zinc-400">Ask a follow-up, interrupt, or switch from English to French. The conversation follows your language. Voice mode is optional; text chat works without Fish Audio.</p>
           <div className="mt-7 flex flex-wrap items-center gap-5"><Link href={`/chat/${marc.slug}`} className="inline-flex h-11 items-center gap-2 rounded-full bg-zinc-100 px-5 text-sm font-medium text-zinc-900 hover:bg-white"><CallIcon size={16} /> Open Marc’s chat</Link><a href="#setup" className="text-sm text-zinc-300 underline underline-offset-4 hover:text-white">How to start a call</a></div>
           <p className="mt-4 text-xs text-zinc-500">Choose Call in the chat header. AI simulation, not a call with the real founder.</p>
         </div>

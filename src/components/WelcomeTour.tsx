@@ -172,6 +172,7 @@ export function WelcomeTour() {
       </>}
 
       {step === 3 && <>
+        <p className="mt-4 text-sm leading-relaxed text-zinc-300">Voice mode is optional. You can use text chat without a Fish Audio account or key.</p>
         <ol className="mt-5 space-y-4 text-xs leading-relaxed text-muted">
           <li><span className="font-medium text-text">1. Open a chat and choose Call.</span> Marc Lou has the first prepared voice reference. Other mentors can use your own speaking clip or an existing Fish voice ID.</li>
           <li><span className="font-medium text-text">2. Bring two keys.</span> Your AI provider generates the replies; Fish Audio speaks them. Add your own keys in call setup. <a href={fish.keyUrl} target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">Get a Fish API key ↗</a></li>
