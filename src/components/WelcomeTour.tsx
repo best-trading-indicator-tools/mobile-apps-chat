@@ -176,11 +176,13 @@ export function WelcomeTour() {
         <ol className="mt-5 space-y-4 text-xs leading-relaxed text-muted">
           <li><span className="font-medium text-text">1. Open a chat and choose Call.</span> Marc Lou has the first prepared voice reference. Other mentors can use your own speaking clip or an existing Fish voice ID.</li>
           <li><span className="font-medium text-text">2. Bring two keys.</span> Your AI provider generates the replies; Fish Audio speaks them. Call setup lets you choose free Local transcription or paid Fast transcription and shows estimated costs. Add your own keys in call setup. <a href={fish.keyUrl} target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">Get a Fish API key ↗</a></li>
-          <li><span className="font-medium text-text">3. Start when you’re ready.</span> Your microphone stays off until you start. The first call downloads a local speech model. French in, French out; your selected voice stays the same.</li>
+          <li><span className="font-medium text-text">3. Start when you’re ready.</span> Your microphone stays off until you start. Local mode downloads a speech model on first use. French in, French out; your selected voice stays the same.</li>
         </ol>
         <div className="mt-5 rounded-2xl border border-zinc-700 bg-[#19191d] p-4">
-          <p className="text-sm font-medium">Free speech. Separate AI-provider billing.</p>
+          <p className="text-sm font-medium">Free speech generation. Fast transcription is paid.</p>
           <p className="mt-2 text-xs leading-relaxed text-muted">Fish’s {fish.freeModel} API is currently free through {fish.freeThrough}, subject to fair use and its terms. Choose it in call setup. Your chat provider still charges for generating replies.</p>
+          <p className="mt-3 text-xs leading-relaxed text-muted">{fish.fastCreditNotice} Choose Local transcription with S2.1 Pro Free to use voice mode without topping up Fish.</p>
+          <a href={fish.billingUrl} target="_blank" rel="noreferrer" className="mt-3 inline-block text-xs text-text underline underline-offset-4">Add API credit on Fish ↗</a><br />
           <a href={fish.freeTierUrl} target="_blank" rel="noreferrer" className="mt-3 inline-block text-xs text-text underline underline-offset-4">Current Fish free-tier terms ↗</a>
         </div>
         <p className="mt-4 text-[11px] leading-relaxed text-muted">{fish.independent}</p>

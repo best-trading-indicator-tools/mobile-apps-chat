@@ -86,6 +86,11 @@ export function FishVoiceSetup({ founder, history, mode, appProfile, onStart, on
       </>}
       <label className="mt-3 block text-xs text-muted">Speech model<select value={settings.fishModel || 's2.1-pro-free'} disabled={!!busy} onChange={event => writeSettings({ ...getSettings(), fishModel: event.target.value as FishModel })} className={field}><option value="s2.1-pro-free">S2.1 Pro Free · $0 speech generation</option><option value="s2.1-pro">S2.1 Pro · paid, priority performance</option></select></label>
       <p className="mt-2 text-[11px] leading-relaxed text-dim">Currently free through {fish.freeThrough}, with no latency guarantee. Paid speech: $15 per million UTF-8 bytes. Local microphone transcription is free. <a href={fish.pricingUrl} target="_blank" rel="noreferrer" className="underline underline-offset-4">Current Fish pricing ↗</a></p>
+      <div className="mt-4 rounded-xl border border-line bg-bg p-3 text-xs leading-relaxed text-muted">
+        <p className="font-medium text-text">Planning to use Fast? Fund your Fish API balance.</p>
+        <p className="mt-2">{fish.fastCreditNotice} You pay Fish directly, with no Fish subscription required.</p>
+        <a href={fish.billingUrl} target="_blank" rel="noreferrer" className="mt-2 inline-block text-text underline underline-offset-4">Add API credit on Fish ↗</a>
+      </div>
       {settings.fishKey && <button onClick={() => setStep(2)} disabled={!!busy} className="mt-6 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900">Continue to voice →</button>}
     </section>}
     {step === 2 && <section>
@@ -123,7 +128,7 @@ export function FishVoiceSetup({ founder, history, mode, appProfile, onStart, on
       <h3 className="text-2xl font-medium tracking-tight">You’re ready to talk.</h3>
       <p className="mt-3 text-sm leading-relaxed text-muted">Choose shorter pauses with Fast, or keep transcription on your device with Local.</p>
       <fieldset className="mt-5 grid gap-2 sm:grid-cols-2"><legend className="mb-3 text-sm font-medium">Conversation speed</legend>
-        {([{ id: 'fish', title: 'Fast · recommended', detail: 'Transcribes as you speak. Fish preview · $0.36 / hour connected.' }, { id: 'local', title: 'Local · free transcription', detail: 'Audio stays on your device. A longer pause before each reply.' }] as const).map(option => <label key={option.id} className={`flex cursor-pointer items-start gap-3 rounded-xl border p-4 ${(settings.callTranscription || 'local') === option.id ? 'border-zinc-500 bg-[#202023]' : 'border-line bg-bg'}`}>
+        {([{ id: 'fish', title: 'Fast · paid transcription', detail: 'Needs Fish API credit. Transcribes as you speak · $0.36 / hour connected.' }, { id: 'local', title: 'Local · free transcription', detail: 'No transcription credit needed. Audio stays on your device; replies take longer.' }] as const).map(option => <label key={option.id} className={`flex cursor-pointer items-start gap-3 rounded-xl border p-4 ${(settings.callTranscription || 'local') === option.id ? 'border-zinc-500 bg-[#202023]' : 'border-line bg-bg'}`}>
           <input type="radio" name="call-speed" value={option.id} checked={(settings.callTranscription || 'local') === option.id} onChange={() => writeSettings({ ...getSettings(), callTranscription: option.id })} className="mt-1 accent-white" />
           <span><span className="block text-sm font-medium">{option.title}</span><span className="mt-1 block text-xs leading-relaxed text-muted">{option.detail}</span></span>
         </label>)}
@@ -134,7 +139,7 @@ export function FishVoiceSetup({ founder, history, mode, appProfile, onStart, on
         <div className="py-3"><dt className="text-muted">Selected voice</dt><dd className="mt-1">{voice?.title || 'Choose a voice first'}</dd></div>
       </dl></details>
       <CallCostPreview key={`${connection?.provider}:${connection?.model}`} settings={settings} history={history} slug={founder.slug} mode={mode} appProfile={appProfile} />
-      <button onClick={onStart} disabled={!connection || !settings.fishKey || !voice} className="mt-6 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900 disabled:opacity-40">{settings.callTranscription === 'fish' ? 'Start fast call & enable microphone' : 'Start call & enable microphone'}</button>
+      <button onClick={onStart} disabled={!connection || !settings.fishKey || !voice} className="mt-6 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900 disabled:opacity-40">{settings.callTranscription === 'fish' ? 'Start paid Fast call' : 'Start call & enable microphone'}</button>
       <p className="mt-3 text-xs leading-relaxed text-dim">Allow microphone access when prompted. Headphones recommended. AI simulation; leaving this tab ends the call.</p>
     </section>}
     <div className="flex items-center justify-between border-t border-line pt-4">

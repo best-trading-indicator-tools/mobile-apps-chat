@@ -31,6 +31,12 @@ export function CallCostPreview({ settings, history, slug, mode, appProfile }: {
       <div className="flex justify-between gap-4"><dt className="text-muted">Spoken reply</dt><dd>{settings.fishModel === 's2.1-pro' ? '$15 / million text bytes' : '$0 · current free tier'}</dd></div>
     </dl>
     <details className="mt-3 text-[11px] leading-relaxed text-dim"><summary className="cursor-pointer">How estimates work</summary><p className="mt-2">The AI range uses this chat’s context and a short sample question; each reply varies. Images or unlisted model prices may need reported usage first. A live estimate appears during the call. Provider billing, discounts and free credits may differ. <a href={provider ? VOICE_PRICE_SOURCES[provider] : FISH_VOICE_INFO.pricingUrl} target="_blank" rel="noreferrer" className="underline underline-offset-4">Rates ↗</a></p></details>
-    {settings.callTranscription === 'fish' && <p className="mt-3 text-xs leading-relaxed text-muted">Fast needs Fish API credit: about $0.06 / 10 minutes, including silence and mute. Microphone audio goes to Fish. Hang up to stop billing.</p>}
+    {settings.callTranscription === 'fish' ? <div className="mt-4 border-t border-line pt-3 text-xs leading-relaxed text-muted">
+      <p className="font-medium text-text">Fast requires Fish API credit.</p>
+      <p className="mt-2">{FISH_VOICE_INFO.fastCreditNotice}</p>
+      <a href={FISH_VOICE_INFO.billingUrl} target="_blank" rel="noreferrer" className="mt-2 inline-block text-text underline underline-offset-4">Add API credit on Fish ↗</a>
+      <p className="mt-2">About $0.06 / 10 minutes, including silence and mute. Microphone audio goes to Fish. Hang up to stop billing.</p>
+      <p className="mt-2">To avoid Fish charges, choose Local transcription and S2.1 Pro Free. Your AI provider’s charges still apply.</p>
+    </div> : settings.fishModel === 's2.1-pro' ? <p className="mt-3 text-xs leading-relaxed text-muted">Local transcription is free, but your selected S2.1 Pro speech model is paid. If your Fish API balance is empty, <a href={FISH_VOICE_INFO.billingUrl} target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">add API credit on Fish ↗</a> before starting, or choose S2.1 Pro Free.</p> : <p className="mt-3 text-xs leading-relaxed text-muted">Local transcription is free. With S2.1 Pro Free speech, no Fish top-up is needed under the current free-tier terms. Your AI provider’s charges still apply.</p>}
   </div>;
 }
