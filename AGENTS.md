@@ -21,6 +21,12 @@
 - Define tools in `src/lib/integrations/tools.ts`; MCP and HTTP use that registry. Update `skills/sauce-mentors/SKILL.md` when the workflow changes, run `npm run integrations:sync`, and include `npm run integrations:check` in feature validation. Builds reject stale generated tool references.
 - The live service supplies current research and a skill revision. Installed skill files are not silently replaced; direct users to a fresh download for workflow changes.
 
+## Voice-reference quality
+
+- Before preparing a YouTube or podcast voice, read `docs/voice-reference-quality.md`. Use the original speaker’s audio track, never an automatic dub.
+- Run `npm run voice:prepare` for accurate trimming and local vocal extraction. Review the cleaned excerpt and a generated reply for music, other speakers, clipped words and separation artifacts before publication. Do not publish a raw music-backed clip as a cloning reference.
+- If a usable real recording cannot be found or cleaned adequately, use a clearly labeled generic AI voice. Never present another person’s voice or a generic voice as that founder’s real voice.
+
 ## Interface styling
 
 - Use opaque, solid backgrounds for cards, buttons, inputs, menus, side panels and modal backdrops. Do not introduce glass effects, translucent fills, backdrop blur or decorative grain.
