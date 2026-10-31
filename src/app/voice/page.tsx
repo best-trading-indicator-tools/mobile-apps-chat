@@ -61,7 +61,8 @@ export default function VoicePage() {
       <section aria-labelledby="team-heading" className="border-t border-zinc-800 py-12 sm:py-16">
         <p className="text-[11px] uppercase tracking-[0.14em] text-zinc-500">Group calls</p>
         <h2 id="team-heading" className="mt-3 text-3xl font-medium tracking-tight">One question. The right person.</h2>
-        <p className="mt-5 max-w-2xl text-sm leading-relaxed text-zinc-400">Invite mentors into your chat, then choose Call. The host answers first. Follow-ups stay with the current mentor; say another name or select their tile to switch. Ask the whole team when you want everyone’s perspective.</p>
+        <p className="mt-5 max-w-2xl text-sm leading-relaxed text-zinc-400">Choose Invite mentors inside the call to add people at any time, or invite them in your chat first. The host answers first. Follow-ups stay with the current mentor; say another name or select their tile to switch. Ask the whole team when you want everyone’s perspective.</p>
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-zinc-400">Use App context in the call toolbar to edit your details, switch apps or clear the selection. Changes apply to your next question. Opening these controls pauses your microphone and stops the current reply; returning restores your previous mute setting. Earlier messages keep their original context.</p>
         <div className="mt-8 grid gap-6 sm:grid-cols-3">{[
           ['“How should I launch?”', 'One mentor answers in their own voice.'],
           ['“Julia, what about creators?”', 'Julia answers and takes the follow-ups.'],

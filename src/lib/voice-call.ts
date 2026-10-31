@@ -75,7 +75,7 @@ export class MentorCall {
   private status: CallState = 'connecting';
   private transcribing = false;
   private preparation = new AbortController();
-  private appContext?: Awaited<ReturnType<typeof prepareAppContext>>;
+  private preparedApp?: { profile: AppProfile; context: Awaited<ReturnType<typeof prepareAppContext>> };
   private onHide = () => { if (document.hidden) this.stop(); };
   constructor(private options: Options) {
     // Created directly from the Start call gesture to unlock browser audio playback.
@@ -86,6 +86,16 @@ export class MentorCall {
     this.history = options.history.slice();
   }
   setRecipient(recipient: CallRecipient) { this.recipient = recipient; }
+  setAppProfile(profile?: AppProfile) { this.options.appProfile = profile; }
+  setParticipants(participants: Founder[]) {
+    this.people = [this.options.founder, ...participants].filter((person, index, all) => all.findIndex(p => p.slug === person.slug) === index).slice(0, 8);
+    if (!this.people.some(person => person.slug === this.focused)) {
+      this.focused = this.options.founder.slug; this.options.onFocus?.(this.focused);
+    }
+    if (this.recipient !== 'auto' && this.recipient !== 'team' && !this.people.some(person => person.slug === this.recipient)) {
+      this.recipient = 'auto'; this.options.onRecipientUsed?.();
+    }
+  }
   private state(state: CallState, detail?: string) { if (!this.ended || state === 'ended') { this.status = state; this.options.onState(state, detail); } }
   private publish() { this.options.onMessages(this.history.slice()); }
   async start() {
@@ -103,8 +113,9 @@ export class MentorCall {
         return stream;
       });
       const connection = activeConnection(this.options.settings);
-      const prepareApp = this.options.appProfile && connection
-        ? prepareAppContext(this.options.appProfile, this.history, connection, this.preparation.signal).then(context => { this.appContext = context; }) : Promise.resolve();
+      const profile = this.options.appProfile;
+      const prepareApp = profile && connection
+        ? prepareAppContext(profile, this.history, connection, this.preparation.signal).then(context => { this.preparedApp = { profile, context }; }) : Promise.resolve();
       if (fast) {
         await Promise.all([microphone, prepareApp]);
         if (this.ended) return;
@@ -210,6 +221,7 @@ export class MentorCall {
     // Re-enable interruption as soon as recognition has completed.
     this.transcribing = false;
     const connection = activeConnection(this.options.settings);
+    const profile = this.options.appProfile, participants = this.people.map(person => person.slug);
     const respondents = callRespondents(text, this.people, this.focused, this.recipient);
     this.recipient = 'auto'; this.options.onRecipientUsed?.();
     if (!connection || !this.options.settings.fishKey) { this.options.onError('Reconnect your AI provider and Fish Audio.'); return; }
@@ -217,20 +229,27 @@ export class MentorCall {
     if (missing.length) { this.options.onError(`Set up a voice for ${missing.map(person => person.name).join(', ')} before asking them to speak.`); return; }
     if (this.history.length + 1 + respondents.length > 40) { this.options.onError('This conversation is full. End this call and start a new chat.'); return; }
     const controller = new AbortController(); this.controller = controller;
-    this.history.push({ role: 'user', content: text, ...(this.appContext || {}) }); this.publish();
-    if (respondents.length === 1) { this.focused = respondents[0]; this.options.onFocus?.(this.focused); }
     try {
+      this.state('thinking');
+      const appContext = !profile ? undefined : this.preparedApp?.profile === profile ? this.preparedApp.context
+        : await prepareAppContext(profile, this.history, connection, controller.signal);
+      if (this.ended || epoch !== this.epoch || controller.signal.aborted) return;
+      if (profile && appContext) this.preparedApp = { profile, context: appContext };
+      this.history.push({ role: 'user', content: text, ...(appContext || {}) }); this.publish();
+      if (respondents.length === 1) { this.focused = respondents[0]; this.options.onFocus?.(this.focused); }
       for (const slug of respondents) {
         if (this.ended || epoch !== this.epoch || controller.signal.aborted) break;
-        const complete = await this.reply(slug, connection, controller, epoch, recognitionMs, turnStarted);
+        const complete = await this.reply(slug, participants, connection, controller, epoch, recognitionMs, turnStarted);
         if (!complete) break;
       }
+    } catch (error) {
+      if (!this.ended && epoch === this.epoch && !controller.signal.aborted) this.options.onError(error instanceof Error ? error.message : 'App context could not be prepared. Try again.');
     } finally {
       controller.abort();
       if (!this.ended && epoch === this.epoch) { this.streaming?.speaking(false); this.controller = undefined; this.options.onSpeaker?.(null); this.state('listening'); }
     }
   }
-  private async reply(slug: string, connection: NonNullable<ReturnType<typeof activeConnection>>, controller: AbortController, epoch: number, recognitionMs: number, turnStarted: number) {
+  private async reply(slug: string, participants: string[], connection: NonNullable<ReturnType<typeof activeConnection>>, controller: AbortController, epoch: number, recognitionMs: number, turnStarted: number) {
     const voice = mentorVoiceFor(slug, this.options.settings.mentorVoices)!;
     this.player = new VoicePlayer(this.context); const player = this.player;
     const history = this.history.slice(), index = history.length;
@@ -281,7 +300,7 @@ export class MentorCall {
       }).catch(error => { if (!controller.signal.aborted) { voiceError = error; player.stop(); } });
     };
     try {
-      await runMentorRound({ history, hostSlug: this.options.founder.slug, participants: this.people.map(person => person.slug), respondents: [slug], connection,
+      await runMentorRound({ history, hostSlug: this.options.founder.slug, participants, respondents: [slug], connection,
         mode: this.options.mode, delivery: 'voice', onCost: cost => this.options.onCost?.(costId, cost), hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
         onReply: (_slug, reply) => {
           if (this.ended || epoch !== this.epoch) return;

@@ -7,6 +7,7 @@ export function Avatar({
   accent,
   ring = false,
   eager = false,
+  className = '',
 }: {
   src: string;
   name: string;
@@ -14,10 +15,11 @@ export function Avatar({
   accent?: string;
   ring?: boolean;
   eager?: boolean;
+  className?: string;
 }) {
   return (
     <span
-      className="relative inline-flex shrink-0 rounded-full"
+      className={`relative inline-flex shrink-0 rounded-full ${className}`}
       style={{
         width: size,
         height: size,

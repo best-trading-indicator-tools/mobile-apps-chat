@@ -4,6 +4,7 @@ import { MentorCall, type CallState } from '../src/lib/voice-call';
 import { getFounder } from '../src/lib/founders';
 import type { HistoryMessage } from '../src/lib/chat-history';
 import { decode, encode } from '@msgpack/msgpack';
+import { cleanListing, emptyAppProfile } from '../src/lib/app-profile';
 
 function environment(delayedMic = false) {
   const names = ['window', 'document', 'navigator', 'AudioContext', 'AudioWorkletNode', 'WebSocket', 'Worker'] as const;
@@ -192,6 +193,86 @@ function groupCall(callbacks: Partial<ConstructorParameters<typeof MentorCall>[0
     mentorVoices: Object.fromEntries(voices.map(id => [id, { id: `voice-${id}`, title: id }])),
   }, onState: () => {}, onMessages: () => {}, onError: message => assert.fail(message), onLevel: () => {}, onUsage: () => {}, ...callbacks });
 }
+
+test('an ongoing call can change app context and invite/remove mentors without another ASR connection', async () => {
+  const env = environment(), original = globalThis.fetch;
+  const requests: { slug: string; participants: string[]; messages: HistoryMessage[] }[] = [];
+  let history: HistoryMessage[] = [];
+  const first = { ...emptyAppProfile(), name: 'First app', notes: 'First app details' };
+  const second = { ...emptyAppProfile(), name: 'Second app', notes: 'Second app details' };
+  const revised = { ...second, notes: 'Revised goals for the second app', updatedAt: '2026-10-31T13:00:00.000Z' };
+  globalThis.fetch = async (_input, init) => {
+    requests.push(JSON.parse(String(init?.body)));
+    return new Response(JSON.stringify({ type: 'delta', text: 'Start with one small test.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n');
+  };
+  const session = groupCall({ participants: [], appProfile: first, onMessages: next => { history = next; }, settings: {
+    provider: 'openai', keys: { openai: 'synthetic-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish', callTranscription: 'fish',
+  } });
+  try {
+    await session.start(); await session.send('What should I try?');
+    await session.setMuted(true); assert.equal(env.track.enabled, false);
+    session.setAppProfile(second); session.setParticipants([getFounder('julia-pintar')!]);
+    await session.setMuted(false); assert.equal(env.track.enabled, true);
+    await session.send('Julia, how would you launch?');
+    session.setAppProfile(revised); await session.send('And for these goals?');
+    session.setAppProfile(); session.setRecipient('julia-pintar'); session.setParticipants([]);
+    await session.send('Now a general question.');
+    assert.deepEqual(requests.map(r => r.slug), ['marc-louvion', 'julia-pintar', 'julia-pintar', 'marc-louvion']);
+    assert.deepEqual(requests.map(r => r.participants), [['marc-louvion'], ['marc-louvion', 'julia-pintar'], ['marc-louvion', 'julia-pintar'], ['marc-louvion']]);
+    assert.deepEqual(history.filter(m => m.role === 'user').map(m => m.appContext?.notes), [first.notes, second.notes, revised.notes, undefined]);
+    assert.equal(requests[1].messages.findLast(m => m.role === 'user')?.appContext?.id, second.id);
+    assert.match(requests[3].messages.findLast(m => m.role === 'user')!.content, /No saved app profile is selected/);
+    assert.equal(env.sockets.filter(s => s.mode === 'asr').length, 1);
+    const voices = env.sockets.filter(s => s.mode === 'tts').map(s => (s.sent[0].voice as { id: string }).id);
+    assert.deepEqual(voices, ['marc-louvion', 'julia-pintar', 'julia-pintar', 'marc-louvion']);
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+test('team and app edits do not change an already submitted round', async () => {
+  const env = environment(), original = globalThis.fetch;
+  const first = { ...emptyAppProfile(), name: 'Original app' }, second = { ...emptyAppProfile(), name: 'Next app' };
+  const requests: { slug: string; participants: string[]; messages: HistoryMessage[] }[] = [];
+  const session = groupCall({ appProfile: first });
+  globalThis.fetch = async (input, init) => {
+    if (String(input) === '/api/chat') {
+      requests.push(JSON.parse(String(init?.body)));
+      if (requests.length === 1) { session.setAppProfile(second); session.setParticipants([]); }
+      return new Response(JSON.stringify({ type: 'delta', text: 'Try one small experiment.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n');
+    }
+    return new Response(new Uint8Array(480));
+  };
+  try {
+    await session.start(); await session.send('Whole team, review my launch.');
+    assert.equal(requests.length, 3);
+    assert.ok(requests.every(r => r.participants.length === 3 && r.messages.findLast(m => m.role === 'user')?.appContext?.id === first.id));
+    await session.send('Next question.');
+    assert.deepEqual(requests[3].participants, ['marc-louvion']);
+    assert.equal(requests[3].messages.findLast(m => m.role === 'user')?.appContext?.id, second.id);
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+test('interruption during changed app preparation sends no stale context or mentor request', async () => {
+  const env = environment(), original = globalThis.fetch;
+  let history: HistoryMessage[] = [], requested = false, imageSignal: AbortSignal | undefined;
+  const session = groupCall({ onMessages: next => { history = next; } });
+  globalThis.fetch = async (input, init) => {
+    if (String(input) === '/api/app-profile/image') return new Promise((_resolve, reject) => {
+      imageSignal = init?.signal as AbortSignal;
+      imageSignal.addEventListener('abort', () => reject(imageSignal!.reason), { once: true });
+    });
+    requested = true; throw new Error('No provider call expected');
+  };
+  try {
+    await session.start();
+    const screenshot = 'https://is1-ssl.mzstatic.com/image.png';
+    session.setAppProfile({ ...emptyAppProfile(), name: 'App with images', includeScreenshots: true, selectedScreenshots: [screenshot],
+      listings: [cleanListing({ platform: 'apple', appId: '123456789', url: 'https://apps.apple.com/us/app/test/id123456789', country: 'us', name: 'App with images', fetchedAt: '2026-10-31T12:00:00.000Z', screenshots: [screenshot] })] });
+    const sending = session.send('Review the new app.');
+    assert.ok(imageSignal);
+    session.interrupt(); await sending;
+    assert.equal(imageSignal.aborted, true); assert.equal(requested, false); assert.equal(history.length, 0);
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
 
 test('group calls route one reply by default, switch by name and serialize team voices with shared history', async () => {
   const env = environment(), original = globalThis.fetch;
