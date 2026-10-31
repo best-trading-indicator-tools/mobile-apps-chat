@@ -10,6 +10,7 @@ test('every published voice has a known mentor, a valid sample and source attrib
   for (const [slug, sample] of Object.entries(PREPARED_VOICES)) {
     assert.ok(getFounder(slug)); assert.equal(sample.audio, `/voices/${slug}.wav`);
     assert.equal(new URL(sample.source).protocol, 'https:'); assert.ok(sample.title && sample.interval && sample.transcript.trim());
+    assert.equal(sample.cleanup.method, 'htdemucs-vocals'); assert.match(sample.cleanup.checkedOn, /^\d{4}-\d{2}-\d{2}$/);
     assert.ok(validateVoiceWav(await readFile(join(process.cwd(), 'public', sample.audio))) >= 10);
   }
 });

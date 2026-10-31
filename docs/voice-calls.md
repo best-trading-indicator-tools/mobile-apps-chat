@@ -12,7 +12,7 @@ Mute disables microphone tracks. Barge-in cancels the current reply and schedule
 
 ## Voice sources and scaling
 
-Prepared references are indexed by the canonical founder slug in `src/lib/prepared-voices.ts`, with a WAV asset in `public/voices/`. Each includes the original video URL, interval and exact words. These are recordings used as cloning references, not generated demos or evidence that the founder participates. Marc Louvion is the first prepared voice, from his own video `eqgUjOByexc`, source 67.4–77.8 seconds.
+Prepared references are indexed by the canonical founder slug in `src/lib/prepared-voices.ts`, with a WAV asset in `public/voices/`. Each includes the original video URL, interval and exact words. These are recordings used as cloning references, not generated demos or evidence that the founder participates. Marc Louvion’s reference is a cleaned interview excerpt from the 1of10 Podcast, `m11x-jMoEnE`, 2:25.46–2:48.60. See [voice reference quality](voice-reference-quality.md) for the cleanup requirements and checks.
 
 Every speech request supplies the selected clip using Fish's documented MessagePack `references` field. This is instant/reference cloning and creates **no saved model** in the Fish library. Many founders therefore do not require many saved voice slots. Account request limits, generation rules and current model availability still apply. Free-model latency is not guaranteed. Existing Fish voice IDs are supported separately and must be accessible to the caller's key.
 
@@ -21,13 +21,13 @@ Users can also upload a short audio/video recording, select 10–30 seconds, pre
 ### Add another prepared founder voice
 
 1. Find an original public video or podcast. Check the speaker, and select 10–30 seconds with complete words, one speaker, no competing music and little noise. Do not use another participant's voice or silently substitute a generic voice. Synthetic expert personas need a separately selected original voice, not an invented founder recording.
-2. With `yt-dlp` and `ffmpeg` installed, prepare a candidate locally:
+2. With `yt-dlp`, `ffmpeg` and `uv` installed, prepare a candidate locally:
 
    ```sh
    npm run voice:prepare -- --slug founder-slug --url 'https://www.youtube.com/watch?v=VIDEO_ID' --start 67.4 --duration 20 --transcript-file transcript.txt
    ```
 
-3. Review the original interval and exported WAV, correct the transcript, and test a generated line for identity, intelligibility and pacing. The helper produces candidates under `output/voices/`; it does not publish or create Fish models.
+3. Review the original interval and exported WAV, correct the transcript, and test a generated line for identity, intelligibility and pacing. The helper selects the original audio track, trims accurately and removes background audio with local HTDemucs vocal extraction. It produces candidates and a processing record under `output/voices/`; it does not publish or create Fish models. Check residual music, overlap and extraction artifacts before using a candidate.
 4. Copy the reviewed WAV to `public/voices/founder-slug.wav` and add its attribution and transcript to `PREPARED_VOICES`. Run `node --conditions=react-server --import tsx --test tests/prepared-voices.test.ts tests/voice.test.ts`, the normal build and integration checks. The server's asset tracing includes these WAV files.
 5. Keep a short record of source, interval and checks. Voices without a reviewed sample remain upload/voice-ID setup only. Adding one reference does not require a change to the call engine.
 

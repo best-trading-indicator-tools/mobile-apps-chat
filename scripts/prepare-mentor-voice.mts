@@ -14,16 +14,22 @@ if (!Number.isFinite(start) || start < 0 || !Number.isFinite(duration) || durati
 const execute = promisify(execFile), temp = await mkdtemp(join(tmpdir(), 'sauce-voice-'));
 try {
   console.log('Fetching the selected speaking interval…');
-  await execute('yt-dlp', ['--no-playlist', '--download-sections', `*${start}-${start + duration}`, '-f', 'bestaudio', '-o', join(temp, 'source.%(ext)s'), url.href], { timeout: 240_000, maxBuffer: 2_000_000 });
+  await execute('yt-dlp', ['--no-playlist', '--force-keyframes-at-cuts', '--download-sections', `*${start}-${start + duration}`, '-f', 'bestaudio[language_preference>=10]/bestaudio', '-o', join(temp, 'source.%(ext)s'), url.href], { timeout: 240_000, maxBuffer: 2_000_000 });
   const source = (await readdir(temp)).find(name => name.startsWith('source.') && !name.endsWith('.part'));
   if (!source) throw new Error('The selected source could not be downloaded.');
   await execute('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-i', join(temp, source), '-t', String(duration), '-vn', '-ac', '1', '-ar', '16000', '-f', 'f32le', join(temp, 'audio.f32')], { timeout: 60_000 });
   const pcm = await readFile(join(temp, 'audio.f32'));
   const audio = encodeVoiceWav(new Float32Array(pcm.buffer.slice(pcm.byteOffset, pcm.byteOffset + pcm.length)));
-  const actualDuration = validateVoiceWav(audio);
+  validateVoiceWav(audio);
+  await writeFile(join(temp, 'raw.wav'), audio);
+  console.log('Removing background music and non-vocal audio locally…');
+  await execute('uv', ['run', '--python', '3.11', '--with', 'demucs==4.0.1', '--with', 'scipy', 'python', resolve('scripts/clean-voice-reference.py'), '--input', join(temp, 'raw.wav'), '--output', join(temp, 'clean.wav')], { timeout: 300_000, maxBuffer: 2_000_000 });
+  const cleaned = new Uint8Array(await readFile(join(temp, 'clean.wav')));
+  const actualDuration = validateVoiceWav(cleaned);
   const transcript = values['transcript-file'] ? (await readFile(resolve(values['transcript-file']), 'utf8')).trim() : '';
   const output = resolve(values.output || `output/voices/${values.slug}`); await mkdir(output, { recursive: true });
-  await writeFile(join(output, `${values.slug}.wav`), audio, { flag: 'wx' });
+  await writeFile(join(output, `${values.slug}.wav`), cleaned, { flag: 'wx' });
+  await writeFile(join(output, 'processing.json'), await readFile(join(temp, 'clean.processing.json')), { flag: 'wx' });
   await writeFile(join(output, 'reference.json'), JSON.stringify({ slug: values.slug, source: url.href, start, duration: actualDuration, transcript, review: 'Candidate only. Check the speaker, complete words, background music, sample quality and exact transcript before publishing.' }, null, 2), { flag: 'wx' });
   console.log(`Prepared ${actualDuration.toFixed(2)} seconds in ${output}. Review before adding to the public voice catalog.`);
 } finally { await rm(temp, { recursive: true, force: true }); }
