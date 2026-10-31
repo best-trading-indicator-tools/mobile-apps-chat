@@ -63,6 +63,7 @@ export default function ConnectPage() {
         <div><h2 className="text-sm font-semibold">What stays in your browser</h2><p className="mt-3 text-sm leading-relaxed text-muted">Your Sauce chats, API keys and saved app profiles. They aren’t synced to the connection. Add the context you want to share in your AI app; its own media tools, usage limits and data policies apply.</p></div>
       </section>
       <p className="mt-8 text-xs leading-relaxed text-dim">Sauce’s connection is free and makes no paid model calls. Your AI provider’s charges still apply. The MCP and skill return public research, not messages from the actual founders. Hosting providers may retain request metadata.</p>
+      <p className="mt-3 text-xs leading-relaxed text-dim">Your assistant may show one small, clearly labeled sponsored footer per conversation, separate from mentor advice. The host controls display and frequency. Sponsor messages never imply a founder endorsement. <Link href="/advertise" className="underline underline-offset-4 hover:text-muted">About sponsorships ↗</Link></p>
     </main>
     <footer className="mt-12 border-t border-line pt-6 text-xs text-dim">Built for MCP and <a href="https://agentskills.io/specification" className="underline underline-offset-4 hover:text-muted">Agent Skills</a>. <a href="/api/integrations" className="ml-3 underline underline-offset-4 hover:text-muted">Public directory ↗</a></footer>
   </div>;

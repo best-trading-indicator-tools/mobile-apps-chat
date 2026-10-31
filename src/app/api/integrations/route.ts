@@ -3,7 +3,7 @@ import { executeIntegrationTool, integrationCapabilities } from '@/lib/integrati
 import { listPersonas, SAUCE_MCP_URL } from '@/lib/integrations/catalog';
 import { allowedOrigin, integrationGuard, integrationHeaders } from '@/lib/integrations/http';
 import { smallJson } from '@/lib/small-json';
-import { countServerUsage } from '@/lib/usage-server';
+import { countServerUsage, countSponsorDelivery } from '@/lib/usage-server';
 
 export const maxDuration = 20;
 const callSchema = z.object({ tool: z.string().max(40), arguments: z.record(z.string(), z.unknown()).default({}) }).strict();
@@ -20,8 +20,10 @@ export async function POST(request: Request) {
   try {
     const call = callSchema.parse(await smallJson(request, 16_384));
     const result = await executeIntegrationTool(call.tool, call.arguments, request.signal);
+    const response = Response.json(result, { headers });
     countServerUsage(request, 'Integration Tool', { tool: call.tool, via: 'http' });
-    return Response.json(result, { headers });
+    countSponsorDelivery(request, call.tool, result, 'http');
+    return response;
   } catch (error) {
     const message = error instanceof z.ZodError ? 'Invalid arguments. See /connect for the tool schemas.'
       : error instanceof Error && /^(Unknown |Request is too large|Invalid request)/.test(error.message) ? error.message : 'Unable to read this request.';

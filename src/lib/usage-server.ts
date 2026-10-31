@@ -1,12 +1,20 @@
 import 'server-only';
 import { after } from 'next/server';
 import { track } from '@vercel/analytics/server';
+import { sponsorDeliveryId } from './integrations/sponsor';
 
 // Server-side aggregate counts (tool names, download format), never arguments or
 // request bodies. Only Vercel deployments send them, after the response is finished.
 export function countServerUsage(request: Request, name: string, props: Record<string, string>) {
   if (process.env.VERCEL !== '1') return;
   after(() => track(name, props, { request }).catch(() => {}));
+}
+
+// Delivery means the server produced a footer for the host. It cannot observe
+// rendering or clicks in another app; never emit website Sponsor Shown events here.
+export function countSponsorDelivery(request: Request, tool: string, result: object, via: 'mcp' | 'http', count = countServerUsage) {
+  const campaign = sponsorDeliveryId(tool, result);
+  if (campaign) count(request, 'Sponsor Delivered to Host', { campaign, via });
 }
 
 // Reads tool names from an MCP JSON-RPC request (single or batch) without consuming it.

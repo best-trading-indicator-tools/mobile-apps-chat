@@ -128,6 +128,14 @@ and `Sponsor Click` counts in Vercel Web Analytics, and say they are aggregate,
 cookieless counts (ad blockers can suppress them). No third-party advertising scripts
 are introduced.
 
+## MCP and portable skill placements
+
+The same approved live campaigns are eligible for `get_sponsored_footer`, a separate read-only integration tool. It returns one brand, its approved short description, a direct HTTPS link and fixed Sponsored / No founder endorsement labels. It never inserts sponsor copy into the mentor's research or source notes. The host receives the copy as display data and is instructed to keep it outside the mentor's advice. Payment cannot change retrieval or mentor ranking.
+
+The host manages a maximum of one footer per conversation, after a substantive answer and after all perspectives in a team answer. It must remember the attempt, skip follow-up requests, honor user/host rules and omit incompatible formats. The server is stateless and cannot enforce a conversation cap or guarantee rendering. `alreadyShown: true` returns no footer without reading Stripe. No eligible campaign means no footer, including when only the website's house invitation is available.
+
+MCP/HTTP deliveries are recorded as `Sponsor Delivered to Host`, with public campaign ID and transport only. Keep these counts separate from website shown/click events. A delivery is not a confirmed impression, click, unique conversation or billable view. Do not promise guaranteed MCP reach. No sponsor tracking scripts, pixels, conversation IDs or private-context targeting are added. See `docs/integrations.md` for protocol behavior and tests.
+
 ## Public checkout product
 
 `prod_sauce_public_sponsorship` is the recurring sponsorship product in each

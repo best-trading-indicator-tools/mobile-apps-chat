@@ -26,7 +26,7 @@ for (const mode of ['legacy', 'auto'] as const) {
     try {
       await client.connect(new StreamableHTTPClientTransport(new URL(url), { fetch: mcpFetch }));
       const tools = await client.listTools();
-      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['get_apple_section', 'get_capabilities', 'get_persona_context', 'get_review_guidance', 'list_personas', 'list_prompt_examples', 'search_sources']);
+      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['get_apple_section', 'get_capabilities', 'get_persona_context', 'get_review_guidance', 'get_sponsored_footer', 'list_personas', 'list_prompt_examples', 'search_sources']);
       assert.ok(tools.tools.every(t => t.annotations?.readOnlyHint && !t.annotations?.destructiveHint));
       const prompts = await client.callTool({ name: 'list_prompt_examples', arguments: { category: 'growth', threeMentorsOnly: true, limit: 2 } });
       assert.ok(!prompts.isError);
@@ -63,6 +63,9 @@ test('public catalog and filtered tools use the canonical roster without model c
     assert.equal(capabilities.personaCount, PERSONA_ROSTER.length);
     assert.deepEqual(capabilities.tools, integrationToolCatalog());
     assert.equal(capabilities.team.recommended, 3);
+    assert.equal(capabilities.sponsorship.tool, 'get_sponsored_footer');
+    assert.equal(capabilities.sponsorship.maximumPerConversation, 1);
+    assert.equal(capabilities.sponsorship.frequencyOwner, 'host');
     assert.equal(capabilities.promptExamples.tool, 'list_prompt_examples');
     const prompts = await (await apiPost(apiRequest('list_prompt_examples', { limit: 24 }))).json();
     assert.equal(prompts.total, capabilities.promptExamples.total);

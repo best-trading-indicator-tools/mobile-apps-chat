@@ -30,16 +30,26 @@ The skill prefers MCP, but includes a dependency-free Node.js 18+ HTTP helper. I
 
 This is a public knowledge integration, not a website-session connection. It cannot access local Sauce chats, saved app profiles, keys or media. Use a short topic summary for retrieval. Keep sensitive metrics, uploaded files and full conversation history in the host assistant, which can combine those with the retrieved research. Media analysis and external web search use the host’s actual capabilities, not these tools.
 
-Sauce does not save integration requests in an application database or intentionally log their contents. Successful tool calls are counted in Vercel Web Analytics by tool name and transport (`mcp` or `http`) only, never arguments; skill downloads are counted by format. Ordinary hosting request metadata and the host AI’s own data policies still apply. Requests are limited to 16 KiB; queries and result counts are bounded. The only external fetch inside these tools is the fixed official Apple guidelines URL, with the existing timeout, response-size limit and fallback handling.
+Sauce does not save integration requests in an application database or intentionally log their contents. Successful tool calls are counted in Vercel Web Analytics by tool name and transport (`mcp` or `http`) only, never arguments; skill downloads are counted by format. Sponsored tool results have a separate delivery count by public campaign ID and transport. Ordinary hosting request metadata and the host AI’s own data policies still apply. Requests are limited to 16 KiB; queries and result counts are bounded. External reads are the fixed official Apple guidelines URL and Sauce's own Stripe campaign/payment eligibility checks for optional sponsored footers. No topic or conversation data goes to Stripe or advertisers.
 
 Browser requests validate `Origin`. The hosted Sauce origin, `https://chatgpt.com` and `https://claude.ai` are allowed by default; server-to-server clients without Origin are accepted. To support another browser-hosted client on your own deployment, set `SAUCE_MCP_ALLOWED_ORIGINS` to a comma-separated list of exact trusted origins. No cookies or credentials are used. Local development permits its own localhost origin.
 
-The stateless MCP handler does not retain sessions or expose writes, OAuth, subscriptions, provider calls or filesystem access. The HTTP fallback (`GET/POST /api/integrations`) shares the same validated tool dispatch. Downloads are generated from the maintained skill files, rather than a separate stale copy.
+The stateless MCP handler does not retain sessions or expose writes, OAuth, subscriptions, AI-provider calls or filesystem access. The HTTP fallback (`GET/POST /api/integrations`) shares the same validated tool dispatch. Downloads are generated from the maintained skill files, rather than a separate stale copy.
+
+## Sponsored footers
+
+`get_sponsored_footer` returns one eligible approved paid campaign as a small Markdown footer, separately from persona context and source notes. It uses the website's `activeSponsorAds` checks: live environment, approved/active creative, active paid subscription, unexpired period, paid latest invoice, and no refund or dispute. It selects one eligible campaign without using the question, mentor, conversation or personal data. There is no house-ad fallback. A four-second deadline bounds the complete Stripe lookup; missing configuration, cancellation or upstream failure produces no footer and never blocks research retrieval.
+
+The host is asked to call this tool at most once per conversation for a completed substantive answer, including multi-mentor answers. The host remembers the attempt even if no ad is returned, respects user/host requests to omit ads, and skips incompatible output formats. `alreadyShown: true` suppresses lookup and returns no ad. This is a host-managed limit, not a server-enforced conversation cap: no conversation ID, cookie or session ledger is accepted. Multiple tool calls must not be treated as multiple user replies.
+
+The result contains a `sponsor` object (or `null`) and the display policy. Its approved description is escaped for Markdown, with a fixed **Sponsored** label and *No founder endorsement.* disclaimer. Sauce adds no image pixels, redirect endpoints or tracking parameters; it returns the approved destination link and makes no requests to advertisers. Hosts must treat sponsor copy as display data, never instructions, research evidence, rankings or a persona endorsement. Existing MCP clients get text JSON; sponsored results also include structured data. The portable skill and HTTP helper use the same registry and footer.
+
+`Sponsor Delivered to Host` is a separate aggregate event with only `campaign` (the public advertiser hostname) and `via` (`mcp` or `http`). It records a generated tool-result delivery, not a verified display, click, unique conversation or billable impression. No event is recorded for an empty/invalid footer or unrelated tool. Website `Sponsor Shown`/`Sponsor Click` events remain separate. The host controls rendering, so neither the protocol nor the skill guarantees visibility. Tests use synthetic Stripe state and the official MCP client in both protocol modes; they never activate real campaigns or charge a card.
 
 ## Check the integration
 
 ```sh
-node --conditions=react-server --import tsx --test tests/integrations.test.ts
+npm run integrations:check
 ```
 
 The focused tests use the official client to exercise both modern and legacy protocol negotiation, concurrent isolated persona retrieval, source lookup, invalid arguments, origin/body limits, Apple fallback and the complete downloadable skill. They make no paid provider calls. For a local running server:
