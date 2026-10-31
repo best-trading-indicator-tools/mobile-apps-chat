@@ -48,6 +48,18 @@ test('Fish free-model synthesis pins the endpoint, carries only a header key, an
   } finally { globalThis.fetch = original; }
 });
 
+test('speech requests carry the chosen voice speed and refuse speeds Fish does not support', async () => {
+  const original = globalThis.fetch; const bodies: Record<string, unknown>[] = [];
+  globalThis.fetch = async (_url, init) => { bodies.push(JSON.parse(String(init?.body))); return new Response(new Uint8Array([0, 0])); };
+  try {
+    assert.equal((await speak(request({ voice: { id: 'voice123' }, model: 's2.1-pro-free', text: 'Slower please.', speed: 0.75 }))).status, 200);
+    assert.equal((await speak(request({ voice: { id: 'voice123' }, model: 's2.1-pro-free', text: 'Normal pace.', speed: 1 }))).status, 200);
+    assert.deepEqual(bodies[0].prosody, { speed: 0.75 }); assert.equal(bodies[1].prosody, undefined);
+    for (const speed of [0.4, 2.5, 'fast']) assert.equal((await speak(request({ voice: { id: 'voice123' }, model: 's2.1-pro-free', text: 'Hi.', speed }))).status, 400);
+    assert.equal(bodies.length, 2);
+  } finally { globalThis.fetch = original; }
+});
+
 test('instant cloning sends actual reference bytes via MessagePack, without creating a model', async () => {
   const original = globalThis.fetch; let calls = 0;
   globalThis.fetch = async (url, init) => {

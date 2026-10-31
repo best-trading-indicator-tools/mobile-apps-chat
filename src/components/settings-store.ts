@@ -4,7 +4,7 @@ import { useSyncExternalStore } from "react";
 
 import { isProvider, type ProviderId } from "@/lib/provider-catalog";
 import { isSearchProvider, webMode, type SearchProvider, type WebMode } from '@/lib/web-lookup';
-import { isFishModel, isVoiceId, type FishModel, type MentorVoice } from '@/lib/voice';
+import { isFishModel, isVoiceId, isVoiceSpeed, type FishModel, type MentorVoice } from '@/lib/voice';
 export { PROVIDERS as PROVIDER_INFO, type ProviderId } from "@/lib/provider-catalog";
 
 export type Settings = {
@@ -18,6 +18,7 @@ export type Settings = {
   searchAccess?: Partial<Record<ProviderId, string>>;
   fishKey?: string;
   fishModel?: FishModel;
+  voiceSpeed?: number;
   callTranscription?: 'local' | 'fish';
   mentorVoices?: Record<string, MentorVoice>;
 };
@@ -44,7 +45,7 @@ export function loadSettings(): Settings {
     loaded = { ...EMPTY, provider: stored.provider ?? null, models: stored.models ?? {}, model: stored.model ?? {}, keys: {},
       webMode: webMode(stored.webMode), searchProvider: isSearchProvider(stored.searchProvider) ? stored.searchProvider : 'auto', hybridSearch: stored.hybridSearch !== false,
       callTranscription: stored.callTranscription === 'local' ? 'local' : 'fish',
-      fishModel: isFishModel(stored.fishModel) ? stored.fishModel : 's2.1-pro-free', mentorVoices: cleanVoices(stored.mentorVoices) };
+      fishModel: isFishModel(stored.fishModel) ? stored.fishModel : 's2.1-pro-free', voiceSpeed: isVoiceSpeed(stored.voiceSpeed) ? stored.voiceSpeed : 1, mentorVoices: cleanVoices(stored.mentorVoices) };
     localStorage.setItem(STORAGE_KEY, preferences(loaded));
   } catch {
     loaded = EMPTY;
@@ -91,7 +92,7 @@ function preferences(settings: Settings): string {
   // An allowlist keeps any future credential-bearing state out of persisted preferences.
   return JSON.stringify({ provider: settings.provider, models: settings.models, model: settings.model,
     webMode: settings.webMode, searchProvider: settings.searchProvider, hybridSearch: settings.hybridSearch,
-    callTranscription: settings.callTranscription, fishModel: settings.fishModel, mentorVoices: cleanVoices(settings.mentorVoices), keys: {}, searchAccess: {} });
+    callTranscription: settings.callTranscription, fishModel: settings.fishModel, voiceSpeed: settings.voiceSpeed, mentorVoices: cleanVoices(settings.mentorVoices), keys: {}, searchAccess: {} });
 }
 
 export function writeSettings(next: Settings) {

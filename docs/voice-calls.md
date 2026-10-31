@@ -55,6 +55,10 @@ Calls use a dedicated short spoken delivery prompt without the written-response 
 
 The call distinguishes local transcription, AI response preparation and waiting for Fish Audio. A local timing disclosure measures end-of-utterance to first scheduled audio, split into recognition, AI-to-first-spoken-phrase (including any request preparation), and Fish synthesis. These timings are not sent to analytics and contain no credentials or transcript. They exclude the speech-end silence window and do not claim a latency guarantee for Fish’s free tier.
 
+## Mode and voice speed during a call
+
+The call bar has a Mode picker (the same modes as the chat, kept in sync with it) and a Voice speed picker (0.75× to 1.5×). Speed is saved in this browser's preferences and sent to Fish as `prosody.speed`, which changes pace without changing pitch; normal speed sends nothing. Both apply from the next reply: a reply already being written or spoken keeps its mode and pace, and the call says so. Captions learn a separate speaking rate for each speed. MCP and the portable skill do not run voice calls, so speed has no MCP equivalent.
+
 ## Group-call validation
 
 Routing, sticky follow-ups, sequential voice selection, shared history, whole-team interruption and per-reply cost IDs are covered by the voice test suite. The group uses one ASR connection; each spoken reply owns its own TTS connection/reference. Setup estimates a single response and a whole-team round separately. Generated voice similarity is not guaranteed by these protocol tests.

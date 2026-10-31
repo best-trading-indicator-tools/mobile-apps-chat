@@ -456,7 +456,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   return (
     <>
       {/* Conversation */}
-      {callOpen && <VoiceCallDialog founder={founder} roster={roster} participants={guests} mode={mode} history={messages} appProfile={appProfile} onAppChange={setAppProfileId} onPeopleChange={people => {
+      {callOpen && <VoiceCallDialog founder={founder} roster={roster} participants={guests} mode={mode} history={messages} appProfile={appProfile} onAppChange={setAppProfileId} onModeChange={setMode} onPeopleChange={people => {
         setMentorSlugs(people.filter(person => person.slug !== founder.slug).map(person => person.slug));
         setInput(current => guests.filter(person => !people.some(p => p.slug === person.slug)).reduce((text, person) => removeMention(text, person), current));
         setMentionDismissed(true);

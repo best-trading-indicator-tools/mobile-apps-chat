@@ -58,6 +58,25 @@ test('TTS streams several text chunks through one explicitly free model connecti
     assert.equal(f.client.sent.at(-1)?.event, 'audio');
   } finally { f.close(); }
 });
+test('a chosen voice speed reaches Fish as prosody, and out-of-range speeds are refused', async () => {
+  const f = fixture();
+  try {
+    f.client.receive({ type: 'connect', mode: 'tts', key: 'synthetic-key', model: 's2.1-pro-free', voice: { id: 'voice-id', kind: 'model' }, speed: 1.3 });
+    await tick(); f.fish.emit('open');
+    assert.deepEqual((f.fish.sent[0].request as Record<string, unknown>).prosody, { speed: 1.3 });
+  } finally { f.close(); }
+  const normal = fixture();
+  try {
+    normal.client.receive({ type: 'connect', mode: 'tts', key: 'synthetic-key', model: 's2.1-pro-free', voice: { id: 'voice-id', kind: 'model' } });
+    await tick(); normal.fish.emit('open');
+    assert.equal((normal.fish.sent[0].request as Record<string, unknown>).prosody, undefined);
+  } finally { normal.close(); }
+  for (const speed of [0.2, 3, '1.2']) {
+    const bad = fixture();
+    bad.client.receive({ type: 'connect', mode: 'tts', key: 'synthetic-key', model: 's2.1-pro-free', voice: { id: 'voice-id' }, speed });
+    await tick(); assert.equal(bad.calls.length, 0); bad.close();
+  }
+});
 test('invalid models cannot silently fall back to paid speech, and failures never echo upstream secrets', async () => {
   const bad = fixture();
   bad.client.receive({ type: 'connect', mode: 'tts', key: 'private', model: 'typo-free', voice: { id: 'voice-id' } });

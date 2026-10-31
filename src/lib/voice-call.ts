@@ -171,6 +171,9 @@ export class MentorCall {
     await (paused ? this.output.suspend() : this.output.resume());
   }
   setAppProfile(profile?: AppProfile) { this.options.appProfile = profile; }
+  /** Mode and voice speed apply from the next reply. */
+  setMode(mode: ModeId) { this.options.mode = mode; }
+  setSpeed(speed: number) { this.options.settings = { ...this.options.settings, voiceSpeed: speed }; }
   setParticipants(participants: Founder[]) {
     this.people = [this.options.founder, ...participants].filter((person, index, all) => all.findIndex(p => p.slug === person.slug) === index).slice(0, 8);
     if (!this.people.some(person => person.slug === this.focused)) {
@@ -340,12 +343,14 @@ export class MentorCall {
   private async reply(slug: string, participants: string[], connection: NonNullable<ReturnType<typeof activeConnection>>, controller: AbortController, epoch: number, recognitionMs: number, turnStarted: number) {
     // Match the reference to the language the mentor is about to answer in.
     const lastUser = this.history.findLast(message => message.role === 'user')?.content || '';
-    const voice = callVoiceFor(slug, this.options.settings.mentorVoices, lastUser), rateKey = voice.language ? `${voice.id}:${voice.language}` : voice.id;
+    const voice = callVoiceFor(slug, this.options.settings.mentorVoices, lastUser), voiceKey = voice.language ? `${voice.id}:${voice.language}` : voice.id;
+    // A reply keeps one pace; a new speed starts with the next reply. Captions learn each pace separately.
+    const speed = this.options.settings.voiceSpeed ?? 1, rateKey = speed === 1 ? voiceKey : `${voiceKey}@${speed}`;
     this.player = new VoicePlayer(this.output); const player = this.player;
     const history = this.history.slice(), index = history.length;
     this.history.push({ role: 'assistant', personaSlug: slug, content: '', mode: this.options.mode, replyStatus: 'pending' });
     this.options.onSpeaker?.(slug); this.publish(); this.state('thinking');
-    const spoken: SpokenReply = { index, text: '', buffers: [], ends: [], pauses: [], complete: false, rate: this.speechRates.get(rateKey) ?? DEFAULT_CHARS_PER_SECOND };
+    const spoken: SpokenReply = { index, text: '', buffers: [], ends: [], pauses: [], complete: false, rate: this.speechRates.get(rateKey) ?? (this.speechRates.get(voiceKey) ?? DEFAULT_CHARS_PER_SECOND) * speed };
     this.spoken = spoken; this.options.onSpoken?.(spoken);
     let quietSince: number | undefined, audioEnd: number | undefined;
     const scheduled = (start: number, duration: number, samples: Float32Array) => {
@@ -377,7 +382,7 @@ export class MentorCall {
     let liveSpeaker: StreamingSpeaker | undefined, livePlayback: Promise<void> | undefined;
     if (this.streaming) {
       // Open the voice connection while the LLM works; the first phrase can leave immediately.
-      liveSpeaker = new StreamingSpeaker(this.options.settings.fishKey!, this.options.settings.fishModel || 's2.1-pro-free', voice, controller.signal, this.options.onUsage);
+      liveSpeaker = new StreamingSpeaker(this.options.settings.fishKey!, this.options.settings.fishModel || 's2.1-pro-free', voice, speed, controller.signal, this.options.onUsage);
       livePlayback = player.play(liveSpeaker.response, controller.signal, speak, scheduled).catch(error => { if (!controller.signal.aborted) { voiceError = error; player.stop(); } });
     }
     const enqueue = (chunk: string) => {
@@ -400,7 +405,7 @@ export class MentorCall {
         this.options.onUsage(new TextEncoder().encode(chunk).length);
         const response = await fetch('/api/voice/speak', { method: 'POST', signal: controller.signal,
           headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${this.options.settings.fishKey}` },
-          body: JSON.stringify({ text: chunk, voice, model: this.options.settings.fishModel || 's2.1-pro-free' }) });
+          body: JSON.stringify({ text: chunk, voice, model: this.options.settings.fishModel || 's2.1-pro-free', ...(speed !== 1 ? { speed } : {}) }) });
         if (!response.ok) { const data = await response.json().catch(() => ({})); throw new Error(data.error || 'The spoken reply could not be generated.'); }
         return response;
       }).then(response => ({ response, error: undefined }), error => ({ response: null, error }));

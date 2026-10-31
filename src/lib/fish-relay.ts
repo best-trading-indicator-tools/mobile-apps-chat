@@ -2,7 +2,7 @@ import 'server-only';
 import WebSocket from 'ws';
 import { decode, encode } from '@msgpack/msgpack';
 import { fishReference } from './fish-reference';
-import { isFishModel } from './voice';
+import { fishProsody, isFishModel, isVoiceSpeed } from './voice';
 
 export const RELAY_MAX_BYTES = 1_500_000;
 // Leave enough time to close Fish cleanly before the hosting function expires.
@@ -46,7 +46,7 @@ export function fishRelay(client: Socket, dial: Dial = (url, options) => new Web
         if (message.type !== 'connect' || !['asr', 'tts'].includes(String(message.mode)) || typeof message.key !== 'string' || !message.key.trim() || message.key.length > 512 || /[\r\n]/.test(message.key)) throw new Error();
         mode = message.mode as 'asr' | 'tts';
         if (mode === 'tts') { clearTimeout(deadline); deadline = setTimeout(() => fail('Fish took too long to finish this reply. Try again.'), 90_000); }
-        if (mode === 'tts' && !isFishModel(message.model)) throw new Error();
+        if (mode === 'tts' && (!isFishModel(message.model) || (message.speed !== undefined && !isVoiceSpeed(message.speed)))) throw new Error();
         if (mode === 'asr' && ![8000, 12000, 16000, 22050, 24000, 32000, 44100, 48000].includes(Number(message.sampleRate))) throw new Error();
         const reference = mode === 'tts' ? await fishReference(message.voice) : undefined;
         if (closed) return;
@@ -61,7 +61,7 @@ export function fishRelay(client: Socket, dial: Dial = (url, options) => new Web
             send({ type: 'billing_started' });
             upstream!.send(pack({ type: 'config', audio: { format: 'pcm_s16le', sample_rate: message.sampleRate, channels: 1 }, turn_detection: { mode: 'auto', eager: true }, results: { drafts: true, diarize: false, tag_audio_events: false } }));
           } else {
-            upstream!.send(pack({ event: 'start', request: { text: '', ...reference, format: 'pcm', sample_rate: 24000, latency: 'balanced', normalize: true, chunk_length: 200 } }));
+            upstream!.send(pack({ event: 'start', request: { text: '', ...reference, format: 'pcm', sample_rate: 24000, latency: 'balanced', normalize: true, chunk_length: 200, ...fishProsody(message.speed) } }));
             ready = true; clearTimeout(handshake); send({ type: 'ready' });
           }
         });

@@ -92,9 +92,9 @@ export class StreamingSpeaker {
   private complete = false;
   private error?: Error;
   private abort: () => void;
-  constructor(key: string, model: FishModel, voice: MentorVoice, private signal: AbortSignal, private onUsage: (bytes: number) => void) {
+  constructor(key: string, model: FishModel, voice: MentorVoice, speed: number, private signal: AbortSignal, private onUsage: (bytes: number) => void) {
     this.response = new Response(new ReadableStream<Uint8Array>({ start: controller => { this.output = controller; }, cancel: () => this.close() }));
-    this.socket = new FishSocket({ mode: 'tts', key, model, voice }, event => {
+    this.socket = new FishSocket({ mode: 'tts', key, model, voice, ...(speed !== 1 ? { speed } : {}) }, event => {
       if (event.event === 'audio' && event.audio instanceof Uint8Array) this.output.enqueue(event.audio);
       if (event.event === 'finish') { this.complete = true; this.output.close(); this.socket.close(); }
     }, error => { this.error = error; if (!this.complete) { this.complete = true; this.output.error(error); } });

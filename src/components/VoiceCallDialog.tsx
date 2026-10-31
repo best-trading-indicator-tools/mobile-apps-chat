@@ -2,15 +2,15 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Founder } from '@/lib/founders';
 import type { HistoryMessage } from '@/lib/chat-history';
-import type { ModeId } from '@/lib/modes';
+import { MODES, type ModeId } from '@/lib/modes';
 import type { AppProfile } from '@/lib/app-profile';
 import { Avatar } from './Avatar';
-import { activeConnection, useSettings } from './settings-store';
+import { activeConnection, useSettings, writeSettings } from './settings-store';
 import { FishVoiceSetup } from './FishVoiceSetup';
 import { captionChars, MentorCall, type CallState, type CallTiming, type SpokenReply } from '@/lib/voice-call';
 import { trapDialogFocus } from './dialog-focus';
 import { CallIcon } from './CallIcon';
-import { spokenText } from '@/lib/voice';
+import { spokenText, VOICE_SPEEDS } from '@/lib/voice';
 import { FISH_VOICE_INFO } from '@/lib/voice-info';
 import { asrCost, fishSpeechCost, sumCosts, costLabel, type CallReplyCost } from '@/lib/voice-cost';
 import { mentorVoiceFor } from '@/lib/prepared-voices';
@@ -20,9 +20,9 @@ import { CallWorkspaceDialog, type CallWorkspaceTab } from './CallWorkspaceDialo
 import './voice-call.css';
 
 const labels: Record<CallState, string> = { connecting: 'Preparing the call', listening: 'Listening to you', hearing: 'You’re speaking', transcribing: 'Transcribing on your device', thinking: 'Preparing a reply', synthesizing: 'Waiting for Fish Audio', speaking: 'Speaking', ended: 'Call ended' };
-export function VoiceCallDialog({ founder, roster, participants, mode, history, appProfile, onAppChange, onPeopleChange, onMessages, onClose }: {
+export function VoiceCallDialog({ founder, roster, participants, mode, history, appProfile, onAppChange, onPeopleChange, onModeChange, onMessages, onClose }: {
   founder: Founder; roster: Founder[]; participants?: Founder[]; mode: ModeId; history: HistoryMessage[]; appProfile?: AppProfile;
-  onAppChange: (id: string | null) => void; onPeopleChange: (people: Founder[]) => void;
+  onAppChange: (id: string | null) => void; onPeopleChange: (people: Founder[]) => void; onModeChange: (mode: ModeId) => void;
   onMessages: (messages: HistoryMessage[]) => void; onClose: () => void;
 }) {
   const people = useMemo(() => [founder, ...(participants || [])].filter((person, index, all) => all.findIndex(p => p.slug === person.slug) === index).slice(0, 8), [founder, participants]);
@@ -39,6 +39,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   const [error, setError] = useState(''), [level, setLevel] = useState(0), [seconds, setSeconds] = useState(0), [bytes, setBytes] = useState(0);
   const [text, setText] = useState(''), [messages, setMessages] = useState(history);
   const [workspace, setWorkspace] = useState<CallWorkspaceTab | null>(null);
+  const [nextReplyNote, setNextReplyNote] = useState(false), speed = settings.voiceSpeed ?? 1;
   const [spoken, setSpoken] = useState<SpokenReply | null>(null), [revealed, setRevealed] = useState(0);
   const caption = useRef<HTMLDivElement>(null), followCaption = useRef(true);
   const mutedBeforeControls = useRef(false), pauseOperation = useRef<Promise<void>>(Promise.resolve());
@@ -49,6 +50,8 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   useEffect(() => { change.current = onMessages; }, [onMessages]);
   useEffect(() => { session.current?.setAppProfile(appProfile); }, [appProfile]);
   useEffect(() => { session.current?.setParticipants(people); }, [people]);
+  useEffect(() => { session.current?.setMode(mode); }, [mode]);
+  useEffect(() => { session.current?.setSpeed(speed); }, [speed]);
   const active = state !== 'idle' && state !== 'ended', connected = active && state !== 'connecting';
   useEffect(() => {
     const element = dialog.current, overflow = document.body.style.overflow;
@@ -82,7 +85,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
     setCallHistoryStart(messages.length);
     setError(''); setSetup(false); setFocusedSlug(founder.slug); setSpeakingSlug(null); setMuted(false); setPaused(false); setBytes(0); setSeconds(0); setTiming(undefined); started.current = 0;
     const call = new MentorCall({ founder, participants: people, mode, settings, history: messages, appProfile,
-      onState: (next, message) => { setState(next); setDetail(message || ''); if (next === 'listening' && !started.current) started.current = Date.now(); },
+      onState: (next, message) => { setState(next); setDetail(message || ''); if (next === 'listening') { setNextReplyNote(false); if (!started.current) started.current = Date.now(); } },
       onDraft: setDraft, onSpeaker: setSpeakingSlug, onSpoken: reply => { followCaption.current = true; setRevealed(0); setSpoken(reply); }, onPaused: setPaused, onFocus: setFocusedSlug, onRecipientUsed: () => setRecipient('auto'),
       onCost: (id, cost) => setReplyCosts(previous => ({ ...previous, [id]: cost })),
       onAsrBilling: active => {
@@ -96,6 +99,9 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
     session.current = call; call.setRecipient(recipient); void call.start();
   }
   function chooseRecipient(next: CallRecipient) { setRecipient(next); session.current?.setRecipient(next); }
+  // A reply already being written or spoken keeps its mode and pace.
+  function chooseMode(next: ModeId) { onModeChange(next); if (replying) setNextReplyNote(true); }
+  function chooseSpeed(next: number) { writeSettings({ ...settings, voiceSpeed: next }); if (replying) setNextReplyNote(true); }
   function openWorkspace(tab: CallWorkspaceTab) {
     if (state === 'connecting') return;
     controlsEpoch.current++;
@@ -149,6 +155,13 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
     <div className="flex shrink-0 flex-wrap items-center gap-2 px-5 pb-4 sm:px-8" aria-label="Call workspace">
       <button type="button" onClick={() => openWorkspace('app')} disabled={state === 'connecting'} className="flex min-h-10 min-w-0 max-w-full flex-1 items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-300 hover:bg-[#222225] disabled:opacity-40 sm:flex-none"><CallIcon name="app" size={16} /><span className="min-w-0 text-left"><span className="block">App context</span><span className="block truncate text-[10px] text-zinc-500 sm:hidden">{appProfile?.name || 'None selected'}</span></span><span className="hidden max-w-40 truncate text-zinc-500 sm:inline">{appProfile?.name || 'None selected'}</span></button>
       <button type="button" onClick={() => openWorkspace('mentors')} disabled={state === 'connecting'} className="flex min-h-10 items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-300 hover:bg-[#222225] disabled:opacity-40"><CallIcon name="invite" size={16} />Invite mentors<span className="text-zinc-500">{people.length}/8</span></button>
+      <label title={MODES.find(m => m.id === mode)?.blurb} className="flex min-h-10 cursor-pointer items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] pl-3 pr-2 text-xs text-zinc-500 focus-within:border-zinc-500 hover:bg-[#222225]">Mode
+        <select aria-label="Call mode" value={mode} onChange={event => chooseMode(event.target.value as ModeId)} className="cursor-pointer bg-[#151517] py-2 text-zinc-300 outline-none">{MODES.map(m => <option key={m.id} value={m.id}>{m.emoji} {m.label}</option>)}</select>
+      </label>
+      <label title="How fast the mentor speaks" className="flex min-h-10 cursor-pointer items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] pl-3 pr-2 text-xs text-zinc-500 focus-within:border-zinc-500 hover:bg-[#222225]">Voice speed
+        <select aria-label="Voice speed" value={speed} onChange={event => chooseSpeed(Number(event.target.value))} className="cursor-pointer bg-[#151517] py-2 text-zinc-300 outline-none">{VOICE_SPEEDS.map(value => <option key={value} value={value}>{value === 1 ? '1× normal' : `${value}×`}</option>)}</select>
+      </label>
+      {nextReplyNote && <p role="status" className="w-full text-[11px] text-zinc-500">Changes apply from the next reply.</p>}
     </div>
     <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
       <main className={`${setup ? 'hidden' : 'flex'} min-h-0 min-w-0 flex-1 flex-col`}>
