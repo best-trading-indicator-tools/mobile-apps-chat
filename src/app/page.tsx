@@ -149,11 +149,11 @@ export default function Home() {
             </h2>
           </div>
           <p id="demo-description" className="max-w-md text-sm leading-relaxed text-muted sm:text-base">
-            Invite Matt Epstein and Zach from Cal AI into Marc Lou’s chat, then ask all three AI personas one question. A prepared example with sourced advice, diagrams, images and video.
+            One pet-app idea. Marc Lou roasts it, Zach from Cal AI finds the distribution angles, and Matt Epstein builds the investor story and launch plan. Three AI mentors in one chat.
           </p>
         </div>
         <DemoVideo />
-        <p className="mt-4 text-center text-xs text-muted">Marc Lou · Matt Epstein · Zach from Cal AI</p>
+        <p className="mt-4 text-center text-xs text-muted">Scripted demo using researched AI personas. Selected excerpts from detailed replies.</p>
       </section>
 
       {/* Leaderboard */}
