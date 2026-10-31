@@ -18,8 +18,19 @@ export type CallState = 'connecting' | 'listening' | 'hearing' | 'transcribing' 
 export type CallTiming = { recognitionMs: number; replyMs: number; speechMs: number; totalMs: number };
 /** The text sent to the voice and when its audio plays, so captions can follow the speech. */
 export type SpokenReply = { index: number; text: string; buffers: { start: number; duration: number }[]; complete: boolean; stoppedAt?: number; rate: number };
-// Typical speech rate until a mentor's first reply teaches the real one.
-const DEFAULT_CHARS_PER_SECOND = 14;
+// Typical synthesized speech rate until a voice's first reply teaches the real one.
+const DEFAULT_CHARS_PER_SECOND = 17;
+// Measured rates per voice, so captions keep pace from the first reply of later calls.
+const SPEECH_RATES_KEY = 'sauce.voice-rates.v1';
+function loadSpeechRates() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(SPEECH_RATES_KEY) || '{}');
+    return new Map(Object.entries(saved).filter((entry): entry is [string, number] => typeof entry[1] === 'number' && entry[1] > 5 && entry[1] < 40).slice(-200));
+  } catch { return new Map<string, number>(); }
+}
+function saveSpeechRates(rates: Map<string, number>) {
+  try { localStorage.setItem(SPEECH_RATES_KEY, JSON.stringify(Object.fromEntries([...rates].slice(-200)))); } catch { /* Captions fall back to the default rate. */ }
+}
 // A call hidden behind other windows keeps going; an abandoned background call does not.
 const HIDDEN_CALL_LIMIT_MS = 10 * 60_000;
 type VadModule = { MicVAD: typeof MicVADType };
@@ -56,11 +67,15 @@ type Options = {
   onFocus?: (slug: string) => void;
   onRecipientUsed?: () => void;
   onSpoken?: (reply: SpokenReply) => void;
+  onPaused?: (paused: boolean) => void;
 };
 
 /** One session owns every microphone track, worker, request and playback source. */
 export class MentorCall {
   private context: AudioContext;
+  // Mentor speech plays on its own context so pausing it never stops the microphone.
+  private output: AudioContext;
+  private paused = false;
   private people: Founder[];
   private focused: string;
   private recipient: CallRecipient = 'auto';
@@ -84,7 +99,7 @@ export class MentorCall {
   private preparation = new AbortController();
   private preparedApp?: { profile: AppProfile; context: Awaited<ReturnType<typeof prepareAppContext>> };
   private spoken?: SpokenReply;
-  private speechRates = new Map<string, number>();
+  private speechRates = loadSpeechRates();
   private hiddenTimer?: ReturnType<typeof setTimeout>;
   private onHide = () => {
     clearTimeout(this.hiddenTimer);
@@ -98,10 +113,18 @@ export class MentorCall {
     this.focused = options.founder.slug;
     this.context = new AudioContext();
     void this.context.resume().catch(() => {});
+    this.output = new AudioContext();
+    void this.output.resume().catch(() => {});
     this.history = options.history.slice();
   }
   setRecipient(recipient: CallRecipient) { this.recipient = recipient; }
-  audioTime() { return this.context.currentTime; }
+  audioTime() { return this.output.currentTime; }
+  /** Freezes the mentor's voice where it is; resuming continues from the same word. */
+  async setPaused(paused: boolean) {
+    if (this.ended || paused === this.paused) return;
+    this.paused = paused; this.options.onPaused?.(paused);
+    await (paused ? this.output.suspend() : this.output.resume());
+  }
   setAppProfile(profile?: AppProfile) { this.options.appProfile = profile; }
   setParticipants(participants: Founder[]) {
     this.people = [this.options.founder, ...participants].filter((person, index, all) => all.findIndex(p => p.slug === person.slug) === index).slice(0, 8);
@@ -209,7 +232,9 @@ export class MentorCall {
     else await this.vad!.start();
   }
   interrupt() {
-    if (this.spoken && this.spoken.stoppedAt === undefined) this.spoken.stoppedAt = this.context.currentTime;
+    if (this.spoken && this.spoken.stoppedAt === undefined) this.spoken.stoppedAt = this.output.currentTime;
+    // Cutting in clears a pause so the next reply is heard.
+    if (this.paused) { this.paused = false; this.options.onPaused?.(false); void this.output.resume().catch(() => {}); }
     this.streaming?.speaking(false);
     this.epoch++; this.controller?.abort(); this.player?.stop(); this.player = undefined;
     const last = this.history.at(-1);
@@ -268,11 +293,11 @@ export class MentorCall {
   }
   private async reply(slug: string, participants: string[], connection: NonNullable<ReturnType<typeof activeConnection>>, controller: AbortController, epoch: number, recognitionMs: number, turnStarted: number) {
     const voice = mentorVoiceFor(slug, this.options.settings.mentorVoices)!;
-    this.player = new VoicePlayer(this.context); const player = this.player;
+    this.player = new VoicePlayer(this.output); const player = this.player;
     const history = this.history.slice(), index = history.length;
     this.history.push({ role: 'assistant', personaSlug: slug, content: '', mode: this.options.mode, replyStatus: 'pending' });
     this.options.onSpeaker?.(slug); this.publish(); this.state('thinking');
-    const spoken: SpokenReply = { index, text: '', buffers: [], complete: false, rate: this.speechRates.get(slug) ?? DEFAULT_CHARS_PER_SECOND };
+    const spoken: SpokenReply = { index, text: '', buffers: [], complete: false, rate: this.speechRates.get(voice.id) ?? DEFAULT_CHARS_PER_SECOND };
     this.spoken = spoken; this.options.onSpoken?.(spoken);
     const scheduled = (start: number, duration: number) => { spoken.buffers.push({ start, duration }); };
     const costId = crypto.randomUUID();
@@ -340,7 +365,10 @@ export class MentorCall {
         // Every phrase's audio is scheduled, so the exact speaking rate is known.
         spoken.complete = true;
         const seconds = spoken.buffers.reduce((sum, buffer) => sum + buffer.duration, 0);
-        if (seconds > 1 && spoken.text.length) this.speechRates.set(slug, spoken.text.length / seconds);
+        if (seconds > 1 && spoken.text.length) {
+          const measured = spoken.text.length / seconds, previous = this.speechRates.get(voice.id);
+          this.speechRates.set(voice.id, previous ? (previous + measured) / 2 : measured); saveSpeechRates(this.speechRates);
+        }
       }
       await player.drain(controller.signal);
       if (voiceError) throw voiceError;
@@ -359,7 +387,7 @@ export class MentorCall {
     this.ended = true; this.interrupt(); this.preparation.abort(); clearTimeout(this.speechTimer); clearTimeout(this.hiddenTimer);
     document.removeEventListener('visibilitychange', this.onHide); window.removeEventListener('pagehide', this.onHidePage);
     this.stream?.getTracks().forEach(track => track.stop()); this.transcriber?.dispose(); this.streaming?.dispose(); this.options.onDraft?.('');
-    const close = () => { void this.context.close().catch(() => {}); };
+    const close = () => { void this.context.close().catch(() => {}); void this.output.close().catch(() => {}); };
     if (this.vad) void this.vad.destroy().catch(() => {}).finally(close); else close();
     this.options.onLevel(0); this.state('ended');
   }

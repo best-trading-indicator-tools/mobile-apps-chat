@@ -13,9 +13,13 @@ export const CALL_DELIVERY = `VOICE CALL DELIVERY: This is a clearly labeled AI 
 /** Keep markup and hidden follow-up payloads out of synthesized speech. */
 export function spokenText(text: string): string {
   return text.replace(/<followups>[\s\S]*$/gi, '').replace(/```[\s\S]*?(?:```|$)/g, '')
-    .replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    // Citations are for reading, not listening: drop "([source](…))" groups and bare citation links.
+    .replace(/\s*\((?:\s*\[[^\]]*\]\([^)]*\)\s*[,;]?)+\s*\)/g, '')
+    .replace(/\s*\[(?:sources?|src|ref|reference|link|here|\d{1,3})\]\([^)]*\)/gi, '')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
     .replace(/https?:\/\/\S+/g, '').replace(/<[^>]*>/g, '').replace(/[*_`#|]/g, '')
-    .replace(/^\s*[-•]\s+/gm, '').replace(/\s+/g, ' ').trim();
+    .replace(/^\s*[-•]\s+/gm, '').replace(/\s+/g, ' ').replace(/\s+([.,;:!?])/g, '$1').trim();
 }
 
 /** Only release complete sentences; retain incomplete markdown and decimal numbers. */

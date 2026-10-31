@@ -9,7 +9,7 @@ import { cleanListing, emptyAppProfile } from '../src/lib/app-profile';
 function environment(delayedMic = false) {
   const names = ['window', 'document', 'navigator', 'AudioContext', 'AudioWorkletNode', 'WebSocket', 'Worker'] as const;
   const descriptors = names.map(name => [name, Object.getOwnPropertyDescriptor(globalThis, name)] as const);
-  const state = { stopped: 0, destroyed: 0, closed: 0, terminated: 0, sourceStops: 0, starts: 0 };
+  const state = { stopped: 0, destroyed: 0, closed: 0, terminated: 0, sourceStops: 0, starts: 0, suspends: 0 };
   const track = { enabled: true, stop() { state.stopped++; }, addEventListener() {} };
   const stream = { getTracks: () => [track], getAudioTracks: () => [track] };
   let release = () => {};
@@ -32,13 +32,14 @@ function environment(delayedMic = false) {
     close() { this.readyState = 3; this.onclose?.(); }
   }
   class Audio {
-    private startTime = Date.now();
-    get currentTime() { return (Date.now() - this.startTime) / 1000; }
+    private startTime = Date.now(); private frozenAt?: number; private pausedMs = 0;
+    get currentTime() { return ((this.frozenAt ?? Date.now()) - this.startTime - this.pausedMs) / 1000; }
+    suspend() { state.suspends++; this.frozenAt ??= Date.now(); return Promise.resolve(); }
     destination = {};
     sampleRate = 48000;
     audioWorklet = { addModule: async () => {} };
     createMediaStreamSource() { return { connect() {}, disconnect() {} }; }
-    resume() { return Promise.resolve(); }
+    resume() { if (this.frozenAt !== undefined) { this.pausedMs += Date.now() - this.frozenAt; this.frozenAt = undefined; } return Promise.resolve(); }
     close() { state.closed++; return Promise.resolve(); }
     createBuffer(_channels: number, length: number, rate: number) { return { duration: length / rate, copyToChannel() {} }; }
     createBufferSource() { return { buffer: null, connect() {}, disconnect() {}, start() { state.starts++; }, stop() { state.sourceStops++; }, onended: null }; }
@@ -66,13 +67,13 @@ test('hanging up releases microphone, worker, VAD and audio context exactly once
     const session = call(next => { status = next; }); await session.start(); assert.equal(status, 'listening');
     await session.setMuted(true); assert.equal(env.track.enabled, false); await session.setMuted(false); assert.equal(env.track.enabled, true);
     session.stop(); session.stop(); await new Promise(resolve => setTimeout(resolve, 0));
-    assert.equal(status, 'ended'); assert.equal(env.state.stopped, 1); assert.equal(env.state.destroyed, 1); assert.equal(env.state.closed, 1); assert.equal(env.state.terminated, 1);
+    assert.equal(status, 'ended'); assert.equal(env.state.stopped, 1); assert.equal(env.state.destroyed, 1); assert.equal(env.state.closed, 2); assert.equal(env.state.terminated, 1);
   } finally { env.restore(); }
 });
 
 test('a late microphone permission result cannot reopen an ended call', async () => {
   const env = environment(true);
-  try { const session = call(); const start = session.start(); session.stop(); env.release(); await start; assert.equal(env.state.stopped, 1); assert.equal(env.state.closed, 1); }
+  try { const session = call(); const start = session.start(); session.stop(); env.release(); await start; assert.equal(env.state.stopped, 1); assert.equal(env.state.closed, 2); }
   finally { env.restore(); }
 });
 
@@ -131,6 +132,33 @@ test('captions receive the spoken text with its scheduled audio, and interruptio
     assert.ok(done.buffers[1].start >= done.buffers[0].start + done.buffers[0].duration - 1e-9);
     interruptNext = true; await session.send('And then?');
     assert.equal(replies.length, 2); assert.ok(replies[1].stoppedAt !== undefined); assert.equal(replies[1].complete, false);
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+test('pausing freezes the mentor mid-reply without ending the turn; cutting in clears the pause', async () => {
+  const env = environment(), original = globalThis.fetch;
+  globalThis.fetch = async input => {
+    if (String(input) === '/api/chat') return new Response(JSON.stringify({ type: 'delta', text: 'Start with one small test today.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n');
+    if (String(input) === '/api/voice/speak') return new Response(new Uint8Array(14_400));
+    throw new Error('Unexpected request');
+  };
+  const pauses: boolean[] = []; let history: HistoryMessage[] = [], speaking = false;
+  const session = new MentorCall({ founder: getFounder('marc-louvion')!, mode: 'normal', history: [], settings: {
+    provider: 'openai', keys: { openai: 'synthetic-chat-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', hybridSearch: false,
+    mentorVoices: { 'marc-louvion': { id: 'marc-louvion', title: 'Marc', kind: 'prepared' } },
+  }, onState: next => { if (next === 'speaking') speaking = true; }, onMessages: next => { history = next; }, onError: () => {}, onLevel: () => {}, onUsage: () => {}, onPaused: paused => pauses.push(paused) });
+  const until = async (condition: () => boolean) => { for (let i = 0; i < 200; i++) { if (condition()) return; await new Promise(resolve => setTimeout(resolve, 5)); } assert.fail('Call did not reach the expected state'); };
+  try {
+    await session.start();
+    let finished = false; const sending = session.send('What first?').then(() => { finished = true; });
+    await until(() => speaking); await session.setPaused(true);
+    const frozen = session.audioTime();
+    await new Promise(resolve => setTimeout(resolve, 450));
+    assert.equal(finished, false); assert.equal(session.audioTime(), frozen); assert.equal(history.at(-1)?.replyStatus, 'complete');
+    await session.setPaused(false); await sending;
+    assert.equal(finished, true); assert.equal(env.state.suspends, 1); assert.equal(env.state.sourceStops, 0);
+    await session.setPaused(true); session.interrupt();
+    assert.deepEqual(pauses, [true, false, true, false]);
   } finally { session.stop(); globalThis.fetch = original; env.restore(); }
 });
 
@@ -201,7 +229,7 @@ test('live transcription ignores backchannels, deduplicates eager commits and ca
     assert.equal(history.filter(m => m.role === 'user').length, 2);
     await session.setMuted(true); assert.equal(env.track.enabled, false);
     asr.receive({ type: 'committed', turn_index: 3, user_turn: true, text: 'Not sent while muted' }); assert.equal(requests, 3);
-    session.stop(); assert.deepEqual(billing, [true, false]); assert.equal(asr.readyState, 3); assert.equal(env.state.closed, 1);
+    session.stop(); assert.deepEqual(billing, [true, false]); assert.equal(asr.readyState, 3); assert.equal(env.state.closed, 2);
     await tick();
   } finally { session.stop(); globalThis.fetch = original; env.restore(); }
 });

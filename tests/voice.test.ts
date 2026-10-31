@@ -123,7 +123,10 @@ test('sample validation rejects silence, malformed headers, short clips and wron
 test('speech splitting preserves decimals and words, excludes hidden payloads and strips links', () => {
   const input = 'A useful first sentence includes the price of $3.99. Another sentence is still';
   const split = speechChunks(input); assert.deepEqual(split.chunks, ['A useful first sentence includes the price of $3.99.']); assert.equal(split.rest, 'Another sentence is still');
-  assert.equal(spokenText('**Try this** [source](https://example.com) <followups>secret</followups>'), 'Try this source');
+  assert.equal(spokenText('**Try this** [source](https://example.com) <followups>secret</followups>'), 'Try this');
+  // Citations are shown in text but never read aloud; descriptive link text is kept.
+  assert.equal(spokenText("Growth correlated with short-form ([source](https://x.com/a/status/1)). Next ([source](https://a.b/c), [source](https://d.e/f))."), 'Growth correlated with short-form. Next.');
+  assert.equal(spokenText('Then [measure it](https://example.com/guide) honestly.'), 'Then measure it honestly.');
   assert.deepEqual(speechChunks('A short finish.', true).chunks, ['A short finish.']);
   assert.deepEqual(speechChunks('Commence par ton prix. La suite').chunks, ['Commence par ton prix.']);
 });

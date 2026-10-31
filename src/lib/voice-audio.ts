@@ -60,7 +60,10 @@ export class VoicePlayer {
       decoder.finish(); if (!total) throw new Error('Fish Audio returned an empty voice stream.');
     } finally { signal.removeEventListener('abort', abort); await reader.cancel().catch(() => {}); }
   }
-  drain(signal: AbortSignal) { return this.wait(Math.max(0, this.nextTime - this.context.currentTime), signal); }
+  async drain(signal: AbortSignal) {
+    // Re-check after each wait: a paused (suspended) context stops its clock until playback resumes.
+    for (let left = this.nextTime - this.context.currentTime; left > 0.01; left = this.nextTime - this.context.currentTime) await this.wait(Math.min(left, 0.5), signal);
+  }
   private wait(seconds: number, signal: AbortSignal) {
     signal.throwIfAborted();
     return new Promise<void>((resolve, reject) => {

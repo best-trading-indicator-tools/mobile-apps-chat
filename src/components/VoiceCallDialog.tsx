@@ -30,7 +30,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   const [speakingSlug, setSpeakingSlug] = useState<string | null>(null), [focusedSlug, setFocusedSlug] = useState(founder.slug);
   const [recipient, setRecipient] = useState<CallRecipient>('auto');
   const [state, setState] = useState<CallState | 'idle'>('idle'), [detail, setDetail] = useState('');
-  const [setup, setSetup] = useState(true), [captions, setCaptions] = useState(true), [muted, setMuted] = useState(false);
+  const [setup, setSetup] = useState(true), [captions, setCaptions] = useState(true), [muted, setMuted] = useState(false), [paused, setPaused] = useState(false);
   const [draft, setDraft] = useState('');
   const [replyCosts, setReplyCosts] = useState<Record<string, CallReplyCost>>({});
   const [asrSeconds, setAsrSeconds] = useState(0);
@@ -83,10 +83,10 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
     if (!ready || active) { if (!ready) setSetup(true); return; }
     asrClock.current = { start: 0, elapsed: 0 }; setAsrSeconds(0); setReplyCosts({}); setDraft('');
     setCallHistoryStart(messages.length);
-    setError(''); setSetup(false); setFocusedSlug(founder.slug); setSpeakingSlug(null); setMuted(false); setBytes(0); setSeconds(0); setTiming(undefined); started.current = 0;
+    setError(''); setSetup(false); setFocusedSlug(founder.slug); setSpeakingSlug(null); setMuted(false); setPaused(false); setBytes(0); setSeconds(0); setTiming(undefined); started.current = 0;
     const call = new MentorCall({ founder, participants: people, mode, settings, history: messages, appProfile,
       onState: (next, message) => { setState(next); setDetail(message || ''); if (next === 'listening' && !started.current) started.current = Date.now(); },
-      onDraft: setDraft, onSpeaker: setSpeakingSlug, onSpoken: reply => { followCaption.current = true; setRevealed(0); setSpoken(reply); }, onFocus: setFocusedSlug, onRecipientUsed: () => setRecipient('auto'),
+      onDraft: setDraft, onSpeaker: setSpeakingSlug, onSpoken: reply => { followCaption.current = true; setRevealed(0); setSpoken(reply); }, onPaused: setPaused, onFocus: setFocusedSlug, onRecipientUsed: () => setRecipient('auto'),
       onCost: (id, cost) => setReplyCosts(previous => ({ ...previous, [id]: cost })),
       onAsrBilling: active => {
         const clock = asrClock.current;
@@ -121,7 +121,8 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
     });
   }
   function close() { session.current?.stop(); onClose(); }
-  const status = state === 'idle' ? ready ? 'Ready when you are' : 'Set up your first call' : muted && state === 'listening' ? 'Your microphone is muted' : labels[state];
+  const status = state === 'idle' ? ready ? 'Ready when you are' : 'Set up your first call' : paused && active ? 'Mentor paused' : muted && state === 'listening' ? 'Your microphone is muted' : labels[state];
+  const replying = ['thinking', 'synthesizing', 'speaking'].includes(state);
   const latest = messages.length > callHistoryStart ? messages.at(-1) : undefined;
   // A reply whose voice failed shows its full text instead of a frozen partial caption.
   const following = spoken && latest?.role === 'assistant' && latest.replyStatus !== 'error' && spoken.index === messages.length - 1 ? spoken : null;
@@ -184,6 +185,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
           <div className="mx-auto flex w-fit max-w-full items-center gap-5">
             {active ? <>
               <Control label={muted ? 'Unmute' : 'Mute'} ariaLabel={muted ? 'Unmute microphone' : 'Mute microphone'} icon={muted ? 'mute' : 'mic'} pressed={muted} disabled={!connected} onClick={() => { const next = !muted; setMuted(next); void session.current?.setMuted(next).catch(() => setError('The microphone could not change state. End and reconnect the call.')); }} />
+              <Control label={paused ? 'Resume' : 'Pause'} ariaLabel={paused ? 'Resume mentor' : 'Pause mentor'} icon={paused ? 'play' : 'pause'} pressed={paused} disabled={!connected || (!paused && !replying)} onClick={() => { void session.current?.setPaused(!paused).catch(() => setError('The mentor’s voice could not change state. End and reconnect the call.')); }} />
               <button aria-label="End call" onClick={() => session.current?.stop()} className="group flex w-14 flex-col items-center gap-2 bg-[#0c0c0e] text-[10px] text-[#a1a1aa]">
                 <span className="grid h-14 w-14 place-items-center rounded-full bg-[#ed3b4d] text-white transition-colors group-hover:bg-[#ff5363]"><CallIcon name="hangup" size={22} /></span>End call
               </button>
@@ -228,7 +230,7 @@ function LinkedText({ text }: { text: string }) {
     return link ? <a key={index} href={link[2]} target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-white">{link[1]}</a> : part;
   })}</>;
 }
-function Control({ label, ariaLabel, icon, onClick, disabled, pressed }: { label: string; ariaLabel: string; icon: 'mute' | 'mic'; onClick: () => void; disabled?: boolean; pressed?: boolean }) {
+function Control({ label, ariaLabel, icon, onClick, disabled, pressed }: { label: string; ariaLabel: string; icon: 'mute' | 'mic' | 'pause' | 'play'; onClick: () => void; disabled?: boolean; pressed?: boolean }) {
   return <button aria-label={ariaLabel} aria-pressed={pressed} disabled={disabled} onClick={onClick} className="group flex w-14 flex-col items-center gap-2 bg-[#0c0c0e] text-[10px] text-[#a1a1aa] disabled:opacity-35">
     <span className={`grid h-14 w-14 place-items-center rounded-full border transition-colors ${pressed ? 'border-[#71717a] bg-[#303035] text-white' : 'border-[#35353a] bg-[#202023] text-[#e4e4e7] group-hover:bg-[#303035]'}`}><CallIcon name={icon} size={21} /></span>{label}
   </button>;
