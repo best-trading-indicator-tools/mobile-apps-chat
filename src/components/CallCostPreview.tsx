@@ -25,6 +25,7 @@ export function CallCostPreview({ settings, history, slug, mode, appProfile }: {
   }, [provider, model, history, slug, mode, appProfile]);
   return <div className="mt-5 rounded-xl border border-line bg-bg p-4">
     <p className="text-sm font-medium">Before you start · USD</p>
+    <p className="mt-2 text-xs leading-relaxed text-muted">{FISH_VOICE_INFO.billingDisclosure} Your AI provider bills its replies separately.</p>
     <dl className="mt-3 space-y-2 text-xs">
       <div className="flex justify-between gap-4"><dt className="text-muted">AI reply, estimated</dt><dd>{loading ? 'Estimating…' : costLabel(estimate || unknownCost)}</dd></div>
       <div className="flex justify-between gap-4"><dt className="text-muted">Microphone transcription</dt><dd>{settings.callTranscription === 'fish' ? '$0.006 / minute' : '$0 · on your device'}</dd></div>

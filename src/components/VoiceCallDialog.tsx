@@ -11,6 +11,7 @@ import { MentorCall, type CallState, type CallTiming } from '@/lib/voice-call';
 import { trapDialogFocus } from './dialog-focus';
 import { CallIcon } from './CallIcon';
 import { spokenText } from '@/lib/voice';
+import { FISH_VOICE_INFO } from '@/lib/voice-info';
 import { asrCost, fishSpeechCost, sumCosts, costLabel, type CallReplyCost } from '@/lib/voice-cost';
 import './voice-call.css';
 
@@ -119,6 +120,7 @@ export function VoiceCallDialog({ founder, roster, mode, history, appProfile, on
           <p className="mx-auto mt-4 max-w-lg text-center text-[10px] leading-relaxed text-[#85858f]">{active ? 'Pause for a reply · Headphones recommended · Leaving this tab ends the call' : 'Your microphone stays off until you start.'}</p>
           {(active || state === 'ended') && <details className="mx-auto mt-3 max-w-lg text-center text-xs text-muted">
             <summary className="cursor-pointer">Estimated call cost · {costLabel(total)} USD</summary>
+            <p className="mt-3 text-[11px] leading-relaxed">{FISH_VOICE_INFO.billingDisclosure} AI replies are billed separately by your AI provider.</p>
             <dl className="mx-auto mt-3 max-w-xs space-y-1.5 text-[11px]">
               <div className="flex justify-between"><dt>AI replies</dt><dd>{costLabel(llmCost)}</dd></div>
               <div className="flex justify-between"><dt>Fish speech</dt><dd>{costLabel(speechCost)}</dd></div>

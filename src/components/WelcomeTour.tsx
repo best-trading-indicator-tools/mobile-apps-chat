@@ -180,6 +180,7 @@ export function WelcomeTour() {
         </ol>
         <div className="mt-5 rounded-2xl border border-zinc-700 bg-[#19191d] p-4">
           <p className="text-sm font-medium">Free speech generation. Fast transcription is paid.</p>
+          <p className="mt-2 text-xs leading-relaxed text-muted">{fish.billingDisclosure}</p>
           <p className="mt-2 text-xs leading-relaxed text-muted">Fish’s {fish.freeModel} API is currently free through {fish.freeThrough}, subject to fair use and its terms. Choose it in call setup. Your chat provider still charges for generating replies.</p>
           <p className="mt-3 text-xs leading-relaxed text-muted">{fish.fastCreditNotice} Choose Local transcription with S2.1 Pro Free to use voice mode without topping up Fish.</p>
           <a href={fish.billingUrl} target="_blank" rel="noreferrer" className="mt-3 inline-block text-xs text-text underline underline-offset-4">Add API credit on Fish ↗</a><br />
