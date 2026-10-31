@@ -1,3 +1,4 @@
+import type { CallReplyCost } from './voice-cost';
 import type { HistoryMessage } from './chat-history';
 import type { ModeId } from './modes';
 import type { ProviderId } from './provider-catalog';
@@ -48,6 +49,7 @@ type RoundOptions = {
   mode: ModeId;
   hybridSearch?: boolean;
   delivery?: 'voice';
+  onCost?: (cost: CallReplyCost) => void;
   signal: AbortSignal;
   onReply: (slug: string, message: HistoryMessage) => void;
   lookup?: { mode: WebMode; connection: WebConnection | null };
@@ -57,7 +59,7 @@ type RoundOptions = {
 };
 
 /** Stream opinions in display order from one input snapshot, with independent reply state. */
-export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, hybridSearch = true, delivery, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
+export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, hybridSearch = true, delivery, onCost, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
   const history = originalHistory.slice();
   if (lookup) {
     onLookupStatus?.(lookup.mode !== 'off' && lookup.connection ? 'Checking the web for this question…' : '');
@@ -93,6 +95,7 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
       const consume = (line: string) => {
         if (!line.trim()) return;
         const event = JSON.parse(line);
+        if (event.type === 'call-cost' && event.cost && ['estimated', 'usage'].includes(event.cost.basis) && [event.cost.low, event.cost.high].every(n => n === null || (typeof n === 'number' && Number.isFinite(n) && n >= 0))) onCost?.(event.cost);
         if (event.type === 'error') throw new Error(event.message);
         if (event.type === 'done') completed = true;
         if (event.type === 'delta' && typeof event.text === 'string') reply = { ...reply, content: reply.content + event.text };

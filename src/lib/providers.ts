@@ -1,3 +1,4 @@
+import { voiceTokenUsage, type TokenUsage } from './voice-cost';
 import { MAX_MENTOR_OUTPUT_TOKENS } from "./request-cost";
 import "server-only";
 import Anthropic from "@anthropic-ai/sdk";
@@ -24,6 +25,7 @@ export type ChatRequest = {
   signal?: AbortSignal;
   // Called once when the model starts reasoning, so callers can show progress before any text.
   onThinking?: () => void;
+  onUsage?: (usage: TokenUsage) => void;
 };
 
 // Lists supported models available to this key, in recommendation order. Doubles as key validation.
@@ -70,6 +72,8 @@ async function* streamAnthropic(req: ChatRequest): AsyncGenerator<string> {
     }
   }
   const final = await stream.finalMessage();
+  const usage = voiceTokenUsage('anthropic', final.model, final.usage);
+  if (usage) req.onUsage?.(usage);
   if (final.stop_reason === "refusal") {
     yield "\n\n_(The model declined to answer this one. Try rephrasing it.)_";
   }
@@ -100,6 +104,10 @@ async function* streamResponses(provider: "openai" | "grok", req: ChatRequest): 
     stream: true,
   }, { signal: req.signal });
   for await (const event of stream) {
+    if ((event.type === 'response.completed' || event.type === 'response.incomplete') && req.onUsage) {
+      const usage = voiceTokenUsage(provider, event.response.model, event.response.usage);
+      if (usage) req.onUsage(usage);
+    }
     if (event.type === "response.output_text.delta") yield event.delta;
     else if (event.type === "error") throw new Error(event.message);
     else if (event.type === "response.failed") throw new Error("The provider could not complete this response.");
@@ -120,9 +128,12 @@ async function* streamCompletions(provider: "deepseek" | "gemini", req: ChatRequ
     ...((req.fastJson || req.backgroundTask || req.effort === "low") && provider === "deepseek" ? { thinking: { type: "disabled" } } : {}),
     ...(req.fastJson && provider === "deepseek" ? { response_format: { type: "json_object" as const } } : {}),
     stream: true,
+    ...(req.onUsage ? { stream_options: { include_usage: true } } : {}),
   }, { signal: req.signal });
   let thinking = false;
   for await (const chunk of stream) {
+    const usage = voiceTokenUsage(provider, chunk.model || req.model, chunk.usage);
+    if (usage) req.onUsage?.(usage);
     const delta = chunk.choices[0]?.delta as { content?: string | null; reasoning_content?: string | null } | undefined;
     if (delta?.reasoning_content && !thinking) { thinking = true; req.onThinking?.(); }
     if (delta?.content) yield delta.content;

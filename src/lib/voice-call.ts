@@ -6,6 +6,8 @@ import type { Settings } from '@/components/settings-store';
 import { activeConnection } from '@/components/settings-store';
 import { runMentorRound } from './mentor-round';
 import { LocalCallTranscriber, VoicePlayer } from './voice-audio';
+import { StreamingTranscriber, StreamingSpeaker, type FishStreamEvent } from './voice-stream';
+import { unknownCost, type CallReplyCost } from './voice-cost';
 import { speechChunks } from './voice';
 import { prepareAppContext } from './app-profile-media';
 import type { AppProfile } from './app-profile';
@@ -38,6 +40,9 @@ type Options = {
   onError: (message: string) => void;
   onLevel: (level: number) => void;
   onUsage: (bytes: number) => void;
+  onDraft?: (text: string) => void;
+  onAsrBilling?: (active: boolean) => void;
+  onCost?: (id: string, cost: CallReplyCost) => void;
   onTiming?: (timing: CallTiming) => void;
 };
 
@@ -47,6 +52,10 @@ export class MentorCall {
   private stream?: MediaStream;
   private vad?: MicVADType;
   private transcriber?: LocalCallTranscriber;
+  private streaming?: StreamingTranscriber;
+  private eager?: { turn: number; historyLength: number };
+  private answered = new Set<number>();
+  private userTurn?: number;
   private controller?: AbortController;
   private player?: VoicePlayer;
   private history: HistoryMessage[];
@@ -69,12 +78,13 @@ export class MentorCall {
   private state(state: CallState, detail?: string) { if (!this.ended || state === 'ended') { this.status = state; this.options.onState(state, detail); } }
   private publish() { this.options.onMessages(this.history.slice()); }
   async start() {
-    this.state('connecting', 'Preparing the microphone and local speech model…');
+    const fast = this.options.settings.callTranscription === 'fish';
+    this.state('connecting', fast ? 'Connecting live speech recognition…' : 'Preparing the microphone and local speech model…');
     document.addEventListener('visibilitychange', this.onHide);
     window.addEventListener('pagehide', this.onHidePage);
     try {
       if (!navigator.mediaDevices?.getUserMedia) throw new Error('Calls need microphone support and HTTPS. Try a current desktop browser.');
-      this.transcriber = new LocalCallTranscriber(text => { if (this.status === 'connecting') this.state('connecting', text); });
+      if (!fast) this.transcriber = new LocalCallTranscriber(text => { if (this.status === 'connecting') this.state('connecting', text); });
       const microphone = navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true } }).then(stream => {
         if (this.ended) { stream.getTracks().forEach(t => t.stop()); throw new Error('Call ended.'); }
         this.stream = stream;
@@ -84,7 +94,17 @@ export class MentorCall {
       const connection = activeConnection(this.options.settings);
       const prepareApp = this.options.appProfile && connection
         ? prepareAppContext(this.options.appProfile, this.history, connection, this.preparation.signal).then(context => { this.appContext = context; }) : Promise.resolve();
-      const [, module] = await Promise.all([microphone, loadVad(), this.transcriber.ready, prepareApp]);
+      if (fast) {
+        await Promise.all([microphone, prepareApp]);
+        if (this.ended) return;
+        this.streaming = new StreamingTranscriber(this.options.settings.fishKey!, this.context,
+          event => this.onLiveTranscript(event), error => { if (!this.ended) { this.options.onError(error.message); this.stop(); } },
+          active => this.options.onAsrBilling?.(active), level => { if (!this.ended && Date.now() - this.levelTime > 80) { this.levelTime = Date.now(); this.options.onLevel(level); } });
+        await this.streaming.start(this.stream!);
+        if (!this.ended) this.state('listening');
+        return;
+      }
+      const [, module] = await Promise.all([microphone, loadVad(), this.transcriber!.ready, prepareApp]);
       if (this.ended) return;
       const vad = await module.MicVAD.new({ model: 'v6', baseAssetPath: '/speech/', onnxWASMBasePath: '/speech/', audioContext: this.context, startOnLoad: false,
         getStream: async () => this.stream!, pauseStream: async () => {}, resumeStream: async () => this.stream!,
@@ -113,6 +133,28 @@ export class MentorCall {
       }
     }
   }
+  private onLiveTranscript(event: FishStreamEvent) {
+    if (this.ended || this.muted || !Number.isInteger(event.turn_index)) return;
+    const turn = event.turn_index!;
+    if (event.type === 'user_turn_taken') {
+      this.userTurn = turn; this.interrupt(); this.state('hearing');
+    } else if (event.type === 'draft' && this.userTurn === turn) {
+      this.options.onDraft?.(event.text || '');
+    } else if (event.type === 'turn_resumed' && this.eager?.turn === turn) {
+      this.interrupt();
+      // A speculative turn is replaced, not appended twice to saved memory.
+      this.history.splice(this.eager.historyLength); this.publish();
+      this.eager = undefined; this.answered.delete(turn); this.state('hearing');
+    } else if ((event.type === 'eager_end_of_turn' || (event.type === 'committed' && event.user_turn)) && event.text?.trim() && !this.answered.has(turn)) {
+      this.answered.add(turn); this.options.onDraft?.('');
+      if (event.type === 'eager_end_of_turn') this.eager = { turn, historyLength: this.history.length };
+      void this.send(event.text, 0, performance.now(), true);
+    }
+    if (event.type === 'committed') {
+      if (this.eager?.turn === turn) this.eager = undefined;
+      if (this.userTurn === turn) { this.userTurn = undefined; this.options.onDraft?.(''); }
+    }
+  }
   private onHidePage = () => this.stop();
   private async finishLongUtterance() {
     if (!this.vad || this.ended || this.muted) return;
@@ -121,13 +163,15 @@ export class MentorCall {
     if (!this.ended && !this.muted) await this.vad.start();
   }
   async setMuted(muted: boolean) {
-    if (this.ended || !this.vad) return;
+    if (this.ended || (!this.vad && !this.streaming)) return;
     this.muted = muted; clearTimeout(this.speechTimer);
     this.stream?.getTracks().forEach(track => { track.enabled = !muted; });
-    if (muted) { if (this.status === 'hearing' || this.status === 'transcribing') { this.epoch++; this.transcribing = false; this.state('listening'); } await this.vad.pause(); this.options.onLevel(0); }
-    else await this.vad.start();
+    if (this.streaming) { this.streaming.setMuted(muted); this.options.onDraft?.(''); this.options.onLevel(0); if (this.status === 'hearing') this.state('listening'); return; }
+    if (muted) { if (this.status === 'hearing' || this.status === 'transcribing') { this.epoch++; this.transcribing = false; this.state('listening'); } await this.vad!.pause(); this.options.onLevel(0); }
+    else await this.vad!.start();
   }
   interrupt() {
+    this.streaming?.speaking(false);
     this.epoch++; this.controller?.abort(); this.player?.stop(); this.player = undefined;
     const last = this.history.at(-1);
     if (last?.role === 'assistant' && (last.replyStatus === 'pending' || this.status === 'speaking')) {
@@ -147,8 +191,9 @@ export class MentorCall {
     } catch (error) { if (!this.ended && epoch === this.epoch) { this.options.onError((error as Error).message); this.state('listening'); } }
     finally { if (epoch === this.epoch) this.transcribing = false; }
   }
-  async send(text: string, recognitionMs = 0, turnStarted = performance.now()) {
+  async send(text: string, recognitionMs = 0, turnStarted = performance.now(), fromLiveTranscript = false) {
     text = text.trim(); if (!text || this.ended || text.length > 12000) return;
+    if (!fromLiveTranscript) { this.eager = undefined; this.userTurn = undefined; this.options.onDraft?.(''); }
     this.interrupt(); const epoch = this.epoch;
     // Re-enable interruption as soon as recognition has completed.
     this.transcribing = false;
@@ -160,20 +205,39 @@ export class MentorCall {
     this.history.push({ role: 'user', content: text });
     const history = this.history.slice(), index = history.length;
     this.history.push({ role: 'assistant', personaSlug: this.options.founder.slug, content: '', mode: this.options.mode, replyStatus: 'pending' }); this.publish(); this.state('thinking');
+    const costId = crypto.randomUUID();
+    this.options.onCost?.(costId, { ...unknownCost, basis: 'estimated', model: connection.model });
     let spokenOffset = 0, pending = '', voiceError: Error | undefined, replyError: string | undefined;
     let queue = Promise.resolve(), fetchWindow = Promise.resolve();
     let firstSpeechRequest: number | undefined, speechStarted = false;
+    const speak = () => {
+      if (epoch !== this.epoch || speechStarted) return;
+      speechStarted = true; const now = performance.now(); this.state('speaking'); this.streaming?.speaking(true);
+      this.options.onTiming?.({ recognitionMs, replyMs: firstSpeechRequest! - turnStarted - recognitionMs, speechMs: now - firstSpeechRequest!, totalMs: now - turnStarted });
+    };
+    let liveSpeaker: StreamingSpeaker | undefined, livePlayback: Promise<void> | undefined;
+    if (this.streaming) {
+      // Open the voice connection while the LLM works; the first phrase can leave immediately.
+      liveSpeaker = new StreamingSpeaker(this.options.settings.fishKey!, this.options.settings.fishModel || 's2.1-pro-free', voice, controller.signal, this.options.onUsage);
+      livePlayback = player.play(liveSpeaker.response, controller.signal, speak).catch(error => { if (!controller.signal.aborted) { voiceError = error; player.stop(); } });
+    }
     const enqueue = (chunk: string) => {
+      if (this.streaming) {
+        if (controller.signal.aborted || voiceError) return;
+        if (firstSpeechRequest === undefined) { firstSpeechRequest = performance.now(); this.state('synthesizing'); }
+        queue = queue.then(() => liveSpeaker!.text(chunk)).catch(error => { if (!controller.signal.aborted) voiceError = error; });
+        return;
+      }
       // Prepare at most one phrase ahead while the current audio is playing.
       // Attach a rejection handler immediately, including for prefetched errors.
       const prepared = fetchWindow.then(async () => {
         if (controller.signal.aborted || voiceError) return null;
         if (firstSpeechRequest === undefined) { firstSpeechRequest = performance.now(); this.state('synthesizing'); }
+        this.options.onUsage(new TextEncoder().encode(chunk).length);
         const response = await fetch('/api/voice/speak', { method: 'POST', signal: controller.signal,
           headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${this.options.settings.fishKey}` },
           body: JSON.stringify({ text: chunk, voice, model: this.options.settings.fishModel || 's2.1-pro-free' }) });
         if (!response.ok) { const data = await response.json().catch(() => ({})); throw new Error(data.error || 'The spoken reply could not be generated.'); }
-        this.options.onUsage(new TextEncoder().encode(chunk).length);
         return response;
       }).then(response => ({ response, error: undefined }), error => ({ response: null, error }));
       fetchWindow = queue;
@@ -182,11 +246,7 @@ export class MentorCall {
         if (controller.signal.aborted || voiceError) { await result.response?.body?.cancel().catch(() => {}); return; }
         if (result.error) throw result.error;
         if (!result.response) return;
-        await player.play(result.response, controller.signal, () => {
-          if (epoch !== this.epoch || speechStarted) return;
-          speechStarted = true; const now = performance.now(); this.state('speaking');
-          this.options.onTiming?.({ recognitionMs, replyMs: firstSpeechRequest! - turnStarted - recognitionMs, speechMs: now - firstSpeechRequest!, totalMs: now - turnStarted });
-        });
+        await player.play(result.response, controller.signal, speak);
       }).catch(error => { if (!controller.signal.aborted) { voiceError = error; player.stop(); } });
     };
     try {
@@ -194,7 +254,7 @@ export class MentorCall {
         history[history.length - 1] = { ...history[history.length - 1], ...this.appContext }; this.history[index - 1] = history[history.length - 1]; this.publish();
       }
       await runMentorRound({ history, hostSlug: this.options.founder.slug, participants: [this.options.founder.slug], connection,
-        mode: this.options.mode, delivery: 'voice', hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
+        mode: this.options.mode, delivery: 'voice', onCost: cost => this.options.onCost?.(costId, cost), hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
         onReply: (_slug, reply) => {
           if (this.ended || epoch !== this.epoch) return;
           this.history[index] = reply; this.publish();
@@ -205,6 +265,9 @@ export class MentorCall {
         },
       });
       await queue;
+      if (liveSpeaker && !controller.signal.aborted && !voiceError) await liveSpeaker.finish();
+      if (voiceError) liveSpeaker?.close();
+      await livePlayback;
       await player.drain(controller.signal);
       if (voiceError) throw voiceError;
       if (replyError) throw new Error(replyError);
@@ -213,13 +276,13 @@ export class MentorCall {
         this.options.onError((error as Error).message);
         this.history[index] = { ...this.history[index], replyStatus: 'error', replyError: (error as Error).message }; this.publish();
       }
-    } finally { controller.abort(); if (!this.ended && epoch === this.epoch) { this.controller = undefined; this.state('listening'); } }
+    } finally { controller.abort(); liveSpeaker?.close(); if (!this.ended && epoch === this.epoch) { this.streaming?.speaking(false); this.controller = undefined; this.state('listening'); } }
   }
   stop() {
     if (this.ended) return;
     this.ended = true; this.interrupt(); this.preparation.abort(); clearTimeout(this.speechTimer);
     document.removeEventListener('visibilitychange', this.onHide); window.removeEventListener('pagehide', this.onHidePage);
-    this.stream?.getTracks().forEach(track => track.stop()); this.transcriber?.dispose();
+    this.stream?.getTracks().forEach(track => track.stop()); this.transcriber?.dispose(); this.streaming?.dispose(); this.options.onDraft?.('');
     const close = () => { void this.context.close().catch(() => {}); };
     if (this.vad) void this.vad.destroy().catch(() => {}).finally(close); else close();
     this.options.onLevel(0); this.state('ended');

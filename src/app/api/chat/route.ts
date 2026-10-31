@@ -1,3 +1,4 @@
+import { estimateVoiceReply, priceVoiceUsage, VOICE_MAX_OUTPUT, type CallReplyCost } from '@/lib/voice-cost';
 import { requestKey, rejectCrossOrigin } from '@/lib/key-request';
 import { buildChatPrompt } from "@/lib/chat-prompt";
 import { getFounder } from "@/lib/founders";
@@ -98,9 +99,10 @@ export async function POST(request: Request) {
         : "Free roasts are unavailable right now. Add your API key in Settings to chat. Sauce is free; you only pay your AI provider.", 402);
     }
   }
+  let usageCost: CallReplyCost | undefined;
   const deltas = streamChat(provider, {
     apiKey, model, ...prompt, messages: conversation, signal: abort.signal,
-    ...(free ? { maxOutputTokens: FREE_MAX_OUTPUT_TOKENS } : body.delivery === 'voice' ? { maxOutputTokens: 350 } : {}),
+    ...(free ? { maxOutputTokens: FREE_MAX_OUTPUT_TOKENS } : body.delivery === 'voice' ? { maxOutputTokens: VOICE_MAX_OUTPUT, onUsage: usage => { usageCost = priceVoiceUsage(provider, usage); } } : {}),
     onThinking: () => markThinking(),
   });
   // Reasoning can take minutes. Once it starts the provider has accepted the request, so stream progress now.
@@ -113,6 +115,7 @@ export async function POST(request: Request) {
   let firstPending = true;
   const stream = new ReadableStream<Uint8Array>({
     start(controller) {
+      if (body.delivery === 'voice') controller.enqueue(encode({ type: 'call-cost', cost: { ...estimateVoiceReply(provider, model, prompt.persona, prompt.mode + prompt.context + JSON.stringify(conversation.map(({ images, video, ...m }) => ({ ...m, media: !!images?.length || !!video }))), conversation.some(m => !!m.images?.length || !!m.video)), model, basis: 'estimated' } }));
       if (apple) controller.enqueue(encode({ type: "apple-policy", check: apple.check }));
       if (retrieval.token) controller.enqueue(encode({ type: 'retrieval-context', token: retrieval.token }));
       if (started === "thinking") controller.enqueue(encode({ type: "thinking" }));
@@ -122,6 +125,7 @@ export async function POST(request: Request) {
         const chunk = firstPending ? await first : await deltas.next();
         firstPending = false;
         if (chunk.done) {
+          if (usageCost) controller.enqueue(encode({ type: 'call-cost', cost: usageCost }));
           controller.enqueue(encode({ type: "done" })); controller.close(); cleanup();
         } else controller.enqueue(encode({ type: "delta", text: chunk.value }));
       } catch (err) {

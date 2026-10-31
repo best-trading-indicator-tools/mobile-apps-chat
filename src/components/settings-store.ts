@@ -18,6 +18,7 @@ export type Settings = {
   searchAccess?: Partial<Record<ProviderId, string>>;
   fishKey?: string;
   fishModel?: FishModel;
+  callTranscription?: 'local' | 'fish';
   mentorVoices?: Record<string, MentorVoice>;
 };
 
@@ -35,6 +36,7 @@ export function getSettings(): Settings {
     // Upgrade old settings without retaining previously persisted credentials.
     cache = { ...EMPTY, provider: stored.provider ?? null, models: stored.models ?? {}, model: stored.model ?? {}, keys: {},
       webMode: webMode(stored.webMode), searchProvider: isSearchProvider(stored.searchProvider) ? stored.searchProvider : 'auto', hybridSearch: stored.hybridSearch !== false,
+      callTranscription: stored.callTranscription === 'local' ? 'local' : 'fish',
       fishModel: isFishModel(stored.fishModel) ? stored.fishModel : 's2.1-pro-free', mentorVoices: cleanVoices(stored.mentorVoices) };
     localStorage.setItem(STORAGE_KEY, preferences(cache));
   } catch {
@@ -53,7 +55,7 @@ function preferences(settings: Settings): string {
   // An allowlist keeps any future credential-bearing state out of persisted preferences.
   return JSON.stringify({ provider: settings.provider, models: settings.models, model: settings.model,
     webMode: settings.webMode, searchProvider: settings.searchProvider, hybridSearch: settings.hybridSearch,
-    fishModel: settings.fishModel, mentorVoices: cleanVoices(settings.mentorVoices), keys: {}, searchAccess: {} });
+    callTranscription: settings.callTranscription, fishModel: settings.fishModel, mentorVoices: cleanVoices(settings.mentorVoices), keys: {}, searchAccess: {} });
 }
 
 export function writeSettings(next: Settings) {

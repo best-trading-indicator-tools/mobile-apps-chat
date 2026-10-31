@@ -3,20 +3,40 @@ import assert from 'node:assert/strict';
 import { MentorCall, type CallState } from '../src/lib/voice-call';
 import { getFounder } from '../src/lib/founders';
 import type { HistoryMessage } from '../src/lib/chat-history';
+import { decode, encode } from '@msgpack/msgpack';
 
 function environment(delayedMic = false) {
-  const names = ['window', 'document', 'navigator', 'AudioContext', 'Worker'] as const;
+  const names = ['window', 'document', 'navigator', 'AudioContext', 'AudioWorkletNode', 'WebSocket', 'Worker'] as const;
   const descriptors = names.map(name => [name, Object.getOwnPropertyDescriptor(globalThis, name)] as const);
   const state = { stopped: 0, destroyed: 0, closed: 0, terminated: 0, sourceStops: 0, starts: 0 };
   const track = { enabled: true, stop() { state.stopped++; }, addEventListener() {} };
   const stream = { getTracks: () => [track], getAudioTracks: () => [track] };
   let release = () => {};
   const microphone = delayedMic ? new Promise(resolve => { release = () => resolve(stream); }) : Promise.resolve(stream);
-  const windowMock = Object.assign(new EventTarget(), { ort: {}, vad: { MicVAD: { new: async () => ({ start: async () => {}, pause: async () => {}, destroy: async () => { state.destroyed++; }, setOptions() {} }) } } });
+  const windowMock = Object.assign(new EventTarget(), { location: { href: 'https://gimmethesauce.com/chat/marc-louvion' }, ort: {}, vad: { MicVAD: { new: async () => ({ start: async () => {}, pause: async () => {}, destroy: async () => { state.destroyed++; }, setOptions() {} }) } } });
+  class Socket {
+    static OPEN = 1;
+    static instances: Socket[] = [];
+    readyState = 1; bufferedAmount = 0;
+    mode = ''; sent: Record<string, unknown>[] = [];
+    onopen?: () => void; onmessage?: (event: { data: Uint8Array }) => void; onclose?: () => void;
+    constructor() { Socket.instances.push(this); queueMicrotask(() => this.onopen?.()); }
+    send(data: Uint8Array) {
+      const event = decode(data) as Record<string, unknown>; this.sent.push(event);
+      if (event.type === 'connect') { this.mode = String(event.mode); queueMicrotask(() => { if (this.mode === 'asr') this.receive({ type: 'billing_started' }); this.receive({ type: this.mode === 'asr' ? 'session_started' : 'ready' }); }); }
+      if (event.event === 'text') queueMicrotask(() => this.receive({ event: 'audio', audio: new Uint8Array(480) }));
+      if (event.event === 'stop') queueMicrotask(() => this.receive({ event: 'finish', reason: 'stop' }));
+    }
+    receive(data: object) { this.onmessage?.({ data: encode(data) }); }
+    close() { this.readyState = 3; this.onclose?.(); }
+  }
   class Audio {
     private startTime = Date.now();
     get currentTime() { return (Date.now() - this.startTime) / 1000; }
     destination = {};
+    sampleRate = 48000;
+    audioWorklet = { addModule: async () => {} };
+    createMediaStreamSource() { return { connect() {}, disconnect() {} }; }
     resume() { return Promise.resolve(); }
     close() { state.closed++; return Promise.resolve(); }
     createBuffer(_channels: number, length: number, rate: number) { return { duration: length / rate, copyToChannel() {} }; }
@@ -27,9 +47,10 @@ function environment(delayedMic = false) {
     postMessage(data: { type: string; id: number }) { queueMicrotask(() => this.onmessage?.({ data: data.type === 'init' ? { type: 'ready' } : { type: 'transcript', id: data.id, text: 'A spoken question.' } })); }
     terminate() { state.terminated++; }
   }
-  const values = { window: windowMock, document: Object.assign(new EventTarget(), { hidden: false }), navigator: { mediaDevices: { getUserMedia: () => microphone } }, AudioContext: Audio, Worker: WorkerMock };
+  class Worklet { port = { onmessage: null, close() {} }; connect() {} disconnect() {} }
+  const values = { window: windowMock, document: Object.assign(new EventTarget(), { hidden: false }), navigator: { mediaDevices: { getUserMedia: () => microphone } }, AudioContext: Audio, AudioWorkletNode: Worklet, WebSocket: Socket, Worker: WorkerMock };
   for (const name of names) Object.defineProperty(globalThis, name, { configurable: true, value: values[name] });
-  return { state, track, release, restore() { for (const [name, descriptor] of descriptors) { if (descriptor) Object.defineProperty(globalThis, name, descriptor); else Reflect.deleteProperty(globalThis, name); } } };
+  return { state, track, release, sockets: Socket.instances, restore() { for (const [name, descriptor] of descriptors) { if (descriptor) Object.defineProperty(globalThis, name, descriptor); else Reflect.deleteProperty(globalThis, name); } } };
 }
 function call(onState: (state: CallState) => void = () => {}, onMessages: (messages: HistoryMessage[]) => void = () => {}) {
   return new MentorCall({ founder: getFounder('marc-louvion')!, mode: 'normal', history: [], settings: {
@@ -97,5 +118,70 @@ test('short first sentence speaks before the LLM finishes and only one following
     firstAudio.close(); await sending;
     assert.equal(requests.length, 3); assert.equal(state, 'listening');
     assert.ok(requests.every(request => request.signal?.aborted));
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+test('live transcription ignores backchannels, deduplicates eager commits and cancels resumed turns', async () => {
+  const env = environment(), original = globalThis.fetch;
+  let history: HistoryMessage[] = [], state: CallState = 'connecting', draft = '', requests = 0;
+  const billing: boolean[] = [], charges = new Map<string, unknown>();
+  const pending: { controller: ReadableStreamDefaultController<Uint8Array>; signal?: AbortSignal | null }[] = [];
+  globalThis.fetch = async (_input, init) => {
+    requests++;
+    return new Response(new ReadableStream({ start(controller) { pending.push({ controller, signal: init?.signal }); } }));
+  };
+  const session = new MentorCall({ founder: getFounder('marc-louvion')!, mode: 'normal', history: [], settings: {
+    provider: 'openai', keys: { openai: 'synthetic-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', callTranscription: 'fish',
+    mentorVoices: { 'marc-louvion': { id: 'voice-id', title: 'Marc' } },
+  }, onState: value => { state = value; }, onMessages: value => { history = value; }, onError: message => assert.fail(message), onLevel: () => {}, onUsage: () => {},
+  onDraft: value => { draft = value; }, onAsrBilling: value => billing.push(value), onCost: (id, value) => charges.set(id, value) });
+  const tick = () => new Promise(resolve => setTimeout(resolve, 10));
+  try {
+    await session.start(); const asr = env.sockets[0];
+    assert.equal(env.state.terminated, 0); assert.equal(env.state.destroyed, 0); assert.deepEqual(billing, [true]);
+    asr.receive({ type: 'speech_start', turn_index: 0 }); asr.receive({ type: 'draft', turn_index: 0, text: 'mm-hm' });
+    asr.receive({ type: 'committed', turn_index: 0, user_turn: false, text: 'mm-hm' });
+    assert.equal(requests, 0); assert.equal(draft, '');
+    asr.receive({ type: 'user_turn_taken', turn_index: 1 });
+    asr.receive({ type: 'draft', turn_index: 1, text: 'Comment trouver des clients ?' }); assert.equal(draft, 'Comment trouver des clients ?');
+    asr.receive({ type: 'eager_end_of_turn', turn_index: 1, text: 'Comment trouver des clients ?' }); await tick();
+    asr.receive({ type: 'committed', turn_index: 1, user_turn: true, text: 'Comment trouver des clients ?' }); await tick();
+    assert.equal(requests, 1); assert.equal(history.filter(m => m.role === 'user').length, 1);
+    asr.receive({ type: 'user_turn_taken', turn_index: 2 }); assert.ok(pending[0].signal?.aborted);
+    asr.receive({ type: 'eager_end_of_turn', turn_index: 2, text: 'Et pour mon prix' }); await tick();
+    asr.receive({ type: 'turn_resumed', turn_index: 2 }); assert.ok(pending[1].signal?.aborted);
+    assert.equal(history.filter(m => m.role === 'user').length, 1); assert.equal(state, 'hearing');
+    asr.receive({ type: 'eager_end_of_turn', turn_index: 2, text: 'Et pour mon prix, tu conseilles quoi ?' }); await tick();
+    asr.receive({ type: 'committed', turn_index: 2, user_turn: true, text: 'Et pour mon prix, tu conseilles quoi ?' });
+    assert.equal(requests, 3); assert.equal(charges.size, 3); // Canceled requests are not refunded by the UI.
+    assert.equal(history.filter(m => m.role === 'user').length, 2);
+    await session.setMuted(true); assert.equal(env.track.enabled, false);
+    asr.receive({ type: 'committed', turn_index: 3, user_turn: true, text: 'Not sent while muted' }); assert.equal(requests, 3);
+    session.stop(); assert.deepEqual(billing, [true, false]); assert.equal(asr.readyState, 3); assert.equal(env.state.closed, 1);
+    await tick();
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+test('fast replies play before completion through one TTS socket and release it on hangup', async () => {
+  const env = environment(), original = globalThis.fetch;
+  let state: CallState = 'connecting', usage = 0;
+  let output!: ReadableStreamDefaultController<Uint8Array>;
+  const event = (data: object) => new TextEncoder().encode(JSON.stringify(data) + '\n');
+  globalThis.fetch = async () => new Response(new ReadableStream({ start(controller) { output = controller; controller.enqueue(event({ type: 'delta', text: 'Commence par ton prix. ' })); } }));
+  const session = new MentorCall({ founder: getFounder('marc-louvion')!, mode: 'normal', history: [], settings: {
+    provider: 'openai', keys: { openai: 'synthetic-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', callTranscription: 'fish',
+    mentorVoices: { 'marc-louvion': { id: 'voice-id', title: 'Marc' } },
+  }, onState: value => { state = value; }, onMessages: () => {}, onError: message => assert.fail(message), onLevel: () => {}, onUsage: bytes => { usage += bytes; } });
+  const until = async (condition: () => boolean) => { for (let i = 0; i < 100; i++) { if (condition()) return; await new Promise(resolve => setTimeout(resolve, 5)); } assert.fail('Stream did not progress'); };
+  try {
+    await session.start(); const sending = session.send('Comment gagner plus ?');
+    await until(() => state === 'speaking');
+    output.enqueue(event({ type: 'delta', text: 'Mesure ensuite la conversion.' })); output.enqueue(event({ type: 'done' })); output.close();
+    await sending;
+    const speech = env.sockets.filter(socket => socket.mode === 'tts');
+    assert.equal(speech.length, 1); assert.equal(speech[0].sent.filter(e => e.event === 'text').length, 2);
+    assert.equal(usage, new TextEncoder().encode('Commence par ton prix.Mesure ensuite la conversion.').length);
+    assert.equal(speech[0].readyState, 3); assert.equal(state, 'listening');
+    session.stop(); assert.ok(env.sockets.every(socket => socket.readyState === 3));
   } finally { session.stop(); globalThis.fetch = original; env.restore(); }
 });

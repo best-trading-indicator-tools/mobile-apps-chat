@@ -1,0 +1,36 @@
+"use client";
+import { useEffect, useState } from 'react';
+import type { HistoryMessage } from '@/lib/chat-history';
+import type { AppProfile } from '@/lib/app-profile';
+import type { Settings } from './settings-store';
+import { activeConnection } from './settings-store';
+import { estimateMentorCost } from '@/lib/estimate-mentor-cost';
+import { costLabel, unknownCost, VOICE_PRICE_SOURCES, type UsdEstimate } from '@/lib/voice-cost';
+import { FISH_VOICE_INFO } from '@/lib/voice-info';
+
+export function CallCostPreview({ settings, history, slug, mode, appProfile }: { settings: Settings; history: HistoryMessage[]; slug: string; mode: string; appProfile?: AppProfile }) {
+  const connection = activeConnection(settings), provider = connection?.provider, model = connection?.model;
+  const [estimate, setEstimate] = useState<UsdEstimate>(), [loading, setLoading] = useState(true);
+  useEffect(() => {
+    if (!provider || !model) return;
+    const controller = new AbortController();
+    const question: HistoryMessage = { role: 'user', content: 'What should I focus on next to get my first customers?',
+      ...(appProfile ? { appContext: { ...appProfile, attachedScreenshots: [], screenshotNote: 'Preview only.' } } : {}) };
+    estimateMentorCost({ history: [...history, question], hostSlug: slug, participants: [slug], provider, model, mode,
+      savedImageCount: appProfile?.includeScreenshots ? appProfile.selectedScreenshots.length : 0, signal: controller.signal, delivery: 'voice' })
+      .then(value => { if (!controller.signal.aborted) setEstimate(value); })
+      .catch(() => { if (!controller.signal.aborted) setEstimate(unknownCost); })
+      .finally(() => { if (!controller.signal.aborted) setLoading(false); });
+    return () => controller.abort();
+  }, [provider, model, history, slug, mode, appProfile]);
+  return <div className="mt-5 rounded-xl border border-line bg-bg p-4">
+    <p className="text-sm font-medium">Before you start · USD</p>
+    <dl className="mt-3 space-y-2 text-xs">
+      <div className="flex justify-between gap-4"><dt className="text-muted">AI reply, estimated</dt><dd>{loading ? 'Estimating…' : costLabel(estimate || unknownCost)}</dd></div>
+      <div className="flex justify-between gap-4"><dt className="text-muted">Microphone transcription</dt><dd>{settings.callTranscription === 'fish' ? '$0.006 / minute' : '$0 · on your device'}</dd></div>
+      <div className="flex justify-between gap-4"><dt className="text-muted">Spoken reply</dt><dd>{settings.fishModel === 's2.1-pro' ? '$15 / million text bytes' : '$0 · current free tier'}</dd></div>
+    </dl>
+    <details className="mt-3 text-[11px] leading-relaxed text-dim"><summary className="cursor-pointer">How estimates work</summary><p className="mt-2">The AI range uses this chat’s context and a short sample question; each reply varies. Images or unlisted model prices may need reported usage first. A live estimate appears during the call. Provider billing, discounts and free credits may differ. <a href={provider ? VOICE_PRICE_SOURCES[provider] : FISH_VOICE_INFO.pricingUrl} target="_blank" rel="noreferrer" className="underline underline-offset-4">Rates ↗</a></p></details>
+    {settings.callTranscription === 'fish' && <p className="mt-3 text-xs leading-relaxed text-muted">Fast needs Fish API credit: about $0.06 / 10 minutes, including silence and mute. Microphone audio goes to Fish. Hang up to stop billing.</p>}
+  </div>;
+}

@@ -1,3 +1,4 @@
+import { estimateVoiceReply, VOICE_PRICE_DATE, VOICE_PRICE_SOURCES } from '@/lib/voice-cost';
 import { smallJson } from '@/lib/small-json';
 import { isProvider, PROVIDERS } from '@/lib/provider-catalog';
 import { cleanMessages } from '@/lib/chat-validation';
@@ -23,10 +24,10 @@ export async function POST(request: Request) {
     const apple = { policy: snapshot, check: { status: 'fallback' as const, checkedAt: snapshot.fetchedAt, fetchedAt: snapshot.fetchedAt, sourceDate: snapshot.sourceDate } };
     const rows = participants.map(slug => {
       const founder = getFounder(slug)!;
-      const prompt = buildChatPrompt(founder, messages, body.mode as string, participants, appleRulesApply(founder, messages) ? apple : null, (body.mediaCount as number) > 0);
+      const prompt = buildChatPrompt(founder, messages, body.mode as string, participants, appleRulesApply(founder, messages) ? apple : null, (body.mediaCount as number) > 0, undefined, body.delivery === 'voice' ? 'voice' : undefined);
       const history = mentorContext(messages, slug, body.hostSlug as string);
-      return { slug, name: founder.name, ...estimateTextReply(body.provider as string, body.model as string, prompt.persona, prompt.mode + prompt.context + JSON.stringify(history)) };
+      return { slug, name: founder.name, ...(body.delivery === 'voice' ? estimateVoiceReply(body.provider as string, body.model as string, prompt.persona, prompt.mode + prompt.context + JSON.stringify(history), (body.mediaCount as number) > 0) : estimateTextReply(body.provider as string, body.model as string, prompt.persona, prompt.mode + prompt.context + JSON.stringify(history))) };
     });
-    return Response.json({ rows, ...totalCost(rows), model: body.model, mediaCount: body.mediaCount, checkedAt: PRICE_CHECKED_AT, source: PRICE_SOURCE }, { headers });
+    return Response.json({ rows, ...totalCost(rows), model: body.model, mediaCount: body.mediaCount, checkedAt: body.delivery === 'voice' ? VOICE_PRICE_DATE : PRICE_CHECKED_AT, source: body.delivery === 'voice' ? VOICE_PRICE_SOURCES[body.provider] : PRICE_SOURCE }, { headers });
   } catch { return Response.json({ error: 'Could not estimate this request. Nothing has been sent to an AI provider.' }, { status: 400, headers }); }
 }
