@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
     ] }];
   },
   cacheComponents: true,
-  outputFileTracingIncludes: { '/api/chat': ['./content/search/index.json'] },
+  outputFileTracingIncludes: { '/api/chat': ['./content/search/index.json'], '/api/voice/speak': ['./public/voices/*.wav'] },
   partialPrefetching: true,
   turbopack: {
     rules: {

@@ -47,6 +47,7 @@ type RoundOptions = {
   connection: { provider: ProviderId; model: string; apiKey: string; searchAccess?: string; free?: boolean };
   mode: ModeId;
   hybridSearch?: boolean;
+  delivery?: 'voice';
   signal: AbortSignal;
   onReply: (slug: string, message: HistoryMessage) => void;
   lookup?: { mode: WebMode; connection: WebConnection | null };
@@ -56,7 +57,7 @@ type RoundOptions = {
 };
 
 /** Stream opinions in display order from one input snapshot, with independent reply state. */
-export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, hybridSearch = true, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
+export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, hybridSearch = true, delivery, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
   const history = originalHistory.slice();
   if (lookup) {
     onLookupStatus?.(lookup.mode !== 'off' && lookup.connection ? 'Checking the web for this question…' : '');
@@ -74,7 +75,7 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
     if (signal.aborted) { onReply(slug, { ...reply, replyStatus: 'stopped' }); continue; }
     onReply(slug, reply);
     try {
-      const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch, ...(connection.free ? { free: true } : {}) });
+      const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch, ...(delivery ? { delivery } : {}), ...(connection.free ? { free: true } : {}) });
       if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new Error('This chat is too large. Start a new chat or use fewer pictures/videos.');
       const res = await request('/api/chat', {
         method: 'POST', signal, headers: { 'Content-Type': 'application/json', ...(connection.free ? {} : { Authorization: `Bearer ${connection.apiKey}` }),

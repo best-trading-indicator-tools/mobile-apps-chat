@@ -1,0 +1,204 @@
+import type { MicVAD as MicVADType } from '@ricky0123/vad-web';
+import type { Founder } from './founders';
+import type { HistoryMessage } from './chat-history';
+import type { ModeId } from './modes';
+import type { Settings } from '@/components/settings-store';
+import { activeConnection } from '@/components/settings-store';
+import { runMentorRound } from './mentor-round';
+import { LocalCallTranscriber, VoicePlayer } from './voice-audio';
+import { speechChunks } from './voice';
+import { prepareAppContext } from './app-profile-media';
+import type { AppProfile } from './app-profile';
+
+export type CallState = 'connecting' | 'listening' | 'hearing' | 'transcribing' | 'thinking' | 'speaking' | 'ended';
+type VadModule = { MicVAD: typeof MicVADType };
+let vadLoading: Promise<VadModule> | undefined;
+function script(src: string) {
+  return new Promise<void>((resolve, reject) => {
+    const el = document.createElement('script'), timer = setTimeout(() => { el.remove(); reject(new Error('Speech tools took too long to load. Try again.')); }, 60_000);
+    el.src = src; el.onload = () => { clearTimeout(timer); resolve(); }; el.onerror = () => { clearTimeout(timer); el.remove(); reject(new Error('Speech tools could not load. Check your connection.')); }; document.head.append(el);
+  });
+}
+async function loadVad() {
+  if (!vadLoading) vadLoading = (async () => {
+    const host = window as unknown as { ort?: unknown; vad?: VadModule };
+    if (!host.ort) await script('/speech/ort.wasm.min.js');
+    if (!host.vad) await script('/speech/bundle.min.js');
+    if (!host.vad) throw new Error('Voice detection is unavailable.');
+    return host.vad;
+  })().catch(error => { vadLoading = undefined; throw error; });
+  return vadLoading;
+}
+
+type Options = {
+  founder: Founder; mode: ModeId; settings: Settings; history: HistoryMessage[]; appProfile?: AppProfile;
+  onState: (state: CallState, detail?: string) => void;
+  onMessages: (messages: HistoryMessage[]) => void;
+  onError: (message: string) => void;
+  onLevel: (level: number) => void;
+  onUsage: (bytes: number) => void;
+};
+
+/** One session owns every microphone track, worker, request and playback source. */
+export class MentorCall {
+  private context: AudioContext;
+  private stream?: MediaStream;
+  private vad?: MicVADType;
+  private transcriber?: LocalCallTranscriber;
+  private controller?: AbortController;
+  private player?: VoicePlayer;
+  private history: HistoryMessage[];
+  private epoch = 0;
+  private ended = false;
+  private muted = false;
+  private speechTimer?: ReturnType<typeof setTimeout>;
+  private levelTime = 0;
+  private status: CallState = 'connecting';
+  private transcribing = false;
+  private onHide = () => { if (document.hidden) this.stop(); };
+  constructor(private options: Options) {
+    // Created directly from the Start call gesture to unlock browser audio playback.
+    this.context = new AudioContext();
+    void this.context.resume().catch(() => {});
+    this.history = options.history.slice();
+  }
+  private state(state: CallState, detail?: string) { if (!this.ended || state === 'ended') { this.status = state; this.options.onState(state, detail); } }
+  private publish() { this.options.onMessages(this.history.slice()); }
+  async start() {
+    this.state('connecting', 'Preparing the microphone and local speech model…');
+    document.addEventListener('visibilitychange', this.onHide);
+    window.addEventListener('pagehide', this.onHidePage);
+    try {
+      if (!navigator.mediaDevices?.getUserMedia) throw new Error('Calls need microphone support and HTTPS. Try a current desktop browser.');
+      this.transcriber = new LocalCallTranscriber(text => { if (this.status === 'connecting') this.state('connecting', text); });
+      const microphone = navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true } }).then(stream => {
+        if (this.ended) { stream.getTracks().forEach(t => t.stop()); throw new Error('Call ended.'); }
+        this.stream = stream;
+        stream.getAudioTracks().forEach(track => track.addEventListener('ended', () => { if (!this.ended) { this.options.onError('The microphone disconnected. Start another call to reconnect.'); this.stop(); } }));
+        return stream;
+      });
+      const [, module] = await Promise.all([microphone, loadVad(), this.transcriber.ready]);
+      if (this.ended) return;
+      const vad = await module.MicVAD.new({ model: 'v6', baseAssetPath: '/speech/', onnxWASMBasePath: '/speech/', audioContext: this.context, startOnLoad: false,
+        getStream: async () => this.stream!, pauseStream: async () => {}, resumeStream: async () => this.stream!,
+        ortConfig: ort => { ort.env.wasm.numThreads = 1; ort.env.wasm.proxy = false; ort.env.logLevel = 'error'; },
+        redemptionMs: 900, minSpeechMs: 350, preSpeechPadMs: 350, positiveSpeechThreshold: 0.65, negativeSpeechThreshold: 0.35, submitUserSpeechOnPause: false,
+        onSpeechRealStart: () => {
+          if (this.ended || this.muted || this.transcribing) return;
+          this.interrupt(); this.state('hearing'); clearTimeout(this.speechTimer);
+          this.speechTimer = setTimeout(() => { void this.finishLongUtterance(); }, 40_000);
+        },
+        onSpeechEnd: audio => { clearTimeout(this.speechTimer); if (!this.ended && !this.muted && !this.transcribing) void this.hear(audio); },
+        onVADMisfire: () => { if (this.status === 'hearing') this.state('listening'); },
+        onFrameProcessed: (_probabilities, frame) => {
+          if (this.ended || Date.now() - this.levelTime < 80) return; this.levelTime = Date.now();
+          const rms = Math.sqrt(frame.reduce((sum, x) => sum + x * x, 0) / frame.length);
+          this.options.onLevel(this.muted ? 0 : Math.min(1, rms * 8));
+        },
+      });
+      if (this.ended) { await vad.destroy().catch(() => {}); return; }
+      this.vad = vad; await vad.start();
+      if (!this.ended) this.state('listening');
+    } catch (error) {
+      if (!this.ended) {
+        this.options.onError(error instanceof DOMException && error.name === 'NotAllowedError' ? 'Microphone access was denied. Allow it in your browser’s site settings, then try again.' : error instanceof Error ? error.message : 'The call could not start.');
+        this.stop();
+      }
+    }
+  }
+  private onHidePage = () => this.stop();
+  private async finishLongUtterance() {
+    if (!this.vad || this.ended || this.muted) return;
+    this.vad.setOptions({ submitUserSpeechOnPause: true });
+    await this.vad.pause(); this.vad.setOptions({ submitUserSpeechOnPause: false });
+    if (!this.ended && !this.muted) await this.vad.start();
+  }
+  async setMuted(muted: boolean) {
+    if (this.ended || !this.vad) return;
+    this.muted = muted; clearTimeout(this.speechTimer);
+    this.stream?.getTracks().forEach(track => { track.enabled = !muted; });
+    if (muted) { if (this.status === 'hearing' || this.status === 'transcribing') { this.epoch++; this.transcribing = false; this.state('listening'); } await this.vad.pause(); this.options.onLevel(0); }
+    else await this.vad.start();
+  }
+  interrupt() {
+    this.epoch++; this.controller?.abort(); this.player?.stop(); this.player = undefined;
+    const last = this.history.at(-1);
+    if (last?.role === 'assistant' && (last.replyStatus === 'pending' || this.status === 'speaking')) {
+      this.history[this.history.length - 1] = { ...last, replyStatus: 'stopped' }; this.publish();
+    }
+    if (!this.ended) this.state('listening');
+  }
+  private async hear(audio: Float32Array) {
+    this.interrupt(); const epoch = this.epoch;
+    this.transcribing = true; this.state('transcribing');
+    try {
+      const text = (await this.transcriber!.transcribe(audio.slice(0, 45 * 16000))).trim();
+      if (this.ended || this.muted || epoch !== this.epoch) return;
+      if (!text || /^\s*\[(?:blank_audio|music|silence)\]\s*$/i.test(text)) { this.state('listening'); return; }
+      await this.send(text);
+    } catch (error) { if (!this.ended && epoch === this.epoch) { this.options.onError((error as Error).message); this.state('listening'); } }
+    finally { if (epoch === this.epoch) this.transcribing = false; }
+  }
+  async send(text: string) {
+    text = text.trim(); if (!text || this.ended || text.length > 12000) return;
+    this.interrupt(); const epoch = this.epoch;
+    // Re-enable interruption as soon as recognition has completed.
+    this.transcribing = false;
+    const connection = activeConnection(this.options.settings), voice = this.options.settings.mentorVoices?.[this.options.founder.slug];
+    if (!connection || !voice || !this.options.settings.fishKey) { this.options.onError('Reconnect your AI provider, Fish Audio and mentor voice.'); return; }
+    if (this.history.length + 2 > 40) { this.options.onError('This conversation is full. End this call and start a new chat.'); return; }
+    const controller = new AbortController(); this.controller = controller;
+    this.player = new VoicePlayer(this.context); const player = this.player;
+    this.history.push({ role: 'user', content: text });
+    const history = this.history.slice(), index = history.length;
+    this.history.push({ role: 'assistant', personaSlug: this.options.founder.slug, content: '', mode: this.options.mode, replyStatus: 'pending' }); this.publish(); this.state('thinking');
+    let spokenOffset = 0, pending = '', voiceError: Error | undefined, replyError: string | undefined;
+    let queue = Promise.resolve();
+    const enqueue = (chunk: string) => {
+      queue = queue.then(async () => {
+        if (controller.signal.aborted || voiceError) return;
+        const response = await fetch('/api/voice/speak', { method: 'POST', signal: controller.signal,
+          headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${this.options.settings.fishKey}` },
+          body: JSON.stringify({ text: chunk, voice, model: this.options.settings.fishModel || 's2.1-pro-free' }) });
+        if (!response.ok) { const data = await response.json().catch(() => ({})); throw new Error(data.error || 'The spoken reply could not be generated.'); }
+        this.options.onUsage(new TextEncoder().encode(chunk).length);
+        await player.play(response, controller.signal, () => { if (epoch === this.epoch) this.state('speaking'); });
+      }).catch(error => { if (!controller.signal.aborted) { voiceError = error; player.stop(); } });
+    };
+    try {
+      if (this.options.appProfile) {
+        const context = await prepareAppContext(this.options.appProfile, history, connection, controller.signal);
+        history[history.length - 1] = { ...history[history.length - 1], ...context }; this.history[index - 1] = history[history.length - 1]; this.publish();
+      }
+      await runMentorRound({ history, hostSlug: this.options.founder.slug, participants: [this.options.founder.slug], connection,
+        mode: this.options.mode, delivery: 'voice', hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
+        onReply: (_slug, reply) => {
+          if (this.ended || epoch !== this.epoch) return;
+          this.history[index] = reply; this.publish();
+          pending += reply.content.slice(spokenOffset); spokenOffset = reply.content.length;
+          if (reply.replyStatus === 'error') replyError = reply.replyError || 'The mentor could not finish this reply.';
+          const split = speechChunks(pending, reply.replyStatus === 'complete'); pending = split.rest;
+          split.chunks.forEach(enqueue);
+        },
+      });
+      await queue;
+      await player.drain(controller.signal);
+      if (voiceError) throw voiceError;
+      if (replyError) throw new Error(replyError);
+    } catch (error) {
+      if (!this.ended && epoch === this.epoch && !controller.signal.aborted) {
+        this.options.onError((error as Error).message);
+        this.history[index] = { ...this.history[index], replyStatus: 'error', replyError: (error as Error).message }; this.publish();
+      }
+    } finally { if (!this.ended && epoch === this.epoch) { this.controller = undefined; this.state('listening'); } }
+  }
+  stop() {
+    if (this.ended) return;
+    this.ended = true; this.interrupt(); clearTimeout(this.speechTimer);
+    document.removeEventListener('visibilitychange', this.onHide); window.removeEventListener('pagehide', this.onHidePage);
+    this.stream?.getTracks().forEach(track => track.stop()); this.transcriber?.dispose();
+    const close = () => { void this.context.close().catch(() => {}); };
+    if (this.vad) void this.vad.destroy().catch(() => {}).finally(close); else close();
+    this.options.onLevel(0); this.state('ended');
+  }
+}

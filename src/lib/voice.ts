@@ -1,0 +1,67 @@
+export const FISH_MODELS = ['s2.1-pro-free', 's2.1-pro'] as const;
+export type FishModel = typeof FISH_MODELS[number];
+export type MentorVoice = { id: string; title: string; kind?: 'model' | 'prepared' | 'sample'; audio?: string; transcript?: string };
+export const VOICE_SAMPLE_RATE = 16000;
+export const MIN_VOICE_SECONDS = 10;
+export const MAX_VOICE_SECONDS = 30;
+export const MAX_VOICE_UPLOAD_BYTES = 1_100_000;
+export const isVoiceId = (value: unknown): value is string => typeof value === 'string' && /^[a-zA-Z0-9_-]{1,128}$/.test(value);
+export const isFishModel = (value: unknown): value is FishModel => FISH_MODELS.includes(value as FishModel);
+
+export const CALL_DELIVERY = `VOICE CALL DELIVERY: This is a clearly labeled AI mentor simulation. Speak naturally in the selected persona and tone using the same research and evidence standards. The user is listening in a live conversation. Reply in the language of the latest user message, unless the user explicitly requests another language. French input gets a French reply. If the user switches languages, follow that switch; the voice reference and source research language must not dictate the answer language. Answer in two to four short sentences, usually under 90 words; offer to expand a complex answer. No markdown, lists, tables, diagrams, visual blocks, followups tags or stage directions. Do not read URLs aloud. You may name a source naturally without inventing one. Do not pretend the real person is on the call. This spoken format overrides written formatting instructions, not factual accuracy or the user's needs.`;
+
+/** Keep markup and hidden follow-up payloads out of synthesized speech. */
+export function spokenText(text: string): string {
+  return text.replace(/<followups>[\s\S]*$/gi, '').replace(/```[\s\S]*?(?:```|$)/g, '')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/https?:\/\/\S+/g, '').replace(/<[^>]*>/g, '').replace(/[*_`#|]/g, '')
+    .replace(/^\s*[-•]\s+/gm, '').replace(/\s+/g, ' ').trim();
+}
+
+/** Only release complete sentences; retain incomplete markdown and decimal numbers. */
+export function speechChunks(text: string, final = false): { chunks: string[]; rest: string } {
+  const chunks: string[] = [];
+  let rest = text;
+  for (;;) {
+    const boundary = /[.!?](?:["”'])?(?=\s)/g;
+    let match: RegExpExecArray | null, end = 0;
+    while ((match = boundary.exec(rest))) {
+      const candidate = rest.slice(0, match.index + match[0].length);
+      if (candidate.length >= 45 && !candidate.includes('```') && !candidate.includes('<followups>')) { end = candidate.length; break; }
+    }
+    if (!end) break;
+    const chunk = spokenText(rest.slice(0, end));
+    if (chunk) chunks.push(chunk);
+    rest = rest.slice(end).trimStart();
+  }
+  if (final) { const chunk = spokenText(rest); if (chunk) chunks.push(chunk); rest = ''; }
+  // A model ignoring the spoken format must not cause an unbounded synthesis request.
+  return { chunks: chunks.flatMap(chunk => chunk.match(/.{1,1500}(?:\s|$)|\S{1,1500}/g)?.map(s => s.trim()).filter(Boolean) || []), rest };
+}
+
+export function encodeVoiceWav(samples: Float32Array): Uint8Array<ArrayBuffer> {
+  const bytes = new Uint8Array(44 + samples.length * 2), view = new DataView(bytes.buffer);
+  const word = (offset: number, value: string) => [...value].forEach((c, i) => view.setUint8(offset + i, c.charCodeAt(0)));
+  word(0, 'RIFF'); view.setUint32(4, bytes.length - 8, true); word(8, 'WAVE'); word(12, 'fmt ');
+  view.setUint32(16, 16, true); view.setUint16(20, 1, true); view.setUint16(22, 1, true);
+  view.setUint32(24, VOICE_SAMPLE_RATE, true); view.setUint32(28, VOICE_SAMPLE_RATE * 2, true);
+  view.setUint16(32, 2, true); view.setUint16(34, 16, true); word(36, 'data'); view.setUint32(40, samples.length * 2, true);
+  samples.forEach((sample, i) => view.setInt16(44 + i * 2, Math.max(-1, Math.min(1, sample)) * (sample < 0 ? 32768 : 32767), true));
+  return bytes;
+}
+
+/** Accept the narrow PCM format we create, not arbitrary user-provided media. */
+export function validateVoiceWav(bytes: Uint8Array): number {
+  const fail = () => { throw new Error('Use a 10–30 second voice sample prepared by the voice editor.'); };
+  if (bytes.length < 44 || bytes.length > MAX_VOICE_UPLOAD_BYTES) return fail();
+  const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength), word = (a: number, b: number) => new TextDecoder().decode(bytes.subarray(a, b));
+  if (word(0, 4) !== 'RIFF' || word(8, 12) !== 'WAVE' || word(12, 16) !== 'fmt ' || word(36, 40) !== 'data'
+    || view.getUint32(4, true) !== bytes.length - 8 || view.getUint32(16, true) !== 16 || view.getUint16(20, true) !== 1
+    || view.getUint16(22, true) !== 1 || view.getUint32(24, true) !== VOICE_SAMPLE_RATE || view.getUint32(28, true) !== VOICE_SAMPLE_RATE * 2
+    || view.getUint16(32, true) !== 2 || view.getUint16(34, true) !== 16 || view.getUint32(40, true) !== bytes.length - 44 || bytes.length % 2) return fail();
+  const duration = (bytes.length - 44) / (VOICE_SAMPLE_RATE * 2);
+  if (duration < MIN_VOICE_SECONDS || duration > MAX_VOICE_SECONDS) return fail();
+  let peak = 0; for (let i = 44; i < bytes.length; i += 2) peak = Math.max(peak, Math.abs(view.getInt16(i, true)));
+  if (peak < 100) throw new Error('This sample is silent or too quiet. Choose a clearer speaking segment.');
+  return duration;
+}

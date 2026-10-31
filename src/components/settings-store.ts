@@ -4,6 +4,7 @@ import { useSyncExternalStore } from "react";
 
 import type { ProviderId } from "@/lib/provider-catalog";
 import { isSearchProvider, webMode, type SearchProvider, type WebMode } from '@/lib/web-lookup';
+import { isFishModel, isVoiceId, type FishModel, type MentorVoice } from '@/lib/voice';
 export { PROVIDERS as PROVIDER_INFO, type ProviderId } from "@/lib/provider-catalog";
 
 export type Settings = {
@@ -15,6 +16,9 @@ export type Settings = {
   searchProvider?: SearchProvider | 'auto';
   hybridSearch?: boolean;
   searchAccess?: Partial<Record<ProviderId, string>>;
+  fishKey?: string;
+  fishModel?: FishModel;
+  mentorVoices?: Record<string, MentorVoice>;
 };
 
 const STORAGE_KEY = "sauce.settings.v1";
@@ -30,7 +34,8 @@ export function getSettings(): Settings {
     const stored = raw ? JSON.parse(raw) : {};
     // Upgrade old settings without retaining previously persisted credentials.
     cache = { ...EMPTY, provider: stored.provider ?? null, models: stored.models ?? {}, model: stored.model ?? {}, keys: {},
-      webMode: webMode(stored.webMode), searchProvider: isSearchProvider(stored.searchProvider) ? stored.searchProvider : 'auto', hybridSearch: stored.hybridSearch !== false };
+      webMode: webMode(stored.webMode), searchProvider: isSearchProvider(stored.searchProvider) ? stored.searchProvider : 'auto', hybridSearch: stored.hybridSearch !== false,
+      fishModel: isFishModel(stored.fishModel) ? stored.fishModel : 's2.1-pro-free', mentorVoices: cleanVoices(stored.mentorVoices) };
     localStorage.setItem(STORAGE_KEY, preferences(cache));
   } catch {
     cache = EMPTY;
@@ -38,11 +43,17 @@ export function getSettings(): Settings {
   return cache!;
 }
 
+function cleanVoices(raw: unknown): Record<string, MentorVoice> {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {};
+  return Object.fromEntries(Object.entries(raw).filter(([slug, voice]) => /^[a-z0-9-]{1,100}$/.test(slug) && voice && isVoiceId(voice.id) && typeof voice.title === 'string' && [undefined, 'model', 'prepared'].includes(voice.kind))
+    .slice(0, 100).map(([slug, voice]) => [slug, { id: voice.id, title: voice.title.slice(0, 120), ...(voice.kind === 'prepared' ? { kind: 'prepared' as const } : {}) }]));
+}
+
 function preferences(settings: Settings): string {
   // An allowlist keeps any future credential-bearing state out of persisted preferences.
   return JSON.stringify({ provider: settings.provider, models: settings.models, model: settings.model,
     webMode: settings.webMode, searchProvider: settings.searchProvider, hybridSearch: settings.hybridSearch,
-    keys: {}, searchAccess: {} });
+    fishModel: settings.fishModel, mentorVoices: cleanVoices(settings.mentorVoices), keys: {}, searchAccess: {} });
 }
 
 export function writeSettings(next: Settings) {

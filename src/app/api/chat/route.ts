@@ -10,6 +10,7 @@ import { FREE_MAX_OUTPUT_TOKENS, FREE_MODEL, FREE_PROVIDER, freeRoastKey, reserv
 import { mentorParticipants, mentorContext } from "@/lib/mentor-context";
 import { retrieveHybrid } from '@/lib/search/retrieval';
 import { authorizeSearch } from '@/lib/search/access';
+import { CALL_DELIVERY } from '@/lib/voice';
 
 export const maxDuration = 300;
 function error(message: string, status: number) {
@@ -45,6 +46,7 @@ export async function POST(request: Request) {
   if (!body || typeof body !== "object") return error("Invalid request.", 400);
   // Without a key, a visitor's first message can use the owner-funded free roast.
   const free = !userKey && body.free === true;
+  if (body.delivery === 'voice' && !userKey) return error('Connect your own AI provider key to start a call.', 401);
   if (!userKey && !free) return error("Add your API key in Settings to start chatting.", 401);
   const apiKey = userKey || freeRoastKey() || "";
   const provider = free ? FREE_PROVIDER : body.provider, model = free ? FREE_MODEL : body.model;
@@ -86,6 +88,7 @@ export async function POST(request: Request) {
   let markThinking = () => {};
   const thinking = new Promise<"thinking">(resolve => { markThinking = () => resolve("thinking"); });
   const prompt = buildChatPrompt(founder, messages, typeof mode === "string" ? mode : undefined, participants, apple, false, retrieval.selection);
+  if (body.delivery === 'voice') { prompt.mode += '\n' + CALL_DELIVERY; prompt.context += '\n' + CALL_DELIVERY; prompt.effort = 'low'; }
   if (free) {
     // Worst-case cost: bytes / 2 per token, plus 1,500 tokens per screenshot.
     const inputTokens = Math.ceil(new TextEncoder().encode(prompt.persona + prompt.mode + (prompt.context || "") + JSON.stringify(conversation.map(m => m.content))).length / 2)
@@ -99,7 +102,7 @@ export async function POST(request: Request) {
   }
   const deltas = streamChat(provider, {
     apiKey, model, ...prompt, messages: conversation, signal: abort.signal,
-    ...(free ? { maxOutputTokens: FREE_MAX_OUTPUT_TOKENS } : {}),
+    ...(free ? { maxOutputTokens: FREE_MAX_OUTPUT_TOKENS } : body.delivery === 'voice' ? { maxOutputTokens: 500 } : {}),
     onThinking: () => markThinking(),
   });
   // Reasoning can take minutes. Once it starts the provider has accepted the request, so stream progress now.

@@ -12,6 +12,6 @@ for(const name of await readdir(ort)) {
   if(/^ort-.*\.(wasm|mjs)$/.test(name) || name === 'ort.wasm.min.js') await copyFile(new URL(name,ort),new URL(name,dest));
 }
 const vad = new URL('../node_modules/@ricky0123/vad-web/dist/', import.meta.url);
-for (const name of ['silero_vad_v6.onnx']) {
+for (const name of ['silero_vad_v6.onnx', 'vad.worklet.bundle.min.js', 'bundle.min.js']) {
   await copyFile(new URL(name, vad), new URL(name, dest));
 }

@@ -17,12 +17,15 @@
     "security:check": "node --conditions=react-server --import tsx --test tests/key-security.test.ts tests/providers.test.ts tests/search-abuse.test.ts tests/web-lookup.test.ts",
     "replies:check": "node --conditions=react-server --import tsx --test tests/reply-visuals.test.ts tests/chat-markdown.test.ts",
     "integrations:sync": "node --conditions=react-server --import tsx scripts/sync-integration-reference.mts",
-    "integrations:check": "npm run integrations:sync -- --check && node --conditions=react-server --import tsx --test tests/integrations.test.ts"
+    "integrations:check": "npm run integrations:sync -- --check && node --conditions=react-server --import tsx --test tests/integrations.test.ts",
+    "voice:prepare": "node --import tsx scripts/prepare-mentor-voice.mts",
+    "voice:check": "node --conditions=react-server --import tsx --test tests/voice.test.ts tests/voice-call.test.ts tests/voice-worker.test.ts tests/prepared-voices.test.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.3.0",
     "@huggingface/transformers": "4.3.2",
     "@modelcontextprotocol/server": "^2.4.0",
+    "@msgpack/msgpack": "^3.1.3",
     "@ricky0123/vad-web": "0.0.31",
     "@vercel/analytics": "2.0.1",
     "@vercel/blob": "^2.8.2",

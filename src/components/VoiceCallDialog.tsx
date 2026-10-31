@@ -1,0 +1,119 @@
+"use client";
+import { useEffect, useRef, useState } from 'react';
+import type { Founder } from '@/lib/founders';
+import type { HistoryMessage } from '@/lib/chat-history';
+import type { ModeId } from '@/lib/modes';
+import type { AppProfile } from '@/lib/app-profile';
+import { Avatar } from './Avatar';
+import { activeConnection, useSettings } from './settings-store';
+import { FishVoiceSetup } from './FishVoiceSetup';
+import { MentorCall, type CallState } from '@/lib/voice-call';
+import { trapDialogFocus } from './dialog-focus';
+import { CallIcon } from './CallIcon';
+import { spokenText } from '@/lib/voice';
+import './voice-call.css';
+
+const labels: Record<CallState, string> = { connecting: 'Connecting', listening: 'Listening to you', hearing: 'You’re speaking', transcribing: 'Hearing you', thinking: 'Thinking', speaking: 'Speaking', ended: 'Call ended' };
+export function VoiceCallDialog({ founder, roster, mode, history, appProfile, onMessages, onClose }: {
+  founder: Founder; roster: Founder[]; mode: ModeId; history: HistoryMessage[]; appProfile?: AppProfile;
+  onMessages: (messages: HistoryMessage[]) => void; onClose: () => void;
+}) {
+  const settings = useSettings(), ready = !!activeConnection(settings) && !!settings.fishKey && !!settings.mentorVoices?.[founder.slug];
+  const [state, setState] = useState<CallState | 'idle'>('idle'), [detail, setDetail] = useState('');
+  const [setup, setSetup] = useState(!ready), [captions, setCaptions] = useState(true), [muted, setMuted] = useState(false);
+  const [error, setError] = useState(''), [level, setLevel] = useState(0), [seconds, setSeconds] = useState(0), [bytes, setBytes] = useState(0);
+  const [text, setText] = useState(''), [messages, setMessages] = useState(history);
+  const dialog = useRef<HTMLDialogElement>(null), session = useRef<MentorCall | null>(null), started = useRef(0), scroll = useRef<HTMLDivElement>(null);
+  const change = useRef(onMessages);
+  useEffect(() => { change.current = onMessages; }, [onMessages]);
+  const active = state !== 'idle' && state !== 'ended', connected = active && state !== 'connecting';
+  useEffect(() => {
+    const element = dialog.current, overflow = document.body.style.overflow;
+    element?.showModal(); document.body.style.overflow = 'hidden';
+    return () => { session.current?.stop(); element?.close(); document.body.style.overflow = overflow; };
+  }, []);
+  useEffect(() => { if (!connected) return; const timer = setInterval(() => setSeconds(Math.floor((Date.now() - started.current) / 1000)), 1000); return () => clearInterval(timer); }, [connected]);
+  useEffect(() => { if (captions && scroll.current) scroll.current.scrollTop = scroll.current.scrollHeight; }, [messages, captions]);
+  function start() {
+    if (!ready || active) { if (!ready) setSetup(true); return; }
+    setError(''); setSetup(false); setMuted(false); setBytes(0); setSeconds(0); started.current = 0;
+    const call = new MentorCall({ founder, mode, settings, history: messages, appProfile,
+      onState: (next, message) => { setState(next); setDetail(message || ''); if (next === 'listening' && !started.current) started.current = Date.now(); },
+      onMessages: next => { setMessages(next); change.current(next); }, onError: setError, onLevel: setLevel, onUsage: amount => setBytes(value => value + amount),
+    });
+    session.current = call; void call.start();
+  }
+  function close() { session.current?.stop(); onClose(); }
+  const status = state === 'idle' ? ready ? 'Ready when you are' : 'Set up your first call' : muted && state === 'listening' ? 'Your microphone is muted' : labels[state];
+  const latest = messages.at(-1), time = `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
+  const speaker = (message: HistoryMessage) => message.role === 'user' ? 'You' : roster.find(persona => persona.slug === (message.personaSlug || founder.slug))?.name || founder.name;
+  const cost = settings.fishModel === 's2.1-pro' ? `~$${(bytes * 15 / 1_000_000).toFixed(4)} estimated` : '$0 at current free-model rate';
+  return <dialog ref={dialog} onCancel={event => { event.preventDefault(); close(); }} onKeyDown={trapDialogFocus} aria-label={`AI voice call with ${founder.name}`}
+    className="voice-call fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none border-0 bg-[#0c0c0e] p-0 text-[#f4f4f5] backdrop:bg-[#0c0c0e] open:flex open:flex-col">
+    <header className="flex h-[76px] shrink-0 items-center justify-between gap-4 px-5 sm:px-8">
+      <div className="flex items-center gap-3">
+        <span className="grid h-9 w-9 place-items-center rounded-xl border border-[#29292e] bg-[#151517] text-[#d4d4d8]"><CallIcon size={16} /></span>
+        <div><p className="text-[13px] font-medium">Voice call</p><p className="mt-0.5 text-[11px] text-[#85858f]">{founder.name} · AI mentor</p></div>
+      </div>
+      <div className="flex items-center gap-1 sm:gap-2">
+        <button onClick={() => setCaptions(!captions)} aria-label="Toggle call transcript" aria-pressed={captions} title="Transcript" className={`flex h-9 items-center gap-2 rounded-lg px-2.5 text-xs transition-colors hover:bg-[#222225] ${captions ? 'bg-[#202023] text-[#e4e4e7]' : 'bg-[#0c0c0e] text-[#a1a1aa]'}`}><CallIcon name="captions" size={17} /><span className="hidden sm:inline">Transcript</span></button>
+        {!active && <button onClick={() => setSetup(!setup)} aria-label="Call settings" aria-pressed={setup} title="Call settings" className="grid h-9 w-9 place-items-center rounded-lg bg-[#0c0c0e] text-[#a1a1aa] transition-colors hover:bg-[#222225] hover:text-white"><CallIcon name="settings" size={17} /></button>}
+        <button onClick={close} aria-label={active ? 'End call and close' : 'Close call'} className="ml-1 grid h-9 w-9 place-items-center rounded-lg bg-[#0c0c0e] text-[#a1a1aa] transition-colors hover:bg-[#222225] hover:text-white"><CallIcon name="close" size={18} /></button>
+      </div>
+    </header>
+    <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
+      <main className={`${setup ? 'hidden lg:flex' : 'flex'} min-h-0 min-w-0 flex-1 flex-col`}>
+        <div className="flex min-h-0 flex-1 flex-col items-center justify-center overflow-y-auto px-6 py-8 sm:py-12">
+          <div className="mb-9 flex min-h-8 items-center gap-2.5 rounded-full border border-[#29292e] bg-[#151517] px-3.5 py-1.5">
+            {connected && <div className="flex h-3.5 items-center gap-[3px]" aria-hidden="true">{[0.5, 0.9, 1, 0.65, 0.45].map((scale, index) => <span key={index} className="w-[2px] rounded-full bg-[#d4d4d8] transition-[height] duration-100" style={{ height: 3 + level * scale * 11 }} />)}</div>}
+            <p role="status" className="text-[11px] font-medium text-[#b8b8c0]">{status}</p>
+            {connected && <span className="border-l border-[#35353a] pl-2.5 font-mono text-[11px] tabular-nums text-[#85858f]">{time}</span>}
+          </div>
+          <Avatar src={founder.avatar} name={founder.name} size={152} eager />
+          <h2 className="mt-7 text-center text-[28px] font-medium tracking-[-0.035em] sm:text-[34px]">{founder.name}</h2>
+          <p className="mt-2 text-center text-xs text-[#85858f]">AI simulation · {settings.mentorVoices?.[founder.slug] ? settings.mentorVoices[founder.slug].kind ? 'Cloned voice' : 'Selected voice' : 'Voice setup needed'}</p>
+          {state === 'connecting' && <p className="mt-7 max-w-sm text-center text-xs leading-relaxed text-[#a1a1aa]">{detail}<br /><span className="text-[#85858f]">The first call downloads a speech model to your device.</span></p>}
+          {captions && !setup && latest && connected && <div className="mt-9 max-w-[540px] text-center">
+            <p className="mb-2 text-[10px] font-medium uppercase tracking-[0.16em] text-[#85858f]">{speaker(latest)}</p>
+            <p className="line-clamp-4 text-base leading-[1.75] tracking-[-0.01em] text-[#e4e4e7] sm:text-lg">{spokenText(latest.content) || '…'}</p>
+          </div>}
+          {connected && <div className="mt-5 h-9">{['speaking', 'thinking'].includes(state) && <button aria-label="Interrupt mentor" onClick={() => session.current?.interrupt()} className="h-9 rounded-full border border-[#35353c] bg-[#151517] px-4 text-xs text-[#b8b8c0] transition-colors hover:border-[#71717a] hover:text-white">Let me jump in</button>}</div>}
+          {!active && <p className="mt-6 max-w-sm text-center text-sm leading-relaxed text-[#a1a1aa]">{state === 'ended' ? 'Your conversation is saved in the chat.' : 'Talk through your next move.'}</p>}
+          {error && <p role="alert" className="mt-6 max-w-xl rounded-xl border border-[#65333a] bg-[#26161b] px-4 py-3 text-sm text-[#fda4af]">{error}</p>}
+        </div>
+        <div className="shrink-0 px-4 pb-[max(24px,env(safe-area-inset-bottom))] pt-3 sm:px-8 sm:pb-8">
+          <div className="mx-auto flex w-fit max-w-full items-center gap-5">
+            {active ? <>
+              <Control label={muted ? 'Unmute' : 'Mute'} ariaLabel={muted ? 'Unmute microphone' : 'Mute microphone'} icon={muted ? 'mute' : 'mic'} pressed={muted} disabled={!connected} onClick={() => { const next = !muted; setMuted(next); void session.current?.setMuted(next).catch(() => setError('The microphone could not change state. End and reconnect the call.')); }} />
+              <button aria-label="End call" onClick={() => session.current?.stop()} className="group flex w-14 flex-col items-center gap-2 bg-[#0c0c0e] text-[10px] text-[#a1a1aa]">
+                <span className="grid h-14 w-14 place-items-center rounded-full bg-[#ed3b4d] text-white transition-colors group-hover:bg-[#ff5363]"><CallIcon name="hangup" size={22} /></span>End call
+              </button>
+            </> : <button onClick={start} className="flex h-11 items-center gap-2.5 rounded-full bg-[#f4f4f5] px-6 text-[13px] font-medium text-[#18181b] transition-colors hover:bg-white"><CallIcon size={16} />{ready ? state === 'ended' ? 'Call again' : 'Start call' : 'Set up call'}</button>}
+          </div>
+          {connected && <form className="mx-auto mt-5 flex max-w-[440px] items-center gap-2 rounded-2xl border border-[#29292e] bg-[#111113] p-1.5 pl-4" onSubmit={event => { event.preventDefault(); if (text.trim()) { setError(''); void session.current?.send(text); setText(''); } }}>
+            <input aria-label="Type during call" value={text} maxLength={12000} onChange={event => setText(event.target.value)} placeholder="Or type a message…" className="min-w-0 flex-1 bg-[#111113] py-2 text-[13px] text-[#e4e4e7] outline-none placeholder:text-[#85858f]" />
+            <button aria-label="Send" disabled={!text.trim()} className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-[#f4f4f5] text-[#18181b] transition-opacity disabled:bg-[#222225] disabled:text-[#85858f]"><CallIcon name="send" size={17} /></button>
+          </form>}
+          <p className="mx-auto mt-4 max-w-lg text-center text-[10px] leading-relaxed text-[#85858f]">{active ? 'Pause for a reply · Headphones recommended · Leaving this tab ends the call' : 'Your microphone stays off until you start.'}</p>
+          {bytes > 0 && <p className="mt-1.5 text-center text-[10px] text-[#85858f]">Fish speech {cost} · AI provider billed separately</p>}
+        </div>
+      </main>
+      {setup ? <aside aria-label="Voice call setup" className="mx-3 mb-3 min-h-0 flex-1 overflow-y-auto rounded-2xl border border-[#29292e] bg-[#111113] p-5 text-text lg:ml-0 lg:mr-5 lg:w-[380px] lg:flex-none lg:p-6">
+        <FishVoiceSetup founder={founder} onCloseForSettings={close} />
+        <button onClick={ready ? start : () => setSetup(false)} className="mt-5 w-full rounded-xl bg-[#f4f4f5] px-4 py-3 text-sm font-semibold text-[#18181b] hover:bg-white">{ready ? 'Start call' : 'Back to call'}</button>
+      </aside>
+        : captions && <aside className="mb-5 mr-5 hidden w-[320px] shrink-0 flex-col rounded-2xl border border-[#29292e] bg-[#111113] lg:flex" aria-label="Call transcript">
+          <div className="flex items-center justify-between border-b border-[#242428] px-5 py-5"><div><h3 className="text-[13px] font-medium">Transcript</h3><p className="mt-1 text-[11px] text-[#85858f]">Saved to this chat</p></div><span className="text-[#85858f]"><CallIcon name="captions" size={17} /></span></div>
+          <div ref={scroll} className="min-h-0 flex-1 space-y-7 overflow-y-auto p-5">{messages.length ? messages.map((message, i) => <div key={i}>
+            <p className="mb-2 text-[11px] font-medium text-[#85858f]">{speaker(message)}{message.replyStatus === 'stopped' ? ' · interrupted' : ''}</p>
+            <p className={`whitespace-pre-wrap text-[13px] leading-[1.8] ${message.role === 'user' ? 'rounded-xl bg-[#202023] px-3.5 py-2.5 text-[#e4e4e7]' : 'text-[#c4c4cc]'}`}>{message.content || '…'}</p>
+          </div>) : <p className="text-[13px] leading-relaxed text-[#85858f]">Start with what’s on your mind. Your conversation will appear here.</p>}</div>
+        </aside>}
+    </div>
+  </dialog>;
+}
+function Control({ label, ariaLabel, icon, onClick, disabled, pressed }: { label: string; ariaLabel: string; icon: 'mute' | 'mic'; onClick: () => void; disabled?: boolean; pressed?: boolean }) {
+  return <button aria-label={ariaLabel} aria-pressed={pressed} disabled={disabled} onClick={onClick} className="group flex w-14 flex-col items-center gap-2 bg-[#0c0c0e] text-[10px] text-[#a1a1aa] disabled:opacity-35">
+    <span className={`grid h-14 w-14 place-items-center rounded-full border transition-colors ${pressed ? 'border-[#71717a] bg-[#303035] text-white' : 'border-[#35353a] bg-[#202023] text-[#e4e4e7] group-hover:bg-[#303035]'}`}><CallIcon name={icon} size={21} /></span>{label}
+  </button>;
+}

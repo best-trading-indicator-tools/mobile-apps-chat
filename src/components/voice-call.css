@@ -1,0 +1,28 @@
+.voice-call {
+  --bg: #0c0c0e;
+  --panel: #151517;
+  --panel-strong: #222225;
+  --line: #29292e;
+  --line-strong: #424249;
+  --text: #f4f4f5;
+  --muted: #a1a1aa;
+  --dim: #85858f;
+  --sauce: #e4e4e7;
+  --good: #d4d4d8;
+}
+
+.voice-call button, .voice-call a, .voice-call input, .voice-call select, .voice-call textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.voice-call button:focus-visible, .voice-call a:focus-visible, .voice-call summary:focus-visible {
+  outline: 2px solid #d4d4d8;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voice-call *, .voice-call *::before, .voice-call *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

@@ -43,3 +43,7 @@ next-env.d.ts
 
 # Generated browser speech runtime
 /public/speech/
+
+# Local QA artifacts (also exclude them from Tailwind's source scanner)
+/output/
+/.playwright-cli/

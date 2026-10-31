@@ -43,6 +43,9 @@ import { ShareReplyButton } from "@/components/ShareReplyCard";
 import { searchConnection, webMode } from '@/lib/web-lookup';
 import { WebLookupStatus, WebLookupSources } from './WebLookup';
 import { openAppMemory } from './AppMemoryDialog';
+import dynamic from 'next/dynamic';
+import { CallIcon } from './CallIcon';
+const VoiceCallDialog = dynamic(() => import('./VoiceCallDialog').then(module => module.VoiceCallDialog), { ssr: false });
 
 // Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
 type Recognition = {
@@ -159,6 +162,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   const sendingRef = useRef(false);
   const preparingRef = useRef(false);
   const [streaming, setStreaming] = useState(false);
+  const [callOpen, setCallOpen] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const abortRef = useRef<AbortController | null>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
@@ -303,9 +307,9 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
 
   const titleProvider = conn?.provider, titleModel = conn?.model, titleKey = conn?.apiKey;
   useEffect(() => {
-    if (streaming || sendingRef.current || !titleProvider || !titleModel || !titleKey) return;
+    if (callOpen || streaming || sendingRef.current || !titleProvider || !titleModel || !titleKey) return;
     onTitle(latestConversation.current, { provider: titleProvider, model: titleModel, apiKey: titleKey });
-  }, [messages, streaming, titleProvider, titleModel, titleKey, onTitle]);
+  }, [messages, streaming, callOpen, titleProvider, titleModel, titleKey, onTitle]);
 
   // Flush drafts and partial replies when switching chats or leaving the page.
   // The keyed component and captured thread ID keep late streams in their original chat.
@@ -452,6 +456,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   return (
     <>
       {/* Conversation */}
+      {callOpen && <VoiceCallDialog founder={founder} roster={roster} mode={mode} history={messages} appProfile={appProfile} onMessages={setMessages} onClose={() => setCallOpen(false)} />}
       <main className="relative flex min-w-0 flex-1 flex-col bg-bg">
         <header className="relative z-10 flex items-center gap-3 border-b border-line px-4 py-3 sm:px-6">
           <button onClick={onOpenHistory} className="lg:hidden rounded-lg p-1.5 text-muted hover:text-text" aria-label="Open chat history"><HistoryIcon name="sidebar" /></button>
@@ -461,6 +466,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             <p className="truncate text-xs text-dim" title={personaSubtitle(founder)}>{thread.title}</p>
           </div>
           <button onClick={onNew} aria-label="Start a new conversation" title="New chat" className="rounded-lg p-2 text-dim hover:bg-panel-strong hover:text-text"><HistoryIcon name="edit" /></button>
+          <button disabled={streaming || preparing || transcribing || listening} onClick={() => setCallOpen(true)} aria-label={`Call ${founder.name}`} title={`Voice call with ${founder.name}’s AI mentor`} className="flex items-center gap-2 rounded-full border border-[#3f3f46] bg-[#242428] px-3 py-2 text-sm text-[#f4f4f5] hover:bg-[#323238] disabled:opacity-40"><CallIcon size={17} /><span className="hidden sm:inline">Call</span></button>
           <SettingsButton compact />
           <button ref={dossierToggleRef} type="button" onClick={() => setDossierExpanded(!dossierExpanded)}
             aria-expanded={dossierExpanded} aria-controls="persona-dossier"

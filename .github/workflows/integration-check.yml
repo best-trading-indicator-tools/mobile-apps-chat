@@ -1,4 +1,4 @@
-name: Check integrations, reply visuals and key security
+name: Check integrations, replies, voice calls and key security
 on:
   push:
     branches: [main]
@@ -20,3 +20,4 @@ jobs:
       - run: npm run integrations:check
       - run: npm run security:check
       - run: npm run replies:check
+      - run: npm run voice:check
