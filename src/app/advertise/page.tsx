@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 const steps = [
   ['Book through Stripe.', 'Choose “Request a slot” to open secure checkout at the current monthly rate. Add your website and payment details there.'],
-  ['Send your ad details.', 'After payment, send your logo, headline, short description and destination link using the link on your confirmation page.'],
+  ['Send your ad details.', 'After payment, send your brand name, short description and destination link for both formats, plus a website headline and optional logo. The confirmation page includes a ready-to-fill email.'],
   ['Join the rotation.', 'We review your creative for relevance before publication. Your approved placement joins the shared rotation while your paid subscription is active.'],
 ];
 
@@ -39,17 +39,47 @@ export default function AdvertisePage() {
           <h1 id="advertise-heading" className="mt-6 text-[43px] font-medium leading-[1.04] tracking-[-0.035em] sm:text-[64px]">Be part of their<br /><span className="font-serif text-[1.15em] font-normal italic text-[#ff7644]">next move.</span></h1>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-[#bdb3aa] sm:text-lg">Your product, in the workspace where app builders think through growth, monetization and what to build next.</p>
           <SponsorPayButton className="mt-6 lg:hidden" />
-          <p className="mt-5 hidden max-w-lg text-sm leading-relaxed text-[#8e857e] lg:block">A clearly labeled placement between chat rounds. A direct link to your product. Advice stays independent.</p>
+          <p className="mt-5 hidden max-w-lg text-sm leading-relaxed text-[#8e857e] lg:block">Website cards and optional text footers in connected assistants. Clearly labeled, with a direct link to your product. Advice stays independent.</p>
         </div>
         <SponsorOffer />
       </section>
 
-      <section aria-labelledby="placement-heading" className="grid items-center gap-9 border-b border-[#33302c] py-14 lg:grid-cols-2 lg:gap-16">
-        <div><p className="text-[11px] uppercase tracking-[0.18em] text-[#8e857e]">The placement</p><h2 id="placement-heading" className="mt-3 text-3xl font-medium tracking-tight">Visible. Relevant.<br />Never in the mentor’s mouth.</h2><p className="mt-5 max-w-md text-sm leading-relaxed text-[#bdb3aa]">Your message sits in its own card, separate from AI replies. Paid placements are labeled <span className="text-[#f4ede1]">Sponsored</span>. They don’t change the answers or imply an endorsement from a featured founder.</p></div>
-        <div id="placement-preview" className="rounded-3xl border border-[#302d29] bg-[#111113] p-5 sm:p-7">
-          <div className="mb-5 flex items-center gap-3" aria-hidden="true"><span className="grid h-8 w-8 place-items-center rounded-full bg-[#28282e] text-xs text-[#b9b0a8]">AI</span><div className="space-y-2"><div className="h-1.5 w-40 rounded bg-[#37373d]" /><div className="h-1.5 w-28 rounded bg-[#29292e]" /></div></div>
-          <SponsorCard preview />
-          <p className="mt-4 text-xs leading-relaxed text-[#8e857e]">Format preview. Your approved brand and copy replace this example.</p>
+      <section id="ad-formats" aria-labelledby="placement-heading" className="scroll-mt-8 border-b border-[#33302c] py-14">
+        <p className="text-[11px] uppercase tracking-[0.18em] text-[#8e857e]">Two formats. One campaign.</p>
+        <h2 id="placement-heading" className="mt-3 text-3xl font-medium tracking-tight">Your message, clearly sponsored.</h2>
+        <p className="mt-5 max-w-2xl text-sm leading-relaxed text-[#bdb3aa]">The same approved campaign can appear on the website and through MCP or the Sauce skill. Both formats stay separate from mentor advice and carry a <span className="text-[#f4ede1]">Sponsored</span> label.</p>
+        <div className="mt-8 grid gap-6 lg:grid-cols-2">
+          <div id="placement-preview" className="rounded-3xl border border-[#302d29] bg-[#111113] p-5 sm:p-7">
+            <h3 className="text-base font-medium">On the Sauce website</h3>
+            <p className="mt-2 text-xs leading-relaxed text-[#a99e94]">A card between completed chat rounds.</p>
+            <div className="my-6 space-y-2" aria-hidden="true"><div className="h-1.5 w-3/4 rounded bg-[#37373d]" /><div className="h-1.5 w-1/2 rounded bg-[#29292e]" /></div>
+            <SponsorCard preview />
+            <p className="mt-4 text-xs leading-relaxed text-[#8e857e]">Example layout. Brand, headline, description, link and optional logo.</p>
+          </div>
+          <div id="mcp-placement-preview" className="rounded-3xl border border-[#302d29] bg-[#111113] p-5 sm:p-7">
+            <h3 className="text-base font-medium">In a connected assistant · MCP &amp; skill</h3>
+            <p className="mt-2 text-xs leading-relaxed text-[#a99e94]">A text footer after the complete answer, including team replies.</p>
+            <div className="my-6 space-y-2" aria-hidden="true"><div className="h-1.5 w-3/4 rounded bg-[#37373d]" /><div className="h-1.5 w-1/2 rounded bg-[#29292e]" /></div>
+            <div className="border-t border-[#33302c] pt-5 text-sm leading-relaxed" aria-label="Example MCP sponsored footer">
+              <p className="font-semibold">Sponsored · Your brand</p>
+              <p className="mt-3 text-[#c0b4aa]">Your short description of what your product does for app builders. <span className="text-[#ff9b6e] underline underline-offset-4">Learn more →</span></p>
+              <p className="mt-3 text-xs italic text-[#9e9186]">No founder endorsement.</p>
+            </div>
+            <p className="mt-5 text-xs leading-relaxed text-[#8e857e]">Format example, not a live ad. The link uses your destination URL. Typography follows the host assistant.</p>
+            <p className="mt-4 border-t border-[#302d29] pt-4 text-xs leading-relaxed text-[#a99e94]">Hosts are guided to show at most one footer per conversation and may omit it. Delivery to a host is not a confirmed impression or click; display and reach are not guaranteed.</p>
+          </div>
+        </div>
+        <div className="mt-10 grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+          <div><h3 className="text-xl font-medium">What to send us</h3><p className="mt-3 text-sm leading-relaxed text-[#a99e94]">One set of creative covers both formats. Write a short, self-contained description that works without a headline or image.</p><p className="mt-3 text-xs leading-relaxed text-[#8e857e]">We add “Sponsored”, “Learn more →” and “No founder endorsement.” automatically. Send plain text; no HTML or Markdown needed. All creative is reviewed before publication.</p></div>
+          <dl className="divide-y divide-[#33302c] text-sm">
+            {[
+              ['Brand name', 'Up to 70 characters · website + MCP'],
+              ['Short description', 'Up to 220 characters · website + MCP'],
+              ['Destination link', 'Public HTTPS URL, up to 450 characters · website + MCP'],
+              ['Headline', 'Up to 100 characters · website only'],
+              ['Logo (optional)', 'Attach an image or send a public HTTPS image link · website only'],
+            ].map(([field, guidance]) => <div key={field} className="py-3 first:pt-0"><dt className="font-medium">{field}</dt><dd className="mt-1 text-xs leading-relaxed text-[#a99e94]">{guidance}</dd></div>)}
+          </dl>
         </div>
       </section>
 
@@ -63,7 +93,7 @@ export default function AdvertisePage() {
         <div className="divide-y divide-[#33302c]">
           {[
             ['Who is this for?', 'Tools, services and products that help people build, launch, monetize or grow apps. Think developer tools, analytics, design, subscription infrastructure and creator services. Every creative is reviewed for relevance.'],
-            ['How often do placements appear?', 'The first invitation can appear after six completed chat rounds. Three mentors answering one question count as one round. Further placements need at least ten more rounds and twenty minutes, with a maximum of two in a rolling 24 hours per browser. The same brand appears at most once in that window. Users can dismiss the card.'],
+            ['How often do website placements appear?', 'The first invitation can appear after six completed chat rounds. Three mentors answering one question count as one round. Further placements need at least ten more rounds and twenty minutes, with a maximum of two in a rolling 24 hours per browser. The same brand appears at most once in that window. Users can dismiss the card.'],
             ['Is the spot exclusive?', 'No. This is a shared, frequency-limited placement. The monthly plan does not guarantee a number of views or clicks.'],
             ['Can placements appear through MCP or the skill?', 'Approved active campaigns can also be offered as a small Sponsored text footer, separate from the mentor answer. Host assistants are guided to show at most one per conversation, including team answers, and may omit it. We count a returned ad as delivered to the host, not a confirmed impression or click. Display and reach are not guaranteed.'],
             ['How does the rising price work?', 'The first advertiser starts at US$399/month. After each new advertiser’s first successful payment, the rate for new advertisers goes up by US$200, with no cap: US$599, US$799, US$999, and so on. Renewals, failed payments, free trials and enquiries do not raise the price. Your rate stays the same while continuously subscribed. If you cancel and later return, the then-current rate applies. The current rate is checked again when checkout opens. Opened checkouts hold that quote for up to one hour; concurrent checkouts opened earlier can retain an earlier quote.'],

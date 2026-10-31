@@ -30,7 +30,8 @@ export function SponsorOffer() {
       <p className="mt-3 font-mono text-sm text-[#f4ede1]">${price.toLocaleString('en-US')} → ${(price + SPONSOR_PRICE_STEP).toLocaleString('en-US')} → ${(price + 2 * SPONSOR_PRICE_STEP).toLocaleString('en-US')} → …</p>
       <p className="mt-2 text-xs leading-relaxed text-[#a99a8b]">Keep your rate while continuously subscribed. An enquiry doesn’t reserve a price; an opened checkout holds its quote for up to one hour.</p>
     </div>
-    <ul className="mt-6 space-y-3 text-sm text-[#d3c5b7]"><li>↗ Your logo, headline, short copy and link</li><li>↗ Labeled placements after completed replies</li><li>↗ Shared rotation with frequency limits</li></ul>
+    <ul className="mt-6 space-y-3 text-sm text-[#d3c5b7]"><li>↗ Website cards + optional MCP text footers</li><li>↗ One set of approved copy for both formats</li><li>↗ Shared rotation with frequency limits</li></ul>
+    <a href="#ad-formats" className="mt-4 inline-block text-xs text-[#ffab84] underline underline-offset-4">See both formats and what to send ↓</a>
     <p className="mt-5 border-t border-[#403329] pt-4 text-xs leading-relaxed text-[#a99a8b]">{live ? 'Billing starts when you pay. Submit your creative afterwards; reviewed placements join the rotation. Cancel future renewals in the billing portal. No guaranteed impressions or clicks.' : 'We’ll confirm availability and your current rate before payment. Checkout opens only when Stripe’s live-payment connection is ready.'}</p>
     {live && quote.portalUrl && <a href={quote.portalUrl} className="mt-4 inline-block text-xs text-[#ffab84] underline">Manage billing or cancel ↗</a>}
   </div>;
