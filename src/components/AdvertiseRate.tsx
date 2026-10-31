@@ -26,14 +26,14 @@ export function HeroRate() {
   </div>;
 }
 
-export function RateButton({ className = '' }: { className?: string }) {
+export function RateButton({ className = '', onColor = false }: { className?: string; onColor?: boolean }) {
   const { live, price } = useSponsorRate();
-  return <SponsorPayButton monthlyPrice={live ? price : undefined} label={live ? `Lock in ${usd(price)}/month` : 'Request a slot'} className={className} />;
+  return <SponsorPayButton monthlyPrice={live ? price : undefined} label={live ? `Lock in ${usd(price)}/month` : 'Request a slot'} className={className} onColor={onColor} />;
 }
 
-export function CheckoutNote({ className = '' }: { className?: string }) {
+export function CheckoutNote({ className = '', onColor = false }: { className?: string; onColor?: boolean }) {
   const { live } = useSponsorRate();
-  return <p className={`text-xs leading-relaxed text-dim ${className}`}>{live ? 'Opens secure Stripe checkout. Billing starts when you pay. Cancel future renewals anytime.' : 'We’ll confirm availability and your current rate before payment. Checkout opens only when Stripe’s live-payment connection is ready.'}</p>;
+  return <p className={`text-xs leading-relaxed ${onColor ? 'text-[#3d0d0d]' : 'text-dim'} ${className}`}>{live ? 'Opens secure Stripe checkout. Billing starts when you pay. Cancel future renewals anytime.' : 'We’ll confirm availability and your current rate before payment. Checkout opens only when Stripe’s live-payment connection is ready.'}</p>;
 }
 
 /** Six steps of the public ladder: the last taken rate (if any), the open one, then what later sponsors pay. */
@@ -64,10 +64,10 @@ export function RateStaircase() {
 
 export function FinalRate() {
   const { price, next } = useSponsorRate();
-  return <h2 id="final-heading" className="text-balance font-serif text-[44px] leading-[1.02] tracking-tight sm:text-7xl">{usd(price)} today.<span className="block text-[#c9a897]">{usd(next)} for the next sponsor.</span></h2>;
+  return <h2 id="final-heading" className="text-balance font-serif text-[44px] leading-[1.02] tracking-tight text-black sm:text-7xl">{usd(price)} today.<span className="block text-[#4a0f17]">{usd(next)} for the next sponsor.</span></h2>;
 }
 
 export function BillingPortalLink() {
   const { portalUrl } = useSponsorRate();
-  return portalUrl ? <a href={portalUrl} className="text-xs text-muted underline underline-offset-4 hover:text-text">Already a sponsor? Manage billing</a> : null;
+  return portalUrl ? <a href={portalUrl} className="text-xs text-[#3d0d0d] underline underline-offset-4 hover:text-black">Already a sponsor? Manage billing</a> : null;
 }
