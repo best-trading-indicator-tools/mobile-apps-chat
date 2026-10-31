@@ -10,6 +10,14 @@ import { PROVIDERS, type ProviderId } from "./provider-catalog";
 import { openaiClient, anthropicClient } from './provider-transport';
 export { PROVIDERS, isProvider, type ProviderId } from "./provider-catalog";
 
+class IncompleteReplyError extends Error {
+  constructor(limit = false) {
+    super(limit
+      ? 'The model reached its reply limit before finishing. Ask it to continue.'
+      : 'The model stopped before finishing this reply. Try asking again.');
+  }
+}
+
 export type ChatRequest = {
   apiKey: string;
   model: string;
@@ -74,6 +82,7 @@ async function* streamAnthropic(req: ChatRequest): AsyncGenerator<string> {
   const final = await stream.finalMessage();
   const usage = voiceTokenUsage('anthropic', final.model, final.usage);
   if (usage) req.onUsage?.(usage);
+  if (final.stop_reason === 'max_tokens') throw new IncompleteReplyError(true);
   if (final.stop_reason === "refusal") {
     yield "\n\n_(The model declined to answer this one. Try rephrasing it.)_";
   }
@@ -109,6 +118,9 @@ async function* streamResponses(provider: "openai" | "grok", req: ChatRequest): 
       if (usage) req.onUsage(usage);
     }
     if (event.type === "response.output_text.delta") yield event.delta;
+    else if (event.type === 'response.incomplete' && event.response.incomplete_details?.reason !== 'steered') {
+      throw new IncompleteReplyError(event.response.incomplete_details?.reason === 'max_output_tokens');
+    }
     else if (event.type === "error") throw new Error(event.message);
     else if (event.type === "response.failed") throw new Error("The provider could not complete this response.");
   }
@@ -130,18 +142,22 @@ async function* streamCompletions(provider: "deepseek" | "gemini", req: ChatRequ
     stream: true,
     ...(req.onUsage ? { stream_options: { include_usage: true } } : {}),
   }, { signal: req.signal });
-  let thinking = false;
+  let thinking = false, limited = false;
   for await (const chunk of stream) {
     const usage = voiceTokenUsage(provider, chunk.model || req.model, chunk.usage);
     if (usage) req.onUsage?.(usage);
+    if (chunk.choices[0]?.finish_reason === 'length') limited = true;
     const delta = chunk.choices[0]?.delta as { content?: string | null; reasoning_content?: string | null } | undefined;
     if (delta?.reasoning_content && !thinking) { thinking = true; req.onThinking?.(); }
     if (delta?.content) yield delta.content;
   }
+  // Read the final usage-only chunk before reporting truncation.
+  if (limited) throw new IncompleteReplyError(true);
 }
 
 // Turns SDK errors into a short message that's safe to show the user (never echoes the key).
 export function describeError(err: unknown): { status: number; message: string } {
+  if (err instanceof IncompleteReplyError) return { status: 502, message: err.message };
   // Google and xAI can report invalid keys as HTTP 400, with different error shapes.
   const providerError = err instanceof OpenAI.APIError ? err.error : undefined;
   const details = providerError?.details;

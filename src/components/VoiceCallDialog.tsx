@@ -214,7 +214,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
         : captions && <aside className="mb-5 mr-5 hidden w-[320px] shrink-0 flex-col rounded-2xl border border-[#29292e] bg-[#111113] lg:flex" aria-label="Call transcript">
           <div className="flex items-center justify-between border-b border-[#242428] px-5 py-5"><div><h3 className="text-[13px] font-medium">Transcript</h3><p className="mt-1 text-[11px] text-[#85858f]">Saved to this chat</p></div><span className="text-[#85858f]"><CallIcon name="captions" size={17} /></span></div>
           <div ref={scroll} className="min-h-0 flex-1 space-y-7 overflow-y-auto p-5">{messages.length ? messages.map((message, i) => <div key={i}>
-            <p className="mb-2 text-[11px] font-medium text-[#85858f]">{speaker(message)}{message.replyStatus === 'stopped' ? ' · interrupted' : ''}</p>
+            <p className="mb-2 text-[11px] font-medium text-[#85858f]">{speaker(message)}{message.replyStatus === 'stopped' ? ' · interrupted' : message.replyStatus === 'error' ? ' · incomplete' : ''}</p>
             <p className={`whitespace-pre-wrap text-[13px] leading-[1.8] ${message.role === 'user' ? 'rounded-xl bg-[#202023] px-3.5 py-2.5 text-[#e4e4e7]' : 'text-[#c4c4cc]'}`}>{message.role === 'assistant' ? <LinkedText text={splitReply(message.content).text || '…'} /> : message.content || '…'}</p>
           </div>) : <p className="text-[13px] leading-relaxed text-[#85858f]">Start with what’s on your mind. Your conversation will appear here.</p>}</div>
         </aside>}

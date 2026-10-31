@@ -1,6 +1,8 @@
 // Public standard rates, not an account balance or an invoice. Prices expire rather than becoming $0.
 export const VOICE_PRICE_DATE = '2026-10-31';
-export const VOICE_MAX_OUTPUT = 350;
+// Reasoning shares the provider's output allowance. Keep speech short through
+// CALL_DELIVERY, with enough room here to think and finish the spoken answer.
+export const VOICE_MAX_OUTPUT = 2048;
 export const ASR_HOURLY_USD = 0.36;
 export type UsdEstimate = { low: number | null; high: number | null };
 export type CallReplyCost = UsdEstimate & { basis: 'estimated' | 'usage'; model: string };

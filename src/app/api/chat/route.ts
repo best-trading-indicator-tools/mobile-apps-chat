@@ -129,7 +129,10 @@ export async function POST(request: Request) {
           controller.enqueue(encode({ type: "done" })); controller.close(); cleanup();
         } else controller.enqueue(encode({ type: "delta", text: chunk.value }));
       } catch (err) {
-        if (!abort.signal.aborted) { controller.enqueue(encode({ type: "error", message: describeError(err).message })); controller.close(); }
+        if (!abort.signal.aborted) {
+          if (usageCost) controller.enqueue(encode({ type: 'call-cost', cost: usageCost }));
+          controller.enqueue(encode({ type: "error", message: describeError(err).message })); controller.close();
+        }
         cleanup();
       }
     },

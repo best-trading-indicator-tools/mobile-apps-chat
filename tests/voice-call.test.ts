@@ -92,6 +92,43 @@ test('interrupting streamed speech stops scheduled audio and preserves an interr
   } finally { globalThis.fetch = original; env.restore(); }
 });
 
+for (const fast of [false, true]) {
+  test(`${fast ? 'streaming' : 'local'} call reports a truncated reply without speaking its trailing fragment and accepts the next question`, async () => {
+    const env = environment(), original = globalThis.fetch;
+    const sentence = 'Success is mostly staying alive long enough for one app to break out.';
+    const message = 'The model reached its reply limit before finishing. Ask it to continue.';
+    let requests = 0, status: CallState = 'connecting', history: HistoryMessage[] = [];
+    const errors: string[] = [], speech: string[] = [];
+    globalThis.fetch = async (input, init) => {
+      if (String(input) === '/api/chat') {
+        requests++;
+        return new Response([
+          { type: 'delta', text: requests === 1 ? `${sentence} S` : 'Start with a small problem you understand.' },
+          requests === 1 ? { type: 'error', message } : { type: 'done' },
+        ].map(event => JSON.stringify(event) + '\n').join(''));
+      }
+      if (String(input) === '/api/voice/speak') { speech.push(JSON.parse(String(init?.body)).text); return new Response(new Uint8Array(480)); }
+      throw new Error('Unexpected request');
+    };
+    const session = new MentorCall({ founder: getFounder('adam-lyttle')!, mode: 'normal', history: [], settings: {
+      provider: 'openai', keys: { openai: 'synthetic-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', hybridSearch: false,
+      callTranscription: fast ? 'fish' : 'local',
+    }, onState: next => { status = next; }, onMessages: next => { history = next; }, onError: error => errors.push(error), onLevel: () => {}, onUsage: () => {} });
+    try {
+      await session.start(); await session.send('How do I make an app successful?');
+      assert.equal(requests, 1);
+      assert.equal(status, 'listening');
+      assert.equal(history.at(-1)?.replyStatus, 'error');
+      assert.equal(history.at(-1)?.content, `${sentence} S`);
+      assert.deepEqual(errors, [message]);
+      const spoken = fast ? env.sockets.filter(s => s.mode === 'tts').flatMap(s => s.sent.filter(event => event.event === 'text').map(event => event.text)) : speech;
+      assert.deepEqual(spoken, [sentence], 'The unfinished S must never be synthesized as a final phrase');
+      await session.send('Please continue.');
+      assert.equal(requests, 2); assert.equal(history.at(-1)?.replyStatus, 'complete'); assert.equal(status, 'listening');
+    } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+  });
+}
+
 test('a covered or background tab keeps the call; only ten hidden minutes end it', async t => {
   const env = environment(); let status: CallState = 'connecting', error = '';
   const session = new MentorCall({ founder: getFounder('marc-louvion')!, mode: 'normal', history: [], settings: {

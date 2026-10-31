@@ -19,7 +19,7 @@
     "integrations:sync": "node --conditions=react-server --import tsx scripts/sync-integration-reference.mts",
     "integrations:check": "npm run integrations:sync -- --check && node --conditions=react-server --import tsx --test tests/integrations.test.ts tests/integration-sponsors.test.ts",
     "voice:prepare": "node --import tsx scripts/prepare-mentor-voice.mts",
-    "voice:check": "node --conditions=react-server --import tsx --test tests/voice.test.ts tests/call-routing.test.ts tests/voice-call.test.ts tests/voice-worker.test.ts tests/prepared-voices.test.ts tests/voice-cost.test.ts tests/voice-stream.test.ts",
+    "voice:check": "node --conditions=react-server --import tsx --test tests/voice.test.ts tests/call-routing.test.ts tests/voice-call.test.ts tests/voice-worker.test.ts tests/prepared-voices.test.ts tests/voice-cost.test.ts tests/voice-stream.test.ts tests/provider-completion.test.ts",
     "dev:voice": "vercel dev"
   },
   "dependencies": {
