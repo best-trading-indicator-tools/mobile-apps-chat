@@ -3,7 +3,7 @@
 import { useRef, useState } from 'react';
 import { countUsage } from '@/lib/usage';
 
-export function SponsorPayButton({ monthlyPrice, className = '' }: { monthlyPrice?: number; className?: string }) {
+export function SponsorPayButton({ monthlyPrice, className = '', label = 'Request a slot' }: { monthlyPrice?: number; className?: string; label?: string }) {
   const requestId = useRef('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -25,7 +25,7 @@ export function SponsorPayButton({ monthlyPrice, className = '' }: { monthlyPric
     } catch (e) { setError(e instanceof Error && e.name !== 'TimeoutError' ? e.message : 'Stripe took too long. Please try again.'); setBusy(false); }
   }
   return <div className={className}>
-    <button type="button" onClick={checkout} disabled={busy} className="flex min-h-12 w-full items-center justify-center rounded-full bg-[#f4ede1] px-6 py-3 text-sm font-semibold text-[#17110d] hover:bg-white disabled:opacity-60">{busy ? 'Opening Stripe…' : 'Request a slot'}<span className="ml-3" aria-hidden="true">↗</span></button>
+    <button type="button" onClick={checkout} disabled={busy} className="flex min-h-12 w-full items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-[#e6e6e5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce disabled:opacity-60">{busy ? 'Opening Stripe…' : label}</button>
     {error && <p role="alert" className="mt-3 text-sm text-[#ffb59a]">{error}</p>}
   </div>;
 }

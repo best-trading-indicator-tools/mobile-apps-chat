@@ -1,0 +1,62 @@
+/* One page-load sequence: the question, three replies, then the sponsor card lands. */
+@keyframes adv-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes adv-card {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+  }
+  60% {
+    opacity: 1;
+    transform: none;
+    box-shadow: 0 0 0 2px #07070a, 0 0 0 4px var(--sauce);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+    box-shadow: 0 0 0 2px #07070a, 0 0 0 3px var(--sauce);
+  }
+}
+
+@keyframes adv-ping {
+  75%,
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+.adv-in {
+  animation: adv-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.adv-card {
+  border-radius: 1rem;
+  box-shadow: 0 0 0 2px #07070a, 0 0 0 3px var(--sauce);
+  animation: adv-card 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) 1.4s both;
+}
+
+.adv-ping {
+  animation: adv-ping 1.6s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.adv-step-open {
+  box-shadow: 0 0 0 3px #0c0c10, 0 0 0 4px var(--sauce);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .adv-in,
+  .adv-card,
+  .adv-ping {
+    animation: none;
+  }
+}
