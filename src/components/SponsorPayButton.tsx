@@ -3,7 +3,7 @@
 import { useRef, useState } from 'react';
 import { countUsage } from '@/lib/usage';
 
-export function SponsorPayButton({ monthlyPrice, className = '', label = 'Request a slot', onColor = false }: { monthlyPrice?: number; className?: string; label?: string; onColor?: boolean }) {
+export function SponsorPayButton({ monthlyPrice, className = '', label = 'Request a slot' }: { monthlyPrice?: number; className?: string; label?: string }) {
   const requestId = useRef('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -25,7 +25,7 @@ export function SponsorPayButton({ monthlyPrice, className = '', label = 'Reques
     } catch (e) { setError(e instanceof Error && e.name !== 'TimeoutError' ? e.message : 'Stripe took too long. Please try again.'); setBusy(false); }
   }
   return <div className={className}>
-    <button type="button" onClick={checkout} disabled={busy} className={`flex min-h-12 w-full items-center justify-center rounded-full px-6 py-3 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-4 disabled:opacity-60 ${onColor ? 'bg-black text-white hover:bg-[#1f1f24] focus-visible:outline-black' : 'bg-white text-black hover:bg-[#e6e6e5] focus-visible:outline-sauce'}`}>{busy ? 'Opening Stripe…' : label}</button>
-    {error && <p role="alert" className={`mt-3 text-sm ${onColor ? 'font-medium text-black' : 'text-[#ffb59a]'}`}>{error}</p>}
+    <button type="button" onClick={checkout} disabled={busy} className="flex min-h-12 w-full items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-[#e6e6e5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce disabled:opacity-60">{busy ? 'Opening Stripe…' : label}</button>
+    {error && <p role="alert" className="mt-3 text-sm text-[#ffb59a]">{error}</p>}
   </div>;
 }

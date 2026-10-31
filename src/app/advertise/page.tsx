@@ -231,10 +231,10 @@ export default function AdvertisePage() {
         <section aria-labelledby="final-heading" className="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
           <div className="sauce-bg grid gap-10 rounded-[32px] p-6 text-black sm:p-12 lg:grid-cols-[1.3fr_0.7fr] lg:items-end">
             <FinalRate />
-            <div>
-              <RateButton onColor />
-              <CheckoutNote onColor className="mt-3" />
-              <p className="mt-5 flex flex-wrap gap-x-5 gap-y-2"><a href={`mailto:${SPONSOR_EMAIL}`} className="text-xs font-medium text-black underline underline-offset-4">Questions? Email Dave</a><BillingPortalLink /></p>
+            <div className="rounded-3xl bg-bg p-6 sm:p-8">
+              <RateButton />
+              <CheckoutNote className="mt-3" />
+              <p className="mt-5 flex flex-wrap gap-x-5 gap-y-2"><a href={`mailto:${SPONSOR_EMAIL}`} className="text-xs text-[#ffc2a3] underline underline-offset-4 hover:text-text">Questions? Email Dave</a><BillingPortalLink /></p>
             </div>
           </div>
         </section>

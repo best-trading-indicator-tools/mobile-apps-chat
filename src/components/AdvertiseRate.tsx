@@ -26,14 +26,14 @@ export function HeroRate() {
   </div>;
 }
 
-export function RateButton({ className = '', onColor = false }: { className?: string; onColor?: boolean }) {
+export function RateButton({ className = '' }: { className?: string }) {
   const { live, price } = useSponsorRate();
-  return <SponsorPayButton monthlyPrice={live ? price : undefined} label={live ? `Lock in ${usd(price)}/month` : 'Request a slot'} className={className} onColor={onColor} />;
+  return <SponsorPayButton monthlyPrice={live ? price : undefined} label={live ? `Lock in ${usd(price)}/month` : 'Request a slot'} className={className} />;
 }
 
-export function CheckoutNote({ className = '', onColor = false }: { className?: string; onColor?: boolean }) {
+export function CheckoutNote({ className = '' }: { className?: string }) {
   const { live } = useSponsorRate();
-  return <p className={`text-xs leading-relaxed ${onColor ? 'text-[#3d0d0d]' : 'text-dim'} ${className}`}>{live ? 'Opens secure Stripe checkout. Billing starts when you pay. Cancel future renewals anytime.' : 'We’ll confirm availability and your current rate before payment. Checkout opens only when Stripe’s live-payment connection is ready.'}</p>;
+  return <p className={`text-xs leading-relaxed text-dim ${className}`}>{live ? 'Opens secure Stripe checkout. Billing starts when you pay. Cancel future renewals anytime.' : 'We’ll confirm availability and your current rate before payment. Checkout opens only when Stripe’s live-payment connection is ready.'}</p>;
 }
 
 /** Six steps of the public ladder: the last taken rate (if any), the open one, then what later sponsors pay. */
@@ -69,5 +69,5 @@ export function FinalRate() {
 
 export function BillingPortalLink() {
   const { portalUrl } = useSponsorRate();
-  return portalUrl ? <a href={portalUrl} className="text-xs text-[#3d0d0d] underline underline-offset-4 hover:text-black">Already a sponsor? Manage billing</a> : null;
+  return portalUrl ? <a href={portalUrl} className="text-xs text-muted underline underline-offset-4 hover:text-text">Already a sponsor? Manage billing</a> : null;
 }
