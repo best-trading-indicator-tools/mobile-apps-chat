@@ -39,7 +39,7 @@ export function CallProviderStep({ onContinue }: { onContinue: () => void }) {
       const current = getSettings(); if (current.keys[next] && current.model[next]) writeSettings({ ...current, provider: next });
     }}>{PROVIDER_ORDER.map(id => <option key={id} value={id}>{PROVIDERS[id].label}</option>)}</select></label>
     {connected ? <>
-      <p role="status" className="mt-4 text-sm text-text">{info.label} is connected in this tab.</p>
+      <p role="status" className="mt-4 text-sm text-text">{info.label} is connected in this browser.</p>
       <label className="mt-4 block text-xs text-muted">Model<select aria-label="Call AI model" className={field} value={connection.model} onChange={event => { const current = getSettings(); writeSettings({ ...current, model: { ...current.model, [provider]: event.target.value } }); }}>
         {(settings.models[provider]?.length ? settings.models[provider]! : [connection.model]).map(model => <option key={model} value={model}>{model}</option>)}
       </select></label>
@@ -49,7 +49,7 @@ export function CallProviderStep({ onContinue }: { onContinue: () => void }) {
       <a href={info.keyUrl} target="_blank" rel="noreferrer" className="mt-3 inline-block text-xs text-text underline underline-offset-4">Get a {info.label} API key ↗</a>
       <button disabled={busy || !key.trim()} className="mt-5 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900 disabled:opacity-40">{busy ? 'Checking your key…' : 'Connect AI provider'}</button>
     </form>}
-    <p className="mt-4 text-xs leading-relaxed text-dim">Your provider bills its API usage separately. The key stays with this tab until you close it, and passes through Sauce to your provider.</p>
+    <p className="mt-4 text-xs leading-relaxed text-dim">Your provider bills its API usage separately. The key is saved in this browser until you remove it, and passes through Sauce to your provider.</p>
     {error && <p role="alert" className="mt-4 text-sm text-[#fda4af]">{error}</p>}
     {connected && <button onClick={onContinue} className="mt-6 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900">Continue to Fish Audio →</button>}
   </div>;

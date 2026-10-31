@@ -198,7 +198,7 @@ export function SettingsDialog() {
                   </p>
                 </div>
                 <button onClick={disconnect} className="text-xs text-muted hover:text-text underline underline-offset-4">
-                  Remove from this tab
+                  Remove from this browser
                 </button>
               </div>
               <label className="block">
@@ -231,7 +231,7 @@ export function SettingsDialog() {
             </>
           ) : (
             <>
-              <p id="key-handling" className="text-xs leading-relaxed text-muted">For website chats, Sauce receives this key over HTTPS and forwards requests to {info.label}. The key is kept for this tab only: it survives a reload and clears when you close the tab. <a href="/trust" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">How to check ↗</a></p>
+              <p id="key-handling" className="text-xs leading-relaxed text-muted">For website chats, Sauce receives this key over HTTPS and forwards requests to {info.label}. The key is saved in this browser until you remove it. <a href="/trust" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">How to check ↗</a></p>
               <div className="flex gap-2">
                 <div className="relative min-w-0 flex-1">
                   <input
@@ -295,9 +295,9 @@ export function SettingsDialog() {
         </div>
 
         <div className="mt-6 rounded-2xl bg-panel hairline p-4 text-xs leading-relaxed text-muted">
-          <p className="font-medium text-text">Kept for this tab. Used through our server.</p>
+          <p className="font-medium text-text">Saved in this browser. Used through our server.</p>
           <p className="mt-1.5">
-            Your browser keeps the key in this tab’s session storage until you close the tab or remove it. Sauce receives it over HTTPS and uses it to contact {info.label}. The application does not save the key or chat contents on the server; provider SDK request logging is disabled. This still requires trusting Sauce and its hosting infrastructure.{" "}
+            Your browser saves the key until you remove it here; remove it on a shared computer. Sauce receives it over HTTPS and uses it to contact {info.label}. The application does not save the key or chat contents on the server; provider SDK request logging is disabled. This still requires trusting Sauce and its hosting infrastructure.{" "}
             <a href="/trust" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">See the key flow, checks and limits ↗</a>
           </p>
           <p className="mt-2">Removing a key here does not revoke it at {info.label}. Already-sent requests may finish. Revoke the key in your provider dashboard if you want to disable it there.</p>

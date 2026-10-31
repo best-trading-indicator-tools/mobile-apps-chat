@@ -722,7 +722,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             <p className="mt-2 text-center text-[11px] text-dim">
               {conn ? (
                 <>
-                  {PROVIDER_INFO[conn.provider].label}<span className="hidden sm:inline"> · {conn.model} · key kept for this tab</span> ·{" "}
+                  {PROVIDER_INFO[conn.provider].label}<span className="hidden sm:inline"> · {conn.model} · key saved in this browser</span> ·{" "}
                 </>
               ) : (
                 <>

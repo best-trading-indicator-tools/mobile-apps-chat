@@ -23,7 +23,7 @@ export type Settings = {
 };
 
 const STORAGE_KEY = "sauce.settings.v1";
-// Credentials live in this tab's session storage: they survive a reload and clear when the tab closes.
+// Credentials are saved in this browser, apart from preferences, until the user removes them.
 const CREDENTIALS_KEY = "sauce.credentials.v1";
 const EMPTY: Settings = { provider: null, keys: {}, models: {}, model: {} };
 
@@ -31,21 +31,25 @@ let cache: Settings | null = null;
 const listeners = new Set<() => void>();
 
 export function getSettings(): Settings {
-  if (cache) return cache;
+  return cache ??= loadSettings();
+}
+
+/** Reads saved preferences and credentials, as a fresh page load does. */
+export function loadSettings(): Settings {
+  let loaded: Settings;
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     const stored = raw ? JSON.parse(raw) : {};
     // Upgrade old settings without retaining previously persisted credentials.
-    cache = { ...EMPTY, provider: stored.provider ?? null, models: stored.models ?? {}, model: stored.model ?? {}, keys: {},
+    loaded = { ...EMPTY, provider: stored.provider ?? null, models: stored.models ?? {}, model: stored.model ?? {}, keys: {},
       webMode: webMode(stored.webMode), searchProvider: isSearchProvider(stored.searchProvider) ? stored.searchProvider : 'auto', hybridSearch: stored.hybridSearch !== false,
       callTranscription: stored.callTranscription === 'local' ? 'local' : 'fish',
       fishModel: isFishModel(stored.fishModel) ? stored.fishModel : 's2.1-pro-free', mentorVoices: cleanVoices(stored.mentorVoices) };
-    localStorage.setItem(STORAGE_KEY, preferences(cache));
+    localStorage.setItem(STORAGE_KEY, preferences(loaded));
   } catch {
-    cache = EMPTY;
+    loaded = EMPTY;
   }
-  cache = { ...cache!, ...readCredentials() };
-  return cache!;
+  return { ...loaded, ...readCredentials() };
 }
 
 function credentialMap(raw: unknown): Partial<Record<ProviderId, string>> {
@@ -55,9 +59,15 @@ function credentialMap(raw: unknown): Partial<Record<ProviderId, string>> {
 
 function readCredentials(): Pick<Settings, 'keys' | 'searchAccess' | 'fishKey'> {
   try {
-    const stored = JSON.parse(sessionStorage.getItem(CREDENTIALS_KEY) || '{}');
+    let raw = localStorage.getItem(CREDENTIALS_KEY);
+    if (raw === null) {
+      // Keys saved by the earlier tab-only version move to this browser's storage.
+      raw = sessionStorage.getItem(CREDENTIALS_KEY);
+      if (raw !== null) { localStorage.setItem(CREDENTIALS_KEY, raw); sessionStorage.removeItem(CREDENTIALS_KEY); }
+    }
+    const stored = JSON.parse(raw || '{}');
     const fishKey = typeof stored.fishKey === 'string' && stored.fishKey.length <= 4096 ? stored.fishKey : undefined;
-    return { keys: credentialMap(stored.keys), searchAccess: credentialMap(stored.searchAccess), ...(fishKey ? { fishKey } : {}) };
+    return { keys: credentialMap(stored.keys), searchAccess: credentialMap(stored.searchAccess), fishKey };
   } catch {
     return { keys: {}, searchAccess: {} };
   }
@@ -66,8 +76,9 @@ function readCredentials(): Pick<Settings, 'keys' | 'searchAccess' | 'fishKey'> 
 function writeCredentials(settings: Settings) {
   const keys = credentialMap(settings.keys), searchAccess = credentialMap(settings.searchAccess);
   const fishKey = typeof settings.fishKey === 'string' && settings.fishKey ? settings.fishKey : undefined;
-  if (!Object.keys(keys).length && !fishKey) sessionStorage.removeItem(CREDENTIALS_KEY);
-  else sessionStorage.setItem(CREDENTIALS_KEY, JSON.stringify({ keys, searchAccess, ...(fishKey ? { fishKey } : {}) }));
+  if (!Object.keys(keys).length && !fishKey) localStorage.removeItem(CREDENTIALS_KEY);
+  else localStorage.setItem(CREDENTIALS_KEY, JSON.stringify({ keys, searchAccess, ...(fishKey ? { fishKey } : {}) }));
+  try { sessionStorage.removeItem(CREDENTIALS_KEY); } catch { /* Nothing to clean up. */ }
 }
 
 function cleanVoices(raw: unknown): Record<string, MentorVoice> {
@@ -93,7 +104,7 @@ export function writeSettings(next: Settings) {
   try {
     writeCredentials(next);
   } catch {
-    // Blocked session storage: keys stay in memory and clear on reload.
+    // Blocked storage: keys stay in memory and clear on reload.
   }
   listeners.forEach((l) => l());
 }
@@ -101,8 +112,10 @@ export function writeSettings(next: Settings) {
 function subscribe(listener: () => void) {
   listeners.add(listener);
   const onStorage = (e: StorageEvent) => {
-    if (e.key === STORAGE_KEY) {
-      // Keys are per-tab session storage; another tab cannot read or replace them.
+    if (e.key === STORAGE_KEY) listener();
+    if (e.key === CREDENTIALS_KEY) {
+      // A key added or removed in another tab applies here too.
+      if (cache) cache = { ...cache, ...readCredentials() };
       listener();
     }
   };

@@ -45,7 +45,7 @@ Storage operation charges: https://vercel.com/docs/vercel-blob/usage-and-pricing
 
 ## Abuse protection
 
-Paid query embeddings require a valid user API key, verified by the provider's model-list endpoint when the user connects. A signed proof binds that provider and key for 24 hours and stays in the tab's session storage alongside the key; neither is saved in local storage. Missing, forged or expired proofs use keyword search without reading the spending ledger or calling the embedding API. Reconnecting renews the proof. Revoking a key at the provider does not instantly revoke an already-issued proof, so quotas and bot checks still apply.
+Paid query embeddings require a valid user API key, verified by the provider's model-list endpoint when the user connects. A signed proof binds that provider and key for 24 hours and is saved in the browser alongside the key and removed with it; neither enters the preferences record. Missing, forged or expired proofs use keyword search without reading the spending ledger or calling the embedding API. Reconnecting renews the proof. Revoking a key at the provider does not instantly revoke an already-issued proof, so quotas and bot checks still apply.
 
 Vercel BotID Basic checks browser requests before owner-funded retrieval. Both client and server explicitly select **Basic**, which is free; do not enable billable Deep Analysis. Bots, bypassed checks, verified crawlers and failed checks get keyword search. This safeguard does not block MCP or require an account/CAPTCHA flow. In development, a bypassed check also falls back to keywords; tests mock an explicit human verdict.
 

@@ -90,16 +90,18 @@ test('private cloning uploads only selected validated PCM and returns a pending 
   } finally { globalThis.fetch = original; }
 });
 
-test('voice preferences keep keys and uploaded audio out of persisted storage', () => {
-  const descriptor = Object.getOwnPropertyDescriptor(globalThis, 'localStorage'); let saved = '{}';
-  Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: { getItem: () => saved, setItem: (_key: string, value: string) => { saved = value; } } });
+test('voice preferences keep keys out of saved preferences and uploaded audio out of storage', () => {
+  const descriptor = Object.getOwnPropertyDescriptor(globalThis, 'localStorage'), items = new Map<string, string>();
+  Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: { getItem: (name: string) => items.get(name) ?? null, setItem: (name: string, value: string) => { items.set(name, value); }, removeItem: (name: string) => { items.delete(name); } } });
   try {
     writeSettings({ ...getSettings(), fishKey: key, fishModel: 's2.1-pro-free', mentorVoices: {
       'marc-louvion': { id: 'marc-louvion', title: 'Marc', kind: 'prepared' },
       'jack-friks': { id: 'clip', title: 'Jack', kind: 'sample', audio: 'PRIVATE_AUDIO', transcript: 'PRIVATE_TRANSCRIPT' },
     } });
     assert.equal(getSettings().fishKey, key); assert.equal(getSettings().mentorVoices?.['jack-friks'].audio, 'PRIVATE_AUDIO');
+    const saved = items.get('sauce.settings.v1')!, credentials = items.get('sauce.credentials.v1')!;
     assert.ok(!saved.includes(key) && !saved.includes('PRIVATE_AUDIO') && !saved.includes('PRIVATE_TRANSCRIPT'));
+    assert.equal(JSON.parse(credentials).fishKey, key); assert.ok(!credentials.includes('PRIVATE_AUDIO') && !credentials.includes('PRIVATE_TRANSCRIPT'));
     assert.equal(JSON.parse(saved).mentorVoices['marc-louvion'].kind, 'prepared'); assert.equal(JSON.parse(saved).mentorVoices['jack-friks'], undefined);
   } finally { if (descriptor) Object.defineProperty(globalThis, 'localStorage', descriptor); else Reflect.deleteProperty(globalThis, 'localStorage'); }
 });
