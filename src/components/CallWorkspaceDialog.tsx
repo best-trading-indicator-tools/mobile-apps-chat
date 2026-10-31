@@ -32,7 +32,7 @@ export function CallWorkspaceDialog({ initialTab, founder, people, roster, appPr
     onKeyDown={event => { trapDialogFocus(event); event.stopPropagation(); }}
     className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-xl overflow-y-auto rounded-2xl border border-[#35353c] bg-[#111113] p-5 text-zinc-100 backdrop:bg-[#0c0c0e] sm:p-7">
     <div className="flex items-start justify-between gap-4">
-      <div><h2 id="call-workspace-title" className="text-xl font-medium">{tab === 'app' ? 'App context' : 'Invite mentors'}</h2><p className="mt-2 text-xs leading-relaxed text-zinc-400">{connected ? 'Microphone paused while you make changes. Your call stays connected.' : 'Choose the app and mentors for this call.'}</p></div>
+      <div><h2 id="call-workspace-title" className="text-xl font-medium">{tab === 'app' ? 'App context' : 'Invite mentors'}</h2><p className="mt-2 text-xs leading-relaxed text-zinc-400">{connected ? 'Microphone paused while you make changes. The current reply keeps playing.' : 'Choose the app and mentors for this call.'}</p></div>
       <button type="button" aria-label="Close call controls" onClick={onClose} className="grid h-9 w-9 shrink-0 place-items-center rounded-lg hover:bg-[#222225]"><CallIcon name="close" size={18} /></button>
     </div>
     <div className="mt-5 flex gap-2" role="group" aria-label="Call controls">

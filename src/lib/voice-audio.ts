@@ -36,7 +36,7 @@ export class VoicePlayer {
   private disposed = false;
   constructor(private context: AudioContext) {}
   stop() { this.disposed = true; for (const source of this.sources) { try { source.stop(); } catch {} } this.sources.clear(); }
-  async play(response: Response, signal: AbortSignal, onSpeaking: () => void) {
+  async play(response: Response, signal: AbortSignal, onSpeaking: () => void, onScheduled?: (start: number, duration: number) => void) {
     if (!response.body) throw new Error('No audio was returned.');
     const reader = response.body.getReader(), decoder = new PCMDecoder();
     const abort = () => { this.stop(); void reader.cancel().catch(() => {}); };
@@ -53,7 +53,7 @@ export class VoicePlayer {
         const source = this.context.createBufferSource(); source.buffer = buffer; source.connect(this.context.destination);
         this.sources.add(source); source.onended = () => { this.sources.delete(source); source.disconnect(); };
         this.nextTime = Math.max(this.context.currentTime + 0.04, this.nextTime);
-        source.start(this.nextTime); this.nextTime += buffer.duration; onSpeaking();
+        source.start(this.nextTime); onScheduled?.(this.nextTime, buffer.duration); this.nextTime += buffer.duration; onSpeaking();
         // Bound scheduled audio without dropping samples. Cancellation also clears this wait.
         if (this.nextTime - this.context.currentTime > 4) await this.wait(2, signal);
       }

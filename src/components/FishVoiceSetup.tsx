@@ -151,7 +151,7 @@ export function FishVoiceSetup({ founder: host, participants, history, mode, app
       </dl></details>
       <CallCostPreview key={`${connection?.provider}:${connection?.model}`} settings={settings} history={history} slug={host.slug} participants={people.map(person => person.slug)} mode={mode} appProfile={appProfile} />
       <button onClick={onStart} disabled={!connection || !settings.fishKey || missing.length > 0} className="mt-6 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900 disabled:opacity-40">{settings.callTranscription === 'fish' ? 'Start Fast call · billed by Fish' : 'Start call & enable microphone'}</button>
-      <p className="mt-3 text-xs leading-relaxed text-dim">Allow microphone access when prompted. Headphones recommended. AI simulation; leaving this tab ends the call.</p>
+      <p className="mt-3 text-xs leading-relaxed text-dim">Allow microphone access when prompted. Headphones recommended. AI simulation; closing this tab ends the call.</p>
     </section>}
     <div className="flex items-center justify-between border-t border-line pt-4">
       {step > 0 ? <button disabled={!!busy} onClick={() => { setStep(step - 1); setError(''); }} className="py-2 text-sm text-muted hover:text-white">← Back</button> : <span />}

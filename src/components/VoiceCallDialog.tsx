@@ -7,7 +7,7 @@ import type { AppProfile } from '@/lib/app-profile';
 import { Avatar } from './Avatar';
 import { activeConnection, useSettings } from './settings-store';
 import { FishVoiceSetup } from './FishVoiceSetup';
-import { MentorCall, type CallState, type CallTiming } from '@/lib/voice-call';
+import { MentorCall, type CallState, type CallTiming, type SpokenReply } from '@/lib/voice-call';
 import { trapDialogFocus } from './dialog-focus';
 import { CallIcon } from './CallIcon';
 import { spokenText } from '@/lib/voice';
@@ -39,6 +39,8 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   const [error, setError] = useState(''), [level, setLevel] = useState(0), [seconds, setSeconds] = useState(0), [bytes, setBytes] = useState(0);
   const [text, setText] = useState(''), [messages, setMessages] = useState(history);
   const [workspace, setWorkspace] = useState<CallWorkspaceTab | null>(null);
+  const [spoken, setSpoken] = useState<SpokenReply | null>(null), [revealed, setRevealed] = useState(0);
+  const caption = useRef<HTMLDivElement>(null), followCaption = useRef(true);
   const mutedBeforeControls = useRef(false), pauseOperation = useRef<Promise<void>>(Promise.resolve());
   const [callHistoryStart, setCallHistoryStart] = useState(history.length);
   const controlsEpoch = useRef(0);
@@ -55,6 +57,23 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   }, []);
   useEffect(() => { if (!connected) return; const timer = setInterval(() => setSeconds(Math.floor((Date.now() - started.current) / 1000)), 1000); return () => clearInterval(timer); }, [connected]);
   useEffect(() => { if (captions && scroll.current) scroll.current.scrollTop = scroll.current.scrollHeight; }, [messages, captions]);
+  // Reveal the reply at the pace its audio actually plays, pausing with gaps and freezing on interruption.
+  useEffect(() => {
+    if (!spoken) return;
+    let frame = 0;
+    const tick = () => {
+      const call = session.current; if (!call) return;
+      const now = Math.min(call.audioTime(), spoken.stoppedAt ?? Infinity);
+      let played = 0, total = 0, end = 0;
+      for (const buffer of spoken.buffers) { total += buffer.duration; end = Math.max(end, buffer.start + buffer.duration); played += Math.min(buffer.duration, Math.max(0, now - buffer.start)); }
+      const rate = spoken.complete && total > 0 ? spoken.text.length / total : spoken.rate;
+      const chars = Math.min(spoken.text.length, Math.round(played * rate));
+      setRevealed(previous => Math.max(previous, chars));
+      if (spoken.stoppedAt === undefined && !(spoken.complete && now >= end)) frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [spoken]);
   useEffect(() => {
     if (!active) return;
     const timer = setInterval(() => { const clock = asrClock.current; setAsrSeconds((clock.elapsed + (clock.start ? performance.now() - clock.start : 0)) / 1000); }, 1000);
@@ -67,7 +86,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
     setError(''); setSetup(false); setFocusedSlug(founder.slug); setSpeakingSlug(null); setMuted(false); setBytes(0); setSeconds(0); setTiming(undefined); started.current = 0;
     const call = new MentorCall({ founder, participants: people, mode, settings, history: messages, appProfile,
       onState: (next, message) => { setState(next); setDetail(message || ''); if (next === 'listening' && !started.current) started.current = Date.now(); },
-      onDraft: setDraft, onSpeaker: setSpeakingSlug, onFocus: setFocusedSlug, onRecipientUsed: () => setRecipient('auto'),
+      onDraft: setDraft, onSpeaker: setSpeakingSlug, onSpoken: reply => { followCaption.current = true; setRevealed(0); setSpoken(reply); }, onFocus: setFocusedSlug, onRecipientUsed: () => setRecipient('auto'),
       onCost: (id, cost) => setReplyCosts(previous => ({ ...previous, [id]: cost })),
       onAsrBilling: active => {
         const clock = asrClock.current;
@@ -85,7 +104,8 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
     controlsEpoch.current++;
     mutedBeforeControls.current = muted;
     if (active && session.current) {
-      session.current.interrupt(); setDraft(''); setMuted(true);
+      // The mentor keeps talking; only the microphone pauses while the panel is open.
+      setDraft(''); setMuted(true);
       pauseOperation.current = session.current.setMuted(true).catch(() => { setError('Could not pause the microphone. End and reconnect the call.'); session.current?.stop(); });
     }
     setWorkspace(tab);
@@ -103,6 +123,10 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   function close() { session.current?.stop(); onClose(); }
   const status = state === 'idle' ? ready ? 'Ready when you are' : 'Set up your first call' : muted && state === 'listening' ? 'Your microphone is muted' : labels[state];
   const latest = messages.length > callHistoryStart ? messages.at(-1) : undefined;
+  // A reply whose voice failed shows its full text instead of a frozen partial caption.
+  const following = spoken && latest?.role === 'assistant' && latest.replyStatus !== 'error' && spoken.index === messages.length - 1 ? spoken : null;
+  const captionText = draft || (following ? following.text.slice(0, revealed) : spokenText(latest?.content || ''));
+  useEffect(() => { const element = caption.current; if (element && followCaption.current) element.scrollTop = element.scrollHeight; }, [captionText]);
   const featuredSlug = speakingSlug || (!draft && latest?.role === 'assistant' ? latest.personaSlug : focusedSlug);
   const featured = roster.find(person => person.slug === featuredSlug) || founder;
   const time = `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
@@ -146,9 +170,11 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
           </div>}
           {state === 'connecting' && <p className="mt-7 max-w-sm text-center text-xs leading-relaxed text-[#a1a1aa]">{detail}<br /><span className="text-[#85858f]">{settings.callTranscription === 'fish' ? 'Live transcription uses your Fish account.' : 'The first call downloads a speech model to your device.'}</span></p>}
           {state === 'synthesizing' && <p className="mt-5 max-w-sm text-center text-xs leading-relaxed text-muted">The reply is ready to speak. Fish’s free tier can have variable wait times.</p>}
-          {captions && !setup && (draft || latest) && connected && <div className="mt-5 max-w-[540px] text-center sm:mt-9">
+          {captions && !setup && (draft || latest) && connected && <div className="mt-5 w-full max-w-[640px] text-center sm:mt-9">
             <p className="mb-2 text-[10px] font-medium uppercase tracking-[0.16em] text-[#85858f]">{draft ? 'You · live' : speaker(latest!)}</p>
-            <p className="line-clamp-4 text-base leading-[1.75] tracking-[-0.01em] text-[#e4e4e7] sm:text-lg">{draft || spokenText(latest?.content || '') || '…'}</p>
+            <div ref={caption} onScroll={event => { const element = event.currentTarget; followCaption.current = element.scrollHeight - element.scrollTop - element.clientHeight < 24; }} className="max-h-[34vh] overflow-y-auto overscroll-contain px-1">
+              <p className="text-base leading-[1.75] tracking-[-0.01em] text-[#e4e4e7] sm:text-lg">{captionText || '…'}</p>
+            </div>
           </div>}
           {connected && <div className="mt-5 h-9">{['speaking', 'thinking', 'synthesizing'].includes(state) && <button aria-label="Interrupt mentor" onClick={() => session.current?.interrupt()} className="h-9 rounded-full border border-[#35353c] bg-[#151517] px-4 text-xs text-[#b8b8c0] transition-colors hover:border-[#71717a] hover:text-white">Let me jump in</button>}</div>}
           {!active && <p className="mt-6 max-w-sm text-center text-sm leading-relaxed text-[#a1a1aa]">{state === 'ended' ? 'Your conversation is saved in the chat.' : 'Talk through your next move.'}</p>}
@@ -167,7 +193,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
             <input aria-label="Type during call" value={text} maxLength={12000} onChange={event => setText(event.target.value)} placeholder="Or type a message…" className="min-w-0 flex-1 bg-[#111113] py-2 text-[13px] text-[#e4e4e7] outline-none placeholder:text-[#85858f]" />
             <button aria-label="Send" disabled={!text.trim()} className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-[#f4f4f5] text-[#18181b] transition-opacity disabled:bg-[#222225] disabled:text-[#85858f]"><CallIcon name="send" size={17} /></button>
           </form>}
-          <p className="mx-auto mt-4 max-w-lg text-center text-[10px] leading-relaxed text-[#85858f]">{active ? 'Pause for a reply · Headphones recommended · Leaving this tab ends the call' : 'Your microphone stays off until you start.'}</p>
+          <p className="mx-auto mt-4 max-w-lg text-center text-[10px] leading-relaxed text-[#85858f]">{active ? 'Pause for a reply · Headphones recommended · Closing this tab ends the call' : 'Your microphone stays off until you start.'}</p>
           {(active || state === 'ended') && <details className="mx-auto mt-3 max-w-lg text-center text-xs text-muted">
             <summary className="cursor-pointer">Estimated call cost · {costLabel(total)} USD</summary>
             <p className="mt-3 text-[11px] leading-relaxed">{FISH_VOICE_INFO.billingDisclosure} AI replies are billed separately by your AI provider.</p>
@@ -188,12 +214,19 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
           <div className="flex items-center justify-between border-b border-[#242428] px-5 py-5"><div><h3 className="text-[13px] font-medium">Transcript</h3><p className="mt-1 text-[11px] text-[#85858f]">Saved to this chat</p></div><span className="text-[#85858f]"><CallIcon name="captions" size={17} /></span></div>
           <div ref={scroll} className="min-h-0 flex-1 space-y-7 overflow-y-auto p-5">{messages.length ? messages.map((message, i) => <div key={i}>
             <p className="mb-2 text-[11px] font-medium text-[#85858f]">{speaker(message)}{message.replyStatus === 'stopped' ? ' · interrupted' : ''}</p>
-            <p className={`whitespace-pre-wrap text-[13px] leading-[1.8] ${message.role === 'user' ? 'rounded-xl bg-[#202023] px-3.5 py-2.5 text-[#e4e4e7]' : 'text-[#c4c4cc]'}`}>{(message.role === 'assistant' ? splitReply(message.content).text : message.content) || '…'}</p>
+            <p className={`whitespace-pre-wrap text-[13px] leading-[1.8] ${message.role === 'user' ? 'rounded-xl bg-[#202023] px-3.5 py-2.5 text-[#e4e4e7]' : 'text-[#c4c4cc]'}`}>{message.role === 'assistant' ? <LinkedText text={splitReply(message.content).text || '…'} /> : message.content || '…'}</p>
           </div>) : <p className="text-[13px] leading-relaxed text-[#85858f]">Start with what’s on your mind. Your conversation will appear here.</p>}</div>
         </aside>}
     </div>
     {workspace && <CallWorkspaceDialog initialTab={workspace} founder={founder} people={people} roster={roster} appProfile={appProfile} connected={connected} fast={settings.callTranscription === 'fish'} onAppChange={onAppChange} onPeopleChange={onPeopleChange} onClose={closeWorkspace} />}
   </dialog>;
+}
+// Markdown source links read as short clickable labels instead of raw URLs.
+function LinkedText({ text }: { text: string }) {
+  return <>{text.split(/(\[[^\]]+\]\(https?:\/\/[^)\s]+\))/g).map((part, index) => {
+    const link = /^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/.exec(part);
+    return link ? <a key={index} href={link[2]} target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-white">{link[1]}</a> : part;
+  })}</>;
 }
 function Control({ label, ariaLabel, icon, onClick, disabled, pressed }: { label: string; ariaLabel: string; icon: 'mute' | 'mic'; onClick: () => void; disabled?: boolean; pressed?: boolean }) {
   return <button aria-label={ariaLabel} aria-pressed={pressed} disabled={disabled} onClick={onClick} className="group flex w-14 flex-col items-center gap-2 bg-[#0c0c0e] text-[10px] text-[#a1a1aa] disabled:opacity-35">

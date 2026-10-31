@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { MentorCall, type CallState } from '../src/lib/voice-call';
+import { MentorCall, type CallState, type SpokenReply } from '../src/lib/voice-call';
 import { getFounder } from '../src/lib/founders';
 import type { HistoryMessage } from '../src/lib/chat-history';
 import { decode, encode } from '@msgpack/msgpack';
@@ -89,6 +89,49 @@ test('interrupting streamed speech stops scheduled audio and preserves an interr
     assert.ok(env.state.starts > 0); assert.ok(env.state.sourceStops > 0); assert.equal(history[0].content, 'How do I find customers?'); assert.equal(history.at(-1)?.replyStatus, 'stopped');
     session.stop(); await new Promise(resolve => setTimeout(resolve, 0));
   } finally { globalThis.fetch = original; env.restore(); }
+});
+
+test('a covered or background tab keeps the call; only ten hidden minutes end it', async t => {
+  const env = environment(); let status: CallState = 'connecting', error = '';
+  const session = new MentorCall({ founder: getFounder('marc-louvion')!, mode: 'normal', history: [], settings: {
+    provider: 'openai', keys: { openai: 'synthetic-chat-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', hybridSearch: false,
+    mentorVoices: { 'marc-louvion': { id: 'marc-louvion', title: 'Marc', kind: 'prepared' } },
+  }, onState: next => { status = next; }, onMessages: () => {}, onError: message => { error = message; }, onLevel: () => {}, onUsage: () => {} });
+  const visibility = (hidden: boolean) => { (document as unknown as { hidden: boolean }).hidden = hidden; document.dispatchEvent(new Event('visibilitychange')); };
+  try {
+    await session.start(); assert.equal(status, 'listening');
+    t.mock.timers.enable({ apis: ['setTimeout'] });
+    visibility(true); t.mock.timers.tick(9 * 60_000); assert.equal(status, 'listening');
+    visibility(false); t.mock.timers.tick(5 * 60_000); assert.equal(status, 'listening');
+    visibility(true); t.mock.timers.tick(10 * 60_000);
+    assert.equal(status, 'ended'); assert.match(error, /10 minutes in a background tab/); assert.equal(env.state.stopped, 1);
+  } finally { t.mock.timers.reset(); session.stop(); env.restore(); }
+});
+
+test('captions receive the spoken text with its scheduled audio, and interruption freezes them', async () => {
+  const env = environment(), original = globalThis.fetch;
+  globalThis.fetch = async input => {
+    if (String(input) === '/api/chat') return new Response(JSON.stringify({ type: 'delta', text: 'Start with **one** small test. Then [measure it](https://example.com/guide) honestly.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n');
+    if (String(input) === '/api/voice/speak') return new Response(new Uint8Array(4800));
+    throw new Error('Unexpected request');
+  };
+  const replies: SpokenReply[] = [];
+  let interruptNext = false;
+  const session: MentorCall = new MentorCall({ founder: getFounder('marc-louvion')!, mode: 'normal', history: [], settings: {
+    provider: 'openai', keys: { openai: 'synthetic-chat-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', hybridSearch: false,
+    mentorVoices: { 'marc-louvion': { id: 'marc-louvion', title: 'Marc', kind: 'prepared' } },
+  }, onState: next => { if (next === 'speaking' && interruptNext) queueMicrotask(() => session.interrupt()); }, onMessages: () => {}, onError: () => {}, onLevel: () => {}, onUsage: () => {},
+  onSpoken: reply => replies.push(reply) });
+  try {
+    await session.start(); await session.send('What first?');
+    const done = replies[0];
+    assert.equal(done.index, 1);
+    assert.equal(done.text, 'Start with one small test. Then measure it honestly.');
+    assert.ok(done.complete && done.buffers.length === 2);
+    assert.ok(done.buffers[1].start >= done.buffers[0].start + done.buffers[0].duration - 1e-9);
+    interruptNext = true; await session.send('And then?');
+    assert.equal(replies.length, 2); assert.ok(replies[1].stoppedAt !== undefined); assert.equal(replies[1].complete, false);
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
 });
 
 test('short first sentence speaks before the LLM finishes and only one following phrase is prefetched', async () => {
