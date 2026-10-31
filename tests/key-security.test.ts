@@ -15,28 +15,47 @@ const auth = { 'Content-Type': 'application/json', Authorization: `Bearer ${key}
 const hosts = { openai: 'api.openai.com', anthropic: 'api.anthropic.com', gemini: 'generativelanguage.googleapis.com', deepseek: 'api.deepseek.com', grok: 'api.x.ai' };
 const routes = { models, chat, 'chat/title': title, 'advice-route': match, 'audio-review': audio, 'web-lookup': web };
 
-test('saved settings discard old keys and persist only preferences while connection stays in tab memory', () => {
-  const original = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
-  let saved = JSON.stringify({ provider: 'openai', models: { openai: ['gpt-6.1-sol'] }, model: { openai: 'gpt-6.1-sol' }, keys: { openai: key }, searchAccess: { openai: 'old-access-token' } });
-  Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: { getItem: () => saved, setItem: (_name: string, value: string) => { saved = value; } } });
+function stubStorage(name: 'localStorage' | 'sessionStorage', initial: string | null) {
+  const original = Object.getOwnPropertyDescriptor(globalThis, name);
+  const store = { value: initial };
+  Object.defineProperty(globalThis, name, { configurable: true, value: {
+    getItem: () => store.value, setItem: (_name: string, value: string) => { store.value = value; }, removeItem: () => { store.value = null; },
+  } });
+  return { store, restore: () => { if (original) Object.defineProperty(globalThis, name, original); else Reflect.deleteProperty(globalThis, name); } };
+}
+
+test('saved settings discard old keys from local storage and keep credentials only in tab session storage', async () => {
+  const local = stubStorage('localStorage', JSON.stringify({ provider: 'openai', models: { openai: ['gpt-6.1-sol'] }, model: { openai: 'gpt-6.1-sol' }, keys: { openai: key }, searchAccess: { openai: 'old-access-token' } }));
+  const session = stubStorage('sessionStorage', null);
   try {
     const clean = getSettings();
     assert.deepEqual(clean.keys, {});
     assert.equal(activeConnection(clean), null);
-    assert.ok(!saved.includes(key));
-    assert.ok(!saved.includes('old-access-token'));
-    const next = { ...clean, keys: { openai: key }, searchAccess: { openai: 'new-access-token' }, futureCredential: key };
+    assert.ok(!local.store.value?.includes(key));
+    assert.ok(!local.store.value?.includes('old-access-token'));
+    const next = { ...clean, keys: { openai: key }, searchAccess: { openai: 'new-access-token' }, fishKey: 'fish-key', futureCredential: key };
     writeSettings(next);
     assert.equal(activeConnection(getSettings())?.apiKey, key);
+    const saved = local.store.value!;
     assert.deepEqual(JSON.parse(saved).keys, {});
     assert.deepEqual(JSON.parse(saved).searchAccess, {});
-    assert.ok(!saved.includes(key) && !saved.includes('new-access-token'));
+    assert.ok(!saved.includes(key) && !saved.includes('new-access-token') && !saved.includes('fish-key'));
     assert.ok(!saved.includes('futureCredential'));
-    writeSettings({ ...getSettings(), keys: {}, searchAccess: {}, provider: null });
+    assert.deepEqual(JSON.parse(session.store.value!), { keys: { openai: key }, searchAccess: { openai: 'new-access-token' }, fishKey: 'fish-key' });
+
+    // A reload starts a fresh module with the same tab session: the connection comes back.
+    const reloaded = await import(`../src/components/settings-store.ts?reload=${Date.now()}`);
+    const restored = reloaded.getSettings();
+    assert.equal(reloaded.activeConnection(restored)?.apiKey, key);
+    assert.equal(restored.searchAccess?.openai, 'new-access-token');
+    assert.equal(restored.fishKey, 'fish-key');
+
+    writeSettings({ ...getSettings(), keys: {}, searchAccess: {}, fishKey: undefined, provider: null });
     assert.equal(activeConnection(getSettings()), null);
+    assert.equal(session.store.value, null);
   } finally {
-    if (original) Object.defineProperty(globalThis, 'localStorage', original);
-    else Reflect.deleteProperty(globalThis, 'localStorage');
+    local.restore();
+    session.restore();
   }
 });
 

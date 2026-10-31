@@ -23,7 +23,7 @@ Basic anti-framing, content-type and referrer headers were also added. The Conte
 
 ## Data and billing boundaries
 
-- **Settings keys:** tab memory and server request-processing memory. Credentials are authentication headers, not URLs or prompt fields. Model-list validation does not generate an answer.
+- **Settings keys:** the tab's `sessionStorage` (survives reload, cleared when the tab closes; never `localStorage`) and server request-processing memory. Credentials are authentication headers, not URLs or prompt fields. Model-list validation does not generate an answer.
 - **Billable requests:** website replies, one reply per mentor, mentor matching, automatic chat titles, optional web lookup and supported audio reviews use the corresponding connected key. Send starts the selected mentor round directly, without a cost-confirmation screen. Provider spending limits must be configured with the provider.
 - **Saved content:** browser history includes text, app context, web findings and attachment names. Raw media and transcript fields are excluded, but generated text may repeat upload information. Deleting local history does not erase provider records.
 - **Research search:** when enabled, at most 512 tokens derived from current/recent question text go to OpenAI using Sauce's embedding key. Uploads and saved profile fields are excluded. Query vectors and hashes can be reused in process memory. Keyword-only mode avoids that embedding request.
@@ -34,7 +34,7 @@ Basic anti-framing, content-type and referrer headers were also added. The Conte
 
 `npm run security:check` exercises 47 focused checks. The complete `npm test` suite passes 301 tests. TypeScript, lint, the production build and integration checks are also required for this change.
 
-The added `tests/key-security.test.ts` verifies legacy-key removal, memory-only connection behavior, allowlisted preference persistence, destination restrictions for all five providers, rejection of endpoint environment overrides, disabled SDK logging even with debug environment flags, header/prompt separation, safe authentication errors, cross-origin rejection, bounded model-check input and no-store errors. Provider traffic is mocked; no real user key or paid API call is required.
+The added `tests/key-security.test.ts` verifies legacy-key removal, tab session-storage credentials that survive a simulated reload and never reach local storage, allowlisted preference persistence, destination restrictions for all five providers, rejection of endpoint environment overrides, disabled SDK logging even with debug environment flags, header/prompt separation, safe authentication errors, cross-origin rejection, bounded model-check input and no-store errors. Provider traffic is mocked; no real user key or paid API call is required.
 
 Browser checks additionally cover connect/remove/reload, cancellation while checking a key, the password input and request shape. Use synthetic credentials with an intercepted model response for those checks. Never publish a HAR containing a real key.
 
