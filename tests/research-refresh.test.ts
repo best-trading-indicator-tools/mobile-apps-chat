@@ -76,6 +76,16 @@ test('public X embeds preserve attribution and partial coverage, rejecting misma
   assert.match(page.coverage, /may be truncated/); assert.ok(!page.text.includes('not source text'));
   assert.throws(() => extractPostEmbed(source, { ...embed, author_url: 'https://twitter.com/other' }), /identity/);
 });
+test('article reading retains explicit author and publication metadata outside the body', () => {
+  const html = `<html><head><title>Monthly report</title><meta name="author" content="A Founder"><meta property="article:published_time" content="2026-10-31T12:00:00Z"></head><body><header>Navigation</header><article>${'Our product revenue report explains the reporting period and its limitations. '.repeat(4)}</article><aside><time>November 2026</time></aside></body></html>`;
+  const page = extractPage('https://example.com/report', html);
+  assert.match(page.text, /Page author: A Founder/);
+  assert.match(page.text, /Page published: 2026-10-31T12:00:00Z/);
+  assert.ok(!page.text.includes('November 2026'));
+  assert.ok(!page.text.includes('Navigation'));
+  assert.notEqual(page.hash, extractPage(page.url, html.replace('2026-10-31T12:00:00Z', '2026-10-30T12:00:00Z')).hash);
+  assert.ok(!extractPage(page.url, html.replace(/<meta[^>]*>/g, '')).text.includes('Page published:'));
+});
 const text = 'In October 2026, Widget reached $120,000 ARR in USD. Published November 1, 2026. '.repeat(4);
 const page = extractPage('https://example.com/post', `<html><title>Widget report</title><article>${text}</article><script>untrusted script</script></html>`);
 const meta: Meta = { apps: [{ name: 'Widget' }], mrr: { monthly: 5000, label: '$60K ARR · Widget', asOf: 'September 2026', source: 'https://example.com/previous' }, revenueNote: '', sources: [] };

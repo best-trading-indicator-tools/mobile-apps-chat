@@ -55,13 +55,21 @@ export function extractPage(url: string, html: string): Page {
   const links = [...new Set($('a[href]').map((_, a) => {
     try { return canonical(new URL($(a).attr('href')!, url).href); } catch { return ''; }
   }).get().filter(Boolean))].slice(0, 200);
+  // Publishers often put bylines/dates outside <article>. Preserve only explicit
+  // page metadata; do not use the crawl date or dates from related-post lists.
+  const metadata = [
+    title ? `Page title: ${title}` : '',
+    $('meta[name="author"]').attr('content') ? `Page author: ${$('meta[name="author"]').attr('content')}` : '',
+    $('meta[property="article:published_time"]').attr('content') ? `Page published: ${$('meta[property="article:published_time"]').attr('content')}` : '',
+  ].filter(Boolean).join('\n');
   $('script,style,nav,footer,header,aside,form,noscript,svg').remove();
   const root = $('article').first().length ? $('article').first() : $('main').first().length ? $('main').first() : $('body');
   root.find('p,div,li,h1,h2,h3,br,tr').append('\n');
-  const full = root.text().replace(/[\t\r ]+/g, ' ').replace(/\n\s*\n/g, '\n').trim();
-  if (full.length < 180 || /^(?:enable javascript|just a moment|access denied)/i.test(title)) throw new Error('No readable source body');
+  const body = root.text().replace(/[\t\r ]+/g, ' ').replace(/\n\s*\n/g, '\n').trim();
+  if (body.length < 180 || /^(?:enable javascript|just a moment|access denied)/i.test(title)) throw new Error('No readable source body');
   // Never claim full transcript inspection after truncation. Fetch bytes stay in
   // memory only; the repository and durable cache retain paraphrases and hashes.
+  const full = [metadata, body].filter(Boolean).join('\n');
   const text = full.slice(0, 70000);
   return { url: canonical(url), title, text, hash: digest(full), links,
     coverage: full.length > text.length ? `First ${text.length} of ${full.length} extracted characters; partial text, no video watched.` : 'Extracted public page text; no audio or video watched; scripts and navigation excluded.' };

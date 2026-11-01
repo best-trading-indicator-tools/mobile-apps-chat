@@ -11,7 +11,7 @@ on:
       mode:
         description: Research task (smoke checks services without changing content)
         type: choice
-        options: [smoke, storage-check, revenue, knowledge]
+        options: [smoke, storage-check, revenue-test, revenue, knowledge]
         default: smoke
         required: true
 
@@ -48,6 +48,8 @@ jobs:
         run: |
           if [ "$MODE" = storage-check ]; then
             node --import tsx scripts/check-research-storage.mts
+          elif [ "$MODE" = revenue-test ]; then
+            node --import tsx scripts/check-revenue-integration.mts
           else
             npm run research:refresh -- --mode="$MODE"
           fi

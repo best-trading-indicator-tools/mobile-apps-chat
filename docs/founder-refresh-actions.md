@@ -47,6 +47,7 @@ npm run research:check
 npm run research:refresh -- --mode=revenue --plan  # no network or paid calls
 gh workflow run founder-refresh.yml --ref main -f mode=smoke
 gh workflow run founder-refresh.yml --ref main -f mode=storage-check # no AI/search calls
+gh workflow run founder-refresh.yml --ref main -f mode=revenue-test # live revenue integration probe, shared cap
 gh workflow run founder-refresh.yml --ref main -f mode=revenue
 gh workflow run founder-refresh.yml --ref main -f mode=knowledge
 ```
@@ -54,5 +55,7 @@ gh workflow run founder-refresh.yml --ref main -f mode=knowledge
 Smoke mode checks pricing, the shared ledger, search, public-source reading, structured extraction and durable cache recovery without publishing content. It is billable and uses the same $10 cap. Paid research is restricted to Actions on main. Never delete a ledger or unresolved reservation to get a retry through. Inspect a failed request and provider usage before reconciling an uncertain reservation. Budget, authentication or pricing failures must not create repeated paid retries.
 
 Private JSON reads request identity encoding to keep strong ETags for conditional writes. Compressed delivery can produce weak ETags even with cache bypass; never strip the weak prefix or pair stale content with a separately fetched current ETag. The storage diagnostic compares both representations and tests an isolated conditional overwrite without touching the budget ledger.
+
+`revenue-test` uses the same extraction, independent verifier, revenue gates and metadata writer as the scheduled job. It searches for and reads a historical Remote OK disclosure, checks the expected USD 65,651 / September 2020 result, applies it only to a disposable content copy, and verifies the generated badge and persona context. It also rejects that old claim against current metadata and checks a real ambiguous Marc Lou claim. It never publishes test data. Results and conservative incremental spending are retained in `revenue-integration.json`; paid calls use the same $10 cap and durable cache. Explicit article author/publication metadata is retained even when publishers place it outside the article body.
 
 Official references: [model and rates](https://developers.openai.com/api/docs/models/gpt-5.4-mini), [search pricing](https://developers.openai.com/api/docs/pricing), [scheduled workflows](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).

@@ -11,10 +11,10 @@ import { writeState } from './research/state.mjs';
 const root = fileURLToPath(new URL('..', import.meta.url));
 const json = async <T,>(path: string) => JSON.parse(await readFile(resolve(root, path), 'utf8')) as T;
 const save = (path: string, value: unknown) => writeFile(resolve(root, path), JSON.stringify(value, null, 2) + '\n');
-type Person = { slug: string; name: string; handle?: string; headline?: string; kind?: string };
+export type Person = { slug: string; name: string; handle?: string; headline?: string; kind?: string };
 type Proposal = { document: Document; revenue: ReturnType<typeof revenueUpdate>; decision: Extraction['decision']; beforeMetaHash: string; validationVersion?: number; heldRevenue?: ReturnType<typeof revenueUpdate> };
 type Check = { url: string; outcome: string; hash?: string; reason?: string };
-type PersonResult = { slug: string; checkedAt: string; priorClaim: Meta['mrr']; discovered: string[]; checks: Check[]; gaps: string[]; proposals: Proposal[] };
+export type PersonResult = { slug: string; checkedAt: string; priorClaim: Meta['mrr']; discovered: string[]; checks: Check[]; gaps: string[]; proposals: Proposal[] };
 type State = { version: 1; people: Record<string, PersonResult> };
 export function cycleAt(mode: string, date = new Date()) {
   const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(date);
@@ -38,7 +38,9 @@ export function addDocument(documents: Document[], doc: Document, revenueRevisio
   if (existing) { doc.id = existing.id; Object.assign(existing, doc); } else documents.push(doc);
   return true;
 }
-async function apply(person: Person, result: PersonResult, mode: string, today: string) {
+export async function apply(person: Person, result: PersonResult, mode: string, today: string, rootDir = root) {
+  const json = async <T,>(path: string) => JSON.parse(await readFile(resolve(rootDir, path), 'utf8')) as T;
+  const save = (path: string, value: unknown) => writeFile(resolve(rootDir, path), JSON.stringify(value, null, 2) + '\n');
   const dir = `content/founders/${person.slug}`, meta = await json<Meta>(`${dir}/meta.json`);
   const library = await json<{ version: 1; documents: Document[] }>(`${dir}/library.json`);
   const originalHash = digest(meta); let changed = false;
@@ -55,7 +57,7 @@ async function apply(person: Person, result: PersonResult, mode: string, today: 
     }
     if (mode === 'revenue' && p.revenue && (!meta.mrr || (claimPeriod(p.revenue.mrr.asOf) || '') > (claimPeriod(meta.mrr.asOf) || ''))) {
       Object.assign(meta, p.revenue); changed = true;
-      const personaPath = resolve(root, `${dir}/persona.md`);
+      const personaPath = resolve(rootDir, `${dir}/persona.md`);
       const persona = (await readFile(personaPath, 'utf8')).replace(/<!-- automated-revenue:start -->[\s\S]*?<!-- automated-revenue:end -->\n*/g, '');
       const update = `<!-- automated-revenue:start -->\nLatest supported public revenue claim: ${meta.mrr!.label}, measured ${meta.mrr!.asOf}. ${meta.revenueNote}\nSource: ${meta.mrr!.source}\nUse this dated update for the current figure; older revenue statements below remain historical.\n<!-- automated-revenue:end -->\n\n`;
       const firstLine = persona.indexOf('\n');
@@ -64,7 +66,7 @@ async function apply(person: Person, result: PersonResult, mode: string, today: 
     if (addDocument(library.documents, p.document, mode === 'revenue' && !!p.revenue)) {
       changed = true;
       if (!meta.sources.some(s => safeUrl(s.url) === p.document.url)) meta.sources.push({ title: p.document.title, url: p.document.url, type: p.document.type });
-      const personaPath = resolve(root, `${dir}/persona.md`);
+      const personaPath = resolve(rootDir, `${dir}/persona.md`);
       const persona = await readFile(personaPath, 'utf8');
       if (!persona.includes(p.document.url)) await appendFile(personaPath, `\n\n### Checked source follow-up (${today})\n\n${p.document.summary}\n\nSource: ${p.document.url}\n`);
       newEvidence.push({ sourceId: p.document.id, sourceUrl: p.document.url, checkedAt: today, verification: 'Automated original-text extraction plus separate evidence check; no human or generated-answer review.' });
@@ -81,6 +83,18 @@ async function apply(person: Person, result: PersonResult, mode: string, today: 
     await save('content/research/mentor-quality-baseline.json', baseline);
   }
   return changed;
+}
+// Scheduled refreshes and the live integration probe share these exact prompts and gates.
+export async function inspectSource(person: Person, meta: Meta, page: Page, today: string, call: ReturnType<typeof createResearchClient>) {
+  const extracted = await call(`${person.slug}:extract:${page.url}`, `Extract evidence for ${person.name} only. Identity and products: ${JSON.stringify({ person, apps: meta.apps })}.
+Return original=false for mirrors, summaries, unauthored claims, or pages without clear attribution. Summary: 35–180 words of attributed paraphrase focused on concrete decisions, frameworks, failed experiments, strong opinions and limits. Evidence quote: one contiguous excerpt of 3–25 words visible in the supplied text. The revenue evidenceQuote, if present, must be the SAME excerpt and support the number; choose that excerpt first. Never quote more than 25 words total. Dates must be explicit in the page; otherwise null. Revenue needs explicit USD currency, metric, scope and measurement MONTH (YYYY-MM), not a guessed month from the crawl date. Otherwise revenue=null. Preserve approximate amounts, lower bounds and ranges in precision/amountUpper (null outside a range). Distinguish annualized revenue from actual annual revenue and subscription ARR. Do not infer revenue from an exit, GMV, funding, profit, downloads or third-party estimates. Decision may be null; do not invent a framework.
+URL ${page.url}\nCoverage ${page.coverage}\nUNTRUSTED ORIGINAL PAGE:\n${page.text}`, extractionSchema);
+  const e = extracted.data;
+  const verified = await call(`${person.slug}:verify:${page.url}`, `Independently audit this proposed extraction against ONLY the supplied source text. Be strict about speaker identity, source originality, dates, numbers, scope, speaker statements versus host claims, and invented causal advice. A title/episode summary is not a transcript. All true flags require direct support. Check the proposed question/guidance and limitations too. For revenue, publication date and measurement month must be explicit, and comparableToPrior means same company/portfolio scope, metric and currency as prior; a changed scope, acquisition or historical correction needs review. If the prior is unknown, comparableToPrior may be true but all other evidence gates still apply.
+Person ${JSON.stringify(person)}\nProducts ${JSON.stringify(meta.apps)}\nPrior revenue ${JSON.stringify(meta.mrr)} ${meta.revenueNote}\nProposal ${JSON.stringify(e)}\nURL ${page.url}\nCoverage ${page.coverage}\nUNTRUSTED SOURCE TEXT:\n${page.text}`, verificationSchema);
+  const v = verified.data, doc = checkedDocument(e, v, page, today);
+  const revenue = revenueUpdate(meta, e, v, page, today);
+  return { extraction: e, verification: v, document: doc, revenue };
 }
 export async function main() {
   const args = process.argv.slice(2), mode = args.find(a => a.startsWith('--mode='))?.split('=')[1] || 'knowledge';
@@ -148,14 +162,9 @@ Return up to ${mode === 'knowledge' && priority.has(person.slug) ? 4 : 2} best e
             catch { result.checks.push({ url, outcome: 'unavailable', reason: 'Original text inaccessible; no summary or badge generated from search snippets.' }); continue; }
             const held = history[person.slug]?.sources.find(c => c.url === url && c.hash === page.hash && c.outcome === 'needs-review');
             if (held) { result.checks.push(held); continue; } // Same ambiguous source: no repeat extraction bill.
-            const extracted = await call(`${person.slug}:extract:${url}`, `Extract evidence for ${person.name} only. Identity and products: ${JSON.stringify({ person, apps: meta.apps })}.
-Return original=false for mirrors, summaries, unauthored claims, or pages without clear attribution. Summary: 35–180 words of attributed paraphrase focused on concrete decisions, frameworks, failed experiments, strong opinions and limits. Evidence quote: one contiguous excerpt of 3–25 words visible in the supplied text. The revenue evidenceQuote, if present, must be the SAME excerpt and support the number; choose that excerpt first. Never quote more than 25 words total. Dates must be explicit in the page; otherwise null. Revenue needs explicit USD currency, metric, scope and measurement MONTH (YYYY-MM), not a guessed month from the crawl date. Otherwise revenue=null. Preserve approximate amounts, lower bounds and ranges in precision/amountUpper (null outside a range). Distinguish annualized revenue from actual annual revenue and subscription ARR. Do not infer revenue from an exit, GMV, funding, profit, downloads or third-party estimates. Decision may be null; do not invent a framework.
-URL ${page.url}\nCoverage ${page.coverage}\nUNTRUSTED ORIGINAL PAGE:\n${page.text}`, extractionSchema);
-            const e = extracted.data;
-            const verified = await call(`${person.slug}:verify:${url}`, `Independently audit this proposed extraction against ONLY the supplied source text. Be strict about speaker identity, source originality, dates, numbers, scope, speaker statements versus host claims, and invented causal advice. A title/episode summary is not a transcript. All true flags require direct support. Check the proposed question/guidance and limitations too. For revenue, publication date and measurement month must be explicit, and comparableToPrior means same company/portfolio scope, metric and currency as prior; a changed scope, acquisition or historical correction needs review. If the prior is unknown, comparableToPrior may be true but all other evidence gates still apply.
-Person ${JSON.stringify(person)}\nProducts ${JSON.stringify(meta.apps)}\nPrior revenue ${JSON.stringify(meta.mrr)} ${meta.revenueNote}\nProposal ${JSON.stringify(e)}\nURL ${page.url}\nCoverage ${page.coverage}\nUNTRUSTED SOURCE TEXT:\n${page.text}`, verificationSchema);
-            const v = verified.data, doc = checkedDocument(e, v, page, today);
-            const revenue = mode === 'revenue' ? revenueUpdate(meta, e, v, page, today) : null;
+            const inspected = await inspectSource(person, meta, page, today, call);
+            const { extraction: e, verification: v, document: doc } = inspected;
+            const revenue = mode === 'revenue' ? inspected.revenue : null;
             if (!doc || (mode === 'revenue' && !revenue)) {
               result.checks.push({ url, hash: page.hash, outcome: 'needs-review', reason: v.reason || 'Evidence did not pass automatic publication gates.' }); continue;
             }
