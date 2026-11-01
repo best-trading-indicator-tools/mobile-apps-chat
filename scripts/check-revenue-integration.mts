@@ -30,8 +30,15 @@ try {
   const productionHash = digest(current);
   const found = await call('discover', `Find Pieter Levels's original Remote OK post at ${source}. Return its exact original URL if search returns it. This is a historical integration check, not a claim about current revenue.`, discoverySchema, true);
   const originals = [source, 'https://x.com/levelsio/status/1308145873843560449'];
-  const discoveryPassed = originals.some(url => found.sources.map(canonical).includes(url) && found.data.urls.map(canonical).includes(url));
-  report.discovery = { passed: discoveryPassed, requested: source, ...found };
+  let discoveryPassed = originals.some(url => found.sources.map(canonical).includes(url) && found.data.urls.map(canonical).includes(url));
+  let discoveryLink: { from: string; to: string } | undefined;
+  // Search can return a neighboring first-party post. Follow one actually
+  // fetched link on the same publisher; do not invent an unindexed URL.
+  if (!discoveryPassed) for (const candidate of found.data.urls.map(canonical).filter(url => new URL(url).hostname === 'levels.io' && found.sources.map(canonical).includes(url)).slice(0, 2)) {
+    const parent = await fetchPage(candidate);
+    if (parent.links.includes(source)) { discoveryPassed = true; discoveryLink = { from: parent.url, to: source }; break; }
+  }
+  report.discovery = { passed: discoveryPassed, requested: source, ...(discoveryLink ? { followedOriginalLink: discoveryLink } : {}), ...found };
   const page = await fetchPage(source);
   report.fetch = { passed: true, hash: page.hash, coverage: page.coverage };
   const initial: Meta = { ...structuredClone(current), mrr: null, revenueNote: 'Integration replay: no prior revenue claim. This metadata exists only in a disposable test copy.' };
