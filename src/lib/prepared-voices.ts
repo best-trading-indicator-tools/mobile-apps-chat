@@ -7,7 +7,7 @@ type PreparedReference = {
 // A mentor recorded speaking French gets that reference for French turns; English stays the default.
 type PreparedVoice = PreparedReference & { french?: PreparedReference };
 
-// Source intervals and checks: docs/voice-library-checks.json, docs/jake-alex-voice-checks-2026-11-01.json and docs/tibo-voice-checks-2026-11-01.json.
+// Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
   "adam-lyttle": {
@@ -194,15 +194,14 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
   },
   "jake-castillo": {
     "audio": "/voices/jake-castillo.wav",
-    "source": "https://www.youtube.com/watch?v=dqEmcgs1KkU&t=113",
-    "title": "Starter Story Build — Jake Castillo",
-    "interval": "1:53.70–2:09.95",
-    "transcript": "So at Cal AI, our primary growth channel was influencer marketing. And a huge part of my job was figuring out how to turn creators into subscriptions. And the biggest lesson I learned from all of this is that good outputs start with great inputs, and creators are your inputs.",
+    "source": "https://www.youtube.com/watch?v=_uEoWEQV5O0&t=147",
+    "title": "App Masters — Jake Castillo",
+    "interval": "2:27.56–2:44.70",
+    "transcript": "Let's test this out with this influencer marketing strategy that Blake pioneered with UMAX. And we did it with Cal AI at the start and it just took off like we couldn't have imagined. And then it was our job then to just take the ball and run with it and scale it up as high as we could.",
     "cleanup": {
       "method": "htdemucs-vocals",
-      "speechDenoiser": "dns64",
       "checkedOn": "2026-11-01",
-      "audioSha256": "365decba783d419ca8c69d43416bb7fae94a4235ebd8d7bfe24fb82bb535cbbf"
+      "audioSha256": "cf627102f401290b56cca674d435542d04cd07e0473e7864cc36a45af08297a1"
     }
   },
   "jake-mor": {

@@ -1,7 +1,7 @@
 {
   "reportedOn": "2026-11-01",
-  "source": "User feedback in Tibo voice improvement chat",
-  "scope": "Subjective user reports; not a claim that all voices were tested. Languages are unspecified except Tibo.",
+  "source": "User feedback in Tibo and Jake/Alex voice improvement chats",
+  "scope": "Subjective user reports on the referenced samples, not all voices or future replies. Languages are unspecified where absent.",
   "founders": {
     "marc-louvion": {
       "status": "user-accepted",
@@ -23,10 +23,23 @@
       "referenceSha256": "ce9ff5d41fcc8b6fcc094a98877b8e5d6aa2273ec0b14728bab97e1c42fc461e"
     },
     "alex-slater": {
-      "status": "awaiting-user-test",
-      "feedback": "Recently replaced; user has not tested the replacement."
+      "status": "user-accepted",
+      "language": "en",
+      "feedback": "perfect",
+      "sample": "alex-english.wav",
+      "sampleSha256": "862e56eb0d5f910d59a49a2c2703faac142ea85fe0e6b990028e15d9af986174",
+      "referenceSha256": "bd2d6bbe8f5ce94d84a65af426f2dbc42bc2c7a6af2c754565cb63610ae5e104"
+    },
+    "jake-castillo": {
+      "status": "user-accepted",
+      "language": "en",
+      "feedback": "much better",
+      "sample": "jake-english-v2.wav",
+      "sampleSha256": "565f5f76b51d1dba570053896f951521c4cc0c8f59db3d0365ed588d7dc099cd",
+      "referenceSha256": "cf627102f401290b56cca674d435542d04cd07e0473e7864cc36a45af08297a1",
+      "supersedes": "Earlier Starter Story/DNS64 reference was rejected for excessive reverb."
     }
   },
   "otherFounders": "not-yet-tested-by-user",
-  "rollout": "Tibo uses the user-approved single-reference sample B. Preserve other accepted voices; do not replace untested voices automatically."
+  "rollout": "Tibo uses approved sample B; Jake uses the approved App Masters reference. Preserve accepted voices, including Alex. Do not replace untested voices automatically."
 }

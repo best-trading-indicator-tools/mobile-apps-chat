@@ -1,0 +1,345 @@
+{
+  "checkedOn": "2026-11-01",
+  "scope": "Replace Jake Castillo call reference after user-reported reverb. Preserve approved Alex Slater reference.",
+  "userListeningFeedback": [
+    {
+      "sample": "alex-levelled-en.wav",
+      "sha256": "862e56eb0d5f910d59a49a2c2703faac142ea85fe0e6b990028e15d9af986174",
+      "feedback": "perfect",
+      "status": "approved; reference unchanged"
+    },
+    {
+      "sample": "jake-final-en.wav",
+      "sha256": "e438ff2ac1bcfdf09cc355d084f6d22d0c3fb35f518f9cf9d969463307e1d622",
+      "feedback": "a lot of reverb",
+      "status": "rejected"
+    },
+    {
+      "sample": "appmasters-en.wav",
+      "deliveredAs": "jake-english-v2.wav",
+      "sha256": "565f5f76b51d1dba570053896f951521c4cc0c8f59db3d0365ed588d7dc099cd",
+      "feedback": "much better",
+      "status": "approved replacement English preview"
+    }
+  ],
+  "preservedAlexReferenceSha256": "bd2d6bbe8f5ce94d84a65af426f2dbc42bc2c7a6af2c754565cb63610ae5e104",
+  "replacedJakeReferenceSha256": "365decba783d419ca8c69d43416bb7fae94a4235ebd8d7bfe24fb82bb535cbbf",
+  "methods": {
+    "preparation": "npm run voice:prepare; original English track and local HTDemucs. No DNS64 or additional speech restoration applied to the replacement.",
+    "speakerAttribution": "Interview context and on-screen Jake Castillo labels; selected excerpt precedes host speech at 2:45.10.",
+    "transcription": "Local mlx-community/whisper-large-v3-turbo with explicit language and word timings. Cal AI and UMAX spelling normalized in the reference transcript.",
+    "audioQuality": "Local TorchMetrics NISQA and AudioSet AST screening, plus PCM clipping check.",
+    "pitch": "Praat autocorrelation, 65–400 Hz, last 400 ms of voiced reference audio relative to its median.",
+    "reverbMetric": "Experimental TorchMetrics SRMR, slow implementation, max_cf=128, norm=false. Did not agree with the original user preference; not an acceptance criterion."
+  },
+  "limitations": [
+    "The assistant could not listen directly. User approval covers the exact delivered English samples only.",
+    "Automated metrics do not prove absence of reverb, correct voice identity or naturalness.",
+    "French generation was checked automatically; no user listening approval is recorded for it.",
+    "Historical audits remain unchanged. No general call audio processing or Alex voice changes were made."
+  ],
+  "baselineEnglish": {
+    "quality": {
+      "sha256": "e438ff2ac1bcfdf09cc355d084f6d22d0c3fb35f518f9cf9d969463307e1d622",
+      "duration": 8.1705,
+      "peak": 0.543464720249176,
+      "clippedSamples": 0,
+      "rmsDb": -19.10367774963379,
+      "nisqa": {
+        "overallMos": 3.4981698989868164,
+        "noisiness": 3.890716314315796,
+        "discontinuity": 4.189906120300293,
+        "coloration": 3.2265377044677734,
+        "loudness": 3.9221582412719727
+      }
+    },
+    "transcription": {
+      "text": " Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers, and repeat what works.",
+      "textSimilarity": 1.0
+    },
+    "srmr": {
+      "srmr": 14.282857934737406,
+      "parameters": {
+        "fs": 16000,
+        "norm": false,
+        "fast": false,
+        "max_cf": 128
+      }
+    },
+    "musicScores": [
+      0.003274782793596387
+    ]
+  },
+  "approvedAlexEnglishComparison": {
+    "quality": {
+      "sha256": "862e56eb0d5f910d59a49a2c2703faac142ea85fe0e6b990028e15d9af986174",
+      "duration": 7.4274375,
+      "peak": 0.5737899541854858,
+      "clippedSamples": 0,
+      "rmsDb": -25.069683074951172,
+      "nisqa": {
+        "overallMos": 4.556139945983887,
+        "noisiness": 4.087968349456787,
+        "discontinuity": 4.701932907104492,
+        "coloration": 4.247870922088623,
+        "loudness": 4.5229973793029785
+      }
+    },
+    "transcription": {
+      "text": " Before spending more on creators, check whether their viewers need your app, test one clear demonstration, measure paying customers and repeat what works.",
+      "textSimilarity": 1.0
+    },
+    "srmr": {
+      "srmr": 9.560981040834399,
+      "parameters": {
+        "fs": 16000,
+        "norm": false,
+        "fast": false,
+        "max_cf": 128
+      }
+    },
+    "musicScores": [
+      0.005081109702587128
+    ]
+  },
+  "references": [
+    {
+      "slug": "jake-castillo",
+      "source": "https://www.youtube.com/watch?v=22wFjjVyXUI",
+      "start": 71.28,
+      "duration": 13.5990625,
+      "transcript": "Yeah, it's really crazy to think about because there is so much luck involved and so many like fortunate wins for me that happened along the way that needed to happen in order for this all this whole journey to have occurred.",
+      "selected": false,
+      "sourceTitle": "How Cal AI turned creators into a growth machine — Jake Castillo, Cal AI",
+      "sourceAudioFormat": "251-20",
+      "language": "en-US",
+      "languagePreference": 10,
+      "processing": {
+        "method": "htdemucs vocals stem, 16 kHz mono PCM",
+        "sourceSha256": "9bdbd4d435672f54c89e9a78d265b8eb8b3143545e9d624c3d4e1ce3f238ccfa",
+        "outputSha256": "c815658e2087e3ff7a93060edfaf44a5afce08fe535550bc317ead4333755fca",
+        "duration": 13.5990625,
+        "speechDenoiser": null,
+        "review": "Candidate only. Check identity, complete words, transcript, residual music/other voices and separation artifacts. Then test generated speech. Do not publish an unsuitable reference."
+      },
+      "quality": {
+        "sha256": "c815658e2087e3ff7a93060edfaf44a5afce08fe535550bc317ead4333755fca",
+        "duration": 13.5990625,
+        "peak": 0.949951171875,
+        "clippedSamples": 0,
+        "rmsDb": -15.289884567260742,
+        "nisqa": {
+          "overallMos": 4.618072509765625,
+          "noisiness": 4.297949314117432,
+          "discontinuity": 4.478001594543457,
+          "coloration": 4.363287448883057,
+          "loudness": 4.404697418212891
+        }
+      },
+      "transcription": {
+        "text": " Yeah, it's really crazy to think about because there is so much luck involved and so many like fortunate wins for me that happened along the way that needed to happen in order for this all this whole journey to have occurred."
+      },
+      "pitch": {
+        "medianHz": 150.25,
+        "last400msMedianSemitones": 2.12,
+        "last400msSlopeSemitonesPerSecond": 21.23
+      },
+      "musicScores": [
+        0.0005836772616021335,
+        0.0007777746068313718
+      ]
+    },
+    {
+      "slug": "jake-castillo",
+      "source": "https://www.youtube.com/watch?v=_uEoWEQV5O0",
+      "start": 147.56,
+      "duration": 17.1390625,
+      "transcript": "Let's test this out with this influencer marketing strategy that Blake pioneered with UMAX. And we did it with Cal AI at the start and it just took off like we couldn't have imagined. And then it was our job then to just take the ball and run with it and scale it up as high as we could.",
+      "selected": true,
+      "sourceTitle": "Cal AI’s Co-Founder Shares His App Growth Secrets",
+      "sourceAudioFormat": "251-8",
+      "language": "en-US",
+      "languagePreference": 10,
+      "processing": {
+        "method": "htdemucs vocals stem, 16 kHz mono PCM",
+        "sourceSha256": "ccde20e844560dd7d5af099a688ab74f4bfae150f7ea6cb51bfbe7c7d4f1ea83",
+        "outputSha256": "cf627102f401290b56cca674d435542d04cd07e0473e7864cc36a45af08297a1",
+        "duration": 17.1390625,
+        "speechDenoiser": null,
+        "review": "Candidate only. Check identity, complete words, transcript, residual music/other voices and separation artifacts. Then test generated speech. Do not publish an unsuitable reference."
+      },
+      "quality": {
+        "sha256": "cf627102f401290b56cca674d435542d04cd07e0473e7864cc36a45af08297a1",
+        "duration": 17.1390625,
+        "peak": 0.812255859375,
+        "clippedSamples": 0,
+        "rmsDb": -19.563507080078125,
+        "nisqa": {
+          "overallMos": 4.5386528968811035,
+          "noisiness": 4.412303447723389,
+          "discontinuity": 4.586495876312256,
+          "coloration": 4.146679401397705,
+          "loudness": 4.412654399871826
+        }
+      },
+      "transcription": {
+        "text": " Let's test this out with this influencer marketing strategy that Blake pioneered with you, Max. And we did it with Kali at the start and it just took off like we couldn't have imagined. And then it was our job then to just take the ball and run with it and scale it up as high as we could."
+      },
+      "pitch": {
+        "medianHz": 137.81,
+        "last400msMedianSemitones": -3.45,
+        "last400msSlopeSemitonesPerSecond": -3.3
+      },
+      "musicScores": [
+        0.000821937806904316,
+        0.0005972920916974545,
+        0.0025954353623092175
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "name": "subclub-en",
+      "text": "Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers, and repeat what works.",
+      "language": "en",
+      "reference": "jake-castillo.wav",
+      "submittedUtf8Bytes": 155,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 8.124041666666667,
+      "elapsed": 4.84,
+      "referenceSha256": "c815658e2087e3ff7a93060edfaf44a5afce08fe535550bc317ead4333755fca",
+      "selected": false,
+      "quality": {
+        "sha256": "066e1c3b391d275b7f4a42a6813cd845064097f290e3c83a524bb88e4d9cc4bb",
+        "duration": 8.1240625,
+        "peak": 0.9093972444534302,
+        "clippedSamples": 0,
+        "rmsDb": -16.320030212402344,
+        "nisqa": {
+          "overallMos": 4.744318008422852,
+          "noisiness": 4.4562153816223145,
+          "discontinuity": 4.732453346252441,
+          "coloration": 4.306262493133545,
+          "loudness": 4.388147830963135
+        }
+      },
+      "transcription": {
+        "text": " Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers, and repeat what works.",
+        "textSimilarity": 1.0
+      },
+      "srmr": {
+        "srmr": 8.398253421664167,
+        "parameters": {
+          "fs": 16000,
+          "norm": false,
+          "fast": false,
+          "max_cf": 128
+        }
+      },
+      "musicScores": [
+        0.0011718877358362079
+      ]
+    },
+    {
+      "name": "appmasters-en",
+      "text": "Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers, and repeat what works.",
+      "language": "en",
+      "reference": "jake-castillo.wav",
+      "submittedUtf8Bytes": 155,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 8.124041666666667,
+      "elapsed": 17.83,
+      "referenceSha256": "cf627102f401290b56cca674d435542d04cd07e0473e7864cc36a45af08297a1",
+      "selected": true,
+      "quality": {
+        "sha256": "565f5f76b51d1dba570053896f951521c4cc0c8f59db3d0365ed588d7dc099cd",
+        "duration": 8.1240625,
+        "peak": 0.67743980884552,
+        "clippedSamples": 0,
+        "rmsDb": -20.19949722290039,
+        "nisqa": {
+          "overallMos": 4.71748161315918,
+          "noisiness": 4.499959945678711,
+          "discontinuity": 4.708680152893066,
+          "coloration": 4.343448162078857,
+          "loudness": 4.533854007720947
+        }
+      },
+      "transcription": {
+        "text": " Before spending more on creators, check whether their viewers need your app, test one clear demonstration, measure paying customers, and repeat what works.",
+        "textSimilarity": 1.0
+      },
+      "srmr": {
+        "srmr": 7.702895489732879,
+        "parameters": {
+          "fs": 16000,
+          "norm": false,
+          "fast": false,
+          "max_cf": 128
+        }
+      },
+      "musicScores": [
+        0.001164309331215918
+      ]
+    },
+    {
+      "name": "appmasters-fr",
+      "text": "Avant de payer plus de créateurs, vérifie que leur public a besoin de ton application. Teste une démonstration simple, mesure les achats, puis répète ce qui fonctionne.",
+      "language": "fr",
+      "reference": "jake-castillo.wav",
+      "submittedUtf8Bytes": 173,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 9.795875,
+      "elapsed": 8.96,
+      "referenceSha256": "cf627102f401290b56cca674d435542d04cd07e0473e7864cc36a45af08297a1",
+      "selected": true,
+      "quality": {
+        "sha256": "efc81f7fe17ed07aa0ae5cd3f593da69a06622c59c945cb8d0b5c66ef5e13490",
+        "duration": 9.795875,
+        "peak": 0.7262903451919556,
+        "clippedSamples": 0,
+        "rmsDb": -19.05723762512207,
+        "nisqa": {
+          "overallMos": 4.807232856750488,
+          "noisiness": 4.500860691070557,
+          "discontinuity": 4.810027122497559,
+          "coloration": 4.376949310302734,
+          "loudness": 4.560348987579346
+        }
+      },
+      "transcription": {
+        "text": " Avant de payer plus de créateurs, vérifie que leur public a besoin de ton application. Teste une démonstration simple, mesure les achats, puis répète ce qui fonctionne.",
+        "textSimilarity": 1.0
+      },
+      "musicScores": [
+        0.001577826333232224
+      ]
+    }
+  ],
+  "cost": {
+    "requestCount": 3,
+    "submittedUtf8Bytes": 483,
+    "estimatedUsd": 0,
+    "actualInvoiceAvailable": false,
+    "model": "s2.1-pro-free",
+    "paidFallbackUsed": false,
+    "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+    "basis": "Free-model terms checked 2026-11-01. All three requests included, including discarded Sub Club comparison. Local processing uses no paid provider; hosting/CI excluded. Earlier 11-request ledger remains separate."
+  },
+  "integration": "Dedicated prepared reference for Jake in website calls. Explicit voice overrides still take precedence. MCP and skill call boundary unchanged."
+}
