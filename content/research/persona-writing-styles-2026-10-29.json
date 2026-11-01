@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-10-29",
-  "scope": "Dated casing decisions for 52 personas; later additions use explicit evidence limits.",
+  "scope": "Dated casing decisions for 53 personas; later additions use explicit evidence limits.",
   "method": [
     "Six Grok research queries through the user-authorized X account and Chrome extension, asking for original-post samples and capitalization patterns.",
     "Independent Chrome checks of original post text across 38 personal profiles, with 203 timeline/post observations. These are spot checks, not 203 qualifying recent original posts or a random sample.",
@@ -1134,6 +1134,16 @@
       "pronounI": "upper",
       "sources": [],
       "note": "Research deepened October 30, 2026. Use energetic, direct language and a concrete product demonstration. The launch posts make a challenger claim explicit; the longer joint interview supplies uncertainty about retention and earlier experiments. Keep that candor alongside speed. Do not imitate profanity or impose a fixed casing style from launch-heavy samples. Use neutral sentence case."
+    },
+    {
+      "slug": "jake-castillo",
+      "name": "Jake Castillo",
+      "handle": "jakecastilloooo",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "sources": [],
+      "note": "Added November 1, 2026. Read his original Operator’s Notebook articles for direct explanations, operating tradeoffs and occasional dry humor. Use normal sentence case and practical detail. No representative recent personal X sample was audited; inaccessible linked posts do not establish a casing habit."
     }
   ]
 }

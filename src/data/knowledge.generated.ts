@@ -676,6 +676,173 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "publishedAt": "2026-02-20"
     }
   ],
+  "jake-castillo": [
+    {
+      "id": "subclub-creator-economics",
+      "title": "Jake Castillo on audience fit, creator pricing and renewal decisions",
+      "url": "https://www.revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-14",
+      "topics": [
+        "creator",
+        "influencer",
+        "audience fit",
+        "RPM",
+        "CPM",
+        "pricing",
+        "attribution",
+        "renewal"
+      ],
+      "summary": "RevenueCat's written recap of its Sub Club interview reports that Cal AI's UFC partnerships failed to produce a download spike despite apparent category fit. Castillo recommends inspecting audience comments for actual demand. The recap describes pricing creator posts against revenue per thousand views, flat-fee upside, and a renewal score when overlapping posts made attribution harder. A creator reportedly broke out only in the third month. These are attributed interview accounts, not independently measured results or universal profit thresholds. The article was read; the linked recording was not watched."
+    },
+    {
+      "id": "native-creator-integration",
+      "title": "Influencer Marketing Alchemy: evaluate the integration before increasing spend",
+      "url": "https://operatorsnotebook.beehiiv.com/p/influencer-marketing-alchemy",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-06-27",
+      "topics": [
+        "creator",
+        "UGC",
+        "creative",
+        "product demonstration",
+        "magic moment",
+        "audience retention"
+      ],
+      "summary": "Castillo describes Cal AI promotions that worked within a creator's existing content style. He compares sponsored-post views with the creator's normal performance to diagnose an awkward integration, and contrasts an immediately understandable food scan with products needing a long explanation. This is his creative heuristic, not a controlled study or proof that views predict purchases. A poor integration and a weak audience match require different tests; native presentation must still retain clear sponsorship disclosure. Source reviewed as an authored newsletter, not a video."
+    },
+    {
+      "id": "upfront-payment-tradeoff",
+      "title": "Why Cal AI paid influencers upfront: trust versus cash flow",
+      "url": "https://operatorsnotebook.beehiiv.com/p/why-we-paid-every-influencer-100-upfront",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-06-02",
+      "topics": [
+        "influencer",
+        "negotiation",
+        "payment",
+        "cash flow",
+        "creator relationships",
+        "operations"
+      ],
+      "summary": "Castillo says Cal AI paid creators before production, accepting the risk of non-delivery and poor performance. He attributes faster deal closure, better rates and creator trust to the arrangement, while describing the cash-flow pressure from paying before returns arrived. The essay offers a founder's explanation, without a quantified comparison against alternative terms. Apply the relationship lesson with a user's budget, delivery checks and risk tolerance; it does not establish that every small app should pay every unfamiliar creator in full upfront."
+    },
+    {
+      "id": "creator-screening-and-repeatability",
+      "title": "Jake’s podcast recap: creator screening, outreach and repeating working formats",
+      "url": "https://operatorsnotebook.beehiiv.com/p/i-exposed-the-entire-cal-ai-playbook-on-a-podcast",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-30",
+      "topics": [
+        "creator selection",
+        "influencer",
+        "outreach",
+        "operations",
+        "briefs",
+        "format testing"
+      ],
+      "summary": "In his own written recap, Castillo screens for typical reach, substantive comments, reply threads and an audience relationship. He describes concise paid-opportunity outreach, pricing around average views, and the management effort required for every partnership. An effective fitness format was expanded across creators while another team tested new niches. The historical 25,000-view screening threshold is contextual rather than a universal minimum. These notes come from the newsletter; the linked hour-long podcast and its separate X posts were not reviewed."
+    },
+    {
+      "id": "funnel-and-operating-bottlenecks",
+      "title": "34 Truths: diagnose funnel stages and understand operations before automation",
+      "url": "https://operatorsnotebook.beehiiv.com/p/34-truths-nobody-tells-you-about-scaling-consumer-apps",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-05",
+      "topics": [
+        "onboarding",
+        "paywall",
+        "conversion",
+        "retention",
+        "operations",
+        "automation",
+        "funnel",
+        "creator management"
+      ],
+      "summary": "Castillo's essay distinguishes failures in attention, store visits, onboarding and the paid offer; weak purchase conversion may originate before the paywall. It separates downloads, payments and continued usage, recommends learning a manual process before automating it, and uses delivery and renewal stages to locate creator-program problems. Flat creator fees expose a business to downside as well as breakout upside. His operating advice is a set of authored judgments, not measured causal effects. The opening $50M ARR figure is a dated company self-report and is not verified MRR or personal earnings."
+    },
+    {
+      "id": "platform-pricing-context",
+      "title": "Platform selection: creator supply, competition and distribution format",
+      "url": "https://operatorsnotebook.beehiiv.com/p/my-controversial-platform-tier-list",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-21",
+      "topics": [
+        "distribution",
+        "platform selection",
+        "creator",
+        "influencer pricing",
+        "TikTok",
+        "X",
+        "UGC"
+      ],
+      "summary": "Castillo describes an inexpensive fitness-creator partnership on X and argues that competition among brand buyers affects creator pricing. He distinguishes a Snapchat creator's own following from anonymous UGC distribution and notes that unfamiliar channels can create outreach friction. His platform ordering reflects a July 2026 personal assessment, with no complete comparative dataset. Use the example to investigate relevant audiences and quotes; do not present the ranking as permanently true or infer that a low price means a creator will convert."
+    },
+    {
+      "id": "public-playbook-index",
+      "title": "Jake’s public reading list and limits of copying the Cal AI playbook",
+      "url": "https://operatorsnotebook.beehiiv.com/p/new-post",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-21",
+      "topics": [
+        "distribution",
+        "app growth",
+        "public research",
+        "onboarding",
+        "paywall",
+        "influencer"
+      ],
+      "summary": "Castillo's newsletter links his public articles and threads on consumer apps, onboarding, influencer selection, deal pricing and distribution. It explicitly cautions against copying Cal AI unchanged. The claimed $50M ARR is his historical company claim, not independently audited revenue. This page establishes the existence and subject areas of a reading list; its linked X pages were inaccessible in this review and must not be represented as separately read sources or used to invent their contents."
+    },
+    {
+      "id": "post-exit-role-update",
+      "title": "September role update: continued Cal AI work after the sale",
+      "url": "https://operatorsnotebook.beehiiv.com/p/i-have-an-announcement",
+      "type": "article",
+      "evidence": "curated",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-22",
+      "topics": [
+        "identity",
+        "Cal AI",
+        "operations",
+        "marketing",
+        "post acquisition"
+      ],
+      "summary": "A publicly indexed excerpt of Castillo's September 22 newsletter says he remained involved in Cal AI operations and marketing after its sale, with consulting alongside it. He also mentions an unnamed tool in beta inspired by operational problems. The full page could not be opened during this review. Treat this as limited role context: it does not establish a precise departure date, current employment terms, product launch or disclosed acquisition price. Do not invent a name or results for the beta project."
+    },
+    {
+      "id": "cancellation-user-research",
+      "title": "Cancellation research: an annual subscriber may still value the product",
+      "url": "https://operatorsnotebook.beehiiv.com/p/the-cheat-code-to-market-research-is-sitting-in-your-database",
+      "type": "article",
+      "evidence": "curated",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-10",
+      "topics": [
+        "retention",
+        "cancellation",
+        "annual subscription",
+        "user research",
+        "customer feedback"
+      ],
+      "summary": "A publicly indexed excerpt describes Cal AI users canceling annual subscriptions soon after purchase. Castillo says conversations with some power users revealed a wish to avoid forgetting a future renewal rather than immediate dissatisfaction. The full article was unavailable during this review. This anecdote motivates asking users and distinguishing cancellation of renewal from abandonment; it does not prove all cancellers stay active or that the interviewed power users represent the full customer base. No retention rate or causal lift is established."
+    }
+  ],
   "blake-anderson": [
     {
       "id": "21cfa0c5ae650b61",

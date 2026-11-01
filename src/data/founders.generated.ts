@@ -834,6 +834,263 @@ export const FOUNDERS: Founder[] = [
     ]
   },
   {
+    "slug": "jake-castillo",
+    "kind": "founder",
+    "name": "Jake Castillo",
+    "handle": "jakecastilloooo",
+    "headline": "Cal AI co-founder · Creator growth & operations",
+    "accent": "#fb923c",
+    "avatar": "/avatars/jake-castillo.jpg",
+    "bio": "Cal AI co-founder who led marketing and day-to-day operations. Explore creator selection, influencer deal economics, UGC, and repeatable consumer-app growth through his public Operator’s Notebook playbook.",
+    "apps": [
+      {
+        "name": "Cal AI",
+        "note": "Co-founder; marketing and operations"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Public ARR figures describe Cal AI at the time of the source. They are not audited MRR, personal income or a disclosed acquisition price.",
+    "exit": null,
+    "tags": [
+      "Creator partnerships",
+      "Growth operations",
+      "UGC",
+      "Influencer pricing",
+      "Consumer apps"
+    ],
+    "starters": [
+      "How would you choose creators whose audience actually needs my app?",
+      "Help me price an influencer deal using RPM, CPM and my budget.",
+      "My creator videos get views but few paying users. What should I check?",
+      "How do I turn one winning UGC format into a repeatable program?",
+      "Should I pay creators upfront, and what could go wrong?",
+      "How would you find the bottleneck between my ads, onboarding and paywall?"
+    ],
+    "sources": [
+      {
+        "title": "Jake Castillo on audience fit, creator pricing and renewal decisions",
+        "url": "https://www.revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
+        "type": "article"
+      },
+      {
+        "title": "Influencer Marketing Alchemy: evaluate the integration before increasing spend",
+        "url": "https://operatorsnotebook.beehiiv.com/p/influencer-marketing-alchemy",
+        "type": "article"
+      },
+      {
+        "title": "Why Cal AI paid influencers upfront: trust versus cash flow",
+        "url": "https://operatorsnotebook.beehiiv.com/p/why-we-paid-every-influencer-100-upfront",
+        "type": "article"
+      },
+      {
+        "title": "Jake’s podcast recap: creator screening, outreach and repeating working formats",
+        "url": "https://operatorsnotebook.beehiiv.com/p/i-exposed-the-entire-cal-ai-playbook-on-a-podcast",
+        "type": "article"
+      },
+      {
+        "title": "34 Truths: diagnose funnel stages and understand operations before automation",
+        "url": "https://operatorsnotebook.beehiiv.com/p/34-truths-nobody-tells-you-about-scaling-consumer-apps",
+        "type": "article"
+      },
+      {
+        "title": "Platform selection: creator supply, competition and distribution format",
+        "url": "https://operatorsnotebook.beehiiv.com/p/my-controversial-platform-tier-list",
+        "type": "article"
+      },
+      {
+        "title": "Jake’s public reading list and limits of copying the Cal AI playbook",
+        "url": "https://operatorsnotebook.beehiiv.com/p/new-post",
+        "type": "article"
+      },
+      {
+        "title": "September role update: continued Cal AI work after the sale",
+        "url": "https://operatorsnotebook.beehiiv.com/p/i-have-an-announcement",
+        "type": "article"
+      },
+      {
+        "title": "Cancellation research: an annual subscriber may still value the product",
+        "url": "https://operatorsnotebook.beehiiv.com/p/the-cheat-code-to-market-research-is-sitting-in-your-database",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "subclub-creator-economics",
+        "title": "Jake Castillo on audience fit, creator pricing and renewal decisions",
+        "url": "https://www.revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-14",
+        "topics": [
+          "creator",
+          "influencer",
+          "audience fit",
+          "RPM",
+          "CPM",
+          "pricing",
+          "attribution",
+          "renewal",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "native-creator-integration",
+        "title": "Influencer Marketing Alchemy: evaluate the integration before increasing spend",
+        "url": "https://operatorsnotebook.beehiiv.com/p/influencer-marketing-alchemy",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-06-27",
+        "topics": [
+          "creator",
+          "UGC",
+          "creative",
+          "product demonstration",
+          "magic moment",
+          "audience retention",
+          "ai"
+        ]
+      },
+      {
+        "id": "upfront-payment-tradeoff",
+        "title": "Why Cal AI paid influencers upfront: trust versus cash flow",
+        "url": "https://operatorsnotebook.beehiiv.com/p/why-we-paid-every-influencer-100-upfront",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-06-02",
+        "topics": [
+          "influencer",
+          "negotiation",
+          "payment",
+          "cash flow",
+          "creator relationships",
+          "operations",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "creator-screening-and-repeatability",
+        "title": "Jake’s podcast recap: creator screening, outreach and repeating working formats",
+        "url": "https://operatorsnotebook.beehiiv.com/p/i-exposed-the-entire-cal-ai-playbook-on-a-podcast",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-30",
+        "topics": [
+          "creator selection",
+          "influencer",
+          "outreach",
+          "operations",
+          "briefs",
+          "format testing",
+          "pricing"
+        ]
+      },
+      {
+        "id": "funnel-and-operating-bottlenecks",
+        "title": "34 Truths: diagnose funnel stages and understand operations before automation",
+        "url": "https://operatorsnotebook.beehiiv.com/p/34-truths-nobody-tells-you-about-scaling-consumer-apps",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-05",
+        "topics": [
+          "onboarding",
+          "paywall",
+          "conversion",
+          "retention",
+          "operations",
+          "automation",
+          "funnel",
+          "creator management",
+          "creator"
+        ]
+      },
+      {
+        "id": "platform-pricing-context",
+        "title": "Platform selection: creator supply, competition and distribution format",
+        "url": "https://operatorsnotebook.beehiiv.com/p/my-controversial-platform-tier-list",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-07-21",
+        "topics": [
+          "distribution",
+          "platform selection",
+          "creator",
+          "influencer pricing",
+          "TikTok",
+          "X",
+          "UGC",
+          "brand",
+          "pricing",
+          "ugc"
+        ]
+      },
+      {
+        "id": "public-playbook-index",
+        "title": "Jake’s public reading list and limits of copying the Cal AI playbook",
+        "url": "https://operatorsnotebook.beehiiv.com/p/new-post",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-21",
+        "topics": [
+          "distribution",
+          "app growth",
+          "public research",
+          "onboarding",
+          "paywall",
+          "influencer",
+          "pricing",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "post-exit-role-update",
+        "title": "September role update: continued Cal AI work after the sale",
+        "url": "https://operatorsnotebook.beehiiv.com/p/i-have-an-announcement",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-22",
+        "topics": [
+          "identity",
+          "Cal AI",
+          "operations",
+          "marketing",
+          "post acquisition",
+          "ai",
+          "product",
+          "launch",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "cancellation-user-research",
+        "title": "Cancellation research: an annual subscriber may still value the product",
+        "url": "https://operatorsnotebook.beehiiv.com/p/the-cheat-code-to-market-research-is-sitting-in-your-database",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-10",
+        "topics": [
+          "retention",
+          "cancellation",
+          "annual subscription",
+          "user research",
+          "customer feedback",
+          "ai"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "blake-anderson",
     "kind": "founder",
     "name": "Blake Anderson",

@@ -10,6 +10,7 @@ export const RECOGNITION_ORDER = [
   "david-park",
   "zach-yadegari",
   "blake-anderson",
+  "jake-castillo",
   "matt-moss",
   "sarah-perl",
   "jake-mor",
