@@ -12,9 +12,25 @@ export async function generateMetadata(props: PageProps<"/chat/[slug]">): Promis
   const { slug } = await props.params;
   const founder = getFounder(slug);
   if (!founder) return {};
+  const title = `Chat with ${founder.name}`;
+  const description = `Chat with an AI version of ${founder.name}. ${founder.bio}`;
   return {
-    title: `Chat with ${founder.name}`,
-    description: `Chat with an AI version of ${founder.name}. ${founder.bio}`,
+    title,
+    description,
+    alternates: { canonical: `/chat/${slug}` },
+    openGraph: {
+      title: `${title} · GimmeTheSauce`,
+      description,
+      url: `/chat/${slug}`,
+      siteName: "GimmeTheSauce",
+      type: "website",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${title} · GimmeTheSauce`,
+      description,
+      images: [{ url: `/chat/${slug}/opengraph-image`, alt: `${founder.name}'s AI mentor on GimmeTheSauce` }],
+    },
   };
 }
 
