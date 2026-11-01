@@ -1,3 +1,4 @@
+import './dashboard.css';
 import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { AdvertiserDashboard } from '@/components/advertisers/AdvertiserDashboard';
