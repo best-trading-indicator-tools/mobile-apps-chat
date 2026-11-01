@@ -1,0 +1,32 @@
+{
+  "reportedOn": "2026-11-01",
+  "source": "User feedback in Tibo voice improvement chat",
+  "scope": "Subjective user reports; not a claim that all voices were tested. Languages are unspecified except Tibo.",
+  "founders": {
+    "marc-louvion": {
+      "status": "user-accepted",
+      "feedback": "OK"
+    },
+    "julia-pintar": {
+      "status": "user-accepted",
+      "feedback": "OK"
+    },
+    "david-attias": {
+      "status": "user-accepted",
+      "feedback": "OK"
+    },
+    "tibo-maker": {
+      "status": "user-accepted",
+      "language": "en",
+      "feedback": "sample B is good",
+      "sample": "B-new-single.wav",
+      "referenceSha256": "ce9ff5d41fcc8b6fcc094a98877b8e5d6aa2273ec0b14728bab97e1c42fc461e"
+    },
+    "alex-slater": {
+      "status": "awaiting-user-test",
+      "feedback": "Recently replaced; user has not tested the replacement."
+    }
+  },
+  "otherFounders": "not-yet-tested-by-user",
+  "rollout": "Tibo uses the user-approved single-reference sample B. Preserve other accepted voices; do not replace untested voices automatically."
+}

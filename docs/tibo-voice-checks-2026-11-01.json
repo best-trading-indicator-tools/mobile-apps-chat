@@ -1,0 +1,365 @@
+{
+  "checkedOn": "2026-11-01",
+  "status": "sample-B-selected-by-user",
+  "generationCount": 6,
+  "submittedUtf8Bytes": 858,
+  "estimatedUsd": 0,
+  "actualInvoiceAvailable": false,
+  "model": "s2.1-pro-free",
+  "paidFallback": false,
+  "falRequests": 0,
+  "costBasis": "Official free-model offer through 2026-11-30, checked 2026-11-01. Includes all six attempts; no retries. Local preparation, analysis and preview assembly use no paid API.",
+  "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+  "generations": [
+    {
+      "name": "new-multiple-1",
+      "text": "Start with one specific customer and one painful problem. Build the smallest useful version, then see whether people will actually pay for it.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 142,
+      "references": [
+        "b093971a875adee891ed98473ece8573d80c1e0996a2ee53006bd0a2dfa09008",
+        "ce9ff5d41fcc8b6fcc094a98877b8e5d6aa2273ec0b14728bab97e1c42fc461e",
+        "52e2b90400a28ad0f2a8ebe2bdf7812542ab26cb68ec5cfbfeaa5d38e1215950"
+      ],
+      "referenceSeconds": 64.94999999999999,
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official S2.1 Pro Free offer checked 2026-11-01, valid through 2026-11-30. No paid fallback. Request-level invoice unavailable.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "audioSeconds": 10.771125,
+      "elapsedSeconds": 20.78,
+      "transcriptCheck": {
+        "name": "new-multiple-1.wav",
+        "text": " Start with one specific customer and one painful problem. Build the smallest useful version, then see whether people will actually pay for it.",
+        "textSimilarity": 1.0
+      },
+      "quality": {
+        "file": "new-multiple-1.wav",
+        "sha256": "44d97fcfea44843d75d5cebeedf59030e0e17ea1551e558b4b3bdcb7d306247b",
+        "duration": 10.771125,
+        "peak": 0.31445857882499695,
+        "clippedSamples": 0,
+        "rmsDb": -28.7401180267334,
+        "nisqa": {
+          "overallMos": 4.601813316345215,
+          "noisiness": 4.477649211883545,
+          "discontinuity": 4.528111457824707,
+          "coloration": 4.200824737548828,
+          "loudness": 4.531996726989746
+        },
+        "limit": "Automated quality estimates; not a listening verdict or identity verification."
+      },
+      "musicScores": [
+        0.001986720832064748,
+        0.007092542480677366
+      ]
+    },
+    {
+      "name": "new-multiple-2",
+      "text": "A higher price is not automatically a win. Compare revenue across everyone who saw the offer, then check refunds and renewals before you decide.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 144,
+      "references": [
+        "b093971a875adee891ed98473ece8573d80c1e0996a2ee53006bd0a2dfa09008",
+        "ce9ff5d41fcc8b6fcc094a98877b8e5d6aa2273ec0b14728bab97e1c42fc461e",
+        "52e2b90400a28ad0f2a8ebe2bdf7812542ab26cb68ec5cfbfeaa5d38e1215950"
+      ],
+      "referenceSeconds": 64.94999999999999,
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official S2.1 Pro Free offer checked 2026-11-01, valid through 2026-11-30. No paid fallback. Request-level invoice unavailable.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "audioSeconds": 10.492458333333333,
+      "elapsedSeconds": 7.71,
+      "transcriptCheck": {
+        "name": "new-multiple-2.wav",
+        "text": " higher price is not automatically a win compare revenue across everyone who saw the offer then check refunds and renewals before you decide",
+        "textSimilarity": 0.9957446808510638
+      },
+      "quality": {
+        "file": "new-multiple-2.wav",
+        "sha256": "bf8f21fb9647bf814c0d75fb1002909eec920fb57d8cd71ff54c42873bb54404",
+        "duration": 10.4925,
+        "peak": 0.371902197599411,
+        "clippedSamples": 0,
+        "rmsDb": -27.772308349609375,
+        "nisqa": {
+          "overallMos": 4.923521041870117,
+          "noisiness": 4.630737781524658,
+          "discontinuity": 4.796786308288574,
+          "coloration": 4.435393333435059,
+          "loudness": 4.676828861236572
+        },
+        "limit": "Automated quality estimates; not a listening verdict or identity verification."
+      },
+      "musicScores": [
+        0.002259893575683236,
+        0.005921066273003817
+      ]
+    },
+    {
+      "name": "new-single-1",
+      "text": "Start with one specific customer and one painful problem. Build the smallest useful version, then see whether people will actually pay for it.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 142,
+      "references": [
+        "ce9ff5d41fcc8b6fcc094a98877b8e5d6aa2273ec0b14728bab97e1c42fc461e"
+      ],
+      "referenceSeconds": 24.0,
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official S2.1 Pro Free offer checked 2026-11-01, valid through 2026-11-30. No paid fallback. Request-level invoice unavailable.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "audioSeconds": 8.588416666666667,
+      "elapsedSeconds": 18.34,
+      "transcriptCheck": {
+        "name": "new-single-1.wav",
+        "text": " Start with one specific customer and one painful problem. Build the smallest useful version, then see whether people will actually pay for it.",
+        "textSimilarity": 1.0
+      },
+      "quality": {
+        "file": "new-single-1.wav",
+        "sha256": "c4f7ca1f4961600305e36b78fef2a7afc2907d10efb9e8356a1396d616a6fda0",
+        "duration": 8.5884375,
+        "peak": 0.35106807947158813,
+        "clippedSamples": 0,
+        "rmsDb": -27.58426856994629,
+        "nisqa": {
+          "overallMos": 4.831600666046143,
+          "noisiness": 4.63801383972168,
+          "discontinuity": 4.794441223144531,
+          "coloration": 4.42761754989624,
+          "loudness": 4.669654846191406
+        },
+        "limit": "Automated quality estimates; not a listening verdict or identity verification."
+      },
+      "musicScores": [
+        0.0022308072075247765
+      ]
+    },
+    {
+      "name": "new-single-2",
+      "text": "A higher price is not automatically a win. Compare revenue across everyone who saw the offer, then check refunds and renewals before you decide.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 144,
+      "references": [
+        "ce9ff5d41fcc8b6fcc094a98877b8e5d6aa2273ec0b14728bab97e1c42fc461e"
+      ],
+      "referenceSeconds": 24.0,
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official S2.1 Pro Free offer checked 2026-11-01, valid through 2026-11-30. No paid fallback. Request-level invoice unavailable.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "audioSeconds": 10.353166666666667,
+      "elapsedSeconds": 7.81,
+      "transcriptCheck": {
+        "name": "new-single-2.wav",
+        "text": " A higher price is not automatically a win. Compare revenue across everyone who saw the offer, then check refunds and renewals before you decide.",
+        "textSimilarity": 1.0
+      },
+      "quality": {
+        "file": "new-single-2.wav",
+        "sha256": "1bcd4001564218277fabd03d93cb58292200d5a688987295011503634c229ba4",
+        "duration": 10.3531875,
+        "peak": 0.36260077357292175,
+        "clippedSamples": 0,
+        "rmsDb": -26.20940399169922,
+        "nisqa": {
+          "overallMos": 4.858096599578857,
+          "noisiness": 4.638512134552002,
+          "discontinuity": 4.825769424438477,
+          "coloration": 4.474088191986084,
+          "loudness": 4.691765308380127
+        },
+        "limit": "Automated quality estimates; not a listening verdict or identity verification."
+      },
+      "musicScores": [
+        0.003786664456129074,
+        0.006832048296928406
+      ]
+    },
+    {
+      "name": "old-single-1",
+      "text": "Start with one specific customer and one painful problem. Build the smallest useful version, then see whether people will actually pay for it.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 142,
+      "references": [
+        "710691775bb7d3fb70bfa3b2dc3a735ee8a05003b56a1bd5c386a8dfc10b0b7c"
+      ],
+      "referenceSeconds": 14.94,
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official S2.1 Pro Free offer checked 2026-11-01, valid through 2026-11-30. No paid fallback. Request-level invoice unavailable.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "audioSeconds": 9.006375,
+      "elapsedSeconds": 5.24,
+      "transcriptCheck": {
+        "name": "old-single-1.wav",
+        "text": " Start with one specific customer and one painful problem. Build the smallest useful version. Then see whether people will actually pay for it.",
+        "textSimilarity": 1.0
+      },
+      "quality": {
+        "file": "old-single-1.wav",
+        "sha256": "6e2c2a4b1b9074e1373c78c9bfa3d98770dd340d4346822e747e3ebe7a7dd796",
+        "duration": 9.006375,
+        "peak": 0.2810482084751129,
+        "clippedSamples": 0,
+        "rmsDb": -28.590028762817383,
+        "nisqa": {
+          "overallMos": 4.618889331817627,
+          "noisiness": 4.557776927947998,
+          "discontinuity": 4.653364181518555,
+          "coloration": 4.373375415802002,
+          "loudness": 4.585096836090088
+        },
+        "limit": "Automated quality estimates; not a listening verdict or identity verification."
+      },
+      "musicScores": [
+        0.001980048371478915
+      ]
+    },
+    {
+      "name": "old-single-2",
+      "text": "A higher price is not automatically a win. Compare revenue across everyone who saw the offer, then check refunds and renewals before you decide.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 144,
+      "references": [
+        "710691775bb7d3fb70bfa3b2dc3a735ee8a05003b56a1bd5c386a8dfc10b0b7c"
+      ],
+      "referenceSeconds": 14.94,
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official S2.1 Pro Free offer checked 2026-11-01, valid through 2026-11-30. No paid fallback. Request-level invoice unavailable.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "audioSeconds": 9.145708333333333,
+      "elapsedSeconds": 5.62,
+      "transcriptCheck": {
+        "name": "old-single-2.wav",
+        "text": " higher price is not automatically a win. Compare revenue across everyone who saw the offer, then check refunds and renewals before you decide.",
+        "textSimilarity": 0.9957446808510638
+      },
+      "quality": {
+        "file": "old-single-2.wav",
+        "sha256": "e79b92773a9f4baf7965b8395514218f7a92ba66a5f47770d7bbe3b17c6cdeef",
+        "duration": 9.14575,
+        "peak": 0.36399024724960327,
+        "clippedSamples": 0,
+        "rmsDb": -27.506359100341797,
+        "nisqa": {
+          "overallMos": 4.771859169006348,
+          "noisiness": 4.681678771972656,
+          "discontinuity": 4.783217430114746,
+          "coloration": 4.450517654418945,
+          "loudness": 4.640194416046143
+        },
+        "limit": "Automated quality estimates; not a listening verdict or identity verification."
+      },
+      "musicScores": [
+        0.002546883886680007
+      ]
+    }
+  ],
+  "limitations": [
+    "The user approved generated sample B. No assistant direct-listening verdict or independent speaker-similarity measurement is claimed.",
+    "Automated NISQA, transcription and music scores do not establish voice likeness or natural accent.",
+    "English comparison only. French synthesis from this replacement has not been checked."
+  ],
+  "previews": {
+    "processing": "One constant linear gain per combined variant, targeting -22 dBFS RMS excluding the inserted gap, peak limited to 0.95; 0.8s silence between sentences. No denoising, compression, speed or pitch changes. Raw generations preserved.",
+    "previews": [
+      {
+        "label": "A-current",
+        "file": "A-current.wav",
+        "sourceFiles": [
+          "old-single-1.wav",
+          "old-single-2.wav"
+        ],
+        "gainDb": 6.012502662936816,
+        "duration": 18.952083333333334,
+        "sha256": "97bb8890a9dd110f509ec948e87688352003c83b795df73e52e26c5462313267"
+      },
+      {
+        "label": "B-new-single",
+        "file": "B-new-single.wav",
+        "sourceFiles": [
+          "new-single-1.wav",
+          "new-single-2.wav"
+        ],
+        "gainDb": 4.780145089606614,
+        "duration": 19.741583333333335,
+        "sha256": "0797497c065f4be7a680be676ecd4dd1dd7bf69225297d3df2c4f7e883e7a290"
+      },
+      {
+        "label": "C-new-multiple",
+        "file": "C-new-multiple.wav",
+        "sourceFiles": [
+          "new-multiple-1.wav",
+          "new-multiple-2.wav"
+        ],
+        "gainDb": 6.237161474436439,
+        "duration": 22.063583333333334,
+        "sha256": "01114ee8953fec6e9c7193c6c69e12e0d92b01f3b48a8b9459dba8592601e3e1"
+      }
+    ]
+  },
+  "selectedReference": {
+    "source": "https://www.youtube.com/watch?v=o_KfvIHTsiA",
+    "title": "Aakash Gupta — How to make $10M from a SaaS",
+    "start": 82.65,
+    "duration": 24.0,
+    "transcript": "When you start a startup, you work days and nights for like two years and you have to close it down after two years. It's an awful feeling that nobody wants. And I did that twice. So when I started again, like definitely I didn't want it to be the same way.",
+    "audio": "reference-2.wav",
+    "audioSha256": "ce9ff5d41fcc8b6fcc094a98877b8e5d6aa2273ec0b14728bab97e1c42fc461e",
+    "processing": {
+      "method": "htdemucs vocals stem, 16 kHz mono PCM",
+      "sourceSha256": "04b09f1825554d63f86a22ee97ccff675322a03ae728269c32895a11c2826ea2",
+      "outputSha256": "ce9ff5d41fcc8b6fcc094a98877b8e5d6aa2273ec0b14728bab97e1c42fc461e",
+      "duration": 24.0,
+      "speechDenoiser": null
+    },
+    "asr": " When you start a startup, you work days and nights for like two years and you have to close it down after two years. It's an awful feeling that nobody wants. And I did that twice. So when I started again, like definitely I didn't want it to be the same way.",
+    "musicScores": [
+      0.0020654848776757717,
+      0.001185877830721438,
+      0.0017180443974211812,
+      0.0021125618368387222
+    ],
+    "quality": {
+      "file": "tibo-maker.wav",
+      "sha256": "ce9ff5d41fcc8b6fcc094a98877b8e5d6aa2273ec0b14728bab97e1c42fc461e",
+      "duration": 24.0,
+      "peak": 0.3946533203125,
+      "clippedSamples": 0,
+      "rmsDb": -28.055849075317383,
+      "nisqa": {
+        "overallMos": 4.819848537445068,
+        "noisiness": 4.6308207511901855,
+        "discontinuity": 4.7158589363098145,
+        "coloration": 4.3388261795043945,
+        "loudness": 4.657442569732666
+      },
+      "limit": "Automated quality estimates; not a listening verdict or identity verification."
+    }
+  },
+  "replacedReference": {
+    "audio": "old-reference.wav",
+    "transcript": "Pretty much everything here is related to AI. I basically started like two years ago, a little bit more than two years ago. I acquired a small product called Typeframe. It was about making product videos.",
+    "duration": 14.94,
+    "source": "https://www.youtube.com/watch?v=0UnZnonMN9o&t=97",
+    "audioSha256": "710691775bb7d3fb70bfa3b2dc3a735ee8a05003b56a1bd5c386a8dfc10b0b7c"
+  },
+  "userReview": {
+    "date": "2026-11-01",
+    "feedback": "sample B is good",
+    "selectedSample": "B-new-single.wav",
+    "selection": "One 24-second English reference; no multiple-reference rollout.",
+    "approvedPreviewSha256": "0797497c065f4be7a680be676ecd4dd1dd7bf69225297d3df2c4f7e883e7a290"
+  },
+  "integration": "Existing prepared-voice routing uses this reference in website calls. Explicit user-selected voices still take precedence. Tibo has no dedicated French reference, so other languages use the same default reference as before. MCP and portable skill retain their website-only voice boundary."
+}

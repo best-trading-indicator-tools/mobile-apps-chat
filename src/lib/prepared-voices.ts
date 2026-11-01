@@ -7,7 +7,7 @@ type PreparedReference = {
 // A mentor recorded speaking French gets that reference for French turns; English stays the default.
 type PreparedVoice = PreparedReference & { french?: PreparedReference };
 
-// Source intervals and automated checks: docs/voice-library-checks.json and docs/jake-alex-voice-checks-2026-11-01.json.
+// Source intervals and checks: docs/voice-library-checks.json, docs/jake-alex-voice-checks-2026-11-01.json and docs/tibo-voice-checks-2026-11-01.json.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
   "adam-lyttle": {
@@ -526,14 +526,14 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
   },
   "tibo-maker": {
     "audio": "/voices/tibo-maker.wav",
-    "source": "https://www.youtube.com/watch?v=0UnZnonMN9o&t=97",
-    "title": "Peter Yang — Tibo Maker",
-    "interval": "1:37.03–1:51.97",
-    "transcript": "Pretty much everything here is related to AI. I basically started like two years ago, a little bit more than two years ago. I acquired a small product called Typeframe. It was about making product videos.",
+    "source": "https://www.youtube.com/watch?v=o_KfvIHTsiA&t=82",
+    "title": "Aakash Gupta — Tibo Maker",
+    "interval": "1:22.65–1:46.65",
+    "transcript": "When you start a startup, you work days and nights for like two years and you have to close it down after two years. It's an awful feeling that nobody wants. And I did that twice. So when I started again, like definitely I didn't want it to be the same way.",
     "cleanup": {
       "method": "htdemucs-vocals",
-      "checkedOn": "2026-10-31",
-      "audioSha256": "710691775bb7d3fb70bfa3b2dc3a735ee8a05003b56a1bd5c386a8dfc10b0b7c"
+      "checkedOn": "2026-11-01",
+      "audioSha256": "ce9ff5d41fcc8b6fcc094a98877b8e5d6aa2273ec0b14728bab97e1c42fc461e"
     }
   },
   "vahe-baghdasaryan": {
