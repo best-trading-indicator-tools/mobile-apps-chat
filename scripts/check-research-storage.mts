@@ -1,5 +1,6 @@
 import { get, head, put } from '@vercel/blob';
 import { createHash } from 'node:crypto';
+import { fetchPage } from './research/sources.mjs';
 if (process.env.GITHUB_ACTIONS !== 'true') throw new Error('Storage check runs in Actions');
 const hash = (value: string) => createHash('sha256').update(value).digest('hex').slice(0, 12);
 for (const path of ['research-progress/v1/revenue/2026-11.json', 'research-history/v1/revenue.json', 'research-budget/v1/2026-11.json']) {
@@ -19,3 +20,5 @@ if (!read || read.statusCode !== 200) throw new Error('Probe read failed');
 await read.stream.cancel();
 await put(path, initial.replace('"revision":1', '"revision":2'), { access: 'private', addRandomSuffix: false, allowOverwrite: true, ifMatch: read.blob.etag, contentType: 'application/json' });
 console.log('Conditional overwrite with identity encoding succeeded. No model/search calls.');
+const post = await fetchPage('https://x.com/marclou/status/2105247559690416317');
+console.log(JSON.stringify({ publicPost: post.url, characters: post.text.length, coverage: post.coverage }));

@@ -42,7 +42,8 @@ export function claimPeriod(value: string): string | null {
 export function revenueUpdate(meta: Meta, e: Extraction, v: Verification, page: Page, today: string) {
   const r = e.revenue;
   if (!r || !v.faithful || !v.correctPerson || !v.originalSource || !v.publicationDateSupported || !v.revenueSupported
-    || !e.original || !e.relevant || !containedQuote(page.text, r.evidenceQuote) || !quotedAmount(r.evidenceQuote, r.amount) || r.currency !== 'USD' || r.metric === 'other'
+    || !e.original || !e.relevant || !containedQuote(page.text, r.evidenceQuote) || !quotedAmount(r.evidenceQuote, r.amount) || r.currency !== 'USD'
+    || !/\bUSD\b|\bU\.?S\.?\s*dollars?\b|\bUS\$/i.test(page.text) || r.metric === 'other'
     || !/^20\d{2}-(?:0[1-9]|1[0-2])$/.test(r.period) || r.period > today.slice(0, 7)
     || !validDate(r.publishedAt, today) || r.publishedAt.slice(0, 7) < r.period || r.amount > 1_000_000_000_000) return null;
   if (r.precision === 'range' ? !r.amountUpper || r.amountUpper <= r.amount || r.amountUpper > 1e12 || !quotedAmount(r.evidenceQuote, r.amountUpper) : r.amountUpper !== null) return null;

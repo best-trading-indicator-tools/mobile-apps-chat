@@ -12,7 +12,7 @@ const root = fileURLToPath(new URL('..', import.meta.url));
 const json = async <T,>(path: string) => JSON.parse(await readFile(resolve(root, path), 'utf8')) as T;
 const save = (path: string, value: unknown) => writeFile(resolve(root, path), JSON.stringify(value, null, 2) + '\n');
 type Person = { slug: string; name: string; handle?: string; headline?: string; kind?: string };
-type Proposal = { document: Document; revenue: ReturnType<typeof revenueUpdate>; decision: Extraction['decision']; beforeMetaHash: string };
+type Proposal = { document: Document; revenue: ReturnType<typeof revenueUpdate>; decision: Extraction['decision']; beforeMetaHash: string; validationVersion?: number; heldRevenue?: ReturnType<typeof revenueUpdate> };
 type Check = { url: string; outcome: string; hash?: string; reason?: string };
 type PersonResult = { slug: string; checkedAt: string; priorClaim: Meta['mrr']; discovered: string[]; checks: Check[]; gaps: string[]; proposals: Proposal[] };
 type State = { version: 1; people: Record<string, PersonResult> };
@@ -45,6 +45,14 @@ async function apply(person: Person, result: PersonResult, mode: string, today: 
   const newEvidence: { sourceId: string; sourceUrl: string; checkedAt: string; verification: string }[] = [];
   for (const p of result.proposals) {
     if (p.beforeMetaHash !== originalHash) { result.gaps.push('Founder metadata changed after research; cached proposal held for review.'); continue; }
+    if (p.revenue && p.validationVersion !== 2) {
+      // Checkpoints made before the explicit USD proof gate cannot publish a
+      // normalized dollar badge. Preserve the independently checked source note.
+      p.heldRevenue = p.revenue; p.revenue = null;
+      result.gaps.push('Revenue badge held: this earlier proposal lacks the current explicit USD proof check. Original source notes can still be retained.');
+      const check = result.checks.find(c => c.url === p.document.url);
+      if (check) { check.outcome = 'needs-review'; check.reason = 'Currency must be explicitly established as USD before normalized ranking.'; }
+    }
     if (mode === 'revenue' && p.revenue && (!meta.mrr || (claimPeriod(p.revenue.mrr.asOf) || '') > (claimPeriod(meta.mrr.asOf) || ''))) {
       Object.assign(meta, p.revenue); changed = true;
       const personaPath = resolve(root, `${dir}/persona.md`);
@@ -151,7 +159,7 @@ Person ${JSON.stringify(person)}\nProducts ${JSON.stringify(meta.apps)}\nPrior r
             if (!doc || (mode === 'revenue' && !revenue)) {
               result.checks.push({ url, hash: page.hash, outcome: 'needs-review', reason: v.reason || 'Evidence did not pass automatic publication gates.' }); continue;
             }
-            result.proposals.push({ document: doc, revenue, decision: v.decisionSupported ? e.decision : null, beforeMetaHash: digest(meta) });
+            result.proposals.push({ document: doc, revenue, decision: v.decisionSupported ? e.decision : null, beforeMetaHash: digest(meta), validationVersion: 2 });
             result.checks.push({ url, hash: page.hash, outcome: revenue ? 'newer-revenue-claim' : 'original-text-checked' });
           }
           state.people[person.slug] = result;

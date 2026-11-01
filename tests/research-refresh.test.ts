@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { CAP, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, type Store } from '../scripts/research/budget.mjs';
-import { canonical, publicAddress, extractPage } from '../scripts/research/sources.mjs';
+import { canonical, publicAddress, extractPage, extractPostEmbed } from '../scripts/research/sources.mjs';
 import { claimPeriod, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
 import { writeState } from '../scripts/research/state.mjs';
@@ -68,6 +68,14 @@ test('source fetching rejects local targets and canonicalizes cross-post aliases
   assert.equal(canonical('https://twitter.com/marclou/status/123?s=20'), 'https://x.com/marclou/status/123');
   assert.equal(canonical('https://youtu.be/abc?si=tracking'), 'https://youtube.com/watch?v=abc');
 });
+test('public X embeds preserve attribution and partial coverage, rejecting mismatched authors', () => {
+  const source = 'https://x.com/founder/status/12345';
+  const embed = { url: 'https://twitter.com/founder/status/12345', author_name: 'A Founder', author_url: 'https://twitter.com/founder', html: '<blockquote><p>Our October revenue was USD 120,000.</p>November 1, 2026</blockquote><script>not source text</script>' };
+  const page = extractPostEmbed(source, embed);
+  assert.equal(page.url, source); assert.match(page.text, /A Founder/); assert.match(page.text, /November 1, 2026/);
+  assert.match(page.coverage, /may be truncated/); assert.ok(!page.text.includes('not source text'));
+  assert.throws(() => extractPostEmbed(source, { ...embed, author_url: 'https://twitter.com/other' }), /identity/);
+});
 const text = 'In October 2026, Widget reached $120,000 ARR in USD. Published November 1, 2026. '.repeat(4);
 const page = extractPage('https://example.com/post', `<html><title>Widget report</title><article>${text}</article><script>untrusted script</script></html>`);
 const meta: Meta = { apps: [{ name: 'Widget' }], mrr: { monthly: 5000, label: '$60K ARR · Widget', asOf: 'September 2026', source: 'https://example.com/previous' }, revenueNote: '', sources: [] };
@@ -88,6 +96,8 @@ test('ambiguous, noncomparable, stale, future, unquoted or non-USD revenue never
     assert.equal(revenueUpdate(meta, { ...evidence, revenue: { ...evidence.revenue!, ...patch } }, verification, page, '2026-11-01'), null);
   }
   for (const flag of ['faithful', 'correctPerson', 'originalSource', 'publicationDateSupported', 'revenueSupported', 'comparableToPrior']) assert.equal(revenueUpdate(meta, evidence, { ...verification, [flag]: false }, page, '2026-11-01'), null);
+  const ambiguousCurrency = { ...evidence, revenue: { ...evidence.revenue!, evidenceQuote: evidence.revenue!.evidenceQuote.replace(' in USD', '') } };
+  assert.equal(revenueUpdate(meta, ambiguousCurrency, verification, { ...page, text: page.text.replaceAll(' in USD', '') }, '2026-11-01'), null);
 });
 test('ranges and approximations retain their meaning in both badges and monthly ranking', () => {
   const quote = 'In October 2026, Widget reached $120,000–$180,000 ARR in USD.';

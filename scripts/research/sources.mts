@@ -24,7 +24,7 @@ export function canonical(value: string) {
   return u.href.replace(/\/$/, '');
 }
 export type Page = { url: string; title: string; text: string; hash: string; coverage: string; links: string[] };
-async function download(value: string): Promise<{ url: string; html: string; type: string }> {
+async function download(value: string, allowJson = false): Promise<{ url: string; html: string; type: string }> {
   let url = value;
   for (let redirects = 0; redirects < 5; redirects++) {
     canonical(url); // Validate without changing a publisher's routing/query.
@@ -45,7 +45,7 @@ async function download(value: string): Promise<{ url: string; html: string; typ
       req.on('error', reject); req.on('close', () => clearTimeout(timer)); req.end();
     });
     if ([301, 302, 303, 307, 308].includes(result.status) && result.location) { url = new URL(result.location, url).href; continue; }
-    if (result.status !== 200 || !/text\/html|application\/xhtml\+xml|text\/plain|(?:rss|atom)\+xml/i.test(result.type)) throw new Error(`Source inaccessible (${result.status})`);
+    if (result.status !== 200 || !(/text\/html|application\/xhtml\+xml|text\/plain|(?:rss|atom)\+xml/i.test(result.type) || (allowJson && /application\/json/i.test(result.type)))) throw new Error(`Source inaccessible (${result.status})`);
     return { url, html: result.html, type: result.type };
   }
   throw new Error('Too many source redirects');
@@ -66,4 +66,30 @@ export function extractPage(url: string, html: string): Page {
   return { url: canonical(url), title, text, hash: digest(full), links,
     coverage: full.length > text.length ? `First ${text.length} of ${full.length} extracted characters; partial text, no video watched.` : 'Extracted public page text; no audio or video watched; scripts and navigation excluded.' };
 }
-export async function fetchPage(url: string) { const result = await download(url); return extractPage(result.url, result.html); }
+export function extractPostEmbed(url: string, value: unknown): Page {
+  const source = canonical(url), data = value as { url?: string; html?: string; author_name?: string; author_url?: string };
+  const match = /^https:\/\/x\.com\/([a-z0-9_]+)\/status\/\d+$/i.exec(source);
+  if (!match || typeof data?.html !== 'string' || !data.author_name || !data.author_url || !data.url
+    || canonical(data.url).toLowerCase() !== source.toLowerCase()
+    || canonical(data.author_url).toLowerCase() !== `https://x.com/${match[1].toLowerCase()}`) throw new Error('Post embed identity mismatch');
+  const $ = load(data.html); $('script,style').remove();
+  const block = $('blockquote').first(); block.find('p,br').append('\n');
+  const body = block.text().replace(/[\t\r ]+/g, ' ').replace(/\n\s*\n/g, '\n').trim();
+  if (body.length < 30) throw new Error('Empty original post embed');
+  const text = `Author: ${data.author_name} (${data.author_url})\n${body}`.slice(0, 70000);
+  return { url: source, title: `${data.author_name}: original public X post`, text, hash: digest(text), links: [],
+    coverage: 'Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read.' };
+}
+export async function fetchPage(url: string) {
+  const source = canonical(url);
+  if (/^https:\/\/x\.com\/[a-z0-9_]+\/status\/\d+$/i.test(source)) {
+    // Official public embed endpoint; no cookies, guest tokens or paid X API.
+    // Useful for original text when the main page requires JavaScript/login.
+    try {
+      const endpoint = `https://publish.twitter.com/oembed?url=${encodeURIComponent(source.replace('https://x.com/', 'https://twitter.com/'))}&omit_script=true`;
+      const result = await download(endpoint, true);
+      return extractPostEmbed(source, JSON.parse(result.html));
+    } catch { /* Public embed unavailable: try the ordinary public page. */ }
+  }
+  const result = await download(url); return extractPage(result.url, result.html);
+}

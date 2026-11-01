@@ -34,11 +34,13 @@ test('Rob is an X specialist discoverable by handle, product and topic without c
 
 test('Rob research retrieves relevant original notes and preserves attribution and evidence limits', () => {
   const docs = KNOWLEDGE['rob-hallam'];
-  assert.equal(docs.length, 21);
+  const originalIds = ["profile-positioning", "public-story", "content-mix", "study-hooks", "double-down", "idea-research", "validate-short", "repurpose-winners", "attention-trust", "growth-loop", "views-customers", "video-opening", "useful-launch", "small-account", "bounded-series", "before-building", "official-identity", "superx", "public-course", "starter-story-intro", "x-authenticity"];
+  for (const id of originalIds) assert.ok(docs.some(d => d.id === id), `Historical source retained: ${id}`);
   assert.equal(new Set(docs.map(d => d.url)).size, docs.length);
   for (const doc of docs) {
     assert.ok(doc.summary.length > 100);
-    assert.equal(doc.checkedAt, doc.id === 'views-customers' ? '2026-10-30' : '2026-10-28');
+    assert.match(doc.checkedAt, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(doc.checkedAt >= (doc.id === 'views-customers' ? '2026-10-30' : '2026-10-28'));
     assert.ok(PERSONAS['rob-hallam'].includes(doc.url));
   }
   assert.ok(retrieveKnowledge(docs, 'Roast this tweet').some(d => d.id === 'study-hooks'));

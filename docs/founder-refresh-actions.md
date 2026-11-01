@@ -20,9 +20,13 @@ The roster is loaded each run; all real people, including future additions, are 
 
 Search produces leads only. Candidate URLs must appear in the provider's search provenance. The script fetches original public text, validates public DNS and redirects, and limits response size/time. It extracts concise paraphrases, then makes a separate evidence-check call against the same original text. A quote must match the fetched text. Search snippets, mirrors, blocked pages and video titles cannot create a verified note. Long pages disclose truncation; audio/video is never described as watched. Login-only X/Grok sessions, paid transcripts and dynamically rendered pages may be inaccessible on GitHub; the report preserves these gaps and retries unresolved public URLs on later cycles.
 
+For public X status URLs, first try X's official public oEmbed endpoint and verify the returned post URL and author. This reads embedded post text without a logged-in session or a paid X API key. It may be truncated and does not establish the contents of linked X Articles, videos, images, threads or replies. If both the embed and ordinary page are unavailable, retain the coverage gap.
+
 New notes preserve existing curated history and canonical URL identity. Authored persona principles and baseline review dates stay intact; the quality baseline records machine-added supplemental evidence separately. Generated-answer/voice quality is not certified by retrieval checks. Useful findings that need a changed principle or reinterpretation remain available in the report for editorial follow-up.
 
 Revenue updates require a newer explicit measurement month, USD, a supported metric and company scope, original speaker attribution, a matching evidence excerpt and a separate verifier's agreement. ARR and annual revenue are divided by 12 only for ranking; their labels keep the original metric. No conversion of funding, GMV, profit, exits or uncertain currency into MRR. Unknown dates and changed scope stay unchanged pending review. The current claim is added to the persona's stable context; historical claims remain dated.
+
+A bare `$` sign is not enough to establish USD: the fetched text must explicitly identify US dollars. Ranges, approximations and lower bounds retain those qualifiers. Earlier cached proposals lacking the current currency proof gate can contribute checked source notes, but their revenue badge stays held for review.
 
 ## Publication and recovery
 
