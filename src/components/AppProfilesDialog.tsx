@@ -7,8 +7,20 @@ import { trapDialogFocus } from './dialog-focus';
 import { StoreAppSearch } from './StoreAppSearch';
 import { StorePlatformIcon } from './StorePlatformIcon';
 import { APP_STAGES, BUSINESS_MODELS } from '@/lib/app-memory';
-const field = 'w-full rounded-xl border border-line-strong bg-bg px-3 py-2.5 text-sm outline-none focus:border-sauce';
+import './AppProfilesDialog.css';
+const field = 'product-profile-control';
 const button = 'bg-panel rounded-xl border border-line-strong px-3 py-2 text-sm text-muted hover:text-text hover:bg-panel-strong disabled:opacity-40';
+
+const typeDetails = { mobile: 'iOS & Android', saas: 'A product on the web', both: 'One product, both' };
+const stageLabels = { idea: 'Idea', building: 'Building', launched: 'Launched', scaling: 'Scaling' };
+function ProductTypeIcon({ type }: { type: keyof typeof PRODUCT_TYPES }) {
+  return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    {type === 'mobile' ? <><rect x="6" y="2" width="12" height="20" rx="3" /><path d="M10 18h4M10 5h4" /></> : type === 'saas' ? <><rect x="2" y="4" width="20" height="16" rx="3" /><path d="M2 9h20M6 6.5h.01M9 6.5h.01" /></> : <><rect x="2" y="4" width="14" height="12" rx="2" /><path d="M5 20h8M9 16v4" /><rect x="15" y="9" width="7" height="13" rx="2" /></>}
+  </svg>;
+}
+function DisclosureChevron() {
+  return <svg className="product-profile-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>;
+}
 
 export function AppProfilesDialog() {
   const library = useAppProfiles();
@@ -87,12 +99,15 @@ export function AppProfilesDialog() {
   } catch { /* Wait for a valid store link before showing region options. */ }
   if (!open) return null;
   return <dialog ref={dialog} aria-labelledby="apps-title" onCancel={event => { event.preventDefault(); close(); }} onKeyDown={trapDialogFocus}
-    className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto rounded-3xl border border-line-strong bg-[#111114] p-5 text-text shadow-2xl backdrop:bg-bg sm:p-7">
-    <div className="mb-5 flex items-start justify-between gap-4">
-      <div><p className="eyebrow mb-2 text-sauce">YOUR PRODUCT CONTEXT</p><h2 id="apps-title" className="text-2xl font-semibold">{draft ? 'Your app or SaaS.' : 'My products'}</h2><p className="mt-2 text-sm text-muted">Save your product details once. Bring them into any mentor chat.</p></div>
-      <button onClick={close} className="rounded-lg px-2 py-1 text-xl text-muted" aria-label="Close product profiles">×</button>
-    </div>
-    {(error || library.error) && <p role="alert" className="mb-4 rounded-xl border border-[#65343c] p-3 text-sm text-red-200 bg-panel">{error || library.error}</p>}
+    className="product-profile-dialog">
+    <header className="product-profile-header">
+      <div><p className="product-profile-eyebrow"><span aria-hidden="true" />Product context</p>
+        <h2 id="apps-title">{draft ? <>Your product, <em>in focus.</em></> : <>Your <em>products.</em></>}</h2>
+        <p className="product-profile-subtitle">A little context. Better advice from every mentor.</p></div>
+      <button onClick={close} className="product-profile-close" aria-label="Close product profiles"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+    </header>
+    {(error || library.error) && <p role="alert" className="product-profile-error">{error || library.error}</p>}
+    <div className="product-profile-body">
     {!draft ? <>
       <div className="space-y-2">{library.profiles.map(profile => <div key={profile.id} className="flex items-center gap-3 rounded-xl border border-line p-3 bg-panel">
         {profile.listings[0]?.icon && <img src={profile.listings[0].icon} alt="" referrerPolicy="no-referrer" className="h-10 w-10 rounded-xl object-cover" />}
@@ -101,15 +116,20 @@ export function AppProfilesDialog() {
         <button className={button} onClick={() => chooseApp(profile.id)}>Use</button>
       </div>)}</div>
       <div className="mt-5 flex flex-wrap gap-3"><button className={button} onClick={() => { setDraft(emptyAppProfile()); setError(''); }}>+ Add product</button><button className={button} onClick={() => chooseApp(null)}>Use no product context</button></div>
-    </> : <div className="space-y-5">
-      <div role="group" aria-label="Product type" className="grid grid-cols-3 gap-2">
-        {Object.entries(PRODUCT_TYPES).map(([type, label]) => <button key={type} type="button" disabled={busy} aria-pressed={draft.productType === type}
-          onClick={() => { update({ productType: type as AppProfile['productType'] }); if (type !== 'mobile') setQuickSelect(false); setError(''); }}
-          className={`${button} min-h-12 ${draft.productType === type ? '!border-sauce !text-sauce !bg-sauce-soft' : ''}`}>{label}</button>)}
+    </> : <div className="product-profile-editor">
+      <div role="group" aria-label="Product type" className="product-profile-type-grid">
+        {(Object.keys(PRODUCT_TYPES) as (keyof typeof PRODUCT_TYPES)[]).map(type => <button key={type} type="button" disabled={busy} aria-label={PRODUCT_TYPES[type]} aria-pressed={draft.productType === type}
+          onClick={() => { update({ productType: type }); if (type !== 'mobile') setQuickSelect(false); setError(''); }}
+          className={`product-profile-type-choice ${draft.productType === type ? 'product-profile-type-selected' : ''}`}>
+          <span className="product-profile-type-icon"><ProductTypeIcon type={type} /></span>
+          <span><span className="product-profile-type-label">{PRODUCT_TYPES[type]}</span><span className="product-profile-type-hint">{typeDetails[type]}</span></span>
+        </button>)}
       </div>
       {!draft.productType && quickSelect && <p className="text-sm text-muted">Choose a product type to get started. An idea is enough; you don’t need a live product yet.</p>}
       {(draft.productType === 'mobile' || draft.productType === 'both' || draft.listings.length > 0) && <>
-      <div className="rounded-2xl border border-line p-4 bg-panel">
+      <details className="product-profile-import-section" open={quickSelect || undefined}>
+        <summary><span>{quickSelect ? 'Find your mobile app' : 'Import from a store'}<span className="product-profile-summary-hint">Search by name or paste a store link</span></span><DisclosureChevron /></summary>
+        <div className="product-profile-import-content">
         <div role="group" aria-label="Find your app" className="mb-4 flex gap-2">
           <button type="button" aria-pressed={importMode === 'search'} disabled={busy} onClick={() => setImportMode('search')} className={`${button} ${importMode === 'search' ? '!border-sauce !text-sauce !bg-sauce-soft' : ''}`}>Search by name</button>
           <button type="button" aria-pressed={importMode === 'url'} disabled={busy} onClick={() => setImportMode('url')} className={`${button} ${importMode === 'url' ? '!border-sauce !text-sauce !bg-sauce-soft' : ''}`}>Paste URL</button>
@@ -130,16 +150,31 @@ export function AppProfilesDialog() {
         </>}
         {busy && importMode === 'search' && <p role="status" className="mt-3 text-xs text-sauce">Importing the selected app…</p>}
         <p className="mt-2 text-xs leading-relaxed text-dim">{quickSelect ? 'Choosing a result saves one app and closes this picker. Use Edit product afterward to add details or link its other store listing.' : 'Add the iOS and Android listings of the same app to one profile. Importing fills this editor; Save & use product below confirms your changes.'}</p>
-      </div>
+        </div>
+      </details>
       </>}
       {quickSelect ? <div className="flex flex-wrap gap-4 text-sm"><button disabled={busy} className="text-sauce disabled:opacity-40" onClick={() => setQuickSelect(false)}>Enter details manually</button>{library.profiles.length > 0 && <button disabled={busy} className="text-muted disabled:opacity-40" onClick={() => setDraft(null)}>Choose a saved product</button>}</div> : <>
-      <label className="block text-sm">Product name<input className={`${field} mt-2`} value={draft.name} maxLength={160} onChange={e => update({ name: e.target.value })} placeholder="Your app, SaaS or idea" /></label>
-      <label className="block text-sm">Website <span className="text-dim">(optional)</span><input type="url" className={`${field} mt-2`} value={draft.website || ''} maxLength={2000} onChange={e => update({ website: e.target.value })} placeholder="https://yourproduct.com" /><span className="mt-2 block text-xs leading-relaxed text-dim">Saved as context for your mentors. Adding a link doesn’t import or analyze its pages.</span></label>
-      <label className="block text-sm">What does your product do?<textarea className={`${field} mt-2`} rows={3} value={draft.description || ''} maxLength={5000} onChange={e => update({ description: e.target.value })} placeholder="Describe your app, SaaS or idea, the problem it solves and its main features." /></label>
-      <div className="grid gap-4 sm:grid-cols-2">
-        <label className="block text-sm">Stage<select className={`${field} mt-2`} value={draft.stage || ''} onChange={e => update({ stage: e.target.value as AppProfile['stage'] || undefined })}><option value="">Not specified</option>{APP_STAGES.map(stage => <option key={stage} value={stage}>{stage}</option>)}</select></label>
-        <label className="block text-sm">Business model<select className={`${field} mt-2`} value={draft.businessModel || ''} onChange={e => update({ businessModel: e.target.value as AppProfile['businessModel'] || undefined })}><option value="">Not specified</option>{BUSINESS_MODELS.map(model => <option key={model} value={model}>{model}</option>)}</select></label>
-      </div>
+      <section className="product-profile-section" aria-labelledby="product-basics-title">
+        <div className="product-profile-section-heading"><h3 id="product-basics-title">The essentials</h3><span>Just the name is required</span></div>
+        <div className="product-profile-two-columns">
+          <label className="product-profile-label">Product name<input className={field} value={draft.name} maxLength={160} onChange={e => update({ name: e.target.value })} placeholder="e.g. Schedule Studio" autoComplete="off" /></label>
+          <label className="product-profile-label">Website <span className="product-profile-optional">optional</span><input type="url" className={field} value={draft.website || ''} maxLength={2000} onChange={e => update({ website: e.target.value })} placeholder="https://yourproduct.com" autoComplete="url" aria-describedby="product-website-note" /></label>
+        </div>
+        <p id="product-website-note" className="product-profile-website-note">Website links are saved as a reference; pages aren’t imported.</p>
+        <label className="product-profile-label">What does your product do?<textarea className={field} rows={2} value={draft.description || ''} maxLength={5000} onChange={e => update({ description: e.target.value })} placeholder="The problem you solve, in a sentence or two." /></label>
+      </section>
+      <section className="product-profile-section" aria-labelledby="product-business-title">
+        <div className="product-profile-section-heading"><h3 id="product-business-title">Where you are today</h3><span>Make the advice fit</span></div>
+        <div className="product-profile-business-row">
+          <div><p id="product-stage-label" className="product-profile-label">Stage</p><div role="group" aria-labelledby="product-stage-label" className="product-profile-stage-choices">
+            {APP_STAGES.map(stage => <button type="button" key={stage} aria-pressed={draft.stage === stage} onClick={() => update({ stage: draft.stage === stage ? undefined : stage })} className={`product-profile-stage-choice ${draft.stage === stage ? 'product-profile-stage-selected' : ''}`}>{stageLabels[stage]}</button>)}
+          </div></div>
+          <label className="product-profile-label">Business model<select className={field} value={draft.businessModel || ''} onChange={e => update({ businessModel: e.target.value as AppProfile['businessModel'] || undefined })}><option value="">Choose a model</option>{BUSINESS_MODELS.map(model => <option key={model} value={model}>{model.charAt(0).toUpperCase() + model.slice(1)}</option>)}</select></label>
+        </div>
+      </section>
+      {!!draft.listings.length && <details className="product-profile-disclosure">
+        <summary><span>Linked store listings<span className="product-profile-summary-hint">{draft.listings.length} {draft.listings.length === 1 ? 'store' : 'stores'} · Screenshots, pricing & public details</span></span><DisclosureChevron /></summary>
+        <div className="mt-4 space-y-4">
       {draft.listings.map(listing => <section key={listing.platform} className="rounded-2xl border border-line p-4 bg-panel">
         <div className="flex items-start gap-3">
           {listing.icon && <img src={listing.icon} alt={`${listing.name} logo`} referrerPolicy="no-referrer" className="h-12 w-12 rounded-xl object-cover" />}
@@ -168,6 +203,9 @@ export function AppProfilesDialog() {
         {!!listing.previews?.length && <div className="mt-4 rounded-xl border border-line bg-[#18181d] p-3"><p className="text-sm font-medium">Store previews · {listing.previews.length}</p>{listing.previews.map(preview => <div key={preview.url} className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs"><a href={preview.url} target="_blank" rel="noreferrer" className="text-sauce">{preview.label} ↗</a><span className="text-muted">Linked · review in chat</span></div>)}<p className="mt-2 text-xs text-dim">Review previews in chat using sampled frames and available audio. Google Play may expose only a short clip; upload the full YouTube video for a complete review.</p></div>}
       </section>)}
       {!!draft.listings.length && <label className="flex items-start gap-2 text-sm text-muted"><input type="checkbox" className="mt-1 accent-orange-500" checked={draft.includeScreenshots} onChange={e => update({ includeScreenshots: e.target.checked })} /><span>Include selected screenshots with vision-capable models<span className="mt-1 block text-xs text-dim">All selected screenshots are included in store order and compressed to fit. Store images are ASO assets, not a recording of the onboarding.</span></span></label>}
+        </div>
+      </details>}
+      <div className="product-profile-two-columns">
       {draft.listings.some(listing => listing.description.trim()) ? <div className="rounded-xl border border-line bg-[#18181d] p-4">
         <p className="text-sm font-medium">Audience from your store listing</p>
         <p className="mt-1 text-xs leading-relaxed text-muted">Your mentors will use the app description to understand who it’s for. No need to fill this in again.</p>
@@ -176,17 +214,22 @@ export function AppProfilesDialog() {
           <label className="mt-3 block text-sm">Your audience details<textarea className={`${field} mt-2`} rows={2} maxLength={2000} value={draft.audience} onChange={e => update({ audience: e.target.value })} placeholder="Only add what the listing doesn’t say, or correct its positioning…" /></label>
           <p className="mt-2 text-xs text-dim">Your details take priority. Leave blank to use the store description.</p>
         </details>
-      </div> : <label className="block text-sm">Who is it for? <span className="text-dim">(optional)</span><textarea className={`${field} mt-2`} rows={2} maxLength={2000} value={draft.audience} onChange={e => update({ audience: e.target.value })} placeholder="Target users or businesses, and the problem you solve." /></label>}
-      <label className="block text-sm">What are you working on?<textarea className={`${field} mt-2`} rows={2} maxLength={2000} value={draft.goals} onChange={e => update({ goals: e.target.value })} placeholder="Current stage, goals, what you want help with…" /></label>
-      <label className="block text-sm">What else should your mentors know?<textarea className={`${field} mt-2`} rows={4} maxLength={5000} value={draft.notes} onChange={e => update({ notes: e.target.value })} placeholder="Current pricing, revenue, conversion rates, constraints, what you've already tried. Include dates for metrics." /></label>
-      <div className="flex flex-wrap items-center gap-3 border-t border-line pt-4">
-        <button disabled={busy || !draft.name.trim()} onClick={save} className="rounded-full bg-text px-5 py-2.5 text-sm font-medium text-bg disabled:opacity-40">Save & use product</button>
-        <button disabled={busy} onClick={() => { setDraft(null); setError(''); }} className={button}>Back</button>
-        {library.profiles.some(p => p.id === draft.id) && <button disabled={busy} className="ml-auto text-xs text-dim hover:text-red-300" onClick={() => { try { getAppProfiles().remove(draft.id); setRemoved(draft); setDraft(null); } catch (e) { setError((e as Error).message); } }}>Remove profile</button>}
+      </div> : <label className="product-profile-label">Who is it for?<textarea className={field} rows={2} maxLength={2000} value={draft.audience} onChange={e => update({ audience: e.target.value })} placeholder="Your ideal users or customers." /></label>}
+      <label className="product-profile-label">Your next goal<textarea className={field} rows={2} maxLength={2000} value={draft.goals} onChange={e => update({ goals: e.target.value })} placeholder="What would you like help with right now?" /></label>
       </div>
+      <details className="product-profile-disclosure">
+        <summary><span>More context<span className="product-profile-summary-hint">{draft.notes.trim() ? 'Your pricing, metrics & notes' : 'Pricing, metrics & things you’ve tried'}</span></span><DisclosureChevron /></summary>
+        <label className={`product-profile-label mt-4`}>What else should your mentors know?<textarea className={field} rows={3} maxLength={5000} value={draft.notes} onChange={e => update({ notes: e.target.value })} placeholder="Current pricing, dated metrics, constraints or past experiments." /></label>
+      </details>
+      {library.profiles.some(p => p.id === draft.id) && <button disabled={busy} className="product-profile-remove" onClick={() => { try { getAppProfiles().remove(draft.id); setRemoved(draft); setDraft(null); } catch (e) { setError((e as Error).message); } }}>Remove this product</button>}
       </>}
     </div>}
     {removed && <p role="status" className="mt-4 text-sm text-muted">Removed {removed.name}. <button className="text-sauce underline" onClick={() => { try { getAppProfiles().save(removed); setRemoved(null); } catch (e) { setError((e as Error).message); } }}>Undo</button></p>}
-    <p className="mt-5 text-xs leading-relaxed text-dim">Saved in this browser, with no Sauce account or cross-device sync. The selected profile is sent to your AI provider with your messages, including invited mentors. Earlier chats keep the context used at the time. Only add information you want to share with that provider.</p>
+    <details className="product-profile-privacy"><summary>How your context is used <DisclosureChevron /></summary><p>Saved in this browser, with no Sauce account or cross-device sync. The selected profile is sent to your AI provider with your messages, including invited mentors. Earlier chats keep the context used at the time. Only add information you want to share with that provider.</p></details>
+    </div>
+    {draft && !quickSelect && <footer className="product-profile-footer">
+      <p>Saved on this device<span>Ready for every mentor.</span></p>
+      <div className="product-profile-actions"><button disabled={busy} onClick={close} className="product-profile-cancel">Cancel</button><button disabled={busy || !draft.name.trim()} onClick={save} className="product-profile-save">Save & use product <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></button></div>
+    </footer>}
   </dialog>;
 }
