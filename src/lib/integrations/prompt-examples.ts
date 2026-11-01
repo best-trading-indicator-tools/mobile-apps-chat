@@ -29,6 +29,16 @@ export const DATA_SOURCES = [
     links: [{ name: 'Stripe', url: 'https://docs.stripe.com/mcp' }] },
   { id: 'app-store', label: 'App Store Connect', gives: 'Impressions, product page conversion, downloads and ratings.', status: 'Community servers only',
     links: [], caution: 'Apple has no official MCP server. Review a community server’s code before giving it an App Store Connect API key.' },
+  { id: 'app-intel', label: 'Competitor apps', gives: 'Estimated downloads and revenue, keyword rankings and ratings for any app on the App Store and Google Play.', status: 'Official MCP',
+    links: [{ name: 'Appfigures', url: 'https://help.appfigures.com/en/article/appfigures-for-ai-agents-1chf6wf/' }], caution: 'Competitor estimates need an Appfigures plan with public data access.' },
+  { id: 'creators', label: 'Creators & viral posts', gives: 'Creators by niche, audience and average views, viral TikTok posts with their hooks, and any public account’s recent posts.', status: 'Official MCPs',
+    links: [{ name: 'TopYappers', url: 'https://www.topyappers.com/tools/mcp' }, { name: 'Influencers Club', url: 'https://influencers.club/find-influencers-with-claude/' }] },
+  { id: 'youtube', label: 'YouTube', gives: 'Video search, views and public comments, plus retention and traffic sources for your own channel.', status: 'Official APIs',
+    links: [{ name: 'Data API', url: 'https://developers.google.com/youtube/v3' }, { name: 'Analytics API', url: 'https://developers.google.com/youtube/analytics' }], caution: 'Google has no official YouTube MCP server. Community servers wrap these APIs with your own key, so review the code first.' },
+  { id: 'meta-ads', label: 'Meta Ads', gives: 'Spend, installs, cost per result and ad-level results across Facebook and Instagram.', status: 'Official MCP',
+    links: [{ name: 'Meta Ads MCP', url: 'https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview' }], caution: 'It can also change campaigns and budgets. These prompts only read reports.' },
+  { id: 'tiktok-ads', label: 'TikTok Ads', gives: 'Spend, cost per install, view rates and Spark Ads results by ad.', status: 'Official MCP',
+    links: [{ name: 'TikTok for Business', url: 'https://ads.tiktok.com/resources/help/article/about-tiktok-for-business-mcp-server' }], caution: 'It can also create and change campaigns. These prompts only read reports.' },
 ] as const;
 export type DataSourceId = typeof DATA_SOURCES[number]['id'];
 
@@ -40,7 +50,7 @@ Business model: [price, trial length, plans]
 Current numbers: [MRR, trial-to-paid, day 1 and day 7 retention, store conversion]
 Goal this month: [one metric and its target]
 Already tried: [tests and what happened]
-Data tools connected here: [for example RevenueCat, PostHog, App Store Connect]
+Data tools connected here: [for example RevenueCat, PostHog, Meta Ads, TopYappers]
 How to use them: when my question depends on numbers, read fresh figures from these tools for a stated period, keep them in this conversation, and send Sauce only a short topic.`;
 
 // One library for the website, MCP and the portable skill. These are user prompts,
@@ -147,16 +157,56 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
     text: 'Pull my last 30 days from RevenueCat: trial starts, trial-to-paid conversion, refunds and churn by offering and country. Keep those numbers in this conversation and send Sauce only a short topic. Then use Sauce with Jake Mor (offer and paywall conversion) and Vahe Baghdasaryan (pricing and lifecycle). Each should point to the figure that matters most and propose one experiment with a guardrail metric. My app and current offer: [add context].',
   },
   {
+    id: 'viral-hooks-data', label: 'Hooks from what’s already viral', category: 'data', mentors: ['jacob-rodri', 'julia-pintar', 'david-attias'], sources: ['creators'],
+    text: 'Use TopYappers to pull the 30 most viral TikTok posts in my category and country from the last 30 days: opening hook, views, creator followers and sound. Keep the list in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Jacob Rodri: what the patterns say about demand. Julia Pintar: which hook structures repeat and how to brief creators on them. David Attias: which feature of my app could carry the same format with the sound off. Finish with five hooks to test this week, each linked to the post that inspired it. My app, category and country: [add context].',
+  },
+  {
+    id: 'meta-ads-creative-data', label: 'Which ads earn more budget?', category: 'data', mentors: ['alex-vech', 'mau-baron', 'julia-pintar'], sources: ['meta-ads'],
+    text: 'Read my Meta Ads results for the last 14 days at ad level: spend, impressions, 3-second video views, click-through rate, cost per install, cost per trial where tracked and frequency. Keep the figures in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Alex Vech: whether my funnel after the click can pay for more spend. Mau Baron: which creatives to scale, keep testing or switch off. Julia Pintar: what the winners share and five new variations to brief. Finish with next week’s budget split and a stop rule. My app, price and target cost per trial: [add context].',
+  },
+  {
     id: 'onboarding-leak-data', label: 'Find the onboarding leak', category: 'data', mentors: ['jesse-venticinque', 'zach-yadegari', 'guillem-ros'], sources: ['analytics'],
     text: 'Use my connected analytics (PostHog, Mixpanel or Amplitude) to build my onboarding funnel for the last 14 days, step by step, split by platform and acquisition source. Keep the figures here and send Sauce only a short topic. Then ask three Sauce mentors. Jesse Venticinque: where users miss the first moment of value. Zach Yadegari: whether each screen makes the benefit obvious. Guillem Ros: clarity and trust. Each names the step they would fix first; then help me pick one change to test this week. My onboarding flow: [add context].',
+  },
+  {
+    id: 'youtube-demand-data', label: 'What YouTube comments ask for', category: 'data', mentors: ['jacob-rodri', 'sarah-perl', 'marc-louvion'], sources: ['youtube'],
+    text: 'Use the YouTube Data API to find the 15 most-viewed videos from the past year about the problem my app solves, with views, publish dates and the top 50 comments on each. Keep them in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Jacob Rodri: the unmet demand that keeps coming up. Sarah Perl: the audience’s own words and the feeling behind them. Marc Louvion: an offer and headline that answer it. Quote the comments behind each point, then propose one cheap test. The problem and my app: [add context].',
+  },
+  {
+    id: 'spark-ads-data', label: 'Organic winners into Spark Ads', category: 'data', mentors: ['mau-baron', 'lino-leighton', 'matt-gittleson'], sources: ['tiktok-ads'],
+    text: 'Pull my TikTok Ads report for the last 14 days by ad: spend, cost per install, click-through rate, 2-second and 6-second view rates, and whether each ad is a Spark Ad. Keep the figures here and send Sauce only a short topic. Then use Sauce with three mentors. Mau Baron: which organic posts are ready to boost and how much to test. Lino Leighton: when a proven creative should move into paid. Matt Gittleson: the creator coaching that would make the next batch convert. Finish with a two-week plan and the numbers that end a test early. My app and current ads: [add context].',
+  },
+  {
+    id: 'creator-shortlist-data', label: 'A creator shortlist from real numbers', category: 'data', mentors: ['alex-slater', 'julia-pintar', 'connor-mclaren'], sources: ['creators'],
+    text: 'Search TopYappers or Influencers Club for 40 TikTok and Instagram creators in my niche: followers, average views, engagement rate, country, language and past sponsored posts. Keep the shortlist in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Alex Slater: which ten to test first and how to compare them. Julia Pintar: red flags in the numbers and a brief that fits these creators. Connor McLaren: the first message and the deal to offer. Finish with a test budget per creator and the result that earns a second video. My app, audience and budget: [add context].',
+  },
+  {
+    id: 'ads-payback-data', label: 'Can your paywall pay for ads?', category: 'data', mentors: ['alex-vech', 'jake-mor', 'vahe-baghdasaryan'], sources: ['meta-ads', 'subscriptions'],
+    text: 'Read my Meta Ads spend, installs and cost per install by campaign for the last 30 days, then RevenueCat trial starts, trial-to-paid conversion, refunds and first renewals for the same period. Keep the figures in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Alex Vech: acquisition economics and the cash gap before ads pay back. Jake Mor: the paywall and offer that paid users see. Vahe Baghdasaryan: pricing and lifecycle messages that shorten payback. Each says whether to raise spend now; finish with the one monetization test to run first. My app, price and trial: [add context].',
   },
   {
     id: 'stripe-revenue-check', label: 'Revenue reality check', category: 'data', mentors: ['marc-louvion', 'pieter-levels'], sources: ['payments'],
     text: 'Read my Stripe data for the last 90 days: new MRR, churned MRR, failed payments, refunds and revenue by plan. Keep the figures in this conversation and send Sauce only a short topic. Then use Sauce with Marc Louvion (offer, pricing and first customers) and Pieter Levels (staying simple and profitable). Each should say what the numbers show, what they would change first and what they would stop doing. My product and plans: [add context].',
   },
   {
+    id: 'competitor-apps-data', label: 'Competitors with real downloads', category: 'data', mentors: ['jacob-rodri', 'adam-lyttle', 'joseph-choi'], sources: ['app-intel'],
+    text: 'Use Appfigures to pull estimated monthly downloads and revenue for my top five competitors over the last 90 days, the keywords each one ranks for and their recent ratings. Keep the figures in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Jacob Rodri: where demand is underserved and which competitor is weakest. Adam Lyttle: the keywords I can realistically win. Joseph Choi: positioning that sets my app apart. Finish with one positioning line, five keywords and the first feature to build or cut. My app and competitors: [add context].',
+  },
+  {
+    id: 'views-to-trials-data', label: 'Did the views turn into trials?', category: 'data', mentors: ['joseph-choi', 'david-park', 'jake-mor'], sources: ['creators', 'subscriptions'],
+    text: 'Pull every post from my TikTok and Instagram accounts in the last 30 days with Influencers Club or TopYappers: date, views and caption. Then pull daily trial starts and new subscribers for the same period from RevenueCat. Line them up by day, keep the figures in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Joseph Choi: which posts reached people who could pay. David Park: what separates the posts followed by trials from the ones that only got views. Jake Mor: whether onboarding and the paywall lose the traffic those posts sent. Treat timing as correlation, not proof, then pick the next three posts to make. My accounts and app: [add context].',
+  },
+  {
     id: 'store-page-data', label: 'Store page with real numbers', category: 'data', mentors: ['adam-lyttle', 'zach-yadegari', 'apple-reviewer'], sources: ['app-store'],
     text: 'Pull my App Store Connect numbers for the last 28 days: impressions, product page views, conversion rate, downloads by source and recent ratings. Keep them here and send Sauce only a short topic. Then review my store page with three Sauce perspectives. Adam Lyttle: search intent and keywords. Zach Yadegari: whether the first screenshots sell the benefit. Apple App Review: metadata and screenshot guideline risks. Rank the changes and say which figure each one should move. My listing: [add context].',
+  },
+  {
+    id: 'youtube-retention-data', label: 'Where viewers stop watching', category: 'data', mentors: ['matt-epstein', 'david-attias'], sources: ['youtube'],
+    text: 'Pull audience retention and traffic sources for my last ten YouTube videos and Shorts from YouTube Analytics, with the point in each video where viewers drop fastest. Keep the figures here and send Sauce only a short topic. Then use Sauce with Matt Epstein (story, hooks and pacing) and David Attias (showing the product early and clearly). Each explains the drop in my two weakest videos and what my best one did differently. Then rewrite the first 15 seconds of my next video. My channel and next topic: [add context].',
+  },
+  {
+    id: 'campus-creators-data', label: 'Find the creators on your campus', category: 'data', mentors: ['jake-motyl', 'nikita-bier', 'matt-gittleson'], sources: ['creators'],
+    text: 'Search TopYappers for TikTok and Instagram creators who post about student life at my launch campus or name it in their bio, with followers, average views and engagement rate. Keep the list in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Jake Motyl: which creators could become ambassadors and the campus moment they should film. Nikita Bier: how to reach a dense first group before expanding. Matt Gittleson: a simple video format and how to coach students to show the app. Finish with a ten-day launch plan. My app and campus: [add context].',
   },
   {
     id: 'monday-board-data', label: 'Monday board with live numbers', category: 'data', mentors: ['marc-louvion', 'david-park', 'vahe-baghdasaryan'], sources: ['subscriptions', 'analytics', 'app-store'],

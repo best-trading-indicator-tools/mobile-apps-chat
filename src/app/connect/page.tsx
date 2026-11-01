@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SauceLogo } from '@/components/SauceLogo';
 import { CopyConnection } from '@/components/CopyConnection';
-import { ConnectionPromptLibrary, PromptCard } from '@/components/ConnectionPromptLibrary';
+import { ConnectionPromptLibrary, DataPromptList } from '@/components/ConnectionPromptLibrary';
 import { APP_CONTEXT_TEMPLATE, DATA_SOURCES, PROMPT_CATEGORIES, PROMPT_EXAMPLES } from '@/lib/integrations/prompt-examples';
 import { getFounder } from '@/lib/founders';
 import { SAUCE_MCP_URL } from '@/lib/integrations/catalog';
@@ -58,16 +58,16 @@ export default function ConnectPage() {
       <section id="your-data" className="mt-16 scroll-mt-8" aria-labelledby="data-heading">
         <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.18em] text-sauce">03 / Add your numbers</p>
         <h2 id="data-heading" className="text-3xl font-semibold tracking-tight">Mentors who read your <span className="font-serif font-normal italic sauce-text">real numbers.</span></h2>
-        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">Connect your subscription, analytics or store data in the same assistant. Your assistant reads the figures and your Sauce mentors interpret them. The numbers stay in your assistant: Sauce only receives a short topic.</p>
-        <ul aria-label="Data you can connect" className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">Connect your revenue, analytics, store, ad or creator data in the same assistant. Your assistant reads the figures and your Sauce mentors interpret them. The numbers stay in your assistant: Sauce only receives a short topic.</p>
+        <ul aria-label="Data you can connect" className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 sm:[&>li:last-child:nth-child(odd)]:col-span-2 lg:[&>li:last-child:nth-child(odd)]:col-span-1">
           {DATA_SOURCES.map(source => <li key={source.id} className="flex flex-col rounded-2xl border border-line-strong bg-panel p-5">
             <p className="flex items-center justify-between gap-3"><span className="text-sm font-semibold">{source.label}</span><span className={`rounded-full px-2.5 py-1 text-[10px] ${source.links.length ? 'bg-sauce-soft text-sauce' : 'border border-line text-dim'}`}>{source.status}</span></p>
             <p className="mt-3 flex-1 text-xs leading-relaxed text-muted">{source.gives}</p>
-            {source.links.length ? <p className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs">{source.links.map(link => <a key={link.name} href={link.url} target="_blank" rel="noreferrer" className="text-text underline underline-offset-4 hover:text-sauce">{link.name} ↗</a>)}</p>
-              : 'caution' in source && <p className="mt-4 text-xs leading-relaxed text-dim">{source.caution}</p>}
+            {'caution' in source && <p className="mt-4 text-xs leading-relaxed text-dim">{source.caution}</p>}
+            {source.links.length ? <p className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs">{source.links.map(link => <a key={link.name} href={link.url} target="_blank" rel="noreferrer" className="text-text underline underline-offset-4 hover:text-sauce">{link.name} ↗</a>)}</p> : null}
           </li>)}
         </ul>
-        <ul aria-label="Prompts that use your data" className="mt-6 grid gap-4 sm:grid-cols-2 sm:[&>li:last-child:nth-child(odd)]:col-span-2">{dataExamples.map(example => <PromptCard key={example.id} example={example} />)}</ul>
+        <DataPromptList examples={dataExamples} />
         <div className="mt-6 grid gap-6 rounded-3xl border border-[#684632] bg-panel p-6 sm:p-7 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
             <h3 className="text-xl font-semibold tracking-tight">Give your mentors the context once.</h3>
