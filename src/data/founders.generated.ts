@@ -16780,6 +16780,11 @@ export const FOUNDERS: Founder[] = [
         "title": "X authenticity policy — platform guidance, not Rob advice",
         "url": "https://help.x.com/en/rules-and-policies/authenticity",
         "type": "article"
+      },
+      {
+        "title": "I made $80,736.80 in September",
+        "url": "https://robhallam.beehiiv.com/p/i-made-80736-dollars-in-september",
+        "type": "article"
       }
     ],
     "library": [
@@ -17108,6 +17113,24 @@ export const FOUNDERS: Founder[] = [
           "authenticity",
           "spam",
           "engagement"
+        ]
+      },
+      {
+        "id": "67ae9ecf95936818",
+        "title": "I made $80,736.80 in September",
+        "url": "https://robhallam.beehiiv.com/p/i-made-80736-dollars-in-september",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-06",
+        "topics": [
+          "creator revenue",
+          "X growth",
+          "attention",
+          "virality",
+          "pre-order launch",
+          "audience monetization",
+          "revenue"
         ]
       }
     ]

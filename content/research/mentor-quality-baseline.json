@@ -1043,7 +1043,15 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "67ae9ecf95936818",
+          "sourceUrl": "https://robhallam.beehiiv.com/p/i-made-80736-dollars-in-september",
+          "checkedAt": "2026-11-01",
+          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "vahe-baghdasaryan",

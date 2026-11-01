@@ -1,0 +1,1338 @@
+{
+  "mode": "revenue",
+  "cycle": "2026-11",
+  "people": [
+    {
+      "slug": "blake-anderson",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 500000,
+        "label": "$6M+ ARR · 10x",
+        "asOf": "Aug 2026",
+        "source": "https://x.com/blakeandersonw/status/2093093103356068204"
+      },
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "X search results did not surface any newer first-party Blake Anderson revenue posts after 2026-09-17 for Umax, RizzGPT, Cal AI, or 10x.",
+        "Search coverage was blocked by poor X indexing/ambiguity: results mostly returned profile pages or unrelated X content, not readable original posts or transcripts with explicit revenue figures.",
+        "No exact primary-source URLs were found to support a newer monthly revenue claim, delayed monthly report, or portfolio-wide rollup without conflating 10x with the broader app portfolio."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "max-hirsch",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 15000,
+        "label": "$15K/month · Maxed AI",
+        "asOf": "Oct 2026",
+        "source": "https://x.com/MaxHirsch13/status/2114488032653095284"
+      },
+      "discovered": [
+        "https://x.com/MaxHirsch13/status/2114488032653095284"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/MaxHirsch13/status/2114488032653095284",
+          "outcome": "unavailable",
+          "reason": "Original text inaccessible; no summary or badge generated from search snippets."
+        }
+      ],
+      "gaps": [
+        "No newer first-party revenue claim URLs were surfaced from the allowed search window that were both exact primary sources and readable evidence. The search mostly returned secondary summaries or the site itself, not additional Max Hirsch/X posts.",
+        "I could not verify delayed monthly reports or separate product/portfolio revenue splits from primary-source text in the returned results, so I could not safely separate Maxed AI from any broader Max Hirsch portfolio claims.",
+        "Blocked/insufficient channels: X post search results did not return the specific status URLs supplied in the prompt; the only directly usable primary-source item already known was the Starter Story video URL, which you asked not to duplicate."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "nikita-bier",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [
+        "https://blog.x.com/en/business/creator-updates-and-article-contest-replacement"
+      ],
+      "checks": [
+        {
+          "url": "https://blog.x.com/en/business/creator-updates-and-article-contest-replacement",
+          "outcome": "unavailable",
+          "reason": "Original text inaccessible; no summary or badge generated from search snippets."
+        }
+      ],
+      "gaps": [
+        "No primary-source Nikita Bier post or interview with a new revenue claim was surfaced in the returned search results; only X platform monetization docs and search-result summaries appeared.",
+        "No delayed monthly revenue report, MRR disclosure, or product-specific revenue figure for tbh, Gas, Five Labs, or Politify was found in the returned results; coverage is effectively limited to X monetization program docs.",
+        "Blocked/limited channels: no further web retrieval was available after the initial searches, so I could not expand to additional X posts or transcripts beyond the returned results.",
+        "Some proposed URLs were missing from search provenance and were discarded."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "roy-lee",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 433333,
+        "label": "$5.2M ARR · Cluely (historical)",
+        "asOf": "Jun 2025; corrected Mar 2026",
+        "source": "https://x.com/im_roy_lee/status/2029606868369236088"
+      },
+      "discovered": [
+        "https://pmf.show/episodes/ep-62-he-got-kicked-out-of-harvard-then-grew-to-5m-arr-in-just-3-months-roy-lee-co-fou",
+        "https://x.com/im_roy_lee/status/2029606868369236088"
+      ],
+      "checks": [
+        {
+          "url": "https://pmf.show/episodes/ep-62-he-got-kicked-out-of-harvard-then-grew-to-5m-arr-in-just-3-months-roy-lee-co-fou",
+          "hash": "7c7b3eba071933294c6370520293865995c8f9aadf37bfdb9e43b2f520a83b2a",
+          "outcome": "needs-review",
+          "reason": "The episode page and transcript directly support the core summary: Roy Lee discusses the failed liquor-distributor pivot, returning to Interview Coder, his virality/content framework, channels (Twitter, TikTok, Instagram, clippers), and product direction toward retention, data integrations, and actions. The publication date is explicit (August 4, 2025), and Roy is the speaker. However, the extraction’s revenue framing is not supported to the required standard: the transcript gives a launch date and says Cluely is around $5M ARR after almost three months, but it does not explicitly state the measurement month for the revenue figure. No concrete decision claim is extracted, so decision support is absent."
+        },
+        {
+          "url": "https://x.com/im_roy_lee/status/2029606868369236088",
+          "hash": "de69f805877e8b84caecb282d7777b9d79a4af2fb586cb6a2628f137af4c487a",
+          "outcome": "needs-review",
+          "reason": "The X post is from Roy Lee and explicitly states the June 2025 figures, including “total 5.2m arr, 6.3m run rate,” plus a formal retraction and profitability note. The publication date is shown on the post page as Mar 5, 2026. The revenue claim is self-reported, but directly supported by the source. It is comparable to the prior because it refers to the same company-level ARR, same currency, and same June 2025 period. No concrete decision or guidance is actually stated in the source."
+        }
+      ],
+      "gaps": [
+        "No newer first-party revenue claim was found in the available search results for the requested 2026-09-17+ window, including delayed-indexing overlap. I could verify only a historical, non-current transcript claim: Cluely at about $5M ARR and Interview Coder at about $2M ARR from the August 2025 PMF Show transcript. I did not find a post-2026-09-17 Roy Lee/X or company-originated transcript that states updated revenue for Cluely, Interview Coder, or the broader portfolio.",
+        "Search coverage was blocked by the tool limit before I could inspect the specific known X post URLs you provided, so I could not verify whether any of those contain newer revenue claims.",
+        "The returned search results did not include a readable first-party transcript or original post for any newer revenue update; only the PMF transcript was usable as evidence."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "zach-yadegari",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 300000,
+        "label": "$300K MRR · current company at the time",
+        "asOf": "May 2026",
+        "source": "https://x.com/zach_yadegari/status/2052456627845177386"
+      },
+      "discovered": [
+        "https://x.com/zach_yadegari/status/2052456627845177386"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/zach_yadegari/status/2052456627845177386",
+          "hash": "0ec7da9c1225f07125e06368f184afdd575f3898cc3a6b483606c125b0f85cf9",
+          "outcome": "needs-review",
+          "reason": "The post is by Zach Yadegari and the date is explicit. However, the extraction overstates the revenue claim by assigning it to an unnamed company as if identified, while the source only says “my co just hit $300K MRR a month after launch.” It also lacks an explicit measurement month in YYYY-MM and does not support comparing that MRR to the prior $300K MRR because the company/scope is not named. No decision/action item is actually stated in the source, so decisionSupported is not met."
+        }
+      ],
+      "gaps": [
+        "Search results did not surface any directly relevant first-party evidence for newer revenue claims since 2026-09-17 from Zach Yadegari, Cal AI, Flow, or Persona.",
+        "The returned results were mostly unrelated X help/business pages and one broad X trend summary; none were original-source posts/transcripts with explicit revenue attribution for these specific products.",
+        "I could not verify whether any delayed-indexing X posts or YouTube transcripts after 2026-09-17 contain new monthly revenue claims, so I cannot attribute the existing $300K MRR claim to Persona or Flow.",
+        "Because the tool limit was reached, I could not continue searching for the exact primary-source URLs that would be needed to separate company-specific revenue claims."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "alex-slater",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 500000,
+        "label": "$500K/month · Quittr (historical)",
+        "asOf": "Jul 2025",
+        "source": "https://x.com/connormclarenn/status/1941338975022833850"
+      },
+      "discovered": [
+        "https://x.com/connormclarenn/status/1941338975022833850"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/connormclarenn/status/1941338975022833850",
+          "outcome": "unavailable",
+          "reason": "Original text inaccessible; no summary or badge generated from search snippets."
+        }
+      ],
+      "gaps": [
+        "No newer first-party revenue claim for Alex Slater / Quittr / Rift could be confirmed from primary-source material in the returned search results.",
+        "Returned search results were mostly third-party summaries or aggregators; the only direct-looking result was a Listen Notes episode page, which is not the original publisher and therefore not sufficient as primary evidence.",
+        "X search results were blocked/low-signal: the query returned unrelated profiles and a general X legal PDF, but not the relevant Alex Slater posts or their text.",
+        "Coverage is incomplete for delayed monthly reports after 2026-09-17; no verifiable first-party monthly revenue update was found for Quittr or Rift.",
+        "No exact primary-source URLs are returned because the search results did not surface a confirmable original transcript/post page for the requested revenue claims."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "luke-martin-fuller",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 833333.3333333334,
+        "label": "$10M subscription ARR · Visible",
+        "asOf": "August 2026",
+        "source": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible"
+      },
+      "discovered": [
+        "https://linkedin.com/posts/luke-martin-fuller_time-for-an-embarrassing-admission-visible-activity-7493349327889784832-gEPe",
+        "https://linkedin.com/company/visiblehealth",
+        "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible"
+      ],
+      "checks": [
+        {
+          "url": "https://linkedin.com/posts/luke-martin-fuller_time-for-an-embarrassing-admission-visible-activity-7493349327889784832-gEPe",
+          "hash": "dc60cba5604c2c56d902e76946968b22fb732ca212fb610d81263a39e301b185",
+          "outcome": "needs-review",
+          "reason": "The post is by Luke Martin-Fuller on LinkedIn, and the core summary is mostly accurate: he says Visible grew from $1M to $10M in ARR, has not run proper growth experiments, has not tested its paywall, has never sent lifecycle email, and is hiring a Director of Growth and a Growth Product Manager with mission-linked framing. However, the extraction overstates certainty in the revenue field: the source gives no explicit calendar publication date and no explicit measurement month for the ARR figure, so revenue cannot be recorded under the stated rules. Comparable-to-prior is not established because the current post only gives a two-year growth claim and lacks a dated measurement point to align with the prior August 2026 ARR claim. The decision field is also unsupported as proposed because no "
+        },
+        {
+          "url": "https://linkedin.com/company/visiblehealth",
+          "outcome": "unavailable",
+          "reason": "Original text inaccessible; no summary or badge generated from search snippets."
+        },
+        {
+          "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
+          "hash": "b20a658fe472f67473d47b16a056e3dd6b93a058a87f1749e9205df3b38aec9c",
+          "outcome": "needs-review",
+          "reason": "The speaker, company, title, and most summary points are directly supported by the transcript. The transcript is a publisher-hosted episode page with explicit speaker attribution, so it can count as an original source. However, no publication date is stated in the supplied text, and the revenue milestone lacks an explicit measurement month needed for auditable revenue reporting. The prior revenue comparison therefore cannot be validated from this source alone, and there is no decision field to support."
+        }
+      ],
+      "gaps": [
+        "I found no newer first-party revenue report after 2026-09-17 that breaks out Visible by product or portfolio, and no delayed monthly report with a dated revenue update.",
+        "The only newer first-party revenue claims surfaced in search were broad company-scale statements on LinkedIn (for example, “$10M ARR” / “10x’ed revenue”), without supporting monthly figures or product-level separation.",
+        "I did not find any primary-source evidence for hardware revenue being recurring, nor any separate revenue claim for non-subscription products.",
+        "Blocked/insufficient channels: no readable founder transcript or earnings-style report newer than the existing August 2026 claim was returned in search; search results were mostly LinkedIn posts and help-center/product pages."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "sarah-perl",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 500000,
+        "label": "≈$500K/month · Stella",
+        "asOf": "Oct 2026",
+        "source": "https://x.com/hhpriestess/status/2110058342559186985"
+      },
+      "discovered": [
+        "https://x.com/hhpriestess/status/2110058342559186985"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/hhpriestess/status/2110058342559186985",
+          "hash": "d1b81e6aee279b478cb8d43dc619ebd0afeeb88611fe24f320d2ada9f57f7507",
+          "outcome": "needs-review",
+          "reason": "The post text directly supports an approximate monthly revenue claim: “Closer to 500k/month at this point but yas,” and the timestamp shows Oct 13, 2026. It is an original social post, not a summary. However, the source text only identifies the poster as “sarah” / @hhpriestess and does not explicitly establish the full name Sarah Perl, so speaker identity is not fully supported from the supplied text alone. The post does not contain any decision, operational explanation, profit/ARR details, or pricing-model evidence."
+        }
+      ],
+      "gaps": [
+        "I could not verify any newer first-party revenue claim URLs for Sarah Perl / @hhpriestess and Stella from the returned search results.",
+        "Search returned mostly irrelevant X profile/help pages or non-evidence pages, not exact post URLs with readable claim text/transcript.",
+        "I could not confirm any delayed monthly report posts after 2026-09-17 from the available search results.",
+        "Coverage is incomplete for product-specific revenue claims beyond the existing Stella ≈$500K/month claim because no additional primary-source post URLs were surfaced by search."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "connor-mclaren",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 500000,
+        "label": "$500K/month · Quittr (historical)",
+        "asOf": "Jul 2025",
+        "source": "https://x.com/connormclarenn/status/1941338975022833850"
+      },
+      "discovered": [
+        "https://x.com/connormclarenn/status/1941338975022833850"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/connormclarenn/status/1941338975022833850",
+          "outcome": "unavailable",
+          "reason": "Original text inaccessible; no summary or badge generated from search snippets."
+        }
+      ],
+      "gaps": [
+        "No newer first-party revenue claims for Connor McLaren / Quittr / Peer Pressur were surfaced in the returned search results for the requested post-2026-09-17 window.",
+        "Search results mostly surfaced secondary coverage, directory/listing pages, or non-evidentiary snippets rather than original posts/transcripts with explicit speaker attribution.",
+        "I could not verify any delayed monthly report or portfolio-wide update from a first-party source within the available search results.",
+        "Coverage of Peer Pressur specifically was missing in the returned results; no distinct newer revenue claim for that product was found.",
+        "I hit a tool limit after two search calls, so the evidence set is incomplete and may miss delayed-indexed X posts or later YouTube/transcript uploads."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "matt-moss",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 1083333,
+        "label": "$13M ARR · Locket",
+        "asOf": "May 2026",
+        "source": "https://x.com/thefuturematt/status/2059700269118824564"
+      },
+      "discovered": [
+        "https://x.com/thefuturematt/status/2059700269118824564"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/thefuturematt/status/2059700269118824564",
+          "hash": "521f418c75aeab07c4d63a5d4393f9f306d16f9df0f5ce7a3c45d89a5cf68d9e",
+          "outcome": "needs-review",
+          "reason": "The X post is self-authored by Matt Moss (@thefuturematt) and directly states the hiring strategy, growth claims, and current team expansion. The publication timestamp is explicit (May 27, 2026). The $13M ARR figure is explicit in the post, matching the proposed revenue metric and scope. The prior revenue entry is the same company, same metric, same currency, and same reporting month context, so it is comparable. The main limitation is that this is a single self-reported social post with no external verification, but that does not prevent support for the extracted claims."
+        }
+      ],
+      "gaps": [
+        "Search returned no verifiable primary-source posts or transcripts for Matt Moss / Locket portfolio revenue claims since 2026-09-17.",
+        "Could not confirm newer first-party revenue claims for Rollcall, Looks, Hawkeye Access, or TikTok Graveyard; no exact primary-source URLs were surfaced by search.",
+        "X search visibility/indexing appears to be a blocked or unreliable channel here, so delayed monthly reports and late-indexed posts could not be validated.",
+        "No evidence found to supersede the existing May 2026 Locket ARR claim from the provided source; I did not conflate portfolio products."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "george-lampropoulos",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 126000,
+        "label": "$126K revenue in 30 days",
+        "asOf": "Oct 2026",
+        "source": "https://x.com/GeorgeLampro20/status/2107629227805901090"
+      },
+      "discovered": [
+        "https://x.com/GeorgeLampro20/status/2107629227805901090"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/GeorgeLampro20/status/2107629227805901090",
+          "hash": "03f8c853e3522704443bb951e1e2bd6af92e0b284bf2d8f4f7543274e39474b9",
+          "outcome": "needs-review",
+          "reason": "The post is from George Lampropoulos/@GeorgeLampro20 and is original-source X content. It explicitly states the progression from $225k in mid-July to over half a million in revenue, plus $126k in the last 30 days, and it frames the thread as documenting how to scale to $1M before 20. The timestamp includes Oct 7, 2026. No product-level breakdown is given, and there is no decision or experiment described, so decisionSupported is false. The $126k last-30-days figure matches the prior revenue context, so comparableToPrior is true."
+        }
+      ],
+      "gaps": [
+        "Search was blocked after 2 tool calls, so I could not complete delayed-index overlap coverage from 2026-09-17 onward.",
+        "No exact first-party George Lampropoulos/X post URLs with readable original text were surfaced in the returned search results; most results were X summary/trending pages or unrelated account pages, not the underlying post or transcript.",
+        "I could not verify newer revenue claims separately for Wrestle AI, Brawler, and Fight AI without risking conflation.",
+        "No primary-source YouTube transcript pages or public X post pages with explicit revenue figures were returned in the available search results.",
+        "Coverage is therefore incomplete for delayed monthly reports and any post-2026-09-17 updates."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "henry-langmack",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No newer first-party revenue-claim URL from Henry Langmack was found in the search results after 2026-09-17. The returned results were mostly X profile/with_replies pages and X trending summaries, not Henry-authored post pages with readable original text or transcript evidence.",
+        "Could not verify delayed monthly revenue reports for Cal AI or Rift from Henry’s own posts; no separate, product-specific revenue claims were located, so I could not distinguish Cal AI vs Rift vs portfolio revenue from primary-source evidence.",
+        "Known duplicate URLs supplied by the user were not repeated. One returned result was a general X profile/with_replies page, but it is not sufficient evidence for a revenue claim by itself.",
+        "Coverage is incomplete because X indexing/search did not surface Henry’s direct post pages for the requested window; delayed-indexing overlap may exist but was not found in the available search results."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jake-mor",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 750000,
+        "label": "$9M ARR · Superwall",
+        "asOf": "Aug 2026",
+        "source": "https://x.com/jakemor/status/2086895840518389965"
+      },
+      "discovered": [
+        "https://x.com/jakemor/status/2086895840518389965"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/jakemor/status/2086895840518389965",
+          "hash": "3db32f0d68b091d844934baa441254ef87772d2996b500568b3c698b33de0858",
+          "outcome": "needs-review",
+          "reason": "The extracted item is supported by the original X post from Jake Mor/Superwall: the speaker is correct, the post is original source text, and the date is explicit (Aug 10, 2026). The $9M ARR claim is directly stated in the post and matches the prior Superwall ARR scope/metric/currency, so comparability holds. However, no concrete decision was actually extracted because the proposal’s decision field is null, so decisionSupported is false. The limitations are appropriately stated as self-reported and not independently audited."
+        }
+      ],
+      "gaps": [
+        "Blocked by search limitations: no new exact first-party revenue posts/transcripts for Jake Mor or the listed products were returned from search within the requested window (2026-09-17 onward).",
+        "Could not verify newer delayed monthly revenue claims separately for Superwall, FitnessAI, Magic Edit, Supervibes, speedflight.dev, or HQuack without conflating products.",
+        "Search results surfaced only general X/X Help pages and unrelated or non-qualifying sources; no additional primary-source revenue claim URLs were found.",
+        "Known/previously supplied URLs were not duplicated here; no new exact URLs to return."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "nicole",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 250000,
+        "label": "$250K MRR · undisclosed app",
+        "asOf": "May 2026",
+        "source": "https://x.com/madebycol/status/2056844019624456401"
+      },
+      "discovered": [
+        "https://x.com/madebycol/status/2056844019624456401"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/madebycol/status/2056844019624456401",
+          "outcome": "unavailable",
+          "reason": "Original text inaccessible; no summary or badge generated from search snippets."
+        }
+      ],
+      "gaps": [
+        "No relevant primary-source revenue posts or transcripts were surfaced in the available searches. The returned results were mostly unrelated X Help/marketing pages, not Nicole/@madebycol revenue disclosures.",
+        "Blocked by tool-call limit before I could directly verify the known X status URLs, search the exact status IDs, or inspect transcript text for delayed monthly reports.",
+        "Coverage remains incomplete for the period since 2026-09-17, especially for delayed-indexing posts and distinguishing Glam Up vs. Sprout vs. the unnamed app without conflation."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "aaron-paul",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 250000,
+        "label": "$250K+ MRR · Sprout",
+        "asOf": "May 2026",
+        "source": "https://x.com/_aaronpaul25/status/2054923222122996076"
+      },
+      "discovered": [
+        "https://x.com/_aaronpaul25/status/2054923222122996076"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/_aaronpaul25/status/2054923222122996076",
+          "hash": "6d773d8ab7092e4a3cb0c5a511b5897d39391efda39e6c783c2c66d57d2609f5",
+          "outcome": "needs-review",
+          "reason": "The source is a first-party X post by Aaron Paul, matching the proposed person and original-source requirement. The post directly supports the co-founder/CEO and product-growth-execution claims, Glam Up design/engineering ownership, and Sprout being bootstrapped to $250k+ MRR. The timestamp on the post supports the publication date. However, the revenue claim does not include an explicit measurement month, so it cannot be normalized into a supported revenue field here. The prior and current claims use the same company, metric, and currency, so they are comparable, but no decision is stated in the source."
+        }
+      ],
+      "gaps": [
+        "Search coverage was weak for the requested window (2026-09-17 onward); the returned results were mostly unrelated X pages and product/help pages, not Aaron Paul first-party revenue claims for Sprout or Glam Up.",
+        "I could not verify any newer first-party revenue claim posts for Sprout or Glam Up from the returned search results, so I am not confident adding URLs beyond the existing May 2026 Sprout claim you supplied.",
+        "Blocked/limited channels: X post search indexing was insufficient here, and I was unable to inspect additional source pages beyond the search results that were returned.",
+        "No evidence found for a delayed monthly revenue report that clearly updates Sprout or a separate Glam Up claim in the searched results; no summation across products was attempted."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "adam-lyttle",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "Could not verify any newer first-party revenue claims for Adam Lyttle/App All Day from search results returned before tool limit; no usable primary-source post or transcript for the post-2026-09-17 window was surfaced.",
+        "Search results were noisy and mostly surfaced unrelated X help/business pages or generic X search result pages, not Adam Lyttle’s own revenue disclosures.",
+        "Blocked channels: X search results did not expose a clean public post list for the handle in the returned pages, and no readable first-party transcript/page for the relevant YouTube items was returned.",
+        "Coverage remains incomplete for portfolio-level revenue versus individual-app/lifetime figures; no source found that clearly states portfolio MRR or separates app-level vs portfolio-level revenue claims."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "anada-lakra",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 833333.3333333334,
+        "label": "$10M ARR · BoldVoice",
+        "asOf": "September 2026",
+        "source": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra"
+      },
+      "discovered": [
+        "https://linkedin.com/posts/anadalakra_weve-raised-a-21m-series-a-for-boldvoice-activity-7422288515729821696-UHEt",
+        "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra"
+      ],
+      "checks": [
+        {
+          "url": "https://linkedin.com/posts/anadalakra_weve-raised-a-21m-series-a-for-boldvoice-activity-7422288515729821696-UHEt",
+          "hash": "e6e5b03ebff38e0a1e512542ce46979eeae09f03d5bb59eada7e131cfe1db12d",
+          "outcome": "needs-review",
+          "reason": "The source is a direct LinkedIn post by Anada Lakra, so the person and originality checks pass. The post explicitly supports the fundraising announcement, BoldVoice product description, user/country scale, ARR claim, and hiring line. However, the post only gives a relative timestamp ('9mo'), so no explicit publication date can be set, and the revenue claim lacks an explicit measurement month, so it is not reportable under the requested standard. comparableToPrior is true because the company and metric match the prior BoldVoice ARR reference, but the evidence still fails the date/month requirement. The proposal also includes an extracted decision field that is null, so there is no decision to support."
+        },
+        {
+          "url": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra",
+          "hash": "9bb404838dd36416734817490c730fed665e8fadcc4e6f3924670eb499d96ba1",
+          "outcome": "needs-review",
+          "reason": "The source is an original podcast transcript with explicit attribution to Anada Lakra and supports the main substantive points in the proposal: charging from day one, judging paywall tests on mature net revenue after refunds, using a limited free/reverse-trial experience, preferring a higher-intent professional ICP over Duolingo-style freemium, and maintaining regular user interviews. However, no explicit publication date appears in the supplied text, and the $10M ARR mention lacks a measurement month in the text, so revenue evidence is not fully supported under the stated rules. The prior revenue reference cannot be validated from the supplied transcript alone, so comparability is not established."
+        }
+      ],
+      "gaps": [
+        "No additional first-party revenue claim newer than the existing Sep 2026 Sub Club $10M ARR claim was found in the limited search window; the returned founder posts appear to repeat the same $10M ARR figure rather than provide a later monthly update.",
+        "I could not verify any newer Accent Oracle-specific revenue claim from primary sources; search results only surfaced product pages and feature mentions, not monetization data.",
+        "Search coverage was blocked after 2 tool calls, so delayed-indexing overlap beyond the surfaced LinkedIn results and podcast pages is incomplete.",
+        "I avoided mirrors and third-party summaries; only direct founder/company pages or founder-authored posts were considered.",
+        "Some proposed URLs were missing from search provenance and were discarded."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "ernesto-lopez",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 141667,
+        "label": "$1.7M/year · app portfolio",
+        "asOf": "Oct 2026",
+        "source": "https://x.com/ErnestoSOFTWARE/status/2114715158656200851"
+      },
+      "discovered": [
+        "https://x.com/ErnestoSOFTWARE/status/2114715158656200851"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/ErnestoSOFTWARE/status/2114715158656200851",
+          "hash": "29c44dcea6f573f745005950fde2b141a1ff90813150238fa4858c347f31fbd4",
+          "outcome": "needs-review",
+          "reason": "The post is from Ernesto Lopez/@ErnestoSOFTWARE and the key claims in the summary are directly present: he says his apps were scaled to $1.7M/YR, they solved one problem, and that marketing plus market validation matter. The tweet date is explicit (Oct 26, 2026). However, the revenue item is not fully supported because the source does not explicitly state the measurement month for the $1.7M figure; it only gives the post date and a yearly figure. The white-noise app is presented as someone else’s example, not Ernesto’s own revenue. The revenue is comparable to the prior portfolio figure because it refers to the same app-portfolio scope and same currency/annualized framing. No decision is stated, so decision support is absent."
+        }
+      ],
+      "gaps": [
+        "Search on X was too sparse and returned mostly irrelevant pages/help-center results, not Ernesto Lopez’s own posts or transcripts from 2026-09-17 onward.",
+        "I could not verify any newer first-party revenue claim for Ernesto’s Prayer Lock or consumer app portfolio from returned search results, so no exact primary-source URL met the evidence bar.",
+        "No evidence found that would justify attributing the $200K/month white-noise app claim to Ernesto; I therefore excluded it.",
+        "Delayed monthly-report overlap could not be resolved from returned results; X search/indexing likely missed relevant posts or surfaced unrelated content instead."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "hunter-isaacson",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No newer first-party revenue claims for Hunter Isaacson, NGL, or Bags were verified from the returned search results after 2026-09-17.",
+        "The search results surfaced mostly third-party summaries, mirrors, or profile pages, not primary-source revenue disclosures or delayed monthly reports.",
+        "I could not verify any exact new X posts or original transcripts from the available search results; the tool limit prevented additional searching.",
+        "Coverage remains incomplete for delayed-indexing monthly reports and separate product-level claims for NGL vs. Bags, so no comparable current monthly revenue claim can be confirmed from the selected sources."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jesse-venticinque",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 1666666.6666666667,
+        "label": "$20M ARR · Fitbod",
+        "asOf": "May 2023",
+        "source": "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod"
+      },
+      "discovered": [
+        "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod"
+      ],
+      "checks": [
+        {
+          "url": "https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod",
+          "hash": "7126bc8893a78ec27e20e801f648cdfacd1fc59e31beb5198338fe2f0c4ddfa1",
+          "outcome": "needs-review",
+          "reason": "The page contains an original transcript with Jesse Venticinque speaking about Fitbod. The proposed summary is broadly faithful to the transcript: retention-first growth, paid marketing as an accelerant, focus on non-converters, and using user research/cheap tests are directly supported. However, no explicit publication date or month-specific revenue measurement appears in the supplied text, so those revenue/date gates are not met. There is also no concrete decision claim to support, so decisionSupported is false."
+        }
+      ],
+      "gaps": [
+        "No newer first-party revenue claim for Jesse Venticinque / Fitbod was confirmed from the returned search results after 2026-09-17.",
+        "Returned primary sources were mostly Fitbod company/about/help/blog pages; they contain product and usage metrics, not auditable revenue or MRR/ARR claims.",
+        "I was unable to complete broader coverage of Jesse's X posts because the search tool hit its call limit before an X-only query could be run; this leaves possible delayed-indexing overlap on social posts unverified.",
+        "No separate portfolio products or non-Fitbod revenue claims were identified, so there is no evidence here to conflate with Fitbod's historical $20M ARR interview claim."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "lucas-carry",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 14000,
+        "label": "≈$14K/month · consumer apps",
+        "asOf": "Aug 2025",
+        "source": "https://x.com/lukecarry_/status/1960624046737121626"
+      },
+      "discovered": [
+        "https://x.com/lukecarry_/status/1960624046737121626"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/lukecarry_/status/1960624046737121626",
+          "hash": "5f6c7d8f848bda925415f00155e87406ad33b2a15a6dfb03af0cd490a11a7434",
+          "outcome": "needs-review",
+          "reason": "The post directly supports Lucas as the speaker, the Aug. 27, 2025 date, and an approximate $14k/month figure. However, the proposed extraction adds unsupported interpretation: it frames this as a shift from “organic-only growth” to a tighter experimentation strategy and mentions “not just effort,” which is not in the source. Comparable-to-prior is not fully supported because the post itself does not explicitly restate the prior ‘consumer apps’ scope, and no concrete decision is stated beyond listing needs."
+        }
+      ],
+      "gaps": [
+        "Search returned no exact Lucas (@lukecarry_) primary-source post URLs for newer revenue claims after 2026-09-17; the results were unrelated X profiles or X help/legal pages.",
+        "Could not verify any delayed monthly revenue report for Lucas’s consumer apps portfolio from search results alone.",
+        "Blocked from further web searches by tool limit, so coverage is incomplete for late-2026 delayed indexing overlap and the referenced known X post IDs were not surfaced in searchable results."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "michael-que",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "Search coverage was weak for Michael Que’s own X posts and any delayed monthly revenue updates; the returned results did not surface his relevant first-party revenue claims.",
+        "I could not independently verify any newer dated revenue claim for the height-prediction app or separate portfolio products from first-party primary sources in the available search window since 2026-09-17.",
+        "Blocked/insufficient channels: direct X post retrieval and transcript-level inspection were not successfully obtained from search results, so I could not confirm whether delayed indexing exposed newer monthly revenue reports."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "patrick-stuart-constant",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 1333333.3333333333,
+        "label": "$16M annualized revenue · Sociaaal",
+        "asOf": "July 2026",
+        "source": "https://www.youtube.com/watch?v=oxr_Dz1vhdU"
+      },
+      "discovered": [
+        "https://sociaaal.com/expertise",
+        "https://sociaaal.com/apps",
+        "https://youtube.com/watch?v=oxr_Dz1vhdU"
+      ],
+      "checks": [
+        {
+          "url": "https://sociaaal.com/expertise",
+          "hash": "078cf5b7096024ceed95e4e12e8c9525db08036b07690f488b7af44ef101f363",
+          "outcome": "needs-review",
+          "reason": "The page is an original Sociaaal company page and the summary is broadly faithful to the text: it covers experimentation, monetization, distribution, AI-accelerated iteration, doubled ARPU, and the $16m run rate. However, there is no explicit speaker attribution to Patrick Stuart-Constant, so the person is not directly supported. There is also no publication date, and the revenue claim lacks an explicit measurement month, so revenue/date evidence gates are not met. The prior comparison is directionally comparable because it is the same company and same USD annualized scale, but the page itself does not support a decision claim."
+        },
+        {
+          "url": "https://sociaaal.com/apps",
+          "hash": "07fa68bec4547e1c05c36f11dab0454a902ce86254b99867e5a6da982a2c0df5",
+          "outcome": "needs-review",
+          "reason": "The page does support that Sociaaal operates a portfolio of consumer apps through a shared AI-powered monetization/distribution engine, and it lists the named apps. However, it does not identify Patrick Stuart-Constant by name, so the proposed speaker attribution is unsupported. It also provides no publication date, no revenue or performance data, and no decision/go-forward statement. Because the current page contains no comparable revenue metric, currency, or measurement month, it cannot be treated as comparable to the prior revenue claim."
+        },
+        {
+          "url": "https://youtube.com/watch?v=oxr_Dz1vhdU",
+          "outcome": "unavailable",
+          "reason": "Original text inaccessible; no summary or badge generated from search snippets."
+        }
+      ],
+      "gaps": [
+        "No newer first-party revenue report surfaced in the search window after 2026-09-17 beyond Sociaaal’s own site claims; I could not verify a delayed monthly report or a separate post-September update for Fontmaker, Celebs, or AutoPaste.",
+        "Search coverage was blocked by tool limits before I could exhaust Substack, podcast transcripts, and other first-party channels; no direct first-party revenue claims for individual products were found from the returned results.",
+        "The search results did not yield evidence separating portfolio-level revenue from product-level revenue, so the $16M run-rate claim remains portfolio-level and not product-specific."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "ilias-ism",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [
+        "https://il.ly/blog/outputmaxxing",
+        "https://il.ly"
+      ],
+      "checks": [
+        {
+          "url": "https://il.ly/blog/outputmaxxing",
+          "hash": "6926aded537e82deeb318259ce92cd63ed1d58e7fd1fd5090c7210be21ccbc4a",
+          "outcome": "needs-review",
+          "reason": "The page is first-party writing by Ilias Ism and the summary matches the article’s stated argument: detection tools are commoditized, the StoryChief listicle drove the strongest conversion, and the author pivots LinkDR toward producing actions. However, the source does not state a publication date for the main article, so publishedAt is unsupported. It does mention approximate revenue figures, but no explicit measurement month or comparable prior baseline is provided, so revenue cannot be safely extracted and comparableToPrior is not established. There is no explicit decision field or discrete decision statement beyond the general product-direction claim."
+        },
+        {
+          "url": "https://il.ly",
+          "hash": "b696c583a9c42b860e1abb91a65e1c5c062f35c84e7c5e2b1f0905e02404bed0",
+          "outcome": "needs-review",
+          "reason": "The source supports that a StoryChief listicle sent GenPPT 18,000 visitors at an 11.9% conversion rate, then slipped off page one, and that the speaker had not been tracking it. However, it does not explicitly identify the speaker, give a publication date, or provide any monetary revenue figure, so the proposed extraction’s speaker attribution and revenue framing are not directly supported. No decision is stated, only a retrospective lesson."
+        }
+      ],
+      "gaps": [
+        "No first-party revenue post newer than 2026-09-17 surfaced in the returned search results; the strongest revenue claim found was the June 2026 'Outputmaxxing' article, which is older than requested.",
+        "I did not find a separate delayed monthly report post for MagicSpace, LinkDR, AI SEO Tracker, or GenPPT in the returned results, so coverage is incomplete for late-September through October 2026."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "guillem-ros",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No newer first-party revenue claim for Guillem Ros or Hevy was verified in the searched primary sources since 2026-09-17, including allowance for delayed indexing overlap.",
+        "Hevy’s own pages returned in search are company/about/press/product pages, not revenue disclosures; audience size and workout activity are not revenue and should not be treated as MRR.",
+        "Coverage was blocked by lack of an accessible first-party revenue post/report in the returned results; I could not verify any comparable revenue claim for Hevy or a separate portfolio product from the available search hits.",
+        "I did not conflate Hevy product metrics with revenue, and I found no separately attributable first-party revenue evidence for other portfolio products in the returned sources."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jake-castillo",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [
+        "https://operatorsnotebook.beehiiv.com/p/i-quit-cal-ai",
+        "https://operatorsnotebook.beehiiv.com/p/the-only-4-app-metrics-you-should-care-about"
+      ],
+      "checks": [
+        {
+          "url": "https://operatorsnotebook.beehiiv.com/p/i-quit-cal-ai",
+          "hash": "543a386a212c88e84faa5ce5bb0df56ab5034a75de8f3271b70a92e69e2aa740",
+          "outcome": "needs-review",
+          "reason": "The page is a founder-authored Beehiiv post by Jake Castillo, dated Oct 29, 2026, so speaker, originality, and publication date are directly supported. The text does support the core narrative that he left Cal AI and is introducing Virali, plus the scale claim of managing 300+ influencers/creator partnerships at Cal AI and 200+ at QUITTR. However, no revenue figure, ARR, MRR, or acquisition price is stated, so revenue support is absent. There is no decision extraction to support beyond his stated job transition, and no prior revenue baseline is provided for any comparison."
+        },
+        {
+          "url": "https://operatorsnotebook.beehiiv.com/p/the-only-4-app-metrics-you-should-care-about",
+          "hash": "aac858e937ec17ada7b16c18a21bc08f975c637d9f01a242c94a2dcdd064af3a",
+          "outcome": "needs-review",
+          "reason": "The page is an original post by Jake Castillo dated Oct 17, 2026, and the summary is broadly faithful to the post’s claims about the four metrics, Cal AI benchmarks, and the traffic/message/product diagnosis framework. The $50M figure is stated as ARR, but no explicit measurement month or reporting period is given, so revenue cannot be supported as a proper extraction. No decision is stated in the source, so decision support is absent."
+        }
+      ],
+      "gaps": [
+        "No newer first-party post with a clearly stated revenue figure was found in search results after 2026-09-17; the strongest revenue-claim result was a third-party RevenueCat article dated 2026-10-14, which is not first-party.",
+        "I did not find a delayed monthly revenue report from Jake Castillo/Cal AI itself in the searched window; the available first-party hits after 2026-09-17 were operational/announcement posts rather than explicit revenue disclosures.",
+        "Coverage may still be incomplete for deleted posts, private newsletter sends, podcast transcripts, or late-indexed pages not surfaced by search."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "julia-pintar",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No exact primary-source revenue-claim URL newer than 2026-09-17 was returned by search.",
+        "Search coverage was effectively blocked to the available search snippets; I could not retrieve a newer first-party X post or a delayed monthly report page beyond the known Sept 9, 2026 Playkit recap result.",
+        "No separate first-party revenue claim for UGC Trackr was surfaced in the retrieved results, and I could not verify a distinct portfolio-wide revenue update without risking conflation.",
+        "Because the search tool hit its call limit, I could not do a second-pass search for delayed-indexing posts after mid-September 2026."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "david-im",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No verified first-party revenue claim found in the returned sources for David Im, Sume, or Clawra within the requested window (since 2026-09-17).",
+        "Search results returned mostly product/positioning posts and X legal/help pages, not direct creator/company revenue statements or delayed monthly revenue reports.",
+        "Coverage was incomplete for Clawra specifically: no primary-source Clawra revenue page/post was returned in search.",
+        "I could not safely separate any possible revenue language by product because the returned sources did not include explicit, attributable revenue figures or monthly report transcripts.",
+        "Blocked/limited channels: X post bodies were not reliably retrievable as primary-source evidence from the search results I received, and I did not get an original transcript or readable post page for verification.",
+        "Uncertainty remains high because delayed indexing could hide newer posts, but I could not verify any newer revenue claim from the available returned sources."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "matt-gittleson",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [
+        "https://linkedin.com/posts/matthew-gittleson_we-launched-a-ugc-agency-hardlaunch-in-stealth-activity-7475999292856434688-UVIE",
+        "https://linkedin.com/posts/matthew-gittleson_incredibly-proud-to-announce-that-hardlaunch-activity-7470502963137048577-MxHU"
+      ],
+      "checks": [
+        {
+          "url": "https://linkedin.com/posts/matthew-gittleson_we-launched-a-ugc-agency-hardlaunch-in-stealth-activity-7475999292856434688-UVIE",
+          "hash": "6c9d21f72bd65b56b19b10f15d30146f31b0068d7cc6eacca94f07f2df25e4a3",
+          "outcome": "needs-review",
+          "reason": "The post is by Matthew Gittleson/Matt Gittleson on LinkedIn and directly supports the core summary: HardLaunch was launched in stealth four months ago; the team cites 293.6M views, 350k downloads, a 600% trial lift, prior app-growth experience, and “millions of dollars in real revenue.” However, there is no explicit publication date in the supplied text, only a relative ‘4mo’ label, and no explicit month-level revenue measurement or audited revenue figure. No concrete decision is stated."
+        },
+        {
+          "url": "https://linkedin.com/posts/matthew-gittleson_incredibly-proud-to-announce-that-hardlaunch-activity-7470502963137048577-MxHU",
+          "hash": "91bba1b45217f5bf280e89f2a97dbfe5b0a5269375ff585bac4ac2da64136726",
+          "outcome": "needs-review",
+          "reason": "The post is by Matthew Gittleson and the core claims in the proposal are directly supported: HardLaunch is announced coming out of stealth, positioned around distribution/volume, with 100s of social accounts, autonomous posting, and MCP/API support. The source also supports the founder-experience contrast about manual multi-phone posting, bans, and difficulty scaling content after reaching 1,000,000 in MRR, though the transcript text is noisy and spells the company name differently. However, no exact publication date is given in the supplied text (only \"4mo\"), and revenue is mentioned without a measurement month, so revenue cannot be treated as supported under the stated rules. No decision is present, and there is no prior revenue context to compare against."
+        }
+      ],
+      "gaps": [
+        "I found new first-party revenue-adjacent claims for HardLaunch, including a $3M+ ARR launch post and a later performance post with revenue-related campaign outcomes, but I did not find a newer direct revenue claim for Jenni AI or CiteSure in the returned search results.",
+        "Delayed-indexing overlap remains uncertain: the results surfaced older posts crawled recently, but I did not verify whether any post after 2026-09-17 had been indexed late beyond the search snippets shown.",
+        "Blocked/limited channels: X and LinkedIn can obscure full post text or require login, so I relied only on returned first-party pages/snippets and did not treat third-party summaries as evidence."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "pieter-levels",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 200000,
+        "monthlyUpper": 250000,
+        "label": "$200K–$250K/month · reported business revenue",
+        "asOf": "September 23, 2026",
+        "source": "https://x.com/levelsio/status/2102739359715774665"
+      },
+      "discovered": [
+        "https://levels.io/?filter=longform&layout=cards&sort=views30",
+        "https://levels.io/2026",
+        "https://x.com/levelsio/status/2102739359715774665"
+      ],
+      "checks": [
+        {
+          "url": "https://levels.io/?filter=longform&layout=cards&sort=views30",
+          "hash": "25aaff23780d68e0baec83b9cff39ab097cc70b7c77f695d1bdbb6087f377e2e",
+          "outcome": "needs-review",
+          "reason": "The page is Pieter Levels’ own site, so the person and source are correct. But the extraction overreaches: the source only shows the post title and a short truncated blurb, not the broader claims about replacing tools, dispute responders, moats, temporary products, or rebuilding tactics. The date is only shown as “SEP 11” with no explicit year, so publishedAt is not supported. No revenue evidence is present, and no decision-specific claim is directly substantiated."
+        },
+        {
+          "url": "https://levels.io/2026",
+          "hash": "6c4fe200fe89ce7843cb0c064e47aeb99dd0be7c9401dde33646d01eaed9ad47",
+          "outcome": "needs-review",
+          "reason": "The archive page is original and by Pieter Levels, and most summary points are directly reflected in post titles. However, the revenue extraction is too strict for this source: the March 6 title says Photoai.com made $105,000/mo revenue and $80,000/mo profit, but the proposed revenue record infers the measurement period rather than stating it explicitly, and it changes scope relative to the prior business-revenue badge. No decision is stated, so that field is unsupported."
+        },
+        {
+          "url": "https://x.com/levelsio/status/2102739359715774665",
+          "hash": "9bdd38955e07ce5e5e832582a630b18ae056b2100ebe4191176fd7b26e2a2358",
+          "outcome": "needs-review",
+          "reason": "The post is an original @levelsio tweet by Pieter Levels, and the date is explicit (Sep 23, 2026). The quoted business-revenue range of about $200K–$250K/mo is directly stated, but the source does not give an explicit measurement month in YYYY-MM form, so revenue cannot be recorded under the stricter rule. The combined $10M/y figure is framed as revenue plus investment gains, and the post explicitly says investment gains are mostly unrealized and fluctuate, so they are not clean revenue. The summary is broadly faithful to the post’s claims about cutting SaaS dependencies, higher margins, and reinvestment, but there is no concrete decision or recommendation beyond the author’s personal preference for a lean, profitable approach."
+        }
+      ],
+      "gaps": [
+        "No directly returned primary-source page in this search set exposed a newer post-2026-09-17 product-by-product revenue breakdown for Nomads.com, Remote OK, Photo AI, Interior AI, VibeJam, Hotelist, or MAKE; the clearest returned evidence is a blog listing entry that points to the Oct 2026 post claiming a $420K/mo revenue record and a Sept 2026 archive entry for the $10M/y revenue-and-gains claim.",
+        "Blocked channels: I could not verify the underlying X post text via the returned search results alone, and I could not expand the linked post IDs because tool access was exhausted.",
+        "Uncertainty: the returned URLs are archive/listing pages rather than the exact individual article URL for the $420K/mo post; delayed indexing may mean additional first-party posts exist but were not surfaced in the returned results."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "david-park",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [
+        "https://kr.linkedin.com/in/davidjpark96"
+      ],
+      "checks": [
+        {
+          "url": "https://kr.linkedin.com/in/davidjpark96",
+          "hash": "8af8a2e65a9e6f45da88e05ba4313f1c1c63cfd66bc4c868d7874fe7b77fbe1d",
+          "outcome": "needs-review",
+          "reason": "The page is the right person and an original LinkedIn profile/post source, and it does support David Park’s identity, Jenni AI, the $12M ARR profile blurb, the 10M users claim, acquisition, public-building language, and a post about highest MRR. However, the extraction overreaches: it attributes to David Park a claim about direct user feedback/testing/measuring/iterating that is stated in Steve Scott’s repost, not in David’s own words. No explicit publication date or measurement month is provided for any revenue figure, so revenue cannot be audited as a dated measure. The proposed summary also mixes profile text with reposted third-party commentary, so the asserted causal/growth claims need tighter speaker attribution and scope."
+        }
+      ],
+      "gaps": [
+        "No newer first-party post or monthly revenue update from David Park/Jenni AI was surfaced in search results after 2026-09-17; only a recent profile-level claim ($12M ARR) appeared.",
+        "Could not verify product-by-product revenue for Jenni versus other portfolio products from primary-source material in the returned search set.",
+        "No audited revenue badge or third-party confirmation was found; only self-reported ARR claims were visible."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "oliver-brocato",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [
+        "https://linkedin.com/posts/oliver-brocato-3015b7225_six-months-into-bustem-i-was-ready-to-quit-activity-7469432741277900802-H7j5",
+        "https://linkedin.com/posts/oliver-brocato-3015b7225_the-best-money-ive-spent-this-year-is-on-activity-7508939450639437827-RGsc"
+      ],
+      "checks": [
+        {
+          "url": "https://linkedin.com/posts/oliver-brocato-3015b7225_six-months-into-bustem-i-was-ready-to-quit-activity-7469432741277900802-H7j5",
+          "hash": "40345dbcc1b0d24a3e2e2cf7821347a21b98c0a20888af6d958156254d1935e5",
+          "outcome": "needs-review",
+          "reason": "The post is in Oliver Brocato’s first person and matches the proposed narrative: churn, product issues, three bad hires, flat revenue, high burn, a drafted pivot plan, a week of reflection, a decision that the issue was emotional, and then fixing execution instead of pivoting. The source is original LinkedIn post text, not a summary. However, publication date is not explicit beyond the relative marker “4mo,” and the revenue claim lacks an explicit measurement month, so it cannot be treated as a dated revenue record. Prior revenue is unknown, so comparability is not a blocker here."
+        },
+        {
+          "url": "https://linkedin.com/posts/oliver-brocato-3015b7225_the-best-money-ive-spent-this-year-is-on-activity-7508939450639437827-RGsc",
+          "hash": "097833396c9df80fa5adf72560afed2bb7c54a4b7812ad5249f1d465c0d07bd8",
+          "outcome": "needs-review",
+          "reason": "The post is a LinkedIn update by Oliver Brocato and the headline matches the source. The summary is broadly faithful: it captures the oversized office/rented desks framing, the goal of attracting strong founders, and the operational-transparency rationale. The quote about going from $0 to $5M ARR in under 18 months is directly present, but the text does not give an explicit publication date beyond '1mo' and does not provide a measurement month for the ARR claim, so date and revenue evidence are not supported for extraction. No decision is actually stated in the proposal, so decision support is absent."
+        }
+      ],
+      "gaps": [
+        "No newer first-party revenue claim found for Tabs in the returned search results after 2026-09-17; the visible claims remain historical ($11M/year or similar).",
+        "No newer first-party revenue claim found for StudyBuddy in the returned search results; search results surfaced the product mention but not a dated revenue claim.",
+        "Delayed-indexing coverage is incomplete because the search tool returned only a small set of LinkedIn results and did not surface every likely post from the date range.",
+        "Bustem coverage is strongest: returned posts include $400K MRR and $5M ARR/$6M ARR claims, but I could not verify which was the newest monthly-report-style claim beyond the snippets returned."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "shamus-madan",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [
+        "https://linkedin.com/posts/shamus-madan_were-adding-200k-in-arr-every-month-zero-activity-7374456724608528384-QJfh"
+      ],
+      "checks": [
+        {
+          "url": "https://linkedin.com/posts/shamus-madan_were-adding-200k-in-arr-every-month-zero-activity-7374456724608528384-QJfh",
+          "hash": "941ab62383e57979172037c03364ccdbcc93bb0ec0c66a065739087e9cd80b25",
+          "outcome": "needs-review",
+          "reason": "The post is by Shamus Madan on LinkedIn and directly states the quoted ARR claim, so the person and source are supported. However, the page only shows relative timing ('1y') and no explicit publication date, and the revenue claim lacks a measurement month. The post is a self-reported claim without external verification. No decision is stated, only operating advice and anecdotes. Prior revenue is unknown, so comparability is not the blocker here."
+        }
+      ],
+      "gaps": [
+        "No newer first-party revenue claim for Clock Speed was surfaced in the returned search results; only profile/host references and non-revenue mentions appeared.",
+        "Search visibility was strongest on LinkedIn and a few reposted/aggregated surfaces; I could not verify delayed monthly reports beyond the snippets returned here, and I did not use non-first-party mirrors or search-result pages as evidence.",
+        "Dealroom Media and Clock Speed must be kept separate: the returned URLs support Dealroom Media revenue/ARR claims, but not a distinct Clock Speed revenue claim.",
+        "Some proposed URLs were missing from search provenance and were discarded."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "yves-benchimol",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No first-party WeWard revenue claim was found in search results dated since 2026-09-17, including delayed-indexing overlap.",
+        "Returned WeWard pages were mostly mission/marketing/legal/product pages; the clearest newer items were audience or usage milestones (for example monthly visits, users, donations), not company revenue.",
+        "I did not find a readable first-party monthly revenue report or transcript with explicit revenue figures for Yves Benchimol or the WeWard portfolio in the returned search results.",
+        "Blocked/uncertain coverage: no reliable, readable evidence for comparable monthly revenue; search results did not surface a post-2026-09-17 first-party report that I could verify as company revenue."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jacob-rodri",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No newer first-party revenue claim for Jacob Rodri / AppKittie / calorie-tracker was verifiable from the returned primary sources. The searches mostly surfaced AppKittie marketing pages, not Jacob-authored revenue reports or monthly updates.",
+        "X coverage was effectively blocked: the search results did not surface readable Jacob Rodri post URLs or transcript-like primary text for the requested date window, so delayed-indexing overlap could not be checked reliably.",
+        "No post-2026-09-17 exact revenue figure could be established for AppKittie MRR, and no new monthly report for the calorie-tracker app was found in the returned sources.",
+        "Because the returned evidence did not include Jacob-authored revenue statements, I cannot separate product-level claims from portfolio-level estimates beyond the existing checked-source summary."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "nevo-david",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 331970,
+        "label": "$332K MRR · Postiz (reported)",
+        "asOf": "October 28, 2026",
+        "source": "https://nevo.md/"
+      },
+      "discovered": [
+        "https://nevo.md"
+      ],
+      "checks": [
+        {
+          "url": "https://nevo.md",
+          "hash": "083eecd93a44bae192a8768c16d2e94f447e04a0d9d597dae8ccceabd2ee2912",
+          "outcome": "needs-review",
+          "reason": "The source text does support that the page is Nevo David’s own site, that he says he built Postiz alone, and that it states a public revenue chart verified by TrustMRR. However, the proposed extraction overreaches in several places. No publication date is given for the page itself, so the homepage cannot support a publishedAt value. The revenue claim is misstated: the page text shows Oct 31, 2026 MRR of $348,727 and ARR of $4,184,724, but the proposal’s revenue object uses the same date with a conflicting MRR figure and treats the page as if it directly published a standalone $4.1M ARR figure; the text also says the chart is redrawn from TrustMRR and scaled to match Stripe’s own MRR, so the exact published measurement needs careful handling. Because the prior benchmark is from a different,"
+        }
+      ],
+      "gaps": [
+        "Returned search results exposed one first-party portfolio revenue page for Postiz on nevo.md, dated Oct 29, 2026, with TrustMRR/Stripe-scaled monthly reporting and delayed month-start figures through Sep 2026. It also mentions the existing Oct 28, 2026 claim near the same range, but I could not verify a newer distinct first-party claim beyond that from the returned results.",
+        "No returned primary-source result exposed first-party revenue claims for Gitroom, Linvo, or Nevo's Brain; coverage for those products is missing.",
+        "Search was limited by tool-call cap before I could probe deeper on delayed-indexing overlap, X posts, or additional Nevo pages, so this is incomplete and may miss newer claims."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "tibo-maker",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 1000000,
+        "label": "$1M MRR · reported portfolio total",
+        "asOf": "Website checked October 28, 2026",
+        "source": "https://www.tmaker.io/"
+      },
+      "discovered": [
+        "https://tmaker.io/blog/this-will-be-my-first-billion-dollar-product",
+        "https://tmaker.io/blog/does-running-ads-actually-make-money",
+        "https://tmaker.io"
+      ],
+      "checks": [
+        {
+          "url": "https://tmaker.io/blog/this-will-be-my-first-billion-dollar-product",
+          "hash": "c7b08ae80ba6b6fe5452d00f39cc503a60a23113f16c9feab82bba4812fefd7a",
+          "outcome": "needs-review",
+          "reason": "The excerpt is a first-party post on Tibo Maker’s own site and the content is written in first person, so the person/source match is supported. The summary is faithful: it reflects the partnership with Squad, the “operating layer” framing, the agent/workflow examples, the comparison to other platforms, and the future billion-dollar-product view. However, no publication date is visible in the supplied text, and no revenue figures are stated. Comparable-to-prior is not applicable because there is no revenue claim here to compare."
+        },
+        {
+          "url": "https://tmaker.io/blog/does-running-ads-actually-make-money",
+          "hash": "2e6efd19982665847191d6567b0d999ab730bbbac91fac16916a11a570b98714",
+          "outcome": "needs-review",
+          "reason": "The page text is a first-person post by Tibo Maker on his own site, and the summary is broadly faithful to the quoted content: organic-first bias, waiting for profitability before scaling ads, reinvesting ad returns, and tracking/attribution issues are all directly stated. However, the supplied text does not include an explicit publication date, and it does not state revenue in the required month-specific format. No clear decision is described beyond a process/approach, so decision support is absent. The proposed limits are appropriate."
+        },
+        {
+          "url": "https://tmaker.io",
+          "hash": "09791d30965450872606229db4ab3ced73f379c67e7b0d5d894baffc952d7269",
+          "outcome": "needs-review",
+          "reason": "The page is Tibo Maker’s own site and clearly identifies him as Thibault Louis-Lucas / Tibo Maker, so identity and originality are supported. It also explicitly says he is doing '$1m MRR across all products,' which matches the prior portfolio-scope metric. However, the extraction is not fully faithful because it adds 'solo founder' and a few framing claims not stated that way on the page. There is no explicit publication date on the supplied text, and the revenue claim lacks an explicit measurement month, so revenue cannot be recorded under the audit rules. The page does not contain a concrete decision/outcome to support a decision flag; it is mainly a founder bio and product list."
+        }
+      ],
+      "gaps": [
+        "I could not verify the body text of either article because search results only exposed snippets, not the full page transcript/content. The snippets suggest revenue-related discussion, but I could not confirm fresh, dated, first-party numeric claims for Revid, Outrank, SuperX, PostSyncer, Feather, Squad, Bazzly, Tweet Hunter, or Taplio specifically from the retrieved sources.",
+        "No new exact monthly report after 2026-09-17 was confirmed from the returned primary sources. The strongest explicit revenue figures in search were older portfolio/site claims and older post snippets, so I am not assigning any new product-level revenue amounts beyond what the snippets clearly showed.",
+        "Blocked channels: I did not use any non-primary sources as evidence, and I did not infer numbers or exit values. Search returned index/snippet pages that may be delayed or incomplete, so coverage is partial."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "vahe-baghdasaryan",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No exact primary-source URL found in the returned search results that was published on or after 2026-09-17 and contained a verified new revenue claim for Tangent, Flo, or CoinStats.",
+        "Search coverage was thin for delayed-indexing X posts and for first-party founder/company pages beyond the already-known Superwall/Tangent materials.",
+        "The returned results included older first-party claims and context pieces, but they do not establish current MRR, ARR, or purchase price for Tangent, and they do not provide newer portfolio-wide revenue reporting for Flo or CoinStats.",
+        "Blocked/limited channels: X search was not yielding usable primary-post results; search results were dominated by secondary summaries or unrelated pages, so no post-cutoff evidence could be verified."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "alex-vech",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 100000,
+        "label": "$100K MRR · Boost App Social (pre-exit)",
+        "asOf": "May 2025",
+        "source": "https://podcasts.apple.com/us/podcast/the-road-to-a-7-figure-exit-with-alex-vech/id1796013806?i=1000708336159"
+      },
+      "discovered": [
+        "https://podcasts.apple.com/us/podcast/the-road-to-a-7-figure-exit-with-alex-vech/id1796013806?i=1000708336159"
+      ],
+      "checks": [
+        {
+          "url": "https://podcasts.apple.com/us/podcast/the-road-to-a-7-figure-exit-with-alex-vech/id1796013806?i=1000708336159",
+          "outcome": "unavailable",
+          "reason": "Original text inaccessible; no summary or badge generated from search snippets."
+        }
+      ],
+      "gaps": [
+        "No newer first-party revenue claims for Alex Vech, Boost App Social, or ScreensDesign were found in the returned search results after 2026-09-17.",
+        "Returned results were mostly product pages or unrelated X posts; none provided a verifiable Alex-authored revenue update for Boost App Social or ScreensDesign.",
+        "I could not confirm delayed monthly report coverage from first-party sources in the available search results.",
+        "Search/tool limits prevented deeper follow-up, so coverage is incomplete for late-2026 posts or delayed-indexed transcripts."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jay-raavi",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 166667,
+        "label": "$2M ARR · NomadTable",
+        "asOf": "Jul 2026",
+        "source": "https://x.com/jayvraavi/status/2077832355293831214"
+      },
+      "discovered": [
+        "https://nomadtable.app/about",
+        "https://nomadtable.app/blog",
+        "https://x.com/jayvraavi/status/2077832355293831214"
+      ],
+      "checks": [
+        {
+          "url": "https://nomadtable.app/about",
+          "hash": "5c1f9b4edea656c0675ae68c076f03199f78834978458f71dbd6f24ddd75d400",
+          "outcome": "needs-review",
+          "reason": "The company page supports the core summary: Nomadtable is a free travel social app, built by founder Jay after a solo trip, with nearby activities, city/trip chats, safety features, and an optional Plus subscription. The page is original company content, but it is not a signed transcript and does not provide a publication date or any revenue figure/month. The prior benchmark is ARR, while the source only gives user/review/download stats, so no comparable revenue update is supported."
+        },
+        {
+          "url": "https://nomadtable.app/blog",
+          "hash": "97ccebbf6b28c8677b296bb8e03ca8c5a3bb2685d20b5748404299795785d73d",
+          "outcome": "needs-review",
+          "reason": "The page is an original Nomadtable blog index, and the summary largely tracks the listed posts and captions. However, the source text does not explicitly identify Jay Raavi as the author of the page, so speaker attribution is not proven. The overall page publication date is not explicit; only individual post dates are shown. No revenue, decision, or comparable prior-revenue evidence is present in the supplied text."
+        },
+        {
+          "url": "https://x.com/jayvraavi/status/2077832355293831214",
+          "hash": "e9b6c8c1423e43f44584128c46a43eb872ccff7a9c0a418107132c6179d353aa",
+          "outcome": "needs-review",
+          "reason": "The post is clearly by Jay Raavi (@jayvraavi) and the text directly supports the core claims in the proposal: NomadTable crossed 2M users and $2M ARR, is still bootstrapped with no employees/cofounders, began as a notes-app idea on a solo trip two years earlier, and now serves solo travelers. However, the revenue extraction is not fully supported because the source states ARR but does not explicitly state the measurement month; the month is inferred from the post date, which the instructions disallow for revenue. ComparableToPrior is false because the prior is a monthly figure derived from ARR, while this post reports annual run-rate ARR, so the metric/monthly-vs-annual basis is not the same. There is also no decision, experiment, or failure described in the post, so decisionSupported is a"
+        }
+      ],
+      "gaps": [
+        "No newer first-party revenue claim for Jay Raavi or NomadTable was found in the returned search results since 2026-09-17; the returned primary sources were general product/about pages, not revenue disclosures.",
+        "Search coverage was blocked by tool limits after 2 search calls, so I could not further probe X posts, delayed-indexing overlap, podcast transcripts, or other Jay Raavi portfolio products for newer revenue claims.",
+        "I did not find separable revenue claims for other portfolio products in the returned results, so I cannot attribute any revenue figure beyond the existing Jul 2026 NomadTable ARR claim without more source coverage."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "josh-mohrer",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 500000,
+        "label": "$6–7M ARR · Wave AI",
+        "asOf": "October 2026",
+        "source": "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
+        "monthlyUpper": 583333.3333333334
+      },
+      "discovered": [
+        "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
+        "https://tube.wave.co/how-josh-mohrer-built-wave-ai-Cwc1wYDazZ8"
+      ],
+      "checks": [
+        {
+          "url": "https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E",
+          "outcome": "unavailable",
+          "reason": "Original text inaccessible; no summary or badge generated from search snippets."
+        },
+        {
+          "url": "https://tube.wave.co/how-josh-mohrer-built-wave-ai-Cwc1wYDazZ8",
+          "outcome": "unavailable",
+          "reason": "Original text inaccessible; no summary or badge generated from search snippets."
+        }
+      ],
+      "gaps": [
+        "No newer first-party revenue claim found after 2026-10-19 in the returned search results.",
+        "No delayed monthly report, product-by-product revenue breakdown, or portfolio-level revenue claim was surfaced in search; the only clearly relevant first-party material was Wave-hosted transcript/article pages.",
+        "Coverage remains incomplete for Josh Mohrer’s X posts because the search results did not return his status pages or post permalinks with usable revenue text.",
+        "I did not conflate products: the evidence returned here pertains to Wave AI only; no separate first-party revenue claim for other portfolio products was found."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "joseph-choi",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [
+        "https://joinconsumerclub.com/strategy-call",
+        "https://joinconsumerclub.com"
+      ],
+      "checks": [
+        {
+          "url": "https://joinconsumerclub.com/strategy-call",
+          "hash": "ec6d9ae11b1b497f06232182813ba8066ad38859d4a496d47d921e698e873b6c",
+          "outcome": "needs-review",
+          "reason": "The source text only supports a short contrast about agency help for UGC: best case is validation that UGC can work for an app, and worst case is a generic agency playbook with a few videos and reporting. It does not identify Joseph Choi by name, so the proposed speaker attribution is unsupported. The page also provides no publication date, no revenue or download figures, and no explicit decision, case study, or quantified result. The summary adds interpretive claims about agency tradeoffs and value that are broadly consistent, but the extraction as a whole is not faithful because the person identity and several limitations are not directly supported by the text."
+        },
+        {
+          "url": "https://joinconsumerclub.com",
+          "hash": "ec6d9ae11b1b497f06232182813ba8066ad38859d4a496d47d921e698e873b6c",
+          "outcome": "needs-review",
+          "reason": "The quoted lines are present, but the extraction overstates them into broader guidance about agency worth, generic reporting, and durable internal understanding that is not explicitly stated. The source text also has no speaker attribution, so Joseph Choi is not directly supported from the supplied text alone. No publication date or revenue appears. The text supports a decision-related takeaway about validating UGC for an app and the tradeoff between validation and a generic agency playbook, but not the fuller proposed framing."
+        }
+      ],
+      "gaps": [
+        "No newer first-party source found in the searched material that states Joseph Choi’s personal revenue or Consumer Club MRR after 2026-09-17.",
+        "The returned primary-source pages only support portfolio/system-level claims (e.g., revenue driven through organic UGC), not Joseph’s personal income; I did not find a delayed monthly report or a Superwall-specific revenue claim in the fetched search results.",
+        "X/Twitter post URLs and YouTube video pages were not surfaced as readable primary evidence in search results here, so I could not verify post-level revenue claims from those channels."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "mau-baron",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No exact first-party Mau Baron revenue-claim URLs were returned by search in the requested window (since 2026-09-17). Search results were dominated by unrelated X help/legal pages and non-Mau profiles, so I could not verify newer claims for Prayer Lock, Viewtrack, or portfolio-level revenue.",
+        "Delayed-indexing overlap was not recoverable from returned search results; the known candidate X status URLs were not surfaced by search as readable source results in this run.",
+        "Blocked/limited channels: X post bodies/transcripts were not reliably retrievable from search snippets alone, and no primary-source video transcript or readable original text was returned for the target claims."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "david-attias",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "I could not verify any newer first-party revenue/MRR claim for David Attias/STOPPR from the available search results. The searches returned unrelated X results and policy pages, not the requested primary-source posts or transcripts.",
+        "I was unable to inspect the known David Attias/X URLs directly because the browsing tool hit a call limit before I could open them.",
+        "Blocked channels: X post pages and any linked media/transcripts were not successfully retrieved in this run, so I cannot confirm delayed monthly-report revenue claims, distinguish STOPPR from any portfolio products, or verify whether any claim is current revenue vs. historical performance.",
+        "Coverage is incomplete for the requested window since 2026-09-17, including possible delayed indexing overlap. No exact primary-source URLs meeting the criteria were recovered."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "lino-leighton",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 50000,
+        "label": "$50K/month · reported app revenue",
+        "asOf": "October 27, 2026",
+        "source": "https://x.com/LinoLeighton/status/2115141830446665799"
+      },
+      "discovered": [
+        "https://x.com/LinoLeighton/status/2115141830446665799"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/LinoLeighton/status/2115141830446665799",
+          "hash": "240b4e1d88fb0a171a201832cca892738d4aa47a2fb8edc12a838a7b03e7b012",
+          "outcome": "needs-review",
+          "reason": "The post is by Lino Leighton and the date is explicit. The growth advice in the summary is directly supported by the post. However, the revenue item is not fully supportable as extracted because the text does not identify the app or explicitly establish the measurement month beyond the post date; it only says he scaled another app to $50K/month. The prior revenue snapshot also appears to refer to a different app/scope, so it is not safely comparable. No separate decision was stated."
+        }
+      ],
+      "gaps": [
+        "No exact primary-source URLs for newer Lino Leighton / AbMaxx revenue claims were returned by search, so I could not verify any post beyond the known Oct 27 X claim or the Oct 4 Starter Story interview.",
+        "Search results surfaced secondary/aggregated pages (including a Starter Story profile compilation) and unrelated X help/legal pages, but not readable original post/transcript URLs for newer delayed monthly reports.",
+        "Coverage is incomplete for delayed-indexing X posts after 2026-09-17; likely relevant first-party posts may exist, but I could not retrieve them within the search results available.",
+        "I did not conflate the $50K/month X post, the earlier roughly $55K/month interview figure, or the separate $30K exit claim; no newer first-party revenue claim was confirmed."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jack-friks",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [
+        "https://jackfriks.com/howmanytimeshaveifailedsofar",
+        "https://jackfriks.com/wiki"
+      ],
+      "checks": [
+        {
+          "url": "https://jackfriks.com/howmanytimeshaveifailedsofar",
+          "hash": "652fd5443c54e7c2eba0354222afb3a27312afd4ab3a89c42a1b0c9e241244e9",
+          "outcome": "needs-review",
+          "reason": "The page is a self-authored Jack Friks retrospective and the summary is broadly consistent with the supplied text: 23 projects since 2019, the “keep going” takeaway, Post Bridge becoming SaaS, and failures tied to stopping marketing are all directly stated. However, no explicit publication date is shown. Revenue is mentioned only in CAD (“$40,000” and “50k MRR CAD”), so it does not support a revenue extraction for USD ranking. There is no decision evidence to extract, and with no prior revenue record provided, comparable-to-prior cannot be established from this page alone."
+        },
+        {
+          "url": "https://jackfriks.com/wiki",
+          "hash": "bbb5665b66d614e9108561e0eb34213693f7b270f1a867061dc4cc9d98fe5035",
+          "outcome": "needs-review",
+          "reason": "The person and most summary claims are directly supported by the supplied page text, including Post Bridge’s origin, validation approach, lean build, no-free-tier launch, organic short-form marketing, and sprint-based work style. However, the source is an encyclopedic profile, not an original founder transcript or primary company writing, so originality fails. The page date matches the supplied last-updated date. No decision is stated, and no revenue extraction in the proposal is directly supported; the source does mention revenue figures elsewhere, but the proposal itself does not provide an explicit revenue item with month/currency as required."
+        }
+      ],
+      "gaps": [
+        "No newer first-party revenue claim after 2026-09-17 was verified from the returned search results; the only clear revenue language surfaced was older or undated on Jack Friks' own site.",
+        "I could not reliably verify the listed X posts or delayed monthly reports from search because the search results did not surface the specific post pages; X coverage was effectively blocked by search-result noise.",
+        "Coverage remains incomplete for separate product-level claims across Post Bridge, Lovelee, and Curiosity Quench; the returned sources did not provide a clean, date-stamped newer report for each product without conflation.",
+        "The existing claim of about $40K MRR in October 2026 could not be independently updated or superseded from the available search results."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "jake-motyl",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [],
+      "checks": [],
+      "gaps": [
+        "No newer first-party revenue claim for Jake Motyl or CampusLaunch was verified in the returned search results. The search surfaced LinkedIn profile pages and third-party commentary, but not an explicit post or transcript with a revenue/ARR/monthly-revenue claim dated on or after 2026-09-17.",
+        "I could not verify delayed monthly reports, portfolio-wide revenue claims, or separate product-level revenue statements without risking conflation across CampusLaunch and other unrelated products.",
+        "Blocked/limited channels: X and LinkedIn results were only partially accessible via search snippets; no full first-party post or readable transcript with a revenue figure was returned in the tool output.",
+        "Uncertainty remains because the search results may not have captured delayed-indexed posts from the target period."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "marc-louvion",
+      "checkedAt": "2026-11-01",
+      "priorClaim": {
+        "monthly": 217071,
+        "label": "$217,071 portfolio revenue",
+        "asOf": "September 2026",
+        "source": "https://x.com/marclou/status/2105247559690416317"
+      },
+      "discovered": [
+        "https://newsletter.marclou.com/tweets/page/3",
+        "https://marclou.com/tweets",
+        "https://x.com/marclou/status/2105247559690416317"
+      ],
+      "checks": [
+        {
+          "url": "https://newsletter.marclou.com/tweets/page/3",
+          "outcome": "unavailable",
+          "reason": "Original text inaccessible; no summary or badge generated from search snippets."
+        },
+        {
+          "url": "https://marclou.com/tweets",
+          "outcome": "unavailable",
+          "reason": "Original text inaccessible; no summary or badge generated from search snippets."
+        },
+        {
+          "url": "https://x.com/marclou/status/2105247559690416317",
+          "hash": "f2c87c55cddb8f4860f47f32501078d0e1df5d32d63782b3d6f9f87038919a80",
+          "outcome": "needs-review",
+          "reason": "The source is Marc Lou (@marclou) and is the original X post itself, dated Sep 30, 2026. It explicitly states: $217,071 in September 2026, HYROX inflating the month, TrustMRR and DataFast as standout lines, and his solo/portfolio philosophy plus resilience/discipline/optimism framing. The proposal is broadly faithful, though it slightly paraphrases the lifestyle claim. Revenue support is direct and the prior revenue is comparable because it uses the same portfolio-month metric and currency. No decision is stated in the source, so the decision field cannot be supported."
+        }
+      ],
+      "gaps": [
+        "I found October 2026 and September 2026 first-party portfolio/product claims in Marc Lou’s own tweet archive/transcript pages, but not yet separate post URLs for each product-level claim after 2026-09-17.",
+        "Coverage is incomplete for distinct delayed monthly reports split by ShipFast, DataFast, CodeFast, TrustMRR, and MailCheap; the archive pages surface claims, but I did not verify every underlying post URL from the search results alone.",
+        "No audited or third-party corroboration was used; reported figures remain self-reported and may mix recurring revenue, one-time sales, and other income."
+      ],
+      "proposals": []
+    },
+    {
+      "slug": "rob-hallam",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [
+        "https://robhallam.beehiiv.com/p/i-made-80736-dollars-in-september",
+        "https://robhallam.beehiiv.com/p/i-made-250000-dollars-and-kept-less-than-half"
+      ],
+      "checks": [
+        {
+          "url": "https://robhallam.beehiiv.com/p/i-made-80736-dollars-in-september",
+          "hash": "12e46e87eb0c3f1417518006b353620f3666276352f1080ed39ed612da8ba569",
+          "outcome": "needs-review",
+          "reason": "Currency must be explicitly established as USD before normalized ranking."
+        },
+        {
+          "url": "https://robhallam.beehiiv.com/p/i-made-250000-dollars-and-kept-less-than-half",
+          "hash": "74b1add5532d7acbe5d3fb8b5f939234ebaa4a14e75bcd2c45c34390be80c083",
+          "outcome": "needs-review",
+          "reason": "The page is an original Beehiiv post by Rob Hallam, published Oct 27, 2026, so identity, originality, and date are supported. However, the revenue evidence is incomplete for audit purposes: it mentions $250,000 revenue and September AI token spend, but does not give a clear month-specific measurement for the $250,000 figure. The proposed summary also adds unsupported framing about public revenue screenshots, lean operations, and a personal share leaving just under $100,000 pre-tax over 21 months as a quantified claim. No decision is stated."
+        }
+      ],
+      "gaps": [
+        "No standalone first-party revenue claim found for My First Dollar itself in the searched window; the visible income reporting is a portfolio-style breakdown, not a separate product P&L.",
+        "The September 2026 report cleanly allocates revenue across The Attention Playbook, SuperX, CanIVibecodeIt, X payouts, and YouTube, but it does not provide verified MRR for any one product nor a revenue ranking across products.",
+        "The SuperX-specific newer claim is explicit but retrospective (revenue, margins, and founder split), so it is not a verified take-home figure and should not be treated as MRR.",
+        "Search results did not surface a newer first-party revenue claim for The Attention Playbook or Can I Vibe Code It beyond the September 2026 allocation in the monthly report; delayed-indexing overlap was only partially covered.",
+        "Revenue badge held: this earlier proposal lacks the current explicit USD proof check. Original source notes can still be retained."
+      ],
+      "proposals": [
+        {
+          "document": {
+            "id": "67ae9ecf95936818",
+            "url": "https://robhallam.beehiiv.com/p/i-made-80736-dollars-in-september",
+            "title": "I made $80,736.80 in September",
+            "type": "article",
+            "evidence": "verified",
+            "summary": "Rob Hallam says September 2026 was a breakout month after a year of growth, with the bulk of income coming from attention-led products and audience trust rather than separate businesses. He frames The Attention Playbook as a pre-order spike that should shrink next month, says SuperX’s headline number overstates his personal take-home because of expenses and cofounder split, and notes that Can I Vibe Code It began as a fast reply that turned into revenue. His core thesis is that attention comes before monetization: he says people started paying after they started paying attention, and he calls out that he spent most of 2024 at $0 before the first $800/month phase.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Published date is explicit, but the revenue month is inferred from the post text as September 2026. Some listed source figures are gross or partially passed through, so the total is not the same as personal take-home for every line item.",
+            "checkedAt": "2026-11-01",
+            "publishedAt": "2026-10-06",
+            "topics": [
+              "creator revenue",
+              "X growth",
+              "attention",
+              "virality",
+              "pre-order launch",
+              "audience monetization"
+            ]
+          },
+          "revenue": null,
+          "decision": null,
+          "beforeMetaHash": "d77189daa64d9c29da679f15e13123a9c9f65cec10039fdf68ce105db0060773",
+          "heldRevenue": {
+            "mrr": {
+              "monthly": 80736.8,
+              "label": "$80,737 monthly revenue · overall creator/business income across listed sources",
+              "asOf": "September 2026",
+              "source": "https://robhallam.beehiiv.com/p/i-made-80736-dollars-in-september"
+            },
+            "revenueNote": "Self-reported 2026-09 monthly revenue for overall creator/business income across listed sources. The post breaks out gross source amounts and separately notes SuperX take-home is about 35% after expenses and cofounder split; this total is the author's stated monthly income, not audited net profit. Original source published 2026-10-06; checked 2026-11-01."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "matt-epstein",
+      "checkedAt": "2026-11-01",
+      "priorClaim": null,
+      "discovered": [
+        "https://shownmedia.com",
+        "https://shownmedia.com/tech"
+      ],
+      "checks": [
+        {
+          "url": "https://shownmedia.com",
+          "hash": "6f8eddce2f5438b7f2400f9fca76e25de2c32da505b1ca493964618ca589e6b9",
+          "outcome": "needs-review",
+          "reason": "The page text supports Shown Media’s positioning as creating viral GTM campaigns and lists scale metrics ($5M+ attributed to client revenue, 50M+ views, 1950+ videos), but it does not identify Matt Epstein as the speaker, show a publication date, or provide a dated/month-specific revenue measurement with scope/metric definition. The source is the company’s own homepage, so it is original publisher text rather than a third-party summary. No decision outcome is stated."
+        },
+        {
+          "url": "https://shownmedia.com/tech",
+          "hash": "c51f2390efa6e06664f92fdf03bacc47965434fd20a1f7d18f7fb912f61850d6",
+          "outcome": "needs-review",
+          "reason": "The page supports many of the launch-marketing claims, but it does not identify Matt Epstein as the speaker/author of these statements; the text is brand copy from Shown Media. No publication date is shown. The revenue language is generic and unspecific (“millions in ARR”) with no explicit month, metric, or auditable figure. The page does support the general launch-process claims, but the proposed extraction overstates source grounding by attributing the content to Matt Epstein rather than the company page."
+        }
+      ],
+      "gaps": [
+        "No newer first-party revenue-specific claim from Matt Epstein or Shown Media was found in the returned search results after 2026-09-17.",
+        "Search returned first-party Shown Media pages with performance claims (e.g., attributed client revenue, views, ARR) but these are not the same as audited revenue disclosures or delayed monthly revenue reports.",
+        "I could not verify any delayed monthly report, separate product-level revenue disclosure, or portfolio breakdown from first-party sources in the returned results.",
+        "I did not use non-primary sources for evidence, and I excluded mirrors, search-result pages, and non-evidentiary listings."
+      ],
+      "proposals": []
+    }
+  ],
+  "changed": [
+    "rob-hallam"
+  ],
+  "errors": [],
+  "hubs": [],
+  "spendUSD": 3.21010225
+}

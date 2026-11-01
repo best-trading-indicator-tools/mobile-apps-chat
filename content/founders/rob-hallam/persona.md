@@ -87,3 +87,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Post comparisons are observational; view totals differ within one source and do not establish causal attribution.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-01)
+
+Rob Hallam says September 2026 was a breakout month after a year of growth, with the bulk of income coming from attention-led products and audience trust rather than separate businesses. He frames The Attention Playbook as a pre-order spike that should shrink next month, says SuperX’s headline number overstates his personal take-home because of expenses and cofounder split, and notes that Can I Vibe Code It began as a fast reply that turned into revenue. His core thesis is that attention comes before monetization: he says people started paying after they started paying attention, and he calls out that he spent most of 2024 at $0 before the first $800/month phase.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Published date is explicit, but the revenue month is inferred from the post text as September 2026. Some listed source figures are gross or partially passed through, so the total is not the same as personal take-home for every line item.
+
+Source: https://robhallam.beehiiv.com/p/i-made-80736-dollars-in-september

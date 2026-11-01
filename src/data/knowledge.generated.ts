@@ -13201,6 +13201,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "engagement"
       ],
       "summary": "The official X policy, checked on 28 October 2026, addresses deceptive identities, artificial engagement, coordinated exchanges, spam and restriction evasion. Legitimate pseudonymous or distinct-purpose accounts are not automatically prohibited. Recommend real relevant replies and disclosed relationships rather than engagement pods, purchased followers or repetitive unsolicited promotion. This is dated platform guidance, not a statement by Rob or a guarantee that a particular account will avoid enforcement; current policy needs checking for consequential decisions."
+    },
+    {
+      "id": "67ae9ecf95936818",
+      "url": "https://robhallam.beehiiv.com/p/i-made-80736-dollars-in-september",
+      "title": "I made $80,736.80 in September",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Rob Hallam says September 2026 was a breakout month after a year of growth, with the bulk of income coming from attention-led products and audience trust rather than separate businesses. He frames The Attention Playbook as a pre-order spike that should shrink next month, says SuperX’s headline number overstates his personal take-home because of expenses and cofounder split, and notes that Can I Vibe Code It began as a fast reply that turned into revenue. His core thesis is that attention comes before monetization: he says people started paying after they started paying attention, and he calls out that he spent most of 2024 at $0 before the first $800/month phase.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Published date is explicit, but the revenue month is inferred from the post text as September 2026. Some listed source figures are gross or partially passed through, so the total is not the same as personal take-home for every line item.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-06",
+      "topics": [
+        "creator revenue",
+        "X growth",
+        "attention",
+        "virality",
+        "pre-order launch",
+        "audience monetization"
+      ]
     }
   ],
   "vahe-baghdasaryan": [
