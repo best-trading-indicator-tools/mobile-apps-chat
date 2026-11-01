@@ -4,6 +4,7 @@ import { CAP, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, s
 import { canonical, publicAddress, extractPage } from '../scripts/research/sources.mjs';
 import { claimPeriod, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
+import { writeState } from '../scripts/research/state.mjs';
 
 function memoryStore(): Store {
   const values = new Map<string, { value: unknown; etag: string }>(); let revision = 0;
@@ -29,6 +30,16 @@ test('failed and ambiguous requests retain reservations; restart does not buy th
   assert.equal(spent((await ledger(store, '2026-11')).value), 1000);
   await assert.rejects(settle(store, id, 0, '2026-11'), /mismatch/);
   assert.equal(spent((await ledger(store, '2026-12')).value), 0);
+});
+test('checkpoint conflicts retry storage only, preserve other people and avoid no-op rewrites', async () => {
+  const base = memoryStore(); let writes = 0;
+  const store: Store = { read: base.read, write: async (p, v, tag) => { writes++; if (writes === 1) return false; return base.write(p, v, tag); } };
+  await base.write('state', { version: 1, people: { first: { complete: true } } });
+  await writeState(store, 'state', { version: 1, people: { second: { complete: true } } });
+  assert.deepEqual((await store.read('state'))?.value, { version: 1, people: { first: { complete: true }, second: { complete: true } } });
+  assert.equal(writes, 2);
+  await writeState(store, 'state', { version: 1, people: { second: { complete: true } } });
+  assert.equal(writes, 2);
 });
 test('missing/corrupt storage, unknown pricing and impossible usage fail closed', async () => {
   const broken: Store = { read: async () => { throw new Error('offline'); }, write: async () => true };

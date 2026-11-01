@@ -6,6 +6,7 @@ import { blobStore, assertPrices, ledger, spent, CAP, digest, BudgetExhausted, t
 import { canonical, fetchPage, type Page } from './research/sources.mjs';
 import { discoverySchema, extractionSchema, verificationSchema, realPeople, checkedDocument, revenueUpdate, claimPeriod, type Document, type Meta, type Extraction } from './research/evidence.mjs';
 import { createResearchClient } from './research/provider.mjs';
+import { writeState } from './research/state.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const json = async <T,>(path: string) => JSON.parse(await readFile(resolve(root, path), 'utf8')) as T;
@@ -20,10 +21,6 @@ export function cycleAt(mode: string, date = new Date()) {
   if (mode === 'revenue') return day.slice(0, 7);
   const d = new Date(`${day}T12:00:00Z`); d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7);
   return d.toISOString().slice(0, 10);
-}
-async function writeState(store: Store, path: string, value: unknown) {
-  const current = await store.read(path);
-  if (!await store.write(path, value, current?.etag)) throw new Error('Concurrent research state change; rerun after the other job completes');
 }
 function safeUrl(url: string) { try { return canonical(url); } catch { return null; } }
 export function addDocument(documents: Document[], doc: Document, revenueRevision = false) {
