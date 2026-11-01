@@ -2,7 +2,7 @@ import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
-import { blobStore, assertPrices, ledger, spent, CAP, digest, BudgetExhausted, type Store } from './research/budget.mjs';
+import { blobStore, assertPrices, ledger, spent, CAP, digest, BudgetExhausted } from './research/budget.mjs';
 import { canonical, fetchPage, type Page } from './research/sources.mjs';
 import { discoverySchema, extractionSchema, verificationSchema, realPeople, checkedDocument, revenueUpdate, claimPeriod, type Document, type Meta, type Extraction } from './research/evidence.mjs';
 import { createResearchClient } from './research/provider.mjs';
