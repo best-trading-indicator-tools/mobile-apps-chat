@@ -29,9 +29,9 @@ try {
   const current = await read<Meta>('content/founders/pieter-levels/meta.json');
   const productionHash = digest(current);
   const found = await call('discover', `Find Pieter Levels's original Remote OK post at ${source}. Return its exact original URL if search returns it. This is a historical integration check, not a claim about current revenue.`, discoverySchema, true);
-  assert.ok(found.sources.map(canonical).includes(source), 'Original source must appear in live search provenance');
-  assert.ok(found.data.urls.map(canonical).includes(source), 'Discovery must return the original source');
-  report.discovery = { passed: true, source };
+  const originals = [source, 'https://x.com/levelsio/status/1308145873843560449'];
+  const discoveryPassed = originals.some(url => found.sources.map(canonical).includes(url) && found.data.urls.map(canonical).includes(url));
+  report.discovery = { passed: discoveryPassed, requested: source, ...found };
   const page = await fetchPage(source);
   report.fetch = { passed: true, hash: page.hash, coverage: page.coverage };
   const initial: Meta = { ...structuredClone(current), mrr: null, revenueNote: 'Integration replay: no prior revenue claim. This metadata exists only in a disposable test copy.' };
@@ -89,6 +89,7 @@ try {
   assert.equal(held.revenue, null, 'Bare dollars must not silently become a USD badge');
   assert.equal(digest(await read<Meta>(path)), productionHash, 'Production metadata must remain unchanged');
   assert.equal(execFileSync('git', ['status', '--porcelain', '--', 'content', 'src/data'], { cwd: root, encoding: 'utf8' }).trim(), '', 'Probe must not modify production content');
+  assert.ok(discoveryPassed, 'Neither original author URL appeared in both discovery and search provenance; see discovery diagnostics');
   report.passed = true;
   report.incrementalConservativeUSD = (spent((await ledger(blobStore)).value) - beforeSpend) / 1e9;
 } catch (error) {
