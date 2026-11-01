@@ -7,7 +7,7 @@ type PreparedReference = {
 // A mentor recorded speaking French gets that reference for French turns; English stays the default.
 type PreparedVoice = PreparedReference & { french?: PreparedReference };
 
-// Source intervals and automated checks: docs/voice-library-checks.json.
+// Source intervals and automated checks: docs/voice-library-checks.json and docs/jake-alex-voice-checks-2026-11-01.json.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
   "adam-lyttle": {
@@ -24,14 +24,14 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
   },
   "alex-slater": {
     "audio": "/voices/alex-slater.wav",
-    "source": "https://www.youtube.com/watch?v=a3zjBMLzNUM&t=97",
-    "title": "Alex Slater — Alex Slater",
-    "interval": "1:37.58–1:52.60",
-    "transcript": "So I don't think we pay per thousand views. We actually are about to test $1 or $2 per thousand views, but we usually just pay a creator a retainer fee, so about $1,000 a month to make four videos or one video a week.",
+    "source": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=35",
+    "title": "Brett Malinowski — Alex Slater",
+    "interval": "0:35.10–0:48.02",
+    "transcript": "So it is a subscription, yeah. We've got like twelve ninety-nine a month plan. We've got a forty-five a year. So we have a lot of cash coming through the door because a lot of people buy a yearly plan. So we can just reinvest that into more marketing. That's why, you know, it's easy to scale.",
     "cleanup": {
       "method": "htdemucs-vocals",
-      "checkedOn": "2026-10-31",
-      "audioSha256": "aade3a31747f55be9888da15cc1ad2343b8d71d63c5d1925906093700ce43da9"
+      "checkedOn": "2026-11-01",
+      "audioSha256": "bd2d6bbe8f5ce94d84a65af426f2dbc42bc2c7a6af2c754565cb63610ae5e104"
     }
   },
   "alex-vech": {
@@ -190,6 +190,19 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
       "method": "htdemucs-vocals",
       "checkedOn": "2026-10-31",
       "audioSha256": "33aab8b1a3943dd717c53d9a77ffbfbb38ce510f12c5fe5e645152ee0efe2424"
+    }
+  },
+  "jake-castillo": {
+    "audio": "/voices/jake-castillo.wav",
+    "source": "https://www.youtube.com/watch?v=dqEmcgs1KkU&t=113",
+    "title": "Starter Story Build — Jake Castillo",
+    "interval": "1:53.70–2:09.95",
+    "transcript": "So at Cal AI, our primary growth channel was influencer marketing. And a huge part of my job was figuring out how to turn creators into subscriptions. And the biggest lesson I learned from all of this is that good outputs start with great inputs, and creators are your inputs.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "speechDenoiser": "dns64",
+      "checkedOn": "2026-11-01",
+      "audioSha256": "365decba783d419ca8c69d43416bb7fae94a4235ebd8d7bfe24fb82bb535cbbf"
     }
   },
   "jake-mor": {

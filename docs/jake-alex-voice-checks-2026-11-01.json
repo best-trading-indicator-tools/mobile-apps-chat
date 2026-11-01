@@ -1,0 +1,612 @@
+{
+  "checkedOn": "2026-11-01",
+  "scope": "Jake Castillo dedicated call reference and replacement Alex Slater call reference. Historical October library records remain unchanged.",
+  "methods": {
+    "transcription": "Local mlx-community/whisper-large-v3-turbo, explicit English/French, word timestamps. Normalized generated-text comparison ignores case, spaces and punctuation.",
+    "audioEvents": "MIT/ast-finetuned-audioset-10-10-0.4593, 10-second windows at 5-second strides. Scores are uncalibrated screening signals.",
+    "quality": "Local NISQA through TorchMetrics; estimated overall MOS and component scores, not human ratings.",
+    "pitch": "Praat autocorrelation 65–400 Hz, last 400 ms of voiced audio relative to reference median.",
+    "preparation": "npm run voice:prepare with original audio track and HTDemucs. Jake also uses DNS64; Alex receives only +4.375 dB linear level adjustment after separation."
+  },
+  "limitations": [
+    "No human or model listening review was possible in this session. Previews are supplied for listening; perceived likeness, natural accent and subjective sound quality are not verified.",
+    "Transcription, pitch, music classification and NISQA do not prove speaker identity or artifact-free audio. Attribution uses the source context.",
+    "Cleaned-reference ASR says input instead of inputs for Jake and sell instead of scale for Alex. The stored transcripts retain the complete original-context transcription.",
+    "Both use English references for English and French synthesis; neither is presented as an original French recording."
+  ],
+  "references": [
+    {
+      "slug": "jake-castillo",
+      "source": "https://www.youtube.com/watch?v=dqEmcgs1KkU",
+      "start": 113.7,
+      "duration": 16.2490625,
+      "transcript": "So at Cal AI, our primary growth channel was influencer marketing. And a huge part of my job was figuring out how to turn creators into subscriptions. And the biggest lesson I learned from all of this is that good outputs start with great inputs, and creators are your inputs.",
+      "title": "Starter Story Build — I Built A $30M iOS App: This is My Growth Playbook",
+      "speakerAttribution": "Original English track. Jake introduces himself at 1:07.28; selected interval is his growth-channel explanation.",
+      "processing": {
+        "method": "htdemucs vocals stem, 16 kHz mono PCM",
+        "sourceSha256": "711c76d4b0c4e9fcdc3fb95a643cada6001f67b0347b0342d4b69b05b4e6f716",
+        "outputSha256": "365decba783d419ca8c69d43416bb7fae94a4235ebd8d7bfe24fb82bb535cbbf",
+        "duration": 16.2490625,
+        "speechDenoiser": "dns64",
+        "review": "Candidate only. Check identity, complete words, transcript, residual music/other voices and separation artifacts. Then test generated speech. Do not publish an unsuitable reference."
+      },
+      "audioQuality": {
+        "sha256": "365decba783d419ca8c69d43416bb7fae94a4235ebd8d7bfe24fb82bb535cbbf",
+        "duration": 16.2490625,
+        "peak": 0.73822021484375,
+        "clippedSamples": 0,
+        "rmsDb": -18.455204010009766,
+        "nisqa": {
+          "overallMos": 2.892529249191284,
+          "noisiness": 3.6489927768707275,
+          "discontinuity": 3.69000244140625,
+          "coloration": 2.4614880084991455,
+          "loudness": 3.587146520614624
+        }
+      },
+      "transcription": {
+        "text": " So at CalAI, our primary growth channel was influencer marketing. And a huge part of my job was figuring out how to turn creators into subscriptions. And the biggest lesson I learned from all of this is that good outputs start with great inputs and creators are your input."
+      },
+      "sentenceEnding": {
+        "medianHz": 139.68,
+        "last400msMedianSemitones": -3.8,
+        "last400msSlopeSemitonesPerSecond": -10.62
+      },
+      "musicScores": [
+        0.004602869041264057,
+        0.0058508506044745445,
+        0.012045225128531456
+      ]
+    },
+    {
+      "slug": "alex-slater",
+      "source": "https://www.youtube.com/watch?v=AY4R2p2i8nM",
+      "start": 35.1,
+      "duration": 12.9190625,
+      "transcript": "So it is a subscription, yeah. We've got like twelve ninety-nine a month plan. We've got a forty-five a year. So we have a lot of cash coming through the door because a lot of people buy a yearly plan. So we can just reinvest that into more marketing. That's why, you know, it's easy to scale.",
+      "title": "Brett Malinowski — The 19-year-old Making Millions with His Ai Mobile App",
+      "speakerAttribution": "Original English track. The opening interview subject states his age as 19; group introductions identify Alex as 19, Chris as 17 and Connor as 22. Selected interval answers subscription pricing before the host resumes at 0:48.68.",
+      "processing": {
+        "method": "htdemucs vocals stem, 16 kHz mono PCM",
+        "sourceSha256": "dc623bf6411f8c4f89ec121f2a88c77b58b57c84f78d9b6aff2e1029e629c2c2",
+        "outputSha256": "bd2d6bbe8f5ce94d84a65af426f2dbc42bc2c7a6af2c754565cb63610ae5e104",
+        "duration": 12.9190625,
+        "speechDenoiser": null,
+        "review": "Candidate only. Check identity, complete words, transcript, residual music/other voices and separation artifacts. Then test generated speech. Do not publish an unsuitable reference.",
+        "preLevelSha256": "c26b529e4774d9b11b59b15c10e7d17a66899ef03446a3eb7c7074d5628c1a62",
+        "peakNormalization": {
+          "gainDb": 4.375233136453828,
+          "targetPeak": 0.95,
+          "method": "linear gain only; no compression or timing changes"
+        }
+      },
+      "audioQuality": {
+        "sha256": "bd2d6bbe8f5ce94d84a65af426f2dbc42bc2c7a6af2c754565cb63610ae5e104",
+        "duration": 12.9190625,
+        "peak": 0.95001220703125,
+        "clippedSamples": 0,
+        "rmsDb": -23.302581787109375,
+        "nisqa": {
+          "overallMos": 3.9226064682006836,
+          "noisiness": 3.44134521484375,
+          "discontinuity": 4.3505659103393555,
+          "coloration": 3.8922641277313232,
+          "loudness": 4.143411159515381
+        }
+      },
+      "preLevelChecks": {
+        "audioQuality": {
+          "sha256": "c26b529e4774d9b11b59b15c10e7d17a66899ef03446a3eb7c7074d5628c1a62",
+          "duration": 12.9190625,
+          "peak": 0.574066162109375,
+          "clippedSamples": 0,
+          "rmsDb": -27.677812576293945,
+          "nisqa": {
+            "overallMos": 3.8392488956451416,
+            "noisiness": 3.4264614582061768,
+            "discontinuity": 4.290431022644043,
+            "coloration": 3.8231279850006104,
+            "loudness": 4.077751159667969
+          }
+        },
+        "transcription": {
+          "text": " So it is a subscription, yeah. We've got like $12.99 a month plan. We've got a $45 a year. So we have a lot of cash coming through the door because a lot of people buy a yearly plan. So we can just reinvest that into more marketing. That's why, you know, it's easy to sell."
+        },
+        "sentenceEnding": {
+          "medianHz": 132.08,
+          "last400msMedianSemitones": -5.94,
+          "last400msSlopeSemitonesPerSecond": -40.18
+        },
+        "musicScores": [
+          0.0025680584367364645,
+          0.00380293489433825
+        ]
+      },
+      "replacedReferenceSha256": "aade3a31747f55be9888da15cc1ad2343b8d71d63c5d1925906093700ce43da9"
+    }
+  ],
+  "comparisons": {
+    "alexOldReference": {
+      "audioQuality": {
+        "sha256": "aade3a31747f55be9888da15cc1ad2343b8d71d63c5d1925906093700ce43da9",
+        "duration": 15.02,
+        "peak": 0.949951171875,
+        "clippedSamples": 0,
+        "rmsDb": -18.072771072387695,
+        "nisqa": {
+          "overallMos": 2.4773051738739014,
+          "noisiness": 3.60914945602417,
+          "discontinuity": 2.4475648403167725,
+          "coloration": 2.764444589614868,
+          "loudness": 3.55859637260437
+        }
+      }
+    },
+    "alexRejectedRemoteInterview": {
+      "audioQuality": {
+        "sha256": "0fb436cb64c3841946cded6f450c8d20e4482626ac5d1b3d588f3f1980de8e15",
+        "duration": 16.3990625,
+        "peak": 0.949951171875,
+        "clippedSamples": 0,
+        "rmsDb": -20.46968650817871,
+        "nisqa": {
+          "overallMos": 2.474431276321411,
+          "noisiness": 3.5346262454986572,
+          "discontinuity": 2.6310675144195557,
+          "coloration": 2.598489761352539,
+          "loudness": 3.309156894683838
+        }
+      }
+    },
+    "jakeBeforeDns64": {
+      "audioQuality": {
+        "sha256": "c5fdff3c3a5f4cef464f4b33970ff4ca11a5a39b33091e76c237881a4b87f5e8",
+        "duration": 16.2490625,
+        "peak": 0.759429931640625,
+        "clippedSamples": 0,
+        "rmsDb": -17.32074546813965,
+        "nisqa": {
+          "overallMos": 2.388845205307007,
+          "noisiness": 3.205986738204956,
+          "discontinuity": 2.8392443656921387,
+          "coloration": 2.2730700969696045,
+          "loudness": 2.9829821586608887
+        }
+      },
+      "musicScores": [
+        0.1486053764820099,
+        0.1268749237060547,
+        0.04008016362786293
+      ]
+    }
+  },
+  "generations": [
+    {
+      "name": "alex-old-en",
+      "text": "Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers, and repeat what works.",
+      "language": "en",
+      "reference": "alex-old.wav",
+      "submittedUtf8Bytes": 155,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 7.613208333333334,
+      "elapsed": 5.5,
+      "referenceSha256": "aade3a31747f55be9888da15cc1ad2343b8d71d63c5d1925906093700ce43da9",
+      "selectedPreview": false,
+      "audioQuality": {
+        "sha256": "0606039015ab2400c014e5ec9da52d9fb88eccc703fde97f56046c03f6cd7e86",
+        "duration": 7.61325,
+        "peak": 0.7382265329360962,
+        "clippedSamples": 0,
+        "rmsDb": -20.44019317626953,
+        "nisqa": {
+          "overallMos": 4.157334327697754,
+          "noisiness": 4.221998691558838,
+          "discontinuity": 4.422971725463867,
+          "coloration": 3.929269313812256,
+          "loudness": 4.291238307952881
+        }
+      },
+      "transcription": {
+        "text": " Before spending more on creators, check whether their viewers need your app, test one clear demonstration, measure paying customers, and repeat what works.",
+        "textSimilarity": 1.0
+      }
+    },
+    {
+      "name": "alex-new-en",
+      "text": "Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers, and repeat what works.",
+      "language": "en",
+      "reference": "alex-slater.wav",
+      "submittedUtf8Bytes": 155,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 8.216916666666666,
+      "elapsed": 12.27,
+      "referenceSha256": "0fb436cb64c3841946cded6f450c8d20e4482626ac5d1b3d588f3f1980de8e15",
+      "selectedPreview": false,
+      "audioQuality": {
+        "sha256": "a877e1a831e9489ba6bb367a9990956e91d000c01dc490b444a77c339ea13751",
+        "duration": 8.2169375,
+        "peak": 0.5251579284667969,
+        "clippedSamples": 0,
+        "rmsDb": -22.9988956451416,
+        "nisqa": {
+          "overallMos": 4.1385602951049805,
+          "noisiness": 4.093921661376953,
+          "discontinuity": 4.4250946044921875,
+          "coloration": 3.8615365028381348,
+          "loudness": 4.342997074127197
+        }
+      },
+      "transcription": {
+        "text": " Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers, and repeat what works.",
+        "textSimilarity": 1.0
+      },
+      "musicScores": [
+        0.002735769608989358
+      ]
+    },
+    {
+      "name": "alex-new-fr",
+      "text": "Avant de payer plus de créateurs, vérifie que leur public a besoin de ton application. Teste une démonstration simple, mesure les achats, puis répète ce qui fonctionne.",
+      "language": "fr",
+      "reference": "alex-slater.wav",
+      "submittedUtf8Bytes": 173,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 8.542,
+      "elapsed": 13.35,
+      "referenceSha256": "0fb436cb64c3841946cded6f450c8d20e4482626ac5d1b3d588f3f1980de8e15",
+      "selectedPreview": false,
+      "audioQuality": {
+        "sha256": "60d0dd85817c50b5acd5fad4094af589288fb62a78c6df9cd423b0ddf7a749c2",
+        "duration": 8.542,
+        "peak": 0.646871030330658,
+        "clippedSamples": 0,
+        "rmsDb": -22.473180770874023,
+        "nisqa": {
+          "overallMos": 3.490868330001831,
+          "noisiness": 3.788137435913086,
+          "discontinuity": 3.917607545852661,
+          "coloration": 3.3142096996307373,
+          "loudness": 4.004281044006348
+        }
+      },
+      "transcription": {
+        "text": " Avant de payer plus de créateurs, vérifie que leur public a besoin de ton application. Teste une démonstration simple, mesure les achats, puis répète ce qui fonctionne.",
+        "textSimilarity": 1.0
+      },
+      "musicScores": [
+        0.003614656627178192
+      ]
+    },
+    {
+      "name": "jake-en",
+      "text": "Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers, and repeat what works.",
+      "language": "en",
+      "reference": "jake-castillo.wav",
+      "submittedUtf8Bytes": 155,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 8.402666666666667,
+      "elapsed": 17.88,
+      "referenceSha256": "c5fdff3c3a5f4cef464f4b33970ff4ca11a5a39b33091e76c237881a4b87f5e8",
+      "selectedPreview": false,
+      "audioQuality": {
+        "sha256": "e220df4ced00dca97ebb243e8351b55860fc238142ad8b8a2be18407ae2e6cde",
+        "duration": 8.4026875,
+        "peak": 0.5700648427009583,
+        "clippedSamples": 0,
+        "rmsDb": -18.55695915222168,
+        "nisqa": {
+          "overallMos": 3.3641884326934814,
+          "noisiness": 3.8259432315826416,
+          "discontinuity": 4.039301872253418,
+          "coloration": 3.1965255737304688,
+          "loudness": 3.8646411895751953
+        }
+      },
+      "transcription": {
+        "text": " Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers, and repeat what works.",
+        "textSimilarity": 1.0
+      },
+      "musicScores": [
+        0.024099430069327354
+      ]
+    },
+    {
+      "name": "jake-fr",
+      "text": "Avant de payer plus de créateurs, vérifie que leur public a besoin de ton application. Teste une démonstration simple, mesure les achats, puis répète ce qui fonctionne.",
+      "language": "fr",
+      "reference": "jake-castillo.wav",
+      "submittedUtf8Bytes": 173,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 9.703,
+      "elapsed": 6.91,
+      "referenceSha256": "c5fdff3c3a5f4cef464f4b33970ff4ca11a5a39b33091e76c237881a4b87f5e8",
+      "selectedPreview": false,
+      "audioQuality": {
+        "sha256": "70b68cc68551fab6043cad39eab4208d6a777778703e96626e1672912d30df78",
+        "duration": 9.703,
+        "peak": 0.6569234728813171,
+        "clippedSamples": 0,
+        "rmsDb": -18.955078125,
+        "nisqa": {
+          "overallMos": 2.8014912605285645,
+          "noisiness": 3.3760392665863037,
+          "discontinuity": 3.627652645111084,
+          "coloration": 2.6103532314300537,
+          "loudness": 3.5315091609954834
+        }
+      },
+      "transcription": {
+        "text": " Avant de payer plus de créateurs, vérifie que leur public a besoin de ton application. Teste une démonstration simple, mesure les achats, puis répète ce qui fonctionne.",
+        "textSimilarity": 1.0
+      },
+      "musicScores": [
+        0.02617645636200905
+      ]
+    },
+    {
+      "name": "jake-final-en",
+      "text": "Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers, and repeat what works.",
+      "language": "en",
+      "reference": "jake-castillo.wav",
+      "submittedUtf8Bytes": 155,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 8.170458333333332,
+      "elapsed": 26.83,
+      "referenceSha256": "365decba783d419ca8c69d43416bb7fae94a4235ebd8d7bfe24fb82bb535cbbf",
+      "selectedPreview": true,
+      "audioQuality": {
+        "sha256": "e438ff2ac1bcfdf09cc355d084f6d22d0c3fb35f518f9cf9d969463307e1d622",
+        "duration": 8.1705,
+        "peak": 0.543464720249176,
+        "clippedSamples": 0,
+        "rmsDb": -19.10367774963379,
+        "nisqa": {
+          "overallMos": 3.4981698989868164,
+          "noisiness": 3.890716314315796,
+          "discontinuity": 4.189906120300293,
+          "coloration": 3.2265377044677734,
+          "loudness": 3.9221582412719727
+        }
+      },
+      "transcription": {
+        "text": " Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers, and repeat what works.",
+        "textSimilarity": 1.0
+      },
+      "musicScores": [
+        0.003274782793596387
+      ]
+    },
+    {
+      "name": "jake-final-fr",
+      "text": "Avant de payer plus de créateurs, vérifie que leur public a besoin de ton application. Teste une démonstration simple, mesure les achats, puis répète ce qui fonctionne.",
+      "language": "fr",
+      "reference": "jake-castillo.wav",
+      "submittedUtf8Bytes": 173,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 9.981625,
+      "elapsed": 26.05,
+      "referenceSha256": "365decba783d419ca8c69d43416bb7fae94a4235ebd8d7bfe24fb82bb535cbbf",
+      "selectedPreview": true,
+      "audioQuality": {
+        "sha256": "0f752917c892e8068cd5897f0068ad16e10167a368b401ed6ff7ad76cb420174",
+        "duration": 9.981625,
+        "peak": 0.6337027549743652,
+        "clippedSamples": 0,
+        "rmsDb": -19.741931915283203,
+        "nisqa": {
+          "overallMos": 3.6784474849700928,
+          "noisiness": 3.9786484241485596,
+          "discontinuity": 4.236316680908203,
+          "coloration": 3.402376890182495,
+          "loudness": 4.03856086730957
+        }
+      },
+      "transcription": {
+        "text": " Avant de payer plus de créateurs, vérifie que leur public a besoin de ton application, teste une démonstration simple, mesure les achats, puis répète ce qui fonctionne.",
+        "textSimilarity": 1.0
+      },
+      "musicScores": [
+        0.003017983864992857
+      ]
+    },
+    {
+      "name": "alex-final-en",
+      "text": "Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers, and repeat what works.",
+      "language": "en",
+      "reference": "alex-slater.wav",
+      "submittedUtf8Bytes": 155,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 6.823708333333333,
+      "elapsed": 18.02,
+      "referenceSha256": "c26b529e4774d9b11b59b15c10e7d17a66899ef03446a3eb7c7074d5628c1a62",
+      "selectedPreview": false,
+      "audioQuality": {
+        "sha256": "a916cf3f00b39793286bccdccecbe442e0a8c9458436866eb6fd5dd6bc6df2c5",
+        "duration": 6.82375,
+        "peak": 0.3218836188316345,
+        "clippedSamples": 0,
+        "rmsDb": -29.16449737548828,
+        "nisqa": {
+          "overallMos": 4.532596588134766,
+          "noisiness": 4.017136096954346,
+          "discontinuity": 4.682805061340332,
+          "coloration": 4.182490348815918,
+          "loudness": 4.473996162414551
+        }
+      },
+      "transcription": {
+        "text": " Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers and repeat what works.",
+        "textSimilarity": 1.0
+      },
+      "musicScores": [
+        0.0067335208877921104
+      ]
+    },
+    {
+      "name": "alex-final-fr",
+      "text": "Avant de payer plus de créateurs, vérifie que leur public a besoin de ton application. Teste une démonstration simple, mesure les achats, puis répète ce qui fonctionne.",
+      "language": "fr",
+      "reference": "alex-slater.wav",
+      "submittedUtf8Bytes": 173,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 8.402666666666667,
+      "elapsed": 12.98,
+      "referenceSha256": "c26b529e4774d9b11b59b15c10e7d17a66899ef03446a3eb7c7074d5628c1a62",
+      "selectedPreview": false,
+      "audioQuality": {
+        "sha256": "6ab5609e68c4b32ea15a957f46001527e47c2b60c1fa425173e019f3796e301f",
+        "duration": 8.4026875,
+        "peak": 0.3371705710887909,
+        "clippedSamples": 0,
+        "rmsDb": -27.26686668395996,
+        "nisqa": {
+          "overallMos": 4.583889484405518,
+          "noisiness": 4.375156879425049,
+          "discontinuity": 4.664931297302246,
+          "coloration": 4.290055274963379,
+          "loudness": 4.486786842346191
+        }
+      },
+      "transcription": {
+        "text": " Avant de payer plus de créateurs, vérifie que leur public a besoin de ton application. Teste une démonstration simple, mesure les achats, puis répète ce qui fonctionne.",
+        "textSimilarity": 1.0
+      },
+      "musicScores": [
+        0.0027789566665887833
+      ]
+    },
+    {
+      "name": "alex-levelled-en",
+      "text": "Before spending more on creators, check whether their viewers need your app. Test one clear demonstration, measure paying customers, and repeat what works.",
+      "language": "en",
+      "reference": "alex-slater.wav",
+      "submittedUtf8Bytes": 155,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 7.427416666666667,
+      "elapsed": 10.89,
+      "referenceSha256": "bd2d6bbe8f5ce94d84a65af426f2dbc42bc2c7a6af2c754565cb63610ae5e104",
+      "selectedPreview": true,
+      "audioQuality": {
+        "sha256": "862e56eb0d5f910d59a49a2c2703faac142ea85fe0e6b990028e15d9af986174",
+        "duration": 7.4274375,
+        "peak": 0.5737899541854858,
+        "clippedSamples": 0,
+        "rmsDb": -25.069683074951172,
+        "nisqa": {
+          "overallMos": 4.556139945983887,
+          "noisiness": 4.087968349456787,
+          "discontinuity": 4.701932907104492,
+          "coloration": 4.247870922088623,
+          "loudness": 4.5229973793029785
+        }
+      },
+      "transcription": {
+        "text": " Before spending more on creators, check whether their viewers need your app, test one clear demonstration, measure paying customers and repeat what works.",
+        "textSimilarity": 1.0
+      },
+      "musicScores": [
+        0.005081109702587128
+      ]
+    },
+    {
+      "name": "alex-levelled-fr",
+      "text": "Avant de payer plus de créateurs, vérifie que leur public a besoin de ton application. Teste une démonstration simple, mesure les achats, puis répète ce qui fonctionne.",
+      "language": "fr",
+      "reference": "alex-slater.wav",
+      "submittedUtf8Bytes": 173,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 8.35625,
+      "elapsed": 15.49,
+      "referenceSha256": "bd2d6bbe8f5ce94d84a65af426f2dbc42bc2c7a6af2c754565cb63610ae5e104",
+      "selectedPreview": true,
+      "audioQuality": {
+        "sha256": "22db8ab0bb221da9b88dc49e43ed3f2a73d16c0a21a5483fc5c5b66c2e3c00d0",
+        "duration": 8.35625,
+        "peak": 0.6847772002220154,
+        "clippedSamples": 0,
+        "rmsDb": -21.023643493652344,
+        "nisqa": {
+          "overallMos": 4.7073974609375,
+          "noisiness": 4.359193801879883,
+          "discontinuity": 4.815678596496582,
+          "coloration": 4.365128517150879,
+          "loudness": 4.582674503326416
+        }
+      },
+      "transcription": {
+        "text": " Avant de payer plus de créateurs, vérifie que leur public a besoin de ton application. Teste une démonstration simple, mesure les achats, puis répète ce qui fonctionne.",
+        "textSimilarity": 1.0
+      },
+      "musicScores": [
+        0.0018920492148026824
+      ]
+    }
+  ],
+  "cost": {
+    "requestCount": 11,
+    "submittedUtf8Bytes": 1795,
+    "estimatedUsd": 0,
+    "actualInvoiceAvailable": false,
+    "model": "s2.1-pro-free",
+    "paidFallbackUsed": false,
+    "basis": "Official free-model terms checked on 2026-11-01, offer through 2026-11-30. All attempts, comparisons and discarded variants in this task are included. Local cleanup/analysis uses no paid provider. Hosting/CI costs are excluded.",
+    "terms": "https://fish.audio/blog/s2-1-pro-free-api/"
+  },
+  "integration": "Existing prepared-voice routing selects both automatically in website calls. User-selected overrides still take precedence. MCP and portable skill voice-call boundary is unchanged."
+}

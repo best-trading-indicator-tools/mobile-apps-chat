@@ -41,3 +41,13 @@ Measurement: local Whisper word timings aligned to the stored transcript, Praat 
 - Unchanged: Guillem Ros, Jay Raavi, Nicole, Patrick Stuart-Constant and Yves Benchimol end almost every sentence high in their sources, so no falling end exists within 30 seconds of their excerpts. Alex Vech’s transcript has no full stops.
 
 Every other reference already ends falling. `docs/voice-library-checks.json` records each re-cut (`endingRecut`, previous hash and duration). Its `generated` synthesis scores were measured on the previous cuts. No Fish synthesis was run for this change.
+
+## Jake Castillo and Alex Slater, 1 November 2026
+
+Jake now has a dedicated reference from Starter Story Build `dqEmcgs1KkU`, 1:53.70–2:09.95, using his original English track. HTDemucs alone left a music-classification score as high as 0.149; adding DNS64 reduced the maximum to 0.012. Both English and French calls use this English reference, with the existing language behavior unchanged.
+
+Alex's compressed call recording was replaced by the studio interview with Brett Malinowski `AY4R2p2i8nM`, 0:35.10–0:48.02. The excerpt uses HTDemucs followed by +4.375 dB linear gain to a 0.95 peak, without compression or timing changes. Automated NISQA estimated the studio reference at 3.84/5 versus 2.48/5 for the old recording. An intermediate remote-interview candidate did not improve that measure and was discarded. These estimates are not human quality ratings or proof of likeness.
+
+The final references have falling measured endings and no clipped samples. English and French generated previews pass normalized transcription matching and music-score screening. Source context, cleanup hashes, pitch, NISQA, transcript checks and all synthesis attempts are recorded in `docs/jake-alex-voice-checks-2026-11-01.json`. No direct listening review was possible in this session; the generated previews are supplied for listening, and perceived likeness, accent and naturalness remain unverified. Reference ASR disagreements on Jake's final “inputs” and Alex's “scale” are retained in the audit; stored transcripts follow the longer original-context transcription.
+
+This update used 11 Fish S2.1 Pro Free synthesis requests, including comparisons and discarded variants, totaling 1,795 UTF-8 bytes. Estimated API cost is $0 under the official free-model terms checked on 1 November; no paid fallback was used and no request-level invoice was available. This is separate from the October library-expansion total. Website call routing uses these references automatically; explicit user voice choices still take precedence. The MCP and portable skill's website-only call boundary is unchanged.
