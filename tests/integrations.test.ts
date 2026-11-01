@@ -94,7 +94,7 @@ test('public catalog and filtered tools use the canonical roster without model c
     assert.ok(capabilities.richReplies.website.includes('Native flow diagrams'));
     assert.match(capabilities.richReplies.host, /host assistant/);
     assert.match(capabilities.skill.revision, /^[a-f0-9]{16}$/);
-    assert.ok(capabilities.scope.websiteOnly.includes('Browser-saved chats and app profiles'));
+    assert.ok(capabilities.scope.websiteOnly.includes('Browser-saved chats and product profiles'));
     assert.equal((await apiPost(apiRequest('get_capabilities', { apiKey: 'must-not-be-accepted' }))).status, 400);
     assert.ok(listPersonas('Postiz').personas.some(p => p.slug === 'nevo-david'));
     assert.ok(listPersonas('', 'expert').personas.every(p => p.kind === 'expert'));

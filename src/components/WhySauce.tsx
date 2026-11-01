@@ -5,8 +5,8 @@ const DIFFERENCES = [
     detail: "Public sources. Distinct perspectives.",
   },
   {
-    title: "Your app comes with you.",
-    body: "Import your store listing, save your goals and choose that app in any chat. Bring screenshots or a video when you want feedback on the actual experience.",
+    title: "Your product comes with you.",
+    body: "Save your SaaS description and website, or import your mobile app’s store listing. Add your goals and choose that product in any chat. Bring screenshots or a video when you want feedback on the actual experience.",
     detail: "Less re-explaining. More useful context.",
   },
   {
@@ -41,7 +41,7 @@ export function WhySauce() {
         </div>
         <p className="mt-9 border-t border-line pt-5 text-sm leading-relaxed text-muted">
           <span className="font-medium text-text">Still powered by the model you choose.</span>{" "}
-          The advantage is what it has to work with: founder playbooks, your app and different perspectives. The goal is a useful decision, even when the answer is “keep this as it is.”
+          The advantage is what it has to work with: founder playbooks, your product and different perspectives. The goal is a useful decision, even when the answer is “keep this as it is.”
         </p>
       </div>
     </section>

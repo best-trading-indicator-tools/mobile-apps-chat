@@ -3,10 +3,10 @@
 import { useEffect, useState, type RefObject } from 'react';
 
 const suggestions = [
-  { label: 'How do I get users?', prompt: 'How can I find the first users for my app?' },
-  { label: 'Why won’t users pay?', prompt: 'People try my app but very few pay. How can I improve my paywall?' },
+  { label: 'How do I get users?', prompt: 'How can I find the first customers for my product?' },
+  { label: 'Why won’t users pay?', prompt: 'People try my product but very few pay. What should I investigate?' },
   { label: 'Fix my onboarding?', prompt: 'Users leave during onboarding. What should I fix first?' },
-  { label: 'Is my idea any good?', prompt: 'How can I validate my app idea before spending time building it?' },
+  { label: 'Is my idea any good?', prompt: 'How can I validate my product idea before spending time building it?' },
 ];
 
 function TypedExample() {

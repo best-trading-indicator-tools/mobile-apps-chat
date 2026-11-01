@@ -17,6 +17,6 @@ test('share punchline skips short headings and caps long openings at a word boun
 test('share links and post text carry the persona, roast mode and campaign tags only', () => {
   assert.equal(shareLink('zach-yadegari', 'roast', 'x'), 'https://gimmethesauce.com/chat/zach-yadegari?mode=roast&utm_source=share&utm_medium=x');
   assert.equal(shareLink('jack-friks', 'normal', 'download'), 'https://gimmethesauce.com/chat/jack-friks?utm_source=share&utm_medium=download');
-  assert.match(sharePostText('Zach Yadegari', 'roast'), /roasted my app/);
+  assert.match(sharePostText('Zach Yadegari', 'roast'), /roasted my product/);
   assert.equal(shareHeading('deep'), 'ADVICE FROM');
 });

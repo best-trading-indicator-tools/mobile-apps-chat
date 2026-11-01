@@ -11,7 +11,7 @@ import { SPONSOR_EMAIL, SPONSOR_PRICE_STEP } from '@/lib/sponsorship';
 import './advertise.css';
 
 export const metadata: Metadata = {
-  title: 'Advertise to app builders',
+  title: 'Advertise to app and SaaS builders',
   description: 'Sponsor GimmeTheSauce from US$399/month. The rate for new advertisers rises by US$200 after every new paying sponsor. Keep your rate while continuously subscribed.',
   alternates: { canonical: '/advertise' },
   openGraph: {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     title: 'Advertise on GimmeTheSauce',
     description: 'Founding sponsorship starts at US$399/month. The rate rises by US$200 per new paying advertiser; existing sponsors keep their rate while subscribed.',
     url: '/advertise',
-    images: [{ url: '/opengraph-image.png', width: 1200, height: 630, alt: 'GimmeTheSauce — AI mentors for app builders' }],
+    images: [{ url: '/opengraph-image.png', width: 1200, height: 630, alt: 'GimmeTheSauce — AI mentors for app & SaaS builders' }],
   },
 };
 
@@ -42,7 +42,7 @@ const fields: [string, string, string][] = [
 ];
 
 const faqs = [
-  ['Who is this for?', 'Tools, services and products that help people build, launch, monetize or grow apps. Think developer tools, analytics, design, subscription infrastructure and creator services. Every creative is reviewed for relevance.'],
+  ['Who is this for?', 'Tools, services and products that help people build, launch, monetize or grow mobile apps or SaaS products. Think developer tools, analytics, design, subscription infrastructure and creator services. Every creative is reviewed for relevance.'],
   ['How often do website placements appear?', 'The first invitation can appear after six completed chat rounds. Three mentors answering one question count as one round. Further placements need at least ten more rounds and twenty minutes, with a maximum of two in a rolling 24 hours per browser. The same brand appears at most once in that window. Users can dismiss the card.'],
   ['Is the spot exclusive?', 'No. This is a shared, frequency-limited placement. The monthly plan does not guarantee a number of views or clicks.'],
   ['Can placements appear through MCP or the skill?', 'Approved active campaigns can also be offered as a small Sponsored text footer, separate from the mentor answer. Host assistants are guided to show at most one per conversation, including team answers, and may omit it. We count a returned ad as delivered to the host, not a confirmed impression or click. Display and reach are not guaranteed.'],
@@ -72,7 +72,7 @@ function HeroChat() {
         <p className="ml-auto hidden text-xs text-dim sm:block">gimmethesauce.com</p>
       </div>
       <div className="space-y-5 p-4 sm:p-6">
-        <div className="adv-in flex justify-end"><p className="max-w-[80%] rounded-2xl border border-line bg-bg px-4 py-3 text-sm leading-relaxed">Why do people try my app but never subscribe?</p></div>
+        <div className="adv-in flex justify-end"><p className="max-w-[80%] rounded-2xl border border-line bg-bg px-4 py-3 text-sm leading-relaxed">Why do people try my product but never subscribe?</p></div>
         {heroMentors.map((f, i) => <MentorReply key={f.slug} founder={f} delay={250 + i * 300} widths={[['92%', '78%', '40%'], ['86%', '64%'], ['90%', '52%']][i]} />)}
         <div className="adv-card relative">
           <SponsorCard preview />
@@ -96,7 +96,7 @@ function AssistantWindow() {
       <Lines widths={['94%', '88%', '72%', '90%', '46%']} />
       <div className="border-t border-line pt-5 text-sm leading-relaxed" aria-label="Example sponsored footer">
         <p className="font-semibold">Sponsored · Your brand</p>
-        <p className="mt-2 text-muted">Your short description of what your product does for app builders. <span className="text-[#ff9b6e] underline underline-offset-4">Learn more →</span></p>
+        <p className="mt-2 text-muted">Your short description of what your product does for app and SaaS builders. <span className="text-[#ff9b6e] underline underline-offset-4">Learn more →</span></p>
         <p className="mt-2 text-xs italic text-dim">No founder endorsement.</p>
       </div>
     </div>
@@ -115,7 +115,7 @@ function CardAnatomy() {
       <div className="relative"><Pin n={1} /><div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl border border-[#65503d] bg-[#2b221a] text-xl text-[#edb78b]">Y</div></div>
       <p className="text-lg font-medium text-[#f4ede1]">Your headline goes here.<span className="ml-2 inline-grid h-6 w-6 place-items-center rounded-full bg-sauce align-middle text-[11px] font-semibold text-black">3</span></p>
     </div>
-    <p className="relative mt-3 text-sm leading-relaxed text-[#c0b4aa]"><Pin n={4} />A short, self-contained description of what your product does for app builders.</p>
+    <p className="relative mt-3 text-sm leading-relaxed text-[#c0b4aa]"><Pin n={4} />A short, self-contained description of what your product does for app and SaaS builders.</p>
     <p className="relative mt-4 text-sm font-medium text-[#ff9b6e]"><Pin n={5} />Explore Your brand ↗</p>
     <p className="mt-2 text-[10px] leading-relaxed text-[#9e9186]">Separate from mentor advice. No founder endorsement.</p>
   </div>;
@@ -137,7 +137,7 @@ export default function AdvertisePage() {
         <section aria-labelledby="advertise-heading" className="mx-auto grid max-w-6xl items-center gap-12 px-4 pb-20 pt-10 sm:px-6 sm:pt-16 lg:grid-cols-[1fr_0.95fr] lg:gap-16">
           <div>
             <RateStatus />
-            <h1 id="advertise-heading" className="mt-6 text-[42px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-[64px]">Reach app builders while they’re asking what to do next.</h1>
+            <h1 id="advertise-heading" className="mt-6 text-[42px] font-semibold leading-[1.02] tracking-[-0.035em] sm:text-[64px]">Reach app and SaaS builders while they’re asking what to do next.</h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">Builders come here to ask AI versions of the founders behind Fitbod, Locket and Cal AI how to grow, price and ship. Your card shows up right after the answer.</p>
             <HeroRate />
             <div className="mt-8 max-w-sm"><RateButton /><CheckoutNote className="mt-3" /></div>
@@ -199,7 +199,7 @@ export default function AdvertisePage() {
           <div className="mx-auto grid max-w-6xl gap-12 px-4 py-20 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-16">
             <div>
               <h2 id="audience-heading" className="text-4xl font-semibold tracking-[-0.03em] sm:text-5xl">Who’s on the other side of the card.</h2>
-              <p className="mt-5 max-w-md text-base leading-relaxed text-muted">People building, launching and monetizing apps. They ask about paywalls, onboarding, UGC, App Store search and App Review, and upload screenshots and videos of their own apps for feedback.</p>
+              <p className="mt-5 max-w-md text-base leading-relaxed text-muted">People building, launching and monetizing mobile apps and SaaS. They ask about acquisition, activation, pricing, retention and marketing, and upload product screenshots and videos for feedback. Mobile builders can also get help with paywalls, ASO and App Review.</p>
               <p className="mt-8 text-sm font-medium">Good fits for sponsors</p>
               <ul className="mt-3 flex flex-wrap gap-2 text-sm">{['Developer tools', 'Analytics', 'Design', 'Subscription infrastructure', 'Creator services'].map(t => <li key={t} className="rounded-full border border-line bg-panel px-3 py-1.5 text-muted">{t}</li>)}</ul>
             </div>
@@ -207,7 +207,7 @@ export default function AdvertisePage() {
               <ul className="grid grid-cols-8 gap-1.5 sm:gap-3" aria-label={`${PERSONA_ROSTER.length} AI mentors`}>
                 {wall.map(f => <li key={f.slug}><Image src={f.avatar} alt={f.name} width={112} height={112} className="aspect-square w-full rounded-full border border-line object-cover" /></li>)}
               </ul>
-              <figcaption className="mt-5 max-w-md text-xs leading-relaxed text-dim">{PERSONA_ROSTER.length} AI mentors modeled on app founders and specialists, free to use on the web, through MCP and as a skill. They are AI personas: the people behind them don’t endorse sponsors.</figcaption>
+              <figcaption className="mt-5 max-w-md text-xs leading-relaxed text-dim">{PERSONA_ROSTER.length} AI mentors modeled on app and SaaS founders and specialists, free to use on the web, through MCP and as a skill. They are AI personas: the people behind them don’t endorse sponsors.</figcaption>
             </figure>
           </div>
         </section>

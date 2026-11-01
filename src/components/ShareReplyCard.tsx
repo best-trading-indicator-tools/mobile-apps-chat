@@ -235,7 +235,7 @@ async function drawCard({ founder, quote, mode, app, format }: { founder: Founde
   ctx.fillText('gimmethesauce.com', pad, footerTop + 44);
   ctx.fillStyle = COLORS.sauce;
   ctx.font = `500 32px ${sans}`;
-  ctx.fillText(mode === 'roast' ? 'Get your app roasted free 🌶️' : 'Ask the founders who print', pad, footerTop + 108);
+  ctx.fillText(mode === 'roast' ? 'Get your product roasted free 🌶️' : 'Ask the founders who print', pad, footerTop + 108);
   ctx.fillStyle = COLORS.dim;
   ctx.font = `400 22px ${sans}`;
   ctx.fillText(`AI persona built from public posts and interviews. Not the real ${founder.name}.`, pad, height - (format === 'story' ? 150 : 72));

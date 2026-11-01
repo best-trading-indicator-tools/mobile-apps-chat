@@ -71,8 +71,8 @@ export default function ConnectPage() {
         <div className="mt-6 grid gap-6 rounded-3xl border border-[#684632] bg-panel p-6 sm:p-7 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
             <h3 className="text-xl font-semibold tracking-tight">Give your mentors the context once.</h3>
-            <p className="mt-3 text-sm leading-relaxed text-muted">Fill in this app card and save it in your assistant’s project or custom instructions. Every Sauce answer then starts from your app, your goal and the tools you connected.</p>
-            <div className="mt-5"><CopyConnection text={APP_CONTEXT_TEMPLATE} label="Copy app card" /></div>
+            <p className="mt-3 text-sm leading-relaxed text-muted">Fill in this product card and save it in your assistant’s project or custom instructions. Every Sauce answer then starts from your app or SaaS, your goal and the tools you connected.</p>
+            <div className="mt-5"><CopyConnection text={APP_CONTEXT_TEMPLATE} label="Copy product card" /></div>
           </div>
           <pre className="overflow-x-auto whitespace-pre-wrap rounded-2xl border border-line-strong bg-bg p-4 text-xs leading-relaxed text-muted">{APP_CONTEXT_TEMPLATE}</pre>
         </div>
@@ -88,7 +88,7 @@ export default function ConnectPage() {
 
       <section className="mt-12 grid gap-8 border-t border-line pt-8 sm:grid-cols-2">
         <div><h2 className="text-sm font-semibold">What comes with you</h2><p className="mt-3 text-sm leading-relaxed text-muted">The persona directory, sourced examples, writing styles and eight modes. Apple guidelines are checked on request. Relevant paywall benchmarks support the selected mentor’s perspective.</p></div>
-        <div><h2 className="text-sm font-semibold">What stays in your browser</h2><p className="mt-3 text-sm leading-relaxed text-muted">Your Sauce chats, API keys and saved app profiles. They aren’t synced to the connection. Add the context you want to share in your AI app; its own media tools, usage limits and data policies apply.</p></div>
+        <div><h2 className="text-sm font-semibold">What stays in your browser</h2><p className="mt-3 text-sm leading-relaxed text-muted">Your Sauce chats, API keys and saved product profiles. They aren’t synced to the connection. Add the context you want to share in your AI app; its own media tools, usage limits and data policies apply.</p></div>
       </section>
       <p className="mt-8 text-xs leading-relaxed text-dim">Sauce’s connection is free and makes no paid model calls. Your AI provider’s charges still apply. The MCP and skill return public research, not messages from the actual founders. Hosting providers may retain request metadata.</p>
       <p className="mt-3 text-xs leading-relaxed text-dim">Your assistant may show one small, clearly labeled sponsored footer per conversation, separate from mentor advice. The host controls display and frequency. Sponsor messages never imply a founder endorsement. <Link href="/advertise" className="underline underline-offset-4 hover:text-muted">About sponsorships ↗</Link></p>

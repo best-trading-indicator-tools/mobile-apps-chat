@@ -290,7 +290,7 @@ export function SettingsDialog() {
               onChange={event => writeSettings({ ...settings, hybridSearch: event.target.checked })}
               className="h-4 w-4 accent-orange-500" />
           </label>
-          <p className="mt-2 text-xs leading-relaxed text-muted">Sauce covers this search. A short excerpt of your current and recent questions goes to OpenAI to find relevant research, even if your replies use another provider. Uploads and your saved app profile are not included. Turn this off to use keyword search only.</p>
+          <p className="mt-2 text-xs leading-relaxed text-muted">Sauce covers this search. A short excerpt of your current and recent questions goes to OpenAI to find relevant research, even if your replies use another provider. Uploads and your saved product profile are not included. Turn this off to use keyword search only.</p>
           <p className="mt-2 text-xs leading-relaxed text-muted">Bot checks and daily counters using hashed identifiers protect the free search allowance. If a limit is reached, chat continues with keyword search.</p>
         </div>
 

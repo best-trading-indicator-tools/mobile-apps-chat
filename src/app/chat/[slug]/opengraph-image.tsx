@@ -23,7 +23,6 @@ export default async function FounderImage({ params }: { params: Promise<{ slug:
   if (!founder) return new Response("Mentor not found", { status: 404 });
   const portrait = await portraitData(founder.avatar);
   const nameSize = founder.name.length > 23 ? 58 : founder.name.length > 17 ? 68 : 82;
-  const institutional = ["apple-reviewer", "adapty", "adapty-subscriptions"].includes(slug);
 
   return new ImageResponse(
     <div style={{ width: "100%", height: "100%", display: "flex", background: "#09090b", color: "#f6f2e9", padding: "54px 62px", fontFamily: "sans-serif" }}>
@@ -38,7 +37,7 @@ export default async function FounderImage({ params }: { params: Promise<{ slug:
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: 12, fontSize: 21, color: "#b4b1ac" }}>
           <div style={{ background: "#ff4427", width: 9, height: 9, borderRadius: 9 }} />
-          {institutional ? "Independent AI guidance for app builders" : "An AI mentor, grounded in their public work"}
+          AI guidance for app &amp; SaaS builders
         </div>
       </div>
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", width: 360, marginLeft: 16 }}>

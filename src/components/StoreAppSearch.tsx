@@ -51,7 +51,7 @@ export function StoreAppSearch({ country, onCountry, listings, disabled, onSelec
       {current?.error && <p className="text-amber-200/80">{current.error} <button type="button" onClick={() => setRetry(value => value + 1)} className="text-sauce underline">Retry</button></p>}
       {!!current?.data?.unavailable.length && <p className="text-amber-200/80">{current.data.unavailable.map(s => stores[s]).join(' and ')} search is unavailable. {current.data.results.length ? 'Other store results are shown.' : 'Try again or paste a store link.'} <button type="button" onClick={() => setRetry(value => value + 1)} className="text-sauce underline">Retry</button></p>}
       {current?.data && !current.data.unavailable.length && !current.data.results.length && <p>No apps found. Try another name, change the search country or paste the store link.</p>}
-      {!!current?.data?.results.length && <p>{current.data.results.length} matches · {quickSelect ? 'Choose one app to use in this brief.' : 'Choose a listing to add to this app profile.'}</p>}
+      {!!current?.data?.results.length && <p>{current.data.results.length} matches · {quickSelect ? 'Choose one app to use in this brief.' : 'Choose a listing to add to this product profile.'}</p>}
     </div>
     {!!current?.data?.results.length && <ul aria-label="Matching apps" className="mt-2 max-h-80 space-y-1 overflow-y-auto rounded-xl border border-line p-1 bg-panel">
       {current.data.results.map(app => {

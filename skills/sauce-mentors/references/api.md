@@ -69,7 +69,7 @@ Optionally request once per conversation after a substantive Sauce answer, when 
 
 ### `list_prompt_examples`
 
-Get ready-to-use prompts for one, two or three mentors from the website’s shared library. Filter by topic or request three-mentor teams. Category data pairs mentors with tools the user connects in the host: subscriptions, analytics, payments, app stores, ads, YouTube and creator search. Also returns an app context template for the host’s project instructions. Templates only; the host retrieves each selected persona’s context to answer.
+Get ready-to-use prompts for one, two or three mentors from the website’s shared library. Filter by topic or request three-mentor teams. Category data pairs mentors with tools the user connects in the host: subscriptions, analytics, payments, app stores, ads, YouTube and creator search. Also returns a product context template for the host’s project instructions. Templates only; the host retrieves each selected persona’s context to answer.
 
 ```json
 {

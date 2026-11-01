@@ -12,7 +12,7 @@ import { FISH_VOICE_INFO as fish } from '@/lib/voice-info';
 
 export const metadata: Metadata = {
   title: 'Voice mode — talk with your AI mentor',
-  description: 'Talk through your app with an AI mentor. Set up Fish Audio with your own API key, understand the current free speech tier, and learn how cloned voices and call privacy work.',
+  description: 'Talk through your app or SaaS with an AI mentor. Set up Fish Audio with your own API key, understand the current free speech tier, and learn how cloned voices and call privacy work.',
   alternates: { canonical: '/voice' },
 };
 
@@ -148,7 +148,7 @@ export default async function VoicePage() {
         <div>
           <h2 id="team-heading" className={sectionHeading}>One question.<br />The right person.</h2>
           <p className="mt-7 max-w-md text-[15px] leading-relaxed text-zinc-400">Choose Invite mentors inside the call to add people at any time, or invite them in your chat first. The host answers first. Follow-ups stay with the current mentor; say another name or select their tile to switch.</p>
-          <p className="mt-4 max-w-md text-sm leading-relaxed text-zinc-500">App context in the call toolbar lets you edit your details, switch apps or clear the selection. Changes apply to your next question. Opening it pauses your microphone and stops the current reply; returning restores your previous mute setting.</p>
+          <p className="mt-4 max-w-md text-sm leading-relaxed text-zinc-500">Product context in the call toolbar lets you edit your details, switch products or clear the selection. Changes apply to your next question. Opening it pauses your microphone and stops the current reply; returning restores your previous mute setting.</p>
         </div>
         <div>
           <div className={`${card} p-2 sm:p-3`}>{exchanges.map(exchange => <div key={exchange.ask} className="p-4 sm:p-5 [&+&]:border-t [&+&]:border-[#1a1a1f]">

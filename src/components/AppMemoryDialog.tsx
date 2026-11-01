@@ -35,7 +35,7 @@ export function AppMemoryDialog() {
   }
   function persist(change: (records: AppMemory[]) => AppMemory[]) {
     const latest = getAppProfiles().getSnapshot().profiles.find(p => p.id === appId);
-    if (!latest) throw new Error('This app was removed. Save an app profile before adding memory.');
+    if (!latest) throw new Error('This product was removed. Save a product profile before adding memory.');
     getAppProfiles().save({ ...latest, memories: cleanAppMemories(change(latest.memories || [])) });
   }
   function save() {
@@ -47,16 +47,16 @@ export function AppMemoryDialog() {
         if (editingVersion && existing?.confirmedAt !== editingVersion) throw new Error('This record changed in another tab. Cancel and reopen it to review the latest version.');
         return [...records.filter(m => m.id !== record.id), record];
       });
-      setDraft(null); setError(''); setNotice('Saved. This app’s mentors will receive it on your next message.');
+      setDraft(null); setError(''); setNotice('Saved. This product’s mentors will receive it on your next message.');
     } catch (e) { setError((e as Error).message); }
   }
   if (!appId) return null;
   return <dialog ref={dialog} aria-labelledby="memory-title" onCancel={e => { e.preventDefault(); setAppId(null); }} onKeyDown={trapDialogFocus}
     className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-3xl border border-line-strong bg-[#111114] p-5 text-text shadow-2xl backdrop:bg-bg sm:p-7">
-    <div className="flex items-start justify-between gap-3"><div><p className="eyebrow text-sauce">{profile?.name || 'App unavailable'}</p><h2 id="memory-title" className="mt-2 text-2xl font-semibold">App memory</h2><p className="mt-2 text-sm leading-relaxed text-muted">Keep track of decisions, tests and what actually happened. You review every record before it is saved.</p></div><button aria-label="Close app memory" onClick={() => setAppId(null)} className="px-2 text-xl text-muted">×</button></div>
+    <div className="flex items-start justify-between gap-3"><div><p className="eyebrow text-sauce">{profile?.name || 'Product unavailable'}</p><h2 id="memory-title" className="mt-2 text-2xl font-semibold">Product memory</h2><p className="mt-2 text-sm leading-relaxed text-muted">Keep track of decisions, tests and what actually happened. You review every record before it is saved.</p></div><button aria-label="Close product memory" onClick={() => setAppId(null)} className="px-2 text-xl text-muted">×</button></div>
     {error && <p role="alert" className="mt-4 text-sm text-red-200">{error}</p>}
     {notice && <p role="status" className="mt-4 text-sm text-emerald-200">{notice}</p>}
-    {!profile ? <p className="mt-5 text-sm text-muted">This app profile is no longer available.</p> : draft ? <form className="mt-6 space-y-4" onSubmit={e => { e.preventDefault(); save(); }}>
+    {!profile ? <p className="mt-5 text-sm text-muted">This product profile is no longer available.</p> : draft ? <form className="mt-6 space-y-4" onSubmit={e => { e.preventDefault(); save(); }}>
       <p className="text-xs font-medium uppercase tracking-widest text-sauce">{editingVersion ? 'Edit' : 'New'} {draft.kind}</p>
       <label className="block text-sm">Title<input autoFocus required className={field} value={draft.title} maxLength={120} onChange={e => update({ title: e.target.value })} placeholder="e.g. Keep the annual plan as the default" /></label>
       <label className="block text-sm">{draft.kind === 'decision' ? 'What did you decide, and why?' : 'What did you try or plan to try?'}<textarea className={field} rows={3} value={draft.detail} maxLength={1200} onChange={e => update({ detail: e.target.value })} placeholder="Include the audience, version and reasoning. Plans are not completed work." /></label>
@@ -78,6 +78,6 @@ export function AppMemoryDialog() {
       <p className="mt-3 text-xs text-dim">{profile.memories?.length || 0} / {MAX_APP_MEMORIES} records</p>
     </>}
     {removed && <p role="status" className="mt-4 text-sm text-muted">Record removed. <button className="text-sauce underline" onClick={() => { try { persist(records => records.some(m => m.id === removed.id) ? records : [...records, removed]); setRemoved(null); } catch (e) { setError((e as Error).message); } }}>Undo</button></p>}
-    <p className="mt-6 text-xs leading-relaxed text-dim">Saved in this browser and shared with all mentors when this app is selected. Existing messages keep their original context. These are your reports, not independently verified results.</p>
+    <p className="mt-6 text-xs leading-relaxed text-dim">Saved in this browser and shared with all mentors when this product is selected. Existing messages keep their original context. These are your reports, not independently verified results.</p>
   </dialog>;
 }

@@ -41,5 +41,5 @@ export function shareLink(slug: string, mode: ModeId | undefined, medium: string
 }
 
 export function sharePostText(name: string, mode: ModeId | undefined): string {
-  return mode === 'roast' ? `${name}'s AI just roasted my app 🌶️` : `Asked ${name}'s AI about my app. The sauce:`;
+  return mode === 'roast' ? `${name}'s AI just roasted my product 🌶️` : `Asked ${name}'s AI about my product. The sauce:`;
 }

@@ -29,16 +29,16 @@ const instrumentSerif = Instrument_Serif({
 export const metadata: Metadata = {
   metadataBase: new URL("https://gimmethesauce.com"),
   title: {
-    default: "GimmeTheSauce — AI mentors for app builders",
+    default: "GimmeTheSauce — AI mentors for app & SaaS builders",
     template: "%s · GimmeTheSauce",
   },
   description:
-    "Describe your app problem. Sauce matches you with AI mentors grounded in founder interviews, public posts and specialist research.",
+    "Describe your product problem. Sauce matches you with AI mentors grounded in founder interviews, public posts and specialist research.",
   openGraph: {
     siteName: "GimmeTheSauce",
-    title: "GimmeTheSauce — AI mentors for app builders",
+    title: "GimmeTheSauce — AI mentors for app & SaaS builders",
     description:
-      "Describe your app problem. Find the right AI mentors, grounded in founder interviews, public posts and specialist research.",
+      "Describe your product problem. Find the right AI mentors, grounded in founder interviews, public posts and specialist research.",
     type: "website",
   },
   twitter: {

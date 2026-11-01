@@ -323,7 +323,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
     async (text: string) => {
       const content = text.trim();
       if ((!content && !images.length && !video) || sendingRef.current || preparingRef.current || transcribing) return;
-      if (appProfileId && !appProfile) { setError("This app profile was removed. Choose another app or No app context before sending."); return; }
+      if (appProfileId && !appProfile) { setError("This product profile was removed. Choose another product or No product context before sending."); return; }
       // A keyless visitor's first message in a new chat is the free roast.
       const freeRoast = !conn && !messages.length && !video && !freeRoastUsed();
       let freeAnswered = false;
@@ -369,7 +369,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
           setMessages([...history, ...queued]); setAudioStatus("");
         }
         if (appProfile) {
-          setAudioStatus("Preparing saved app context…");
+          setAudioStatus("Preparing saved product context…");
           const context = await prepareAppContext(appProfile, history, connection, ctrl.signal);
           history[history.length - 1] = { ...history[history.length - 1], ...context };
           setMessages([...history, ...queued]); setAudioStatus("");
@@ -432,7 +432,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
     try {
       const context = history.at(-1)?.appContext;
       if (context) {
-        setAudioStatus("Preparing saved app context…");
+        setAudioStatus("Preparing saved product context…");
         const prepared = await prepareAppContext(context, history, conn, ctrl.signal);
         history[history.length - 1] = { ...history[history.length - 1], ...prepared };
         setMessages(previous => previous.map((message, i) => i === userIndex ? history[userIndex] : message));
@@ -560,17 +560,17 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             </button>
             <div id="chat-composer-options" className={`${composerExpanded ? 'block' : 'hidden'} max-sm:max-h-[40dvh] max-sm:overflow-y-auto sm:block`}>
             <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
-              <label htmlFor="chat-app-context" className="text-dim">App context</label>
+              <label htmlFor="chat-app-context" className="text-dim">Product context</label>
               <select id="chat-app-context" value={appProfileId || ''} disabled={streaming} onChange={e => {
                 const id = e.target.value || null;
                 try { getAppProfiles().select(id); setAppProfileId(id); setError(null); } catch (err) { setError((err as Error).message); }
               }} className="max-w-56 rounded-lg border border-line bg-bg px-2 py-1.5 text-muted disabled:opacity-40">
-                <option value="">No app context</option>
+                <option value="">No product context</option>
                 {appProfileId && !appProfile && <option value={appProfileId}>Removed profile</option>}
                 {apps.profiles.map(profile => <option key={profile.id} value={profile.id}>{profile.name}</option>)}
               </select>
-              <button disabled={streaming} onClick={() => openAppProfiles({ id: appProfile?.id, quickSelect: !appProfile, onSelect: setAppProfileId })} className="text-sauce disabled:opacity-40">{appProfile ? 'Edit app' : '+ Add app'}</button>
-              {appProfile && <button disabled={streaming} onClick={() => openAppMemory(appProfile.id)} className="text-sauce disabled:opacity-40">App memory{appProfile.memories?.length ? ` (${appProfile.memories.length})` : ''}</button>}
+              <button disabled={streaming} onClick={() => openAppProfiles({ id: appProfile?.id, quickSelect: !appProfile, onSelect: setAppProfileId })} className="text-sauce disabled:opacity-40">{appProfile ? 'Edit product' : '+ Add product'}</button>
+              {appProfile && <button disabled={streaming} onClick={() => openAppMemory(appProfile.id)} className="text-sauce disabled:opacity-40">Product memory{appProfile.memories?.length ? ` (${appProfile.memories.length})` : ''}</button>}
               {appProfile && <span className="text-dim">Shared with all mentors{appProfile.includeScreenshots && appProfile.selectedScreenshots.length > 0 ? ` · ${!conn ? `${appProfile.selectedScreenshots.length} ASO images with a vision model` : supportsImages(conn.provider, conn.model) ? `${appProfile.selectedScreenshots.length} ASO images included` : 'text only with this model'}` : ''}</span>}
             </div>
             {appProfile && <StorePreviewList profile={appProfile} messages={messages} preparedUrl={video?.storePreviewUrl} disabled={streaming || preparing || transcribing || !!video} onReview={addStorePreview} onUpload={() => fileRef.current?.click()} />}
@@ -675,7 +675,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                     ? "Plan your launch video with Matt…"
                     : founder.specialty === "x-growth"
                     ? "Ask Rob about growing on X…"
-                    : `Ask ${founder.name.split(" ")[0]} about your app…`
+                    : `Ask ${founder.name.split(" ")[0]} about your product…`
                 }
                 className="min-w-0 max-h-[200px] flex-1 resize-none bg-panel py-2.5 text-[15px] outline-none placeholder:text-dim"
               />
@@ -823,7 +823,7 @@ function Message({ msg, founder, pending, waiting, onRetry, retryDisabled, app }
             <p className="text-xs text-muted">{msg.video.name} · {msg.video.times.length} sampled frames · {msg.video.transcript ? "speech transcript included" : msg.video.audio?.speech === 'not-detected' ? "no speech detected" : "no transcript"}{msg.video.audio?.listening ? " · listening notes included" : msg.video.audio?.metrics ? " · audio level checks included" : ""}</p>
             {msg.video.audio?.listeningFailed && <p className="mt-1 text-xs text-sauce">Sound review could not finish. Feedback uses available frames, speech text and level checks{msg.video.audio.listening ? ", plus the audio intervals that completed" : ""}.</p>}
           </div> : msg.videoName ? <p className="mb-2 text-xs text-muted">Earlier video: {msg.videoName}. Reattach to include its frames and speech transcript.</p> : null}
-          {msg.appContext && <details className="mb-2 text-xs text-dim"><summary className="cursor-pointer">App context: {msg.appContext.name}</summary><p className="mt-1">{msg.appContext.screenshotNote}</p></details>}
+          {msg.appContext && <details className="mb-2 text-xs text-dim"><summary className="cursor-pointer">Product context: {msg.appContext.name}</summary><p className="mt-1">{msg.appContext.screenshotNote}</p></details>}
           {msg.content}
         </div>
         </div>

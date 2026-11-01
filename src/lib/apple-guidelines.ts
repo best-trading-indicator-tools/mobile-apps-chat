@@ -77,23 +77,23 @@ function appleTopics(founder: Founder, messages: ChatTurn[]) {
   const appVideo = reviewType === "onboarding" || reviewType === "app" || reviewType === "aso";
   const ugc = reviewType === "ugc" || reviewType === "influencer" || (!appVideo && (founder.specialty === "ugc" || /\bugc\b/i.test(said)));
   return {
-    said, ugc, appVideo, platforms: latest?.appContext?.listings.map(l => l.platform) ?? [],
+    said, ugc, appVideo, productType: latest?.appContext?.productType, platforms: latest?.appContext?.listings.map(l => l.platform) ?? [],
     hasApp: !!query.app || /\bapps?\b/i.test(said),
     marketing: !appVideo && (MARKETING_TOPIC.test(said) || ugc || (media && founder.specialty === "launch")),
   };
 }
 
 export function appleRulesApply(founder: Founder, messages: ChatTurn[]): boolean {
-  if (founder.specialty === "app-review" || isAdaptyExpert(founder)) return true;
-  const { said, ugc, platforms, hasApp, appVideo, marketing } = appleTopics(founder, messages);
+  const { said, ugc, platforms, hasApp, appVideo, marketing, productType } = appleTopics(founder, messages);
   if (APPLE_SPECIFIC.test(said)) return true;
   const onApple = platforms.includes("apple");
   // An Android-only listing or a web product is outside Apple's rules unless iOS comes up.
-  if (!onApple && (platforms.length || NOT_AN_APP.test(said))) return false;
+  if (!onApple && (productType === 'saas' || platforms.length || NOT_AN_APP.test(said))) return false;
+  if (founder.specialty === "app-review" || isAdaptyExpert(founder)) return true;
   if (appVideo) return true;
   // UGC is assumed to promote an app; launch videos and ads need a sign that the product is one.
   if (marketing) return onApple || hasApp || ugc;
-  // Sauce is for app makers: paywalls, subscriptions and onboarding default to an app.
+  // Preserve mobile defaults for legacy, unclassified chats; explicit SaaS context was excluded above.
   return APP_TOPIC.test(said) || ((onApple || hasApp) && APP_PRODUCT_TOPIC.test(said));
 }
 

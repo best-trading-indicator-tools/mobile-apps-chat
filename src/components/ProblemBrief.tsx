@@ -29,7 +29,7 @@ export function ProblemBrief({ roster }: { roster: Founder[] }) {
   const analysisAbort = useRef<AbortController | null>(null);
   const resultHeading = useRef<HTMLHeadingElement | null>(null);
   const problemField = useRef<HTMLTextAreaElement | null>(null);
-  const product = inferProblemProduct(problem);
+  const product = inferProblemProduct(problem, app);
   const inputKey = JSON.stringify([problem, app?.id, app?.updatedAt]);
   const route = analysis?.key === inputKey ? analysis.route : null;
   const showingMatch = !!route && !route.clarification;
@@ -81,13 +81,13 @@ export function ProblemBrief({ roster }: { roster: Founder[] }) {
   }
   function openChat() {
     if (!selected.length) { setError('Choose at least one mentor.'); return; }
-    if (selectedAppId && !app) { setError('This app profile was removed. Choose another app or continue without one.'); return; }
+    if (selectedAppId && !app) { setError('This product profile was removed. Choose another product or continue without one.'); return; }
     try {
       const draft = problemBriefDraft(brief, [], app);
       const history = getChatHistory(roster.map(p => p.slug));
       const chat = history.create(selected[0], 'normal', app?.id || null);
       history.update(chat.slug, chat.id, { messages: [], draft, mode: 'normal', appProfileId: app?.id || null, mentorSlugs: selected.slice(1) });
-      history.rename(chat.slug, chat.id, topic?.label || 'My app problem');
+      history.rename(chat.slug, chat.id, topic?.label || 'My product problem');
       router.push(`/chat/${chat.slug}?chat=${chat.id}`);
     } catch (e) { setError((e as Error).message); }
   }
@@ -112,10 +112,10 @@ export function ProblemBrief({ roster }: { roster: Founder[] }) {
         {analysis?.source === 'local' && <p className="mt-3 text-center text-xs text-dim">Suggested from topic matching. <button onClick={() => { editProblem(); openSettings(); }} className="text-muted underline underline-offset-2">Connect AI for a tailored match</button></p>}
         <p className="mt-3 text-center text-[11px] text-dim">Independent AI personas, not the real people.</p>
       </> : <>
-        <h1 className="text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">What’s holding your app back?</h1>
+        <h1 className="text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">What’s holding your app or SaaS back?</h1>
         <p className="mt-2 text-sm leading-relaxed text-muted">Describe the problem. We’ll find the right mentors.</p>
         <form onSubmit={e => { e.preventDefault(); void analyze(); }} className="mt-5 space-y-3 rounded-2xl border border-line bg-[#101014] p-4 sm:p-5">
-          <div><div className="mb-2 flex items-center justify-between"><label htmlFor="brief-app" className="text-xs font-medium">App <span className="font-normal text-dim">(optional)</span></label>{app && <button type="button" className="text-xs text-muted hover:text-sauce" onClick={() => openAppProfiles({ id: app.id, onSelect: id => setAppId(id || '') })}>Edit app</button>}</div><div className="flex items-center gap-3"><select id="brief-app" className={`${field} min-w-0 flex-1`} value={selectedAppId || ''} onChange={e => { setAppId(e.target.value); setError(''); }}><option value="">An idea / no saved app</option>{selectedAppId && !app && <option value={selectedAppId}>Removed profile</option>}{apps.profiles.map(p => <option key={p.id} value={p.id}>{p.name}</option>)}</select><button type="button" className="min-h-11 shrink-0 text-xs text-sauce" onClick={() => openAppProfiles({ quickSelect: true, onSelect: id => setAppId(id || '') })}>+ Add app</button></div></div>
+          <div><div className="mb-2 flex items-center justify-between"><label htmlFor="brief-app" className="text-xs font-medium">Product <span className="font-normal text-dim">(optional)</span></label>{app && <button type="button" className="text-xs text-muted hover:text-sauce" onClick={() => openAppProfiles({ id: app.id, onSelect: id => setAppId(id || '') })}>Edit product</button>}</div><div className="flex items-center gap-3"><select id="brief-app" className={`${field} min-w-0 flex-1`} value={selectedAppId || ''} onChange={e => { setAppId(e.target.value); setError(''); }}><option value="">An idea / no saved product</option>{selectedAppId && !app && <option value={selectedAppId}>Removed profile</option>}{apps.profiles.map(p => <option key={p.id} value={p.id}>{p.name}</option>)}</select><button type="button" className="min-h-11 shrink-0 text-xs text-sauce" onClick={() => openAppProfiles({ quickSelect: true, onSelect: id => setAppId(id || '') })}>+ Add product</button></div></div>
           <ProblemQuestion value={problem} inputRef={problemField} onChange={value => { setProblem(value); setError(''); }} />
           {route?.clarification && <p role="status" className="text-sm leading-relaxed text-sauce">{route.clarification} <span className="text-muted">Add that detail above.</span></p>}
           {error && <div role="alert" className="space-y-2"><p className="text-sm text-red-200">{error}</p>{detectProblemTopics(problem).length > 0 && <button type="button" onClick={quickMatch} className="min-h-10 rounded-lg border border-[#3b3b43] bg-[#24242a] px-3 text-sm text-text">Use a quick match</button>}</div>}

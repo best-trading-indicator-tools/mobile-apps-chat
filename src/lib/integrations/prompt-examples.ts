@@ -43,14 +43,15 @@ export const DATA_SOURCES = [
 export type DataSourceId = typeof DATA_SOURCES[number]['id'];
 
 // Saved once in the host's project or custom instructions so every mentor starts from the user's app.
-export const APP_CONTEXT_TEMPLATE = `My app context for Sauce mentors
-App: [name, platform, what it does in one sentence]
-Audience: [who pays and where they find the app]
+export const APP_CONTEXT_TEMPLATE = `My product context for Sauce mentors
+Product: [name; mobile app, SaaS / web or both; what it does]
+Website or store links: [optional URLs; a link alone is not evidence its contents were read]
+Audience: [who pays and where they find the product]
 Business model: [price, trial length, plans]
-Current numbers: [MRR, trial-to-paid, day 1 and day 7 retention, store conversion]
+Current numbers: [dated MRR, activation, trial-to-paid, churn and relevant web or store conversion]
 Goal this month: [one metric and its target]
 Already tried: [tests and what happened]
-Data tools connected here: [for example RevenueCat, PostHog, Meta Ads, TopYappers]
+Data tools connected here: [for example Stripe, RevenueCat, PostHog, Meta Ads]
 How to use them: when my question depends on numbers, read fresh figures from these tools for a stated period, keep them in this conversation, and send Sauce only a short topic.`;
 
 // One library for the website, MCP and the portable skill. These are user prompts,
@@ -58,11 +59,11 @@ How to use them: when my question depends on numbers, read fresh figures from th
 export const PROMPT_EXAMPLES: PromptExample[] = [
   {
     id: 'find-your-mentors', label: 'Find your mentors', category: 'validate', mentors: [], icon: '✦',
-    text: 'Use Sauce to find three relevant mentors for my app idea. Explain what each perspective adds, then help me decide whose advice I need first. My app, audience and biggest uncertainty: [add context].',
+    text: 'Use Sauce to find three relevant mentors for my app or SaaS idea. Explain what each perspective adds, then help me decide whose advice I need first. My product, audience and biggest uncertainty: [add context].',
   },
   {
     id: 'creator-strategy', label: 'Creator strategy', category: 'launch', mentors: ['julia-pintar', 'marc-louvion'],
-    text: 'Use Sauce to review my creator strategy with Julia Pintar and Marc Louvion. Julia: improve the creator brief and measurement. Marc: challenge whether the offer is clear enough to sell. Give me distinct perspectives, sourced examples and a first test. My app and current plan: [add context].',
+    text: 'Use Sauce to review my creator strategy with Julia Pintar and Marc Louvion. Julia: improve the creator brief and measurement. Marc: challenge whether the offer is clear enough to sell. Give me distinct perspectives, sourced examples and a first test. My product and current plan: [add context].',
   },
   {
     id: 'indie-shark-tank', label: 'Indie Shark Tank', category: 'validate', mentors: ['pieter-levels', 'marc-louvion', 'jacob-rodri'],
@@ -74,7 +75,7 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
   },
   {
     id: 'ugc-growth-team', label: 'Your UGC growth team', category: 'growth', mentors: ['julia-pintar', 'matt-gittleson', 'david-park'],
-    text: 'Use Sauce with three mentors to build my UGC plan. Julia Pintar: creator selection and a clear brief. Matt Gittleson: repeatable demo formats and creator coaching. David Park: positioning and the path from views to paying users. Finish with one coordinated two-week test. My app, audience and budget: [add context].',
+    text: 'Use Sauce with three mentors to build my UGC plan. Julia Pintar: creator selection and a clear brief. Matt Gittleson: repeatable demo formats and creator coaching. David Park: positioning and the path from views to paying users. Finish with one coordinated two-week test. My product, audience and budget: [add context].',
   },
   {
     id: 'retention-rescue', label: 'Retention rescue', category: 'retention', mentors: ['jesse-venticinque', 'guillem-ros', 'matt-moss'],
@@ -86,7 +87,7 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
   },
   {
     id: 'launch-team', label: 'Your launch team', category: 'launch', mentors: ['matt-epstein', 'david-attias', 'sarah-perl'],
-    text: 'Build my launch with three Sauce mentors. Matt Epstein: the story and video structure. David Attias: a product demo people understand with the sound off. Sarah Perl: the audience need and emotional value. Turn their distinct perspectives into a launch concept, three hooks and a shot list. My app: [add context].',
+    text: 'Build my launch with three Sauce mentors. Matt Epstein: the story and video structure. David Attias: a product demo people understand with the sound off. Sarah Perl: the audience need and emotional value. Turn their distinct perspectives into a launch concept, three hooks and a shot list. My app or SaaS: [add context].',
   },
   {
     id: 'idea-face-off', label: 'Which idea earns a build?', category: 'validate', mentors: ['jacob-rodri', 'blake-anderson'],
@@ -102,7 +103,7 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
   },
   {
     id: 'demo-hooks', label: 'Make the demo click', category: 'launch', mentors: ['david-attias'],
-    text: 'Use Sauce with David Attias to find the one feature people will understand immediately and want to try themselves. Give me six distinct demo hooks, what the viewer sees in the first three seconds and the product action that proves each hook. My app and available features: [add context].',
+    text: 'Use Sauce with David Attias to find the one feature people will understand immediately and want to try themselves. Give me six distinct demo hooks, what the viewer sees in the first three seconds and the product action that proves each hook. My product and available features: [add context].',
   },
   {
     id: 'launch-script-roast', label: 'Roast my launch script', category: 'launch', mentors: ['matt-epstein'],
@@ -170,7 +171,7 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
   },
   {
     id: 'youtube-demand-data', label: 'What YouTube comments ask for', category: 'data', mentors: ['jacob-rodri', 'sarah-perl', 'marc-louvion'], sources: ['youtube'],
-    text: 'Use the YouTube Data API to find the 15 most-viewed videos from the past year about the problem my app solves, with views, publish dates and the top 50 comments on each. Keep them in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Jacob Rodri: the unmet demand that keeps coming up. Sarah Perl: the audience’s own words and the feeling behind them. Marc Louvion: an offer and headline that answer it. Quote the comments behind each point, then propose one cheap test. The problem and my app: [add context].',
+    text: 'Use the YouTube Data API to find the 15 most-viewed videos from the past year about the problem my product solves, with views, publish dates and the top 50 comments on each. Keep them in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Jacob Rodri: the unmet demand that keeps coming up. Sarah Perl: the audience’s own words and the feeling behind them. Marc Louvion: an offer and headline that answer it. Quote the comments behind each point, then propose one cheap test. The problem and my product: [add context].',
   },
   {
     id: 'spark-ads-data', label: 'Organic winners into Spark Ads', category: 'data', mentors: ['mau-baron', 'lino-leighton', 'matt-gittleson'], sources: ['tiktok-ads'],
@@ -178,7 +179,7 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
   },
   {
     id: 'creator-shortlist-data', label: 'A creator shortlist from real numbers', category: 'data', mentors: ['alex-slater', 'julia-pintar', 'connor-mclaren'], sources: ['creators'],
-    text: 'Search TopYappers or Influencers Club for 40 TikTok and Instagram creators in my niche: followers, average views, engagement rate, country, language and past sponsored posts. Keep the shortlist in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Alex Slater: which ten to test first and how to compare them. Julia Pintar: red flags in the numbers and a brief that fits these creators. Connor McLaren: the first message and the deal to offer. Finish with a test budget per creator and the result that earns a second video. My app, audience and budget: [add context].',
+    text: 'Search TopYappers or Influencers Club for 40 TikTok and Instagram creators in my niche: followers, average views, engagement rate, country, language and past sponsored posts. Keep the shortlist in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Alex Slater: which ten to test first and how to compare them. Julia Pintar: red flags in the numbers and a brief that fits these creators. Connor McLaren: the first message and the deal to offer. Finish with a test budget per creator and the result that earns a second video. My product, audience and budget: [add context].',
   },
   {
     id: 'ads-payback-data', label: 'Can your paywall pay for ads?', category: 'data', mentors: ['alex-vech', 'jake-mor', 'vahe-baghdasaryan'], sources: ['meta-ads', 'subscriptions'],

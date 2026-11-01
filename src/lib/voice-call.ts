@@ -334,7 +334,7 @@ export class MentorCall {
         if (!complete) break;
       }
     } catch (error) {
-      if (!this.ended && epoch === this.epoch && !controller.signal.aborted) this.options.onError(error instanceof Error ? error.message : 'App context could not be prepared. Try again.');
+      if (!this.ended && epoch === this.epoch && !controller.signal.aborted) this.options.onError(error instanceof Error ? error.message : 'Product context could not be prepared. Try again.');
     } finally {
       controller.abort();
       if (!this.ended && epoch === this.epoch) { this.streaming?.speaking(false); this.controller = undefined; this.options.onSpeaker?.(null); this.state('listening'); }

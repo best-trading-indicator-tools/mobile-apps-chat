@@ -8,11 +8,12 @@ import { dismissWelcome, needsWelcome, openWelcome } from "./onboarding-store";
 import { PROVIDERS, PROVIDER_ORDER, type ProviderId } from "@/lib/provider-catalog";
 import { trapDialogFocus } from "./dialog-focus";
 import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
+import { openAppProfiles } from "./app-profile-store";
 import { SauceLogo } from "./SauceLogo";
 import { FISH_VOICE_INFO as fish } from '@/lib/voice-info';
 
 const GOALS = [
-  { title: "Launch & grow", description: "Ideas, first customers and better products.", persona: "Marc Louvion", slug: "marc-louvion", icon: "↗", prompt: "How would you find the first 10 customers for my app?" },
+  { title: "Launch & grow", description: "Ideas, first customers and better products.", persona: "Marc Louvion", slug: "marc-louvion", icon: "↗", prompt: "How would you find the first 10 customers for my product?" },
   { title: "Roast a paywall", description: "Paywall pictures, onboarding screenshots or a sequence video: find what to test.", persona: "Adapty Paywall Roaster", slug: "adapty", icon: "✦", prompt: "Here’s my paywall. What should I change or test first?" },
   { title: "Check App Store review risks", description: "Apple’s guidelines, specific risks and what to fix before submitting.", persona: "Apple App Review", slug: "apple-reviewer", icon: "✓", prompt: "Check my app’s onboarding and paywall against Apple’s guidelines." },
   { title: "Review a UGC video", description: "Hook, script, lighting and framing: what to keep or change.", persona: "Julia Pintar", slug: "julia-pintar", icon: "▷", prompt: "Review my UGC video: what should I keep or change, and why?" },
@@ -103,10 +104,16 @@ export function WelcomeTour() {
         {step === 0 ? <>Your indie-hacker <span className="font-serif font-normal italic sauce-text">Shark Tank.</span></> : step === 1 ? <>Show it. Get <span className="font-serif font-normal italic sauce-text">feedback.</span></> : step === 2 ? <>Your favorite AI. Same <span className="font-serif font-normal italic sauce-text">sauce.</span></> : step === 3 ? <>Talk it <span className="font-serif font-normal italic">through.</span></> : <>Your data, <span className="font-serif font-normal italic sauce-text">explained.</span></>}
       </h2>
       <p id="welcome-description" className="mt-3 text-sm leading-relaxed text-muted">
-        {step === 0 ? "Bring a cohort of AI founder personas into one chat to brainstorm, challenge ideas and give feedback grounded in their documented experiences." : step === 1 ? "Upload images or videos to any persona. Pick an example below to see what you can ask about — or just chat without uploading anything." : step === 2 ? "Connect Sauce to the assistant you already use with MCP or a skill, or chat here with your own provider API key." : step === 3 ? "Call an AI mentor or your invited team. One mentor answers by default; say a name to switch or ask everyone. Interrupt, switch languages and keep the transcript." : "The Sauce website saves your workspace in this browser. MCP and the skill bring public mentor research into your own assistant; its usage and data policies apply."}
+        {step === 0 ? "Build and grow your mobile app or SaaS. Bring AI founder personas into one chat to brainstorm, challenge ideas and give feedback grounded in their documented experiences." : step === 1 ? "Upload images or videos to any persona. Pick an example below to see what you can ask about — or just chat without uploading anything." : step === 2 ? "Connect Sauce to the assistant you already use with MCP or a skill, or chat here with your own provider API key." : step === 3 ? "Call an AI mentor or your invited team. One mentor answers by default; say a name to switch or ask everyone. Interrupt, switch languages and keep the transcript." : "The Sauce website saves your workspace in this browser. MCP and the skill bring public mentor research into your own assistant; its usage and data policies apply."}
       </p>
 
       {step === 0 && <>
+        <div className="mt-5 rounded-2xl border border-sauce bg-panel p-4">
+          <p className="text-sm font-medium">What are you building?</p>
+          <p className="mt-2 text-xs leading-relaxed text-muted">Add your mobile app, SaaS or idea so mentors can tailor their advice. Save a description, audience and goals, plus an optional website or mobile store listing.</p>
+          <button onClick={() => { finish(); openAppProfiles({ quickSelect: true, onSelect: () => router.push('/start') }); }} className="mt-3 inline-flex min-h-11 items-center rounded-xl sauce-bg px-4 py-2 text-sm font-semibold text-white">Add my app or SaaS →</button>
+          <p className="mt-2 text-xs text-dim">Optional. You can also add it later from My products in any chat.</p>
+        </div>
         <div className="mt-5 rounded-2xl border border-line bg-panel p-4 text-xs leading-relaxed text-muted">
           <p><span className="font-medium text-text">One question. Several perspectives.</span> Type <span className="text-text">@</span> or choose <span className="text-text">Invite mentors</span> to bring several mentors into the conversation. Start with three, then add more when you want a broader take. Each speaks from their own research; you decide what to try.</p>
           <button onClick={() => { finish(); router.push('/connect'); }} className="mt-3 text-left font-medium text-sauce underline underline-offset-4">Already use an AI assistant? Get the MCP or skill →</button>
@@ -139,7 +146,7 @@ export function WelcomeTour() {
           <p className="mt-1 text-text">“{upload.prompt}”</p>
         </div>
         <p className="mt-4 text-xs leading-relaxed text-muted">The asset sets the review focus. Your persona brings their area of expertise; your chat mode sets the tone. Choose Normal for constructive notes or Roast for a sharper take. Either way: <span className="text-text">what to keep, what to change and why.</span></p>
-        <p className="mt-3 text-xs leading-relaxed text-muted">For onboarding, upload screenshots in the order users see them or a screen recording of the sequence. Show the first screen through to the paywall to get feedback on the flow, copy, friction and permission timing.</p>
+        <p className="mt-3 text-xs leading-relaxed text-muted">For onboarding, upload screenshots in the order users see them or a screen recording of the sequence. Show the first screen through activation, checkout or the paywall to get feedback on the flow, copy, friction and permission timing.</p>
         <p className="mt-3 text-[11px] leading-relaxed text-dim">Multiple pictures and 1 video per message (5 minutes / 250 MB). Pictures are resized to fit. Speech is detected and transcribed automatically when present. OpenAI and Gemini add sound and voice feedback when you send; other providers receive local level checks. Video visuals use sampled frames, so brief actions may be missed. A vision-capable model is required.</p>
       </>}
 
@@ -195,7 +202,7 @@ export function WelcomeTour() {
         <div className="mt-5 rounded-2xl border border-line bg-panel p-4">
           <p className="text-xs font-semibold">Saved here, on this browser</p>
           <dl className="mt-3 space-y-3 text-xs leading-relaxed text-muted">
-            <div><dt className="inline font-medium text-text">App profiles. </dt><dd className="inline">Import App Store or Google Play links in My apps. Save listing details and your own notes once, then select the app in any persona chat. Selected context is shared with your AI provider.</dd></div>
+            <div><dt className="inline font-medium text-text">Product profiles. </dt><dd className="inline">Choose Mobile app, SaaS / web or Mobile + web in My products. Save your description, website, audience and goals, or import a mobile store listing. Select that product in any mentor chat. Selected context is shared with your AI provider.</dd></div>
             <div><dt className="inline font-medium text-text">Chats & drafts. </dt><dd className="inline">Saved locally, grouped by persona. No account or cloud sync. Clearing browser data removes them.</dd></div>
             <div><dt className="inline font-medium text-text">Web research. </dt><dd className="inline">Auto lookup can check unfamiliar products and current information. One source brief is shared with all invited mentors and saved with your chat. Choose Auto, Always or Off. Search uses a connected OpenAI, Claude or Grok key, with additional provider charges; relevant question text goes to that provider and its search service.</dd></div>
             <div><dt className="inline font-medium text-text">Your API key. </dt><dd className="inline">Saved in this browser, so you stay connected. Remove it in Settings, especially on a shared computer.</dd></div>
@@ -209,7 +216,7 @@ export function WelcomeTour() {
             <span className="flex-1 rounded-lg bg-panel px-2 py-2 text-center">Your browser</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-panel px-2 py-2 text-center">Sauce server</span><span aria-hidden="true" className="text-sauce">→</span><span className="flex-1 rounded-lg bg-sauce-soft px-2 py-2 text-center text-sauce">{info.label}</span>
           </div>
           <p className="mt-3 text-xs leading-relaxed text-muted">Your key and selected conversation context pass through Sauce’s server over HTTPS to your provider, including supplied pictures, video frames, transcripts and derived audio for OpenAI/Gemini sound reviews. The application does not save keys or chat contents on the server; provider SDK request logging is disabled. This still requires trusting Sauce and its hosting infrastructure.</p>
-          <p className="mt-2 text-xs leading-relaxed text-muted">Knowledge search can send a short excerpt of your current and recent questions to OpenAI to match mentor research. Sauce pays for that search. Uploads and saved app profiles are excluded. You can switch to keyword-only search in Settings.</p>
+          <p className="mt-2 text-xs leading-relaxed text-muted">Knowledge search can send a short excerpt of your current and recent questions to OpenAI to match mentor research. Sauce pays for that search. Uploads and saved product profiles are excluded. You can switch to keyword-only search in Settings.</p>
         </div>
         <details className="mt-4 text-[11px] leading-relaxed text-muted">
           <summary className="cursor-pointer rounded-lg py-1 text-text">More about privacy & voice</summary>

@@ -64,6 +64,14 @@ test('actual AI routing endpoint bounds input, forwards selected app context, an
     assert.equal(supplied.storeListings[0].storefrontCountry, 'us');
     assert.match(payload, /Infer the intended audience/);
     assert.match(payload, /storefront, not proof of a target market/);
+    const saas = { ...profile, productType: 'saas', website: 'https://example.com/', description: 'Scheduling for freelance designers', listings: [] };
+    assert.equal((await POST(request({ product: 'saas', app: saas }))).status, 200);
+    const product = JSON.parse(JSON.parse(payload).messages.at(-1).content).app;
+    assert.equal(product.productType, 'saas');
+    assert.equal(product.website, saas.website);
+    assert.equal(product.description, saas.description);
+    assert.deepEqual(product.storeListings, []);
+
   } finally { globalThis.fetch = original; }
 });
 test('listing audience context reaches chat and source lookup without overwriting owner refinements', () => {
