@@ -19,15 +19,17 @@ export async function syncStripeReporting() {
   const [products, active] = await Promise.all([allStripe<Product>(api, '/products'), activeSponsorAds(api, config)]);
   const activeIds = new Set(active.map(ad => ad.campaignId));
   const accounts = new Map<string, string>();
+  let importedCampaigns = 0;
   for (const p of products) {
     const m = p.metadata;
     if (!p.livemode || m.sauce_program !== SPONSOR_PROGRAM || !m.sauce_customer || !m.sauce_url || !m.sauce_brand) continue;
     const ad: SponsorAd = { id: advertiserIdentity(m.sauce_url), campaignId: p.id, brand: m.sauce_brand, headline: m.sauce_headline || '', description: m.sauce_copy || '', url: m.sauce_url };
     const account = await registerAd(ad, m.sauce_customer, activeIds.has(p.id) ? 'active' : m.sauce_approved === 'yes' ? 'paused' : 'pending');
     accounts.set(m.sauce_customer, account.id);
+    importedCampaigns++;
   }
   for (const [customer, account] of accounts) await syncCustomerInvoices(customer, account);
-  return { accounts: accounts.size, campaigns: products.filter(p => p.metadata?.sauce_program === SPONSOR_PROGRAM).length };
+  return { accounts: accounts.size, campaigns: importedCampaigns };
 }
 export async function syncCustomerInvoices(customer: string, account: string) {
   const config = billingConfig();
