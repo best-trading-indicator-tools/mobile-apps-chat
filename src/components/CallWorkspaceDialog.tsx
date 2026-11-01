@@ -58,7 +58,7 @@ export function CallWorkspaceDialog({ initialTab, founder, people, roster, appPr
       </div>}
       <p className="text-xs leading-relaxed text-zinc-400">Saved changes apply to your next question and all mentors. Earlier messages keep their original product context and remain in the transcript.</p>
     </div> : <div className="mt-6">
-      <p className="text-xs leading-relaxed text-zinc-400">One mentor answers by default. Say an invited mentor’s name or choose their portrait to switch. Select Whole team to keep hearing everyone in turn on each question.</p>
+      <p className="text-xs leading-relaxed text-zinc-400">One mentor answers by default. Say one or more invited mentors’ names to hear only them, in that order, even with Whole team selected. Choose a portrait to switch, or Whole team to hear everyone on questions without names.</p>
       <ul aria-label="Mentors in this call" className="mt-4 space-y-2">{people.map(person => <li key={person.slug} className="flex items-center gap-3 rounded-xl border border-[#29292e] bg-[#19191c] px-3 py-2.5">
         <Avatar src={person.avatar} name={person.name} size={34} eager />
         <div className="min-w-0 flex-1"><p className="truncate text-sm">{person.name}</p><p className="mt-0.5 text-[11px] text-zinc-500">{mentorVoiceFor(person.slug, settings.mentorVoices)?.kind === 'generic' ? 'Generic AI voice' : 'Voice ready'}</p></div>

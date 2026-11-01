@@ -499,6 +499,47 @@ test('interrupting a team round cancels later mentors and records only the inter
   } finally { session.stop(); globalThis.fetch = original; env.restore(); }
 });
 
+for (const fast of [false, true]) {
+  test(`${fast ? 'Fast' : 'Local'} calls speak only the addressed mentors in name order and retain Whole team for the next question`, async () => {
+    const env = environment(), original = globalThis.fetch;
+    const slugs = ['alex-slater', 'marc-louvion', 'julia-pintar'];
+    const requests: { slug: string; messages: HistoryMessage[] }[] = [], httpVoices: string[] = [];
+    let interruptNext = false, history: HistoryMessage[] = [], consumed = 0;
+    globalThis.fetch = async (input, init) => {
+      const body = JSON.parse(String(init?.body));
+      if (String(input) === '/api/chat') {
+        requests.push(body);
+        return new Response([{ type: 'delta', text: 'Try one small experiment.' }, { type: 'done' }].map(e => JSON.stringify(e) + '\n').join(''));
+      }
+      if (String(input) === '/api/voice/speak') { httpVoices.push(body.voice.id); return new Response(new Uint8Array(480)); }
+      throw new Error('Unexpected request');
+    };
+    const session = groupCall({ founder: getFounder('alex-slater')!, participants: slugs.slice(1).map(slug => getFounder(slug)!),
+      settings: { provider: 'openai', keys: { openai: 'test' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'test', callTranscription: fast ? 'fish' : 'local', hybridSearch: false },
+      onMessages: next => { history = next; }, onRecipientUsed: () => consumed++,
+      onState: state => { if (state === 'speaking' && interruptNext) { interruptNext = false; queueMicrotask(() => session.interrupt()); } },
+    });
+    try {
+      await session.start(); session.setRecipient('team');
+      await session.send('Hey Marc, what do you think of this?');
+      assert.deepEqual(requests.map(r => r.slug), ['marc-louvion']);
+      await session.send('Hey Marc and Alex, what do you think of this?');
+      assert.deepEqual(requests.slice(1).map(r => r.slug), ['marc-louvion', 'alex-slater']);
+      assert.equal(requests[2].messages.at(-1)?.personaSlug, 'marc-louvion');
+      const voices = fast ? env.sockets.filter(s => s.mode === 'tts').map(s => (s.sent[0].voice as { id: string }).id) : httpVoices;
+      assert.deepEqual(voices, ['marc-louvion', 'marc-louvion', 'alex-slater']);
+      await session.send('And what should I do next?');
+      assert.deepEqual(requests.slice(3).map(r => r.slug), slugs);
+      assert.equal(consumed, 0);
+      interruptNext = true;
+      await session.send('Hey Marc and Alex, what about pricing?');
+      assert.deepEqual(requests.slice(6).map(r => r.slug), ['marc-louvion'], 'Interruption cancels the second named speaker');
+      assert.equal(history.at(-1)?.replyStatus, 'stopped');
+      assert.equal(history.at(-1)?.personaSlug, 'marc-louvion');
+    } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+  });
+}
+
 test('Fast group calls share one ASR connection and open one correctly selected TTS stream per mentor', async () => {
   const env = environment(), original = globalThis.fetch;
   const slugs: string[] = [];
