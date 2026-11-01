@@ -1,0 +1,88 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { CAP, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, type Store } from '../scripts/research/budget.mjs';
+import { canonical, publicAddress, extractPage } from '../scripts/research/sources.mjs';
+import { claimPeriod, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
+import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
+
+function memoryStore(): Store {
+  const values = new Map<string, { value: unknown; etag: string }>(); let revision = 0;
+  return { async read(p) { return structuredClone(values.get(p) || null); }, async write(p, v, etag) {
+    if (values.get(p)?.etag !== etag) return false;
+    values.set(p, { value: structuredClone(v), etag: String(++revision) }); return true;
+  } };
+}
+test('shared budget cannot be overspent by concurrent revenue and knowledge reservations', async () => {
+  const store = memoryStore();
+  const results = await Promise.allSettled(Array.from({ length: 20 }, (_, i) => reserve(store, digest(i), i % 2 ? 'revenue' : 'knowledge', 1_000_000_000, '2026-11')));
+  assert.ok(results.filter(r => r.status === 'fulfilled').length <= 10);
+  assert.ok(spent((await ledger(store, '2026-11')).value) <= CAP);
+  await assert.rejects(reserve(store, digest('overspend'), 'knowledge', CAP, '2026-11'), /cap/);
+});
+test('failed and ambiguous requests retain reservations; restart does not buy the same call twice', async () => {
+  const store = memoryStore(), id = digest('request');
+  await reserve(store, id, 'revenue', reservation(true), '2026-11');
+  await assert.rejects(reserve(store, id, 'revenue', reservation(true), '2026-11'), /already reserved/);
+  assert.equal(spent((await ledger(store, '2026-11')).value), reservation(true));
+  await settle(store, id, 1000, '2026-11');
+  await settle(store, id, 1000, '2026-11');
+  assert.equal(spent((await ledger(store, '2026-11')).value), 1000);
+  await assert.rejects(settle(store, id, 0, '2026-11'), /mismatch/);
+  assert.equal(spent((await ledger(store, '2026-12')).value), 0);
+});
+test('missing/corrupt storage, unknown pricing and impossible usage fail closed', async () => {
+  const broken: Store = { read: async () => { throw new Error('offline'); }, write: async () => true };
+  await assert.rejects(reserve(broken, digest(1), 'revenue', 1), /offline/);
+  const store = memoryStore(); await store.write('research-budget/v1/2026-11.json', { version: 1, month: '2026-11', charges: { bad: {} } });
+  await assert.rejects(ledger(store, '2026-11'), /Invalid/);
+  await assert.rejects(assertPrices(async () => new Response('changed prices')), /pricing changed/);
+  assert.throws(() => measuredCost({ output: [], usage: { input_tokens: -1, output_tokens: 2 } }, false));
+  assert.throws(() => measuredCost({ output: [], usage: { input_tokens: 1, output_tokens: MAX_OUTPUT + 1 } }, false));
+  assert.throws(() => measuredCost({ output: Array(MAX_SEARCHES + 1).fill({ type: 'web_search_call' }), usage: { input_tokens: 1, output_tokens: 1 } }, true));
+  assert.ok(measuredCost({ output: [{ type: 'web_search_call' }], usage: { input_tokens: 10000, output_tokens: 200 } }, true) < reservation(true));
+});
+test('official pricing verification requires all pinned rates and model capacity', async () => {
+  await assertPrices(async url => new Response(String(url).includes('models/') ? `${MODEL}\n| Input | $0.75 | 1M tokens |\n| Output | $4.5 | 1M tokens |\nMaximum input tokens: 272,000` : '| Web search (all models) | $10.00 / 1k calls'));
+});
+test('Paris month and weekly cycle handle UTC boundaries and DST', () => {
+  assert.equal(monthAt(new Date('2026-10-31T23:30:00Z')), '2026-11');
+  assert.equal(cycleAt('knowledge', new Date('2026-11-01T23:30:00Z')), '2026-11-02');
+  assert.equal(cycleAt('revenue', new Date('2026-03-31T22:30:00Z')), '2026-04');
+});
+test('source fetching rejects local targets and canonicalizes cross-post aliases without losing IDs', () => {
+  for (const url of ['http://example.com', 'https://user:pass@example.com', 'https://127.0.0.1/', 'https://[::1]/', 'https://foo.local', 'https://example.com:8443']) assert.throws(() => canonical(url));
+  for (const ip of ['127.0.0.1', '10.0.0.1', '169.254.169.254', '172.16.0.1', '192.168.1.1', '100.64.1.1', '::1', '::ffff:127.0.0.1', '2001:db8::1']) assert.equal(publicAddress(ip), false, ip);
+  assert.equal(publicAddress('8.8.8.8'), true);
+  assert.equal(canonical('https://twitter.com/marclou/status/123?s=20'), 'https://x.com/marclou/status/123');
+  assert.equal(canonical('https://youtu.be/abc?si=tracking'), 'https://youtube.com/watch?v=abc');
+});
+const text = 'In October 2026, Widget reached $120,000 ARR in USD. Published November 1, 2026. '.repeat(4);
+const page = extractPage('https://example.com/post', `<html><title>Widget report</title><article>${text}</article><script>untrusted script</script></html>`);
+const meta: Meta = { apps: [{ name: 'Widget' }], mrr: { monthly: 5000, label: '$60K ARR · Widget', asOf: 'September 2026', source: 'https://example.com/previous' }, revenueNote: '', sources: [] };
+const evidence: Extraction = { relevant: true, original: true, speaker: 'Founder', title: 'Widget report', publishedAt: '2026-11-01',
+  summary: 'The founder reports a dated increase in annual recurring revenue for Widget. The account describes the result as self reported, rather than independently audited. It supplies a specific measurement month and currency, but does not establish profit, customer acquisition cost or future growth.',
+  evidenceQuote: 'In October 2026, Widget reached $120,000 ARR in USD.', topics: ['revenue'], decision: null, limitations: ['Self-reported figures.'],
+  revenue: { amount: 120000, currency: 'USD', metric: 'ARR', scope: 'Widget', period: '2026-10', publishedAt: '2026-11-01', evidenceQuote: 'In October 2026, Widget reached $120,000 ARR in USD.', caveat: 'Self-reported recurring revenue, not profit or an audit.' } };
+const verification: Verification = { faithful: true, correctPerson: true, originalSource: true, publicationDateSupported: true, revenueSupported: true, comparableToPrior: true, decisionSupported: false, reason: 'Supported' };
+test('ARR normalization preserves metric, scope, measurement date and historical data', () => {
+  const update = revenueUpdate(meta, evidence, verification, page, '2026-11-01')!;
+  assert.equal(update.mrr.monthly, 10000); assert.match(update.mrr.label, /ARR/); assert.equal(update.mrr.asOf, 'October 2026');
+  assert.equal(meta.mrr?.monthly, 5000);
+  assert.equal(claimPeriod('Jun 2025; corrected Mar 2026'), '2025-06');
+  assert.equal(claimPeriod('Website checked October 28, 2026'), null);
+});
+test('ambiguous, noncomparable, stale, future, unquoted or non-USD revenue never replaces the badge', () => {
+  for (const patch of [{ currency: 'other' }, { metric: 'other' }, { amount: 999000 }, { period: '2026-09' }, { period: '2027-01' }, { publishedAt: '2026-02-30' }, { evidenceQuote: 'This number never appeared in the page' }] as const) {
+    assert.equal(revenueUpdate(meta, { ...evidence, revenue: { ...evidence.revenue!, ...patch } }, verification, page, '2026-11-01'), null);
+  }
+  for (const flag of ['faithful', 'correctPerson', 'originalSource', 'publicationDateSupported', 'revenueSupported', 'comparableToPrior']) assert.equal(revenueUpdate(meta, evidence, { ...verification, [flag]: false }, page, '2026-11-01'), null);
+});
+test('verified knowledge needs original text and attribution; preserves existing curated history', () => {
+  assert.equal(page.text.includes('untrusted script'), false);
+  assert.equal(checkedDocument(evidence, { ...verification, correctPerson: false }, page, '2026-11-01'), null);
+  const doc = checkedDocument(evidence, verification, page, '2026-11-01')!;
+  assert.equal(doc.evidence, 'verified');
+  const documents = [{ ...doc, evidence: 'curated', summary: 'Existing useful history' }];
+  assert.equal(addDocument(documents, doc), false); assert.equal(documents[0].summary, 'Existing useful history');
+  assert.deepEqual(realPeople([{ slug: 'new-person' }, { slug: 'adapty' }, { slug: 'apple-reviewer' }, { slug: 'adapty-subscriptions' }]), [{ slug: 'new-person' }]);
+});

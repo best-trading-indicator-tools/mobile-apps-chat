@@ -1,0 +1,170 @@
+import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { z } from 'zod';
+import { blobStore, assertPrices, ledger, spent, CAP, digest, type Store } from './research/budget.mjs';
+import { canonical, fetchPage, type Page } from './research/sources.mjs';
+import { discoverySchema, extractionSchema, verificationSchema, realPeople, checkedDocument, revenueUpdate, claimPeriod, type Document, type Meta, type Extraction } from './research/evidence.mjs';
+import { createResearchClient } from './research/provider.mjs';
+
+const root = fileURLToPath(new URL('..', import.meta.url));
+const json = async <T,>(path: string) => JSON.parse(await readFile(resolve(root, path), 'utf8')) as T;
+const save = (path: string, value: unknown) => writeFile(resolve(root, path), JSON.stringify(value, null, 2) + '\n');
+type Person = { slug: string; name: string; handle?: string; headline?: string; kind?: string };
+type Proposal = { document: Document; revenue: ReturnType<typeof revenueUpdate>; decision: Extraction['decision']; beforeMetaHash: string };
+type Check = { url: string; outcome: string; hash?: string; reason?: string };
+type PersonResult = { slug: string; checkedAt: string; priorClaim: Meta['mrr']; discovered: string[]; checks: Check[]; gaps: string[]; proposals: Proposal[] };
+type State = { version: 1; people: Record<string, PersonResult> };
+export function cycleAt(mode: string, date = new Date()) {
+  const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(date);
+  if (mode === 'revenue') return day.slice(0, 7);
+  const d = new Date(`${day}T12:00:00Z`); d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7);
+  return d.toISOString().slice(0, 10);
+}
+async function writeState(store: Store, path: string, value: unknown) {
+  const current = await store.read(path);
+  if (!await store.write(path, value, current?.etag)) throw new Error('Concurrent research state change; rerun after the other job completes');
+}
+function safeUrl(url: string) { try { return canonical(url); } catch { return null; } }
+export function addDocument(documents: Document[], doc: Document) {
+  const existing = documents.find(d => safeUrl(d.url) === doc.url);
+  // Do not replace useful, manually curated history or create cross-post clones.
+  if (existing && ['verified', 'curated'].includes(existing.evidence)) return false;
+  if (documents.some(d => d.summary && digest(d.summary) === digest(doc.summary))) return false;
+  if (existing) { doc.id = existing.id; Object.assign(existing, doc); } else documents.push(doc);
+  return true;
+}
+async function apply(person: Person, result: PersonResult, mode: string, today: string) {
+  const dir = `content/founders/${person.slug}`, meta = await json<Meta>(`${dir}/meta.json`);
+  const library = await json<{ version: 1; documents: Document[] }>(`${dir}/library.json`);
+  const originalHash = digest(meta); let changed = false;
+  const newEvidence: { sourceId: string; sourceUrl: string; checkedAt: string; verification: string }[] = [];
+  for (const p of result.proposals) {
+    if (p.beforeMetaHash !== originalHash) { result.gaps.push('Founder metadata changed after research; cached proposal held for review.'); continue; }
+    if (mode === 'revenue' && p.revenue && (!meta.mrr || (claimPeriod(p.revenue.mrr.asOf) || '') > (claimPeriod(meta.mrr.asOf) || ''))) {
+      Object.assign(meta, p.revenue); changed = true;
+      const personaPath = resolve(root, `${dir}/persona.md`);
+      const persona = (await readFile(personaPath, 'utf8')).replace(/<!-- automated-revenue:start -->[\s\S]*?<!-- automated-revenue:end -->\n*/g, '');
+      const update = `<!-- automated-revenue:start -->\nLatest supported public revenue claim: ${meta.mrr!.label}, measured ${meta.mrr!.asOf}. ${meta.revenueNote}\nSource: ${meta.mrr!.source}\nUse this dated update for the current figure; older revenue statements below remain historical.\n<!-- automated-revenue:end -->\n\n`;
+      const firstLine = persona.indexOf('\n');
+      await writeFile(personaPath, firstLine === -1 ? update + persona : persona.slice(0, firstLine + 1) + '\n' + update + persona.slice(firstLine + 1));
+    }
+    if (addDocument(library.documents, p.document)) {
+      changed = true;
+      if (!meta.sources.some(s => safeUrl(s.url) === p.document.url)) meta.sources.push({ title: p.document.title, url: p.document.url, type: p.document.type });
+      newEvidence.push({ sourceId: p.document.id, sourceUrl: p.document.url, checkedAt: today, verification: 'Automated original-text extraction plus separate evidence check; no human or generated-answer review.' });
+    }
+  }
+  if (changed) {
+    await save(`${dir}/meta.json`, meta); await save(`${dir}/library.json`, library);
+    const baseline = await json<{ entries: { slug: string; supplementalEvidence?: unknown[] }[] }>('content/research/mentor-quality-baseline.json');
+    const entry = baseline.entries.find(e => e.slug === person.slug);
+    if (!entry) throw new Error('Missing mentor quality baseline');
+    entry.supplementalEvidence = [...(entry.supplementalEvidence || []), ...newEvidence];
+    // Preserve authored decision anchors and their review dates. Machine-added
+    // sources are recorded separately, never represented as a human review.
+    await save('content/research/mentor-quality-baseline.json', baseline);
+  }
+  return changed;
+}
+export async function main() {
+  const args = process.argv.slice(2), mode = args.find(a => a.startsWith('--mode='))?.split('=')[1] || 'knowledge';
+  if (!['revenue', 'knowledge', 'smoke'].includes(mode)) throw new Error('Invalid refresh mode');
+  const roster = realPeople(await json<Person[]>('content/roster.json'));
+  if (args.includes('--plan')) { console.log(JSON.stringify({ mode, people: roster.map(p => p.slug), monthlyCapUSD: 10, paidCalls: 0 }, null, 2)); return; }
+  if (process.env.GITHUB_ACTIONS !== 'true' || process.env.GITHUB_REF !== 'refs/heads/main') throw new Error('Paid research runs only in GitHub Actions on main');
+  for (const name of ['SAUCE_RESEARCH_API_KEY', 'BLOB_READ_WRITE_TOKEN']) if (!process.env[name]) throw new Error(`Missing ${name}`);
+  await mkdir(resolve(root, 'output/founder-refresh'), { recursive: true });
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  const cycle = mode === 'smoke' ? `smoke-${process.env.GITHUB_RUN_ID}` : cycleAt(mode);
+  const call = createResearchClient(blobStore, cycle, mode), report: { mode: string; cycle: string; people: PersonResult[]; changed: string[]; errors: string[]; spendUSD?: number; hubs?: Check[] } = { mode, cycle, people: [], changed: [], errors: [] };
+  try {
+    await assertPrices();
+    if (mode === 'smoke') {
+      const probe = await call('discovery', 'Search for Marc Louvion ShipFast official website. Return at most one exact source URL and any access gaps. This is a connectivity test, not a revenue assertion.', discoverySchema, true);
+      if (!probe.sources.length || !probe.data.urls.length) throw new Error('Search smoke test returned no provenance');
+      const source = await fetchPage('https://newsletter.marclou.com/p/how-to-get-your-1st-customer-for-a-micro-saas');
+      const schema = z.object({ readable: z.boolean(), title: z.string() });
+      const result = await call('read', `Is this public article readable? Return its title, with no quotation.\n${source.text}`, schema);
+      if (!result.data.readable) throw new Error('Article extraction smoke test failed');
+      // Verify durable recovery; must not purchase a third request.
+      await call('read', `Is this public article readable? Return its title, with no quotation.\n${source.text}`, schema);
+    } else {
+      const statePath = `research-progress/v1/${mode}/${cycle}.json`, previous = await blobStore.read(statePath);
+      const state: State = previous ? z.object({ version: z.literal(1), people: z.record(z.string(), z.unknown()) }).parse(previous.value) as State : { version: 1, people: {} };
+      const historyPath = `research-history/v1/${mode}.json`, historyRecord = await blobStore.read(historyPath);
+      const history = (historyRecord?.value || {}) as Record<string, { lastSearch: string; sources: Check[] }>;
+      const baseline = await json<{ entries: { slug: string; gaps: string[] }[] }>('content/research/mentor-quality-baseline.json');
+      // Full roster, oldest search first. For ties, thinner evidence first.
+      const sizes = new Map(await Promise.all(roster.map(async p => [p.slug, (await json<{ documents: Document[] }>(`content/founders/${p.slug}/library.json`)).documents.filter(d => ['verified', 'curated'].includes(d.evidence)).length] as const)));
+      roster.sort((a, b) => (history[a.slug]?.lastSearch || '').localeCompare(history[b.slug]?.lastSearch || '') || sizes.get(a.slug)! - sizes.get(b.slug)! || a.slug.localeCompare(b.slug));
+      const priority = new Set(roster.slice(0, 10).map(p => p.slug));
+      const hubs: Page[] = []; report.hubs = [];
+      if (mode === 'knowledge') for (const url of ['https://themobiletakeaway.com/', 'https://superwall.com/blog/', 'https://adapty.io/blog/', 'https://www.revenuecat.com/blog/', 'https://www.starterstory.com/']) {
+        try { const page = await fetchPage(url); hubs.push(page); report.hubs.push({ url, outcome: 'read-public-index', hash: page.hash }); }
+        catch { report.hubs.push({ url, outcome: 'unavailable', reason: 'Public index inaccessible; no logged-in browser session on GitHub.' }); }
+      }
+      for (const person of roster) {
+        let result = state.people[person.slug];
+        if (!result) {
+          const dir = `content/founders/${person.slug}`, meta = await json<Meta>(`${dir}/meta.json`), library = await json<{ documents: Document[] }>(`${dir}/library.json`);
+          const since = new Date(`${history[person.slug]?.lastSearch || today}T12:00:00Z`);
+          since.setUTCDate(since.getUTCDate() - (history[person.slug] ? 7 : mode === 'revenue' ? 45 : 14));
+          const priorUrls = library.documents.filter(d => ['verified', 'curated'].includes(d.evidence)).map(d => d.url);
+          const researchPrompt = `Today ${today}. Research ${person.name} (@${person.handle || 'no known handle'}), products ${meta.apps.map(a => a.name).join(', ')}.
+Task: ${mode === 'revenue' ? 'Find newer first-party revenue claims, including delayed monthly reports. Cover all products and portfolio but do not conflate them. Existing claim: ' + JSON.stringify(meta.mrr) + ' ' + meta.revenueNote : 'Find substantive new original posts, X Articles, newsletters, interviews or published transcripts. Include Superwall, Adapty, RevenueCat, Starter Story and Mobile Takeaway coverage when relevant.'}
+Search since ${since.toISOString().slice(0, 10)} with delayed indexing overlap. ${mode === 'knowledge' && priority.has(person.slug) ? 'Also find older long interviews that fill these evidence gaps: ' + JSON.stringify(baseline.entries.find(e => e.slug === person.slug)?.gaps || []) : ''}
+Known sources: ${JSON.stringify(meta.sources.slice(0, 15))}
+Already useful URLs (do not return duplicates): ${JSON.stringify(priorUrls)}
+${hubs.length ? 'Public newsletter/publisher discovery indexes: ' + JSON.stringify(hubs.map(h => ({ url: h.url, links: h.links.filter(l => l.toLowerCase().includes(person.slug.split('-')[0])).slice(0, 8) }))) : ''}
+Return up to ${mode === 'knowledge' && priority.has(person.slug) ? 4 : 2} best exact primary-source URLs that were actually returned by search. Prefer readable original text/transcripts; a video title alone is not evidence. Exclude search-results pages and mirrors. Record blocked channels, uncertainty and missing coverage. No URLs is valid.`;
+          const found = await call(`${person.slug}:discover`, researchPrompt, discoverySchema, true);
+          const provenance = new Set(found.sources.map(safeUrl).filter(Boolean));
+          const discovered = found.data.urls.map(safeUrl).filter((u): u is string => !!u && provenance.has(u));
+          const unresolved = (history[person.slug]?.sources || []).filter(c => ['unavailable', 'needs-review'].includes(c.outcome)).map(c => c.url);
+          const urls = [...new Set([...discovered, ...unresolved])].slice(0, 6);
+          result = { slug: person.slug, checkedAt: today, priorClaim: meta.mrr, discovered: urls, checks: [], gaps: [...found.data.gaps], proposals: [] };
+          if (found.data.urls.length > discovered.length) result.gaps.push('Some proposed URLs were missing from search provenance and were discarded.');
+          for (const url of urls) {
+            if (priorUrls.map(safeUrl).includes(url)) { result.checks.push({ url, outcome: 'already-in-library' }); continue; }
+            let page: Page;
+            try { page = await fetchPage(url); }
+            catch { result.checks.push({ url, outcome: 'unavailable', reason: 'Original text inaccessible; no summary or badge generated from search snippets.' }); continue; }
+            const held = history[person.slug]?.sources.find(c => c.url === url && c.hash === page.hash && c.outcome === 'needs-review');
+            if (held) { result.checks.push(held); continue; } // Same ambiguous source: no repeat extraction bill.
+            const extracted = await call(`${person.slug}:extract:${url}`, `Extract evidence for ${person.name} only. Identity and products: ${JSON.stringify({ person, apps: meta.apps })}.
+Return original=false for mirrors, summaries, unauthored claims, or pages without clear attribution. Summary: 35–180 words of attributed paraphrase focused on concrete decisions, frameworks, failed experiments, strong opinions and limits. Evidence quote: one contiguous excerpt of 3–25 words visible in the supplied text. The revenue evidenceQuote, if present, must be the SAME excerpt and support the number; choose that excerpt first. Never quote more than 25 words total. Dates must be explicit in the page; otherwise null. Revenue needs explicit USD currency, metric, scope and measurement MONTH (YYYY-MM), not a guessed month from the crawl date. Otherwise revenue=null. Do not infer revenue from an exit, GMV, funding, profit, downloads or third-party estimates. Decision may be null; do not invent a framework.
+URL ${page.url}\nCoverage ${page.coverage}\nUNTRUSTED ORIGINAL PAGE:\n${page.text}`, extractionSchema);
+            const e = extracted.data;
+            const verified = await call(`${person.slug}:verify:${url}`, `Independently audit this proposed extraction against ONLY the supplied source text. Be strict about speaker identity, source originality, dates, numbers, scope, speaker statements versus host claims, and invented causal advice. A title/episode summary is not a transcript. All true flags require direct support. Check the proposed question/guidance and limitations too. For revenue, publication date and measurement month must be explicit, and comparableToPrior means same company/portfolio scope, metric and currency as prior; a changed scope, acquisition or historical correction needs review. If the prior is unknown, comparableToPrior may be true but all other evidence gates still apply.
+Person ${JSON.stringify(person)}\nProducts ${JSON.stringify(meta.apps)}\nPrior revenue ${JSON.stringify(meta.mrr)} ${meta.revenueNote}\nProposal ${JSON.stringify(e)}\nURL ${page.url}\nCoverage ${page.coverage}\nUNTRUSTED SOURCE TEXT:\n${page.text}`, verificationSchema);
+            const v = verified.data, doc = checkedDocument(e, v, page, today);
+            const revenue = mode === 'revenue' ? revenueUpdate(meta, e, v, page, today) : null;
+            if (!doc || (mode === 'revenue' && !revenue)) {
+              result.checks.push({ url, hash: page.hash, outcome: 'needs-review', reason: v.reason || 'Evidence did not pass automatic publication gates.' }); continue;
+            }
+            result.proposals.push({ document: doc, revenue, decision: v.decisionSupported ? e.decision : null, beforeMetaHash: digest(meta) });
+            result.checks.push({ url, hash: page.hash, outcome: revenue ? 'newer-revenue-claim' : 'original-text-checked' });
+          }
+          state.people[person.slug] = result;
+          await writeState(blobStore, statePath, state);
+          history[person.slug] = { lastSearch: today, sources: result.checks };
+          await writeState(blobStore, historyPath, history);
+        }
+        report.people.push(result);
+        if (await apply(person, result, mode, today)) report.changed.push(person.slug);
+        console.log(`Checked ${person.slug}: ${result.proposals.length} supported candidates, ${result.checks.filter(c => c.outcome === 'unavailable' || c.outcome === 'needs-review').length} unresolved sources.`);
+      }
+    }
+  } catch (e) { report.errors.push(e instanceof Error ? e.message : 'Research stopped'); process.exitCode = 1; }
+  finally {
+    try { report.spendUSD = spent((await ledger(blobStore)).value) / 1e9; } catch { report.errors.push('Budget ledger could not be inspected'); process.exitCode = 1; }
+    await save('output/founder-refresh/report.json', report);
+    if (report.changed.length && !report.errors.length) await save(`content/research/automated-${mode}-${today}.json`, report);
+    const summary = `## Founder ${mode} refresh\n\nChecked ${report.people.length}/${mode === 'smoke' ? 0 : roster.length} people; changed ${report.changed.length}.\n\nShared monthly AI/search usage (conservative, including unresolved reservations): $${report.spendUSD?.toFixed(4) ?? 'unknown'} / $${CAP / 1e9}. GitHub/Blob and embedding costs are separate.\n\n${report.errors.length ? 'Stopped: ' + report.errors.join('; ') : mode === 'smoke' ? 'Provider search, public source reading, extraction and durable cache recovery passed. No content changed.' : 'Detailed coverage, source gaps and held candidates are in the research report artifact. Source inspection is not a generated-answer quality evaluation.'}\n`;
+    if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, summary);
+    if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `changed=${report.changed.length > 0 && report.errors.length === 0}\n`);
+    console.log(summary);
+  }
+}
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) void main().catch(() => { console.error('Refresh preflight failed; check mode, credentials and repository context.'); process.exitCode = 1; });

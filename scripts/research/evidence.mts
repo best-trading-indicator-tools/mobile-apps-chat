@@ -1,0 +1,65 @@
+import { z } from 'zod';
+import { canonical, type Page } from './sources.mjs';
+import { digest } from './budget.mjs';
+
+export const discoverySchema = z.object({ urls: z.array(z.string()).max(4), gaps: z.array(z.string()).max(8) });
+const revenueSchema = z.object({ amount: z.number().positive(), currency: z.enum(['USD', 'other']),
+  metric: z.enum(['MRR', 'ARR', 'monthly_revenue', 'annual_revenue', 'other']), scope: z.string().min(2).max(100),
+  period: z.string(), publishedAt: z.string(), evidenceQuote: z.string().min(10).max(350), caveat: z.string().min(20).max(700) });
+export const extractionSchema = z.object({ relevant: z.boolean(), original: z.boolean(), speaker: z.string(),
+  title: z.string().max(200), publishedAt: z.string().nullable(), summary: z.string().max(1800),
+  evidenceQuote: z.string().max(350), topics: z.array(z.string()).max(8),
+  decision: z.object({ question: z.string(), guidance: z.string(), answerBoundary: z.string() }).nullable(),
+  revenue: revenueSchema.nullable(), limitations: z.array(z.string()).max(8) });
+export type Extraction = z.infer<typeof extractionSchema>;
+export const verificationSchema = z.object({ faithful: z.boolean(), correctPerson: z.boolean(), originalSource: z.boolean(),
+  publicationDateSupported: z.boolean(), revenueSupported: z.boolean(), comparableToPrior: z.boolean(),
+  decisionSupported: z.boolean(), reason: z.string().max(800) });
+export type Verification = z.infer<typeof verificationSchema>;
+export type Meta = { name?: string; apps: { name: string }[]; mrr: null | { monthly: number; monthlyUpper?: number; label: string; asOf: string; source: string }; revenueNote: string;
+  sources: { title: string; url: string; type: string }[]; [key: string]: unknown };
+export type Document = { id: string; url: string; title: string; type: 'article' | 'x' | 'youtube'; evidence: string; summary: string; checkedAt: string; publishedAt?: string; topics?: string[] };
+const normalize = (s: string) => s.normalize('NFKC').replace(/[“”]/g, '"').replace(/[‘’]/g, "'").replace(/\s+/g, ' ').trim().toLowerCase();
+export const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
+export function containedQuote(text: string, quote: string) { return words(quote) >= 3 && words(quote) <= 25 && normalize(text).includes(normalize(quote)); }
+export function quotedAmount(quote: string, amount: number) {
+  const matches = [...quote.matchAll(/(?:\$|USD\s*)([\d,]+(?:\.\d+)?)\s*(k|m|b|thousand|million|billion)?\b/gi),
+    ...quote.matchAll(/\b([\d,]+(?:\.\d+)?)\s*(k|m|b|thousand|million|billion)\b/gi)];
+  return matches.some(m => {
+    const multiplier = /^(k|thousand)$/i.test(m[2] || '') ? 1000 : /^(m|million)$/i.test(m[2] || '') ? 1e6 : /^(b|billion)$/i.test(m[2] || '') ? 1e9 : 1;
+    return Math.abs(Number(m[1].replaceAll(',', '')) * multiplier - amount) < 0.01;
+  });
+}
+export function validDate(value: string, today: string) { return /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value && value <= today; }
+export function claimPeriod(value: string): string | null {
+  if (/checked|corrected.*before/i.test(value)) return null;
+  const months = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+  const match = /\b(Jan\w*|Feb\w*|Mar\w*|Apr\w*|May|Jun\w*|Jul\w*|Aug\w*|Sep\w*|Oct\w*|Nov\w*|Dec\w*)\s+(?:\d{1,2},?\s+)?(20\d{2})\b/i.exec(value.split(';')[0]);
+  if (match) return `${match[2]}-${String(months.indexOf(match[1].slice(0, 3).toLowerCase()) + 1).padStart(2, '0')}`;
+  return /^20\d{2}-(?:0[1-9]|1[0-2])$/.test(value) ? value : null;
+}
+export function revenueUpdate(meta: Meta, e: Extraction, v: Verification, page: Page, today: string) {
+  const r = e.revenue;
+  if (!r || !v.faithful || !v.correctPerson || !v.originalSource || !v.publicationDateSupported || !v.revenueSupported
+    || !e.original || !e.relevant || !containedQuote(page.text, r.evidenceQuote) || !quotedAmount(r.evidenceQuote, r.amount) || r.currency !== 'USD' || r.metric === 'other'
+    || !/^20\d{2}-(?:0[1-9]|1[0-2])$/.test(r.period) || r.period > today.slice(0, 7)
+    || !validDate(r.publishedAt, today) || r.publishedAt.slice(0, 7) < r.period || r.amount > 1_000_000_000_000) return null;
+  if (meta.mrr) {
+    const prior = claimPeriod(meta.mrr.asOf);
+    if (!prior || r.period <= prior || !v.comparableToPrior) return null;
+  }
+  const amount = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(r.amount);
+  const unit = { MRR: 'MRR', ARR: 'ARR', monthly_revenue: 'monthly revenue', annual_revenue: 'annual revenue' }[r.metric];
+  return { mrr: { monthly: r.amount / (['ARR', 'annual_revenue'].includes(r.metric) ? 12 : 1),
+    label: `${amount} ${unit} · ${r.scope}`, asOf: new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${r.period}-01T00:00:00Z`)), source: page.url },
+    revenueNote: `Self-reported ${r.period} ${unit} for ${r.scope}. ${r.caveat} Original source published ${r.publishedAt}; checked ${today}.` };
+}
+export function checkedDocument(e: Extraction, v: Verification, page: Page, today: string): Document | null {
+  if (!e.relevant || !e.original || !v.faithful || !v.correctPerson || !v.originalSource || !containedQuote(page.text, e.evidenceQuote)
+    || words(e.summary) < 35 || words(e.summary) > 180 || !e.title.trim()) return null;
+  const type = new URL(page.url).hostname === 'x.com' ? 'x' : new URL(page.url).hostname === 'youtube.com' ? 'youtube' : 'article';
+  return { id: digest(canonical(page.url)).slice(0, 16), url: page.url, title: e.title, type, evidence: 'verified',
+    summary: `${e.summary}\nCoverage: ${page.coverage}${e.limitations.length ? ` Limits: ${e.limitations.join(' ')}` : ''}`,
+    checkedAt: today, ...(e.publishedAt && v.publicationDateSupported && validDate(e.publishedAt, today) ? { publishedAt: e.publishedAt } : {}), topics: e.topics };
+}
+export function realPeople<T extends { slug: string }>(roster: T[]) { return roster.filter(p => !['adapty', 'adapty-subscriptions', 'apple-reviewer'].includes(p.slug)); }

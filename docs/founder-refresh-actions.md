@@ -1,0 +1,49 @@
+# Founder maintenance in GitHub Actions
+
+`Refresh founder evidence` (`.github/workflows/founder-refresh.yml`) replaces the two local Codex refresh schedules. Revenue: first of each month at **09:17 Europe/Paris**. Knowledge: **Monday at 10:17 Europe/Paris**. GitHub's timezone-aware schedule follows DST. Scheduled jobs may start late; manual dispatch can recover a missed run.
+
+## Credentials and cost
+
+- `SAUCE_RESEARCH_API_KEY`: dedicated OpenAI API credential stored only as an Actions secret, never passed to source websites, builds or the deployed product. This uses API billing, not an interactive Codex allowance.
+- `BLOB_READ_WRITE_TOKEN`: the existing private Blob store holds a separate research ledger, checkpoints and URL/check history. Missing/unavailable storage stops research before a paid call.
+- `GITHUB_TOKEN`: writes validated content directly to `main` and explicitly dispatches `knowledge-index.yml`. GitHub suppresses push-triggered workflows for bot-token pushes, so dispatch is essential. No pull requests are created.
+
+The **shared $10/month ceiling** is enforced in integer nanodollars by `scripts/research/budget.mts`. The month resets in Europe/Paris. Embeddings retain their own existing $10 cap. GitHub runner minutes, Blob storage/bandwidth and taxes are separate; this is not an account-wide OpenAI billing limit.
+
+The pinned model is `gpt-5.4-mini-2026-03-17`, with at most two hosted web-search calls and 6,000 output/reasoning tokens per response. Before every run, the script checks the model's official pricing/capacity page and web-search pricing against the configured rates. Unknown, changed, deprecated or unavailable pricing stops spending; there is no automatic switch to a more expensive model.
+
+Before a provider call, reserve its conservative maximum cost atomically in `research-budget/v1/YYYY-MM.json`: maximum input for every possible model/search pass, maximum output, and every permitted search call. On a completed response, save the validated JSON result durably, then settle from returned usage at uncached input rates plus every web call. This deliberately overcounts cached input and non-search web actions; the report is a conservative usage estimate, not the provider's invoice. A timeout, uncertain write, missing usage or failed request retains its full reservation. SDK retries are disabled. There is no budget fallback to the embedding key, no cap increase, and no empty-run reset.
+
+## Evidence and coverage
+
+The roster is loaded each run; all real people, including future additions, are eligible. The three synthetic/report personas are excluded. Knowledge discovery covers the full roster, oldest checks first, and gives the ten thinnest libraries deeper historical searches. This is **coverage-based priority, not an analytics popularity ranking**. Founder sources, Mobile Takeaway and the Superwall, Adapty, RevenueCat and Starter Story public indexes inform discovery.
+
+Search produces leads only. Candidate URLs must appear in the provider's search provenance. The script fetches original public text, validates public DNS and redirects, and limits response size/time. It extracts concise paraphrases, then makes a separate evidence-check call against the same original text. A quote must match the fetched text. Search snippets, mirrors, blocked pages and video titles cannot create a verified note. Long pages disclose truncation; audio/video is never described as watched. Login-only X/Grok sessions, paid transcripts and dynamically rendered pages may be inaccessible on GitHub; the report preserves these gaps and retries unresolved public URLs on later cycles.
+
+New notes preserve existing curated history and canonical URL identity. Authored persona principles and baseline review dates stay intact; the quality baseline records machine-added supplemental evidence separately. Generated-answer/voice quality is not certified by retrieval checks. Useful findings that need a changed principle or reinterpretation remain available in the report for editorial follow-up.
+
+Revenue updates require a newer explicit measurement month, USD, a supported metric and company scope, original speaker attribution, a matching evidence excerpt and a separate verifier's agreement. ARR and annual revenue are divided by 12 only for ranking; their labels keep the original metric. No conversion of funding, GMV, profit, exits or uncertain currency into MRR. Unknown dates and changed scope stay unchanged pending review. The current claim is added to the persona's stable context; historical claims remain dated.
+
+## Publication and recovery
+
+1. Offline budget/evidence tests run before paid work.
+2. Research outputs are cached by model, schema, cycle and exact input. Per-person progress is checkpointed; a manual rerun in the same monthly/weekly cycle reuses completed provider work.
+3. Changes pass the full test suite, integrations, mentor quality, index coverage and production build.
+4. A guarded publisher commits only allowed research/derived paths to `main`, without force-push. If main advanced, it stops; rerun on current main. A changed founder metadata hash holds cached proposals for review.
+5. The publisher dispatches the existing **Update knowledge index** workflow, which alone owns paid embedding and deployment. Inspect that run before claiming the changes are live. An unchanged run makes no commit and no deployment.
+
+Reports are retained as Actions artifacts for 90 days. Their source checks distinguish inaccessible pages, held evidence and inspected originals; they never label blocked access as a complete no-change check. Successful unchanged runs need no user message. Action failures use GitHub's workflow notification settings; no email/Slack messages are sent by these scripts.
+
+Commands:
+
+```sh
+npm run research:check
+npm run research:refresh -- --mode=revenue --plan  # no network or paid calls
+gh workflow run founder-refresh.yml --ref main -f mode=smoke
+gh workflow run founder-refresh.yml --ref main -f mode=revenue
+gh workflow run founder-refresh.yml --ref main -f mode=knowledge
+```
+
+Smoke mode checks pricing, the shared ledger, search, public-source reading, structured extraction and durable cache recovery without publishing content. It is billable and uses the same $10 cap. Paid research is restricted to Actions on main. Never delete a ledger or unresolved reservation to get a retry through. Inspect a failed request and provider usage before reconciling an uncertain reservation. Budget, authentication or pricing failures must not create repeated paid retries.
+
+Official references: [model and rates](https://developers.openai.com/api/docs/models/gpt-5.4-mini), [search pricing](https://developers.openai.com/api/docs/pricing), [scheduled workflows](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
