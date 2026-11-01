@@ -12,9 +12,11 @@ export const monthAt = (now = new Date()) => new Intl.DateTimeFormat('en-CA', { 
 export type Store = { read(path: string): Promise<{ value: unknown; etag: string } | null>; write(path: string, value: unknown, etag?: string): Promise<boolean> };
 export const blobStore: Store = {
   async read(path) {
-    const result = await get(path, { access: 'private', useCache: false, abortSignal: AbortSignal.timeout(15000) });
+    // Compressed Blob delivery turns its strong ETag into W/"...", which cannot
+    // be used with ifMatch. Preserve strong representation tags for CAS writes.
+    const result = await get(path, { access: 'private', useCache: false, headers: { 'accept-encoding': 'identity' }, abortSignal: AbortSignal.timeout(15000) });
     if (!result) return null;
-    if (result.statusCode !== 200 || result.blob.size > 4_000_000) throw new Error('Research storage could not be read safely');
+    if (result.statusCode !== 200 || result.blob.size > 4_000_000 || !/^"[^"\r\n]+"$/.test(result.blob.etag)) throw new Error('Research storage could not be read safely');
     return { value: await new Response(result.stream).json(), etag: result.blob.etag };
   },
   async write(path, value, etag) {
