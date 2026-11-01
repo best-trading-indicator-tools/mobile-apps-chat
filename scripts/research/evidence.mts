@@ -32,6 +32,14 @@ export function quotedAmount(quote: string, amount: number) {
   });
 }
 export function validDate(value: string, today: string) { return /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value && value <= today; }
+export function publicationDay(value: string, today: string): string | null {
+  // Publisher metadata commonly supplies ISO timestamps. Keep the publisher's
+  // explicit calendar date; never substitute the crawl date or invent a month.
+  const day = value.slice(0, 10);
+  if (!validDate(day, today)) return null;
+  if (value === day) return day;
+  return /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:\d{2})$/.test(value) && Number.isFinite(Date.parse(value)) ? day : null;
+}
 export function claimPeriod(value: string): string | null {
   if (/checked|corrected.*before/i.test(value)) return null;
   const months = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
@@ -41,11 +49,12 @@ export function claimPeriod(value: string): string | null {
 }
 export function revenueUpdate(meta: Meta, e: Extraction, v: Verification, page: Page, today: string) {
   const r = e.revenue;
+  const publishedAt = r ? publicationDay(r.publishedAt, today) : null;
   if (!r || !v.faithful || !v.correctPerson || !v.originalSource || !v.publicationDateSupported || !v.revenueSupported
     || !e.original || !e.relevant || !containedQuote(page.text, r.evidenceQuote) || !quotedAmount(r.evidenceQuote, r.amount) || r.currency !== 'USD'
     || !/\bUSD\b|\bU\.?S\.?\s*dollars?\b|\bUS\$/i.test(page.text) || r.metric === 'other'
     || !/^20\d{2}-(?:0[1-9]|1[0-2])$/.test(r.period) || r.period > today.slice(0, 7)
-    || !validDate(r.publishedAt, today) || r.publishedAt.slice(0, 7) < r.period || r.amount > 1_000_000_000_000) return null;
+    || !publishedAt || publishedAt.slice(0, 7) < r.period || r.amount > 1_000_000_000_000) return null;
   if (r.precision === 'range' ? !r.amountUpper || r.amountUpper <= r.amount || r.amountUpper > 1e12 || !quotedAmount(r.evidenceQuote, r.amountUpper) : r.amountUpper !== null) return null;
   if (meta.mrr) {
     const prior = claimPeriod(meta.mrr.asOf);
@@ -57,14 +66,15 @@ export function revenueUpdate(meta: Meta, e: Extraction, v: Verification, page: 
   const divisor = ['ARR', 'annual_revenue', 'annualized_revenue'].includes(r.metric) ? 12 : 1;
   return { mrr: { monthly: r.amount / divisor, ...(r.amountUpper ? { monthlyUpper: r.amountUpper / divisor } : {}),
     label: `${amount} ${unit} · ${r.scope}`, asOf: new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${r.period}-01T00:00:00Z`)), source: page.url },
-    revenueNote: `Self-reported ${r.period} ${unit} for ${r.scope}. ${r.caveat} Original source published ${r.publishedAt}; checked ${today}.` };
+    revenueNote: `Self-reported ${r.period} ${unit} for ${r.scope}. ${r.caveat} Original source published ${publishedAt}; checked ${today}.` };
 }
 export function checkedDocument(e: Extraction, v: Verification, page: Page, today: string): Document | null {
   if (!e.relevant || !e.original || !v.faithful || !v.correctPerson || !v.originalSource || !containedQuote(page.text, e.evidenceQuote)
     || words(e.summary) < 35 || words(e.summary) > 180 || !e.title.trim()) return null;
   const type = new URL(page.url).hostname === 'x.com' ? 'x' : new URL(page.url).hostname === 'youtube.com' ? 'youtube' : 'article';
+  const publishedAt = e.publishedAt && v.publicationDateSupported ? publicationDay(e.publishedAt, today) : null;
   return { id: digest(canonical(page.url)).slice(0, 16), url: page.url, title: e.title, type, evidence: 'verified',
     summary: `${e.summary}\nCoverage: ${page.coverage}${e.limitations.length ? ` Limits: ${e.limitations.join(' ')}` : ''}`,
-    checkedAt: today, ...(e.publishedAt && v.publicationDateSupported && validDate(e.publishedAt, today) ? { publishedAt: e.publishedAt } : {}), topics: e.topics };
+    checkedAt: today, ...(publishedAt ? { publishedAt } : {}), topics: e.topics };
 }
 export function realPeople<T extends { slug: string }>(roster: T[]) { return roster.filter(p => !['adapty', 'adapty-subscriptions', 'apple-reviewer'].includes(p.slug)); }

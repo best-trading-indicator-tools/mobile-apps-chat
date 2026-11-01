@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { CAP, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, type Store } from '../scripts/research/budget.mjs';
 import { canonical, publicAddress, extractPage, extractPostEmbed } from '../scripts/research/sources.mjs';
-import { claimPeriod, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
+import { claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
 import { writeState } from '../scripts/research/state.mjs';
 
@@ -126,4 +126,14 @@ test('verified knowledge needs original text and attribution; preserves existing
   assert.equal(addDocument(documents, doc), false); assert.equal(documents[0].summary, 'Existing useful history');
   assert.equal(addDocument(documents, doc, true), true); assert.ok(documents[0].summary.includes('Existing useful history')); assert.ok(documents[0].summary.includes(doc.summary));
   assert.deepEqual(realPeople([{ slug: 'new-person' }, { slug: 'adapty' }, { slug: 'apple-reviewer' }, { slug: 'adapty-subscriptions' }]), [{ slug: 'new-person' }]);
+});
+
+test('explicit publisher timestamps become valid dates without weakening future or malformed-date gates', () => {
+  assert.equal(publicationDay('2026-10-31T13:11:06.000Z', '2026-11-01'), '2026-10-31');
+  for (const value of ['2026-11-02T00:00:00Z', '2026-02-31T00:00:00Z', '2026-10-31T99:99:99Z', '2026-10-31 trailing text']) assert.equal(publicationDay(value, '2026-11-01'), null);
+  const timestamped = structuredClone(evidence);
+  timestamped.publishedAt = '2026-11-01T08:17:00.000Z';
+  timestamped.revenue!.publishedAt = timestamped.publishedAt;
+  assert.equal(checkedDocument(timestamped, verification, page, '2026-11-01')?.publishedAt, '2026-11-01');
+  assert.match(revenueUpdate(meta, timestamped, verification, page, '2026-11-01')!.revenueNote, /published 2026-11-01;/);
 });
