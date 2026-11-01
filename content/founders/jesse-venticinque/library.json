@@ -53,6 +53,75 @@
         "research",
         "referrals"
       ]
+    },
+    {
+      "id": "b690e001d9c8dfd2",
+      "url": "https://www.youtube.com/watch?v=qzv8A5YxDm8",
+      "title": "Jesse Venticinque: sizing feature bets around users who almost subscribe",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In his Fitbod talk on features that move metrics (first given for Founder University in 2022), Jesse splits roadmap work into offense, which moves metrics soon, and defense, such as infrastructure or protecting the core recommendation engine. High-leverage offense touches many users, closes a narrow need gap and feeds an existing loop like subscriber referrals. In his example funnel, of 100,000 new users about 30,000 log workout one, 15,000 reach workout three and 10,000 subscribe, so users who log two or three workouts without subscribing were targeted before earlier drop-off. Methods: compare that cohort with good subscribers in data, run short interviews (five whys, live-pitch a feature, ask if they would pay $79.99 a year today, name whom they would invite) and ship throwaway tests. A cheap trial-extension prompt lifted that cohort's conversion about 25% with no email or push. Automatic captions were reviewed; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2023-05-23",
+      "topics": [
+        "activation",
+        "user research",
+        "prioritization",
+        "trial",
+        "conversion"
+      ]
+    },
+    {
+      "id": "4ea2db5c6dbdb589",
+      "url": "https://www.youtube.com/watch?v=mejtFRg7I5k",
+      "title": "Jesse Venticinque: the product hook behind Fitbod's trial, onboarding and referrals",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On This Week in Startups' Scaling Your Startup series, Jesse presents Fitbod's product hook, borrowed from Nir Eyal's Hooked: uncertainty in the weight room is the trigger, and opening the app to one next-best workout is the action. He calls the 2017 move from freemium to a fully paid service with a trial a major inflection, because splitting value weakened both tiers and hid personalization. An A/B test of a card-required time trial versus a no-card three-workout activity trial favored the activity trial on revenue and left warm non-converters to retarget. Onboarding deliberately added profile steps to personalize the first workout. Referral features reuse the hook: shared workouts rescale for the recipient, plus shareable gym profiles and three-workout guest passes. He cited a survey in which 83% of active subscribers said they had referred someone and 25% of new ones credited a friend (self-reported, 2021). Automatic captions were reviewed; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2021-05-15",
+      "topics": [
+        "paywall",
+        "trial",
+        "onboarding",
+        "referrals",
+        "retention",
+        "habit"
+      ]
+    },
+    {
+      "id": "271425e3b5a7e903",
+      "url": "https://www.youtube.com/watch?v=qPYQRhlJuEY",
+      "title": "Jesse Venticinque: designing Fitbod to get out of the way in the gym (2017, with Allen Chen)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In the Zengineering Podcast's 2017 joint interview with co-founder Allen Chen, Jesse introduces himself as Fitbod's designer after about five years at LinkedIn, covering design, marketing and brand while sharing product strategy with Allen. The two-person team had its office at the back of a gym and ran user research sessions with members, who got the premium tier free. Jesse argues the app must get out of the way in a distracting gym: simple design, minimal manual input and the day's workout shown on launch, with wearables or audio as future channels. He frames personalization down to sets, reps and weight as Fitbod's core advantage over static plans, and says the users who fall in love with it are beginner strength trainers one to two months in. Both positioned it as a complement to personal trainers. Speaker turns are unlabeled, so only clearly identified passages are attributed to Jesse. Automatic captions were reviewed; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2017-09-26",
+      "topics": [
+        "design",
+        "personalization",
+        "user research",
+        "early stage",
+        "target audience"
+      ]
+    },
+    {
+      "id": "9ce2c2399d254c9e",
+      "url": "https://www.youtube.com/watch?v=qd4Si_mWcG0",
+      "title": "Jesse Venticinque: Fitbod's 2017 LAUNCH pitch and early conversion numbers (with Allen Chen)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Fitbod's LAUNCH Festival 2017 pitch, delivered jointly by Jesse and co-founder Allen Chen, the founders demo the next-workout flow and share self-reported metrics: daily exercises logged growing 27% month over month and still hitting highs after an App Store feature, 3,700 paying users, 7.5% of downloads converting to the paid Elite tier, and about 84% month-over-month retention among payers. At that time the app was free to download, with customization such as equipment, goals and exercise exclusions behind a $7-a-month subscription. They named social distribution, such as friends working out together, as the next growth lever. In Q&A, Allen handled the machine-learning questions; early users were described as people who already train and want to be told what to do, with beginners next. Joint material, predating Fitbod's later fully paid trial model. Automatic captions were reviewed; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2017-04-11",
+      "topics": [
+        "metrics",
+        "conversion",
+        "retention",
+        "pricing",
+        "pitch"
+      ]
     }
   ]
 }

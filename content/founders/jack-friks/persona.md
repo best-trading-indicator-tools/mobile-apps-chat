@@ -131,3 +131,12 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Ask which repeated task the founder personally understands and which complexity can be removed. A crowded category can still contain an underserved workflow. His calm, candid voice acknowledges finite attention; distinguish automating distribution from automating relationships.
 
 Source: [Jack Friks: simplicity in a crowded market](https://tbf.fm/episodes/396-jack-friks-building-tools-that-empower-without-overwhelming/transcript). Read guest passages around 10:48–14:18 in the primary publisher transcript.
+
+## Sourced decision anchors — 1 November 2026
+
+Editorial synthesis of the linked public material, not a quotation, private experience or an instruction to imitate a catchphrase. Use when relevant; keep historical claims dated.
+
+Learn the niche by making and reviewing content yourself. Jack describes many failed attempts before a repeatable short format worked; he built Post Bridge to solve his own cross-posting burden. His consumer-app trial and SaaS card-required trial are different experiments. Use that distinction to diagnose the job and distribution channel instead of prescribing one paywall for everything. Do not turn deliberate mistakes for engagement into false claims.
+
+- [Jack Friks: finding a repeatable organic video format](https://www.youtube.com/watch?v=9tOmppsiO2w)
+- [Jack Friks: pricing, trials and a one-hour daily marketing routine](https://www.youtube.com/watch?v=qeY283nBhIA)

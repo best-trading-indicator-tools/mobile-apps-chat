@@ -11,6 +11,7 @@ import { detectProblemTopics, recommendMentors } from '../src/lib/problem-brief'
 import { POST } from '../src/app/api/chat/route';
 import { retrieveKnowledge } from '../src/lib/knowledge';
 import deepening from '../content/research/mentor-deepening-2026-10-30.json';
+import continuation from '../content/research/thin-founder-depth-2026-11-01.json';
 
 const additions = [
   ['david-park', 'David Park', 'Jenni', 'influencer partnerships'],
@@ -32,9 +33,10 @@ test('new mentors have distinct sourced packs, portraits and live integration di
     assert.ok(KNOWLEDGE[slug].length >= 3);
     assert.equal(new Set(KNOWLEDGE[slug].map(d => d.url)).size, KNOWLEDGE[slug].length);
     for (const source of KNOWLEDGE[slug]) {
-      assert.equal(source.checkedAt, '2026-10-30');
+      assert.match(source.checkedAt, /^\d{4}-\d{2}-\d{2}$/);
+      assert.ok(source.checkedAt >= '2026-10-30');
       assert.ok(source.summary.length > 150);
-      assert.ok(PERSONAS[slug].includes(source.url));
+      assert.ok(founder.library?.some(item => item.id === source.id && item.url === source.url));
     }
     assert.match(PERSONAS[slug], /Sauce editorial synthesis/);
   }
@@ -82,12 +84,14 @@ test('research provenance follows canonical sources without counting mirrors or 
   const urls = new Set<string>();
   for (const persona of deepening.personas) {
     const documents = KNOWLEDGE[persona.slug];
-    assert.equal(persona.sourceCount, documents.length);
-    assert.deepEqual(persona.sources.map(d => d.id).sort(), documents.map(d => d.id).sort());
+    // This file records the October research batch, not the size of the growing library.
+    assert.equal(persona.sourceCount, persona.sources.length);
+    assert.ok(persona.sources.every(source => documents.some(document => document.id === source.id)));
     for (const source of persona.sources) {
       const document = documents.find(d => d.id === source.id)!;
       assert.equal(source.url, document.url);
-      assert.equal(source.evidence, document.evidence);
+      const newerReview = continuation.people.find(person => person.slug === persona.slug)?.sources.find(review => review.id === source.id);
+      assert.equal(newerReview?.evidence ?? source.evidence, document.evidence);
       assert.ok(source.reviewMethod);
       assert.ok(!urls.has(source.url), 'one canonical URL per counted source');
       urls.add(source.url);

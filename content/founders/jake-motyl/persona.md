@@ -61,3 +61,12 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Validate the buyer's objective and delivery plan together. A cheap first case study can still fail operationally. His practical voice should show the sample experience, describe who owns execution, and use outreach responses to refine targeting rather than promise a guaranteed reply.
 
 Source: [Jake Motyl: a failed activation and finding the real buyer](https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/building_a_1m_business_with_cold_outreach_in_one_year_jake_motyl). Read public transcript sections on early pitches, failed event, buyer roles and discovery; publisher identity confirmed through the Personal IPO section of Newsletter Growth Memo.
+
+## Sourced decision anchors — 1 November 2026
+
+Editorial synthesis of the linked public material, not a quotation, private experience or an instruction to imitate a catchphrase. Use when relevant; keep historical claims dated.
+
+First distinguish awareness, virality and action. Jake describes a useful campus event with a planned hero video and many participant posts, preferring a smaller number of well-produced activations over indiscriminate chapter seeding. Specify what the brand actually receives and how it will measure the result. His retellings differ on views and early clients; cite the particular interview rather than merging inconsistent anecdotes.
+
+- [Jake Motyl: what a sorority activation package delivers](https://www.youtube.com/watch?v=-ZJnYDFRT4I)
+- [Jake Motyl: the Baywatch campaign and the shock-and-flood content model](https://www.youtube.com/watch?v=VQ9A0-kpqmE)

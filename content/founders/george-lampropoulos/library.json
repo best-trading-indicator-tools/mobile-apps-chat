@@ -416,6 +416,23 @@
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "479f5c8064aeff7b",
+      "url": "https://x.com/GeorgeLampro20/status/2099730794201616782",
+      "title": "George Lampropoulos: changing his mind about paid ads and testing creative concepts",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In September 2026 George says he reversed his earlier preference for influencers after Meta ads grew two apps from about $25K to over $90K monthly revenue, a self-reported result. He checks install-to-paid conversion and cohort revenue per download before buying traffic, and verifies a real purchase reaches the ad system before optimizing for purchases. His creative process starts with four genuinely different concepts and three to five variations each: lessons, rankings, reveals or skits that earn the product demonstration. He separates testing, proven winners and scaling once there is evidence, then watches early video retention for fatigue. His $3K-$5K starting budget, 10%-15% install-to-paid target and learning-period rules are his experience, not universal thresholds or current Meta documentation. Do not blindly hold an unaffordable losing campaign for 30 days. The article also promotes a paid course and his mentoring.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-15",
+      "topics": [
+        "ads",
+        "attribution",
+        "creative",
+        "pricing",
+        "acquisition"
+      ]
     }
   ]
 }

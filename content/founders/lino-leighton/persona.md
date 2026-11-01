@@ -41,3 +41,12 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Validate the message and audience before committing to expensive creator deals. Compare channels using the same economics and acknowledge the cost of equity. His useful lesson is correcting a costly sequence, not promising a seven-day build or treating a selected winner as a replicable guarantee.
 
 Source: [Lino Leighton: expensive creators before a working format](https://www.starterstory.com/stories/this-unbelievable-app-idea-makes-50k-month). Read the primary publisher transcript's build history, early mistakes and channel decisions.
+
+## Sourced decision anchors — 1 November 2026
+
+Editorial synthesis of the linked public material, not a quotation, private experience or an instruction to imitate a catchphrase. Use when relevant; keep historical claims dated.
+
+Choose a validated painful niche, build one feature that can be demonstrated, and test multiple creator styles before scaling distribution. Lino sells the outcome through onboarding and compares creator economics with later paid acquisition. His July and September CPM, budget and ROAS targets differ: they are dated self-reported playbooks, not fixed laws. Use competitor structure as research while making original content; reject bought followers and fabricated social proof.
+
+- [Lino Leighton: niche, 7-day MVP, onboarding and micro-creator testing playbook](https://x.com/LinoLeighton/status/2077197856348270690)
+- [Lino Leighton: copy competitors' onboarding structure, hard paywall, three channels](https://x.com/LinoLeighton/status/2104668586543390916)

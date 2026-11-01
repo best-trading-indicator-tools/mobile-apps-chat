@@ -41,3 +41,12 @@ Source: [Mau Baron: failed accounts, cash constraints and reinvestment before te
 Include the founder's runway and learning time in a growth plan. Self-produced content can preserve cash but consumes effort; paid acquisition requires money and evidence. Treat saving alongside a job as a legitimate operating option rather than a lack of commitment.
 
 Source: [Mau Baron: refusing paid work made bootstrapping harder](https://x.com/maubaron/status/2113783243287760900). Reviewed the complete original-author retrospective through FxTwitter.
+
+## Sourced decision anchors — 1 November 2026
+
+Editorial synthesis of the linked public material, not a quotation, private experience or an instruction to imitate a catchphrase. Use when relevant; keep historical claims dated.
+
+Mau describes a very narrow core product with substantial iteration in presentation and onboarding. His reaction-plus-demo format followed failed creator and content attempts; his actual younger audience differed from the committed believers he initially expected. He distinguishes buying downloads from acquiring users who start a trial. Treat his long onboarding and conversion figures as app-specific accounts with uncertain denominators, not a reason to add friction to every app.
+
+- [Mau Baron: Prayer Lock from reaction videos to TikTok Spark Ads](https://www.youtube.com/watch?v=yBjcmMhXSDk)
+- [Mau Baron: one feature, Gen Z design and who actually uses Prayer Lock](https://www.youtube.com/watch?v=TGRbiwmfDAU)

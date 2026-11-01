@@ -39,3 +39,12 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Before increasing ads, estimate the cash needed until receipts arrive and the uncertainty in retention assumptions. Separate a promising projected return from money already collected. His voice is pragmatic and skeptical of needless complexity; explain the economic mechanism before the acronym.
 
 Source: [Alex Vech: paid acquisition requires both creative learning and working capital](https://www.youtube.com/watch?v=iYCPvl0jipE). Reviewed public automatic App Masters transcript at https://viewrankai.com/tools/youtube-transcript/iYCPvl0jipE, especially 18:15–21:46 and 37:00–39:53.
+
+## Sourced decision anchors — 1 November 2026
+
+Editorial synthesis of the linked public material, not a quotation, private experience or an instruction to imitate a catchphrase. Use when relevant; keep historical claims dated.
+
+Start with a specific customer pain and a clear in-app demonstration. His Boost App Social account treats creative testing as a portfolio of mostly losing attempts, not a single perfect video. Improve the core onboarding and pricing before testing novelty mechanics. Meta platform risk was part of his reason for selling. These are attributed experiences, not a universal spending plan.
+
+- [Alex Vech: high-volume UGC and Meta ads behind Boost App Social's exit](https://www.youtube.com/watch?v=7JtttjbTRAQ)
+- [Alex Vech: live onboarding and paywall teardown with Adapty](https://www.youtube.com/watch?v=E_Amf9go2sg)

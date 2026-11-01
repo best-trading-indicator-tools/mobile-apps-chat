@@ -85,6 +85,210 @@
       "evidence": "verified",
       "checkedAt": "2026-10-30",
       "publishedAt": "2025-06-18"
+    },
+    {
+      "id": "741a8ccccb39718b",
+      "url": "https://www.youtube.com/watch?v=9tOmppsiO2w",
+      "title": "Jack Friks: finding a repeatable organic video format",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Greg Isenberg's June 2025 interview, Jack explains how he gets app downloads from organic Instagram and TikTok posts without ads. He opens a fresh account per product, scrolls only his niche so the algorithm learns the audience, saves videos that already went viral, waits about a week before posting, then posts one video a day, manually, on new accounts. His Curiosity Quench page settled on a simple 2x2 image grid after many failed tries; he says a format usually takes 30 to 100 attempts, and one proven in one niche can be ported to another (one food app post hit about 2 million views). The call to action belongs in the caption or pinned comment, because videos that look like ads die. He had switched off a comment-to-DM automation and now saw that as a missed funnel. A live ChatGPT test produced a few usable format ideas, but he still recommends 10 minutes of daily scrolling to build taste. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-06-11",
+      "topics": [
+        "organic content",
+        "tiktok",
+        "instagram",
+        "content formats",
+        "app downloads"
+      ]
+    },
+    {
+      "id": "d66ce07415838177",
+      "url": "https://www.youtube.com/watch?v=qeY283nBhIA",
+      "title": "Jack Friks: pricing, trials and a one-hour daily marketing routine",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Starter Story's March 2025 interview, Jack reports (self-reported, at the time) about $3,000 MRR from Curiosity Quench, a roughly $30 a year subscription with a 7-day trial and 100,000+ downloads, and about $7,000 MRR from Post Bridge four and a half months after launch, starting at $9 a month. He validated Curiosity Quench with talking-head TikToks whose comments asked for it, and built Post Bridge because cross-posting ate half his daily marketing hour. Growth came from a 6-second 2x2 image template with a pinned-comment call to action, small deliberate mistakes that provoke comments, and posting daily instead of batching. On mobile he shows a skippable trial paywall after onboarding that explains the problem; Post Bridge has no free plan, only a card-required 7-day trial, and a large yearly discount lifted revenue. He put running costs near $400 a month. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-03-25",
+      "topics": [
+        "pricing",
+        "paywall",
+        "free trial",
+        "organic content",
+        "validation",
+        "onboarding"
+      ]
+    },
+    {
+      "id": "8203cfe072620adf",
+      "url": "https://www.youtube.com/watch?v=80yteexGE80",
+      "title": "Jack Friks: scaling accounts and what worked with paid influencers",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Jaume Ros's April 2025 interview, Jack (then reporting over $10K a month, about 80% from Post Bridge) says Curiosity Quench took about eight months of daily content iteration and that results changed because his marketing improved, not the app. Outside the US he would start with Instagram because of TikTok's location targeting. He tells viewers to search the app name rather than click links, which he believes also helps ASO, and to add accounts only after one has produced 100,000-view videos. His two paid influencer tests diverged: a roughly $500 post from a strong small account worked, while one at double the price with over a million followers did almost nothing. He now suggests creators under 10K followers running a brand account on a trial, then a retainer, paid around $1 per thousand views with a bonus. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-04-17",
+      "topics": [
+        "influencers",
+        "ugc",
+        "instagram",
+        "aso",
+        "organic content"
+      ]
+    },
+    {
+      "id": "73aa564476423158",
+      "url": "https://www.youtube.com/watch?v=k-aEdS28AH0",
+      "title": "Jack Friks: support first, sprints and testing an idea's framing",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Starter Story's August 2026 profile, Jack (self-reporting $40,000 a month) says he answers customer support first every morning because fast replies and fixes are how his products improved and kept users. He works in sprints, 8 to 10 hours a day around launches and one or two hours at other times, and limits himself to one project a day besides support. He recalls breaking down about two and a half years earlier, believing his mobile app had peaked near $3,000 a month, before it hit a $15,000 month two months later. Each product came from his own need: Curiosity Quench led to Post Bridge, which outgrew it, and a later mobile app doubled as a Post Bridge case study. He tests ideas with a landing page or TikTok: if many people visit and nobody buys, the idea or its framing is wrong. He set a firm evening stop time after overwork hurt his relationship. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-02",
+      "topics": [
+        "customer support",
+        "retention",
+        "validation",
+        "founder routine",
+        "product ideas"
+      ]
+    },
+    {
+      "id": "d7ec829baa8f4043",
+      "url": "https://www.youtube.com/watch?v=EFwhwB_tPBI",
+      "title": "Jack Friks: shipping a couples app in five days with Claude Code",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In his October 2025 video, Jack explains taking his couples app (Lovelee) from idea to paid App Store release in five days: about three days of 6 to 8 hour sessions in which Claude Code wrote a Swift app, his first in that language, while he checked Firebase security rules himself. A launch post to his X audience drew about half a million views; three hours after release he counted 100 downloads and 11 trials, and at recording about 460 downloads, 36 conversions and $42 in proceeds on a $4.99 weekly plan, with at least half of trials cancelled (self-reported, October 2025). He calls the X traffic lucky, not his target audience and not repeatable. Early TikToks, including one that read as a direct ad, underperformed, so his plan was to find a repeatable format, as he had for Curiosity Quench, then scale posting with Post Bridge. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-10-21",
+      "topics": [
+        "launch",
+        "ai coding",
+        "building in public",
+        "pricing",
+        "x"
+      ]
+    },
+    {
+      "id": "ad6c1229ec511919",
+      "url": "https://www.youtube.com/watch?v=eeYjrgQX83Y",
+      "title": "Jack Friks: a viral quote post, then dropping the hard paywall",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In his November 2025 week-four update on Lovelee, Jack credits luck for roughly 30,000 extra downloads: someone quote-posted his launch with a grocery list in place of a love note, and his follow-up drew about 14 million views. He reports (self-reported, November 2025) about $6,000 in proceeds after Apple's cut and about $2,800 MRR, after replacing weekly pricing with monthly or lifetime options. Within a week he shipped a new version, changed the icon and removed the hard paywall so couples can use the app free; ratings rose from 2.9 to 4.2. He notes 40,000 downloads earned far less than a 30,000-download, $15,000 month on his earlier app, and expects free use plus sharing between partners to drive word of mouth. Next step: daily TikTok and Instagram format tests, doubling down on anything past 10,000 views. Automatic captions were reviewed; the free-tier wording is garbled in captions but clear from context.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-11-14",
+      "topics": [
+        "paywall",
+        "freemium",
+        "app ratings",
+        "word of mouth",
+        "x"
+      ]
+    },
+    {
+      "id": "5565b11556ccaa97",
+      "url": "https://www.youtube.com/watch?v=bY29E6Yv-90",
+      "title": "Jack Friks: finding a TikTok format that converts, then reinvesting in UGC",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In his late November 2025 week-six update, Jack says Lovelee reached about 56,000 downloads, 11,000 in 48 hours from organic TikTok and Instagram. His routine: a burner phone with a US VPN, morning scrolling, saving videos that already performed and remaking them. After about a week and a half he found a format borrowed from another app in the niche, a shared doodle whiteboard shown phone to phone, and it converted far better: an unrelated 200,000-view video brought about 100 downloads, a 100,000-view format video about 1,000. A deliberate misspelling drew correction comments. He reports $3,194 USD MRR (self-reported) on a free app with paid features, noting couples share subscriptions and return often. He planned to reinvest $4,000 to $5,000 of about $7,000 earned into UGC creators posting three a day across 10 to 20 accounts, and says this playbook fits B2C apps, not SaaS. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-11-28",
+      "topics": [
+        "tiktok",
+        "content formats",
+        "ugc",
+        "conversion",
+        "freemium"
+      ]
+    },
+    {
+      "id": "60f730c14a7ed252",
+      "url": "https://www.youtube.com/watch?v=MxDbo4z7jew",
+      "title": "Jack Friks: weighing a hard paywall against free access",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In his April 2024 build-log video, about nine months into Curiosity Quench, Jack lays out a pricing dilemma. Several successful founders told him to put up a hard paywall and ignore people who object; he resisted because the app felt like an extension of himself, he feared backlash and he wanted free access to reach many people. Against that, revenue was too small to live on, and free users were not free: he had moved plan generation from GPT-3.5 to a newer Meta model, better but costlier, with about 8,000 monthly active users. He concludes he will test a hard paywall while keeping a free trial or some free demo, and wants people to know the app is paid before they reach the paywall. This is a dated deliberation, not a result. Automatic captions were reviewed; a revenue figure was garbled and is omitted.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-04-26",
+      "topics": [
+        "paywall",
+        "pricing",
+        "ai costs",
+        "free users",
+        "monetization"
+      ]
+    },
+    {
+      "id": "8d6bd2d32e48ebd0",
+      "url": "https://x.com/jackfriks/status/1856013303169847470",
+      "title": "Jack Friks: the pinned one-hour-a-day app marketing guide",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "Jack's pinned X guide from November 2024 claims 30,000 downloads in the prior month (self-reported) from about an hour a day making and posting six videos, with no ads. The method: open a new Instagram or TikTok account, scroll it 15 minutes a day for two or three days only within the target audience, save videos that could be remade for the app, then post one considered video a day per warmed account with the call to action in the caption, comment or video end. He says his winning format took 300+ videos, after which he posted three a day on one account and two on another. Short videos that earn watch time and comments are the aim. He advises never buying old accounts, pausing two or three days if posts stay under 500 views, and posting to Instagram first, then cross-posting with Post Bridge (then $9 a month).",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-11-11",
+      "topics": [
+        "organic content",
+        "account warm-up",
+        "tiktok",
+        "instagram",
+        "app downloads"
+      ]
+    },
+    {
+      "id": "3d83df1a1c6eeb3a",
+      "url": "https://x.com/jackfriks/status/1898366765219844489",
+      "title": "Jack Friks: pricing a new app high and testing down",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a March 2025 X build-log post, Jack shares first-day App Store numbers for a new app (self-reported): about 250 installs, 24 seven-day trials, a 9% install-to-trial rate and one review, all from X traffic before any marketing. Trials renewed at $39.99 a year or $6.99 a month. Answering people who called the yearly price expensive, he argues overpricing beats underpricing: with tools like Superwall he can A/B test price points on revenue per customer, and a higher anchor leaves room for win-back and abandoned-checkout offers of around 50% while still making money. The monthly price was partly meant to push people toward yearly. He was warming new TikTok and Instagram accounts the same day. These are day-one figures, not proven unit economics.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-03-08",
+      "topics": [
+        "pricing",
+        "paywall",
+        "a/b testing",
+        "free trial",
+        "launch"
+      ]
+    },
+    {
+      "id": "162f576a4888f559",
+      "url": "https://x.com/jackfriks/status/1985692666282057827",
+      "title": "Jack Friks: against exhausting onboarding and default hard paywalls",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a November 2025 X post, Jack argues the hard-paywall approach suits apps with high running costs or a painful problem, but that many apps, including his own, do not yet deserve one. He was moving his app to freemium so a large free user base could help improve it. He says much-praised long onboarding often works by tiring users through sunk cost and fatigue, and admits he has used such tactics himself. His new plan: about three onboarding steps, no hard paywall, rapid improvement from user feedback, and perhaps a paywall later once the product is genuinely loved. He frames it as a deliberate bet against the recommended playbook that could fail, pointing to indie apps he believes reached $100K MRR without hard paywalls. It is an opinion and plan, not a measured result.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-11-04",
+      "topics": [
+        "onboarding",
+        "paywall",
+        "freemium",
+        "product quality",
+        "retention"
+      ]
+    },
+    {
+      "id": "04a1d4f2f8756c97",
+      "url": "https://www.jackfriks.com/howmanytimeshaveifailedsofar",
+      "title": "Jack Friks: a public ledger of 23 projects and a 22% hit rate",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On his own site, Jack keeps a running tally of every money-making attempt since 2019: 23 projects, 5 successes, 4 okay, 9 failures and 4 not for profit, about a 22% hit rate by his count. Failures include affiliate blogs, print-on-demand shirts, a newsletter he expected to be a main income source, two books with small sales and the Doof and Famlee apps. Curiosity Quench reached about $10K a month and 100K+ downloads but faded once he stopped marketing, as did Doof. Lovelee is logged as a success: 100K+ downloads in six weeks, about $40,000 early revenue and about $2K MRR seven months later with no marketing. Post Bridge, built to post his own app videos at scale, is listed at about 50K CAD MRR. Crypto-era income was largely lost, partly through a tax mistake. His stated lesson is to keep going. All figures are self-reported; the page shows no update date.",
+      "checkedAt": "2026-11-01",
+      "topics": [
+        "failures",
+        "portfolio",
+        "marketing",
+        "revenue",
+        "persistence"
+      ]
     }
   ]
 }

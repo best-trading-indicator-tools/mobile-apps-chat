@@ -103,6 +103,348 @@
       "summary": "Matt describes an alert that researches new public followers, identifies a potential customer fit and sends him a brief before he decides to message. The claimed revenue and performance multiple are anecdotal and not isolated effects of the automation. This is a workflow example, not permission to message people or collect private data.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-08-17"
+    },
+    {
+      "id": "8d130210546db6cc",
+      "url": "https://x.com/mattepstein/status/2105708530074304954",
+      "title": "Matt Epstein: when an X launch is worth the money and how much to spend",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 1 October 2026, replying to claims that X launches are dead, Matt says launches still work but virality is harder. He says X is where investors, senior engineers and enterprise buyers spend time, so a launch there suits fundraising, hiring and enterprise pipeline; for consumer signups, first check your buyers actually use X. He frames a launch as an all-or-nothing bet: with real product-market fit and a striking demo it compounds into hiring, pipeline and funding, while a fake problem or dull demo gets ignored. His budget rule: companies that raised over $15M can treat $150K to $200K as a reasonable asymmetric bet if they study viral mechanics or hire proven help; smaller teams should usually run the launch themselves. He warns against anyone guaranteeing virality and says about 60% of Shown Media's launches go truly viral, meaning algorithmic reach, not views from quote tweets. Figures, including a claimed $10M ARR from one campaign, are self-reported.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-01",
+      "topics": [
+        "launch",
+        "budget",
+        "fundraising",
+        "x-growth"
+      ]
+    },
+    {
+      "id": "7a9e0ce6e4fc9941",
+      "url": "https://x.com/mattepstein/status/2080373812659695618",
+      "title": "Matt Epstein: outlier scraping, pre-publish scoring and post tracking for X launches",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 23 July 2026, Matt describes three internal tools Shown Media says it built on the X API and Claude. Flare, modelled on YouTube outlier tools like 1of10, searches X daily in chosen topic lanes, rechecks posts at 1 hour, 6 hours, 1 day and 3 days to find ones still climbing, and reverse engineers their hook, structure and length so a client starts each day from formats that already worked. A virality predictor built on Meta's TRIBE brain-response model scores a video second by second before posting, flags where attention drops and suggests edits. Lumen, with an agent called Vista, tracks reach, engagement and timing for every post and paid creator so later launches reuse what worked. As self-reported client results he cites a 400% rise in analytics and 37% more product demos within a month, and one launch video at 3M views before a $50M raise. He repeats that nothing guarantees virality; the article also gates build details behind a comment-and-follow request.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-23",
+      "topics": [
+        "launch",
+        "analytics",
+        "x-growth",
+        "ai-workflows",
+        "hooks"
+      ]
+    },
+    {
+      "id": "e7243931601f9852",
+      "url": "https://x.com/mattepstein/status/2079292040605552704",
+      "title": "Matt Epstein: five forces behind the OpenClaw, Hermes and Claude plus Obsidian breakouts",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 20 July 2026, Matt reverse engineers why OpenClaw (formerly Clawdbot), Hermes Agent and the Claude plus Obsidian second-brain setup spread on X with no ad budget, despite earlier or better alternatives. His five forces: the product can be shown as a chat screenshot or one-line install that anyone can picture using tonight; it has a name and character (a developer's agent named Larry gained fans) rather than a feature list; a steady supply of drama, such as a trademark notice, security scares and hyperbolic hooks, because every critical quote tweet becomes a new distribution node; money proof like specific MRR figures, plus creators earning from covering it; and long definitive guides that earn dwell time and bookmarks. He sees a repeated sequence: an outsider's plain-English explainer breaks out, drama amplifies it, a guide economy farms it, then pairings with other viral tools restart novelty. Star counts and view figures are his own research claims.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-20",
+      "topics": [
+        "virality",
+        "case-study",
+        "positioning",
+        "distribution",
+        "x-growth"
+      ]
+    },
+    {
+      "id": "fb6e0e82dbb09c2e",
+      "url": "https://x.com/mattepstein/status/2077486346181226800",
+      "title": "Matt Epstein: retention psychology and Shown Media's launch video production process",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 15 July 2026, Matt treats retention as the decisive launch video metric, saying the steepest drop comes in the first seconds and viewers past about 30 seconds tend to stay. He lists three doubts to resolve: is this what I expected (keep caption, thumbnail and hook consistent), is it new (show the product and core concept immediately), and will it bore me (constant visual change; one 3M-view launch changed shots every 1.7 seconds, with under one in five shots a talking face). He rejects adjective-heavy sales talk in favour of live demos and aha moments, warns that a static UI screenshot under voiceover kills attention, and says the team speeds final cuts up about 10%. His process: an onboarding form on differentiation and what can be shown, a kickoff demo call, a hook-led script with concrete stakes, an internal predictor check, founder talking-head footage, a Figma storyboard, After Effects animation and around ten full review rounds. View counts are self-reported.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-15",
+      "topics": [
+        "retention",
+        "video",
+        "hooks",
+        "production",
+        "launch"
+      ]
+    },
+    {
+      "id": "60f253554288602c",
+      "url": "https://x.com/mattepstein/status/2072717653530001467",
+      "title": "Matt Epstein: fewer high-leverage posts, comments as targeting and public pitches on X",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 2 July 2026, Matt credits his roughly 36,000 X followers for Shown Media's leads and says, as a self-reported figure, the business did $1.2M revenue the prior month with over 100 staff. He argues for leverage over volume: by his arithmetic a weekly four-hour post reaching 400,000 impressions beats daily 30-minute posts at 5,000 impressions by about ten times per hour of work. He describes X distribution as staged sample tests graded on stopping, watch-through and comments, and claims a comment from an influential person can carry a post into that commenter's network, so the comments that matter come from people your buyers follow. He describes public shots: quote tweeting a large company's launch to pitch publicly, which he says got a meeting with Notion's founder and about 30 qualified meetings. He also advises protecting account quality and quote tweeting viral posts early. The algorithm mechanics are his interpretation, not X documentation.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-02",
+      "topics": [
+        "x-growth",
+        "founder-brand",
+        "distribution",
+        "sales"
+      ]
+    },
+    {
+      "id": "18affecddd0567dc",
+      "url": "https://x.com/mattepstein/status/2060819727237402731",
+      "title": "Matt Epstein: tech is copying ecommerce's distribution playbook",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 30 May 2026, Matt adapts an ecommerce-eras framework he credits to Ridge CEO Sean Frank: ecommerce moved from early-web arbitrage to venture-backed DTC brands to lean performance marketers who won on creators, UGC, hooks, offer testing and fast iteration. He argues tech is in the same shift because AI coding tools make software cheaper to build, so the moat moves to distribution. He points to three tactics he says fast-growing AI companies use: founder clipping programmes where clippers get campaign instructions and raw founder footage (Wispr Flow is his example); launches as a repeatable system, with big hero moments plus weekly small feature launches (Replit); and high-volume UGC farms where creators post many videos a week, citing Bolt and Granola on SideShift and a brief asking one creator for 14 videos weekly. He concludes distribution is part of the product: build source-content engines and constant surface area instead of waiting for one perfect launch.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-05-30",
+      "topics": [
+        "distribution",
+        "ugc",
+        "founder-brand",
+        "launch",
+        "creators"
+      ]
+    },
+    {
+      "id": "b48e38c6ee4346de",
+      "url": "https://x.com/mattepstein/status/2042248901776822649",
+      "title": "Matt Epstein: before-and-after visual proof beats talking-head launch videos",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 9 April 2026, Matt claims that across what he calls 200+ launches the strongest format shows the viewer's life after using the product rather than explaining it. As self-reported campaign data he cites before-and-after videos beating standard product demos about 3x on click-through and 2x on demo bookings, and one $3 AI-generated before-and-after sequence beating a client's $12,000 studio talking-head video 3.1x on demo bookings in the first 48 hours. His three formats: a pure transformation of 30 to 45 seconds with no overlay, a result reveal that opens on the number then shows the process, and a side-by-side of old and new ways with matched production quality so viewers do not discount it. He recommends directing AI video like a film brief, with references so the before state looks like the buyer's real day, and one variation per customer segment. The article repeatedly promotes Seedance 2.0 on Higgsfield and ends by offering to partner with Higgsfield.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-09",
+      "topics": [
+        "video",
+        "creative-format",
+        "ai-video",
+        "launch",
+        "b2b"
+      ]
+    },
+    {
+      "id": "c96ccb6a9e42a24a",
+      "url": "https://x.com/mattepstein/status/2040601096381677811",
+      "title": "Matt Epstein: the X Article playbook he credits with 80 demos",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 5 April 2026, Matt says a Shown Media campaign director's X Article reached 5.3M views and, as self-reported results, booked 80 demos and closed 13 deals at about $100K ACV, which he says they have repeated three times. His five steps: treat headline and thumbnail as most of the work and borrow headline patterns from outlier YouTube videos found with a tool like 1of10; draft quickly by giving Claude the topic and about ten viral example articles, then dictating revisions (he says this article took about 20 minutes); withhold part of the value, such as a custom agent, behind a comment-for-DM offer to drive engagement; get the team, friends and possibly paid creators to quote tweet the article with simple copy, since he believes X heavily pushes quote tweets of articles and his own reached 3.7M views; and end with a direct, unapologetic product pitch. He openly frames the comment gate as a way to game reach.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-05",
+      "topics": [
+        "x-articles",
+        "lead-generation",
+        "headlines",
+        "distribution"
+      ]
+    },
+    {
+      "id": "04b6fddb64953ebf",
+      "url": "https://x.com/mattepstein/status/2039357638094344691",
+      "title": "Matt Epstein: data research and scoring gates behind agent-written launch scripts",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 1 April 2026, Matt describes Shown Media's system of about 20 specialised Claude Code agents that turn a brand brief into a launch script. Research comes first: 15 YouTube keyword searches across all-time, 12-month and 30-day windows, keeping titles above the point where views fall sharply (his example cut-off is 1.5M down to 45K); Reddit threads for customer pain and exact wording, including controversial ones; and about 5,000 X posts ranked by engagement, prioritising high quote-to-like ratios as a sign of debate. A hook agent writes four hooks with at least three diagnosed rewrites each, a manager scores them on five criteria and returns anything below 10/10, and every line must score on both product novelty and emotional intensity under character limits. The output doc holds research, revision history and a final script with four hooks and two CTAs, then a human edits line by line. He says pricing starts at $100K; revenue and view claims are self-reported.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-01",
+      "topics": [
+        "scripts",
+        "hooks",
+        "research",
+        "ai-workflows",
+        "launch"
+      ]
+    },
+    {
+      "id": "72829605dcbdc454",
+      "url": "https://x.com/mattepstein/status/2107041787357311165",
+      "title": "Matt Epstein: demonstrate the most impressive proof, not a bigger production",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X thread of 5 October 2026, Matt, citing 70+ launches on X, says going viral has become much harder and sets out what to know before spending on a launch. A launch is a concentrated burst of attention that can bring investor calls, candidates and pipeline, but it is not a repeatable growth engine, so other channels must carry ongoing growth. He separates real algorithmic reach from views generated by quote tweets, and argues virality depends on how impressively the product is demonstrated, not on production budget, contrasting a self-driving car dodging a person in snow with one cruising an empty highway. His demo method starts from what the ideal customer must believe to feel foolish not buying, then finds the most striking way to show it, for example proving an ad platform's personalisation by filming a real user served a birthday-related ad. He adds that reshares only create chances to reach new networks; even a huge account's repost fails if viewers do not respond.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-05",
+      "topics": [
+        "launch",
+        "demo",
+        "virality",
+        "distribution"
+      ]
+    },
+    {
+      "id": "d50cfd92e754c777",
+      "url": "https://x.com/mattepstein/status/2088348512022864193",
+      "title": "Matt Epstein: focus, outcome selling and client selection in a launch business",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X thread of 14 August 2026, Matt says, as self-reported figures, Shown Media grew from $3M to over $15M ARR in six months, and lists the beliefs behind it. Stay on one service: crediting Recharge's founder, he says Shown did only UGC until about $3M, then focused on launches, and added no third offer until roughly $13M ARR and 50 clients. Sell to customers with money, using Meta versus Snap as his analogy. Sell the outcome, not the deliverable: he opens discovery calls by asking what success looks like, such as a Series A, then pitches the roadmap to it. He admits identical launches can get 100K or 2M views depending on raise size, investor calibre, founder network and how interesting the announcement is, so Shown picks clients with success built in. More inbound buys the ability to turn most prospects down; his top-of-funnel tactics are posting more, an all-staff content programme, an SDR for events and DMs, and hosted dinners.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-14",
+      "topics": [
+        "positioning",
+        "sales",
+        "pricing",
+        "focus",
+        "launch"
+      ]
+    },
+    {
+      "id": "045ab1cb3ffd1d94",
+      "url": "https://x.com/mattepstein/status/2054319902459105677",
+      "title": "Matt Epstein: pricing, sales skill and work trials while scaling to $13M ARR",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X thread of 12 May 2026, Matt shares five lessons from scaling Shown Media from $2M to $13M ARR, saying (self-reported) the company did $1.1M revenue the prior month. Focus on one thing: he says Shown grew by doing X and LinkedIn launches well rather than adding services. Talent attracts talent: the team runs two to three three-day, in-office paid work trials a week, costing about $15K to $20K a month, and pays staff for referrals. Price so high that saying it almost makes you smile, an idea he credits to Alex Hormozi, because higher prices fund a better team and make clients more invested; he says he started at rock-bottom rates that could not support staff or an office. What you can charge depends on results and on selling skill, so founders who only improve the product leave money on the table; he cites a friend's underpriced agency and says he spent over $100K on sales coaching that year. Finally, he says close client relationships raise pay and referrals and cut churn.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-05-12",
+      "topics": [
+        "pricing",
+        "sales",
+        "hiring",
+        "focus"
+      ]
+    },
+    {
+      "id": "bcadc1a9b892c8c3",
+      "url": "https://x.com/mattepstein/status/2085410483381895612",
+      "title": "Matt Epstein: a high-volume hiring funnel with paid work trials",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X thread of 6 August 2026, Matt, who says he is 24 and that Shown Media grew from about 30 to 108 people in a year, explains how it hires. Contacting ten people and hiring one is top-10% hiring, not top-0.1%, so a dedicated recruiting office in Bosnia sends about 3,000 outbound messages a week, which he says become roughly 100 interviews, 25 second rounds, 10 paid trials and 3 hires. He dismisses resumes and hand-picked references. He tests reasoning with estimation questions such as how many people leave JFK airport daily, looking for decomposition, separating facts from assumptions and knowing how to find missing data; puts most hires on a paid work trial where tool use, industry awareness, ownership and consistent quality decide the outcome by day five; and asks, with consent, to speak with colleagues who watched the candidate work. He argues judgment, curiosity, learning speed and work ethic cannot be trained, so roles should be matched to traits candidates already have.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-06",
+      "topics": [
+        "hiring",
+        "team",
+        "recruiting"
+      ]
+    },
+    {
+      "id": "ad2431f702200ef7",
+      "url": "https://x.com/mattepstein/status/2074545983304696208",
+      "title": "Matt Epstein: stacking quote tweets on a proven launch post",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X post of 7 July 2026, Matt says a recent launch reached about 2 million views, with quote tweets of it responsible for more than half of that for roughly a fifth of the effort (self-reported). He calls this a layer mechanic: instead of building every post's format, hook, timing and audience from scratch, take a launch structure that already works and stack quote tweets on the original, because in his view the algorithm pushes each quote layer along with the main post. He speculates that four layers could multiply one launch's reach about sixfold on the same budget. The post quotes his own earlier post from the same day, which says Shown Media launches routinely reach a million views and that each quote tweet, and each quote of a quote, is its own post that can go viral. The reach multiplier is his estimate, not a measured result or a documented platform rule.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-07",
+      "topics": [
+        "quote-tweets",
+        "distribution",
+        "launch",
+        "x-growth"
+      ]
+    },
+    {
+      "id": "10df2654618e4b0d",
+      "url": "https://x.com/mattepstein/status/2110050629175640339",
+      "title": "Matt Epstein: give influencers equity instead of cash for distribution",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X post of 13 October 2026, Matt argues the best distribution strategy for a startup is letting influencers invest. His account: Magic Spoon saw that a paid celebrity post tagged as an ad signals the star does not really like the product, so it offered creators equity allocation instead of upfront cash, which he says led them to promote it more authentically for free. He says Poppi did the same with Bryce Hall and Josh Richards, who posted about the drink for months because views raised the value of their stake, and that Higgsfield gave round allocation to Iman Gadzhi. He urges tech founders to bring in creator investors who fit their category, such as health or fashion creators, and criticises founders who obsess over which VC offers better terms while ignoring the people who shape culture. The company examples are his claims, and the post does not cover disclosure rules, vesting or valuation mechanics.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-13",
+      "topics": [
+        "influencers",
+        "equity",
+        "distribution",
+        "creators"
+      ]
+    },
+    {
+      "id": "6f712cb54441f48e",
+      "url": "https://x.com/mattepstein/status/2095138075026309208",
+      "title": "Matt Epstein: turning employee posts into an outbound pipeline",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X post of 2 September 2026, Matt describes having 20 Shown Media team members post on X every day and wiring the resulting engagement into sales. The X API pulls every profile that engages with those posts, Claude filters them for tech founders and CMOs, and Clay finds verified contact details and triggers a DM. He says, as a self-reported figure, that this alone books about 30 qualified calls a month, and at roughly $100K ACV he calls staff posts a bigger pipeline source than the company's formal sales stack. His point is that a team's notification tab holds warm demand most companies ignore. The call count and deal size are his own unaudited numbers, and the post does not describe the DM wording, reply rates or how engagers react to being contacted.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-02",
+      "topics": [
+        "lead-generation",
+        "employee-advocacy",
+        "outbound",
+        "ai-workflows"
+      ]
+    },
+    {
+      "id": "4e33a13f7cd6d1cc",
+      "url": "https://x.com/mattepstein/status/2062194924624269617",
+      "title": "Matt Epstein: the mom test for positioning lines",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X post of 3 June 2026, quoting a founder whose mother paid for Otter.ai yet did not recognise the phrase AI notepad, Matt proposes a mom test for positioning: read your one-line positioning to your mother and ask what it means; if she cannot explain it back, it fails. He cites Ramp (business cards with spend visibility and control), Deel (hire, manage, pay and equip anyone, anywhere) and Lovable (create apps and websites by chatting with AI) as lines that pass. He calls assuming an expert, highly informed audience one of the biggest founder mistakes and urges writing for a far less sophisticated listener to get more resonance. His wording is blunt and dismissive of ordinary audiences; the usable part is the plain-language comprehension check before a positioning line goes into launch copy.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-06-03",
+      "topics": [
+        "positioning",
+        "copywriting",
+        "messaging"
+      ]
+    },
+    {
+      "id": "27f6e6293ee20ae3",
+      "url": "https://x.com/mattepstein/status/2098178260257403349",
+      "title": "Matt Epstein: what running a creator UGC programme involves",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X job post of 10 September 2026 for a UGC Engineer, Matt spells out how Shown Media wants creator programmes run. Source creators on Instagram and nearby platforms by fit and real performance, valuing a 20K account that goes viral every few posts over a 200K account with no engagement. Negotiate and set posting cadence, keeping creators motivated through a three-month sprint. Write two briefs, one for the client and one creators can actually use, so positioning survives translation. Report to the client before they ask, track every post to catch under-posting and off-brief content, coach creators on hooks, pacing and format, debrief why each post over- or under-performed, and keep up with what the algorithm rewards each week. As a self-reported result, he says one client's UGC experiment produced over 200M views and thousands of signups in about a month, and calls UGC no longer optional for fast growth.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-10",
+      "topics": [
+        "ugc",
+        "creators",
+        "briefs",
+        "instagram"
+      ]
+    },
+    {
+      "id": "12f63d353db43071",
+      "url": "https://x.com/mattepstein/status/2084381796913869283",
+      "title": "Matt Epstein: Higgsfield's always-on distribution machine",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X post of 3 August 2026, Matt calls Higgsfield's distribution the most aggressive playbook he has seen and lists its parts: launches on X every day, thousands of creators posting on Instagram and TikTok daily, full AI-made films as news moments, work with every major key opinion leader, UGC farming at very large scale, an influencer marketing operation running around the clock, and clipping of everything. He claims the company went from zero to $400M ARR in 14 months, a figure he gives without a source. His takeaway is that constant volume across creators, channels and launch moments, rather than a single campaign, is what drives distribution for AI products. He has publicly promoted Higgsfield's video tool in other posts, so this is not a neutral assessment.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-03",
+      "topics": [
+        "distribution",
+        "ugc",
+        "creators",
+        "case-study"
+      ]
+    },
+    {
+      "id": "c7a4d78ae27f30ec",
+      "url": "https://x.com/mattepstein/status/2014419088995389690",
+      "title": "Matt Epstein: why AI ads will not replace real-human UGC formats",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X post of 22 January 2026, quoting a creative agency founder who says one of his street-interview ads passed $10M in spend in a single client account, Matt rejects the claim that AI ads will replace UGC. His view: AI will replace the generic UGC creator filming in a bedroom who charges around $1K plus usage rights, but not formats whose value comes from real people, such as street interviews, with genuine emotion, tension, awkward pauses, social friction and unpredictable reactions. He argues real social proof cannot yet be simulated convincingly, which is why such formats keep scaling. The $10M spend figure is the quoted founder's claim, and the post offers opinion rather than test results comparing AI and human-made ads.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-22",
+      "topics": [
+        "ugc",
+        "ai-ads",
+        "creative-format",
+        "paid-ads"
+      ]
+    },
+    {
+      "id": "7e333947df3271cb",
+      "url": "https://x.com/mattepstein/status/2066664675542999369",
+      "title": "Matt Epstein: the four-part viral launch framework and quote-tweet seeding",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 15 June 2026, Matt describes the launch method he says Shown Media used on 25 of its most viral X launches. He frames X distribution as staged sample tests (roughly 300, then roughly 2,000 viewers) graded on stopping, watch-through and replies, and contrasts earned attention with paid, captive attention. His four required elements: a bold claim bigger than the product and tied to a conversation people already argue about, the most striking moment in the first seconds, no context gaps (state the problem plainly before the product), and the strongest outcome, with money ranked above time saved. He treats quote tweets as new distribution nodes to pre-seed with a one-sentence angle, prescribes pre-launch research (what the market loves and hates, the enemy, customer language, polarizing but true claims), an active first hour focused on replies and quote tweets, and reusing winning angles in follow-ups and paid ads. He says Claude can draft and pressure-test most of this. Fees, view counts and client outcomes are self-reported; the audience-pool sizes are his description, not X documentation.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-06-15",
+      "topics": [
+        "launch",
+        "x-growth",
+        "hooks",
+        "distribution",
+        "ai-workflows"
+      ]
     }
   ]
 }

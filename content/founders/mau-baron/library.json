@@ -90,6 +90,188 @@
       "summary": "Mau uses a provocative comparison between a founder polishing an app for months and an influencer rapidly shipping an app to an existing audience. His point prioritizes distribution. The claim is rhetoric, not proof that product quality, safety or retention no longer matter.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-02-11"
+    },
+    {
+      "id": "d1f7bc11aca97664",
+      "url": "https://www.youtube.com/watch?v=yBjcmMhXSDk",
+      "title": "Mau Baron: Prayer Lock from reaction videos to TikTok Spark Ads",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Starter Story's interview with Pat Walls, Mau reports that Prayer Lock closed December 2025 at about $21K in sales, up from $10K in October and $15K in November, with about 58K downloads, $49.99 yearly or $9.99 weekly pricing and a 43% conversion rate as he states it. Built in three days with Cursor and ChatGPT, it has no login or database. He posted about 40 times a day across 12 accounts until his then-girlfriend's reaction plus demo videos found a hook after about 40 posts; 10K daily views gave 200 to 300 downloads a day. An influencer flopped and his first paid ads failed because he optimized for downloads with a weak onboarding; lengthening it from 5 to 15 minutes tripled organic conversion. Meta at $20 a day cost about $10 per trial, a broad US-only TikTok campaign about $4, and Spark Ads on a 15-year-old creator's videos about $3. His rule: reach 10% download-to-trial before ads. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-18",
+      "topics": [
+        "ugc",
+        "spark ads",
+        "onboarding",
+        "paid acquisition",
+        "unit economics"
+      ]
+    },
+    {
+      "id": "8f7789a41ab6a5b9",
+      "url": "https://www.youtube.com/watch?v=TGRbiwmfDAU",
+      "title": "Mau Baron: one feature, Gen Z design and who actually uses Prayer Lock",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Pond AI's interview, Mau says he abandoned a finished adult-content AI app and turned to faith apps partly at his father's urging. Prayer Lock launched in June 2025 after three days of building; its features have barely changed, with improvements going into onboarding. He took inspiration from an existing prayer-blocking app but differentiated on Gen Z branding (emojis, bright color; he says most users are 14 to 24) and on doing one thing well, while keeping the prayer screen plain white and slow. His surprise: committed Christians tend to dislike faith apps, while young and newer believers use it; some creators refused to promote a paid app. He began with 30 to 40 posts a day; copying competitors' content failed, reaction plus demo videos worked, then paid ads. Advice: skip mockups, auth and databases, invest in taste (logo, colors), and do content volume before ads or influencers. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-18",
+      "topics": [
+        "product focus",
+        "design",
+        "audience",
+        "organic content",
+        "founder story"
+      ]
+    },
+    {
+      "id": "b5fe3f3fe0989c18",
+      "url": "https://www.youtube.com/watch?v=zDxGZSVrOMA",
+      "title": "Mau Baron: one-feature apps, viral sense and why ads beat a UGC army",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Plutus Media's interview, Mau argues for one-feature apps (Prayer Lock kept a rival's core feature; Step Lock blocks the phone until you walk), adding features only from feedback, because marketers now building apps will outrun technical founders. Copying the competitor's videos failed because he lacked viral sense; after memes and card posts, reaction plus demo videos took him from zero to about $2K a month and a second creator added about $1K. Influencers failed at that budget. After the App Mafia course he set up an MMP and ran Spark Ads on organic videos near 50K views, reaching about $10K; an 11K-follower creator who invented his own format brought trial starts near $3 and growth to $20K to $25K. He chose ads over a UGC program, which he found very time-consuming to manage. An automated YouTube Shorts channel gave about 3M views but roughly 20 conversions, so he treats it as an experiment. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-05-07",
+      "topics": [
+        "distribution",
+        "ugc",
+        "spark ads",
+        "product focus",
+        "ai content"
+      ]
+    },
+    {
+      "id": "1ba2c2a5ec034b49",
+      "url": "https://www.youtube.com/watch?v=Di973jC2Jio",
+      "title": "Mau Baron: Prayer Lock's three-act onboarding",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In this Starter Story Build breakdown, Mau treats onboarding as a sales funnel in three acts. Introduction: state problem and solution within three screens, give a personal aha within a minute (lifetime phone time computed from age and daily use), ask questions that make users convince themselves, and mirror answers back. He says moving from about 20 screens to a 10 to 15 minute flow raised trial conversion from about 3% to about 15%, which he credits to loss aversion. Climax: let users try the core feature (a generated prayer), then show a first-day streak and ask for a review at that peak, for social proof and ASO. Conclusion: summarize the path to a 30-day habit, say up front the app is paid only if there is a trial, compare the price to a monthly coffee, ask how committed they are (he says about 95% pick the top answers), end on social proof, and remind users a day before the trial ends. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-18",
+      "topics": [
+        "onboarding",
+        "conversion",
+        "reviews",
+        "paywalls",
+        "trial"
+      ]
+    },
+    {
+      "id": "68e7fb5f360363fc",
+      "url": "https://x.com/maubaron/status/2027551137768083619",
+      "title": "Mau Baron: the complete playbook he credits for $25K a month",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his February 2026 X article, Mau gives the playbook he says took Prayer Lock to $25K a month at 50% margins. Build one app: add a real twist to a proven app or combine two, ship within two weeks, and judge launch-day traction (five day-one conversions versus none for three earlier faith apps); with no conversion after 100K views, move on. Leave the product alone until distribution reaches about 300 daily downloads. Choose channels by budget: own content (21 cross-posted posts a day; reaction plus demo videos with demos under 8 seconds reached $2.5K a month, plus slideshows, card posts, hook-plus-CTA clips, memes); influencers (at least $10K, about 100 DMs a day, get them on a call, aim near $1 CPM, e.g. a 300K-view trial deal with 40% upfront); a UGC army only with experience or a cofounder; paid ads only after organic winners and 10% download-to-trial. Then rebuild onboarding as a three-act story: early aha, mirrored answers, core-feature try, review prompt, commitment question.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-28",
+      "topics": [
+        "distribution",
+        "influencers",
+        "paid ads",
+        "onboarding",
+        "app ideas"
+      ]
+    },
+    {
+      "id": "c72bb1c19f3a76f1",
+      "url": "https://x.com/maubaron/status/2113025482392314181",
+      "title": "Mau Baron: the TikTok Spark Ads system after $100K in spend",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an October 2026 post, Mau says they have spent more than $100,000 on TikTok ads and lays out the system he credits with taking the app from $3K to $25K a month on ads alone. Steps: post organically first to find the format, install an MMP for attribution, push every video as a Spark Ad rather than only viral ones, run one broad US-only campaign containing all videos, start around $100 a day and raise spend 15 to 20% a week, and switch off any creative below 1.5x ROAS. He adds that one of their best ads had only 300 organic views because the algorithm judges better than the founder, that ads should look like organic posts, and that creative fatigue kills paid campaigns, so a weekly content machine has to keep feeding new videos. An April 2026 post of his had suggested starting at $50 a day; the ROAS threshold and spend figures are his self-reported operating rules, not benchmarks.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-21",
+      "topics": [
+        "spark ads",
+        "paid acquisition",
+        "creative testing",
+        "tiktok"
+      ]
+    },
+    {
+      "id": "8e066f7a5322d7f8",
+      "url": "https://x.com/maubaron/status/2096731942263676958",
+      "title": "Mau Baron: screen-level analytics lifted Prayer Lock's paywall reach from 75% to 95%",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a September 2026 post, Mau says Prayer Lock went a year without proper in-app analytics while the team focused on marketing, which he estimates cost at least $50,000. In April their paywall rate, the share of new users reaching the paywall, was 75% and they assumed that was normal. Once every screen was instrumented they found the Screen Time permissions screen lost 10 to 15% of users, asking for gender lost 3 to 5%, and the in-onboarding feature demo lost another 8 to 10%. A few fixes raised the paywall rate to 95%, and shortening onboarding from about 15 minutes to 3 minutes did not hurt conversion while more users reached the paywall. His advice is to measure every screen and test constantly. This reverses the longer-is-better onboarding stance in his earlier interviews; all figures are self-reported.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-06",
+      "topics": [
+        "analytics",
+        "onboarding",
+        "drop-off",
+        "permissions"
+      ]
+    },
+    {
+      "id": "03192c2271aed7b3",
+      "url": "https://x.com/maubaron/status/2090141109330559222",
+      "title": "Mau Baron: what he changed his mind on after a year of Prayer Lock",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an August 2026 post marking a new app launch that he says started selling immediately, Mau lists what he changed his mind on over the past year. Make the first version as beautiful as you can, because product matters more than he used to think, and three to ten days is usually enough with current models. Short onboarding beats long onboarding. Start ads as soon as possible. Add an in-app feedback chat, message every user who cancels a subscription or trial to learn why, and feed that into the product, while still posting heavily. These points revise positions from his February 2026 guide and earlier interviews, which said to leave the product alone until distribution worked and that longer onboarding converted better. The post gives no metrics for the new app beyond early sales.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-19",
+      "topics": [
+        "product quality",
+        "onboarding",
+        "user feedback",
+        "paid ads",
+        "churn"
+      ]
+    },
+    {
+      "id": "9d65ebf179fcbb83",
+      "url": "https://x.com/maubaron/status/2086912539594760381",
+      "title": "Mau Baron: switching a $1.8M-a-year app to free",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an August 2026 post, Mau announces that Prayer Lock, which he describes as a $1.8M-a-year app, will become free, calling it the biggest risk they have taken and saying it took them too long. His stated reason is mission: only a fraction of their hundreds of thousands of downloads could use the app behind the paywall. The post quotes his cofounder Ernesto, who says the app made $150,000 the previous month, that the move could burn their money, that the biggest apps such as Duolingo, Spotify and X are freemium, and that they want Prayer Lock available to Christians worldwide. Those reasons are Ernesto's words, not Mau's. The post reports no results from the switch; revenue figures are self-reported, and the later outcome is not covered here.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-10",
+      "topics": [
+        "pricing",
+        "freemium",
+        "monetization",
+        "mission"
+      ]
+    },
+    {
+      "id": "de17221bc9df2dbf",
+      "url": "https://x.com/maubaron/status/2113809887582920894",
+      "title": "Mau Baron: the four monetization stages of an app founder (satire)",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a tongue-in-cheek October 2026 post, Mau sketches four stages an app founder goes through. First a freemium app justified by great UX and comparisons to Duolingo, which leaves the founder broke. Then a hard paywall with a free trial, expecting half of trials to convert when, he says, only about 15% will, though the founder is no longer broke. Then a hard paywall with no trial, tolerating around a 10% refund rate and optimizing for yearly plans, which out-earns the founder's friends. Finally a return to freemium in pursuit of viral loops and retention, ending either broke again or rich. It was posted about ten weeks after he announced Prayer Lock's own switch to free. The percentages belong to the caricature and are not presented as Prayer Lock metrics.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-24",
+      "topics": [
+        "monetization",
+        "freemium",
+        "hard paywall",
+        "free trial"
+      ]
+    },
+    {
+      "id": "2d4dfc4cc7d10f26",
+      "url": "https://x.com/maubaron/status/2084292214260138473",
+      "title": "Mau Baron: test a new app with creators and $500 of ads instead of pre-validation",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an August 2026 post, Mau says building apps is now so fast that he doubts finding customers before shipping is necessary. His alternative test: ship a beautiful app quickly, hire three to five UGC creators, and run about $500 of ads. If return on ad spend is above 0.70, keep scaling and improving the product; if it is not after a month, move to the next app. He cautions that this only works if you already understand organic marketing, paid ads, onboarding design and which product to pursue, which is why he recommends cracking one app before running this on several, and says his team is doing exactly that. The 0.70 ROAS threshold is his personal cut-off, not a measured benchmark, and the post reports no results.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-03",
+      "topics": [
+        "validation",
+        "paid ads",
+        "ugc",
+        "app portfolio"
+      ]
     }
   ]
 }

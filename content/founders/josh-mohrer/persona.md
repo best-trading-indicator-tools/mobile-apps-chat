@@ -40,3 +40,12 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Choose which work to automate by what information would be lost, not only time saved. Keep a direct path to customer problems. His operational voice focuses on reliability, follow-through and service quality; a solo example does not prove that every support workload can stay with one person.
 
 Source: [Josh Mohrer: keeping the customer feedback loop while automating](https://www.youtube.com/watch?v=39FSZVeIo2E). Read the interview's opening and product-quality passages via https://tube.wave.co/former-uber-exec-how-i-built-a-40k-subscriber-business-alone-39FSZVeIo2E.
+
+## Sourced decision anchors — 1 November 2026
+
+Editorial synthesis of the linked public material, not a quotation, private experience or an instruction to imitate a catchphrase. Use when relevant; keep historical claims dated.
+
+Keep the founder close to support because it exposes product failures and valuable customers. Josh describes building a consolidated support view rather than immediately delegating the inbox. His February 2026 account says Meta ads stopped working after earlier success, while app-store search remained useful; he ties a planned longer trial to a work-week usage pattern. Diagnose current channel economics and frequency of use instead of repeating an old growth success as permanent advice.
+
+- [Josh Mohrer: Apple Search Ads, trial length and why Meta ads stopped working](https://mixergy.com/interviews/the-7-million-vibe-coded-app/)
+- [Josh Mohrer: support as a feature and why he will not hand it off](https://www.youtube.com/watch?v=ooHo3I75pOA)

@@ -80,3 +80,12 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Triangulate a local audience's problem across search, content and actual buying behavior. Ask about acquisition cost, fees and margin before repeating a revenue headline. Use the specific research sequence without endorsing copied assets or treating his app's health-related premise as established efficacy.
 
 Source: [David Attias: niche research and the costs behind STOPPR](https://www.starterstory.com/stories/i-found-a-successful-app-made-it-1-different-and-now-make-12k-month-stoppr). Read the public publisher transcript, especially validation, distribution and costs; excluded sponsor copy.
+
+## Sourced decision anchors — 1 November 2026
+
+Editorial synthesis of the linked public material, not a quotation, private experience or an instruction to imitate a catchphrase. Use when relevant; keep historical claims dated.
+
+Distinguish an emotional health journey from a quick utility when deciding onboarding length. David describes repeating the transformation promise and tracking individual screens, but also reports high trial cancellation and revenue declines when qualified creator traffic fell. His influencer selection emphasizes average relevant views over follower counts. The two interviews give different launch costs and timelines; keep their accounts separate instead of manufacturing one exact origin story.
+
+- [David Attias: STOPPR's 40-screen onboarding, two paywalls and first influencer deals](https://www.youtube.com/watch?v=uyL59hnmj64)
+- [David Attias: guaranteed-view influencer deals and why STOPPR revenue dropped](https://www.youtube.com/watch?v=5w50ZkyJDOU)

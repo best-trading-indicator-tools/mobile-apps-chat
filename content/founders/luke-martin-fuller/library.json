@@ -4,19 +4,20 @@
     {
       "id": "7fa1ebe36f3e964b",
       "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
-      "title": "Visible interview: why existing wearables failed the intended experience",
+      "title": "Luke Martin-Fuller: hardware at cost, a qualifying web quiz and member-made Meta ads",
       "type": "article",
       "evidence": "verified",
-      "summary": "Luke explains why simply importing existing wearable data did not meet Visible’s needs: sampling frequency, synchronization delays and running two apps undermined timely feedback and added cognitive effort. Working with Polar increased hardware, Bluetooth, firmware, inventory and fulfillment complexity, but enabled the intended experience. He says the company sold the band without hardware profit and charged for the software value; quoted prices are historical. This is a specific alternative rejected against a user requirement, not evidence that subscription apps generally need hardware. Selected publisher transcript passages on the hardware decision and business model were read. These product observations do not establish medical effectiveness.",
-      "checkedAt": "2026-10-30",
+      "summary": "In Sub Club's interview (Aug 2026), Luke says Visible went from $1M to $10M subscription ARR in two years after it began charging in October 2023 (self-reported), with Meta as the only paid channel and word of mouth bringing about half of customers, and staying cash-flow positive by keeping same-day ROAS positive, with no lifecycle email or paywall tests. Existing wearables sampled heart rate too rarely and aggregators forced users with brain fog to juggle two apps, so Visible sells a Polar armband at cost, about $80, and charges $20 a month or $14.99 a month on annual. Hardware forces web checkout, which also allows HSA and FSA payment; median time from landing page to purchase is 10 days, and the free app stands in for a trial. A quiz checks pacing fit because the product is not for everyone. Members audition in Slack, get weekly briefs and a flat cash fee per video used; small tests pick one or two a week to scale. None of this shows medical effect.",
+      "checkedAt": "2026-11-01",
       "topics": [
+        "web funnel",
+        "ugc",
+        "customer fit",
         "hardware",
-        "product decisions",
-        "tradeoffs",
-        "accessibility",
-        "subscriptions",
-        "customer fit"
-      ]
+        "pricing",
+        "paid acquisition"
+      ],
+      "publishedAt": "2026-08-19"
     },
     {
       "id": "05297b45921b05d4",

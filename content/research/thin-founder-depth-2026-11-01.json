@@ -1,0 +1,1156 @@
+{
+  "checkedAt": "2026-11-01",
+  "scope": "Resume the interrupted Claude research: deepen existing founder libraries, review selected unfinished X Articles, and add decision anchors to ten packs. No new personas.",
+  "counts": {
+    "people": 19,
+    "newSourceEntries": 138,
+    "existingEntriesDeepened": 3,
+    "personaDecisionAnchors": 10
+  },
+  "method": [
+    "List each persona's existing URLs first; add only new sources in which the person speaks or writes, one entry per interview.",
+    "YouTube interviews were read through the publisher's captions (yt-dlp), selectively around decision passages; coverage records the sections reviewed.",
+    "Publisher or author pages are labeled verified for source inspection, not for the truth of self-reported claims. Third-party mirrors are curated.",
+    "Notes are concise paraphrases with dated, self-reported metrics; no complete third-party text is stored.",
+    "Every new entry was checked for ID, canonical URL, duplicates, evidence label and length before merging.",
+    "Recovered completed research and per-source coverage from the interrupted 1 November Claude session; validated schema, dates, attribution and canonical URL deduplication before merging. Retained original research evidence labels; this does not claim that every source was independently re-read in the continuation.",
+    "The continuation independently read seven saved full X Article bodies and reviewed two detailed source notes per anchor persona. Third-party mirror reads are curated, not original-verified."
+  ],
+  "limits": [
+    "Selective transcript reading, not complete viewing; automatic captions can mis-transcribe names and numbers.",
+    "Where few public long-form sources exist, the library stays thin rather than padded.",
+    "The ten decision-anchor personas were selected from recoverable coverage, not ranked by analytics. Unfinished broad X Article sweeps remain discovery leads; the saved raw material is not published as knowledge."
+  ],
+  "people": [
+    {
+      "slug": "jay-raavi",
+      "sources": [
+        {
+          "id": "134a0fc2465fba2c",
+          "url": "https://www.youtube.com/watch?v=0sO2OSN3jZw",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Publisher's written transcript on starterstory.com/stories/how-i-work-140k-month-app-developer read in full (all chapters, 0:00 to end, dated Sep 16, 2026); the producer's mid-roll ad read was excluded. YouTube automatic captions (English original) also reviewed 0:00-8:10 as a cross-check."
+        },
+        {
+          "id": "b7d4a237933b0aa3",
+          "url": "https://podscan.fm/podcasts/may-i-have-your-retention-please/episodes/nomadtable-the-solo-travel-meetup-app-that-scaled-to-75k-maus-and-18k-mrr-in-6-months",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Podscan's public automatic transcript, which shows only 0:00 to about 9:00 of the 31-minute episode (rest behind sign-up); episode description also read. Host's figures (100K users, 18K MRR from LinkedIn) excluded from Jay's claims."
+        },
+        {
+          "id": "a7ee41887ba82053",
+          "url": "https://nomadtable.app/blog/why-i-built-nomadtable",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Full post read on nomadtable.app (byline 'jay, founder', dated April 14, 2026)."
+        },
+        {
+          "id": "1f5aeda9daf5f67b",
+          "url": "https://getstream.io/blog/nomadtable/",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full case study text read on getstream.io (author Sarah L, published September 8, 2026); Jay's direct quotes distinguished from Stream's narration."
+        },
+        {
+          "id": "366c829566014b14",
+          "url": "https://x.com/jayvraavi/status/1910409893846388746",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full text of every post in the quote chain fetched via api.fxtwitter.com: day 1 (1902854697041723862), day 2, 3, 5, 7, 9, 11, 13, day 15 (1908706124519608648) and this 3-week post (1910409893846388746)."
+        },
+        {
+          "id": "15d88c85ab4eeaf6",
+          "url": "https://x.com/jayvraavi/status/2092942253165527433",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text and the quoted question (@connor_beem) fetched via api.fxtwitter.com."
+        },
+        {
+          "id": "8167a236c2ed1332",
+          "url": "https://x.com/jayvraavi/status/2080451943344849036",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text fetched via api.fxtwitter.com."
+        },
+        {
+          "id": "e78829a889856013",
+          "url": "https://x.com/jayvraavi/status/2104231262114529401",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text fetched via api.fxtwitter.com."
+        },
+        {
+          "id": "443490fff7d1b6f4",
+          "url": "https://x.com/jayvraavi/status/1944873455129620732",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text fetched via api.fxtwitter.com."
+        },
+        {
+          "id": "aea748e309ab5efb",
+          "url": "https://x.com/jayvraavi/status/2040255255321960533",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text and the quoted payout post (2039717092178509991) fetched via api.fxtwitter.com."
+        },
+        {
+          "id": "53489b20504b1b41",
+          "url": "https://x.com/jayvraavi/status/2031043561425117224",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text fetched via api.fxtwitter.com."
+        }
+      ],
+      "gaps": [
+        "No further long-form interviews with Jay were found beyond those already in the library; the May I Have Your Retention Please? episode is only partly transcribed publicly (first 9 of 31 minutes), only a truncated recap of his Social Growth Engineers live session was accessible, and his X replies (MRR decay, hard-paywall k-factor follow-ups) could not be fetched logged-out. YouTube began blocking this IP mid-run, so no additional video leads could be checked."
+      ]
+    },
+    {
+      "slug": "luke-martin-fuller",
+      "sources": [
+        {
+          "id": "7fa1ebe36f3e964b",
+          "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Publisher transcript on subclub.com (speaker-labelled) read in full for the chapters from 21:57 to about 1:09:00: existing wearables vs real-time data, the Polar partnership, hardware pricing models, growth from $1M to $10M ARR, Meta and UGC, the member video program and influencers, the qualifying web quiz, web checkout, the 10-day purchase journey, the free app as trial substitute, the Series A, and biggest win and fail. Show notes read; the 0:00-21:57 origin and research chapters were not re-read. Publication date from the page and the YouTube upload (DnzG2OvRflI)."
+        }
+      ],
+      "gaps": [
+        "No new public long-form source where Luke speaks or writes was found: web, Apple Podcasts and YouTube searches surface only the Sub Club episode (already in the library, also on YouTube as DnzG2OvRflI and written up on RevenueCat's blog, both the same interview) and the existing company LinkedIn video; Visible's 48 blog posts are by Harry Leeming, Oonagh Cousins or 'The Visible Team', every Visible podcast and talk found features Harry, and the Octopus Ventures founder story has only an unattributed quote. The existing Sub Club entry covers only the hardware decision, so its web-funnel, customer-made ads and screening passages remain unsummarized; expanding that entry is the main lever."
+      ]
+    },
+    {
+      "slug": "shamus-madan",
+      "sources": [
+        {
+          "id": "content-interview",
+          "url": "https://www.buzzsprout.com/1966570/episodes/19528560-the-new-york-post-called-him-a-gen-z-digital-mogul-shamus-madan?t=0",
+          "action": "deepened",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic English (en-orig) captions of The Alchemist's Library YouTube upload 0oT7wA79HNM (channel UCbTwAkkyDOKaMsBOVtWDtEg, linked from the Buzzsprout episode page; both dated July 22, 2026) reviewed 0:00-5:20, 10:51-15:16, 15:50-27:20 and 30:33-40:19. The host's own remarks, including his unique-data moat point, are not attributed to Shamus."
+        },
+        {
+          "id": "fc198b451df0aab4",
+          "url": "https://www.youtube.com/watch?v=pOkByJGeR4A",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed 0:00-2:30, 13:35-18:20, 20:34-25:25, 27:01-28:35, 29:42-33:55, 34:01-35:40 and 37:47-39:50, plus keyword windows across the 54 min episode."
+        },
+        {
+          "id": "f44862437bcb4aa3",
+          "url": "https://www.youtube.com/watch?v=gBm-yTbml6E",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed 0:00-0:30, 4:49-6:58, 8:35-13:58, 16:39-17:45, 18:18-20:58, 22:35-23:07, 24:42-26:50 and 27:57-29:00, plus keyword windows across the 35 min episode."
+        },
+        {
+          "id": "32e49be1e84cf835",
+          "url": "https://www.youtube.com/watch?v=29NdDBLbLf0",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed 0:00-3:10, 12:02-16:50, 21:17-21:48 and 30:39-31:10, plus keyword windows across the 37 min episode."
+        },
+        {
+          "id": "3cd0578a2413c5a6",
+          "url": "https://www.youtube.com/watch?v=bDk5ngkOnbo",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed 0:00-3:13, 5:56-7:30, 12:50-14:26, 16:38-17:10 and 29:11-32:20, plus keyword windows across the 36 min episode."
+        },
+        {
+          "id": "4adf5eb97cdcf1cf",
+          "url": "https://x.com/shamusmadan/status/1976388123790831947",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read via the fxtwitter API (created 2025-10-09); post located through an X search of from:shamusmadan since 2025-01-01."
+        }
+      ],
+      "gaps": [
+        "The Alchemist's Library (YouTube 0oT7wA79HNM) and Personal IPO (YouTube CudZFuxyjQg) have captions but are the same interviews as existing entries, so they were not added; the Alchemist's captions could upgrade the existing notes-only Buzzsprout entry. GenZEO Playbook (Oct 2025), Adam Vazquez (2022) and ET Boost (2022) interviews have no captions, he has no blog or advice newsletter, his X posts are mostly short brand posts, and Clock Speed episodes are him interviewing others."
+      ]
+    },
+    {
+      "slug": "alex-vech",
+      "sources": [
+        {
+          "id": "92b6b34524238241",
+          "url": "https://www.youtube.com/watch?v=7JtttjbTRAQ",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Superwall's own automatic captions reviewed 0:00-46:00 (full episode: intro, creator outreach, ad lessons, Boost App Social history, hooks, exit negotiation, ScreensDesign)."
+        },
+        {
+          "id": "d53ec29df762fa07",
+          "url": "https://www.youtube.com/watch?v=E_Amf9go2sg",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Adapty App Leaders' own automatic captions reviewed 0:00-55:40 (all three app teardowns and the pricing close); speakers unlabeled, Alex's points taken only where the host addressed him."
+        },
+        {
+          "id": "59ffa99e9c11417f",
+          "url": "https://superwall.com/blog/5-paywall-patterns-used-by-million-dollar-apps",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Full post text read on superwall.com (byline Alex Vech, dated 15 Aug 2025)."
+        },
+        {
+          "id": "a61f04a799fcd1ed",
+          "url": "https://x.com/VechAlex/status/2039024591369130281",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full 12-post thread read via fxtwitter API (root through closing summary post 2039024631231717557)."
+        },
+        {
+          "id": "520b868e3236c99c",
+          "url": "https://x.com/VechAlex/status/2045231932221321282",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full 12-post thread read via fxtwitter API (root, ten app posts, closing playbook post 2045231978023133350)."
+        },
+        {
+          "id": "40146f0d4f218267",
+          "url": "https://x.com/VechAlex/status/2064746696626905319",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full original post text read via fxtwitter API."
+        },
+        {
+          "id": "280c859a1ba247af",
+          "url": "https://x.com/VechAlex/status/2065858071528714444",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full original post text read via fxtwitter API."
+        },
+        {
+          "id": "8c4249e729f15cf1",
+          "url": "https://x.com/VechAlex/status/2069410382758768902",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full original post text read via fxtwitter API."
+        },
+        {
+          "id": "d8fd6086fa1b4f54",
+          "url": "https://x.com/VechAlex/status/2056741614777704908",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full original post text read via fxtwitter API (attached images not inspected)."
+        }
+      ],
+      "gaps": [
+        "Two Alex interviews could not be read because YouTube has no captions for them: notJust.dev's onboarding podcast (zCtwBQYD18U, Feb 2026) and Roast My App's ScreensDesign demo (q9huYWuR5UE, Feb 2026); Adapty's July 2025 'From 0 to $10K/Month' teardown recording was not found. His X output in 2026 is mostly ScreensDesign teardowns of other apps with estimated revenue, and no personal long-form posts about Boost App Social were found beyond the podcasts."
+      ]
+    },
+    {
+      "slug": "david-attias",
+      "sources": [
+        {
+          "id": "f5e5ce6768e5782c",
+          "url": "https://www.youtube.com/watch?v=uyL59hnmj64",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic English captions (en-orig) reviewed 1:39-39:50, covering the origin story, build stack, in-app demo, onboarding and paywall walkthrough, trial and win-back offers, influencer and ambassador experience, and the closing Sora tool plug."
+        },
+        {
+          "id": "2560d938aaef94cc",
+          "url": "https://www.youtube.com/watch?v=5w50ZkyJDOU",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic English captions (en-orig) reviewed 4:52-58:20, including the chapters on copying Quittr, onboarding (paywall show rate), influencer finding and pricing, the partner search, What's the App, Soreel, shipping on trends and the community observations; the sponsor read was skipped."
+        },
+        {
+          "id": "bd7a0b500d01231e",
+          "url": "https://www.youtube.com/watch?v=hfKqBAB-Ggk",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic English captions (en-orig) reviewed 0:04-34:09, the full conversation including the hosts' questions and David's final prediction."
+        },
+        {
+          "id": "2865baed9eb1e6a4",
+          "url": "https://www.indiehackers.com/post/71h2PPGYn1VnPOkj9qi6",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full article text and visible comments read from the Wayback Machine capture of 6 June 2026 (the live page sat behind a Cloudflare check)."
+        },
+        {
+          "id": "94615a63315bdac0",
+          "url": "https://x.com/david_attisaas/status/2020876062180204993",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X article text read through the FxTwitter API; the post was located in the Articles tab of David's X profile."
+        },
+        {
+          "id": "584edf50ac661df9",
+          "url": "https://x.com/david_attisaas/status/2021228451835846766",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X article text read through the FxTwitter API; located via the Articles tab of David's X profile."
+        },
+        {
+          "id": "bc0dee43d9b172f5",
+          "url": "https://x.com/david_attisaas/status/2021600589616992292",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X article text read through the FxTwitter API; located via the Articles tab of David's X profile."
+        },
+        {
+          "id": "2d5e6c2afdaaa4bb",
+          "url": "https://x.com/david_attisaas/status/2043933398129934562",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X article text read through the FxTwitter API; located via the Articles tab of David's X profile."
+        },
+        {
+          "id": "ff55b43eb3828d1e",
+          "url": "https://x.com/david_attisaas/status/2044364638305800409",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X article text read through the FxTwitter API; located via the Articles tab of David's X profile."
+        },
+        {
+          "id": "4ea6beffe3c6ea1b",
+          "url": "https://x.com/david_attisaas/status/2044707599208067266",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X article text read through the FxTwitter API; located via the Articles tab of David's X profile."
+        },
+        {
+          "id": "fcb3ecaed5f03d9a",
+          "url": "https://x.com/david_attisaas/status/2104591017047441825",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X article text read through the FxTwitter API; located via the Articles tab of David's X profile."
+        },
+        {
+          "id": "cf1b35bcfe377669",
+          "url": "https://x.com/david_attisaas/status/2115127750973640856",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X article text read through the FxTwitter API; located via the Articles tab of David's X profile. The embedded recording was not watched."
+        }
+      ],
+      "gaps": [
+        "David's X posts outside his Articles tab could not be swept because logged-in X search was rate-limited, and his own Sora tutorial videos (Oct 2025) and a viral-ad cloning article were read but left out because their core advice is hiding AI generation, stripping metadata or copying other creators' videos. A March 2024 French podcast (Zero a un #01) features a David Attias in trading, but identity and app relevance could not be confirmed, so it was skipped."
+      ]
+    },
+    {
+      "slug": "guillem-ros",
+      "sources": [
+        {
+          "id": "d587902822dc2d96",
+          "url": "https://medium.com/@guillemrossalvador/from-idea-to-launch-129447a4541e",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Full post text read via the author's Medium RSS feed (the page itself returned 403 to direct fetch)."
+        },
+        {
+          "id": "c18b16116a8c35c7",
+          "url": "https://www.youtube.com/watch?v=PhTxANOyMIE",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Automatic captions (Guillem's own channel) reviewed 0:01-6:06, 12:43-25:14, 27:58-53:09 and 62:08-63:14; the closing personal Q&A skipped."
+        },
+        {
+          "id": "84f168cf79627fb8",
+          "url": "https://x.com/theguiros/status/1605650237556543490",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full thread read via the fxtwitter conversation API: the opening post and all of Guillem's own thread posts (about 35), 21 Dec 2022."
+        },
+        {
+          "id": "0c49e6999be960fd",
+          "url": "https://www.2playbook.com/fitness/hevy-pone-rumbo-500000-euros-en-2022-alcanzar-300000-suscriptores_6985_102.html",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full Spanish article text read from the publisher page (2Playbook, 2 Mar 2022); mostly reporter paraphrase with several direct quotes from Guillem."
+        },
+        {
+          "id": "d4488736b0420ab6",
+          "url": "https://www.youtube.com/watch?v=YCXeSiWF2Jo",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "SeedRocket TV Spanish original automatic captions (fetched as json3) read for the whole Guillem segment 8:17-57:35; the opening 0:00-8:17 fund update by the hosts skipped. Host opinions on fundraising and influencers excluded."
+        },
+        {
+          "id": "84e1719602b569b4",
+          "url": "https://www.youtube.com/watch?v=fhfMUKc0aaU",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Holos Podcast Spanish original automatic captions (fetched as json3) reviewed 13:21-14:41, 30:46-56:46, 65:44-70:39 and 81:50-83:07; hosts' own podcast and lifestyle discussion skipped."
+        }
+      ],
+      "gaps": [
+        "RevenueCat's 'Two Million Downloads' blog post repeats the existing Sub Club interview, Hevy's author pages are exercise guides, the Ottawa Business Journal piece quotes only Desmond McNamee, thebridge.jp is a thin reprint, and the April 2024 Inspostories interview ($160K MRR claim) could not be loaded. No 2024 to 2026 long-form interviews or other substantive X threads were found; his X timeline is not searchable logged out."
+      ]
+    },
+    {
+      "slug": "jack-friks",
+      "sources": [
+        {
+          "id": "741a8ccccb39718b",
+          "url": "https://www.youtube.com/watch?v=9tOmppsiO2w",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed in full, 0:00-29:43 (sponsor read at 8:50-9:50 skipped)."
+        },
+        {
+          "id": "d66ce07415838177",
+          "url": "https://www.youtube.com/watch?v=qeY283nBhIA",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed in full, 0:00-18:50 (sponsor segment at 6:00-7:47 skipped)."
+        },
+        {
+          "id": "8203cfe072620adf",
+          "url": "https://www.youtube.com/watch?v=80yteexGE80",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed in full, 0:00-20:30."
+        },
+        {
+          "id": "73aa564476423158",
+          "url": "https://www.youtube.com/watch?v=k-aEdS28AH0",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions (YouTube transcript panel) reviewed in full, 0:00-9:42."
+        },
+        {
+          "id": "d7ec829baa8f4043",
+          "url": "https://www.youtube.com/watch?v=EFwhwB_tPBI",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed in full, 0:00-10:15."
+        },
+        {
+          "id": "ad6c1229ec511919",
+          "url": "https://www.youtube.com/watch?v=eeYjrgQX83Y",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed in full, 0:00-9:50."
+        },
+        {
+          "id": "5565b11556ccaa97",
+          "url": "https://www.youtube.com/watch?v=bY29E6Yv-90",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed in full, 0:00-11:56."
+        },
+        {
+          "id": "60f730c14a7ed252",
+          "url": "https://www.youtube.com/watch?v=MxDbo4z7jew",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed in full, 0:00-7:25."
+        },
+        {
+          "id": "8d6bd2d32e48ebd0",
+          "url": "https://x.com/jackfriks/status/1856013303169847470",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read via the fxtwitter API (author, date and complete text)."
+        },
+        {
+          "id": "3d83df1a1c6eeb3a",
+          "url": "https://x.com/jackfriks/status/1898366765219844489",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read via the fxtwitter API (author, date and complete text)."
+        },
+        {
+          "id": "162f576a4888f559",
+          "url": "https://x.com/jackfriks/status/1985692666282057827",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read via the fxtwitter API (author, date and complete text)."
+        },
+        {
+          "id": "04a1d4f2f8756c97",
+          "url": "https://www.jackfriks.com/howmanytimeshaveifailedsofar",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Author's own page read in full (all project entries 2019-2026 and summary stats)."
+        }
+      ],
+      "gaps": [
+        "Indie Hackers' June 2026 first-person interview ($35K MRR) is gated after its intro, and his August 2026 Post Bridge churn post is only a teaser, so neither was added; the Superwall interview (CtqEbgutSb4) is already in the library as a bare reference and was not re-added. Further own videos (day 365 retrospective, first 1,000 installs, the $500K crypto loss, AI-written posts) and his $1M-offer X post were read or located but left out to stay within the target."
+      ]
+    },
+    {
+      "slug": "jake-motyl",
+      "sources": [
+        {
+          "id": "4f5f4179f882aba8",
+          "url": "https://www.youtube.com/watch?v=-ZJnYDFRT4I",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions (YouTube transcript panel) reviewed for the full Jake segment, 27:04-42:56 of the 1:36:45 livestream; other segments not reviewed. This is the full interview behind the show's existing X recap (ecomm-deliverables)."
+        },
+        {
+          "id": "a612fa0bcb4ccf37",
+          "url": "https://www.youtube.com/watch?v=VQ9A0-kpqmE",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions (YouTube transcript panel) reviewed for the full Jake segment, 54:38-1:07:34 of the 1:21:48 livestream; other segments not reviewed."
+        },
+        {
+          "id": "de54c8410950f87a",
+          "url": "https://x.com/jakewilliammo/status/2115428941012127762",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read via the fxtwitter API (author, date and complete text)."
+        },
+        {
+          "id": "40209215712e8ea3",
+          "url": "https://x.com/jakewilliammo/status/2007514708790653371",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read via the fxtwitter API (author, date and complete text); his October 2026 reply naming BodyArmor was read only to flag the conflict."
+        },
+        {
+          "id": "cbff61a6396d27db",
+          "url": "https://x.com/jakewilliammo/status/2016641695673163974",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read via the fxtwitter API (author, date and complete text)."
+        },
+        {
+          "id": "b53f3b5694a8f4c2",
+          "url": "https://x.com/jakewilliammo/status/2014122421465301048",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read via the fxtwitter API (author, date and complete text)."
+        },
+        {
+          "id": "1e1f95f615ebf090",
+          "url": "https://x.com/jakewilliammo/status/2011192978182672646",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read via the fxtwitter API (author, date and complete text)."
+        },
+        {
+          "id": "8a393953e03748fb",
+          "url": "https://x.com/jakewilliammo/status/2019946669685510625",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read via the fxtwitter API (author, date and complete text)."
+        },
+        {
+          "id": "c85effb6755042f2",
+          "url": "https://x.com/jakewilliammo/status/2006208686998401392",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read via the fxtwitter API (author, date and complete text)."
+        },
+        {
+          "id": "bea5b1eab164d620",
+          "url": "https://x.com/jakewilliammo/status/2007153756253630958",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read via the fxtwitter API (author, date and complete text)."
+        }
+      ],
+      "gaps": [
+        "PR Week's interview profile is behind a registration wall and the WSJ feature he cites was not found; no long-form writing of his own exists beyond X posts. His origin story, view counts and outreach volumes differ across his own accounts (3M vs 13M views, 100 vs 500 messages a day, FabFitFun vs BodyArmor as the resignation trigger), which the notes flag rather than reconcile."
+      ]
+    },
+    {
+      "slug": "jesse-venticinque",
+      "sources": [
+        {
+          "id": "b690e001d9c8dfd2",
+          "url": "https://www.youtube.com/watch?v=qzv8A5YxDm8",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Fitbod channel upload, automatic captions read in full 0:00-26:04. Also compared the Founder University recording of the same talk (DOFg_sop8DA, uploaded 2022-10-25) 0:00-15:56; not added as a separate source."
+        },
+        {
+          "id": "4ea2db5c6dbdb589",
+          "url": "https://www.youtube.com/watch?v=mejtFRg7I5k",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "TWiST channel automatic captions: Jesse's talk 20:13-35:00 read in full, plus his Q&A answers 39:17-41:59 (lead vs lag measures) and 46:17-50:33 (product pillars, feature complexity, Android rebuild). Rahul Vohra's segment and ads skipped."
+        },
+        {
+          "id": "271425e3b5a7e903",
+          "url": "https://www.youtube.com/watch?v=qPYQRhlJuEY",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Zengineering Podcast channel automatic captions reviewed 0:00-12:45, 18:15-20:26 and 29:18-38:47. Speakers are not labeled; attribution to Jesse limited to his self-introduction and turns where he is addressed or refers to Allen in the third person."
+        },
+        {
+          "id": "9ce2c2399d254c9e",
+          "url": "https://www.youtube.com/watch?v=qd4Si_mWcG0",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "LAUNCH Conf channel automatic captions read in full 0:00-8:10 (pitch and judges' Q&A)."
+        }
+      ],
+      "gaps": [
+        "The suggested Subversive episode (kWiY_KkhuyI) is an Allen Chen interview with no Jesse appearance, and DOFg_sop8DA is the same talk as qzv8A5YxDm8, so neither was added. No other long-form Jesse interviews, posts or substantive X threads were found: his Medium has only 2015 one-line quotes, LinkedIn posts and his X timeline were not readable logged out, the 2017 TWiST LAUNCH Incubator demo is mostly Allen with unclear turns, and Nir Eyal's Fitbod post mainly quotes Allen."
+      ]
+    },
+    {
+      "slug": "josh-mohrer",
+      "sources": [
+        {
+          "id": "1ec734af21e926e2",
+          "url": "https://mixergy.com/interviews/the-7-million-vibe-coded-app/",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's full transcript on the Mixergy page, read in sections: opening (ARR, team, contractors), idea selection, model and transcription choices, Claude Code and tools (Adapty, Twilio, Intercom), pricing discussion, and the customer acquisition segment through the close. The same interview is on YouTube as Cwc1wYDazZ8 (The Next New Thing); its automatic captions were also reviewed 0:00-55:40 and are not added separately."
+        },
+        {
+          "id": "9fcc83f50e7f5fd3",
+          "url": "https://www.youtube.com/watch?v=ooHo3I75pOA",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed 1:11-51:51 (whole interview after the intro)."
+        },
+        {
+          "id": "a61419c593369418",
+          "url": "https://www.youtube.com/watch?v=GdOc935QRv4",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed 5:06-60:35; the opening setup and the last ~22 minutes were not reviewed."
+        },
+        {
+          "id": "97999fc7b8791a3d",
+          "url": "https://www.youtube.com/watch?v=1_86DpzTIV0",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed 1:12-55:04, skipping sponsor reads."
+        },
+        {
+          "id": "569a12cecd3589c3",
+          "url": "https://www.youtube.com/watch?v=VvBKwmzsNMA",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed 1:13-47:40 (full episode)."
+        },
+        {
+          "id": "1632865fd4ff2edc",
+          "url": "https://www.youtube.com/watch?v=a6qDUVxxjt4",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's English (original) automatic captions reviewed 0:12-32:31, 38:26-49:11 and 58:05-66:16; Josh leaves around 66:00 and the later app audits of other apps were excluded."
+        },
+        {
+          "id": "6c862dc30a075af6",
+          "url": "https://pod.wave.co/podcast/clock-speed-with-shamus-madan/how-this-guy-bootstrapped-a-6m-arr-ai-app",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Transcript segments embedded in the Wave Pod page read from 0:00 to 26:16; the page's AI summary was not used as evidence."
+        },
+        {
+          "id": "0f7d303cd9c07937",
+          "url": "https://x.com/joshmohrer/status/1910691793730969841",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full thread fetched via api.fxtwitter.com (root plus six self-replies)."
+        },
+        {
+          "id": "6561b73433f8867d",
+          "url": "https://x.com/joshmohrer/status/1950582060311044476",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full thread fetched via api.fxtwitter.com (root plus seven self-replies)."
+        },
+        {
+          "id": "4cf9563e0f855d42",
+          "url": "https://x.com/joshmohrer/status/1873935642876338246",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text fetched via api.fxtwitter.com."
+        },
+        {
+          "id": "93e21c1b9bbb1cfe",
+          "url": "https://x.com/joshmohrer/status/1930719117595857116",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full thread fetched via api.fxtwitter.com (root plus five self-replies)."
+        },
+        {
+          "id": "40bcd9c4c0ad3ad5",
+          "url": "https://x.com/joshmohrer/status/2017340720554660111",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full thread fetched via api.fxtwitter.com (root plus three self-replies)."
+        }
+      ],
+      "gaps": [
+        "The Venture Everywhere 'Note to Self' episode (Apr 2024) is audio-only and was skipped. The Slow Ventures (May 2025), AI with Alec (Dec 2024) and Stocktwits (Jan 2025) videos were reviewed but left out as thin or overlapping, and the Next New Thing YouTube upload duplicates the Mixergy interview. YouTube was rate-limiting the default client, so captions were fetched with yt-dlp's android client."
+      ]
+    },
+    {
+      "slug": "lino-leighton",
+      "sources": [
+        {
+          "id": "f96b78ae6d456203",
+          "url": "https://x.com/LinoLeighton/status/2077197856348270690",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X Article text read via fxtwitter API (all content blocks; embedded images not inspected)."
+        },
+        {
+          "id": "865d614b71a17462",
+          "url": "https://x.com/LinoLeighton/status/2104668586543390916",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X Article text read via fxtwitter API (all content blocks; embedded images not inspected)."
+        },
+        {
+          "id": "44cd4bec22feaf15",
+          "url": "https://x.com/LinoLeighton/status/2089068010107539613",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X Article text read via fxtwitter API (all content blocks; embedded images not inspected)."
+        },
+        {
+          "id": "97bc1c3fb4f59cfa",
+          "url": "https://x.com/LinoLeighton/status/2094440116135629212",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X Article text read via fxtwitter API (all content blocks; embedded images not inspected)."
+        },
+        {
+          "id": "1abe8de4a97daa84",
+          "url": "https://x.com/LinoLeighton/status/2113820889867297075",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X Article text read via fxtwitter API (all content blocks; embedded images not inspected)."
+        },
+        {
+          "id": "69b1f19796f67bce",
+          "url": "https://x.com/LinoLeighton/status/2096622664223707174",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full original post text read via fxtwitter API (attached media not inspected)."
+        },
+        {
+          "id": "6af2e6464710cec9",
+          "url": "https://x.com/LinoLeighton/status/2108221225927311631",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full original post text read via fxtwitter API (attached media not inspected)."
+        },
+        {
+          "id": "f3fc500995732e51",
+          "url": "https://x.com/LinoLeighton/status/2087322309002510564",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full original post text read via fxtwitter API (attached media not inspected)."
+        },
+        {
+          "id": "812a5a974f22a5af",
+          "url": "https://x.com/LinoLeighton/status/2074645556119409125",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full original post text read via fxtwitter API (attached media not inspected)."
+        },
+        {
+          "id": "144e6f96dbbbb749",
+          "url": "https://x.com/LinoLeighton/status/2085204593210737003",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full original post text read via fxtwitter API (attached media not inspected)."
+        },
+        {
+          "id": "62c6565503f4e170",
+          "url": "https://x.com/LinoLeighton/status/2104938995348107524",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full original post text read via fxtwitter API (attached media not inspected)."
+        },
+        {
+          "id": "27d832e3e4ba19d0",
+          "url": "https://x.com/LinoLeighton/status/2098169349714726917",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full original post text read via fxtwitter API (attached media not inspected)."
+        }
+      ],
+      "gaps": [
+        "No new long-form interviews were found beyond the existing Starter Story piece; other YouTube hits (SaaS Ledger, Side Hustle Close Up, Korean channels) only discuss him, so the new entries are his own X Articles and posts. The fxtwitter timeline only reached back to 1 July 2026, so his April to June 2026 launch-period posts (first app, the $30K sports-app exit) could not be checked."
+      ]
+    },
+    {
+      "slug": "matt-epstein",
+      "sources": [
+        {
+          "id": "8d130210546db6cc",
+          "url": "https://x.com/mattepstein/status/2105708530074304954",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the complete original-author X Article text (about 4,400 characters) through the public FxTwitter API (api.fxtwitter.com, .tweet.article.content.blocks); embedded images and videos were not viewed."
+        },
+        {
+          "id": "7a9e0ce6e4fc9941",
+          "url": "https://x.com/mattepstein/status/2080373812659695618",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the complete original-author X Article text (about 4,600 characters) through the public FxTwitter API (api.fxtwitter.com, .tweet.article.content.blocks); embedded images and videos were not viewed."
+        },
+        {
+          "id": "e7243931601f9852",
+          "url": "https://x.com/mattepstein/status/2079292040605552704",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the complete original-author X Article text (about 9,900 characters) through the public FxTwitter API (api.fxtwitter.com, .tweet.article.content.blocks); embedded images and videos were not viewed."
+        },
+        {
+          "id": "fb6e0e82dbb09c2e",
+          "url": "https://x.com/mattepstein/status/2077486346181226800",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the complete original-author X Article text (about 8,900 characters) through the public FxTwitter API (api.fxtwitter.com, .tweet.article.content.blocks); embedded images and videos were not viewed."
+        },
+        {
+          "id": "60f253554288602c",
+          "url": "https://x.com/mattepstein/status/2072717653530001467",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the complete original-author X Article text (about 9,500 characters) through the public FxTwitter API (api.fxtwitter.com, .tweet.article.content.blocks); embedded images and videos were not viewed."
+        },
+        {
+          "id": "18affecddd0567dc",
+          "url": "https://x.com/mattepstein/status/2060819727237402731",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the complete original-author X Article text (about 6,800 characters) through the public FxTwitter API (api.fxtwitter.com, .tweet.article.content.blocks); embedded images and videos were not viewed."
+        },
+        {
+          "id": "b48e38c6ee4346de",
+          "url": "https://x.com/mattepstein/status/2042248901776822649",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the complete original-author X Article text (about 7,700 characters) through the public FxTwitter API (api.fxtwitter.com, .tweet.article.content.blocks); embedded images and videos were not viewed."
+        },
+        {
+          "id": "c96ccb6a9e42a24a",
+          "url": "https://x.com/mattepstein/status/2040601096381677811",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the complete original-author X Article text (about 2,800 characters) through the public FxTwitter API (api.fxtwitter.com, .tweet.article.content.blocks); embedded images and videos were not viewed."
+        },
+        {
+          "id": "04b6fddb64953ebf",
+          "url": "https://x.com/mattepstein/status/2039357638094344691",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the complete original-author X Article text (about 4,800 characters) through the public FxTwitter API (api.fxtwitter.com, .tweet.article.content.blocks); embedded images and videos were not viewed."
+        },
+        {
+          "id": "72829605dcbdc454",
+          "url": "https://x.com/mattepstein/status/2107041787357311165",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read every post in the original-author self-thread (five posts, 5 October 2026) through the public FxTwitter API, walking replying_to_status links; attached media was not viewed."
+        },
+        {
+          "id": "d50cfd92e754c777",
+          "url": "https://x.com/mattepstein/status/2088348512022864193",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read every post in the original-author self-thread (seven posts, 14 August 2026) through the public FxTwitter API, walking replying_to_status links; attached media was not viewed."
+        },
+        {
+          "id": "045ab1cb3ffd1d94",
+          "url": "https://x.com/mattepstein/status/2054319902459105677",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read every post in the original-author self-thread (six posts, 12 May 2026) through the public FxTwitter API, walking replying_to_status links; attached media was not viewed."
+        },
+        {
+          "id": "bcadc1a9b892c8c3",
+          "url": "https://x.com/mattepstein/status/2085410483381895612",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read every post in the original-author self-thread (fourteen posts, 6 August 2026) through the public FxTwitter API, walking replying_to_status links; attached media was not viewed."
+        },
+        {
+          "id": "ad2431f702200ef7",
+          "url": "https://x.com/mattepstein/status/2074545983304696208",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the full original-author post text (about 1,500 characters) plus the text of his own post that it quotes through the public FxTwitter API; attached media was not viewed."
+        },
+        {
+          "id": "10df2654618e4b0d",
+          "url": "https://x.com/mattepstein/status/2110050629175640339",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the full original-author post text (about 1,200 characters) through the public FxTwitter API; attached media was not viewed."
+        },
+        {
+          "id": "6f712cb54441f48e",
+          "url": "https://x.com/mattepstein/status/2095138075026309208",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the full original-author post text (about 480 characters) through the public FxTwitter API; attached media was not viewed."
+        },
+        {
+          "id": "4e33a13f7cd6d1cc",
+          "url": "https://x.com/mattepstein/status/2062194924624269617",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the full original-author post text (about 730 characters) and the post it quotes through the public FxTwitter API; attached media was not viewed."
+        },
+        {
+          "id": "27f6e6293ee20ae3",
+          "url": "https://x.com/mattepstein/status/2098178260257403349",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the full original-author post text (about 3,500 characters, a job post for a UGC Engineer) through the public FxTwitter API; attached media was not viewed."
+        },
+        {
+          "id": "12f63d353db43071",
+          "url": "https://x.com/mattepstein/status/2084381796913869283",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the full original-author post text (about 450 characters) through the public FxTwitter API; attached media was not viewed."
+        },
+        {
+          "id": "c7a4d78ae27f30ec",
+          "url": "https://x.com/mattepstein/status/2014419088995389690",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the full original-author post text (about 550 characters) and the post it quotes through the public FxTwitter API; attached media was not viewed."
+        },
+        {
+          "id": "7e333947df3271cb",
+          "url": "https://x.com/mattepstein/status/2066664675542999369",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Read the complete original-author X Article text (about 14,000 characters) through the public FxTwitter API; the embedded launch videos were not watched."
+        }
+      ],
+      "gaps": [
+        "X search (from:mattepstein queries) returned 'Something went wrong' in the logged-in browser, so posts were collected from his Articles tab plus a full FxTwitter timeline crawl, which only reaches back to 7 January 2026; pre-2026 posts were not reviewed. No podcast or YouTube interview beyond the already-listed Personal IPO episode was found (name collisions with Zenefits/Rippling's Matt Epstein and the 2011 Google video-resume Matt Epstein). Skipped: the 21 April 2026 article (near-verbatim repost of the 1 April agent-system article plus a hiring call), video-only posts whose substance is spoken (e.g. 2 June 2026 Phoebe Gates raise breakdown, untranscribed), the 25-lessons management thread of 8 September 2026, 'shooting my shot' pitches, giveaways and short takes.",
+        "Added at Dave's request; Matt Epstein was not part of the thin-library list."
+      ]
+    },
+    {
+      "slug": "mau-baron",
+      "sources": [
+        {
+          "id": "d1f7bc11aca97664",
+          "url": "https://www.youtube.com/watch?v=yBjcmMhXSDk",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic English captions (en-orig) reviewed 1:04-16:28: dashboards and pricing, background, build stack, organic growth, influencer and paid-ads history, the restart playbook, demo, tool costs and ad spend. Host intro and sponsor segments skipped."
+        },
+        {
+          "id": "8f7789a41ab6a5b9",
+          "url": "https://www.youtube.com/watch?v=TGRbiwmfDAU",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic English captions (en-orig) reviewed 0:00-24:54, the full interview including the live demo."
+        },
+        {
+          "id": "b5fe3f3fe0989c18",
+          "url": "https://www.youtube.com/watch?v=zDxGZSVrOMA",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic English captions (en-orig) reviewed 0:00-1:38 and 9:08-32:54: feature philosophy, product versus distribution, the path to $25K a month, UGC difficulty, advice for early founders, AI content and current bets."
+        },
+        {
+          "id": "1ba2c2a5ec034b49",
+          "url": "https://www.youtube.com/watch?v=Di973jC2Jio",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic English captions (en-orig) reviewed 0:00-13:10, the full breakdown; the host's guide promotion was skipped."
+        },
+        {
+          "id": "68e7fb5f360363fc",
+          "url": "https://x.com/maubaron/status/2027551137768083619",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full X Article text (about 19,000 characters) read through the FxTwitter API; the article also appears in the Articles tab of Mau's X profile."
+        },
+        {
+          "id": "c72bb1c19f3a76f1",
+          "url": "https://x.com/maubaron/status/2113025482392314181",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read through the FxTwitter API (author's original X text); the post was found by sweeping Mau's posts from March to October 2026 in X search."
+        },
+        {
+          "id": "8e066f7a5322d7f8",
+          "url": "https://x.com/maubaron/status/2096731942263676958",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read through the FxTwitter API (author's original X text); the post was found by sweeping Mau's posts from March to October 2026 in X search."
+        },
+        {
+          "id": "03192c2271aed7b3",
+          "url": "https://x.com/maubaron/status/2090141109330559222",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read through the FxTwitter API (author's original X text); the post was found by sweeping Mau's posts from March to October 2026 in X search."
+        },
+        {
+          "id": "9d65ebf179fcbb83",
+          "url": "https://x.com/maubaron/status/2086912539594760381",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read through the FxTwitter API (author's original X text); the post was found by sweeping Mau's posts from March to October 2026 in X search. The quoted post by @ErnestoSOFTWARE was read in the same API response."
+        },
+        {
+          "id": "de17221bc9df2dbf",
+          "url": "https://x.com/maubaron/status/2113809887582920894",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read through the FxTwitter API (author's original X text); the post was found by sweeping Mau's posts from March to October 2026 in X search."
+        },
+        {
+          "id": "2d4dfc4cc7d10f26",
+          "url": "https://x.com/maubaron/status/2084292214260138473",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full post text read through the FxTwitter API (author's original X text); the post was found by sweeping Mau's posts from March to October 2026 in X search."
+        }
+      ],
+      "gaps": [
+        "Mau's X posts before March 2026 could not be swept because logged-in X search was rate-limited, so early Prayer Lock threads from 2025 are missing. His two YouTube-automation X articles (March and June 2026) were read but left out because the method relies on clipping other creators' videos; his free onboarding guide sits behind a HubSpot form and was not read."
+      ]
+    },
+    {
+      "slug": "yves-benchimol",
+      "sources": [
+        {
+          "id": "c7776a9a7a8f7ce4",
+          "url": "https://www.youtube.com/watch?v=pZpXGlj0Hhs",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions (App Masters channel) reviewed 3:35-41:10, the full WeWard segment; 41:10 onward is an audit of another app and was skipped."
+        },
+        {
+          "id": "6295d10d7911cbfd",
+          "url": "https://www.youtube.com/watch?v=TptXrQLoF0w",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions (eMarketing Association channel) reviewed 0:00-31:06, the whole episode."
+        },
+        {
+          "id": "795e80870c0cffb7",
+          "url": "https://www.youtube.com/watch?v=tXvI6Sq5WR8",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions (Business of Apps channel) reviewed 0:07-19:43, the whole episode."
+        },
+        {
+          "id": "7d32942045278a00",
+          "url": "https://www.youtube.com/watch?v=pSeDXuo_qFQ",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic French captions (Method to scale channel) reviewed 8:36-27:24 and 27:24-49:24; intro and closing chit-chat skimmed."
+        },
+        {
+          "id": "75961ba09c27769a",
+          "url": "https://www.youtube.com/watch?v=jOvsrEwYu84",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic French captions (French Morning US channel) reviewed for Yves's turns only: 2:48-3:50, 7:44-11:32, 17:03-19:13, 22:30-26:50, 33:22-35:32 and 46:57-49:39; other panelists' segments skipped."
+        },
+        {
+          "id": "22f4ae7870d3f3e6",
+          "url": "https://www.youtube.com/watch?v=a3-odTVJxzI",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions reviewed 12:47-24:19, the WeWard segment; other guests' segments skipped."
+        },
+        {
+          "id": "9d7b4845ac6797bc",
+          "url": "https://www.youtube.com/watch?v=j7ICYwZ3pNU",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Publisher's automatic captions (Business of Apps channel, fetched via the android client) reviewed 0:11-19:30, the whole talk; captions drop many words, so garbled figures (chart rankings, challenge numbers) were not used."
+        },
+        {
+          "id": "8dc8704bf2a903fb",
+          "url": "https://yunovaconsulting.com/en/weward-ai-empowering-soft-mobility-and-innovation/",
+          "action": "added",
+          "evidence": "verified",
+          "coverage": "Full publisher Q&A text read (all seven answers)."
+        },
+        {
+          "id": "cf7bde1dde75615a",
+          "url": "https://theunblocked.substack.com/p/weward-sortir-de-la-blockchain-pour",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Full Substack post read (overview, product, market, stack, business, metrics, issues and learnings sections); the audio itself was not reviewed."
+        }
+      ],
+      "gaps": [
+        "Many French podcasts with Yves are audio-only (tech 45', 135 Grammes, La Galère, Les Samouraïs du Business, Dream Team, Cowork Objectif Startup), as are English ones from adjoe's Mass Appeal, Climate CEOs and Irish Tech News; Authority Magazine's two Q&As are member-only and Business of Apps article pages were blocked. A Business of Apps streak talk was given by WeWard staff, not Yves, and was excluded."
+      ]
+    },
+    {
+      "slug": "adam-lyttle",
+      "sources": [
+        {
+          "id": "3f823a96088584ac",
+          "url": "https://x.com/adamlyttleapps/status/2021778948045344917",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Complete recovered FxTwitter X Article body read on 1 November 2026. Embedded media not reviewed; third-party mirror, not a fresh original-page check."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "slug": "joseph-choi",
+      "sources": [
+        {
+          "id": "fccf4df58fbeaeff",
+          "url": "https://x.com/JosephKChoi/status/2021282653211648181",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Complete recovered FxTwitter X Article body read on 1 November 2026. Embedded media not reviewed; third-party mirror, not a fresh original-page check."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "slug": "george-lampropoulos",
+      "sources": [
+        {
+          "id": "479f5c8064aeff7b",
+          "url": "https://x.com/GeorgeLampro20/status/2099730794201616782",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Complete recovered FxTwitter X Article body read on 1 November 2026. Embedded media not reviewed; third-party mirror, not a fresh original-page check."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "slug": "ernesto-lopez",
+      "sources": [
+        {
+          "id": "62fd4915e8ee109c",
+          "url": "https://x.com/ErnestoSOFTWARE/status/2038622376640864287",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Complete recovered FxTwitter X Article body read on 1 November 2026. Embedded media not reviewed; third-party mirror, not a fresh original-page check."
+        }
+      ],
+      "gaps": []
+    },
+    {
+      "slug": "ilias-ism",
+      "sources": [
+        {
+          "id": "de24a11ed5d01561",
+          "url": "https://x.com/illyism/status/2107744872711192975",
+          "action": "added",
+          "evidence": "curated",
+          "coverage": "Complete recovered FxTwitter X Article body read on 1 November 2026. Embedded media not reviewed; third-party mirror, not a fresh original-page check."
+        }
+      ],
+      "gaps": []
+    }
+  ]
+}

@@ -274,6 +274,22 @@
       "evidence": "verified",
       "checkedAt": "2026-10-30",
       "publishedAt": "2026-02-25"
+    },
+    {
+      "id": "3f823a96088584ac",
+      "url": "https://x.com/adamlyttleapps/status/2021778948045344917",
+      "title": "Adam Lyttle: keyword-led niche selection and real source material",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "Adam starts app ideation with search demand and competition, then uses Bible commentary as a narrower job inside a crowded Bible category. In February 2026 he reports Astro scores of 33 popularity and 63 difficulty for the term; these are dated tool readings, not current store data or a ranking promise. His proposed product offers easy verse-level access to multiple scholarly commentaries, avoiding the complexity and cost of a broad professional suite. He rejects filling this particular product with generated theological answers: the value should come from accurate scholarly source material, including suitable public-domain works, and easier navigation. A competitor's app-store revenue estimate may miss web sales. The lesson is to connect a specific search intent to a useful product difference rather than concluding that a large crowded category has no openings.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-12",
+      "topics": [
+        "aso",
+        "keyword research",
+        "niche",
+        "product"
+      ]
     }
   ]
 }

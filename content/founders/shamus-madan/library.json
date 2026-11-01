@@ -37,18 +37,20 @@
     },
     {
       "id": "content-interview",
-      "title": "Shamus on LinkedIn acquisition (publisher episode notes)",
+      "title": "Shamus Madan: inbound over outbound, a sponsored-dinner post and a 30-day LinkedIn plan",
       "url": "https://www.buzzsprout.com/1966570/episodes/19528560-the-new-york-post-called-him-a-gen-z-digital-mogul-shamus-madan?t=0",
       "type": "article",
-      "evidence": "curated",
-      "checkedAt": "2026-10-30",
+      "evidence": "verified",
+      "checkedAt": "2026-11-01",
       "topics": [
-        "LinkedIn",
-        "copywriting",
+        "linkedin",
         "client acquisition",
-        "AI"
+        "inbound",
+        "hooks",
+        "agency"
       ],
-      "summary": "The publisher’s episode notes cover inbound acquisition, founder networks, content formats and how AI changes writing work. The timestamps distinguish LinkedIn client acquisition from general entrepreneurship. Only the notes were reviewed, not the entire recording; they do not establish a daily-posting rule as optimal or support verbatim interview quotations."
+      "summary": "In The Alchemist's Library interview (July 2026), Shamus says cold LinkedIn DMs to founders were slow to scale. Growth came from referrals after one client's posts took off, then from sponsoring a New York founder dinner on the condition that the host also posted about him, a post he credits with hundreds of thousands of dollars in closed business (self-reported). He argues inbound beats outbound because buyers arrive already needing the service. His viral test: extreme emotion, a hint of value and strong curiosity in the opening seconds. For a small LinkedIn account he suggests connecting with a few hundred target buyers, commenting often, posting daily for a month, prompting saves, and reusing three to five peers' proven hooks with minimal changes. He says LinkedIn reaches fewer people than TikTok but more qualified buyers, that agencies suit young founders because cash comes upfront, and that chasing trendy offers is a mistake. Automatic captions were reviewed around these sections.",
+      "publishedAt": "2026-07-22"
     },
     {
       "id": "personal-ipo-workshop",
@@ -136,6 +138,92 @@
         "conflicting evidence"
       ],
       "summary": "Alder reports seeing Shamus’s work and summarizes emotion, value and credibility as the writing framework. His 24K-versus-2.1M-view comparison attributes more sales calls to the more viral example. Shamus’s Personal IPO interview instead describes a roughly two-million-view flight post producing one unclosed call, while a narrower Boston post produced meetings. It is not established that Alder is discussing identical posts or measurement windows. Preserve the discrepancy rather than merging the examples into one success story. Use the demonstrated hook framework while treating the outcome comparison as unresolved, secondhand case evidence."
+    },
+    {
+      "id": "fc198b451df0aab4",
+      "url": "https://www.youtube.com/watch?v=pOkByJGeR4A",
+      "title": "Shamus Madan: failed PR agency, LinkedIn pivot and why viral posts miss pipeline",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In the Funds and Founders interview (published January 2026), Shamus says his first agency sold PR placements, which he was bad at: clients left every couple of months and his account fell to $13.90. He asked one client to let him write LinkedIn posts, reports about $80K of pipeline in two weeks, and pivoted. He argues virality and pipeline differ: some very viral client posts produced no pipeline, while one with about 80 engagements produced six figures. His mix is roughly 20 to 40% founder story and about 60% advice, frameworks and customer stories for the buyer. Topical posts only work with a genuinely different take, and posting time matters far less than quality. He blames churn on mismatched expectations and slow communication, claims a client response time under four minutes, and says overgrowing in late summer 2025 taught him to hire ahead of demand. Figures are self-reported. Automatic captions were reviewed around these sections.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-08",
+      "topics": [
+        "linkedin",
+        "pipeline",
+        "pivot",
+        "churn",
+        "content strategy",
+        "hiring"
+      ]
+    },
+    {
+      "id": "f44862437bcb4aa3",
+      "url": "https://www.youtube.com/watch?v=gBm-yTbml6E",
+      "title": "Shamus Madan: pipeline versus virality, three-part hooks and agency pricing",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In his Millionaire University interview (December 2025), Shamus separates two LinkedIn goals: broad viral posts for brand and recruiting, and narrow ICP-targeted posts that reach fewer people but bring inbound from buyers. His hook test packs three things into the first lines: a strong emotion, a hint of value for the reader, and proof the author is credible. He says weak results usually mean people did not like the post, not the algorithm; his team keeps a master document of top posts per industry, updated weekly, to react to format shifts. Images help only when they add context, and the main CTA is comment-for-a-lead-magnet. Self-reported business details: about 80% of clients come through LinkedIn plus referrals, contracts are month to month, pricing runs about $7K to $10K a month, each writer handles about six accounts, and Claude drafts roughly 70% before human editing. Automatic captions were reviewed around these sections.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-12-22",
+      "topics": [
+        "linkedin",
+        "hooks",
+        "pipeline",
+        "pricing",
+        "ai writing",
+        "hiring"
+      ]
+    },
+    {
+      "id": "32e49be1e84cf835",
+      "url": "https://www.youtube.com/watch?v=29NdDBLbLf0",
+      "title": "Shamus Madan: closing the first client on a call and bootstrapping before raising",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In the GenZ VC podcast (January 2026), Shamus recounts closing his first PR client at $2,500 a month on a 30-minute call, editing the contract and setting up a Stripe link while still on the call, then seeing revenue swing between roughly $5K and $7K a month in late 2024 on mostly one-off work. He argues most early founders should not raise venture capital: investors add accountability and pace pressure, and he believes his agency would have overspent and died if funded. His alternative is to risk $5K to $10K of your own money, sell to customers before the product is polished, build a basic version that solves the problem, and raise later with customer data. The host, a pre-seed investor, disagreed that pre-seed is dying. He self-reports passing $1M ARR in October 2025 and about $1.5M in November with a team of four. Automatic captions were reviewed around these sections.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-16",
+      "topics": [
+        "bootstrapping",
+        "fundraising",
+        "sales",
+        "first customers",
+        "revenue"
+      ]
+    },
+    {
+      "id": "3cd0578a2413c5a6",
+      "url": "https://www.youtube.com/watch?v=bDk5ngkOnbo",
+      "title": "Shamus Madan: cold emails that lead with credibility and growth after leaving school",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In the Unplannable interview (October 2025), Shamus says his first podcast at 15, summarizing business news, drew almost no listeners until he switched to interviewing founders he reached by cold email; Mark Cuban declined at first and appeared later. He says the agency was stuck around $15K to $20K a month while he was still in school and grew three to four times in about three months after he left (self-reported). His cold email advice: write from the recipient's benefit rather than about yourself, and keep it short, simple and spaced, a format he credits to a sales mentor. Open with two or three credibility facts, such as a client's pipeline result, then say how you can help. He finds addresses through Google and tools such as RocketReach or Apollo. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-10-28",
+      "topics": [
+        "cold email",
+        "outreach",
+        "podcast",
+        "growth",
+        "founder story"
+      ]
+    },
+    {
+      "id": "4adf5eb97cdcf1cf",
+      "url": "https://x.com/shamusmadan/status/1976388123790831947",
+      "title": "Shamus Madan: hiring for responsiveness as a sales advantage",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an October 2025 X post, Shamus profiles a new hire fresh out of college who, he says, sent a customized resume, researched the company before interviewing and pitched that she would outwork anyone. He describes asking her to fly to New York on 48 hours' notice and her taking a client call from the gym, after which the prospect cited the team's hustle as a reason to sign; he credits that week with adding $100K in ARR. He reports Dealroom Media had just crossed $1M ARR and was adding over $200K ARR a month. The post frames hiring for responsiveness and ownership as a sales advantage in a service business. Claims are self-reported and promotional, and the client is unnamed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-10-09",
+      "topics": [
+        "hiring",
+        "sales",
+        "service business",
+        "arr"
+      ]
     }
   ]
 }

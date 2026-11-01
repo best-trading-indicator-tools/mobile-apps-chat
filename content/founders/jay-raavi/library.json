@@ -40,12 +40,18 @@
     {
       "id": "134a0fc2465fba2c",
       "url": "https://www.youtube.com/watch?v=0sO2OSN3jZw",
-      "title": "Starter Story — How I Work: $140K/Month App Developer",
+      "title": "Jay Raavi: a solo founder's workday and staying close to his own users",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-09-16"
+      "evidence": "verified",
+      "summary": "In Starter Story's September 2026 How I Work episode, Jay describes NomadTable as a meetup app for solo travelers, expats and nomads, launched about 15 months earlier, and reports roughly $140K a month, 1.8 million users and an estimated 100,000+ meetups (self-reported, September 2026). He started it while working as a software engineer at Amazon, reasoning that a big-tech job could be won again and that regret felt riskier than failing. His day starts with checking WhatsApp messages from his creators and anything that broke, then about two focused hours, deliberate breaks and a change of workspace every few hours. To stay grounded in the original problem, he uses the product as a traveler: four months in Bangkok, going to meetups through his own app, gave him feature ideas and ways to serve sub-segments of his audience. He argues that real passion for the problem is a competitive edge. The episode is mostly routine and mindset, with little on growth tactics.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-16",
+      "topics": [
+        "solo-founder",
+        "user-research",
+        "productivity",
+        "founder-story"
+      ]
     },
     {
       "id": "9f64a1bc684e0d70",
@@ -75,6 +81,171 @@
       "summary": "Jay argues that creator campaigns and paid acquisition eventually need organic recommendations from users. Treat word of mouth as a useful durability signal to investigate, not proof that paid channels cannot sustain a business or that referrals automatically produce revenue.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-06-06"
+    },
+    {
+      "id": "b7d4a237933b0aa3",
+      "url": "https://podscan.fm/podcasts/may-i-have-your-retention-please/episodes/nomadtable-the-solo-travel-meetup-app-that-scaled-to-75k-maus-and-18k-mrr-in-6-months",
+      "title": "Jay Raavi: validating NomadTable with conversations and fake-door Meta ads before coding",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "In Saba Karim's May I Have Your Retention Please? interview (August 2025), Jay says he got the NomadTable idea on a solo trip while working as a software engineer at Amazon, then validated it before coding: mom-test style questions to about 20 people he had met on past solo trips, then roughly two weeks of very low-budget Meta ads that hinted the product already existed, judged on cost per click and conversion rather than user acquisition. He quit about three weeks after returning and admits he probably should have validated a bit more. He went through three MVPs aimed at the same problem, posted about one organic video a day while coding, and positioned the app around spontaneous meetups after arrival rather than pre-trip planning. He reports a March 2025 launch and about 75K monthly active users in the prior month (self-reported, mid-2025). Only the first nine minutes of Podscan's automatic transcript were readable; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-08-15",
+      "topics": [
+        "validation",
+        "paid ads",
+        "launch",
+        "mvp",
+        "organic content"
+      ]
+    },
+    {
+      "id": "a7ee41887ba82053",
+      "url": "https://nomadtable.app/blog/why-i-built-nomadtable",
+      "title": "Jay Raavi: why NomadTable is built around plans, not profiles",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In his April 2026 founder essay on the NomadTable blog, Jay traces the app to a silent hostel common room in Bergen during a 2024 solo trip in Norway, where he concluded that many people nearby wanted company but had no easy way to ask. He says existing options were shaped wrong: dating apps aimed at the wrong goal, event platforms required planning weeks ahead, and Facebook groups suited advice rather than meeting up that night. He quit his job right after the trip. He lists the principles he says have guided product decisions since day one: plans over profiles (you join an activity, not a person), an enforced not-a-dating-app rule to protect friend-making, especially for women, safety as a feature (group-first meetups, optional photo verification, live location sharing, female-only activities), and keeping the core meetup function free. It is a company-blog story and reads partly as marketing.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-14",
+      "topics": [
+        "product decisions",
+        "positioning",
+        "safety",
+        "freemium",
+        "origin story"
+      ]
+    },
+    {
+      "id": "1f5aeda9daf5f67b",
+      "url": "https://getstream.io/blog/nomadtable/",
+      "title": "Jay Raavi: buying chat infrastructure and scaling moderation as a solo founder",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "Stream's September 2026 customer case study, built around interview quotes from Jay, explains why he used Stream's chat API instead of building chat himself: he wanted a working MVP fast, the free tier made it easy to try, and integration took about a week. He treats chat as core, since every activity has its own chat room alongside DMs, city chats and group chats, later adding time-limited live location sharing and polls. On moderation, he built profanity filtering in from day one, reviewed every flagged message himself in the early months, then hired virtual assistants and moved most of the work to Stream's AI moderation, arguing users must feel safe or they leave. Stream reports messages sent rising from 55,000 to 4.2 million over just over a year and about 2 million total users; these are vendor-published figures in a piece that markets Stream.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-08",
+      "topics": [
+        "build vs buy",
+        "moderation",
+        "chat",
+        "solo operations",
+        "trust and safety"
+      ]
+    },
+    {
+      "id": "366c829566014b14",
+      "url": "https://x.com/jayvraavi/status/1910409893846388746",
+      "title": "Jay Raavi: NomadTable's public launch diary, first three weeks",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "Jay's March to April 2025 launch diary on X, a chain of quote posts ending with this three-week update, logs NomadTable's first days in public. Self-reported figures: 2.5K users and $137 MRR on day 1, about 5.5K users and $550 MRR by day 7, $921 MRR by day 15, and 10.9K users with 2.5K DAU after about three weeks. He tracked D1 retention (30.3% on day 9, 24.9% on day 13) and found message volume a better activity signal than DAU. Cumulative project costs, mostly Google Places API calls, ran close to MRR in the first week until caching started working, and he put user-facing bugs and retention ahead of that fix. He banned users for creepy messages, saw growth slow once his email and Instagram audience had downloaded, posted a launch carousel to his 14K Instagram followers after stories underperformed, and hired three creators for daily TikToks. The only recurring complaint was that there were not enough people on the app yet.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-04-10",
+      "topics": [
+        "launch",
+        "retention",
+        "metrics",
+        "costs",
+        "creators"
+      ]
+    },
+    {
+      "id": "15d88c85ab4eeaf6",
+      "url": "https://x.com/jayvraavi/status/2092942253165527433",
+      "title": "Jay Raavi: early users from Hostelworld's city chats",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "Answering another founder's question about how they got their first users, Jay's August 2026 X post describes an early NomadTable tactic: booking a hostel on Hostelworld placed the guest in a chat with other travelers in that city, and because bookings could be cancelled for free, he booked hostels in nearly every city each week and promoted his app in those chats with an offer of free premium. He says it brought in a couple hundred new users a week, which he notes was a lot at that stage. He tells it in the past tense as an early-days hack that depended on Hostelworld's chat feature and free cancellation at the time.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-27",
+      "topics": [
+        "first users",
+        "acquisition",
+        "growth hacks",
+        "travel"
+      ]
+    },
+    {
+      "id": "8167a236c2ed1332",
+      "url": "https://x.com/jayvraavi/status/2080451943344849036",
+      "title": "Jay Raavi: four common mistakes founders make with UGC",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a July 2026 X post, Jay lists the mistakes he most often sees founders make with UGC: hiring creators before validating which content formats work, giving creators creative freedom, not attempting to make the content themselves first, and copying formats from months or years ago that have since stopped working. Read together, the points suggest finding working formats personally before paying creators to scale them. It is a short opinion post with no supporting data, so how tightly to brief creators remains a judgment call for each app.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-24",
+      "topics": [
+        "ugc",
+        "creators",
+        "content formats",
+        "creative testing"
+      ]
+    },
+    {
+      "id": "e78829a889856013",
+      "url": "https://x.com/jayvraavi/status/2104231262114529401",
+      "title": "Jay Raavi: scammy subscription apps fail on renewals",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a September 2026 X post, Jay argues that scammy apps (his example is a 'get taller' app) are a bad business even setting ethics aside: nobody renews a subscription for something that does not deliver, so revenue collapses once the founder turns off ads or UGC, and nobody wants to buy a business whose subscribers are all set to cancel. His underlying point is that renewals decide whether paid acquisition and creator spend leave a durable or sellable business. It is an opinion stated without figures.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-27",
+      "topics": [
+        "retention",
+        "subscriptions",
+        "renewals",
+        "ethics",
+        "exit"
+      ]
+    },
+    {
+      "id": "443490fff7d1b6f4",
+      "url": "https://x.com/jayvraavi/status/1944873455129620732",
+      "title": "Jay Raavi: the hidden costs of running a meetup app",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a July 2025 X post, about four months after NomadTable launched, Jay lists what makes meetup apps hard: a much lower percentage of users convert to paying, server costs are higher, content moderation and banning people are ongoing work, the quality of users matters, and in-person meetups bring security and legal concerns. He still says nothing beats seeing friendships form every day. For founders weighing a meetup or social product, it works as a checklist of costs to plan for; it is his experience, not benchmark data.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-07-14",
+      "topics": [
+        "social apps",
+        "monetization",
+        "moderation",
+        "infrastructure costs"
+      ]
+    },
+    {
+      "id": "aea748e309ab5efb",
+      "url": "https://x.com/jayvraavi/status/2040255255321960533",
+      "title": "Jay Raavi: a low-ARPU social app needs far more users than a hard paywall",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an April 2026 X post quoting his own announcement of NomadTable's first $100K Apple payout (made, he says, with no employees, no cofounders and no outside funding), Jay adds context: his is a social app with very low average revenue per user, and he estimates a hard-paywall app could earn the same with roughly 10 to 20 percent of his user count. He closes by telling founders to go make TikToks. The payout is self-reported as of April 2026, and the 10 to 20 percent figure is his rough estimate rather than a measured comparison.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-04",
+      "topics": [
+        "monetization",
+        "arpu",
+        "hard paywall",
+        "organic content"
+      ]
+    },
+    {
+      "id": "53489b20504b1b41",
+      "url": "https://x.com/jayvraavi/status/2031043561425117224",
+      "title": "Jay Raavi: 1M users in under a year, 99% organic",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a March 2026 X post, Jay reports that NomadTable passed 1M users less than a year after launch and describes it as profitable, at a $2M run rate, with zero employees and no outside funding. He attributes 99% of growth to organic channels, citing more than 350M short-form video views, and notes he built it while traveling solo. He asks whether he is the first bootstrapped solo founder to take a social app to 1M users. All figures are self-reported as of 9 March 2026, and a run rate is an annualized projection, not booked annual revenue.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-03-09",
+      "topics": [
+        "organic growth",
+        "short-form video",
+        "bootstrapping",
+        "milestones"
+      ]
     }
   ]
 }

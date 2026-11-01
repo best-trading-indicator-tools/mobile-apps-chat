@@ -84,6 +84,201 @@
       "evidence": "verified",
       "checkedAt": "2026-10-30",
       "publishedAt": "2025-10-30"
+    },
+    {
+      "id": "f5e5ce6768e5782c",
+      "url": "https://www.youtube.com/watch?v=uyL59hnmj64",
+      "title": "David Attias: STOPPR's 40-screen onboarding, two paywalls and first influencer deals",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In notJust.dev's interview (recorded about 23 October 2025), David says sugar-quitting challenges trending on Google Trends and TikTok led him to STOPPR, built in about two weeks with Cursor, Flutter and Firebase while his co-founder redrew Quittr's onboarding in Figma for the new niche. He demos a roughly 40-screen onboarding: quiz, 90-day plan, signed commitment letter, a referral-code screen to attribute influencer sales, a soft paywall mid-flow and a hard paywall at the end, each screen tracked in Mixpanel. He argues repeating the promise lifts conversion and that long flows suit health apps more than AI photo tools. Self-reported: a 3-day trial on the yearly plan, about 70% trial cancellation, escalating win-back discounts, and a first month of about $5K from two creators above 200K followers paid 150 to 200 euros per video. He calls a later ambassador program a mistake. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-11-07",
+      "topics": [
+        "onboarding",
+        "paywalls",
+        "pricing",
+        "influencers",
+        "retention"
+      ]
+    },
+    {
+      "id": "2560d938aaef94cc",
+      "url": "https://www.youtube.com/watch?v=5w50ZkyJDOU",
+      "title": "David Attias: guaranteed-view influencer deals and why STOPPR revenue dropped",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Florian Darroman's interview, David says he copied Quittr's onboarding because he concluded revenue came from the niche and onboarding more than the post-paywall product. Self-reported: a three-week MVP, about $5K in month one at roughly 20% profit from four influencers paid about $1,000 each, a 45-screen onboarding that 75% of new users finish to the paywall, and about 4% conversion. He writes onboarding copy from pain points creators discuss on TikTok. His deal: $1,000 a month for four videos with a 1M cumulative-view guarantee, 20% upfront, creators chosen by average views rather than followers, with two or three replies per 100 outreaches. September's roughly 30M views brought about $13K; fewer, less qualified views in October plus churn cut revenue. Promo codes went unused, so he matches download spikes to videos. He says revenue falls whenever marketing stops. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-11-19",
+      "topics": [
+        "influencers",
+        "onboarding",
+        "attribution",
+        "churn",
+        "building in public"
+      ]
+    },
+    {
+      "id": "bd7a0b500d01231e",
+      "url": "https://www.youtube.com/watch?v=hfKqBAB-Ggk",
+      "title": "David Attias: Sora 2 versus low-charisma UGC creators",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On the HYPEWORKS podcast (episode 51), David, speaking as STOPPR's founder after six months of influencer work, calls Sora 2 Pro the most powerful B2C app-marketing tool he had seen. He says creators in Bali and Thailand charged him $100 to $200 per video; he still works with charismatic influencers with real audiences but had just fired ambassadors paid about $500 a month mainly to appear on camera. Two creators made Sora cameos and granted him usage rights, and he floated a marketplace where creators rent their likeness for perhaps $150 to $200 a month. He notes free-model quality problems, limited editing beyond remix and cuts, easier views in French and Spanish than English, and has posters add text and trending music natively in each app. The hosts raised consent and revision-workflow concerns. These are October 2025 predictions, not measured results. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-10-13",
+      "topics": [
+        "ai video",
+        "ugc",
+        "influencers",
+        "creative costs"
+      ]
+    },
+    {
+      "id": "2865baed9eb1e6a4",
+      "url": "https://www.indiehackers.com/post/71h2PPGYn1VnPOkj9qi6",
+      "title": "David Attias: from STOPPR to equity deals with one or two big influencers",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "In Indie Hackers' May 2026 case study by James Fleischmann, written as David's first-person account, he recalls testing Quittr, building STOPPR, and reaching $5K in two weeks from two viral influencer videos, then $14K a month by month three before stalling; managing influencers took about three quarters of his day at roughly a 20% margin. He reports about $15K a month in total income, roughly 70% from apps and the rest from his Adapty DevRel job. His build cost fell from about $1K a month (Figma screens via the Figma MCP into Cursor, Claude 3.5, Firebase) to under $200 with a GPT CLI in Cursor. His early deals paid 20% upfront for eight monthly videos with a cumulative view floor, under $1 CPM, but creators also promoted competitors, so he now offers equity to one or two big niche influencers per app, tracks videos with viral.app and boosts any that start going viral with TikTok and Meta ads. He finds creators in the For You feed and advises against UGC ambassadors.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-05-22",
+      "topics": [
+        "influencers",
+        "equity",
+        "tech stack",
+        "founder income",
+        "paid ads"
+      ]
+    },
+    {
+      "id": "94615a63315bdac0",
+      "url": "https://x.com/david_attisaas/status/2020876062180204993",
+      "title": "David Attias: finding mid-size influencers and paying for guaranteed views",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David details the influencer method he used on STOPPR, which he calls a lazy Quittr copycat converting about 1.5% from views to paid. He searches niche keywords directly in TikTok and Instagram, targets 50K to 300K follower creators, averages their last 10 videos with Countik or TopYappers and skips anyone under about 50K views, and avoids agencies and creator marketplaces as overpriced; student UGC platforms are a numbers game to him. The deal: four videos over a month cross-posted to TikTok and Reels, ideally plus stories, a cumulative view guarantee such as 800K views for $800 (about $1 CPM, never framed as CPM), 20% upfront, the rest once views are reached, extra posts until they are, no competing apps and a contract. Self-reported: about 600 outreaches to sign two creators, who delivered roughly 1.1M and 900K views, 500 to 700 daily downloads after launch and about $5K in month one. Weekly posting leaves time to fix onboarding bugs between videos.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-09",
+      "topics": [
+        "influencers",
+        "creator vetting",
+        "deal structure",
+        "cpm"
+      ]
+    },
+    {
+      "id": "584edf50ac661df9",
+      "url": "https://x.com/david_attisaas/status/2021228451835846766",
+      "title": "David Attias: brief app flashes inside influencers' everyday videos",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David describes training mid-tier influencers (100K to 300K followers, around 75K average views, 3 to 5% engagement) to show the app for only 2 to 5 seconds inside normal lifestyle videos, with the app name and logo clearly visible and no spoken pitch or hard call to action. He starts with a video call, frames it as sharing a genuine journey, gives lifetime access, sends prompts tailored to each creator instead of scripts and reviews a test video together. His deal: $700 to $1,000, 20% upfront and the rest after 4 to 6 weeks to match Apple payouts, for 800K cumulative views across eight cross-posted videos. His cold outreach lands 3 to 5 creators per 100, so he suggests a virtual assistant. He claims, without data shown, a 40% rise in branded searches on Quittr-style apps and about 5K app searches after one 200K-view STOPPR video, and says he boosts videos with Spark Ads once organic views slow. The article does not address sponsorship disclosure.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-10",
+      "topics": [
+        "influencers",
+        "creative format",
+        "organic content",
+        "spark ads"
+      ]
+    },
+    {
+      "id": "bc0dee43d9b172f5",
+      "url": "https://x.com/david_attisaas/status/2021600589616992292",
+      "title": "David Attias: why an ambassador army lost him money",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this short X article, David says Cluely-style networks of many posting accounts only work at real scale, dozens of accounts at roughly $300 to $600 per poster per month for two or three daily posts, so he advises against them unless the company is already very profitable. He tried it with STOPPR and lost money, partly blaming his own skill. He argues one strong influencer reaching 100K views is easier than 30 students combining for the same total, and that the fastest organic growth comes from giving a great influencer equity or hiring them. His ideal creator invents video concepts, has taste and clean audio and image, asks about the impressions, downloads and revenue their videos drive, proactively fixes or replaces an underperforming post, does not charge extra for small favors like story shares, and is not a scripted UGC actor. He estimates such creators are about one in a thousand and says finding one means hiring, learning from misses and iterating.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-11",
+      "topics": [
+        "ugc",
+        "ambassadors",
+        "influencers",
+        "failure lessons"
+      ]
+    },
+    {
+      "id": "2d5e6c2afdaaa4bb",
+      "url": "https://x.com/david_attisaas/status/2043933398129934562",
+      "title": "David Attias: onboarding length matters less than relevance",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David argues that onboarding length is rarely the real problem; irrelevance is. A screen earns its place only if it makes the next session more useful or more felt, while data you never use is friction. His examples, as he reports them: Noom grew from 26 to more than 80 onboarding screens because the answers build a personal plan; a VPN app he audited lost 40% of users by screen 4 when its only jobs were permissions and connecting; Angry Birds taught through a playable level; Headspace asks three questions and starts a session within a minute; in finance a thorough setup can signal rigor, and users of a 3-screen budgeting app told him it felt unserious; Bumble's photo-upload drop-off is better fixed by lowering the emotional stakes than by cutting the step. His exercise: open drop-off by screen, find the steepest fall, and ask whether users who pass it have a better first session. If yes, reframe the screen; if no, cut it.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-14",
+      "topics": [
+        "onboarding",
+        "retention",
+        "drop-off",
+        "app categories"
+      ]
+    },
+    {
+      "id": "ff55b43eb3828d1e",
+      "url": "https://x.com/david_attisaas/status/2044364638305800409",
+      "title": "David Attias: an early soft paywall for high-intent users",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David argues that a single linear onboarding wrongly assumes every user needs the same amount of convincing. Some arrive already decided after ads, reviews or a friend's advice, so he recommends a skippable soft paywall early, around screens 3 to 5, with a separate path that sends converters straight into the product instead of making them finish onboarding; everyone else continues to the hard paywall at the end. He says acquisition channel predicts intent, so paid-ad users might see the early offer while users from TikTok slideshows or broad video ads get the longer flow. He claims, from tests he has seen in fitness, productivity and language apps, that 8 to 15% convert at the early offer, 85% or more skip it, and early converters retain noticeably better at 30 days; he describes Noom, Duolingo and Hinge as using related patterns. For STOPPR he placed the soft paywall midway through a 30-step onboarding. These are his unpublished observations, not audited data.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-15",
+      "topics": [
+        "paywalls",
+        "onboarding",
+        "user intent",
+        "acquisition channels"
+      ]
+    },
+    {
+      "id": "4ea6beffe3c6ea1b",
+      "url": "https://x.com/david_attisaas/status/2044707599208067266",
+      "title": "David Attias: a hard paywall with refunds before free trials at an early stage",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David argues that free trials starve early-stage apps of feedback. He describes a founder with 2,200 trial starts over four months but only 10 to 15 useful emails, all from users who had paid and then cancelled, while the rest churned silently. Paying users have made a decision and explain what breaks; trial users judge a first impression and leave. While the product is still rough, he recommends a hard paywall paired with a visible 7-day refund guarantee, arguing refund requests carry reasons and that few people claim them, and he cites Basecamp's paid-only 2004 launch. He treats hesitation to charge as a sign the product may need one more thing before launch. Exceptions: Duolingo-scale free models, and apps past product-market fit where a trial becomes a scaling tool. He admits there is no controlled study behind the feedback-rate claim; the founder story and figures are his account.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-16",
+      "topics": [
+        "pricing",
+        "free trial",
+        "paywalls",
+        "user feedback"
+      ]
+    },
+    {
+      "id": "fcb3ecaed5f03d9a",
+      "url": "https://x.com/david_attisaas/status/2104591017047441825",
+      "title": "David Attias: AI makes creation easy, not attention",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David argues that AI demos (video, ads, websites, whole apps) are genuinely impressive but create an illusion that making the thing was the hard part. He could produce a convincing commercial in hours, yet still faces the same question of how to get anyone to watch it; he expects most people who buy these tools to post a few videos, see views in the tens, and quit. He notes that a shot-for-shot remake of a viral video can get 800 views while the original got 3 million, because the original may have been pushed by paid influencers, Spark Ads, clippers or even fake app-name comments. He calls many AI creators shovel sellers: the tools work, but content supply is exploding while attention is fixed, so good-looking output loses value, and the same is true of easily built apps. What still matters, in his view, is knowing what people want, positioning, storytelling, distribution and why someone stops scrolling.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-28",
+      "topics": [
+        "distribution",
+        "ai content",
+        "marketing",
+        "virality"
+      ]
+    },
+    {
+      "id": "cf1b35bcfe377669",
+      "url": "https://x.com/david_attisaas/status/2115127750973640856",
+      "title": "David Attias: what one sec's paywall gets right",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David reviews a screen recording of the one sec paywall, comparing it with Adapty's State of Paywalls 2026 report through a Claude skill (David works at Adapty). He praises try buttons that open interactive feature demos from inside the paywall, a trial button and annual price that stay visible while scrolling, the trial and yearly charge shown beside a button naming the free week, two plan cards with a view-all link, a free versus pro comparison, social proof, and a founder note explaining why the indie app charges instead of selling data. His suggested tests are an explicit cancellation line and a fuller trial timeline. He cites the report's medians of 18.9% trial-to-paid for 1 to 3 day annual trials versus 21.3% for 4 to 7 days, and 12 to 36% higher revenue per user in winning trial-explainer tests, while stressing these describe the report's sample and cannot predict one sec's results. one sec's $150K MRR is treated as a past reported milestone.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-27",
+      "topics": [
+        "paywalls",
+        "free trial",
+        "interactive demo",
+        "benchmarks"
+      ]
     }
   ]
 }

@@ -280,6 +280,22 @@
       ],
       "summary": "This issue links 0mOLs315i04 and highlights creative testing, adapting concepts across niches, making the product part of the narrative, and separating strategy, coaching and recruiting. Its margin ranges and featured app revenue figures are repeated claims from the video, not independently confirmed benchmarks. Use this newsletter item as contextual coverage and a discovery trail back to the solo lesson. It does not represent a separate interview or additional financial validation.",
       "publishedAt": "2026-09-24"
+    },
+    {
+      "id": "fccf4df58fbeaeff",
+      "url": "https://x.com/JosephKChoi/status/2021282653211648181",
+      "title": "Joseph Choi: Jonathan Parra on paywall baselines, packaging and testing order",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "Joseph's February 2026 interview recap attributes the design advice to Jonathan Parra, not to Joseph's own app experiments. Parra starts with a plain bullet-list paywall, social proof and a clear CTA, then tests design, plan presentation and finally prices. He reports that native-looking layouts sometimes beat elaborate custom designs and that extra plan choices or comparison tables can overwhelm users. Reported lifts include 10%, 40%+ and 111%, but several things changed in those examples, so the recap does not isolate a button label or establish a transferable benchmark. He describes multi-step exit offers and premium-tier color contrast as contextual tactics, while acknowledging aggressive exit flows can be questionable. Retain honest billing disclosure and a usable dismissal. The core opinion is that no universal winning paywall exists; simplify a baseline and measure the user's actual funnel.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-10",
+      "topics": [
+        "paywall",
+        "pricing",
+        "onboarding",
+        "experiment"
+      ]
     }
   ]
 }

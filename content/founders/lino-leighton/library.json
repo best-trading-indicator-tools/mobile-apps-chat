@@ -73,6 +73,204 @@
       "summary": "Lino distinguishes clips that create awareness from paid campaigns that retarget interested viewers and seek conversion. He also combines creator content with clipping. Treat this as a proposed channel mix, with rights and permissions for reused content; it is not a revenue guarantee or proof that view counts establish incremental purchases.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-10-22"
+    },
+    {
+      "id": "f96b78ae6d456203",
+      "url": "https://x.com/LinoLeighton/status/2077197856348270690",
+      "title": "Lino Leighton: niche, 7-day MVP, onboarding and micro-creator testing playbook",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In Lino's July 2026 X article, written when he self-reported $18K that month about 2.5 months in, he lays out his early playbook. Pick a painful, emotional daily problem in a niche where several apps already earn $10K+ a month, ship a one-feature MVP in about 7 days, and make sure one standout feature can carry every creative. Keep onboarding to 10 to 15 screens with a plan-generation loader, a summary of the user's answers and their first name, sell the transformation on the paywall, and avoid three plans or a lifetime option. Then DM 100+ face-on-camera creators a day (5K to 100K followers), pitch a $2 CPM with a $500 per-video cap or $20 to $50 upfront plus view bonuses, give each creator a different style, and treat comments asking for the app's name as the signal. Scale on Meta from about $100 a day, raising budget 20 to 30% every five days while weekly ROAS holds at 1.8x or more. He also suggests buying followers, which can breach platform rules.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-15",
+      "topics": [
+        "niche-selection",
+        "mvp",
+        "onboarding",
+        "ugc",
+        "paid-acquisition"
+      ]
+    },
+    {
+      "id": "865d614b71a17462",
+      "url": "https://x.com/LinoLeighton/status/2104668586543390916",
+      "title": "Lino Leighton: copy competitors' onboarding structure, hard paywall, three channels",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In Lino's September 2026 X article, he self-reports one app at about $2K a day with roughly 45% margins and a sports app sold for $30K after running near $6K a month. He advises copying the structure, not the content, of top competitors' onboarding because they already paid to test it, selling the transformation over features, using a hard paywall in most cases, and borrowing common pricing such as $9.99 monthly with $49.99 yearly. His channels: UGC creators with 5K to 100K followers at a $1.50 to $3 CPM or a $400 to $800 retainer plus view bonuses; clipping agencies making TikTok slideshows at about $0.70 to $1.20 CPM (once $200 spent for $5.1K revenue); and equity for a large creator's monthly posts. For ads he sets up an MMP, tests creatives at $50 to $100 a day for 7 days, and raises budget 20% every three days above 1.6x ROAS. His health benchmarks: download to paid above 5%, LTV of $15 to $30, ARPU above $1.10.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-28",
+      "topics": [
+        "onboarding",
+        "pricing",
+        "ugc",
+        "clipping",
+        "creator-equity",
+        "paid-acquisition"
+      ]
+    },
+    {
+      "id": "44cd4bec22feaf15",
+      "url": "https://x.com/LinoLeighton/status/2089068010107539613",
+      "title": "Lino Leighton: a repeatable TikTok slideshow system for app installs",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In Lino's August 2026 X article, he treats TikTok slideshows as a cheap acquisition funnel rather than a creator career. His steps: run a separate niche theme account instead of the app's brand page; search niche keywords and copy the hook and slide structure of recent high-engagement slideshows; draft five or six short slides with an LLM and rewrite anything robotic; use Pinterest images that share one aesthetic and fill the screen; put a soft first-person CTA with the logo and two app screenshots on slide 4 or 5; match the sound to the mood; post three to four times a day and make variations of any hook that works. He judges a post by comments asking for the app's name, not by views, and warns that slideshow traffic can convert lower than creator or paid traffic, so the unit economics matter more than reach. His claim that this costs about 10 minutes a day and no ad spend is self-reported.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-16",
+      "topics": [
+        "tiktok",
+        "slideshows",
+        "organic-growth",
+        "hooks",
+        "content-testing"
+      ]
+    },
+    {
+      "id": "97bc1c3fb4f59cfa",
+      "url": "https://x.com/LinoLeighton/status/2094440116135629212",
+      "title": "Lino Leighton: breaking a $10K/month plateau with pricing, creative volume and TikTok ads",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In Lino's August 2026 X article, he says his app sat near $10K a month for two to three months while UGC and clipping tests failed, then reached a self-reported pace of about $60K a month at roughly 40% net margins within 30 days. Changes he credits: testing price from $11.99 monthly plus $34.99 yearly to $8.99 weekly plus $39.99 yearly, which he says lifted average LTV by $1.25; doubling paid creative output, with AI-assisted hooks drawn from real customer language and a human review of every ad; moving proven Meta creatives to TikTok, where some ran about 5x better at around 4x ROAS; daily TikTok slideshows on an automated scheduler; product fixes from daily user conversations that he says cut churn; raising spend about 20% every three days above 1.5x ROAS; and switching to faster payouts, without which he thinks growth would have stalled near $15K. The article promotes a scheduling tool and his consulting.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-31",
+      "topics": [
+        "pricing",
+        "creative-testing",
+        "tiktok-ads",
+        "cash-flow",
+        "scaling"
+      ]
+    },
+    {
+      "id": "1abe8de4a97daa84",
+      "url": "https://x.com/LinoLeighton/status/2113820889867297075",
+      "title": "Lino Leighton: fix funnel economics before purchase-optimized paid ads",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In Lino's October 2026 X article, he credits Meta and TikTok ads with taking his app to a self-reported $55K a month. Preconditions: download to paid of about 6 to 10% (later he says 10 to 15%) and $3 to $5 revenue per download, since tier-1 installs cost him $1.50 to $3. Budget at least 5x the target cost per purchase per day for 30 days, so $3K to $5K set aside. Wire the Meta SDK, RevenueCat and an MMP so a test purchase shows as a Purchase event; a wrong mapping blinded his campaigns for weeks. Launch 4 concepts with 3 to 5 variations each, optimize for purchases not installs, target only the US, UK and Canada with open targeting, then leave it alone: halving budget in week 2 reset learning and cost him about 10 extra bad days. Afterward ship 10 to 15 variations a week and drop hooks under a 25% hook rate. The piece includes a sponsored clipping section.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-24",
+      "topics": [
+        "paid-acquisition",
+        "meta-ads",
+        "attribution",
+        "unit-economics",
+        "creative-testing"
+      ]
+    },
+    {
+      "id": "69b1f19796f67bce",
+      "url": "https://x.com/LinoLeighton/status/2096622664223707174",
+      "title": "Lino Leighton: how a clipping campaign reached a reported 10x ROAS",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a September 2026 X post, Lino describes a past clipping campaign he says returned 10x ROAS. He paid about $0.20 to $0.60 CPM depending on country, recruited clippers directly from TikTok, had each one post two to three TikTok slideshows in his format, and put the app's logo and name on the CTA slide of every creative. His reasoning is that organic clips build recognition, so people who later see the app in paid ads are more likely to convert. He also had clippers tag the app account and recommends an agency manager on revenue share over managing clippers yourself through Discord. One tactic he lists, commenting from alt accounts posing as users, is deceptive and can breach platform rules. The ROAS figure is self-reported and his attribution method is not described.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-06",
+      "topics": [
+        "clipping",
+        "organic-growth",
+        "brand-recognition",
+        "agencies"
+      ]
+    },
+    {
+      "id": "6af2e6464710cec9",
+      "url": "https://x.com/LinoLeighton/status/2108221225927311631",
+      "title": "Lino Leighton: responding when the winning ad style fatigues",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an October 2026 X post, Lino reports a setback: his main ad style was fatiguing, he could not find another profitable creative style, he cut spend sharply, and he was running at about 1.6x ROAS, which he calls poor before Apple's cut. His plan to recover and push toward a $250K a month goal: a clipping campaign warming up accounts that he expects to add $150 to $300 a day, an Android launch he expects to add about $200 a day, a possible partnership to promote another company inside the app for higher LTV, and web funnels for Meta traffic. These are projections, not results; the post does not report how the plan performed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-08",
+      "topics": [
+        "creative-fatigue",
+        "paid-acquisition",
+        "diversification",
+        "failures"
+      ]
+    },
+    {
+      "id": "f3fc500995732e51",
+      "url": "https://x.com/LinoLeighton/status/2087322309002510564",
+      "title": "Lino Leighton: cutting churn by aiming creative at an older audience",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an August 2026 X post, Lino says AbMaxx churn was very high at launch and has fallen with each product update as he shifted focus toward product and retention. He adds a lever that needs no product change: target a different audience with a different marketing angle. Early creatives aimed at teens who wanted to get shredded and look like bodybuilders; moving his targeting to an older audience, he says, helped retention a lot. He gives no churn figures, and the shift happened alongside product updates, so the audience effect is his own attribution rather than an isolated test.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-11",
+      "topics": [
+        "retention",
+        "churn",
+        "audience-targeting",
+        "creative-strategy"
+      ]
+    },
+    {
+      "id": "812a5a974f22a5af",
+      "url": "https://x.com/LinoLeighton/status/2074645556119409125",
+      "title": "Lino Leighton: a $900 big-influencer post that returned about $100",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a July 2026 X post, Lino agrees with advice not to hire big influencers and says he learned it the hard way: he paid one creator $900 for a single post that brought back just over $100 in revenue. He describes large accounts as often having weak engagement, very high rates and being hard to work with, and recommends small UGC creators with roughly 5K to 30K followers, who he finds cheaper, more engaged, better at producing content that performs and easier to manage. It is one self-reported example; the creator's niche fit, the offer and the attribution window are not described.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-08",
+      "topics": [
+        "influencer-marketing",
+        "ugc",
+        "creator-selection",
+        "failures"
+      ]
+    },
+    {
+      "id": "144e6f96dbbbb749",
+      "url": "https://x.com/LinoLeighton/status/2085204593210737003",
+      "title": "Lino Leighton: surviving an 18-day App Store removal",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an August 2026 X post, Lino recalls that about two months earlier his app was removed from the App Store for 18 days. He says every subscription was canceled, ad momentum and influencer deals were lost, and his motivation collapsed to the point he thought the business was finished. By the time of posting he reports being back with a $2K revenue day. The post does not say why the app was removed or what he changed to return, so it documents the cost of a removal for a paid-acquisition app rather than a fix.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-06",
+      "topics": [
+        "app-store-review",
+        "platform-risk",
+        "failures",
+        "resilience"
+      ]
+    },
+    {
+      "id": "62c6565503f4e170",
+      "url": "https://x.com/LinoLeighton/status/2104938995348107524",
+      "title": "Lino Leighton: rating-prompt timing that he says tripled reviews",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a September 2026 X post, Lino says he tripled his App Store reviews in one week by changing when he asks for a rating. His triggers: at the end of onboarding rather than early, on the 3rd, 5th and 10th app opens, and the first time a user achieves something in the app, such as leveling up or completing a goal. He fires the prompt about 10 seconds after the app opens rather than immediately, and tells readers to check Apple's guidelines before using the onboarding prompt. The tripling is self-reported and he does not say how the average rating changed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-29",
+      "topics": [
+        "app-store-ratings",
+        "reviews",
+        "onboarding",
+        "engagement"
+      ]
+    },
+    {
+      "id": "27d832e3e4ba19d0",
+      "url": "https://x.com/LinoLeighton/status/2098169349714726917",
+      "title": "Lino Leighton: ask for an account after purchase, not during onboarding",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a September 2026 X post, Lino argues that prompting sign-up or sign-in during onboarding hurts download-to-paid conversion. His sequence: let users finish onboarding, show the paywall, and only after they purchase and are inside the app ask them to create an account. He calls it the easiest way to raise conversion by at least 3%. The figure is his claim without a reported test, and he does not cover how users who skip an account restore purchases or move devices.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-10",
+      "topics": [
+        "onboarding",
+        "authentication",
+        "conversion",
+        "paywalls"
+      ]
     }
   ]
 }

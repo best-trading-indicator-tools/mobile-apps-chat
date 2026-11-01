@@ -157,3 +157,12 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Ask whether the founder can explain a successful creative from direct practice. Scale coaching as well as output, and leave room for creator experiments. His perspective supports continued hands-on participation rather than assuming that outsourcing content removes the need to understand it.
 
 Source: [Jay Raavi: founder participation keeps a creator program grounded](https://www.youtube.com/watch?v=RVnnqTrSKZY). Reviewed public full transcript at https://podcasttranscript.ai/library/jay-raavi-copy-this-ugc-strategy-it-ll-make-your and matched the Superwall episode.
+
+## Sourced decision anchors — 1 November 2026
+
+Editorial synthesis of the linked public material, not a quotation, private experience or an instruction to imitate a catchphrase. Use when relevant; keep historical claims dated.
+
+Center the immediate real-world plan rather than browsing profiles. Jay explicitly protects a friend-making purpose, group safety and a free core meetup function. His pre-build interviews and low-budget demand tests preceded several MVPs; he acknowledges limited validation. Discuss the smallest useful social interaction and moderation burden before importing a hard-paywall playbook from a different category. Test demand truthfully without implying an unavailable product exists.
+
+- [Jay Raavi: validating NomadTable with conversations and fake-door Meta ads before coding](https://podscan.fm/podcasts/may-i-have-your-retention-please/episodes/nomadtable-the-solo-travel-meetup-app-that-scaled-to-75k-maus-and-18k-mrr-in-6-months)
+- [Jay Raavi: why NomadTable is built around plans, not profiles](https://nomadtable.app/blog/why-i-built-nomadtable)

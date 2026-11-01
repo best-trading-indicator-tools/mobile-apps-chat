@@ -5473,6 +5473,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "curated",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "62fd4915e8ee109c",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2038622376640864287",
+      "title": "Ernesto Lopez: connecting five acquisition channels into a learning loop",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this March 2026 Layers-sponsored Article, Ernesto describes UGC, influencers, faceless formats, founder videos and paid ads as connected experiments. Creator output discovers hooks, influencer executions test their reach, paid campaigns test conversion, and the strongest messages inform onboarding. He advises written creator agreements, regular communication and reusing a successful format across the roster. His examples include $10-$15 per creator video plus view bonuses, and influencer deals around $1 CPM with a stated cap; those are historical negotiated terms, not market rates or guaranteed returns. He says founder-made content develops the judgment needed to brief others. Separate reusable format lessons from copying protected footage or undisclosed promotion. Claims that virality is guaranteed or organic winners will also win as ads are his rhetoric and require testing, not acceptance as fact.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-03-30",
+      "topics": [
+        "ugc",
+        "influencer",
+        "ads",
+        "distribution",
+        "onboarding"
+      ]
     }
   ],
   "jay-raavi": [
@@ -5515,12 +5532,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "134a0fc2465fba2c",
       "url": "https://www.youtube.com/watch?v=0sO2OSN3jZw",
-      "title": "Starter Story — How I Work: $140K/Month App Developer",
+      "title": "Jay Raavi: a solo founder's workday and staying close to his own users",
       "type": "youtube",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-09-16"
+      "evidence": "verified",
+      "summary": "In Starter Story's September 2026 How I Work episode, Jay describes NomadTable as a meetup app for solo travelers, expats and nomads, launched about 15 months earlier, and reports roughly $140K a month, 1.8 million users and an estimated 100,000+ meetups (self-reported, September 2026). He started it while working as a software engineer at Amazon, reasoning that a big-tech job could be won again and that regret felt riskier than failing. His day starts with checking WhatsApp messages from his creators and anything that broke, then about two focused hours, deliberate breaks and a change of workspace every few hours. To stay grounded in the original problem, he uses the product as a traveler: four months in Bangkok, going to meetups through his own app, gave him feature ideas and ways to serve sub-segments of his audience. He argues that real passion for the problem is a competitive edge. The episode is mostly routine and mindset, with little on growth tactics.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-16",
+      "topics": [
+        "solo-founder",
+        "user-research",
+        "productivity",
+        "founder-story"
+      ]
     },
     {
       "id": "9f64a1bc684e0d70",
@@ -5550,6 +5573,171 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Jay argues that creator campaigns and paid acquisition eventually need organic recommendations from users. Treat word of mouth as a useful durability signal to investigate, not proof that paid channels cannot sustain a business or that referrals automatically produce revenue.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-06-06"
+    },
+    {
+      "id": "b7d4a237933b0aa3",
+      "url": "https://podscan.fm/podcasts/may-i-have-your-retention-please/episodes/nomadtable-the-solo-travel-meetup-app-that-scaled-to-75k-maus-and-18k-mrr-in-6-months",
+      "title": "Jay Raavi: validating NomadTable with conversations and fake-door Meta ads before coding",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "In Saba Karim's May I Have Your Retention Please? interview (August 2025), Jay says he got the NomadTable idea on a solo trip while working as a software engineer at Amazon, then validated it before coding: mom-test style questions to about 20 people he had met on past solo trips, then roughly two weeks of very low-budget Meta ads that hinted the product already existed, judged on cost per click and conversion rather than user acquisition. He quit about three weeks after returning and admits he probably should have validated a bit more. He went through three MVPs aimed at the same problem, posted about one organic video a day while coding, and positioned the app around spontaneous meetups after arrival rather than pre-trip planning. He reports a March 2025 launch and about 75K monthly active users in the prior month (self-reported, mid-2025). Only the first nine minutes of Podscan's automatic transcript were readable; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-08-15",
+      "topics": [
+        "validation",
+        "paid ads",
+        "launch",
+        "mvp",
+        "organic content"
+      ]
+    },
+    {
+      "id": "a7ee41887ba82053",
+      "url": "https://nomadtable.app/blog/why-i-built-nomadtable",
+      "title": "Jay Raavi: why NomadTable is built around plans, not profiles",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In his April 2026 founder essay on the NomadTable blog, Jay traces the app to a silent hostel common room in Bergen during a 2024 solo trip in Norway, where he concluded that many people nearby wanted company but had no easy way to ask. He says existing options were shaped wrong: dating apps aimed at the wrong goal, event platforms required planning weeks ahead, and Facebook groups suited advice rather than meeting up that night. He quit his job right after the trip. He lists the principles he says have guided product decisions since day one: plans over profiles (you join an activity, not a person), an enforced not-a-dating-app rule to protect friend-making, especially for women, safety as a feature (group-first meetups, optional photo verification, live location sharing, female-only activities), and keeping the core meetup function free. It is a company-blog story and reads partly as marketing.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-14",
+      "topics": [
+        "product decisions",
+        "positioning",
+        "safety",
+        "freemium",
+        "origin story"
+      ]
+    },
+    {
+      "id": "1f5aeda9daf5f67b",
+      "url": "https://getstream.io/blog/nomadtable/",
+      "title": "Jay Raavi: buying chat infrastructure and scaling moderation as a solo founder",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "Stream's September 2026 customer case study, built around interview quotes from Jay, explains why he used Stream's chat API instead of building chat himself: he wanted a working MVP fast, the free tier made it easy to try, and integration took about a week. He treats chat as core, since every activity has its own chat room alongside DMs, city chats and group chats, later adding time-limited live location sharing and polls. On moderation, he built profanity filtering in from day one, reviewed every flagged message himself in the early months, then hired virtual assistants and moved most of the work to Stream's AI moderation, arguing users must feel safe or they leave. Stream reports messages sent rising from 55,000 to 4.2 million over just over a year and about 2 million total users; these are vendor-published figures in a piece that markets Stream.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-08",
+      "topics": [
+        "build vs buy",
+        "moderation",
+        "chat",
+        "solo operations",
+        "trust and safety"
+      ]
+    },
+    {
+      "id": "366c829566014b14",
+      "url": "https://x.com/jayvraavi/status/1910409893846388746",
+      "title": "Jay Raavi: NomadTable's public launch diary, first three weeks",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "Jay's March to April 2025 launch diary on X, a chain of quote posts ending with this three-week update, logs NomadTable's first days in public. Self-reported figures: 2.5K users and $137 MRR on day 1, about 5.5K users and $550 MRR by day 7, $921 MRR by day 15, and 10.9K users with 2.5K DAU after about three weeks. He tracked D1 retention (30.3% on day 9, 24.9% on day 13) and found message volume a better activity signal than DAU. Cumulative project costs, mostly Google Places API calls, ran close to MRR in the first week until caching started working, and he put user-facing bugs and retention ahead of that fix. He banned users for creepy messages, saw growth slow once his email and Instagram audience had downloaded, posted a launch carousel to his 14K Instagram followers after stories underperformed, and hired three creators for daily TikToks. The only recurring complaint was that there were not enough people on the app yet.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-04-10",
+      "topics": [
+        "launch",
+        "retention",
+        "metrics",
+        "costs",
+        "creators"
+      ]
+    },
+    {
+      "id": "15d88c85ab4eeaf6",
+      "url": "https://x.com/jayvraavi/status/2092942253165527433",
+      "title": "Jay Raavi: early users from Hostelworld's city chats",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "Answering another founder's question about how they got their first users, Jay's August 2026 X post describes an early NomadTable tactic: booking a hostel on Hostelworld placed the guest in a chat with other travelers in that city, and because bookings could be cancelled for free, he booked hostels in nearly every city each week and promoted his app in those chats with an offer of free premium. He says it brought in a couple hundred new users a week, which he notes was a lot at that stage. He tells it in the past tense as an early-days hack that depended on Hostelworld's chat feature and free cancellation at the time.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-27",
+      "topics": [
+        "first users",
+        "acquisition",
+        "growth hacks",
+        "travel"
+      ]
+    },
+    {
+      "id": "8167a236c2ed1332",
+      "url": "https://x.com/jayvraavi/status/2080451943344849036",
+      "title": "Jay Raavi: four common mistakes founders make with UGC",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a July 2026 X post, Jay lists the mistakes he most often sees founders make with UGC: hiring creators before validating which content formats work, giving creators creative freedom, not attempting to make the content themselves first, and copying formats from months or years ago that have since stopped working. Read together, the points suggest finding working formats personally before paying creators to scale them. It is a short opinion post with no supporting data, so how tightly to brief creators remains a judgment call for each app.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-24",
+      "topics": [
+        "ugc",
+        "creators",
+        "content formats",
+        "creative testing"
+      ]
+    },
+    {
+      "id": "e78829a889856013",
+      "url": "https://x.com/jayvraavi/status/2104231262114529401",
+      "title": "Jay Raavi: scammy subscription apps fail on renewals",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a September 2026 X post, Jay argues that scammy apps (his example is a 'get taller' app) are a bad business even setting ethics aside: nobody renews a subscription for something that does not deliver, so revenue collapses once the founder turns off ads or UGC, and nobody wants to buy a business whose subscribers are all set to cancel. His underlying point is that renewals decide whether paid acquisition and creator spend leave a durable or sellable business. It is an opinion stated without figures.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-27",
+      "topics": [
+        "retention",
+        "subscriptions",
+        "renewals",
+        "ethics",
+        "exit"
+      ]
+    },
+    {
+      "id": "443490fff7d1b6f4",
+      "url": "https://x.com/jayvraavi/status/1944873455129620732",
+      "title": "Jay Raavi: the hidden costs of running a meetup app",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a July 2025 X post, about four months after NomadTable launched, Jay lists what makes meetup apps hard: a much lower percentage of users convert to paying, server costs are higher, content moderation and banning people are ongoing work, the quality of users matters, and in-person meetups bring security and legal concerns. He still says nothing beats seeing friendships form every day. For founders weighing a meetup or social product, it works as a checklist of costs to plan for; it is his experience, not benchmark data.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-07-14",
+      "topics": [
+        "social apps",
+        "monetization",
+        "moderation",
+        "infrastructure costs"
+      ]
+    },
+    {
+      "id": "aea748e309ab5efb",
+      "url": "https://x.com/jayvraavi/status/2040255255321960533",
+      "title": "Jay Raavi: a low-ARPU social app needs far more users than a hard paywall",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an April 2026 X post quoting his own announcement of NomadTable's first $100K Apple payout (made, he says, with no employees, no cofounders and no outside funding), Jay adds context: his is a social app with very low average revenue per user, and he estimates a hard-paywall app could earn the same with roughly 10 to 20 percent of his user count. He closes by telling founders to go make TikToks. The payout is self-reported as of April 2026, and the 10 to 20 percent figure is his rough estimate rather than a measured comparison.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-04",
+      "topics": [
+        "monetization",
+        "arpu",
+        "hard paywall",
+        "organic content"
+      ]
+    },
+    {
+      "id": "53489b20504b1b41",
+      "url": "https://x.com/jayvraavi/status/2031043561425117224",
+      "title": "Jay Raavi: 1M users in under a year, 99% organic",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a March 2026 X post, Jay reports that NomadTable passed 1M users less than a year after launch and describes it as profitable, at a $2M run rate, with zero employees and no outside funding. He attributes 99% of growth to organic channels, citing more than 350M short-form video views, and notes he built it while traveling solo. He asks whether he is the first bootstrapped solo founder to take a social app to 1M users. All figures are self-reported as of 9 March 2026, and a run rate is an annualized projection, not booked annual revenue.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-03-09",
+      "topics": [
+        "organic growth",
+        "short-form video",
+        "bootstrapping",
+        "milestones"
+      ]
     }
   ],
   "michael-que": [
@@ -6658,6 +6846,210 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "checkedAt": "2026-10-30",
       "publishedAt": "2025-06-18"
+    },
+    {
+      "id": "741a8ccccb39718b",
+      "url": "https://www.youtube.com/watch?v=9tOmppsiO2w",
+      "title": "Jack Friks: finding a repeatable organic video format",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Greg Isenberg's June 2025 interview, Jack explains how he gets app downloads from organic Instagram and TikTok posts without ads. He opens a fresh account per product, scrolls only his niche so the algorithm learns the audience, saves videos that already went viral, waits about a week before posting, then posts one video a day, manually, on new accounts. His Curiosity Quench page settled on a simple 2x2 image grid after many failed tries; he says a format usually takes 30 to 100 attempts, and one proven in one niche can be ported to another (one food app post hit about 2 million views). The call to action belongs in the caption or pinned comment, because videos that look like ads die. He had switched off a comment-to-DM automation and now saw that as a missed funnel. A live ChatGPT test produced a few usable format ideas, but he still recommends 10 minutes of daily scrolling to build taste. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-06-11",
+      "topics": [
+        "organic content",
+        "tiktok",
+        "instagram",
+        "content formats",
+        "app downloads"
+      ]
+    },
+    {
+      "id": "d66ce07415838177",
+      "url": "https://www.youtube.com/watch?v=qeY283nBhIA",
+      "title": "Jack Friks: pricing, trials and a one-hour daily marketing routine",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Starter Story's March 2025 interview, Jack reports (self-reported, at the time) about $3,000 MRR from Curiosity Quench, a roughly $30 a year subscription with a 7-day trial and 100,000+ downloads, and about $7,000 MRR from Post Bridge four and a half months after launch, starting at $9 a month. He validated Curiosity Quench with talking-head TikToks whose comments asked for it, and built Post Bridge because cross-posting ate half his daily marketing hour. Growth came from a 6-second 2x2 image template with a pinned-comment call to action, small deliberate mistakes that provoke comments, and posting daily instead of batching. On mobile he shows a skippable trial paywall after onboarding that explains the problem; Post Bridge has no free plan, only a card-required 7-day trial, and a large yearly discount lifted revenue. He put running costs near $400 a month. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-03-25",
+      "topics": [
+        "pricing",
+        "paywall",
+        "free trial",
+        "organic content",
+        "validation",
+        "onboarding"
+      ]
+    },
+    {
+      "id": "8203cfe072620adf",
+      "url": "https://www.youtube.com/watch?v=80yteexGE80",
+      "title": "Jack Friks: scaling accounts and what worked with paid influencers",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Jaume Ros's April 2025 interview, Jack (then reporting over $10K a month, about 80% from Post Bridge) says Curiosity Quench took about eight months of daily content iteration and that results changed because his marketing improved, not the app. Outside the US he would start with Instagram because of TikTok's location targeting. He tells viewers to search the app name rather than click links, which he believes also helps ASO, and to add accounts only after one has produced 100,000-view videos. His two paid influencer tests diverged: a roughly $500 post from a strong small account worked, while one at double the price with over a million followers did almost nothing. He now suggests creators under 10K followers running a brand account on a trial, then a retainer, paid around $1 per thousand views with a bonus. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-04-17",
+      "topics": [
+        "influencers",
+        "ugc",
+        "instagram",
+        "aso",
+        "organic content"
+      ]
+    },
+    {
+      "id": "73aa564476423158",
+      "url": "https://www.youtube.com/watch?v=k-aEdS28AH0",
+      "title": "Jack Friks: support first, sprints and testing an idea's framing",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Starter Story's August 2026 profile, Jack (self-reporting $40,000 a month) says he answers customer support first every morning because fast replies and fixes are how his products improved and kept users. He works in sprints, 8 to 10 hours a day around launches and one or two hours at other times, and limits himself to one project a day besides support. He recalls breaking down about two and a half years earlier, believing his mobile app had peaked near $3,000 a month, before it hit a $15,000 month two months later. Each product came from his own need: Curiosity Quench led to Post Bridge, which outgrew it, and a later mobile app doubled as a Post Bridge case study. He tests ideas with a landing page or TikTok: if many people visit and nobody buys, the idea or its framing is wrong. He set a firm evening stop time after overwork hurt his relationship. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-02",
+      "topics": [
+        "customer support",
+        "retention",
+        "validation",
+        "founder routine",
+        "product ideas"
+      ]
+    },
+    {
+      "id": "d7ec829baa8f4043",
+      "url": "https://www.youtube.com/watch?v=EFwhwB_tPBI",
+      "title": "Jack Friks: shipping a couples app in five days with Claude Code",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In his October 2025 video, Jack explains taking his couples app (Lovelee) from idea to paid App Store release in five days: about three days of 6 to 8 hour sessions in which Claude Code wrote a Swift app, his first in that language, while he checked Firebase security rules himself. A launch post to his X audience drew about half a million views; three hours after release he counted 100 downloads and 11 trials, and at recording about 460 downloads, 36 conversions and $42 in proceeds on a $4.99 weekly plan, with at least half of trials cancelled (self-reported, October 2025). He calls the X traffic lucky, not his target audience and not repeatable. Early TikToks, including one that read as a direct ad, underperformed, so his plan was to find a repeatable format, as he had for Curiosity Quench, then scale posting with Post Bridge. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-10-21",
+      "topics": [
+        "launch",
+        "ai coding",
+        "building in public",
+        "pricing",
+        "x"
+      ]
+    },
+    {
+      "id": "ad6c1229ec511919",
+      "url": "https://www.youtube.com/watch?v=eeYjrgQX83Y",
+      "title": "Jack Friks: a viral quote post, then dropping the hard paywall",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In his November 2025 week-four update on Lovelee, Jack credits luck for roughly 30,000 extra downloads: someone quote-posted his launch with a grocery list in place of a love note, and his follow-up drew about 14 million views. He reports (self-reported, November 2025) about $6,000 in proceeds after Apple's cut and about $2,800 MRR, after replacing weekly pricing with monthly or lifetime options. Within a week he shipped a new version, changed the icon and removed the hard paywall so couples can use the app free; ratings rose from 2.9 to 4.2. He notes 40,000 downloads earned far less than a 30,000-download, $15,000 month on his earlier app, and expects free use plus sharing between partners to drive word of mouth. Next step: daily TikTok and Instagram format tests, doubling down on anything past 10,000 views. Automatic captions were reviewed; the free-tier wording is garbled in captions but clear from context.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-11-14",
+      "topics": [
+        "paywall",
+        "freemium",
+        "app ratings",
+        "word of mouth",
+        "x"
+      ]
+    },
+    {
+      "id": "5565b11556ccaa97",
+      "url": "https://www.youtube.com/watch?v=bY29E6Yv-90",
+      "title": "Jack Friks: finding a TikTok format that converts, then reinvesting in UGC",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In his late November 2025 week-six update, Jack says Lovelee reached about 56,000 downloads, 11,000 in 48 hours from organic TikTok and Instagram. His routine: a burner phone with a US VPN, morning scrolling, saving videos that already performed and remaking them. After about a week and a half he found a format borrowed from another app in the niche, a shared doodle whiteboard shown phone to phone, and it converted far better: an unrelated 200,000-view video brought about 100 downloads, a 100,000-view format video about 1,000. A deliberate misspelling drew correction comments. He reports $3,194 USD MRR (self-reported) on a free app with paid features, noting couples share subscriptions and return often. He planned to reinvest $4,000 to $5,000 of about $7,000 earned into UGC creators posting three a day across 10 to 20 accounts, and says this playbook fits B2C apps, not SaaS. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-11-28",
+      "topics": [
+        "tiktok",
+        "content formats",
+        "ugc",
+        "conversion",
+        "freemium"
+      ]
+    },
+    {
+      "id": "60f730c14a7ed252",
+      "url": "https://www.youtube.com/watch?v=MxDbo4z7jew",
+      "title": "Jack Friks: weighing a hard paywall against free access",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In his April 2024 build-log video, about nine months into Curiosity Quench, Jack lays out a pricing dilemma. Several successful founders told him to put up a hard paywall and ignore people who object; he resisted because the app felt like an extension of himself, he feared backlash and he wanted free access to reach many people. Against that, revenue was too small to live on, and free users were not free: he had moved plan generation from GPT-3.5 to a newer Meta model, better but costlier, with about 8,000 monthly active users. He concludes he will test a hard paywall while keeping a free trial or some free demo, and wants people to know the app is paid before they reach the paywall. This is a dated deliberation, not a result. Automatic captions were reviewed; a revenue figure was garbled and is omitted.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-04-26",
+      "topics": [
+        "paywall",
+        "pricing",
+        "ai costs",
+        "free users",
+        "monetization"
+      ]
+    },
+    {
+      "id": "8d6bd2d32e48ebd0",
+      "url": "https://x.com/jackfriks/status/1856013303169847470",
+      "title": "Jack Friks: the pinned one-hour-a-day app marketing guide",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "Jack's pinned X guide from November 2024 claims 30,000 downloads in the prior month (self-reported) from about an hour a day making and posting six videos, with no ads. The method: open a new Instagram or TikTok account, scroll it 15 minutes a day for two or three days only within the target audience, save videos that could be remade for the app, then post one considered video a day per warmed account with the call to action in the caption, comment or video end. He says his winning format took 300+ videos, after which he posted three a day on one account and two on another. Short videos that earn watch time and comments are the aim. He advises never buying old accounts, pausing two or three days if posts stay under 500 views, and posting to Instagram first, then cross-posting with Post Bridge (then $9 a month).",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-11-11",
+      "topics": [
+        "organic content",
+        "account warm-up",
+        "tiktok",
+        "instagram",
+        "app downloads"
+      ]
+    },
+    {
+      "id": "3d83df1a1c6eeb3a",
+      "url": "https://x.com/jackfriks/status/1898366765219844489",
+      "title": "Jack Friks: pricing a new app high and testing down",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a March 2025 X build-log post, Jack shares first-day App Store numbers for a new app (self-reported): about 250 installs, 24 seven-day trials, a 9% install-to-trial rate and one review, all from X traffic before any marketing. Trials renewed at $39.99 a year or $6.99 a month. Answering people who called the yearly price expensive, he argues overpricing beats underpricing: with tools like Superwall he can A/B test price points on revenue per customer, and a higher anchor leaves room for win-back and abandoned-checkout offers of around 50% while still making money. The monthly price was partly meant to push people toward yearly. He was warming new TikTok and Instagram accounts the same day. These are day-one figures, not proven unit economics.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-03-08",
+      "topics": [
+        "pricing",
+        "paywall",
+        "a/b testing",
+        "free trial",
+        "launch"
+      ]
+    },
+    {
+      "id": "162f576a4888f559",
+      "url": "https://x.com/jackfriks/status/1985692666282057827",
+      "title": "Jack Friks: against exhausting onboarding and default hard paywalls",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a November 2025 X post, Jack argues the hard-paywall approach suits apps with high running costs or a painful problem, but that many apps, including his own, do not yet deserve one. He was moving his app to freemium so a large free user base could help improve it. He says much-praised long onboarding often works by tiring users through sunk cost and fatigue, and admits he has used such tactics himself. His new plan: about three onboarding steps, no hard paywall, rapid improvement from user feedback, and perhaps a paywall later once the product is genuinely loved. He frames it as a deliberate bet against the recommended playbook that could fail, pointing to indie apps he believes reached $100K MRR without hard paywalls. It is an opinion and plan, not a measured result.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-11-04",
+      "topics": [
+        "onboarding",
+        "paywall",
+        "freemium",
+        "product quality",
+        "retention"
+      ]
+    },
+    {
+      "id": "04a1d4f2f8756c97",
+      "url": "https://www.jackfriks.com/howmanytimeshaveifailedsofar",
+      "title": "Jack Friks: a public ledger of 23 projects and a 22% hit rate",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On his own site, Jack keeps a running tally of every money-making attempt since 2019: 23 projects, 5 successes, 4 okay, 9 failures and 4 not for profit, about a 22% hit rate by his count. Failures include affiliate blogs, print-on-demand shirts, a newsletter he expected to be a main income source, two books with small sales and the Doof and Famlee apps. Curiosity Quench reached about $10K a month and 100K+ downloads but faded once he stopped marketing, as did Doof. Lovelee is logged as a success: 100K+ downloads in six weeks, about $40,000 early revenue and about $2K MRR seven months later with no marketing. Post Bridge, built to post his own app videos at scale, is listed at about 50K CAD MRR. Crypto-era income was largely lost, partly through a tax mistake. His stated lesson is to keep going. All figures are self-reported; the page shows no update date.",
+      "checkedAt": "2026-11-01",
+      "topics": [
+        "failures",
+        "portfolio",
+        "marketing",
+        "revenue",
+        "persistence"
+      ]
     }
   ],
   "adam-lyttle": [
@@ -6934,6 +7326,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "checkedAt": "2026-10-30",
       "publishedAt": "2026-02-25"
+    },
+    {
+      "id": "3f823a96088584ac",
+      "url": "https://x.com/adamlyttleapps/status/2021778948045344917",
+      "title": "Adam Lyttle: keyword-led niche selection and real source material",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "Adam starts app ideation with search demand and competition, then uses Bible commentary as a narrower job inside a crowded Bible category. In February 2026 he reports Astro scores of 33 popularity and 63 difficulty for the term; these are dated tool readings, not current store data or a ranking promise. His proposed product offers easy verse-level access to multiple scholarly commentaries, avoiding the complexity and cost of a broad professional suite. He rejects filling this particular product with generated theological answers: the value should come from accurate scholarly source material, including suitable public-domain works, and easier navigation. A competitor's app-store revenue estimate may miss web sales. The lesson is to connect a specific search intent to a useful product difference rather than concluding that a large crowded category has no openings.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-12",
+      "topics": [
+        "aso",
+        "keyword research",
+        "niche",
+        "product"
+      ]
     }
   ],
   "george-lampropoulos": [
@@ -7352,6 +7760,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "479f5c8064aeff7b",
+      "url": "https://x.com/GeorgeLampro20/status/2099730794201616782",
+      "title": "George Lampropoulos: changing his mind about paid ads and testing creative concepts",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In September 2026 George says he reversed his earlier preference for influencers after Meta ads grew two apps from about $25K to over $90K monthly revenue, a self-reported result. He checks install-to-paid conversion and cohort revenue per download before buying traffic, and verifies a real purchase reaches the ad system before optimizing for purchases. His creative process starts with four genuinely different concepts and three to five variations each: lessons, rankings, reveals or skits that earn the product demonstration. He separates testing, proven winners and scaling once there is evidence, then watches early video retention for fatigue. His $3K-$5K starting budget, 10%-15% install-to-paid target and learning-period rules are his experience, not universal thresholds or current Meta documentation. Do not blindly hold an unaffordable losing campaign for 30 days. The article also promotes a paid course and his mentoring.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-15",
+      "topics": [
+        "ads",
+        "attribution",
+        "creative",
+        "pricing",
+        "acquisition"
+      ]
     }
   ],
   "max-hirsch": [
@@ -9283,6 +9708,188 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Mau uses a provocative comparison between a founder polishing an app for months and an influencer rapidly shipping an app to an existing audience. His point prioritizes distribution. The claim is rhetoric, not proof that product quality, safety or retention no longer matter.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-02-11"
+    },
+    {
+      "id": "d1f7bc11aca97664",
+      "url": "https://www.youtube.com/watch?v=yBjcmMhXSDk",
+      "title": "Mau Baron: Prayer Lock from reaction videos to TikTok Spark Ads",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Starter Story's interview with Pat Walls, Mau reports that Prayer Lock closed December 2025 at about $21K in sales, up from $10K in October and $15K in November, with about 58K downloads, $49.99 yearly or $9.99 weekly pricing and a 43% conversion rate as he states it. Built in three days with Cursor and ChatGPT, it has no login or database. He posted about 40 times a day across 12 accounts until his then-girlfriend's reaction plus demo videos found a hook after about 40 posts; 10K daily views gave 200 to 300 downloads a day. An influencer flopped and his first paid ads failed because he optimized for downloads with a weak onboarding; lengthening it from 5 to 15 minutes tripled organic conversion. Meta at $20 a day cost about $10 per trial, a broad US-only TikTok campaign about $4, and Spark Ads on a 15-year-old creator's videos about $3. His rule: reach 10% download-to-trial before ads. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-18",
+      "topics": [
+        "ugc",
+        "spark ads",
+        "onboarding",
+        "paid acquisition",
+        "unit economics"
+      ]
+    },
+    {
+      "id": "8f7789a41ab6a5b9",
+      "url": "https://www.youtube.com/watch?v=TGRbiwmfDAU",
+      "title": "Mau Baron: one feature, Gen Z design and who actually uses Prayer Lock",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Pond AI's interview, Mau says he abandoned a finished adult-content AI app and turned to faith apps partly at his father's urging. Prayer Lock launched in June 2025 after three days of building; its features have barely changed, with improvements going into onboarding. He took inspiration from an existing prayer-blocking app but differentiated on Gen Z branding (emojis, bright color; he says most users are 14 to 24) and on doing one thing well, while keeping the prayer screen plain white and slow. His surprise: committed Christians tend to dislike faith apps, while young and newer believers use it; some creators refused to promote a paid app. He began with 30 to 40 posts a day; copying competitors' content failed, reaction plus demo videos worked, then paid ads. Advice: skip mockups, auth and databases, invest in taste (logo, colors), and do content volume before ads or influencers. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-18",
+      "topics": [
+        "product focus",
+        "design",
+        "audience",
+        "organic content",
+        "founder story"
+      ]
+    },
+    {
+      "id": "b5fe3f3fe0989c18",
+      "url": "https://www.youtube.com/watch?v=zDxGZSVrOMA",
+      "title": "Mau Baron: one-feature apps, viral sense and why ads beat a UGC army",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Plutus Media's interview, Mau argues for one-feature apps (Prayer Lock kept a rival's core feature; Step Lock blocks the phone until you walk), adding features only from feedback, because marketers now building apps will outrun technical founders. Copying the competitor's videos failed because he lacked viral sense; after memes and card posts, reaction plus demo videos took him from zero to about $2K a month and a second creator added about $1K. Influencers failed at that budget. After the App Mafia course he set up an MMP and ran Spark Ads on organic videos near 50K views, reaching about $10K; an 11K-follower creator who invented his own format brought trial starts near $3 and growth to $20K to $25K. He chose ads over a UGC program, which he found very time-consuming to manage. An automated YouTube Shorts channel gave about 3M views but roughly 20 conversions, so he treats it as an experiment. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-05-07",
+      "topics": [
+        "distribution",
+        "ugc",
+        "spark ads",
+        "product focus",
+        "ai content"
+      ]
+    },
+    {
+      "id": "1ba2c2a5ec034b49",
+      "url": "https://www.youtube.com/watch?v=Di973jC2Jio",
+      "title": "Mau Baron: Prayer Lock's three-act onboarding",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In this Starter Story Build breakdown, Mau treats onboarding as a sales funnel in three acts. Introduction: state problem and solution within three screens, give a personal aha within a minute (lifetime phone time computed from age and daily use), ask questions that make users convince themselves, and mirror answers back. He says moving from about 20 screens to a 10 to 15 minute flow raised trial conversion from about 3% to about 15%, which he credits to loss aversion. Climax: let users try the core feature (a generated prayer), then show a first-day streak and ask for a review at that peak, for social proof and ASO. Conclusion: summarize the path to a 30-day habit, say up front the app is paid only if there is a trial, compare the price to a monthly coffee, ask how committed they are (he says about 95% pick the top answers), end on social proof, and remind users a day before the trial ends. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-18",
+      "topics": [
+        "onboarding",
+        "conversion",
+        "reviews",
+        "paywalls",
+        "trial"
+      ]
+    },
+    {
+      "id": "68e7fb5f360363fc",
+      "url": "https://x.com/maubaron/status/2027551137768083619",
+      "title": "Mau Baron: the complete playbook he credits for $25K a month",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his February 2026 X article, Mau gives the playbook he says took Prayer Lock to $25K a month at 50% margins. Build one app: add a real twist to a proven app or combine two, ship within two weeks, and judge launch-day traction (five day-one conversions versus none for three earlier faith apps); with no conversion after 100K views, move on. Leave the product alone until distribution reaches about 300 daily downloads. Choose channels by budget: own content (21 cross-posted posts a day; reaction plus demo videos with demos under 8 seconds reached $2.5K a month, plus slideshows, card posts, hook-plus-CTA clips, memes); influencers (at least $10K, about 100 DMs a day, get them on a call, aim near $1 CPM, e.g. a 300K-view trial deal with 40% upfront); a UGC army only with experience or a cofounder; paid ads only after organic winners and 10% download-to-trial. Then rebuild onboarding as a three-act story: early aha, mirrored answers, core-feature try, review prompt, commitment question.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-28",
+      "topics": [
+        "distribution",
+        "influencers",
+        "paid ads",
+        "onboarding",
+        "app ideas"
+      ]
+    },
+    {
+      "id": "c72bb1c19f3a76f1",
+      "url": "https://x.com/maubaron/status/2113025482392314181",
+      "title": "Mau Baron: the TikTok Spark Ads system after $100K in spend",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an October 2026 post, Mau says they have spent more than $100,000 on TikTok ads and lays out the system he credits with taking the app from $3K to $25K a month on ads alone. Steps: post organically first to find the format, install an MMP for attribution, push every video as a Spark Ad rather than only viral ones, run one broad US-only campaign containing all videos, start around $100 a day and raise spend 15 to 20% a week, and switch off any creative below 1.5x ROAS. He adds that one of their best ads had only 300 organic views because the algorithm judges better than the founder, that ads should look like organic posts, and that creative fatigue kills paid campaigns, so a weekly content machine has to keep feeding new videos. An April 2026 post of his had suggested starting at $50 a day; the ROAS threshold and spend figures are his self-reported operating rules, not benchmarks.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-21",
+      "topics": [
+        "spark ads",
+        "paid acquisition",
+        "creative testing",
+        "tiktok"
+      ]
+    },
+    {
+      "id": "8e066f7a5322d7f8",
+      "url": "https://x.com/maubaron/status/2096731942263676958",
+      "title": "Mau Baron: screen-level analytics lifted Prayer Lock's paywall reach from 75% to 95%",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a September 2026 post, Mau says Prayer Lock went a year without proper in-app analytics while the team focused on marketing, which he estimates cost at least $50,000. In April their paywall rate, the share of new users reaching the paywall, was 75% and they assumed that was normal. Once every screen was instrumented they found the Screen Time permissions screen lost 10 to 15% of users, asking for gender lost 3 to 5%, and the in-onboarding feature demo lost another 8 to 10%. A few fixes raised the paywall rate to 95%, and shortening onboarding from about 15 minutes to 3 minutes did not hurt conversion while more users reached the paywall. His advice is to measure every screen and test constantly. This reverses the longer-is-better onboarding stance in his earlier interviews; all figures are self-reported.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-06",
+      "topics": [
+        "analytics",
+        "onboarding",
+        "drop-off",
+        "permissions"
+      ]
+    },
+    {
+      "id": "03192c2271aed7b3",
+      "url": "https://x.com/maubaron/status/2090141109330559222",
+      "title": "Mau Baron: what he changed his mind on after a year of Prayer Lock",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an August 2026 post marking a new app launch that he says started selling immediately, Mau lists what he changed his mind on over the past year. Make the first version as beautiful as you can, because product matters more than he used to think, and three to ten days is usually enough with current models. Short onboarding beats long onboarding. Start ads as soon as possible. Add an in-app feedback chat, message every user who cancels a subscription or trial to learn why, and feed that into the product, while still posting heavily. These points revise positions from his February 2026 guide and earlier interviews, which said to leave the product alone until distribution worked and that longer onboarding converted better. The post gives no metrics for the new app beyond early sales.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-19",
+      "topics": [
+        "product quality",
+        "onboarding",
+        "user feedback",
+        "paid ads",
+        "churn"
+      ]
+    },
+    {
+      "id": "9d65ebf179fcbb83",
+      "url": "https://x.com/maubaron/status/2086912539594760381",
+      "title": "Mau Baron: switching a $1.8M-a-year app to free",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an August 2026 post, Mau announces that Prayer Lock, which he describes as a $1.8M-a-year app, will become free, calling it the biggest risk they have taken and saying it took them too long. His stated reason is mission: only a fraction of their hundreds of thousands of downloads could use the app behind the paywall. The post quotes his cofounder Ernesto, who says the app made $150,000 the previous month, that the move could burn their money, that the biggest apps such as Duolingo, Spotify and X are freemium, and that they want Prayer Lock available to Christians worldwide. Those reasons are Ernesto's words, not Mau's. The post reports no results from the switch; revenue figures are self-reported, and the later outcome is not covered here.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-10",
+      "topics": [
+        "pricing",
+        "freemium",
+        "monetization",
+        "mission"
+      ]
+    },
+    {
+      "id": "de17221bc9df2dbf",
+      "url": "https://x.com/maubaron/status/2113809887582920894",
+      "title": "Mau Baron: the four monetization stages of an app founder (satire)",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a tongue-in-cheek October 2026 post, Mau sketches four stages an app founder goes through. First a freemium app justified by great UX and comparisons to Duolingo, which leaves the founder broke. Then a hard paywall with a free trial, expecting half of trials to convert when, he says, only about 15% will, though the founder is no longer broke. Then a hard paywall with no trial, tolerating around a 10% refund rate and optimizing for yearly plans, which out-earns the founder's friends. Finally a return to freemium in pursuit of viral loops and retention, ending either broke again or rich. It was posted about ten weeks after he announced Prayer Lock's own switch to free. The percentages belong to the caricature and are not presented as Prayer Lock metrics.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-24",
+      "topics": [
+        "monetization",
+        "freemium",
+        "hard paywall",
+        "free trial"
+      ]
+    },
+    {
+      "id": "2d4dfc4cc7d10f26",
+      "url": "https://x.com/maubaron/status/2084292214260138473",
+      "title": "Mau Baron: test a new app with creators and $500 of ads instead of pre-validation",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an August 2026 post, Mau says building apps is now so fast that he doubts finding customers before shipping is necessary. His alternative test: ship a beautiful app quickly, hire three to five UGC creators, and run about $500 of ads. If return on ad spend is above 0.70, keep scaling and improving the product; if it is not after a month, move to the next app. He cautions that this only works if you already understand organic marketing, paid ads, onboarding design and which product to pursue, which is why he recommends cracking one app before running this on several, and says his team is doing exactly that. The 0.70 ROAS threshold is his personal cut-off, not a measured benchmark, and the post reports no results.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-03",
+      "topics": [
+        "validation",
+        "paid ads",
+        "ugc",
+        "app portfolio"
+      ]
     }
   ],
   "ilias-ism": [
@@ -9440,6 +10047,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "attribution",
         "product strategy",
         "failed assumptions"
+      ]
+    },
+    {
+      "id": "de24a11ed5d01561",
+      "url": "https://x.com/illyism/status/2107744872711192975",
+      "title": "Ilias Ism: use automation to invest more in trust, judgment and accountability",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "Ilias's October 2026 argument reverses the usual progression from manual service to automation: automate repeatable delivery so more attention can go to scarce relationships, in-person presence, judgment, accountability and permission to operate. His practical exercise is to separate work that more compute can reproduce from work dependent on a particular person, place, data relationship or authorization, then build the software around the latter. For a proposed product he asks what users ultimately want, how quickly an equally equipped competitor could copy it, and who answers for the outcome. He explicitly rejects synthetic reviews, invented credentials and pretend relationships, and distinguishes mass AI outreach from a real relationship. These are his strategic opinions and examples, not proof that named software companies are failing or that an agent can safely replace every regulated or professional task.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-07",
+      "topics": [
+        "ai",
+        "positioning",
+        "moat",
+        "distribution",
+        "operations"
       ]
     }
   ],
@@ -9611,6 +10235,205 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Josh argues for complete APIs, useful MCP tools, webhooks, clear schemas, permissions and reversible actions so users can operate products from their own AI environment. His examples span analytics, advertising, websites and subscription operations. Keep a human review interface where it helps users inspect and control actions. This is his product-architecture opinion, not permission for an agent to mutate someone’s accounts or proof that a partial API equals a reliable agent workflow.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-07-29"
+    },
+    {
+      "id": "1ec734af21e926e2",
+      "url": "https://mixergy.com/interviews/the-7-million-vibe-coded-app/",
+      "title": "Josh Mohrer: Apple Search Ads, trial length and why Meta ads stopped working",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In Andrew Warner's Mixergy interview (published February 2026), Josh says Wave was at about $7M ARR and had been flat for a few months, self-reported. He still does the engineering and all support, with occasional contractors for higher-end engineering and marketing. Acquisition is mainly Apple Search Ads on iOS and Google Ads on Android. Meta ads, which he says once took Wave from roughly $1M to $6M ARR in about four months, had not worked for over a year despite repeated agency attempts, which he puts down to competition, stale creative and his own lack of interest. He reports 800 to 1,000 installs a day, about one in ten installs paying, and a 4.9 rating from about 11,000 reviews, with most daily revenue coming from renewals. Subscribers split roughly evenly across weekly, monthly and annual plans, but annual dominates revenue. He calls the 3-day trial a mistake and plans 7 days because usage follows the work week. Adapty runs his subscriptions and paywall tests.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-03",
+      "topics": [
+        "paid-ads",
+        "trials",
+        "pricing",
+        "app-store",
+        "customer-support"
+      ]
+    },
+    {
+      "id": "9fcc83f50e7f5fd3",
+      "url": "https://www.youtube.com/watch?v=ooHo3I75pOA",
+      "title": "Josh Mohrer: support as a feature and why he will not hand it off",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Lightspeed's Generative Now interview (March 2025), Josh traces Wave from a bare record-and-summarize prototype he gave his father, a retired doctor, for medical appointments, through about 18 months of polishing before ads began to work. He learned engineering by asking AI conceptual questions, such as why audio should be uploaded to a server rather than processed while the app waits. He refuses to hand off support because it is his richest feedback, built a one-link internal page that pulls a user's recordings, payments and email logs from six or seven systems, and repeats an Uber lesson that a fast fix after a failure can leave a customer happier than no failure. He estimates a quarter to a third of users record for work and convert about three times better, says he would only hire people who embrace AI tools, and frames Wave as a cash-flowing shop rather than a unicorn bet. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-03-06",
+      "topics": [
+        "customer-support",
+        "solo-founder",
+        "ai-coding",
+        "user-research",
+        "hiring"
+      ]
+    },
+    {
+      "id": "a61419c593369418",
+      "url": "https://www.youtube.com/watch?v=GdOc935QRv4",
+      "title": "Josh Mohrer: from selling minutes to subscriptions, and protecting every recording",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In a July 2024 live Q&A on the Already Here channel, Josh explains that Wave first sold blocks of minutes because API costs were high, then switched to subscriptions once it was clear people did not want to count minutes. The first annual purchase surprised him, and he avoids lifetime plans. Early growth was organic and roughly doubled monthly; he later bought Meta ads only where spend came back quickly, noting that Meta's targeting is rented, not owned. He insisted on a native app because browsers cut off long recordings, used AI classification to learn that meetings are about half of usage and church recordings a surprising niche, and puts medical use at about 5%. Google Play rejected the Android app around 40 times over three months. He treats a lost recording as the worst failure, aims for every recording to succeed, and prioritizes with written memos and one main goal a week. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-07-20",
+      "topics": [
+        "pricing",
+        "subscriptions",
+        "reliability",
+        "paid-ads",
+        "android"
+      ]
+    },
+    {
+      "id": "97999fc7b8791a3d",
+      "url": "https://www.youtube.com/watch?v=1_86DpzTIV0",
+      "title": "Josh Mohrer: Uber New York lessons and starting Wave as a no-hire experiment",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On This Week in Startups (March 2024), Josh recounts running Uber New York, including the 2015 fight over a proposed cap on new cars when the city was adding about a thousand drivers a week, and a team idea for an in-app view showing riders the long waits a cap would cause. He describes starting Wave as a deliberate test of how far he could go without hiring or raising, learning to code by pairing with ChatGPT after earlier failed attempts. He reports about 15,000 recorded minutes a day and revenue above the host's $100K ARR figure, roughly doubling each month (self-reported, early 2024). He handles support himself and is weighing AI support that can take actions such as reprocessing a recording. He says $100K MRR would more than cover his life, so he is not raising money. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-03-08",
+      "topics": [
+        "solo-founder",
+        "bootstrapping",
+        "customer-support",
+        "operations",
+        "ai-coding"
+      ]
+    },
+    {
+      "id": "569a12cecd3589c3",
+      "url": "https://www.youtube.com/watch?v=VvBKwmzsNMA",
+      "title": "Josh Mohrer: supply-first growth at Uber New York and the big-world lesson",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On The Early Podcast (March 2025), Josh describes moving from selling on eBay as a teenager and an online T-shirt business to joining Uber New York when it had roughly 50 cars on the road. He frames the early job as a supply problem: demand outran cars, so growth meant recruiting drivers, helped by $1,000 cash payments and fixes such as automatic toll handling. He explains why New York's commercial licensing made drivers harder to sign up but more committed, thinks at least one fare cut should not have happened, and recounts the 2015 City Hall fight over capping new vehicles. His main takeaway is how big the world is, with tens of thousands of first-time riders every week, which he applies to Wave: a small share of a large market can be a very good business without venture-scale goals. He also says he had started using outside help for code and design. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-03-18",
+      "topics": [
+        "marketplace-growth",
+        "operations",
+        "regulation",
+        "market-size",
+        "uber"
+      ]
+    },
+    {
+      "id": "1632865fd4ff2edc",
+      "url": "https://www.youtube.com/watch?v=a6qDUVxxjt4",
+      "title": "Josh Mohrer: payback-based ad scaling and paying for the best models",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On Steve P. Young's App Masters show (August 2024, when Wave was billed at $2M ARR), Josh says he waited until about $10K MRR before buying ads, then scaled only where spend paid back around activation, starting with Apple Search Ads for high-intent searches before Meta. He sent Meta a single purchase event through the Facebook SDK rather than adding an MMP, paid his ad partner a share of spend, and credits LinkedIn posts of his revenue graph for early attention. He offers a small free allowance and credits Marcus Burke for persuading him that trials give a useful signal. He self-hosts open-source Whisper variants for long files, keeps spare servers so a new user's first recording has no cold start, and argues against skimping on model quality. Usage is weekday heavy, and Google Play rejected the Android app about 40 times. Automatic captions were reviewed around these sections; speaker turns were not labeled.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-08-10",
+      "topics": [
+        "paid-ads",
+        "attribution",
+        "trials",
+        "infrastructure",
+        "acquisition"
+      ]
+    },
+    {
+      "id": "6c862dc30a075af6",
+      "url": "https://pod.wave.co/podcast/clock-speed-with-shamus-madan/how-this-guy-bootstrapped-a-6m-arr-ai-app",
+      "title": "Josh Mohrer: App Store search as bottom of funnel and daily return on ad spend",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "In Shamus Madan's Clock Speed episode (August 2025), as transcribed on Wave's own podcast site, Josh puts Wave at about $6M ARR and roughly 8,000 recorded hours a day, flat for a few months (self-reported). Before ads he relied on App Store search for a self-explanatory category and on LinkedIn updates; he started paid ads around $10K MRR and required positive daily return on ad spend rather than later payback. Meta video ads drove doubling months until pixel-copy competitors arrived; he once bought subscribers there for $30 to $40, which worked until it did not. He calls Apple Search Ads his biggest channel, partly brand defense against rivals bidding on his name, and values its attribution under Apple's privacy rules. He was testing creator-made TikTok-style videos, says a contract engineer rebuilt the iOS app in Swift, and spent about a year making recordings resume after phone calls. The transcript's speaker labels are generic.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-08-11",
+      "topics": [
+        "apple-search-ads",
+        "paid-ads",
+        "app-store",
+        "copycats",
+        "acquisition"
+      ]
+    },
+    {
+      "id": "0f7d303cd9c07937",
+      "url": "https://x.com/joshmohrer/status/1910691793730969841",
+      "title": "Josh Mohrer: keep the founder in the support inbox",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an April 2025 X thread, Josh recalls that early Uber city teams answered their own customer support, saying New York reached $100M in gross bookings before anyone outside the local team handled a ticket, and that hires from Goldman Sachs trading desks spent half their day replying to riders and drivers. He contrasts this with later experiences of leaders delegating away day-to-day work, which he links to apathy, slow product velocity and poor judgment. At Wave, with about 10,000 daily active users at the time (self-reported), he still answered all support himself, accepting replies that sometimes take hours in exchange for direct insight into what is broken or missing. He treats the support inbox as the product roadmap and the earliest bug report, and ends with advice to talk to customers, move fast and be especially responsive after mistakes.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-04-11",
+      "topics": [
+        "customer-support",
+        "product-roadmap",
+        "delegation",
+        "solo-founder"
+      ]
+    },
+    {
+      "id": "6561b73433f8867d",
+      "url": "https://x.com/joshmohrer/status/1950582060311044476",
+      "title": "Josh Mohrer: AI coding makes replacing vendors cheaper than keeping them",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a July 2025 X thread, Josh describes how AI coding changed his build-versus-buy decisions at Wave. He says he moved a key transactional email to a new provider over deliverability problems in about an hour, and twice in one month dropped plans to use well-regarded third-party services, an API connector and a desktop audio SDK, because their per-unit pricing did not work at scale and building replacements had become feasible. He also shipped a small web-app feature a support user asked for in about 20 minutes. His conclusion is that product stickiness is eroding: vendors now compete with what a customer can build in an afternoon, so shallow integrations, poor pricing and slow iteration stand out. He notes that ChatGPT organized his notes into the thread.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-07-30",
+      "topics": [
+        "build-vs-buy",
+        "ai-coding",
+        "vendors",
+        "shipping-speed"
+      ]
+    },
+    {
+      "id": "4cf9563e0f855d42",
+      "url": "https://x.com/joshmohrer/status/1873935642876338246",
+      "title": "Josh Mohrer: Wave's 2024 numbers and the move from solo coding to hiring",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his 2024 year-in-review post on X (31 December 2024), Josh reports Wave's year: paid subscribers up from about 200 to 22,000, 40 million minutes recorded, more than 200,000 downloads across iOS and Android, and $450K in monthly recurring revenue. All figures are self-reported at that date. He notes that Wave added recording for Zoom, Teams, Meet and VoIP phone calls during the year. He says he wrote about 99% of the code himself with AI as a first-time programmer, but that this would change in 2025 as he grew the team, starting with a search for a senior Next.js developer. The post is a dated milestone snapshot, not a breakdown of tactics.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-12-31",
+      "topics": [
+        "metrics",
+        "milestones",
+        "hiring",
+        "subscriptions"
+      ]
+    },
+    {
+      "id": "93e21c1b9bbb1cfe",
+      "url": "https://x.com/joshmohrer/status/1930719117595857116",
+      "title": "Josh Mohrer: hiring a first salesperson after inbound team demand",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a June 2025 X thread, Josh announces a first sales hire for Wave for Teams. He explains that Wave had quietly added team licenses and a few dozen organizations had signed up entirely inbound, with no outbound effort yet. He lists target users such as therapy and coaching teams, contractors and field crews, senior communities, small schools, nonprofits and anyone who talks for a living. He cites SOC 2 compliance as part of the pitch and describes the role as owning a channel: testing verticals, emailing strangers and closing deals. The posted package was a $60K base with $100K+ on-target earnings, uncapped commissions and remote work in the US. It shows a consumer subscription app adding a sales-led team channel only after organizations started buying on their own.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-06-05",
+      "topics": [
+        "hiring",
+        "b2b",
+        "sales",
+        "team-plans"
+      ]
+    },
+    {
+      "id": "40bcd9c4c0ad3ad5",
+      "url": "https://x.com/joshmohrer/status/2017340720554660111",
+      "title": "Josh Mohrer: Apple Watch, widgets and Dynamic Island from React Native",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a January 2026 X thread, Josh explains how Wave ships native-feeling iOS surfaces from its React Native codebase. He credits expo-apple-targets for a full Apple Watch companion app with SwiftUI views and WatchConnectivity, built without editing Xcode project settings and working with EAS builds. He uses Callstack's Voltra library for Live Activities, a Dynamic Island recording timer and home and lock screen widgets, and says users ask whether Wave is actually native. expo-share-intent handles share sheet imports of audio, links and files, which he calls rock solid for over a year. His takeaway is that the line between React Native and Swift on iOS has blurred. These are his tool choices for one audio app, not a benchmark.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-30",
+      "topics": [
+        "react-native",
+        "expo",
+        "widgets",
+        "apple-watch"
+      ]
     }
   ],
   "jesse-venticinque": [
@@ -9665,6 +10488,75 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "activation",
         "research",
         "referrals"
+      ]
+    },
+    {
+      "id": "b690e001d9c8dfd2",
+      "url": "https://www.youtube.com/watch?v=qzv8A5YxDm8",
+      "title": "Jesse Venticinque: sizing feature bets around users who almost subscribe",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In his Fitbod talk on features that move metrics (first given for Founder University in 2022), Jesse splits roadmap work into offense, which moves metrics soon, and defense, such as infrastructure or protecting the core recommendation engine. High-leverage offense touches many users, closes a narrow need gap and feeds an existing loop like subscriber referrals. In his example funnel, of 100,000 new users about 30,000 log workout one, 15,000 reach workout three and 10,000 subscribe, so users who log two or three workouts without subscribing were targeted before earlier drop-off. Methods: compare that cohort with good subscribers in data, run short interviews (five whys, live-pitch a feature, ask if they would pay $79.99 a year today, name whom they would invite) and ship throwaway tests. A cheap trial-extension prompt lifted that cohort's conversion about 25% with no email or push. Automatic captions were reviewed; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2023-05-23",
+      "topics": [
+        "activation",
+        "user research",
+        "prioritization",
+        "trial",
+        "conversion"
+      ]
+    },
+    {
+      "id": "4ea2db5c6dbdb589",
+      "url": "https://www.youtube.com/watch?v=mejtFRg7I5k",
+      "title": "Jesse Venticinque: the product hook behind Fitbod's trial, onboarding and referrals",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On This Week in Startups' Scaling Your Startup series, Jesse presents Fitbod's product hook, borrowed from Nir Eyal's Hooked: uncertainty in the weight room is the trigger, and opening the app to one next-best workout is the action. He calls the 2017 move from freemium to a fully paid service with a trial a major inflection, because splitting value weakened both tiers and hid personalization. An A/B test of a card-required time trial versus a no-card three-workout activity trial favored the activity trial on revenue and left warm non-converters to retarget. Onboarding deliberately added profile steps to personalize the first workout. Referral features reuse the hook: shared workouts rescale for the recipient, plus shareable gym profiles and three-workout guest passes. He cited a survey in which 83% of active subscribers said they had referred someone and 25% of new ones credited a friend (self-reported, 2021). Automatic captions were reviewed; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2021-05-15",
+      "topics": [
+        "paywall",
+        "trial",
+        "onboarding",
+        "referrals",
+        "retention",
+        "habit"
+      ]
+    },
+    {
+      "id": "271425e3b5a7e903",
+      "url": "https://www.youtube.com/watch?v=qPYQRhlJuEY",
+      "title": "Jesse Venticinque: designing Fitbod to get out of the way in the gym (2017, with Allen Chen)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In the Zengineering Podcast's 2017 joint interview with co-founder Allen Chen, Jesse introduces himself as Fitbod's designer after about five years at LinkedIn, covering design, marketing and brand while sharing product strategy with Allen. The two-person team had its office at the back of a gym and ran user research sessions with members, who got the premium tier free. Jesse argues the app must get out of the way in a distracting gym: simple design, minimal manual input and the day's workout shown on launch, with wearables or audio as future channels. He frames personalization down to sets, reps and weight as Fitbod's core advantage over static plans, and says the users who fall in love with it are beginner strength trainers one to two months in. Both positioned it as a complement to personal trainers. Speaker turns are unlabeled, so only clearly identified passages are attributed to Jesse. Automatic captions were reviewed; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2017-09-26",
+      "topics": [
+        "design",
+        "personalization",
+        "user research",
+        "early stage",
+        "target audience"
+      ]
+    },
+    {
+      "id": "9ce2c2399d254c9e",
+      "url": "https://www.youtube.com/watch?v=qd4Si_mWcG0",
+      "title": "Jesse Venticinque: Fitbod's 2017 LAUNCH pitch and early conversion numbers (with Allen Chen)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Fitbod's LAUNCH Festival 2017 pitch, delivered jointly by Jesse and co-founder Allen Chen, the founders demo the next-workout flow and share self-reported metrics: daily exercises logged growing 27% month over month and still hitting highs after an App Store feature, 3,700 paying users, 7.5% of downloads converting to the paid Elite tier, and about 84% month-over-month retention among payers. At that time the app was free to download, with customization such as equipment, goals and exercise exclusions behind a $7-a-month subscription. They named social distribution, such as friends working out together, as the next growth lever. In Q&A, Allen handled the machine-learning questions; early users were described as people who already train and want to be told what to do, with beginners next. Joint material, predating Fitbod's later fully paid trial model. Automatic captions were reviewed; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2017-04-11",
+      "topics": [
+        "metrics",
+        "conversion",
+        "retention",
+        "pricing",
+        "pitch"
       ]
     }
   ],
@@ -9732,6 +10624,111 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Guillem describes starting Hevy after finding it hard to track gym progress and stay motivated. Community was part of the original problem. The app’s positioning gives athletes tools to manage training rather than prescribing how everyone must exercise. He says the company chose bootstrapping to remain independent, lean and sustainable. Audience numbers in this 2022 interview are historical.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2022-03-04"
+    },
+    {
+      "id": "d587902822dc2d96",
+      "url": "https://medium.com/@guillemrossalvador/from-idea-to-launch-129447a4541e",
+      "title": "Guillem Ros: from a 16-person survey to a three-pillar MVP for Hevy",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In his November 2019 Medium post, Guillem tells how Hevy went from idea to launch. Missing the social accountability Strava gave him as a triathlete, he brainstormed on paper, then surveyed people outside his gym with a Google Form. Only 16 answered, with polarized views; he later judged that such a small, non-US sample proved little and that surveys rarely predict real use of a novel product before people reach the aha moment, so he would test more interactively. Early Sketch and Marvel prototypes grew bloated, so he cut the MVP to three pillars: workout logging, analytics and social. The name came from a spreadsheet of gym words and suffixes. He planned the full UI, component library and style guide first, then built a free React Native app for iOS and Android to maximize social reach. After a friends-and-family launch, organic App Store and Google Play traffic brought strangers who formed small communities. The founders chose to stay lean and let the product be the marketing.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2019-11-15",
+      "topics": [
+        "validation",
+        "mvp",
+        "launch",
+        "product scope",
+        "organic growth"
+      ]
+    },
+    {
+      "id": "c18b16116a8c35c7",
+      "url": "https://www.youtube.com/watch?v=PhTxANOyMIE",
+      "title": "Guillem Ros: organic growth, grandfathered pricing and staying bootstrapped at 75K users",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In a March 2021 Le Wagon Barcelona talk, Guillem said Hevy had about 75,000 users acquired almost without marketing. The founders avoided a paid funnel that trades user experience for ad math, betting on store rankings from good ratings plus word of mouth; a roughly $500 ad test that January suggested paid acquisition would lose money at their price. Hevy was free until December 2019, then launched Pro at $3 a month or $24 a year, deliberately cheaper than rivals as the new entrant, and let the roughly 2,000 earlier users keep Pro to avoid complexity and anger. About 20% of installs came from SEO, starting with an 8,000-word article written with his brother; he estimated extra content spend paid back in one to two months. A Spanish influencer shout-out lifted rankings in Spain; French and German translations did not take off. The MVP was a two-week hackathon; early roadmap work followed features many users requested. Automatic captions were reviewed; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2021-03-03",
+      "topics": [
+        "organic growth",
+        "pricing",
+        "seo",
+        "bootstrapping",
+        "mvp",
+        "paid ads"
+      ]
+    },
+    {
+      "id": "84f168cf79627fb8",
+      "url": "https://x.com/theguiros/status/1605650237556543490",
+      "title": "Guillem Ros: eleven years of failed apps and side projects before Hevy's first million users",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his December 2022 X thread marking Hevy's first million users, Guillem reviews eleven years of building apps since age 16. Early games such as Stick Army reached about 25,000 downloads; a university app built with a friend drew thousands of students and led to a paid Student Union app, shut after a year. An EU-funded city planning startup ended with a trademark cease-and-desist, and he concluded they had been more excited about raising money than about the idea. A year running a hypercasual games studio with a one-million-download goal ended in burnout and probably no more than 5,000 downloads, partly because success hinged on publisher or influencer deals. As a product manager at 8fit he learned how product, design, tech and marketing fit; a dropshipping side project taught Facebook ads but barely broke even. After a layoff he launched Hevy with Desmond McNamee; they worked two years before taking a salary, starting from a goal of 100 people logging more than two workouts.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2022-12-21",
+      "topics": [
+        "failure",
+        "persistence",
+        "games",
+        "early career",
+        "bootstrapping"
+      ]
+    },
+    {
+      "id": "0c49e6999be960fd",
+      "url": "https://www.2playbook.com/fitness/hevy-pone-rumbo-500000-euros-en-2022-alcanzar-300000-suscriptores_6985_102.html",
+      "title": "Guillem Ros: Hevy's 2021 revenue, Pro conversion and free-tier limits",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "In a March 2022 2Playbook article built on an interview with Guillem, Hevy is reported to have closed 2021 with more than 175,000 euros in revenue in its third year and to expect around 500,000 euros in 2022. Guillem said Hevy had 300,000 users, 10,000 of them on Pro. Plans were $3 a month or $24 a year, with about half choosing annual; the free tier allowed unlimited logging, following and photos but only four routines and three months of charts. The company reported 10% to 15% month-over-month growth over two years and aimed for one million users, at least 3% paying, by the end of 2022. Self-funded without debt to keep control, the team was five people, with design and marketing hires planned. Most users were in the US, Canada, UK and Australia, with 16,000 in Spain. He floated a trainer marketplace and agency or influencer deals as non-cash growth investment. All figures are self-reported and dated.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2022-03-02",
+      "topics": [
+        "revenue",
+        "pricing",
+        "freemium",
+        "conversion",
+        "bootstrapping"
+      ]
+    },
+    {
+      "id": "d4488736b0420ab6",
+      "url": "https://www.youtube.com/watch?v=YCXeSiWF2Jo",
+      "title": "Guillem Ros: never paywall viral moments, and why paid ads did not fit Hevy's price",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In SeedRocket TV's January 2023 interview, Guillem says Hevy had just passed one million users, mostly in the US, UK, Canada and Spain, and a TikTok campaign had recently made it Spain's top Health and Fitness app. Two founders ran it for about 2.5 years. Store algorithms rewarding reviews and retention drove early growth; an Apple feature landed three days before COVID lockdowns, then growth stalled until 2021. Strategy: give many features away for virality, never paywall viral moments like sharing a workout to Instagram, charge for power-user needs, and favor product over paywall tweaks. At $3 a month, $24 a year or $75 lifetime, LTV did not support profitable Meta or TikTok ads; influencer marketing was the best channel tested that quarter but hard to scale. He put paid cohorts flattening near 10%, monthly actives at 25% to 30% of registered users, and admitted a big round might have sped growth. Spanish automatic captions were reviewed; names and figures may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2023-01-25",
+      "topics": [
+        "paywall",
+        "virality",
+        "paid ads",
+        "influencers",
+        "retention",
+        "bootstrapping"
+      ]
+    },
+    {
+      "id": "84e1719602b569b4",
+      "url": "https://www.youtube.com/watch?v=fhfMUKc0aaU",
+      "title": "Guillem Ros: the two-week MVP sprint, the 2,000-euro breathing point and minimal ad spend",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On the Spanish-language Holos Podcast (May 2023), with Hevy nearing two million users, Guillem retells its founding. After his 8fit layoff he pitched Desmond McNamee a social gym tracker, and they built the MVP in a roughly two-week sprint in a Portugal rental, working very long days. German unemployment benefits sustained him for about ten months; Desmond briefly took a CTO job, then quit rather than build someone else's company for a small stake. He estimates it took one to two years, slowed by COVID, to reach about 2,000 euros a month, the point where they could breathe and plan long term, at around 50,000 users. They avoided raising to keep control. Total ad spend was probably under 10,000 euros, mostly tests on Facebook credits, as a $3 or $24 plan makes paid acquisition hard. He credits curiosity, initiative and perseverance, and found his team projects succeeded far more often than solo ones. Spanish automatic captions were reviewed; names and figures may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2023-05-19",
+      "topics": [
+        "mvp",
+        "bootstrapping",
+        "runway",
+        "paid ads",
+        "co-founders",
+        "persistence"
+      ]
     }
   ],
   "patrick-stuart-constant": [
@@ -9944,19 +10941,20 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "7fa1ebe36f3e964b",
       "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
-      "title": "Visible interview: why existing wearables failed the intended experience",
+      "title": "Luke Martin-Fuller: hardware at cost, a qualifying web quiz and member-made Meta ads",
       "type": "article",
       "evidence": "verified",
-      "summary": "Luke explains why simply importing existing wearable data did not meet Visible’s needs: sampling frequency, synchronization delays and running two apps undermined timely feedback and added cognitive effort. Working with Polar increased hardware, Bluetooth, firmware, inventory and fulfillment complexity, but enabled the intended experience. He says the company sold the band without hardware profit and charged for the software value; quoted prices are historical. This is a specific alternative rejected against a user requirement, not evidence that subscription apps generally need hardware. Selected publisher transcript passages on the hardware decision and business model were read. These product observations do not establish medical effectiveness.",
-      "checkedAt": "2026-10-30",
+      "summary": "In Sub Club's interview (Aug 2026), Luke says Visible went from $1M to $10M subscription ARR in two years after it began charging in October 2023 (self-reported), with Meta as the only paid channel and word of mouth bringing about half of customers, and staying cash-flow positive by keeping same-day ROAS positive, with no lifecycle email or paywall tests. Existing wearables sampled heart rate too rarely and aggregators forced users with brain fog to juggle two apps, so Visible sells a Polar armband at cost, about $80, and charges $20 a month or $14.99 a month on annual. Hardware forces web checkout, which also allows HSA and FSA payment; median time from landing page to purchase is 10 days, and the free app stands in for a trial. A quiz checks pacing fit because the product is not for everyone. Members audition in Slack, get weekly briefs and a flat cash fee per video used; small tests pick one or two a week to scale. None of this shows medical effect.",
+      "checkedAt": "2026-11-01",
       "topics": [
+        "web funnel",
+        "ugc",
+        "customer fit",
         "hardware",
-        "product decisions",
-        "tradeoffs",
-        "accessibility",
-        "subscriptions",
-        "customer fit"
-      ]
+        "pricing",
+        "paid acquisition"
+      ],
+      "publishedAt": "2026-08-19"
     },
     {
       "id": "05297b45921b05d4",
@@ -10050,6 +11048,158 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Yves describes assigning someone to map repetitive tasks across teams, identify high-impact opportunities and help people adopt useful agents. In the first 90 days, success means a few workflows actually used, rather than a theoretical strategy. He favors engineering capability where APIs or custom integrations are needed, tests off-the-shelf tools first, and uses demos, training and budgets to support adoption. His support example combines internal knowledge and app data. Treat these as described practices, not independently measured savings; protect user data and keep appropriate human review.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2025-10-06"
+    },
+    {
+      "id": "c7776a9a7a8f7ce4",
+      "url": "https://www.youtube.com/watch?v=pZpXGlj0Hhs",
+      "title": "Yves Benchimol: streaks, leagues and personalized goals as retention levers",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In App Masters' livestream with Steve P. Young (Nov 2024), Yves walks through WeWard's gamification. He self-reports 20M users, a 25% average step increase and about 40% retention after 12 months. Users on a 20-day streak retain 45% better, and a joker or freeze lets people miss a day without a reset, because losing a long streak drives churn. Personal step goals that move up or down, layered on the flat coin per 1,000 steps, added about 400 steps a day. Weekly leagues pair people with similar activity. Big features go to 10% of users first. Revenue: ads kept light for new users, an offerwall, affiliate cashback and card-pack purchases; rewards are capped. Growth is mostly organic, press and small TikTok creators; paid is under 10%, and Meta costs more but retains better than TikTok. With few resources, he would build a streak first. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-11-16",
+      "topics": [
+        "retention",
+        "gamification",
+        "streaks",
+        "monetization",
+        "acquisition"
+      ]
+    },
+    {
+      "id": "6295d10d7911cbfd",
+      "url": "https://www.youtube.com/watch?v=TptXrQLoF0w",
+      "title": "Yves Benchimol: pitching sponsors and building gamification on a working core loop",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Kevin Lee's Power Marketing podcast (eMarketing Association, Feb 2025), Yves explains that users are hooked by being paid to walk, while brands buy access to a health-minded audience plus reported views, sales and conversion rates. WeWard segments users by step cadence, location and interests for targeting. Affiliate deals with Nike, Adidas and Booking.com perform well; awareness deals, such as a French government campaign around the Olympics, are harder to measure. Offline, retailers pay for visits and in-store redemption, the original model before COVID pushed WeWard online. His main advice: do not add badges, leagues or social features until the core loop works, since gamification only adds a few retention points on a solid base. Growth is stronger in walkable cities like New York and Paris than in car-first ones. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-02-10",
+      "topics": [
+        "partnerships",
+        "affiliate",
+        "gamification",
+        "core loop",
+        "monetization"
+      ]
+    },
+    {
+      "id": "795e80870c0cffb7",
+      "url": "https://www.youtube.com/watch?v=tXvI6Sq5WR8",
+      "title": "Yves Benchimol: optimizing steps instead of screen time",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In the Business of Apps podcast (#216, Nov 2024), Yves says his first company, a B2B retail data business, was modestly profitable but lacked scale, so he moved to consumer apps. WeWard's north-star metric is users' steps, not time in app; validating steps takes a few minutes a day. He borrowed habit mechanics from Nir Eyal's Hooked and from games, and says the streak raised how often people opened the app, which fed step counts. Feedback comes from store reviews, support, in-app NPS by country and his own calls with users; he stresses learning why fans like the app so that benefit can be sold to others. His launch advice is to ship the simplest version: WeWard began as a step counter paying one coin per 1,000 steps, with no streak and little gamification, and he argues a simple concept can reach hundreds of thousands of users. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-11-04",
+      "topics": [
+        "north star metric",
+        "habits",
+        "user feedback",
+        "mvp",
+        "streaks"
+      ]
+    },
+    {
+      "id": "7d32942045278a00",
+      "url": "https://www.youtube.com/watch?v=pSeDXuo_qFQ",
+      "title": "Yves Benchimol: press spikes, D7 retention, the COVID rebuild and moving the CEO to the US",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In the French-language Method to scale podcast (May 2025), Yves says a prime-time M6 Capital report brought about 300,000 downloads in 24 hours and took the app down for 48 hours. He treats press and viral TikToks as spikes: only retention afterwards (D7 and daily active return, reviewed weekly) shows fit. Referral points help keep about 95% of installs organic; paid ads run mainly in new countries. COVID killed the first model, shops paying for foot traffic, so the team ran a stay-at-home challenge and launched ads, online affiliation and partner app installs. Paid video workout classes failed at about 5% usage. For the US he moved himself, made US users the daily company metric, switched to English, funded it from French profits and signed Venus Williams as investor and ambassador. The source is in French; automatic French captions were reviewed around these sections.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-05-14",
+      "topics": [
+        "press",
+        "retention",
+        "pivot",
+        "international expansion",
+        "referral"
+      ]
+    },
+    {
+      "id": "75961ba09c27769a",
+      "url": "https://www.youtube.com/watch?v=jOvsrEwYu84",
+      "title": "Yves Benchimol: restarting from zero in the US market",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In French Morning's French-language webinar on US consumer startups (Feb 2026), Yves, one of three panelists, says Italy and Spain fit almost at once but the US did not: retention was poor, European marketing failed, journalists ignored the company or asked for big budgets, and a university campaign underperformed. He redid user interviews and product tests. Venus Williams as investor and ambassador, shown on the store listing, improved retention by removing doubts about a foreign, possibly scammy app. He warns the US takes twice as long and costs twice as much, so plan for about four times; WeWard used French profits and borrowing. Engineering stayed in Paris and US hires focused on marketing and product. Star hires rarely join a French startup, the first hire was a mistake, and a strong US growth lead took about three years to find. The source is in French; automatic captions reviewed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-27",
+      "topics": [
+        "international expansion",
+        "localization",
+        "hiring",
+        "celebrity",
+        "retention"
+      ]
+    },
+    {
+      "id": "22f4ae7870d3f3e6",
+      "url": "https://www.youtube.com/watch?v=a3-odTVJxzI",
+      "title": "Yves Benchimol: communities and a celebrity investor-ambassador",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On Marc Saltzman's Tech It Out (audio episode released September 2025), Yves describes WeWard's loop: steps earn points convertible to PayPal cash, gift cards or charity, plus streaks, leaderboards and location-based collectible cards. He self-reports 25 million users in about 30 countries and around 2 million in the US. The new Communities feature lets anyone, from friends to companies, charities or influencers, create a group, see members' steps, nudge them and pool a chosen share of future points, for example 10 to 20%, toward a shared goal; he says thousands had been created. Users can also earn points faster through partner games and surveys. Venus Williams joined as investor and ambassador. It is a short consumer-radio segment, best used as product context. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-17",
+      "topics": [
+        "social features",
+        "community",
+        "celebrity",
+        "rewards"
+      ]
+    },
+    {
+      "id": "9d7b4845ac6797bc",
+      "url": "https://www.youtube.com/watch?v=j7ICYwZ3pNU",
+      "title": "Yves Benchimol: structuring a celebrity partnership for growth",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In a Business of Apps conference talk (Sep 2025), Yves explains how WeWard, profitable with about 60 staff by his account, added Venus Williams after growing on press, referrals and social media. Routes to a celebrity include costly agencies, VC funds, the celebrity's charities, other founders and luck; he pitched her at a neighbouring restaurant table. He stresses mission fit and a star's concern for image and impact, not only money. WeWard combined her investment with paid ambassador work, and he advises contracting specific days and content and keeping direct access to her circle. He distrusts one-off social posts. Benefits he lists: press, events, hiring credibility, higher App Store conversion once her face was on store pages, and celebrity creatives he links to lower acquisition cost. Lawyers and availability slowed deals. The publisher's automatic captions are fragmentary; only clearly audible points were used.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-09-29",
+      "topics": [
+        "celebrity",
+        "partnerships",
+        "app store conversion",
+        "brand",
+        "cac"
+      ]
+    },
+    {
+      "id": "8dc8704bf2a903fb",
+      "url": "https://yunovaconsulting.com/en/weward-ai-empowering-soft-mobility-and-innovation/",
+      "title": "Yves Benchimol: practical AI adoption through a hackathon",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In a written Q&A with Pascale Caron for EntrepreneurIA (Nov 2024), Yves describes where WeWard uses AI: support replies informed by user profile and history, DeepL translation into more than ten languages, and marketing videos and articles adapted per market. A planned internal knowledge base would index recorded meetings. To drive adoption, the company ran a hackathon pairing an engineer with business staff on their own tasks. One employee spent two or three days building a prompt that now generates the weekly in-app gift offers for every country and language, saving about half a day a week. Main obstacles are data quality and the cost of analyzing thousands of support messages, with humans still validating answers. He expects results within six months to a year. These are his reported practices, not audited savings.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-11-09",
+      "topics": [
+        "ai",
+        "operations",
+        "customer support",
+        "localization",
+        "team"
+      ]
+    },
+    {
+      "id": "cf7bde1dde75615a",
+      "url": "https://theunblocked.substack.com/p/weward-sortir-de-la-blockchain-pour",
+      "title": "Yves Benchimol: leaving the blockchain and other early mistakes",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "In The Unblocked Podcast's French write-up of its May 2021 interview, Yves explains that WeWard first ran rewards on Ethereum for value, data ownership and security, but fees and latency became problems with only about 5,000 users, turning the team into an infrastructure company. Users wanted a working product more than secured data, so they moved to standard cloud autoscaling. He calls the blockchain choice his main bad decision and stopping early a good one, alongside early revenue independence; other mistakes were hires that did not fit their values and clients that pulled them from the vision. He self-reported 3 million users, 45% monthly growth, about 600K euros invested at the start, profitability, 60% women users and no paid acquisition, and defined fit as growth you can no longer control. The source is in French and presents edited first-person extracts, not a transcript.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2021-05-13",
+      "topics": [
+        "failure",
+        "tech stack",
+        "product-market fit",
+        "organic growth",
+        "hiring"
+      ]
     }
   ],
   "alex-vech": [
@@ -10124,6 +11274,152 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "curated",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "92b6b34524238241",
+      "url": "https://www.youtube.com/watch?v=7JtttjbTRAQ",
+      "title": "Alex Vech: high-volume UGC and Meta ads behind Boost App Social's exit",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Superwall's podcast with Joseph Choi, Alex says Boost App Social moved from a web hashtag tool to iOS because copying hashtags into Instagram fit mobile better, then added features so users would pay more than about $40 a year. Growth was almost all Meta ads, scaled from $100 to $10K a day. He estimates $1.5M to $1.8M in total spend, about $800K wasted, with roughly one video in 85 carrying the budget. Creators came from cold email across about 1,000 Gmail accounts, a VA-run Telegram group, $100 upfront and perpetual-rights contracts; about 300 creatives transferred with the sale. His ad lessons: captions, green-screen app demos, phone-in-hand shots and hooks naming a specific pain. After six to eight Meta bans, he sold for seven figures to a PE-style buyer via a broker and Singapore escrow, partly to escape platform risk. Figures are self-reported. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-26",
+      "topics": [
+        "paid-acquisition",
+        "ugc",
+        "creative-testing",
+        "app-exits",
+        "meta-ads"
+      ]
+    },
+    {
+      "id": "d53ec29df762fa07",
+      "url": "https://www.youtube.com/watch?v=E_Amf9go2sg",
+      "title": "Alex Vech: live onboarding and paywall teardown with Adapty",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Adapty's App Leaders session, Alex reviewed three apps' onboarding and paywalls with Natalia Burakova and Adapty's Max Borisik. Asked directly, he praised a Bible app for kids as a niche of a niche and said he dislikes copycats. On a supplement scanner he proposed turning static fact screens into a progress loader shown while the plan is prepared, citing three different credible institutions instead of repeating one, and replacing stock-looking imagery he sees as lost conversion. He argued novel mechanics such as a signature commitment box are worth testing only after core screens stop yielding gains. On a focus app priced around $20 a year he asked whether doubling price would lift results 1.5x and whether the founder had tested at all. The panel also debated when to ask attribution and permission questions. Speakers are unlabeled; attribution follows direct prompts to Alex. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-20",
+      "topics": [
+        "onboarding",
+        "paywalls",
+        "pricing",
+        "experimentation"
+      ]
+    },
+    {
+      "id": "59ffa99e9c11417f",
+      "url": "https://superwall.com/blog/5-paywall-patterns-used-by-million-dollar-apps",
+      "title": "Alex Vech: five paywall patterns to test, from decoys to urgency",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In his Superwall guest post, Alex, writing as a ScreensDesign co-founder, groups the paywalls of high-earning apps into five patterns: anchor and decoy (a pricey monthly plan that makes a highlighted annual plan look cheap, with savings shown), a value stack of icon-led, verb-first benefits, social proof through specific user counts, ratings and testimonials, soft commitment copy such as trial timelines, reminders and cancel-anytime reassurance, and now-or-never offers with large discounts or timers. For each he proposes A/B tests, such as banner wording, number and order of benefits, exact versus rounded user counts, 3-day versus 7-day trials and discount size. He warns that urgency can feel aggressive unless the deal is genuinely good, and frames all five as starting hypotheses, not rules. The app revenue figures in the post are estimates, not company-reported data.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-08-15",
+      "topics": [
+        "paywalls",
+        "pricing",
+        "social-proof",
+        "free-trials",
+        "experimentation"
+      ]
+    },
+    {
+      "id": "a61f04a799fcd1ed",
+      "url": "https://x.com/VechAlex/status/2039024591369130281",
+      "title": "Alex Vech: skip onboarding when the tool is the product",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a March 2026 X thread, Alex contrasts his earlier look at apps with 50 to 95 onboarding steps with ten apps that use zero or one step, such as VPNs, a calculator, video and photo editors, a QR scanner and a translator. Some open straight to the main screen, some show a subscription offer on launch, and others let users touch the tool before a contextual paywall. His conclusion is that in instant-value categories users already know what they want, so skip the quiz, show the product or the paywall immediately and monetize at the moment of highest intent. He sums it up as long onboarding fitting apps where personalization is the product, and minimal onboarding fitting apps where the tool is the product. Revenue and install numbers are estimates he cites; the thread is observational, with no controlled test.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-03-31",
+      "topics": [
+        "onboarding",
+        "paywalls",
+        "activation",
+        "utility-apps"
+      ]
+    },
+    {
+      "id": "520b868e3236c99c",
+      "url": "https://x.com/VechAlex/status/2045231932221321282",
+      "title": "Alex Vech: plan the second and third paywall, not just the first",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an April 2026 X thread, Alex asks what happens after a user dismisses a paywall and walks through ten apps that show another one. Patterns he notes: a soft paywall after the survey, then a discounted annual offer after the first session; exit-intent one-time offers with countdowns; a lower-commitment 3-month plan after an annual is declined; a different framing once the user understands the product; discount offers right after a trial starts; family-plan upsells; feature-tap gates; and persistent upgrade banners. His summary: two to four paywalls per app, each triggered by a different moment (post-onboarding, first use, exit intent, feature tap) and each with a different offer. Revenue figures are estimates he cites, and the thread does not measure incremental lift or effects on refunds, reviews or retention.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-17",
+      "topics": [
+        "paywalls",
+        "monetization",
+        "discounts",
+        "upsells"
+      ]
+    },
+    {
+      "id": "40146f0d4f218267",
+      "url": "https://x.com/VechAlex/status/2064746696626905319",
+      "title": "Alex Vech: Woofz changed the path to the paywall, not the product",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a June 2026 X post comparing two recorded versions of the Woofz dog-training funnel, which he puts at an estimated $400K a month, Alex lists the changes: the opening five-screen carousel gave way to going straight to consent; the ATT prompt now comes before any emotional investment; illustrated behavior questions became a faster text checklist; three pre-paywall screens were added (results graph, social proof, a statistic); a question pops up while the plan is generated; the paywall went from two tiers to a four-tier grid with best value on the 3-month plan; the family-plan toggle was removed; and the push prompt moved after purchase. His takeaway is that the team changed the path to the paywall rather than the product. It is an outside comparison; he does not have the app's test results.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-06-10",
+      "topics": [
+        "onboarding",
+        "paywalls",
+        "permissions",
+        "funnel-optimization"
+      ]
+    },
+    {
+      "id": "280c859a1ba247af",
+      "url": "https://x.com/VechAlex/status/2065858071528714444",
+      "title": "Alex Vech: Olive's paid-trial decoys and pre-paywall reality check",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a June 2026 X teardown of the food scanner Olive, which he estimates at $150K a month, Alex compares its old and new flows. The newer onboarding replaces a demographic opener with an identity avatar, expands a single fear screen into a sequence, adds a reality-check scorecard right before the paywall, frames the push prompt as a health-safety tool, and unlocks a 7-day free trial when users share the app through Contacts. The old paywall offered monthly and yearly plans; the new one offers a free 7-day trial or a $1.99 30-day trial, both renewing into the same yearly plan, with the annual price cut from $79.99 to $29.99 but placed behind those trial options. After purchase, users now land on a gamified dashboard instead of the scanner. It is an observational comparison with no conversion or retention data.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-06-13",
+      "topics": [
+        "free-trials",
+        "paywalls",
+        "onboarding",
+        "pricing"
+      ]
+    },
+    {
+      "id": "8c4249e729f15cf1",
+      "url": "https://x.com/VechAlex/status/2069410382758768902",
+      "title": "Alex Vech: Yuka's pay-what-you-want slider as empathy pricing",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a June 2026 X post, Alex describes how Yuka, an Apple Editors' Choice app he puts at an estimated $750K a month, sells premium features with no free trial and no pricing decoy. Its paywall is a pay-what-you-want slider that defaults to $15 a year as the anchor. Sliding down to $10 makes the carrot mascot lose its smile, while sliding up to $20 makes it cheer. His interpretation is that the design turns checkout from a transaction into supporting the developer, which he frames as using empathy rather than urgency. It is a teardown of one app's paywall: the post gives no data on how many users pay above or below the default or how the slider affects conversion.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-06-23",
+      "topics": [
+        "pricing",
+        "paywalls",
+        "mascots",
+        "conversion-psychology"
+      ]
+    },
+    {
+      "id": "d8fd6086fa1b4f54",
+      "url": "https://x.com/VechAlex/status/2056741614777704908",
+      "title": "Alex Vech: narrow a saturated category to one audience",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a May 2026 X post, Alex answers how to survive in fitness, which he calls the most saturated app category, by deliberately excluding half the market. He points to apps he estimates at up to $1M a month that target only women and lists the benefits he sees: cheaper ad targeting, UI and copy aimed at specific demographic pain points, a stronger sense of personalization for users, and full focus on one sub-culture. His advice is to stop building for everyone and shrink the market in order to dominate it. The post offers revenue estimates but no test data for the cheaper-targeting claim, so it works best as a positioning hypothesis to validate with your own ad costs and conversion.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-05-19",
+      "topics": [
+        "positioning",
+        "niche-selection",
+        "fitness-apps",
+        "paid-acquisition"
+      ]
     }
   ],
   "lino-leighton": [
@@ -10199,6 +11495,204 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Lino distinguishes clips that create awareness from paid campaigns that retarget interested viewers and seek conversion. He also combines creator content with clipping. Treat this as a proposed channel mix, with rights and permissions for reused content; it is not a revenue guarantee or proof that view counts establish incremental purchases.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-10-22"
+    },
+    {
+      "id": "f96b78ae6d456203",
+      "url": "https://x.com/LinoLeighton/status/2077197856348270690",
+      "title": "Lino Leighton: niche, 7-day MVP, onboarding and micro-creator testing playbook",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In Lino's July 2026 X article, written when he self-reported $18K that month about 2.5 months in, he lays out his early playbook. Pick a painful, emotional daily problem in a niche where several apps already earn $10K+ a month, ship a one-feature MVP in about 7 days, and make sure one standout feature can carry every creative. Keep onboarding to 10 to 15 screens with a plan-generation loader, a summary of the user's answers and their first name, sell the transformation on the paywall, and avoid three plans or a lifetime option. Then DM 100+ face-on-camera creators a day (5K to 100K followers), pitch a $2 CPM with a $500 per-video cap or $20 to $50 upfront plus view bonuses, give each creator a different style, and treat comments asking for the app's name as the signal. Scale on Meta from about $100 a day, raising budget 20 to 30% every five days while weekly ROAS holds at 1.8x or more. He also suggests buying followers, which can breach platform rules.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-15",
+      "topics": [
+        "niche-selection",
+        "mvp",
+        "onboarding",
+        "ugc",
+        "paid-acquisition"
+      ]
+    },
+    {
+      "id": "865d614b71a17462",
+      "url": "https://x.com/LinoLeighton/status/2104668586543390916",
+      "title": "Lino Leighton: copy competitors' onboarding structure, hard paywall, three channels",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In Lino's September 2026 X article, he self-reports one app at about $2K a day with roughly 45% margins and a sports app sold for $30K after running near $6K a month. He advises copying the structure, not the content, of top competitors' onboarding because they already paid to test it, selling the transformation over features, using a hard paywall in most cases, and borrowing common pricing such as $9.99 monthly with $49.99 yearly. His channels: UGC creators with 5K to 100K followers at a $1.50 to $3 CPM or a $400 to $800 retainer plus view bonuses; clipping agencies making TikTok slideshows at about $0.70 to $1.20 CPM (once $200 spent for $5.1K revenue); and equity for a large creator's monthly posts. For ads he sets up an MMP, tests creatives at $50 to $100 a day for 7 days, and raises budget 20% every three days above 1.6x ROAS. His health benchmarks: download to paid above 5%, LTV of $15 to $30, ARPU above $1.10.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-28",
+      "topics": [
+        "onboarding",
+        "pricing",
+        "ugc",
+        "clipping",
+        "creator-equity",
+        "paid-acquisition"
+      ]
+    },
+    {
+      "id": "44cd4bec22feaf15",
+      "url": "https://x.com/LinoLeighton/status/2089068010107539613",
+      "title": "Lino Leighton: a repeatable TikTok slideshow system for app installs",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In Lino's August 2026 X article, he treats TikTok slideshows as a cheap acquisition funnel rather than a creator career. His steps: run a separate niche theme account instead of the app's brand page; search niche keywords and copy the hook and slide structure of recent high-engagement slideshows; draft five or six short slides with an LLM and rewrite anything robotic; use Pinterest images that share one aesthetic and fill the screen; put a soft first-person CTA with the logo and two app screenshots on slide 4 or 5; match the sound to the mood; post three to four times a day and make variations of any hook that works. He judges a post by comments asking for the app's name, not by views, and warns that slideshow traffic can convert lower than creator or paid traffic, so the unit economics matter more than reach. His claim that this costs about 10 minutes a day and no ad spend is self-reported.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-16",
+      "topics": [
+        "tiktok",
+        "slideshows",
+        "organic-growth",
+        "hooks",
+        "content-testing"
+      ]
+    },
+    {
+      "id": "97bc1c3fb4f59cfa",
+      "url": "https://x.com/LinoLeighton/status/2094440116135629212",
+      "title": "Lino Leighton: breaking a $10K/month plateau with pricing, creative volume and TikTok ads",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In Lino's August 2026 X article, he says his app sat near $10K a month for two to three months while UGC and clipping tests failed, then reached a self-reported pace of about $60K a month at roughly 40% net margins within 30 days. Changes he credits: testing price from $11.99 monthly plus $34.99 yearly to $8.99 weekly plus $39.99 yearly, which he says lifted average LTV by $1.25; doubling paid creative output, with AI-assisted hooks drawn from real customer language and a human review of every ad; moving proven Meta creatives to TikTok, where some ran about 5x better at around 4x ROAS; daily TikTok slideshows on an automated scheduler; product fixes from daily user conversations that he says cut churn; raising spend about 20% every three days above 1.5x ROAS; and switching to faster payouts, without which he thinks growth would have stalled near $15K. The article promotes a scheduling tool and his consulting.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-31",
+      "topics": [
+        "pricing",
+        "creative-testing",
+        "tiktok-ads",
+        "cash-flow",
+        "scaling"
+      ]
+    },
+    {
+      "id": "1abe8de4a97daa84",
+      "url": "https://x.com/LinoLeighton/status/2113820889867297075",
+      "title": "Lino Leighton: fix funnel economics before purchase-optimized paid ads",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In Lino's October 2026 X article, he credits Meta and TikTok ads with taking his app to a self-reported $55K a month. Preconditions: download to paid of about 6 to 10% (later he says 10 to 15%) and $3 to $5 revenue per download, since tier-1 installs cost him $1.50 to $3. Budget at least 5x the target cost per purchase per day for 30 days, so $3K to $5K set aside. Wire the Meta SDK, RevenueCat and an MMP so a test purchase shows as a Purchase event; a wrong mapping blinded his campaigns for weeks. Launch 4 concepts with 3 to 5 variations each, optimize for purchases not installs, target only the US, UK and Canada with open targeting, then leave it alone: halving budget in week 2 reset learning and cost him about 10 extra bad days. Afterward ship 10 to 15 variations a week and drop hooks under a 25% hook rate. The piece includes a sponsored clipping section.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-24",
+      "topics": [
+        "paid-acquisition",
+        "meta-ads",
+        "attribution",
+        "unit-economics",
+        "creative-testing"
+      ]
+    },
+    {
+      "id": "69b1f19796f67bce",
+      "url": "https://x.com/LinoLeighton/status/2096622664223707174",
+      "title": "Lino Leighton: how a clipping campaign reached a reported 10x ROAS",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a September 2026 X post, Lino describes a past clipping campaign he says returned 10x ROAS. He paid about $0.20 to $0.60 CPM depending on country, recruited clippers directly from TikTok, had each one post two to three TikTok slideshows in his format, and put the app's logo and name on the CTA slide of every creative. His reasoning is that organic clips build recognition, so people who later see the app in paid ads are more likely to convert. He also had clippers tag the app account and recommends an agency manager on revenue share over managing clippers yourself through Discord. One tactic he lists, commenting from alt accounts posing as users, is deceptive and can breach platform rules. The ROAS figure is self-reported and his attribution method is not described.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-06",
+      "topics": [
+        "clipping",
+        "organic-growth",
+        "brand-recognition",
+        "agencies"
+      ]
+    },
+    {
+      "id": "6af2e6464710cec9",
+      "url": "https://x.com/LinoLeighton/status/2108221225927311631",
+      "title": "Lino Leighton: responding when the winning ad style fatigues",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an October 2026 X post, Lino reports a setback: his main ad style was fatiguing, he could not find another profitable creative style, he cut spend sharply, and he was running at about 1.6x ROAS, which he calls poor before Apple's cut. His plan to recover and push toward a $250K a month goal: a clipping campaign warming up accounts that he expects to add $150 to $300 a day, an Android launch he expects to add about $200 a day, a possible partnership to promote another company inside the app for higher LTV, and web funnels for Meta traffic. These are projections, not results; the post does not report how the plan performed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-08",
+      "topics": [
+        "creative-fatigue",
+        "paid-acquisition",
+        "diversification",
+        "failures"
+      ]
+    },
+    {
+      "id": "f3fc500995732e51",
+      "url": "https://x.com/LinoLeighton/status/2087322309002510564",
+      "title": "Lino Leighton: cutting churn by aiming creative at an older audience",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an August 2026 X post, Lino says AbMaxx churn was very high at launch and has fallen with each product update as he shifted focus toward product and retention. He adds a lever that needs no product change: target a different audience with a different marketing angle. Early creatives aimed at teens who wanted to get shredded and look like bodybuilders; moving his targeting to an older audience, he says, helped retention a lot. He gives no churn figures, and the shift happened alongside product updates, so the audience effect is his own attribution rather than an isolated test.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-11",
+      "topics": [
+        "retention",
+        "churn",
+        "audience-targeting",
+        "creative-strategy"
+      ]
+    },
+    {
+      "id": "812a5a974f22a5af",
+      "url": "https://x.com/LinoLeighton/status/2074645556119409125",
+      "title": "Lino Leighton: a $900 big-influencer post that returned about $100",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a July 2026 X post, Lino agrees with advice not to hire big influencers and says he learned it the hard way: he paid one creator $900 for a single post that brought back just over $100 in revenue. He describes large accounts as often having weak engagement, very high rates and being hard to work with, and recommends small UGC creators with roughly 5K to 30K followers, who he finds cheaper, more engaged, better at producing content that performs and easier to manage. It is one self-reported example; the creator's niche fit, the offer and the attribution window are not described.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-08",
+      "topics": [
+        "influencer-marketing",
+        "ugc",
+        "creator-selection",
+        "failures"
+      ]
+    },
+    {
+      "id": "144e6f96dbbbb749",
+      "url": "https://x.com/LinoLeighton/status/2085204593210737003",
+      "title": "Lino Leighton: surviving an 18-day App Store removal",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an August 2026 X post, Lino recalls that about two months earlier his app was removed from the App Store for 18 days. He says every subscription was canceled, ad momentum and influencer deals were lost, and his motivation collapsed to the point he thought the business was finished. By the time of posting he reports being back with a $2K revenue day. The post does not say why the app was removed or what he changed to return, so it documents the cost of a removal for a paid-acquisition app rather than a fix.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-06",
+      "topics": [
+        "app-store-review",
+        "platform-risk",
+        "failures",
+        "resilience"
+      ]
+    },
+    {
+      "id": "62c6565503f4e170",
+      "url": "https://x.com/LinoLeighton/status/2104938995348107524",
+      "title": "Lino Leighton: rating-prompt timing that he says tripled reviews",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a September 2026 X post, Lino says he tripled his App Store reviews in one week by changing when he asks for a rating. His triggers: at the end of onboarding rather than early, on the 3rd, 5th and 10th app opens, and the first time a user achieves something in the app, such as leveling up or completing a goal. He fires the prompt about 10 seconds after the app opens rather than immediately, and tells readers to check Apple's guidelines before using the onboarding prompt. The tripling is self-reported and he does not say how the average rating changed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-29",
+      "topics": [
+        "app-store-ratings",
+        "reviews",
+        "onboarding",
+        "engagement"
+      ]
+    },
+    {
+      "id": "27d832e3e4ba19d0",
+      "url": "https://x.com/LinoLeighton/status/2098169349714726917",
+      "title": "Lino Leighton: ask for an account after purchase, not during onboarding",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a September 2026 X post, Lino argues that prompting sign-up or sign-in during onboarding hurts download-to-paid conversion. His sequence: let users finish onboarding, show the paywall, and only after they purchase and are inside the app ask them to create an account. He calls it the easiest way to raise conversion by at least 3%. The figure is his claim without a reported test, and he does not cover how users who skip an account restore purchases or move devices.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-10",
+      "topics": [
+        "onboarding",
+        "authentication",
+        "conversion",
+        "paywalls"
+      ]
     }
   ],
   "julia-pintar": [
@@ -10427,6 +11921,348 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Matt describes an alert that researches new public followers, identifies a potential customer fit and sends him a brief before he decides to message. The claimed revenue and performance multiple are anecdotal and not isolated effects of the automation. This is a workflow example, not permission to message people or collect private data.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-08-17"
+    },
+    {
+      "id": "8d130210546db6cc",
+      "url": "https://x.com/mattepstein/status/2105708530074304954",
+      "title": "Matt Epstein: when an X launch is worth the money and how much to spend",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 1 October 2026, replying to claims that X launches are dead, Matt says launches still work but virality is harder. He says X is where investors, senior engineers and enterprise buyers spend time, so a launch there suits fundraising, hiring and enterprise pipeline; for consumer signups, first check your buyers actually use X. He frames a launch as an all-or-nothing bet: with real product-market fit and a striking demo it compounds into hiring, pipeline and funding, while a fake problem or dull demo gets ignored. His budget rule: companies that raised over $15M can treat $150K to $200K as a reasonable asymmetric bet if they study viral mechanics or hire proven help; smaller teams should usually run the launch themselves. He warns against anyone guaranteeing virality and says about 60% of Shown Media's launches go truly viral, meaning algorithmic reach, not views from quote tweets. Figures, including a claimed $10M ARR from one campaign, are self-reported.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-01",
+      "topics": [
+        "launch",
+        "budget",
+        "fundraising",
+        "x-growth"
+      ]
+    },
+    {
+      "id": "7a9e0ce6e4fc9941",
+      "url": "https://x.com/mattepstein/status/2080373812659695618",
+      "title": "Matt Epstein: outlier scraping, pre-publish scoring and post tracking for X launches",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 23 July 2026, Matt describes three internal tools Shown Media says it built on the X API and Claude. Flare, modelled on YouTube outlier tools like 1of10, searches X daily in chosen topic lanes, rechecks posts at 1 hour, 6 hours, 1 day and 3 days to find ones still climbing, and reverse engineers their hook, structure and length so a client starts each day from formats that already worked. A virality predictor built on Meta's TRIBE brain-response model scores a video second by second before posting, flags where attention drops and suggests edits. Lumen, with an agent called Vista, tracks reach, engagement and timing for every post and paid creator so later launches reuse what worked. As self-reported client results he cites a 400% rise in analytics and 37% more product demos within a month, and one launch video at 3M views before a $50M raise. He repeats that nothing guarantees virality; the article also gates build details behind a comment-and-follow request.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-23",
+      "topics": [
+        "launch",
+        "analytics",
+        "x-growth",
+        "ai-workflows",
+        "hooks"
+      ]
+    },
+    {
+      "id": "e7243931601f9852",
+      "url": "https://x.com/mattepstein/status/2079292040605552704",
+      "title": "Matt Epstein: five forces behind the OpenClaw, Hermes and Claude plus Obsidian breakouts",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 20 July 2026, Matt reverse engineers why OpenClaw (formerly Clawdbot), Hermes Agent and the Claude plus Obsidian second-brain setup spread on X with no ad budget, despite earlier or better alternatives. His five forces: the product can be shown as a chat screenshot or one-line install that anyone can picture using tonight; it has a name and character (a developer's agent named Larry gained fans) rather than a feature list; a steady supply of drama, such as a trademark notice, security scares and hyperbolic hooks, because every critical quote tweet becomes a new distribution node; money proof like specific MRR figures, plus creators earning from covering it; and long definitive guides that earn dwell time and bookmarks. He sees a repeated sequence: an outsider's plain-English explainer breaks out, drama amplifies it, a guide economy farms it, then pairings with other viral tools restart novelty. Star counts and view figures are his own research claims.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-20",
+      "topics": [
+        "virality",
+        "case-study",
+        "positioning",
+        "distribution",
+        "x-growth"
+      ]
+    },
+    {
+      "id": "fb6e0e82dbb09c2e",
+      "url": "https://x.com/mattepstein/status/2077486346181226800",
+      "title": "Matt Epstein: retention psychology and Shown Media's launch video production process",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 15 July 2026, Matt treats retention as the decisive launch video metric, saying the steepest drop comes in the first seconds and viewers past about 30 seconds tend to stay. He lists three doubts to resolve: is this what I expected (keep caption, thumbnail and hook consistent), is it new (show the product and core concept immediately), and will it bore me (constant visual change; one 3M-view launch changed shots every 1.7 seconds, with under one in five shots a talking face). He rejects adjective-heavy sales talk in favour of live demos and aha moments, warns that a static UI screenshot under voiceover kills attention, and says the team speeds final cuts up about 10%. His process: an onboarding form on differentiation and what can be shown, a kickoff demo call, a hook-led script with concrete stakes, an internal predictor check, founder talking-head footage, a Figma storyboard, After Effects animation and around ten full review rounds. View counts are self-reported.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-15",
+      "topics": [
+        "retention",
+        "video",
+        "hooks",
+        "production",
+        "launch"
+      ]
+    },
+    {
+      "id": "60f253554288602c",
+      "url": "https://x.com/mattepstein/status/2072717653530001467",
+      "title": "Matt Epstein: fewer high-leverage posts, comments as targeting and public pitches on X",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 2 July 2026, Matt credits his roughly 36,000 X followers for Shown Media's leads and says, as a self-reported figure, the business did $1.2M revenue the prior month with over 100 staff. He argues for leverage over volume: by his arithmetic a weekly four-hour post reaching 400,000 impressions beats daily 30-minute posts at 5,000 impressions by about ten times per hour of work. He describes X distribution as staged sample tests graded on stopping, watch-through and comments, and claims a comment from an influential person can carry a post into that commenter's network, so the comments that matter come from people your buyers follow. He describes public shots: quote tweeting a large company's launch to pitch publicly, which he says got a meeting with Notion's founder and about 30 qualified meetings. He also advises protecting account quality and quote tweeting viral posts early. The algorithm mechanics are his interpretation, not X documentation.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-02",
+      "topics": [
+        "x-growth",
+        "founder-brand",
+        "distribution",
+        "sales"
+      ]
+    },
+    {
+      "id": "18affecddd0567dc",
+      "url": "https://x.com/mattepstein/status/2060819727237402731",
+      "title": "Matt Epstein: tech is copying ecommerce's distribution playbook",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 30 May 2026, Matt adapts an ecommerce-eras framework he credits to Ridge CEO Sean Frank: ecommerce moved from early-web arbitrage to venture-backed DTC brands to lean performance marketers who won on creators, UGC, hooks, offer testing and fast iteration. He argues tech is in the same shift because AI coding tools make software cheaper to build, so the moat moves to distribution. He points to three tactics he says fast-growing AI companies use: founder clipping programmes where clippers get campaign instructions and raw founder footage (Wispr Flow is his example); launches as a repeatable system, with big hero moments plus weekly small feature launches (Replit); and high-volume UGC farms where creators post many videos a week, citing Bolt and Granola on SideShift and a brief asking one creator for 14 videos weekly. He concludes distribution is part of the product: build source-content engines and constant surface area instead of waiting for one perfect launch.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-05-30",
+      "topics": [
+        "distribution",
+        "ugc",
+        "founder-brand",
+        "launch",
+        "creators"
+      ]
+    },
+    {
+      "id": "b48e38c6ee4346de",
+      "url": "https://x.com/mattepstein/status/2042248901776822649",
+      "title": "Matt Epstein: before-and-after visual proof beats talking-head launch videos",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 9 April 2026, Matt claims that across what he calls 200+ launches the strongest format shows the viewer's life after using the product rather than explaining it. As self-reported campaign data he cites before-and-after videos beating standard product demos about 3x on click-through and 2x on demo bookings, and one $3 AI-generated before-and-after sequence beating a client's $12,000 studio talking-head video 3.1x on demo bookings in the first 48 hours. His three formats: a pure transformation of 30 to 45 seconds with no overlay, a result reveal that opens on the number then shows the process, and a side-by-side of old and new ways with matched production quality so viewers do not discount it. He recommends directing AI video like a film brief, with references so the before state looks like the buyer's real day, and one variation per customer segment. The article repeatedly promotes Seedance 2.0 on Higgsfield and ends by offering to partner with Higgsfield.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-09",
+      "topics": [
+        "video",
+        "creative-format",
+        "ai-video",
+        "launch",
+        "b2b"
+      ]
+    },
+    {
+      "id": "c96ccb6a9e42a24a",
+      "url": "https://x.com/mattepstein/status/2040601096381677811",
+      "title": "Matt Epstein: the X Article playbook he credits with 80 demos",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 5 April 2026, Matt says a Shown Media campaign director's X Article reached 5.3M views and, as self-reported results, booked 80 demos and closed 13 deals at about $100K ACV, which he says they have repeated three times. His five steps: treat headline and thumbnail as most of the work and borrow headline patterns from outlier YouTube videos found with a tool like 1of10; draft quickly by giving Claude the topic and about ten viral example articles, then dictating revisions (he says this article took about 20 minutes); withhold part of the value, such as a custom agent, behind a comment-for-DM offer to drive engagement; get the team, friends and possibly paid creators to quote tweet the article with simple copy, since he believes X heavily pushes quote tweets of articles and his own reached 3.7M views; and end with a direct, unapologetic product pitch. He openly frames the comment gate as a way to game reach.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-05",
+      "topics": [
+        "x-articles",
+        "lead-generation",
+        "headlines",
+        "distribution"
+      ]
+    },
+    {
+      "id": "04b6fddb64953ebf",
+      "url": "https://x.com/mattepstein/status/2039357638094344691",
+      "title": "Matt Epstein: data research and scoring gates behind agent-written launch scripts",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 1 April 2026, Matt describes Shown Media's system of about 20 specialised Claude Code agents that turn a brand brief into a launch script. Research comes first: 15 YouTube keyword searches across all-time, 12-month and 30-day windows, keeping titles above the point where views fall sharply (his example cut-off is 1.5M down to 45K); Reddit threads for customer pain and exact wording, including controversial ones; and about 5,000 X posts ranked by engagement, prioritising high quote-to-like ratios as a sign of debate. A hook agent writes four hooks with at least three diagnosed rewrites each, a manager scores them on five criteria and returns anything below 10/10, and every line must score on both product novelty and emotional intensity under character limits. The output doc holds research, revision history and a final script with four hooks and two CTAs, then a human edits line by line. He says pricing starts at $100K; revenue and view claims are self-reported.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-01",
+      "topics": [
+        "scripts",
+        "hooks",
+        "research",
+        "ai-workflows",
+        "launch"
+      ]
+    },
+    {
+      "id": "72829605dcbdc454",
+      "url": "https://x.com/mattepstein/status/2107041787357311165",
+      "title": "Matt Epstein: demonstrate the most impressive proof, not a bigger production",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X thread of 5 October 2026, Matt, citing 70+ launches on X, says going viral has become much harder and sets out what to know before spending on a launch. A launch is a concentrated burst of attention that can bring investor calls, candidates and pipeline, but it is not a repeatable growth engine, so other channels must carry ongoing growth. He separates real algorithmic reach from views generated by quote tweets, and argues virality depends on how impressively the product is demonstrated, not on production budget, contrasting a self-driving car dodging a person in snow with one cruising an empty highway. His demo method starts from what the ideal customer must believe to feel foolish not buying, then finds the most striking way to show it, for example proving an ad platform's personalisation by filming a real user served a birthday-related ad. He adds that reshares only create chances to reach new networks; even a huge account's repost fails if viewers do not respond.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-05",
+      "topics": [
+        "launch",
+        "demo",
+        "virality",
+        "distribution"
+      ]
+    },
+    {
+      "id": "d50cfd92e754c777",
+      "url": "https://x.com/mattepstein/status/2088348512022864193",
+      "title": "Matt Epstein: focus, outcome selling and client selection in a launch business",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X thread of 14 August 2026, Matt says, as self-reported figures, Shown Media grew from $3M to over $15M ARR in six months, and lists the beliefs behind it. Stay on one service: crediting Recharge's founder, he says Shown did only UGC until about $3M, then focused on launches, and added no third offer until roughly $13M ARR and 50 clients. Sell to customers with money, using Meta versus Snap as his analogy. Sell the outcome, not the deliverable: he opens discovery calls by asking what success looks like, such as a Series A, then pitches the roadmap to it. He admits identical launches can get 100K or 2M views depending on raise size, investor calibre, founder network and how interesting the announcement is, so Shown picks clients with success built in. More inbound buys the ability to turn most prospects down; his top-of-funnel tactics are posting more, an all-staff content programme, an SDR for events and DMs, and hosted dinners.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-14",
+      "topics": [
+        "positioning",
+        "sales",
+        "pricing",
+        "focus",
+        "launch"
+      ]
+    },
+    {
+      "id": "045ab1cb3ffd1d94",
+      "url": "https://x.com/mattepstein/status/2054319902459105677",
+      "title": "Matt Epstein: pricing, sales skill and work trials while scaling to $13M ARR",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X thread of 12 May 2026, Matt shares five lessons from scaling Shown Media from $2M to $13M ARR, saying (self-reported) the company did $1.1M revenue the prior month. Focus on one thing: he says Shown grew by doing X and LinkedIn launches well rather than adding services. Talent attracts talent: the team runs two to three three-day, in-office paid work trials a week, costing about $15K to $20K a month, and pays staff for referrals. Price so high that saying it almost makes you smile, an idea he credits to Alex Hormozi, because higher prices fund a better team and make clients more invested; he says he started at rock-bottom rates that could not support staff or an office. What you can charge depends on results and on selling skill, so founders who only improve the product leave money on the table; he cites a friend's underpriced agency and says he spent over $100K on sales coaching that year. Finally, he says close client relationships raise pay and referrals and cut churn.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-05-12",
+      "topics": [
+        "pricing",
+        "sales",
+        "hiring",
+        "focus"
+      ]
+    },
+    {
+      "id": "bcadc1a9b892c8c3",
+      "url": "https://x.com/mattepstein/status/2085410483381895612",
+      "title": "Matt Epstein: a high-volume hiring funnel with paid work trials",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X thread of 6 August 2026, Matt, who says he is 24 and that Shown Media grew from about 30 to 108 people in a year, explains how it hires. Contacting ten people and hiring one is top-10% hiring, not top-0.1%, so a dedicated recruiting office in Bosnia sends about 3,000 outbound messages a week, which he says become roughly 100 interviews, 25 second rounds, 10 paid trials and 3 hires. He dismisses resumes and hand-picked references. He tests reasoning with estimation questions such as how many people leave JFK airport daily, looking for decomposition, separating facts from assumptions and knowing how to find missing data; puts most hires on a paid work trial where tool use, industry awareness, ownership and consistent quality decide the outcome by day five; and asks, with consent, to speak with colleagues who watched the candidate work. He argues judgment, curiosity, learning speed and work ethic cannot be trained, so roles should be matched to traits candidates already have.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-06",
+      "topics": [
+        "hiring",
+        "team",
+        "recruiting"
+      ]
+    },
+    {
+      "id": "ad2431f702200ef7",
+      "url": "https://x.com/mattepstein/status/2074545983304696208",
+      "title": "Matt Epstein: stacking quote tweets on a proven launch post",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X post of 7 July 2026, Matt says a recent launch reached about 2 million views, with quote tweets of it responsible for more than half of that for roughly a fifth of the effort (self-reported). He calls this a layer mechanic: instead of building every post's format, hook, timing and audience from scratch, take a launch structure that already works and stack quote tweets on the original, because in his view the algorithm pushes each quote layer along with the main post. He speculates that four layers could multiply one launch's reach about sixfold on the same budget. The post quotes his own earlier post from the same day, which says Shown Media launches routinely reach a million views and that each quote tweet, and each quote of a quote, is its own post that can go viral. The reach multiplier is his estimate, not a measured result or a documented platform rule.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-07-07",
+      "topics": [
+        "quote-tweets",
+        "distribution",
+        "launch",
+        "x-growth"
+      ]
+    },
+    {
+      "id": "10df2654618e4b0d",
+      "url": "https://x.com/mattepstein/status/2110050629175640339",
+      "title": "Matt Epstein: give influencers equity instead of cash for distribution",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X post of 13 October 2026, Matt argues the best distribution strategy for a startup is letting influencers invest. His account: Magic Spoon saw that a paid celebrity post tagged as an ad signals the star does not really like the product, so it offered creators equity allocation instead of upfront cash, which he says led them to promote it more authentically for free. He says Poppi did the same with Bryce Hall and Josh Richards, who posted about the drink for months because views raised the value of their stake, and that Higgsfield gave round allocation to Iman Gadzhi. He urges tech founders to bring in creator investors who fit their category, such as health or fashion creators, and criticises founders who obsess over which VC offers better terms while ignoring the people who shape culture. The company examples are his claims, and the post does not cover disclosure rules, vesting or valuation mechanics.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-13",
+      "topics": [
+        "influencers",
+        "equity",
+        "distribution",
+        "creators"
+      ]
+    },
+    {
+      "id": "6f712cb54441f48e",
+      "url": "https://x.com/mattepstein/status/2095138075026309208",
+      "title": "Matt Epstein: turning employee posts into an outbound pipeline",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X post of 2 September 2026, Matt describes having 20 Shown Media team members post on X every day and wiring the resulting engagement into sales. The X API pulls every profile that engages with those posts, Claude filters them for tech founders and CMOs, and Clay finds verified contact details and triggers a DM. He says, as a self-reported figure, that this alone books about 30 qualified calls a month, and at roughly $100K ACV he calls staff posts a bigger pipeline source than the company's formal sales stack. His point is that a team's notification tab holds warm demand most companies ignore. The call count and deal size are his own unaudited numbers, and the post does not describe the DM wording, reply rates or how engagers react to being contacted.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-02",
+      "topics": [
+        "lead-generation",
+        "employee-advocacy",
+        "outbound",
+        "ai-workflows"
+      ]
+    },
+    {
+      "id": "4e33a13f7cd6d1cc",
+      "url": "https://x.com/mattepstein/status/2062194924624269617",
+      "title": "Matt Epstein: the mom test for positioning lines",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X post of 3 June 2026, quoting a founder whose mother paid for Otter.ai yet did not recognise the phrase AI notepad, Matt proposes a mom test for positioning: read your one-line positioning to your mother and ask what it means; if she cannot explain it back, it fails. He cites Ramp (business cards with spend visibility and control), Deel (hire, manage, pay and equip anyone, anywhere) and Lovable (create apps and websites by chatting with AI) as lines that pass. He calls assuming an expert, highly informed audience one of the biggest founder mistakes and urges writing for a far less sophisticated listener to get more resonance. His wording is blunt and dismissive of ordinary audiences; the usable part is the plain-language comprehension check before a positioning line goes into launch copy.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-06-03",
+      "topics": [
+        "positioning",
+        "copywriting",
+        "messaging"
+      ]
+    },
+    {
+      "id": "27f6e6293ee20ae3",
+      "url": "https://x.com/mattepstein/status/2098178260257403349",
+      "title": "Matt Epstein: what running a creator UGC programme involves",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X job post of 10 September 2026 for a UGC Engineer, Matt spells out how Shown Media wants creator programmes run. Source creators on Instagram and nearby platforms by fit and real performance, valuing a 20K account that goes viral every few posts over a 200K account with no engagement. Negotiate and set posting cadence, keeping creators motivated through a three-month sprint. Write two briefs, one for the client and one creators can actually use, so positioning survives translation. Report to the client before they ask, track every post to catch under-posting and off-brief content, coach creators on hooks, pacing and format, debrief why each post over- or under-performed, and keep up with what the algorithm rewards each week. As a self-reported result, he says one client's UGC experiment produced over 200M views and thousands of signups in about a month, and calls UGC no longer optional for fast growth.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-10",
+      "topics": [
+        "ugc",
+        "creators",
+        "briefs",
+        "instagram"
+      ]
+    },
+    {
+      "id": "12f63d353db43071",
+      "url": "https://x.com/mattepstein/status/2084381796913869283",
+      "title": "Matt Epstein: Higgsfield's always-on distribution machine",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X post of 3 August 2026, Matt calls Higgsfield's distribution the most aggressive playbook he has seen and lists its parts: launches on X every day, thousands of creators posting on Instagram and TikTok daily, full AI-made films as news moments, work with every major key opinion leader, UGC farming at very large scale, an influencer marketing operation running around the clock, and clipping of everything. He claims the company went from zero to $400M ARR in 14 months, a figure he gives without a source. His takeaway is that constant volume across creators, channels and launch moments, rather than a single campaign, is what drives distribution for AI products. He has publicly promoted Higgsfield's video tool in other posts, so this is not a neutral assessment.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-08-03",
+      "topics": [
+        "distribution",
+        "ugc",
+        "creators",
+        "case-study"
+      ]
+    },
+    {
+      "id": "c7a4d78ae27f30ec",
+      "url": "https://x.com/mattepstein/status/2014419088995389690",
+      "title": "Matt Epstein: why AI ads will not replace real-human UGC formats",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X post of 22 January 2026, quoting a creative agency founder who says one of his street-interview ads passed $10M in spend in a single client account, Matt rejects the claim that AI ads will replace UGC. His view: AI will replace the generic UGC creator filming in a bedroom who charges around $1K plus usage rights, but not formats whose value comes from real people, such as street interviews, with genuine emotion, tension, awkward pauses, social friction and unpredictable reactions. He argues real social proof cannot yet be simulated convincingly, which is why such formats keep scaling. The $10M spend figure is the quoted founder's claim, and the post offers opinion rather than test results comparing AI and human-made ads.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-22",
+      "topics": [
+        "ugc",
+        "ai-ads",
+        "creative-format",
+        "paid-ads"
+      ]
+    },
+    {
+      "id": "7e333947df3271cb",
+      "url": "https://x.com/mattepstein/status/2066664675542999369",
+      "title": "Matt Epstein: the four-part viral launch framework and quote-tweet seeding",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his X Article of 15 June 2026, Matt describes the launch method he says Shown Media used on 25 of its most viral X launches. He frames X distribution as staged sample tests (roughly 300, then roughly 2,000 viewers) graded on stopping, watch-through and replies, and contrasts earned attention with paid, captive attention. His four required elements: a bold claim bigger than the product and tied to a conversation people already argue about, the most striking moment in the first seconds, no context gaps (state the problem plainly before the product), and the strongest outcome, with money ranked above time saved. He treats quote tweets as new distribution nodes to pre-seed with a one-sentence angle, prescribes pre-launch research (what the market loves and hates, the enemy, customer language, polarizing but true claims), an active first hour focused on replies and quote tweets, and reusing winning angles in follow-ups and paid ads. He says Claude can draft and pressure-test most of this. Fees, view counts and client outcomes are self-reported; the audience-pool sizes are his description, not X documentation.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-06-15",
+      "topics": [
+        "launch",
+        "x-growth",
+        "hooks",
+        "distribution",
+        "ai-workflows"
+      ]
     }
   ],
   "tibo-maker": [
@@ -11949,6 +13785,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "This issue links 0mOLs315i04 and highlights creative testing, adapting concepts across niches, making the product part of the narrative, and separating strategy, coaching and recruiting. Its margin ranges and featured app revenue figures are repeated claims from the video, not independently confirmed benchmarks. Use this newsletter item as contextual coverage and a discovery trail back to the solo lesson. It does not represent a separate interview or additional financial validation.",
       "publishedAt": "2026-09-24"
+    },
+    {
+      "id": "fccf4df58fbeaeff",
+      "url": "https://x.com/JosephKChoi/status/2021282653211648181",
+      "title": "Joseph Choi: Jonathan Parra on paywall baselines, packaging and testing order",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "Joseph's February 2026 interview recap attributes the design advice to Jonathan Parra, not to Joseph's own app experiments. Parra starts with a plain bullet-list paywall, social proof and a clear CTA, then tests design, plan presentation and finally prices. He reports that native-looking layouts sometimes beat elaborate custom designs and that extra plan choices or comparison tables can overwhelm users. Reported lifts include 10%, 40%+ and 111%, but several things changed in those examples, so the recap does not isolate a button label or establish a transferable benchmark. He describes multi-step exit offers and premium-tier color contrast as contextual tactics, while acknowledging aggressive exit flows can be questionable. Retain honest billing disclosure and a usable dismissal. The core opinion is that no universal winning paywall exists; simplify a baseline and measure the user's actual funnel.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-10",
+      "topics": [
+        "paywall",
+        "pricing",
+        "onboarding",
+        "experiment"
+      ]
     }
   ],
   "jacob-rodri": [
@@ -12277,6 +14129,201 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "checkedAt": "2026-10-30",
       "publishedAt": "2025-10-30"
+    },
+    {
+      "id": "f5e5ce6768e5782c",
+      "url": "https://www.youtube.com/watch?v=uyL59hnmj64",
+      "title": "David Attias: STOPPR's 40-screen onboarding, two paywalls and first influencer deals",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In notJust.dev's interview (recorded about 23 October 2025), David says sugar-quitting challenges trending on Google Trends and TikTok led him to STOPPR, built in about two weeks with Cursor, Flutter and Firebase while his co-founder redrew Quittr's onboarding in Figma for the new niche. He demos a roughly 40-screen onboarding: quiz, 90-day plan, signed commitment letter, a referral-code screen to attribute influencer sales, a soft paywall mid-flow and a hard paywall at the end, each screen tracked in Mixpanel. He argues repeating the promise lifts conversion and that long flows suit health apps more than AI photo tools. Self-reported: a 3-day trial on the yearly plan, about 70% trial cancellation, escalating win-back discounts, and a first month of about $5K from two creators above 200K followers paid 150 to 200 euros per video. He calls a later ambassador program a mistake. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-11-07",
+      "topics": [
+        "onboarding",
+        "paywalls",
+        "pricing",
+        "influencers",
+        "retention"
+      ]
+    },
+    {
+      "id": "2560d938aaef94cc",
+      "url": "https://www.youtube.com/watch?v=5w50ZkyJDOU",
+      "title": "David Attias: guaranteed-view influencer deals and why STOPPR revenue dropped",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Florian Darroman's interview, David says he copied Quittr's onboarding because he concluded revenue came from the niche and onboarding more than the post-paywall product. Self-reported: a three-week MVP, about $5K in month one at roughly 20% profit from four influencers paid about $1,000 each, a 45-screen onboarding that 75% of new users finish to the paywall, and about 4% conversion. He writes onboarding copy from pain points creators discuss on TikTok. His deal: $1,000 a month for four videos with a 1M cumulative-view guarantee, 20% upfront, creators chosen by average views rather than followers, with two or three replies per 100 outreaches. September's roughly 30M views brought about $13K; fewer, less qualified views in October plus churn cut revenue. Promo codes went unused, so he matches download spikes to videos. He says revenue falls whenever marketing stops. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-11-19",
+      "topics": [
+        "influencers",
+        "onboarding",
+        "attribution",
+        "churn",
+        "building in public"
+      ]
+    },
+    {
+      "id": "bd7a0b500d01231e",
+      "url": "https://www.youtube.com/watch?v=hfKqBAB-Ggk",
+      "title": "David Attias: Sora 2 versus low-charisma UGC creators",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On the HYPEWORKS podcast (episode 51), David, speaking as STOPPR's founder after six months of influencer work, calls Sora 2 Pro the most powerful B2C app-marketing tool he had seen. He says creators in Bali and Thailand charged him $100 to $200 per video; he still works with charismatic influencers with real audiences but had just fired ambassadors paid about $500 a month mainly to appear on camera. Two creators made Sora cameos and granted him usage rights, and he floated a marketplace where creators rent their likeness for perhaps $150 to $200 a month. He notes free-model quality problems, limited editing beyond remix and cuts, easier views in French and Spanish than English, and has posters add text and trending music natively in each app. The hosts raised consent and revision-workflow concerns. These are October 2025 predictions, not measured results. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-10-13",
+      "topics": [
+        "ai video",
+        "ugc",
+        "influencers",
+        "creative costs"
+      ]
+    },
+    {
+      "id": "2865baed9eb1e6a4",
+      "url": "https://www.indiehackers.com/post/71h2PPGYn1VnPOkj9qi6",
+      "title": "David Attias: from STOPPR to equity deals with one or two big influencers",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "In Indie Hackers' May 2026 case study by James Fleischmann, written as David's first-person account, he recalls testing Quittr, building STOPPR, and reaching $5K in two weeks from two viral influencer videos, then $14K a month by month three before stalling; managing influencers took about three quarters of his day at roughly a 20% margin. He reports about $15K a month in total income, roughly 70% from apps and the rest from his Adapty DevRel job. His build cost fell from about $1K a month (Figma screens via the Figma MCP into Cursor, Claude 3.5, Firebase) to under $200 with a GPT CLI in Cursor. His early deals paid 20% upfront for eight monthly videos with a cumulative view floor, under $1 CPM, but creators also promoted competitors, so he now offers equity to one or two big niche influencers per app, tracks videos with viral.app and boosts any that start going viral with TikTok and Meta ads. He finds creators in the For You feed and advises against UGC ambassadors.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-05-22",
+      "topics": [
+        "influencers",
+        "equity",
+        "tech stack",
+        "founder income",
+        "paid ads"
+      ]
+    },
+    {
+      "id": "94615a63315bdac0",
+      "url": "https://x.com/david_attisaas/status/2020876062180204993",
+      "title": "David Attias: finding mid-size influencers and paying for guaranteed views",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David details the influencer method he used on STOPPR, which he calls a lazy Quittr copycat converting about 1.5% from views to paid. He searches niche keywords directly in TikTok and Instagram, targets 50K to 300K follower creators, averages their last 10 videos with Countik or TopYappers and skips anyone under about 50K views, and avoids agencies and creator marketplaces as overpriced; student UGC platforms are a numbers game to him. The deal: four videos over a month cross-posted to TikTok and Reels, ideally plus stories, a cumulative view guarantee such as 800K views for $800 (about $1 CPM, never framed as CPM), 20% upfront, the rest once views are reached, extra posts until they are, no competing apps and a contract. Self-reported: about 600 outreaches to sign two creators, who delivered roughly 1.1M and 900K views, 500 to 700 daily downloads after launch and about $5K in month one. Weekly posting leaves time to fix onboarding bugs between videos.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-09",
+      "topics": [
+        "influencers",
+        "creator vetting",
+        "deal structure",
+        "cpm"
+      ]
+    },
+    {
+      "id": "584edf50ac661df9",
+      "url": "https://x.com/david_attisaas/status/2021228451835846766",
+      "title": "David Attias: brief app flashes inside influencers' everyday videos",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David describes training mid-tier influencers (100K to 300K followers, around 75K average views, 3 to 5% engagement) to show the app for only 2 to 5 seconds inside normal lifestyle videos, with the app name and logo clearly visible and no spoken pitch or hard call to action. He starts with a video call, frames it as sharing a genuine journey, gives lifetime access, sends prompts tailored to each creator instead of scripts and reviews a test video together. His deal: $700 to $1,000, 20% upfront and the rest after 4 to 6 weeks to match Apple payouts, for 800K cumulative views across eight cross-posted videos. His cold outreach lands 3 to 5 creators per 100, so he suggests a virtual assistant. He claims, without data shown, a 40% rise in branded searches on Quittr-style apps and about 5K app searches after one 200K-view STOPPR video, and says he boosts videos with Spark Ads once organic views slow. The article does not address sponsorship disclosure.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-10",
+      "topics": [
+        "influencers",
+        "creative format",
+        "organic content",
+        "spark ads"
+      ]
+    },
+    {
+      "id": "bc0dee43d9b172f5",
+      "url": "https://x.com/david_attisaas/status/2021600589616992292",
+      "title": "David Attias: why an ambassador army lost him money",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this short X article, David says Cluely-style networks of many posting accounts only work at real scale, dozens of accounts at roughly $300 to $600 per poster per month for two or three daily posts, so he advises against them unless the company is already very profitable. He tried it with STOPPR and lost money, partly blaming his own skill. He argues one strong influencer reaching 100K views is easier than 30 students combining for the same total, and that the fastest organic growth comes from giving a great influencer equity or hiring them. His ideal creator invents video concepts, has taste and clean audio and image, asks about the impressions, downloads and revenue their videos drive, proactively fixes or replaces an underperforming post, does not charge extra for small favors like story shares, and is not a scripted UGC actor. He estimates such creators are about one in a thousand and says finding one means hiring, learning from misses and iterating.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-11",
+      "topics": [
+        "ugc",
+        "ambassadors",
+        "influencers",
+        "failure lessons"
+      ]
+    },
+    {
+      "id": "2d5e6c2afdaaa4bb",
+      "url": "https://x.com/david_attisaas/status/2043933398129934562",
+      "title": "David Attias: onboarding length matters less than relevance",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David argues that onboarding length is rarely the real problem; irrelevance is. A screen earns its place only if it makes the next session more useful or more felt, while data you never use is friction. His examples, as he reports them: Noom grew from 26 to more than 80 onboarding screens because the answers build a personal plan; a VPN app he audited lost 40% of users by screen 4 when its only jobs were permissions and connecting; Angry Birds taught through a playable level; Headspace asks three questions and starts a session within a minute; in finance a thorough setup can signal rigor, and users of a 3-screen budgeting app told him it felt unserious; Bumble's photo-upload drop-off is better fixed by lowering the emotional stakes than by cutting the step. His exercise: open drop-off by screen, find the steepest fall, and ask whether users who pass it have a better first session. If yes, reframe the screen; if no, cut it.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-14",
+      "topics": [
+        "onboarding",
+        "retention",
+        "drop-off",
+        "app categories"
+      ]
+    },
+    {
+      "id": "ff55b43eb3828d1e",
+      "url": "https://x.com/david_attisaas/status/2044364638305800409",
+      "title": "David Attias: an early soft paywall for high-intent users",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David argues that a single linear onboarding wrongly assumes every user needs the same amount of convincing. Some arrive already decided after ads, reviews or a friend's advice, so he recommends a skippable soft paywall early, around screens 3 to 5, with a separate path that sends converters straight into the product instead of making them finish onboarding; everyone else continues to the hard paywall at the end. He says acquisition channel predicts intent, so paid-ad users might see the early offer while users from TikTok slideshows or broad video ads get the longer flow. He claims, from tests he has seen in fitness, productivity and language apps, that 8 to 15% convert at the early offer, 85% or more skip it, and early converters retain noticeably better at 30 days; he describes Noom, Duolingo and Hinge as using related patterns. For STOPPR he placed the soft paywall midway through a 30-step onboarding. These are his unpublished observations, not audited data.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-15",
+      "topics": [
+        "paywalls",
+        "onboarding",
+        "user intent",
+        "acquisition channels"
+      ]
+    },
+    {
+      "id": "4ea6beffe3c6ea1b",
+      "url": "https://x.com/david_attisaas/status/2044707599208067266",
+      "title": "David Attias: a hard paywall with refunds before free trials at an early stage",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David argues that free trials starve early-stage apps of feedback. He describes a founder with 2,200 trial starts over four months but only 10 to 15 useful emails, all from users who had paid and then cancelled, while the rest churned silently. Paying users have made a decision and explain what breaks; trial users judge a first impression and leave. While the product is still rough, he recommends a hard paywall paired with a visible 7-day refund guarantee, arguing refund requests carry reasons and that few people claim them, and he cites Basecamp's paid-only 2004 launch. He treats hesitation to charge as a sign the product may need one more thing before launch. Exceptions: Duolingo-scale free models, and apps past product-market fit where a trial becomes a scaling tool. He admits there is no controlled study behind the feedback-rate claim; the founder story and figures are his account.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-16",
+      "topics": [
+        "pricing",
+        "free trial",
+        "paywalls",
+        "user feedback"
+      ]
+    },
+    {
+      "id": "fcb3ecaed5f03d9a",
+      "url": "https://x.com/david_attisaas/status/2104591017047441825",
+      "title": "David Attias: AI makes creation easy, not attention",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David argues that AI demos (video, ads, websites, whole apps) are genuinely impressive but create an illusion that making the thing was the hard part. He could produce a convincing commercial in hours, yet still faces the same question of how to get anyone to watch it; he expects most people who buy these tools to post a few videos, see views in the tens, and quit. He notes that a shot-for-shot remake of a viral video can get 800 views while the original got 3 million, because the original may have been pushed by paid influencers, Spark Ads, clippers or even fake app-name comments. He calls many AI creators shovel sellers: the tools work, but content supply is exploding while attention is fixed, so good-looking output loses value, and the same is true of easily built apps. What still matters, in his view, is knowing what people want, positioning, storytelling, distribution and why someone stops scrolling.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-09-28",
+      "topics": [
+        "distribution",
+        "ai content",
+        "marketing",
+        "virality"
+      ]
+    },
+    {
+      "id": "cf1b35bcfe377669",
+      "url": "https://x.com/david_attisaas/status/2115127750973640856",
+      "title": "David Attias: what one sec's paywall gets right",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this X article, David reviews a screen recording of the one sec paywall, comparing it with Adapty's State of Paywalls 2026 report through a Claude skill (David works at Adapty). He praises try buttons that open interactive feature demos from inside the paywall, a trial button and annual price that stay visible while scrolling, the trial and yearly charge shown beside a button naming the free week, two plan cards with a view-all link, a free versus pro comparison, social proof, and a founder note explaining why the indie app charges instead of selling data. His suggested tests are an explicit cancellation line and a fuller trial timeline. He cites the report's medians of 18.9% trial-to-paid for 1 to 3 day annual trials versus 21.3% for 4 to 7 days, and 12 to 36% higher revenue per user in winning trial-explainer tests, while stressing these describe the report's sample and cannot predict one sec's results. one sec's $150K MRR is treated as a past reported milestone.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-27",
+      "topics": [
+        "paywalls",
+        "free trial",
+        "interactive demo",
+        "benchmarks"
+      ]
     }
   ],
   "david-park": [
@@ -12788,6 +14835,176 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "coordination"
       ],
       "summary": "In indexed excerpts of Elite Daily’s original interviews, Jake says planning accounted for most of the work behind a Baywatch dance shoot. A tropical storm and unexpectedly high tide complicated filming; coordinating more than a hundred participants was a separate challenge. The article names the sorority marketing lead, choreographer and dance captain rather than presenting the output as a spontaneous viral accident. This supports planning attendance, roles and weather contingencies. Only accessible indexed interview excerpts were reviewed; the complete page and video were unavailable, and no outcome metrics are inferred."
+    },
+    {
+      "id": "4f5f4179f882aba8",
+      "url": "https://www.youtube.com/watch?v=-ZJnYDFRT4I",
+      "title": "Jake Motyl: what a sorority activation package delivers",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Ecomm Cowboy's October 2026 livestream interview, Jake traces CampusLaunch to a side hustle: a jewelry brand paid him $1,000 to find ten creators, his TikTok and Instagram DMs failed, and one text in a sorority group chat brought about 50 replies. He quit finance with essentially one client and moved from one-off micro-influencer contracting to full activations so he could target bigger brands and charge more. The main package is a two-hour event: a choreographed hero video for the chapter's account, a guaranteed 25 TikToks from members (favoring those with large followings), an average of 44 TikToks and 100 to 150 Instagram stories, talking-head videos the brand can run as ads, and his team's street interviews. He prefers six to ten strong activations per brand over seeding 50 chapters with no quality control. View totals are his estimates. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-27",
+      "topics": [
+        "sorority",
+        "campus launch",
+        "ugc",
+        "events",
+        "deliverables"
+      ]
+    },
+    {
+      "id": "a612fa0bcb4ccf37",
+      "url": "https://www.youtube.com/watch?v=VQ9A0-kpqmE",
+      "title": "Jake Motyl: the Baywatch campaign and the shock-and-flood content model",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In AvA LIVE's October 2026 livestream, recorded mid-campaign for Fox's Baywatch, Jake says his college street-interview videos for brands all flopped until one with a sorority member went viral (he cites 13 million TikTok views here; other accounts differ). After a post about RushTok sponsorships drew brand inquiries he left investment banking with no clients or case studies. A Nike activation he says passed 30 million views brought inbound leads, including Fox; planning took two months, then a four-day run of campus events. Before pitching he asks whether the client wants virality, awareness or action. His model pairs an event members enjoy, so they post freely, with an on-site production team: a choreographed hero video as the shock, then a flood of member posts (average 44, guaranteed minimum), interviews and tours. He claims 500 cold messages a day. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-14",
+      "topics": [
+        "sorority",
+        "campus launch",
+        "virality",
+        "events",
+        "client goals"
+      ]
+    },
+    {
+      "id": "de54c8410950f87a",
+      "url": "https://x.com/jakewilliammo/status/2115428941012127762",
+      "title": "Jake Motyl: a three-step cold outreach routine",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an October 2026 X post, Jake explains how he says he signed Nike, BodyArmor and Fox within a year of quitting a finance job with no clients. Step one is 100+ cold messages a day through LinkedIn Sales Navigator, which he values at about $200 a month because it shows the people with buying power. Step two: answer any reply immediately with a personalized Loom video; lacking case studies and finding decks generic, he spent over an hour on each high-energy video. Step three: do the outreach yourself instead of automating it early, because repetition teaches exactly which message to send to which role. The client list and timeline are his own claims, and outreach volumes differ between his accounts (he cites 500 a day on AvA LIVE).",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-10-28",
+      "topics": [
+        "cold outreach",
+        "sales",
+        "b2b",
+        "loom",
+        "founder-led sales"
+      ]
+    },
+    {
+      "id": "40209215712e8ea3",
+      "url": "https://x.com/jakewilliammo/status/2007514708790653371",
+      "title": "Jake Motyl: closing a first major client while still employed",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a January 2026 X post, Jake says his business began as a UGC side hustle for one client, then his first three X posts about the offer drew 1.4 million impressions and FabFitFun booked a sales call. Working long finance hours, he scheduled it at lunch and biked to his gym to take it unseen. He pitched a specific top sorority, a clear plan and video concepts; the brand did not sign on the spot. He says he quit a few days later and FabFitFun later signed. A later reply of his ties his resignation to a BodyArmor call instead, so the sequence should not be treated as settled. Useful as an example of X posts producing inbound leads and of a concrete first pitch; no campaign results are given.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-03",
+      "topics": [
+        "first customers",
+        "sales",
+        "x",
+        "side hustle",
+        "pitching"
+      ]
+    },
+    {
+      "id": "cbff61a6396d27db",
+      "url": "https://x.com/jakewilliammo/status/2016641695673163974",
+      "title": "Jake Motyl: why he stopped appearing in his own TikTok ads",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a January 2026 X post, Jake recounts that his first TikTok ad, featuring himself, flopped, and his street interviews flopped too, until one with a sorority member passed 3 million views overnight. He then interviewed every sorority member he could, became known on campus for it, and now says he manages hundreds of sorority creators who beat him on every metric. His advice to brands is to hire young women who live on the app rather than older male presenters, and he says he will not appear on camera again. The view count differs from his AvA LIVE telling of the same video (13 million), and the claim that his creators outperform others is an untested assertion.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-28",
+      "topics": [
+        "ugc",
+        "creators",
+        "tiktok ads",
+        "street interviews",
+        "failures"
+      ]
+    },
+    {
+      "id": "b53f3b5694a8f4c2",
+      "url": "https://x.com/jakewilliammo/status/2014122421465301048",
+      "title": "Jake Motyl: coordinated 24-hour TikTok launches for consumer brands",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a January 2026 X post, Jake argues consumer brands deserve the kind of coordinated launch software companies get on X, instead of billboards. His agency's version: hundreds of influencers post about one product within a single 24-hour window, deliberately testing many content styles and ideas at once. When one style starts going viral, everyone replicates it, so the product appears across For You feeds within a day. For an app maker this describes a launch-day content flood followed by fast imitation of the winning format. The post is promotional and gives no campaign data, costs or conversion results, so treat the reach claim as his pitch.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-21",
+      "topics": [
+        "launch",
+        "tiktok",
+        "influencers",
+        "content testing",
+        "virality"
+      ]
+    },
+    {
+      "id": "1e1f95f615ebf090",
+      "url": "https://x.com/jakewilliammo/status/2011192978182672646",
+      "title": "Jake Motyl: an event beats one big influencer post",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a January 2026 X post, Jake critiques an Uber Eats sorority tie-in. In his view it was really a single influencer deal with a member who has millions of followers, which he guesses cost $20K+ for one post, and the content was only a photo of members holding branded bags. He would have spent it on a two-hour activation around the brand: a choreographed rush dance with an Uber Eats banner, every member holding the bags, and 20+ pieces of content. His broader claim is that brands need neither big influencers nor custom merchandise, but a loud event that gets the whole campus interested. The cost figure is his guess, not a reported number.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-13",
+      "topics": [
+        "sorority",
+        "influencers",
+        "events",
+        "campus launch",
+        "content volume"
+      ]
+    },
+    {
+      "id": "8a393953e03748fb",
+      "url": "https://x.com/jakewilliammo/status/2019946669685510625",
+      "title": "Jake Motyl: a public pitch backed by a view guarantee",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a February 2026 X post, Jake publicly pitches McDonald's, pointing to a widely shared sorority rush video he says drew 43 million views and asking why the banner and props in it were not the brand's. He states that rush content has over 6 billion TikTok views, that his company has direct access to leadership at 40 top sororities plus hundreds of micro-influencers, and that no fast-food chain had run this playbook. He adds a guarantee: if the campaign got fewer than 15 million views, he would wire $10K. It shows his tactic of public shot-taking with a risk-reversal offer; the post reports no response or outcome, and the access and view figures are his own claims.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-07",
+      "topics": [
+        "pitching",
+        "guarantees",
+        "sorority",
+        "risk reversal",
+        "x"
+      ]
+    },
+    {
+      "id": "c85effb6755042f2",
+      "url": "https://x.com/jakewilliammo/status/2006208686998401392",
+      "title": "Jake Motyl: overshoot and edit hard when directing UGC creators",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a December 2025 X post, Jake argues that editing matters more than filming in UGC. Managing many creators, he finds they rarely deliver lines exactly as directed even with detailed instructions, so he asks them to film about five minutes straight, trying three different hooks, reactions and calls to action, then cuts roughly 40 usable seconds himself in CapCut. He says five minutes of raw footage yields far more usable material than two, and that he had not hired an editor because he sees editing as the most important part of UGC. A practical brief for app makers working with creators; it reflects his working practice, not a measured comparison.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-12-31",
+      "topics": [
+        "ugc",
+        "creators",
+        "editing",
+        "hooks",
+        "creative briefs"
+      ]
+    },
+    {
+      "id": "bea5b1eab164d620",
+      "url": "https://x.com/jakewilliammo/status/2007153756253630958",
+      "title": "Jake Motyl: why product seeding to sororities is a lottery ticket",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a January 2026 X post explaining why he started his agency, Jake says most sorority videos promoting products flop, even though hundreds of popular members posting about one product has real viral potential. The usual brand approach, sending free clothes and hoping the chapter makes one hit-or-miss video, is in his view a lottery ticket. His alternative is high touch: he flies to the chapter, orchestrates the moments on site, and has a team of vetted member influencers post dozens of videos around the brand, aiming for loud, authentic content rather than a stock montage set to music. A useful contrast for anyone weighing cheap product seeding against a coordinated event; no outcome data is given.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-02",
+      "topics": [
+        "product seeding",
+        "sorority",
+        "events",
+        "ugc",
+        "agency model"
+      ]
     }
   ],
   "oliver-brocato": [
@@ -13020,18 +15237,20 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "content-interview",
-      "title": "Shamus on LinkedIn acquisition (publisher episode notes)",
+      "title": "Shamus Madan: inbound over outbound, a sponsored-dinner post and a 30-day LinkedIn plan",
       "url": "https://www.buzzsprout.com/1966570/episodes/19528560-the-new-york-post-called-him-a-gen-z-digital-mogul-shamus-madan?t=0",
       "type": "article",
-      "evidence": "curated",
-      "checkedAt": "2026-10-30",
+      "evidence": "verified",
+      "checkedAt": "2026-11-01",
       "topics": [
-        "LinkedIn",
-        "copywriting",
+        "linkedin",
         "client acquisition",
-        "AI"
+        "inbound",
+        "hooks",
+        "agency"
       ],
-      "summary": "The publisher’s episode notes cover inbound acquisition, founder networks, content formats and how AI changes writing work. The timestamps distinguish LinkedIn client acquisition from general entrepreneurship. Only the notes were reviewed, not the entire recording; they do not establish a daily-posting rule as optimal or support verbatim interview quotations."
+      "summary": "In The Alchemist's Library interview (July 2026), Shamus says cold LinkedIn DMs to founders were slow to scale. Growth came from referrals after one client's posts took off, then from sponsoring a New York founder dinner on the condition that the host also posted about him, a post he credits with hundreds of thousands of dollars in closed business (self-reported). He argues inbound beats outbound because buyers arrive already needing the service. His viral test: extreme emotion, a hint of value and strong curiosity in the opening seconds. For a small LinkedIn account he suggests connecting with a few hundred target buyers, commenting often, posting daily for a month, prompting saves, and reusing three to five peers' proven hooks with minimal changes. He says LinkedIn reaches fewer people than TikTok but more qualified buyers, that agencies suit young founders because cash comes upfront, and that chasing trendy offers is a mistake. Automatic captions were reviewed around these sections.",
+      "publishedAt": "2026-07-22"
     },
     {
       "id": "personal-ipo-workshop",
@@ -13119,6 +15338,92 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "conflicting evidence"
       ],
       "summary": "Alder reports seeing Shamus’s work and summarizes emotion, value and credibility as the writing framework. His 24K-versus-2.1M-view comparison attributes more sales calls to the more viral example. Shamus’s Personal IPO interview instead describes a roughly two-million-view flight post producing one unclosed call, while a narrower Boston post produced meetings. It is not established that Alder is discussing identical posts or measurement windows. Preserve the discrepancy rather than merging the examples into one success story. Use the demonstrated hook framework while treating the outcome comparison as unresolved, secondhand case evidence."
+    },
+    {
+      "id": "fc198b451df0aab4",
+      "url": "https://www.youtube.com/watch?v=pOkByJGeR4A",
+      "title": "Shamus Madan: failed PR agency, LinkedIn pivot and why viral posts miss pipeline",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In the Funds and Founders interview (published January 2026), Shamus says his first agency sold PR placements, which he was bad at: clients left every couple of months and his account fell to $13.90. He asked one client to let him write LinkedIn posts, reports about $80K of pipeline in two weeks, and pivoted. He argues virality and pipeline differ: some very viral client posts produced no pipeline, while one with about 80 engagements produced six figures. His mix is roughly 20 to 40% founder story and about 60% advice, frameworks and customer stories for the buyer. Topical posts only work with a genuinely different take, and posting time matters far less than quality. He blames churn on mismatched expectations and slow communication, claims a client response time under four minutes, and says overgrowing in late summer 2025 taught him to hire ahead of demand. Figures are self-reported. Automatic captions were reviewed around these sections.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-08",
+      "topics": [
+        "linkedin",
+        "pipeline",
+        "pivot",
+        "churn",
+        "content strategy",
+        "hiring"
+      ]
+    },
+    {
+      "id": "f44862437bcb4aa3",
+      "url": "https://www.youtube.com/watch?v=gBm-yTbml6E",
+      "title": "Shamus Madan: pipeline versus virality, three-part hooks and agency pricing",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In his Millionaire University interview (December 2025), Shamus separates two LinkedIn goals: broad viral posts for brand and recruiting, and narrow ICP-targeted posts that reach fewer people but bring inbound from buyers. His hook test packs three things into the first lines: a strong emotion, a hint of value for the reader, and proof the author is credible. He says weak results usually mean people did not like the post, not the algorithm; his team keeps a master document of top posts per industry, updated weekly, to react to format shifts. Images help only when they add context, and the main CTA is comment-for-a-lead-magnet. Self-reported business details: about 80% of clients come through LinkedIn plus referrals, contracts are month to month, pricing runs about $7K to $10K a month, each writer handles about six accounts, and Claude drafts roughly 70% before human editing. Automatic captions were reviewed around these sections.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-12-22",
+      "topics": [
+        "linkedin",
+        "hooks",
+        "pipeline",
+        "pricing",
+        "ai writing",
+        "hiring"
+      ]
+    },
+    {
+      "id": "32e49be1e84cf835",
+      "url": "https://www.youtube.com/watch?v=29NdDBLbLf0",
+      "title": "Shamus Madan: closing the first client on a call and bootstrapping before raising",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In the GenZ VC podcast (January 2026), Shamus recounts closing his first PR client at $2,500 a month on a 30-minute call, editing the contract and setting up a Stripe link while still on the call, then seeing revenue swing between roughly $5K and $7K a month in late 2024 on mostly one-off work. He argues most early founders should not raise venture capital: investors add accountability and pace pressure, and he believes his agency would have overspent and died if funded. His alternative is to risk $5K to $10K of your own money, sell to customers before the product is polished, build a basic version that solves the problem, and raise later with customer data. The host, a pre-seed investor, disagreed that pre-seed is dying. He self-reports passing $1M ARR in October 2025 and about $1.5M in November with a team of four. Automatic captions were reviewed around these sections.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-16",
+      "topics": [
+        "bootstrapping",
+        "fundraising",
+        "sales",
+        "first customers",
+        "revenue"
+      ]
+    },
+    {
+      "id": "3cd0578a2413c5a6",
+      "url": "https://www.youtube.com/watch?v=bDk5ngkOnbo",
+      "title": "Shamus Madan: cold emails that lead with credibility and growth after leaving school",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In the Unplannable interview (October 2025), Shamus says his first podcast at 15, summarizing business news, drew almost no listeners until he switched to interviewing founders he reached by cold email; Mark Cuban declined at first and appeared later. He says the agency was stuck around $15K to $20K a month while he was still in school and grew three to four times in about three months after he left (self-reported). His cold email advice: write from the recipient's benefit rather than about yourself, and keep it short, simple and spaced, a format he credits to a sales mentor. Open with two or three credibility facts, such as a client's pipeline result, then say how you can help. He finds addresses through Google and tools such as RocketReach or Apollo. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-10-28",
+      "topics": [
+        "cold email",
+        "outreach",
+        "podcast",
+        "growth",
+        "founder story"
+      ]
+    },
+    {
+      "id": "4adf5eb97cdcf1cf",
+      "url": "https://x.com/shamusmadan/status/1976388123790831947",
+      "title": "Shamus Madan: hiring for responsiveness as a sales advantage",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an October 2025 X post, Shamus profiles a new hire fresh out of college who, he says, sent a customized resume, researched the company before interviewing and pitched that she would outwork anyone. He describes asking her to fly to New York on 48 hours' notice and her taking a client call from the gym, after which the prospect cited the team's hustle as a reason to sign; he credits that week with adding $100K in ARR. He reports Dealroom Media had just crossed $1M ARR and was adding over $200K ARR a month. The post frames hiring for responsiveness and ownership as a sales advantage in a service business. Claims are self-reported and promotional, and the client is unnamed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-10-09",
+      "topics": [
+        "hiring",
+        "sales",
+        "service business",
+        "arr"
+      ]
     }
   ],
   "david-im": [

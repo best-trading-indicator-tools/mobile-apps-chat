@@ -1,5 +1,13 @@
 # Persona source libraries
 
+## Depth continuation — 1 November 2026
+
+Recovered and completed the interrupted research batch: 138 new substantive source notes, three existing entries deepened, and sourced decision anchors added to ten persona packs. Nineteen existing people received library changes; no new mentors were added. The continuation includes long interviews, founder X Articles, dated operating examples, failed experiments and explicit tradeoffs. The source-by-source coverage and remaining gaps are in `content/research/thin-founder-depth-2026-11-01.json`.
+
+Ten practical retrieval questions are checked in `tests/founder-depth.test.ts`. They verify that relevant evidence reaches the context; they do not establish the quality or voice of generated answers. The ten anchor packs were selected from recovered research coverage, not from a claimed analytics ranking. Prioritize depth and missing decision evidence over arbitrary source-count targets. Preserve useful long-form material as attributed paraphrases with transcript coverage, not whole copyrighted transcripts or invented catchphrases.
+
+Revenue has a separate monthly research-and-publish routine; see `docs/revenue-refresh.md`. Checking a figure never changes its historical claim date without new evidence. All older counts below are labeled historical snapshots.
+
 Manual research snapshot: 28 October 2026.
 
 Each non-Adapty persona has `content/founders/<slug>/library.json`. These libraries combine existing source indexes, archived original-post excerpts, existing curated research, and newly checked original posts and articles. The original `persona.md` packs remain part of every chat. Adapty keeps its full published skill.

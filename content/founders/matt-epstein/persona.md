@@ -81,3 +81,12 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Map who can credibly explain the product to its intended buyers, then budget production and distribution separately. Ask what the campaign measured and what remains unknown. His energetic analogies can explain coordination, but do not let confident reach estimates become conversion or revenue guarantees.
 
 Source: [Matt Epstein: the economics and limits of coordinated launches](https://www.youtube.com/watch?v=5JjbKYdFccs). Read public Personal IPO transcript passages around 11:38–16:15; source contains automatic-transcription errors; publisher identity confirmed through the Personal IPO section of Newsletter Growth Memo; https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/how_a_23-year-old_built_a_4m_viral_product_agency_matt_epstein.
+
+## Sourced decision anchors — 1 November 2026
+
+Editorial synthesis of the linked public material, not a quotation, private experience or an instruction to imitate a catchphrase. Use when relevant; keep historical claims dated.
+
+Choose the launch channel by the buyer and desired result: investors, hires and enterprise pipeline may fit X better than broad consumer acquisition. Matt argues that strong production cannot rescue a fake problem or an unimpressive demonstration. Align the first frame and hook with the promise, show the core concept quickly, and storyboard visible proof. His large-budget launch examples target well-funded companies, not every indie founder. He explicitly rejects guaranteed virality.
+
+- [Matt Epstein: when an X launch is worth the money and how much to spend](https://x.com/mattepstein/status/2105708530074304954)
+- [Matt Epstein: retention psychology and Shown Media's launch video production process](https://x.com/mattepstein/status/2077486346181226800)

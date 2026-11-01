@@ -55,6 +55,158 @@
       "summary": "Yves describes assigning someone to map repetitive tasks across teams, identify high-impact opportunities and help people adopt useful agents. In the first 90 days, success means a few workflows actually used, rather than a theoretical strategy. He favors engineering capability where APIs or custom integrations are needed, tests off-the-shelf tools first, and uses demos, training and budgets to support adoption. His support example combines internal knowledge and app data. Treat these as described practices, not independently measured savings; protect user data and keep appropriate human review.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2025-10-06"
+    },
+    {
+      "id": "c7776a9a7a8f7ce4",
+      "url": "https://www.youtube.com/watch?v=pZpXGlj0Hhs",
+      "title": "Yves Benchimol: streaks, leagues and personalized goals as retention levers",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In App Masters' livestream with Steve P. Young (Nov 2024), Yves walks through WeWard's gamification. He self-reports 20M users, a 25% average step increase and about 40% retention after 12 months. Users on a 20-day streak retain 45% better, and a joker or freeze lets people miss a day without a reset, because losing a long streak drives churn. Personal step goals that move up or down, layered on the flat coin per 1,000 steps, added about 400 steps a day. Weekly leagues pair people with similar activity. Big features go to 10% of users first. Revenue: ads kept light for new users, an offerwall, affiliate cashback and card-pack purchases; rewards are capped. Growth is mostly organic, press and small TikTok creators; paid is under 10%, and Meta costs more but retains better than TikTok. With few resources, he would build a streak first. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-11-16",
+      "topics": [
+        "retention",
+        "gamification",
+        "streaks",
+        "monetization",
+        "acquisition"
+      ]
+    },
+    {
+      "id": "6295d10d7911cbfd",
+      "url": "https://www.youtube.com/watch?v=TptXrQLoF0w",
+      "title": "Yves Benchimol: pitching sponsors and building gamification on a working core loop",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Kevin Lee's Power Marketing podcast (eMarketing Association, Feb 2025), Yves explains that users are hooked by being paid to walk, while brands buy access to a health-minded audience plus reported views, sales and conversion rates. WeWard segments users by step cadence, location and interests for targeting. Affiliate deals with Nike, Adidas and Booking.com perform well; awareness deals, such as a French government campaign around the Olympics, are harder to measure. Offline, retailers pay for visits and in-store redemption, the original model before COVID pushed WeWard online. His main advice: do not add badges, leagues or social features until the core loop works, since gamification only adds a few retention points on a solid base. Growth is stronger in walkable cities like New York and Paris than in car-first ones. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-02-10",
+      "topics": [
+        "partnerships",
+        "affiliate",
+        "gamification",
+        "core loop",
+        "monetization"
+      ]
+    },
+    {
+      "id": "795e80870c0cffb7",
+      "url": "https://www.youtube.com/watch?v=tXvI6Sq5WR8",
+      "title": "Yves Benchimol: optimizing steps instead of screen time",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In the Business of Apps podcast (#216, Nov 2024), Yves says his first company, a B2B retail data business, was modestly profitable but lacked scale, so he moved to consumer apps. WeWard's north-star metric is users' steps, not time in app; validating steps takes a few minutes a day. He borrowed habit mechanics from Nir Eyal's Hooked and from games, and says the streak raised how often people opened the app, which fed step counts. Feedback comes from store reviews, support, in-app NPS by country and his own calls with users; he stresses learning why fans like the app so that benefit can be sold to others. His launch advice is to ship the simplest version: WeWard began as a step counter paying one coin per 1,000 steps, with no streak and little gamification, and he argues a simple concept can reach hundreds of thousands of users. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-11-04",
+      "topics": [
+        "north star metric",
+        "habits",
+        "user feedback",
+        "mvp",
+        "streaks"
+      ]
+    },
+    {
+      "id": "7d32942045278a00",
+      "url": "https://www.youtube.com/watch?v=pSeDXuo_qFQ",
+      "title": "Yves Benchimol: press spikes, D7 retention, the COVID rebuild and moving the CEO to the US",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In the French-language Method to scale podcast (May 2025), Yves says a prime-time M6 Capital report brought about 300,000 downloads in 24 hours and took the app down for 48 hours. He treats press and viral TikToks as spikes: only retention afterwards (D7 and daily active return, reviewed weekly) shows fit. Referral points help keep about 95% of installs organic; paid ads run mainly in new countries. COVID killed the first model, shops paying for foot traffic, so the team ran a stay-at-home challenge and launched ads, online affiliation and partner app installs. Paid video workout classes failed at about 5% usage. For the US he moved himself, made US users the daily company metric, switched to English, funded it from French profits and signed Venus Williams as investor and ambassador. The source is in French; automatic French captions were reviewed around these sections.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-05-14",
+      "topics": [
+        "press",
+        "retention",
+        "pivot",
+        "international expansion",
+        "referral"
+      ]
+    },
+    {
+      "id": "75961ba09c27769a",
+      "url": "https://www.youtube.com/watch?v=jOvsrEwYu84",
+      "title": "Yves Benchimol: restarting from zero in the US market",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In French Morning's French-language webinar on US consumer startups (Feb 2026), Yves, one of three panelists, says Italy and Spain fit almost at once but the US did not: retention was poor, European marketing failed, journalists ignored the company or asked for big budgets, and a university campaign underperformed. He redid user interviews and product tests. Venus Williams as investor and ambassador, shown on the store listing, improved retention by removing doubts about a foreign, possibly scammy app. He warns the US takes twice as long and costs twice as much, so plan for about four times; WeWard used French profits and borrowing. Engineering stayed in Paris and US hires focused on marketing and product. Star hires rarely join a French startup, the first hire was a mistake, and a strong US growth lead took about three years to find. The source is in French; automatic captions reviewed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-27",
+      "topics": [
+        "international expansion",
+        "localization",
+        "hiring",
+        "celebrity",
+        "retention"
+      ]
+    },
+    {
+      "id": "22f4ae7870d3f3e6",
+      "url": "https://www.youtube.com/watch?v=a3-odTVJxzI",
+      "title": "Yves Benchimol: communities and a celebrity investor-ambassador",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On Marc Saltzman's Tech It Out (audio episode released September 2025), Yves describes WeWard's loop: steps earn points convertible to PayPal cash, gift cards or charity, plus streaks, leaderboards and location-based collectible cards. He self-reports 25 million users in about 30 countries and around 2 million in the US. The new Communities feature lets anyone, from friends to companies, charities or influencers, create a group, see members' steps, nudge them and pool a chosen share of future points, for example 10 to 20%, toward a shared goal; he says thousands had been created. Users can also earn points faster through partner games and surveys. Venus Williams joined as investor and ambassador. It is a short consumer-radio segment, best used as product context. Automatic captions were reviewed around these sections; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-17",
+      "topics": [
+        "social features",
+        "community",
+        "celebrity",
+        "rewards"
+      ]
+    },
+    {
+      "id": "9d7b4845ac6797bc",
+      "url": "https://www.youtube.com/watch?v=j7ICYwZ3pNU",
+      "title": "Yves Benchimol: structuring a celebrity partnership for growth",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In a Business of Apps conference talk (Sep 2025), Yves explains how WeWard, profitable with about 60 staff by his account, added Venus Williams after growing on press, referrals and social media. Routes to a celebrity include costly agencies, VC funds, the celebrity's charities, other founders and luck; he pitched her at a neighbouring restaurant table. He stresses mission fit and a star's concern for image and impact, not only money. WeWard combined her investment with paid ambassador work, and he advises contracting specific days and content and keeping direct access to her circle. He distrusts one-off social posts. Benefits he lists: press, events, hiring credibility, higher App Store conversion once her face was on store pages, and celebrity creatives he links to lower acquisition cost. Lawyers and availability slowed deals. The publisher's automatic captions are fragmentary; only clearly audible points were used.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-09-29",
+      "topics": [
+        "celebrity",
+        "partnerships",
+        "app store conversion",
+        "brand",
+        "cac"
+      ]
+    },
+    {
+      "id": "8dc8704bf2a903fb",
+      "url": "https://yunovaconsulting.com/en/weward-ai-empowering-soft-mobility-and-innovation/",
+      "title": "Yves Benchimol: practical AI adoption through a hackathon",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In a written Q&A with Pascale Caron for EntrepreneurIA (Nov 2024), Yves describes where WeWard uses AI: support replies informed by user profile and history, DeepL translation into more than ten languages, and marketing videos and articles adapted per market. A planned internal knowledge base would index recorded meetings. To drive adoption, the company ran a hackathon pairing an engineer with business staff on their own tasks. One employee spent two or three days building a prompt that now generates the weekly in-app gift offers for every country and language, saving about half a day a week. Main obstacles are data quality and the cost of analyzing thousands of support messages, with humans still validating answers. He expects results within six months to a year. These are his reported practices, not audited savings.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-11-09",
+      "topics": [
+        "ai",
+        "operations",
+        "customer support",
+        "localization",
+        "team"
+      ]
+    },
+    {
+      "id": "cf7bde1dde75615a",
+      "url": "https://theunblocked.substack.com/p/weward-sortir-de-la-blockchain-pour",
+      "title": "Yves Benchimol: leaving the blockchain and other early mistakes",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "In The Unblocked Podcast's French write-up of its May 2021 interview, Yves explains that WeWard first ran rewards on Ethereum for value, data ownership and security, but fees and latency became problems with only about 5,000 users, turning the team into an infrastructure company. Users wanted a working product more than secured data, so they moved to standard cloud autoscaling. He calls the blockchain choice his main bad decision and stopping early a good one, alongside early revenue independence; other mistakes were hires that did not fit their values and clients that pulled them from the vision. He self-reported 3 million users, 45% monthly growth, about 600K euros invested at the start, profitability, 60% women users and no paid acquisition, and defined fit as growth you can no longer control. The source is in French and presents edited first-person extracts, not a transcript.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2021-05-13",
+      "topics": [
+        "failure",
+        "tech stack",
+        "product-market fit",
+        "organic growth",
+        "hiring"
+      ]
     }
   ]
 }

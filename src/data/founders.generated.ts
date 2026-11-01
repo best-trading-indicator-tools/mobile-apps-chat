@@ -6758,6 +6758,23 @@ export const FOUNDERS: Founder[] = [
           "creator",
           "product"
         ]
+      },
+      {
+        "id": "62fd4915e8ee109c",
+        "title": "Ernesto Lopez: connecting five acquisition channels into a learning loop",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2038622376640864287",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-03-30",
+        "topics": [
+          "ugc",
+          "influencer",
+          "ads",
+          "distribution",
+          "onboarding",
+          "creator"
+        ]
       }
     ]
   },
@@ -6864,13 +6881,19 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "134a0fc2465fba2c",
-        "title": "Starter Story — How I Work: $140K/Month App Developer",
+        "title": "Jay Raavi: a solo founder's workday and staying close to his own users",
         "url": "https://www.youtube.com/watch?v=0sO2OSN3jZw",
         "type": "youtube",
-        "evidence": "reference",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
         "publishedAt": "2026-09-16",
-        "topics": []
+        "topics": [
+          "solo-founder",
+          "user-research",
+          "productivity",
+          "founder-story",
+          "product"
+        ]
       },
       {
         "id": "9f64a1bc684e0d70",
@@ -6902,6 +6925,179 @@ export const FOUNDERS: Founder[] = [
         "topics": [
           "creator",
           "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "b7d4a237933b0aa3",
+        "title": "Jay Raavi: validating NomadTable with conversations and fake-door Meta ads before coding",
+        "url": "https://podscan.fm/podcasts/may-i-have-your-retention-please/episodes/nomadtable-the-solo-travel-meetup-app-that-scaled-to-75k-maus-and-18k-mrr-in-6-months",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-08-15",
+        "topics": [
+          "validation",
+          "paid ads",
+          "launch",
+          "mvp",
+          "organic content",
+          "retention",
+          "ads",
+          "product",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "a7ee41887ba82053",
+        "title": "Jay Raavi: why NomadTable is built around plans, not profiles",
+        "url": "https://nomadtable.app/blog/why-i-built-nomadtable",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-04-14",
+        "topics": [
+          "product decisions",
+          "positioning",
+          "safety",
+          "freemium",
+          "origin story",
+          "product"
+        ]
+      },
+      {
+        "id": "1f5aeda9daf5f67b",
+        "title": "Jay Raavi: buying chat infrastructure and scaling moderation as a solo founder",
+        "url": "https://getstream.io/blog/nomadtable/",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-08",
+        "topics": [
+          "build vs buy",
+          "moderation",
+          "chat",
+          "solo operations",
+          "trust and safety",
+          "mvp",
+          "ai"
+        ]
+      },
+      {
+        "id": "366c829566014b14",
+        "title": "Jay Raavi: NomadTable's public launch diary, first three weeks",
+        "url": "https://x.com/jayvraavi/status/1910409893846388746",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-04-10",
+        "topics": [
+          "launch",
+          "retention",
+          "metrics",
+          "costs",
+          "creators"
+        ]
+      },
+      {
+        "id": "15d88c85ab4eeaf6",
+        "title": "Jay Raavi: early users from Hostelworld's city chats",
+        "url": "https://x.com/jayvraavi/status/2092942253165527433",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-27",
+        "topics": [
+          "first users",
+          "acquisition",
+          "growth hacks",
+          "travel"
+        ]
+      },
+      {
+        "id": "8167a236c2ed1332",
+        "title": "Jay Raavi: four common mistakes founders make with UGC",
+        "url": "https://x.com/jayvraavi/status/2080451943344849036",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-07-24",
+        "topics": [
+          "ugc",
+          "creators",
+          "content formats",
+          "creative testing",
+          "hiring"
+        ]
+      },
+      {
+        "id": "e78829a889856013",
+        "title": "Jay Raavi: scammy subscription apps fail on renewals",
+        "url": "https://x.com/jayvraavi/status/2104231262114529401",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-27",
+        "topics": [
+          "retention",
+          "subscriptions",
+          "renewals",
+          "ethics",
+          "exit",
+          "revenue",
+          "ads",
+          "ugc",
+          "acquisition",
+          "creator"
+        ]
+      },
+      {
+        "id": "443490fff7d1b6f4",
+        "title": "Jay Raavi: the hidden costs of running a meetup app",
+        "url": "https://x.com/jayvraavi/status/1944873455129620732",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-07-14",
+        "topics": [
+          "social apps",
+          "monetization",
+          "moderation",
+          "infrastructure costs",
+          "product"
+        ]
+      },
+      {
+        "id": "aea748e309ab5efb",
+        "title": "Jay Raavi: a low-ARPU social app needs far more users than a hard paywall",
+        "url": "https://x.com/jayvraavi/status/2040255255321960533",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-04-04",
+        "topics": [
+          "monetization",
+          "arpu",
+          "hard paywall",
+          "organic content",
+          "revenue",
+          "paywall"
+        ]
+      },
+      {
+        "id": "53489b20504b1b41",
+        "title": "Jay Raavi: 1M users in under a year, 99% organic",
+        "url": "https://x.com/jayvraavi/status/2031043561425117224",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-03-09",
+        "topics": [
+          "organic growth",
+          "short-form video",
+          "bootstrapping",
+          "milestones",
+          "launch",
           "revenue"
         ]
       }
@@ -8281,6 +8477,214 @@ export const FOUNDERS: Founder[] = [
           "pricing",
           "revenue"
         ]
+      },
+      {
+        "id": "741a8ccccb39718b",
+        "title": "Jack Friks: finding a repeatable organic video format",
+        "url": "https://www.youtube.com/watch?v=9tOmppsiO2w",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-06-11",
+        "topics": [
+          "organic content",
+          "tiktok",
+          "instagram",
+          "content formats",
+          "app downloads",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "d66ce07415838177",
+        "title": "Jack Friks: pricing, trials and a one-hour daily marketing routine",
+        "url": "https://www.youtube.com/watch?v=qeY283nBhIA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-03-25",
+        "topics": [
+          "pricing",
+          "paywall",
+          "free trial",
+          "organic content",
+          "validation",
+          "onboarding",
+          "launch",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "8203cfe072620adf",
+        "title": "Jack Friks: scaling accounts and what worked with paid influencers",
+        "url": "https://www.youtube.com/watch?v=80yteexGE80",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-04-17",
+        "topics": [
+          "influencers",
+          "ugc",
+          "instagram",
+          "aso",
+          "organic content",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "73aa564476423158",
+        "title": "Jack Friks: support first, sprints and testing an idea's framing",
+        "url": "https://www.youtube.com/watch?v=k-aEdS28AH0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-02",
+        "topics": [
+          "customer support",
+          "retention",
+          "validation",
+          "founder routine",
+          "product ideas",
+          "product"
+        ]
+      },
+      {
+        "id": "d7ec829baa8f4043",
+        "title": "Jack Friks: shipping a couples app in five days with Claude Code",
+        "url": "https://www.youtube.com/watch?v=EFwhwB_tPBI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-10-21",
+        "topics": [
+          "launch",
+          "ai coding",
+          "building in public",
+          "pricing",
+          "x",
+          "product"
+        ]
+      },
+      {
+        "id": "ad6c1229ec511919",
+        "title": "Jack Friks: a viral quote post, then dropping the hard paywall",
+        "url": "https://www.youtube.com/watch?v=eeYjrgQX83Y",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-11-14",
+        "topics": [
+          "paywall",
+          "freemium",
+          "app ratings",
+          "word of mouth",
+          "x",
+          "launch",
+          "pricing"
+        ]
+      },
+      {
+        "id": "5565b11556ccaa97",
+        "title": "Jack Friks: finding a TikTok format that converts, then reinvesting in UGC",
+        "url": "https://www.youtube.com/watch?v=bY29E6Yv-90",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-11-28",
+        "topics": [
+          "tiktok",
+          "content formats",
+          "ugc",
+          "conversion",
+          "freemium",
+          "product"
+        ]
+      },
+      {
+        "id": "60f730c14a7ed252",
+        "title": "Jack Friks: weighing a hard paywall against free access",
+        "url": "https://www.youtube.com/watch?v=MxDbo4z7jew",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2024-04-26",
+        "topics": [
+          "paywall",
+          "pricing",
+          "ai costs",
+          "free users",
+          "monetization",
+          "revenue"
+        ]
+      },
+      {
+        "id": "8d6bd2d32e48ebd0",
+        "title": "Jack Friks: the pinned one-hour-a-day app marketing guide",
+        "url": "https://x.com/jackfriks/status/1856013303169847470",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2024-11-11",
+        "topics": [
+          "organic content",
+          "account warm-up",
+          "tiktok",
+          "instagram",
+          "app downloads",
+          "ads"
+        ]
+      },
+      {
+        "id": "3d83df1a1c6eeb3a",
+        "title": "Jack Friks: pricing a new app high and testing down",
+        "url": "https://x.com/jackfriks/status/1898366765219844489",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-03-08",
+        "topics": [
+          "pricing",
+          "paywall",
+          "a/b testing",
+          "free trial",
+          "launch",
+          "revenue"
+        ]
+      },
+      {
+        "id": "162f576a4888f559",
+        "title": "Jack Friks: against exhausting onboarding and default hard paywalls",
+        "url": "https://x.com/jackfriks/status/1985692666282057827",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-11-04",
+        "topics": [
+          "onboarding",
+          "paywall",
+          "freemium",
+          "product quality",
+          "retention",
+          "product"
+        ]
+      },
+      {
+        "id": "04a1d4f2f8756c97",
+        "title": "Jack Friks: a public ledger of 23 projects and a 22% hit rate",
+        "url": "https://www.jackfriks.com/howmanytimeshaveifailedsofar",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "topics": [
+          "failures",
+          "portfolio",
+          "marketing",
+          "revenue",
+          "persistence"
+        ]
       }
     ]
   },
@@ -8700,6 +9104,22 @@ export const FOUNDERS: Founder[] = [
           "paywall",
           "revenue",
           "launch"
+        ]
+      },
+      {
+        "id": "3f823a96088584ac",
+        "title": "Adam Lyttle: keyword-led niche selection and real source material",
+        "url": "https://x.com/adamlyttleapps/status/2021778948045344917",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-02-12",
+        "topics": [
+          "aso",
+          "keyword research",
+          "niche",
+          "product",
+          "revenue"
         ]
       }
     ]
@@ -9277,6 +9697,25 @@ export const FOUNDERS: Founder[] = [
           "distribution",
           "product",
           "hiring"
+        ]
+      },
+      {
+        "id": "479f5c8064aeff7b",
+        "title": "George Lampropoulos: changing his mind about paid ads and testing creative concepts",
+        "url": "https://x.com/GeorgeLampro20/status/2099730794201616782",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-15",
+        "topics": [
+          "ads",
+          "attribution",
+          "creative",
+          "pricing",
+          "acquisition",
+          "revenue",
+          "product",
+          "retention"
         ]
       }
     ]
@@ -11542,6 +11981,203 @@ export const FOUNDERS: Founder[] = [
           "product",
           "retention"
         ]
+      },
+      {
+        "id": "d1f7bc11aca97664",
+        "title": "Mau Baron: Prayer Lock from reaction videos to TikTok Spark Ads",
+        "url": "https://www.youtube.com/watch?v=yBjcmMhXSDk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-01-18",
+        "topics": [
+          "ugc",
+          "spark ads",
+          "onboarding",
+          "paid acquisition",
+          "unit economics",
+          "pricing",
+          "ads",
+          "creator"
+        ]
+      },
+      {
+        "id": "8f7789a41ab6a5b9",
+        "title": "Mau Baron: one feature, Gen Z design and who actually uses Prayer Lock",
+        "url": "https://www.youtube.com/watch?v=TGRbiwmfDAU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-02-18",
+        "topics": [
+          "product focus",
+          "design",
+          "audience",
+          "organic content",
+          "founder story",
+          "ai",
+          "onboarding",
+          "ads"
+        ]
+      },
+      {
+        "id": "b5fe3f3fe0989c18",
+        "title": "Mau Baron: one-feature apps, viral sense and why ads beat a UGC army",
+        "url": "https://www.youtube.com/watch?v=zDxGZSVrOMA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-05-07",
+        "topics": [
+          "distribution",
+          "ugc",
+          "spark ads",
+          "product focus",
+          "ai content",
+          "creator",
+          "ads",
+          "experiment"
+        ]
+      },
+      {
+        "id": "1ba2c2a5ec034b49",
+        "title": "Mau Baron: Prayer Lock's three-act onboarding",
+        "url": "https://www.youtube.com/watch?v=Di973jC2Jio",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-04-18",
+        "topics": [
+          "onboarding",
+          "conversion",
+          "reviews",
+          "paywalls",
+          "trial"
+        ]
+      },
+      {
+        "id": "68e7fb5f360363fc",
+        "title": "Mau Baron: the complete playbook he credits for $25K a month",
+        "url": "https://x.com/maubaron/status/2027551137768083619",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-02-28",
+        "topics": [
+          "distribution",
+          "influencers",
+          "paid ads",
+          "onboarding",
+          "app ideas",
+          "launch",
+          "product",
+          "ugc",
+          "ads"
+        ]
+      },
+      {
+        "id": "c72bb1c19f3a76f1",
+        "title": "Mau Baron: the TikTok Spark Ads system after $100K in spend",
+        "url": "https://x.com/maubaron/status/2113025482392314181",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-21",
+        "topics": [
+          "spark ads",
+          "paid acquisition",
+          "creative testing",
+          "tiktok",
+          "ads"
+        ]
+      },
+      {
+        "id": "8e066f7a5322d7f8",
+        "title": "Mau Baron: screen-level analytics lifted Prayer Lock's paywall reach from 75% to 95%",
+        "url": "https://x.com/maubaron/status/2096731942263676958",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-06",
+        "topics": [
+          "analytics",
+          "onboarding",
+          "drop-off",
+          "permissions",
+          "paywall"
+        ]
+      },
+      {
+        "id": "03192c2271aed7b3",
+        "title": "Mau Baron: what he changed his mind on after a year of Prayer Lock",
+        "url": "https://x.com/maubaron/status/2090141109330559222",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-19",
+        "topics": [
+          "product quality",
+          "onboarding",
+          "user feedback",
+          "paid ads",
+          "churn",
+          "launch",
+          "product",
+          "ads",
+          "distribution"
+        ]
+      },
+      {
+        "id": "9d65ebf179fcbb83",
+        "title": "Mau Baron: switching a $1.8M-a-year app to free",
+        "url": "https://x.com/maubaron/status/2086912539594760381",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-10",
+        "topics": [
+          "pricing",
+          "freemium",
+          "monetization",
+          "mission",
+          "paywall",
+          "revenue"
+        ]
+      },
+      {
+        "id": "de17221bc9df2dbf",
+        "title": "Mau Baron: the four monetization stages of an app founder (satire)",
+        "url": "https://x.com/maubaron/status/2113809887582920894",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-24",
+        "topics": [
+          "monetization",
+          "freemium",
+          "hard paywall",
+          "free trial",
+          "paywall",
+          "retention"
+        ]
+      },
+      {
+        "id": "2d4dfc4cc7d10f26",
+        "title": "Mau Baron: test a new app with creators and $500 of ads instead of pre-validation",
+        "url": "https://x.com/maubaron/status/2084292214260138473",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-03",
+        "topics": [
+          "validation",
+          "paid ads",
+          "ugc",
+          "app portfolio",
+          "ads",
+          "product",
+          "onboarding"
+        ]
       }
     ]
   },
@@ -11801,6 +12437,23 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "product",
           "experiment"
+        ]
+      },
+      {
+        "id": "de24a11ed5d01561",
+        "title": "Ilias Ism: use automation to invest more in trust, judgment and accountability",
+        "url": "https://x.com/illyism/status/2107744872711192975",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-07",
+        "topics": [
+          "ai",
+          "positioning",
+          "moat",
+          "distribution",
+          "operations",
+          "product"
         ]
       }
     ]
@@ -12117,6 +12770,219 @@ export const FOUNDERS: Founder[] = [
           "ai",
           "product"
         ]
+      },
+      {
+        "id": "1ec734af21e926e2",
+        "title": "Josh Mohrer: Apple Search Ads, trial length and why Meta ads stopped working",
+        "url": "https://mixergy.com/interviews/the-7-million-vibe-coded-app/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-02-03",
+        "topics": [
+          "paid-ads",
+          "trials",
+          "pricing",
+          "app-store",
+          "customer-support",
+          "acquisition",
+          "ads",
+          "revenue",
+          "paywall"
+        ]
+      },
+      {
+        "id": "9fcc83f50e7f5fd3",
+        "title": "Josh Mohrer: support as a feature and why he will not hand it off",
+        "url": "https://www.youtube.com/watch?v=ooHo3I75pOA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-03-06",
+        "topics": [
+          "customer-support",
+          "solo-founder",
+          "ai-coding",
+          "user-research",
+          "hiring",
+          "ads",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "a61419c593369418",
+        "title": "Josh Mohrer: from selling minutes to subscriptions, and protecting every recording",
+        "url": "https://www.youtube.com/watch?v=GdOc935QRv4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2024-07-20",
+        "topics": [
+          "pricing",
+          "subscriptions",
+          "reliability",
+          "paid-ads",
+          "android",
+          "ads",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "97999fc7b8791a3d",
+        "title": "Josh Mohrer: Uber New York lessons and starting Wave as a no-hire experiment",
+        "url": "https://www.youtube.com/watch?v=1_86DpzTIV0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2024-03-08",
+        "topics": [
+          "solo-founder",
+          "bootstrapping",
+          "customer-support",
+          "operations",
+          "ai-coding",
+          "hiring",
+          "revenue",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "569a12cecd3589c3",
+        "title": "Josh Mohrer: supply-first growth at Uber New York and the big-world lesson",
+        "url": "https://www.youtube.com/watch?v=VvBKwmzsNMA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-03-18",
+        "topics": [
+          "marketplace-growth",
+          "operations",
+          "regulation",
+          "market-size",
+          "uber",
+          "product"
+        ]
+      },
+      {
+        "id": "1632865fd4ff2edc",
+        "title": "Josh Mohrer: payback-based ad scaling and paying for the best models",
+        "url": "https://www.youtube.com/watch?v=a6qDUVxxjt4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2024-08-10",
+        "topics": [
+          "paid-ads",
+          "attribution",
+          "trials",
+          "infrastructure",
+          "acquisition",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "6c862dc30a075af6",
+        "title": "Josh Mohrer: App Store search as bottom of funnel and daily return on ad spend",
+        "url": "https://pod.wave.co/podcast/clock-speed-with-shamus-madan/how-this-guy-bootstrapped-a-6m-arr-ai-app",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-08-11",
+        "topics": [
+          "apple-search-ads",
+          "paid-ads",
+          "app-store",
+          "copycats",
+          "acquisition",
+          "ads",
+          "brand",
+          "creator"
+        ]
+      },
+      {
+        "id": "0f7d303cd9c07937",
+        "title": "Josh Mohrer: keep the founder in the support inbox",
+        "url": "https://x.com/joshmohrer/status/1910691793730969841",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-04-11",
+        "topics": [
+          "customer-support",
+          "product-roadmap",
+          "delegation",
+          "solo-founder",
+          "product"
+        ]
+      },
+      {
+        "id": "6561b73433f8867d",
+        "title": "Josh Mohrer: AI coding makes replacing vendors cheaper than keeping them",
+        "url": "https://x.com/joshmohrer/status/1950582060311044476",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-07-30",
+        "topics": [
+          "build-vs-buy",
+          "ai-coding",
+          "vendors",
+          "shipping-speed",
+          "ai",
+          "pricing",
+          "product"
+        ]
+      },
+      {
+        "id": "4cf9563e0f855d42",
+        "title": "Josh Mohrer: Wave's 2024 numbers and the move from solo coding to hiring",
+        "url": "https://x.com/joshmohrer/status/1873935642876338246",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2024-12-31",
+        "topics": [
+          "metrics",
+          "milestones",
+          "hiring",
+          "subscriptions",
+          "revenue",
+          "ai"
+        ]
+      },
+      {
+        "id": "93e21c1b9bbb1cfe",
+        "title": "Josh Mohrer: hiring a first salesperson after inbound team demand",
+        "url": "https://x.com/joshmohrer/status/1930719117595857116",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-06-05",
+        "topics": [
+          "hiring",
+          "b2b",
+          "sales",
+          "team-plans"
+        ]
+      },
+      {
+        "id": "40bcd9c4c0ad3ad5",
+        "title": "Josh Mohrer: Apple Watch, widgets and Dynamic Island from React Native",
+        "url": "https://x.com/joshmohrer/status/2017340720554660111",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-01-30",
+        "topics": [
+          "react-native",
+          "expo",
+          "widgets",
+          "apple-watch"
+        ]
       }
     ]
   },
@@ -12231,6 +13097,80 @@ export const FOUNDERS: Founder[] = [
           "activation",
           "research",
           "referrals",
+          "product"
+        ]
+      },
+      {
+        "id": "b690e001d9c8dfd2",
+        "title": "Jesse Venticinque: sizing feature bets around users who almost subscribe",
+        "url": "https://www.youtube.com/watch?v=qzv8A5YxDm8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2023-05-23",
+        "topics": [
+          "activation",
+          "user research",
+          "prioritization",
+          "trial",
+          "conversion",
+          "product"
+        ]
+      },
+      {
+        "id": "4ea2db5c6dbdb589",
+        "title": "Jesse Venticinque: the product hook behind Fitbod's trial, onboarding and referrals",
+        "url": "https://www.youtube.com/watch?v=mejtFRg7I5k",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2021-05-15",
+        "topics": [
+          "paywall",
+          "trial",
+          "onboarding",
+          "referrals",
+          "retention",
+          "habit",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "271425e3b5a7e903",
+        "title": "Jesse Venticinque: designing Fitbod to get out of the way in the gym (2017, with Allen Chen)",
+        "url": "https://www.youtube.com/watch?v=qPYQRhlJuEY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2017-09-26",
+        "topics": [
+          "design",
+          "personalization",
+          "user research",
+          "early stage",
+          "target audience",
+          "brand",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "9ce2c2399d254c9e",
+        "title": "Jesse Venticinque: Fitbod's 2017 LAUNCH pitch and early conversion numbers (with Allen Chen)",
+        "url": "https://www.youtube.com/watch?v=qd4Si_mWcG0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2017-04-11",
+        "topics": [
+          "metrics",
+          "conversion",
+          "retention",
+          "pricing",
+          "pitch",
+          "launch",
+          "distribution",
           "product"
         ]
       }
@@ -12356,6 +13296,112 @@ export const FOUNDERS: Founder[] = [
         "checkedAt": "2026-10-28",
         "publishedAt": "2022-03-04",
         "topics": []
+      },
+      {
+        "id": "d587902822dc2d96",
+        "title": "Guillem Ros: from a 16-person survey to a three-pillar MVP for Hevy",
+        "url": "https://medium.com/@guillemrossalvador/from-idea-to-launch-129447a4541e",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2019-11-15",
+        "topics": [
+          "validation",
+          "mvp",
+          "launch",
+          "product scope",
+          "organic growth",
+          "product"
+        ]
+      },
+      {
+        "id": "c18b16116a8c35c7",
+        "title": "Guillem Ros: organic growth, grandfathered pricing and staying bootstrapped at 75K users",
+        "url": "https://www.youtube.com/watch?v=PhTxANOyMIE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2021-03-03",
+        "topics": [
+          "organic growth",
+          "pricing",
+          "seo",
+          "bootstrapping",
+          "mvp",
+          "paid ads",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "84f168cf79627fb8",
+        "title": "Guillem Ros: eleven years of failed apps and side projects before Hevy's first million users",
+        "url": "https://x.com/theguiros/status/1605650237556543490",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2022-12-21",
+        "topics": [
+          "failure",
+          "persistence",
+          "games",
+          "early career",
+          "bootstrapping",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "0c49e6999be960fd",
+        "title": "Guillem Ros: Hevy's 2021 revenue, Pro conversion and free-tier limits",
+        "url": "https://www.2playbook.com/fitness/hevy-pone-rumbo-500000-euros-en-2022-alcanzar-300000-suscriptores_6985_102.html",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2022-03-02",
+        "topics": [
+          "revenue",
+          "pricing",
+          "freemium",
+          "conversion",
+          "bootstrapping"
+        ]
+      },
+      {
+        "id": "d4488736b0420ab6",
+        "title": "Guillem Ros: never paywall viral moments, and why paid ads did not fit Hevy's price",
+        "url": "https://www.youtube.com/watch?v=YCXeSiWF2Jo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2023-01-25",
+        "topics": [
+          "paywall",
+          "virality",
+          "paid ads",
+          "influencers",
+          "retention",
+          "bootstrapping",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "84e1719602b569b4",
+        "title": "Guillem Ros: the two-week MVP sprint, the 2,000-euro breathing point and minimal ad spend",
+        "url": "https://www.youtube.com/watch?v=fhfMUKc0aaU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2023-05-19",
+        "topics": [
+          "mvp",
+          "bootstrapping",
+          "runway",
+          "paid ads",
+          "co-founders",
+          "persistence",
+          "acquisition"
+        ]
       }
     ]
   },
@@ -12799,18 +13845,20 @@ export const FOUNDERS: Founder[] = [
     "library": [
       {
         "id": "7fa1ebe36f3e964b",
-        "title": "Visible interview: why existing wearables failed the intended experience",
+        "title": "Luke Martin-Fuller: hardware at cost, a qualifying web quiz and member-made Meta ads",
         "url": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
         "type": "article",
         "evidence": "verified",
-        "checkedAt": "2026-10-30",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-19",
         "topics": [
-          "hardware",
-          "product decisions",
-          "tradeoffs",
-          "accessibility",
-          "subscriptions",
+          "web funnel",
+          "ugc",
           "customer fit",
+          "hardware",
+          "pricing",
+          "paid acquisition",
+          "paywall",
           "product"
         ]
       },
@@ -12969,6 +14017,161 @@ export const FOUNDERS: Founder[] = [
         "checkedAt": "2026-10-28",
         "publishedAt": "2025-10-06",
         "topics": []
+      },
+      {
+        "id": "c7776a9a7a8f7ce4",
+        "title": "Yves Benchimol: streaks, leagues and personalized goals as retention levers",
+        "url": "https://www.youtube.com/watch?v=pZpXGlj0Hhs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2024-11-16",
+        "topics": [
+          "retention",
+          "gamification",
+          "streaks",
+          "monetization",
+          "acquisition",
+          "revenue",
+          "ads"
+        ]
+      },
+      {
+        "id": "6295d10d7911cbfd",
+        "title": "Yves Benchimol: pitching sponsors and building gamification on a working core loop",
+        "url": "https://www.youtube.com/watch?v=TptXrQLoF0w",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "partnerships",
+          "affiliate",
+          "gamification",
+          "core loop",
+          "monetization",
+          "retention"
+        ]
+      },
+      {
+        "id": "795e80870c0cffb7",
+        "title": "Yves Benchimol: optimizing steps instead of screen time",
+        "url": "https://www.youtube.com/watch?v=tXvI6Sq5WR8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2024-11-04",
+        "topics": [
+          "north star metric",
+          "habits",
+          "user feedback",
+          "mvp",
+          "streaks",
+          "launch"
+        ]
+      },
+      {
+        "id": "7d32942045278a00",
+        "title": "Yves Benchimol: press spikes, D7 retention, the COVID rebuild and moving the CEO to the US",
+        "url": "https://www.youtube.com/watch?v=pSeDXuo_qFQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-05-14",
+        "topics": [
+          "press",
+          "retention",
+          "pivot",
+          "international expansion",
+          "referral",
+          "ads"
+        ]
+      },
+      {
+        "id": "75961ba09c27769a",
+        "title": "Yves Benchimol: restarting from zero in the US market",
+        "url": "https://www.youtube.com/watch?v=jOvsrEwYu84",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-02-27",
+        "topics": [
+          "international expansion",
+          "localization",
+          "hiring",
+          "celebrity",
+          "retention",
+          "product"
+        ]
+      },
+      {
+        "id": "22f4ae7870d3f3e6",
+        "title": "Yves Benchimol: communities and a celebrity investor-ambassador",
+        "url": "https://www.youtube.com/watch?v=a3-odTVJxzI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-04-17",
+        "topics": [
+          "social features",
+          "community",
+          "celebrity",
+          "rewards",
+          "product"
+        ]
+      },
+      {
+        "id": "9d7b4845ac6797bc",
+        "title": "Yves Benchimol: structuring a celebrity partnership for growth",
+        "url": "https://www.youtube.com/watch?v=j7ICYwZ3pNU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-09-29",
+        "topics": [
+          "celebrity",
+          "partnerships",
+          "app store conversion",
+          "brand",
+          "cac",
+          "hiring",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "8dc8704bf2a903fb",
+        "title": "Yves Benchimol: practical AI adoption through a hackathon",
+        "url": "https://yunovaconsulting.com/en/weward-ai-empowering-soft-mobility-and-innovation/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2024-11-09",
+        "topics": [
+          "ai",
+          "operations",
+          "customer support",
+          "localization",
+          "team"
+        ]
+      },
+      {
+        "id": "cf7bde1dde75615a",
+        "title": "Yves Benchimol: leaving the blockchain and other early mistakes",
+        "url": "https://theunblocked.substack.com/p/weward-sortir-de-la-blockchain-pour",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2021-05-13",
+        "topics": [
+          "failure",
+          "tech stack",
+          "product-market fit",
+          "organic growth",
+          "hiring",
+          "product",
+          "revenue",
+          "acquisition"
+        ]
       }
     ]
   },
@@ -13118,6 +14321,162 @@ export const FOUNDERS: Founder[] = [
           "experimentation",
           "acquisition"
         ]
+      },
+      {
+        "id": "92b6b34524238241",
+        "title": "Alex Vech: high-volume UGC and Meta ads behind Boost App Social's exit",
+        "url": "https://www.youtube.com/watch?v=7JtttjbTRAQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-04-26",
+        "topics": [
+          "paid-acquisition",
+          "ugc",
+          "creative-testing",
+          "app-exits",
+          "meta-ads",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "d53ec29df762fa07",
+        "title": "Alex Vech: live onboarding and paywall teardown with Adapty",
+        "url": "https://www.youtube.com/watch?v=E_Amf9go2sg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-02-20",
+        "topics": [
+          "onboarding",
+          "paywalls",
+          "pricing",
+          "experimentation",
+          "product"
+        ]
+      },
+      {
+        "id": "59ffa99e9c11417f",
+        "title": "Alex Vech: five paywall patterns to test, from decoys to urgency",
+        "url": "https://superwall.com/blog/5-paywall-patterns-used-by-million-dollar-apps",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-08-15",
+        "topics": [
+          "paywalls",
+          "pricing",
+          "social-proof",
+          "free-trials",
+          "experimentation",
+          "revenue"
+        ]
+      },
+      {
+        "id": "a61f04a799fcd1ed",
+        "title": "Alex Vech: skip onboarding when the tool is the product",
+        "url": "https://x.com/VechAlex/status/2039024591369130281",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-03-31",
+        "topics": [
+          "onboarding",
+          "paywalls",
+          "activation",
+          "utility-apps",
+          "launch",
+          "paywall",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "520b868e3236c99c",
+        "title": "Alex Vech: plan the second and third paywall, not just the first",
+        "url": "https://x.com/VechAlex/status/2045231932221321282",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-04-17",
+        "topics": [
+          "paywalls",
+          "monetization",
+          "discounts",
+          "upsells",
+          "paywall",
+          "product",
+          "onboarding",
+          "revenue",
+          "retention"
+        ]
+      },
+      {
+        "id": "40146f0d4f218267",
+        "title": "Alex Vech: Woofz changed the path to the paywall, not the product",
+        "url": "https://x.com/VechAlex/status/2064746696626905319",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-06-10",
+        "topics": [
+          "onboarding",
+          "paywalls",
+          "permissions",
+          "funnel-optimization",
+          "paywall",
+          "product"
+        ]
+      },
+      {
+        "id": "280c859a1ba247af",
+        "title": "Alex Vech: Olive's paid-trial decoys and pre-paywall reality check",
+        "url": "https://x.com/VechAlex/status/2065858071528714444",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-06-13",
+        "topics": [
+          "free-trials",
+          "paywalls",
+          "onboarding",
+          "pricing",
+          "paywall",
+          "retention"
+        ]
+      },
+      {
+        "id": "8c4249e729f15cf1",
+        "title": "Alex Vech: Yuka's pay-what-you-want slider as empathy pricing",
+        "url": "https://x.com/VechAlex/status/2069410382758768902",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-06-23",
+        "topics": [
+          "pricing",
+          "paywalls",
+          "mascots",
+          "conversion-psychology",
+          "paywall"
+        ]
+      },
+      {
+        "id": "d8fd6086fa1b4f54",
+        "title": "Alex Vech: narrow a saturated category to one audience",
+        "url": "https://x.com/VechAlex/status/2056741614777704908",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-05-19",
+        "topics": [
+          "positioning",
+          "niche-selection",
+          "fitness-apps",
+          "paid-acquisition",
+          "revenue"
+        ]
       }
     ]
   },
@@ -13264,6 +14623,217 @@ export const FOUNDERS: Founder[] = [
         "topics": [
           "creator",
           "revenue"
+        ]
+      },
+      {
+        "id": "f96b78ae6d456203",
+        "title": "Lino Leighton: niche, 7-day MVP, onboarding and micro-creator testing playbook",
+        "url": "https://x.com/LinoLeighton/status/2077197856348270690",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-07-15",
+        "topics": [
+          "niche-selection",
+          "mvp",
+          "onboarding",
+          "ugc",
+          "paid-acquisition",
+          "paywall",
+          "creator"
+        ]
+      },
+      {
+        "id": "865d614b71a17462",
+        "title": "Lino Leighton: copy competitors' onboarding structure, hard paywall, three channels",
+        "url": "https://x.com/LinoLeighton/status/2104668586543390916",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-28",
+        "topics": [
+          "onboarding",
+          "pricing",
+          "ugc",
+          "clipping",
+          "creator-equity",
+          "paid-acquisition",
+          "paywall",
+          "revenue",
+          "creator",
+          "ads"
+        ]
+      },
+      {
+        "id": "44cd4bec22feaf15",
+        "title": "Lino Leighton: a repeatable TikTok slideshow system for app installs",
+        "url": "https://x.com/LinoLeighton/status/2089068010107539613",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-16",
+        "topics": [
+          "tiktok",
+          "slideshows",
+          "organic-growth",
+          "hooks",
+          "content-testing",
+          "acquisition",
+          "creator",
+          "brand"
+        ]
+      },
+      {
+        "id": "97bc1c3fb4f59cfa",
+        "title": "Lino Leighton: breaking a $10K/month plateau with pricing, creative volume and TikTok ads",
+        "url": "https://x.com/LinoLeighton/status/2094440116135629212",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-31",
+        "topics": [
+          "pricing",
+          "creative-testing",
+          "tiktok-ads",
+          "cash-flow",
+          "scaling",
+          "ugc",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "1abe8de4a97daa84",
+        "title": "Lino Leighton: fix funnel economics before purchase-optimized paid ads",
+        "url": "https://x.com/LinoLeighton/status/2113820889867297075",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-24",
+        "topics": [
+          "paid-acquisition",
+          "meta-ads",
+          "attribution",
+          "unit-economics",
+          "creative-testing",
+          "ads",
+          "revenue",
+          "launch"
+        ]
+      },
+      {
+        "id": "69b1f19796f67bce",
+        "title": "Lino Leighton: how a clipping campaign reached a reported 10x ROAS",
+        "url": "https://x.com/LinoLeighton/status/2096622664223707174",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-06",
+        "topics": [
+          "clipping",
+          "organic-growth",
+          "brand-recognition",
+          "agencies",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "6af2e6464710cec9",
+        "title": "Lino Leighton: responding when the winning ad style fatigues",
+        "url": "https://x.com/LinoLeighton/status/2108221225927311631",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-08",
+        "topics": [
+          "creative-fatigue",
+          "paid-acquisition",
+          "diversification",
+          "failures",
+          "launch"
+        ]
+      },
+      {
+        "id": "f3fc500995732e51",
+        "title": "Lino Leighton: cutting churn by aiming creative at an older audience",
+        "url": "https://x.com/LinoLeighton/status/2087322309002510564",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-11",
+        "topics": [
+          "retention",
+          "churn",
+          "audience-targeting",
+          "creative-strategy",
+          "launch",
+          "product"
+        ]
+      },
+      {
+        "id": "812a5a974f22a5af",
+        "title": "Lino Leighton: a $900 big-influencer post that returned about $100",
+        "url": "https://x.com/LinoLeighton/status/2074645556119409125",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-07-08",
+        "topics": [
+          "influencer-marketing",
+          "ugc",
+          "creator-selection",
+          "failures",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "144e6f96dbbbb749",
+        "title": "Lino Leighton: surviving an 18-day App Store removal",
+        "url": "https://x.com/LinoLeighton/status/2085204593210737003",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-06",
+        "topics": [
+          "app-store-review",
+          "platform-risk",
+          "failures",
+          "resilience",
+          "revenue",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "62c6565503f4e170",
+        "title": "Lino Leighton: rating-prompt timing that he says tripled reviews",
+        "url": "https://x.com/LinoLeighton/status/2104938995348107524",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-29",
+        "topics": [
+          "app-store-ratings",
+          "reviews",
+          "onboarding",
+          "engagement"
+        ]
+      },
+      {
+        "id": "27d832e3e4ba19d0",
+        "title": "Lino Leighton: ask for an account after purchase, not during onboarding",
+        "url": "https://x.com/LinoLeighton/status/2098169349714726917",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-10",
+        "topics": [
+          "onboarding",
+          "authentication",
+          "conversion",
+          "paywalls",
+          "paywall"
         ]
       }
     ]
@@ -13685,6 +15255,363 @@ export const FOUNDERS: Founder[] = [
         "publishedAt": "2026-08-17",
         "topics": [
           "revenue"
+        ]
+      },
+      {
+        "id": "8d130210546db6cc",
+        "title": "Matt Epstein: when an X launch is worth the money and how much to spend",
+        "url": "https://x.com/mattepstein/status/2105708530074304954",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-01",
+        "topics": [
+          "launch",
+          "budget",
+          "fundraising",
+          "x-growth",
+          "hiring",
+          "product"
+        ]
+      },
+      {
+        "id": "7a9e0ce6e4fc9941",
+        "title": "Matt Epstein: outlier scraping, pre-publish scoring and post tracking for X launches",
+        "url": "https://x.com/mattepstein/status/2080373812659695618",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-07-23",
+        "topics": [
+          "launch",
+          "analytics",
+          "x-growth",
+          "ai-workflows",
+          "hooks",
+          "creator",
+          "product"
+        ]
+      },
+      {
+        "id": "e7243931601f9852",
+        "title": "Matt Epstein: five forces behind the OpenClaw, Hermes and Claude plus Obsidian breakouts",
+        "url": "https://x.com/mattepstein/status/2079292040605552704",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-07-20",
+        "topics": [
+          "virality",
+          "case-study",
+          "positioning",
+          "distribution",
+          "x-growth",
+          "product"
+        ]
+      },
+      {
+        "id": "fb6e0e82dbb09c2e",
+        "title": "Matt Epstein: retention psychology and Shown Media's launch video production process",
+        "url": "https://x.com/mattepstein/status/2077486346181226800",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-07-15",
+        "topics": [
+          "retention",
+          "video",
+          "hooks",
+          "production",
+          "launch",
+          "product",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "60f253554288602c",
+        "title": "Matt Epstein: fewer high-leverage posts, comments as targeting and public pitches on X",
+        "url": "https://x.com/mattepstein/status/2072717653530001467",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-07-02",
+        "topics": [
+          "x-growth",
+          "founder-brand",
+          "distribution",
+          "sales",
+          "revenue",
+          "launch"
+        ]
+      },
+      {
+        "id": "18affecddd0567dc",
+        "title": "Matt Epstein: tech is copying ecommerce's distribution playbook",
+        "url": "https://x.com/mattepstein/status/2060819727237402731",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-05-30",
+        "topics": [
+          "distribution",
+          "ugc",
+          "founder-brand",
+          "launch",
+          "creators",
+          "ai",
+          "creator",
+          "product"
+        ]
+      },
+      {
+        "id": "b48e38c6ee4346de",
+        "title": "Matt Epstein: before-and-after visual proof beats talking-head launch videos",
+        "url": "https://x.com/mattepstein/status/2042248901776822649",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-04-09",
+        "topics": [
+          "video",
+          "creative-format",
+          "ai-video",
+          "launch",
+          "b2b",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "c96ccb6a9e42a24a",
+        "title": "Matt Epstein: the X Article playbook he credits with 80 demos",
+        "url": "https://x.com/mattepstein/status/2040601096381677811",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-04-05",
+        "topics": [
+          "x-articles",
+          "lead-generation",
+          "headlines",
+          "distribution",
+          "product"
+        ]
+      },
+      {
+        "id": "04b6fddb64953ebf",
+        "title": "Matt Epstein: data research and scoring gates behind agent-written launch scripts",
+        "url": "https://x.com/mattepstein/status/2039357638094344691",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-04-01",
+        "topics": [
+          "scripts",
+          "hooks",
+          "research",
+          "ai-workflows",
+          "launch",
+          "brand",
+          "product",
+          "pricing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "72829605dcbdc454",
+        "title": "Matt Epstein: demonstrate the most impressive proof, not a bigger production",
+        "url": "https://x.com/mattepstein/status/2107041787357311165",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-05",
+        "topics": [
+          "launch",
+          "demo",
+          "virality",
+          "distribution",
+          "product"
+        ]
+      },
+      {
+        "id": "d50cfd92e754c777",
+        "title": "Matt Epstein: focus, outcome selling and client selection in a launch business",
+        "url": "https://x.com/mattepstein/status/2088348512022864193",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-14",
+        "topics": [
+          "positioning",
+          "sales",
+          "pricing",
+          "focus",
+          "launch",
+          "ugc"
+        ]
+      },
+      {
+        "id": "045ab1cb3ffd1d94",
+        "title": "Matt Epstein: pricing, sales skill and work trials while scaling to $13M ARR",
+        "url": "https://x.com/mattepstein/status/2054319902459105677",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-05-12",
+        "topics": [
+          "pricing",
+          "sales",
+          "hiring",
+          "focus",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "bcadc1a9b892c8c3",
+        "title": "Matt Epstein: a high-volume hiring funnel with paid work trials",
+        "url": "https://x.com/mattepstein/status/2085410483381895612",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-06",
+        "topics": [
+          "hiring",
+          "team",
+          "recruiting"
+        ]
+      },
+      {
+        "id": "ad2431f702200ef7",
+        "title": "Matt Epstein: stacking quote tweets on a proven launch post",
+        "url": "https://x.com/mattepstein/status/2074545983304696208",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-07-07",
+        "topics": [
+          "quote-tweets",
+          "distribution",
+          "launch",
+          "x-growth"
+        ]
+      },
+      {
+        "id": "10df2654618e4b0d",
+        "title": "Matt Epstein: give influencers equity instead of cash for distribution",
+        "url": "https://x.com/mattepstein/status/2110050629175640339",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-13",
+        "topics": [
+          "influencers",
+          "equity",
+          "distribution",
+          "creators",
+          "product",
+          "creator"
+        ]
+      },
+      {
+        "id": "6f712cb54441f48e",
+        "title": "Matt Epstein: turning employee posts into an outbound pipeline",
+        "url": "https://x.com/mattepstein/status/2095138075026309208",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-02",
+        "topics": [
+          "lead-generation",
+          "employee-advocacy",
+          "outbound",
+          "ai-workflows"
+        ]
+      },
+      {
+        "id": "4e33a13f7cd6d1cc",
+        "title": "Matt Epstein: the mom test for positioning lines",
+        "url": "https://x.com/mattepstein/status/2062194924624269617",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-06-03",
+        "topics": [
+          "positioning",
+          "copywriting",
+          "messaging",
+          "ai",
+          "launch"
+        ]
+      },
+      {
+        "id": "27f6e6293ee20ae3",
+        "title": "Matt Epstein: what running a creator UGC programme involves",
+        "url": "https://x.com/mattepstein/status/2098178260257403349",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-10",
+        "topics": [
+          "ugc",
+          "creators",
+          "briefs",
+          "instagram",
+          "creator",
+          "experiment"
+        ]
+      },
+      {
+        "id": "12f63d353db43071",
+        "title": "Matt Epstein: Higgsfield's always-on distribution machine",
+        "url": "https://x.com/mattepstein/status/2084381796913869283",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-08-03",
+        "topics": [
+          "distribution",
+          "ugc",
+          "creators",
+          "case-study",
+          "ai",
+          "launch"
+        ]
+      },
+      {
+        "id": "c7a4d78ae27f30ec",
+        "title": "Matt Epstein: why AI ads will not replace real-human UGC formats",
+        "url": "https://x.com/mattepstein/status/2014419088995389690",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-01-22",
+        "topics": [
+          "ugc",
+          "ai-ads",
+          "creative-format",
+          "paid-ads",
+          "ads",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "7e333947df3271cb",
+        "title": "Matt Epstein: the four-part viral launch framework and quote-tweet seeding",
+        "url": "https://x.com/mattepstein/status/2066664675542999369",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-06-15",
+        "topics": [
+          "launch",
+          "x-growth",
+          "hooks",
+          "distribution",
+          "ai-workflows",
+          "product",
+          "ads"
         ]
       }
     ]
@@ -16095,6 +18022,21 @@ export const FOUNDERS: Founder[] = [
           "product",
           "revenue"
         ]
+      },
+      {
+        "id": "fccf4df58fbeaeff",
+        "title": "Joseph Choi: Jonathan Parra on paywall baselines, packaging and testing order",
+        "url": "https://x.com/JosephKChoi/status/2021282653211648181",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-02-10",
+        "topics": [
+          "paywall",
+          "pricing",
+          "onboarding",
+          "experiment"
+        ]
       }
     ]
   },
@@ -16604,6 +18546,217 @@ export const FOUNDERS: Founder[] = [
           "founder experience",
           "revenue",
           "product"
+        ]
+      },
+      {
+        "id": "f5e5ce6768e5782c",
+        "title": "David Attias: STOPPR's 40-screen onboarding, two paywalls and first influencer deals",
+        "url": "https://www.youtube.com/watch?v=uyL59hnmj64",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-11-07",
+        "topics": [
+          "onboarding",
+          "paywalls",
+          "pricing",
+          "influencers",
+          "retention",
+          "paywall",
+          "ai"
+        ]
+      },
+      {
+        "id": "2560d938aaef94cc",
+        "title": "David Attias: guaranteed-view influencer deals and why STOPPR revenue dropped",
+        "url": "https://www.youtube.com/watch?v=5w50ZkyJDOU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-11-19",
+        "topics": [
+          "influencers",
+          "onboarding",
+          "attribution",
+          "churn",
+          "building in public",
+          "revenue",
+          "paywall",
+          "product",
+          "mvp"
+        ]
+      },
+      {
+        "id": "bd7a0b500d01231e",
+        "title": "David Attias: Sora 2 versus low-charisma UGC creators",
+        "url": "https://www.youtube.com/watch?v=hfKqBAB-Ggk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-10-13",
+        "topics": [
+          "ai video",
+          "ugc",
+          "influencers",
+          "creative costs"
+        ]
+      },
+      {
+        "id": "2865baed9eb1e6a4",
+        "title": "David Attias: from STOPPR to equity deals with one or two big influencers",
+        "url": "https://www.indiehackers.com/post/71h2PPGYn1VnPOkj9qi6",
+        "type": "article",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-05-22",
+        "topics": [
+          "influencers",
+          "equity",
+          "tech stack",
+          "founder income",
+          "paid ads",
+          "ads",
+          "ugc"
+        ]
+      },
+      {
+        "id": "94615a63315bdac0",
+        "title": "David Attias: finding mid-size influencers and paying for guaranteed views",
+        "url": "https://x.com/david_attisaas/status/2020876062180204993",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-02-09",
+        "topics": [
+          "influencers",
+          "creator vetting",
+          "deal structure",
+          "cpm",
+          "creator",
+          "ugc",
+          "launch",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "584edf50ac661df9",
+        "title": "David Attias: brief app flashes inside influencers' everyday videos",
+        "url": "https://x.com/david_attisaas/status/2021228451835846766",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-02-10",
+        "topics": [
+          "influencers",
+          "creative format",
+          "organic content",
+          "spark ads",
+          "creator",
+          "ads"
+        ]
+      },
+      {
+        "id": "bc0dee43d9b172f5",
+        "title": "David Attias: why an ambassador army lost him money",
+        "url": "https://x.com/david_attisaas/status/2021600589616992292",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-02-11",
+        "topics": [
+          "ugc",
+          "ambassadors",
+          "influencers",
+          "failure lessons",
+          "hiring",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "2d5e6c2afdaaa4bb",
+        "title": "David Attias: onboarding length matters less than relevance",
+        "url": "https://x.com/david_attisaas/status/2043933398129934562",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-04-14",
+        "topics": [
+          "onboarding",
+          "retention",
+          "drop-off",
+          "app categories"
+        ]
+      },
+      {
+        "id": "ff55b43eb3828d1e",
+        "title": "David Attias: an early soft paywall for high-intent users",
+        "url": "https://x.com/david_attisaas/status/2044364638305800409",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-04-15",
+        "topics": [
+          "paywalls",
+          "onboarding",
+          "user intent",
+          "acquisition channels",
+          "ads",
+          "paywall",
+          "product",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "4ea6beffe3c6ea1b",
+        "title": "David Attias: a hard paywall with refunds before free trials at an early stage",
+        "url": "https://x.com/david_attisaas/status/2044707599208067266",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-04-16",
+        "topics": [
+          "pricing",
+          "free trial",
+          "paywalls",
+          "user feedback",
+          "product",
+          "paywall",
+          "launch"
+        ]
+      },
+      {
+        "id": "fcb3ecaed5f03d9a",
+        "title": "David Attias: AI makes creation easy, not attention",
+        "url": "https://x.com/david_attisaas/status/2104591017047441825",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-09-28",
+        "topics": [
+          "distribution",
+          "ai content",
+          "marketing",
+          "virality",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "cf1b35bcfe377669",
+        "title": "David Attias: what one sec's paywall gets right",
+        "url": "https://x.com/david_attisaas/status/2115127750973640856",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-27",
+        "topics": [
+          "paywalls",
+          "free trial",
+          "interactive demo",
+          "benchmarks",
+          "paywall",
+          "revenue"
         ]
       }
     ]
@@ -17399,6 +19552,178 @@ export const FOUNDERS: Founder[] = [
           "weather",
           "coordination"
         ]
+      },
+      {
+        "id": "4f5f4179f882aba8",
+        "title": "Jake Motyl: what a sorority activation package delivers",
+        "url": "https://www.youtube.com/watch?v=-ZJnYDFRT4I",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-27",
+        "topics": [
+          "sorority",
+          "campus launch",
+          "ugc",
+          "events",
+          "deliverables",
+          "brand",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "a612fa0bcb4ccf37",
+        "title": "Jake Motyl: the Baywatch campaign and the shock-and-flood content model",
+        "url": "https://www.youtube.com/watch?v=VQ9A0-kpqmE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-14",
+        "topics": [
+          "sorority",
+          "campus launch",
+          "virality",
+          "events",
+          "client goals",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "de54c8410950f87a",
+        "title": "Jake Motyl: a three-step cold outreach routine",
+        "url": "https://x.com/jakewilliammo/status/2115428941012127762",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-10-28",
+        "topics": [
+          "cold outreach",
+          "sales",
+          "b2b",
+          "loom",
+          "founder-led sales"
+        ]
+      },
+      {
+        "id": "40209215712e8ea3",
+        "title": "Jake Motyl: closing a first major client while still employed",
+        "url": "https://x.com/jakewilliammo/status/2007514708790653371",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-01-03",
+        "topics": [
+          "first customers",
+          "sales",
+          "x",
+          "side hustle",
+          "pitching",
+          "ugc",
+          "brand"
+        ]
+      },
+      {
+        "id": "cbff61a6396d27db",
+        "title": "Jake Motyl: why he stopped appearing in his own TikTok ads",
+        "url": "https://x.com/jakewilliammo/status/2016641695673163974",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-01-28",
+        "topics": [
+          "ugc",
+          "creators",
+          "tiktok ads",
+          "street interviews",
+          "failures"
+        ]
+      },
+      {
+        "id": "b53f3b5694a8f4c2",
+        "title": "Jake Motyl: coordinated 24-hour TikTok launches for consumer brands",
+        "url": "https://x.com/jakewilliammo/status/2014122421465301048",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-01-21",
+        "topics": [
+          "launch",
+          "tiktok",
+          "influencers",
+          "content testing",
+          "virality",
+          "product"
+        ]
+      },
+      {
+        "id": "1e1f95f615ebf090",
+        "title": "Jake Motyl: an event beats one big influencer post",
+        "url": "https://x.com/jakewilliammo/status/2011192978182672646",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-01-13",
+        "topics": [
+          "sorority",
+          "influencers",
+          "events",
+          "campus launch",
+          "content volume",
+          "brand"
+        ]
+      },
+      {
+        "id": "8a393953e03748fb",
+        "title": "Jake Motyl: a public pitch backed by a view guarantee",
+        "url": "https://x.com/jakewilliammo/status/2019946669685510625",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-02-07",
+        "topics": [
+          "pitching",
+          "guarantees",
+          "sorority",
+          "risk reversal",
+          "x",
+          "brand"
+        ]
+      },
+      {
+        "id": "c85effb6755042f2",
+        "title": "Jake Motyl: overshoot and edit hard when directing UGC creators",
+        "url": "https://x.com/jakewilliammo/status/2006208686998401392",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-12-31",
+        "topics": [
+          "ugc",
+          "creators",
+          "editing",
+          "hooks",
+          "creative briefs"
+        ]
+      },
+      {
+        "id": "bea5b1eab164d620",
+        "title": "Jake Motyl: why product seeding to sororities is a lottery ticket",
+        "url": "https://x.com/jakewilliammo/status/2007153756253630958",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-01-02",
+        "topics": [
+          "product seeding",
+          "sorority",
+          "events",
+          "ugc",
+          "agency model",
+          "product",
+          "brand"
+        ]
       }
     ]
   },
@@ -17812,18 +20137,18 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "content-interview",
-        "title": "Shamus on LinkedIn acquisition (publisher episode notes)",
+        "title": "Shamus Madan: inbound over outbound, a sponsored-dinner post and a 30-day LinkedIn plan",
         "url": "https://www.buzzsprout.com/1966570/episodes/19528560-the-new-york-post-called-him-a-gen-z-digital-mogul-shamus-madan?t=0",
         "type": "article",
-        "evidence": "curated",
-        "checkedAt": "2026-10-30",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-07-22",
         "topics": [
-          "LinkedIn",
-          "copywriting",
+          "linkedin",
           "client acquisition",
-          "AI",
-          "acquisition",
-          "ai"
+          "inbound",
+          "hooks",
+          "agency"
         ]
       },
       {
@@ -17912,6 +20237,89 @@ export const FOUNDERS: Founder[] = [
           "credibility",
           "attribution",
           "conflicting evidence"
+        ]
+      },
+      {
+        "id": "fc198b451df0aab4",
+        "title": "Shamus Madan: failed PR agency, LinkedIn pivot and why viral posts miss pipeline",
+        "url": "https://www.youtube.com/watch?v=pOkByJGeR4A",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-01-08",
+        "topics": [
+          "linkedin",
+          "pipeline",
+          "pivot",
+          "churn",
+          "content strategy",
+          "hiring"
+        ]
+      },
+      {
+        "id": "f44862437bcb4aa3",
+        "title": "Shamus Madan: pipeline versus virality, three-part hooks and agency pricing",
+        "url": "https://www.youtube.com/watch?v=gBm-yTbml6E",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-12-22",
+        "topics": [
+          "linkedin",
+          "hooks",
+          "pipeline",
+          "pricing",
+          "ai writing",
+          "hiring",
+          "brand"
+        ]
+      },
+      {
+        "id": "32e49be1e84cf835",
+        "title": "Shamus Madan: closing the first client on a call and bootstrapping before raising",
+        "url": "https://www.youtube.com/watch?v=29NdDBLbLf0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2026-01-16",
+        "topics": [
+          "bootstrapping",
+          "fundraising",
+          "sales",
+          "first customers",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "3cd0578a2413c5a6",
+        "title": "Shamus Madan: cold emails that lead with credibility and growth after leaving school",
+        "url": "https://www.youtube.com/watch?v=bDk5ngkOnbo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-10-28",
+        "topics": [
+          "cold email",
+          "outreach",
+          "podcast",
+          "growth",
+          "founder story"
+        ]
+      },
+      {
+        "id": "4adf5eb97cdcf1cf",
+        "title": "Shamus Madan: hiring for responsiveness as a sales advantage",
+        "url": "https://x.com/shamusmadan/status/1976388123790831947",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-10-09",
+        "topics": [
+          "hiring",
+          "sales",
+          "service business",
+          "arr"
         ]
       }
     ]

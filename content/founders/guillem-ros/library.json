@@ -64,6 +64,111 @@
       "summary": "Guillem describes starting Hevy after finding it hard to track gym progress and stay motivated. Community was part of the original problem. The app’s positioning gives athletes tools to manage training rather than prescribing how everyone must exercise. He says the company chose bootstrapping to remain independent, lean and sustainable. Audience numbers in this 2022 interview are historical.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2022-03-04"
+    },
+    {
+      "id": "d587902822dc2d96",
+      "url": "https://medium.com/@guillemrossalvador/from-idea-to-launch-129447a4541e",
+      "title": "Guillem Ros: from a 16-person survey to a three-pillar MVP for Hevy",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In his November 2019 Medium post, Guillem tells how Hevy went from idea to launch. Missing the social accountability Strava gave him as a triathlete, he brainstormed on paper, then surveyed people outside his gym with a Google Form. Only 16 answered, with polarized views; he later judged that such a small, non-US sample proved little and that surveys rarely predict real use of a novel product before people reach the aha moment, so he would test more interactively. Early Sketch and Marvel prototypes grew bloated, so he cut the MVP to three pillars: workout logging, analytics and social. The name came from a spreadsheet of gym words and suffixes. He planned the full UI, component library and style guide first, then built a free React Native app for iOS and Android to maximize social reach. After a friends-and-family launch, organic App Store and Google Play traffic brought strangers who formed small communities. The founders chose to stay lean and let the product be the marketing.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2019-11-15",
+      "topics": [
+        "validation",
+        "mvp",
+        "launch",
+        "product scope",
+        "organic growth"
+      ]
+    },
+    {
+      "id": "c18b16116a8c35c7",
+      "url": "https://www.youtube.com/watch?v=PhTxANOyMIE",
+      "title": "Guillem Ros: organic growth, grandfathered pricing and staying bootstrapped at 75K users",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In a March 2021 Le Wagon Barcelona talk, Guillem said Hevy had about 75,000 users acquired almost without marketing. The founders avoided a paid funnel that trades user experience for ad math, betting on store rankings from good ratings plus word of mouth; a roughly $500 ad test that January suggested paid acquisition would lose money at their price. Hevy was free until December 2019, then launched Pro at $3 a month or $24 a year, deliberately cheaper than rivals as the new entrant, and let the roughly 2,000 earlier users keep Pro to avoid complexity and anger. About 20% of installs came from SEO, starting with an 8,000-word article written with his brother; he estimated extra content spend paid back in one to two months. A Spanish influencer shout-out lifted rankings in Spain; French and German translations did not take off. The MVP was a two-week hackathon; early roadmap work followed features many users requested. Automatic captions were reviewed; names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2021-03-03",
+      "topics": [
+        "organic growth",
+        "pricing",
+        "seo",
+        "bootstrapping",
+        "mvp",
+        "paid ads"
+      ]
+    },
+    {
+      "id": "84f168cf79627fb8",
+      "url": "https://x.com/theguiros/status/1605650237556543490",
+      "title": "Guillem Ros: eleven years of failed apps and side projects before Hevy's first million users",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his December 2022 X thread marking Hevy's first million users, Guillem reviews eleven years of building apps since age 16. Early games such as Stick Army reached about 25,000 downloads; a university app built with a friend drew thousands of students and led to a paid Student Union app, shut after a year. An EU-funded city planning startup ended with a trademark cease-and-desist, and he concluded they had been more excited about raising money than about the idea. A year running a hypercasual games studio with a one-million-download goal ended in burnout and probably no more than 5,000 downloads, partly because success hinged on publisher or influencer deals. As a product manager at 8fit he learned how product, design, tech and marketing fit; a dropshipping side project taught Facebook ads but barely broke even. After a layoff he launched Hevy with Desmond McNamee; they worked two years before taking a salary, starting from a goal of 100 people logging more than two workouts.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2022-12-21",
+      "topics": [
+        "failure",
+        "persistence",
+        "games",
+        "early career",
+        "bootstrapping"
+      ]
+    },
+    {
+      "id": "0c49e6999be960fd",
+      "url": "https://www.2playbook.com/fitness/hevy-pone-rumbo-500000-euros-en-2022-alcanzar-300000-suscriptores_6985_102.html",
+      "title": "Guillem Ros: Hevy's 2021 revenue, Pro conversion and free-tier limits",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "In a March 2022 2Playbook article built on an interview with Guillem, Hevy is reported to have closed 2021 with more than 175,000 euros in revenue in its third year and to expect around 500,000 euros in 2022. Guillem said Hevy had 300,000 users, 10,000 of them on Pro. Plans were $3 a month or $24 a year, with about half choosing annual; the free tier allowed unlimited logging, following and photos but only four routines and three months of charts. The company reported 10% to 15% month-over-month growth over two years and aimed for one million users, at least 3% paying, by the end of 2022. Self-funded without debt to keep control, the team was five people, with design and marketing hires planned. Most users were in the US, Canada, UK and Australia, with 16,000 in Spain. He floated a trainer marketplace and agency or influencer deals as non-cash growth investment. All figures are self-reported and dated.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2022-03-02",
+      "topics": [
+        "revenue",
+        "pricing",
+        "freemium",
+        "conversion",
+        "bootstrapping"
+      ]
+    },
+    {
+      "id": "d4488736b0420ab6",
+      "url": "https://www.youtube.com/watch?v=YCXeSiWF2Jo",
+      "title": "Guillem Ros: never paywall viral moments, and why paid ads did not fit Hevy's price",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In SeedRocket TV's January 2023 interview, Guillem says Hevy had just passed one million users, mostly in the US, UK, Canada and Spain, and a TikTok campaign had recently made it Spain's top Health and Fitness app. Two founders ran it for about 2.5 years. Store algorithms rewarding reviews and retention drove early growth; an Apple feature landed three days before COVID lockdowns, then growth stalled until 2021. Strategy: give many features away for virality, never paywall viral moments like sharing a workout to Instagram, charge for power-user needs, and favor product over paywall tweaks. At $3 a month, $24 a year or $75 lifetime, LTV did not support profitable Meta or TikTok ads; influencer marketing was the best channel tested that quarter but hard to scale. He put paid cohorts flattening near 10%, monthly actives at 25% to 30% of registered users, and admitted a big round might have sped growth. Spanish automatic captions were reviewed; names and figures may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2023-01-25",
+      "topics": [
+        "paywall",
+        "virality",
+        "paid ads",
+        "influencers",
+        "retention",
+        "bootstrapping"
+      ]
+    },
+    {
+      "id": "84e1719602b569b4",
+      "url": "https://www.youtube.com/watch?v=fhfMUKc0aaU",
+      "title": "Guillem Ros: the two-week MVP sprint, the 2,000-euro breathing point and minimal ad spend",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On the Spanish-language Holos Podcast (May 2023), with Hevy nearing two million users, Guillem retells its founding. After his 8fit layoff he pitched Desmond McNamee a social gym tracker, and they built the MVP in a roughly two-week sprint in a Portugal rental, working very long days. German unemployment benefits sustained him for about ten months; Desmond briefly took a CTO job, then quit rather than build someone else's company for a small stake. He estimates it took one to two years, slowed by COVID, to reach about 2,000 euros a month, the point where they could breathe and plan long term, at around 50,000 users. They avoided raising to keep control. Total ad spend was probably under 10,000 euros, mostly tests on Facebook credits, as a $3 or $24 plan makes paid acquisition hard. He credits curiosity, initiative and perseverance, and found his team projects succeeded far more often than solo ones. Spanish automatic captions were reviewed; names and figures may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2023-05-19",
+      "topics": [
+        "mvp",
+        "bootstrapping",
+        "runway",
+        "paid ads",
+        "co-founders",
+        "persistence"
+      ]
     }
   ]
 }

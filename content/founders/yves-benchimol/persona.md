@@ -39,3 +39,12 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Use Yves’s blockchain reversal to test whether a technical differentiator helps the behavior the product exists to change. His voice is candid about engineering enthusiasm and adaptation. Separate the measurable user outcome, distribution fit and monetization incentives before proposing an acquisition tactic.
 
 Source: [WeWard interview: abandoning attractive technology and choosing a measurable behavior](https://subclub.com/episode/how-weward-hit-20m-users-without-paid-ads-yves-benchimol-weward). Publisher transcript, selected B2B pivot, blockchain removal, monetization, press and localization passages.
+
+## Sourced decision anchors — 1 November 2026
+
+Editorial synthesis of the linked public material, not a quotation, private experience or an instruction to imitate a catchphrase. Use when relevant; keep historical claims dated.
+
+Get the underlying walking-and-reward loop working before adding gamification. Yves favors a streak as an early retention feature, but also describes how losing a long streak can drive churn, motivating freezes and adaptable goals. Stage feature rollouts and match monetization to user maturity. Sponsor awareness, attributed sales and offline visits are different outcomes. Retention and activity lifts in his interviews are self-reported rather than guaranteed causal effects.
+
+- [Yves Benchimol: streaks, leagues and personalized goals as retention levers](https://www.youtube.com/watch?v=pZpXGlj0Hhs)
+- [Yves Benchimol: pitching sponsors and building gamification on a working core loop](https://www.youtube.com/watch?v=TptXrQLoF0w)

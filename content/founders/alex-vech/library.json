@@ -72,6 +72,152 @@
       "type": "youtube",
       "evidence": "curated",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "92b6b34524238241",
+      "url": "https://www.youtube.com/watch?v=7JtttjbTRAQ",
+      "title": "Alex Vech: high-volume UGC and Meta ads behind Boost App Social's exit",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Superwall's podcast with Joseph Choi, Alex says Boost App Social moved from a web hashtag tool to iOS because copying hashtags into Instagram fit mobile better, then added features so users would pay more than about $40 a year. Growth was almost all Meta ads, scaled from $100 to $10K a day. He estimates $1.5M to $1.8M in total spend, about $800K wasted, with roughly one video in 85 carrying the budget. Creators came from cold email across about 1,000 Gmail accounts, a VA-run Telegram group, $100 upfront and perpetual-rights contracts; about 300 creatives transferred with the sale. His ad lessons: captions, green-screen app demos, phone-in-hand shots and hooks naming a specific pain. After six to eight Meta bans, he sold for seven figures to a PE-style buyer via a broker and Singapore escrow, partly to escape platform risk. Figures are self-reported. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-26",
+      "topics": [
+        "paid-acquisition",
+        "ugc",
+        "creative-testing",
+        "app-exits",
+        "meta-ads"
+      ]
+    },
+    {
+      "id": "d53ec29df762fa07",
+      "url": "https://www.youtube.com/watch?v=E_Amf9go2sg",
+      "title": "Alex Vech: live onboarding and paywall teardown with Adapty",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Adapty's App Leaders session, Alex reviewed three apps' onboarding and paywalls with Natalia Burakova and Adapty's Max Borisik. Asked directly, he praised a Bible app for kids as a niche of a niche and said he dislikes copycats. On a supplement scanner he proposed turning static fact screens into a progress loader shown while the plan is prepared, citing three different credible institutions instead of repeating one, and replacing stock-looking imagery he sees as lost conversion. He argued novel mechanics such as a signature commitment box are worth testing only after core screens stop yielding gains. On a focus app priced around $20 a year he asked whether doubling price would lift results 1.5x and whether the founder had tested at all. The panel also debated when to ask attribution and permission questions. Speakers are unlabeled; attribution follows direct prompts to Alex. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-20",
+      "topics": [
+        "onboarding",
+        "paywalls",
+        "pricing",
+        "experimentation"
+      ]
+    },
+    {
+      "id": "59ffa99e9c11417f",
+      "url": "https://superwall.com/blog/5-paywall-patterns-used-by-million-dollar-apps",
+      "title": "Alex Vech: five paywall patterns to test, from decoys to urgency",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In his Superwall guest post, Alex, writing as a ScreensDesign co-founder, groups the paywalls of high-earning apps into five patterns: anchor and decoy (a pricey monthly plan that makes a highlighted annual plan look cheap, with savings shown), a value stack of icon-led, verb-first benefits, social proof through specific user counts, ratings and testimonials, soft commitment copy such as trial timelines, reminders and cancel-anytime reassurance, and now-or-never offers with large discounts or timers. For each he proposes A/B tests, such as banner wording, number and order of benefits, exact versus rounded user counts, 3-day versus 7-day trials and discount size. He warns that urgency can feel aggressive unless the deal is genuinely good, and frames all five as starting hypotheses, not rules. The app revenue figures in the post are estimates, not company-reported data.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-08-15",
+      "topics": [
+        "paywalls",
+        "pricing",
+        "social-proof",
+        "free-trials",
+        "experimentation"
+      ]
+    },
+    {
+      "id": "a61f04a799fcd1ed",
+      "url": "https://x.com/VechAlex/status/2039024591369130281",
+      "title": "Alex Vech: skip onboarding when the tool is the product",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a March 2026 X thread, Alex contrasts his earlier look at apps with 50 to 95 onboarding steps with ten apps that use zero or one step, such as VPNs, a calculator, video and photo editors, a QR scanner and a translator. Some open straight to the main screen, some show a subscription offer on launch, and others let users touch the tool before a contextual paywall. His conclusion is that in instant-value categories users already know what they want, so skip the quiz, show the product or the paywall immediately and monetize at the moment of highest intent. He sums it up as long onboarding fitting apps where personalization is the product, and minimal onboarding fitting apps where the tool is the product. Revenue and install numbers are estimates he cites; the thread is observational, with no controlled test.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-03-31",
+      "topics": [
+        "onboarding",
+        "paywalls",
+        "activation",
+        "utility-apps"
+      ]
+    },
+    {
+      "id": "520b868e3236c99c",
+      "url": "https://x.com/VechAlex/status/2045231932221321282",
+      "title": "Alex Vech: plan the second and third paywall, not just the first",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an April 2026 X thread, Alex asks what happens after a user dismisses a paywall and walks through ten apps that show another one. Patterns he notes: a soft paywall after the survey, then a discounted annual offer after the first session; exit-intent one-time offers with countdowns; a lower-commitment 3-month plan after an annual is declined; a different framing once the user understands the product; discount offers right after a trial starts; family-plan upsells; feature-tap gates; and persistent upgrade banners. His summary: two to four paywalls per app, each triggered by a different moment (post-onboarding, first use, exit intent, feature tap) and each with a different offer. Revenue figures are estimates he cites, and the thread does not measure incremental lift or effects on refunds, reviews or retention.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-04-17",
+      "topics": [
+        "paywalls",
+        "monetization",
+        "discounts",
+        "upsells"
+      ]
+    },
+    {
+      "id": "40146f0d4f218267",
+      "url": "https://x.com/VechAlex/status/2064746696626905319",
+      "title": "Alex Vech: Woofz changed the path to the paywall, not the product",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a June 2026 X post comparing two recorded versions of the Woofz dog-training funnel, which he puts at an estimated $400K a month, Alex lists the changes: the opening five-screen carousel gave way to going straight to consent; the ATT prompt now comes before any emotional investment; illustrated behavior questions became a faster text checklist; three pre-paywall screens were added (results graph, social proof, a statistic); a question pops up while the plan is generated; the paywall went from two tiers to a four-tier grid with best value on the 3-month plan; the family-plan toggle was removed; and the push prompt moved after purchase. His takeaway is that the team changed the path to the paywall rather than the product. It is an outside comparison; he does not have the app's test results.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-06-10",
+      "topics": [
+        "onboarding",
+        "paywalls",
+        "permissions",
+        "funnel-optimization"
+      ]
+    },
+    {
+      "id": "280c859a1ba247af",
+      "url": "https://x.com/VechAlex/status/2065858071528714444",
+      "title": "Alex Vech: Olive's paid-trial decoys and pre-paywall reality check",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a June 2026 X teardown of the food scanner Olive, which he estimates at $150K a month, Alex compares its old and new flows. The newer onboarding replaces a demographic opener with an identity avatar, expands a single fear screen into a sequence, adds a reality-check scorecard right before the paywall, frames the push prompt as a health-safety tool, and unlocks a 7-day free trial when users share the app through Contacts. The old paywall offered monthly and yearly plans; the new one offers a free 7-day trial or a $1.99 30-day trial, both renewing into the same yearly plan, with the annual price cut from $79.99 to $29.99 but placed behind those trial options. After purchase, users now land on a gamified dashboard instead of the scanner. It is an observational comparison with no conversion or retention data.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-06-13",
+      "topics": [
+        "free-trials",
+        "paywalls",
+        "onboarding",
+        "pricing"
+      ]
+    },
+    {
+      "id": "8c4249e729f15cf1",
+      "url": "https://x.com/VechAlex/status/2069410382758768902",
+      "title": "Alex Vech: Yuka's pay-what-you-want slider as empathy pricing",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a June 2026 X post, Alex describes how Yuka, an Apple Editors' Choice app he puts at an estimated $750K a month, sells premium features with no free trial and no pricing decoy. Its paywall is a pay-what-you-want slider that defaults to $15 a year as the anchor. Sliding down to $10 makes the carrot mascot lose its smile, while sliding up to $20 makes it cheer. His interpretation is that the design turns checkout from a transaction into supporting the developer, which he frames as using empathy rather than urgency. It is a teardown of one app's paywall: the post gives no data on how many users pay above or below the default or how the slider affects conversion.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-06-23",
+      "topics": [
+        "pricing",
+        "paywalls",
+        "mascots",
+        "conversion-psychology"
+      ]
+    },
+    {
+      "id": "d8fd6086fa1b4f54",
+      "url": "https://x.com/VechAlex/status/2056741614777704908",
+      "title": "Alex Vech: narrow a saturated category to one audience",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a May 2026 X post, Alex answers how to survive in fitness, which he calls the most saturated app category, by deliberately excluding half the market. He points to apps he estimates at up to $1M a month that target only women and lists the benefits he sees: cheaper ad targeting, UI and copy aimed at specific demographic pain points, a stronger sense of personalization for users, and full focus on one sub-culture. His advice is to stop building for everyone and shrink the market in order to dominate it. The post offers revenue estimates but no test data for the cheaper-targeting claim, so it works best as a positioning hypothesis to validate with your own ad costs and conversion.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-05-19",
+      "topics": [
+        "positioning",
+        "niche-selection",
+        "fitness-apps",
+        "paid-acquisition"
+      ]
     }
   ]
 }

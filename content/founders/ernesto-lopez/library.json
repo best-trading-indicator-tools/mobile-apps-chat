@@ -310,6 +310,23 @@
       "type": "x",
       "evidence": "curated",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "62fd4915e8ee109c",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2038622376640864287",
+      "title": "Ernesto Lopez: connecting five acquisition channels into a learning loop",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In this March 2026 Layers-sponsored Article, Ernesto describes UGC, influencers, faceless formats, founder videos and paid ads as connected experiments. Creator output discovers hooks, influencer executions test their reach, paid campaigns test conversion, and the strongest messages inform onboarding. He advises written creator agreements, regular communication and reusing a successful format across the roster. His examples include $10-$15 per creator video plus view bonuses, and influencer deals around $1 CPM with a stated cap; those are historical negotiated terms, not market rates or guaranteed returns. He says founder-made content develops the judgment needed to brief others. Separate reusable format lessons from copying protected footage or undisclosed promotion. Claims that virality is guaranteed or organic winners will also win as ads are his rhetoric and require testing, not acceptance as fact.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-03-30",
+      "topics": [
+        "ugc",
+        "influencer",
+        "ads",
+        "distribution",
+        "onboarding"
+      ]
     }
   ]
 }

@@ -62,6 +62,205 @@
       "summary": "Josh argues for complete APIs, useful MCP tools, webhooks, clear schemas, permissions and reversible actions so users can operate products from their own AI environment. His examples span analytics, advertising, websites and subscription operations. Keep a human review interface where it helps users inspect and control actions. This is his product-architecture opinion, not permission for an agent to mutate someone’s accounts or proof that a partial API equals a reliable agent workflow.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-07-29"
+    },
+    {
+      "id": "1ec734af21e926e2",
+      "url": "https://mixergy.com/interviews/the-7-million-vibe-coded-app/",
+      "title": "Josh Mohrer: Apple Search Ads, trial length and why Meta ads stopped working",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In Andrew Warner's Mixergy interview (published February 2026), Josh says Wave was at about $7M ARR and had been flat for a few months, self-reported. He still does the engineering and all support, with occasional contractors for higher-end engineering and marketing. Acquisition is mainly Apple Search Ads on iOS and Google Ads on Android. Meta ads, which he says once took Wave from roughly $1M to $6M ARR in about four months, had not worked for over a year despite repeated agency attempts, which he puts down to competition, stale creative and his own lack of interest. He reports 800 to 1,000 installs a day, about one in ten installs paying, and a 4.9 rating from about 11,000 reviews, with most daily revenue coming from renewals. Subscribers split roughly evenly across weekly, monthly and annual plans, but annual dominates revenue. He calls the 3-day trial a mistake and plans 7 days because usage follows the work week. Adapty runs his subscriptions and paywall tests.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-02-03",
+      "topics": [
+        "paid-ads",
+        "trials",
+        "pricing",
+        "app-store",
+        "customer-support"
+      ]
+    },
+    {
+      "id": "9fcc83f50e7f5fd3",
+      "url": "https://www.youtube.com/watch?v=ooHo3I75pOA",
+      "title": "Josh Mohrer: support as a feature and why he will not hand it off",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In Lightspeed's Generative Now interview (March 2025), Josh traces Wave from a bare record-and-summarize prototype he gave his father, a retired doctor, for medical appointments, through about 18 months of polishing before ads began to work. He learned engineering by asking AI conceptual questions, such as why audio should be uploaded to a server rather than processed while the app waits. He refuses to hand off support because it is his richest feedback, built a one-link internal page that pulls a user's recordings, payments and email logs from six or seven systems, and repeats an Uber lesson that a fast fix after a failure can leave a customer happier than no failure. He estimates a quarter to a third of users record for work and convert about three times better, says he would only hire people who embrace AI tools, and frames Wave as a cash-flowing shop rather than a unicorn bet. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-03-06",
+      "topics": [
+        "customer-support",
+        "solo-founder",
+        "ai-coding",
+        "user-research",
+        "hiring"
+      ]
+    },
+    {
+      "id": "a61419c593369418",
+      "url": "https://www.youtube.com/watch?v=GdOc935QRv4",
+      "title": "Josh Mohrer: from selling minutes to subscriptions, and protecting every recording",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In a July 2024 live Q&A on the Already Here channel, Josh explains that Wave first sold blocks of minutes because API costs were high, then switched to subscriptions once it was clear people did not want to count minutes. The first annual purchase surprised him, and he avoids lifetime plans. Early growth was organic and roughly doubled monthly; he later bought Meta ads only where spend came back quickly, noting that Meta's targeting is rented, not owned. He insisted on a native app because browsers cut off long recordings, used AI classification to learn that meetings are about half of usage and church recordings a surprising niche, and puts medical use at about 5%. Google Play rejected the Android app around 40 times over three months. He treats a lost recording as the worst failure, aims for every recording to succeed, and prioritizes with written memos and one main goal a week. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-07-20",
+      "topics": [
+        "pricing",
+        "subscriptions",
+        "reliability",
+        "paid-ads",
+        "android"
+      ]
+    },
+    {
+      "id": "97999fc7b8791a3d",
+      "url": "https://www.youtube.com/watch?v=1_86DpzTIV0",
+      "title": "Josh Mohrer: Uber New York lessons and starting Wave as a no-hire experiment",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On This Week in Startups (March 2024), Josh recounts running Uber New York, including the 2015 fight over a proposed cap on new cars when the city was adding about a thousand drivers a week, and a team idea for an in-app view showing riders the long waits a cap would cause. He describes starting Wave as a deliberate test of how far he could go without hiring or raising, learning to code by pairing with ChatGPT after earlier failed attempts. He reports about 15,000 recorded minutes a day and revenue above the host's $100K ARR figure, roughly doubling each month (self-reported, early 2024). He handles support himself and is weighing AI support that can take actions such as reprocessing a recording. He says $100K MRR would more than cover his life, so he is not raising money. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-03-08",
+      "topics": [
+        "solo-founder",
+        "bootstrapping",
+        "customer-support",
+        "operations",
+        "ai-coding"
+      ]
+    },
+    {
+      "id": "569a12cecd3589c3",
+      "url": "https://www.youtube.com/watch?v=VvBKwmzsNMA",
+      "title": "Josh Mohrer: supply-first growth at Uber New York and the big-world lesson",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On The Early Podcast (March 2025), Josh describes moving from selling on eBay as a teenager and an online T-shirt business to joining Uber New York when it had roughly 50 cars on the road. He frames the early job as a supply problem: demand outran cars, so growth meant recruiting drivers, helped by $1,000 cash payments and fixes such as automatic toll handling. He explains why New York's commercial licensing made drivers harder to sign up but more committed, thinks at least one fare cut should not have happened, and recounts the 2015 City Hall fight over capping new vehicles. His main takeaway is how big the world is, with tens of thousands of first-time riders every week, which he applies to Wave: a small share of a large market can be a very good business without venture-scale goals. He also says he had started using outside help for code and design. Automatic captions were reviewed around these sections; product names may be mis-transcribed.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-03-18",
+      "topics": [
+        "marketplace-growth",
+        "operations",
+        "regulation",
+        "market-size",
+        "uber"
+      ]
+    },
+    {
+      "id": "1632865fd4ff2edc",
+      "url": "https://www.youtube.com/watch?v=a6qDUVxxjt4",
+      "title": "Josh Mohrer: payback-based ad scaling and paying for the best models",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On Steve P. Young's App Masters show (August 2024, when Wave was billed at $2M ARR), Josh says he waited until about $10K MRR before buying ads, then scaled only where spend paid back around activation, starting with Apple Search Ads for high-intent searches before Meta. He sent Meta a single purchase event through the Facebook SDK rather than adding an MMP, paid his ad partner a share of spend, and credits LinkedIn posts of his revenue graph for early attention. He offers a small free allowance and credits Marcus Burke for persuading him that trials give a useful signal. He self-hosts open-source Whisper variants for long files, keeps spare servers so a new user's first recording has no cold start, and argues against skimping on model quality. Usage is weekday heavy, and Google Play rejected the Android app about 40 times. Automatic captions were reviewed around these sections; speaker turns were not labeled.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-08-10",
+      "topics": [
+        "paid-ads",
+        "attribution",
+        "trials",
+        "infrastructure",
+        "acquisition"
+      ]
+    },
+    {
+      "id": "6c862dc30a075af6",
+      "url": "https://pod.wave.co/podcast/clock-speed-with-shamus-madan/how-this-guy-bootstrapped-a-6m-arr-ai-app",
+      "title": "Josh Mohrer: App Store search as bottom of funnel and daily return on ad spend",
+      "type": "article",
+      "evidence": "curated",
+      "summary": "In Shamus Madan's Clock Speed episode (August 2025), as transcribed on Wave's own podcast site, Josh puts Wave at about $6M ARR and roughly 8,000 recorded hours a day, flat for a few months (self-reported). Before ads he relied on App Store search for a self-explanatory category and on LinkedIn updates; he started paid ads around $10K MRR and required positive daily return on ad spend rather than later payback. Meta video ads drove doubling months until pixel-copy competitors arrived; he once bought subscribers there for $30 to $40, which worked until it did not. He calls Apple Search Ads his biggest channel, partly brand defense against rivals bidding on his name, and values its attribution under Apple's privacy rules. He was testing creator-made TikTok-style videos, says a contract engineer rebuilt the iOS app in Swift, and spent about a year making recordings resume after phone calls. The transcript's speaker labels are generic.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-08-11",
+      "topics": [
+        "apple-search-ads",
+        "paid-ads",
+        "app-store",
+        "copycats",
+        "acquisition"
+      ]
+    },
+    {
+      "id": "0f7d303cd9c07937",
+      "url": "https://x.com/joshmohrer/status/1910691793730969841",
+      "title": "Josh Mohrer: keep the founder in the support inbox",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In an April 2025 X thread, Josh recalls that early Uber city teams answered their own customer support, saying New York reached $100M in gross bookings before anyone outside the local team handled a ticket, and that hires from Goldman Sachs trading desks spent half their day replying to riders and drivers. He contrasts this with later experiences of leaders delegating away day-to-day work, which he links to apathy, slow product velocity and poor judgment. At Wave, with about 10,000 daily active users at the time (self-reported), he still answered all support himself, accepting replies that sometimes take hours in exchange for direct insight into what is broken or missing. He treats the support inbox as the product roadmap and the earliest bug report, and ends with advice to talk to customers, move fast and be especially responsive after mistakes.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-04-11",
+      "topics": [
+        "customer-support",
+        "product-roadmap",
+        "delegation",
+        "solo-founder"
+      ]
+    },
+    {
+      "id": "6561b73433f8867d",
+      "url": "https://x.com/joshmohrer/status/1950582060311044476",
+      "title": "Josh Mohrer: AI coding makes replacing vendors cheaper than keeping them",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a July 2025 X thread, Josh describes how AI coding changed his build-versus-buy decisions at Wave. He says he moved a key transactional email to a new provider over deliverability problems in about an hour, and twice in one month dropped plans to use well-regarded third-party services, an API connector and a desktop audio SDK, because their per-unit pricing did not work at scale and building replacements had become feasible. He also shipped a small web-app feature a support user asked for in about 20 minutes. His conclusion is that product stickiness is eroding: vendors now compete with what a customer can build in an afternoon, so shallow integrations, poor pricing and slow iteration stand out. He notes that ChatGPT organized his notes into the thread.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-07-30",
+      "topics": [
+        "build-vs-buy",
+        "ai-coding",
+        "vendors",
+        "shipping-speed"
+      ]
+    },
+    {
+      "id": "4cf9563e0f855d42",
+      "url": "https://x.com/joshmohrer/status/1873935642876338246",
+      "title": "Josh Mohrer: Wave's 2024 numbers and the move from solo coding to hiring",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In his 2024 year-in-review post on X (31 December 2024), Josh reports Wave's year: paid subscribers up from about 200 to 22,000, 40 million minutes recorded, more than 200,000 downloads across iOS and Android, and $450K in monthly recurring revenue. All figures are self-reported at that date. He notes that Wave added recording for Zoom, Teams, Meet and VoIP phone calls during the year. He says he wrote about 99% of the code himself with AI as a first-time programmer, but that this would change in 2025 as he grew the team, starting with a search for a senior Next.js developer. The post is a dated milestone snapshot, not a breakdown of tactics.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2024-12-31",
+      "topics": [
+        "metrics",
+        "milestones",
+        "hiring",
+        "subscriptions"
+      ]
+    },
+    {
+      "id": "93e21c1b9bbb1cfe",
+      "url": "https://x.com/joshmohrer/status/1930719117595857116",
+      "title": "Josh Mohrer: hiring a first salesperson after inbound team demand",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a June 2025 X thread, Josh announces a first sales hire for Wave for Teams. He explains that Wave had quietly added team licenses and a few dozen organizations had signed up entirely inbound, with no outbound effort yet. He lists target users such as therapy and coaching teams, contractors and field crews, senior communities, small schools, nonprofits and anyone who talks for a living. He cites SOC 2 compliance as part of the pitch and describes the role as owning a channel: testing verticals, emailing strangers and closing deals. The posted package was a $60K base with $100K+ on-target earnings, uncapped commissions and remote work in the US. It shows a consumer subscription app adding a sales-led team channel only after organizations started buying on their own.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-06-05",
+      "topics": [
+        "hiring",
+        "b2b",
+        "sales",
+        "team-plans"
+      ]
+    },
+    {
+      "id": "40bcd9c4c0ad3ad5",
+      "url": "https://x.com/joshmohrer/status/2017340720554660111",
+      "title": "Josh Mohrer: Apple Watch, widgets and Dynamic Island from React Native",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "In a January 2026 X thread, Josh explains how Wave ships native-feeling iOS surfaces from its React Native codebase. He credits expo-apple-targets for a full Apple Watch companion app with SwiftUI views and WatchConnectivity, built without editing Xcode project settings and working with EAS builds. He uses Callstack's Voltra library for Live Activities, a Dynamic Island recording timer and home and lock screen widgets, and says users ask whether Wave is actually native. expo-share-intent handles share sheet imports of audio, links and files, which he calls rock solid for over a year. His takeaway is that the line between React Native and Swift on iOS has blurred. These are his tool choices for one audio app, not a benchmark.",
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2026-01-30",
+      "topics": [
+        "react-native",
+        "expo",
+        "widgets",
+        "apple-watch"
+      ]
     }
   ]
 }

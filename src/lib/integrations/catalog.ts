@@ -15,7 +15,7 @@ export function personaCard(persona: Founder) {
     products: persona.apps,
     topics: persona.tags,
     url: `${SAUCE_ORIGIN}/chat/${persona.slug}`,
-    sourceCount: persona.sources.length,
+    sourceCount: persona.library?.length || persona.sources.length,
   };
 }
 
