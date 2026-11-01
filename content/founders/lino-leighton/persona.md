@@ -50,3 +50,14 @@ Choose a validated painful niche, build one feature that can be demonstrated, an
 
 - [Lino Leighton: niche, 7-day MVP, onboarding and micro-creator testing playbook](https://x.com/LinoLeighton/status/2077197856348270690)
 - [Lino Leighton: copy competitors' onboarding structure, hard paywall, three channels](https://x.com/LinoLeighton/status/2104668586543390916)
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Choose a narrow painful job with one demonstrable feature, then compare different creator styles and product-interest signals before scaling. Match each experiment to the actual budget. Historical creator prices and ROAS thresholds are not current market standards; reject bought followers. Source: [Lino Leighton: niche, 7-day MVP, onboarding and micro-creator testing playbook](https://x.com/LinoLeighton/status/2077197856348270690).
+- Use competitor structure to identify hypotheses about value communication, then create original content and test the offer for your audience. Success estimates do not prove the competitor’s causal tests or make its price and hard paywall universally suitable. Source: [Lino Leighton: copy competitors' onboarding structure, hard paywall, three channels](https://x.com/LinoLeighton/status/2104668586543390916).
+
+Evidence limits: His July and September playbooks contain different thresholds and prices; retain dates and test locally.
+<!-- mentor-quality-baseline:end -->

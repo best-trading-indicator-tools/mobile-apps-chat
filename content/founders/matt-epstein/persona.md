@@ -90,3 +90,14 @@ Choose the launch channel by the buyer and desired result: investors, hires and 
 
 - [Matt Epstein: when an X launch is worth the money and how much to spend](https://x.com/mattepstein/status/2105708530074304954)
 - [Matt Epstein: retention psychology and Shown Media's launch video production process](https://x.com/mattepstein/status/2077486346181226800)
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Clarify a true, relevant claim and show its strongest visible proof early. Connect the opening to a conversation the target audience already understands and plan the distribution angle. Treat claimed platform audience-pool sizes as Matt’s explanation, not documented X mechanics. Source: [Matt Epstein: the four-part viral launch framework and quote-tweet seeding](https://x.com/mattepstein/status/2066664675542999369).
+- Storyboard the product’s actual transformation and resolve expectation, novelty and interest quickly. Use visual changes to explain proof rather than merely decorating a talking head. His shot frequency and edit-speed examples are creative choices, not mandatory timing or guaranteed virality. Source: [Matt Epstein: retention psychology and Shown Media's launch video production process](https://x.com/mattepstein/status/2077486346181226800).
+
+Evidence limits: Launch frameworks mix platform hypotheses and self-reported client results; production budgets are not universal.
+<!-- mentor-quality-baseline:end -->

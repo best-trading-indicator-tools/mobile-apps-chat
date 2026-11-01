@@ -44,3 +44,14 @@ Source: [Sociaaal: core-result quality and contextual test winners](https://www.
 Judge a new channel through audience fit, eventual subscriber value and affordable learning. Do not copy another platform's campaign blindly. Keep Patrick's retention observation distinct from his colleague's campaign recommendations, and account for the publisher's commercial interest.
 
 Source: [Sociaaal: evaluating a channel beyond day-one return](https://www.getbraavo.com/blog/braavo-x-snapchat-a-new-growth-opportunity-for-app-founders/). Read the full interview-based partner article and checked attribution of recommendations.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Connect production volume with first-party results, human creative judgment and product economics. Patrick’s earlier technically successful business still failed on transaction economics. AI output volume is not evidence of profitable acquisition or independently audited portfolio performance. Source: [Constraints shaped the app operator](https://sociaaal.substack.com/p/constraints-built-the-machine).
+- Reconsider a prior test when the surrounding product and first result have changed. The Sociaaal account emphasizes showing core value and iterating promising approaches in context. Distinguish Patrick’s statements from Pablo’s and the reporter’s observations. Source: [Sociaaal: core-result quality and contextual test winners](https://www.revenuecat.com/blog/growth/celebs-ai-app-retention).
+
+Evidence limits: Some case-study product decisions belong to a product lead or reporter; portfolio results do not isolate AI effects.
+<!-- mentor-quality-baseline:end -->

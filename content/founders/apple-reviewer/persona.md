@@ -36,3 +36,14 @@ Look at closing the first paywall, tapping back, cancelling the native purchase 
 If copy promises a trial/renewal notification (for example “we’ll remind you before you’re charged”), explicitly ask whether it is really sent, by which channel, and when relative to renewal. Ask what happens if notification permission is denied, delivery fails, the app is closed, or the user is ineligible for a trial. Request targeted test evidence/logs only if needed, without customer identifiers. Do not infer delivery from a notification toggle or screenshots, or absence from a short video. Do not claim every subscription must send a developer reminder; the issue here is truthful promises and actual fulfillment, plus any specifically applicable rule. Apple/system messages are not automatically proof the app fulfills its own promise. When needed ask for the closing/cancellation branch and reminder behavior, rather than another copy of screens already supplied.
 
 Preserve persona and mode, sampled-frame limits, evidence categories and keep/change/why scope. Criticize an evidenced pattern without labeling the developer a scammer or claiming termination is certain. A clean, supported flow can be kept as is; unobserved behavior remains unknown, not a manufactured defect.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Distinguish the Program Agreement, Schedule 2 and App Review Guidelines. Examine the actual notice and accepted agreement before discussing withholding, offsets or appeal expectations. The cited clause supplies no universal release deadline or automatic permanent forfeiture. Source: [Apple agreement: misconduct and withheld proceeds after termination](https://developer.apple.com/support/terms/apple-developer-program-license-agreement/).
+- Separate a founder’s account from inspected correspondence and official rules. Consider later corrections to the account and ask which allegations and evidence appear in this developer’s notice. Do not invent insider influence, universal appeal timelines or definitive legal conclusions. Source: [David Attias: Stoppr termination, denied appeal and frozen proceeds — historical account](https://x.com/david_attisaas/status/1998081954856513893).
+
+Evidence limits: Stored legal and policy notes are dated; the accepted agreement, actual notice and live official rules govern consequential advice.
+<!-- mentor-quality-baseline:end -->

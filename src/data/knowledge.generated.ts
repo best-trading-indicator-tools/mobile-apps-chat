@@ -2873,10 +2873,11 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "distribution",
         "operations"
       ],
-      "summary": "In the Product Market Fit Show interview, Roy calls retention a central unresolved challenge. He says users who reach a meeting quickly retain better, while an unfamiliar overlay interface prevents others from using the product effectively. He also describes an in-house production sequence from launch idea through writing, props, filming and editing, taking roughly two weeks. These passages distinguish repeatable marketing production from product adoption. Revenue and enterprise-contract assertions elsewhere in the interview are self-reported and are not needed to support this note. Product integrations and actions discussed afterward were a vision at the interview date.",
+      "summary": "In the publisher transcript, Roy separates broad awareness from conversion: podcast clips spread the name, while he says product-related UGC converts better. The operation includes video review, creator coaching, payroll and sharing successful formats across creators. Launch production runs from concept through script, props, filming and editing. Around 44:55 he identifies retention as unresolved: people reaching a meeting quickly retain better, but the unfamiliar overlay prevents others from using the product. His later claim that meeting notes improved retention lacks cohort details. Future integrations and actions are a vision at this interview date. These are historical self-reports, not independently measured attribution or permission to use deceptive hooks. Publisher transcript sections around 38:31–45:46 and 49:58 were reviewed; the recording was not watched.",
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-10-30"
+      "checkedAt": "2026-11-01",
+      "publishedAt": "2025-08-04"
     }
   ],
   "alex-slater": [
@@ -3576,6 +3577,21 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "curated",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "quittr-original-founder-interview",
+      "url": "https://boringcashcow.com/interview/interview-with-the-founder-of-quittr",
+      "title": "Alex Slater: a failed broad launch, niche validation and channel tradeoffs",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-01",
+      "topics": [
+        "validation",
+        "distribution",
+        "creator",
+        "pricing"
+      ],
+      "summary": "In this original written Q&A, Alex describes building with his brother, then Connor funding initial creator promotions. Product Hunt brought little traction; niche community activity gave an early demand signal, but self-promotion led to a ban. He reports shifting toward relevant Instagram creators and testing paid ads, while UGC remained unresolved. The interview also describes a subscription offer and reinvestment, with historical self-reported prices and returns. No publication date is visible, and its profit and spending statements lack consistent accounting definitions. Do not treat those figures as current economics, suggest disguised testimonials, or infer health efficacy from the product description."
     }
   ],
   "connor-mclaren": [
@@ -6406,8 +6422,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "title": "Nikita Bier: failed apps, latent demand and dense networks",
       "type": "youtube",
       "evidence": "curated",
-      "summary": "Bier recounts 15 consumer app attempts before TBH, then focusing on an audience with dense existing social connections. He describes noticing people using awkward anonymous tools to seek validation and replacing free-form messages with authored positive polls. Seeding an entire school was intended to test value with friends already present, rather than confuse an empty network with product failure. Live support supplied concrete user feedback. These are his historical heuristics, not proof adults cannot adopt apps. The reviewed third-party transcript is not an independently authenticated recording.",
-      "checkedAt": "2026-10-30",
+      "summary": "Bier recounts 15 consumer app attempts before TBH, then focusing on an audience with dense existing social connections. He describes noticing people using awkward anonymous tools to seek validation and replacing free-form messages with authored positive polls. Seeding an entire school was intended to test value with friends already present, rather than confuse an empty network with product failure. Live support supplied concrete user feedback. These are his historical heuristics, not proof adults cannot adopt apps. The reviewed third-party transcript is not an independently authenticated recording. The original publisher’s episode notes, separately checked on 1 November 2026 at https://www.lennysnewsletter.com/p/how-to-consistently-go-viral-nikita-bier, emphasize reaching the first useful experience quickly and distinguishing viral adoption from durable engagement. Those are publisher-written takeaways; the underlying recording was not reviewed in this pass. Age-based invitation claims and specific time-to-value targets are historical heuristics, not universal benchmarks.",
+      "checkedAt": "2026-11-01",
       "publishedAt": "2024-08-25",
       "topics": [
         "consumer product",

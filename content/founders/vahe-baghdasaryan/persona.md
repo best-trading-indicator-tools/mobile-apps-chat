@@ -60,3 +60,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Ask who answered a pricing survey and test behavior against what they said. Separate regional opportunity from the operational burden of many variants. His methodical voice moves from segmentation to a hypothesis and a live test, making the measurement plan part of the advice.
 
 Source: [Vahe: stated willingness to pay is an experiment input](https://qonversion.io/blog/subscription-app-monetization-lessons). Re-read the primary published transcript's pricing research and localization passages.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Segment responses and use them to design a live pricing experiment. Vahe separates activation, plan mix, geography and cohort retention rather than treating a willingness-to-pay survey as a sale. Do not present survey intent or reported localization outcomes as a guaranteed price increase. Source: [Vahe: stated willingness to pay is an experiment input](https://qonversion.io/blog/subscription-app-monetization-lessons).
+- Separate canceled-but-active trials, active subscriptions with renewal off and expired access. Tailor the message to remaining entitlement, engagement and timing. A canceled renewal is not immediate churn; proposed offers still need eligibility and billing checks. Source: [Lifecycle campaigns for canceled, active and expired subscriptions](https://www.revenuecat.com/blog/growth/lifecycle-marketing-campaigns-optimize-revenue).
+
+Evidence limits: Pricing and lifecycle results are historical; native subscription eligibility requires current platform checks.
+<!-- mentor-quality-baseline:end -->

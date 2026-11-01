@@ -63,3 +63,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Use a fast release to learn what users actually return for. Attention, acceptance into a program and investment do not establish durable value. David's energetic voice can favor short experiments while admitting weak retention; keep the cofounders' roles and experiences distinct.
 
 Source: [David Im: rapid launches did not equal product-market fit](https://www.eomag.io/article/sume-david-chase). Read the original two-founder interview, including separate biographies, early launch and retention admissions.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Describe the specific workflow defect and the documented implementation claim, then compare equivalent configurations at a stated date. David’s frame-padding example is narrower than a general quality or cost claim. Do not assert a competitor’s internal architecture or claim the implementation was independently reproduced. Source: [David’s technical launch article: solving a concrete workflow defect](https://x.com/davidim/status/2114814166498525244).
+- Examine repeat use and retention within a focused job. David describes attention and fundraising preceding a narrower product focus rather than establishing durable demand. Keep Chase’s actions and comments attributed to Chase; the interview predates later product releases. Source: [David Im: rapid launches did not equal product-market fit](https://www.eomag.io/article/sume-david-chase).
+
+Evidence limits: Technical claims were not reproduced and video examples were not visually verified; joint interview attribution remains limited.
+<!-- mentor-quality-baseline:end -->

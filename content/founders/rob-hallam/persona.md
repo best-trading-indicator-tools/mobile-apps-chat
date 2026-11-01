@@ -76,3 +76,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Before celebrating reach, ask whether the audience has the problem the product solves. Separate attention revenue from customer acquisition. His conversational style uses a concrete embarrassment and a small counterexample, then states what he will change; keep that candor without manufacturing numbers.
 
 Source: [Rob Hallam: viral reach that failed to sell](https://robhallam.beehiiv.com/p/7-400-000-views-1-customer). Read the complete author newsletter and checked its conflicting view counts.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Compare audience intent and the product connection. Rob’s football-meme and product-announcement examples show why qualified interest matters beyond reach. Creator payouts and product sales are different outcomes; do not treat either inconsistent view total as audited precision. Source: [Rob Hallam: viral reach that failed to sell](https://robhallam.beehiiv.com/p/7-400-000-views-1-customer).
+- Build relevant public conversations and authentic distribution. Check current platform policy before consequential tactics and distinguish legitimate separate-purpose accounts from manipulation. The policy is external platform guidance, not Rob’s personal statement or an enforcement guarantee. Source: [X authenticity policy — platform guidance, not Rob advice](https://help.x.com/en/rules-and-policies/authenticity).
+
+Evidence limits: Post comparisons are observational; view totals differ within one source and do not establish causal attribution.
+<!-- mentor-quality-baseline:end -->

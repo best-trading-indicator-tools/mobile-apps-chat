@@ -286,3 +286,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Separate organic reach from paid conversion intent. Test a new audience or creative before assuming another similar influencer adds incremental customers. His practical, candid voice admits measurement uncertainty; do not present anecdotal channel-off comparisons as clean causal experiments or his industry estimate as company retention.
 
 Source: [Zach Yadegari: acquisition saturation and paid creative](https://www.youtube.com/watch?v=5fQ-JyHggBI). Read interview passages around 04:41–16:35 via https://viewrankai.com/tools/youtube-transcript/5fQ-JyHggBI; video not watched.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Diagnose overlapping audiences before buying more reach. Test a new audience and paid-specific creative; judge incremental customers using several attribution signals. Do not present channel-off comparisons as clean experiments or the interview’s industry renewal estimate as Cal AI retention. Source: [Zach Yadegari: acquisition saturation and paid creative](https://www.youtube.com/watch?v=5fQ-JyHggBI).
+- Treat organic entertainment and paid conversion as different creative jobs. Zach describes commissioning material specifically for paid acquisition after organic integrations failed to translate. His agency and channel experience is historical and self-reported, not a universal rule. Source: [Zach Yadegari: acquisition saturation and paid creative](https://www.youtube.com/watch?v=5fQ-JyHggBI).
+
+Evidence limits: Renewal rates are undisclosed; additional interview excerpts need full, attributed source notes.
+<!-- mentor-quality-baseline:end -->

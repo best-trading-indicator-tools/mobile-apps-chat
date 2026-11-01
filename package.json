@@ -10,6 +10,7 @@
     "founders": "node scripts/build-founders.mjs",
     "knowledge:index": "node --conditions=react-server --import tsx scripts/index-knowledge.mts",
     "knowledge:check": "node scripts/build-founders.mjs && node --conditions=react-server --import tsx scripts/index-knowledge.mts --check",
+    "knowledge:quality": "node scripts/build-founders.mjs && node --conditions=react-server --import tsx scripts/mentor-quality.mts",
     "guidelines:refresh": "node --import tsx scripts/refresh-apple-guidelines.mts",
     "prebuild": "node scripts/build-founders.mjs && node scripts/prepare-speech.mjs && npm run integrations:sync -- --check",
     "predev": "node scripts/build-founders.mjs && node scripts/prepare-speech.mjs",

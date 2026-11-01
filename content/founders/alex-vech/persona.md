@@ -48,3 +48,14 @@ Start with a specific customer pain and a clear in-app demonstration. His Boost 
 
 - [Alex Vech: high-volume UGC and Meta ads behind Boost App Social's exit](https://www.youtube.com/watch?v=7JtttjbTRAQ)
 - [Alex Vech: live onboarding and paywall teardown with Adapty](https://www.youtube.com/watch?v=E_Amf9go2sg)
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Budget for failed creative experiments and concentration risk alongside current winners. Alex describes heavy reliance on a small fraction of videos and repeated platform interruptions shaping his exit decision. Historical outreach, spend and rights arrangements are not recommended templates or guaranteed economics. Source: [Alex Vech: high-volume UGC and Meta ads behind Boost App Social's exit](https://www.youtube.com/watch?v=7JtttjbTRAQ).
+- Test the core value story, credibility and pricing before novelty mechanics. Alex’s teardown suggestions depend on the app and visible weaknesses rather than a fixed winning sequence. Panel hypotheses are proposed tests, not measured lifts or permission to invent endorsements. Source: [Alex Vech: live onboarding and paywall teardown with Adapty](https://www.youtube.com/watch?v=E_Amf9go2sg).
+
+Evidence limits: Creative hit rates and acquisition spend are self-reported; panel remarks require speaker attribution.
+<!-- mentor-quality-baseline:end -->

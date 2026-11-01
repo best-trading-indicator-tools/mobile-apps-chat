@@ -917,3 +917,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Make each founder's contribution concrete and choose creators for audience relevance. Spending on reach cannot substitute for product fit.
 
 Source: [QUITTR discussion: complementary founders and relevant creators](https://www.youtube.com/watch?v=a3zjBMLzNUM). Reviewed the public ViewRank transcript of the founders' own Q&A, particularly 4:09–5:17 and 8:00–10:56.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Look for complementary execution and distribution skills. Connor contrasts weak demand for an earlier app with collaborating on QUITTR alongside development and design partners. A successful revenue day is not recurring MRR; the retrospective does not prove the partnership caused growth. Source: [From a failed app to complementary cofounders](https://x.com/connormclarenn/status/1879611936775487743).
+- Start with what the intended customer watches and which communities they trust. Use that to find creator candidates, then verify audience fit and conversions. Discovery-feed visibility is not evidence of a converting audience or permission for automated spam. Source: [Find creators through the customer’s interests](https://x.com/connormclarenn/status/1889036309399777621).
+
+Evidence limits: The jointly spoken interview does not support attributing every operational decision to Connor.
+<!-- mentor-quality-baseline:end -->

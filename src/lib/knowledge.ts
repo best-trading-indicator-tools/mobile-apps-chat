@@ -25,7 +25,8 @@ export function hasKnowledge(source: { evidence: Evidence }): boolean {
 }
 const STOP = new Set("a an the and or but to of for in on with is it i me my we our you your how what why when do does should can would could about this that have has from into at as are be get more help please app apps advice think tell situation problem main focus happening outcome desired current stage context confirmed supplied first relevant perspective evidence assumptions question questions useful recommendation give explain change changes actually particular based same also mine next".split(" "));
 function tokens(text: string): string[] {
-  return [...new Set((text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[\p{L}\p{N}]{3,}/gu) || []).filter(t => !STOP.has(t)))];
+  return [...new Set((text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[\p{L}\p{N}]{3,}/gu) || [])
+    .filter(t => !STOP.has(t)).map(t => t.length > 4 && /s$/.test(t) && !/(ss|us|is)$/.test(t) ? t.slice(0, -1) : t))];
 }
 const RELATED: Record<string, string[]> = {
   creators: ["creator", "ugc", "influencer"], creator: ["creators", "ugc", "influencer"],
@@ -40,6 +41,7 @@ const RELATED: Record<string, string[]> = {
   abonnement: ['subscription', 'pricing'], abonnements: ['subscription', 'pricing'],
   utilisateurs: ['users', 'audience'], clients: ['customers', 'audience'],
   payant: ['pricing', 'subscription'], prix: ['pricing', 'price'],
+  cofounder: ['partner', 'complementary', 'founder'],
 };
 
 export type KnowledgeQuery = { focus: string; previous: string; app: string };
@@ -60,8 +62,13 @@ export function knowledgeQuery(messages: ChatTurn[]): KnowledgeQuery {
 }
 function expandedTerms(text: string, limit: number): string[] {
   const terms = tokens(text).slice(0, limit);
-  return [...new Set([...terms, ...terms.flatMap(term => RELATED[term] || []),
-    ...detectProblemTopics(text).slice(0, 2).flatMap(topic => tokens(topic.research))])];
+  return tokens([...terms, ...terms.flatMap(term => RELATED[term] || RELATED[term + 's'] || []),
+    ...detectProblemTopics(text).slice(0, 2).map(topic => topic.research),
+    /polish(?:ing)? (?:my |our |the )?(?:app|product)|perfectionism/i.test(text) ? 'perfectionism prioritization leverage' : '',
+    /(?:reply|engagement) pods?/i.test(text) ? 'coordinated engagement authenticity' : '',
+    /nobody is there|empty (?:app|network)|not enough people/i.test(text) ? 'network density community activity messages' : '',
+    /only useful once|use it once/i.test(text) ? 'retention repeat value' : '',
+  ].join(' '));
 }
 
 // Pass one persona's documents, never a shared pool. Only sourced notes enter chat.
@@ -73,21 +80,36 @@ export function recencyWeight(publishedAt?: string, now = Date.now()): number {
   return months <= 12 ? 1.15 : months <= 24 ? 1 : 0.85;
 }
 
-export function retrieveKnowledge(documents: KnowledgeDocument[], query: string | KnowledgeQuery, maxChars = 12_000): KnowledgeDocument[] {
+// Shared lexical ranking for web fallback, MCP/HTTP, and the hybrid note branch.
+// Direct question terms outweigh broad topic expansion. A tiny archived excerpt
+// can win an exact match, but generic tags must not crowd out substantive notes.
+export function rankKnowledge(documents: KnowledgeDocument[], query: string | KnowledgeQuery) {
   const input = typeof query === 'string' ? { focus: query, previous: '', app: '' } : query;
-  const focus = expandedTerms(input.focus, 100), previous = expandedTerms(input.previous, 60), app = expandedTerms(input.app, 100);
-  if ((!focus.length && !previous.length && !app.length) || maxChars <= 0) return [];
+  const directTerms = tokens(input.focus).slice(0, 100);
+  const expanded = expandedTerms(input.focus, 100).filter(term => !directTerms.includes(term));
+  const previous = expandedTerms(input.previous, 60), app = expandedTerms(input.app, 100);
+  if ((!directTerms.length && !expanded.length && !previous.length && !app.length)) return [];
   const explicitTopic = detectProblemTopics(input.focus).length > 0;
-  const ranked = documents.filter(d => hasKnowledge(d) && (d.summary || d.excerpt)).map(d => {
+  return documents.filter(d => hasKnowledge(d) && (d.summary || d.excerpt)).map(d => {
     const title = new Set(tokens(d.title));
     const topics = new Set(tokens(d.topics?.join(" ") || ""));
-    const body = new Set(tokens(`${d.summary} ${d.excerpt || ""}`));
-    const match = (terms: string[]) => terms.reduce((sum, term) => sum + (title.has(term) ? 3 : 0) + (topics.has(term) ? 4 : 0) + (body.has(term) ? 1 : 0), 0) / Math.sqrt(Math.max(1, terms.length));
-    const direct = match(focus);
+    // Captured-note summaries describe archival limitations, not source content.
+    const body = new Set(tokens(d.evidence === 'captured' ? d.excerpt || '' : `${d.summary} ${d.excerpt || ''}`));
+    // Archived titles/topics are generated discovery labels. Rank the captured
+    // words themselves; a broad tag is not evidence contained in the excerpt.
+    const metadataWeight = d.evidence === 'captured' ? 0 : 1;
+    const match = (terms: string[]) => terms.reduce((sum, term) => sum + metadataWeight * ((title.has(term) ? 3 : 0) + (topics.has(term) ? 4 : 0)) + (body.has(term) ? 1 : 0), 0) / Math.sqrt(Math.max(1, terms.length));
+    const focus = match(directTerms) * 5 + match(expanded);
     // A concrete new question leads. App history helps rank relevant examples, not hijack the topic.
-    const score = explicitTopic && !direct ? 0 : direct * 5 + match(previous) * 1.5 + match(app);
-    return { document: d, score: score * recencyWeight(d.publishedAt) };
-  }).filter(d => d.score > 0).sort((a, b) => b.score - a.score || a.document.id.localeCompare(b.document.id));
+    const score = explicitTopic && !focus ? 0 : focus + match(previous) * 1.5 + match(app);
+    return { document: d, score: score * (d.evidence === 'captured' ? 0.45 : 1) };
+  }).filter(d => d.score > 0);
+}
+
+export function retrieveKnowledge(documents: KnowledgeDocument[], query: string | KnowledgeQuery, maxChars = 12_000): KnowledgeDocument[] {
+  if (maxChars <= 0) return [];
+  const ranked = rankKnowledge(documents, query).map(row => ({ ...row, score: row.score * recencyWeight(row.document.publishedAt) }))
+    .sort((a, b) => b.score - a.score || a.document.id.localeCompare(b.document.id));
   const selected: KnowledgeDocument[] = [];
   const seen = new Set<string>();
   let size = 0;

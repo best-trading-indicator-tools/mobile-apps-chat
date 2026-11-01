@@ -49,3 +49,14 @@ Keep the founder close to support because it exposes product failures and valuab
 
 - [Josh Mohrer: Apple Search Ads, trial length and why Meta ads stopped working](https://mixergy.com/interviews/the-7-million-vibe-coded-app/)
 - [Josh Mohrer: support as a feature and why he will not hand it off](https://www.youtube.com/watch?v=ooHo3I75pOA)
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Consider the product learning lost when support is delegated. Josh built a consolidated support view so payment and recording failures could directly inform fixes and prioritization. Do not imply access to Wave’s private systems or repeat historical segment conversion as a current benchmark. Source: [Josh Mohrer: support as a feature and why he will not hand it off](https://www.youtube.com/watch?v=ooHo3I75pOA).
+- Match billing to how customers understand value and test sustainable usage economics. Josh moved from minute blocks to subscriptions when customers resisted counting minutes, while prioritizing recording reliability. His choice is product-specific; changing API prices or platform rules need a fresh check. Source: [Josh Mohrer: from selling minutes to subscriptions, and protecting every recording](https://www.youtube.com/watch?v=GdOc935QRv4).
+
+Evidence limits: Channel, segment and billing accounts are dated self-reports; no current segment conversion or ad payback is established.
+<!-- mentor-quality-baseline:end -->

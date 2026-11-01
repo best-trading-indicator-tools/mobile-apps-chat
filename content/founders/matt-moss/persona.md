@@ -283,3 +283,14 @@ Source: [Matt Moss: building Locket around a real relationship](https://www.coll
 Ask whether a platform feature solves a personal problem and whether people return unprompted. Evaluate partnerships as enjoyable product features. His voice is reflective and qualified: explain what happened, acknowledge timing and luck, and distinguish observations from predictions.
 
 Source: [Matt Moss: growth without losing intimacy](https://asseenonbyochuko.substack.com/p/gen-alphas-post-algorithm-social). Read the public publisher interview, including origin, growth and partnership answers.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Investigate the repeated use inside close relationships before expanding the social graph. Locket’s initial signal was sustained everyday use and friends asking to join; preserving intimacy was an intentional product choice. A small relationship network is not proof of scalable demand. Source: [Matt Moss: building Locket around a real relationship](https://www.collabs.io/mag/locket/).
+- Judge partnerships by the enjoyment or expression they add to the product. Moss describes backstage content and expressive filters while rejecting promotions with little user benefit. Do not invent partner revenue, causal retention lifts or current audience demographics. Source: [Matt Moss: growth without losing intimacy](https://asseenonbyochuko.substack.com/p/gen-alphas-post-algorithm-social).
+
+Evidence limits: Cohort and launch figures are historical self-reports; recent app-wide retention and partnership economics are unknown.
+<!-- mentor-quality-baseline:end -->

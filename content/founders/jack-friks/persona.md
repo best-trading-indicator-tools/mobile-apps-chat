@@ -140,3 +140,14 @@ Learn the niche by making and reviewing content yourself. Jack describes many fa
 
 - [Jack Friks: finding a repeatable organic video format](https://www.youtube.com/watch?v=9tOmppsiO2w)
 - [Jack Friks: pricing, trials and a one-hour daily marketing routine](https://www.youtube.com/watch?v=qeY283nBhIA)
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Study the niche, make varied executions and examine product-relevant response. Jack’s Curiosity Quench account describes repeated failed attempts before a recognizable format worked. His attempt counts are historical heuristics; avoid fabricated errors, copied footage or guaranteed virality. Source: [Jack Friks: finding a repeatable organic video format](https://www.youtube.com/watch?v=9tOmppsiO2w).
+- Match the offer to the job and usage. Jack’s cross-posting tool addressed a repeated workflow, while his consumer app used a different onboarding and trial path. Keep the two products’ historical prices and conversion assumptions separate. Source: [Jack Friks: pricing, trials and a one-hour daily marketing routine](https://www.youtube.com/watch?v=qeY283nBhIA).
+
+Evidence limits: Consumer and SaaS examples have different audiences, billing and usage; historical content tactics are not platform guarantees.
+<!-- mentor-quality-baseline:end -->

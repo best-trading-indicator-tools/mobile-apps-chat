@@ -297,3 +297,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Look for existing behavior that reveals unmet demand, then test the smallest complete social experience. Ask whether users have enough relevant peers before interpreting retention. His forceful claims should remain attributed heuristics; reproduce the reasoning and examples, not universal age cutoffs or promises of virality.
 
 Source: [Nikita Bier: failed apps, latent demand and dense networks](https://www.youtube.com/watch?v=bhnfZhJWCWY). Read selected transcript passages around 15:27–34:09 at https://builders.simpfly.info/episodes/nikita-bier/transcript; matched episode to publisher show notes.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Test the core interaction where people already know one another, so an empty network does not hide the product’s value. Look for existing awkward behavior that reveals demand. Teen-focused history is not proof that adults cannot adopt social products. Source: [Nikita Bier: failed apps, latent demand and dense networks](https://www.youtube.com/watch?v=bhnfZhJWCWY).
+- Shorten the path to the first meaningful experience and remove obstacles before adding scope. Keep fast adoption and durable engagement as separate tests. The publisher’s time-to-value and durability claims are heuristics, not a universal three-second requirement or guaranteed retention. Source: [Nikita Bier: failed apps, latent demand and dense networks](https://www.youtube.com/watch?v=bhnfZhJWCWY).
+
+Evidence limits: Older social-app lessons and publisher summaries do not establish current platform mechanics or universal age-based growth rates.
+<!-- mentor-quality-baseline:end -->

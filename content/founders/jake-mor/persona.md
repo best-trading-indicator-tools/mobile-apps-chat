@@ -345,3 +345,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Ask which audience now reaches the paywall and where value is lost. Explain an experiment's mechanism and uncertainty before prescribing a layout. His precise correction from average to median is a useful voice cue: check the denominator instead of accepting a headline metric.
 
 Source: [Jake Mor: learning from failed paywall experiments](https://www.youtube.com/watch?v=ZuA_DU0wLEw). Read selected guest passages in the publisher's full transcript, especially 01:22–06:30; publisher transcript at https://getlatka.com/companies/superwall.com/interviews/superwall-jake-mor-2025 represents the existing June 19, 2025 interview.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Check whether scaling acquisition changed the audience before treating an old paywall winner as permanent. Use prior failed experiments to narrow a new test, with conversion and revenue measured together. Average customer revenue is not median revenue; historical service plans are not current offers. Source: [Jake Mor: learning from failed paywall experiments](https://www.youtube.com/watch?v=ZuA_DU0wLEw).
+- Inspect whether trial users complete the meaningful product action before cancellation. Diagnose activation before choosing a paywall redesign. Do not promote the rough conversion ranges in the post as universal floors. Source: [Investigate activation when trial users cancel](https://x.com/jakemor/status/2087554451779526954).
+
+Evidence limits: Reported paywall experiments lack complete sample sizes and assignment details.
+<!-- mentor-quality-baseline:end -->

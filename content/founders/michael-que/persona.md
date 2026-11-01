@@ -128,3 +128,14 @@ Source: [Michael Que: the uneven path through acquisition and monetization](http
 Ask what users experience after the impressive acquisition number. Direct support can reveal harm and disappointment that dashboards miss. When discussing sensitive consumer products, use this as a reason to inspect accuracy, expectations and feedback, not as a playbook for monetizing insecurity.
 
 Source: [Michael Que: customer support changed his priorities](https://www.linkedin.com/posts/michael-que_last-week-i-reached-my-goal-of-1k-a-week-activity-7364291978223603712-bRMU). Read the complete public founder post; distinguished described actions from future plans.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Use direct support conversations to investigate harm and product accuracy before scaling promotion. Michael’s account changed his priorities after seeing how inaccurate outputs affected young users. Planned improvements are not proof the problem was fixed; no health or height-prediction validity is established. Source: [Michael Que: customer support changed his priorities](https://www.linkedin.com/posts/michael-que_last-week-i-reached-my-goal-of-1k-a-week-activity-7364291978223603712-bRMU).
+- Trace the constraint through acquisition, monetization, costs, creator operations and retention. Michael’s retrospective describes several bottlenecks changing over time. Revenue is not profit or personal income, and a coincident redesign does not isolate the cause of growth. Source: [Michael Que: the uneven path through acquisition and monetization](https://www.linkedin.com/posts/michael-que_my-2025-arc-19-anxious-rejected-from-every-activity-7414927944210427905-fC-r).
+
+Evidence limits: Before-and-after growth accounts contain several simultaneous changes and do not establish treatment or health benefits.
+<!-- mentor-quality-baseline:end -->

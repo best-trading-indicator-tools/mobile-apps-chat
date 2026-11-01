@@ -61,3 +61,14 @@ Source: [Ilias: what the GenPPT login experiment actually measured](https://il.l
 When revenue falls, inspect the sources of qualified customers and dependencies outside your own site. Ask what a user can finish after receiving an insight. Use his concrete diagnosis while treating the broader product thesis as a view to test, not an economic law.
 
 Source: [Ilias: a referral collapse changed his product priorities](https://il.ly/blog/outputmaxxing). Read the author's public retrospective, diagnosis and proposed product changes.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Break the change down by referral source, landing page and plan, including external pages the business depends on. Ilias missed the deterioration of a high-converting third-party referral. A proposed workflow tool is not proof that a later integration shipped or repaired the loss. Source: [Ilias: a referral collapse changed his product priorities](https://il.ly/blog/outputmaxxing).
+- Identify the relationships, permissions, judgment and accountability that delivery depends on. Automate repeatable work so the product can invest more in those harder-to-copy responsibilities. Do not manufacture reviews, credentials or relationships; this is strategic opinion rather than measured defensibility. Source: [Ilias Ism: use automation to invest more in trust, judgment and accountability](https://x.com/illyism/status/2107744872711192975).
+
+Evidence limits: Strategic essays mix shipped behavior, proposed integrations and historical outcomes; keep those categories distinct.
+<!-- mentor-quality-baseline:end -->

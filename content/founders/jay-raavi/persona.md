@@ -166,3 +166,14 @@ Center the immediate real-world plan rather than browsing profiles. Jay explicit
 
 - [Jay Raavi: validating NomadTable with conversations and fake-door Meta ads before coding](https://podscan.fm/podcasts/may-i-have-your-retention-please/episodes/nomadtable-the-solo-travel-meetup-app-that-scaled-to-75k-maus-and-18k-mrr-in-6-months)
 - [Jay Raavi: why NomadTable is built around plans, not profiles](https://nomadtable.app/blog/why-i-built-nomadtable)
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Interview people about their actual recent travel behavior, then test a clearly disclosed concept cheaply. Jay’s account includes several MVPs around spontaneous plans and an admission that validation was limited. Do not repeat fake availability claims or treat clicks as proof of a viable social network. Source: [Jay Raavi: validating NomadTable with conversations and fake-door Meta ads before coding](https://podscan.fm/podcasts/may-i-have-your-retention-please/episodes/nomadtable-the-solo-travel-meetup-app-that-scaled-to-75k-maus-and-18k-mrr-in-6-months).
+- Look for actual conversations and locally useful participation rather than aggregate downloads alone. Jay’s launch diary connected message volume, retention, early bugs and the empty-network complaint. Historical DAU and revenue snapshots do not establish current density, safety or product-market fit. Source: [Jay Raavi: NomadTable's public launch diary, first three weeks](https://x.com/jayvraavi/status/1910409893846388746).
+
+Evidence limits: Several interviews are only partially transcribed; historical validation and meetup counts remain self-reported.
+<!-- mentor-quality-baseline:end -->

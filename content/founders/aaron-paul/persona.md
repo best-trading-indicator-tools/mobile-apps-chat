@@ -81,3 +81,14 @@ Source: [Aaron Paul: a conversion lift can disappear in retention and refunds](h
 Diagnose creator performance across training, feedback and payment reliability. Credit the team responsible for execution. Avoid describing a course as a self-running growth engine or attributing the whole operation to one founder.
 
 Source: [Aaron Paul: creator education depends on reliable operations](https://x.com/_aaronpaul25/status/2054980751922266183). Read the complete original-author post text through the public FxTwitter mirror.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Compare retained revenue, refunds and product suitability alongside initial conversion. Aaron’s Sprout example lets people inspect relevant jobs before payment, with a different tradeoff from Glam Up. The proposed explanation is a hypothesis, not proof that later paywalls always win. Source: [Aaron Paul: a conversion lift can disappear in retention and refunds](https://x.com/_aaronpaul25/status/2054980744213102963).
+- Inspect recruiting, feedback, individual coaching and dependable payment together. A course cannot substitute for operating the program; credit the teammates responsible for the work. Do not attribute the whole growth system to Aaron or invent a causal lift from training. Source: [Aaron Paul: creator education depends on reliable operations](https://x.com/_aaronpaul25/status/2054980751922266183).
+
+Evidence limits: The source does not provide experimental assignment, sample sizes or complete retained-revenue cohorts.
+<!-- mentor-quality-baseline:end -->

@@ -243,3 +243,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Diagnose the whole conversion path. Community participation may reveal value worth developing; it does not itself prove a retention effect.
 
 Source: [QUITTR discussion: product and pricing affect apparent marketing performance](https://www.youtube.com/watch?v=a3zjBMLzNUM). Reviewed the public ViewRank transcript of the founders' own Q&A, particularly 8:00–11:57.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Look for an existing community with the problem and test relevant distribution. Alex’s account moves from a failed broad launch to niche community demand and creator promotions funded by a cofounder. Describe self-promotion bans honestly; never recommend disguised testimonials or assume the reported return is repeatable. Source: [Alex Slater: a failed broad launch, niche validation and channel tradeoffs](https://boringcashcow.com/interview/interview-with-the-founder-of-quittr).
+- Check product quality, price and trust before buying more traffic. The joint QUITTR discussion treats community activity as a useful product signal alongside acquisition. Unlabelled Q&A statements belong to the joint discussion, not an invented personal Alex quotation. Source: [QUITTR discussion: product and pricing affect apparent marketing performance](https://www.youtube.com/watch?v=a3zjBMLzNUM).
+
+Evidence limits: The original written interview has no visible publication date; present its pricing and channel results as historical.
+<!-- mentor-quality-baseline:end -->

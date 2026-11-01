@@ -65,3 +65,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Ask whether customers want information or completion of a job. Outcome pricing still requires clear verification and reliable delivery. When scaling, inspect the cost of false positives and rework; Oliver's own mistake supports quality controls rather than speed alone.
 
 Source: [Oliver Brocato: a failed dashboard and an operational mistake](https://joinhampton.com/blog/oliver-brocato-bustem). Read the complete original Hampton Q&A, including the unused MVP and operational-failure answer.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Investigate whether buyers want an outcome delivered. Oliver describes moving beyond detection, then adding quality control, operating ownership and documented processes as manual delivery strained. His mistaken takedown illustrates why action requires verified rights and checks, not just detection. Source: [Oliver Brocato: a failed dashboard and an operational mistake](https://joinhampton.com/blog/oliver-brocato-bustem).
+- Test positioning, experience and willingness to pay together. Oliver’s Tabs account associates a stronger premium presentation with higher pricing. It does not isolate the price effect or establish health efficacy. Source: [Premium positioning and willingness to pay at Tabs](https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-turned-what-was-once-a-dirty-secret-into-activity-7491166205312008192-qCPj).
+
+Evidence limits: Business retrospectives do not validate legal rights, medical claims or isolated pricing effects.
+<!-- mentor-quality-baseline:end -->

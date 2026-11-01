@@ -27,7 +27,7 @@ export function personaPassages(slug: string, persona: string, documents: Knowle
       id: contentId(`${slug}\n${JSON.stringify(document)}`) });
   }
   const seen = new Set<string>();
-  return passages.filter(p => { const key = p.text.toLowerCase().replace(/\s+/g, ' ').trim(); if (seen.has(key)) return false; seen.add(key); return true; });
+  return passages.filter(p => { const key = `${p.kind}:${p.text.toLowerCase().replace(/\s+/g, ' ').trim()}`; if (seen.has(key)) return false; seen.add(key); return true; });
 }
 export function embeddingText(passage: Passage): string {
   return `${passage.heading}\n${passage.document?.topics?.join(', ') || ''}\n${passage.text}`;

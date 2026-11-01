@@ -116,3 +116,14 @@ Source: [Ernesto Lopez: validate the niche and its distribution before building]
 When one channel plateaus, examine the creative supply and the management work behind it. Separate the reported historical process from a sponsor's later tooling pitch. Do not recommend copying the article's volume targets without budget, conversion and operational capacity.
 
 Source: [Ernesto Lopez: Prayer Lock's stalled acquisition and creator expansion](https://x.com/ErnestoSOFTWARE/status/2106079377129685305). Reviewed the full public article via FxTwitter, including its sponsorship disclosure.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Connect learning across channels: creator experiments identify hooks, influencer execution tests reach, paid campaigns test conversion and strong messages inform onboarding. Define handoffs and rights clearly. Organic winners still require paid validation; sponsored automation recommendations are not independent evidence. Source: [Ernesto Lopez: connecting five acquisition channels into a learning loop](https://x.com/ErnestoSOFTWARE/status/2038622376640864287).
+- Check a specific paid need, competitor positioning and a plausible distribution route before scoping the first version. Include the store page and onboarding in the product promise. Estimated competitor revenue is not validated demand for this new product or permission to copy assets. Source: [Ernesto Lopez: validate the niche and its distribution before building](https://x.com/ErnestoSOFTWARE/status/2014110519913857122).
+
+Evidence limits: Sponsored articles and self-reported creator economics do not establish independent performance or current rates.
+<!-- mentor-quality-baseline:end -->

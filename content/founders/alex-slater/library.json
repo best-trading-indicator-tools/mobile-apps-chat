@@ -697,6 +697,21 @@
       "type": "youtube",
       "evidence": "curated",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "quittr-original-founder-interview",
+      "url": "https://boringcashcow.com/interview/interview-with-the-founder-of-quittr",
+      "title": "Alex Slater: a failed broad launch, niche validation and channel tradeoffs",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-01",
+      "topics": [
+        "validation",
+        "distribution",
+        "creator",
+        "pricing"
+      ],
+      "summary": "In this original written Q&A, Alex describes building with his brother, then Connor funding initial creator promotions. Product Hunt brought little traction; niche community activity gave an early demand signal, but self-promotion led to a ban. He reports shifting toward relevant Instagram creators and testing paid ads, while UGC remained unresolved. The interview also describes a subscription offer and reinvestment, with historical self-reported prices and returns. No publication date is visible, and its profit and spending statements lack consistent accounting definitions. Do not treat those figures as current economics, suggest disguised testimonials, or infer health efficacy from the product description."
     }
   ]
 }

@@ -70,3 +70,14 @@ First distinguish awareness, virality and action. Jake describes a useful campus
 
 - [Jake Motyl: what a sorority activation package delivers](https://www.youtube.com/watch?v=-ZJnYDFRT4I)
 - [Jake Motyl: the Baywatch campaign and the shock-and-flood content model](https://www.youtube.com/watch?v=VQ9A0-kpqmE)
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Choose the desired business outcome before designing the activation. Jake’s event model pairs something members want to attend with planned content production and distribution. Do not assume awareness views establish incremental sales or harmonize inconsistent historical totals. Source: [Jake Motyl: the Baywatch campaign and the shock-and-flood content model](https://www.youtube.com/watch?v=VQ9A0-kpqmE).
+- Specify event experience, member posts, reusable brand assets and production responsibilities. Jake favors a manageable number of strong activations over broad seeding without quality control. A reported average is not a guaranteed deliverable; rights and exact quantities must be agreed. Source: [Jake Motyl: what a sorority activation package delivers](https://www.youtube.com/watch?v=-ZJnYDFRT4I).
+
+Evidence limits: Campaign output and view counts vary across interviews; separate contracted deliverables from estimates and outcomes.
+<!-- mentor-quality-baseline:end -->

@@ -72,3 +72,14 @@ Source: [Joseph Choi: evaluate a UGC agency by its operating process](https://x.
 Ask what variable a new creative actually tests, and what conclusion its result could support. Distinguish learning from imitation from developing a differentiated format. Avoid repeating the post's revenue ladder as a forecast.
 
 Source: [Joseph Choi: progress from imitation to isolated tests and new formats](https://x.com/JosephKChoi/status/1907172006111445046). Reviewed the complete original-author framework post through FxTwitter.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Follow the promised outcome from content through the store page, personalized onboarding, trial and payment. Joseph’s lesson emphasizes continuity and product relevance before psychological hook tricks. Featured apps are case studies he analyzes, not his own companies or audited performance results. Source: [Solo lesson: What 500M App Downloads Taught Me About Human Psychology](https://www.youtube.com/watch?v=Qh314MypshM).
+- Learn the channel and distinguish research, creator coaching and recruiting responsibilities before outsourcing. Judge a format by conversion and repeatability as well as reach. Historical agency margins and organic ceilings are observations, not universal spending thresholds. Source: [Solo lesson: 1,000 Hours of Studying The Most Profitable Apps in 17 Minutes](https://www.youtube.com/watch?v=0mOLs315i04).
+
+Evidence limits: Many examples are other founders’ products; preserve the distinction between his teaching and their operating results.
+<!-- mentor-quality-baseline:end -->

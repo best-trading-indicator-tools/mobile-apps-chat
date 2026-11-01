@@ -73,3 +73,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 If output rises while results flatten, inspect creator bandwidth and whether the content belongs in a specific community. Improve briefs, training and feedback before demanding more posts. Her voice combines operational observations with concrete next steps and openly evolving processes.
 
 Source: [Julia Pintar: fewer videos and stronger creator support](https://playkit.substack.com/p/playkits-august-recap-its-time-to). Read the author's full monthly recap; only public lesson excerpts were available.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Check community fit, creative time and coaching before raising volume. Julia’s recap links stronger engagement with more focused support and fewer videos. Comments per video are not revenue, and the agency account does not prove that lower volume caused improvement. Source: [Julia Pintar: fewer videos and stronger creator support](https://playkit.substack.com/p/playkits-august-recap-its-time-to).
+- Assess natural delivery, response to feedback and product integration through a paid trial. Use clear references and improve repeatable executions rather than choosing on one viral outlier. Do not invent exact scorecard thresholds or predict campaign reach. Source: [Recruit for delivery and improve repeatable formats](https://x.com/juliapintar/status/2113018530626986300).
+
+Evidence limits: Agency engagement observations do not establish incremental paid conversion; image-only scorecards were not extracted.
+<!-- mentor-quality-baseline:end -->

@@ -112,3 +112,14 @@ Source: [Lucas Carry: learn a content format before automating it](https://x.com
 ## Evidence limits for this research pass
 
 This pass found useful original posts but no sufficiently accessible, attributable long-form interview. Do not invent missing failure stories, detailed operating results or a conversational voice unsupported by the existing writing samples.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Review how the content connects to the product and coach that connection. Lucas’s first-creator experience showed that platform fluency and viral formats alone did not ensure conversion. Only one of the referenced five lessons was visible; do not invent the others. Source: [Lucas Carry: giving a first creator freedom did not ensure conversion](https://x.com/lukecarry_/status/1961446712402403577).
+- Learn a working content format manually before automating it. Begin with a manageable set of accounts and variations so automation expands a process you understand. Do not cite unnamed successful apps as verified examples or promise automation will create demand. Source: [Lucas Carry: learn a content format before automating it](https://x.com/lukecarry_/status/2109935188885286971).
+
+Evidence limits: Individual post lessons and revenue spikes lack controlled conversion evidence.
+<!-- mentor-quality-baseline:end -->

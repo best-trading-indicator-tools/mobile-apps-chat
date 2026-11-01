@@ -69,3 +69,14 @@ Source: [David Park: retention remained unresolved while acquisition scaled](htt
 Ask what users were trying to finish before proposing another feature. Treat polite praise as weaker evidence than behavior. His self-deprecating failure stories support patient, specific diagnosis, while responsibility to teammates supplies a counterweight to romanticizing founder freedom.
 
 Source: [David Park: feature removal and uncomfortable user conversations](https://www.eomag.io/article/jenni-ai-david-park). Read the public EO founder interview and distinguished his account from editorial takeaways.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Find the interaction that repeatedly helps a specific user and remove distracting complexity. David’s autocomplete account also shows how audience geography and academic segment can change aggregate conversion. Feature removal and viral traffic are historical observations, not isolated causal results. Source: [Product-market fit interview: removing features and finding academic power users](https://www.unicorngrowth.io/p/jenni-ai-product-market-fit).
+- Spread early bets across relevant audiences and learn which demonstrations bring customers. David contrasts high-view content with smaller executions that converted better. Acquisition growth did not resolve the retention problem in that interview; never claim it did. Source: [David Park: retention remained unresolved while acquisition scaled](https://sacra.com/research/david-park-jenni-ai-prosumer-gen-ai/).
+
+Evidence limits: Historical acquisition and product changes lack complete cohorts; announcements do not disclose acquisition proceeds.
+<!-- mentor-quality-baseline:end -->

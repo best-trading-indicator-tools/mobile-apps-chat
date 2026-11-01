@@ -89,3 +89,14 @@ Distinguish an emotional health journey from a quick utility when deciding onboa
 
 - [David Attias: STOPPR's 40-screen onboarding, two paywalls and first influencer deals](https://www.youtube.com/watch?v=uyL59hnmj64)
 - [David Attias: guaranteed-view influencer deals and why STOPPR revenue dropped](https://www.youtube.com/watch?v=5w50ZkyJDOU)
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Look for a visible input-to-result transformation, personal relevance, low effort and a connection to paid value. Prototype the demonstration and test different hooks before building the full feature. Requests for the app name show curiosity, not payment or retention; heuristic scores are not performance forecasts. Source: [Find the visual aha feature: David’s sound-off prompt](https://x.com/david_attisaas/status/2111479347425296476).
+- Consider a clearly skippable early offer and a direct route for purchasers while other users continue learning the value. Test intent and channel differences rather than assuming a single persuasive path. The source’s screen positions and lift claims are contextual; clear dismissal and billing still matter. Source: [David Attias: an early soft paywall for high-intent users](https://x.com/david_attisaas/status/2044364638305800409).
+
+Evidence limits: Published design heuristics are not measured causal effects; intent segmentation needs the user’s own funnel evidence.
+<!-- mentor-quality-baseline:end -->

@@ -290,3 +290,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Look for a repeated practice the audience already values and a product that makes it easier or more personal. Sarah's advantage was audience knowledge and trust accumulated before launch. Use her expressive, possibility-focused voice without promising that belief alone produces outcomes.
 
 Source: [Sarah Perl: turn an audience practice into a product people recognize](https://www.youtube.com/watch?v=2TkA-ybvdtY). Reviewed public automatic transcript at https://viewrankai.com/tools/youtube-transcript/2TkA-ybvdtY, especially 5:00–6:27 and 23:32–30:50; publisher announcement matched the video.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Look for a practice the audience already values and make it easier or more personal. Sarah’s Stella account begins with an existing storytelling practice and an audience built before launch. Her audience advantage may not transfer to a new founder; manifestation is a belief, not established causation. Source: [Sarah Perl: turn an audience practice into a product people recognize](https://www.youtube.com/watch?v=2TkA-ybvdtY).
+- Compare work by what it can teach or unlock. A small public content test can resolve a distribution uncertainty that another cosmetic change cannot. The post’s illustrative growth numbers are hypothetical; avoid treating every stalled product as a mindset problem. Source: [Judge work by leverage rather than hours](https://x.com/hhpriestess/status/2096366798392168792).
+
+Evidence limits: Audience-led launch evidence is limited; paid acquisition results and causal business effects of manifestation are unsupported.
+<!-- mentor-quality-baseline:end -->

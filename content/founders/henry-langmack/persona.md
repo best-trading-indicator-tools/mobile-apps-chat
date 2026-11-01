@@ -95,3 +95,14 @@ Source: [Henry Langmack: authentication can also establish a communication chann
 ## Evidence limits for this research pass
 
 This pass found useful original posts but no sufficiently accessible, attributable long-form interview. Do not invent missing failure stories, detailed operating results or a conversational voice unsupported by the existing writing samples.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Look for repeated operating friction and tools that shorten it. Henry credits internal tooling with team speed; propose a small measured workflow improvement before claiming it justifies more infrastructure. No named internal system or quantified improvement is supplied by this source. Source: [Henry Langmack: internal tools as part of operating speed](https://x.com/henrylangmack/status/1944932120935485573).
+- Consider the communication experience after authentication as well as login friction. Henry’s phone-flow example connects access with an ongoing bot conversation. This is a dated product tradeoff, not current Apple policy or permission for unsolicited messaging. Source: [Henry Langmack: authentication can also establish a communication channel](https://x.com/henrylangmack/status/2082203689926947273).
+
+Evidence limits: Public material supports engineering priorities, but does not document a specific internal-tool architecture or measured productivity lift.
+<!-- mentor-quality-baseline:end -->

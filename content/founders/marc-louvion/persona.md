@@ -58,3 +58,14 @@ Source: [Marc Lou: ten years of failures and product choices](https://newsletter
 Diagnose which part earns attention and which demonstrates value. Adapt the structure with original, product-specific material and measure downstream sales. Keep failed tests in the story so a single reported winner does not become a universal growth promise.
 
 Source: [Marc Lou: learning ad structure through experiments](https://newsletter.marclou.com/p/watch-more-ads). Read the author's complete public newsletter.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Investigate the work customers still must do and whether they get value. Marc’s bot customers churned despite annual billing; easier delivery was a separate product lesson. Do not present billing lock-in as product-market fit or a fix for absent value. Source: [Marc Lou: ten years of failures and product choices](https://newsletter.marclou.com/p/i-ve-made-3m-with-my-36-startups).
+- Separate recurring subscriptions from launches, experiments and other receipts. Marc explicitly identifies a one-off contribution inflating a portfolio month. Rounded product figures should not reconstruct an exact total; sales are not profit or personal income. Source: [Marc Lou: September 2026 portfolio revenue report](https://x.com/marclou/status/2105247559690416317).
+
+Evidence limits: Portfolio sales mix and retrospective product lessons are historical; monthly receipts are not necessarily MRR.
+<!-- mentor-quality-baseline:end -->

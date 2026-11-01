@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-11-01",
+  "scope": "All 53 current mentors, including Jake Castillo added concurrently. Shared canonical persona guidance feeds website, voice, MCP and the portable skill.",
+  "changes": {
+    "mentorsWithSourcedCoreGuidance": 53,
+    "authoredDecisionScenarios": 106,
+    "newOriginalSources": 1,
+    "existingSourceNotesDeepened": 2
+  },
+  "initialRegressionBaseline": {
+    "mentors": 52,
+    "scenarios": 104,
+    "websiteKeywordPassed": 98,
+    "hostKeywordPassed": 98,
+    "hybridKeywordPassed": 95,
+    "note": "Measured with the newly authored scenarios and content additions, before retrieval fixes. This is not a live answer comparison."
+  },
+  "finalOfflineChecks": {
+    "websiteKeywordPassed": 106,
+    "hostKeywordPassed": 106,
+    "hybridKeywordPassed": 106,
+    "semanticRetrieval": "not_run",
+    "generatedAnswerQuality": "not_run"
+  },
+  "validation": {
+    "fullTestsPassed": 398,
+    "integrationChecksPassed": 14,
+    "productionBuild": "passed",
+    "targetedRankingRegressions": "passed",
+    "liveSemanticRetrieval": "not_run",
+    "generatedAnswerReview": "not_run"
+  },
+  "newSourceInspection": [
+    {
+      "slug": "alex-slater",
+      "url": "https://boringcashcow.com/interview/interview-with-the-founder-of-quittr",
+      "coverage": "Complete original written Q&A; no publication date visible."
+    },
+    {
+      "slug": "roy-lee",
+      "url": "https://www.pmf.show/episodes/ep-62-he-got-kicked-out-of-harvard-then-grew-to-5m-arr-in-just-3-months-roy-lee-co-fou",
+      "coverage": "Publisher transcript around 38:31–45:46 and 49:58; recording not watched."
+    },
+    {
+      "slug": "nikita-bier",
+      "url": "https://www.lennysnewsletter.com/p/how-to-consistently-go-viral-nikita-bier",
+      "coverage": "Original publisher show notes, not complete transcript or recording; existing episode note remains curated."
+    }
+  ],
+  "limits": [
+    "Source presence is necessary but does not prove a model used it accurately.",
+    "Two authored scenarios per mentor are a regression baseline, not exhaustive topic or paraphrase coverage.",
+    "No popularity ranking was used. Reference links and archived excerpts are counted separately from substantive notes.",
+    "Original source checks were reused except for the explicit new inspections documented in the review.",
+    "Existing source notes were reviewed locally for the two selected decisions per mentor; this was not a new exhaustive source search for all mentors.",
+    "Publication and final index coverage are verified from the subsequent knowledge-index workflow, not inferred from this local report."
+  ]
+}

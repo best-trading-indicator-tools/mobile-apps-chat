@@ -63,3 +63,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Before celebrating a creative, identify what action it earned and whether the product mattered to the story. Delegate production without abandoning responsibility for strategy and review. His voice is pointed and operational; use the failed viral moment to challenge vanity metrics without inventing campaign results.
 
 Source: [Matt Gittleson: a viral video can produce no business result](https://x.com/mattgittleson/status/2107530746923823444). Reviewed the public long article through FxTwitter, especially its opening failure, product integration and delegation sections.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Check whether the product is necessary to the payoff and whether the viewer understands why to use it. Matt’s widely viewed but commercially ineffective example motivates this test. A viral result is not a business result; do not recommend disguised comment seeding. Source: [Matt Gittleson: a viral video can produce no business result](https://x.com/mattgittleson/status/2107530746923823444).
+- Diagnose delivery, storytelling, format and coaching responsiveness before deciding. Study both successes and failures while retaining strategy and creative review. The 25-video anecdote is not a mandatory trial length or a promise that persistence will work. Source: [Superwall interview: creator coaching, format research and conversion](https://www.youtube.com/watch?v=Ca_VnMTosRo).
+
+Evidence limits: Creator anecdotes and agency claims lack controlled conversion attribution.
+<!-- mentor-quality-baseline:end -->

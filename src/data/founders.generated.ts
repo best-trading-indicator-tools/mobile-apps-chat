@@ -3488,15 +3488,17 @@ export const FOUNDERS: Founder[] = [
         "url": "https://www.pmf.show/episodes/ep-62-he-got-kicked-out-of-harvard-then-grew-to-5m-arr-in-just-3-months-roy-lee-co-fou",
         "type": "article",
         "evidence": "verified",
-        "checkedAt": "2026-10-30",
+        "checkedAt": "2026-11-01",
+        "publishedAt": "2025-08-04",
         "topics": [
           "activation",
           "retention",
           "distribution",
           "operations",
           "product",
-          "launch",
-          "revenue"
+          "ugc",
+          "creator",
+          "launch"
         ]
       }
     ]
@@ -4246,6 +4248,23 @@ export const FOUNDERS: Founder[] = [
           "product",
           "pricing",
           "activation"
+        ]
+      },
+      {
+        "id": "quittr-original-founder-interview",
+        "title": "Alex Slater: a failed broad launch, niche validation and channel tradeoffs",
+        "url": "https://boringcashcow.com/interview/interview-with-the-founder-of-quittr",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-01",
+        "topics": [
+          "validation",
+          "distribution",
+          "creator",
+          "pricing",
+          "product",
+          "ads",
+          "ugc"
         ]
       }
     ]
@@ -8097,7 +8116,7 @@ export const FOUNDERS: Founder[] = [
         "url": "https://www.youtube.com/watch?v=bhnfZhJWCWY",
         "type": "youtube",
         "evidence": "curated",
-        "checkedAt": "2026-10-30",
+        "checkedAt": "2026-11-01",
         "publishedAt": "2024-08-25",
         "topics": [
           "consumer product",

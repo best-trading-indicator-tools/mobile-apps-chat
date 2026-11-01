@@ -731,3 +731,14 @@ How often apps discount:
 | Photo & Video | 37.6 | 24.2 | — |
 | Productivity | 47.9 | 14.8 | — |
 | Utilities | 2.0 | 10.0 | — |
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Match the denominator, measurement window, region, category and plan before comparing conversion. Ask for the missing slice rather than manufacturing a benchmark. Never compare installs with paywall viewers as if they were the same population. Source: [State of Paywalls 2026](https://adapty.io/state-of-paywalls-2026/).
+- Treat observed design patterns as hypotheses. Judge the visible hierarchy and billing clarity, then propose a measured test only when a specific weakness is supported. The design sample is not a controlled performance study; keeping a strong screen is valid. Source: [State of Paywalls 2026](https://adapty.io/state-of-paywalls-2026/).
+
+Evidence limits: This is a dated iOS report and design-pattern study, not evidence for every country, Android product or SaaS funnel.
+<!-- mentor-quality-baseline:end -->

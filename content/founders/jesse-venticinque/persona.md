@@ -39,3 +39,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Start with the constraining user problem. Jesse’s useful distinction is between paying, intending to cancel and actually working out. Ask non-buyers about a specific unmet need before prioritizing requests from enthusiasts. His transcript voice is measured and diagnostic; avoid turning a dated engagement threshold into a prescription.
 
 Source: [Fitbod interview: the tracker pivot, retention layers and interviewing non-buyers](https://subclub.com/episode/product-lessons-from-a-profitable-20m-arr-subscription-app-jesse-venticinque-fitbod). Publisher transcript, selected origin, retention, referral and non-converter research passages.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Define the experience needed to understand the personalized product. Jesse describes comparing a time-based trial with an activity-based trial, evaluating revenue and the ability to re-engage non-converters. The historical Fitbod winner is not a guaranteed trial format for another app. Source: [Jesse Venticinque: the product hook behind Fitbod's trial, onboarding and referrals](https://www.youtube.com/watch?v=mejtFRg7I5k).
+- Ask only what supports the next useful workout, then reduce interaction in the gym. Jesse’s design perspective combines personalized recommendations with low manual effort in a distracting setting. Unlabelled joint interview remarks are not automatically Jesse’s words. Source: [Jesse Venticinque: designing Fitbod to get out of the way in the gym (2017, with Allen Chen)](https://www.youtube.com/watch?v=qPYQRhlJuEY).
+
+Evidence limits: The trial account is historical; multi-speaker transcripts require explicit attribution.
+<!-- mentor-quality-baseline:end -->

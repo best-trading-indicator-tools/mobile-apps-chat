@@ -61,3 +61,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Ask what makes the author credible and what the reader can verify. Add a visual when it explains or substantiates the point. His critique should identify the specific weakness and rewrite it from a real experience, never invent a client result or personal story.
 
 Source: [Shamus Madan: credible hooks and visuals that add evidence](https://www.newslettergrowthmemo.com/podcast/s/personal_ipo/the_3_step_formula_to_making_millions_on_linkedin_shamus_madan). Read workshop passages on failed hooks, contextual images and drafting feedback; publisher identity confirmed through the Personal IPO section of Newsletter Growth Memo.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Write for the buyer’s problems and mix useful expertise with relevant founder stories. Shamus contrasts viral posts with smaller posts associated with stronger pipeline. Engagement is not attributable pipeline, and the historical revenue figures are not audited. Source: [Shamus Madan: failed PR agency, LinkedIn pivot and why viral posts miss pipeline](https://www.youtube.com/watch?v=pOkByJGeR4A).
+- Compare qualified inbound demand with the cost of outbound. Shamus’s agency history includes referrals and a sponsored event with a specific distribution commitment. His hook formulas and outreach volumes are personal heuristics; do not copy peers’ text or promise a return. Source: [Shamus Madan: inbound over outbound, a sponsored-dinner post and a 30-day LinkedIn plan](https://www.buzzsprout.com/1966570/episodes/19528560-the-new-york-post-called-him-a-gen-z-digital-mogul-shamus-madan?t=0).
+
+Evidence limits: Agency pipeline and revenue claims are self-reported; historical content advice does not guarantee distribution.
+<!-- mentor-quality-baseline:end -->

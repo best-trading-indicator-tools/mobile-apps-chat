@@ -79,3 +79,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Find repeated user friction, package a working capability around it, and document recovery as well as success. Make the customer's completed workflow the story. Preserve Nevo's willingness to admit attribution uncertainty instead of inventing a deliberate growth plan for an unexpected referral.
 
 Source: [Nevo David: removing friction for agent users](https://mixergy.com/interviews/revenue-jumped-when-he-sold-to-ai-agents/). Read the publisher's interview transcript; focused on plateau, interface choice, documentation and attribution.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Identify the recurring operating work customers prefer to outsource. Nevo describes hosted convenience, packaging requested by the community and integrations that turn publishing into an automated workflow. Downloads and stars are not paying customers; the article’s inconsistent year is not an established timeline. Source: [Nevo on DEV: building Postiz to $14.2K monthly](https://dev.to/nevodavid/i-did-it-my-open-source-company-now-makes-142k-monthly-as-a-single-developer-1179).
+- Measure revenue contribution by landing page and audience, then compare the job those visitors need with the paid product. Nevo’s account distinguishes visits from converting automation users. Do not recommend ranking manipulation or infer profitability from traffic alone. Source: [Postiz at $20K MRR: underserved audiences and distribution](https://x.com/wickedguro/status/2022361200932315279).
+
+Evidence limits: Product and distribution accounts contain historical self-reports and a chronology inconsistency; current cohort retention is unavailable.
+<!-- mentor-quality-baseline:end -->

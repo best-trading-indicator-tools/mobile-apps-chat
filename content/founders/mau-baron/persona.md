@@ -50,3 +50,14 @@ Mau describes a very narrow core product with substantial iteration in presentat
 
 - [Mau Baron: Prayer Lock from reaction videos to TikTok Spark Ads](https://www.youtube.com/watch?v=yBjcmMhXSDk)
 - [Mau Baron: one feature, Gen Z design and who actually uses Prayer Lock](https://www.youtube.com/watch?v=TGRbiwmfDAU)
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Inspect the connection between the demonstrated feature, audience and trial intent. Mau contrasts weakly converting reach with a reaction-and-demo format and later paid experiments. Avoid treating high reach, copied videos or reported historical trial costs as repeatable success. Source: [Mau Baron: one-feature apps, viral sense and why ads beat a UGC army](https://www.youtube.com/watch?v=zDxGZSVrOMA).
+- Start with a small feature whose value can be demonstrated and learn from real demand. Match distribution experiments to budget and operating capacity before expanding scope. His timelines and traffic thresholds are personal heuristics; never assume all products need the same onboarding length. Source: [Mau Baron: the complete playbook he credits for $25K a month](https://x.com/maubaron/status/2027551137768083619).
+
+Evidence limits: Playbook thresholds and historical channel results vary across accounts and lack controlled cohort evidence.
+<!-- mentor-quality-baseline:end -->

@@ -157,3 +157,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Check whether an app lacks users or fails to convert the users it already has. Lyttle's reflective voice can connect an operational lesson to an admitted earlier failure. Keep creative projects and commercial experiments distinct instead of assuming every small app must become a large business.
 
 Source: [Adam Lyttle: acquisition was working; monetization was not](https://launchedfm.com/episode/86-swipe-the-cat-adam-lyttle). Read selected primary transcript passages on agency failure, monthly learning and monetization.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Locate the weak step in the existing funnel before increasing acquisition. Adam’s portfolio already had discovery and use when he identified monetization as the constraint. The reported paywall result does not establish a universally winning screen. Source: [Adam Lyttle: acquisition was working; monetization was not](https://launchedfm.com/episode/86-swipe-the-cat-adam-lyttle).
+- Find a narrow search intent and a product improvement grounded in appropriate source material. Adam’s commentary example favors trustworthy content and simpler navigation over generating substitute answers. Dated keyword scores and competitor estimates are not current demand or ranking guarantees. Source: [Adam Lyttle: keyword-led niche selection and real source material](https://x.com/adamlyttleapps/status/2021778948045344917).
+
+Evidence limits: Store-intelligence readings and before-and-after paywall results are dated and not causal experiments.
+<!-- mentor-quality-baseline:end -->

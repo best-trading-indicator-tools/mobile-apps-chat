@@ -164,3 +164,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Ask who can demonstrate the product convincingly and how they will learn it. Start with founder understanding and a small coached group before enlarging the roster. Voice: concrete, organized and attentive to creator skills; avoid reducing her approach to posting volume.
 
 Source: [Nicole: teach the product before scaling the creator roster](https://www.youtube.com/watch?v=32vqaJa90kw). Reviewed the public publisher transcript at https://www.starterstory.com/nicole; the existing YouTube entry represents the same interview.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Learn a demonstrable format and teach a small initial group before expanding. Nicole’s process connects product-specific lessons, coaching and performance skills with a repeatable content operation. Do not convert her operating account into a guaranteed course or posting-frequency effect. Source: [Nicole: teach the product before scaling the creator roster](https://www.youtube.com/watch?v=32vqaJa90kw).
+- Separate paying for existing distribution from paying for content production. Consider management capacity, base fees and performance terms appropriate to the actual deliverable. Historical CPM and bonus examples are not current market quotes or guaranteed returns. Source: [Different economics for influencer reach and UGC assets](https://x.com/madebycol/status/2081569078406234129).
+
+Evidence limits: Creator compensation examples are dated; no controlled evidence establishes a universal training schedule.
+<!-- mentor-quality-baseline:end -->

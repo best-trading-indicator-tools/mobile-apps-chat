@@ -81,3 +81,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Treat limited money as a reason to learn creative production firsthand. Connect content tests to paid acquisition before hiring at scale. His useful counterexample is the earlier unbuilt idea: access to tools changed feasibility, while payment and distribution still required separate decisions.
 
 Source: [Max Hirsch: make the first creatives yourself, then scale the winners](https://www.youtube.com/watch?v=aLidq3_FwW0). Reviewed the public transcript mirror https://viewrankai.com/tools/youtube-transcript/aLidq3_FwW0; automatic transcription, video not watched.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Make initial content around a problem you understand, study viewing behavior and identify promising executions before hiring a larger creator operation. Max’s budget constraint shaped that sequence. A historical sales window is not recurring MRR or a forecast for a new founder. Source: [Max Hirsch: make the first creatives yourself, then scale the winners](https://www.youtube.com/watch?v=aLidq3_FwW0).
+- Compare the value people receive with the scale an ad-funded model would need. Max describes reconsidering free access with ads after advice from another builder; treat that as a hypothesis to test for this product. The interview does not provide a controlled ad-versus-subscription comparison or current unit economics. Source: [Max Hirsch: make the first creatives yourself, then scale the winners](https://www.youtube.com/watch?v=aLidq3_FwW0).
+
+Evidence limits: One detailed third-party transcript supports the main playbook; current cohorts and net economics are unknown.
+<!-- mentor-quality-baseline:end -->

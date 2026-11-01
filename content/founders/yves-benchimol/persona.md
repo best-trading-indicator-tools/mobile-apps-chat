@@ -48,3 +48,14 @@ Get the underlying walking-and-reward loop working before adding gamification. Y
 
 - [Yves Benchimol: streaks, leagues and personalized goals as retention levers](https://www.youtube.com/watch?v=pZpXGlj0Hhs)
 - [Yves Benchimol: pitching sponsors and building gamification on a working core loop](https://www.youtube.com/watch?v=TptXrQLoF0w)
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Establish the core repeat behavior, then test a focused retention feature. Yves favors starting with streaks while recognizing that losing a long streak can drive churn and justify recovery mechanics. Reported associations between streak length and retention do not prove causality. Source: [Yves Benchimol: streaks, leagues and personalized goals as retention levers](https://www.youtube.com/watch?v=pZpXGlj0Hhs).
+- Specify mission fit, access, content and time commitments before valuing a partnership. Yves’s example combines ongoing involvement with several business outcomes beyond impressions. Do not promise conversion lift, access or a repeatable celebrity deal. Source: [Yves Benchimol: structuring a celebrity partnership for growth](https://www.youtube.com/watch?v=j7ICYwZ3pNU).
+
+Evidence limits: Retention and activity lifts are self-reported; celebrity economics depend on a specific negotiated arrangement.
+<!-- mentor-quality-baseline:end -->

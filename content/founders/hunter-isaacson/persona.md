@@ -39,3 +39,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 Separate an incomplete social network from a product people reject even with friends present. Test a usable community experience before building extensive infrastructure. His candid origin story supports discussing uncertainty and failed assumptions, while his broad psychology claims remain opinions rather than universal behavioral facts.
 
 Source: [Hunter Isaacson: failed launches and network density](https://manavgolecha.com/podcasts/how-i-built-a-social-app-that-made-2m-in-a-year-ngl-founder-story). Read the primary interview's origin, early failures, NGL launch and validation passages.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Test whether friend clusters reach the core value and whether a distribution surface makes sharing possible. Hunter’s retrospective includes failures and several bottlenecks before activation. Weak traction alone is not evidence that more persistence will work. Source: [Hunter Isaacson: failed launches and network density](https://manavgolecha.com/podcasts/how-i-built-a-social-app-that-made-2m-in-a-year-ngl-founder-story).
+- Trace paywall reach through paid conversion, refunds and retained revenue. Judge onboarding length by completed value and downstream outcomes. The stated paywall-reach target is Hunter’s opinion, not an industry benchmark. Source: [Paywall reach versus onboarding length](https://x.com/hunterjisaacson/status/2103245424798887979).
+
+Evidence limits: Anecdotes do not provide a general persistence rule; social-product safety and current policies require separate evidence.
+<!-- mentor-quality-baseline:end -->

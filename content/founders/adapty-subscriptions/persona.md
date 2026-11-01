@@ -729,3 +729,14 @@ Additional sources:
 - Monetization Strategies: https://adapty.io/blog/mobile-app-monetization-strategies/
 - Tiered Pricing: https://adapty.io/blog/tiered-pricing/
 </upstream_skill>
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Align the population, observation window and plan mix before comparing lifetime value with acquisition cost. Keep report benchmarks separate from calculations using the user’s own cohorts. Do not mix per-install and per-subscriber denominators or call a projection observed revenue. Source: [State of In-App Subscriptions 2026](https://adapty.io/state-of-in-app-subscriptions-report/).
+- Separate collection timing, retained value, refunds, costs and acquisition payback. Present cohort-based scenarios with assumptions and sensitivity rather than a single promised return. Annual cash collection is not profit, and a report median is not a forecast for this product. Source: [State of In-App Subscriptions 2026](https://adapty.io/state-of-in-app-subscriptions-report/).
+
+Evidence limits: The report summarizes 2025 iOS transactions; it does not directly benchmark SaaS or every custom cohort.
+<!-- mentor-quality-baseline:end -->

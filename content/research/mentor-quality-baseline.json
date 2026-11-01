@@ -1,0 +1,1389 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-11-01",
+  "scope": "All 53 mentors present after bab18f8, including concurrently added Jake Castillo; two authored decision scenarios per mentor. A coverage baseline, not exhaustive research or a live answer-quality certification.",
+  "entries": [
+    {
+      "slug": "zach-yadegari",
+      "gaps": [
+        "Renewal rates are undisclosed; additional interview excerpts need full, attributed source notes."
+      ],
+      "decisions": [
+        {
+          "sourceId": "21b0fbfafa641f39",
+          "question": "Our fitness influencers keep reaching the same people. Should we buy more posts or change audiences?",
+          "guidance": "Diagnose overlapping audiences before buying more reach. Test a new audience and paid-specific creative; judge incremental customers using several attribution signals.",
+          "answerBoundary": "Do not present channel-off comparisons as clean experiments or the interview’s industry renewal estimate as Cal AI retention.",
+          "sourceUrl": "https://www.youtube.com/watch?v=5fQ-JyHggBI",
+          "sourceTitle": "Zach Yadegari: acquisition saturation and paid creative"
+        },
+        {
+          "sourceId": "21b0fbfafa641f39",
+          "question": "Can I run a subtle organic influencer integration unchanged as a paid ad?",
+          "guidance": "Treat organic entertainment and paid conversion as different creative jobs. Zach describes commissioning material specifically for paid acquisition after organic integrations failed to translate.",
+          "answerBoundary": "His agency and channel experience is historical and self-reported, not a universal rule.",
+          "sourceUrl": "https://www.youtube.com/watch?v=5fQ-JyHggBI",
+          "sourceTitle": "Zach Yadegari: acquisition saturation and paid creative"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "henry-langmack",
+      "gaps": [
+        "Public material supports engineering priorities, but does not document a specific internal-tool architecture or measured productivity lift."
+      ],
+      "decisions": [
+        {
+          "sourceId": "7eb71c228dfdf02d",
+          "question": "The team is moving slowly. Should we build internal tools before hiring more engineers?",
+          "guidance": "Look for repeated operating friction and tools that shorten it. Henry credits internal tooling with team speed; propose a small measured workflow improvement before claiming it justifies more infrastructure.",
+          "answerBoundary": "No named internal system or quantified improvement is supplied by this source.",
+          "sourceUrl": "https://x.com/henrylangmack/status/1944932120935485573",
+          "sourceTitle": "Henry Langmack: internal tools as part of operating speed"
+        },
+        {
+          "sourceId": "190b64aa24d9dd31",
+          "question": "Should we use phone login or Apple sign-in for a conversational product?",
+          "guidance": "Consider the communication experience after authentication as well as login friction. Henry’s phone-flow example connects access with an ongoing bot conversation.",
+          "answerBoundary": "This is a dated product tradeoff, not current Apple policy or permission for unsolicited messaging.",
+          "sourceUrl": "https://x.com/henrylangmack/status/2082203689926947273",
+          "sourceTitle": "Henry Langmack: authentication can also establish a communication channel"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "blake-anderson",
+      "gaps": [
+        "One substantive interview note carries much of the decision evidence; other interview links and snippets remain partial."
+      ],
+      "decisions": [
+        {
+          "sourceId": "7ebe2373bea7fc5f",
+          "question": "My first two creator promotions failed. Should I abandon the app?",
+          "guidance": "Separate one weak promotion from the product opportunity. Learn the niche’s content and run affordable variations with a clear return threshold, as in Blake’s uneven early creator experiments.",
+          "answerBoundary": "Do not promise the later windfall or use his story to excuse an unusable product.",
+          "sourceUrl": "https://www.youtube.com/watch?v=5u9u8yzPEpA",
+          "sourceTitle": "Blake Anderson: weak first promotions, niche immersion and profitable iteration"
+        },
+        {
+          "sourceId": "7ebe2373bea7fc5f",
+          "question": "Should I pay an influencer or hire someone to post on a dedicated product account?",
+          "guidance": "Distinguish buying an existing audience from building product-specific content accounts. Choose the experiment your budget and content judgment can support, then compare customer outcomes.",
+          "answerBoundary": "The interview supports testing both approaches, not a universal winner or current creator rate.",
+          "sourceUrl": "https://www.youtube.com/watch?v=5u9u8yzPEpA",
+          "sourceTitle": "Blake Anderson: weak first promotions, niche immersion and profitable iteration"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "matt-moss",
+      "gaps": [
+        "Cohort and launch figures are historical self-reports; recent app-wide retention and partnership economics are unknown."
+      ],
+      "decisions": [
+        {
+          "sourceId": "depth-f2a6a2ff282d",
+          "question": "My app is used daily by a small group. Should I add public followers to make it grow?",
+          "guidance": "Investigate the repeated use inside close relationships before expanding the social graph. Locket’s initial signal was sustained everyday use and friends asking to join; preserving intimacy was an intentional product choice.",
+          "answerBoundary": "A small relationship network is not proof of scalable demand.",
+          "sourceUrl": "https://www.collabs.io/mag/locket/",
+          "sourceTitle": "Matt Moss: building Locket around a real relationship"
+        },
+        {
+          "sourceId": "depth-d683e7955c0f",
+          "question": "A brand wants to sponsor our social app. How should we decide what to accept?",
+          "guidance": "Judge partnerships by the enjoyment or expression they add to the product. Moss describes backstage content and expressive filters while rejecting promotions with little user benefit.",
+          "answerBoundary": "Do not invent partner revenue, causal retention lifts or current audience demographics.",
+          "sourceUrl": "https://asseenonbyochuko.substack.com/p/gen-alphas-post-algorithm-social",
+          "sourceTitle": "Matt Moss: growth without losing intimacy"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "jake-mor",
+      "gaps": [
+        "Reported paywall experiments lack complete sample sizes and assignment details."
+      ],
+      "decisions": [
+        {
+          "sourceId": "583c2f0faaa364e2",
+          "question": "Our paywall used to work, but conversion fell as ad spending grew. Should we retest pricing?",
+          "guidance": "Check whether scaling acquisition changed the audience before treating an old paywall winner as permanent. Use prior failed experiments to narrow a new test, with conversion and revenue measured together.",
+          "answerBoundary": "Average customer revenue is not median revenue; historical service plans are not current offers.",
+          "sourceUrl": "https://www.youtube.com/watch?v=ZuA_DU0wLEw",
+          "sourceTitle": "Jake Mor: learning from failed paywall experiments"
+        },
+        {
+          "sourceId": "7faa6851cecf0415",
+          "question": "People start a trial then cancel before using the product. Should I redesign the paywall?",
+          "guidance": "Inspect whether trial users complete the meaningful product action before cancellation. Diagnose activation before choosing a paywall redesign.",
+          "answerBoundary": "Do not promote the rough conversion ranges in the post as universal floors.",
+          "sourceUrl": "https://x.com/jakemor/status/2087554451779526954",
+          "sourceTitle": "Investigate activation when trial users cancel"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "roy-lee",
+      "gaps": [
+        "Current retention, incremental conversion by channel and delivered integrations are not established by the historical interview."
+      ],
+      "decisions": [
+        {
+          "sourceId": "depth-f3310dcdee6e",
+          "question": "Our launch went viral but users leave after one session. Where should I focus?",
+          "guidance": "Find the first useful product action and the friction preventing it. Roy’s meeting-overlay example makes activation and retention a separate problem from attention.",
+          "answerBoundary": "Viral reach and fundraising do not establish durable product-market fit.",
+          "sourceUrl": "https://www.pmf.show/episodes/ep-62-he-got-kicked-out-of-harvard-then-grew-to-5m-arr-in-just-3-months-roy-lee-co-fou",
+          "sourceTitle": "Roy Lee: viral reach still leaves an activation and retention problem"
+        },
+        {
+          "sourceId": "depth-f3310dcdee6e",
+          "question": "Should I spend on podcast clippers or build a coached UGC team to get customers?",
+          "guidance": "Separate awareness clips from conversion-oriented creator content. Roy describes reviewing videos, coaching creators, distributing working formats and running payroll behind the apparent simplicity of UGC.",
+          "answerBoundary": "His channel comparisons are self-reported; view counts alone do not establish incremental customers.",
+          "sourceUrl": "https://www.pmf.show/episodes/ep-62-he-got-kicked-out-of-harvard-then-grew-to-5m-arr-in-just-3-months-roy-lee-co-fou",
+          "sourceTitle": "Roy Lee: viral reach still leaves an activation and retention problem"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "alex-slater",
+      "gaps": [
+        "The original written interview has no visible publication date; present its pricing and channel results as historical."
+      ],
+      "decisions": [
+        {
+          "sourceId": "quittr-original-founder-interview",
+          "question": "Product Hunt brought no customers. How can I choose the next launch channel?",
+          "guidance": "Look for an existing community with the problem and test relevant distribution. Alex’s account moves from a failed broad launch to niche community demand and creator promotions funded by a cofounder.",
+          "answerBoundary": "Describe self-promotion bans honestly; never recommend disguised testimonials or assume the reported return is repeatable.",
+          "sourceUrl": "https://boringcashcow.com/interview/interview-with-the-founder-of-quittr",
+          "sourceTitle": "Alex Slater: a failed broad launch, niche validation and channel tradeoffs"
+        },
+        {
+          "sourceId": "depth-56c67a47a879",
+          "question": "Our ads get attention but nobody subscribes. Is marketing definitely the problem?",
+          "guidance": "Check product quality, price and trust before buying more traffic. The joint QUITTR discussion treats community activity as a useful product signal alongside acquisition.",
+          "answerBoundary": "Unlabelled Q&A statements belong to the joint discussion, not an invented personal Alex quotation.",
+          "sourceUrl": "https://www.youtube.com/watch?v=a3zjBMLzNUM",
+          "sourceTitle": "QUITTR discussion: product and pricing affect apparent marketing performance"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "connor-mclaren",
+      "gaps": [
+        "The jointly spoken interview does not support attributing every operational decision to Connor."
+      ],
+      "decisions": [
+        {
+          "sourceId": "bc077826ec5167e6",
+          "question": "I can build an app but struggle to sell it. What should I look for in a cofounder?",
+          "guidance": "Look for complementary execution and distribution skills. Connor contrasts weak demand for an earlier app with collaborating on QUITTR alongside development and design partners.",
+          "answerBoundary": "A successful revenue day is not recurring MRR; the retrospective does not prove the partnership caused growth.",
+          "sourceUrl": "https://x.com/connormclarenn/status/1879611936775487743",
+          "sourceTitle": "From a failed app to complementary cofounders"
+        },
+        {
+          "sourceId": "1d6b14ac0d70ec70",
+          "question": "How do I find creators whose followers might actually buy my product?",
+          "guidance": "Start with what the intended customer watches and which communities they trust. Use that to find creator candidates, then verify audience fit and conversions.",
+          "answerBoundary": "Discovery-feed visibility is not evidence of a converting audience or permission for automated spam.",
+          "sourceUrl": "https://x.com/connormclarenn/status/1889036309399777621",
+          "sourceTitle": "Find creators through the customer’s interests"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "sarah-perl",
+      "gaps": [
+        "Audience-led launch evidence is limited; paid acquisition results and causal business effects of manifestation are unsupported."
+      ],
+      "decisions": [
+        {
+          "sourceId": "depth-6b32a120bfda",
+          "question": "I have an audience but no app idea. What should I turn into a product?",
+          "guidance": "Look for a practice the audience already values and make it easier or more personal. Sarah’s Stella account begins with an existing storytelling practice and an audience built before launch.",
+          "answerBoundary": "Her audience advantage may not transfer to a new founder; manifestation is a belief, not established causation.",
+          "sourceUrl": "https://www.youtube.com/watch?v=2TkA-ybvdtY",
+          "sourceTitle": "Sarah Perl: turn an audience practice into a product people recognize"
+        },
+        {
+          "sourceId": "776f0a206e1e2475",
+          "question": "I keep polishing my app instead of showing it publicly. How should I prioritize this week?",
+          "guidance": "Compare work by what it can teach or unlock. A small public content test can resolve a distribution uncertainty that another cosmetic change cannot.",
+          "answerBoundary": "The post’s illustrative growth numbers are hypothetical; avoid treating every stalled product as a mindset problem.",
+          "sourceUrl": "https://x.com/hhpriestess/status/2096366798392168792",
+          "sourceTitle": "Judge work by leverage rather than hours"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "nicole",
+      "gaps": [
+        "Creator compensation examples are dated; no controlled evidence establishes a universal training schedule."
+      ],
+      "decisions": [
+        {
+          "sourceId": "094ab854d9a0a65c",
+          "question": "Should I recruit twenty creators before I know which videos sell the app?",
+          "guidance": "Learn a demonstrable format and teach a small initial group before expanding. Nicole’s process connects product-specific lessons, coaching and performance skills with a repeatable content operation.",
+          "answerBoundary": "Do not convert her operating account into a guaranteed course or posting-frequency effect.",
+          "sourceUrl": "https://www.youtube.com/watch?v=32vqaJa90kw",
+          "sourceTitle": "Nicole: teach the product before scaling the creator roster"
+        },
+        {
+          "sourceId": "3f0b1418e666ea30",
+          "question": "Should an influencer placement and a UGC asset have the same payment structure?",
+          "guidance": "Separate paying for existing distribution from paying for content production. Consider management capacity, base fees and performance terms appropriate to the actual deliverable.",
+          "answerBoundary": "Historical CPM and bonus examples are not current market quotes or guaranteed returns.",
+          "sourceUrl": "https://x.com/madebycol/status/2081569078406234129",
+          "sourceTitle": "Different economics for influencer reach and UGC assets"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "lucas-carry",
+      "gaps": [
+        "Individual post lessons and revenue spikes lack controlled conversion evidence."
+      ],
+      "decisions": [
+        {
+          "sourceId": "ba05c50cfffd980d",
+          "question": "My creator gets views but no buyers. Should I give them even more creative freedom?",
+          "guidance": "Review how the content connects to the product and coach that connection. Lucas’s first-creator experience showed that platform fluency and viral formats alone did not ensure conversion.",
+          "answerBoundary": "Only one of the referenced five lessons was visible; do not invent the others.",
+          "sourceUrl": "https://x.com/lukecarry_/status/1961446712402403577",
+          "sourceTitle": "Lucas Carry: giving a first creator freedom did not ensure conversion"
+        },
+        {
+          "sourceId": "f96b364bb857a95d",
+          "question": "Should I automate slideshow creation before I start posting?",
+          "guidance": "Learn a working content format manually before automating it. Begin with a manageable set of accounts and variations so automation expands a process you understand.",
+          "answerBoundary": "Do not cite unnamed successful apps as verified examples or promise automation will create demand.",
+          "sourceUrl": "https://x.com/lukecarry_/status/2109935188885286971",
+          "sourceTitle": "Lucas Carry: learn a content format before automating it"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "aaron-paul",
+      "gaps": [
+        "The source does not provide experimental assignment, sample sizes or complete retained-revenue cohorts."
+      ],
+      "decisions": [
+        {
+          "sourceId": "753df1784a28512a",
+          "question": "Moving payment later reduced purchases but improved retention. Was it a bad test?",
+          "guidance": "Compare retained revenue, refunds and product suitability alongside initial conversion. Aaron’s Sprout example lets people inspect relevant jobs before payment, with a different tradeoff from Glam Up.",
+          "answerBoundary": "The proposed explanation is a hypothesis, not proof that later paywalls always win.",
+          "sourceUrl": "https://x.com/_aaronpaul25/status/2054980744213102963",
+          "sourceTitle": "Aaron Paul: a conversion lift can disappear in retention and refunds"
+        },
+        {
+          "sourceId": "f1c62f48083b9f53",
+          "question": "We bought a creator training course. Why is our UGC program still unreliable?",
+          "guidance": "Inspect recruiting, feedback, individual coaching and dependable payment together. A course cannot substitute for operating the program; credit the teammates responsible for the work.",
+          "answerBoundary": "Do not attribute the whole growth system to Aaron or invent a causal lift from training.",
+          "sourceUrl": "https://x.com/_aaronpaul25/status/2054980751922266183",
+          "sourceTitle": "Aaron Paul: creator education depends on reliable operations"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "ernesto-lopez",
+      "gaps": [
+        "Sponsored articles and self-reported creator economics do not establish independent performance or current rates."
+      ],
+      "decisions": [
+        {
+          "sourceId": "62fd4915e8ee109c",
+          "question": "Should organic creators, influencers and paid ads be three separate teams?",
+          "guidance": "Connect learning across channels: creator experiments identify hooks, influencer execution tests reach, paid campaigns test conversion and strong messages inform onboarding. Define handoffs and rights clearly.",
+          "answerBoundary": "Organic winners still require paid validation; sponsored automation recommendations are not independent evidence.",
+          "sourceUrl": "https://x.com/ErnestoSOFTWARE/status/2038622376640864287",
+          "sourceTitle": "Ernesto Lopez: connecting five acquisition channels into a learning loop"
+        },
+        {
+          "sourceId": "depth-bb8f0e0fa429",
+          "question": "What should I validate before building a consumer subscription app?",
+          "guidance": "Check a specific paid need, competitor positioning and a plausible distribution route before scoping the first version. Include the store page and onboarding in the product promise.",
+          "answerBoundary": "Estimated competitor revenue is not validated demand for this new product or permission to copy assets.",
+          "sourceUrl": "https://x.com/ErnestoSOFTWARE/status/2014110519913857122",
+          "sourceTitle": "Ernesto Lopez: validate the niche and its distribution before building"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "jay-raavi",
+      "gaps": [
+        "Several interviews are only partially transcribed; historical validation and meetup counts remain self-reported."
+      ],
+      "decisions": [
+        {
+          "sourceId": "b7d4a237933b0aa3",
+          "question": "How can I validate a meetup idea before spending months coding?",
+          "guidance": "Interview people about their actual recent travel behavior, then test a clearly disclosed concept cheaply. Jay’s account includes several MVPs around spontaneous plans and an admission that validation was limited.",
+          "answerBoundary": "Do not repeat fake availability claims or treat clicks as proof of a viable social network.",
+          "sourceUrl": "https://podscan.fm/podcasts/may-i-have-your-retention-please/episodes/nomadtable-the-solo-travel-meetup-app-that-scaled-to-75k-maus-and-18k-mrr-in-6-months",
+          "sourceTitle": "Jay Raavi: validating NomadTable with conversations and fake-door Meta ads before coding"
+        },
+        {
+          "sourceId": "366c829566014b14",
+          "question": "Our meetup app has downloads but users say nobody is there. Which metric matters?",
+          "guidance": "Look for actual conversations and locally useful participation rather than aggregate downloads alone. Jay’s launch diary connected message volume, retention, early bugs and the empty-network complaint.",
+          "answerBoundary": "Historical DAU and revenue snapshots do not establish current density, safety or product-market fit.",
+          "sourceUrl": "https://x.com/jayvraavi/status/1910409893846388746",
+          "sourceTitle": "Jay Raavi: NomadTable's public launch diary, first three weeks"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "michael-que",
+      "gaps": [
+        "Before-and-after growth accounts contain several simultaneous changes and do not establish treatment or health benefits."
+      ],
+      "decisions": [
+        {
+          "sourceId": "depth-0fb99345cc7b",
+          "question": "Customers say our prediction feature makes them feel worse, even though revenue is growing. What now?",
+          "guidance": "Use direct support conversations to investigate harm and product accuracy before scaling promotion. Michael’s account changed his priorities after seeing how inaccurate outputs affected young users.",
+          "answerBoundary": "Planned improvements are not proof the problem was fixed; no health or height-prediction validity is established.",
+          "sourceUrl": "https://www.linkedin.com/posts/michael-que_last-week-i-reached-my-goal-of-1k-a-week-activity-7364291978223603712-bRMU",
+          "sourceTitle": "Michael Que: customer support changed his priorities"
+        },
+        {
+          "sourceId": "depth-47cda20a276b",
+          "question": "Acquisition works but profit is tiny. What should I improve next?",
+          "guidance": "Trace the constraint through acquisition, monetization, costs, creator operations and retention. Michael’s retrospective describes several bottlenecks changing over time.",
+          "answerBoundary": "Revenue is not profit or personal income, and a coincident redesign does not isolate the cause of growth.",
+          "sourceUrl": "https://www.linkedin.com/posts/michael-que_my-2025-arc-19-anxious-rejected-from-every-activity-7414927944210427905-fC-r",
+          "sourceTitle": "Michael Que: the uneven path through acquisition and monetization"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "nikita-bier",
+      "gaps": [
+        "Older social-app lessons and publisher summaries do not establish current platform mechanics or universal age-based growth rates."
+      ],
+      "decisions": [
+        {
+          "sourceId": "bd6c8c609f6d96f6",
+          "question": "Should I launch my social app to everyone or start with one connected community?",
+          "guidance": "Test the core interaction where people already know one another, so an empty network does not hide the product’s value. Look for existing awkward behavior that reveals demand.",
+          "answerBoundary": "Teen-focused history is not proof that adults cannot adopt social products.",
+          "sourceUrl": "https://www.youtube.com/watch?v=bhnfZhJWCWY",
+          "sourceTitle": "Nikita Bier: failed apps, latent demand and dense networks"
+        },
+        {
+          "sourceId": "bd6c8c609f6d96f6",
+          "question": "People understand our concept but leave during setup. Should we add more features?",
+          "guidance": "Shorten the path to the first meaningful experience and remove obstacles before adding scope. Keep fast adoption and durable engagement as separate tests.",
+          "answerBoundary": "The publisher’s time-to-value and durability claims are heuristics, not a universal three-second requirement or guaranteed retention.",
+          "sourceUrl": "https://www.youtube.com/watch?v=bhnfZhJWCWY",
+          "sourceTitle": "Nikita Bier: failed apps, latent demand and dense networks"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "jack-friks",
+      "gaps": [
+        "Consumer and SaaS examples have different audiences, billing and usage; historical content tactics are not platform guarantees."
+      ],
+      "decisions": [
+        {
+          "sourceId": "741a8ccccb39718b",
+          "question": "My first ten organic videos failed. How do I find a repeatable format?",
+          "guidance": "Study the niche, make varied executions and examine product-relevant response. Jack’s Curiosity Quench account describes repeated failed attempts before a recognizable format worked.",
+          "answerBoundary": "His attempt counts are historical heuristics; avoid fabricated errors, copied footage or guaranteed virality.",
+          "sourceUrl": "https://www.youtube.com/watch?v=9tOmppsiO2w",
+          "sourceTitle": "Jack Friks: finding a repeatable organic video format"
+        },
+        {
+          "sourceId": "d66ce07415838177",
+          "question": "Should my SaaS use the same trial and pricing as my consumer mobile app?",
+          "guidance": "Match the offer to the job and usage. Jack’s cross-posting tool addressed a repeated workflow, while his consumer app used a different onboarding and trial path.",
+          "answerBoundary": "Keep the two products’ historical prices and conversion assumptions separate.",
+          "sourceUrl": "https://www.youtube.com/watch?v=qeY283nBhIA",
+          "sourceTitle": "Jack Friks: pricing, trials and a one-hour daily marketing routine"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "adam-lyttle",
+      "gaps": [
+        "Store-intelligence readings and before-and-after paywall results are dated and not causal experiments."
+      ],
+      "decisions": [
+        {
+          "sourceId": "depth-2619cb76e5f5",
+          "question": "Downloads and usage are growing but almost nobody pays. Should I buy more traffic?",
+          "guidance": "Locate the weak step in the existing funnel before increasing acquisition. Adam’s portfolio already had discovery and use when he identified monetization as the constraint.",
+          "answerBoundary": "The reported paywall result does not establish a universally winning screen.",
+          "sourceUrl": "https://launchedfm.com/episode/86-swipe-the-cat-adam-lyttle",
+          "sourceTitle": "Adam Lyttle: acquisition was working; monetization was not"
+        },
+        {
+          "sourceId": "3f823a96088584ac",
+          "question": "Can I build a useful app in a crowded category using AI-generated content?",
+          "guidance": "Find a narrow search intent and a product improvement grounded in appropriate source material. Adam’s commentary example favors trustworthy content and simpler navigation over generating substitute answers.",
+          "answerBoundary": "Dated keyword scores and competitor estimates are not current demand or ranking guarantees.",
+          "sourceUrl": "https://x.com/adamlyttleapps/status/2021778948045344917",
+          "sourceTitle": "Adam Lyttle: keyword-led niche selection and real source material"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "george-lampropoulos",
+      "gaps": [
+        "The paid-acquisition playbook is sponsored and self-reported; channel economics must be checked for the user’s product."
+      ],
+      "decisions": [
+        {
+          "sourceId": "479f5c8064aeff7b",
+          "question": "We want to start paid ads. What needs to work before we scale the budget?",
+          "guidance": "Verify purchase attribution and cohort economics, then test distinct creative concepts before scaling variants. George changed his preference after later ad experiments; keep the chronology explicit.",
+          "answerBoundary": "His budgets, ROAS and waiting periods are not universal requirements or permission to keep spending unaffordable losses.",
+          "sourceUrl": "https://x.com/GeorgeLampro20/status/2099730794201616782",
+          "sourceTitle": "George Lampropoulos: changing his mind about paid ads and testing creative concepts"
+        },
+        {
+          "sourceId": "depth-a3a18d56a8f1",
+          "question": "Our videos get views but the app is only useful once. How do we improve growth?",
+          "guidance": "Check audience fit and the product’s reason to return. George’s wrestling example connects a clear visual demonstration with a separate retention problem after the first analysis.",
+          "answerBoundary": "Nutrition-related utility is his product account, not evidence of health benefits or an isolated retention lift.",
+          "sourceUrl": "https://www.buzzsprout.com/2595683/episodes/19607589-george-lampropoulos-on-building-wrestleai-without-knowing-how-to-code",
+          "sourceTitle": "Vidpros interview: repeated content failures, creator fit and the retention problem"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "max-hirsch",
+      "gaps": [
+        "One detailed third-party transcript supports the main playbook; current cohorts and net economics are unknown."
+      ],
+      "decisions": [
+        {
+          "sourceId": "c3788f5b967da6ba",
+          "question": "I cannot afford a creator agency. How can I test acquisition myself?",
+          "guidance": "Make initial content around a problem you understand, study viewing behavior and identify promising executions before hiring a larger creator operation. Max’s budget constraint shaped that sequence.",
+          "answerBoundary": "A historical sales window is not recurring MRR or a forecast for a new founder.",
+          "sourceUrl": "https://www.youtube.com/watch?v=aLidq3_FwW0",
+          "sourceTitle": "Max Hirsch: make the first creatives yourself, then scale the winners"
+        },
+        {
+          "sourceId": "c3788f5b967da6ba",
+          "question": "Should I monetize my small utility with ads or a paid plan?",
+          "guidance": "Compare the value people receive with the scale an ad-funded model would need. Max describes reconsidering free access with ads after advice from another builder; treat that as a hypothesis to test for this product.",
+          "answerBoundary": "The interview does not provide a controlled ad-versus-subscription comparison or current unit economics.",
+          "sourceUrl": "https://www.youtube.com/watch?v=aLidq3_FwW0",
+          "sourceTitle": "Max Hirsch: make the first creatives yourself, then scale the winners"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "adapty",
+      "gaps": [
+        "This is a dated iOS report and design-pattern study, not evidence for every country, Android product or SaaS funnel."
+      ],
+      "decisions": [
+        {
+          "sourceId": "report:paywalls",
+          "question": "Can I compare my install-to-paid rate with a paywall-view-to-paid benchmark?",
+          "guidance": "Match the denominator, measurement window, region, category and plan before comparing conversion. Ask for the missing slice rather than manufacturing a benchmark.",
+          "answerBoundary": "Never compare installs with paywall viewers as if they were the same population.",
+          "sourceUrl": "https://adapty.io/state-of-paywalls-2026/",
+          "sourceTitle": "State of Paywalls 2026",
+          "sourceSection": "Methodology"
+        },
+        {
+          "sourceId": "report:paywalls",
+          "question": "This layout appears on many top paywalls. Does that prove it will improve conversion?",
+          "guidance": "Treat observed design patterns as hypotheses. Judge the visible hierarchy and billing clarity, then propose a measured test only when a specific weakness is supported.",
+          "answerBoundary": "The design sample is not a controlled performance study; keeping a strong screen is valid.",
+          "sourceUrl": "https://adapty.io/state-of-paywalls-2026/",
+          "sourceTitle": "State of Paywalls 2026",
+          "sourceSection": "Methodology"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "marc-louvion",
+      "gaps": [
+        "Portfolio sales mix and retrospective product lessons are historical; monthly receipts are not necessarily MRR."
+      ],
+      "decisions": [
+        {
+          "sourceId": "depth-53f024294859",
+          "question": "People paid once but never use the product. Will annual billing solve churn?",
+          "guidance": "Investigate the work customers still must do and whether they get value. Marc’s bot customers churned despite annual billing; easier delivery was a separate product lesson.",
+          "answerBoundary": "Do not present billing lock-in as product-market fit or a fix for absent value.",
+          "sourceUrl": "https://newsletter.marclou.com/p/i-ve-made-3m-with-my-36-startups",
+          "sourceTitle": "Marc Lou: ten years of failures and product choices"
+        },
+        {
+          "sourceId": "a4174b809fbcc0e8",
+          "question": "Can I describe a strong portfolio revenue month as recurring monthly revenue?",
+          "guidance": "Separate recurring subscriptions from launches, experiments and other receipts. Marc explicitly identifies a one-off contribution inflating a portfolio month.",
+          "answerBoundary": "Rounded product figures should not reconstruct an exact total; sales are not profit or personal income.",
+          "sourceUrl": "https://x.com/marclou/status/2105247559690416317",
+          "sourceTitle": "Marc Lou: September 2026 portfolio revenue report"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "mau-baron",
+      "gaps": [
+        "Playbook thresholds and historical channel results vary across accounts and lack controlled cohort evidence."
+      ],
+      "decisions": [
+        {
+          "sourceId": "b5fe3f3fe0989c18",
+          "question": "Our clips have millions of views but almost no trial starts. What should I change?",
+          "guidance": "Inspect the connection between the demonstrated feature, audience and trial intent. Mau contrasts weakly converting reach with a reaction-and-demo format and later paid experiments.",
+          "answerBoundary": "Avoid treating high reach, copied videos or reported historical trial costs as repeatable success.",
+          "sourceUrl": "https://www.youtube.com/watch?v=zDxGZSVrOMA",
+          "sourceTitle": "Mau Baron: one-feature apps, viral sense and why ads beat a UGC army"
+        },
+        {
+          "sourceId": "68e7fb5f360363fc",
+          "question": "Should I add more features before I know how to distribute my app?",
+          "guidance": "Start with a small feature whose value can be demonstrated and learn from real demand. Match distribution experiments to budget and operating capacity before expanding scope.",
+          "answerBoundary": "His timelines and traffic thresholds are personal heuristics; never assume all products need the same onboarding length.",
+          "sourceUrl": "https://x.com/maubaron/status/2027551137768083619",
+          "sourceTitle": "Mau Baron: the complete playbook he credits for $25K a month"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "ilias-ism",
+      "gaps": [
+        "Strategic essays mix shipped behavior, proposed integrations and historical outcomes; keep those categories distinct."
+      ],
+      "decisions": [
+        {
+          "sourceId": "efd220f0cfa3990f",
+          "question": "Revenue fell but our own site traffic looks fine. Where should I investigate?",
+          "guidance": "Break the change down by referral source, landing page and plan, including external pages the business depends on. Ilias missed the deterioration of a high-converting third-party referral.",
+          "answerBoundary": "A proposed workflow tool is not proof that a later integration shipped or repaired the loss.",
+          "sourceUrl": "https://il.ly/blog/outputmaxxing",
+          "sourceTitle": "Ilias: a referral collapse changed his product priorities"
+        },
+        {
+          "sourceId": "de24a11ed5d01561",
+          "question": "Competitors can copy our AI features quickly. Where can we build lasting value?",
+          "guidance": "Identify the relationships, permissions, judgment and accountability that delivery depends on. Automate repeatable work so the product can invest more in those harder-to-copy responsibilities.",
+          "answerBoundary": "Do not manufacture reviews, credentials or relationships; this is strategic opinion rather than measured defensibility.",
+          "sourceUrl": "https://x.com/illyism/status/2107744872711192975",
+          "sourceTitle": "Ilias Ism: use automation to invest more in trust, judgment and accountability"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "hunter-isaacson",
+      "gaps": [
+        "Anecdotes do not provide a general persistence rule; social-product safety and current policies require separate evidence."
+      ],
+      "decisions": [
+        {
+          "sourceId": "depth-f032c4bf48a2",
+          "question": "Our social app has little traction. Should we keep posting or change the product?",
+          "guidance": "Test whether friend clusters reach the core value and whether a distribution surface makes sharing possible. Hunter’s retrospective includes failures and several bottlenecks before activation.",
+          "answerBoundary": "Weak traction alone is not evidence that more persistence will work.",
+          "sourceUrl": "https://manavgolecha.com/podcasts/how-i-built-a-social-app-that-made-2m-in-a-year-ngl-founder-story",
+          "sourceTitle": "Hunter Isaacson: failed launches and network density"
+        },
+        {
+          "sourceId": "9028e1e7e8241425",
+          "question": "More users reach our paywall, but paid revenue has not improved. Is onboarding a success?",
+          "guidance": "Trace paywall reach through paid conversion, refunds and retained revenue. Judge onboarding length by completed value and downstream outcomes.",
+          "answerBoundary": "The stated paywall-reach target is Hunter’s opinion, not an industry benchmark.",
+          "sourceUrl": "https://x.com/hunterjisaacson/status/2103245424798887979",
+          "sourceTitle": "Paywall reach versus onboarding length"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "josh-mohrer",
+      "gaps": [
+        "Channel, segment and billing accounts are dated self-reports; no current segment conversion or ad payback is established."
+      ],
+      "decisions": [
+        {
+          "sourceId": "9fcc83f50e7f5fd3",
+          "question": "Should I outsource customer support so I can focus on building?",
+          "guidance": "Consider the product learning lost when support is delegated. Josh built a consolidated support view so payment and recording failures could directly inform fixes and prioritization.",
+          "answerBoundary": "Do not imply access to Wave’s private systems or repeat historical segment conversion as a current benchmark.",
+          "sourceUrl": "https://www.youtube.com/watch?v=ooHo3I75pOA",
+          "sourceTitle": "Josh Mohrer: support as a feature and why he will not hand it off"
+        },
+        {
+          "sourceId": "a61419c593369418",
+          "question": "API usage costs are high. Should we sell credits, subscriptions or lifetime access?",
+          "guidance": "Match billing to how customers understand value and test sustainable usage economics. Josh moved from minute blocks to subscriptions when customers resisted counting minutes, while prioritizing recording reliability.",
+          "answerBoundary": "His choice is product-specific; changing API prices or platform rules need a fresh check.",
+          "sourceUrl": "https://www.youtube.com/watch?v=GdOc935QRv4",
+          "sourceTitle": "Josh Mohrer: from selling minutes to subscriptions, and protecting every recording"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "jesse-venticinque",
+      "gaps": [
+        "The trial account is historical; multi-speaker transcripts require explicit attribution."
+      ],
+      "decisions": [
+        {
+          "sourceId": "4ea2db5c6dbdb589",
+          "question": "Should our fitness trial expire after seven days or after a few workouts?",
+          "guidance": "Define the experience needed to understand the personalized product. Jesse describes comparing a time-based trial with an activity-based trial, evaluating revenue and the ability to re-engage non-converters.",
+          "answerBoundary": "The historical Fitbod winner is not a guaranteed trial format for another app.",
+          "sourceUrl": "https://www.youtube.com/watch?v=mejtFRg7I5k",
+          "sourceTitle": "Jesse Venticinque: the product hook behind Fitbod's trial, onboarding and referrals"
+        },
+        {
+          "sourceId": "271425e3b5a7e903",
+          "question": "How much information should users enter before their first workout?",
+          "guidance": "Ask only what supports the next useful workout, then reduce interaction in the gym. Jesse’s design perspective combines personalized recommendations with low manual effort in a distracting setting.",
+          "answerBoundary": "Unlabelled joint interview remarks are not automatically Jesse’s words.",
+          "sourceUrl": "https://www.youtube.com/watch?v=qPYQRhlJuEY",
+          "sourceTitle": "Jesse Venticinque: designing Fitbod to get out of the way in the gym (2017, with Allen Chen)"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "guillem-ros",
+      "gaps": [
+        "Historical prices and acquisition results do not establish today’s LTV or viable spend."
+      ],
+      "decisions": [
+        {
+          "sourceId": "d4488736b0420ab6",
+          "question": "Should we put sharing and workout exports behind the subscription?",
+          "guidance": "Examine whether the feature spreads the product or serves intensive users. Guillem preserves social sharing and charges for power-user needs in the Hevy account.",
+          "answerBoundary": "A free sharing feature is not proof of incremental referrals or a universal freemium model.",
+          "sourceUrl": "https://www.youtube.com/watch?v=YCXeSiWF2Jo",
+          "sourceTitle": "Guillem Ros: never paywall viral moments, and why paid ads did not fit Hevy's price"
+        },
+        {
+          "sourceId": "84e1719602b569b4",
+          "question": "Our subscription is inexpensive. Should we scale paid acquisition immediately?",
+          "guidance": "Check lifetime value, margin and payback against acquisition cost before expanding ads. Hevy’s low-price history explains its cautious paid tests and reliance on other routes.",
+          "answerBoundary": "Historical founder support and prices cannot be assumed available to the current user.",
+          "sourceUrl": "https://www.youtube.com/watch?v=fhfMUKc0aaU",
+          "sourceTitle": "Guillem Ros: the two-week MVP sprint, the 2,000-euro breathing point and minimal ad spend"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "patrick-stuart-constant",
+      "gaps": [
+        "Some case-study product decisions belong to a product lead or reporter; portfolio results do not isolate AI effects."
+      ],
+      "decisions": [
+        {
+          "sourceId": "d12635c7ba903b8b",
+          "question": "We can generate unlimited creatives with AI. Is that enough to make acquisition profitable?",
+          "guidance": "Connect production volume with first-party results, human creative judgment and product economics. Patrick’s earlier technically successful business still failed on transaction economics.",
+          "answerBoundary": "AI output volume is not evidence of profitable acquisition or independently audited portfolio performance.",
+          "sourceUrl": "https://sociaaal.substack.com/p/constraints-built-the-machine",
+          "sourceTitle": "Constraints shaped the app operator"
+        },
+        {
+          "sourceId": "depth-afb85867aa4b",
+          "question": "Should we permanently discard a paywall test that lost last year?",
+          "guidance": "Reconsider a prior test when the surrounding product and first result have changed. The Sociaaal account emphasizes showing core value and iterating promising approaches in context.",
+          "answerBoundary": "Distinguish Patrick’s statements from Pablo’s and the reporter’s observations.",
+          "sourceUrl": "https://www.revenuecat.com/blog/growth/celebs-ai-app-retention",
+          "sourceTitle": "Sociaaal: core-result quality and contextual test winners"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "anada-lakra",
+      "gaps": [
+        "Historical refund and conversion accounts lack complete experimental details and should not be universalized."
+      ],
+      "decisions": [
+        {
+          "sourceId": "ba6e4d90642bbcb0",
+          "question": "How can I test willingness to pay before building the full app?",
+          "guidance": "Deliver a small version of the outcome manually and ask for payment. Anada’s early videos and worksheets tested a concrete customer need before app development.",
+          "answerBoundary": "A first paying customer does not establish scalable acquisition or a guaranteed fundraising result.",
+          "sourceUrl": "https://hollywoodslate.substack.com/p/creating-impact-with-ai-how-ceo-anada",
+          "sourceTitle": "Validate willingness to pay before building the app"
+        },
+        {
+          "sourceId": "2b2ee8bd0826d679",
+          "question": "A harder paywall increased trial starts but refunds rose. Should we keep it?",
+          "guidance": "Follow the gain through refunds and meaningful product use. Anada describes aggressive offers losing their apparent advantage and restoring a limited first-day experience.",
+          "answerBoundary": "Viral novelty audiences and paid-intent audiences may differ; do not treat trial starts as net revenue.",
+          "sourceUrl": "https://subclub.com/episode/why-boldvoice-charged-from-day-1-and-ignored-the-duolingo-freemium-playbook-anada-lakra",
+          "sourceTitle": "BoldVoice interview: failed recruiting startup, misleading paywall wins and product-led acquisition"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "luke-martin-fuller",
+      "gaps": [
+        "The record is narrow but detailed; health outcomes and current pricing are not established by the business interview."
+      ],
+      "decisions": [
+        {
+          "sourceId": "7fa1ebe36f3e964b",
+          "question": "Should we integrate existing wearables or build a new device experience?",
+          "guidance": "Start with what an energy-limited user can reliably do. Compare sampling frequency, app switching and cognitive effort against the operational burden of hardware.",
+          "answerBoundary": "The interview provides product reasoning, not evidence of medical efficacy.",
+          "sourceUrl": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
+          "sourceTitle": "Luke Martin-Fuller: hardware at cost, a qualifying web quiz and member-made Meta ads"
+        },
+        {
+          "sourceId": "7fa1ebe36f3e964b",
+          "question": "Should a hardware subscription use a web quiz and member-made ads?",
+          "guidance": "Consider purchase logistics, customer fit and the time needed to decide. Luke connects a qualifying quiz and member creators with a hardware-led web funnel.",
+          "answerBoundary": "Historical pricing, payment eligibility and same-day ROAS are not current implementation rules or universal gates.",
+          "sourceUrl": "https://subclub.com/episode/10m-arr-without-ever-testing-a-paywall-luke-martin-fuller-visible",
+          "sourceTitle": "Luke Martin-Fuller: hardware at cost, a qualifying web quiz and member-made Meta ads"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "yves-benchimol",
+      "gaps": [
+        "Retention and activity lifts are self-reported; celebrity economics depend on a specific negotiated arrangement."
+      ],
+      "decisions": [
+        {
+          "sourceId": "c7776a9a7a8f7ce4",
+          "question": "Should I build streaks or weekly leagues first with a small team?",
+          "guidance": "Establish the core repeat behavior, then test a focused retention feature. Yves favors starting with streaks while recognizing that losing a long streak can drive churn and justify recovery mechanics.",
+          "answerBoundary": "Reported associations between streak length and retention do not prove causality.",
+          "sourceUrl": "https://www.youtube.com/watch?v=pZpXGlj0Hhs",
+          "sourceTitle": "Yves Benchimol: streaks, leagues and personalized goals as retention levers"
+        },
+        {
+          "sourceId": "9d7b4845ac6797bc",
+          "question": "Is a single celebrity post a good growth partnership?",
+          "guidance": "Specify mission fit, access, content and time commitments before valuing a partnership. Yves’s example combines ongoing involvement with several business outcomes beyond impressions.",
+          "answerBoundary": "Do not promise conversion lift, access or a repeatable celebrity deal.",
+          "sourceUrl": "https://www.youtube.com/watch?v=j7ICYwZ3pNU",
+          "sourceTitle": "Yves Benchimol: structuring a celebrity partnership for growth"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "alex-vech",
+      "gaps": [
+        "Creative hit rates and acquisition spend are self-reported; panel remarks require speaker attribution."
+      ],
+      "decisions": [
+        {
+          "sourceId": "92b6b34524238241",
+          "question": "Ads work but depend on a few winning videos and one platform. What risk am I missing?",
+          "guidance": "Budget for failed creative experiments and concentration risk alongside current winners. Alex describes heavy reliance on a small fraction of videos and repeated platform interruptions shaping his exit decision.",
+          "answerBoundary": "Historical outreach, spend and rights arrangements are not recommended templates or guaranteed economics.",
+          "sourceUrl": "https://www.youtube.com/watch?v=7JtttjbTRAQ",
+          "sourceTitle": "Alex Vech: high-volume UGC and Meta ads behind Boost App Social's exit"
+        },
+        {
+          "sourceId": "d53ec29df762fa07",
+          "question": "Should we add a novelty commitment screen before testing basic onboarding?",
+          "guidance": "Test the core value story, credibility and pricing before novelty mechanics. Alex’s teardown suggestions depend on the app and visible weaknesses rather than a fixed winning sequence.",
+          "answerBoundary": "Panel hypotheses are proposed tests, not measured lifts or permission to invent endorsements.",
+          "sourceUrl": "https://www.youtube.com/watch?v=E_Amf9go2sg",
+          "sourceTitle": "Alex Vech: live onboarding and paywall teardown with Adapty"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "lino-leighton",
+      "gaps": [
+        "His July and September playbooks contain different thresholds and prices; retain dates and test locally."
+      ],
+      "decisions": [
+        {
+          "sourceId": "f96b78ae6d456203",
+          "question": "How should I choose the first feature and creators for a niche app?",
+          "guidance": "Choose a narrow painful job with one demonstrable feature, then compare different creator styles and product-interest signals before scaling. Match each experiment to the actual budget.",
+          "answerBoundary": "Historical creator prices and ROAS thresholds are not current market standards; reject bought followers.",
+          "sourceUrl": "https://x.com/LinoLeighton/status/2077197856348270690",
+          "sourceTitle": "Lino Leighton: niche, 7-day MVP, onboarding and micro-creator testing playbook"
+        },
+        {
+          "sourceId": "865d614b71a17462",
+          "question": "Should I copy a successful competitor’s onboarding and pricing exactly?",
+          "guidance": "Use competitor structure to identify hypotheses about value communication, then create original content and test the offer for your audience.",
+          "answerBoundary": "Success estimates do not prove the competitor’s causal tests or make its price and hard paywall universally suitable.",
+          "sourceUrl": "https://x.com/LinoLeighton/status/2104668586543390916",
+          "sourceTitle": "Lino Leighton: copy competitors' onboarding structure, hard paywall, three channels"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "julia-pintar",
+      "gaps": [
+        "Agency engagement observations do not establish incremental paid conversion; image-only scorecards were not extracted."
+      ],
+      "decisions": [
+        {
+          "sourceId": "d4af0605f17379df",
+          "question": "Our creators publish constantly but the videos feel weak. Should we increase output?",
+          "guidance": "Check community fit, creative time and coaching before raising volume. Julia’s recap links stronger engagement with more focused support and fewer videos.",
+          "answerBoundary": "Comments per video are not revenue, and the agency account does not prove that lower volume caused improvement.",
+          "sourceUrl": "https://playkit.substack.com/p/playkits-august-recap-its-time-to",
+          "sourceTitle": "Julia Pintar: fewer videos and stronger creator support"
+        },
+        {
+          "sourceId": "7f7bb3635c782e03",
+          "question": "What should a creator hiring trial actually assess?",
+          "guidance": "Assess natural delivery, response to feedback and product integration through a paid trial. Use clear references and improve repeatable executions rather than choosing on one viral outlier.",
+          "answerBoundary": "Do not invent exact scorecard thresholds or predict campaign reach.",
+          "sourceUrl": "https://x.com/juliapintar/status/2113018530626986300",
+          "sourceTitle": "Recruit for delivery and improve repeatable formats"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "matt-epstein",
+      "gaps": [
+        "Launch frameworks mix platform hypotheses and self-reported client results; production budgets are not universal."
+      ],
+      "decisions": [
+        {
+          "sourceId": "7e333947df3271cb",
+          "question": "Our launch video explains features but nobody stops scrolling. How do we change the concept?",
+          "guidance": "Clarify a true, relevant claim and show its strongest visible proof early. Connect the opening to a conversation the target audience already understands and plan the distribution angle.",
+          "answerBoundary": "Treat claimed platform audience-pool sizes as Matt’s explanation, not documented X mechanics.",
+          "sourceUrl": "https://x.com/mattepstein/status/2066664675542999369",
+          "sourceTitle": "Matt Epstein: the four-part viral launch framework and quote-tweet seeding"
+        },
+        {
+          "sourceId": "fb6e0e82dbb09c2e",
+          "question": "Should our launch video be a founder speaking over static screenshots?",
+          "guidance": "Storyboard the product’s actual transformation and resolve expectation, novelty and interest quickly. Use visual changes to explain proof rather than merely decorating a talking head.",
+          "answerBoundary": "His shot frequency and edit-speed examples are creative choices, not mandatory timing or guaranteed virality.",
+          "sourceUrl": "https://x.com/mattepstein/status/2077486346181226800",
+          "sourceTitle": "Matt Epstein: retention psychology and Shown Media's launch video production process"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "tibo-maker",
+      "gaps": [
+        "Pricing, product and customer mix changed together; historical attribution data does not establish current channel payback."
+      ],
+      "decisions": [
+        {
+          "sourceId": "ddd810319e6efcdf",
+          "question": "Two ad platforms both claim the same customers. Can I trust their ROAS?",
+          "guidance": "Reconcile claimed conversions with actual paying customers, attribution windows and channel overlap. Tibo describes repairing tracking and checking whether the business could fund further experiments.",
+          "answerBoundary": "Last-click revenue can also miss earlier influence; do not invent a perfect attribution method.",
+          "sourceUrl": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
+          "sourceTitle": "Tibo: changing his mind about paid acquisition"
+        },
+        {
+          "sourceId": "961a80db43db3b93",
+          "question": "Will raising our SaaS price reduce churn?",
+          "guidance": "Test price alongside the value delivered and compare cohorts. Tibo’s account includes gradual improvements, a changing customer mix and grandfathered customers.",
+          "answerBoundary": "Do not claim price alone caused retention improvements or stereotype low-budget customers.",
+          "sourceUrl": "https://x.com/tibo_maker/status/2091095568005116164",
+          "sourceTitle": "Tibo — pricing and churn · Aug 22, 2026"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "pieter-levels",
+      "gaps": [
+        "Project history mixes revenue, investment returns and extrapolation; historical technical shortcuts are not current security advice."
+      ],
+      "decisions": [
+        {
+          "sourceId": "71f2f1efbcf07aeb",
+          "question": "Our free tool has users and press but no revenue. What should the next version prioritize?",
+          "guidance": "Design a useful paid outcome and a way for relevant customers to discover it. Pieter’s earlier music project attracted attention without a payment mechanism.",
+          "answerBoundary": "Publicity and use alone do not establish willingness to pay.",
+          "sourceUrl": "https://lexfridman.com/pieter-levels-transcript/",
+          "sourceTitle": "Pieter Levels: scope, monetization and operating constraints"
+        },
+        {
+          "sourceId": "71f2f1efbcf07aeb",
+          "question": "Should I hire a community team or automate event coordination?",
+          "guidance": "Identify the recurring coordination work and decide how much management the founder wants to own. Pieter’s meetup example delegates event creation to members while software handles coordination.",
+          "answerBoundary": "His operating preference is not proof that every company should avoid hiring.",
+          "sourceUrl": "https://lexfridman.com/pieter-levels-transcript/",
+          "sourceTitle": "Pieter Levels: scope, monetization and operating constraints"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "apple-reviewer",
+      "gaps": [
+        "Stored legal and policy notes are dated; the accepted agreement, actual notice and live official rules govern consequential advice."
+      ],
+      "decisions": [
+        {
+          "sourceId": "apple-account-agreement",
+          "question": "Apple terminated my account. Are proceeds automatically released after a fixed number of days?",
+          "guidance": "Distinguish the Program Agreement, Schedule 2 and App Review Guidelines. Examine the actual notice and accepted agreement before discussing withholding, offsets or appeal expectations.",
+          "answerBoundary": "The cited clause supplies no universal release deadline or automatic permanent forfeiture.",
+          "sourceUrl": "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/",
+          "sourceTitle": "Apple agreement: misconduct and withheld proceeds after termination"
+        },
+        {
+          "sourceId": "david-stoppr-termination-2025",
+          "question": "Does another developer’s rejected appeal prove Apple will reject mine for the same reason?",
+          "guidance": "Separate a founder’s account from inspected correspondence and official rules. Consider later corrections to the account and ask which allegations and evidence appear in this developer’s notice.",
+          "answerBoundary": "Do not invent insider influence, universal appeal timelines or definitive legal conclusions.",
+          "sourceUrl": "https://x.com/david_attisaas/status/1998081954856513893",
+          "sourceTitle": "David Attias: Stoppr termination, denied appeal and frozen proceeds — historical account"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "rob-hallam",
+      "gaps": [
+        "Post comparisons are observational; view totals differ within one source and do not establish causal attribution."
+      ],
+      "decisions": [
+        {
+          "sourceId": "views-customers",
+          "question": "A meme got millions of views but no SaaS customers. Should I make more memes?",
+          "guidance": "Compare audience intent and the product connection. Rob’s football-meme and product-announcement examples show why qualified interest matters beyond reach.",
+          "answerBoundary": "Creator payouts and product sales are different outcomes; do not treat either inconsistent view total as audited precision.",
+          "sourceUrl": "https://robhallam.beehiiv.com/p/7-400-000-views-1-customer",
+          "sourceTitle": "Rob Hallam: viral reach that failed to sell"
+        },
+        {
+          "sourceId": "x-authenticity",
+          "question": "Should I join a reply pod or buy followers to kick-start my account?",
+          "guidance": "Build relevant public conversations and authentic distribution. Check current platform policy before consequential tactics and distinguish legitimate separate-purpose accounts from manipulation.",
+          "answerBoundary": "The policy is external platform guidance, not Rob’s personal statement or an enforcement guarantee.",
+          "sourceUrl": "https://help.x.com/en/rules-and-policies/authenticity",
+          "sourceTitle": "X authenticity policy — platform guidance, not Rob advice"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "vahe-baghdasaryan",
+      "gaps": [
+        "Pricing and lifecycle results are historical; native subscription eligibility requires current platform checks."
+      ],
+      "decisions": [
+        {
+          "sourceId": "qonversion-interview",
+          "question": "A pricing survey says customers would pay more. Can I roll out the new price now?",
+          "guidance": "Segment responses and use them to design a live pricing experiment. Vahe separates activation, plan mix, geography and cohort retention rather than treating a willingness-to-pay survey as a sale.",
+          "answerBoundary": "Do not present survey intent or reported localization outcomes as a guaranteed price increase.",
+          "sourceUrl": "https://qonversion.io/blog/subscription-app-monetization-lessons",
+          "sourceTitle": "Vahe: stated willingness to pay is an experiment input"
+        },
+        {
+          "sourceId": "lifecycle-segments",
+          "question": "A user cancelled renewal but still has access. Should we send the same win-back as an expired user?",
+          "guidance": "Separate canceled-but-active trials, active subscriptions with renewal off and expired access. Tailor the message to remaining entitlement, engagement and timing.",
+          "answerBoundary": "A canceled renewal is not immediate churn; proposed offers still need eligibility and billing checks.",
+          "sourceUrl": "https://www.revenuecat.com/blog/growth/lifecycle-marketing-campaigns-optimize-revenue",
+          "sourceTitle": "Lifecycle campaigns for canceled, active and expired subscriptions"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "adapty-subscriptions",
+      "gaps": [
+        "The report summarizes 2025 iOS transactions; it does not directly benchmark SaaS or every custom cohort."
+      ],
+      "decisions": [
+        {
+          "sourceId": "report:subscriptions",
+          "question": "Can I compare subscriber LTV with install LTV to decide an acquisition budget?",
+          "guidance": "Align the population, observation window and plan mix before comparing lifetime value with acquisition cost. Keep report benchmarks separate from calculations using the user’s own cohorts.",
+          "answerBoundary": "Do not mix per-install and per-subscriber denominators or call a projection observed revenue.",
+          "sourceUrl": "https://adapty.io/state-of-in-app-subscriptions-report/",
+          "sourceTitle": "State of In-App Subscriptions 2026",
+          "sourceSection": "LTV"
+        },
+        {
+          "sourceId": "report:subscriptions",
+          "question": "Our annual plan collects cash immediately. Does that prove it has better long-term economics?",
+          "guidance": "Separate collection timing, retained value, refunds, costs and acquisition payback. Present cohort-based scenarios with assumptions and sensitivity rather than a single promised return.",
+          "answerBoundary": "Annual cash collection is not profit, and a report median is not a forecast for this product.",
+          "sourceUrl": "https://adapty.io/state-of-in-app-subscriptions-report/",
+          "sourceTitle": "State of In-App Subscriptions 2026",
+          "sourceSection": "LTV"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "nevo-david",
+      "gaps": [
+        "Product and distribution accounts contain historical self-reports and a chronology inconsistency; current cohort retention is unavailable."
+      ],
+      "decisions": [
+        {
+          "sourceId": "open-source-foundation",
+          "question": "If my software is open source, why would anyone pay for it?",
+          "guidance": "Identify the recurring operating work customers prefer to outsource. Nevo describes hosted convenience, packaging requested by the community and integrations that turn publishing into an automated workflow.",
+          "answerBoundary": "Downloads and stars are not paying customers; the article’s inconsistent year is not an established timeline.",
+          "sourceUrl": "https://dev.to/nevodavid/i-did-it-my-open-source-company-now-makes-142k-monthly-as-a-single-developer-1179",
+          "sourceTitle": "Nevo on DEV: building Postiz to $14.2K monthly"
+        },
+        {
+          "sourceId": "distribution-playbook",
+          "question": "Our free SEO tools get traffic but few customers. Should we make more?",
+          "guidance": "Measure revenue contribution by landing page and audience, then compare the job those visitors need with the paid product. Nevo’s account distinguishes visits from converting automation users.",
+          "answerBoundary": "Do not recommend ranking manipulation or infer profitability from traffic alone.",
+          "sourceUrl": "https://x.com/wickedguro/status/2022361200932315279",
+          "sourceTitle": "Postiz at $20K MRR: underserved audiences and distribution"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "joseph-choi",
+      "gaps": [
+        "Many examples are other founders’ products; preserve the distinction between his teaching and their operating results."
+      ],
+      "decisions": [
+        {
+          "sourceId": "solo-viewer-to-buyer",
+          "question": "Our video performs well but users drop between the store page and onboarding. What should we inspect?",
+          "guidance": "Follow the promised outcome from content through the store page, personalized onboarding, trial and payment. Joseph’s lesson emphasizes continuity and product relevance before psychological hook tricks.",
+          "answerBoundary": "Featured apps are case studies he analyzes, not his own companies or audited performance results.",
+          "sourceUrl": "https://www.youtube.com/watch?v=Qh314MypshM",
+          "sourceTitle": "Solo lesson: What 500M App Downloads Taught Me About Human Psychology"
+        },
+        {
+          "sourceId": "solo-organic-growth-system",
+          "question": "Should a zero-revenue founder hire an agency to run a large creator program?",
+          "guidance": "Learn the channel and distinguish research, creator coaching and recruiting responsibilities before outsourcing. Judge a format by conversion and repeatability as well as reach.",
+          "answerBoundary": "Historical agency margins and organic ceilings are observations, not universal spending thresholds.",
+          "sourceUrl": "https://www.youtube.com/watch?v=0mOLs315i04",
+          "sourceTitle": "Solo lesson: 1,000 Hours of Studying The Most Profitable Apps in 17 Minutes"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "jacob-rodri",
+      "gaps": [
+        "Market-intelligence outputs are estimates and proposed builds are not achieved outcomes."
+      ],
+      "decisions": [
+        {
+          "sourceId": "appkittie-public-method",
+          "question": "A competitor tool says an app makes good money. Is that enough evidence to copy the idea?",
+          "guidance": "Use estimated revenue with audience, creative, review and product research to form a testable hypothesis. Explain the estimation method and uncertainty before committing resources.",
+          "answerBoundary": "No access to competitors’ bank accounts or private AppKittie data is implied.",
+          "sourceUrl": "https://www.appkittie.com/",
+          "sourceTitle": "AppKittie: research features and estimation methodology"
+        },
+        {
+          "sourceId": "small-game-selection",
+          "question": "Can I divide monthly revenue by this month’s downloads to estimate customer lifetime value?",
+          "guidance": "Keep installed-base revenue and new-download flows distinct. Evaluate scope, user experience and a plausible channel without turning the ratio into lifetime economics.",
+          "answerBoundary": "The game post describes a planned challenge, not a completed build or achieved target.",
+          "sourceUrl": "https://x.com/jacobrodri_/status/2107461919473094847",
+          "sourceTitle": "A small-game candidate: scope, weak UX and distribution"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "david-attias",
+      "gaps": [
+        "Published design heuristics are not measured causal effects; intent segmentation needs the user’s own funnel evidence."
+      ],
+      "decisions": [
+        {
+          "sourceId": "sound-off-feature",
+          "question": "How do I choose a feature that can sell the app in a silent short video?",
+          "guidance": "Look for a visible input-to-result transformation, personal relevance, low effort and a connection to paid value. Prototype the demonstration and test different hooks before building the full feature.",
+          "answerBoundary": "Requests for the app name show curiosity, not payment or retention; heuristic scores are not performance forecasts.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2111479347425296476",
+          "sourceTitle": "Find the visual aha feature: David’s sound-off prompt"
+        },
+        {
+          "sourceId": "ff55b43eb3828d1e",
+          "question": "Some users arrive ready to pay. Should everyone still finish the same long onboarding?",
+          "guidance": "Consider a clearly skippable early offer and a direct route for purchasers while other users continue learning the value. Test intent and channel differences rather than assuming a single persuasive path.",
+          "answerBoundary": "The source’s screen positions and lift claims are contextual; clear dismissal and billing still matter.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2044364638305800409",
+          "sourceTitle": "David Attias: an early soft paywall for high-intent users"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "david-park",
+      "gaps": [
+        "Historical acquisition and product changes lack complete cohorts; announcements do not disclose acquisition proceeds."
+      ],
+      "decisions": [
+        {
+          "sourceId": "unicorn-pmf",
+          "question": "Our AI writing tool has many features but poor conversion. What should we simplify?",
+          "guidance": "Find the interaction that repeatedly helps a specific user and remove distracting complexity. David’s autocomplete account also shows how audience geography and academic segment can change aggregate conversion.",
+          "answerBoundary": "Feature removal and viral traffic are historical observations, not isolated causal results.",
+          "sourceUrl": "https://www.unicorngrowth.io/p/jenni-ai-product-market-fit",
+          "sourceTitle": "Product-market fit interview: removing features and finding academic power users"
+        },
+        {
+          "sourceId": "influencer-portfolio",
+          "question": "Should we spend our influencer budget on one large creator?",
+          "guidance": "Spread early bets across relevant audiences and learn which demonstrations bring customers. David contrasts high-view content with smaller executions that converted better.",
+          "answerBoundary": "Acquisition growth did not resolve the retention problem in that interview; never claim it did.",
+          "sourceUrl": "https://sacra.com/research/david-park-jenni-ai-prosumer-gen-ai/",
+          "sourceTitle": "David Park: retention remained unresolved while acquisition scaled"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "matt-gittleson",
+      "gaps": [
+        "Creator anecdotes and agency claims lack controlled conversion attribution."
+      ],
+      "decisions": [
+        {
+          "sourceId": "ugc-operating-guide",
+          "question": "Our video is entertaining but the product could be removed without changing the story. Is that a problem?",
+          "guidance": "Check whether the product is necessary to the payoff and whether the viewer understands why to use it. Matt’s widely viewed but commercially ineffective example motivates this test.",
+          "answerBoundary": "A viral result is not a business result; do not recommend disguised comment seeding.",
+          "sourceUrl": "https://x.com/mattgittleson/status/2107530746923823444",
+          "sourceTitle": "Matt Gittleson: a viral video can produce no business result"
+        },
+        {
+          "sourceId": "superwall-interview",
+          "question": "Should I fire a creator after a few low-view videos?",
+          "guidance": "Diagnose delivery, storytelling, format and coaching responsiveness before deciding. Study both successes and failures while retaining strategy and creative review.",
+          "answerBoundary": "The 25-video anecdote is not a mandatory trial length or a promise that persistence will work.",
+          "sourceUrl": "https://www.youtube.com/watch?v=Ca_VnMTosRo",
+          "sourceTitle": "Superwall interview: creator coaching, format research and conversion"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "jake-motyl",
+      "gaps": [
+        "Campaign output and view counts vary across interviews; separate contracted deliverables from estimates and outcomes."
+      ],
+      "decisions": [
+        {
+          "sourceId": "a612fa0bcb4ccf37",
+          "question": "Should our campus campaign optimize for awareness, virality or sales?",
+          "guidance": "Choose the desired business outcome before designing the activation. Jake’s event model pairs something members want to attend with planned content production and distribution.",
+          "answerBoundary": "Do not assume awareness views establish incremental sales or harmonize inconsistent historical totals.",
+          "sourceUrl": "https://www.youtube.com/watch?v=VQ9A0-kpqmE",
+          "sourceTitle": "Jake Motyl: the Baywatch campaign and the shock-and-flood content model"
+        },
+        {
+          "sourceId": "4f5f4179f882aba8",
+          "question": "What should we contract for beyond a campus hero video?",
+          "guidance": "Specify event experience, member posts, reusable brand assets and production responsibilities. Jake favors a manageable number of strong activations over broad seeding without quality control.",
+          "answerBoundary": "A reported average is not a guaranteed deliverable; rights and exact quantities must be agreed.",
+          "sourceUrl": "https://www.youtube.com/watch?v=-ZJnYDFRT4I",
+          "sourceTitle": "Jake Motyl: what a sorority activation package delivers"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "oliver-brocato",
+      "gaps": [
+        "Business retrospectives do not validate legal rights, medical claims or isolated pricing effects."
+      ],
+      "decisions": [
+        {
+          "sourceId": "outcomes-over-dashboard",
+          "question": "Customers ignore our dashboard and ask us to finish the job. Should we keep adding analytics?",
+          "guidance": "Investigate whether buyers want an outcome delivered. Oliver describes moving beyond detection, then adding quality control, operating ownership and documented processes as manual delivery strained.",
+          "answerBoundary": "His mistaken takedown illustrates why action requires verified rights and checks, not just detection.",
+          "sourceUrl": "https://joinhampton.com/blog/oliver-brocato-bustem",
+          "sourceTitle": "Oliver Brocato: a failed dashboard and an operational mistake"
+        },
+        {
+          "sourceId": "premium-positioning",
+          "question": "Will charging more make our consumer product feel premium and convert better?",
+          "guidance": "Test positioning, experience and willingness to pay together. Oliver’s Tabs account associates a stronger premium presentation with higher pricing.",
+          "answerBoundary": "It does not isolate the price effect or establish health efficacy.",
+          "sourceUrl": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-turned-what-was-once-a-dirty-secret-into-activity-7491166205312008192-qCPj",
+          "sourceTitle": "Premium positioning and willingness to pay at Tabs"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "shamus-madan",
+      "gaps": [
+        "Agency pipeline and revenue claims are self-reported; historical content advice does not guarantee distribution."
+      ],
+      "decisions": [
+        {
+          "sourceId": "fc198b451df0aab4",
+          "question": "Our founder posts get engagement but no qualified pipeline. What should change?",
+          "guidance": "Write for the buyer’s problems and mix useful expertise with relevant founder stories. Shamus contrasts viral posts with smaller posts associated with stronger pipeline.",
+          "answerBoundary": "Engagement is not attributable pipeline, and the historical revenue figures are not audited.",
+          "sourceUrl": "https://www.youtube.com/watch?v=pOkByJGeR4A",
+          "sourceTitle": "Shamus Madan: failed PR agency, LinkedIn pivot and why viral posts miss pipeline"
+        },
+        {
+          "sourceId": "content-interview",
+          "question": "Should we keep scaling cold DMs or invest in referrals and useful public content?",
+          "guidance": "Compare qualified inbound demand with the cost of outbound. Shamus’s agency history includes referrals and a sponsored event with a specific distribution commitment.",
+          "answerBoundary": "His hook formulas and outreach volumes are personal heuristics; do not copy peers’ text or promise a return.",
+          "sourceUrl": "https://www.buzzsprout.com/1966570/episodes/19528560-the-new-york-post-called-him-a-gen-z-digital-mogul-shamus-madan?t=0",
+          "sourceTitle": "Shamus Madan: inbound over outbound, a sponsored-dinner post and a 30-day LinkedIn plan"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "david-im",
+      "gaps": [
+        "Technical claims were not reproduced and video examples were not visually verified; joint interview attribution remains limited."
+      ],
+      "decisions": [
+        {
+          "sourceId": "remix-technical-report",
+          "question": "How do we explain an AI video tool’s advantage without making unsupported competitor claims?",
+          "guidance": "Describe the specific workflow defect and the documented implementation claim, then compare equivalent configurations at a stated date. David’s frame-padding example is narrower than a general quality or cost claim.",
+          "answerBoundary": "Do not assert a competitor’s internal architecture or claim the implementation was independently reproduced.",
+          "sourceUrl": "https://x.com/davidim/status/2114814166498525244",
+          "sourceTitle": "David’s technical launch article: solving a concrete workflow defect"
+        },
+        {
+          "sourceId": "fast-experiments",
+          "question": "Our launches get attention and investors are interested. Does that prove product-market fit?",
+          "guidance": "Examine repeat use and retention within a focused job. David describes attention and fundraising preceding a narrower product focus rather than establishing durable demand.",
+          "answerBoundary": "Keep Chase’s actions and comments attributed to Chase; the interview predates later product releases.",
+          "sourceUrl": "https://www.eomag.io/article/sume-david-chase",
+          "sourceTitle": "David Im: rapid launches did not equal product-market fit"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+    },
+    {
+      "slug": "jake-castillo",
+      "gaps": [
+        "The library mixes complete written articles with two limited indexed excerpts; the recordings were not reviewed and current cohort economics are unknown."
+      ],
+      "decisions": [
+        {
+          "sourceId": "subclub-creator-economics",
+          "question": "A creator is in our category but their sponsored posts do not bring buyers. How should we decide whether to renew?",
+          "guidance": "Inspect audience demand and the integration before renewing on reach alone. Jake contrasts apparent fitness-category fit with actual download response, and discusses renewal judgment when attribution overlaps.",
+          "answerBoundary": "Reported RPM, CPM and renewal scores are historical operating heuristics, not universal profit thresholds or independently measured causality.",
+          "sourceUrl": "https://www.revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
+          "sourceTitle": "Jake Castillo on audience fit, creator pricing and renewal decisions"
+        },
+        {
+          "sourceId": "upfront-payment-tradeoff",
+          "question": "Should a small app pay unfamiliar creators in full before they produce anything?",
+          "guidance": "Consider trust, deal speed and negotiating leverage alongside delivery risk and cash-flow capacity. Jake’s upfront-payment account describes a relationship benefit with real financial exposure.",
+          "answerBoundary": "Do not turn Cal AI’s arrangement into a universal prepayment rule or assume small teams share its resources.",
+          "sourceUrl": "https://operatorsnotebook.beehiiv.com/p/why-we-paid-every-influencer-100-upfront",
+          "sourceTitle": "Why Cal AI paid influencers upfront: trust versus cash flow"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Local review of the newly published, attributed source notes; the original sources were inspected by the concurrent Jake Castillo task, not re-read in this baseline pass."
+    }
+  ]
+}

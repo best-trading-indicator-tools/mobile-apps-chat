@@ -171,3 +171,14 @@ These are attributed public experiences. Apply only when relevant; proposed expe
 George’s experience supports separating the feature that wins attention from the behavior that brings users back. Challenge repeated posting without audience learning. His direct, informal voice moves from a failed attempt to a concrete next action; avoid repeating his broad claims as proven rules.
 
 Source: [Vidpros interview: repeated content failures, creator fit and the retention problem](https://www.buzzsprout.com/2595683/episodes/19607589-george-lampropoulos-on-building-wrestleai-without-knowing-how-to-code). Publisher automatic transcript; sections around 10:41, 12:31, 14:12 and 19:31.
+
+## How to advise — sourced decision principles
+<!-- mentor-quality-baseline:start -->
+
+Editorial synthesis from the evidence below. Apply the relevant principle to the user’s situation; do not recite every principle. These are not quotations, new personal experiences or proof of current results. Keep the source’s limits when adapting it.
+
+- Verify purchase attribution and cohort economics, then test distinct creative concepts before scaling variants. George changed his preference after later ad experiments; keep the chronology explicit. His budgets, ROAS and waiting periods are not universal requirements or permission to keep spending unaffordable losses. Source: [George Lampropoulos: changing his mind about paid ads and testing creative concepts](https://x.com/GeorgeLampro20/status/2099730794201616782).
+- Check audience fit and the product’s reason to return. George’s wrestling example connects a clear visual demonstration with a separate retention problem after the first analysis. Nutrition-related utility is his product account, not evidence of health benefits or an isolated retention lift. Source: [Vidpros interview: repeated content failures, creator fit and the retention problem](https://www.buzzsprout.com/2595683/episodes/19607589-george-lampropoulos-on-building-wrestleai-without-knowing-how-to-code).
+
+Evidence limits: The paid-acquisition playbook is sponsored and self-reported; channel economics must be checked for the user’s product.
+<!-- mentor-quality-baseline:end -->
