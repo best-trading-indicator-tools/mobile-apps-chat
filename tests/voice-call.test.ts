@@ -5,6 +5,7 @@ import { getFounder } from '../src/lib/founders';
 import type { HistoryMessage } from '../src/lib/chat-history';
 import { decode, encode } from '@msgpack/msgpack';
 import { cleanListing, emptyAppProfile } from '../src/lib/app-profile';
+import { POST as chatPost } from '../src/app/api/chat/route';
 
 function environment(delayedMic = false, silentTtsVoices: string[] = []) {
   const names = ['window', 'document', 'navigator', 'AudioContext', 'AudioWorkletNode', 'WebSocket', 'Worker'] as const;
@@ -365,6 +366,64 @@ function groupCall(callbacks: Partial<ConstructorParameters<typeof MentorCall>[0
   }, onState: () => {}, onMessages: () => {}, onError: message => assert.fail(message), onLevel: () => {}, onUsage: () => {}, ...callbacks });
 }
 
+for (const fast of [false, true]) {
+  test(`${fast ? 'Fast' : 'Local'} whole-team calls complete through the real chat route and preserve context for follow-ups`, async () => {
+    const env = environment(), original = globalThis.fetch;
+    const team = ['marc-louvion', 'pieter-levels', 'jack-friks', 'julia-pintar', 'zach-yadegari'];
+    const requests: { slug: string; messages: HistoryMessage[] }[] = [], statuses: number[] = [], httpVoices: string[] = [], errors: string[] = [];
+    let history: HistoryMessage[] = [], providerCalls = 0;
+    // Exercise client orchestration, server validation and the provider adapter together.
+    // Only the external model, microphone and speech services are simulated.
+    globalThis.fetch = async (input, init) => {
+      if (String(input) === '/api/chat') {
+        requests.push(JSON.parse(String(init?.body)));
+        const response = await chatPost(new Request('http://localhost/api/chat', init));
+        statuses.push(response.status);
+        return response;
+      }
+      if (String(input) === '/api/voice/speak') {
+        httpVoices.push(JSON.parse(String(init?.body)).voice.id);
+        return new Response(new Uint8Array(480));
+      }
+      assert.equal(new URL(String(input)).hostname, 'api.openai.com');
+      providerCalls++;
+      return new Response([
+        { type: 'response.output_text.delta', delta: 'Try one small experiment.' },
+        { type: 'response.completed', response: { status: 'completed' } },
+      ].map(event => `data: ${JSON.stringify(event)}\n\n`).join(''), { headers: { 'content-type': 'text/event-stream' } });
+    };
+    const session = groupCall({ participants: team.slice(1).map(slug => getFounder(slug)!),
+      settings: { provider: 'openai', keys: { openai: 'synthetic-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish', callTranscription: fast ? 'fish' : 'local', hybridSearch: false },
+      onMessages: next => { history = next; }, onError: error => errors.push(error),
+    });
+    try {
+      await session.start(); session.setRecipient('team');
+      await session.send('How should I find my first customers?');
+      assert.deepEqual(statuses, team.map(() => 200));
+      assert.deepEqual(errors, []);
+      assert.deepEqual(requests.map(r => r.slug), team);
+      assert.deepEqual(history.filter(m => m.role === 'assistant').map(m => m.replyStatus), team.map(() => 'complete'));
+      for (const request of requests) assert.deepEqual(request.messages, [{ role: 'user', content: 'How should I find my first customers?' }]);
+
+      await session.send('And what should I try next?');
+      assert.deepEqual(statuses, Array(10).fill(200));
+      assert.equal(providerCalls, 10);
+      assert.deepEqual(errors, []);
+      assert.deepEqual(requests.slice(5).map(r => r.slug), team);
+      for (const request of requests.slice(5)) {
+        assert.deepEqual(request.messages, requests[5].messages);
+        assert.deepEqual(request.messages.filter(m => m.role === 'assistant').map(m => m.personaSlug), team);
+        assert.equal(request.messages.at(-1)?.content, 'And what should I try next?');
+      }
+      assert.equal(history.length, 12);
+      assert.ok(history.filter(m => m.role === 'assistant').every(m => m.replyStatus === 'complete'));
+      const voices = fast ? env.sockets.filter(s => s.mode === 'tts').map(s => (s.sent[0].voice as { id: string }).id) : httpVoices;
+      assert.deepEqual(voices, [...team, ...team]);
+      assert.equal(env.sockets.filter(s => s.mode === 'asr').length, fast ? 1 : 0);
+    } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+  });
+}
+
 test('an ongoing call can change app context and invite/remove mentors without another ASR connection', async () => {
   const env = environment(), original = globalThis.fetch;
   const requests: { slug: string; participants: string[]; messages: HistoryMessage[] }[] = [];
@@ -470,7 +529,8 @@ test('group calls route one reply by default, switch by name and serialize team 
     await session.send('Give me a launch review.');
     assert.deepEqual(requests.slice(3).map(r => r.slug), ['marc-louvion', 'julia-pintar', 'david-park']);
     assert.deepEqual(voices.slice(3), ['voice-marc-louvion', 'voice-julia-pintar', 'voice-david-park']);
-    assert.equal(requests[5].messages.at(-1)?.personaSlug, 'julia-pintar');
+    assert.deepEqual(requests[5].messages, requests[3].messages);
+    assert.equal(requests[5].messages.at(-1)?.role, 'user');
     assert.ok(requests.every(r => r.participants.length === 3));
     assert.equal(history.filter(m => m.role === 'user').length, 4);
     assert.equal(new Set(costs).size, 6);
@@ -525,7 +585,8 @@ for (const fast of [false, true]) {
       assert.deepEqual(requests.map(r => r.slug), ['marc-louvion']);
       await session.send('Hey Marc and Alex, what do you think of this?');
       assert.deepEqual(requests.slice(1).map(r => r.slug), ['marc-louvion', 'alex-slater']);
-      assert.equal(requests[2].messages.at(-1)?.personaSlug, 'marc-louvion');
+      assert.deepEqual(requests[2].messages, requests[1].messages);
+      assert.equal(requests[2].messages.at(-1)?.role, 'user');
       const voices = fast ? env.sockets.filter(s => s.mode === 'tts').map(s => (s.sent[0].voice as { id: string }).id) : httpVoices;
       assert.deepEqual(voices, ['marc-louvion', 'marc-louvion', 'alex-slater']);
       await session.send('And what should I do next?');

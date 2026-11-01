@@ -328,10 +328,13 @@ export class MentorCall {
       if (this.ended || epoch !== this.epoch || controller.signal.aborted) return;
       if (profile && appContext) this.preparedApp = { profile, context: appContext };
       this.history.push({ role: 'user', content: text, ...(appContext || {}) }); this.publish();
+      // Every mentor answers the same submitted question, as in a text round.
+      // Keep replies in saved history without appending them to this round's requests.
+      const roundHistory = this.history.slice();
       if (respondents.length === 1) { this.focused = respondents[0]; this.options.onFocus?.(this.focused); }
       for (const slug of respondents) {
         if (this.ended || epoch !== this.epoch || controller.signal.aborted) break;
-        await this.reply(slug, participants, connection, controller, epoch, recognitionMs, turnStarted);
+        await this.reply(slug, roundHistory, participants, connection, controller, epoch, recognitionMs, turnStarted);
       }
     } catch (error) {
       if (!this.ended && epoch === this.epoch && !controller.signal.aborted) this.options.onError(error instanceof Error ? error.message : 'Product context could not be prepared. Try again.');
@@ -340,14 +343,14 @@ export class MentorCall {
       if (!this.ended && epoch === this.epoch) { this.streaming?.speaking(false); this.controller = undefined; this.options.onSpeaker?.(null); this.state('listening'); }
     }
   }
-  private async reply(slug: string, participants: string[], connection: NonNullable<ReturnType<typeof activeConnection>>, controller: AbortController, epoch: number, recognitionMs: number, turnStarted: number) {
+  private async reply(slug: string, history: HistoryMessage[], participants: string[], connection: NonNullable<ReturnType<typeof activeConnection>>, controller: AbortController, epoch: number, recognitionMs: number, turnStarted: number) {
     // Match the reference to the language the mentor is about to answer in.
-    const lastUser = this.history.findLast(message => message.role === 'user')?.content || '';
+    const lastUser = history.findLast(message => message.role === 'user')?.content || '';
     const voice = callVoiceFor(slug, this.options.settings.mentorVoices, lastUser), voiceKey = voice.language ? `${voice.id}:${voice.language}` : voice.id;
     // A reply keeps one pace; a new speed starts with the next reply. Captions learn each pace separately.
     const speed = this.options.settings.voiceSpeed ?? 1, rateKey = speed === 1 ? voiceKey : `${voiceKey}@${speed}`;
     this.player = new VoicePlayer(this.output); const player = this.player;
-    const history = this.history.slice(), index = history.length;
+    const index = this.history.length;
     this.history.push({ role: 'assistant', personaSlug: slug, content: '', mode: this.options.mode, replyStatus: 'pending' });
     this.options.onSpeaker?.(slug); this.publish(); this.state('thinking');
     const spoken: SpokenReply = { index, text: '', buffers: [], ends: [], pauses: [], complete: false, rate: this.speechRates.get(rateKey) ?? (this.speechRates.get(voiceKey) ?? DEFAULT_CHARS_PER_SECOND) * speed };
