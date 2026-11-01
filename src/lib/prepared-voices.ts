@@ -10,6 +10,18 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "robby-frank": {
+    "audio": "/voices/robby-frank.wav",
+    "source": "https://www.youtube.com/watch?v=SzQsgm9lOaw&t=414",
+    "title": "Robby Frank — B2B cold email marketing walkthrough",
+    "interval": "6:54.12–7:11.79",
+    "transcript": "What you want to do is you want to center it around one very specific offer that is extremely hard to say no to. So basically the entire point of the email is to center it around one thing that if I just hit the the right audience with this offer, they can't say no to it.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-01",
+      "audioSha256": "21b0d7e94b332b5861f6a74a1637e797d5c850547593cd5b52caf361a97ca441"
+    }
+  },
   "adam-lyttle": {
     "audio": "/voices/adam-lyttle.wav",
     "source": "https://www.youtube.com/watch?v=TLvNdp44bZ8&t=20",

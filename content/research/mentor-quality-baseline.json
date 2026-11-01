@@ -1,7 +1,7 @@
 {
   "version": 1,
   "reviewedAt": "2026-11-01",
-  "scope": "All 53 mentors present after bab18f8, including concurrently added Jake Castillo; two authored decision scenarios per mentor. A coverage baseline, not exhaustive research or a live answer-quality certification.",
+  "scope": "All 54 current mentors, including Robby Frank; two authored decision scenarios per mentor. A coverage baseline, not exhaustive research or a live answer-quality certification.",
   "entries": [
     {
       "slug": "zach-yadegari",
@@ -1392,6 +1392,33 @@
       ],
       "reviewedAt": "2026-11-01",
       "reviewBasis": "Local review of the newly published, attributed source notes; the original sources were inspected by the concurrent Jake Castillo task, not re-read in this baseline pass."
+    },
+    {
+      "slug": "robby-frank",
+      "gaps": [
+        "Recent acquisition tactics rely on mirrored posts and self-reports, without cohort economics or controlled attribution results.",
+        "No attributable native mobile retention, subscription-paywall experiments or independent voice-likeness evaluation is available."
+      ],
+      "decisions": [
+        {
+          "sourceId": "robby-ai-ad-workflow",
+          "question": "My Stripe sales and analytics disagree. Should I scale the winning Meta campaign?",
+          "guidance": "Reconcile purchases, attribution and duplicate events before using the dashboard to scale acquisition. Then inspect creative-level results instead of relying only on a campaign average.",
+          "answerBoundary": "The thread is a mirrored self-report, not a controlled experiment; its spending thresholds and attribution rates are not universal.",
+          "sourceUrl": "https://en.rattibha.com/thread/2112506887728238753",
+          "sourceTitle": "Robby Frank: purchase attribution and an AI-assisted creative testing loop"
+        },
+        {
+          "sourceId": "robby-cold-email-offer",
+          "question": "My B2B outreach lists five services but gets no replies. How should I change the offer and next step?",
+          "guidance": "Choose one relevant customer outcome and a small, easy-to-answer next step. Explain the fit and support the claim instead of listing every service.",
+          "answerBoundary": "This historical B2B example does not prove mobile paywall performance; any promise must be truthful and disclose its conditions upfront.",
+          "sourceUrl": "https://www.youtube.com/watch?v=SzQsgm9lOaw",
+          "sourceTitle": "Robby Frank: a focused offer and an easy next step in B2B outreach"
+        }
+      ],
+      "reviewedAt": "2026-11-01",
+      "reviewBasis": "Inspected official company profiles, the TrustMRR listing, Bubble case study, reproduced X thread and selected original YouTube captions/audio. X root text and timestamp cross-checked through FxTwitter; original X page returned 403."
     }
   ]
 }

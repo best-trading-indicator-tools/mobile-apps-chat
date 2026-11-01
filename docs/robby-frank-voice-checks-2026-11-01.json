@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "checkedOn": "2026-11-01",
+  "slug": "robby-frank",
+  "source": "https://www.youtube.com/watch?v=SzQsgm9lOaw&t=414",
+  "sourceTitle": "How I Made $185,714 with B2B Cold Email Marketing",
+  "sourcePublishedAt": "2020-10-07",
+  "sourceTrack": "Original English track from Robby Frank’s own YouTube channel; confirmed by source metadata and self-introduction. No automatic dub.",
+  "reference": {
+    "sha256": "21b0d7e94b332b5861f6a74a1637e797d5c850547593cd5b52caf361a97ca441",
+    "duration": 17.6690625,
+    "peak": 0.8533935546875,
+    "clippedSamples": 0,
+    "musicScores": [
+      0.0010548884747549891,
+      0.0008951076306402683,
+      0.0016759311547502875
+    ],
+    "startSeconds": 414.12,
+    "durationSeconds": 17.6690625,
+    "cleanup": {
+      "method": "htdemucs vocals stem, 16 kHz mono PCM",
+      "sourceSha256": "f0c6e09751df75680e5cde1006edff391dc4582778514791e923d659cda58048",
+      "outputSha256": "21b0d7e94b332b5861f6a74a1637e797d5c850547593cd5b52caf361a97ca441",
+      "duration": 17.6690625,
+      "speechDenoiser": null,
+      "review": "Candidate only. Check identity, complete words, transcript, residual music/other voices and separation artifacts. Then test generated speech. Do not publish an unsuitable reference."
+    },
+    "transcript": "What you want to do is you want to center it around one very specific offer that is extremely hard to say no to. So basically the entire point of the email is to center it around one thing that if I just hit the the right audience with this offer, they can't say no to it.",
+    "asrText": "What you want to do is you want to center it around one very specific offer that is extremely hard to say no to. So basically the entire point of the email is to center it around one thing that if I just hit the right audience with this offer, they can't say no to it.",
+    "pitch": {
+      "file": "robby-frank.wav",
+      "medianHz": 149.07,
+      "last400msMedianSemitones": -2.85,
+      "last400msSlopeSemitonesPerSecond": 40.62,
+      "limit": "Automated Praat estimate; no listening approval."
+    }
+  },
+  "englishPreview": {
+    "sha256": "0149db7e85b997855eaf0b56c0a51d64562d7e3c207c3187f3a24ffc84796328",
+    "duration": 10.028083333333333,
+    "peak": 0.856689453125,
+    "clippedSamples": 0,
+    "musicScores": [
+      0.00098727538716048,
+      0.0019238593522459269
+    ],
+    "name": "robby-preview-en.wav",
+    "text": " Start with one audience and one clear offer. Before you spend more on ads, check which customers actually pay and what it costs to acquire them.",
+    "textSimilarity": 1.0
+  },
+  "limitations": [
+    "No assistant or human listening approval is recorded. Music classification, ASR, pitch and clipping checks are automated screens, not proof of likeness, naturalness or artifact-free audio.",
+    "Source-context ASR includes a repeated “the” that the cleaned-reference ASR collapses; the stored transcript retains the source-context wording.",
+    "The pitch tracker reports a final rise with probable octave doubling in the last word. Do not describe the ending as independently listening-approved.",
+    "The user requested English only after both synthesis requests were submitted. Only the English preview was evaluated and delivered. No French recording or language-specific override was added."
+  ],
+  "requests": [
+    {
+      "name": "robby-preview-en",
+      "text": "Start with one audience and one clear offer. Before you spend more on ads, check which customers actually pay and what it costs to acquire them.",
+      "language": "en",
+      "reference": "robby-frank.wav",
+      "submittedUtf8Bytes": 144,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 10.028083333333333,
+      "elapsed": 13.97
+    },
+    {
+      "name": "robby-preview-fr",
+      "text": "Commence par une seule audience et une offre claire. Avant de dépenser plus en publicité, vérifie quels clients paient vraiment et combien ils te coûtent.",
+      "language": "fr",
+      "reference": "robby-frank.wav",
+      "submittedUtf8Bytes": 158,
+      "model": "s2.1-pro-free",
+      "estimatedUsd": 0,
+      "estimateBasis": "Official free API terms checked 2026-11-01; no paid fallback. Request-level invoice unavailable.",
+      "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "requestId": null,
+      "status": "success",
+      "duration": 10.771125,
+      "elapsed": 15.6
+    }
+  ],
+  "cost": {
+    "provider": "Fish Audio",
+    "model": "s2.1-pro-free",
+    "requests": 2,
+    "submittedUtf8Bytes": 302,
+    "estimatedUsd": 0,
+    "actualInvoiceAvailable": false,
+    "basis": "Official free-model terms checked November 1, 2026; no paid fallback. Includes the unneeded French request submitted before the user’s clarification.",
+    "terms": "https://fish.audio/blog/s2-1-pro-free-api/",
+    "falRequests": 0
+  }
+}

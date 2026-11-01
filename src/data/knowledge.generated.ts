@@ -13706,6 +13706,121 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Nevo's article adapts Pedro Perez's workflow into separate research, creative, asset-generation and publishing roles with a coordinator. Each receives task-specific context and hands material to the next stage, with approved assets ending in a scheduled calendar. The cited view counts are Pedro's, not Nevo's. Treat this as a workflow example rather than proof that extra agents always improve results. Start with one useful repeatable process, explicit inputs and approval points, and observable failures. Product features, connectors and model availability are dated; do not claim the Sauce chat itself can execute these publishing steps."
     }
   ],
+  "robby-frank": [
+    {
+      "id": "robby-momentum-labs",
+      "title": "Momentum Labs: Robby’s role and bootstrapped product portfolio",
+      "url": "https://www.mlabs.vc/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "operations",
+        "product",
+        "build",
+        "ai",
+        "onboarding"
+      ],
+      "summary": "Momentum Labs identifies Robby Frank as cofounder, CTO and Head of Growth, alongside CEO Nadav Boaz. The studio lists 1Lookup, VoiceDrop, EmailChaser, Prymatica and other software products. It assigns technical implementation, acquisition and customer onboarding to Robby, with financial operations and strategy to Nadav. Its stated approach favors fast validation, simple setup and customer-funded iteration. These are the studio’s descriptions of its own business, not independently audited performance results. Portfolio-wide claims must not be assigned to one product or to Robby’s personal income.",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "id": "robby-1lookup-revenue",
+      "title": "1Lookup: dated MRR and usage-based data API positioning",
+      "url": "https://trustmrr.com/startup/1lookup",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "revenue",
+        "pricing",
+        "saas",
+        "api"
+      ],
+      "summary": "On November 1, 2026, TrustMRR displayed $272,886 MRR for 1Lookup, 749 active subscriptions and $5,687,835 all-time revenue. It labels the revenue as verified through a Stripe API connection; this review checked the published page, not the underlying account. The displayed $495,929 last-30-day revenue is a different measure from MRR. The listing describes a shared credit balance across data products and usage-based payment. These figures cover 1Lookup only, not VoiceDrop or the entire Momentum Labs portfolio, and do not establish profit, owner earnings or a current marketplace rank.",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "id": "robby-ad-stop-rules",
+      "title": "Robby Frank: campaign angles, stop rules and retaining winning ads",
+      "url": "https://x.com/RobbyFrank/status/2112506887728238753",
+      "type": "x",
+      "evidence": "curated",
+      "publishedAt": "2026-10-20",
+      "topics": [
+        "ads",
+        "acquisition",
+        "experiment",
+        "creative",
+        "budget"
+      ],
+      "summary": "Robby’s October 20 post, retrieved through the FxTwitter public mirror because X blocked direct retrieval, reports $180K of sales over 60 days with roughly 95% attributed to Meta ads. His described process separates campaign angles, preserves winners and examines individual ads before pausing an entire campaign. He gives historical operating thresholds of $100 per campaign per day and roughly $250 without a sale before pausing an ad. These are self-reported rules for that business, not universal spending recommendations. Any adaptation needs the user’s actual margins, conversion lag, retention and affordable test budget.",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "id": "robby-ai-ad-workflow",
+      "title": "Robby Frank: purchase attribution and an AI-assisted creative testing loop",
+      "url": "https://en.rattibha.com/thread/2112506887728238753",
+      "type": "article",
+      "evidence": "curated",
+      "topics": [
+        "ads",
+        "ai",
+        "attribution",
+        "creative",
+        "experiment",
+        "operations"
+      ],
+      "summary": "Rattibha reproduces Robby’s thread on running acquisition with AI. He describes reconciling purchases to Stripe, connecting visitor identifiers and UTMs to payments, excluding bots and deduplicating events. Creative concepts become variations in actor, setting and opening; completed videos are transcribed against the intended script and checked for duplicates. He retains human approval over launches and spending and records mistakes for future runs. The mirror was inspected, not every original reply; its displayed date differs from the root post’s API timestamp. Reported results are not a controlled experiment or evidence that a large agent fleet is necessary.",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "id": "robby-cold-email-offer",
+      "title": "Robby Frank: a focused offer and an easy next step in B2B outreach",
+      "url": "https://www.youtube.com/watch?v=SzQsgm9lOaw",
+      "type": "youtube",
+      "evidence": "verified",
+      "publishedAt": "2020-10-07",
+      "topics": [
+        "copywriting",
+        "offer",
+        "positioning",
+        "acquisition",
+        "sales"
+      ],
+      "summary": "In his own cold-email walkthrough, Robby explains a message sequence: identify the sender, explain why this recipient is relevant, establish a useful outcome and credible support, then ask an easy question. Around 5:12–8:10, he contrasts vague requests for interest with a small next step, and broad service lists with one audience-specific offer. His examples include a short personalized demonstration and reducing perceived risk. This is historical B2B outreach advice, not evidence about mobile subscription paywalls. Do not turn aspirational outcomes into guarantees or omit conditions until a later call. Selected automatic captions and the offer’s original audio were reviewed; spelling can be imperfect.",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "id": "robby-voice-drop-bubble",
+      "title": "Bubble’s VoiceDrop case study: rapid validation and hybrid architecture",
+      "url": "https://bubble.io/blog/voicedrop/",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2025-10-28",
+      "topics": [
+        "build",
+        "ai",
+        "mvp",
+        "product",
+        "operations"
+      ],
+      "summary": "Bubble’s VoiceDrop case study credits cofounders Nadav Boaz and Robby Frank with combining voice cloning and an established outreach use case. It reports a launch after less than three months, followed by seven-figure ARR within a year. Its architecture section describes a Bubble frontend with AWS infrastructure behind it, so the article’s no-code headline should not imply an infrastructure-free product. The quoted speaker is Nadav, not Robby. This vendor-published account supports discussing speed of validation and implementation tradeoffs; its customer, revenue and efficiency claims are historical and not independently audited.",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "id": "robby-founder-identity",
+      "title": "Israel.com founder biography: Robby Frank and Momentum Labs",
+      "url": "https://www.israel.com/about/founders",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "founder",
+        "product",
+        "operations"
+      ],
+      "summary": "Israel.com’s own founders page identifies Robby Frank as CTO and Head of Growth at Momentum Labs, a self-taught software builder, founder of 1Lookup and an owner of Prymatica. It describes his partnership with Nadav Boaz and their work on VoiceDrop. Use this first-party biography to disambiguate the intended Robby Frank from similarly named profiles. It establishes professional identity and company relationships, not product performance, current financial results, or participation in this independent AI mentor service.",
+      "checkedAt": "2026-11-01"
+    }
+  ],
   "joseph-choi": [
     {
       "id": "solo-launch-blueprint",
