@@ -1,5 +1,7 @@
 export type SponsorAd = {
   id: string;
+  campaignId?: string;
+  trackingToken?: string;
   brand: string;
   headline: string;
   description: string;

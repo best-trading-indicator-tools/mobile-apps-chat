@@ -153,7 +153,7 @@ export async function activeSponsorAds(api: StripeRequest, config: BillingConfig
     if (payment.livemode !== config.live || payment.status !== 'succeeded' || !payment.latest_charge || payment.latest_charge.refunded || payment.latest_charge.disputed || payment.latest_charge.amount_refunded > 0) continue;
     const product = directProduct || await api<Product>(`/products/${s.metadata.sauce_campaign}`);
     const ad = campaignAd(product, config.live);
-    if (ad && (direct || ad.id === s.metadata.sauce_advertiser) && product.metadata.sauce_customer === s.customer) result.set(ad.id, ad);
+    if (ad && (direct || ad.id === s.metadata.sauce_advertiser) && product.metadata.sauce_customer === s.customer) result.set(ad.id, { ...ad, campaignId: product.id });
   }
   return [...result.values()];
 }
