@@ -6,7 +6,7 @@ import type { HistoryMessage } from '../src/lib/chat-history';
 import { decode, encode } from '@msgpack/msgpack';
 import { cleanListing, emptyAppProfile } from '../src/lib/app-profile';
 
-function environment(delayedMic = false) {
+function environment(delayedMic = false, silentTtsVoices: string[] = []) {
   const names = ['window', 'document', 'navigator', 'AudioContext', 'AudioWorkletNode', 'WebSocket', 'Worker'] as const;
   const descriptors = names.map(name => [name, Object.getOwnPropertyDescriptor(globalThis, name)] as const);
   const state = { stopped: 0, destroyed: 0, closed: 0, terminated: 0, sourceStops: 0, starts: 0, suspends: 0 };
@@ -25,7 +25,7 @@ function environment(delayedMic = false) {
     send(data: Uint8Array) {
       const event = decode(data) as Record<string, unknown>; this.sent.push(event);
       if (event.type === 'connect') { this.mode = String(event.mode); queueMicrotask(() => { if (this.mode === 'asr') this.receive({ type: 'billing_started' }); this.receive({ type: this.mode === 'asr' ? 'session_started' : 'ready' }); }); }
-      if (event.event === 'text') queueMicrotask(() => this.receive({ event: 'audio', audio: new Uint8Array(480) }));
+      if (event.event === 'text' && !silentTtsVoices.includes((this.sent[0].voice as { id: string }).id)) queueMicrotask(() => this.receive({ event: 'audio', audio: new Uint8Array(480) }));
       if (event.event === 'stop') queueMicrotask(() => this.receive({ event: 'finish', reason: 'stop' }));
     }
     receive(data: object) { this.onmessage?.({ data: encode(data) }); }
@@ -120,7 +120,7 @@ for (const fast of [false, true]) {
       assert.equal(status, 'listening');
       assert.equal(history.at(-1)?.replyStatus, 'error');
       assert.equal(history.at(-1)?.content, `${sentence} S`);
-      assert.deepEqual(errors, [message]);
+      assert.deepEqual(errors, [`Adam Lyttle: ${message}`]);
       const spoken = fast ? env.sockets.filter(s => s.mode === 'tts').flatMap(s => s.sent.filter(event => event.event === 'text').map(event => event.text)) : speech;
       assert.deepEqual(spoken, [sentence], 'The unfinished S must never be synthesized as a final phrase');
       await session.send('Please continue.');
@@ -475,9 +475,12 @@ test('group calls route one reply by default, switch by name and serialize team 
     assert.equal(history.filter(m => m.role === 'user').length, 4);
     assert.equal(new Set(costs).size, 6);
     assert.equal(speakers.at(-1), null);
+    await session.send('Another team question.');
+    assert.deepEqual(requests.slice(6).map(r => r.slug), ['marc-louvion', 'julia-pintar', 'david-park']);
+    session.setRecipient('auto');
     await session.send('One follow-up.');
     assert.equal(requests.at(-1)?.slug, 'julia-pintar');
-    assert.equal(requests.length, 7);
+    assert.equal(requests.length, 10);
   } finally { session.stop(); globalThis.fetch = original; env.restore(); }
 });
 
@@ -514,5 +517,72 @@ test('Fast group calls share one ASR connection and open one correctly selected 
     assert.equal((speech[2].sent[0].voice as { kind: string }).kind, 'generic');
     assert.ok(speech.every(socket => socket.readyState === 3));
     session.stop(); assert.ok(env.sockets.every(socket => socket.readyState === 3));
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+for (const fast of [false, true]) {
+  for (const failure of ['model', 'voice'] as const) {
+    test(`${fast ? 'Fast' : 'Local'} team keeps later mentors and the selected mode after a ${failure} failure`, async () => {
+      const env = environment(false, failure === 'voice' ? ['marc-louvion'] : []), original = globalThis.fetch;
+      const requested: string[] = [], errors: string[] = [];
+      let history: HistoryMessage[] = [], consumed = 0;
+      globalThis.fetch = async (input, init) => {
+        const body = JSON.parse(String(init?.body));
+        if (String(input) === '/api/chat') {
+          requested.push(body.slug);
+          return new Response((failure === 'model' && body.slug === 'marc-louvion'
+            ? [{ type: 'error', message: 'The model returned an empty reply.' }]
+            : [{ type: 'delta', text: 'Try one small experiment.' }, { type: 'done' }]
+          ).map(event => JSON.stringify(event) + '\n').join(''));
+        }
+        if (String(input) === '/api/voice/speak') return new Response(new Uint8Array(body.voice.id === 'marc-louvion' ? 0 : 480));
+        throw new Error('Unexpected request');
+      };
+      const session = groupCall({
+        settings: { provider: 'openai', keys: { openai: 'test' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'test', callTranscription: fast ? 'fish' : 'local', hybridSearch: false },
+        onMessages: next => { history = next; }, onError: error => errors.push(error), onRecipientUsed: () => consumed++,
+      });
+      try {
+        await session.start(); session.setRecipient('team');
+        await session.send('Review this launch.');
+        assert.deepEqual(requested, ['marc-louvion', 'julia-pintar', 'david-park']);
+        assert.deepEqual(history.filter(m => m.role === 'assistant').map(m => m.replyStatus), ['error', 'complete', 'complete']);
+        assert.equal(history[1].content, failure === 'model' ? '' : 'Try one small experiment.');
+        assert.deepEqual(errors, [`Marc Louvion: ${failure === 'model' ? 'The model returned an empty reply.' : 'Fish Audio returned an empty voice stream.'}`]);
+        if (fast && failure === 'model') assert.equal(env.sockets.filter(s => s.mode === 'tts').length, 2, 'No TTS connection for an empty model reply');
+        session.interrupt();
+        await session.send('And what next?');
+        assert.deepEqual(requested.slice(3), ['marc-louvion', 'julia-pintar', 'david-park']);
+        assert.equal(consumed, 0, 'Team selection is not consumed by a question or interruption');
+        session.setRecipient('julia-pintar');
+        await session.send('One question for you.');
+        assert.equal(requested.length, 7); assert.equal(requested.at(-1), 'julia-pintar');
+        await session.send('And a follow-up.');
+        assert.equal(requested.length, 8); assert.equal(requested.at(-1), 'julia-pintar');
+      } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+    });
+  }
+}
+
+test('an eager transcript resumed by the speaker keeps whole-team selection for the replacement turn', async () => {
+  const env = environment(), original = globalThis.fetch;
+  const requested: string[] = [];
+  let history: HistoryMessage[] = [];
+  globalThis.fetch = async (_input, init) => {
+    requested.push(JSON.parse(String(init?.body)).slug);
+    if (requested.length === 1) return new Promise((_resolve, reject) => init!.signal!.addEventListener('abort', () => reject(init!.signal!.reason), { once: true }));
+    return new Response([{ type: 'delta', text: 'Test one idea.' }, { type: 'done' }].map(e => JSON.stringify(e) + '\n').join(''));
+  };
+  const session = groupCall({ settings: { provider: 'openai', keys: { openai: 'test' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'test', callTranscription: 'fish', hybridSearch: false }, onMessages: next => { history = next; } });
+  try {
+    await session.start(); session.setRecipient('team');
+    const asr = env.sockets.find(s => s.mode === 'asr')!;
+    asr.receive({ type: 'eager_end_of_turn', turn_index: 1, text: 'Review my launch.' });
+    assert.equal(requested.length, 1);
+    asr.receive({ type: 'turn_resumed', turn_index: 1 });
+    asr.receive({ type: 'committed', turn_index: 1, user_turn: true, text: 'Review my launch and pricing.' });
+    for (let i = 0; i < 200 && history.at(-1)?.personaSlug !== 'david-park'; i++) await new Promise(resolve => setTimeout(resolve, 5));
+    assert.deepEqual(requested, ['marc-louvion', 'marc-louvion', 'julia-pintar', 'david-park']);
+    assert.deepEqual(history.filter(m => m.role === 'user').map(m => m.content), ['Review my launch and pricing.']);
   } finally { session.stop(); globalThis.fetch = original; env.restore(); }
 });

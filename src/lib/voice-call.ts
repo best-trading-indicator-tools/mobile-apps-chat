@@ -314,7 +314,8 @@ export class MentorCall {
     const connection = activeConnection(this.options.settings);
     const profile = this.options.appProfile, participants = this.people.map(person => person.slug);
     const respondents = callRespondents(text, this.people, this.focused, this.recipient);
-    this.recipient = 'auto'; this.options.onRecipientUsed?.();
+    // Whole-team mode is a call preference, not a one-question override.
+    if (this.recipient !== 'team') { this.recipient = 'auto'; this.options.onRecipientUsed?.(); }
     if (!connection || !this.options.settings.fishKey) { this.options.onError('Reconnect your AI provider and Fish Audio.'); return; }
     const missing = this.people.filter(person => respondents.includes(person.slug) && !mentorVoiceFor(person.slug, this.options.settings.mentorVoices));
     if (missing.length) { this.options.onError(`Set up a voice for ${missing.map(person => person.name).join(', ')} before asking them to speak.`); return; }
@@ -330,8 +331,7 @@ export class MentorCall {
       if (respondents.length === 1) { this.focused = respondents[0]; this.options.onFocus?.(this.focused); }
       for (const slug of respondents) {
         if (this.ended || epoch !== this.epoch || controller.signal.aborted) break;
-        const complete = await this.reply(slug, participants, connection, controller, epoch, recognitionMs, turnStarted);
-        if (!complete) break;
+        await this.reply(slug, participants, connection, controller, epoch, recognitionMs, turnStarted);
       }
     } catch (error) {
       if (!this.ended && epoch === this.epoch && !controller.signal.aborted) this.options.onError(error instanceof Error ? error.message : 'Product context could not be prepared. Try again.');
@@ -380,11 +380,11 @@ export class MentorCall {
       this.options.onTiming?.({ recognitionMs, replyMs: firstSpeechRequest! - turnStarted - recognitionMs, speechMs: now - firstSpeechRequest!, totalMs: now - turnStarted });
     };
     let liveSpeaker: StreamingSpeaker | undefined, livePlayback: Promise<void> | undefined;
-    if (this.streaming) {
-      // Open the voice connection while the LLM works; the first phrase can leave immediately.
+    const startLiveSpeaker = () => {
+      // Wait for actual speech text: a failed/empty model reply must not open an empty TTS stream.
       liveSpeaker = new StreamingSpeaker(this.options.settings.fishKey!, this.options.settings.fishModel || 's2.1-pro-free', voice, speed, controller.signal, this.options.onUsage);
       livePlayback = player.play(liveSpeaker.response, controller.signal, speak, scheduled).catch(error => { if (!controller.signal.aborted) { voiceError = error; player.stop(); } });
-    }
+    };
     const enqueue = (chunk: string) => {
       if (controller.signal.aborted || voiceError) return;
       const offset = spoken.text ? spoken.text.length + 1 : 0;
@@ -393,6 +393,7 @@ export class MentorCall {
       for (const match of chunk.matchAll(/[.!?…]+["”')\]]*(?=\s|$)/g)) spoken.ends.push(offset + match.index + match[0].length);
       if (spoken.ends.at(-1) !== spoken.text.length) spoken.ends.push(spoken.text.length);
       if (this.streaming) {
+        if (!liveSpeaker) startLiveSpeaker();
         if (firstSpeechRequest === undefined) { firstSpeechRequest = performance.now(); this.state('synthesizing'); }
         queue = queue.then(() => liveSpeaker!.text(chunk)).catch(error => { if (!controller.signal.aborted) voiceError = error; });
         return;
@@ -444,15 +445,15 @@ export class MentorCall {
         }
       }
       await player.drain(controller.signal);
-      if (voiceError) throw voiceError;
       if (replyError) throw new Error(replyError);
-      return !controller.signal.aborted && epoch === this.epoch;
+      if (voiceError) throw voiceError;
     } catch (error) {
+      player.stop();
       if (!this.ended && epoch === this.epoch && !controller.signal.aborted) {
-        this.options.onError((error as Error).message);
+        const name = this.people.find(person => person.slug === slug)?.name || slug;
+        this.options.onError(`${name}: ${(error as Error).message}`);
         this.history[index] = { ...this.history[index], replyStatus: 'error', replyError: (error as Error).message }; this.publish();
       }
-      return false;
     } finally { liveSpeaker?.close(); if (epoch === this.epoch) this.streaming?.speaking(false); }
   }
   stop() {
