@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 
 // This ledger is separate from the embedding ledger. Integer nanodollars.
 export const CAP = 10_000_000_000;
+export class BudgetExhausted extends Error {}
 export const MODEL = 'gpt-5.4-mini-2026-03-17';
 export const INPUT_RATE = 750, OUTPUT_RATE = 4500, SEARCH_RATE = 10_000_000;
 export const MAX_INPUT = 272_000, MAX_OUTPUT = 6000, MAX_SEARCHES = 2;
@@ -62,7 +63,7 @@ export async function reserve(store: Store, id: string, kind: string, amount: nu
   for (let i = 0; i < 5; i++) {
     const { current, value } = await ledger(store, month);
     if (value.charges[id]) throw new Error('Request already reserved without a recoverable result; no automatic paid retry');
-    if (spent(value) + amount > CAP) throw new Error('Monthly $10 research cap reached; remaining work is deferred');
+    if (spent(value) + amount > CAP) throw new BudgetExhausted('Monthly $10 research cap reached; remaining work is deferred');
     value.charges[id] = { reserved: amount, status: 'reserved', kind };
     if (await store.write(`research-budget/v1/${month}.json`, value, current?.etag)) return;
   }

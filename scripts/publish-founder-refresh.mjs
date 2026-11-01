@@ -5,7 +5,7 @@ const git = (...args) => execFileSync('git', args, { encoding: 'utf8' }).trim();
 git('fetch', 'origin', 'main');
 if (git('rev-parse', 'HEAD') !== git('rev-parse', 'origin/main')) throw new Error('Main advanced during research. Results are checkpointed; rerun on current main. No force-push.');
 const paths = ['content/founders', 'content/research/mentor-quality-baseline.json', 'src/data/founders.generated.ts', 'src/data/knowledge.generated.ts', 'src/data/personas.generated.ts'];
-const reports = git('ls-files', '--others', '--exclude-standard', 'content/research').split('\n').filter(p => /^content\/research\/automated-(knowledge|revenue)-\d{4}-\d{2}-\d{2}\.json$/.test(p));
+const reports = git('ls-files', '--cached', '--others', '--exclude-standard', 'content/research').split('\n').filter(p => /^content\/research\/automated-(knowledge|revenue)-\d{4}-\d{2}-\d{2}\.json$/.test(p));
 git('add', ...paths, ...reports);
 if (!git('diff', '--cached', '--name-only')) { console.log('No content changes to publish'); process.exit(0); }
 for (const path of git('diff', '--cached', '--name-only').split('\n')) {

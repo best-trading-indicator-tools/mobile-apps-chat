@@ -2,7 +2,7 @@ import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
-import { blobStore, assertPrices, ledger, spent, CAP, digest, type Store } from './research/budget.mjs';
+import { blobStore, assertPrices, ledger, spent, CAP, digest, BudgetExhausted, type Store } from './research/budget.mjs';
 import { canonical, fetchPage, type Page } from './research/sources.mjs';
 import { discoverySchema, extractionSchema, verificationSchema, realPeople, checkedDocument, revenueUpdate, claimPeriod, type Document, type Meta, type Extraction } from './research/evidence.mjs';
 import { createResearchClient } from './research/provider.mjs';
@@ -77,7 +77,7 @@ export async function main() {
   await mkdir(resolve(root, 'output/founder-refresh'), { recursive: true });
   const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
   const cycle = mode === 'smoke' ? `smoke-${process.env.GITHUB_RUN_ID}` : cycleAt(mode);
-  const call = createResearchClient(blobStore, cycle, mode), report: { mode: string; cycle: string; people: PersonResult[]; changed: string[]; errors: string[]; spendUSD?: number; hubs?: Check[] } = { mode, cycle, people: [], changed: [], errors: [] };
+  const call = createResearchClient(blobStore, cycle, mode), report: { mode: string; cycle: string; people: PersonResult[]; changed: string[]; errors: string[]; spendUSD?: number; hubs?: Check[]; deferred?: { reason: string; people: string[] } } = { mode, cycle, people: [], changed: [], errors: [] };
   try {
     await assertPrices();
     if (mode === 'smoke') {
@@ -156,12 +156,18 @@ Person ${JSON.stringify(person)}\nProducts ${JSON.stringify(meta.apps)}\nPrior r
         console.log(`Checked ${person.slug}: ${result.proposals.length} supported candidates, ${result.checks.filter(c => c.outcome === 'unavailable' || c.outcome === 'needs-review').length} unresolved sources.`);
       }
     }
-  } catch (e) { report.errors.push(e instanceof Error ? e.message : 'Research stopped'); process.exitCode = 1; }
+  } catch (e) {
+    if (e instanceof BudgetExhausted && mode !== 'smoke') {
+      // Reaching the cap is an expected stop. Completed people can still pass
+      // validation and publish; explicitly list every unchecked person.
+      report.deferred = { reason: e.message, people: roster.filter(p => !report.people.some(r => r.slug === p.slug)).map(p => p.slug) };
+    } else { report.errors.push(e instanceof Error ? e.message : 'Research stopped'); process.exitCode = 1; }
+  }
   finally {
     try { report.spendUSD = spent((await ledger(blobStore)).value) / 1e9; } catch { report.errors.push('Budget ledger could not be inspected'); process.exitCode = 1; }
     await save('output/founder-refresh/report.json', report);
     if (report.changed.length && !report.errors.length) await save(`content/research/automated-${mode}-${today}.json`, report);
-    const summary = `## Founder ${mode} refresh\n\nChecked ${report.people.length}/${mode === 'smoke' ? 0 : roster.length} people; changed ${report.changed.length}.\n\nShared monthly AI/search usage (conservative, including unresolved reservations): $${report.spendUSD?.toFixed(4) ?? 'unknown'} / $${CAP / 1e9}. GitHub/Blob and embedding costs are separate.\n\n${report.errors.length ? 'Stopped: ' + report.errors.join('; ') : mode === 'smoke' ? 'Provider search, public source reading, extraction and durable cache recovery passed. No content changed.' : 'Detailed coverage, source gaps and held candidates are in the research report artifact. Source inspection is not a generated-answer quality evaluation.'}\n`;
+    const summary = `## Founder ${mode} refresh\n\nChecked ${report.people.length}/${mode === 'smoke' ? 0 : roster.length} people; changed ${report.changed.length}.\n\nShared monthly AI/search usage (conservative, including unresolved reservations): $${report.spendUSD?.toFixed(4) ?? 'unknown'} / $${CAP / 1e9}. GitHub/Blob and embedding costs are separate.\n\n${report.errors.length ? 'Stopped: ' + report.errors.join('; ') : mode === 'smoke' ? 'Provider search, public source reading, extraction and durable cache recovery passed. No content changed.' : 'Detailed coverage, source gaps and held candidates are in the research report artifact. Source inspection is not a generated-answer quality evaluation.'}\n${report.deferred ? `\nBudget stopped the scan. ${report.deferred.people.length} people deferred; this was not complete roster coverage.\n` : ''}`;
     if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, summary);
     if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `changed=${report.changed.length > 0 && report.errors.length === 0}\n`);
     console.log(summary);

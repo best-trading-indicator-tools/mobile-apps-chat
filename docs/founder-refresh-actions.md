@@ -34,6 +34,8 @@ Revenue updates require a newer explicit measurement month, USD, a supported met
 
 Reports are retained as Actions artifacts for 90 days. Their source checks distinguish inaccessible pages, held evidence and inspected originals; they never label blocked access as a complete no-change check. Successful unchanged runs need no user message. Action failures use GitHub's workflow notification settings; no email/Slack messages are sent by these scripts.
 
+If the shared cap is reached, stop before the next paid request, publish only completed and validated people, and list everyone deferred. The cap is never increased to finish a scan. Other provider, storage or validation failures block publication and retain progress for an inspected manual rerun.
+
 Commands:
 
 ```sh
