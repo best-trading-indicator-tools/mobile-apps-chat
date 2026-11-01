@@ -74,7 +74,7 @@ const meta: Meta = { apps: [{ name: 'Widget' }], mrr: { monthly: 5000, label: '$
 const evidence: Extraction = { relevant: true, original: true, speaker: 'Founder', title: 'Widget report', publishedAt: '2026-11-01',
   summary: 'The founder reports a dated increase in annual recurring revenue for Widget. The account describes the result as self reported, rather than independently audited. It supplies a specific measurement month and currency, but does not establish profit, customer acquisition cost or future growth.',
   evidenceQuote: 'In October 2026, Widget reached $120,000 ARR in USD.', topics: ['revenue'], decision: null, limitations: ['Self-reported figures.'],
-  revenue: { amount: 120000, currency: 'USD', metric: 'ARR', scope: 'Widget', period: '2026-10', publishedAt: '2026-11-01', evidenceQuote: 'In October 2026, Widget reached $120,000 ARR in USD.', caveat: 'Self-reported recurring revenue, not profit or an audit.' } };
+  revenue: { amount: 120000, amountUpper: null, precision: 'exact', currency: 'USD', metric: 'ARR', scope: 'Widget', period: '2026-10', publishedAt: '2026-11-01', evidenceQuote: 'In October 2026, Widget reached $120,000 ARR in USD.', caveat: 'Self-reported recurring revenue, not profit or an audit.' } };
 const verification: Verification = { faithful: true, correctPerson: true, originalSource: true, publicationDateSupported: true, revenueSupported: true, comparableToPrior: true, decisionSupported: false, reason: 'Supported' };
 test('ARR normalization preserves metric, scope, measurement date and historical data', () => {
   const update = revenueUpdate(meta, evidence, verification, page, '2026-11-01')!;
@@ -88,6 +88,14 @@ test('ambiguous, noncomparable, stale, future, unquoted or non-USD revenue never
     assert.equal(revenueUpdate(meta, { ...evidence, revenue: { ...evidence.revenue!, ...patch } }, verification, page, '2026-11-01'), null);
   }
   for (const flag of ['faithful', 'correctPerson', 'originalSource', 'publicationDateSupported', 'revenueSupported', 'comparableToPrior']) assert.equal(revenueUpdate(meta, evidence, { ...verification, [flag]: false }, page, '2026-11-01'), null);
+});
+test('ranges and approximations retain their meaning in both badges and monthly ranking', () => {
+  const quote = 'In October 2026, Widget reached $120,000–$180,000 ARR in USD.';
+  const ranged = { ...evidence, revenue: { ...evidence.revenue!, precision: 'range' as const, amountUpper: 180000, evidenceQuote: quote } };
+  const update = revenueUpdate(meta, ranged, verification, { ...page, text: quote }, '2026-11-01')!;
+  assert.equal(update.mrr.monthlyUpper, 15000); assert.equal(update.mrr.monthly, 10000); assert.match(update.mrr.label, /120,000–\$180,000 ARR/);
+  assert.equal(revenueUpdate(meta, { ...ranged, revenue: { ...ranged.revenue, amountUpper: 200000 } }, verification, { ...page, text: quote }, '2026-11-01'), null);
+  assert.match(revenueUpdate(meta, { ...evidence, revenue: { ...evidence.revenue!, precision: 'approximate' } }, verification, page, '2026-11-01')!.mrr.label, /^≈/);
 });
 test('verified knowledge needs original text and attribution; preserves existing curated history', () => {
   assert.equal(page.text.includes('untrusted script'), false);

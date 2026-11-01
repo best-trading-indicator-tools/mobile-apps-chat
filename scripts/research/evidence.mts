@@ -4,7 +4,8 @@ import { digest } from './budget.mjs';
 
 export const discoverySchema = z.object({ urls: z.array(z.string()).max(4), gaps: z.array(z.string()).max(8) });
 const revenueSchema = z.object({ amount: z.number().positive(), currency: z.enum(['USD', 'other']),
-  metric: z.enum(['MRR', 'ARR', 'monthly_revenue', 'annual_revenue', 'other']), scope: z.string().min(2).max(100),
+  amountUpper: z.number().positive().nullable(), precision: z.enum(['exact', 'approximate', 'lower_bound', 'range']),
+  metric: z.enum(['MRR', 'ARR', 'monthly_revenue', 'annual_revenue', 'annualized_revenue', 'other']), scope: z.string().min(2).max(100),
   period: z.string(), publishedAt: z.string(), evidenceQuote: z.string().min(10).max(350), caveat: z.string().min(20).max(700) });
 export const extractionSchema = z.object({ relevant: z.boolean(), original: z.boolean(), speaker: z.string(),
   title: z.string().max(200), publishedAt: z.string().nullable(), summary: z.string().max(1800),
@@ -44,13 +45,16 @@ export function revenueUpdate(meta: Meta, e: Extraction, v: Verification, page: 
     || !e.original || !e.relevant || !containedQuote(page.text, r.evidenceQuote) || !quotedAmount(r.evidenceQuote, r.amount) || r.currency !== 'USD' || r.metric === 'other'
     || !/^20\d{2}-(?:0[1-9]|1[0-2])$/.test(r.period) || r.period > today.slice(0, 7)
     || !validDate(r.publishedAt, today) || r.publishedAt.slice(0, 7) < r.period || r.amount > 1_000_000_000_000) return null;
+  if (r.precision === 'range' ? !r.amountUpper || r.amountUpper <= r.amount || r.amountUpper > 1e12 || !quotedAmount(r.evidenceQuote, r.amountUpper) : r.amountUpper !== null) return null;
   if (meta.mrr) {
     const prior = claimPeriod(meta.mrr.asOf);
     if (!prior || r.period <= prior || !v.comparableToPrior) return null;
   }
-  const amount = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(r.amount);
-  const unit = { MRR: 'MRR', ARR: 'ARR', monthly_revenue: 'monthly revenue', annual_revenue: 'annual revenue' }[r.metric];
-  return { mrr: { monthly: r.amount / (['ARR', 'annual_revenue'].includes(r.metric) ? 12 : 1),
+  const money = (value: number) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(value);
+  const amount = `${r.precision === 'approximate' ? '≈' : ''}${money(r.amount)}${r.precision === 'lower_bound' ? '+' : r.precision === 'range' ? '–' + money(r.amountUpper!) : ''}`;
+  const unit = { MRR: 'MRR', ARR: 'ARR', monthly_revenue: 'monthly revenue', annual_revenue: 'annual revenue', annualized_revenue: 'annualized revenue' }[r.metric];
+  const divisor = ['ARR', 'annual_revenue', 'annualized_revenue'].includes(r.metric) ? 12 : 1;
+  return { mrr: { monthly: r.amount / divisor, ...(r.amountUpper ? { monthlyUpper: r.amountUpper / divisor } : {}),
     label: `${amount} ${unit} · ${r.scope}`, asOf: new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${r.period}-01T00:00:00Z`)), source: page.url },
     revenueNote: `Self-reported ${r.period} ${unit} for ${r.scope}. ${r.caveat} Original source published ${r.publishedAt}; checked ${today}.` };
 }

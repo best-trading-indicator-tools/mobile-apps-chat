@@ -11,7 +11,7 @@ on:
       mode:
         description: Research task (smoke checks services without changing content)
         type: choice
-        options: [smoke, revenue, knowledge]
+        options: [smoke, storage-check, revenue, knowledge]
         default: smoke
         required: true
 
@@ -45,7 +45,12 @@ jobs:
           SAUCE_RESEARCH_API_KEY: ${{ secrets.SAUCE_RESEARCH_API_KEY }}
           BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
           MODE: ${{ inputs.mode || (github.event.schedule == '17 9 1 * *' && 'revenue' || 'knowledge') }}
-        run: npm run research:refresh -- --mode="$MODE"
+        run: |
+          if [ "$MODE" = storage-check ]; then
+            node --import tsx scripts/check-research-storage.mts
+          else
+            npm run research:refresh -- --mode="$MODE"
+          fi
       - name: Validate generated data, retrieval and all integration boundaries
         if: steps.research.outputs.changed == 'true'
         run: |
