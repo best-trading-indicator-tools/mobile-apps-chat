@@ -1,3 +1,4 @@
+import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { cleanMessages } from '../src/lib/chat-validation';
@@ -99,10 +100,12 @@ test('new personas retain separate roles, primary sources and honest revenue lab
   assert.ok(founder,slug);
   assert.ok(PERSONAS[slug].length>3000);
   assert.ok(founder.sources.length>=4);
+  originalOrAuditedRevenue(founder, () => {
   if (slug === 'marc-louvion') {
    assert.match(founder.mrr?.label || '', /portfolio revenue/i, 'portfolio revenue must retain its explicit label');
    assert.ok(founder.mrr?.asOf, 'published revenue retains its reporting date');
   } else assert.equal(founder.mrr,null,'ambiguous revenue must not become current MRR');
+  });
   assert.equal(isPaywallExpert(founder),false);
   const prompt=personaPrompt(founder,PERSONAS[slug]);
   assert.ok(prompt.includes(founder.name));

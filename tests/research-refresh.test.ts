@@ -37,8 +37,9 @@ test('missing/corrupt storage, unknown pricing and impossible usage fail closed'
   await assert.rejects(ledger(store, '2026-11'), /Invalid/);
   await assert.rejects(assertPrices(async () => new Response('changed prices')), /pricing changed/);
   assert.throws(() => measuredCost({ output: [], usage: { input_tokens: -1, output_tokens: 2 } }, false));
-  assert.throws(() => measuredCost({ output: [], usage: { input_tokens: 1, output_tokens: MAX_OUTPUT + 1 } }, false));
-  assert.throws(() => measuredCost({ output: Array(MAX_SEARCHES + 1).fill({ type: 'web_search_call' }), usage: { input_tokens: 1, output_tokens: 1 } }, true));
+  assert.ok(measuredCost({ output: [], usage: { input_tokens: 1, output_tokens: MAX_OUTPUT + 1 } }, false) < reservation(false));
+  assert.ok(measuredCost({ output: Array(MAX_SEARCHES + 1).fill({ type: 'web_search_call' }), usage: { input_tokens: 1, output_tokens: 1 } }, true) < reservation(true));
+  assert.throws(() => measuredCost({ output: [], usage: { input_tokens: 10_000_000, output_tokens: 1 } }, true));
   assert.ok(measuredCost({ output: [{ type: 'web_search_call' }], usage: { input_tokens: 10000, output_tokens: 200 } }, true) < reservation(true));
 });
 test('official pricing verification requires all pinned rates and model capacity', async () => {
@@ -84,5 +85,6 @@ test('verified knowledge needs original text and attribution; preserves existing
   assert.equal(doc.evidence, 'verified');
   const documents = [{ ...doc, evidence: 'curated', summary: 'Existing useful history' }];
   assert.equal(addDocument(documents, doc), false); assert.equal(documents[0].summary, 'Existing useful history');
+  assert.equal(addDocument(documents, doc, true), true); assert.ok(documents[0].summary.includes('Existing useful history')); assert.ok(documents[0].summary.includes(doc.summary));
   assert.deepEqual(realPeople([{ slug: 'new-person' }, { slug: 'adapty' }, { slug: 'apple-reviewer' }, { slug: 'adapty-subscriptions' }]), [{ slug: 'new-person' }]);
 });

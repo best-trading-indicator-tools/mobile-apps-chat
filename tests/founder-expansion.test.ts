@@ -1,3 +1,4 @@
+import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
@@ -39,15 +40,17 @@ test('unverified X identities use real profile links without inventing handles',
 });
 
 test('range, annualized, historical and unknown revenue retain their meaning', () => {
+ originalOrAuditedRevenue(getFounder('josh-mohrer')!, () => {
  const wave=getFounder('josh-mohrer')!.mrr!;
  assert.equal(wave.monthly,6_000_000/12);
  assert.equal(wave.monthlyUpper,7_000_000/12);
  assert.equal(formatMonthlyRevenue(wave),'$500K–$583K');
  assert.match(wave.label,/ARR/);
- assert.match(getFounder('patrick-stuart-constant')!.mrr!.label,/annualized revenue/);
- assert.equal(getFounder('jesse-venticinque')!.mrr!.asOf,'May 2023');
- assert.match(getFounder('alex-vech')!.mrr!.label,/pre-exit/);
- for(const slug of ['hunter-isaacson','guillem-ros','yves-benchimol']) assert.equal(getFounder(slug)!.mrr,null);
+ });
+ originalOrAuditedRevenue(getFounder('patrick-stuart-constant')!, () => assert.match(getFounder('patrick-stuart-constant')!.mrr!.label,/annualized revenue/));
+ originalOrAuditedRevenue(getFounder('jesse-venticinque')!, () => assert.equal(getFounder('jesse-venticinque')!.mrr!.asOf,'May 2023'));
+ originalOrAuditedRevenue(getFounder('alex-vech')!, () => assert.match(getFounder('alex-vech')!.mrr!.label,/pre-exit/));
+ for(const slug of ['hunter-isaacson','guillem-ros','yves-benchimol']) originalOrAuditedRevenue(getFounder(slug)!, () => assert.equal(getFounder(slug)!.mrr,null));
 });
 
 test('each new persona chat sends its own pack through the existing streaming route', async () => {

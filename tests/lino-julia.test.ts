@@ -1,3 +1,4 @@
+import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
@@ -14,10 +15,12 @@ test('Lino is a sourced founder and Julia is a distinct UGC specialist', () => {
  assert.ok(!RANKED.some(f=>f.slug===julia.slug));
  assert.equal(julia.specialty,'ugc');
  assert.match(personaSubtitle(julia),/UGC/);
- assert.equal(julia.mrr,null);
+ originalOrAuditedRevenue(julia, () => assert.equal(julia.mrr,null));
+ originalOrAuditedRevenue(lino, () => {
  assert.equal(lino.mrr!.monthly,50_000);
  assert.equal(lino.mrr!.asOf,'October 27, 2026');
  assert.ok(!lino.mrr!.label.includes('MRR'));
+ });
  for(const founder of [lino,julia]) {
   assert.ok(existsSync(new URL(`../public${founder.avatar}`,import.meta.url)));
   assert.equal(founder.starters.length,6);

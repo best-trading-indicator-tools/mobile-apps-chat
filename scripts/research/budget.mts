@@ -47,9 +47,12 @@ export function reservation(web: boolean) {
 export function measuredCost(response: { usage?: { input_tokens: number; output_tokens: number }; output: { type: string }[] }, web: boolean) {
   const usage = response.usage, calls = response.output.filter(o => o.type === 'web_search_call').length;
   if (!usage || ![usage.input_tokens, usage.output_tokens].every(n => Number.isSafeInteger(n) && n >= 0)
-    || calls > (web ? MAX_SEARCHES : 0) || usage.output_tokens > MAX_OUTPUT) throw new Error('Unaccounted provider usage; reservation retained');
+    || (!web && calls > 0)) throw new Error('Unaccounted provider usage; reservation retained');
   // Cached input is deliberately charged at the higher uncached rate. Every web
   // call is charged, including opens/finds: an upper estimate, not an invoice.
+  // max_tool_calls bounds processed calls, not every emitted tool-call item.
+  // Count ALL emitted items conservatively, including ignored/failed attempts.
+  // Returned token usage is authoritative; the TOTAL reservation is the gate.
   const cost = usage.input_tokens * INPUT_RATE + usage.output_tokens * OUTPUT_RATE + calls * SEARCH_RATE;
   if (cost > reservation(web)) throw new Error('Usage exceeded reservation; stop research and inspect pricing');
   return cost;

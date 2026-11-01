@@ -10,7 +10,7 @@ export function createResearchClient(store: Store, cycle: string, kind: string) 
   return async function call<T extends z.ZodType>(step: string, input: string, schema: T, web = false): Promise<{ data: z.infer<T>; sources: string[] }> {
     if (input.length > 110000) throw new Error('Research input exceeds local limit');
     const format = { type: 'json_schema' as const, name: 'research', strict: true, schema: z.toJSONSchema(schema) as Record<string, unknown> };
-    const id = digest({ revision: 1, cycle, kind, step, input, format, model: MODEL, web }), month = monthAt();
+    const id = digest({ revision: 2, cycle, kind, step, input, format, model: MODEL, web }), month = monthAt();
     const path = `research-results/v1/${id}.json`;
     const saved = await store.read(path);
     if (saved) {
@@ -33,7 +33,12 @@ export function createResearchClient(store: Store, cycle: string, kind: string) 
       const status = e instanceof OpenAI.APIError ? e.status : undefined;
       throw new Error(`Research provider failed${status ? ` (${status})` : ' or timed out'}; reservation retained; no automatic paid retry`);
     }
-    const cost = measuredCost(response, web);
+    const receipt = { responseId: response.id, status: response.status, usage: response.usage,
+      webCalls: response.output.filter(o => o.type === 'web_search_call').map(o => ({ status: o.status, action: o.action.type })) };
+    if (!await store.write(`research-receipts/v1/${id}.json`, receipt)) throw new Error('Research receipt collision');
+    let cost: number;
+    try { cost = measuredCost(response, web); }
+    catch { throw new Error(`Provider usage could not be reconciled; reservation retained. Receipt: ${JSON.stringify(receipt)}`); }
     // Complete usage may be settled even when content is refused/malformed.
     // Such requests remain non-repeatable in this cycle without manual review.
     if (response.status !== 'completed') { await settle(store, id, cost, month); throw new Error('Research response incomplete; no automatic paid retry'); }

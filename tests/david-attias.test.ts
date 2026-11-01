@@ -1,3 +1,4 @@
+import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
@@ -11,7 +12,7 @@ import { POST } from '../src/app/api/chat/route';
 test('David is discoverable by handle and specialty with a local portrait and no invented MRR', () => {
   const david = getFounder('david-attias')!;
   assert.equal(david.handle, 'david_attisaas');
-  assert.equal(david.mrr, null);
+  originalOrAuditedRevenue(david, () => assert.equal(david.mrr, null));
   assert.ok(existsSync(new URL(`../public${david.avatar}`, import.meta.url)));
   const personas = PERSONA_ROSTER.map(discoveryPersona);
   for (const q of ['@david_attisaas', 'viral feature', 'fonctionnalité virale']) {

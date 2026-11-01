@@ -26,10 +26,17 @@ async function writeState(store: Store, path: string, value: unknown) {
   if (!await store.write(path, value, current?.etag)) throw new Error('Concurrent research state change; rerun after the other job completes');
 }
 function safeUrl(url: string) { try { return canonical(url); } catch { return null; } }
-export function addDocument(documents: Document[], doc: Document) {
+export function addDocument(documents: Document[], doc: Document, revenueRevision = false) {
   const existing = documents.find(d => safeUrl(d.url) === doc.url);
   // Do not replace useful, manually curated history or create cross-post clones.
-  if (existing && ['verified', 'curated'].includes(existing.evidence)) return false;
+  if (existing && ['verified', 'curated'].includes(existing.evidence)) {
+    if (!revenueRevision || existing.summary.includes(doc.summary)) return false;
+    const previous = `Earlier notes (checked ${existing.checkedAt}, retained as history): ${existing.summary}`;
+    existing.summary = `${doc.summary}\n\n${previous}`; existing.checkedAt = doc.checkedAt;
+    if (doc.publishedAt) existing.publishedAt = doc.publishedAt;
+    doc.id = existing.id; // Preserve all prior citations and evidence limits.
+    return true;
+  }
   if (documents.some(d => d.summary && digest(d.summary) === digest(doc.summary))) return false;
   if (existing) { doc.id = existing.id; Object.assign(existing, doc); } else documents.push(doc);
   return true;
@@ -49,9 +56,12 @@ async function apply(person: Person, result: PersonResult, mode: string, today: 
       const firstLine = persona.indexOf('\n');
       await writeFile(personaPath, firstLine === -1 ? update + persona : persona.slice(0, firstLine + 1) + '\n' + update + persona.slice(firstLine + 1));
     }
-    if (addDocument(library.documents, p.document)) {
+    if (addDocument(library.documents, p.document, mode === 'revenue' && !!p.revenue)) {
       changed = true;
       if (!meta.sources.some(s => safeUrl(s.url) === p.document.url)) meta.sources.push({ title: p.document.title, url: p.document.url, type: p.document.type });
+      const personaPath = resolve(root, `${dir}/persona.md`);
+      const persona = await readFile(personaPath, 'utf8');
+      if (!persona.includes(p.document.url)) await appendFile(personaPath, `\n\n### Checked source follow-up (${today})\n\n${p.document.summary}\n\nSource: ${p.document.url}\n`);
       newEvidence.push({ sourceId: p.document.id, sourceUrl: p.document.url, checkedAt: today, verification: 'Automated original-text extraction plus separate evidence check; no human or generated-answer review.' });
     }
   }
@@ -122,11 +132,12 @@ Return up to ${mode === 'knowledge' && priority.has(person.slug) ? 4 : 2} best e
           const provenance = new Set(found.sources.map(safeUrl).filter(Boolean));
           const discovered = found.data.urls.map(safeUrl).filter((u): u is string => !!u && provenance.has(u));
           const unresolved = (history[person.slug]?.sources || []).filter(c => ['unavailable', 'needs-review'].includes(c.outcome)).map(c => c.url);
-          const urls = [...new Set([...discovered, ...unresolved])].slice(0, 6);
+          const currentRevenueSource = mode === 'revenue' && meta.mrr ? safeUrl(meta.mrr.source) : null;
+          const urls = [...new Set([...discovered, ...(currentRevenueSource ? [currentRevenueSource] : []), ...unresolved])].slice(0, 6);
           result = { slug: person.slug, checkedAt: today, priorClaim: meta.mrr, discovered: urls, checks: [], gaps: [...found.data.gaps], proposals: [] };
           if (found.data.urls.length > discovered.length) result.gaps.push('Some proposed URLs were missing from search provenance and were discarded.');
           for (const url of urls) {
-            if (priorUrls.map(safeUrl).includes(url)) { result.checks.push({ url, outcome: 'already-in-library' }); continue; }
+            if (mode !== 'revenue' && priorUrls.map(safeUrl).includes(url)) { result.checks.push({ url, outcome: 'already-in-library' }); continue; }
             let page: Page;
             try { page = await fetchPage(url); }
             catch { result.checks.push({ url, outcome: 'unavailable', reason: 'Original text inaccessible; no summary or badge generated from search snippets.' }); continue; }

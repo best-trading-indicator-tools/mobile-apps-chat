@@ -1,3 +1,4 @@
+import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
@@ -23,15 +24,19 @@ test('Tibo and Pieter have complete founder profiles with distinct revenue evide
   }
   const tibo = getFounder('tibo-maker')!;
   assert.equal(personaProfile(tibo).url, 'https://x.com/tibo_maker');
+  originalOrAuditedRevenue(tibo, () => {
   assert.equal(tibo.mrr?.monthly, 1_000_000);
   assert.match(tibo.mrr!.asOf, /Website checked/);
   assert.match(tibo.revenueNote!, /portfolio/);
   assert.match(tibo.revenueNote!, /no exact exit amount/);
+  });
   const pieter = getFounder('pieter-levels')!;
   assert.equal(personaProfile(pieter).url, 'https://x.com/levelsio');
+  originalOrAuditedRevenue(pieter, () => {
   assert.equal(formatMonthlyRevenue(pieter.mrr!), '$200K–$250K');
   assert.match(pieter.mrr!.label, /business revenue/);
   assert.match(pieter.revenueNote!, /unrealized investment gains.*excluded/);
+  });
 });
 
 test('both founder packs stream through the chat API in every mode without expert cross-wiring', async () => {

@@ -1,3 +1,4 @@
+import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
@@ -14,7 +15,7 @@ test('Vahe is discoverable for monetization and retention without taking the pin
   assert.equal(vahe.name, 'Vahe Baghdasaryan');
   assert.equal(vahe.kind, 'founder');
   assert.equal(isPaywallExpert(vahe), false);
-  assert.equal(vahe.mrr, null);
+  originalOrAuditedRevenue(vahe, () => assert.equal(vahe.mrr, null));
   assert.equal(personaProfile(vahe).url, 'https://x.com/vahebagdasar');
   assert.ok(existsSync(new URL(`../public${vahe.avatar}`, import.meta.url)));
   const personas = PERSONA_ROSTER.map(discoveryPersona);

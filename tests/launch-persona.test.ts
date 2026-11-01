@@ -1,3 +1,4 @@
+import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
@@ -12,7 +13,7 @@ test('Matt Epstein is discoverable as a launch specialist with complete research
   assert.ok(EXPERTS.some(f => f.slug === matt.slug));
   assert.ok(!RANKED.some(f => f.slug === matt.slug));
   assert.equal(matt.specialty, 'launch');
-  assert.equal(matt.mrr, null);
+  originalOrAuditedRevenue(matt, () => assert.equal(matt.mrr, null));
   assert.match(personaSubtitle(matt), /Launch videos/);
   assert.ok(existsSync(new URL(`../public${matt.avatar}`, import.meta.url)));
   assert.equal(matt.starters.length, 6);

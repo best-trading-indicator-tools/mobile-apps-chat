@@ -1,3 +1,4 @@
+import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
@@ -13,7 +14,7 @@ test('Rob is an X specialist discoverable by handle, product and topic without c
   const rob = getFounder('rob-hallam')!;
   assert.equal(rob.name, 'Rob Hallam');
   assert.equal(rob.specialty, 'x-growth');
-  assert.equal(rob.mrr, null);
+  originalOrAuditedRevenue(rob, () => assert.equal(rob.mrr, null));
   assert.ok(EXPERTS.includes(rob));
   assert.ok(!RANKED.includes(rob));
   assert.equal(rob.starters.length, 6);

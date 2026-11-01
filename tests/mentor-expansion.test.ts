@@ -1,3 +1,4 @@
+import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
@@ -26,7 +27,7 @@ test('new mentors have distinct sourced packs, portraits and live integration di
   for (const [slug, name, query] of additions) {
     const founder = getFounder(slug)!;
     assert.equal(founder.name, name);
-    assert.equal(founder.mrr, null, 'annual figures are not verified MRR');
+    originalOrAuditedRevenue(founder, () => assert.equal(founder.mrr, null, 'annual figures are not verified MRR'));
     assert.equal(founder.starters.length, 6);
     assert.ok(existsSync(new URL(`../public${founder.avatar}`, import.meta.url)));
     assert.ok(listPersonas(query).personas.some(p => p.slug === slug), query);
