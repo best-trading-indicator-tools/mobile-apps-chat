@@ -20,7 +20,7 @@ export function createDirectoryServer() {
 function registerTools(server: McpServer, registry: typeof INTEGRATION_TOOLS, onResult?: (tool: string, result: object) => void) {
   for (const [name, tool] of Object.entries(registry)) {
     server.registerTool(name, { title: tool.title, description: tool.description, inputSchema: tool.schema,
-      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: tool.external } },
+      annotations: { title: tool.title, readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: tool.external } },
     async (input, context) => {
       const result = await tool.run(input, context.mcpReq.signal);
       const text = JSON.stringify(result);
