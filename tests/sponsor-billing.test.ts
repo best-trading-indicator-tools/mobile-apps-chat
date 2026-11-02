@@ -4,6 +4,10 @@ import { activeSponsorAds, approvalToken, checkApproval, createSponsorCheckout, 
 import { allStripe, type BillingConfig, type StripeRequest } from '../src/lib/sponsors/stripe';
 
 const now = 1800000000000;
+const attribution = {
+  datafast_visitor_id: '7724b4a4-6ba1-4bef-9f46-ee0ddbb70740',
+  datafast_session_id: 's417a800b-d14b-4cf4-85fb-cff0188fa84b',
+};
 const config: BillingConfig = { key: 'rk_test_fixture', account: 'acct_fixture', live: false, approvalSecret: 'a'.repeat(64), origin: 'http://localhost:3159', portalUrl: 'https://billing.stripe.com/p/login/test_fixture' };
 const product: Product = { id: 'prod_fixture', active: true, livemode: false, name: 'Sponsor', metadata: { sauce_program: SPONSOR_PROGRAM, sauce_approved: 'yes', sauce_advertiser: 'example.com', sauce_customer: 'cus_fixture', sauce_brand: 'Example', sauce_headline: 'Make better apps.', sauce_copy: 'Useful tools for app builders.', sauce_url: 'https://example.com/' } };
 const invoice = (id: string, advertiser = 'example.com', overrides: Partial<Invoice> = {}): Invoice => ({ id, livemode: false, status: 'paid', amount_paid: 39900, paid_out_of_band: false, payment_intent: `pi_${id}`, subscription: advertiser === 'example.com' ? 'sub_fixture' : `sub_${advertiser.replace(/[^a-z]/g, '')}`, subscription_details: { metadata: { sauce_program: SPONSOR_PROGRAM, sauce_advertiser: advertiser } }, ...overrides });
@@ -51,12 +55,14 @@ test('forged, expired, wrong-campaign and excessively long approval links are re
 test('checkout charges the verified new rate and never updates existing subscriptions', async () => {
   const { api, calls } = fixture({ invoices: [invoice('in_paid', 'other.example')] });
   const expires = now / 1000 + 3600;
-  const input = { campaign: product.id, expires, token: approvalToken(product.id, expires, config.approvalSecret), monthlyPrice: 599 };
+  const input = { campaign: product.id, expires, token: approvalToken(product.id, expires, config.approvalSecret), monthlyPrice: 599, ...attribution };
   const checkout = await createSponsorCheckout(api, config, input, now);
   assert.equal(checkout.monthlyPrice, 599);
   const create = calls.find(c => c.path === '/checkout/sessions')!;
   assert.equal(create.fields?.['line_items[0][price_data][unit_amount]'], '59900');
   assert.equal(create.fields?.['subscription_data[metadata][sauce_advertiser]'], 'example.com');
+  assert.equal(create.fields?.['metadata[datafast_visitor_id]'], attribution.datafast_visitor_id);
+  assert.equal(create.fields?.['metadata[datafast_session_id]'], attribution.datafast_session_id);
   assert.equal(create.fields?.['line_items[0][price_data][recurring][interval]'], 'month');
   assert.ok(checkout.expiresAt >= now / 1000 + 1800 && checkout.expiresAt <= now / 1000 + 3600);
   assert.ok(!calls.some(c => c.path.startsWith('/subscriptions/') && c.fields));
@@ -112,10 +118,12 @@ test('concurrent initial attempts share a key across time buckets and retire sta
 
 test('public checkout opens Stripe without an approval link and collects the advertiser website', async () => {
   const { api, calls } = fixture();
-  const result = await createPublicSponsorCheckout(api, config, { requestId: '11111111-1111-4111-8111-111111111111', monthlyPrice: 399 }, now);
+  const result = await createPublicSponsorCheckout(api, config, { requestId: '11111111-1111-4111-8111-111111111111', monthlyPrice: 399, ...attribution }, now);
   assert.equal(result.monthlyPrice, 399);
   const create = calls.find(c => c.path === '/checkout/sessions')!;
   assert.equal(create.fields?.['subscription_data[metadata][sauce_flow]'], 'direct');
+  assert.equal(create.fields?.['metadata[datafast_visitor_id]'], attribution.datafast_visitor_id);
+  assert.equal(create.fields?.['metadata[datafast_session_id]'], attribution.datafast_session_id);
   assert.equal(create.fields?.['custom_fields[0][key]'], 'website');
   assert.equal(create.fields?.['line_items[0][price_data][unit_amount]'], '39900');
   assert.equal(create.fields?.customer, undefined);
@@ -123,6 +131,19 @@ test('public checkout opens Stripe without an approval link and collects the adv
   assert.match(create.fields?.['custom_text[submit][message]'] || '', /billing starts today/);
   assert.ok(!calls.some(c => c.path.startsWith('/subscriptions/') && c.fields));
   await assert.rejects(createPublicSponsorCheckout(api, config, { requestId: '11111111-1111-4111-8111-111111111111', monthlyPrice: 599 }, now), /rate changed/);
+});
+
+test('checkout ignores missing or invalid attribution without dropping a valid companion ID', async () => {
+  for (const invalid of [undefined, 'private@example.com', 'x'.repeat(129)]) {
+    const { api, calls } = fixture();
+    await createPublicSponsorCheckout(api, config, {
+      requestId: '11111111-1111-4111-8111-111111111111',
+      datafast_visitor_id: invalid, datafast_session_id: attribution.datafast_session_id,
+    }, now);
+    const fields = calls.find(c => c.path === '/checkout/sessions')!.fields!;
+    assert.equal(fields['metadata[datafast_visitor_id]'], undefined);
+    assert.equal(fields['metadata[datafast_session_id]'], attribution.datafast_session_id);
+  }
 });
 
 test('direct paid sponsors are counted before creative approval, with domain and renewal deduplication', async () => {

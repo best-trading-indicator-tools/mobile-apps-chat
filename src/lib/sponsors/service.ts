@@ -2,7 +2,7 @@ import 'server-only';
 import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 import { sponsorMonthlyPrice } from '../sponsorship';
 import { allStripe, assertBillingReady, type BillingConfig, type StripeRequest } from './stripe';
-import { advertiserIdentity, publicHttpsUrl, type SponsorAd } from './types';
+import { advertiserIdentity, publicHttpsUrl, type SponsorAd, type SponsorAttribution } from './types';
 
 export const SPONSOR_PROGRAM = 'gimmethesauce-v1';
 export const DIRECT_SPONSOR_PRODUCT = 'prod_sauce_public_sponsorship';
@@ -52,14 +52,26 @@ export async function paidAdvertisers(api: StripeRequest, live: boolean): Promis
   return paid;
 }
 
+function attributionMetadata(input: SponsorAttribution): Record<string, string> {
+  const metadata: Record<string, string> = {};
+  for (const key of ['datafast_visitor_id', 'datafast_session_id'] as const) {
+    const value = input[key];
+    if (typeof value === 'string' && /^[A-Za-z0-9_-]{1,128}$/.test(value)) {
+      metadata[`metadata[${key}]`] = value;
+    }
+  }
+  return metadata;
+}
+
 /** Public CTA opens Stripe directly; ad approval happens after the purchase. */
-export async function createPublicSponsorCheckout(api: StripeRequest, config: BillingConfig, input: { requestId: string; monthlyPrice?: number }, now = Date.now()) {
+export async function createPublicSponsorCheckout(api: StripeRequest, config: BillingConfig, input: { requestId: string; monthlyPrice?: number } & SponsorAttribution, now = Date.now()) {
   if (!/^[a-f0-9-]{36}$/i.test(input.requestId)) throw new Error('Refresh the page and try again.');
   const quote = await currentQuote(api, config);
   if (input.monthlyPrice !== undefined && input.monthlyPrice !== quote.monthlyPrice) throw new Error('The sponsor rate changed. Refresh this page to review the current price.');
   const bucket = Math.floor(now / 900_000), expiresAt = (bucket + 4) * 900;
   const fields: Record<string, string> = {
     mode: 'subscription', 'payment_method_types[0]': 'card',
+    ...attributionMetadata(input),
     'line_items[0][price_data][currency]': 'usd', 'line_items[0][price_data][product]': DIRECT_SPONSOR_PRODUCT,
     'line_items[0][price_data][unit_amount]': String(quote.monthlyPrice * 100),
     'line_items[0][price_data][recurring][interval]': 'month', 'line_items[0][quantity]': '1',
@@ -99,7 +111,7 @@ export async function approvedCampaign(api: StripeRequest, config: BillingConfig
   return { product, ad };
 }
 
-export async function createSponsorCheckout(api: StripeRequest, config: BillingConfig, input: { campaign: string; expires: number; token: string; monthlyPrice: number }, now = Date.now()) {
+export async function createSponsorCheckout(api: StripeRequest, config: BillingConfig, input: { campaign: string; expires: number; token: string; monthlyPrice: number } & SponsorAttribution, now = Date.now()) {
   const { product, ad } = await approvedCampaign(api, config, input.campaign, input.expires, input.token, now);
   const quote = await currentQuote(api, config);
   const customer = product.metadata.sauce_customer;
@@ -122,6 +134,7 @@ export async function createSponsorCheckout(api: StripeRequest, config: BillingC
   const expiresAt = (bucket + 4) * 900;
   const fields: Record<string, string> = {
     mode: 'subscription', customer, 'payment_method_types[0]': 'card',
+    ...attributionMetadata(input),
     'line_items[0][price_data][currency]': 'usd', 'line_items[0][price_data][product]': product.id,
     'line_items[0][price_data][unit_amount]': String(quote.monthlyPrice * 100),
     'line_items[0][price_data][recurring][interval]': 'month', 'line_items[0][quantity]': '1',

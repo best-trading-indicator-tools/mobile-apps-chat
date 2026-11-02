@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { SauceLogo } from './SauceLogo';
 import type { SponsorAd, SponsorQuote } from '@/lib/sponsors/types';
 import { SPONSOR_EMAIL } from '@/lib/sponsorship';
+import { sponsorAttribution } from '@/lib/sponsors/browser-attribution';
 
 export function SponsorCheckout({ complete = false }: { complete?: boolean }) {
   const params = useSearchParams();
@@ -32,7 +33,10 @@ export function SponsorCheckout({ complete = false }: { complete?: boolean }) {
     if (!quote?.available || !quote.ad || busy) return;
     setBusy(true); setError('');
     try {
-      const response = await fetch('/api/sponsorship/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, referrerPolicy: 'no-referrer', body: JSON.stringify({ campaign, token, expires, monthlyPrice: quote.monthlyPrice }) });
+      const response = await fetch('/api/sponsorship/checkout', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, referrerPolicy: 'no-referrer',
+        body: JSON.stringify({ campaign, token, expires, monthlyPrice: quote.monthlyPrice, ...sponsorAttribution() }),
+      });
       const data = await response.json();
       if (!response.ok) throw new Error(data.error || 'Could not open checkout.');
       if (typeof data.url !== 'string' || !data.url.startsWith('https://checkout.stripe.com/')) throw new Error('Invalid checkout destination.');

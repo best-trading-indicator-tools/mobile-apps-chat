@@ -2,20 +2,23 @@
 
 import { useRef, useState } from 'react';
 import { countUsage } from '@/lib/usage';
+import { sponsorAttribution } from '@/lib/sponsors/browser-attribution';
+import type { SponsorAttribution } from '@/lib/sponsors/types';
 
 export function SponsorPayButton({ monthlyPrice, className = '', label = 'Request a slot' }: { monthlyPrice?: number; className?: string; label?: string }) {
-  const requestId = useRef('');
+  const attempt = useRef<({ requestId: string } & SponsorAttribution) | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   async function checkout() {
     if (busy) return;
     setBusy(true); setError('');
     countUsage({ name: 'Sponsor Checkout' });
-    requestId.current ||= crypto.randomUUID();
     try {
+      // Stripe retries with the same request ID must have identical metadata.
+      attempt.current ??= { requestId: crypto.randomUUID(), ...sponsorAttribution() };
       const response = await fetch('/api/sponsorship/public-checkout', {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, referrerPolicy: 'no-referrer',
-        body: JSON.stringify({ requestId: requestId.current, ...(monthlyPrice === undefined ? {} : { monthlyPrice }) }),
+        body: JSON.stringify({ ...attempt.current, monthlyPrice }),
         signal: AbortSignal.timeout(55_000),
       });
       const data = await response.json();

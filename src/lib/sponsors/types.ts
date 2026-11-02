@@ -1,3 +1,8 @@
+export type SponsorAttribution = {
+  datafast_visitor_id?: string;
+  datafast_session_id?: string;
+};
+
 export type SponsorAd = {
   id: string;
   campaignId?: string;
