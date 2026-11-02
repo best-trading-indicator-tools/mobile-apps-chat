@@ -50,3 +50,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Historical prices and acquisition results do not establish today’s LTV or viable spend.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-02)
+
+This Hevy author page for Guillem Ros lists an article titled “5×5 Program: Schedule, Exercises, Progression & Expert Tips.” The visible excerpt says the 5×5 workout program is presented as a simple, straightforward approach to building muscle and strength. No publication date is shown in the supplied text.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only the supplied page text was available; the article body beyond the excerpt was not provided. No publication date was visible in the supplied text. No revenue information was present.
+
+Source: https://hevyapp.com/author/guillemros/page/3

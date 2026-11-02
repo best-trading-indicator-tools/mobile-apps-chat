@@ -433,6 +433,26 @@
         "pricing",
         "acquisition"
       ]
+    },
+    {
+      "id": "67b5fc603f38cad9",
+      "url": "https://starterstory.com/George",
+      "title": "How I grew my mobile app to $17K per month - Starter Story",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "George Lampropoulos said he launched Wrestle AI, an AI wrestling coach app, within about six months of starting and got it live in roughly a month from idea to App Store release. He described using the Rourke vibe-coding platform, ChatGPT, public APIs, and one hired developer for payments and authentication. He said the app uses video analysis to review wrestling matches, give performance feedback, suggest drills, and includes a calorie tracker, practice mode, training programs, a calendar, and a weight journal. He also said the business relied heavily on influencer marketing and that the app had over 2 million social impressions, about 17,000 downloads, and around $8,000 in monthly subscription MRR plus additional yearly revenue at the time of the interview.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page provides a $17K/month claim in the title and a spoken 17,000-per-month claim, but it does not state an explicit measurement month (YYYY-MM), so revenue cannot be recorded under the requested rules. The transcript mixes rounded figures and estimates (for example, downloads and total monthly revenue), so only directly stated facts were used.",
+      "checkedAt": "2026-11-02",
+      "publishedAt": "2025-12-15",
+      "topics": [
+        "Wrestle AI",
+        "mobile app",
+        "AI",
+        "wrestling",
+        "vibe coding",
+        "influencer marketing",
+        "App Store",
+        "subscriptions"
+      ]
     }
   ]
 }

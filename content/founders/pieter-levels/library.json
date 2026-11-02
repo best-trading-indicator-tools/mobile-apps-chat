@@ -111,6 +111,25 @@
       "summary": "Pieter describes reducing Nomads’ entry price to a nominal anti-spam charge and considering more sponsorship to support a larger community. He explicitly connects the choice to being able to subsidize the business after earlier earnings. This is a dated strategic change, not evidence that every founder can abandon subscription income or that sponsorship will cover costs. His quoted membership counts are historical self-reports.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-09-05"
+    },
+    {
+      "id": "b20850b81c98651c",
+      "url": "https://levels.io/2026/november",
+      "title": "November 2026 — @levelsio (Pieter Levels)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Pieter Levels’ November 2026 archive page on levels.io lists three posts dated 1 Nov 2026. The posts say that Claude Code with Opus 5.5 fully edited his vlog from a single prompt, that he wants VPS ports closed with only Tailscale and Cloudflare Tunnel open, and that he asks what is left to do when AI can build everything. The page is a first-party monthly archive on his own site and contains no revenue information.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Monthly archive page; individual linked posts were not opened. No revenue figures or business metrics were present on the page.",
+      "checkedAt": "2026-11-02",
+      "publishedAt": "2026-11-01",
+      "topics": [
+        "AI",
+        "Claude Code",
+        "video editing",
+        "cloud security",
+        "Tailscale",
+        "Cloudflare Tunnel",
+        "blog archive"
+      ]
     }
   ]
 }

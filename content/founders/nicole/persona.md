@@ -175,3 +175,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Creator compensation examples are dated; no controlled evidence establishes a universal training schedule.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-02)
+
+Nicole Cheung says she is the co-founder and CMO of two AI consumer apps: Glam Up, an AI beauty app, and Sprout, an AI job automation app. She says Glam Up reached 1M users and peak 150K MRR within six months, while Sprout reached 250K MRR and about 100M monthly social views within eight months. She describes using social media, especially TikTok and Instagram, plus UGC creator campaigns, to drive growth. She says both businesses are still running and were bootstrapped. She also says she tested many social strategies for Glam Up before finding one that worked and that both apps made their first dollar within a week of launch.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page shows a $400K revenue/mo claim, but no explicit measurement month is stated, so revenue is null. This is a Starter Story interview page; the evidence is attributed to Nicole Cheung on the page text. No audio/video was watched; only the supplied page text was used.
+
+Source: https://starterstory.com/stories/notion-fe7a6b35-c4fa-48f3-a3ef-d76f1623e1e3

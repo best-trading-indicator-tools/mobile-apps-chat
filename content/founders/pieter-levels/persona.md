@@ -72,3 +72,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Project history mixes revenue, investment returns and extrapolation; historical technical shortcuts are not current security advice.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-02)
+
+Pieter Levels’ November 2026 archive page on levels.io lists three posts dated 1 Nov 2026. The posts say that Claude Code with Opus 5.5 fully edited his vlog from a single prompt, that he wants VPS ports closed with only Tailscale and Cloudflare Tunnel open, and that he asks what is left to do when AI can build everything. The page is a first-party monthly archive on his own site and contains no revenue information.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Monthly archive page; individual linked posts were not opened. No revenue figures or business metrics were present on the page.
+
+Source: https://levels.io/2026/november

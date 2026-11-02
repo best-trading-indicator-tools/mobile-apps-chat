@@ -95,3 +95,11 @@ Rob Hallam says September 2026 was a breakout month after a year of growth, with
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Published date is explicit, but the revenue month is inferred from the post text as September 2026. Some listed source figures are gross or partially passed through, so the total is not the same as personal take-home for every line item.
 
 Source: https://robhallam.beehiiv.com/p/i-made-80736-dollars-in-september
+
+
+### Checked source follow-up (2026-11-02)
+
+Rob Hallam says his SuperX business reached $250,000 in revenue over 21 months, but that figure was not his personal take-home. He explains that SuperX has two founders, that he rebuilt and now runs most of the product, support, development, and marketing, and that his share of what remained after costs and the founder split was just under $100,000 pre-tax. He also states that running the product involves real costs such as servers, APIs, and tools, and that the company spent $2,000 on AI tokens in September alone. The post argues that revenue screenshots can be misleading because costs, splits, and taxes reduce the amount a founder actually keeps.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No monthly or annual revenue metric is stated, so ARR/MRR cannot be inferred. The post gives a take-home estimate but not an exact founder split percentage. The revenue figure is presented as an all-time total over 21 months, not as recurring monthly revenue.
+
+Source: https://robhallam.beehiiv.com/p/i-made-250000-dollars-and-kept-less-than-half

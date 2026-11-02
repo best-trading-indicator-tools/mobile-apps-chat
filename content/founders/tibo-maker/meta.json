@@ -101,6 +101,11 @@
       "title": "Google Search — spam policies",
       "url": "https://developers.google.com/search/docs/essentials/spam-policies",
       "type": "article"
+    },
+    {
+      "title": "Tibo's Blog",
+      "url": "https://tmaker.io/blog",
+      "type": "article"
     }
   ]
 }

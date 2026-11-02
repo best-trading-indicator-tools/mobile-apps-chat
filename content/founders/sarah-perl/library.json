@@ -415,6 +415,23 @@
       "type": "youtube",
       "evidence": "curated",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "63e7274b106828f1",
+      "url": "https://hothighpriestess.com/about",
+      "title": "About",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On her About page, Sarah Perl identifies herself as the person behind @hothighpriestess and describes her public work as a mindset-focused entrepreneur and content creator. She says she is the host of the Priestess Perspective Podcast, co-founder of TangoBird Publishing, and the coach behind programs in the HotHighPriestess universe. The page also states that she has a following of over 4.5 million across platforms. It includes biographical details she gives about her upbringing, education, and personal interests, but it does not mention Stella on this page.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date is shown on the page. The page does not mention Stella. The biographical claims are self-reported on Sarah Perl's own site.",
+      "checkedAt": "2026-11-02",
+      "topics": [
+        "identity",
+        "biography",
+        "mindset coaching",
+        "podcast",
+        "publishing",
+        "social following"
+      ]
     }
   ]
 }

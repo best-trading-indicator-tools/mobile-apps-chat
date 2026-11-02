@@ -47,3 +47,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: The library mixes complete written articles with two limited indexed excerpts; the recordings were not reviewed and current cohort economics are unknown.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-02)
+
+Jake Castillo said he co-founded Cal AI and handled marketing while other cofounders owned development and operations. In the interview, he described how the team found creator-market fit in health and fitness, where many creators already made food and workout content that could naturally show Cal AI’s calorie-scanning flow. He said the app’s “magic moment” was a short scan-analyze-result sequence that created a strong viewer reaction, and that subtler creator integrations worked better than overt ads. He also said some niches, including UFC and mukbang, did not convert despite large audiences because viewers were not motivated to track calories. Castillo said the team used flat-rate creator deals when possible, set rates based on revenue per thousand views, and later added paid ads and a low-price strategy around $30 a year to support reach rather than maximize immediate profit.
+Coverage: First 70000 of 70113 extracted characters; partial text, no video watched. Limits: Partial transcript only; no video was watched. No explicit measurement month was stated, so revenue is null. Revenue-like price mention was discussed, but it was not provided with a dated monthly measurement. Supporting quote is brief and does not capture the full context of the interview.
+
+Source: https://subclub.com/episode/how-cal-ai-turned-creators-into-a-growth-machine-jake-castillo-cal-ai

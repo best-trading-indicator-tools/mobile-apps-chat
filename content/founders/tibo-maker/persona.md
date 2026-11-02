@@ -69,3 +69,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Pricing, product and customer mix changed together; historical attribution data does not establish current channel payback.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-02)
+
+This is Tibo Maker’s blog page on tmaker.io. The page identifies him as “Tibo,” and says he is a maker and entrepreneur building products to help creators grow their products and businesses. The page lists recent posts with explicit dates, including pieces about AI in marketing, getting ChatGPT to cite a website, growing an X following, a $36,000 coaching item offered for $0, paid ads profitability, and making the most of AI. The page also shows the site section is a blog and does not provide any revenue metric on the page text supplied.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only the blog index text was provided; individual post bodies were not available. No revenue figure, metric, scope, or measurement month was stated in the supplied page text. Coverage note indicates scripts and navigation were excluded. The page lists posts and dates, but does not by itself give detailed evidence for the post contents beyond titles.
+
+Source: https://tmaker.io/blog

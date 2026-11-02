@@ -50,3 +50,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Historical refund and conversion accounts lack complete experimental details and should not be universalized.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-02)
+
+Anada Lakra wrote that she appeared on Sub Club with David Barnard and discussed the BoldVoice origin story. In the post, she said the company reached 5+ million installs and over $10M ARR. She listed several decisions she said were covered in the episode: charging from day one to identify the right audience, avoiding mixed playbooks across apps, measuring net revenue after refunds instead of trial-start rate, leading with annual subscriptions to assess channel ROI when the trial ends, having every BoldVoice employee do two user interviews a week, hiring owners on a small team, and prioritizing product value over paywall optimization.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date was visible; only '1mo' was shown. No explicit measurement month was provided for revenue, so revenue is not reported. Only the LinkedIn post text was available; the linked episode was not watched or transcribed.
+
+Source: https://linkedin.com/posts/anadalakra_ive-listened-to-sub-club-for-years-so-being-activity-7506042713255854082-yEgL

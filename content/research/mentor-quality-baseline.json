@@ -131,7 +131,15 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "5e1ea70197c3d0f2",
+          "sourceUrl": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+          "checkedAt": "2026-11-02",
+          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "roy-lee",
@@ -235,7 +243,15 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "63e7274b106828f1",
+          "sourceUrl": "https://hothighpriestess.com/about",
+          "checkedAt": "2026-11-02",
+          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "nicole",
@@ -261,7 +277,15 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "ff1785a9aa311c4d",
+          "sourceUrl": "https://starterstory.com/stories/notion-fe7a6b35-c4fa-48f3-a3ef-d76f1623e1e3",
+          "checkedAt": "2026-11-02",
+          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "lucas-carry",
@@ -495,7 +519,15 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "67b5fc603f38cad9",
+          "sourceUrl": "https://starterstory.com/George",
+          "checkedAt": "2026-11-02",
+          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "max-hirsch",
@@ -731,7 +763,15 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "e9f99cf778fdd0fb",
+          "sourceUrl": "https://hevyapp.com/author/guillemros/page/3",
+          "checkedAt": "2026-11-02",
+          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "patrick-stuart-constant",
@@ -783,7 +823,15 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "153ebe7befecad75",
+          "sourceUrl": "https://linkedin.com/posts/anadalakra_ive-listened-to-sub-club-for-years-so-being-activity-7506042713255854082-yEgL",
+          "checkedAt": "2026-11-02",
+          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "luke-martin-fuller",
@@ -965,7 +1013,15 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "7cc6b3ad8bacc06d",
+          "sourceUrl": "https://tmaker.io/blog",
+          "checkedAt": "2026-11-02",
+          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "pieter-levels",
@@ -991,7 +1047,15 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "b20850b81c98651c",
+          "sourceUrl": "https://levels.io/2026/november",
+          "checkedAt": "2026-11-02",
+          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "apple-reviewer",
@@ -1049,6 +1113,12 @@
           "sourceId": "67ae9ecf95936818",
           "sourceUrl": "https://robhallam.beehiiv.com/p/i-made-80736-dollars-in-september",
           "checkedAt": "2026-11-01",
+          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+        },
+        {
+          "sourceId": "f12f0e92d4d624bd",
+          "sourceUrl": "https://robhallam.beehiiv.com/p/i-made-250000-dollars-and-kept-less-than-half",
+          "checkedAt": "2026-11-02",
           "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
         }
       ]
@@ -1313,7 +1383,15 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "d86ffdca74dfee02",
+          "sourceUrl": "https://linkedin.com/posts/oliver-brocato-3015b7225_i-have-a-dangerous-addiction-that-most-entrepreneurs-activity-7506386516206731264-HO59",
+          "checkedAt": "2026-11-02",
+          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "shamus-madan",
@@ -1391,7 +1469,15 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the newly published, attributed source notes; the original sources were inspected by the concurrent Jake Castillo task, not re-read in this baseline pass."
+      "reviewBasis": "Local review of the newly published, attributed source notes; the original sources were inspected by the concurrent Jake Castillo task, not re-read in this baseline pass.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "4d51f8006a1b3d4e",
+          "sourceUrl": "https://subclub.com/episode/how-cal-ai-turned-creators-into-a-growth-machine-jake-castillo-cal-ai",
+          "checkedAt": "2026-11-02",
+          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "robby-frank",

@@ -356,3 +356,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Reported paywall experiments lack complete sample sizes and assignment details.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-02)
+
+Jake Mor says Superwall hosted its first all-day event at NY App Week and that he delivered the keynote. He describes a company shift over the prior six months from an editor for humans toward tools that let agents run monetization and experimentation. The post says Superwall now offers an AI paywall editor, the Superwall MCP, a SQL API, attribution features, and a new Superwall Framework that moves paywalls into code. It also reports company-scale usage figures, including more than 12,000 apps on the App Store and over $1.5 billion in revenue generated in the last 12 months. The page also introduces Supervibes, his side project for building apps that make money.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date was visible in the supplied text. The page gives company revenue generated in the last 12 months, but not an explicit measurement month, so revenue could not be encoded. The source is a first-party company blog post; no audio/video was watched.
+
+Source: https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization

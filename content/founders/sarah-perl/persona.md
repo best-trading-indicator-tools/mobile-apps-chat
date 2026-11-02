@@ -301,3 +301,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Audience-led launch evidence is limited; paid acquisition results and causal business effects of manifestation are unsupported.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-02)
+
+On her About page, Sarah Perl identifies herself as the person behind @hothighpriestess and describes her public work as a mindset-focused entrepreneur and content creator. She says she is the host of the Priestess Perspective Podcast, co-founder of TangoBird Publishing, and the coach behind programs in the HotHighPriestess universe. The page also states that she has a following of over 4.5 million across platforms. It includes biographical details she gives about her upbringing, education, and personal interests, but it does not mention Stella on this page.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date is shown on the page. The page does not mention Stella. The biographical claims are self-reported on Sarah Perl's own site.
+
+Source: https://hothighpriestess.com/about

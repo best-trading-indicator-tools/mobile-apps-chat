@@ -841,6 +841,25 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "customer feedback"
       ],
       "summary": "A publicly indexed excerpt describes Cal AI users canceling annual subscriptions soon after purchase. Castillo says conversations with some power users revealed a wish to avoid forgetting a future renewal rather than immediate dissatisfaction. The full article was unavailable during this review. This anecdote motivates asking users and distinguishing cancellation of renewal from abandonment; it does not prove all cancellers stay active or that the interviewed power users represent the full customer base. No retention rate or causal lift is established."
+    },
+    {
+      "id": "4d51f8006a1b3d4e",
+      "url": "https://subclub.com/episode/how-cal-ai-turned-creators-into-a-growth-machine-jake-castillo-cal-ai",
+      "title": "How Cal AI turned creators into a growth machine — Jake Castillo, Cal AI | Sub Club Podcast",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jake Castillo said he co-founded Cal AI and handled marketing while other cofounders owned development and operations. In the interview, he described how the team found creator-market fit in health and fitness, where many creators already made food and workout content that could naturally show Cal AI’s calorie-scanning flow. He said the app’s “magic moment” was a short scan-analyze-result sequence that created a strong viewer reaction, and that subtler creator integrations worked better than overt ads. He also said some niches, including UFC and mukbang, did not convert despite large audiences because viewers were not motivated to track calories. Castillo said the team used flat-rate creator deals when possible, set rates based on revenue per thousand views, and later added paid ads and a low-price strategy around $30 a year to support reach rather than maximize immediate profit.\nCoverage: First 70000 of 70113 extracted characters; partial text, no video watched. Limits: Partial transcript only; no video was watched. No explicit measurement month was stated, so revenue is null. Revenue-like price mention was discussed, but it was not provided with a dated monthly measurement. Supporting quote is brief and does not capture the full context of the interview.",
+      "checkedAt": "2026-11-02",
+      "topics": [
+        "Cal AI",
+        "creator marketing",
+        "influencer partnerships",
+        "fitness apps",
+        "paid ads",
+        "pricing strategy",
+        "app growth",
+        "Cal AI acquisition"
+      ]
     }
   ],
   "blake-anderson": [
@@ -2210,6 +2229,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Jake suggests examining whether trial users complete a meaningful product action before canceling instead of immediately redesigning the paywall. His rough conversion ranges come from apps he says his team works with and have unspecified sampling and category mix. They must not be treated as universal floors or a forecast for another app.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-08-12"
+    },
+    {
+      "id": "5e1ea70197c3d0f2",
+      "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+      "title": "Superwall Keynote 2026: Let Your Agent Run Your Monetization",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jake Mor says Superwall hosted its first all-day event at NY App Week and that he delivered the keynote. He describes a company shift over the prior six months from an editor for humans toward tools that let agents run monetization and experimentation. The post says Superwall now offers an AI paywall editor, the Superwall MCP, a SQL API, attribution features, and a new Superwall Framework that moves paywalls into code. It also reports company-scale usage figures, including more than 12,000 apps on the App Store and over $1.5 billion in revenue generated in the last 12 months. The page also introduces Supervibes, his side project for building apps that make money.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date was visible in the supplied text. The page gives company revenue generated in the last 12 months, but not an explicit measurement month, so revenue could not be encoded. The source is a first-party company blog post; no audio/video was watched.",
+      "checkedAt": "2026-11-02",
+      "topics": [
+        "Superwall",
+        "monetization",
+        "AI agents",
+        "paywalls",
+        "experimentation",
+        "app attribution",
+        "Supervibes"
+      ]
     }
   ],
   "roy-lee": [
@@ -4412,6 +4449,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "youtube",
       "evidence": "curated",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "63e7274b106828f1",
+      "url": "https://hothighpriestess.com/about",
+      "title": "About",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On her About page, Sarah Perl identifies herself as the person behind @hothighpriestess and describes her public work as a mindset-focused entrepreneur and content creator. She says she is the host of the Priestess Perspective Podcast, co-founder of TangoBird Publishing, and the coach behind programs in the HotHighPriestess universe. The page also states that she has a following of over 4.5 million across platforms. It includes biographical details she gives about her upbringing, education, and personal interests, but it does not mention Stella on this page.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No publication date is shown on the page. The page does not mention Stella. The biographical claims are self-reported on Sarah Perl's own site.",
+      "checkedAt": "2026-11-02",
+      "topics": [
+        "identity",
+        "biography",
+        "mindset coaching",
+        "podcast",
+        "publishing",
+        "social following"
+      ]
     }
   ],
   "nicole": [
@@ -4619,6 +4673,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Nicole reports raising a price by 20% alongside better conversion and revenue per download. She asks why this happened; the post does not isolate causality or supply the experimental design. Use it as a pricing hypothesis, not a claim that raising prices always increases conversion.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-04-07"
+    },
+    {
+      "id": "ff1785a9aa311c4d",
+      "url": "https://starterstory.com/stories/notion-fe7a6b35-c4fa-48f3-a3ef-d76f1623e1e3",
+      "title": "How I Launched Two AI Consumer Apps To $400K/Month In Revenue",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Nicole Cheung says she is the co-founder and CMO of two AI consumer apps: Glam Up, an AI beauty app, and Sprout, an AI job automation app. She says Glam Up reached 1M users and peak 150K MRR within six months, while Sprout reached 250K MRR and about 100M monthly social views within eight months. She describes using social media, especially TikTok and Instagram, plus UGC creator campaigns, to drive growth. She says both businesses are still running and were bootstrapped. She also says she tested many social strategies for Glam Up before finding one that worked and that both apps made their first dollar within a week of launch.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page shows a $400K revenue/mo claim, but no explicit measurement month is stated, so revenue is null. This is a Starter Story interview page; the evidence is attributed to Nicole Cheung on the page text. No audio/video was watched; only the supplied page text was used.",
+      "checkedAt": "2026-11-02",
+      "publishedAt": "2026-09-09",
+      "topics": [
+        "AI apps",
+        "consumer apps",
+        "beauty app",
+        "job automation app",
+        "social media growth",
+        "UGC creators",
+        "TikTok",
+        "Instagram"
+      ]
     }
   ],
   "lucas-carry": [
@@ -7960,6 +8034,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pricing",
         "acquisition"
       ]
+    },
+    {
+      "id": "67b5fc603f38cad9",
+      "url": "https://starterstory.com/George",
+      "title": "How I grew my mobile app to $17K per month - Starter Story",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "George Lampropoulos said he launched Wrestle AI, an AI wrestling coach app, within about six months of starting and got it live in roughly a month from idea to App Store release. He described using the Rourke vibe-coding platform, ChatGPT, public APIs, and one hired developer for payments and authentication. He said the app uses video analysis to review wrestling matches, give performance feedback, suggest drills, and includes a calorie tracker, practice mode, training programs, a calendar, and a weight journal. He also said the business relied heavily on influencer marketing and that the app had over 2 million social impressions, about 17,000 downloads, and around $8,000 in monthly subscription MRR plus additional yearly revenue at the time of the interview.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page provides a $17K/month claim in the title and a spoken 17,000-per-month claim, but it does not state an explicit measurement month (YYYY-MM), so revenue cannot be recorded under the requested rules. The transcript mixes rounded figures and estimates (for example, downloads and total monthly revenue), so only directly stated facts were used.",
+      "checkedAt": "2026-11-02",
+      "publishedAt": "2025-12-15",
+      "topics": [
+        "Wrestle AI",
+        "mobile app",
+        "AI",
+        "wrestling",
+        "vibe coding",
+        "influencer marketing",
+        "App Store",
+        "subscriptions"
+      ]
     }
   ],
   "max-hirsch": [
@@ -10912,6 +11006,21 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "co-founders",
         "persistence"
       ]
+    },
+    {
+      "id": "e9f99cf778fdd0fb",
+      "url": "https://hevyapp.com/author/guillemros/page/3",
+      "title": "5×5 Program: Schedule, Exercises, Progression & Expert Tips",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "This Hevy author page for Guillem Ros lists an article titled “5×5 Program: Schedule, Exercises, Progression & Expert Tips.” The visible excerpt says the 5×5 workout program is presented as a simple, straightforward approach to building muscle and strength. No publication date is shown in the supplied text.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only the supplied page text was available; the article body beyond the excerpt was not provided. No publication date was visible in the supplied text. No revenue information was present.",
+      "checkedAt": "2026-11-02",
+      "topics": [
+        "Hevy",
+        "strength training",
+        "workout programming",
+        "fitness content"
+      ]
     }
   ],
   "patrick-stuart-constant": [
@@ -11118,6 +11227,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "The publisher’s interview notes describe BoldVoice prioritizing pronunciation, cadence and word stress that affect comprehension, while rejecting the framing that everyone should sound American. Treat this as product positioning reported by the publisher; the notes do not independently validate speech-model superiority or clinical outcomes. Conflicting team-size/revenue shorthand on the page is not used as a benchmark.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-07-25"
+    },
+    {
+      "id": "153ebe7befecad75",
+      "url": "https://linkedin.com/posts/anadalakra_ive-listened-to-sub-club-for-years-so-being-activity-7506042713255854082-yEgL",
+      "title": "I've listened to Sub Club for years, so being on the other side of the mic with David Barnard was a treat.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Anada Lakra wrote that she appeared on Sub Club with David Barnard and discussed the BoldVoice origin story. In the post, she said the company reached 5+ million installs and over $10M ARR. She listed several decisions she said were covered in the episode: charging from day one to identify the right audience, avoiding mixed playbooks across apps, measuring net revenue after refunds instead of trial-start rate, leading with annual subscriptions to assess channel ROI when the trial ends, having every BoldVoice employee do two user interviews a week, hiring owners on a small team, and prioritizing product value over paywall optimization.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date was visible; only '1mo' was shown. No explicit measurement month was provided for revenue, so revenue is not reported. Only the LinkedIn post text was available; the linked episode was not watched or transcribed.",
+      "checkedAt": "2026-11-02",
+      "topics": [
+        "BoldVoice",
+        "ARR",
+        "consumer subscriptions",
+        "pricing",
+        "user research",
+        "annual subscriptions",
+        "product strategy"
+      ]
     }
   ],
   "luke-martin-fuller": [
@@ -12578,6 +12705,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Tibo reports collecting 1,329 citations across several AI engines and observing high domain-rating sites and many blog pages in that sample, with a different mix for ChatGPT. He recommends unique data and useful interactive elements. Domain rating is a third-party metric, not a documented engine threshold, and the sample is not an independent causal study. Do not promise citations or recommend undisclosed paid placement or purchased ranking signals.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-10-21"
+    },
+    {
+      "id": "7cc6b3ad8bacc06d",
+      "url": "https://tmaker.io/blog",
+      "title": "Tibo's Blog",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "This is Tibo Maker’s blog page on tmaker.io. The page identifies him as “Tibo,” and says he is a maker and entrepreneur building products to help creators grow their products and businesses. The page lists recent posts with explicit dates, including pieces about AI in marketing, getting ChatGPT to cite a website, growing an X following, a $36,000 coaching item offered for $0, paid ads profitability, and making the most of AI. The page also shows the site section is a blog and does not provide any revenue metric on the page text supplied.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only the blog index text was provided; individual post bodies were not available. No revenue figure, metric, scope, or measurement month was stated in the supplied page text. Coverage note indicates scripts and navigation were excluded. The page lists posts and dates, but does not by itself give detailed evidence for the post contents beyond titles.",
+      "checkedAt": "2026-11-02",
+      "topics": [
+        "blog",
+        "creator growth",
+        "SEO",
+        "SaaS growth",
+        "AI workflows",
+        "social media growth",
+        "marketing"
+      ]
     }
   ],
   "pieter-levels": [
@@ -12691,6 +12836,25 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Pieter describes reducing Nomads’ entry price to a nominal anti-spam charge and considering more sponsorship to support a larger community. He explicitly connects the choice to being able to subsidize the business after earlier earnings. This is a dated strategic change, not evidence that every founder can abandon subscription income or that sponsorship will cover costs. His quoted membership counts are historical self-reports.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-09-05"
+    },
+    {
+      "id": "b20850b81c98651c",
+      "url": "https://levels.io/2026/november",
+      "title": "November 2026 — @levelsio (Pieter Levels)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Pieter Levels’ November 2026 archive page on levels.io lists three posts dated 1 Nov 2026. The posts say that Claude Code with Opus 5.5 fully edited his vlog from a single prompt, that he wants VPS ports closed with only Tailscale and Cloudflare Tunnel open, and that he asks what is left to do when AI can build everything. The page is a first-party monthly archive on his own site and contains no revenue information.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Monthly archive page; individual linked posts were not opened. No revenue figures or business metrics were present on the page.",
+      "checkedAt": "2026-11-02",
+      "publishedAt": "2026-11-01",
+      "topics": [
+        "AI",
+        "Claude Code",
+        "video editing",
+        "cloud security",
+        "Tailscale",
+        "Cloudflare Tunnel",
+        "blog archive"
+      ]
     }
   ],
   "apple-reviewer": [
@@ -13218,6 +13382,25 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "virality",
         "pre-order launch",
         "audience monetization"
+      ]
+    },
+    {
+      "id": "f12f0e92d4d624bd",
+      "url": "https://robhallam.beehiiv.com/p/i-made-250000-dollars-and-kept-less-than-half",
+      "title": "I made $250,000 and kept less than half",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Rob Hallam says his SuperX business reached $250,000 in revenue over 21 months, but that figure was not his personal take-home. He explains that SuperX has two founders, that he rebuilt and now runs most of the product, support, development, and marketing, and that his share of what remained after costs and the founder split was just under $100,000 pre-tax. He also states that running the product involves real costs such as servers, APIs, and tools, and that the company spent $2,000 on AI tokens in September alone. The post argues that revenue screenshots can be misleading because costs, splits, and taxes reduce the amount a founder actually keeps.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No monthly or annual revenue metric is stated, so ARR/MRR cannot be inferred. The post gives a take-home estimate but not an exact founder split percentage. The revenue figure is presented as an all-time total over 21 months, not as recurring monthly revenue.",
+      "checkedAt": "2026-11-02",
+      "publishedAt": "2026-10-27",
+      "topics": [
+        "revenue",
+        "founder economics",
+        "SuperX",
+        "take-home pay",
+        "costs",
+        "splits",
+        "taxes"
       ]
     }
   ],
@@ -15514,6 +15697,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "founder environment"
       ],
       "summary": "Brocato says being around other founders in New York led to deals and hires within weeks. The mechanism he highlights is repeated proximity and useful relationships, not a formal networking script. These are self-reported outcomes with selection effects and no counterfactual; moving cities is not a guaranteed growth tactic. A lower-cost application is to seek recurring contact with relevant peers and assess whether those relationships actually improve decisions, recruiting or introductions."
+    },
+    {
+      "id": "d86ffdca74dfee02",
+      "url": "https://linkedin.com/posts/oliver-brocato-3015b7225_i-have-a-dangerous-addiction-that-most-entrepreneurs-activity-7506386516206731264-HO59",
+      "title": "I have a dangerous addiction that most entrepreneurs struggle with. I'm still not sure how to beat it.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Oliver Brocato says he noticed a problem while Tabs was doing $11M per year and he was 21. He describes feeling best when a business is under pressure and says quiet periods after the company was working well felt uncomfortable. He says he later started Study Buddy, which answers homework from a screenshot, and then began a YouTube channel. He adds that he was spending about $5k a month on an editor, thumbnails, and gear for a channel with 3,000 subscribers that earned him nothing. He frames the post as personal reflection on the tension between coasting and grinding, not as a business recommendation.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit calendar date is shown in the supplied page text, only relative timing ('1mo'). The $11M/yr figure lacks a month and explicit measurement period, so revenue is not reported. Coverage is text-only; no audio or video was watched.",
+      "checkedAt": "2026-11-02",
+      "topics": [
+        "founder reflection",
+        "Tabs",
+        "StudyBuddy",
+        "YouTube",
+        "burnout",
+        "pressure",
+        "business growth"
+      ]
     }
   ],
   "shamus-madan": [

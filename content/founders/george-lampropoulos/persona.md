@@ -182,3 +182,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: The paid-acquisition playbook is sponsored and self-reported; channel economics must be checked for the user’s product.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-02)
+
+George Lampropoulos said he launched Wrestle AI, an AI wrestling coach app, within about six months of starting and got it live in roughly a month from idea to App Store release. He described using the Rourke vibe-coding platform, ChatGPT, public APIs, and one hired developer for payments and authentication. He said the app uses video analysis to review wrestling matches, give performance feedback, suggest drills, and includes a calorie tracker, practice mode, training programs, a calendar, and a weight journal. He also said the business relied heavily on influencer marketing and that the app had over 2 million social impressions, about 17,000 downloads, and around $8,000 in monthly subscription MRR plus additional yearly revenue at the time of the interview.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page provides a $17K/month claim in the title and a spoken 17,000-per-month claim, but it does not state an explicit measurement month (YYYY-MM), so revenue cannot be recorded under the requested rules. The transcript mixes rounded figures and estimates (for example, downloads and total monthly revenue), so only directly stated facts were used.
+
+Source: https://starterstory.com/George

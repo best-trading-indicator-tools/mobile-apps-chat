@@ -94,6 +94,24 @@
       "summary": "The publisher’s interview notes describe BoldVoice prioritizing pronunciation, cadence and word stress that affect comprehension, while rejecting the framing that everyone should sound American. Treat this as product positioning reported by the publisher; the notes do not independently validate speech-model superiority or clinical outcomes. Conflicting team-size/revenue shorthand on the page is not used as a benchmark.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-07-25"
+    },
+    {
+      "id": "153ebe7befecad75",
+      "url": "https://linkedin.com/posts/anadalakra_ive-listened-to-sub-club-for-years-so-being-activity-7506042713255854082-yEgL",
+      "title": "I've listened to Sub Club for years, so being on the other side of the mic with David Barnard was a treat.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Anada Lakra wrote that she appeared on Sub Club with David Barnard and discussed the BoldVoice origin story. In the post, she said the company reached 5+ million installs and over $10M ARR. She listed several decisions she said were covered in the episode: charging from day one to identify the right audience, avoiding mixed playbooks across apps, measuring net revenue after refunds instead of trial-start rate, leading with annual subscriptions to assess channel ROI when the trial ends, having every BoldVoice employee do two user interviews a week, hiring owners on a small team, and prioritizing product value over paywall optimization.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date was visible; only '1mo' was shown. No explicit measurement month was provided for revenue, so revenue is not reported. Only the LinkedIn post text was available; the linked episode was not watched or transcribed.",
+      "checkedAt": "2026-11-02",
+      "topics": [
+        "BoldVoice",
+        "ARR",
+        "consumer subscriptions",
+        "pricing",
+        "user research",
+        "annual subscriptions",
+        "product strategy"
+      ]
     }
   ]
 }

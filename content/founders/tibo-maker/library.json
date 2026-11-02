@@ -130,6 +130,24 @@
       "summary": "Tibo reports collecting 1,329 citations across several AI engines and observing high domain-rating sites and many blog pages in that sample, with a different mix for ChatGPT. He recommends unique data and useful interactive elements. Domain rating is a third-party metric, not a documented engine threshold, and the sample is not an independent causal study. Do not promise citations or recommend undisclosed paid placement or purchased ranking signals.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-10-21"
+    },
+    {
+      "id": "7cc6b3ad8bacc06d",
+      "url": "https://tmaker.io/blog",
+      "title": "Tibo's Blog",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "This is Tibo Maker’s blog page on tmaker.io. The page identifies him as “Tibo,” and says he is a maker and entrepreneur building products to help creators grow their products and businesses. The page lists recent posts with explicit dates, including pieces about AI in marketing, getting ChatGPT to cite a website, growing an X following, a $36,000 coaching item offered for $0, paid ads profitability, and making the most of AI. The page also shows the site section is a blog and does not provide any revenue metric on the page text supplied.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only the blog index text was provided; individual post bodies were not available. No revenue figure, metric, scope, or measurement month was stated in the supplied page text. Coverage note indicates scripts and navigation were excluded. The page lists posts and dates, but does not by itself give detailed evidence for the post contents beyond titles.",
+      "checkedAt": "2026-11-02",
+      "topics": [
+        "blog",
+        "creator growth",
+        "SEO",
+        "SaaS growth",
+        "AI workflows",
+        "social media growth",
+        "marketing"
+      ]
     }
   ]
 }

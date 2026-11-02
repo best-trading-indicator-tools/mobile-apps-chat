@@ -911,6 +911,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Cancellation research: an annual subscriber may still value the product",
         "url": "https://operatorsnotebook.beehiiv.com/p/the-cheat-code-to-market-research-is-sitting-in-your-database",
         "type": "article"
+      },
+      {
+        "title": "How Cal AI turned creators into a growth machine — Jake Castillo, Cal AI | Sub Club Podcast",
+        "url": "https://subclub.com/episode/how-cal-ai-turned-creators-into-a-growth-machine-jake-castillo-cal-ai",
+        "type": "article"
       }
     ],
     "library": [
@@ -1086,6 +1091,28 @@ export const FOUNDERS: Founder[] = [
           "user research",
           "customer feedback",
           "ai"
+        ]
+      },
+      {
+        "id": "4d51f8006a1b3d4e",
+        "title": "How Cal AI turned creators into a growth machine — Jake Castillo, Cal AI | Sub Club Podcast",
+        "url": "https://subclub.com/episode/how-cal-ai-turned-creators-into-a-growth-machine-jake-castillo-cal-ai",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "topics": [
+          "Cal AI",
+          "creator marketing",
+          "influencer partnerships",
+          "fitness apps",
+          "paid ads",
+          "pricing strategy",
+          "app growth",
+          "Cal AI acquisition",
+          "ai",
+          "creator",
+          "ads",
+          "revenue"
         ]
       }
     ]
@@ -2279,6 +2306,11 @@ export const FOUNDERS: Founder[] = [
         "title": "The Mobile Takeaway · 2026-10-20 · source digest",
         "url": "https://themobiletakeaway.com/i/2026-10-20-the-mobile-takeaway",
         "type": "article"
+      },
+      {
+        "title": "Superwall Keynote 2026: Let Your Agent Run Your Monetization",
+        "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+        "type": "article"
       }
     ],
     "library": [
@@ -2776,6 +2808,26 @@ export const FOUNDERS: Founder[] = [
         "topics": [
           "product",
           "paywall"
+        ]
+      },
+      {
+        "id": "5e1ea70197c3d0f2",
+        "title": "Superwall Keynote 2026: Let Your Agent Run Your Monetization",
+        "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "topics": [
+          "Superwall",
+          "monetization",
+          "AI agents",
+          "paywalls",
+          "experimentation",
+          "app attribution",
+          "Supervibes",
+          "ai",
+          "paywall",
+          "revenue"
         ]
       }
     ]
@@ -4845,6 +4897,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Sarah Perl — public X post 6",
         "url": "https://x.com/hhpriestess/status/2110163791459524839",
         "type": "x"
+      },
+      {
+        "title": "About",
+        "url": "https://hothighpriestess.com/about",
+        "type": "article"
       }
     ],
     "library": [
@@ -5287,6 +5344,23 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "product"
         ]
+      },
+      {
+        "id": "63e7274b106828f1",
+        "title": "About",
+        "url": "https://hothighpriestess.com/about",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "topics": [
+          "identity",
+          "biography",
+          "mindset coaching",
+          "podcast",
+          "publishing",
+          "social following",
+          "creator"
+        ]
       }
     ]
   },
@@ -5385,6 +5459,11 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "The Mobile Takeaway · 2026-09-23 · source digest",
         "url": "https://themobiletakeaway.com/i/2026-09-23-the-mobile-takeaway",
+        "type": "article"
+      },
+      {
+        "title": "How I Launched Two AI Consumer Apps To $400K/Month In Revenue",
+        "url": "https://starterstory.com/stories/notion-fe7a6b35-c4fa-48f3-a3ef-d76f1623e1e3",
         "type": "article"
       }
     ],
@@ -5623,6 +5702,30 @@ export const FOUNDERS: Founder[] = [
         "topics": [
           "revenue",
           "pricing"
+        ]
+      },
+      {
+        "id": "ff1785a9aa311c4d",
+        "title": "How I Launched Two AI Consumer Apps To $400K/Month In Revenue",
+        "url": "https://starterstory.com/stories/notion-fe7a6b35-c4fa-48f3-a3ef-d76f1623e1e3",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-09-09",
+        "topics": [
+          "AI apps",
+          "consumer apps",
+          "beauty app",
+          "job automation app",
+          "social media growth",
+          "UGC creators",
+          "TikTok",
+          "Instagram",
+          "ai",
+          "ugc",
+          "creator",
+          "launch",
+          "revenue"
         ]
       }
     ]
@@ -9501,6 +9604,11 @@ export const FOUNDERS: Founder[] = [
         "title": "The Mobile Takeaway · 2026-10-13 · source digest",
         "url": "https://themobiletakeaway.com/i/2026-10-13-the-mobile-takeaway",
         "type": "article"
+      },
+      {
+        "title": "How I grew my mobile app to $17K per month - Starter Story",
+        "url": "https://starterstory.com/George",
+        "type": "article"
       }
     ],
     "library": [
@@ -9992,6 +10100,27 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "product",
           "retention"
+        ]
+      },
+      {
+        "id": "67b5fc603f38cad9",
+        "title": "How I grew my mobile app to $17K per month - Starter Story",
+        "url": "https://starterstory.com/George",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2025-12-15",
+        "topics": [
+          "Wrestle AI",
+          "mobile app",
+          "AI",
+          "wrestling",
+          "vibe coding",
+          "influencer marketing",
+          "App Store",
+          "subscriptions",
+          "ai",
+          "revenue"
         ]
       }
     ]
@@ -13503,6 +13632,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Guillem Ros — public X profile",
         "url": "https://x.com/theguiros",
         "type": "x"
+      },
+      {
+        "title": "5×5 Program: Schedule, Exercises, Progression & Expert Tips",
+        "url": "https://hevyapp.com/author/guillemros/page/3",
+        "type": "article"
       }
     ],
     "library": [
@@ -13677,6 +13811,21 @@ export const FOUNDERS: Founder[] = [
           "co-founders",
           "persistence",
           "acquisition"
+        ]
+      },
+      {
+        "id": "e9f99cf778fdd0fb",
+        "title": "5×5 Program: Schedule, Exercises, Progression & Expert Tips",
+        "url": "https://hevyapp.com/author/guillemros/page/3",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "topics": [
+          "Hevy",
+          "strength training",
+          "workout programming",
+          "fitness content",
+          "revenue"
         ]
       }
     ]
@@ -13944,6 +14093,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Anada Lakra — public LinkedIn profile",
         "url": "https://www.linkedin.com/in/anadalakra/",
         "type": "article"
+      },
+      {
+        "title": "I've listened to Sub Club for years, so being on the other side of the mic with David Barnard was a treat.",
+        "url": "https://linkedin.com/posts/anadalakra_ive-listened-to-sub-club-for-years-so-being-activity-7506042713255854082-yEgL",
+        "type": "article"
       }
     ],
     "library": [
@@ -14053,6 +14207,27 @@ export const FOUNDERS: Founder[] = [
         "topics": [
           "product",
           "revenue"
+        ]
+      },
+      {
+        "id": "153ebe7befecad75",
+        "title": "I've listened to Sub Club for years, so being on the other side of the mic with David Barnard was a treat.",
+        "url": "https://linkedin.com/posts/anadalakra_ive-listened-to-sub-club-for-years-so-being-activity-7506042713255854082-yEgL",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "topics": [
+          "BoldVoice",
+          "ARR",
+          "consumer subscriptions",
+          "pricing",
+          "user research",
+          "annual subscriptions",
+          "product strategy",
+          "revenue",
+          "hiring",
+          "product",
+          "paywall"
         ]
       }
     ]
@@ -16000,6 +16175,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Google Search — spam policies",
         "url": "https://developers.google.com/search/docs/essentials/spam-policies",
         "type": "article"
+      },
+      {
+        "title": "Tibo's Blog",
+        "url": "https://tmaker.io/blog",
+        "type": "article"
       }
     ],
     "library": [
@@ -16170,6 +16350,26 @@ export const FOUNDERS: Founder[] = [
         "topics": [
           "ai"
         ]
+      },
+      {
+        "id": "7cc6b3ad8bacc06d",
+        "title": "Tibo's Blog",
+        "url": "https://tmaker.io/blog",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "topics": [
+          "blog",
+          "creator growth",
+          "SEO",
+          "SaaS growth",
+          "AI workflows",
+          "social media growth",
+          "marketing",
+          "ai",
+          "ads",
+          "revenue"
+        ]
       }
     ]
   },
@@ -16264,6 +16464,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Lex Fridman #440 — Pieter Levels interview",
         "url": "https://youtube.com/watch?v=oFtjKbXKqbg",
         "type": "youtube"
+      },
+      {
+        "title": "November 2026 — @levelsio (Pieter Levels)",
+        "url": "https://levels.io/2026/november",
+        "type": "article"
       }
     ],
     "library": [
@@ -16396,6 +16601,26 @@ export const FOUNDERS: Founder[] = [
         "checkedAt": "2026-10-28",
         "publishedAt": "2026-09-05",
         "topics": []
+      },
+      {
+        "id": "b20850b81c98651c",
+        "title": "November 2026 — @levelsio (Pieter Levels)",
+        "url": "https://levels.io/2026/november",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-11-01",
+        "topics": [
+          "AI",
+          "Claude Code",
+          "video editing",
+          "cloud security",
+          "Tailscale",
+          "Cloudflare Tunnel",
+          "blog archive",
+          "ai",
+          "revenue"
+        ]
       }
     ]
   },
@@ -16785,6 +17010,11 @@ export const FOUNDERS: Founder[] = [
         "title": "I made $80,736.80 in September",
         "url": "https://robhallam.beehiiv.com/p/i-made-80736-dollars-in-september",
         "type": "article"
+      },
+      {
+        "title": "I made $250,000 and kept less than half",
+        "url": "https://robhallam.beehiiv.com/p/i-made-250000-dollars-and-kept-less-than-half",
+        "type": "article"
       }
     ],
     "library": [
@@ -17131,6 +17361,26 @@ export const FOUNDERS: Founder[] = [
           "pre-order launch",
           "audience monetization",
           "revenue"
+        ]
+      },
+      {
+        "id": "f12f0e92d4d624bd",
+        "title": "I made $250,000 and kept less than half",
+        "url": "https://robhallam.beehiiv.com/p/i-made-250000-dollars-and-kept-less-than-half",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-10-27",
+        "topics": [
+          "revenue",
+          "founder economics",
+          "SuperX",
+          "take-home pay",
+          "costs",
+          "splits",
+          "taxes",
+          "product",
+          "ai"
         ]
       }
     ]
@@ -20332,6 +20582,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Brocato’s account of deals and hiring after moving to New York",
         "url": "https://www.linkedin.com/posts/oliver-brocato-3015b7225_i-almost-didnt-move-to-new-york-before-activity-7471607069339639808-LbJB",
         "type": "article"
+      },
+      {
+        "title": "I have a dangerous addiction that most entrepreneurs struggle with. I'm still not sure how to beat it.",
+        "url": "https://linkedin.com/posts/oliver-brocato-3015b7225_i-have-a-dangerous-addiction-that-most-entrepreneurs-activity-7506386516206731264-HO59",
+        "type": "article"
       }
     ],
     "library": [
@@ -20524,6 +20779,24 @@ export const FOUNDERS: Founder[] = [
           "hiring",
           "sales",
           "founder environment"
+        ]
+      },
+      {
+        "id": "d86ffdca74dfee02",
+        "title": "I have a dangerous addiction that most entrepreneurs struggle with. I'm still not sure how to beat it.",
+        "url": "https://linkedin.com/posts/oliver-brocato-3015b7225_i-have-a-dangerous-addiction-that-most-entrepreneurs-activity-7506386516206731264-HO59",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "topics": [
+          "founder reflection",
+          "Tabs",
+          "StudyBuddy",
+          "YouTube",
+          "burnout",
+          "pressure",
+          "business growth",
+          "revenue"
         ]
       }
     ]

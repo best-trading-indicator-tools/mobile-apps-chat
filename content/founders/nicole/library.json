@@ -205,6 +205,26 @@
       "summary": "Nicole reports raising a price by 20% alongside better conversion and revenue per download. She asks why this happened; the post does not isolate causality or supply the experimental design. Use it as a pricing hypothesis, not a claim that raising prices always increases conversion.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-04-07"
+    },
+    {
+      "id": "ff1785a9aa311c4d",
+      "url": "https://starterstory.com/stories/notion-fe7a6b35-c4fa-48f3-a3ef-d76f1623e1e3",
+      "title": "How I Launched Two AI Consumer Apps To $400K/Month In Revenue",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Nicole Cheung says she is the co-founder and CMO of two AI consumer apps: Glam Up, an AI beauty app, and Sprout, an AI job automation app. She says Glam Up reached 1M users and peak 150K MRR within six months, while Sprout reached 250K MRR and about 100M monthly social views within eight months. She describes using social media, especially TikTok and Instagram, plus UGC creator campaigns, to drive growth. She says both businesses are still running and were bootstrapped. She also says she tested many social strategies for Glam Up before finding one that worked and that both apps made their first dollar within a week of launch.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: The page shows a $400K revenue/mo claim, but no explicit measurement month is stated, so revenue is null. This is a Starter Story interview page; the evidence is attributed to Nicole Cheung on the page text. No audio/video was watched; only the supplied page text was used.",
+      "checkedAt": "2026-11-02",
+      "publishedAt": "2026-09-09",
+      "topics": [
+        "AI apps",
+        "consumer apps",
+        "beauty app",
+        "job automation app",
+        "social media growth",
+        "UGC creators",
+        "TikTok",
+        "Instagram"
+      ]
     }
   ]
 }

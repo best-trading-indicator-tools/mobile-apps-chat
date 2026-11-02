@@ -422,6 +422,24 @@
       "summary": "Jake suggests examining whether trial users complete a meaningful product action before canceling instead of immediately redesigning the paywall. His rough conversion ranges come from apps he says his team works with and have unspecified sampling and category mix. They must not be treated as universal floors or a forecast for another app.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-08-12"
+    },
+    {
+      "id": "5e1ea70197c3d0f2",
+      "url": "https://superwall.com/blog/superwall-keynote-2026-agents-run-your-monetization",
+      "title": "Superwall Keynote 2026: Let Your Agent Run Your Monetization",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Jake Mor says Superwall hosted its first all-day event at NY App Week and that he delivered the keynote. He describes a company shift over the prior six months from an editor for humans toward tools that let agents run monetization and experimentation. The post says Superwall now offers an AI paywall editor, the Superwall MCP, a SQL API, attribution features, and a new Superwall Framework that moves paywalls into code. It also reports company-scale usage figures, including more than 12,000 apps on the App Store and over $1.5 billion in revenue generated in the last 12 months. The page also introduces Supervibes, his side project for building apps that make money.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date was visible in the supplied text. The page gives company revenue generated in the last 12 months, but not an explicit measurement month, so revenue could not be encoded. The source is a first-party company blog post; no audio/video was watched.",
+      "checkedAt": "2026-11-02",
+      "topics": [
+        "Superwall",
+        "monetization",
+        "AI agents",
+        "paywalls",
+        "experimentation",
+        "app attribution",
+        "Supervibes"
+      ]
     }
   ]
 }

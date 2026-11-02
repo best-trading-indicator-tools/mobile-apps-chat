@@ -76,3 +76,11 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Business retrospectives do not validate legal rights, medical claims or isolated pricing effects.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-11-02)
+
+Oliver Brocato says he noticed a problem while Tabs was doing $11M per year and he was 21. He describes feeling best when a business is under pressure and says quiet periods after the company was working well felt uncomfortable. He says he later started Study Buddy, which answers homework from a screenshot, and then began a YouTube channel. He adds that he was spending about $5k a month on an editor, thumbnails, and gear for a channel with 3,000 subscribers that earned him nothing. He frames the post as personal reflection on the tension between coasting and grinding, not as a business recommendation.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit calendar date is shown in the supplied page text, only relative timing ('1mo'). The $11M/yr figure lacks a month and explicit measurement period, so revenue is not reported. Coverage is text-only; no audio or video was watched.
+
+Source: https://linkedin.com/posts/oliver-brocato-3015b7225_i-have-a-dangerous-addiction-that-most-entrepreneurs-activity-7506386516206731264-HO59
