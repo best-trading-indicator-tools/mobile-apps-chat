@@ -100,6 +100,33 @@ export default function Home() {
           </div>
           <div className="mt-6 border-t border-line pt-5 text-sm leading-relaxed text-muted"><p><span className="font-medium text-text">Guidelines whenever your App Store app is on the table.</span> When a conversation touches your app, its paywall, onboarding, store listing or marketing claims, every persona gets Apple’s official rules, so recommendations can flag review risks and offer alternatives. Sauce checks the official page for those replies and shows when it was checked.</p></div>
         </div>
+        <Link id="marc-lou" href="/chat/marc-louvion" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#65422e] transition hover:border-[#aa7449]">
+          <Avatar src="/avatars/marc-louvion.jpg" name="Marc Lou" size={60} accent="#fb923c" ring />
+          <div className="flex-1">
+            <p className="text-[11px] uppercase tracking-[0.18em] text-orange-300">Marc Lou · ShipFast &amp; DataFast</p>
+            <h2 className="mt-2 text-2xl font-semibold">Who would pay for your idea?</h2>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Bring your landing page or a one-sentence pitch. Work through who needs your product most, what to charge and where to find your first paying customers.</p>
+          </div>
+          <span className="shrink-0 rounded-full bg-[#38281e] px-5 py-3 text-sm font-medium text-orange-200">Talk pricing with Marc ↗</span>
+        </Link>
+        <Link id="pieter-levels" href="/chat/pieter-levels" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#36556b] transition hover:border-[#5e8ca7]">
+          <Avatar src="/avatars/pieter-levels.jpg" name="Pieter Levels" size={60} accent="#38bdf8" ring />
+          <div className="flex-1">
+            <p className="text-[11px] uppercase tracking-[0.18em] text-sky-300">Pieter Levels · Photo AI &amp; Remote OK</p>
+            <h2 className="mt-2 text-2xl font-semibold">What could you ship this week?</h2>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Share your feature list and how much time you have. Pick one job the first version should do well, decide what can wait and put it in front of real users.</p>
+          </div>
+          <span className="shrink-0 rounded-full bg-[#192e3b] px-5 py-3 text-sm font-medium text-sky-200">Scope an MVP with Pieter ↗</span>
+        </Link>
+        <Link id="zach-yadegari" href="/chat/zach-yadegari" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#684135] transition hover:border-[#a76c54]">
+          <Avatar src="/avatars/zach-yadegari.jpg" name="Zach Yadegari" size={60} accent="#ff6a2b" ring />
+          <div className="flex-1">
+            <p className="text-[11px] uppercase tracking-[0.18em] text-orange-300">Zach Yadegari · Cal AI</p>
+            <h2 className="mt-2 text-2xl font-semibold">What would make someone install your app?</h2>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Bring a creator pitch or a short demo. Choose the moment worth showing, draft the opening hook and decide how you’ll measure installs from the video.</p>
+          </div>
+          <span className="shrink-0 rounded-full bg-[#3a251e] px-5 py-3 text-sm font-medium text-orange-200">Plan a creator test with Zach ↗</span>
+        </Link>
         <Link href="/chat/ilias-ism" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#355963] transition hover:border-[#4c8795]">
           <Avatar src="/avatars/ilias-ism.jpg" name="Ilias Ism" size={60} accent="#22d3ee" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-cyan-300">Ilias Ism · SEO expert · GEO / AEO</p><h2 className="mt-2 text-2xl font-semibold">Get found. Get cited. Get customers.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask about technical SEO, content that converts, and visibility in AI answers. Bring page copy, screenshots or analytics for a practical review.</p></div>
