@@ -21,8 +21,9 @@ approval. Historical paid advertisers still count after cancellation or refund.
 Stripe is the durable ledger. The backend paginates paid invoices, reads the
 invoice's subscription metadata snapshot and verifies its PaymentIntent succeeded.
 Only the `gimmethesauce-v1` program counts. Direct purchases resolve their completed Checkout Session by subscription and use its frozen website field for deduplication, so payment raises the price before creative approval. Invalid website input falls back to the Stripe Customer ID until operator reconciliation. No browser callback, success URL or
-visit increments the price. This implementation reads current Stripe state and
-does not require a webhook or a separate database. Incomplete data fails closed.
+visit increments the price. Pricing and ad eligibility read current Stripe state;
+the separate advertiser dashboard uses Supabase and a signed Stripe webhook to
+grant verified buyers access. Incomplete billing data fails closed.
 At more than 10,000 records per list, reconcile/migrate the ledger before scaling.
 
 Checkout recalculates and validates the displayed rate. Public CTAs without a displayed quote use the current server rate, which Stripe shows before payment. A changed rate requires
@@ -50,6 +51,7 @@ Set these only on the server, never as NEXT_PUBLIC variables or in Git:
 - SPONSOR_APPROVAL_SECRET: random secret of at least 32 characters
 - SPONSOR_SITE_ORIGIN: https://gimmethesauce.com (localhost allowed only in test)
 - STRIPE_SPONSOR_PORTAL_URL: matching live/test Stripe email-login portal link
+- STRIPE_SPONSOR_WEBHOOK_SECRET: signing secret for the advertiser-access event destination
 
 Restricted permissions: Accounts, Charges and Refunds, Invoices, Payment Intents,
 Subscriptions: read. Checkout Sessions, Customers, Products, Prices: write.
@@ -145,3 +147,9 @@ Stripe environment. It is not approved ad creative. Each checkout supplies a
 server-verified inline monthly price. The completion page checks Stripe payment
 state before showing the creative handoff. Public paid subscriptions with no
 approved creative remain invisible in chat without suppressing other sponsors.
+
+Verified paid buyers can sign in at `/advertise/dashboard` with the same email
+used at Stripe Checkout. A pending campaign appears before creative approval.
+Account ownership is based on Stripe customer IDs; entering another advertiser's
+website does not grant their reporting access. See `docs/advertiser-platform.md`
+for webhook setup, backfill, revocation and database isolation details.

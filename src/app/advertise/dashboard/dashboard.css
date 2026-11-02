@@ -8,3 +8,5 @@
 .adp .adp-account-select{display:flex}.adp-metric-bottom{font-size:10px}.adp-metric-top h2{font-size:11px}.adp-panel-description{font-size:12px}.adp-channel-footnote{font-size:10px}.adp-chart-footer{font-size:10px}.adp-chart-empty h3{font-size:13px}.adp-chart-empty p{font-size:11px}.adp-report-footer{font-size:10px}.adp-admin-bottom>p{font-size:10px}
 @media(max-width:1200px){.adp-metric-top h2{font-size:10px}.adp-metric-bottom{font-size:9px}}
 @media(max-width:760px){.adp-metric-top h2{font-size:11px}.adp-metric-bottom{font-size:9px}.adp-panel-description{font-size:11px}.adp-channel-footnote{font-size:10px}.adp-chart-footer{font-size:9px}.adp-chart-empty h3{font-size:12px}.adp-chart-empty p{font-size:10px}.adp-admin-bottom>p{font-size:10px}.adp-report-footer{font-size:9px}}
+
+.adp-admin-form>label:first-child{grid-column:1/-1}@media(min-width:1101px){.adp-admin-existing>label:nth-child(2){grid-column:span 3}}

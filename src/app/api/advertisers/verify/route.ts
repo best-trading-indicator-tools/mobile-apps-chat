@@ -17,7 +17,7 @@ export async function POST(request: Request) {
     }
     const user = await supabase<{ id: string; email: string }>('/auth/v1/user',{ token: session.access_token });
     if (!user.id || !user.email) throw new Error('Invalid session');
-    const [admins,members] = await Promise.all([rest<unknown[]>('advertiser_admins','select=email',session.access_token),rest<unknown[]>('advertiser_members','select=email&limit=1',session.access_token)]);
+    const [admins,members] = await Promise.all([rest<unknown[]>('advertiser_admins','select=email',session.access_token),rest<unknown[]>('advertiser_members','select=email&revoked_at=is.null&limit=1',session.access_token)]);
     if (!admins.length && !members.length) throw new Error('No advertiser access');
     const jar = await cookies();
     jar.set(ACCESS_COOKIE, session.access_token, { ...cookieOptions, maxAge: session.expires_in });

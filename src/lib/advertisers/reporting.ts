@@ -7,8 +7,20 @@ import { advertiserIdentity } from '../sponsors/types';
 export type Account = { id: string; name: string; domain: string };
 export async function registerAd(ad: SponsorAd, customer?: string, status = 'active') {
   if (!ad.campaignId) throw new Error('Missing campaign');
-  const [account] = await write<Account[]>('advertiser_accounts', { domain: ad.id, name: ad.brand }, 'on_conflict=domain');
-  const campaign = { id: ad.campaignId, account_id: account.id, brand: ad.brand, headline: ad.headline, description: ad.description, destination_url: ad.url, status, updated_at: new Date().toISOString(), ...(customer ? { stripe_customer_id: customer } : {}) };
+  if (!customer) {
+    const [existing] = await supabase<{ stripe_customer_id: string | null }[]>(`/rest/v1/advertiser_campaigns?select=stripe_customer_id&id=eq.${encodeURIComponent(ad.campaignId)}`,{ service:true });
+    customer = existing?.stripe_customer_id || undefined;
+    if (!customer) {
+      const config = billingConfig();
+      if (!config?.live) throw new Error('Billing unavailable');
+      const product = await stripeRequest(config)<Product>(`/products/${ad.campaignId}`);
+      if (!product.livemode || product.metadata.sauce_program !== SPONSOR_PROGRAM) throw new Error('Unknown campaign');
+      customer = product.metadata.sauce_customer;
+    }
+  }
+  if (!/^cus_[A-Za-z0-9]+$/.test(customer || '')) throw new Error('Missing Stripe customer');
+  const [account] = await write<Account[]>('advertiser_accounts', { domain: ad.id, name: ad.brand, stripe_customer_id: customer }, 'on_conflict=stripe_customer_id');
+  const campaign = { id: ad.campaignId, account_id: account.id, brand: ad.brand, headline: ad.headline, description: ad.description, destination_url: ad.url, status, updated_at: new Date().toISOString(), stripe_customer_id: customer };
   await write('advertiser_campaigns', campaign, 'on_conflict=id');
   return account;
 }
@@ -16,6 +28,8 @@ export async function syncStripeReporting() {
   const config = billingConfig();
   if (!config?.live) throw new Error('Live sponsor billing is not configured.');
   const api = stripeRequest(config);
+  const { provisionPaidCustomers } = await import('./provisioning');
+  const grantedCheckouts = await provisionPaidCustomers(api,config);
   const [products, active] = await Promise.all([allStripe<Product>(api, '/products'), activeSponsorAds(api, config)]);
   const activeIds = new Set(active.map(ad => ad.campaignId));
   const accounts = new Map<string, string>();
@@ -29,7 +43,19 @@ export async function syncStripeReporting() {
     importedCampaigns++;
   }
   for (const [customer, account] of accounts) await syncCustomerInvoices(customer, account);
-  return { accounts: accounts.size, campaigns: importedCampaigns };
+  return { accounts: accounts.size, campaigns: importedCampaigns, grantedCheckouts };
+}
+export async function syncCustomerCampaigns(customer: string) {
+  const config = billingConfig();
+  if (!config?.live || !/^cus_[A-Za-z0-9]+$/.test(customer)) throw new Error('Billing unavailable');
+  const api = stripeRequest(config);
+  const [products, active] = await Promise.all([allStripe<Product>(api,'/products'),activeSponsorAds(api,config)]);
+  const activeIds = new Set(active.map(ad => ad.campaignId));
+  for (const p of products) {
+    const m = p.metadata;
+    if (!p.livemode || m.sauce_program !== SPONSOR_PROGRAM || m.sauce_customer !== customer || !m.sauce_url || !m.sauce_brand) continue;
+    await registerAd({ id:advertiserIdentity(m.sauce_url),campaignId:p.id,brand:m.sauce_brand,headline:m.sauce_headline || '',description:m.sauce_copy || '',url:m.sauce_url },customer,activeIds.has(p.id) ? 'active' : m.sauce_approved === 'yes' ? 'paused' : 'pending');
+  }
 }
 export async function syncCustomerInvoices(customer: string, account: string) {
   const config = billingConfig();
@@ -52,7 +78,10 @@ export async function syncCustomerInvoices(customer: string, account: string) {
 }
 export async function refreshAccountBilling(account: string, token: string) {
   const campaigns = await rest<{ stripe_customer_id: string | null }[]>('advertiser_campaigns', `select=stripe_customer_id&account_id=eq.${encodeURIComponent(account)}`, token);
-  for (const customer of new Set(campaigns.map(c => c.stripe_customer_id).filter((c): c is string => !!c))) await syncCustomerInvoices(customer, account);
+  for (const customer of new Set(campaigns.map(c => c.stripe_customer_id).filter((c): c is string => !!c))) {
+    await syncCustomerCampaigns(customer);
+    await syncCustomerInvoices(customer, account);
+  }
 }
 export type DailyReport = { day: string; impressions: number; clicks: number; deliveries: number; assistant_clicks: number; spend_cents: number };
 export function reportDates(url: URL, now = new Date()) {

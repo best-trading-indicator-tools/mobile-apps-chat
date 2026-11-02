@@ -12,7 +12,7 @@ export type Product = { id: string; active: boolean; livemode: boolean; name: st
 export type Invoice = { id: string; livemode: boolean; status: string; amount_paid: number; paid_out_of_band?: boolean; payment_intent: string | { id: string } | null; subscription: string | null; subscription_details?: { metadata?: Metadata } | null };
 type Intent = { id: string; livemode: boolean; status: string; amount_received: number; latest_charge?: { refunded: boolean; disputed: boolean; amount_refunded: number } | null };
 export type Subscription = { id: string; customer: string; livemode: boolean; status: string; current_period_end: number; metadata: Metadata; latest_invoice: string | Invoice | null };
-export type Checkout = { id: string; livemode: boolean; status: string; payment_status: string; url: string | null; expires_at: number; amount_total: number; subscription: string | null; customer?: string | null; custom_fields?: { key: string; text?: { value?: string } }[]; metadata: Metadata };
+export type Checkout = { id: string; livemode: boolean; status: string; payment_status: string; url: string | null; expires_at: number; amount_total: number; subscription: string | null; customer?: string | null; mode?: string; invoice?: string | Invoice | null; customer_details?: { email?: string | null } | null; customer_email?: string | null; custom_fields?: { key: string; text?: { value?: string } }[]; metadata: Metadata };
 
 const id = (value: string | { id: string } | null | undefined) => typeof value === 'string' ? value : value?.id;
 function campaignAd(product: Product, live: boolean): SponsorAd | null {
