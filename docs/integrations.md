@@ -65,3 +65,5 @@ For every SaaS feature, update shared retrieval or record the website/host bound
 ## Directory distribution
 
 The Claude and OpenAI directory packages use `/mcp/directory`. Its allowlist exposes only `find_mentors` and `search_sources`, with bounded results from the same public catalog and research index. It returns source data, without persona prompts, paid placements or website tools. The packaged skill supplies fixed instructions for citing evidence. Setup, support, privacy and terms are available at `/directory`.
+
+Build the OpenAI submission ZIP with `node scripts/package-openai-plugin.mjs /tmp/gimmethesauce-openai.zip`. The listing, MCP configuration and skill live in `packaging/openai/`; the packager also includes the canonical site icon. The five positive and three negative cases in the listing correspond to the production MCP walkthrough at `/directory/walkthrough.mp4`. Record a new walkthrough when those cases or the connector behavior change.

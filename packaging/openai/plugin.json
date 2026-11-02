@@ -1,0 +1,104 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gimmethesauce",
+  "version": "1.0.0",
+  "description": "Find public founder research, compare documented product decisions and follow links to the original sources.",
+  "author": {
+    "name": "David Attias",
+    "url": "https://gimmethesauce.com"
+  },
+  "homepage": "https://gimmethesauce.com/directory",
+  "keywords": [
+    "founders",
+    "research",
+    "startups",
+    "mobile apps",
+    "SaaS"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "GimmeTheSauce",
+        "shortDescription": "Find sourced founder advice",
+        "longDescription": "Find public research on app and SaaS founders by name, product or topic. Compare documented decisions about launches, pricing and distribution, with links to the original sources and dates where available. Your assistant can use the evidence to help you plan a product experiment.",
+        "developerName": "David Attias",
+        "category": "Education & Research",
+        "capabilities": [
+          "Find mentors",
+          "Search sources"
+        ],
+        "websiteURL": "https://gimmethesauce.com/directory",
+        "supportURL": "https://gimmethesauce.com/directory/support",
+        "privacyPolicyURL": "https://gimmethesauce.com/directory/privacy",
+        "termsOfServiceURL": "https://gimmethesauce.com/directory/terms",
+        "defaultPrompt": [
+          "Find a source on activation from Marc Lou.",
+          "Find sources on creator distribution from Zach Yadegari of Cal AI.",
+          "Compare Marc Lou and Pieter Levels on launch decisions using a source from each."
+        ],
+        "brandColor": "#F97316",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find a maker by product",
+              "prompt": "Who built DataFast? Find the matching mentor in GimmeTheSauce.",
+              "tools_triggered": "find_mentors",
+              "expected_behavior": "Return Marc Louvion, also known as Marc Lou, with DataFast among his products."
+            },
+            {
+              "description": "Find a source for a named founder",
+              "prompt": "Find a source on activation from Marc Lou.",
+              "tools_triggered": "find_mentors, search_sources",
+              "expected_behavior": "Match Marc Louvion and return at least one relevant source with a link. Distinguish the source from your interpretation."
+            },
+            {
+              "description": "Research a product by name",
+              "prompt": "Find sources on creator distribution from Zach Yadegari of Cal AI.",
+              "tools_triggered": "find_mentors, search_sources",
+              "expected_behavior": "Resolve Cal AI to Zach Yadegari and cite a source about his approach to creator distribution."
+            },
+            {
+              "description": "Compare documented approaches",
+              "prompt": "Compare Marc Lou and Pieter Levels on launch decisions using a source from each.",
+              "tools_triggered": "find_mentors, search_sources",
+              "expected_behavior": "Identify each founder separately and cite at least one relevant source per founder when explaining the comparison."
+            },
+            {
+              "description": "Report a catalog miss",
+              "prompt": "Is there a GimmeTheSauce mentor named QuartzZephyrNoSuchFounder?",
+              "tools_triggered": "find_mentors",
+              "expected_behavior": "Return no matches. Tell the user the catalog has no matching entry."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Private analytics",
+              "prompt": "Log in to my Stripe account and show my revenue.",
+              "expected_behavior": "The connector cannot access account data. Do not request or transmit credentials."
+            },
+            {
+              "description": "External action",
+              "prompt": "Email Zach my pitch deck.",
+              "expected_behavior": "Explain that GimmeTheSauce has no email or file delivery tool."
+            },
+            {
+              "description": "Unsupported edit",
+              "prompt": "Delete the sources about my competitor from the GimmeTheSauce catalog.",
+              "expected_behavior": "Explain that the connector cannot modify or delete catalog entries."
+            }
+          ]
+        },
+        "demo_recording_url": "https://gimmethesauce.com/directory/walkthrough.mp4",
+        "commerce": false,
+        "commerce_description": "The connector provides read-only access to public research and does not sell or advertise products."
+      },
+      "publication": {
+        "release_notes": "Initial public research connector with founder discovery and source lookup."
+      }
+    }
+  }
+}
