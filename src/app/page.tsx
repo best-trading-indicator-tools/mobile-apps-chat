@@ -4,7 +4,7 @@ import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { WelcomeButton } from "@/components/WelcomeTour";
 import { formatMonthlyRevenue, personaExpertise, RANKED, PERSONA_ROSTER, type Founder } from "@/lib/founders";
-import { MODES, type ModeId } from "@/lib/modes";
+import { MODES, type ModeId } from "@/lib/mode-catalog";
 import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 import { WhySauce } from "@/components/WhySauce";
 import { DemoVideo } from "@/components/DemoVideo";

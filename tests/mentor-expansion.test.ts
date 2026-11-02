@@ -114,8 +114,8 @@ test('each new persona keeps its own identity, research and selected mode throug
   try {
     for (const [slug, name, , question] of additions) for (const mode of MODES) {
       const pack = await executeIntegrationTool('get_persona_context', { slug, question, mode: mode.id }) as { personaContext: string; voice: string; sourceNotes: { id: string }[] };
-      assert.ok(pack.personaContext.includes(`AI persona of ${name}`));
-      assert.ok(pack.voice.includes(`Current conversation mode: ${mode.label}`));
+      assert.ok(pack.personaContext.includes(name));
+      assert.ok(pack.voice.includes(mode.label));
       assert.ok(pack.sourceNotes.length > 0);
       assert.ok(pack.sourceNotes.every(note => KNOWLEDGE[slug].some(d => d.id === note.id)));
       if (slug === 'matt-gittleson') assert.ok(!pack.personaContext.includes("Use Julia Pintar's public research"));

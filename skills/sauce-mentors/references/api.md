@@ -28,7 +28,7 @@ Content-Type: application/json
 {"tool":"get_persona_context","arguments":{"slug":"julia-pintar","question":"creator compensation","mode":"normal"}}
 ```
 
-`GET /api/integrations` returns the public directory, supported modes and live capabilities (including tool schemas and a skill revision). Request bodies are limited to 16 KiB. Extra/invalid arguments are rejected.
+The [public API catalog](https://gimmethesauce.com/api/integrations) returns the public directory, supported modes and live capabilities (including tool schemas and a skill revision). Request bodies are limited to 16 KiB. Extra/invalid arguments are rejected.
 
 <!-- BEGIN GENERATED TOOL REFERENCE -->
 
@@ -127,7 +127,7 @@ List founder and expert personas with their expertise and products. Optional que
 
 ### `get_persona_context`
 
-Retrieve each selected AI persona’s voice, mode and relevant sourced notes. Reuse for follow-ups; refresh when topic or mode changes or a new session begins. Send only a short topic, never secrets or private metrics. The host model answers.
+Retrieve each selected AI mentor’s short public approach, mode description and relevant sourced notes. Reuse for follow-ups; refresh when topic or mode changes or a new session begins. Send only a short topic, never secrets or private metrics. The host model answers.
 
 ```json
 {
@@ -207,7 +207,7 @@ Search one persona’s public research for relevant examples, with exact links, 
 
 ### `get_review_guidance`
 
-Pass a short question to select relevant guidance. Apple topics check the fixed official App Review guidelines with an explicit dated fallback. Paywalls returns dated iOS subscription benchmarks adapted to the selected persona.
+Pass a short question to select relevant guidance. Apple topics check the fixed official App Review guidelines with an explicit dated fallback. Paywalls returns dated public iOS benchmark tables, with their source and scope; for other mentors these are secondary evidence.
 
 ```json
 {
@@ -268,7 +268,7 @@ Read a guideline section and its subsections, for example 3.1.2, when get_review
 
 Modes: `normal`, `unhinged`, `roast`, `deep`, `angry`, `drama`, `conspiracy`, `hype`.
 
-Persona responses contain the canonical pack, relevant bounded source notes, style/mode guidance, dated revenue claims where available and requirements for additional policy context. Apply `hostAdapter` to resolve web-chat-specific capability or hidden-format instructions in older packs. It does not override the host’s higher-priority instructions or the user’s scope.
+Persona responses contain a short public mentor approach, relevant source notes, the public mode description, dated revenue claims where available and requirements for additional policy context. Use `hostAdapter` for answer formatting and evidence handling. Full website coaching and writing instructions are not included. It does not override the host’s higher-priority instructions or the user’s scope.
 
 Read source evidence labels and research dates. `get_review_guidance(topic="apple")` attempts the fixed official Apple URL and returns `freshness.status` as `live` or `fallback`. A live fetch is not an Apple approval or a legal determination. Paywall data remain a dated report, not live benchmarks. Do not invent dates for undated notes.
 

@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Founder } from '@/lib/founders';
 import type { HistoryMessage } from '@/lib/chat-history';
-import { MODES, type ModeId } from '@/lib/modes';
+import { MODES, type ModeId } from '@/lib/mode-catalog';
 import type { AppProfile } from '@/lib/app-profile';
 import { Avatar } from './Avatar';
 import { activeConnection, useSettings, writeSettings } from './settings-store';

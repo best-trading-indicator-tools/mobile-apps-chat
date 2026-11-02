@@ -1,0 +1,28 @@
+import 'server-only';
+import tables from '@/data/public-report-tables.json';
+import paywallSources from '../../../content/founders/adapty/source.json';
+import { getFounder } from '@/lib/founders';
+
+type Report = keyof typeof tables;
+
+// Dated excerpts of the public report tables only. The website's mentor packs also
+// contain editorial instructions and must never be imported into the public tools.
+const scopes: Record<Report, string> = {
+  adapty: 'Methodology: App Store, October 2025–September 2026. For view-to-paid, the denominator is paywall viewers per app; the numerator is viewers who paid within 30 days. Reported medians are across qualifying apps, not pooled users. Appendix A–C cells show median (p25–p75; p90). A dash means fewer than 20 qualifying apps. Install-to-paid uses a different denominator. Regional differences and layout frequencies in the design survey do not establish conversion lift.',
+  'adapty-subscriptions': 'State of In-App Subscriptions 2026, covering 2025 transactions. Subscriber LTV and install LTV have different denominators; compare equal time windows. Upfront cash does not establish longer-term LTV.',
+};
+
+export function reportEvidence(report: Report, question: string) {
+  const terms = [...new Set(question.toLowerCase().match(/[a-z0-9]+/g) || [])]
+    .filter(t => !['by', 'for', 'the', 'of', 'in', 'to', 'and', 'a', 'i', 'with', 'what'].includes(t));
+  const ranked = tables[report].map(table => {
+    const title = table.title.toLowerCase(), slice = table.slice.toLowerCase();
+    const words = new Set((title + ' ' + slice + ' ' + table.rows[0].toLowerCase()).match(/[a-z0-9]+/g));
+    const score = terms.reduce((n, term) => n + (words.has(term) ? 1 : 0) + (title.includes(term) ? 1 : 0), 0);
+    const plan = ['weekly', 'monthly', 'annual', 'lifetime'].includes(slice);
+    const fit = plan ? (terms.includes(slice) ? 5 : -3) : 0;
+    return { table, score: score + fit };
+  }).sort((a, b) => b.score - a.score);
+  const selected = ranked.slice(0, 3).map(({ table }) => [table.title, table.slice, ...table.rows].filter(Boolean).join('\n'));
+  return { source: report === 'adapty' ? paywallSources.report : getFounder(report)!.sources[0].url, context: [scopes[report], ...selected].join('\n\n') };
+}

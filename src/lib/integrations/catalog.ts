@@ -1,5 +1,5 @@
 import { PERSONA_ROSTER, personaExpertise, type Founder } from '@/lib/founders';
-import { MODES } from '@/lib/modes';
+import { MODES } from '@/lib/mode-catalog';
 import { DEFAULT_PERSONA_FILTERS, discoveryPersona, filterPersonas } from '@/lib/persona-discovery';
 
 export const SAUCE_ORIGIN = 'https://gimmethesauce.com';

@@ -90,7 +90,8 @@ test('website and MCP share relevance and evidence rules, with renderer-specific
   assert.ok(prompt.persona.includes(VISUAL_REPLY_GUIDANCE));
   assert.ok(prompt.persona.includes(WEBSITE_VISUAL_FORMAT));
   const host = personaContext({ slug: founder.slug, question: 'Explain my activation funnel', mode: 'normal' });
-  assert.ok(host.voice.includes(VISUAL_REPLY_GUIDANCE));
+  assert.ok(!host.voice.includes(VISUAL_REPLY_GUIDANCE));
+  assert.match(host.hostAdapter, /host.s supported formats/);
   assert.ok(!host.voice.includes(WEBSITE_VISUAL_FORMAT));
   assert.match(host.hostAdapter, /Do not emit website-only sauce-visual blocks/);
 });

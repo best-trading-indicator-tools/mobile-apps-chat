@@ -1,6 +1,6 @@
 import { storeVideoUrl, youtubePreviewUrl } from './store-preview-types';
 import { cleanAppContext, type AppContext } from "./app-profile";
-import { MODES, type ModeId } from "./modes";
+import { MODES, type ModeId } from "./mode-catalog";
 import type { ImageAttachment } from "./chat-types";
 import { cleanGeneratedTitle, fallbackTitle, hasTitleContext } from "./chat-titles";
 import { cleanApplePolicyCheck, type ApplePolicyCheck } from "./apple-policy-types";

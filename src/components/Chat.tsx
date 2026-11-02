@@ -13,7 +13,7 @@ import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
 import { isAdaptyExpert, isPaywallExpert, personaSubtitle, personaProfile, type Founder } from "@/lib/founders";
-import { MODES, type ModeId } from "@/lib/modes";
+import { MODES, type ModeId } from "@/lib/mode-catalog";
 import { VideoPlayer } from './VideoPlayer';
 import { VideoAttachmentEditor } from "@/components/VideoAttachmentEditor";
 import { prepareStorePreview } from '@/lib/store-preview-client';
