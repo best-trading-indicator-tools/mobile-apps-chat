@@ -36,7 +36,9 @@ A bare `$` sign is not enough to establish USD: the fetched text must explicitly
 4. A guarded publisher commits only allowed research/derived paths to `main`, without force-push. If main advanced, it stops; rerun on current main. A changed founder metadata hash holds cached proposals for review.
 5. The publisher dispatches the existing **Update knowledge index** workflow, which alone owns paid embedding and deployment. Inspect that run before claiming the changes are live. An unchanged run makes no commit and no deployment.
 
-Reports are retained as Actions artifacts for 90 days. Their source checks distinguish inaccessible pages, held evidence and inspected originals; they never label blocked access as a complete no-change check. Successful unchanged runs need no user message. Action failures use GitHub's workflow notification settings; no email/Slack messages are sent by these scripts.
+Reports are retained as Actions artifacts for 90 days. Their source checks distinguish inaccessible pages, held evidence and inspected originals; they never label blocked access as a complete no-change check.
+
+After a successful weekly knowledge refresh, GitHub Actions mentions the owner in [the private weekly summary thread](https://github.com/best-trading-indicator-tools/mobile-apps-chat/issues/1). GitHub delivers the email using the owner's **Participating, @mentions and custom** email preference. The summary includes counts and a run link, including for weeks with zero changes. A recovery run uses the same weekly receipt to avoid a duplicate. To replay a missed notification, run `weekly-founder-email.yml` on main with the completed refresh's `run_id`. Monthly revenue, diagnostics and failed runs do not post to the thread. Failure alerts still use the account's Actions settings.
 
 If the shared cap is reached, stop before the next paid request, publish only completed and validated people, and list everyone deferred. The cap is never increased to finish a scan. Other provider, storage or validation failures block publication and retain progress for an inspected manual rerun.
 
