@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { CAP, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, type Store } from '../scripts/research/budget.mjs';
+import { BlobError } from '@vercel/blob';
+import { CAP, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, readResearchBlob, type Store } from '../scripts/research/budget.mjs';
 import { canonical, publicAddress, extractPage, extractPostEmbed } from '../scripts/research/sources.mjs';
 import { claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
@@ -13,6 +14,30 @@ function memoryStore(): Store {
     values.set(p, { value: structuredClone(v), etag: String(++revision) }); return true;
   } };
 }
+test('a transient Blob 500 retries the GET and returns the saved checkpoint', async () => {
+  let attempts = 0;
+  const checkpoint = { people: { first: { complete: true } } };
+  const result = await readResearchBlob('checkpoint', async (path, options) => {
+    assert.equal(path, 'checkpoint');
+    assert.equal(options.useCache, false);
+    if (++attempts === 1) throw new BlobError('Failed to fetch blob: 500 Internal Server Error');
+    return {
+      statusCode: 200, stream: new Response(JSON.stringify(checkpoint)).body!, headers: new Headers(),
+      blob: { url: '', downloadUrl: '', pathname: path, contentType: 'application/json', contentDisposition: '',
+        cacheControl: '', size: 40, uploadedAt: new Date(), etag: '"current"' },
+    };
+  });
+  assert.deepEqual(result, { value: checkpoint, etag: '"current"' });
+  assert.equal(attempts, 2);
+});
+test('persistent Blob outages and access errors fail closed', async () => {
+  for (const [status, expectedAttempts] of [[503, 4], [403, 1]]) {
+    const error = new BlobError(`Failed to fetch blob: ${status} unavailable`);
+    let attempts = 0;
+    await assert.rejects(readResearchBlob('ledger', async () => { attempts++; throw error; }), error);
+    assert.equal(attempts, expectedAttempts);
+  }
+});
 test('shared budget cannot be overspent by concurrent revenue and knowledge reservations', async () => {
   const store = memoryStore();
   const results = await Promise.allSettled(Array.from({ length: 20 }, (_, i) => reserve(store, digest(i), i % 2 ? 'revenue' : 'knowledge', 1_000_000_000, '2026-11')));

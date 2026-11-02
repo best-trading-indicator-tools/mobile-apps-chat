@@ -1,5 +1,6 @@
-import { get, put, BlobPreconditionFailedError } from '@vercel/blob';
+import { get, put, BlobError, BlobPreconditionFailedError } from '@vercel/blob';
 import { createHash } from 'node:crypto';
+import { setTimeout as delay } from 'node:timers/promises';
 
 // This ledger is separate from the embedding ledger. Integer nanodollars.
 export const CAP = 10_000_000_000;
@@ -10,15 +11,26 @@ export const MAX_INPUT = 272_000, MAX_OUTPUT = 6000, MAX_SEARCHES = 2;
 export const digest = (value: unknown) => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 export const monthAt = (now = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit' }).format(now);
 export type Store = { read(path: string): Promise<{ value: unknown; etag: string } | null>; write(path: string, value: unknown, etag?: string): Promise<boolean> };
+export async function readResearchBlob(path: string, fetchBlob = get) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      // Keep the strong ETag from the same response as the data for conditional writes.
+      const result = await fetchBlob(path, {
+        access: 'private', useCache: false, headers: { 'accept-encoding': 'identity' },
+        abortSignal: AbortSignal.timeout(15000),
+      });
+      if (!result) return null;
+      if (result.statusCode !== 200 || result.blob.size > 4_000_000 || !/^"[^"\r\n]+"$/.test(result.blob.etag)) throw new Error('Research storage could not be read safely');
+      return { value: await new Response(result.stream).json(), etag: result.blob.etag };
+    } catch (error) {
+      // Blob GET exposes HTTP errors as text. Only retry temporary read failures.
+      if (attempt >= 3 || !(error instanceof BlobError) || !/^Vercel Blob: Failed to fetch blob: (500|502|503|504)\b/.test(error.message)) throw error;
+      await delay(500 * 2 ** attempt);
+    }
+  }
+}
 export const blobStore: Store = {
-  async read(path) {
-    // Compressed Blob delivery turns its strong ETag into W/"...", which cannot
-    // be used with ifMatch. Preserve strong representation tags for CAS writes.
-    const result = await get(path, { access: 'private', useCache: false, headers: { 'accept-encoding': 'identity' }, abortSignal: AbortSignal.timeout(15000) });
-    if (!result) return null;
-    if (result.statusCode !== 200 || result.blob.size > 4_000_000 || !/^"[^"\r\n]+"$/.test(result.blob.etag)) throw new Error('Research storage could not be read safely');
-    return { value: await new Response(result.stream).json(), etag: result.blob.etag };
-  },
+  read: readResearchBlob,
   async write(path, value, etag) {
     try {
       await put(path, JSON.stringify(value), { access: 'private', contentType: 'application/json', addRandomSuffix: false,
