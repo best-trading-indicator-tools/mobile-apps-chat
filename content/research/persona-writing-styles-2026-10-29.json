@@ -1176,6 +1176,28 @@
           "verification": "Post text and date cross-checked via FxTwitter and teapawt."
         }
       ]
+    },
+    {
+      "slug": "mauro-botanes",
+      "name": "Mauro Botanes",
+      "handle": "Mauro_Botanes",
+      "classification": "mixed",
+      "chatCase": "lowercase",
+      "pronounI": "lower",
+      "primaryPostObservations": 2,
+      "sources": [
+        {
+          "url": "https://x.com/Mauro_Botanes/status/2108995015984779355",
+          "excerpt": "i a/b test social graph formation",
+          "verification": "Original post text and date checked through FxTwitter and teapawt."
+        },
+        {
+          "url": "https://x.com/Mauro_Botanes/status/2117179628737409428",
+          "excerpt": "The best tutorial is no tutorial.",
+          "verification": "Original post text and date checked through FxTwitter and teapawt."
+        }
+      ],
+      "note": "Reviewed November 2, 2026. The casual comparison uses lowercase and a lowercase i. The longer design explanation uses sentence case. This small sample supports varying casing with context."
     }
   ]
 }

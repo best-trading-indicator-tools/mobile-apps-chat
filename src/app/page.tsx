@@ -146,6 +146,15 @@ export default function Home() {
           </div>
           <span className="shrink-0 rounded-full bg-[#18312b] px-5 py-3 text-sm font-medium text-emerald-200">Chat or call Dawson ↗</span>
         </Link>
+        <Link id="mauro-botanes" href="/chat/mauro-botanes" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] border border-[#36556b] p-6 transition hover:border-[#5e8ca7] sm:flex-row sm:items-center sm:p-8">
+          <Avatar src="/avatars/mauro-botanes.jpg" name="Mauro Botanes" size={60} accent="#38bdf8" ring />
+          <div className="flex-1">
+            <p className="text-[11px] uppercase tracking-[0.18em] text-sky-300">Mauro Botanes · Symmetry co-founder</p>
+            <h2 className="mt-2 text-2xl font-semibold">What brings someone back for a second workout?</h2>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Bring your onboarding funnel or a creator campaign. Use Mauro’s AI persona to work out where people drop off, what to ask them and which change to test first.</p>
+          </div>
+          <span className="shrink-0 rounded-full bg-[#1b293d] px-5 py-3 text-sm font-medium text-sky-200">Chat or call Mauro ↗</span>
+        </Link>
         <Link href="/chat/matt-epstein" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#5d492f] transition hover:border-[#987442]">
           <Avatar src="/avatars/matt-epstein.jpg" name="Matt Epstein" size={60} accent="#fbbf24" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-amber-300">Matt Epstein · Launch videos</p><h2 className="mt-2 text-2xl font-semibold">Make your next launch worth watching.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload a launch video or product pictures for feedback on the hook, story, demo and call to action. Find out what to keep, what to change and why.</p></div>

@@ -1532,6 +1532,33 @@
       ],
       "reviewedAt": "2026-11-02",
       "reviewBasis": "Reviewed Superwall’s original English captions and chapter markers, EVO’s services page, the creator’s link page and two posts retrieved through X mirrors."
+    },
+    {
+      "slug": "mauro-botanes",
+      "reviewedAt": "2026-11-02",
+      "reviewBasis": "Checked the company’s team page, app listing, the two interview publishers’ accounts, the revenue screen in the original Starter Story video and a dated post via public X mirrors.",
+      "gaps": [
+        "Creator outcomes are self-reported. The interviews do not isolate the incremental impact of a post or publish country-level contribution margins.",
+        "The public product experiment descriptions omit full cohort definitions, observation windows and confidence intervals."
+      ],
+      "decisions": [
+        {
+          "sourceId": "mauro-product-experiments",
+          "question": "New users finish onboarding but leave before logging a workout. Should we redesign the whole home screen?",
+          "guidance": "Measure the path from onboarding completion to the first logged set. Watch someone who stalls, name the obstacle they encounter and test one change against the existing flow. Track the next workout as a guardrail.",
+          "answerBoundary": "Mauro reported a retention change at Symmetry. The interview does not establish its time window or an expected lift for another app.",
+          "sourceUrl": "https://www.starterstory.com/stories/how-i-built-this-160k-month-gym-app",
+          "sourceTitle": "Starter Story interviews Mauro on picking and measuring product experiments"
+        },
+        {
+          "sourceId": "mauro-creator-attribution",
+          "question": "Our gym creators got a spike in views but installs stayed flat. Should we pay for more posts?",
+          "guidance": "Line up each post with downloads in the same market and time window. Ask new users how they found the app, then compare activation by source before increasing creator spend.",
+          "answerBoundary": "Timing and survey responses are directional. Overlapping posts, store search and paid traffic limit how much credit any one creator can claim.",
+          "sourceUrl": "https://tap-and-swipe.com/episodes/mauro-botanes-symmetry",
+          "sourceTitle": "Tap & Swipe interviews Mauro on recruiting creators and measuring organic installs"
+        }
+      ]
     }
   ]
 }

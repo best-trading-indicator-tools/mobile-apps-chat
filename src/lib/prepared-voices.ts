@@ -10,6 +10,18 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "mauro-botanes": {
+    "audio": "/voices/mauro-botanes.wav",
+    "source": "https://www.youtube.com/watch?v=fQi8uECLap8&t=153",
+    "title": "Tap & Swipe — Mauro Botanes on growing Symmetry",
+    "interval": "2:33.01–2:55.19",
+    "transcript": "Okay, so as I mentioned before, we already had the skill of social media. So there was a smaller learning curve to go into UGC and teach other people how to go viral in social media and to learn paid ads. I think paid ads is a completely different skill. And I'm really a big fan of the Hormozi more, better, and new. If we have something that's working, let's do more until it stops working.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-02",
+      "audioSha256": "dbfa38d9d8221a623c09a20c659db36005a75e08578f95edc6156898e138789f"
+    }
+  },
   "dawson-gibbs": {
     "audio": "/voices/dawson-gibbs.wav",
     "source": "https://www.youtube.com/watch?v=VGJWRjz6nq8&t=760",

@@ -85,3 +85,7 @@ The canonical persona and research also serve MCP and the portable skill; calls 
 ## Dawson Gibbs, 2 November 2026
 
 Dawson’s English call reference comes from the original track of his Superwall interview, 12:40.95–12:56.73. Local vocal extraction and DNS64 cleanup preserved a complete guest turn ending before Joseph Choi resumes. The generated English test reply matched the intended words after normalization. The [voice check record](dawson-gibbs-voice-checks-2026-11-02.json) includes the reference hash, measured ending, music screening and Fish Audio request estimate.
+
+## Mauro Botanes, 2 November 2026
+
+The English reference comes from Mauro’s answer on Tap & Swipe about Symmetry’s early creator strategy, 2:33.005–2:55.190 on the original English track. Local HTDemucs extraction isolated the speech. The [voice check record](mauro-botanes-voice-checks-2026-11-02.json) includes the source boundaries, audio hash, transcription differences and one English reply generated through the app with Fish Audio.

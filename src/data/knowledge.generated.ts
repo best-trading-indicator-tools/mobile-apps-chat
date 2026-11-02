@@ -16201,5 +16201,105 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Gibbs’s own link page ties the name Dawson Gibbs to @evodawson, EVO Marketing and his creator-marketing channels. The profile helps disambiguate the guest in the Superwall interview and the author of the posts. Revenue, personal income and ownership of any client app cannot be inferred from the links.",
       "checkedAt": "2026-11-02"
     }
+  ],
+  "mauro-botanes": [
+    {
+      "id": "mauro-product-experiments",
+      "title": "Starter Story interviews Mauro on picking and measuring product experiments",
+      "url": "https://www.starterstory.com/stories/how-i-built-this-160k-month-gym-app",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-09-09",
+      "topics": [
+        "onboarding",
+        "retention",
+        "experiment",
+        "analytics",
+        "user research",
+        "product"
+      ],
+      "summary": "Mauro explains that he instruments individual onboarding steps, then talks to people to understand why they leave. In the interview he compares two redesigns of the first post-onboarding page, which showed no measurable change, with a screen that asked users to commit to working out. He reports a retention improvement for the latter. The public account leaves the cohort, time horizon and denominator unclear. It supports writing a testable hypothesis and choosing a guardrail before building. It does not establish the uplift another app should expect.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-creator-attribution",
+      "title": "Tap & Swipe interviews Mauro on recruiting creators and measuring organic installs",
+      "url": "https://tap-and-swipe.com/episodes/mauro-botanes-symmetry",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-07-02",
+      "topics": [
+        "creator",
+        "ugc",
+        "organic",
+        "attribution",
+        "acquisition",
+        "retention",
+        "localization"
+      ],
+      "summary": "Symmetry recruited creators from its audience and existing users after the founders’ own launch videos stopped bringing steady traffic. Mauro describes comparing the timing of posts, views and downloads, asking users how they heard about the app, then looking at trials and retention. Those observations are directional when several creators post at once. The team chose Spanish-speaking gym users because it already understood the audience and could recruit there. His comparison of acquisition costs and revenue per user is a reason to examine local economics, not a general ranking of markets.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-symmetry-dashboard",
+      "title": "Mauro shows Symmetry’s MRR and trailing revenue on Starter Story",
+      "url": "https://www.youtube.com/watch?v=OV09yPLf8BI&t=118",
+      "type": "youtube",
+      "evidence": "verified",
+      "publishedAt": "2026-09-09",
+      "topics": [
+        "revenue",
+        "subscriptions",
+        "mrr",
+        "analytics"
+      ],
+      "summary": "Around 1:58 the dashboard shown by Mauro labels $101,757 as monthly recurring revenue and $160,324 as revenue in the last 28 days. There are 32,531 active subscriptions on screen. The episode’s headline rounds the latter revenue number. The public recording establishes what the dashboard displayed during filming. These figures apply to Symmetry and are historical. The billing account, current revenue, creator costs and profit were not audited.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-first-workout",
+      "title": "Mauro Botanes on when a product tour gets in the way",
+      "url": "https://x.com/Mauro_Botanes/status/2117179628737409428",
+      "type": "x",
+      "evidence": "curated",
+      "publishedAt": "2026-11-02",
+      "topics": [
+        "onboarding",
+        "activation",
+        "product",
+        "design"
+      ],
+      "summary": "In a public post, Mauro argues that needing a tutorial is often evidence of a confusing interface and allows exceptions. Apply that opinion by watching whether a new user can complete the first meaningful task unaided. A cue beside the action can be tested against a separate tour. The post reports a design preference and contains no controlled comparison. Its wording and date were cross-checked through public X mirrors.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-symmetry-team",
+      "title": "Symmetry’s founding team and product mission",
+      "url": "https://symmetry.club/en/about-us",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "founder",
+        "product",
+        "team"
+      ],
+      "summary": "Symmetry names Mauro Botanes, Miguel Ortiz and Diego Moreno as its co-founders. Its team page describes the founders’ shared interest in training and how the product, recruiting and marketing teams contribute to the app. Use this source for roles and company context. Performance claims and responsibility for particular experiments need separate evidence.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-workout-product",
+      "title": "Symmetry’s workout planning and logging features on the App Store",
+      "url": "https://apps.apple.com/us/app/id6474446718",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "fitness",
+        "workout",
+        "product",
+        "activation"
+      ],
+      "summary": "The developer’s App Store description presents Symmetry as a gym app for planning and tracking training. This grounds examples such as choosing a workout, recording a set or returning for the next session. It describes intended use and features. A store listing cannot establish that people finish workouts, retain or achieve health outcomes.",
+      "checkedAt": "2026-11-02"
+    }
   ]
 };

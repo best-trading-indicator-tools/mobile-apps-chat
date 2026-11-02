@@ -1,0 +1,67 @@
+{
+  "checkedOn": "2026-11-02",
+  "slug": "mauro-botanes",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=fQi8uECLap8&t=153",
+    "show": "Tap & Swipe",
+    "publishedAt": "2026-07-02",
+    "track": "Original en-US audio. The host addresses Mauro, then the interview cuts to Mauro answering. The reference ends before the host resumes.",
+    "startSeconds": 153.005,
+    "endSeconds": 175.19
+  },
+  "reference": {
+    "sha256": "dbfa38d9d8221a623c09a20c659db36005a75e08578f95edc6156898e138789f",
+    "sampleRate": 16000,
+    "durationSeconds": 22.1840625,
+    "clippedSamples": 0,
+    "musicScores": [
+      0.009853102266788483,
+      0.0076878806576132774,
+      0.005882995668798685,
+      0.007476808037608862
+    ],
+    "cleanup": "Local HTDemucs vocal extraction to mono PCM",
+    "transcribedText": "Okay, so as I mentioned before, we already had the skill of social media, so there was a smaller learning curve to go into GGC and teach other people how to go viral in social media and to learn paydats. I think paydats is a completely different skill. I'm a really big fan of the Hormosi more, better, and new. If we have something that's working, let's do more until it stops working.",
+    "transcriptCheck": "The stored text follows the source captions for UGC, paid ads and Hormozi, which local transcription rendered phonetically.",
+    "ending": {
+      "file": "mauro-botanes.wav",
+      "medianHz": 119.29,
+      "last400msMedianSemitones": -2.15,
+      "last400msSlopeSemitonesPerSecond": -1.37,
+      "limit": "Automated Praat estimate; no listening approval."
+    }
+  },
+  "englishPreview": {
+    "status": "success",
+    "model": "s2.1-pro-free",
+    "voice": {
+      "id": "mauro-botanes",
+      "kind": "prepared"
+    },
+    "language": "en",
+    "text": "Before we redesign the home screen, show me where people stop. How many start their first workout, log a set, and come back for a second session?",
+    "submittedUtf8Bytes": 145,
+    "endpoint": "/api/voice/speak",
+    "httpStatus": 200,
+    "sampleRate": 24000,
+    "durationSeconds": 8.077583333333333,
+    "elapsedSeconds": 6.64,
+    "sha256": "6b4face4ffc76e566e12848d3444c9ac225f9238dc1e44728d5bf3623d42df54",
+    "clippedSamples": 0,
+    "musicScores": [
+      0.0021701378282159567
+    ],
+    "transcribedText": "Before we redesign the home screen, show me where people stop, how many start their first workout, log is set and come back for a second session.",
+    "textSimilarity": 0.9868995633187773,
+    "transcriptCheck": "Local transcription read “log a set” as “log is set”."
+  },
+  "limits": "The app speech endpoint used the live Fish API. Transcription, music scores and audio measurements are automated. Subjective voice similarity and a two-way microphone call were not evaluated.",
+  "cost": {
+    "provider": "Fish Audio",
+    "requests": 1,
+    "model": "s2.1-pro-free",
+    "estimatedUsd": 0,
+    "basis": "Published free speech model terms checked November 2, 2026. Request-level billing was unavailable.",
+    "source": "https://fish.audio/blog/s2-1-pro-free-api/"
+  }
+}
