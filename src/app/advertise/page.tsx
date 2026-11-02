@@ -45,7 +45,7 @@ const faqs = [
   ['Who is this for?', 'Tools, services and products that help people build, launch, monetize or grow mobile apps or SaaS products. Think developer tools, analytics, design, subscription infrastructure and creator services. Every creative is reviewed for relevance.'],
   ['How often do website placements appear?', 'The first invitation can appear after six completed chat rounds. Three mentors answering one question count as one round. Further placements need at least ten more rounds and twenty minutes, with a maximum of two in a rolling 24 hours per browser. The same brand appears at most once in that window. Users can dismiss the card.'],
   ['Is the spot exclusive?', 'No. This is a shared, frequency-limited placement. The monthly plan does not guarantee a number of views or clicks.'],
-  ['Can placements appear through MCP or the skill?', 'Approved active campaigns can also be offered as a small Sponsored text footer, separate from the mentor answer. Host assistants are guided to show at most one per conversation, including team answers, and may omit it. We count a returned ad as delivered to the host, not a confirmed impression or click. Display and reach are not guaranteed.'],
+  ['Can my ad appear through MCP or the Sauce skill?', 'Yes, through the direct Sauce MCP or the downloadable skill when both the user and their assistant allow ads. The assistant may show one Sponsored footer per conversation, including team answers. We count delivery when the assistant receives the footer. That alone does not confirm a view or click. Our Claude Directory connector is ad-free because Anthropic requires written permission for sponsored placements in its directory.'],
   ['How does the rising price work?', 'The first advertiser starts at US$399/month. After each new advertiser’s first successful payment, the rate for new advertisers goes up by US$200, with no cap: US$599, US$799, US$999, and so on. Renewals, failed payments, free trials and enquiries do not raise the price. Your rate stays the same while continuously subscribed. If you cancel and later return, the then-current rate applies. The current rate is checked again when checkout opens. Opened checkouts hold that quote for up to one hour; concurrent checkouts opened earlier can retain an earlier quote.'],
   ['How do billing and cancellation work?', 'The booking button opens Stripe checkout directly. Billing starts when you complete payment. Send your ad details afterwards; creative is reviewed before publication. Opening checkout does not charge you. Cancel future renewals in the billing portal; the current paid period continues.'],
   ['Do advertisers see conversations or influence answers?', 'No private chats or API keys are shared with advertisers. Website cards stay outside the chat messages sent to the AI. Through MCP and the skill, the host receives sponsor copy separately as display content and is instructed to keep it out of mentor advice. Payment does not buy recommendations, rankings or founder endorsements.'],
@@ -160,7 +160,8 @@ export default function AdvertisePage() {
 
         <section id="ad-formats" aria-labelledby="placement-heading" className="mx-auto max-w-6xl scroll-mt-6 px-4 py-20 sm:px-6">
           <h2 id="placement-heading" className="max-w-2xl text-4xl font-semibold tracking-[-0.03em] sm:text-5xl">Two placements. One booking.</h2>
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">The same approved copy runs on the Sauce website and inside AI assistants connected through MCP or the Sauce skill. Both carry a Sponsored label and stay separate from mentor advice.</p>
+          <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted">Your sponsorship includes cards on the Sauce website. Assistants using the direct Sauce MCP or the downloadable Sauce skill can also show a Sponsored footer when both the assistant and the user allow ads.</p>
+          <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted">Our Claude Directory connector is ad-free. Anthropic requires written permission for ads and sponsored placements in its directory. <a href="https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy" className="text-[#ff9b6e] underline underline-offset-4 hover:text-text">Read the directory policy (section 4.C).</a></p>
           <div className="mt-12 grid gap-10 lg:grid-cols-2 lg:gap-8">
             <div id="placement-preview">
               <div className="rounded-[28px] border border-line bg-panel p-6 sm:p-10">
@@ -175,7 +176,7 @@ export default function AdvertisePage() {
             </div>
             <div id="mcp-placement-preview">
               <AssistantWindow />
-              <h3 className="mt-6 text-lg font-medium">In connected AI assistants</h3>
+              <h3 className="mt-6 text-lg font-medium">Through the direct Sauce MCP or skill</h3>
               <p className="mt-2 max-w-md text-sm leading-relaxed text-muted">A text footer after the complete answer, team replies included. The link uses your destination URL and typography follows the host assistant.</p>
               <p className="mt-3 max-w-md text-xs leading-relaxed text-dim">Hosts are guided to show at most one footer per conversation and may omit it. Delivery to a host is not a confirmed impression or click; display and reach are not guaranteed.</p>
             </div>
