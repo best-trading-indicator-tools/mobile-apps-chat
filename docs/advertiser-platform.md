@@ -26,4 +26,10 @@ Apply migrations in `supabase/migrations/` in order. All reporting tables have R
 
 Server-only Vercel variables: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, plus the existing sponsor Stripe configuration. Supabase management tokens and Resend SMTP credentials are not runtime application variables and must never be committed. Resend SMTP is configured in Supabase, not the dashboard frontend.
 
+## Authentication email design
+
+`supabase/templates/advertiser-sign-in.html` is the shared source for first-time signup and subsequent magic-link emails. It uses the public PNG logo, a 560px responsive table layout, inline styles, a sign-in button and selectable one-time code. Essential content works without images or the optional mobile stylesheet. Keep `{{ .ConfirmationURL }}` and `{{ .Token }}` intact. The stated 10-minute expiry must agree with Supabase's `mailer_otp_exp` setting.
+
+To check hosted templates, set `SUPABASE_ACCESS_TOKEN` privately and run `node scripts/sync-advertiser-email.mjs --check`. Publish with `--apply`; the script updates only the two templates and subjects, then reads them back to verify. These emails are deployed in Supabase independently of the website. Review a locally rendered copy with a dummy code and URL at desktop/mobile widths before publishing. The template does not change Gmail's sender avatar; that is managed by the mailbox provider separately. Website, MCP and portable-skill reporting permissions are unaffected.
+
 Validation: focused tracking/report math tests, existing sponsor and integration tests, TypeScript, lint, production build, live transactional database authorization tests (rolled back), and browser login/layout checks. Re-run database isolation tests when changing policies or aggregation functions. At high traffic volume, partition/archive raw events and move aggregation to scheduled rollups before allowing unbounded growth.
