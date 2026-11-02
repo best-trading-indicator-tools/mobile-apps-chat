@@ -9,7 +9,7 @@ import { POST as webhookPost } from '../src/app/api/sponsorship/webhook/route';
 
 const config: BillingConfig = { key:'rk_live_testfixture',account:'acct_fixture',live:true,origin:'https://gimmethesauce.com',approvalSecret:'fixture',portalUrl:'' };
 function fixture() {
-  const session = { id:'cs_live_fixture',livemode:true,mode:'subscription',status:'complete',payment_status:'paid',subscription:'sub_fixture',customer:'cus_fixture',invoice:'in_fixture',
+  const session = { id:'cs_live_fixture',livemode:true,mode:'subscription',status:'complete',payment_status:'paid',subscription:'sub_fixture',customer:'cus_fixture',invoice:'in_fixture' as string|null,
     customer_details:{ email:' Buyer@Example.com ' }, metadata:{ sauce_program:SPONSOR_PROGRAM,sauce_flow:'direct',sauce_campaign:'prod_fixture' },
     custom_fields:[{key:'website',text:{value:'example.com'}}] };
   const subscription = { id:'sub_fixture',customer:'cus_fixture',livemode:true,status:'active',current_period_end:Math.floor(Date.now()/1000)+86400,
@@ -24,6 +24,7 @@ function fixture() {
     if (path === '/checkout/sessions/cs_live_fixture') value=session;
     else if (path === '/subscriptions/sub_fixture') value=subscription;
     else if (path === '/invoices/in_fixture') value=invoice;
+    else if (path === '/invoices?subscription=sub_fixture&status=paid&limit=100') value={data:[invoice],has_more:false};
     else if (path === '/payment_intents/pi_fixture?expand[]=latest_charge') value=payment;
     else if (path === '/products?limit=100') value={data:products,has_more:false};
     else if (path === '/products/prod_fixture') value=products[0];
@@ -87,6 +88,14 @@ test('invalid website does not deny paid access, while missing buyer email fails
   assert.equal(result?.domain,'');assert.equal(result?.campaign.url,'');assert.equal(result?.customer,'cus_fixture');
   f.session.customer_details.email='';
   await assert.rejects(()=>paidCheckout(f.api,config,f.session.id));
+});
+test('a missing checkout invoice is resolved from the same subscription, never a different purchase',async () => {
+  const f=fixture();f.session.invoice=null;
+  assert.equal((await paidCheckout(f.api,config,f.session.id))?.customer,'cus_fixture');
+  f.invoice.subscription='sub_other';
+  assert.equal(await paidCheckout(f.api,config,f.session.id),null);
+  f.invoice.subscription='sub_fixture';f.invoice.paid_out_of_band=true;
+  assert.equal(await paidCheckout(f.api,config,f.session.id),null);
 });
 test('transient persistence errors remain retryable and revoked access stays revoked',async () => {
   const f=fixture();let saved: PaidCheckout | undefined;

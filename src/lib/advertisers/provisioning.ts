@@ -17,16 +17,27 @@ export async function paidCheckout(api: StripeRequest, config: BillingConfig, se
   const session = await api<Checkout>(`/checkout/sessions/${sessionId}`);
   if (!session.livemode || session.mode !== 'subscription' || session.status !== 'complete' || session.payment_status !== 'paid'
     || session.metadata?.sauce_program !== SPONSOR_PROGRAM || !/^cus_[A-Za-z0-9]+$/.test(session.customer || '')
-    || !/^sub_[A-Za-z0-9]+$/.test(session.subscription || '') || !session.invoice) return null;
+    || !/^sub_[A-Za-z0-9]+$/.test(session.subscription || '')) return null;
   const customer = session.customer!;
   const subscription = await api<Subscription>(`/subscriptions/${session.subscription}`);
   if (!subscription.livemode || subscription.customer !== customer || subscription.metadata?.sauce_program !== SPONSOR_PROGRAM) return null;
-  const invoice = await api<Invoice & { customer: string }>(`/invoices/${objectId(session.invoice)}`);
-  if (!invoice.livemode || invoice.status !== 'paid' || invoice.amount_paid <= 0 || invoice.paid_out_of_band
-    || invoice.customer !== customer || invoice.subscription !== subscription.id || !invoice.payment_intent) return null;
-  const payment = await api<{ customer: string; livemode: boolean; status: string; amount_received: number; latest_charge: { amount: number; amount_refunded: number; disputed: boolean } | null }>(`/payment_intents/${objectId(invoice.payment_intent)}?expand[]=latest_charge`);
-  if (!payment.livemode || payment.customer !== customer || payment.status !== 'succeeded' || payment.amount_received <= 0
-    || !payment.latest_charge || payment.latest_charge.disputed || payment.latest_charge.amount_refunded >= payment.latest_charge.amount) return null;
+  type Payment = { customer: string; livemode: boolean; status: string; amount_received: number; latest_charge: { amount: number; amount_refunded: number; disputed: boolean } | null };
+  // Some subscription sessions omit the invoice reference. Resolve only invoices
+  // of that exact subscription; never accept another purchase by the customer.
+  const invoices = session.invoice
+    ? [await api<Invoice & { customer: string }>(`/invoices/${objectId(session.invoice)}`)]
+    : await allStripe<Invoice & { customer: string }>(api,`/invoices?subscription=${subscription.id}&status=paid`);
+  let verified: { invoice: Invoice; payment: Payment & { latest_charge: NonNullable<Payment['latest_charge']> } } | undefined;
+  for (const invoice of invoices) {
+    if (!invoice.livemode || invoice.status !== 'paid' || invoice.amount_paid <= 0 || invoice.paid_out_of_band
+      || invoice.customer !== customer || invoice.subscription !== subscription.id || !invoice.payment_intent) continue;
+    const payment = await api<Payment>(`/payment_intents/${objectId(invoice.payment_intent)}?expand[]=latest_charge`);
+    if (!payment.livemode || payment.customer !== customer || payment.status !== 'succeeded' || payment.amount_received <= 0
+      || !payment.latest_charge || payment.latest_charge.disputed || payment.latest_charge.amount_refunded >= payment.latest_charge.amount) continue;
+    verified = { invoice, payment: { ...payment, latest_charge:payment.latest_charge } }; break;
+  }
+  if (!verified) return null;
+  const { invoice, payment } = verified;
   // The immutable Checkout snapshot, not a later edit of Customer.email.
   const email = z.email().max(254).parse((session.customer_details?.email || session.customer_email || '').trim().toLowerCase());
   const direct = session.metadata.sauce_flow === 'direct';
