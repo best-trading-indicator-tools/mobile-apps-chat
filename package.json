@@ -36,6 +36,7 @@
     "@vercel/functions": "^3.10.5",
     "botid": "1.5.12",
     "cheerio": "^1.2.0",
+    "datafast": "3.0.18",
     "fflate": "^0.8.3",
     "js-tiktoken": "^1.0.21",
     "next": "16.4.3",
