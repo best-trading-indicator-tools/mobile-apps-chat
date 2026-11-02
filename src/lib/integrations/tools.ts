@@ -32,6 +32,23 @@ export const INTEGRATION_TOOLS: Record<string, ReturnType<typeof tool>> = {
   get_apple_section: tool('Read one Apple guideline in full', 'Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.', sectionSchema, appleSection, true),
 };
 
+// The directory package exposes public evidence only. Keep this an explicit allowlist.
+export const DIRECTORY_TOOLS = {
+  find_mentors: tool('Find mentor research', 'Find founders and specialists by public name, product or topic. Returns names, research IDs and specialties from the Sauce catalog.', listSchema.extend({
+    offset: z.number().int().min(0).default(0),
+    limit: z.number().int().min(1).max(20).default(8),
+  }), ({ query, kind, offset, limit }) => {
+    const { personas, total } = listPersonas(query, kind);
+    return { total, mentors: personas.slice(offset, offset + limit).map(({ slug, name, expertise, products }) =>
+      ({ slug, name, expertise, products: products.map(product => product.name) })) };
+  }),
+  search_sources: tool('Search founder sources', 'Look up public research about one mentor and topic. Returns source links, dated evidence labels and summaries from the indexed library.', sourcesSchema, input => {
+    const { persona, sources } = searchSources(input);
+    return { persona, sources: sources.map(({ title, url, evidence, summary, checkedAt, publishedAt }) =>
+      ({ title, url, evidence, summary, checkedAt, publishedAt })) };
+  }),
+};
+
 export function integrationToolCatalog() {
   return Object.entries(INTEGRATION_TOOLS).map(([name, entry]) => ({ name, title: entry.title, description: entry.description, inputSchema: z.toJSONSchema(entry.schema), readOnly: true }));
 }
@@ -46,7 +63,7 @@ export async function integrationCapabilities() {
   ]);
   const catalog = listPersonas();
   const skillRevision = createHash('sha256').update(JSON.stringify({ tools, modes: catalog.modes, instructions: INTEGRATION_INSTRUCTIONS, files })).digest('hex').slice(0, 16);
-  return { mcp: SAUCE_MCP_URL, tools, modes: catalog.modes, personaCount: catalog.total,
+  return { mcp: SAUCE_MCP_URL, directory: { url: `${SAUCE_MCP_URL}/directory`, tools: Object.keys(DIRECTORY_TOOLS), purpose: 'Public mentor and source research for directory clients.' }, tools, modes: catalog.modes, personaCount: catalog.total,
     sponsorship: SPONSOR_FOOTER_POLICY,
     promptExamples: { tool: 'list_prompt_examples', url: `${SAUCE_ORIGIN}/connect#prompts`, total: PROMPT_EXAMPLES.length, categories: PROMPT_CATEGORIES, note: 'Shared website, MCP and skill templates, including three-mentor teams with distinct assignments and data prompts that use the user’s own tools connected in the host.' },
     team: { recommended: DEFAULT_MENTOR_TEAM_SIZE, websiteMaximum: MAX_GUEST_MENTORS + 1, hostLimit: 'Host assistants may retrieve more mentors on request; keep answers useful and account for the host’s context and usage limits.' },

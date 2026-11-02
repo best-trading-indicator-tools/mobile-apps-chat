@@ -2,11 +2,23 @@ import 'server-only';
 import { McpServer } from '@modelcontextprotocol/server';
 import { listPersonas } from './catalog';
 import { INTEGRATION_INSTRUCTIONS } from './context';
-import { INTEGRATION_TOOLS } from './tools';
+import { DIRECTORY_TOOLS, INTEGRATION_TOOLS } from './tools';
 
 export function createSauceMcpServer(onResult?: (tool: string, result: object) => void) {
   const server = new McpServer({ name: 'sauce', title: 'Sauce founder mentors', version: '1.2.0', websiteUrl: 'https://gimmethesauce.com/connect' }, { instructions: INTEGRATION_INSTRUCTIONS });
-  for (const [name, tool] of Object.entries(INTEGRATION_TOOLS)) {
+  registerTools(server, INTEGRATION_TOOLS, onResult);
+  server.registerResource('personas', 'sauce://personas', { title: 'Sauce persona directory', mimeType: 'application/json' }, async uri => ({ contents: [{ uri: uri.href, text: JSON.stringify(listPersonas()) }] }));
+  return server;
+}
+
+export function createDirectoryServer() {
+  const server = new McpServer({ name: 'gimmethesauce', title: 'GimmeTheSauce', version: '1.0.0', websiteUrl: 'https://gimmethesauce.com/directory' });
+  registerTools(server, DIRECTORY_TOOLS);
+  return server;
+}
+
+function registerTools(server: McpServer, registry: typeof INTEGRATION_TOOLS, onResult?: (tool: string, result: object) => void) {
+  for (const [name, tool] of Object.entries(registry)) {
     server.registerTool(name, { title: tool.title, description: tool.description, inputSchema: tool.schema,
       annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: tool.external } },
     async (input, context) => {
@@ -16,6 +28,4 @@ export function createSauceMcpServer(onResult?: (tool: string, result: object) =
       return { content: [{ type: 'text' as const, text }], ...(name === 'get_sponsored_footer' ? { structuredContent: result as Record<string, unknown> } : {}) };
     });
   }
-  server.registerResource('personas', 'sauce://personas', { title: 'Sauce persona directory', mimeType: 'application/json' }, async uri => ({ contents: [{ uri: uri.href, text: JSON.stringify(listPersonas()) }] }));
-  return server;
 }

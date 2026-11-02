@@ -61,3 +61,7 @@ SAUCE_URL=http://localhost:3000 node skills/sauce-mentors/scripts/sauce.mjs list
 ## Keeping feature support current
 
 For every SaaS feature, update shared retrieval or record the website/host boundary in `get_capabilities`. Maintain `SKILL.md` when the workflow changes. Run `npm run integrations:sync`, then `npm run integrations:check`. Builds and the main-branch integration workflow reject stale tool references. The downloaded ZIP is built from these maintained sources. No paid model calls or automatic browser-data sync are added.
+
+## Directory distribution
+
+The Claude and OpenAI directory packages use `/mcp/directory`. Its allowlist exposes only `find_mentors` and `search_sources`, with bounded results from the same public catalog and research index. It returns source data, without persona prompts, paid placements or website tools. The packaged skill supplies fixed instructions for citing evidence. Setup, support, privacy and terms are available at `/directory`.

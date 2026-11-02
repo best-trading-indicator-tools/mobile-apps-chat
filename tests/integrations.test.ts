@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { Client, StreamableHTTPClientTransport } from '@modelcontextprotocol/client';
 import { unzipSync, strFromU8 } from 'fflate';
 import { POST as mcpPost, GET as mcpGet, OPTIONS as mcpOptions } from '../src/app/mcp/route';
+import { POST as directoryPost } from '../src/app/mcp/directory/route';
 import { POST as apiPost, GET as apiGet } from '../src/app/api/integrations/route';
 import { GET as skillGet } from '../src/app/api/integrations/skill/route';
 import { getFounder, PERSONA_ROSTER } from '../src/lib/founders';
@@ -50,6 +51,25 @@ for (const mode of ['legacy', 'auto'] as const) {
     } finally { await client.close(); }
   });
 }
+
+test('directory clients can retrieve evidence but cannot invoke direct-install tools', async () => {
+  const client = new Client({ name: 'directory-test', version: '1' });
+  try {
+    const transport = new StreamableHTTPClientTransport(new URL(url + '/directory'), {
+      fetch: (input, init) => directoryPost(new Request(input, init)),
+    });
+    await client.connect(transport);
+    const { tools } = await client.listTools();
+    assert.deepEqual(tools.map(tool => tool.name).sort(), ['find_mentors', 'search_sources']);
+    const result = await client.callTool({ name: 'search_sources', arguments: { slug: 'marc-louvion', query: 'activation', limit: 2 } });
+    const data = JSON.parse((result.content as { text: string }[])[0].text);
+    assert.ok(data.sources.length && data.sources.every((source: { url: string }) => source.url.startsWith('https://')));
+    assert.deepEqual(Object.keys(data).sort(), ['persona', 'sources']);
+    for (const name of ['get_sponsored_footer', 'get_persona_context']) {
+      await assert.rejects(client.callTool({ name, arguments: {} }), /unknown tool|not found|unrecognized/i);
+    }
+  } finally { await client.close(); }
+});
 
 test('public catalog and filtered tools use the canonical roster without model calls', async () => {
   const original = globalThis.fetch;
