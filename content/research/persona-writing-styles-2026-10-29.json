@@ -1162,8 +1162,8 @@
       "classification": "sentence",
       "chatCase": "sentence",
       "pronounI": "upper",
-      "note": "Reviewed November 2, 2026. Both campaign posts use sentence case with occasional capitalized emphasis. Use sentence case as an editorial default for advice. Two professional posts give limited evidence about informal conversation.",
-      "primaryPostObservations": 2,
+      "note": "Reviewed November 2, 2026. His explanatory campaign posts usually open in sentence case. He often follows a blunt claim with a short list, a worked number or a practical check. Use that cadence when the question calls for it.",
+      "primaryPostObservations": 5,
       "sources": [
         {
           "url": "https://x.com/evodawson/status/2115572377606111738",
@@ -1174,6 +1174,21 @@
           "url": "https://x.com/evodawson/status/2097772772030021829",
           "excerpt": "Your operations will.",
           "verification": "Post text and date cross-checked via FxTwitter and teapawt."
+        },
+        {
+          "url": "https://x.com/evodawson/status/2059967725607309823",
+          "excerpt": "Look at the creators' engagement rates too, not just views.",
+          "verification": "Original X post text read in Chrome and checked against the dated post record."
+        },
+        {
+          "url": "https://x.com/evodawson/status/2106488253570285627",
+          "excerpt": "Lower CPM is not lower total cost.",
+          "verification": "Original X post text read in Chrome and checked against the dated post record."
+        },
+        {
+          "url": "https://x.com/evodawson/status/2104694783650472344",
+          "excerpt": "Views first, conversion second.",
+          "verification": "Original X post text read in Chrome and checked against the dated post record."
         }
       ]
     },
@@ -1184,7 +1199,7 @@
       "classification": "mixed",
       "chatCase": "lowercase",
       "pronounI": "lower",
-      "primaryPostObservations": 2,
+      "primaryPostObservations": 5,
       "sources": [
         {
           "url": "https://x.com/Mauro_Botanes/status/2108995015984779355",
@@ -1195,9 +1210,24 @@
           "url": "https://x.com/Mauro_Botanes/status/2117179628737409428",
           "excerpt": "The best tutorial is no tutorial.",
           "verification": "Original post text and date checked through FxTwitter and teapawt."
+        },
+        {
+          "url": "https://x.com/Mauro_Botanes/status/1968924117241126945",
+          "excerpt": "Twice as many people started workouts.",
+          "verification": "Original X post text read in Chrome and checked against the dated post record."
+        },
+        {
+          "url": "https://x.com/Mauro_Botanes/status/2062188289684095408",
+          "excerpt": "if you have a soft paywall:",
+          "verification": "Original X post text read in Chrome and checked against the dated post record."
+        },
+        {
+          "url": "https://x.com/Mauro_Botanes/status/2007800514013016408",
+          "excerpt": "Go for the safer option.",
+          "verification": "Original X post text read in Chrome and checked against the dated post record."
         }
       ],
-      "note": "Reviewed November 2, 2026. The casual comparison uses lowercase and a lowercase i. The longer design explanation uses sentence case. This small sample supports varying casing with context."
+      "note": "Reviewed November 2, 2026. Short tradeoffs and casual posts sometimes use lowercase, including i. When describing an experiment, he often uses sentence case and names what he measured. Match the context and retain his stated qualifications."
     }
   ]
 }

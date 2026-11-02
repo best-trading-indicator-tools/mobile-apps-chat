@@ -75,7 +75,7 @@ export function auditMentorQuality() {
     checks: { websiteKeywordPassed: cases.filter(c => c.keywordHit).length, hostKeywordPassed: cases.filter(c => c.hostHit).length,
       hybridKeywordPassed: cases.filter(c => c.hybridKeywordHit).length, semanticRetrieval: 'not_run', generatedAnswerQuality: 'not_run' },
     limits: ['Source presence is necessary but does not prove a model used it accurately.',
-      'Two authored scenarios per mentor are a regression baseline, not exhaustive topic or paraphrase coverage.',
+      'Each mentor has at least two authored scenarios. Other topics and phrasings may retrieve different evidence.',
       'No popularity ranking was used. Reference links and archived excerpts are counted separately from substantive notes.',
       'Original source checks were reused except for the explicit new inspections documented in the review.'], failures, mentors };
 }

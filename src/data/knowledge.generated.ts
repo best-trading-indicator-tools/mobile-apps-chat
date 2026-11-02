@@ -16200,6 +16200,213 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Gibbs’s own link page ties the name Dawson Gibbs to @evodawson, EVO Marketing and his creator-marketing channels. The profile helps disambiguate the guest in the Superwall interview and the author of the posts. Revenue, personal income and ownership of any client app cannot be inferred from the links.",
       "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-agency-hours",
+      "title": "What staff time does to an in-house UGC quote",
+      "url": "https://x.com/evodawson/status/2106488253570285627",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-03",
+      "topics": [
+        "operations",
+        "agency",
+        "cpm",
+        "budget",
+        "outsourcing"
+      ],
+      "summary": "Gibbs compares a hypothetical $2 in-house CPM with a $2.75 agency CPM. Ten million views would cost $7,500 more at the agency rate. If outsourcing freed 100 hours, the difference would buy back time at $75 per hour. Ask the team how much work it would actually hand off, including briefing, sourcing, payments and review. This illustration assumes comparable reach. A real decision also depends on who those views bring in and what the team could deliver with the time saved.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-creator-bonuses",
+      "title": "How Dawson would tie creator bonuses to attributable sales",
+      "url": "https://x.com/evodawson/status/2107231121012658458",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-05",
+      "topics": [
+        "creator",
+        "compensation",
+        "bonus",
+        "attribution",
+        "code",
+        "sales"
+      ],
+      "summary": "A bonus paid solely on views gives a creator a reason to optimize reach even when a smaller video drives more sales. Gibbs proposes giving each creator a distinct code, link or domain, and using the resulting sales to inform bonuses. For an app, first check which purchases can be linked to a creator and how many have unknown sources. The post proposes incentive design. It gives no standard bonus rate or evidence that every attributed sale was incremental.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-creator-auditions",
+      "title": "How EVO searches for and auditions niche creators",
+      "url": "https://x.com/evodawson/status/2059967725607309823",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-05-28",
+      "topics": [
+        "creator",
+        "recruiting",
+        "sourcing",
+        "trial",
+        "casting",
+        "ugc"
+      ],
+      "summary": "Gibbs describes searching TikTok or Instagram for terms buyers already use, then reviewing smaller creators who post about that niche. He looks at audience fit and engagement, gives finalists a small assignment, and checks both creative quality and their ability to produce repeatedly before onboarding them. He mentions accounts below 15,000 followers as a sourcing preference. An app team can adapt the audition to its actual cadence and budget.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-posting-cadence",
+      "title": "Diagnosing a creator who repeatedly misses agreed posts",
+      "url": "https://x.com/evodawson/status/2108263091041415608",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-08",
+      "topics": [
+        "creator",
+        "operations",
+        "cadence",
+        "coaching",
+        "delivery"
+      ],
+      "summary": "Gibbs distinguishes repeated unexplained gaps from a creator warning the team about an unavoidable absence. He gives examples of a missed first week and an account delivering one quarter of an agreed schedule. His proposed response includes planning shoots ahead and replacing a creator when missed commitments persist. Compare actual delivery with what the creator agreed to and ask what blocked it. The example cadence belongs to his campaign.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-group-coaching",
+      "title": "Sharing creative feedback across a creator team",
+      "url": "https://x.com/evodawson/status/2096395236494717428",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-09-06",
+      "topics": [
+        "creator",
+        "operations",
+        "coaching",
+        "feedback",
+        "training"
+      ],
+      "summary": "When multiple creators need similar feedback, Gibbs uses a shared group to circulate strong posts and coach on hooks, camera angles, lighting and editing. He describes milestones and recognition as ways to keep people participating. A lead can share one annotated example, then see whether the same problem shows up in subsequent drafts. His suggested team size reflects how he runs EVO. The post does not quantify the effect on sales.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-script-to-camera",
+      "title": "Testing an inexpensive text hook before filming a talking-head version",
+      "url": "https://x.com/evodawson/status/2104694783650472344",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-09-28",
+      "topics": [
+        "creative",
+        "testing",
+        "script",
+        "hook",
+        "conversion",
+        "talking head"
+      ],
+      "summary": "Gibbs describes starting one campaign with inexpensive text posts to see which combination of hook and customer problem drew attention. Creators then spoke the winning scripts on camera while keeping the underlying promise. Views informed the first cut. Purchases were the business question for the filmed version. The post does not give a controlled lift or a view threshold that would make a script profitable.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-founder-reaction",
+      "title": "When a creator can react to the founder explaining the problem",
+      "url": "https://x.com/evodawson/status/2103985895443398988",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-09-26",
+      "topics": [
+        "creator",
+        "brief",
+        "credibility",
+        "green screen",
+        "founder"
+      ],
+      "summary": "Gibbs suggests recording the founder explaining the buyer’s problem, then asking creators to react to that clip in their own words using a green screen. This gives the viewer a person with firsthand product knowledge while letting the creator explain why the problem matters. Gibbs reports good results on EVO tests but provides no comparison rates. A proposed script should give the creator room to express their own experience.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-agency-guarantees",
+      "title": "Evaluating an agency guarantee on views or CPM",
+      "url": "https://x.com/evodawson/status/2102829239489958311",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-09-23",
+      "topics": [
+        "agency",
+        "contract",
+        "procurement",
+        "cpm",
+        "deliverables"
+      ],
+      "summary": "Gibbs warns that an agency promising a number of impressions at a low CPM can satisfy the contract with text-heavy posts while generating little buyer interest. He also argues that a small retainer can constrain who gets hired and how many formats can be tested. Ask for the content mix, production volume and examples of downstream measurement. His fee examples come from an agency owner and do not establish a minimum market price.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-creator-audience-test",
+      "title": "Testing the creator and customer profile before settling on one",
+      "url": "https://x.com/evodawson/status/2110592312073969750",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-15",
+      "topics": [
+        "creator",
+        "audience",
+        "positioning",
+        "pain point",
+        "launch"
+      ],
+      "summary": "Gibbs advises testing several kinds of creators, audience problems and openings in the first weeks of a campaign. That gives a founder a chance to discover that a convincing message came from a different person than the original brief assumed. Keep a record of which variable changed and which viewers took the next step. His estimate of how often an initial guess misses is his experience.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-delayed-demand",
+      "title": "Choosing a follow as the next step for an occasional purchase",
+      "url": "https://x.com/evodawson/status/2108014997032829167",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-08",
+      "topics": [
+        "organic",
+        "follow",
+        "travel",
+        "delayed conversion",
+        "retention"
+      ],
+      "summary": "Using travel as an example, Gibbs points out that someone interested in a flight-saving tip might have no trip to book that day. A credible creator who teaches something worth returning for can earn a follow and reach that person again when the need arises. Look for later qualified visits or bookings if the campaign permits that measurement. A follow is an intermediate outcome.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-first-creator-deal",
+      "title": "Dawson’s first Cal AI deal and what a package price meant",
+      "url": "https://x.com/evodawson/status/2099216720372302154",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-09-13",
+      "topics": [
+        "creator",
+        "negotiation",
+        "fee",
+        "package",
+        "Cal AI"
+      ],
+      "summary": "Gibbs recalls quoting $1,000 for a single post when Cal AI contacted him, then accepting a counteroffer of $1,500 for six posts. He describes a first commercial deal after years of creating fitness content. The amounts refer to that package. Its usage rights, revisions and sales results are unspecified, so it cannot price another creator’s contract.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-buyer-intent-hook",
+      "title": "When a viral opening attracts people outside the buying audience",
+      "url": "https://x.com/evodawson/status/2109805847391977578",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-13",
+      "topics": [
+        "creator",
+        "hook",
+        "audience",
+        "attribution",
+        "buyer intent"
+      ],
+      "summary": "Gibbs contrasts a trend that draws entertainment seekers with an opening built around a problem the intended buyer recognizes. In his framing, a smaller post can be worth more if the viewers take a meaningful next step. Compare the buyer signal in the opening and the product actions after the click. This is his creative diagnosis. It does not establish how a platform’s ranking algorithm works.",
+      "checkedAt": "2026-11-02"
     }
   ],
   "mauro-botanes": [
@@ -16299,6 +16506,214 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "activation"
       ],
       "summary": "The developer’s App Store description presents Symmetry as a gym app for planning and tracking training. This grounds examples such as choosing a workout, recording a set or returning for the next session. It describes intended use and features. A store listing cannot establish that people finish workouts, retain or achieve health outcomes.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-free-ranks",
+      "title": "Why showing free exercise ranks changed workout starts",
+      "url": "https://x.com/Mauro_Botanes/status/1968924117241126945",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2025-09-19",
+      "topics": [
+        "onboarding",
+        "activation",
+        "free",
+        "workout",
+        "rank"
+      ],
+      "summary": "Botanes says Symmetry’s onboarding originally built a personalized training plan that required payment to use. The team kept the paywall and highlighted free ranks for individual exercises, giving someone who skipped payment a reason to start. He reports workout starts rising from 20% to 40%. He explicitly identifies completion as the next question. Sample size, test window and downstream retention are unspecified.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-rice-confidence",
+      "title": "When Mauro gives confidence more weight in RICE prioritization",
+      "url": "https://x.com/Mauro_Botanes/status/2007800514013016408",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-01-04",
+      "topics": [
+        "product",
+        "roadmap",
+        "RICE",
+        "confidence",
+        "prioritization"
+      ],
+      "summary": "Botanes argues that engineering time is a known cost while an unproven feature’s upside is speculative. For a product already growing, he reviews what earlier releases actually changed and favors better-supported ideas when resources are tight. He makes an exception for founders still looking for product-market fit and suggests reserving some capacity for exploration, offering 10% as an example. He does not specify a validated weighting formula.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-discord-timing",
+      "title": "Where a Discord invitation fits in a workout app",
+      "url": "https://x.com/Mauro_Botanes/status/2086419933584318492",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-08-09",
+      "topics": [
+        "community",
+        "Discord",
+        "onboarding",
+        "activation",
+        "workout"
+      ],
+      "summary": "Botanes values Symmetry’s Discord for support, talking to users and letting members exchange advice. He objects to sending a new user there during onboarding, when the action he wants them to take is working out. For a gym app, show the user what they can do in the product, then try inviting them to a community after a useful session. His post is a design judgment and supplies no measured lift for moving the invitation.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-trial-selection",
+      "title": "Why a churn comparison can mislead a free-trial decision",
+      "url": "https://x.com/Mauro_Botanes/status/2105233208275308902",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-09-30",
+      "topics": [
+        "trial",
+        "churn",
+        "selection",
+        "experiment",
+        "ARPU",
+        "monetization"
+      ],
+      "summary": "Botanes questions the inference that a free trial caused lower churn across a group of apps. Product quality, category and who chooses to buy can differ between trial and direct-purchase groups. He speculates that direct buyers might churn less even within a strong app. For a proposed trial change, compare equivalent users in the same product over the same follow-up window. His argument is a hypothesis about selection and gives no universal best trial length.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-soft-paywall-exits",
+      "title": "The cost of making a dismissible paywall longer",
+      "url": "https://x.com/Mauro_Botanes/status/2062188289684095408",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-06-03",
+      "topics": [
+        "paywall",
+        "trial",
+        "free path",
+        "dropoff",
+        "activation"
+      ],
+      "summary": "Botanes warns that a multistep trial offer on a soft paywall can lose users who would otherwise dismiss it and continue into the app. He weighs the revenue gain against people who fail to get through. Count viewers who start paying and those who reach the free experience, then look at later usage in both groups. The percentage in the post has no stated sample or precise denominator and should not be used as a benchmark.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-plan-mix",
+      "title": "How a monthly option might change the economics of a paywall",
+      "url": "https://x.com/Mauro_Botanes/status/2100860810423837119",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-09-18",
+      "topics": [
+        "paywall",
+        "monthly",
+        "annual",
+        "renewal",
+        "LTV",
+        "pricing"
+      ],
+      "summary": "Commenting on another company’s paywall, Botanes suggests that users unwilling to commit for a year may take a monthly plan and that subsequent renewals could change its long-term value. He raises price sensitivity and category as possible explanations. Compare revenue per exposed user over the same horizon and inspect plan mix. The post is Mauro’s interpretation of VEED’s example, rather than a Symmetry experiment.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-social-graph",
+      "title": "Testing whether forming social connections helps referrals",
+      "url": "https://x.com/Mauro_Botanes/status/2108995015984779355",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-10",
+      "topics": [
+        "referral",
+        "social graph",
+        "invite",
+        "activation",
+        "k-factor"
+      ],
+      "summary": "Botanes says that he A/B tests social graph formation as a way to grow referrals. The post does not describe the treatment or report a result. An app founder could test a friend connection after a successful first session and measure accepted invites and activated invitees. Those suggested mechanics and metrics are an application of his idea and have not been established as Symmetry’s implementation.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-price-misconception",
+      "title": "Reading creator comments to see how viewers understood the offer",
+      "url": "https://x.com/Mauro_Botanes/status/1949581104069197991",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2025-07-27",
+      "topics": [
+        "creator",
+        "comments",
+        "freemium",
+        "pricing",
+        "creative",
+        "acquisition"
+      ],
+      "summary": "Botanes recounts viewers interpreting a viral Symmetry video as advertising a paid app even though the team intended to communicate that it had a free tier. He uses the comments as evidence of what the message conveyed. A new creative could show which workout action a free user can actually take, then compare the questions viewers ask and subsequent activation. The original post does not report a retest.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-activated-retention",
+      "title": "Which users were counted in Symmetry’s early day-30 retention figure",
+      "url": "https://x.com/Mauro_Botanes/status/1973332456909819914",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2025-10-01",
+      "topics": [
+        "retention",
+        "day 30",
+        "cohort",
+        "denominator",
+        "activation"
+      ],
+      "summary": "In an October 2025 update on Symmetry’s first months, Botanes reported more than 20% day-30 retention among activated users. His denominator excludes installs that never activated. Separate day-30 return among all eligible installs from return among eligible activated users. The post does not define the activation event or give cohort sizes. The separate workout-start experiment cannot supply that missing definition.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-growth-sequence",
+      "title": "How Mauro sequences acquisition, activation, retention and lifetime value",
+      "url": "https://x.com/Mauro_Botanes/status/1964982193568264258",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2025-09-08",
+      "topics": [
+        "growth",
+        "acquisition",
+        "activation",
+        "retention",
+        "LTV",
+        "priorities"
+      ],
+      "summary": "For a consumer product delivering an ongoing benefit, Botanes recommends establishing one reliable acquisition channel, then working on activation, retention and lifetime value in turn. The order is a starting point for diagnosing a specific app. It does not give traffic thresholds or require a founder with a known critical failure to wait before addressing it.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-feature-inversion",
+      "title": "Using a failure case to decide whether to build a feature",
+      "url": "https://x.com/Mauro_Botanes/status/1995785175200866650",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2025-12-02",
+      "topics": [
+        "product",
+        "feature",
+        "prioritization",
+        "inversion",
+        "roadmap"
+      ],
+      "summary": "Botanes describes imagining how a proposed feature could fail or go unused before committing to it. A founder could ask which user action must change for the feature to matter, then check whether that situation occurs in real sessions. He presents the technique as a way to eliminate weak ideas and gives no quantitative scoring rule.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "mauro-customer-calls",
+      "title": "What Mauro did when he needed clearer customer feedback",
+      "url": "https://x.com/Mauro_Botanes/status/1992598870036197834",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2025-11-23",
+      "topics": [
+        "interviews",
+        "customers",
+        "research",
+        "discovery",
+        "product"
+      ],
+      "summary": "Botanes says that calling roughly 20 customers of his own app clarified his view and recommends The Mom Test for interviews. To investigate a first-workout drop, recruit some people who stopped and walk through their most recent attempt. That recruitment plan is an editorial application. Mauro gives neither the call script nor evidence that 20 interviews is the right sample for every question.",
       "checkedAt": "2026-11-02"
     }
   ]

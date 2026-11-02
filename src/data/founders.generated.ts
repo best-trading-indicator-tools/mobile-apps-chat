@@ -21429,6 +21429,66 @@ export const FOUNDERS: Founder[] = [
         "title": "Dawson Gibbs’s public profile and EVO Marketing links",
         "url": "https://link.me/evodawson",
         "type": "article"
+      },
+      {
+        "title": "What staff time does to an in-house UGC quote",
+        "url": "https://x.com/evodawson/status/2106488253570285627",
+        "type": "x"
+      },
+      {
+        "title": "How Dawson would tie creator bonuses to attributable sales",
+        "url": "https://x.com/evodawson/status/2107231121012658458",
+        "type": "x"
+      },
+      {
+        "title": "How EVO searches for and auditions niche creators",
+        "url": "https://x.com/evodawson/status/2059967725607309823",
+        "type": "x"
+      },
+      {
+        "title": "Diagnosing a creator who repeatedly misses agreed posts",
+        "url": "https://x.com/evodawson/status/2108263091041415608",
+        "type": "x"
+      },
+      {
+        "title": "Sharing creative feedback across a creator team",
+        "url": "https://x.com/evodawson/status/2096395236494717428",
+        "type": "x"
+      },
+      {
+        "title": "Testing an inexpensive text hook before filming a talking-head version",
+        "url": "https://x.com/evodawson/status/2104694783650472344",
+        "type": "x"
+      },
+      {
+        "title": "When a creator can react to the founder explaining the problem",
+        "url": "https://x.com/evodawson/status/2103985895443398988",
+        "type": "x"
+      },
+      {
+        "title": "Evaluating an agency guarantee on views or CPM",
+        "url": "https://x.com/evodawson/status/2102829239489958311",
+        "type": "x"
+      },
+      {
+        "title": "Testing the creator and customer profile before settling on one",
+        "url": "https://x.com/evodawson/status/2110592312073969750",
+        "type": "x"
+      },
+      {
+        "title": "Choosing a follow as the next step for an occasional purchase",
+        "url": "https://x.com/evodawson/status/2108014997032829167",
+        "type": "x"
+      },
+      {
+        "title": "Dawson’s first Cal AI deal and what a package price meant",
+        "url": "https://x.com/evodawson/status/2099216720372302154",
+        "type": "x"
+      },
+      {
+        "title": "When a viral opening attracts people outside the buying audience",
+        "url": "https://x.com/evodawson/status/2109805847391977578",
+        "type": "x"
       }
     ],
     "library": [
@@ -21512,6 +21572,206 @@ export const FOUNDERS: Founder[] = [
           "ugc",
           "revenue"
         ]
+      },
+      {
+        "id": "dawson-agency-hours",
+        "title": "What staff time does to an in-house UGC quote",
+        "url": "https://x.com/evodawson/status/2106488253570285627",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-10-03",
+        "topics": [
+          "operations",
+          "agency",
+          "cpm",
+          "budget",
+          "outsourcing"
+        ]
+      },
+      {
+        "id": "dawson-creator-bonuses",
+        "title": "How Dawson would tie creator bonuses to attributable sales",
+        "url": "https://x.com/evodawson/status/2107231121012658458",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-10-05",
+        "topics": [
+          "creator",
+          "compensation",
+          "bonus",
+          "attribution",
+          "code",
+          "sales"
+        ]
+      },
+      {
+        "id": "dawson-creator-auditions",
+        "title": "How EVO searches for and auditions niche creators",
+        "url": "https://x.com/evodawson/status/2059967725607309823",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-05-28",
+        "topics": [
+          "creator",
+          "recruiting",
+          "sourcing",
+          "trial",
+          "casting",
+          "ugc",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "dawson-posting-cadence",
+        "title": "Diagnosing a creator who repeatedly misses agreed posts",
+        "url": "https://x.com/evodawson/status/2108263091041415608",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-10-08",
+        "topics": [
+          "creator",
+          "operations",
+          "cadence",
+          "coaching",
+          "delivery"
+        ]
+      },
+      {
+        "id": "dawson-group-coaching",
+        "title": "Sharing creative feedback across a creator team",
+        "url": "https://x.com/evodawson/status/2096395236494717428",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-09-06",
+        "topics": [
+          "creator",
+          "operations",
+          "coaching",
+          "feedback",
+          "training"
+        ]
+      },
+      {
+        "id": "dawson-script-to-camera",
+        "title": "Testing an inexpensive text hook before filming a talking-head version",
+        "url": "https://x.com/evodawson/status/2104694783650472344",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-09-28",
+        "topics": [
+          "creative",
+          "testing",
+          "script",
+          "hook",
+          "conversion",
+          "talking head"
+        ]
+      },
+      {
+        "id": "dawson-founder-reaction",
+        "title": "When a creator can react to the founder explaining the problem",
+        "url": "https://x.com/evodawson/status/2103985895443398988",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-09-26",
+        "topics": [
+          "creator",
+          "brief",
+          "credibility",
+          "green screen",
+          "founder",
+          "product"
+        ]
+      },
+      {
+        "id": "dawson-agency-guarantees",
+        "title": "Evaluating an agency guarantee on views or CPM",
+        "url": "https://x.com/evodawson/status/2102829239489958311",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-09-23",
+        "topics": [
+          "agency",
+          "contract",
+          "procurement",
+          "cpm",
+          "deliverables"
+        ]
+      },
+      {
+        "id": "dawson-creator-audience-test",
+        "title": "Testing the creator and customer profile before settling on one",
+        "url": "https://x.com/evodawson/status/2110592312073969750",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-10-15",
+        "topics": [
+          "creator",
+          "audience",
+          "positioning",
+          "pain point",
+          "launch"
+        ]
+      },
+      {
+        "id": "dawson-delayed-demand",
+        "title": "Choosing a follow as the next step for an occasional purchase",
+        "url": "https://x.com/evodawson/status/2108014997032829167",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-10-08",
+        "topics": [
+          "organic",
+          "follow",
+          "travel",
+          "delayed conversion",
+          "retention",
+          "creator"
+        ]
+      },
+      {
+        "id": "dawson-first-creator-deal",
+        "title": "Dawson’s first Cal AI deal and what a package price meant",
+        "url": "https://x.com/evodawson/status/2099216720372302154",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-09-13",
+        "topics": [
+          "creator",
+          "negotiation",
+          "fee",
+          "package",
+          "Cal AI",
+          "ai"
+        ]
+      },
+      {
+        "id": "dawson-buyer-intent-hook",
+        "title": "When a viral opening attracts people outside the buying audience",
+        "url": "https://x.com/evodawson/status/2109805847391977578",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-10-13",
+        "topics": [
+          "creator",
+          "hook",
+          "audience",
+          "attribution",
+          "buyer intent",
+          "product"
+        ]
       }
     ]
   },
@@ -21584,6 +21844,66 @@ export const FOUNDERS: Founder[] = [
         "title": "Symmetry’s workout planning and logging features on the App Store",
         "url": "https://apps.apple.com/us/app/id6474446718",
         "type": "article"
+      },
+      {
+        "title": "Why showing free exercise ranks changed workout starts",
+        "url": "https://x.com/Mauro_Botanes/status/1968924117241126945",
+        "type": "x"
+      },
+      {
+        "title": "When Mauro gives confidence more weight in RICE prioritization",
+        "url": "https://x.com/Mauro_Botanes/status/2007800514013016408",
+        "type": "x"
+      },
+      {
+        "title": "Where a Discord invitation fits in a workout app",
+        "url": "https://x.com/Mauro_Botanes/status/2086419933584318492",
+        "type": "x"
+      },
+      {
+        "title": "Why a churn comparison can mislead a free-trial decision",
+        "url": "https://x.com/Mauro_Botanes/status/2105233208275308902",
+        "type": "x"
+      },
+      {
+        "title": "The cost of making a dismissible paywall longer",
+        "url": "https://x.com/Mauro_Botanes/status/2062188289684095408",
+        "type": "x"
+      },
+      {
+        "title": "How a monthly option might change the economics of a paywall",
+        "url": "https://x.com/Mauro_Botanes/status/2100860810423837119",
+        "type": "x"
+      },
+      {
+        "title": "Testing whether forming social connections helps referrals",
+        "url": "https://x.com/Mauro_Botanes/status/2108995015984779355",
+        "type": "x"
+      },
+      {
+        "title": "Reading creator comments to see how viewers understood the offer",
+        "url": "https://x.com/Mauro_Botanes/status/1949581104069197991",
+        "type": "x"
+      },
+      {
+        "title": "Which users were counted in Symmetry’s early day-30 retention figure",
+        "url": "https://x.com/Mauro_Botanes/status/1973332456909819914",
+        "type": "x"
+      },
+      {
+        "title": "How Mauro sequences acquisition, activation, retention and lifetime value",
+        "url": "https://x.com/Mauro_Botanes/status/1964982193568264258",
+        "type": "x"
+      },
+      {
+        "title": "Using a failure case to decide whether to build a feature",
+        "url": "https://x.com/Mauro_Botanes/status/1995785175200866650",
+        "type": "x"
+      },
+      {
+        "title": "What Mauro did when he needed clearer customer feedback",
+        "url": "https://x.com/Mauro_Botanes/status/1992598870036197834",
+        "type": "x"
       }
     ],
     "library": [
@@ -21680,6 +22000,211 @@ export const FOUNDERS: Founder[] = [
           "workout",
           "product",
           "activation"
+        ]
+      },
+      {
+        "id": "mauro-free-ranks",
+        "title": "Why showing free exercise ranks changed workout starts",
+        "url": "https://x.com/Mauro_Botanes/status/1968924117241126945",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2025-09-19",
+        "topics": [
+          "onboarding",
+          "activation",
+          "free",
+          "workout",
+          "rank",
+          "paywall",
+          "retention"
+        ]
+      },
+      {
+        "id": "mauro-rice-confidence",
+        "title": "When Mauro gives confidence more weight in RICE prioritization",
+        "url": "https://x.com/Mauro_Botanes/status/2007800514013016408",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-01-04",
+        "topics": [
+          "product",
+          "roadmap",
+          "RICE",
+          "confidence",
+          "prioritization"
+        ]
+      },
+      {
+        "id": "mauro-discord-timing",
+        "title": "Where a Discord invitation fits in a workout app",
+        "url": "https://x.com/Mauro_Botanes/status/2086419933584318492",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-08-09",
+        "topics": [
+          "community",
+          "Discord",
+          "onboarding",
+          "activation",
+          "workout",
+          "product"
+        ]
+      },
+      {
+        "id": "mauro-trial-selection",
+        "title": "Why a churn comparison can mislead a free-trial decision",
+        "url": "https://x.com/Mauro_Botanes/status/2105233208275308902",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-09-30",
+        "topics": [
+          "trial",
+          "churn",
+          "selection",
+          "experiment",
+          "ARPU",
+          "monetization",
+          "product"
+        ]
+      },
+      {
+        "id": "mauro-soft-paywall-exits",
+        "title": "The cost of making a dismissible paywall longer",
+        "url": "https://x.com/Mauro_Botanes/status/2062188289684095408",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-06-03",
+        "topics": [
+          "paywall",
+          "trial",
+          "free path",
+          "dropoff",
+          "activation",
+          "revenue"
+        ]
+      },
+      {
+        "id": "mauro-plan-mix",
+        "title": "How a monthly option might change the economics of a paywall",
+        "url": "https://x.com/Mauro_Botanes/status/2100860810423837119",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-09-18",
+        "topics": [
+          "paywall",
+          "monthly",
+          "annual",
+          "renewal",
+          "LTV",
+          "pricing",
+          "revenue",
+          "experiment"
+        ]
+      },
+      {
+        "id": "mauro-social-graph",
+        "title": "Testing whether forming social connections helps referrals",
+        "url": "https://x.com/Mauro_Botanes/status/2108995015984779355",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-10-10",
+        "topics": [
+          "referral",
+          "social graph",
+          "invite",
+          "activation",
+          "k-factor"
+        ]
+      },
+      {
+        "id": "mauro-price-misconception",
+        "title": "Reading creator comments to see how viewers understood the offer",
+        "url": "https://x.com/Mauro_Botanes/status/1949581104069197991",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2025-07-27",
+        "topics": [
+          "creator",
+          "comments",
+          "freemium",
+          "pricing",
+          "creative",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "mauro-activated-retention",
+        "title": "Which users were counted in Symmetry’s early day-30 retention figure",
+        "url": "https://x.com/Mauro_Botanes/status/1973332456909819914",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2025-10-01",
+        "topics": [
+          "retention",
+          "day 30",
+          "cohort",
+          "denominator",
+          "activation",
+          "experiment"
+        ]
+      },
+      {
+        "id": "mauro-growth-sequence",
+        "title": "How Mauro sequences acquisition, activation, retention and lifetime value",
+        "url": "https://x.com/Mauro_Botanes/status/1964982193568264258",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2025-09-08",
+        "topics": [
+          "growth",
+          "acquisition",
+          "activation",
+          "retention",
+          "LTV",
+          "priorities",
+          "product"
+        ]
+      },
+      {
+        "id": "mauro-feature-inversion",
+        "title": "Using a failure case to decide whether to build a feature",
+        "url": "https://x.com/Mauro_Botanes/status/1995785175200866650",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2025-12-02",
+        "topics": [
+          "product",
+          "feature",
+          "prioritization",
+          "inversion",
+          "roadmap"
+        ]
+      },
+      {
+        "id": "mauro-customer-calls",
+        "title": "What Mauro did when he needed clearer customer feedback",
+        "url": "https://x.com/Mauro_Botanes/status/1992598870036197834",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2025-11-23",
+        "topics": [
+          "interviews",
+          "customers",
+          "research",
+          "discovery",
+          "product"
         ]
       }
     ]

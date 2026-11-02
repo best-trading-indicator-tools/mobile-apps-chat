@@ -82,6 +82,213 @@
       ],
       "summary": "Gibbs’s own link page ties the name Dawson Gibbs to @evodawson, EVO Marketing and his creator-marketing channels. The profile helps disambiguate the guest in the Superwall interview and the author of the posts. Revenue, personal income and ownership of any client app cannot be inferred from the links.",
       "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-agency-hours",
+      "title": "What staff time does to an in-house UGC quote",
+      "url": "https://x.com/evodawson/status/2106488253570285627",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-03",
+      "topics": [
+        "operations",
+        "agency",
+        "cpm",
+        "budget",
+        "outsourcing"
+      ],
+      "summary": "Gibbs compares a hypothetical $2 in-house CPM with a $2.75 agency CPM. Ten million views would cost $7,500 more at the agency rate. If outsourcing freed 100 hours, the difference would buy back time at $75 per hour. Ask the team how much work it would actually hand off, including briefing, sourcing, payments and review. This illustration assumes comparable reach. A real decision also depends on who those views bring in and what the team could deliver with the time saved.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-creator-bonuses",
+      "title": "How Dawson would tie creator bonuses to attributable sales",
+      "url": "https://x.com/evodawson/status/2107231121012658458",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-05",
+      "topics": [
+        "creator",
+        "compensation",
+        "bonus",
+        "attribution",
+        "code",
+        "sales"
+      ],
+      "summary": "A bonus paid solely on views gives a creator a reason to optimize reach even when a smaller video drives more sales. Gibbs proposes giving each creator a distinct code, link or domain, and using the resulting sales to inform bonuses. For an app, first check which purchases can be linked to a creator and how many have unknown sources. The post proposes incentive design. It gives no standard bonus rate or evidence that every attributed sale was incremental.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-creator-auditions",
+      "title": "How EVO searches for and auditions niche creators",
+      "url": "https://x.com/evodawson/status/2059967725607309823",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-05-28",
+      "topics": [
+        "creator",
+        "recruiting",
+        "sourcing",
+        "trial",
+        "casting",
+        "ugc"
+      ],
+      "summary": "Gibbs describes searching TikTok or Instagram for terms buyers already use, then reviewing smaller creators who post about that niche. He looks at audience fit and engagement, gives finalists a small assignment, and checks both creative quality and their ability to produce repeatedly before onboarding them. He mentions accounts below 15,000 followers as a sourcing preference. An app team can adapt the audition to its actual cadence and budget.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-posting-cadence",
+      "title": "Diagnosing a creator who repeatedly misses agreed posts",
+      "url": "https://x.com/evodawson/status/2108263091041415608",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-08",
+      "topics": [
+        "creator",
+        "operations",
+        "cadence",
+        "coaching",
+        "delivery"
+      ],
+      "summary": "Gibbs distinguishes repeated unexplained gaps from a creator warning the team about an unavoidable absence. He gives examples of a missed first week and an account delivering one quarter of an agreed schedule. His proposed response includes planning shoots ahead and replacing a creator when missed commitments persist. Compare actual delivery with what the creator agreed to and ask what blocked it. The example cadence belongs to his campaign.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-group-coaching",
+      "title": "Sharing creative feedback across a creator team",
+      "url": "https://x.com/evodawson/status/2096395236494717428",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-09-06",
+      "topics": [
+        "creator",
+        "operations",
+        "coaching",
+        "feedback",
+        "training"
+      ],
+      "summary": "When multiple creators need similar feedback, Gibbs uses a shared group to circulate strong posts and coach on hooks, camera angles, lighting and editing. He describes milestones and recognition as ways to keep people participating. A lead can share one annotated example, then see whether the same problem shows up in subsequent drafts. His suggested team size reflects how he runs EVO. The post does not quantify the effect on sales.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-script-to-camera",
+      "title": "Testing an inexpensive text hook before filming a talking-head version",
+      "url": "https://x.com/evodawson/status/2104694783650472344",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-09-28",
+      "topics": [
+        "creative",
+        "testing",
+        "script",
+        "hook",
+        "conversion",
+        "talking head"
+      ],
+      "summary": "Gibbs describes starting one campaign with inexpensive text posts to see which combination of hook and customer problem drew attention. Creators then spoke the winning scripts on camera while keeping the underlying promise. Views informed the first cut. Purchases were the business question for the filmed version. The post does not give a controlled lift or a view threshold that would make a script profitable.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-founder-reaction",
+      "title": "When a creator can react to the founder explaining the problem",
+      "url": "https://x.com/evodawson/status/2103985895443398988",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-09-26",
+      "topics": [
+        "creator",
+        "brief",
+        "credibility",
+        "green screen",
+        "founder"
+      ],
+      "summary": "Gibbs suggests recording the founder explaining the buyer’s problem, then asking creators to react to that clip in their own words using a green screen. This gives the viewer a person with firsthand product knowledge while letting the creator explain why the problem matters. Gibbs reports good results on EVO tests but provides no comparison rates. A proposed script should give the creator room to express their own experience.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-agency-guarantees",
+      "title": "Evaluating an agency guarantee on views or CPM",
+      "url": "https://x.com/evodawson/status/2102829239489958311",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-09-23",
+      "topics": [
+        "agency",
+        "contract",
+        "procurement",
+        "cpm",
+        "deliverables"
+      ],
+      "summary": "Gibbs warns that an agency promising a number of impressions at a low CPM can satisfy the contract with text-heavy posts while generating little buyer interest. He also argues that a small retainer can constrain who gets hired and how many formats can be tested. Ask for the content mix, production volume and examples of downstream measurement. His fee examples come from an agency owner and do not establish a minimum market price.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-creator-audience-test",
+      "title": "Testing the creator and customer profile before settling on one",
+      "url": "https://x.com/evodawson/status/2110592312073969750",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-15",
+      "topics": [
+        "creator",
+        "audience",
+        "positioning",
+        "pain point",
+        "launch"
+      ],
+      "summary": "Gibbs advises testing several kinds of creators, audience problems and openings in the first weeks of a campaign. That gives a founder a chance to discover that a convincing message came from a different person than the original brief assumed. Keep a record of which variable changed and which viewers took the next step. His estimate of how often an initial guess misses is his experience.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-delayed-demand",
+      "title": "Choosing a follow as the next step for an occasional purchase",
+      "url": "https://x.com/evodawson/status/2108014997032829167",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-08",
+      "topics": [
+        "organic",
+        "follow",
+        "travel",
+        "delayed conversion",
+        "retention"
+      ],
+      "summary": "Using travel as an example, Gibbs points out that someone interested in a flight-saving tip might have no trip to book that day. A credible creator who teaches something worth returning for can earn a follow and reach that person again when the need arises. Look for later qualified visits or bookings if the campaign permits that measurement. A follow is an intermediate outcome.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-first-creator-deal",
+      "title": "Dawson’s first Cal AI deal and what a package price meant",
+      "url": "https://x.com/evodawson/status/2099216720372302154",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-09-13",
+      "topics": [
+        "creator",
+        "negotiation",
+        "fee",
+        "package",
+        "Cal AI"
+      ],
+      "summary": "Gibbs recalls quoting $1,000 for a single post when Cal AI contacted him, then accepting a counteroffer of $1,500 for six posts. He describes a first commercial deal after years of creating fitness content. The amounts refer to that package. Its usage rights, revisions and sales results are unspecified, so it cannot price another creator’s contract.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-buyer-intent-hook",
+      "title": "When a viral opening attracts people outside the buying audience",
+      "url": "https://x.com/evodawson/status/2109805847391977578",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-13",
+      "topics": [
+        "creator",
+        "hook",
+        "audience",
+        "attribution",
+        "buyer intent"
+      ],
+      "summary": "Gibbs contrasts a trend that draws entertainment seekers with an opening built around a problem the intended buyer recognizes. In his framing, a smaller post can be worth more if the viewers take a meaningful next step. Compare the buyer signal in the opening and the product actions after the click. This is his creative diagnosis. It does not establish how a platform’s ranking algorithm works.",
+      "checkedAt": "2026-11-02"
     }
   ]
 }

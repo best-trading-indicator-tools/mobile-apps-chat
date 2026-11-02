@@ -1,7 +1,7 @@
 {
   "version": 1,
   "reviewedAt": "2026-11-02",
-  "scope": "Two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
+  "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "entries": [
     {
       "slug": "zach-yadegari",
@@ -1509,8 +1509,8 @@
     {
       "slug": "dawson-gibbs",
       "gaps": [
-        "Client campaign results and platform tactics rely on self-reports. No underlying retention cohorts or incremental lift measurements were published.",
-        "The reviewed sources do not establish EVO’s current recurring revenue, creator compensation or access to private campaign analytics."
+        "Campaign case studies and advice come from the agency and its founder. No controlled incremental lift or raw client cohorts were available.",
+        "The CPM calculation is illustrative. The founder describes one historical creator deal, but the material does not establish standard fees, margins or a general compensation formula."
       ],
       "decisions": [
         {
@@ -1528,18 +1528,50 @@
           "answerBoundary": "This isolates a creative variable. Small view counts are noisy and an increase in shares alone cannot establish incremental installs.",
           "sourceUrl": "https://x.com/evodawson/status/2115572377606111738",
           "sourceTitle": "Dawson Gibbs on what to test when creator posts stall at 200 views"
+        },
+        {
+          "sourceId": "dawson-agency-hours",
+          "question": "An agency quotes a higher CPM than our in-house team. How many hours would it need to save to pay for the difference?",
+          "guidance": "Compare the two quotes at the same volume and divide the extra agency spend by the staff hours that would actually be freed. Then compare results per paying customer at the quality each team can deliver.",
+          "answerBoundary": "Dawson’s $75 per hour is a worked example. It assumes ten million views and 100 hours saved, with no adjustment for differences in sales.",
+          "sourceUrl": "https://x.com/evodawson/status/2106488253570285627",
+          "sourceTitle": "What staff time does to an in-house UGC quote"
+        },
+        {
+          "sourceId": "dawson-creator-bonuses",
+          "question": "One creator brought sales with a small post and another earned a view bonus with no orders. How should we pay them?",
+          "guidance": "Give each creator a distinct code or link, check the purchases it captures and use that evidence when setting the bonus. Discuss how unattributed sales and refunds will be handled before the next campaign.",
+          "answerBoundary": "His post proposes sales attribution but gives no standard bonus percentage. A code cannot isolate the incremental effect of the video.",
+          "sourceUrl": "https://x.com/evodawson/status/2107231121012658458",
+          "sourceTitle": "How Dawson would tie creator bonuses to attributable sales"
+        },
+        {
+          "sourceId": "dawson-creator-auditions",
+          "question": "How would you recruit and audition our first gym creators from Instagram or TikTok?",
+          "guidance": "Search for the language gym customers use, then review the creators already talking to them. Give finalists the same short brief and assess audience fit, execution and whether they can repeat the work.",
+          "answerBoundary": "The follower ceiling Dawson mentions is a sourcing preference. His post gives no evidence that smaller accounts always convert better.",
+          "sourceUrl": "https://x.com/evodawson/status/2059967725607309823",
+          "sourceTitle": "How EVO searches for and auditions niche creators"
+        },
+        {
+          "sourceId": "dawson-script-to-camera",
+          "question": "Our cheap text post took off. Should I pay to have a creator film the script on camera?",
+          "guidance": "Keep the opening and the buyer’s problem from the text post for the first filmed version. Use the inexpensive cut to assess attention, then evaluate the talking-head cut with qualified visits or purchases.",
+          "answerBoundary": "The first post’s views justify a production test. Dawson’s example supplies no expected conversion lift.",
+          "sourceUrl": "https://x.com/evodawson/status/2104694783650472344",
+          "sourceTitle": "Testing an inexpensive text hook before filming a talking-head version"
         }
       ],
       "reviewedAt": "2026-11-02",
-      "reviewBasis": "Reviewed Superwall’s original English captions and chapter markers, EVO’s services page, the creator’s link page and two posts retrieved through X mirrors."
+      "reviewBasis": "Reviewed Superwall’s original English captions and chapter markers, EVO’s services page, the creator’s link page and two posts retrieved through X mirrors. On November 2, 2026, Grok on X helped locate additional posts. Twelve new entries were read on the original X pages in Chrome and checked against author, post ID, text and UTC date from FxTwitter. The notes distinguish author opinions, numerical examples and reported outcomes."
     },
     {
       "slug": "mauro-botanes",
       "reviewedAt": "2026-11-02",
-      "reviewBasis": "Checked the company’s team page, app listing, the two interview publishers’ accounts, the revenue screen in the original Starter Story video and a dated post via public X mirrors.",
+      "reviewBasis": "Checked the company’s team page, app listing, the two interview publishers’ accounts, the revenue screen in the original Starter Story video and a dated post via public X mirrors. On November 2, 2026, Grok on X helped locate additional posts. Twelve new entries were read on the original X pages in Chrome and checked against author, post ID, text and UTC date from FxTwitter. The notes distinguish author opinions, numerical examples and reported outcomes.",
       "gaps": [
-        "Creator outcomes are self-reported. The interviews do not isolate the incremental impact of a post or publish country-level contribution margins.",
-        "The public product experiment descriptions omit full cohort definitions, observation windows and confidence intervals."
+        "The public retention update identifies an activated-user denominator but does not define the event or expose cohort sizes. The separate workout-start report supplies no completion result.",
+        "The available posts and interviews do not isolate creator-level incrementality or publish full A/B allocations, observation windows and renewal curves."
       ],
       "decisions": [
         {
@@ -1557,6 +1589,38 @@
           "answerBoundary": "Timing and survey responses are directional. Overlapping posts, store search and paid traffic limit how much credit any one creator can claim.",
           "sourceUrl": "https://tap-and-swipe.com/episodes/mauro-botanes-symmetry",
           "sourceTitle": "Tap & Swipe interviews Mauro on recruiting creators and measuring organic installs"
+        },
+        {
+          "sourceId": "mauro-free-ranks",
+          "question": "People skip our paywall after building a paid workout plan. How can we give free users a reason to start training?",
+          "guidance": "Show one useful action available on the free tier before asking the user to decide about payment. Track workout starts and completed workouts separately, then see whether users return.",
+          "answerBoundary": "Mauro reported starts moving from 20% to 40% after highlighting exercise ranks. His post supplies neither completion results nor a causal retention estimate.",
+          "sourceUrl": "https://x.com/Mauro_Botanes/status/1968924117241126945",
+          "sourceTitle": "Why showing free exercise ranks changed workout starts"
+        },
+        {
+          "sourceId": "mauro-rice-confidence",
+          "question": "A speculative feature wins our RICE spreadsheet. How should I decide if it deserves a sprint?",
+          "guidance": "Check what earlier launches actually changed and what evidence supports the winning idea. Give confidence extra weight when time is tight, while deliberately leaving room to explore if product-market fit is still uncertain.",
+          "answerBoundary": "Mauro’s suggested exploration allowance is a personal heuristic. He does not publish a calibrated RICE formula.",
+          "sourceUrl": "https://x.com/Mauro_Botanes/status/2007800514013016408",
+          "sourceTitle": "When Mauro gives confidence more weight in RICE prioritization"
+        },
+        {
+          "sourceId": "mauro-activated-retention",
+          "question": "Our day-30 fitness retention is 18% of installs. Is that close to the Symmetry figure Mauro shared?",
+          "guidance": "Recalculate on equivalent cohorts before comparing. Report the return rate for all eligible installs and separately for people who met a clearly defined activation event.",
+          "answerBoundary": "The October 2025 figure was for activated users. The post leaves the activation event and cohort size unspecified.",
+          "sourceUrl": "https://x.com/Mauro_Botanes/status/1973332456909819914",
+          "sourceTitle": "Which users were counted in Symmetry’s early day-30 retention figure"
+        },
+        {
+          "sourceId": "mauro-discord-timing",
+          "question": "Should our onboarding send new gym users to Discord before their first workout?",
+          "guidance": "Let new users reach the first workout, then try a community invitation after they have something to discuss. Evaluate its effect on workouts as well as community joins.",
+          "answerBoundary": "Mauro describes his own community and placement preference. He does not report an A/B test of the invitation.",
+          "sourceUrl": "https://x.com/Mauro_Botanes/status/2086419933584318492",
+          "sourceTitle": "Where a Discord invitation fits in a workout app"
         }
       ]
     }

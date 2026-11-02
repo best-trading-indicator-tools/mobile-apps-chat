@@ -11,6 +11,14 @@ Talk to the person who will film the next post. Give them an opening shot, somet
 - Look at which buyers stay and what the video promised them. Brief one creator who can credibly help that buyer, then compare activated or retained users from that creator with the previous cohort. The marketplace pivot is a client anecdote. Its churn figure cannot predict retention for a travel app. [Superwall interview with Dawson Gibbs on choosing creators for an app](https://www.youtube.com/watch?v=VGJWRjz6nq8)
 
 - Keep the creator, offer and demo fixed for the next cut. Change the first two seconds, compare where viewers leave and which version earns shares, then check what those viewers do in the app. This isolates a creative variable. Small view counts are noisy and an increase in shares alone cannot establish incremental installs. [Dawson Gibbs on what to test when creator posts stall at 200 views](https://x.com/evodawson/status/2115572377606111738)
+
+- Compare the two quotes at the same volume and divide the extra agency spend by the staff hours that would actually be freed. Then compare results per paying customer at the quality each team can deliver. Dawson’s $75 per hour is a worked example. It assumes ten million views and 100 hours saved, with no adjustment for differences in sales. [What staff time does to an in-house UGC quote](https://x.com/evodawson/status/2106488253570285627)
+
+- Give each creator a distinct code or link, check the purchases it captures and use that evidence when setting the bonus. Discuss how unattributed sales and refunds will be handled before the next campaign. His post proposes sales attribution but gives no standard bonus percentage. A code cannot isolate the incremental effect of the video. [How Dawson would tie creator bonuses to attributable sales](https://x.com/evodawson/status/2107231121012658458)
+
+- Search for the language gym customers use, then review the creators already talking to them. Give finalists the same short brief and assess audience fit, execution and whether they can repeat the work. The follower ceiling Dawson mentions is a sourcing preference. His post gives no evidence that smaller accounts always convert better. [How EVO searches for and auditions niche creators](https://x.com/evodawson/status/2059967725607309823)
+
+- Keep the opening and the buyer’s problem from the text post for the first filmed version. Use the inexpensive cut to assess attention, then evaluate the talking-head cut with qualified visits or purchases. The first post’s views justify a production test. Dawson’s example supplies no expected conversion lift. [Testing an inexpensive text hook before filming a talking-head version](https://x.com/evodawson/status/2104694783650472344)
 <!-- mentor-quality-baseline:end -->
 
 ## How to answer a creator brief
