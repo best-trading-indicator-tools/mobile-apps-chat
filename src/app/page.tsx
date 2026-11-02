@@ -137,6 +137,15 @@ export default function Home() {
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-pink-300">Julia Pintar · UGC & creator growth</p><h2 className="mt-2 text-2xl font-semibold">Better hooks. Better briefs. Better UGC.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask anything about UGC, from finding creators and writing scripts to measuring installs and scaling campaigns. Upload your UGC video or pictures to review the hook, script, lighting, camera framing and product moment. Bring results to discuss performance.</p></div>
           <span className="shrink-0 rounded-full bg-[#352333] px-5 py-3 text-sm font-medium text-pink-200">Talk UGC with Julia ↗</span>
         </Link>
+        <Link id="dawson-gibbs" href="/chat/dawson-gibbs" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] border border-[#31584a] p-6 transition hover:border-[#53866e] sm:flex-row sm:items-center sm:p-8">
+          <Avatar src="/avatars/dawson-gibbs.jpg" name="Dawson Gibbs" size={60} accent="#22c55e" ring />
+          <div className="flex-1">
+            <p className="text-[11px] uppercase tracking-[0.18em] text-emerald-300">Dawson Gibbs · UGC agency expert</p>
+            <h2 className="mt-2 text-2xl font-semibold">Which creators bring users who stay?</h2>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Bring your creator brief or campaign results to the AI mentor based on EVO Marketing’s founder. Pick who should film your next video, what to show in the first two seconds and how to track the users it brings in.</p>
+          </div>
+          <span className="shrink-0 rounded-full bg-[#18312b] px-5 py-3 text-sm font-medium text-emerald-200">Chat or call Dawson ↗</span>
+        </Link>
         <Link href="/chat/matt-epstein" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] p-6 sm:flex-row sm:items-center sm:p-8 border border-[#5d492f] transition hover:border-[#987442]">
           <Avatar src="/avatars/matt-epstein.jpg" name="Matt Epstein" size={60} accent="#fbbf24" ring />
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-amber-300">Matt Epstein · Launch videos</p><h2 className="mt-2 text-2xl font-semibold">Make your next launch worth watching.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Upload a launch video or product pictures for feedback on the hook, story, demo and call to action. Find out what to keep, what to change and why.</p></div>

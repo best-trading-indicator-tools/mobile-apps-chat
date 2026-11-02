@@ -1,0 +1,64 @@
+{
+  "checkedOn": "2026-11-02",
+  "slug": "dawson-gibbs",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=VGJWRjz6nq8&t=760",
+    "show": "Superwall",
+    "publishedAt": "2026-10-05",
+    "track": "Original en-US track, identified by the source format metadata. Guest and host identified from the episode credits, dialogue and video at this section.",
+    "startSeconds": 760.95,
+    "endSeconds": 776.73
+  },
+  "reference": {
+    "sha256": "f575fdf9ade7d3382b74ca0abab7b47dac9140fa91a09cd60cdf7a50cfd045a2",
+    "sampleRate": 16000,
+    "durationSeconds": 15.7790625,
+    "clippedSamples": 0,
+    "musicScores": [
+      0.029557934030890465,
+      0.016323130577802658,
+      0.006362958811223507
+    ],
+    "cleanup": "HTDemucs vocals followed by DNS64 speech enhancement",
+    "transcribedText": "If we have a 2 million viewed video that sparks up one 24 hours and then other people, you know, they all have a great paid ads day. They might have another agency running at the same time. We can't get exactly the type of attribution that we're getting them. So that's the type of stuff that we do on that end.",
+    "ending": {
+      "file": "dawson-gibbs.wav",
+      "medianHz": 113.69,
+      "last400msMedianSemitones": -4.13,
+      "last400msSlopeSemitonesPerSecond": -7.87,
+      "limit": "Automated Praat estimate; no listening approval."
+    }
+  },
+  "selection": "An earlier passage had higher music-classifier scores after vocal extraction alone and a rising ending. The published passage ends before the host resumes.",
+  "englishPreview": {
+    "status": "success",
+    "model": "s2.1-pro-free",
+    "voice": {
+      "id": "dawson-gibbs",
+      "kind": "prepared"
+    },
+    "language": "en",
+    "text": "Start with one creator who looks like your buyer. Give them two openings for the same demo, and track which one brings in people who actually use the app.",
+    "submittedUtf8Bytes": 154,
+    "endpoint": "/api/voice/speak",
+    "httpStatus": 200,
+    "sampleRate": 24000,
+    "durationSeconds": 8.774208333333334,
+    "elapsedSeconds": 6.44,
+    "sha256": "dfa02dbb4fb230df092baf9488626edbd3411d0796f68fac006ed181d59e46cc",
+    "clippedSamples": 0,
+    "musicScores": [
+      0.002406236482784152
+    ],
+    "textSimilarity": 1.0
+  },
+  "limits": "Automated local transcription, pitch and sound-event checks. No subjective listening or microphone conversation was assessed.",
+  "cost": {
+    "provider": "Fish Audio",
+    "requests": 1,
+    "model": "s2.1-pro-free",
+    "estimatedUsd": 0,
+    "basis": "Published free API model terms, checked November 2, 2026. No request-level invoice was available.",
+    "source": "https://fish.audio/blog/s2-1-pro-free-api/"
+  }
+}

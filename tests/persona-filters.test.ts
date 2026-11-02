@@ -25,7 +25,7 @@ test('expertise, product and type filters combine and never force an irrelevant 
   const seoExpert = filterPersonas(personas, { ...defaults, topic:'search', product:'saas', kind:'expert' });
   assert.deepEqual(seoExpert.map(persona => persona.slug), ['ilias-ism']);
   const creators = filterPersonas(personas, {...defaults, topic:'creators', kind:'expert', product:'mobile'});
-  assert.deepEqual(creators.map(persona => persona.slug), ['joseph-choi', 'matt-gittleson', 'jake-motyl', 'julia-pintar']);
+  assert.deepEqual(creators.map(persona => persona.slug), ['joseph-choi', 'dawson-gibbs', 'matt-gittleson', 'jake-motyl', 'julia-pintar']);
   const paywalls = filterPersonas(personas, {...defaults, topic:'paywalls', product:'mobile'});
   assert.ok(paywalls.some(persona => persona.slug === 'adapty'));
   assert.ok(paywalls.some(persona => persona.slug === 'jake-mor'));

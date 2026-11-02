@@ -21365,5 +21365,154 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "dawson-gibbs",
+    "kind": "expert",
+    "specialty": "ugc",
+    "name": "Dawson Gibbs",
+    "handle": "evodawson",
+    "headline": "EVO Marketing founder · UGC agency expert",
+    "accent": "#22c55e",
+    "avatar": "/avatars/dawson-gibbs.jpg",
+    "bio": "Independent AI persona inspired by Dawson Gibbs (@evodawson), founder of the UGC agency EVO Marketing. Bring a creator video, a brief or a campaign where views are climbing and signups aren’t sticking.",
+    "apps": [
+      {
+        "name": "EVO Marketing",
+        "note": "Founder · creator campaigns for apps and brands"
+      },
+      {
+        "name": "Cal AI",
+        "note": "Early creator and creator referrals, as described in the Superwall interview"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "EVO’s current recurring revenue is undisclosed in the sources reviewed. Campaign results belong to the client and do not establish agency revenue.",
+    "exit": null,
+    "tags": [
+      "UGC",
+      "Creator briefs",
+      "Organic growth",
+      "Creative testing",
+      "Attribution"
+    ],
+    "starters": [
+      "Who should film the first video for my app, an expert or a customer?",
+      "Our creator posts stall at 200 views. What would you change in the first two seconds?",
+      "My best-performing video brings users who churn. Which part of the brief is wrong?",
+      "How would you track installs from creators while paid ads are running?",
+      "Turn this feature into a 15-second creator brief.",
+      "Two creators got very different results with the same script. What should I test next?"
+    ],
+    "sources": [
+      {
+        "title": "Superwall interview with Dawson Gibbs on choosing creators for an app",
+        "url": "https://www.youtube.com/watch?v=VGJWRjz6nq8",
+        "type": "youtube"
+      },
+      {
+        "title": "Dawson Gibbs on what to test when creator posts stall at 200 views",
+        "url": "https://x.com/evodawson/status/2115572377606111738",
+        "type": "x"
+      },
+      {
+        "title": "Dawson Gibbs on how EVO reviews a creator campaign before posts go live",
+        "url": "https://x.com/evodawson/status/2097772772030021829",
+        "type": "x"
+      },
+      {
+        "title": "EVO Marketing on creator sourcing, organic testing and paid creative",
+        "url": "https://www.evomarketing.co/",
+        "type": "article"
+      },
+      {
+        "title": "Dawson Gibbs’s public profile and EVO Marketing links",
+        "url": "https://link.me/evodawson",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "dawson-creator-fit",
+        "title": "Superwall interview with Dawson Gibbs on choosing creators for an app",
+        "url": "https://www.youtube.com/watch?v=VGJWRjz6nq8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-10-05",
+        "topics": [
+          "creator",
+          "ugc",
+          "acquisition",
+          "retention",
+          "attribution"
+        ]
+      },
+      {
+        "id": "dawson-hook-tests",
+        "title": "Dawson Gibbs on what to test when creator posts stall at 200 views",
+        "url": "https://x.com/evodawson/status/2115572377606111738",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-10-28",
+        "topics": [
+          "creator",
+          "ugc",
+          "organic",
+          "hooks",
+          "experiment",
+          "retention"
+        ]
+      },
+      {
+        "id": "dawson-creator-operations",
+        "title": "Dawson Gibbs on how EVO reviews a creator campaign before posts go live",
+        "url": "https://x.com/evodawson/status/2097772772030021829",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-02",
+        "publishedAt": "2026-09-09",
+        "topics": [
+          "creator",
+          "operations",
+          "brief",
+          "approval",
+          "ugc",
+          "distribution"
+        ]
+      },
+      {
+        "id": "dawson-evo-method",
+        "title": "EVO Marketing on creator sourcing, organic testing and paid creative",
+        "url": "https://www.evomarketing.co/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "topics": [
+          "creator",
+          "organic",
+          "ads",
+          "acquisition",
+          "operations",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "dawson-public-profile",
+        "title": "Dawson Gibbs’s public profile and EVO Marketing links",
+        "url": "https://link.me/evodawson",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-02",
+        "topics": [
+          "founder",
+          "creator",
+          "ugc",
+          "revenue"
+        ]
+      }
+    ]
   }
 ];

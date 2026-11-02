@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "reviewedAt": "2026-11-01",
-  "scope": "All 54 current mentors, including Robby Frank; two authored decision scenarios per mentor. A coverage baseline, not exhaustive research or a live answer-quality certification.",
+  "reviewedAt": "2026-11-02",
+  "scope": "Two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "entries": [
     {
       "slug": "zach-yadegari",
@@ -1505,6 +1505,33 @@
       ],
       "reviewedAt": "2026-11-01",
       "reviewBasis": "Inspected official company profiles, the TrustMRR listing, Bubble case study, reproduced X thread and selected original YouTube captions/audio. X root text and timestamp cross-checked through FxTwitter; original X page returned 403."
+    },
+    {
+      "slug": "dawson-gibbs",
+      "gaps": [
+        "Client campaign results and platform tactics rely on self-reports. No underlying retention cohorts or incremental lift measurements were published.",
+        "The reviewed sources do not establish EVO’s current recurring revenue, creator compensation or access to private campaign analytics."
+      ],
+      "decisions": [
+        {
+          "sourceId": "dawson-creator-fit",
+          "question": "Our travel app gets signups from creator videos, but those users churn. Should we hire bigger creators?",
+          "guidance": "Look at which buyers stay and what the video promised them. Brief one creator who can credibly help that buyer, then compare activated or retained users from that creator with the previous cohort.",
+          "answerBoundary": "The marketplace pivot is a client anecdote. Its churn figure cannot predict retention for a travel app.",
+          "sourceUrl": "https://www.youtube.com/watch?v=VGJWRjz6nq8",
+          "sourceTitle": "Superwall interview with Dawson Gibbs on choosing creators for an app"
+        },
+        {
+          "sourceId": "dawson-hook-tests",
+          "question": "My creators’ videos keep stalling at 200 views. Should I drop the format or try a new hook?",
+          "guidance": "Keep the creator, offer and demo fixed for the next cut. Change the first two seconds, compare where viewers leave and which version earns shares, then check what those viewers do in the app.",
+          "answerBoundary": "This isolates a creative variable. Small view counts are noisy and an increase in shares alone cannot establish incremental installs.",
+          "sourceUrl": "https://x.com/evodawson/status/2115572377606111738",
+          "sourceTitle": "Dawson Gibbs on what to test when creator posts stall at 200 views"
+        }
+      ],
+      "reviewedAt": "2026-11-02",
+      "reviewBasis": "Reviewed Superwall’s original English captions and chapter markers, EVO’s services page, the creator’s link page and two posts retrieved through X mirrors."
     }
   ]
 }

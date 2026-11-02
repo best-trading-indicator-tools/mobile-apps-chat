@@ -21,6 +21,7 @@ export const RECOGNITION_ORDER = [
   "nevo-david",
   "robby-frank",
   "joseph-choi",
+  "dawson-gibbs",
   "jacob-rodri",
   "david-attias",
   "jack-friks",

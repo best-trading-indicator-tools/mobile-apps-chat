@@ -81,3 +81,7 @@ The English Fish S2.1 Pro Free preview exactly matched the intended text under n
 `docs/robby-frank-voice-checks-2026-11-01.json` records the source, cleanup, hashes, checks and both synthesis requests, totaling 302 UTF-8 bytes. The user clarified English only after the English and French requests had already been submitted. Only English was evaluated and delivered; there is no French reference or language-specific override. Estimated incremental speech API cost is $0 under the official free-model terms checked November 1, with no paid fallback and no request-level invoice available. No fal.ai requests were used.
 
 The canonical persona and research also serve MCP and the portable skill; calls remain website-only. Explicit user-selected voice overrides still take precedence.
+
+## Dawson Gibbs, 2 November 2026
+
+Dawson’s English call reference comes from the original track of his Superwall interview, 12:40.95–12:56.73. Local vocal extraction and DNS64 cleanup preserved a complete guest turn ending before Joseph Choi resumes. The generated English test reply matched the intended words after normalization. The [voice check record](dawson-gibbs-voice-checks-2026-11-02.json) includes the reference hash, measured ending, music screening and Fish Audio request estimate.

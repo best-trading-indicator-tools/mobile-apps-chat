@@ -426,5 +426,14 @@
     "headline": "Sume · AI growth, fast experiments & challenger positioning",
     "accent": "#fbbf24",
     "avatar": "/avatars/david-im.jpg"
+  },
+  {
+    "slug": "dawson-gibbs",
+    "kind": "expert",
+    "specialty": "ugc",
+    "name": "Dawson Gibbs",
+    "handle": "evodawson",
+    "headline": "EVO Marketing founder · UGC agency expert",
+    "accent": "#22c55e"
   }
 ]

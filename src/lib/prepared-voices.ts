@@ -10,6 +10,19 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "dawson-gibbs": {
+    "audio": "/voices/dawson-gibbs.wav",
+    "source": "https://www.youtube.com/watch?v=VGJWRjz6nq8&t=760",
+    "title": "Superwall — Dawson Gibbs on tracking creator campaigns",
+    "interval": "12:40.95–12:56.73",
+    "transcript": "If we have a two-million-viewed video that sparks up one 24 hours and then other people, you know, they all have a great paid ads day. They might have another agency running at the same time. We can't get exactly the type of attribution that we're getting them. So that's the type of stuff that we do on that end.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "speechDenoiser": "dns64",
+      "checkedOn": "2026-11-02",
+      "audioSha256": "f575fdf9ade7d3382b74ca0abab7b47dac9140fa91a09cd60cdf7a50cfd045a2"
+    }
+  },
   "robby-frank": {
     "audio": "/voices/robby-frank.wav",
     "source": "https://www.youtube.com/watch?v=SzQsgm9lOaw&t=414",

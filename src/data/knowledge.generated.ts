@@ -16117,5 +16117,89 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "David’s authored article describes Sume Remix using low-motion frame padding before generation, then removing added frames to preserve timing and restore the original audio. This is a specific workflow-improvement claim behind the cheaper-tool positioning. The pack has not reproduced the implementation or visually verified the examples. Similar public specifications do not prove a competitor’s internal architecture, and the article’s accusations should remain attributed hypotheses. Its price table is explicitly dated, configuration-specific and excludes some discounts; it also differs from other launch copy. Compare current equivalent configurations before quoting savings. The full article text was read through a public mirror, not a full video or code review.",
       "publishedAt": "2026-10-26"
     }
+  ],
+  "dawson-gibbs": [
+    {
+      "id": "dawson-creator-fit",
+      "title": "Superwall interview with Dawson Gibbs on choosing creators for an app",
+      "url": "https://www.youtube.com/watch?v=VGJWRjz6nq8",
+      "type": "youtube",
+      "evidence": "verified",
+      "publishedAt": "2026-10-05",
+      "topics": [
+        "creator",
+        "ugc",
+        "acquisition",
+        "retention",
+        "attribution"
+      ],
+      "summary": "At 5:13 Gibbs asks how much trust the decision requires. A former flight attendant can give travelers a reason to follow a page until their next trip. A shopper who can see a saving immediately may need only a peer demonstration. At 12:16 he explains how a memorable campaign domain helped distinguish creator traffic from other channels. At 15:49 he describes a business marketplace where quick-money messaging attracted signups who later churned. His team changed the promise and the people delivering it. These are his accounts of client campaigns. The interview supplies neither a controlled comparison nor the cohorts needed to forecast another app’s retention.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-hook-tests",
+      "title": "Dawson Gibbs on what to test when creator posts stall at 200 views",
+      "url": "https://x.com/evodawson/status/2115572377606111738",
+      "type": "x",
+      "evidence": "curated",
+      "publishedAt": "2026-10-28",
+      "topics": [
+        "creator",
+        "ugc",
+        "organic",
+        "hooks",
+        "experiment",
+        "retention"
+      ],
+      "summary": "Gibbs describes examining the first two seconds of a low-reach video, varying the opening, visuals and pace, then sharing breakout examples across the creator team. He considers retention and shares when looking for something worth repeating. His posting cadence and breakout threshold describe EVO’s experience. They do not establish how social platforms rank posts or how many installs a given view count will produce. The original post was read via public X mirrors.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-creator-operations",
+      "title": "Dawson Gibbs on how EVO reviews a creator campaign before posts go live",
+      "url": "https://x.com/evodawson/status/2097772772030021829",
+      "type": "x",
+      "evidence": "curated",
+      "publishedAt": "2026-09-09",
+      "topics": [
+        "creator",
+        "operations",
+        "brief",
+        "approval",
+        "ugc"
+      ],
+      "summary": "Gibbs describes four jobs at EVO: reviewing individual posts against the campaign brief, checking the publishing accounts, confirming the underlying strategy and reviewing creator performance against expectations. A founder can use that sequence to locate a failure before replacing a creator. The post does not provide contract rates, the actual internal scorecard or evidence that any specific account warm-up tactic changes distribution. The text and date were checked via a public X mirror.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-evo-method",
+      "title": "EVO Marketing on creator sourcing, organic testing and paid creative",
+      "url": "https://www.evomarketing.co/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "creator",
+        "organic",
+        "ads",
+        "acquisition",
+        "operations"
+      ],
+      "summary": "EVO describes recruiting creators for a brand’s audience, briefing and reviewing their posts, looking for recurring patterns across organic content and bringing proven assets into paid placements. It also describes building accounts a brand can keep. This is the agency’s public description of its services. It supports a discussion of which part of a creator program to own internally. It supplies no independently measured improvement in acquisition cost for the user’s product.",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "dawson-public-profile",
+      "title": "Dawson Gibbs’s public profile and EVO Marketing links",
+      "url": "https://link.me/evodawson",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "founder",
+        "creator",
+        "ugc"
+      ],
+      "summary": "Gibbs’s own link page ties the name Dawson Gibbs to @evodawson, EVO Marketing and his creator-marketing channels. The profile helps disambiguate the guest in the Superwall interview and the author of the posts. Revenue, personal income and ownership of any client app cannot be inferred from the links.",
+      "checkedAt": "2026-11-02"
+    }
   ]
 };

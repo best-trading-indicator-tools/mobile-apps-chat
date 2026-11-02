@@ -1154,6 +1154,28 @@
       "pronounI": "upper",
       "sources": [],
       "note": "Added November 2, 2026. Use neutral sentence case. The available written evidence covers a single X thread preserved through mirrors. His spoken tutorial provides no further evidence about capitalization."
+    },
+    {
+      "slug": "dawson-gibbs",
+      "name": "Dawson Gibbs",
+      "handle": "evodawson",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "note": "Reviewed November 2, 2026. Both campaign posts use sentence case with occasional capitalized emphasis. Use sentence case as an editorial default for advice. Two professional posts give limited evidence about informal conversation.",
+      "primaryPostObservations": 2,
+      "sources": [
+        {
+          "url": "https://x.com/evodawson/status/2115572377606111738",
+          "excerpt": "Fix your first 2 seconds.",
+          "verification": "Post text and date cross-checked via FxTwitter and teapawt."
+        },
+        {
+          "url": "https://x.com/evodawson/status/2097772772030021829",
+          "excerpt": "Your operations will.",
+          "verification": "Post text and date cross-checked via FxTwitter and teapawt."
+        }
+      ]
     }
   ]
 }
