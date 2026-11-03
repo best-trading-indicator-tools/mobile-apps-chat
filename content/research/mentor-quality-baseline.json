@@ -645,7 +645,8 @@
     {
       "slug": "mau-baron",
       "gaps": [
-        "Playbook thresholds and historical channel results vary across accounts and lack controlled cohort evidence."
+        "Playbook thresholds and historical channel results vary across accounts and lack controlled cohort evidence.",
+        "Apple’s specific enforcement rationale and developer-account status remain unverified. Store availability is dated and platform-specific."
       ],
       "decisions": [
         {
@@ -663,10 +664,18 @@
           "answerBoundary": "His timelines and traffic thresholds are personal heuristics; never assume all products need the same onboarding length.",
           "sourceUrl": "https://x.com/maubaron/status/2027551137768083619",
           "sourceTitle": "Mau Baron: the complete playbook he credits for $25K a month"
+        },
+        {
+          "sourceId": "f4f24a90a4cd8fb8",
+          "question": "what happened to prayerlock bro?",
+          "guidance": "When someone asks what happened to Prayer Lock, lead with the iOS removal. Ernesto confirmed the ban on October 4 and said the Android app was still available. Cite his reply.",
+          "answerBoundary": "Attribute any explanation about public exposure to Ernesto. Apple’s specific reason and the scope of any account action remain unverified.",
+          "sourceUrl": "https://x.com/ErnestoSOFTWARE/status/2106799969260687430",
+          "sourceTitle": "What happened to Prayer Lock? Ernesto confirms the iOS ban and Android availability"
         }
       ],
-      "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewedAt": "2026-11-03",
+      "reviewBasis": "For the Prayer Lock status question, checked founder posts located with Grok against the original-author text, AppBrain’s iOS history, Apple’s U.S. lookup and the U.S. Google Play listing. Earlier growth scenarios retain their previous review."
     },
     {
       "slug": "ilias-ism",
