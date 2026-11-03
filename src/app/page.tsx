@@ -336,6 +336,7 @@ export default function Home() {
           <p>
             <span className="font-serif italic text-base sauce-text">sauce</span> · AI personas built from public posts
             and interviews.
+            <a href="#faq" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">FAQ</a>
             <Link href="/connect" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Use Sauce in your AI: MCP & skill ↗</Link>
             <Link href="/voice" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Voice mode, Fish Audio & setup ↗</Link>
             <Link href="/advertise" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Advertise on GimmeTheSauce ↗</Link>
