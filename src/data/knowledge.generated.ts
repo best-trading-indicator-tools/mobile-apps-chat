@@ -9940,11 +9940,11 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "162244b26e7a3e0a",
       "url": "https://x.com/maubaron/status/2114802255241396238",
-      "title": "Mau Baron: failed accounts, cash constraints and reinvestment before termination",
+      "title": "Mau Baron on Prayer Lock’s termination and revenue before the ban",
       "type": "x",
       "evidence": "curated",
-      "summary": "In his October retrospective, Mau calls Prayer Lock his third attempt in the niche. He says most early accounts failed, one reaction format gained traction, and limited money led him to test TikTok ads before he could afford the influencer approach he wanted. Ernesto's later investment supported creator expansion. Mau also says the founders had not lived on app profits because they reinvested, and that Ernesto lost money following termination. These are his claims, not audited financials or an independently established reason for Apple's action.",
-      "checkedAt": "2026-10-30",
+      "summary": "On October 26, Mau described Prayer Lock’s termination. He said reaction videos took it to $3K per month, TikTok ads took it to $25K, and UGC and ads helped it exceed $150K per month including Android after Ernesto Lopez joined as cofounder and investor. The founders reinvested the proceeds and Mau said Ernesto lost money. These are historical, self-reported figures. Mau gave no official Apple policy reason in this post.",
+      "checkedAt": "2026-11-03",
       "publishedAt": "2026-10-26",
       "topics": [
         "failure-lessons",
@@ -10187,6 +10187,95 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "paid ads",
         "ugc",
         "app portfolio"
+      ]
+    },
+    {
+      "id": "947f534fc7621435",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2114776607990948012",
+      "title": "Why Ernesto believed building Prayer Lock in public drew scrutiny",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Ernesto Lopez said Prayer Lock got banned after he and Mau built it in public. He believed public exposure contributed and said the team was scaling its next project more quietly. This is Ernesto’s explanation. He did not publish an Apple decision or identify a specific guideline in this post.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Prayer Lock",
+        "prayerlock",
+        "banned",
+        "removed",
+        "termination",
+        "platform risk"
+      ],
+      "publishedAt": "2026-10-26"
+    },
+    {
+      "id": "3a506c21786bdbbd",
+      "url": "https://www.appbrain.com/appstore/prayer-lock-christian-focus/ios-6744703926",
+      "title": "Prayer Lock’s iPhone App Store removal on August 20, 2026",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "AppBrain’s archive identifies Covenant Studios’ iOS app by ID 6744703926. It records version 4.5.3 on August 19 and removal on August 20, 2026. This is the tracker’s removal date. The archive gives no Apple enforcement rationale or developer-account ruling.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Prayer Lock",
+        "prayerlock",
+        "iOS",
+        "iPhone",
+        "removed",
+        "delisted",
+        "app store"
+      ]
+    },
+    {
+      "id": "2add2a38387fdfca",
+      "url": "https://itunes.apple.com/lookup?id=6744703926&country=us",
+      "title": "Prayer Lock availability in Apple’s U.S. iPhone storefront",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3, 2026, Apple’s U.S. software lookup returned zero results for the original Prayer Lock ID 6744703926. The original U.S. listing was unavailable at the time of the check. This lookup does not identify a policy reason, account status or availability in every country.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Prayer Lock",
+        "prayerlock",
+        "availability",
+        "iOS",
+        "iphone",
+        "app store",
+        "reinstated"
+      ]
+    },
+    {
+      "id": "8333129db3b38c45",
+      "url": "https://play.google.com/store/apps/details?id=com.maubaron.prayerlock",
+      "title": "Prayer Lock for Android on Google Play",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3, 2026, the U.S. Google Play page for com.maubaron.prayerlock showed an Install button for Covenant Studios LLC’s prayer lock: christian focus and linked to prayerlock.com. The original Android app was listed on that date. The listing establishes neither uninterrupted availability nor the app’s current revenue.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Prayer Lock",
+        "prayerlock",
+        "availability",
+        "Android",
+        "Google Play"
+      ]
+    },
+    {
+      "id": "f4f24a90a4cd8fb8",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2106799969260687430",
+      "title": "What happened to Prayer Lock? Ernesto confirms the iOS ban and Android availability",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On October 4, 2026, a reader asked Ernesto Lopez why the app was missing from the App Store. The Prayer Lock cofounder replied that it had recently been banned and that they still had Android. The reply directly distinguishes what happened on iOS from Android. It gives no Apple policy reason or exact removal date.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2026-10-04",
+      "topics": [
+        "Prayer Lock",
+        "prayerlock",
+        "banned",
+        "removed",
+        "iOS",
+        "Android",
+        "app status"
       ]
     }
   ],

@@ -12338,11 +12338,11 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "162244b26e7a3e0a",
-        "title": "Mau Baron: failed accounts, cash constraints and reinvestment before termination",
+        "title": "Mau Baron on Prayer Lock’s termination and revenue before the ban",
         "url": "https://x.com/maubaron/status/2114802255241396238",
         "type": "x",
         "evidence": "curated",
-        "checkedAt": "2026-10-30",
+        "checkedAt": "2026-11-03",
         "publishedAt": "2026-10-26",
         "topics": [
           "failure-lessons",
@@ -12350,7 +12350,7 @@ export const FOUNDERS: Founder[] = [
           "paid-acquisition",
           "platform-risk",
           "ads",
-          "creator"
+          "ugc"
         ]
       },
       {
@@ -12612,6 +12612,91 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "product",
           "onboarding"
+        ]
+      },
+      {
+        "id": "947f534fc7621435",
+        "title": "Why Ernesto believed building Prayer Lock in public drew scrutiny",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2114776607990948012",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "Prayer Lock",
+          "prayerlock",
+          "banned",
+          "removed",
+          "termination",
+          "platform risk"
+        ]
+      },
+      {
+        "id": "3a506c21786bdbbd",
+        "title": "Prayer Lock’s iPhone App Store removal on August 20, 2026",
+        "url": "https://www.appbrain.com/appstore/prayer-lock-christian-focus/ios-6744703926",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Prayer Lock",
+          "prayerlock",
+          "iOS",
+          "iPhone",
+          "removed",
+          "delisted",
+          "app store"
+        ]
+      },
+      {
+        "id": "2add2a38387fdfca",
+        "title": "Prayer Lock availability in Apple’s U.S. iPhone storefront",
+        "url": "https://itunes.apple.com/lookup?id=6744703926&country=us",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Prayer Lock",
+          "prayerlock",
+          "availability",
+          "iOS",
+          "iphone",
+          "app store",
+          "reinstated"
+        ]
+      },
+      {
+        "id": "8333129db3b38c45",
+        "title": "Prayer Lock for Android on Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.maubaron.prayerlock",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Prayer Lock",
+          "prayerlock",
+          "availability",
+          "Android",
+          "Google Play",
+          "revenue"
+        ]
+      },
+      {
+        "id": "f4f24a90a4cd8fb8",
+        "title": "What happened to Prayer Lock? Ernesto confirms the iOS ban and Android availability",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2106799969260687430",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-04",
+        "topics": [
+          "Prayer Lock",
+          "prayerlock",
+          "banned",
+          "removed",
+          "iOS",
+          "Android",
+          "app status"
         ]
       }
     ]
