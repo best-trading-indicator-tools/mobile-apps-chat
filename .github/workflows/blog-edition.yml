@@ -1,0 +1,34 @@
+name: Publish reviewed blog edition
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: blog-edition-main
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: node scripts/build-blog.mjs
+      - name: Deploy this revision and verify its promotion
+        run: node scripts/publish-knowledge.mjs --site-only
+        env:
+          VERCEL_TOKEN: ${{ secrets.SAUCE_VERCEL_DEPLOY_TOKEN }}
+          VERCEL_PROJECT_ID: ${{ vars.SAUCE_VERCEL_PROJECT_ID }}
+          VERCEL_ORG_ID: ${{ vars.SAUCE_VERCEL_ORG_ID }}
+      - name: Submit published URLs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run search-indexing.yml --ref main

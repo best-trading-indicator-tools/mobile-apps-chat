@@ -48,3 +48,8 @@ next-env.d.ts
 # Local QA artifacts (also exclude them from Tailwind's source scanner)
 /output/
 /.playwright-cli/
+
+# Generated public-route list and server-side editorial catalog
+/src/data/search-paths.generated.json
+/src/data/blog.generated.json
+/src/data/blog-calendar.generated.json

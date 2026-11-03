@@ -42,6 +42,7 @@ export default function Home() {
           <a href="#byok" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
             Ways to use
           </a>
+          <Link href="/blog" className="rounded-full px-2 py-2 hover:text-text sm:px-3">Blog</Link>
           <Link href="/stats" className="rounded-full px-2 py-2 hover:text-text sm:px-3">Stats</Link>
           <WelcomeButton />
           <Link href="/connect" className="rounded-full border border-line bg-panel px-3 py-2 text-text hover:bg-panel-strong">MCP & skill</Link>

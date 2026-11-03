@@ -24,12 +24,16 @@ async function assertCurrent() {
   }
 }
 await assertCurrent();
-await git('add', 'content/search/index.json', 'src/data/founders.generated.ts', 'src/data/personas.generated.ts', 'src/data/knowledge.generated.ts');
-if (await git('diff', '--cached', '--name-only')) {
-  await git('config', 'user.name', 'github-actions[bot]');
-  await git('config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com');
-  await git('commit', '-m', 'Update derived knowledge and incremental search index');
-  await git('push', 'origin', 'HEAD:main');
+// Blog editions use the same current-main check and guarded promotion.
+const siteOnly = process.argv.includes('--site-only');
+if (!siteOnly) {
+  await git('add', 'content/search/index.json', 'src/data/founders.generated.ts', 'src/data/personas.generated.ts', 'src/data/knowledge.generated.ts');
+  if (await git('diff', '--cached', '--name-only')) {
+    await git('config', 'user.name', 'github-actions[bot]');
+    await git('config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com');
+    await git('commit', '-m', 'Update derived knowledge and incremental search index');
+    await git('push', 'origin', 'HEAD:main');
+  }
 }
 await assertCurrent();
 const sha = await git('rev-parse', 'HEAD');
@@ -50,5 +54,6 @@ for (let attempt = 1; (await (await api(project)).json()).targets?.production?.i
   if (attempt === 36) throw new Error('Promotion was requested but production did not switch within 3 minutes.');
   await new Promise((resolve) => setTimeout(resolve, 5000));
 }
-console.log(`Published knowledge and index from ${sha.slice(0, 7)}.`);
-if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `## Knowledge published\n\nRevision: ${sha}\n\nResearch and the available search index were built and deployed together.\n`);
+const publication = siteOnly ? 'Blog edition' : 'Knowledge and index';
+console.log(`Published ${publication} from ${sha.slice(0, 7)}.`);
+if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `## ${publication} published\n\nRevision: ${sha}\n`);

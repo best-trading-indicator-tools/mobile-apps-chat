@@ -1,0 +1,34 @@
+---
+title: Does that search query deserve its own landing page?
+summary: Use the existing result, the reader’s job and one product constraint to decide whether to edit a page, write a new one or leave a query alone.
+date: '2026-11-04'
+audience: SaaS makers
+topic: Search intent
+mentors: [ilias-ism]
+cta: Decide what to do with your query
+prompt: "I’ll paste a search query, the page Google shows for it, and the action my product can actually deliver. Help me decide whether to revise that page, write a separate one or leave the query alone. Give me the evidence that would change your call."
+---
+
+Imagine you sell a PDF invoicing tool. Search Console shows impressions for “editable invoice template.” The obvious response is a new landing page. But the person searching may want a Word document they can edit offline. If all you can deliver is a hosted form and a PDF, a better title alone will buy disappointed clicks.
+
+## Find out which promise Google is already showing
+
+In Search Console’s Performance report, select the query, then look at the Pages dimension. Keep the same dates, device and country while comparing URLs. Record the page, clicks, impressions and the task its headline promises. Then open the page as a new visitor and try to finish that task. [Google’s Performance report guide](https://support.google.com/webmasters/answer/7576553)
+
+Here’s a hypothetical example. Your pricing page appears for the query 400 times and gets eight clicks. Your template gallery appears 60 times and gets six clicks. Writing “10% beats 2%” in the planning document makes the gallery look like a winner. Those pages could have appeared at different positions, on different devices or alongside different search features. The figures tell you which two pages to read. They cannot choose the page for you.
+
+## Run the deliverable test
+
+Complete this sentence in terms a customer could verify: “After using this page, I have ___ and can ___.”
+
+- **Edit the existing page** if the gallery already has an editable invoice and the visitor can download it. Make the format and editing method visible beside the preview. Link directly to the sample.
+- **Create a separate page** if the job has its own artifact and instructions. A spreadsheet invoice with editable tax formulas needs different examples, screenshots and troubleshooting from a printable PDF. Make the spreadsheet and check its formulas before publishing the page.
+- **Pass on the query** if you cannot supply the thing the searcher came for. Capture it as a product request. A sign-up form that leads to an unrelated PDF does little for either party.
+
+Two writers can independently fill in that sentence for the proposed page and the existing page. If they write the same answer for both, give one page the work of serving that intent.
+
+## Decide what would change your mind
+
+Before editing, save the page, query, dates and current downstream event. For the spreadsheet page, a useful event is a completed template download. For the hosted invoice tool, it might be a first invoice exported. Keep them separate. A visitor taking the free download has completed the search task even if they never create a SaaS account.
+
+After Google recrawls the change and you have a comparable observation period, check which URL is showing, whether visitors complete the promised action, and what they do next. If downloads rise while first invoices stay flat, investigate whether the template attracts people who want a standalone file. That finding can justify keeping a genuinely useful free page while putting your next acquisition effort elsewhere.

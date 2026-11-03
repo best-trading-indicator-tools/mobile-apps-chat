@@ -1,8 +1,6 @@
-import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { load } from 'cheerio';
 
-const origin = 'https://gimmethesauce.com';
 const roster = JSON.parse(await readFile('content/roster.json', 'utf8'));
 const paths = new Set();
 
@@ -35,9 +33,7 @@ async function discover(directory, segments) {
 }
 await discover('src/app', []);
 if (!paths.has('/')) throw new Error('The homepage is missing from the sitemap.');
-const xml = load('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>', { xmlMode: true });
-for (const path of [...paths].sort()) {
-  xml('urlset').append(xml('<url/>').append(xml('<loc/>').text(new URL(path, origin).href)));
-}
-await writeFile('public/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' + xml.xml() + '\n');
-console.log(`Generated a sitemap with ${paths.size} public pages.`);
+// The sitemap route adds articles whose Paris publication date has arrived.
+await writeFile('src/data/search-paths.generated.json', JSON.stringify([...paths].sort()) + '\n');
+await rm('public/sitemap.xml', { force: true }); // Clean the previous static sitemap in existing checkouts.
+console.log(`Prepared ${paths.size} public page paths for the sitemap.`);
