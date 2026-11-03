@@ -1,0 +1,88 @@
+{
+  "checkedOn": "2026-11-03",
+  "slug": "jon-yongfook",
+  "source": {
+    "show": "Ahrefs Podcast with Tim Soulo",
+    "episode": "How to indie-hack to $600K ARR | Jon Yongfook Cockle (Bannerbear)",
+    "publishedAt": "2024-06-18",
+    "youtube": "https://www.youtube.com/watch?v=ha0QtYVidWQ&t=1105",
+    "publisher": "https://ahrefs.com/podcast",
+    "audioSource": "https://anchor.fm/s/f2148410/podcast/play/88132038/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-5-17%2F380919234-44100-2-691fcca6e8ea1.mp3",
+    "track": "Original English podcast enclosure published by Ahrefs. Timestamps refer to that audio edition.",
+    "startSeconds": 1105.65,
+    "endSeconds": 1118.72
+  },
+  "reference": {
+    "sha256": "ae5629faa401bf887c1cee435f40a3b989449e4dfd97b6a2196fa4f1569468d5",
+    "durationSeconds": 13.07,
+    "sampleRate": 16000,
+    "clippedSamples": 0,
+    "cleanup": "Local HTDemucs vocal extraction",
+    "transcribedText": "What the framework is trying to say is that you have to spend as much time doing some marketing as you do building the thing if you're a solo founder. So this is more for solo founders.",
+    "musicScores": [
+      0.00081,
+      0.00297
+    ],
+    "endingPitch": {
+      "file": "jon-yongfook.wav",
+      "medianHz": 112.2,
+      "last400msMedianSemitones": -2.62,
+      "last400msSlopeSemitonesPerSecond": 2.99,
+      "limit": "Automated Praat estimate; no listening approval."
+    }
+  },
+  "englishPreview": {
+    "status": "success",
+    "model": "s2.1-pro-free",
+    "voice": {
+      "id": "jon-yongfook",
+      "kind": "prepared"
+    },
+    "language": "en",
+    "text": "Show me one feature you shipped last week. What could a customer try with it today, and where could you put that demo in front of them?",
+    "submittedUtf8Bytes": 135,
+    "endpoint": "/api/voice/speak",
+    "httpStatus": 200,
+    "sampleRate": 24000,
+    "durationSeconds": 6.2664583333333335,
+    "elapsedSeconds": 22.61,
+    "transcription": "Show me one feature you shipped last week. What could a customer try with it today? And where could you put that demo in front of them?",
+    "musicScores": [
+      0.0049
+    ],
+    "sha256": "dd3f151cbb210b81f5c1596e8848c1f0adcc4657f0ac134a456c7aea6957dab9",
+    "clippedSamples": 0
+  },
+  "review": "Compared the source-context and isolated reference transcripts, measured clipping, classified music and inspected the final consonant and subsequent pause. Retained the full plural ending. The final voiced interval finishes below the median but the slope over its last 400 ms is positive. Transcription of the synthesized reply matches the intended words after punctuation and case normalization. No direct listening verdict, subjective likeness judgment, or two-way microphone call is claimed.",
+  "cost": {
+    "provider": "Fish Audio",
+    "model": "s2.1-pro-free",
+    "requests": 4,
+    "submittedUtf8Bytes": 540,
+    "attempts": [
+      {
+        "purpose": "Default synthetic voice check",
+        "submittedUtf8Bytes": 135,
+        "status": "success"
+      },
+      {
+        "purpose": "Earlier reference cut",
+        "submittedUtf8Bytes": 135,
+        "status": "success"
+      },
+      {
+        "purpose": "Shorter ending candidate",
+        "submittedUtf8Bytes": 135,
+        "status": "success"
+      },
+      {
+        "purpose": "Published reference",
+        "submittedUtf8Bytes": 135,
+        "status": "success"
+      }
+    ],
+    "estimatedUsd": 0,
+    "basis": "Published free model pricing checked on November 3, 2026. No paid fallback. Request-level billing unavailable.",
+    "source": "https://fish.audio/blog/s2-1-pro-free-api/"
+  }
+}

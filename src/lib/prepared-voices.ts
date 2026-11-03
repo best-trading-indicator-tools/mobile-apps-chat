@@ -10,6 +10,18 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "jon-yongfook": {
+    "audio": "/voices/jon-yongfook.wav",
+    "source": "https://www.youtube.com/watch?v=ha0QtYVidWQ&t=1105",
+    "title": "Ahrefs Podcast — Jon Yongfook on marketing weeks",
+    "interval": "18:25.65–18:38.72",
+    "transcript": "What the framework is trying to say is that you have to spend as much time doing some marketing as you do building the thing if you're a solo founder. So this is more for solo founders.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-03",
+      "audioSha256": "ae5629faa401bf887c1cee435f40a3b989449e4dfd97b6a2196fa4f1569468d5"
+    }
+  },
   "mauro-botanes": {
     "audio": "/voices/mauro-botanes.wav",
     "source": "https://www.youtube.com/watch?v=fQi8uECLap8&t=153",

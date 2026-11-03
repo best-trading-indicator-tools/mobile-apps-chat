@@ -17210,7 +17210,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "tools",
         "coding"
       ],
-      "summary": "In the Ahrefs Podcast discussion starting at 17:02, Jon explains that a solo founder can always find one more feature or mobile-browser fix to postpone marketing. His alternating-week routine gives marketing a protected place on the calendar. He distinguishes that solo workload from a larger team where people specialize. The same episode covers free tools at 34:18. Its revenue headline refers to 2024.",
+      "summary": "In the Ahrefs Podcast chapter beginning at 17:02, Jon describes a solo founder delaying marketing to polish one more feature or fix a mobile-browser detail. Around 18:26 he explains that marketing needs as much protected time as building when one person does both jobs. He goes on to distinguish larger teams that can divide the work. The same episode covers free tools at 34:18. Its revenue headline refers to 2024.",
       "checkedAt": "2026-11-03",
       "publishedAt": "2024-06-18"
     },

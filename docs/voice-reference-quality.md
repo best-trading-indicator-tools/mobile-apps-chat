@@ -89,3 +89,7 @@ Dawson’s English call reference comes from the original track of his Superwall
 ## Mauro Botanes, 2 November 2026
 
 The English reference comes from Mauro’s answer on Tap & Swipe about Symmetry’s early creator strategy, 2:33.005–2:55.190 on the original English track. Local HTDemucs extraction isolated the speech. The [voice check record](mauro-botanes-voice-checks-2026-11-02.json) includes the source boundaries, audio hash, transcription differences and one English reply generated through the app with Fish Audio.
+
+## Jon Yongfook, 3 November 2026
+
+Jon’s call voice uses the original English audio from his Ahrefs Podcast interview. In the selected passage, 18:25.65–18:38.72 of the publisher’s audio edition, he explains why a solo founder needs time for marketing. The [voice check record](jon-yongfook-voice-checks-2026-11-03.json) includes the source, measured audio checks, generated English reply and synthesis attempts.
