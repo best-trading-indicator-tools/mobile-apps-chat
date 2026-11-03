@@ -457,5 +457,13 @@
     "handle": "yongfook",
     "headline": "Bannerbear founder · Bootstrapped SaaS and developer marketing",
     "accent": "#fbbf24"
+  },
+  {
+    "slug": "karol-zdebel",
+    "kind": "expert",
+    "name": "Karol Zdebel",
+    "handle": "karolzdeb",
+    "headline": "Account warm-up & mass posting · Pamba cofounder",
+    "accent": "#5eead4"
   }
 ]

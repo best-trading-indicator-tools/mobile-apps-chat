@@ -1,6 +1,7 @@
 import type { Founder } from "./founders";
 
 export const PERSONA_TOPICS = [
+  { id: "account-warming", label: "Account warm-up & mass posting", keywords: "warming social accounts TikTok Instagram Reels niche warmup bulk organic posting at scale account health" },
   { id: "clipping", label: "Clipper agencies for apps", keywords: "clipping clipper clippers mobile apps original slideshows short videos creator teams Content Rewards" },
   { id: "campus", label: "Campus & community launches", keywords: "campus sorority college ambassador activation experiential" },
   { id: "brand-protection", label: "Copycats & brand protection", keywords: "copycat counterfeit impersonation stolen assets brand protection takedown" },
@@ -26,6 +27,7 @@ type Discovery = { topics: TopicId[]; products: ProductFocus[]; bestFor: string;
 export const PERSONA_DISCOVERY: Record<string, Discovery> = {
   "david-park": { topics: ["creators", "organic", "retention", "build"], products: ["saas", "mobile"], bestFor: "Find audience-fit influencers, measure conversion, and build an AI product around a specific recurring need.", aliases: ["Davidjpark96", "Jenni", "Jenni AI", "Jenny AI", "Digital Science"] },
   "mauro-botanes": { topics: ["retention", "build", "creators", "organic"], products: ["mobile"], bestFor: "Find where gym users drop off, choose a product experiment and measure Spanish-language creator campaigns.", aliases: ["Mauro_Botanes", "Symmetry", "Symmetry Club", "gym workout tracker"] },
+  "karol-zdebel": { topics: ["account-warming", "organic", "creators", "operations"], products: ["mobile", "saas"], bestFor: "Warm new TikTok and Instagram accounts in a niche, test posting cadence and scale original social posts across accounts for apps and SaaS.", aliases: ["karolzdeb", "Pamba", "account warm-up", "mass posting", "high-volume posting", "US audience"] },
   "alexxgrowth": { topics: ["clipping", "creators", "organic", "operations"], products: ["mobile"], bestFor: "Recruit and manage clippers making original slideshows and short videos for mobile apps. Review their submissions and scale formats that bring in paying users.", aliases: ["alexxgrowth", "Alexx Growth", "Alex Growth", "Yanal", "Content Rewards CMO", "Virality", "clipping expert", "clipper agency", "app slideshows"] },
   "dawson-gibbs": { topics: ["creators", "organic", "operations"], products: ["mobile"], bestFor: "Match a creator to the buyer, diagnose the opening seconds of a video and trace campaign traffic through to retained users.", aliases: ["evodawson", "EVO Marketing", "EVO UGC", "evougc"] },
   "matt-gittleson": { topics: ["creators", "organic", "operations"], products: ["mobile", "saas"], bestFor: "Build a repeatable UGC program with creator selection, coaching, product demos and campaign measurement.", aliases: ["mattgittleson", "Matthew Gittleson", "Jenni UGC", "HardLaunch", "CiteSure"] },

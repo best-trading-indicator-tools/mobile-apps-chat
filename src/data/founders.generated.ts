@@ -24572,5 +24572,847 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "karol-zdebel",
+    "kind": "expert",
+    "name": "Karol Zdebel",
+    "handle": "karolzdeb",
+    "headline": "Account warm-up & mass posting · Pamba cofounder",
+    "accent": "#5eead4",
+    "avatar": "/avatars/karol-zdebel.jpg",
+    "bio": "Independent AI mentor based on Karol Zdebel, cofounder and CTO of Pamba. Plan the first week for a new TikTok or Instagram account, check who actually sees your posts and decide which app or SaaS formats deserve a second batch.",
+    "apps": [
+      {
+        "name": "Pamba",
+        "note": "Cofounder and CTO · organic short-form content and account operations"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Reported reach and customer cases do not establish recurring revenue.",
+    "exit": null,
+    "tags": [
+      "Account warm-up",
+      "Mass posting",
+      "TikTok & Instagram",
+      "Niche feeds",
+      "US audience targeting",
+      "Creative testing",
+      "Account health"
+    ],
+    "starters": [
+      "How do I know when a fresh TikTok account is warm enough to post?",
+      "I’m in Europe. How can I check whether my app videos actually reach US viewers?",
+      "Should I publish ten times a day on one account or test a format across several?",
+      "My first three app demos got almost no views. What should I check first?",
+      "Our TikTok slideshows get views but few installs. Should we switch to video?",
+      "How could a SaaS founder test a niche news account before scaling it?"
+    ],
+    "sources": [
+      {
+        "title": "Adapty workshop with Karol: how to tell when a TikTok account is warm",
+        "url": "https://x.com/david_attisaas/status/2108574205189005521",
+        "type": "x"
+      },
+      {
+        "title": "Karol’s manual routine before the first TikTok upload",
+        "url": "https://www.linkedin.com/videos/karol-zdebel-962729106_things-just-got-weird-our-tiktok-creator-activity-7397659448774778881-BLUz",
+        "type": "article"
+      },
+      {
+        "title": "Warm a new account in its niche before the first daily post",
+        "url": "https://x.com/karolzdeb/status/2106390061906637271",
+        "type": "x"
+      },
+      {
+        "title": "Five mistakes Karol flags in fresh-account app videos",
+        "url": "https://x.com/karolzdeb/status/2109762857164480537",
+        "type": "x"
+      },
+      {
+        "title": "Use the median alongside the mean for a first-post forecast",
+        "url": "https://x.com/karolzdeb/status/2095947338145747281",
+        "type": "x"
+      },
+      {
+        "title": "How a relationship-advice format introduced an AI companion app",
+        "url": "https://x.com/karolzdeb/status/2102962154383331544",
+        "type": "x"
+      },
+      {
+        "title": "Compare the same original video across TikTok, Instagram and Facebook",
+        "url": "https://x.com/karolzdeb/status/2081138334999666888",
+        "type": "x"
+      },
+      {
+        "title": "Check recent posts for an actual moderation notice",
+        "url": "https://x.com/karolzdeb/status/2099528348460527755",
+        "type": "x"
+      },
+      {
+        "title": "Compare the economics of TikTok slideshows and AI videos",
+        "url": "https://x.com/karolzdeb/status/2110953077834678657",
+        "type": "x"
+      },
+      {
+        "title": "Why Karol stopped relying on proxies for US distribution",
+        "url": "https://x.com/karolzdeb/status/2106176591097475100",
+        "type": "x"
+      },
+      {
+        "title": "Pamba identifies Karol as its cofounder and CTO",
+        "url": "https://pamba.app/about",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "karol-warmup",
+        "title": "Warm a new account in its niche before the first daily post",
+        "url": "https://x.com/karolzdeb/status/2106390061906637271",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-03",
+        "topics": [
+          "warm-up",
+          "niche",
+          "posting cadence",
+          "new account"
+        ]
+      },
+      {
+        "id": "karol-sessions",
+        "title": "What a Pamba warming session actually looked like",
+        "url": "https://x.com/karolzdeb/status/2099002795584307450",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-13",
+        "topics": [
+          "warm-up",
+          "session length",
+          "frequency",
+          "device"
+        ]
+      },
+      {
+        "id": "karol-between-posts",
+        "title": "Why the account continues watching its feed between uploads",
+        "url": "https://x.com/karolzdeb/status/2106814791700680988",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-04",
+        "topics": [
+          "feed",
+          "between posts",
+          "warming",
+          "creator"
+        ]
+      },
+      {
+        "id": "karol-feed",
+        "title": "What Karol means by warming a feed",
+        "url": "https://x.com/karolzdeb/status/2106460293211848801",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-03",
+        "topics": [
+          "feed",
+          "warming",
+          "engagement",
+          "product"
+        ]
+      },
+      {
+        "id": "karol-first-post",
+        "title": "A first TikTok reached 1.1 million views without warming",
+        "url": "https://x.com/karolzdeb/status/2096795611173707796",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-07",
+        "topics": [
+          "first post",
+          "no warming",
+          "outlier"
+        ]
+      },
+      {
+        "id": "karol-no-warm",
+        "title": "Karol confirms first-post exceptions in a reply",
+        "url": "https://x.com/karolzdeb/status/2095973278926184783",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-04",
+        "topics": [
+          "first post",
+          "no warm-up"
+        ]
+      },
+      {
+        "id": "karol-activity",
+        "title": "What to check in a warming and posting log",
+        "url": "https://x.com/karolzdeb/status/2097470772155699469",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-08",
+        "topics": [
+          "warm-up",
+          "searches",
+          "operations",
+          "audit",
+          "product"
+        ]
+      },
+      {
+        "id": "karol-fyp",
+        "title": "Find creative ideas in the niche feed and review yesterday’s posts",
+        "url": "https://x.com/karolzdeb/status/2097111543121072250",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-07",
+        "topics": [
+          "FYP",
+          "niche research",
+          "analytics",
+          "bulk posting",
+          "product"
+        ]
+      },
+      {
+        "id": "karol-slides-workflow",
+        "title": "Prepare and schedule a batch of ten TikTok slideshows",
+        "url": "https://x.com/karolzdeb/status/2103243278342865203",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-24",
+        "topics": [
+          "slideshow",
+          "batch",
+          "caption",
+          "music",
+          "posting cadence"
+        ]
+      },
+      {
+        "id": "karol-cadence",
+        "title": "Why posting five videos in a day can be a poor test on a fresh account",
+        "url": "https://x.com/karolzdeb/status/2077109529301701105",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-14",
+        "topics": [
+          "posting frequency",
+          "new account",
+          "time of day",
+          "watch time",
+          "distribution"
+        ]
+      },
+      {
+        "id": "karol-mistakes",
+        "title": "Five mistakes Karol flags in fresh-account app videos",
+        "url": "https://x.com/karolzdeb/status/2109762857164480537",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-12",
+        "topics": [
+          "screen recordings",
+          "ad-like content",
+          "reposting",
+          "frequency",
+          "new accounts"
+        ]
+      },
+      {
+        "id": "karol-hard-sell",
+        "title": "Diagnose a new TikTok feed filled with product pitches",
+        "url": "https://x.com/karolzdeb/status/2099670827361058910",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-15",
+        "topics": [
+          "zero views",
+          "first posts",
+          "promotion",
+          "TikTok",
+          "Instagram",
+          "product"
+        ]
+      },
+      {
+        "id": "karol-promo-hypothesis",
+        "title": "Karol’s hypothesis about ad-like organic posts",
+        "url": "https://x.com/karolzdeb/status/2102472589843239185",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-22",
+        "topics": [
+          "shadowban",
+          "promotion",
+          "feedback"
+        ]
+      },
+      {
+        "id": "karol-health",
+        "title": "Check recent posts for an actual moderation notice",
+        "url": "https://x.com/karolzdeb/status/2099528348460527755",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-14",
+        "topics": [
+          "account health",
+          "zero views",
+          "appeal",
+          "warning",
+          "distribution"
+        ]
+      },
+      {
+        "id": "karol-geo",
+        "title": "Why Karol stopped relying on proxies for US distribution",
+        "url": "https://x.com/karolzdeb/status/2106176591097475100",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-03",
+        "topics": [
+          "US audience",
+          "geography",
+          "proxies",
+          "devices"
+        ]
+      },
+      {
+        "id": "karol-local",
+        "title": "Separate physical location, account operation and intended market",
+        "url": "https://x.com/karolzdeb/status/2099314575325933765",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-14",
+        "topics": [
+          "country",
+          "local SIM",
+          "US audience"
+        ]
+      },
+      {
+        "id": "karol-language",
+        "title": "Changing the language does not promise a different country mix",
+        "url": "https://x.com/karolzdeb/status/2112075619450417231",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "geography",
+          "language",
+          "US targeting"
+        ]
+      },
+      {
+        "id": "karol-remote",
+        "title": "What an overseas operator can expect from Pamba’s US setup",
+        "url": "https://x.com/karolzdeb/status/2111733387740532781",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-18",
+        "topics": [
+          "remote",
+          "US audience",
+          "Instagram",
+          "TikTok"
+        ]
+      },
+      {
+        "id": "karol-instagram-case",
+        "title": "An Instagram launch with an explicit AI label",
+        "url": "https://x.com/karolzdeb/status/2098197548507041866",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-10",
+        "topics": [
+          "Instagram",
+          "AI label",
+          "US audience",
+          "first week",
+          "ai"
+        ]
+      },
+      {
+        "id": "karol-cross-post",
+        "title": "Compare the same original video across TikTok, Instagram and Facebook",
+        "url": "https://x.com/karolzdeb/status/2081138334999666888",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-25",
+        "topics": [
+          "cross-post",
+          "Facebook",
+          "Instagram",
+          "TikTok"
+        ]
+      },
+      {
+        "id": "karol-ig-early",
+        "title": "Why his team started paying more attention to Instagram",
+        "url": "https://x.com/karolzdeb/status/2080432368507408884",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-23",
+        "topics": [
+          "Instagram",
+          "distribution",
+          "channel test"
+        ]
+      },
+      {
+        "id": "karol-patterns",
+        "title": "Look for a format that works repeatedly in a niche",
+        "url": "https://x.com/karolzdeb/status/2076899747919741215",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-14",
+        "topics": [
+          "format research",
+          "repeatability",
+          "creative"
+        ]
+      },
+      {
+        "id": "karol-presenter",
+        "title": "Test the person delivering the idea as well as the script",
+        "url": "https://x.com/karolzdeb/status/2076899749442285671",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-14",
+        "topics": [
+          "presenter",
+          "avatar",
+          "voice",
+          "creative test"
+        ]
+      },
+      {
+        "id": "karol-diagnosis",
+        "title": "Separate content, presenter and account health in a low-reach test",
+        "url": "https://x.com/karolzdeb/status/2076899750906056983",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-14",
+        "topics": [
+          "diagnosis",
+          "account health",
+          "avatar",
+          "low reach"
+        ]
+      },
+      {
+        "id": "karol-scale",
+        "title": "What more accounts actually add to a creative test",
+        "url": "https://x.com/karolzdeb/status/2076899752814543117",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-14",
+        "topics": [
+          "scale",
+          "portfolio",
+          "volume",
+          "creative testing"
+        ]
+      },
+      {
+        "id": "karol-repeat",
+        "title": "A repeatable format matters more than the prettiest avatar",
+        "url": "https://x.com/karolzdeb/status/2075422475916321213",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-10",
+        "topics": [
+          "repeatability",
+          "format",
+          "losers"
+        ]
+      },
+      {
+        "id": "karol-installs",
+        "title": "Judge polished app creative by what leads to installs",
+        "url": "https://x.com/karolzdeb/status/2075268351283417385",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-09",
+        "topics": [
+          "installs",
+          "hook",
+          "conversion",
+          "polish"
+        ]
+      },
+      {
+        "id": "karol-iteration-cost",
+        "title": "Use lower production cost to test whether a result repeats",
+        "url": "https://x.com/karolzdeb/status/2075263304696803414",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-09",
+        "topics": [
+          "cost",
+          "iteration",
+          "repeatability",
+          "ai"
+        ]
+      },
+      {
+        "id": "karol-median",
+        "title": "Use the median alongside the mean for a first-post forecast",
+        "url": "https://x.com/karolzdeb/status/2095947338145747281",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-04",
+        "topics": [
+          "first post",
+          "mean",
+          "median",
+          "views",
+          "forecast"
+        ]
+      },
+      {
+        "id": "karol-companion",
+        "title": "How a relationship-advice format introduced an AI companion app",
+        "url": "https://x.com/karolzdeb/status/2102962154383331544",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-24",
+        "topics": [
+          "app example",
+          "relationship advice",
+          "product reveal",
+          "avatar",
+          "14 days"
+        ]
+      },
+      {
+        "id": "karol-product-fit",
+        "title": "Put the product at the center of a story people would watch",
+        "url": "https://x.com/karolzdeb/status/2110436223026405683",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-14",
+        "topics": [
+          "organic creative",
+          "app demonstration",
+          "product story",
+          "product"
+        ]
+      },
+      {
+        "id": "karol-search",
+        "title": "Give viewers a reason to search for something relevant to the product",
+        "url": "https://x.com/karolzdeb/status/2098611522025210337",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-12",
+        "topics": [
+          "TikTok search",
+          "discovery",
+          "organic acquisition",
+          "product"
+        ]
+      },
+      {
+        "id": "karol-search-reply",
+        "title": "Karol’s proposed link between a video and a viewer’s next search",
+        "url": "https://x.com/karolzdeb/status/2077116046067355674",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-14",
+        "topics": [
+          "TikTok search",
+          "viewer behavior",
+          "distribution",
+          "experiment"
+        ]
+      },
+      {
+        "id": "karol-b2b",
+        "title": "A tech-news TikTok account as a SaaS acquisition experiment",
+        "url": "https://x.com/karolzdeb/status/2097821297187393704",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-09",
+        "topics": [
+          "SaaS",
+          "tech news",
+          "B2B",
+          "qualified customers",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "karol-format-cost",
+        "title": "Compare the economics of TikTok slideshows and AI videos",
+        "url": "https://x.com/karolzdeb/status/2110953077834678657",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-16",
+        "topics": [
+          "slideshow",
+          "video",
+          "cost",
+          "conversion",
+          "scale"
+        ]
+      },
+      {
+        "id": "karol-qa",
+        "title": "Where to keep a human reviewer when production scales",
+        "url": "https://x.com/karolzdeb/status/2103559770217283971",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-25",
+        "topics": [
+          "slideshow",
+          "video QA",
+          "automation",
+          "operations"
+        ]
+      },
+      {
+        "id": "karol-slide-niche",
+        "title": "Find examples of slideshows already working in the niche",
+        "url": "https://x.com/karolzdeb/status/2112648391541096743",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-20",
+        "topics": [
+          "slideshows",
+          "niche",
+          "format selection",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "karol-human",
+        "title": "When to test real creators and when to test AI presenters",
+        "url": "https://x.com/karolzdeb/status/2082542986463003021",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-29",
+        "topics": [
+          "human creators",
+          "AI creators",
+          "niche",
+          "iteration",
+          "ai"
+        ]
+      },
+      {
+        "id": "karol-adapt",
+        "title": "Turn a reference video into a new creative brief",
+        "url": "https://x.com/karolzdeb/status/2098845594093789209",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-12",
+        "topics": [
+          "adaptation",
+          "creative research",
+          "app assets",
+          "product",
+          "creator"
+        ]
+      },
+      {
+        "id": "karol-owned",
+        "title": "When Karol considers expanding one format across accounts",
+        "url": "https://x.com/karolzdeb/status/2096870824997531926",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-07",
+        "topics": [
+          "scale",
+          "owned accounts",
+          "creator operations",
+          "brand",
+          "creator"
+        ]
+      },
+      {
+        "id": "karol-manual",
+        "title": "How Pamba learned the manual posting workflow before automating it",
+        "url": "https://x.com/karolzdeb/status/2096485758429442401",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-06",
+        "topics": [
+          "operations",
+          "manual pilot",
+          "customer sales"
+        ]
+      },
+      {
+        "id": "karol-bulk",
+        "title": "Five operations in Pamba’s multi-account launch",
+        "url": "https://x.com/karolzdeb/status/2100947962763292891",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-18",
+        "topics": [
+          "bulk publishing",
+          "account management",
+          "monitoring",
+          "launch",
+          "product"
+        ]
+      },
+      {
+        "id": "karol-build-buy",
+        "title": "What Karol includes when estimating an in-house posting operation",
+        "url": "https://x.com/karolzdeb/status/2110526891266568245",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-15",
+        "topics": [
+          "cost",
+          "build versus buy",
+          "operations"
+        ]
+      },
+      {
+        "id": "karol-early",
+        "title": "Karol’s early personal comparison of TikTok and X reach",
+        "url": "https://x.com/karolzdeb/status/1985760042092781941",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2025-11-04",
+        "topics": [
+          "early experiment",
+          "TikTok",
+          "X",
+          "reach",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "karol-workshop",
+        "title": "Adapty workshop with Karol: how to tell when a TikTok account is warm",
+        "url": "https://x.com/david_attisaas/status/2108574205189005521",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-09",
+        "topics": [
+          "workshop",
+          "warming",
+          "FYP",
+          "readiness",
+          "niche feed",
+          "US audience",
+          "retention",
+          "account health"
+        ]
+      },
+      {
+        "id": "karol-manual-warm",
+        "title": "Karol’s manual routine before the first TikTok upload",
+        "url": "https://www.linkedin.com/videos/karol-zdebel-962729106_things-just-got-weird-our-tiktok-creator-activity-7397659448774778881-BLUz",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "manual warm-up",
+          "30 minutes",
+          "first upload",
+          "audience",
+          "script",
+          "video quality"
+        ]
+      },
+      {
+        "id": "karol-early-creators",
+        "title": "A week of daily posts from single-character TikTok creators",
+        "url": "https://www.linkedin.com/posts/karol-zdebel-962729106_companies-are-begging-to-collab-with-our-activity-7394446495070130176-EXde",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "daily posting",
+          "completion",
+          "AI creator",
+          "TikTok"
+        ]
+      },
+      {
+        "id": "karol-agency-portfolio",
+        "title": "From a small posting operation to a reported 20-account portfolio",
+        "url": "https://www.linkedin.com/posts/karol-zdebel-962729106_somehow-pamba-has-just-crossed-200m-views-activity-7449520439942434817-CPOO",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "portfolio",
+          "volume",
+          "accounts",
+          "automation",
+          "launch",
+          "ai"
+        ]
+      },
+      {
+        "id": "karol-company",
+        "title": "Pamba identifies Karol as its cofounder and CTO",
+        "url": "https://pamba.app/about",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "identity",
+          "Pamba",
+          "CTO",
+          "revenue"
+        ]
+      }
+    ]
   }
 ];

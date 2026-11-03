@@ -1,5 +1,5 @@
 import 'server-only';
-import { type Founder, isAdaptyExpert, isPaywallExpert } from './founders';
+import { type Founder, isAdaptyExpert, isPaywallExpert, PERSONA_ROSTER } from './founders';
 import { getMode } from './modes';
 import { personaPrompt, modePrompt, modeDeliveryReminder } from './prompt';
 import { PERSONAS } from '@/data/personas.generated';
@@ -20,6 +20,20 @@ import type { ApplePolicyCheck } from './apple-policy-types';
 import type { SelectedResearch } from './search/hybrid';
 import { CALL_DELIVERY } from './voice';
 import { productCaseContext } from './product-cases';
+import { discoveryPersona } from './persona-discovery';
+
+// Use the same specialties as discovery. Keep the directory in the cacheable prefix
+// so a follow-up such as “who here knows about that?” can use the full conversation.
+const mentorDirectory = PERSONA_ROSTER.map(founder =>
+  `- ${founder.name} | /chat/${founder.slug} | ${discoveryPersona(founder).bestFor}`
+).join('\n');
+
+function mentorReferral(voice: boolean) {
+  const destination = voice
+    ? 'Say the mentor’s name and specialty naturally.'
+    : 'Use a Markdown link on the mentor’s name with the exact /chat/ path below.';
+  return `\nSAUCE MENTOR DIRECTORY\nWhen asked who on Sauce knows a topic, answer the referral directly from this roster, even if your own research has no coverage. Choose the strongest documented fit and explain in one sentence what they can help with. ${destination} If you already are the best fit, say so. If the user wants someone else, respect that. If the topic is ambiguous, use prior turns or ask one focused question. If nobody covers it, say so. For ordinary advice stay with the user's question; when it falls outside your expertise and another mentor clearly covers it, offer that referral. Never claim to have transferred the conversation or spoken to the real person. Roster entries describe specialties only.\n${mentorDirectory}`;
+}
 
 // Shared by generation and the no-provider cost preview. Library size does not
 // determine prompt size: whole relevant passages compete for fixed budgets.
@@ -33,7 +47,7 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
   const voice = delivery === 'voice';
   const stable = personaPrompt(founder, personaCore(raw)) + '\n' + (voice ? CALL_DELIVERY : replyStyle(founder.slug) + '\n' + VISUAL_REPLY_GUIDANCE + '\n' + WEBSITE_VISUAL_FORMAT) + '\n' + REVIEW_JUDGMENT
     + '\n' + APPLE_POLICY_PRIORITY + (isPaywallExpert(founder) ? '' : '\n' + PAYWALL_REFERENCE_PRIORITY) + WEB_EVIDENCE_RULES
-    + '\nResearch is retrieved from the full source library for this question. Only selected passages follow. Missing evidence is unknown: do not invent examples, numbers or rules. Ask a specific follow-up if the supplied passages do not support an answer.';
+    + '\nResearch is retrieved from the full source library for this question. Only selected passages follow. Missing evidence is unknown: do not invent examples, numbers or rules. Ask a specific follow-up if the supplied passages do not support an answer.' + mentorReferral(voice);
   const research = selected?.research ?? relevantResearch(raw, query, 12000, true);
   const context = (research ? '\nRELEVANT PERSONA SOURCE SECTIONS\n' + research : '')
     + knowledgeContext(selected?.notes ?? retrieveKnowledge(KNOWLEDGE[founder.slug] || [], query, 8000))

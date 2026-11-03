@@ -97,3 +97,25 @@ test('empty reasoning-only and malformed provider matches produce a useful retri
     }
   } finally { globalThis.fetch = original; }
 });
+
+test('a mentor without the requested specialty can refer to the current roster in text and calls', async () => {
+  const { buildChatPrompt } = await import('../src/lib/chat-prompt');
+  const { discoveryPersona } = await import('../src/lib/persona-discovery');
+  const host = PERSONA_ROSTER.find(p => p.slug === 'ilias-ism')!;
+  const messages = [{ role: 'user' as const, content: 'Is there a mentor here who knows about warming TikTok accounts for a SaaS launch?' }];
+  for (const delivery of [undefined, 'voice'] as const) {
+    const prompt = buildChatPrompt(host, messages, 'normal', [host.slug], null, false, undefined, delivery);
+    for (const mentor of PERSONA_ROSTER) {
+      assert.ok(prompt.persona.includes(`${mentor.name} | /chat/${mentor.slug} | ${discoveryPersona(mentor).bestFor}`), mentor.slug);
+    }
+    assert.match(prompt.persona, /If nobody covers it, say so/);
+    assert.ok(prompt.persona.includes(delivery === 'voice' ? 'Say the mentor’s name' : 'Markdown link on the mentor’s name'));
+  }
+  for (const problem of [messages[0].content, 'Who can advise on account warm-up?', 'How do I handle mass posting on social media?']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'account-warming');
+    const matches = recommendMentors({ problem, topicId: topic.id, product: 'saas', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+    assert.equal(matches[0].slug, 'karol-zdebel');
+  }
+  assert.equal(detectProblemTopics('How do I hire clippers for TikTok slideshows?')[0].id, 'clipping');
+});

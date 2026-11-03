@@ -1,0 +1,774 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "karol-warmup",
+      "title": "Warm a new account in its niche before the first daily post",
+      "url": "https://x.com/karolzdeb/status/2106390061906637271",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "warm-up",
+        "niche",
+        "posting cadence",
+        "new account"
+      ],
+      "summary": "Karol’s October playbook starts with three to five days in the intended niche on TikTok or Instagram, followed by one original video or slideshow per account each day. He describes a Pamba workflow. The dates are his starting point, with no comparison group demonstrating a minimum warm-up time.",
+      "publishedAt": "2026-10-03",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-sessions",
+      "title": "What a Pamba warming session actually looked like",
+      "url": "https://x.com/karolzdeb/status/2099002795584307450",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "warm-up",
+        "session length",
+        "frequency",
+        "device"
+      ],
+      "summary": "In a September reply, Karol says Pamba used one to five browsing sessions daily, each lasting 10–20 minutes, through the app on an assigned US iPhone. Customers chose when to post. Account creation time and the time he recommends spending in a niche are different measures.",
+      "publishedAt": "2026-09-13",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-between-posts",
+      "title": "Why the account continues watching its feed between uploads",
+      "url": "https://x.com/karolzdeb/status/2106814791700680988",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "feed",
+        "between posts",
+        "warming"
+      ],
+      "summary": "Karol describes browsing between uploads as something an individual creator already does. His explanation supports spending time with the niche feed. It supplies no fixed quota for likes, follows or comments.",
+      "publishedAt": "2026-10-04",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-feed",
+      "title": "What Karol means by warming a feed",
+      "url": "https://x.com/karolzdeb/status/2106460293211848801",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "feed",
+        "warming",
+        "engagement"
+      ],
+      "summary": "Karol distinguishes watching the account’s ordinary feed from pointing a fleet at a chosen post to inflate its engagement. His business rationale is that artificial views do not become customers. The post describes the intended operation of his product.",
+      "publishedAt": "2026-10-03",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-first-post",
+      "title": "A first TikTok reached 1.1 million views without warming",
+      "url": "https://x.com/karolzdeb/status/2096795611173707796",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "first post",
+        "no warming",
+        "outlier"
+      ],
+      "summary": "Karol reports a customer publishing about five minutes after account creation and reaching 1.1 million views. He calls the result an outlier. It shows why his warm-up routine should be described as a recommendation. One result cannot establish that an account is undetectable or predict what another account will get.",
+      "publishedAt": "2026-09-07",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-no-warm",
+      "title": "Karol confirms first-post exceptions in a reply",
+      "url": "https://x.com/karolzdeb/status/2095973278926184783",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "first post",
+        "no warm-up"
+      ],
+      "summary": "Asked about account preparation, Karol says he has seen first posts exceed one million views without warming. The reply gives neither a denominator nor a success rate. It may refer to the same example as his longer account.",
+      "publishedAt": "2026-09-04",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-activity",
+      "title": "What to check in a warming and posting log",
+      "url": "https://x.com/karolzdeb/status/2097470772155699469",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "warm-up",
+        "searches",
+        "operations",
+        "audit"
+      ],
+      "summary": "Karol lists session times, what the account searched, screenshots of videos watched, posted items, health checks and failures. For a small test these are concrete records to inspect before interpreting an account’s view count. The post describes product features as of publication.",
+      "publishedAt": "2026-09-08",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-fyp",
+      "title": "Find creative ideas in the niche feed and review yesterday’s posts",
+      "url": "https://x.com/karolzdeb/status/2097111543121072250",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "FYP",
+        "niche research",
+        "analytics",
+        "bulk posting"
+      ],
+      "summary": "Karol describes capturing what appears on the niche For You feed, creating original variations of formats, publishing in batches and reviewing the following day. The workflow connects research and publishing to an observable result. Pamba’s automation is his product example.",
+      "publishedAt": "2026-09-07",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-slides-workflow",
+      "title": "Prepare and schedule a batch of ten TikTok slideshows",
+      "url": "https://x.com/karolzdeb/status/2103243278342865203",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "slideshow",
+        "batch",
+        "caption",
+        "music",
+        "posting cadence"
+      ],
+      "summary": "Karol’s slideshow example fills out the profile, warms it for three days, prepares ten posts, adds captions and music, then schedules one per account per day. A daily review compares recent performance with what is gaining attention in the niche. Ten is a preparation batch, not a daily upload target.",
+      "publishedAt": "2026-09-24",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-cadence",
+      "title": "Why posting five videos in a day can be a poor test on a fresh account",
+      "url": "https://x.com/karolzdeb/status/2077109529301701105",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "posting frequency",
+        "new account",
+        "time of day",
+        "watch time"
+      ],
+      "summary": "Karol says several uploads in a day often received little distribution on newer accounts, and changing the posting hour made little difference in his tests. He saw similar content travel differently across accounts. His explanations of ranking incentives and watch-time signals are interpretations of observations.",
+      "publishedAt": "2026-07-14",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-mistakes",
+      "title": "Five mistakes Karol flags in fresh-account app videos",
+      "url": "https://x.com/karolzdeb/status/2109762857164480537",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "screen recordings",
+        "ad-like content",
+        "reposting",
+        "frequency",
+        "new accounts"
+      ],
+      "summary": "From a Pamba sample he describes as about 9,000 TikToks and 522 million views, Karol flags overt promotion, more than two daily posts on fresh accounts, inflammatory or deceptive premises, full-screen app recordings and other people’s reposts. He favors filming a device with a second camera. Established accounts appeared more tolerant. This is an operator’s diagnosis, not a published platform rule.",
+      "publishedAt": "2026-10-12",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-hard-sell",
+      "title": "Diagnose a new TikTok feed filled with product pitches",
+      "url": "https://x.com/karolzdeb/status/2099670827361058910",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "zero views",
+        "first posts",
+        "promotion",
+        "TikTok",
+        "Instagram"
+      ],
+      "summary": "Karol suggests starting with a few posts people would watch without a sales pitch and checking whether any attract viewers before featuring the product. He saw more trouble with overt promotion on fresh TikTok accounts than Instagram. He describes his explanation for promotional-content detection as a hypothesis.",
+      "publishedAt": "2026-09-15",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-promo-hypothesis",
+      "title": "Karol’s hypothesis about ad-like organic posts",
+      "url": "https://x.com/karolzdeb/status/2102472589843239185",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "shadowban",
+        "promotion",
+        "feedback"
+      ],
+      "summary": "In a reply, Karol speculates that TikTok’s viewer surveys may help label overt promotion. He observed dull, sales-heavy content doing poorly. The post provides no access to TikTok’s ranking model and cannot diagnose a restriction from views alone.",
+      "publishedAt": "2026-09-22",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-health",
+      "title": "Check recent posts for an actual moderation notice",
+      "url": "https://x.com/karolzdeb/status/2099528348460527755",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "account health",
+        "zero views",
+        "appeal",
+        "warning"
+      ],
+      "summary": "Karol describes checking recent TikToks daily for warnings and eligibility notices across accounts. He reports some flagged posts later resumed distribution after an appeal. Inspect the notice and appeal an apparent mistake through the platform. Neither restored distribution nor a particular number of views is assured.",
+      "publishedAt": "2026-09-14",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-geo",
+      "title": "Why Karol stopped relying on proxies for US distribution",
+      "url": "https://x.com/karolzdeb/status/2106176591097475100",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "US audience",
+        "geography",
+        "proxies",
+        "devices"
+      ],
+      "summary": "Karol says the Pamba team tested proxies and found it difficult to know who else used each network or to keep that setup reliable across accounts. He preferred operating devices locally. His explanations of platform detection are speculative and his company sells the alternative. Check the actual audience geography in analytics.",
+      "publishedAt": "2026-10-03",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-local",
+      "title": "Separate physical location, account operation and intended market",
+      "url": "https://x.com/karolzdeb/status/2099314575325933765",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "country",
+        "local SIM",
+        "US audience"
+      ],
+      "summary": "Karol favors having a device and carrier in the intended market. He is skeptical of broad multi-country reach claims from a single device location. This is a vendor’s view and does not establish which signals a platform uses or guarantee a country mix.",
+      "publishedAt": "2026-09-14",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-language",
+      "title": "Changing the language does not promise a different country mix",
+      "url": "https://x.com/karolzdeb/status/2112075619450417231",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "geography",
+        "language",
+        "US targeting"
+      ],
+      "summary": "Karol tells a user that content on Pamba can be made in different languages while its audience will still tend to be US-based. Language and viewer country are separate things to measure. The answer concerns the service he was describing.",
+      "publishedAt": "2026-10-19",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-remote",
+      "title": "What an overseas operator can expect from Pamba’s US setup",
+      "url": "https://x.com/karolzdeb/status/2111733387740532781",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "remote",
+        "US audience",
+        "Instagram",
+        "TikTok"
+      ],
+      "summary": "A second reply clarifies that a customer abroad could use Pamba while predominantly reaching a US audience. It does not document an equivalent targeting method for other countries.",
+      "publishedAt": "2026-10-18",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-instagram-case",
+      "title": "An Instagram launch with an explicit AI label",
+      "url": "https://x.com/karolzdeb/status/2098197548507041866",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Instagram",
+        "AI label",
+        "US audience",
+        "first week"
+      ],
+      "summary": "Karol reports 23,000 followers and 1.6 million views from ten posts in one week, with over 95% US viewers for this account. He says it was labeled as AI. A single account demonstrates that labeled content can travel. It does not isolate the effect of the label or establish installs.",
+      "publishedAt": "2026-09-10",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-cross-post",
+      "title": "Compare the same original video across TikTok, Instagram and Facebook",
+      "url": "https://x.com/karolzdeb/status/2081138334999666888",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "cross-post",
+        "Facebook",
+        "Instagram",
+        "TikTok"
+      ],
+      "summary": "Karol says one customer’s weekly views increased 50% after adding Instagram and Facebook with the same videos used on TikTok. Some presenters found an audience on only one platform. Compare results by platform and keep Facebook cross-posts separate when assessing added reach and qualified users.",
+      "publishedAt": "2026-07-25",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-ig-early",
+      "title": "Why his team started paying more attention to Instagram",
+      "url": "https://x.com/karolzdeb/status/2080432368507408884",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Instagram",
+        "distribution",
+        "channel test"
+      ],
+      "summary": "Soon after adding Instagram support, Karol said its early performance surprised him relative to TikTok. This is a qualitative early impression. It motivates a channel test without supplying a platform-wide ranking or conversion figure.",
+      "publishedAt": "2026-07-23",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-patterns",
+      "title": "Look for a format that works repeatedly in a niche",
+      "url": "https://x.com/karolzdeb/status/2076899747919741215",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "format research",
+        "repeatability",
+        "creative"
+      ],
+      "summary": "In his July guide, Karol suggests studying accounts where a recognizable format repeatedly attracts viewers across TikTok, Instagram or Facebook. Identify the structural idea and write a new story with authorized assets. A single breakout gives much less evidence of repeatability.",
+      "publishedAt": "2026-07-14",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-presenter",
+      "title": "Test the person delivering the idea as well as the script",
+      "url": "https://x.com/karolzdeb/status/2076899749442285671",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "presenter",
+        "avatar",
+        "voice",
+        "creative test"
+      ],
+      "summary": "Karol says his team could not reliably predict which presenter would work from appearance or voice alone. He recommends testing multiple presenters and comparing batches instead of endlessly rewriting for one account. Presenter, script and account can all affect the observed result.",
+      "publishedAt": "2026-07-14",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-diagnosis",
+      "title": "Separate content, presenter and account health in a low-reach test",
+      "url": "https://x.com/karolzdeb/status/2076899750906056983",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "diagnosis",
+        "account health",
+        "avatar",
+        "low reach"
+      ],
+      "summary": "Karol treats account status, the presenter and the content pattern as three distinct possible bottlenecks. His informal trust-score language is not an observable platform metric. Start with visible notices, the feed and the results of comparable posts.",
+      "publishedAt": "2026-07-14",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-scale",
+      "title": "What more accounts actually add to a creative test",
+      "url": "https://x.com/karolzdeb/status/2076899752814543117",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "scale",
+        "portfolio",
+        "volume",
+        "creative testing"
+      ],
+      "summary": "In the guide’s conclusion, Karol says more accounts create more chances to find a working combination of presenter, content and account. Simply increasing uploads can leave the operator unable to tell which element worked. His growth examples are Pamba outcomes.",
+      "publishedAt": "2026-07-14",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-repeat",
+      "title": "A repeatable format matters more than the prettiest avatar",
+      "url": "https://x.com/karolzdeb/status/2075422475916321213",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "repeatability",
+        "format",
+        "losers"
+      ],
+      "summary": "Karol credits repeating a format and dropping weak versions for his program’s reported aggregate reach. This reply emphasizes how cheap it is to vary a face. Read alongside his longer guide about testing presenters. Neither says an attractive avatar by itself predicts performance.",
+      "publishedAt": "2026-07-10",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-installs",
+      "title": "Judge polished app creative by what leads to installs",
+      "url": "https://x.com/karolzdeb/status/2075268351283417385",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "installs",
+        "hook",
+        "conversion",
+        "polish"
+      ],
+      "summary": "Karol distinguishes technical polish from the effectiveness of an ad. In his experience, a familiar hook adapted to feel fresh can move installs. The post gives no conversion rate, attribution window or controlled comparison.",
+      "publishedAt": "2026-07-09",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-iteration-cost",
+      "title": "Use lower production cost to test whether a result repeats",
+      "url": "https://x.com/karolzdeb/status/2075263304696803414",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "cost",
+        "iteration",
+        "repeatability"
+      ],
+      "summary": "Karol says falling AI video costs let him repeat a format far more often and separate a repeatable result from a lucky clip. The prices are his historical production experience. They are not a current quote or a reason to spend without measuring outcomes.",
+      "publishedAt": "2026-07-09",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-median",
+      "title": "Use the median alongside the mean for a first-post forecast",
+      "url": "https://x.com/karolzdeb/status/2095947338145747281",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "first post",
+        "mean",
+        "median",
+        "views",
+        "forecast"
+      ],
+      "summary": "Karol reports mean versus median first-post views of 12,600 versus 574 on TikTok, and 2,300 versus 197 on Instagram. The gap matters to a founder planning a typical first post. He gives no sample size, cohort dates, installs or sales for this comparison.",
+      "publishedAt": "2026-09-04",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-companion",
+      "title": "How a relationship-advice format introduced an AI companion app",
+      "url": "https://x.com/karolzdeb/status/2102962154383331544",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "app example",
+        "relationship advice",
+        "product reveal",
+        "avatar",
+        "14 days"
+      ],
+      "summary": "Karol describes giving 30–60 seconds of relationship advice before introducing the app. He reports 4.5 million views in 50 days, with 1.6 million on the third video. His suggested audition was one daily post for 14 days, then reconsidering an avatar failing to reach 10,000 views. The post reports no install or payment lift.",
+      "publishedAt": "2026-09-24",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-product-fit",
+      "title": "Put the product at the center of a story people would watch",
+      "url": "https://x.com/karolzdeb/status/2110436223026405683",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "organic creative",
+        "app demonstration",
+        "product story"
+      ],
+      "summary": "Karol describes the difficulty of making an engaging post that stays relevant to the product, avoids controversy and feels natural in the feed. He observes that attention from an unrelated or polarizing premise can come easily without making the product interesting. The challenge is creative fit.",
+      "publishedAt": "2026-10-14",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-search",
+      "title": "Give viewers a reason to search for something relevant to the product",
+      "url": "https://x.com/karolzdeb/status/2098611522025210337",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "TikTok search",
+        "discovery",
+        "organic acquisition"
+      ],
+      "summary": "Karol describes a TikTok account with a reported 54 million views and 61,000 followers. Many clips prompted a search. He proposes connecting the search to a product-relevant result. The ranking mechanism is his hypothesis and the post supplies no downstream sales. Use a truthful premise.",
+      "publishedAt": "2026-09-12",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-search-reply",
+      "title": "Karol’s proposed link between a video and a viewer’s next search",
+      "url": "https://x.com/karolzdeb/status/2077116046067355674",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "TikTok search",
+        "viewer behavior"
+      ],
+      "summary": "Karol argues that prompting a viewer to use TikTok search may help distribution. This short post contains his explanation of the platform’s incentives. It is a creative experiment to test, not documented ranking behavior.",
+      "publishedAt": "2026-07-14",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-b2b",
+      "title": "A tech-news TikTok account as a SaaS acquisition experiment",
+      "url": "https://x.com/karolzdeb/status/2097821297187393704",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "SaaS",
+        "tech news",
+        "B2B",
+        "qualified customers"
+      ],
+      "summary": "Karol reports that tech-news accounts brought Pamba several customers with limited daily human review. He gives no attributable customer count, revenue or comparison. For a SaaS test, the proposed editorial subject should attract people who face the problem the product solves.",
+      "publishedAt": "2026-09-09",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-format-cost",
+      "title": "Compare the economics of TikTok slideshows and AI videos",
+      "url": "https://x.com/karolzdeb/status/2110953077834678657",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "slideshow",
+        "video",
+        "cost",
+        "conversion",
+        "scale"
+      ],
+      "summary": "Karol estimated slideshows represented around 60% of Pamba views at the time and were substantially faster and cheaper to make. He cited a customer running 150 slideshow accounts and explicitly questioned whether slideshows convert as well as videos. Compare effort and qualified outcomes per format.",
+      "publishedAt": "2026-10-16",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-qa",
+      "title": "Where to keep a human reviewer when production scales",
+      "url": "https://x.com/karolzdeb/status/2103559770217283971",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "slideshow",
+        "video QA",
+        "automation",
+        "operations"
+      ],
+      "summary": "Karol says producing consistent videos still involved more errors and human review than slideshows. For his team, publishing reliably across accounts was its own operational problem. Making assets cheaply does not show every asset is worth publishing.",
+      "publishedAt": "2026-09-25",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-slide-niche",
+      "title": "Find examples of slideshows already working in the niche",
+      "url": "https://x.com/karolzdeb/status/2112648391541096743",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "slideshows",
+        "niche",
+        "format selection"
+      ],
+      "summary": "In an October reply, Karol suggests beginning with a TikTok slideshow format already gaining attention in the intended niche. His examples of large view counts are promotional. They do not describe a typical post or a customer acquisition rate.",
+      "publishedAt": "2026-10-20",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-human",
+      "title": "When to test real creators and when to test AI presenters",
+      "url": "https://x.com/karolzdeb/status/2082542986463003021",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "human creators",
+        "AI creators",
+        "niche",
+        "iteration"
+      ],
+      "summary": "Karol suggests real creators when talent is available and the team can handle coordination. He sees AI as another option for hard-to-cast niches or rapid iteration. He says customers often use both, and gives no evidence that either wins across all products.",
+      "publishedAt": "2026-07-29",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-adapt",
+      "title": "Turn a reference video into a new creative brief",
+      "url": "https://x.com/karolzdeb/status/2098845594093789209",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "adaptation",
+        "creative research",
+        "app assets"
+      ],
+      "summary": "Karol describes extracting a video’s scene structure, writing a new concept from the intended changes and supplied assets, then generating and editing a fresh sequence. The product announcement describes one workflow. It does not grant permission to reuse another creator’s footage or script.",
+      "publishedAt": "2026-09-12",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-owned",
+      "title": "When Karol considers expanding one format across accounts",
+      "url": "https://x.com/karolzdeb/status/2096870824997531926",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "scale",
+        "owned accounts",
+        "creator operations"
+      ],
+      "summary": "Karol describes the operational advantage of extending a format after it works and of retaining access to brand-operated accounts. He compares this with recruiting and briefing a new creator team. His future cost projections are opinions.",
+      "publishedAt": "2026-09-07",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-manual",
+      "title": "How Pamba learned the manual posting workflow before automating it",
+      "url": "https://x.com/karolzdeb/status/2096485758429442401",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "operations",
+        "manual pilot",
+        "customer sales"
+      ],
+      "summary": "Karol says the team generated content, edited in TikTok, transferred files and warmed a small set of devices manually while working as an agency. Customers paid for sales in that period, according to his account. The story supports finding bottlenecks before automating them.",
+      "publishedAt": "2026-09-06",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-bulk",
+      "title": "Five operations in Pamba’s multi-account launch",
+      "url": "https://x.com/karolzdeb/status/2100947962763292891",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "bulk publishing",
+        "account management",
+        "monitoring"
+      ],
+      "summary": "Karol’s launch post groups account setup, niche warm-up, feed research, batch posting and activity monitoring. He describes dedicated devices in San Francisco and large aggregate view counts. A product capability to publish across many accounts says nothing about a safe daily cadence for any one account.",
+      "publishedAt": "2026-09-18",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-build-buy",
+      "title": "What Karol includes when estimating an in-house posting operation",
+      "url": "https://x.com/karolzdeb/status/2110526891266568245",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "cost",
+        "build versus buy",
+        "operations"
+      ],
+      "summary": "Karol’s example adds devices, local data plans, infrastructure, account workflows, app-native posting and ongoing analytics. He is the vendor in this comparison. Use the categories to build a cost estimate using actual local quotes, team time and expected qualified users.",
+      "publishedAt": "2026-10-15",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-early",
+      "title": "Karol’s early personal comparison of TikTok and X reach",
+      "url": "https://x.com/karolzdeb/status/1985760042092781941",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "early experiment",
+        "TikTok",
+        "X",
+        "reach"
+      ],
+      "summary": "Karol reported roughly 150,000 TikTok views in his first few weeks and around 1,000 on X. He asked why the gap existed. It is an early personal observation and supplies no common exposure denominator or acquisition result.",
+      "publishedAt": "2025-11-04",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-workshop",
+      "title": "Adapty workshop with Karol: how to tell when a TikTok account is warm",
+      "url": "https://x.com/david_attisaas/status/2108574205189005521",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "workshop",
+        "warming",
+        "FYP",
+        "readiness",
+        "niche feed",
+        "US audience",
+        "retention",
+        "account health"
+      ],
+      "summary": "In David Attias’s recorded Q&A, Karol walks through a niche search, relevant watch/like/follow activity and the resulting feed around 07:45–09:10. Around 11:30–12:25 he checks individual posts in TikTok Studio for viewer country, ages and retention drop-offs. Around 16:50–18:10 he explains why he starts accounts fresh for each niche. Around 21:40–23:15 he suggests three to five days of warming and looking for roughly 70–80% niche videos in the feed. Around 28:40–31:30 he compares borrowing an established influencer’s audience with building a channel, and discusses one or two daily videos versus more frequent slideshows. The feed mix and customer results are his operating heuristics. His proposed audience-clustering mechanism is secondhand.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2026-10-09"
+    },
+    {
+      "id": "karol-manual-warm",
+      "title": "Karol’s manual routine before the first TikTok upload",
+      "url": "https://www.linkedin.com/videos/karol-zdebel-962729106_things-just-got-weird-our-tiktok-creator-activity-7397659448774778881-BLUz",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "manual warm-up",
+        "30 minutes",
+        "first upload",
+        "audience",
+        "script",
+        "video quality"
+      ],
+      "summary": "Karol’s written walkthrough recommends watching approximately 30 minutes a day of content meant for the target audience for three days, then posting daily. He starts with an interesting script and a presenter suited to its audience. After publishing he checks who watched, what they engaged with and whether the voice, first frame or edits weakened delivery. This is a manual example independent of Pamba’s later automated session defaults.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-early-creators",
+      "title": "A week of daily posts from single-character TikTok creators",
+      "url": "https://www.linkedin.com/posts/karol-zdebel-962729106_companies-are-begging-to-collab-with-our-activity-7394446495070130176-EXde",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "daily posting",
+        "completion",
+        "AI creator",
+        "TikTok"
+      ],
+      "summary": "Karol reports more than 200,000 organic views across a week of daily uploads using longer videos built around a single character. He says some videos had about one in five viewers finish. Those are selected content results without a full sample, customer count or attribution window.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-agency-portfolio",
+      "title": "From a small posting operation to a reported 20-account portfolio",
+      "url": "https://www.linkedin.com/posts/karol-zdebel-962729106_somehow-pamba-has-just-crossed-200m-views-activity-7449520439942434817-CPOO",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "portfolio",
+        "volume",
+        "accounts",
+        "automation"
+      ],
+      "summary": "In a public launch announcement Karol attributes 200 million views over 90 days to a portfolio of 20 TikTok accounts publishing AI videos. He describes generating material from observed formats and operating native accounts on phones. Portfolio totals cannot be divided into an expected outcome for a new account.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "karol-company",
+      "title": "Pamba identifies Karol as its cofounder and CTO",
+      "url": "https://pamba.app/about",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "identity",
+        "Pamba",
+        "CTO"
+      ],
+      "summary": "Pamba identifies Karol Zdebel as cofounder and CTO, alongside CEO Eric Owusu Sekyere. Pamba publishes its fleet size and view totals as company figures. These establish his operating context and commercial interest, without substantiating attributed sales or recurring revenue.",
+      "checkedAt": "2026-11-03"
+    }
+  ]
+}

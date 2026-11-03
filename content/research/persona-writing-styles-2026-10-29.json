@@ -1282,6 +1282,33 @@
         }
       ],
       "note": "Use sentence case in practical explanations. In the two October 2026 posts reviewed, Jon states a view briefly, then gives a concrete example or qualifies the audience. A small sample cannot establish how he writes in every context."
+    },
+    {
+      "slug": "karol-zdebel",
+      "name": "Karol Zdebel",
+      "handle": "karolzdeb",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "primaryPostObservations": 3,
+      "sources": [
+        {
+          "url": "https://x.com/karolzdeb/status/2099528348460527755",
+          "excerpt": "Your TikTok accounts need daily health checks.",
+          "verification": "Original text and author checked in the dated X post record."
+        },
+        {
+          "url": "https://x.com/karolzdeb/status/2081138334999666888",
+          "excerpt": "You need to post your videos to Instagram",
+          "verification": "Original text and author checked in the dated X post record."
+        },
+        {
+          "url": "https://x.com/karolzdeb/status/2095947338145747281",
+          "excerpt": "Our users' average first post does 12.6k views",
+          "verification": "Original text and author checked in the dated X post record."
+        }
+      ],
+      "note": "Karol often opens with an observation and describes a concrete operating decision. Use plain sentence case in explanations. His short replies sometimes use lowercase. Avoid copying his product pitches."
     }
   ]
 }

@@ -42,13 +42,13 @@ export const INTEGRATION_TOOLS: Record<string, ReturnType<typeof tool>> = {
 
 // The directory package exposes public evidence only. Keep this an explicit allowlist.
 export const DIRECTORY_TOOLS = {
-  find_mentors: tool('Find mentor research', 'Find founders and specialists by public name, product or topic. Returns names, research IDs and specialties from the Sauce catalog.', listSchema.extend({
+  find_mentors: tool('Find mentor research', 'Find founders and specialists by public name, product or topic. Returns names, chat links, research IDs and specialties from the Sauce catalog.', listSchema.extend({
     offset: z.number().int().min(0).default(0),
     limit: z.number().int().min(1).max(20).default(8),
   }), ({ query, kind, offset, limit }) => {
     const { personas, total } = listPersonas(query, kind);
-    return { total, mentors: personas.slice(offset, offset + limit).map(({ slug, name, expertise, products }) =>
-      ({ slug, name, expertise, products: products.map(product => product.name) })) };
+    return { total, mentors: personas.slice(offset, offset + limit).map(({ slug, name, expertise, products, url }) =>
+      ({ slug, name, url, expertise, products: products.map(product => product.name) })) };
   }),
   search_sources: tool('Search founder sources', 'Look up public research about one mentor and topic. Returns source links, dated evidence labels and summaries from the indexed library.', sourcesSchema, input => {
     const { persona, sources } = searchSources(input);

@@ -1839,6 +1839,57 @@
           "sourceTitle": "The product and buyer behind Bannerbear’s API pivot"
         }
       ]
+    },
+    {
+      "slug": "karol-zdebel",
+      "reviewedAt": "2026-11-03",
+      "reviewBasis": "Three Grok searches through signed-in Chrome, original author and dated post-text checks, first-person LinkedIn posts and a timestamped review of the recorded Adapty Q&A. Grok was used for discovery only.",
+      "gaps": [
+        "No controlled estimate of the incremental effect of account warming, account age, hardware or posting time.",
+        "Most campaign results describe reach. SaaS signups, attributed installs and profitability are rarely reported. No verified YouTube Shorts warming protocol or universal engagement quotas."
+      ],
+      "decisions": [
+        {
+          "sourceId": "karol-workshop",
+          "question": "How do I know when a fresh TikTok account is warm enough to post?",
+          "guidance": "Sample the For You feed. Are most videos about the problem your intended viewer has? Karol used roughly 70–80% niche content as a readiness check after three to five days. Publish one original post, then inspect who actually received it.",
+          "answerBoundary": "The percentage describes what appeared in the feed during warm-up. It does not measure the eventual audience for an upload or guarantee its reach.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2108574205189005521",
+          "sourceTitle": "Adapty workshop with Karol: how to tell when a TikTok account is warm"
+        },
+        {
+          "sourceId": "karol-health",
+          "question": "My TikTok post got zero views. Where do I find a warning or appeal an account health decision?",
+          "guidance": "Open the recent posts in the native app and look for an eligibility or community-guidelines notice. Read the reason and use the official appeal if it is mistaken. With no notice, compare the premise, presenter and delivery against other original posts.",
+          "answerBoundary": "A low view count alone cannot diagnose a shadowban. An appeal has no guaranteed outcome.",
+          "sourceUrl": "https://x.com/karolzdeb/status/2099528348460527755",
+          "sourceTitle": "Check recent posts for an actual moderation notice"
+        },
+        {
+          "sourceId": "karol-median",
+          "question": "What is a typical first post on TikTok? Should I plan around the mean or median views?",
+          "guidance": "Budget around the middle of your own results. Karol’s reported TikTok first-post median was 574 while the mean was 12,600. Inspect the spread and how many posts brought in people who took a useful action.",
+          "answerBoundary": "The post gives no sample size or full cohort definition. It cannot forecast views or paying customers for another account.",
+          "sourceUrl": "https://x.com/karolzdeb/status/2095947338145747281",
+          "sourceTitle": "Use the median alongside the mean for a first-post forecast"
+        },
+        {
+          "sourceId": "karol-companion",
+          "question": "How did the relationship advice format introduce the AI companion app, and did those views turn into installs?",
+          "guidance": "Lead with relationship advice worth watching on its own, then demonstrate how the companion helps in that situation. Karol describes a 30–60 second setup. Track installs and activation separately before repeating the format for your product.",
+          "answerBoundary": "The case records reach over 50 days. It does not disclose attributable installs, subscribers or revenue.",
+          "sourceUrl": "https://x.com/karolzdeb/status/2102962154383331544",
+          "sourceTitle": "How a relationship-advice format introduced an AI companion app"
+        },
+        {
+          "sourceId": "karol-format-cost",
+          "question": "Should I scale TikTok slideshows or AI videos if slides are cheaper but conversion is uncertain?",
+          "guidance": "Compare production cost per post and cost per activated user for both formats. Give them comparable audiences and a real product use case. Increase the batch only if qualified results repeat.",
+          "answerBoundary": "The 60% share is a share of Pamba views at the time. It is not a slideshow conversion rate or a recommendation to open 150 accounts.",
+          "sourceUrl": "https://x.com/karolzdeb/status/2110953077834678657",
+          "sourceTitle": "Compare the economics of TikTok slideshows and AI videos"
+        }
+      ]
     }
   ]
 }
