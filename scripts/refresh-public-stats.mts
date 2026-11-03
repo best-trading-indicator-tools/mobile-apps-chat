@@ -14,8 +14,12 @@ if (!VERCEL_TOKEN || !VERCEL_PROJECT_ID || !VERCEL_ORG_ID) throw new Error('Miss
 const roster: { slug: string }[] = JSON.parse(await readFile(new URL('../content/roster.json', import.meta.url), 'utf8'));
 const slugs = new Set(roster.map(person => person.slug));
 const printOnly = process.argv.includes('--print');
-const previous = printOnly ? null : await get(STATS_BLOB, { access: 'private', useCache: false });
+// A compressed response can carry a weak ETag, which Blob rejects on conditional writes.
+const previous = printOnly ? null : await get(STATS_BLOB, {
+  access: 'private', useCache: false, headers: { 'accept-encoding': 'identity' },
+});
 if (previous && previous.statusCode !== 200) throw new Error('Could not read the previous snapshot.');
+if (previous && !/^"[^"\r\n]+"$/.test(previous.blob.etag)) throw new Error('Previous snapshot is missing a strong ETag; refusing to overwrite it.');
 const saved: StatsSnapshot | null = previous ? await new Response(previous.stream).json() : null;
 // Re-read the last three days for delayed events. Keep older aggregates past the provider retention window.
 const refreshFrom = saved?.version === 2 ? utcDay(new Date(Date.parse(saved.updatedAt.slice(0, 10)) - 2 * dayMs)) : since;
