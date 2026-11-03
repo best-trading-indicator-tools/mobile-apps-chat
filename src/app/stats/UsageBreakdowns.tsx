@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Avatar } from '@/components/Avatar';
 import { MODES, type ModeId } from '@/lib/mode-catalog';
-import { MIN_FOLLOWUP_CHATS, roundDots, shortDate, type mentorTrends, type reportDetails } from '@/lib/public-stats';
+import { MIN_FOLLOWUP_CHATS, mentorQuestionCounts, shortDate, type mentorTrends, type reportDetails } from '@/lib/public-stats';
 
 export type Mentor = { slug: string; name: string; avatar: string };
 type Details = ReturnType<typeof reportDetails>;
@@ -12,8 +12,7 @@ type Trends = ReturnType<typeof mentorTrends>;
 const fmt = (n: number) => n.toLocaleString('en-US');
 const percent = (n: number, total: number) => Math.round(100 * n / total) + '%';
 const modeColors: Record<ModeId, string> = { normal: '#e4cfab', roast: '#ff8c67', deep: '#ab9de6', unhinged: '#efbc55', angry: '#da6368', drama: '#e0a4bc', conspiracy: '#98b06b', hype: '#77bcc7' };
-const teamColors = ['#ccb597','#77c0b3','#99c69a','#bbbf79','#efb56f','#9bb6dc','#a999d0','#df9bb5'];
-const teamColor = (size: string) => teamColors[Number(size) - 1];
+const questions = (n: number) => fmt(n) + (n === 1 ? ' question' : ' questions');
 
 export function Spark({ values }: { values: (number | null)[] }) {
   const peak = Math.max(1, ...values.map(v => v ?? 0));
@@ -39,16 +38,22 @@ function PanelHeading({ number, label, title, children }: { number: string; labe
   return <div className="index-panel-heading"><div className="index-code">{number} <i>/</i> {label}</div><h2>{title}</h2><p>{children}</p></div>;
 }
 
-function Roundtables({ details }: { details: Details }) {
-  const { total, dots } = roundDots(details.sizes);
-  const team = total - (details.sizes['1'] ?? 0);
-  return <section className="index-panel"><PanelHeading number="03" label="Team size" title="Solo vs. roundtable">How many mentors builders bring to a question.</PanelHeading>
-    <div className="index-detail-body">{total ? <>
-      <div className="index-statline"><strong>{fmt(team)} <em>/ {fmt(total)}</em></strong><span>rounds with a team</span></div>
-      <div className="index-dotfield" aria-hidden="true">{dots.map((size,i) => <i key={i} style={{ background: teamColor(size) }} />)}</div>
-      <p className="index-caption">{total <= 100 ? 'Each dot is one round.' : '100 dots show the share of rounds.'}</p>
-      <div className="index-legend-list">{Object.entries(details.sizes).map(([size,n]) => <span key={size}><i style={{ background: teamColor(size) }} />{size === '1' ? 'Solo' : size + ' mentors'} <b>{fmt(n)}</b></span>)}</div>
-    </> : <p className="index-detail-empty">No rounds in this window.</p>}</div></section>;
+function MentorCount({ details }: { details: Details }) {
+  const { total, solo, multiple, groups } = mentorQuestionCounts(details.sizes);
+  return <section className="index-panel"><PanelHeading number="03" label="Team size" title="One mentor or several?">
+    {total ? questions(total) + ' in this period, including follow-ups.' : 'No questions recorded in this period.'}
+  </PanelHeading>
+    {total > 0 && <div className="index-detail-body">
+      <dl className="index-question-counts">
+        {[{ label: 'Sent to one mentor', count: solo }, { label: 'Sent to two or more mentors', count: multiple }].map(({ label, count }) =>
+          <div key={label}><dt>{label}</dt><dd>{questions(count)}<span className="index-question-track" aria-hidden="true"><i style={{ width: (100 * count / total) + '%' }} /></span></dd>
+          </div>)}
+      </dl>
+      {groups.length > 0 && <details className="index-samples index-team-sizes"><summary>See group sizes</summary>
+        <ul>{groups.map(([size, count]) => <li key={size}><span>{size} mentors</span><b>{questions(count)}</b></li>)}</ul>
+      </details>}
+    </div>}
+  </section>;
 }
 
 function SpiceMeter({ details }: { details: Details }) {
@@ -91,7 +96,7 @@ export function UsageBreakdowns({ details, roster, names, suggested }: { details
     return a && b ? [{ key, pair: [a,b] as [Mentor,Mentor], count }] : [];
   });
   return <div className="index-detail-grid">
-    <Roundtables details={details} /><SpiceMeter details={details} />
+    <MentorCount details={details} /><SpiceMeter details={details} />
     <section className="index-panel"><PanelHeading number="05" label="Collaborations" title="Mentor duos">Pairs invited to the same round, counted once per chat.</PanelHeading>
       <div className="index-detail-body">
         {duos.length ? duos.slice(0,5).map(row => <DuoRow key={row.key} pair={row.pair} count={row.count} roster={roster} />) : <>

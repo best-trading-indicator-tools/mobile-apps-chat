@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { activityWindow, periodTotals, mentorTrends, reportDetails, roundDots, type StatsSnapshot } from '../src/lib/public-stats';
+import { activityWindow, periodTotals, mentorTrends, reportDetails, mentorQuestionCounts, type StatsSnapshot } from '../src/lib/public-stats';
 
 const report: StatsSnapshot = { since: '2026-12-30', updatedAt: '2027-01-04T00:15:00Z', days: [
   { date: '2026-12-30', starts: 4, mentors: { alice: 6 } },
@@ -53,13 +53,11 @@ test('mentor trends use two completed seven-day periods, skip partial launch day
   assert.deepEqual(early.trends.get('alice')?.recent, [null,null,null,0,3,0,0]);
 });
 
-test('team dots are exact at low volume and limited to 100 proportional units at scale', () => {
-  const dots = roundDots({1:48,3:3,5:1});
-  assert.equal(dots.total,52);
-  assert.equal(dots.dots.length,52);
-  assert.equal(dots.dots.filter(s=>s==='3').length,3);
-  assert.equal(roundDots({1:501,2:300,3:199}).dots.length,100);
-  assert.deepEqual(roundDots({}),{total:0,dots:[]});
+test('each question counts once regardless of the number of mentors asked', () => {
+  assert.deepEqual(mentorQuestionCounts({1:48,3:3,5:1}), {total:52,solo:48,multiple:4,groups:[['3',3],['5',1]]});
+  assert.deepEqual(mentorQuestionCounts({3:1}), {total:1,solo:0,multiple:1,groups:[['3',1]]});
+  assert.deepEqual(mentorQuestionCounts({1:7}), {total:7,solo:7,multiple:0,groups:[]});
+  assert.deepEqual(mentorQuestionCounts({}), {total:0,solo:0,multiple:0,groups:[]});
 });
 
 test('follow-ups stay with their start date at midnight and only complete cohorts are ranked', () => {

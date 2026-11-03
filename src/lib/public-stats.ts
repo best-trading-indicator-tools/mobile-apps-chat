@@ -113,16 +113,10 @@ export function reportDetails(snapshot: StatsSnapshot, from: string, end: string
     chats: valid.reduce((n,s) => n + s.chats, 0), followed: valid.reduce((n,s) => n + s.followed, 0) };
 }
 
-// Keep one dot per round at low volume. At higher volume distribute 100 dots by largest remainder.
-export function roundDots(sizes: Counts) {
-  const entries = Object.entries(sizes).sort(([a],[b]) => Number(a) - Number(b));
-  const total = entries.reduce((n,[,count]) => n + count, 0);
-  const limit = Math.min(100, total);
-  const groups = entries.map(([size, count]) => {
-    const share = total ? count * limit / total : 0;
-    return { size, dots: Math.floor(share), remainder: share % 1 };
-  });
-  const remaining = limit - groups.reduce((n,g) => n + g.dots, 0);
-  for (const group of [...groups].sort((a,b) => b.remainder - a.remainder).slice(0, remaining)) group.dots++;
-  return { total, dots: groups.flatMap(g => Array<string>(g.dots).fill(g.size)) };
+export function mentorQuestionCounts(sizes: Counts) {
+  const solo = sizes['1'] ?? 0;
+  const groups = Object.entries(sizes).filter(([size, count]) => Number(size) > 1 && count > 0)
+    .sort(([a], [b]) => Number(a) - Number(b));
+  const multiple = groups.reduce((sum, [, count]) => sum + count, 0);
+  return { total: solo + multiple, solo, multiple, groups };
 }
