@@ -1627,19 +1627,43 @@
     {
       "slug": "alexxgrowth",
       "reviewedAt": "2026-11-03",
-      "reviewBasis": "Queried Grok on X in the connected Chrome session, read the original X pages for the selected posts and cross-checked each author, post ID, text and UTC date. Checked the two first-party platform pages for campaign and payment mechanics.",
+      "reviewBasis": "Reviewed Alex’s original X posts on running Virality and Content Rewards campaigns and the official platform pages. A follow-up in the user’s Grok session focused on agencies managing original app posts. Cross-checked four additional app-case posts directly on X and by author, status ID and date.",
       "gaps": [
         "Reported campaign revenue and changes in installs are founder-reported. No controlled incrementality study, client cohorts or raw spend data were available.",
         "The platform describes approval and bot checks. Public sources do not establish private fraud thresholds, future payout rates or guaranteed creator earnings."
       ],
       "decisions": [
         {
-          "sourceId": "alexx-gameplay",
-          "question": "We paid for a creator to stream our game. How do we turn that long recording into clips for people who missed the stream?",
-          "guidance": "Mark the moments when a viewer can see a choice and its consequence. Give editors the approved gameplay footage, the relevant timestamps and enough lead-in for a stranger to understand the payoff.",
-          "answerBoundary": "Alex describes how to reuse a stream. His reported campaign reach does not tell us how many installs a new clip will cause.",
-          "sourceUrl": "https://x.com/alexxgrowth/status/2066138921294258480",
-          "sourceTitle": "How Alex turns a sponsored game stream into a clipping brief"
+          "sourceId": "alexx-software-slideshows",
+          "question": "What original slideshow brief can I give ten clippers to promote my study app?",
+          "guidance": "Pick one student problem, write the first slide in the student’s language and show an actual app action that resolves it. Supply a complete example and let each clipper change the situation, wording and visuals.",
+          "answerBoundary": "Alex’s study-app story illustrates a format. Its sequence and product reveal need testing with this audience.",
+          "sourceUrl": "https://x.com/alexxgrowth/status/2066652930967797960",
+          "sourceTitle": "Three slideshow briefs Alex gives creators for software campaigns"
+        },
+        {
+          "sourceId": "alexx-agency-format-loop",
+          "question": "How should an agency manage 30 clippers making original short videos for the same mobile app?",
+          "guidance": "Give the team a shared format brief and a real product demo. Have clippers test their own openings and stories. Review approved posts together and put the successful pattern, plus the variable to change next, back in the brief.",
+          "answerBoundary": "Posting volume in Alex’s account belongs to that campaign. Decide cadence from the team’s capacity, quality and qualified results.",
+          "sourceUrl": "https://x.com/alexxgrowth/status/2056813144413258185",
+          "sourceTitle": "How a clipper agency finds formats and teaches them across accounts"
+        },
+        {
+          "sourceId": "alexx-funding-stages",
+          "question": "We have a big roster making TikTok slideshows, but most views come from a handful of creators. How do we scale?",
+          "guidance": "Look at who submitted, who got approved and whose posts brought users into the app. Coach repeat performers, give new clippers usable examples and keep recruiting. Fund another batch when you can repeat the downstream result.",
+          "answerBoundary": "Alex reports the concentration of views, not creator-level causal revenue. Check installs, onboarding and payments before increasing spend.",
+          "sourceUrl": "https://x.com/alexxgrowth/status/2097077774578065638",
+          "sourceTitle": "How Alex runs a roster of clippers making original app slideshows"
+        },
+        {
+          "sourceId": "alexx-creator-onboarding",
+          "question": "What should my first week of creator onboarding and quality control look like for an app campaign?",
+          "guidance": "Assign a small group distinct post formats and give each creator an example, assets, submission rules and a reviewer. Record the best results and common rejection reasons so the next cohort can produce an approved post faster.",
+          "answerBoundary": "The ten-creator pilot and support setup are one reported case. Adapt the workload and evidence threshold to the app.",
+          "sourceUrl": "https://x.com/alexxgrowth/status/1986751628158878147",
+          "sourceTitle": "From a small creator pilot to team-wide training and reviews"
         },
         {
           "sourceId": "alexx-driving-pilot",
@@ -1650,28 +1674,12 @@
           "sourceTitle": "The two-week test Alex proposes for a driving app"
         },
         {
-          "sourceId": "alexx-brief-approval",
-          "question": "How can we stop off-brand clips getting paid without rewriting every editor’s script?",
-          "guidance": "Give editors an approved footage folder, the claims they may make, a good example and a clear reason a submission would fail. Assign a reviewer and make the payout conditions visible before editing begins.",
-          "answerBoundary": "Alex describes review before payment. A brand that needs approval before publication must make that step explicit.",
-          "sourceUrl": "https://x.com/alexxgrowth/status/2037182033684734041",
-          "sourceTitle": "What goes in a clipping brief and who approves payment"
-        },
-        {
           "sourceId": "alexx-attribution",
           "question": "A clip got a million views and downloads spiked. Can I use that to calculate installs per thousand views?",
           "guidance": "Align the post and install timelines, subtract a plausible install baseline and calculate the implied excess per thousand views. Check paid activity, store placements and overlapping posts before using that rate in a budget.",
           "answerBoundary": "Time correlation is only a directional estimate. Alex’s example does not establish incremental installs or a stable rate across clips.",
           "sourceUrl": "https://x.com/alexxgrowth/status/2031918446737289555",
           "sourceTitle": "How Alex compares a viral clip’s timing with a lift in downloads"
-        },
-        {
-          "sourceId": "alexx-geography",
-          "question": "Our launch only serves the US. Should we pay the full bonus for a YouTube clip with mostly international views?",
-          "guidance": "Check the location breakdown for that post and time period, then apply the geography rules the brand and editor agreed to at the start. Track eligible reach and target-market actions separately.",
-          "answerBoundary": "Alex points to YouTube geography data. His post gives no per-view attribution or standard country threshold.",
-          "sourceUrl": "https://x.com/alexxgrowth/status/2106170260370116934",
-          "sourceTitle": "Why Alex checks which country YouTube views came from"
         },
         {
           "sourceId": "alexx-test-budget",

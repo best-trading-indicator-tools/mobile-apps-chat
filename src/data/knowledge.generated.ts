@@ -16734,88 +16734,111 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "checkedAt": "2026-11-03"
     },
     {
-      "id": "alexx-gameplay",
-      "title": "How Alex turns a sponsored game stream into a clipping brief",
-      "url": "https://x.com/alexxgrowth/status/2066138921294258480",
+      "id": "alexx-clip-or-film",
+      "title": "Alex on creators making original posts for app and software clients",
+      "url": "https://x.com/alexxgrowth/status/1968042565091070289",
       "type": "x",
       "evidence": "verified",
-      "publishedAt": "2026-06-14",
+      "publishedAt": "2025-09-16",
       "topics": [
-        "clipping",
-        "gameplay",
-        "stream",
-        "footage",
+        "original content",
+        "clipper agency",
+        "mobile apps",
+        "creators",
         "distribution"
       ],
-      "summary": "Alex describes studios commissioning long play sessions and overlooking the reusable highlights. Clippers can pull moments from the authorized stream that a viewer can understand without following the full session. For a game brief, identify the original upload, permitted uses and the reaction or game mechanic that makes the cut worth watching. His CPM comparisons and game results are reported examples. No purchase or install count can be inferred from a particular clip’s reach.",
+      "summary": "Alex describes his agency’s advantage with apps, software and brands as a network of creators who learn the product and make original posts from scratch. His explanation grounds the agency use of the word clipper: a creator can make a new slideshow, shoot a short video or record an app interaction for a campaign. The founder’s account of the historical client mix does not establish a current share of work by format.",
       "checkedAt": "2026-11-03"
     },
     {
-      "id": "alexx-stream-highlights",
-      "title": "What Alex measured when clippers distributed a streamer’s highlights",
-      "url": "https://x.com/alexxgrowth/status/2063679975388221568",
+      "id": "alexx-funding-stages",
+      "title": "How Alex runs a roster of clippers making original app slideshows",
+      "url": "https://x.com/alexxgrowth/status/2097077774578065638",
       "type": "x",
       "evidence": "verified",
-      "publishedAt": "2026-06-07",
+      "publishedAt": "2026-09-07",
       "topics": [
-        "clipping",
-        "stream",
-        "highlights",
-        "reach",
-        "followers"
+        "clipper agency",
+        "slideshows",
+        "creator coaching",
+        "budget",
+        "scaling",
+        "installs"
       ],
-      "summary": "Alex describes editors finding funny or memorable moments in a streamer’s existing broadcasts and distributing the cuts across other pages. He compares audience and engagement before and after the campaign, including differences between the streamer’s own posts and the clips. These are observational figures. They support measuring discovery separately from the size of the original channel. They do not establish how many viewers became incremental customers.",
+      "summary": "Alex reports that 139 creators submitted work on an app campaign, 60 had a post approved and ten accounted for 21 million of its 23.1 million views. A format vault, prompt bank, tutorial and live calls showed creators how to start. He would coach strong performers, keep recruiting and retain the winning element while testing new stories. The campaign was funded in stages. Alex recommends checking onboarding and payments before another top-up. These are reported submission and reach figures. They do not identify which creators drove incremental revenue.",
       "checkedAt": "2026-11-03"
     },
     {
-      "id": "alexx-moment-selection",
-      "title": "Which moments can carry a clip outside the original show?",
-      "url": "https://x.com/alexxgrowth/status/2070938427697291358",
+      "id": "alexx-software-slideshows",
+      "title": "Three slideshow briefs Alex gives creators for software campaigns",
+      "url": "https://x.com/alexxgrowth/status/2066652930967797960",
       "type": "x",
       "evidence": "verified",
-      "publishedAt": "2026-06-27",
+      "publishedAt": "2026-06-15",
       "topics": [
-        "clipping",
-        "moments",
-        "hook",
-        "payoff",
-        "source footage"
+        "slideshows",
+        "software",
+        "mobile app",
+        "creator brief",
+        "story",
+        "education"
       ],
-      "summary": "Alex uses television scenes to explain why a particular moment travels on its own. He calls out surprise, curiosity, humor and fear of missing out as triggers for sharing, editing and reacting. An editor can look for a question and a visible payoff in footage the brand controls. The show examples illustrate his creative judgment. They do not confer reuse rights or predict how an app demo will perform.",
+      "summary": "Alex describes three original slideshow formats: a before-and-after comparison, a story about a specific problem and an educational roundup. In his study-app example, the slides establish a student’s problem and show the app turning notes into a game. Give a clipper the target reader, a first slide, a real product action and an ending. Let them write a fresh story and use visuals they own or can license. Alex describes campaign experience and gives no controlled conversion comparison between these formats.",
       "checkedAt": "2026-11-03"
     },
     {
-      "id": "alexx-format-research",
-      "title": "How Alex studies the first three seconds, scene changes and product reveal",
-      "url": "https://x.com/alexxgrowth/status/1988650146104533488",
+      "id": "alexx-agency-format-loop",
+      "title": "How a clipper agency finds formats and teaches them across accounts",
+      "url": "https://x.com/alexxgrowth/status/2056813144413258185",
       "type": "x",
       "evidence": "verified",
-      "publishedAt": "2025-11-12",
+      "publishedAt": "2026-05-19",
       "topics": [
-        "clipping",
-        "format research",
-        "editing",
-        "hooks",
+        "clipper agency",
+        "creator team",
+        "slideshows",
+        "videos",
+        "operations",
+        "formats",
         "brief"
       ],
-      "summary": "Alex describes saving recent posts in a comparable niche and logging the opening, format, product timing, duration, cuts, sound and viewer questions. He looks for repeated structures before testing a script. Apply that process by marking the hook and payoff in a reference, then finding a moment in the brand’s own footage that can support the same structure. The view thresholds and reported client revenue in the thread are his examples.",
+      "summary": "Alex describes agencies supplying formats and clippers bringing back their own discoveries. For mobile apps he describes audience-specific text paired with video or screenshot overlays of the app. After a first batch, agencies update the shared brief with successful examples and circulate it to the team. Give creators a proven constraint and a variable they can change, then review whether the next batch repeats the useful result. His posting cadence describes his operation and supplies no benchmark for another team.",
       "checkedAt": "2026-11-03"
     },
     {
-      "id": "alexx-brief-approval",
-      "title": "What goes in a clipping brief and who approves payment",
-      "url": "https://x.com/alexxgrowth/status/2037182033684734041",
+      "id": "alexx-niche-pages",
+      "title": "How clippers on niche pages worked an app into original videos and slides",
+      "url": "https://x.com/alexxgrowth/status/2055623917939699933",
       "type": "x",
       "evidence": "verified",
-      "publishedAt": "2026-03-26",
+      "publishedAt": "2026-05-16",
       "topics": [
-        "clipping",
-        "brief",
-        "approval",
-        "quality control",
-        "payout"
+        "theme pages",
+        "app overlays",
+        "original videos",
+        "slideshows",
+        "mobile acquisition"
       ],
-      "summary": "Alex says the brand defines acceptable angles, openings, claims and editing standards in its brief, then reviews submitted posts before approving payment. Show a clip that qualifies and an example that would be rejected, with a reason for each. Check whether the rules call for reviewing a draft before posting or a submission before payout. Approval for payment alone does not guarantee prepublication review.",
+      "summary": "Alex describes creators running pages for a specific audience and making simple slideshows and videos around topics that audience already followed. They incorporated a screenshot or recording of the app in use. For an app brief, name the audience, their situation and the one interaction the post should show clearly. Reported campaign views and concurrent MRR are Alex’s account and do not isolate revenue caused by the posts.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "alexx-creator-onboarding",
+      "title": "From a small creator pilot to team-wide training and reviews",
+      "url": "https://x.com/alexxgrowth/status/1986751628158878147",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2025-11-07",
+      "topics": [
+        "clipper agency",
+        "creator onboarding",
+        "format tests",
+        "training",
+        "quality",
+        "slideshow",
+        "scale"
+      ],
+      "summary": "Alex recounts recruiting ten creators for an app, testing several formats and documenting the strongest format before growing the roster. His example brief covered hooks, slide sequence, product placement and sound. The team used a shared support channel, assigned moderators and tracked creator performance. He mentions cost per profile visit alongside views when judging a format. A profile visit is an intermediate signal. The case supplies no universal CPM, staffing ratio or guaranteed sales outcome.",
       "checkedAt": "2026-11-03"
     },
     {
@@ -16832,24 +16855,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "roster",
         "sample"
       ],
-      "summary": "Alex describes starting with existing campaign work that editors could get paid to do. Once he had people able to deliver, he focused his sales efforts on app founders and commissioned a sample for prospects who expressed interest. For a new agency, a small brief with a clear split and delivery date can reveal which editors keep the source context intact. His sample cost and business history are not a rate card.",
-      "checkedAt": "2026-11-03"
-    },
-    {
-      "id": "alexx-clip-or-film",
-      "title": "Alex distinguishes editing existing content from filming original creator posts",
-      "url": "https://x.com/alexxgrowth/status/1968042565091070289",
-      "type": "x",
-      "evidence": "verified",
-      "publishedAt": "2025-09-16",
-      "topics": [
-        "clipping",
-        "UGC",
-        "original footage",
-        "apps",
-        "formats"
-      ],
-      "summary": "Alex distinguishes reposts of streamer clips from his agency’s work for apps and brands, where creators also made original content. For a brief, identify the source asset first. Cutting an existing play session is clipping. Asking a creator to film a personal demonstration is an original production assignment. His historical account of the agency’s client mix does not establish which format will work for another app.",
+      "summary": "Alex describes giving clippers paid work on existing campaigns before approaching clients. He then specialized in app founders and commissioned a sample only after a prospect expressed interest. For a new roster, use a short paid assignment with clear terms to see who understands the product, delivers on time and can make a second original post from the same brief. The price of his first sample is a historical anecdote.",
       "checkedAt": "2026-11-03"
     },
     {
@@ -16867,7 +16873,58 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "cap",
         "installs"
       ],
-      "summary": "Alex proposes retaining a few editors for two weeks to test different hooks, captions and stories on the same screen recordings. Look for several formats that repeatedly bring views and installs before opening the campaign more widely. He would provide a reusable capture tool, examples and a maximum payout per post. The simulator and downstream revenue forecast were proposals for the app under discussion. He separately cites a previous campaign.",
+      "summary": "Alex proposes retaining a small group of clippers for two weeks to test different hooks, captions and stories on the same screen recordings. Look for several formats that repeatedly bring views and installs before opening the campaign more widely. He would provide a reusable capture tool, examples and a maximum payout per post. The simulator and downstream revenue forecast were proposals for the app under discussion. He separately cites a previous campaign.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "alexx-format-research",
+      "title": "How Alex studies the first three seconds, scene changes and product reveal",
+      "url": "https://x.com/alexxgrowth/status/1988650146104533488",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2025-11-12",
+      "topics": [
+        "clipping",
+        "format research",
+        "editing",
+        "hooks",
+        "brief"
+      ],
+      "summary": "Alex saves recent posts from the same or an adjacent niche and records their first line, format, product timing, duration, visuals and viewer questions. A campaign lead can turn a recurring pattern into a slideshow or video template and have several clippers test different stories against it. His historical view thresholds and the revenue he attributes to one client post are campaign-specific claims.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "alexx-brief-approval",
+      "title": "What goes in a clipping brief and who approves payment",
+      "url": "https://x.com/alexxgrowth/status/2037182033684734041",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-03-26",
+      "topics": [
+        "clipping",
+        "brief",
+        "approval",
+        "quality control",
+        "payout"
+      ],
+      "summary": "Alex says the brand defines acceptable angles, hooks, product claims and creative standards in a shared brief. Show creators a complete approved example and what would cause a submission to fail. Assign someone to review submitted posts before payout. If prepublication review is required, specify that separately in the campaign. Alex describes a payment approval workflow.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "alexx-pay-model",
+      "title": "Alex’s short answer on combining a retainer with performance pay",
+      "url": "https://x.com/alexxgrowth/status/2108636168007086414",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-10-09",
+      "topics": [
+        "clipping",
+        "incentives",
+        "retainer",
+        "bonus",
+        "compensation"
+      ],
+      "summary": "In a reply Alex favors a retainer plus a performance bonus. The post contains no percentages, sample contract or evidence that the model fits every campaign. A founder can specify the work covered by the base, the qualifying event for the bonus, the cap and the proof required before considering that structure. Those terms are an application of his preference.",
       "checkedAt": "2026-11-03"
     },
     {
@@ -16923,24 +16980,6 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "checkedAt": "2026-11-03"
     },
     {
-      "id": "alexx-funding-stages",
-      "title": "What an app’s slideshow campaign taught Alex about staged funding",
-      "url": "https://x.com/alexxgrowth/status/2097077774578065638",
-      "type": "x",
-      "evidence": "verified",
-      "publishedAt": "2026-09-07",
-      "topics": [
-        "brief",
-        "creators",
-        "budget",
-        "slideshow",
-        "installs",
-        "experiments"
-      ],
-      "summary": "In an adjacent example using newly made slideshows, Alex describes a library of complete examples, small initial funding and later top-ups. He says a handful of creators accounted for most of the views. He advises changing one element of a successful post at a time and checking onboarding and payment before increasing spend. This was a slideshow campaign. Reported contemporaneous MRR growth cannot be assigned entirely to its posts.",
-      "checkedAt": "2026-11-03"
-    },
-    {
       "id": "alexx-qualified-attention",
       "title": "How Alex evaluates the audience behind a popular launch post",
       "url": "https://x.com/alexxgrowth/status/2086458025712247014",
@@ -16955,40 +16994,6 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "traffic"
       ],
       "summary": "Alex says he looks at engagement by plausible buyers, the nature of the comments and downstream traffic when assessing a launch. He also proposes covering the logo to see whether any competitor could have published the same piece. Apply the test to a clip by checking which detail actually shows the product’s advantage. He gives no reproducible bot classifier or weights for his internal scoring.",
-      "checkedAt": "2026-11-03"
-    },
-    {
-      "id": "alexx-match-cut",
-      "title": "Building a library of product shots for match cuts",
-      "url": "https://x.com/alexxgrowth/status/1994756731922985320",
-      "type": "x",
-      "evidence": "verified",
-      "publishedAt": "2025-11-29",
-      "topics": [
-        "clipping",
-        "editing",
-        "transitions",
-        "match cut",
-        "footage"
-      ],
-      "summary": "In a restaurant example, Alex proposes filming several short product movements, such as an object dropping or sliding, so editors have specific shots to match to an opening. A brief can specify direction, framing and timing for the join and supply approved source material for both sides. This is a hybrid of filming and editing. The post’s performance claim is not a measured effect of the transition.",
-      "checkedAt": "2026-11-03"
-    },
-    {
-      "id": "alexx-pay-model",
-      "title": "Alex’s short answer on combining a retainer with performance pay",
-      "url": "https://x.com/alexxgrowth/status/2108636168007086414",
-      "type": "x",
-      "evidence": "verified",
-      "publishedAt": "2026-10-09",
-      "topics": [
-        "clipping",
-        "incentives",
-        "retainer",
-        "bonus",
-        "compensation"
-      ],
-      "summary": "In a reply Alex favors a retainer plus a performance bonus. The post contains no percentages, sample contract or evidence that the model fits every campaign. A founder can specify the work covered by the base, the qualifying event for the bonus, the cap and the proof required before considering that structure. Those terms are an application of his preference.",
       "checkedAt": "2026-11-03"
     },
     {

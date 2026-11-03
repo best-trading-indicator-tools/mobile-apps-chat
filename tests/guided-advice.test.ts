@@ -28,6 +28,8 @@ test('routing covers the live roster, distinguishes unknown problems and picks r
   assert.equal(detectProblemTopics('people stop using the app and never come back')[0].id, 'retention');
   assert.equal(detectProblemTopics('How should I improve pricing for my abonnement?')[0].id, 'subscriptions');
   assert.deepEqual(detectProblemTopics('my photography app'), []);
+  assert.equal(detectProblemTopics('How do I manage creators making 100 original short videos per week for my mobile app?')[0]?.id, 'clipping');
+  assert.equal(detectProblemTopics('Which moments should I cut into podcast clips?').some(topic => topic.id === 'clipping'), false);
   assert.equal(detectProblemTopics('People install my fitness app but leave during onboarding. The paywall also gets very few purchases.')[0].id, 'onboarding');
 });
 test('AI routing accepts known mentors, asks clarification without a fabricated team, and rejects invented identities', () => {
