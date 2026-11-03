@@ -62,6 +62,10 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
     text: 'Use Sauce to find three relevant mentors for my app or SaaS idea. Explain what each perspective adds, then help me decide whose advice I need first. My product, audience and biggest uncertainty: [add context].',
   },
   {
+    id: 'similar-products', label: 'What have similar products tried?', category: 'growth', mentors: [], icon: '↗',
+    text: 'What have apps or SaaS products like mine tried? Find comparable products in the Sauce case library. Explain what each team did, who it served and which outcomes were reported. Cite the original sources. My niche, audience and decision: [add context].',
+  },
+  {
     id: 'creator-strategy', label: 'Creator strategy', category: 'launch', mentors: ['julia-pintar', 'marc-louvion'],
     text: 'Use Sauce to review my creator strategy with Julia Pintar and Marc Louvion. Julia: improve the creator brief and measurement. Marc: challenge whether the offer is clear enough to sell. Give me distinct perspectives, sourced examples and a first test. My product and current plan: [add context].',
   },

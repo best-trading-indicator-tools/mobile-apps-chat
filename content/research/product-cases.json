@@ -1,0 +1,364 @@
+[
+  {
+    "name": "DataFast",
+    "niche": "Revenue attribution and web analytics",
+    "audience": "Entrepreneurs who want to see which traffic sources produce paying customers",
+    "platform": "Web SaaS",
+    "businessModel": "Subscription",
+    "stage": "Early paid growth",
+    "mentorSlugs": [
+      "marc-louvion"
+    ],
+    "milestone": {
+      "asOf": "2025-09-13",
+      "signal": "Marc Louvion reported 405 paying customers and $5,338 MRR.",
+      "source": "https://marclou.com/p/how-i-grew-my-saas-to-5k-mrr"
+    },
+    "cases": [
+      {
+        "id": "datafast-first-insight",
+        "funnel": "Activation",
+        "topics": [
+          "onboarding",
+          "analytics",
+          "setup",
+          "first value",
+          "dashboard",
+          "signup",
+          "trial"
+        ],
+        "date": "2025-08-09",
+        "source": "https://marclou.com/p/onboarding-is-killing-your-saas",
+        "attribution": "Marc Louvion, founder",
+        "action": "Marc deferred team invitations and custom goals. Setup focused on installing tracking and connecting payments. A short video showed a populated dashboard while a new account waited for its first data.",
+        "outcome": "Marc compared $0.04 revenue per visitor at launch with $0.30 in the preceding 30 days. Multiple things changed between periods. The effect of any single onboarding edit was not measured separately."
+      },
+      {
+        "id": "datafast-first-customers",
+        "funnel": "Acquisition",
+        "topics": [
+          "distribution",
+          "launch",
+          "cross-sell",
+          "first customers",
+          "audience",
+          "first sales"
+        ],
+        "date": "2025-09-13",
+        "source": "https://marclou.com/p/how-i-grew-my-saas-to-5k-mrr",
+        "attribution": "Marc Louvion, founder",
+        "action": "Marc introduced DataFast to people who had already bought ShipFast or CodeFast, including a prompt when a ShipFast customer deployed a site.",
+        "outcome": "He attributed his first group of DataFast customers to those products. He did not give a channel conversion rate."
+      }
+    ]
+  },
+  {
+    "name": "Bannerbear",
+    "niche": "Image and video generation API for marketing automation",
+    "audience": "Developers evaluating a creative automation API",
+    "platform": "Web SaaS",
+    "businessModel": "API subscription",
+    "stage": "Bootstrapped paid growth",
+    "mentorSlugs": [
+      "jon-yongfook"
+    ],
+    "milestone": {
+      "asOf": "2021-12",
+      "signal": "Jon Yongfook reported that MRR rose from $10K to $27K over a year of marketing.",
+      "source": "https://www.bannerbear.com/blog/one-year-of-marketing-a-saas-from-10k-to-20k-mrr/"
+    },
+    "cases": [
+      {
+        "id": "bannerbear-interactive-demo",
+        "funnel": "Activation",
+        "topics": [
+          "developer tools",
+          "onboarding",
+          "activation",
+          "demo",
+          "signup",
+          "API",
+          "developer marketing"
+        ],
+        "date": "2021-12",
+        "source": "https://www.bannerbear.com/blog/one-year-of-marketing-a-saas-from-10k-to-20k-mrr/",
+        "attribution": "Jon Yongfook, founder",
+        "action": "Visitors could generate an image before signing up and inspect example API requests. The demo let a developer judge the output before writing an integration.",
+        "outcome": "Jon said he lacked tracking to establish which marketing activity drove revenue. The interactive demo had no isolated revenue result."
+      }
+    ]
+  },
+  {
+    "name": "Wave",
+    "niche": "AI voice recording, transcription and meeting notes",
+    "audience": "People who record and summarize conversations, including for work",
+    "platform": "Mobile app",
+    "businessModel": "Subscription",
+    "stage": "Established paid acquisition",
+    "mentorSlugs": [
+      "josh-mohrer"
+    ],
+    "milestone": {
+      "asOf": "2026-02-03",
+      "signal": "Josh Mohrer put the business at roughly $7M ARR in his Mixergy interview.",
+      "source": "https://mixergy.com/interviews/the-7-million-vibe-coded-app/"
+    },
+    "cases": [
+      {
+        "id": "wave-channel-decay",
+        "funnel": "Acquisition",
+        "topics": [
+          "paid ads",
+          "search ads",
+          "Meta",
+          "channel mix",
+          "acquisition cost",
+          "scale",
+          "dictation"
+        ],
+        "date": "2026-02-03",
+        "source": "https://mixergy.com/interviews/the-7-million-vibe-coded-app/",
+        "attribution": "Josh Mohrer, founder",
+        "action": "After Meta performance deteriorated, Wave relied primarily on Apple Search Ads on iOS and Google Ads on Android. Josh said multiple agencies had tried to revive Meta.",
+        "outcome": "Josh attributed a historical rise from roughly $1M to $6M ARR to a period of Meta growth, then said the channel had failed to work for over a year. He offered possible explanations without isolating a cause."
+      }
+    ]
+  },
+  {
+    "name": "Prayer Lock",
+    "niche": "Faith-based screen time and app blocking",
+    "audience": "People who want to pray before opening distracting apps",
+    "platform": "Mobile app",
+    "businessModel": "Subscription",
+    "stage": "Early paid growth at the time of the interview",
+    "mentorSlugs": [
+      "mau-baron"
+    ],
+    "milestone": {
+      "asOf": "2026-01-18",
+      "signal": "Mau Baron reported about $21K in December 2025 sales.",
+      "source": "https://www.youtube.com/watch?v=yBjcmMhXSDk"
+    },
+    "cases": [
+      {
+        "id": "prayer-lock-onboarding",
+        "funnel": "Activation",
+        "topics": [
+          "onboarding",
+          "trial",
+          "conversion",
+          "faith",
+          "Christian",
+          "prayer",
+          "screen time"
+        ],
+        "date": "2026-01-18",
+        "source": "https://www.youtube.com/watch?v=yBjcmMhXSDk",
+        "attribution": "Mau Baron, founder, interviewed by Starter Story",
+        "action": "Mau described lengthening onboarding from about five minutes to fifteen after early paid acquisition struggled. He looked at organic conversion as he changed the flow.",
+        "outcome": "Mau reported that organic conversion tripled. He did not provide a controlled comparison that isolates onboarding length. This was an early version of the app."
+      }
+    ]
+  },
+  {
+    "name": "Cal AI",
+    "niche": "Nutrition and photo calorie tracking",
+    "audience": "People who want to log meals from a photo",
+    "platform": "Mobile app",
+    "businessModel": "Subscription",
+    "stage": "Acquired consumer app",
+    "mentorSlugs": [
+      "zach-yadegari",
+      "henry-langmack",
+      "jake-castillo"
+    ],
+    "milestone": {
+      "asOf": "2026-03-02",
+      "signal": "MyFitnessPal announced the acquisition of Cal AI.",
+      "source": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/"
+    },
+    "cases": [
+      {
+        "id": "cal-ai-creative-format",
+        "funnel": "Acquisition",
+        "topics": [
+          "ads",
+          "creative",
+          "UGC",
+          "nutrition",
+          "calories",
+          "meal tracking",
+          "TikTok",
+          "fitness"
+        ],
+        "date": "2026-04-16",
+        "source": "https://www.rocketshiphq.com/cal-ai-ad-creative-roast/",
+        "attribution": "RocketShip HQ, external ad analysis",
+        "action": "RocketShip reviewed 131 Cal AI ads. Most used creator-style video centered on easy meal logging. It found no static images and observed that close to half of the ads used a gym setting.",
+        "outcome": null,
+        "proposedTest": "RocketShip suggested testing an existing message as a static image and filming in everyday meal settings. The sample disclosed no spend, conversions or profitability."
+      }
+    ]
+  },
+  {
+    "name": "WeWard",
+    "niche": "Walking rewards and daily activity",
+    "audience": "Walkers who earn rewards for everyday steps",
+    "platform": "Mobile app",
+    "businessModel": "Free rewards app",
+    "stage": "Established consumer app",
+    "mentorSlugs": [
+      "yves-benchimol"
+    ],
+    "milestone": {
+      "asOf": "2026-02-11",
+      "signal": "WeWard said its report analyzed nearly 15 million walkers during 2025. This is the study population.",
+      "source": "https://www.wewardapp.com/blog/walking-in-2025-the-numbers-behind-a-global-movement"
+    },
+    "cases": [
+      {
+        "id": "weward-support-workflow",
+        "funnel": "Customer support",
+        "topics": [
+          "operations",
+          "AI adoption",
+          "support automation",
+          "workflow",
+          "team",
+          "walking"
+        ],
+        "date": "2025-10-06",
+        "source": "https://mobileuseracquisitionshow.com/episode/a-chief-ai-officer-with-yves-benchimol-ceo-co-founder-at-weward/",
+        "attribution": "Yves Benchimol, co-founder",
+        "action": "Yves described combining internal knowledge and app data for support. When discussing a planned AI lead hire, he wanted the person to map repetitive work and show teams how to use a few working tools.",
+        "outcome": null,
+        "proposedTest": "Yves proposed judging the new role by whether teams actually used its first workflows. The interview supplies no measured savings from the role."
+      }
+    ]
+  },
+  {
+    "name": "Runna",
+    "niche": "Running coaching and race training plans",
+    "audience": "Runners training for races and beginners working toward their first 5K",
+    "platform": "Mobile app",
+    "businessModel": "Subscription",
+    "stage": "Established training app",
+    "mentorSlugs": [],
+    "milestone": {
+      "asOf": "2025-04-17",
+      "signal": "Strava announced a definitive agreement to acquire Runna.",
+      "source": "https://press.strava.com/it/articles/strava-to-acquire-runna-a-leading-running-training-app"
+    },
+    "cases": [
+      {
+        "id": "runna-beginner-positioning",
+        "funnel": "Acquisition",
+        "topics": [
+          "ads",
+          "advertising",
+          "creative",
+          "beginner runners",
+          "fitness",
+          "audience",
+          "positioning",
+          "running"
+        ],
+        "date": "2026-05-07",
+        "source": "https://www.rocketshiphq.com/i-analyzed-335-runna-ads-with-ai-what-i-would-do-as-a-creative-strategist/",
+        "attribution": "RocketShip HQ, external ad and review analysis",
+        "action": "RocketShip compared 335 display ads with 1,035 reviews. Many ads featured race plans. It counted 48 reviewers who described starting as non-runners and classified 94% of sampled ads as addressing existing runners.",
+        "outcome": null,
+        "proposedTest": "RocketShip proposed testing a first-time runner’s story in a familiar ad format. It reported no conversion outcome for that idea."
+      }
+    ]
+  },
+  {
+    "name": "Wispr Flow",
+    "niche": "Voice dictation and writing productivity",
+    "audience": "People dictating text across desktop and mobile apps",
+    "platform": "Desktop and mobile app",
+    "businessModel": "Freemium subscription",
+    "stage": "Venture-backed growth",
+    "mentorSlugs": [],
+    "milestone": {
+      "asOf": "2026-08-17",
+      "signal": "Wispr announced a Series B financing. Funding describes the company’s stage and provides no measure of ad profitability.",
+      "source": "https://wisprflow.ai/post/series-b"
+    },
+    "cases": [
+      {
+        "id": "wispr-workflow-demos",
+        "funnel": "Acquisition",
+        "topics": [
+          "ads",
+          "creative",
+          "workflow demo",
+          "voice",
+          "dictation",
+          "accuracy",
+          "accessibility",
+          "productivity"
+        ],
+        "date": "2026-07-23",
+        "source": "https://www.rocketshiphq.com/i-analyzed-126-wispr-flow-ads-with-ai-heres-how-id-2x-their-growth-as-their-creative-strategist/",
+        "attribution": "RocketShip HQ, external ad and review analysis",
+        "action": "In a sample of 126 ads and 1,025 reviews, RocketShip found many workflow demos featuring developers and founders. It counted 48 reviews praising accuracy and about one ad demonstrating it.",
+        "outcome": null,
+        "proposedTest": "RocketShip proposed demonstrating a difficult name or accent and comparing actual outputs. The study reported impressions and creative patterns, without conversion results for that test."
+      }
+    ]
+  },
+  {
+    "name": "Mimo",
+    "niche": "Coding education and interactive programming lessons",
+    "audience": "Beginners learning to code on mobile or web",
+    "platform": "Mobile and web app",
+    "businessModel": "Freemium subscription",
+    "stage": "Established learning app",
+    "mentorSlugs": [],
+    "milestone": {
+      "asOf": "2022-09-02",
+      "signal": "Mimo reported that over 17 million learners had started learning with the product. This is a cumulative count.",
+      "source": "https://mimo.org/blog/mimo-web-learn-web-development"
+    },
+    "cases": [
+      {
+        "id": "mimo-cancellation-survey",
+        "funnel": "Retention",
+        "topics": [
+          "cancellation",
+          "churn",
+          "trial to paid",
+          "pricing",
+          "price",
+          "paid value",
+          "coding"
+        ],
+        "date": "2022-11-28",
+        "source": "https://mobileuseracquisitionshow.com/episode/monetization-subscriptions-ekaterina-gamsriegler-shpadareva/",
+        "attribution": "Ekaterina Gamsriegler, Mimo growth lead",
+        "action": "Mimo sent people a survey after a trial cancellation and also showed it in the app. The team used the answers to investigate why people left.",
+        "outcome": "Ekaterina identified price as a frequent reason and said some users saw too little extra value in Pro given the free lessons. This was user feedback and supplied no price-test result."
+      },
+      {
+        "id": "mimo-trial-explainer",
+        "funnel": "Trial conversion",
+        "topics": [
+          "paywall",
+          "pricing",
+          "trial opt-in",
+          "free trial",
+          "trial start",
+          "reminders",
+          "subscription",
+          "conversion"
+        ],
+        "date": "2022-11-28",
+        "source": "https://mobileuseracquisitionshow.com/episode/monetization-subscriptions-ekaterina-gamsriegler-shpadareva/",
+        "attribution": "Ekaterina Gamsriegler, Mimo growth lead",
+        "action": "Mimo explained the trial timeline at opt-in, including when a reminder would arrive before expiry and how a learner could cancel.",
+        "outcome": "Ekaterina reported around 60% improvement in trial opt-in and lower cancellations. She did not report a 60 percentage-point change or the same uplift in paid conversion."
+      }
+    ]
+  }
+]

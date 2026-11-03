@@ -19,6 +19,7 @@ import type { AppleGuidelines } from './apple-policy-parser';
 import type { ApplePolicyCheck } from './apple-policy-types';
 import type { SelectedResearch } from './search/hybrid';
 import { CALL_DELIVERY } from './voice';
+import { productCaseContext } from './product-cases';
 
 // Shared by generation and the no-provider cost preview. Library size does not
 // determine prompt size: whole relevant passages compete for fixed budgets.
@@ -36,6 +37,7 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
   const research = selected?.research ?? relevantResearch(raw, query, 12000, true);
   const context = (research ? '\nRELEVANT PERSONA SOURCE SECTIONS\n' + research : '')
     + knowledgeContext(selected?.notes ?? retrieveKnowledge(KNOWLEDGE[founder.slug] || [], query, 8000))
+    + productCaseContext(query)
     + (hasVisuals ? visualReviewPrompt(founder) : '')
     + paywallReference(founder, query, hasVisuals)
     + (apple ? appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals }) + marketingClaimsCheck(founder, messages) : '')

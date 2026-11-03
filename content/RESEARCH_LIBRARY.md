@@ -1,5 +1,11 @@
 # Persona source libraries
 
+## Shared product cases
+
+Product comparisons use `content/research/product-cases.json`. Each product has one profile with its niche, audience, platform, business model, stage, and a separately sourced milestone. Add dated decisions under that profile. Attribute each action to the founder, operator or outside observer who described it. Record a measured or reported outcome with its limits, or use `null` when none was reported. Put an analyst’s suggested experiment in `proposedTest`. Roster links identify associated mentors and imply no personal involvement in an outside analysis.
+
+Chat uses the question and current product context to find relevant cases. The direct MCP and HTTP lookup is `search_product_cases` and takes a public topic without a mentor name. These cases use local keyword matching. Founder semantic indexing and the scheduled founder refresh remain separate. Validate changes with the product case tests before publishing.
+
 ## Depth continuation — 1 November 2026
 
 Recovered and completed the interrupted research batch: 138 new substantive source notes, three existing entries deepened, and sourced decision anchors added to ten persona packs. Nineteen existing people received library changes; no new mentors were added. The continuation includes long interviews, founder X Articles, dated operating examples, failed experiments and explicit tradeoffs. The source-by-source coverage and remaining gaps are in `content/research/thin-founder-depth-2026-11-01.json`.

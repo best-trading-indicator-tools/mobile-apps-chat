@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { listPersonas, SAUCE_ORIGIN, SAUCE_MCP_URL } from './catalog';
 import { APP_CONTEXT_TEMPLATE, DATA_SOURCES, PROMPT_CATEGORIES, PROMPT_EXAMPLES, selectPromptExamples } from './prompt-examples';
 import { DEFAULT_MENTOR_TEAM_SIZE, MAX_GUEST_MENTORS } from '../mentor-mentions';
+import { CASE_EVIDENCE_RULES, searchProductCases } from '../product-cases';
 import { sponsoredFooter, SPONSOR_FOOTER_POLICY } from './sponsor';
 import { INTEGRATION_INSTRUCTIONS, listSchema, personaSchema, sourcesSchema, guidanceSchema, sectionSchema,
   appleSection, personaContext, searchSources, reviewGuidance } from './context';
@@ -28,6 +29,13 @@ export const INTEGRATION_TOOLS: Record<string, ReturnType<typeof tool>> = {
   list_personas: tool('Find Sauce personas', 'List founder and expert personas with their expertise and products. Optional query matches all supplied words. Omit the query to browse the full roster; choose by problem fit.', listSchema, input => listPersonas(input.query, input.kind)),
   get_persona_context: tool('Get a mentor’s public approach and research', 'Retrieve each selected AI mentor’s short public approach, mode description and relevant sourced notes. Reuse for follow-ups; refresh when topic or mode changes or a new session begins. Send only a short topic, never secrets or private metrics. The host model answers.', personaSchema, input => personaContext(input)),
   search_sources: tool('Find sourced examples', 'Search one persona’s public research for relevant examples, with exact links, evidence labels and dates. Does not browse the web or watch videos.', sourcesSchema, input => searchSources(input)),
+  search_product_cases: tool('Find comparable app and SaaS decisions', 'Search shared product cases by product name, niche, audience or funnel decision without selecting a mentor. Returns dated sources, observed actions, reported outcomes, proposed tests and separate company milestones. Send only a short public topic.', z.object({
+    query: z.string().trim().min(1).max(1000),
+    limit: z.number().int().min(1).max(8).default(3),
+  }).strict(), ({ query, limit }) => ({
+    cases: searchProductCases({ focus: query, previous: '', app: '' }, limit),
+    guidance: CASE_EVIDENCE_RULES,
+  })),
   get_review_guidance: tool('Get Apple or paywall guidance', 'Pass a short question to select relevant guidance. Apple topics check the fixed official App Review guidelines with an explicit dated fallback. Paywalls returns dated public iOS benchmark tables, with their source and scope; for other mentors these are secondary evidence.', guidanceSchema, reviewGuidance, true),
   get_apple_section: tool('Read one Apple guideline in full', 'Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.', sectionSchema, appleSection, true),
 };

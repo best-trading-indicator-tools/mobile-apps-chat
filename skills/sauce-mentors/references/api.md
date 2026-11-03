@@ -205,6 +205,35 @@ Search one persona’s public research for relevant examples, with exact links, 
 }
 ```
 
+### `search_product_cases`
+
+Search shared product cases by product name, niche, audience or funnel decision without selecting a mentor. Returns dated sources, observed actions, reported outcomes, proposed tests and separate company milestones. Send only a short public topic.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "limit": {
+      "default": 3,
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 8
+    }
+  },
+  "required": [
+    "query",
+    "limit"
+  ],
+  "additionalProperties": false
+}
+```
+
 ### `get_review_guidance`
 
 Pass a short question to select relevant guidance. Apple topics check the fixed official App Review guidelines with an explicit dated fallback. Paywalls returns dated public iOS benchmark tables, with their source and scope; for other mentors these are secondary evidence.

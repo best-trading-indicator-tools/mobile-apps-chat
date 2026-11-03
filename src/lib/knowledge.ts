@@ -60,6 +60,8 @@ export function knowledgeQuery(messages: ChatTurn[]): KnowledgeQuery {
     ...(profile.memories || []).slice(-4).map(m => `${m.kind} ${m.status}: ${m.title} ${m.detail.slice(0, 250)} ${m.outcome.slice(0, 250)}`)
   ].filter(Boolean).join('\n').slice(0, 5000) : '' };
 }
+export { tokens as knowledgeTokens };
+
 function expandedTerms(text: string, limit: number): string[] {
   const terms = tokens(text).slice(0, limit);
   return tokens([...terms, ...terms.flatMap(term => RELATED[term] || RELATED[term + 's'] || []),
