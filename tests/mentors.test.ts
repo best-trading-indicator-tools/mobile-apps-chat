@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { setImmediate as nextTurn } from 'node:timers/promises';
-import { referredMentor, mentionedMentors, mentionAtCaret, mentorMatches, removeMention, MAX_GUEST_MENTORS } from '../src/lib/mentor-mentions';
+import { chatRespondents } from '../src/lib/call-routing';
+import { conversationMentors, referredMentor, mentionedMentors, mentionAtCaret, mentorMatches, removeMention, MAX_GUEST_MENTORS } from '../src/lib/mentor-mentions';
 import { mentorContext, mentorParticipants } from '../src/lib/mentor-context';
 import { runMentorRound, mentorRequestHistory } from '../src/lib/mentor-round';
 import { getFounder, PERSONA_ROSTER } from '../src/lib/founders';
@@ -56,6 +57,48 @@ test('mentions resolve exact slugs and X handles once, exclude the host and igno
  assert.ok(mentorMatches([getFounder(host)!, getFounder('julia-pintar')!], 'UGC', [host]).some(p => p.slug === 'julia-pintar'));
  assert.equal(removeMention('@marc-louvion @marclou thoughts?', getFounder('marc-louvion')!), 'thoughts?');
  assert.deepEqual(mentionedMentors('@marc-louvion-extra', PERSONA_ROSTER, host), []);
+});
+
+test('typed team messages queue only the addressed mentors, once and in message order', async () => {
+ const host = 'ilias-ism', karol = 'karol-zdebel', julia = 'julia-pintar';
+ const saved = [julia, karol];
+ for (const [content, expected] of [
+  ['hey karol, sup?', [karol]],
+  ['Hey KAROL sup', [karol]],
+  ['Karol thoughts on these ads?', [karol]],
+  ['I’d like Karol’s opinion on this one.', [karol]],
+  ['Karol Zdebel and Julia, what would you do?', [karol, julia]],
+  ['Hey Karol, what do you think of Julia’s launch?', [karol]],
+  ['Karol, review the ads; Ilias, check SEO.', [karol, host]],
+  ['I want to hear from Karol and Julia about my launch.', [karol, julia]],
+  ['Review this @karolzdeb,@illyism @karol-zdebel', [karol, host]],
+  ['Thoughts, Ilias?', [host]],
+  ['How would you price it?', [host, julia, karol]],
+  ['Use test@karolzdeb.com or https://x.com/@illyism and ignore @karol-zdebel-extra.', [host, julia, karol]],
+  ['What does Karolina think?', [host, julia, karol]],
+  ['Can you review this, @marc-louvion?', ['marc-louvion']],
+ ] as [string, string[]][]) {
+  const people = [getFounder(host)!, ...conversationMentors(content, PERSONA_ROSTER, host, saved)];
+  const participants = people.map(person => person.slug);
+  const respondents = chatRespondents(content, people);
+  assert.deepEqual(respondents, expected, content);
+  const requests: { slug: string; participants: string[] }[] = [];
+  await runMentorRound({ history: [{ role: 'user', content }], hostSlug: host, participants, respondents, connection,
+   mode: 'normal', signal: new AbortController().signal, onReply() {},
+   request: async (_url, init) => {
+    const body = JSON.parse(String(init?.body));
+    requests.push({ slug: body.slug, participants: body.participants });
+    return replyResponse();
+   } });
+  assert.deepEqual(requests, expected.map(slug => ({ slug, participants })), content);
+ }
+});
+
+test('a full name or exact handle distinguishes mentors who share a first name', () => {
+ const team = ['ilias-ism', 'alex-vech', 'alex-slater'].map(slug => getFounder(slug)!);
+ assert.deepEqual(chatRespondents('Alex Vech, your take?', team), ['alex-vech']);
+ assert.deepEqual(chatRespondents('Over to @aslater', team), ['alex-slater']);
+ assert.deepEqual(chatRespondents('Hey Alex, your take?', team), team.map(person => person.slug));
 });
 
 test('server rejects fabricated identities, duplicate guests and oversized cohorts', () => {

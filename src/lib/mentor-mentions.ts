@@ -2,7 +2,7 @@ import type { Founder } from './founders';
 
 export const DEFAULT_MENTOR_TEAM_SIZE = 3;
 export const MAX_GUEST_MENTORS = 7;
-const TOKEN = /(^|[\s(])@([a-z0-9][a-z0-9_-]*)/gi;
+const TOKEN = /(^|[\s(,:;])@([a-z0-9_][a-z0-9_-]*)/gi;
 
 // Only a roster profile is an invitation. Sources and links to a specific saved chat stay ordinary links.
 export function referredMentor(href: string | undefined, roster: Founder[]): Founder | undefined {
@@ -26,7 +26,7 @@ export function conversationMentors(text: string, roster: Founder[], hostSlug: s
 }
 
 export function mentionAtCaret(text: string, caret: number) {
-  const match = /(^|[\s(])@([\p{L}\p{N}_-]*)$/u.exec(text.slice(0, caret));
+  const match = /(^|[\s(,:;])@([\p{L}\p{N}_-]*)$/u.exec(text.slice(0, caret));
   return match ? { start: caret - match[2].length - 1, end: caret, query: match[2] } : null;
 }
 

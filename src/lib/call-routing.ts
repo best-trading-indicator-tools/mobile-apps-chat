@@ -1,15 +1,17 @@
 import type { Founder } from './founders';
 
 export type CallRecipient = 'auto' | 'team' | string;
-const normalize = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[’']/g, ' ').replace(/[-_]/g, ' ');
+type Mentor = Pick<Founder, 'slug' | 'name' | 'handle'>;
+const normalizeText = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+const normalizeSpeech = (text: string) => normalizeText(text).replace(/[’']/g, ' ').replace(/[-_]/g, ' ');
 const escape = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 /** Routing stays local: no extra paid model call, and only people in this call can answer. */
-export function callRespondents(text: string, people: Pick<Founder, 'slug' | 'name' | 'handle'>[], focused: string, recipient: CallRecipient = 'auto'): string[] {
+export function callRespondents(text: string, people: Mentor[], focused: string, recipient: CallRecipient = 'auto'): string[] {
   const slugs = people.map(person => person.slug);
   if (!slugs.length) return [];
-  const input = normalize(text).replace(/\s+/g, ' ').trim();
-  const named = addressedMentors(input, people);
+  const input = normalizeSpeech(text).replace(/\s+/g, ' ').trim();
+  const named = addressedMentors(input, people, 'voice');
   // A spoken address chooses this question's speakers, even when Whole team stays selected.
   if (named.length) return named;
   // Require an address/request, not a casual mention of "my team" or "everyone".
@@ -24,15 +26,25 @@ export function callRespondents(text: string, people: Pick<Founder, 'slug' | 'na
   return [slugs.includes(focused) ? focused : slugs[0]];
 }
 
+/** A typed address applies to one message; an unaddressed message goes to the team. */
+export function chatRespondents(text: string, people: Mentor[]): string[] {
+  const team = people.map(person => person.slug);
+  if (team.length < 2) return team;
+  const input = normalizeText(text).replace(/https?:\/\/\S+/g, ' ').trim();
+  const named = addressedMentors(input, people, 'text');
+  return named.length ? named : team;
+}
+
 /** Recognize address lists, not names mentioned in the subject of a question. */
-function addressedMentors(input: string, people: Pick<Founder, 'slug' | 'name' | 'handle'>[]): string[] {
+function addressedMentors(input: string, people: Mentor[], channel: 'text' | 'voice'): string[] {
+  const normalize = channel === 'voice' ? normalizeSpeech : normalizeText;
   const owners = new Map<string, Set<string>>();
   for (const person of people) {
     const first = person.name.split(' ')[0];
     const uniqueFirst = people.filter(p => normalize(p.name.split(' ')[0]) === normalize(first)).length === 1;
     // ASR commonly spells Marc as Mark. Only accept it when it cannot name another participant.
     const markAvailable = !people.some(p => p.slug !== person.slug && normalize(p.name.split(' ')[0]) === 'mark');
-    const aliases = [person.name, person.slug, person.handle || '', ...(uniqueFirst ? [first] : []), ...(person.slug === 'marc-louvion' ? ['Marc Lou', ...(uniqueFirst && markAvailable ? ['Mark'] : [])] : [])].filter(Boolean).map(normalize);
+    const aliases = [person.name, person.slug, person.handle || '', ...(uniqueFirst ? [first] : []), ...(person.slug === 'marc-louvion' ? ['Marc Lou', ...(channel === 'voice' && uniqueFirst && markAvailable ? ['Mark'] : [])] : [])].filter(Boolean).map(normalize);
     for (const alias of aliases) {
       const matches = owners.get(alias) || new Set<string>();
       matches.add(person.slug); owners.set(alias, matches);
@@ -41,13 +53,23 @@ function addressedMentors(input: string, people: Pick<Founder, 'slug' | 'name' |
   const aliases = new Map([...owners].filter(([, slugs]) => slugs.size === 1).map(([alias, slugs]) => [alias, [...slugs][0]]));
   if (!aliases.size) return [];
   // Longest first keeps "Marc Louvion" together instead of stopping at "Marc".
-  const name = `@?(?:${[...aliases.keys()].sort((a, b) => b.length - a.length).map(escape).join('|')})`;
+  const alias = `(?:${[...aliases.keys()].sort((a, b) => b.length - a.length).map(escape).join('|')})`;
+  const name = `@?${alias}`;
   const separator = '(?:\\s*,\\s*(?:(?:and|et|then|puis)\\s+)?|\\s+(?:and|et|then|puis)\\s+|\\s*&\\s*)';
   const list = `(${name}(?:${separator}${name})*)`;
   const patterns = [
     new RegExp(`(?:^|[.!?]\\s*|\\b(?:ask|hey|hi|hello|okay|ok|salut|bonjour|and you|et toi|demande a|question pour)\\s*[,!:]?\\s+)${list}(?=\\s*[,.?:!;]|\\s+(?:can|could|would|what|how|help|tell|please|tu|vous|peux|pourrais|aide|dis|qu|que|comment|ton avis|your take)\\b|$)`, 'g'),
     new RegExp(`(?:[,;]|\\b(?:what do you think|what about you|(?:same )?question for(?: you)?|et toi|ton avis))\\s*${list}\\s*[?!.]?$`, 'g'),
   ];
+  if (channel === 'text') {
+    // A typed tag is explicit anywhere in the message. Match the entire token.
+    patterns.push(new RegExp(`(?:^|[\\s(,:;])(@${alias})(?![\\p{L}\\p{N}_-])`, 'gu'));
+    // Greetings and requests for a particular person need no comma after the name.
+    patterns.push(new RegExp(`\\b(?:hey|hi|hello|salut|bonjour|ask|hear from|(?:thoughts|feedback|input) from|question for|over to|can|could|would)\\s*[,!:]?\\s+${list}(?![\\p{L}\\p{N}_-])`, 'gu'));
+    // A message can give separate assignments: "Karol, review this; Ilias, check SEO."
+    patterns.push(new RegExp(`(?:^|[;\\n]|\\b(?:and|then))\\s*${list}(?=\\s*[,:]|\\s+(?:review|check|explain|answer|give|write|suggest|roast|share|take a look|do you|any|thoughts)\\b)`, 'g'));
+    patterns.push(new RegExp(`(?:^|\\s)${list}(?=[’']s\\s+(?:take|feedback|opinion|advice|thoughts)\\b|\\s+to\\s+(?:answer|reply|weigh in|chime in)\\b)`, 'g'));
+  }
   const addresses = patterns.flatMap(pattern => [...input.matchAll(pattern)]).sort((a, b) => a.index - b.index);
   const ordered = addresses.flatMap(address => [...address[1].matchAll(new RegExp(name, 'g'))].map(match => aliases.get(match[0].replace(/^@/, ''))!));
   return [...new Set(ordered)];

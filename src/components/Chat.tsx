@@ -35,6 +35,7 @@ import { APPLE_GUIDELINES_URL } from "@/lib/apple-policy-types";
 
 import { MentorPicker } from "@/components/MentorPicker";
 import { mentionAtCaret, conversationMentors, mentorMatches, removeMention, MAX_GUEST_MENTORS, DEFAULT_MENTOR_TEAM_SIZE } from "@/lib/mentor-mentions";
+import { chatRespondents } from "@/lib/call-routing";
 import { runMentorRound } from "@/lib/mentor-round";
 import { recordConversationUsage } from "@/lib/conversation-usage";
 import { countUsage } from "@/lib/usage";
@@ -343,8 +344,10 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         return;
       }
       if (invited.length > MAX_GUEST_MENTORS) { setError(`Invite up to ${MAX_GUEST_MENTORS + 1} mentors including your host.`); return; }
-      const participants = freeRoast ? [founder.slug] : [founder.slug, ...invited.map(p => p.slug)];
-      if (messages.length + 1 + participants.length > 40) { setError("This conversation is full. Start a new chat to keep going."); return; }
+      const team = [founder, ...invited];
+      const participants = team.map(person => person.slug);
+      const respondents = chatRespondents(content, team);
+      if (messages.length + 1 + respondents.length > 40) { setError("This conversation is full. Start a new chat to keep going."); return; }
       if (recognitionRef.current) {
         recognitionRef.current.onresult = null;
         recognitionRef.current.stop();
@@ -357,7 +360,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
       setInput(""); setImages([]); setVideo(null);
       beginReply(messages.length + 1);
       const history: Msg[] = [...messages, { role: "user", content: content || (video ? "Review this video." : "Review these pictures."), ...(images.length ? { images } : {}), ...(video ? { video } : {}) }];
-      const queued: Msg[] = participants.map(slug => ({ role: "assistant", personaSlug: slug, content: "", mode, replyStatus: "queued" }));
+      const queued: Msg[] = respondents.map(slug => ({ role: "assistant", personaSlug: slug, content: "", mode, replyStatus: "queued" }));
       setMessages([...history, ...queued]);
       setStreaming(true);
       const ctrl = new AbortController();
@@ -388,7 +391,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         }
         recordConversationUsage(thread.id, participants, !messages.length);
         if (conn && !messages.length) countUsage({ name: 'Connected Chat Started', props: { persona: founder.slug } });
-        await runMentorRound({ history, hostSlug: founder.slug, participants, connection, mode, signal: ctrl.signal,
+        await runMentorRound({ history, hostSlug: founder.slug, participants, respondents, connection, mode, signal: ctrl.signal,
           hybridSearch: settings.hybridSearch !== false,
           lookup: { mode: webMode(settings.webMode), connection: searchConnection(settings) },
           onLookupStatus: setAudioStatus,
@@ -400,7 +403,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             if (reply.replyStatus === "complete") freeAnswered = true;
             setMessages(previous => {
               const next = previous.slice();
-              next[history.length + participants.indexOf(slug)] = reply;
+              next[history.length + respondents.indexOf(slug)] = reply;
               return next;
             });
           },
@@ -419,7 +422,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         inputRef.current?.focus({ preventScroll: true });
       }
     },
-    [thread.id, conn, founder.slug, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo],
+    [thread.id, conn, founder, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo],
   );
 
   async function retryReply(index: number) {
@@ -614,7 +617,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
               </button>)}
               {guests.length > 0 && guests.length <= MAX_GUEST_MENTORS && guests.some(persona => !mentorSlugs.includes(persona.slug)) && <button type="button" disabled={streaming || listening} onClick={() => setMentorSlugs(guests.map(persona => persona.slug))} className="min-h-9 rounded-lg px-2 py-1 text-xs text-sauce hover:bg-panel-strong disabled:opacity-40">Keep this team for follow-ups</button>}
             </div>
-            {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">{founder.name} + {guests.length} guest{guests.length === 1 ? '' : 's'} · {guests.length + 1} AI replies, one at a time, using your API key. {mentorSlugs.length ? 'Your chosen team stays for follow-ups. Extra @mentions join one message.' : 'Guests are invited for this message.'}</p>}
+            {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">Address mentors by name or @mention to choose who replies. Otherwise, the whole team answers. Each reply uses your API key. {mentorSlugs.length ? 'Your chosen team stays for follow-ups. Extra @mentions join one message.' : 'Guests are invited for this message.'}</p>}
             <WebLookupStatus settings={settings} disabled={streaming} />
             </div>
             <input ref={fileRef} type="file" accept="image/png,image/jpeg,image/webp,video/mp4,video/quicktime,video/webm,.mov,.m4v" multiple className="hidden" aria-label="Choose pictures or video" onChange={e => { void addMedia(Array.from(e.target.files || [])); e.target.value = ""; }} />

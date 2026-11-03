@@ -42,7 +42,7 @@ type RoundOptions = {
   history: HistoryMessage[];
   hostSlug: string;
   participants: string[];
-  // A retry can request just the failed guest while retaining the original round context.
+  // Addressed turns and retries can request a subset of the conversation’s participants.
   respondents?: string[];
   // free: the keyless first roast. The server picks the model and pays for it.
   connection: { provider: ProviderId; model: string; apiKey: string; searchAccess?: string; free?: boolean };
