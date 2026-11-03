@@ -41,7 +41,7 @@ export const PERSONA_DISCOVERY: Record<string, Discovery> = {
   "nikita-bier": { topics: ["organic", "build", "retention"], products: ["mobile"], bestFor: "Design sharing loops and a first experience that gets a consumer app moving." },
   "marc-louvion": { topics: ["build", "paywalls", "search", "launch"], products: ["saas"], bestFor: "Ship an MVP, find your first customers, and improve pricing and activation.", aliases: ["marc lou", "marclou"] },
   "tibo-maker": { topics: ["search", "paywalls", "ads", "retention", "operations"], products: ["saas"], bestFor: "Grow SaaS through search, pricing, retention, and repeatable marketing workflows.", aliases: ["thibault louis lucas", "tibo_maker"] },
-  "roy-lee": { topics: ["launch", "organic"], products: ["saas"], bestFor: "Sharpen positioning and plan a founder-led launch that earns attention." },
+  "roy-lee": { topics: ["launch", "organic"], products: ["saas", "mobile"], bestFor: "Sharpen positioning and plan a founder-led launch that earns attention." },
   "zach-yadegari": { topics: ["creators", "organic", "paywalls"], products: ["mobile"], bestFor: "Connect a clear app promise with creator distribution and effective onboarding." },
   "jake-castillo": { topics: ["creators", "operations", "organic", "paywalls", "retention"], products: ["mobile"], bestFor: "Choose audience-fit creators, price influencer deals with RPM and CPM, and build repeatable app growth operations.", aliases: ["jakecastilloooo", "Cal AI", "CalAI", "ex Cal AI", "Operator's Notebook", "creator economics", "influencer operations"] },
   "blake-anderson": { topics: ["build", "organic", "operations"], products: ["mobile"], bestFor: "Explore consumer AI app ideas, distribution, and finding the right building partners." },

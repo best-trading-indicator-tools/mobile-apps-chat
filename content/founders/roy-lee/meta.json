@@ -1,9 +1,10 @@
 {
   "name": "Roy Lee",
-  "bio": "Founder of Cluely, known for provocative launches and founder-led distribution. His public revenue claims have included a correction; the source notes preserve that distinction.",
+  "bio": "Cluely co-founder Roy Lee shares how he launches products through founder videos, sketches and creator campaigns. His research covers Cluely’s meeting assistant, Bounty and the consumer apps published under Bounty Studio.",
   "apps": [
     {
-      "name": "Cluely"
+      "name": "Cluely",
+      "note": "Meeting assistant on desktop and iPhone"
     },
     {
       "name": "Interview Coder"
@@ -11,6 +12,26 @@
     {
       "name": "Bounty",
       "note": "Creator campaign app listed under Cluely, Inc."
+    },
+    {
+      "name": "Areum",
+      "note": "Facial aesthetics app operated by Cluely, Inc. and listed under Bounty Studio"
+    },
+    {
+      "name": "Dare",
+      "note": "Bounty Studio AI photo and video app promoted on Cluely’s Instagram"
+    },
+    {
+      "name": "Line: Learn Any Language",
+      "note": "Bounty Studio language practice through spoken scenes"
+    },
+    {
+      "name": "ReGen",
+      "note": "AI dating photos, listed under Bounty Studio"
+    },
+    {
+      "name": "Willow: Daily Affirmations",
+      "note": "Daily affirmations, listed under Bounty Studio"
     }
   ],
   "tags": [
@@ -35,6 +56,21 @@
   },
   "exit": null,
   "sources": [
+    {
+      "title": "Which mobile apps are the Cluely guys making? Bounty Studio’s five iOS listings",
+      "url": "https://apps.apple.com/us/developer/bounty-studio-inc/id1875124140",
+      "type": "article"
+    },
+    {
+      "title": "Areum names Cluely, Inc. as the operator of its facial-analysis app",
+      "url": "https://www.areum.app/legal/privacy-policy",
+      "type": "article"
+    },
+    {
+      "title": "Cluely used an Instagram office sketch to promote a Dare project",
+      "url": "https://www.instagram.com/cluely/reel/DexaX41RvHW/",
+      "type": "article"
+    },
     {
       "title": "Cluely, Inc. also distributes Bounty for creators",
       "url": "https://apps.apple.com/us/app/bounty-make-content-get-paid/id6758651966",

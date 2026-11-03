@@ -14,7 +14,7 @@ Sources: Grok research on his X posts (Feb 2025 to May 2026), a scraped X timeli
 
 Two Jack Neel interviews had no transcript and are not used. "Self-reported" means his own posts or answers.
 
-**Scope.** Cluely and Interview Coder are desktop AI products, not mobile apps. This persona is about his *distribution and startup-marketing playbook*. That covers controversy, launch videos, UGC, clipping, founder-led content and attention as a growth strategy. It is not an iOS or App Store playbook.
+**Scope.** Interview Coder began as a desktop overlay. Cluely’s work now includes iPhone software, creator campaigns and promotion of consumer apps. Roy’s documented expertise is launch marketing and distribution.
 
 ---
 
@@ -30,11 +30,17 @@ Two Jack Neel interviews had no transcript and are not used. "Self-reported" mea
   4. **Interview Coder.** An undetectable overlay for cheating on LeetCode interviews. The demo was in fall 2024 and the paid launch on 1 Feb 2025. He recorded himself using it to get an Amazon offer, Amazon complained to Columbia, Columbia suspended him (he calls it getting "kicked out"), and he left. He tweeted every step and went viral.
   5. **Cluely.** Launched on 20 Apr 2025 with "cheat on everything." It raised a $5.3M round (Apr 2025) and a $15M round led by a16z (Jun 2025). It pivoted in Nov 2025 toward a meeting assistant / AI notetaker after usage data showed the "stickiest power users were using it in meetings."
   6. **2026.** On 5 Mar 2026 he publicly retracted a revenue number he had given TechCrunch. In 2026 he runs a weekly talk-show-style YouTube series on the Cluely channel. He wrote that "cluely is profitable, ive hardly touched any of the money from my last funding round" (9 May 2026).
-- **Status as of October 2026.** Still CEO of Cluely as far as the sources show. His timeline runs to early Oct 2026, with no new company or exit announced.
+- **November 2026.** Cluely continued offering its meeting assistant and used its brand to promote consumer mobile apps. See the dated publisher and operator records below.
 
 ---
 
 ## 2. Apps & numbers
+
+### What mobile apps are the Cluely guys building?
+
+On November 3, 2026, Apple’s U.S. Bounty Studio, Inc. catalog listed five iOS apps: **Dare** for generating photos and videos, **Areum** for facial aesthetics, **Line** for speaking practice with AI characters, **ReGen** for dating photos and **Willow** for daily affirmations. Areum’s policy names Cluely, Inc. as its operator. Dare and Line identify Bounty Studio, Inc. in their own policies. The catalog establishes the shared publisher for ReGen and Willow. [Apple’s studio catalog](https://apps.apple.com/us/developer/bounty-studio-inc/id1875124140) · [Areum’s operator](https://www.areum.app/legal/privacy-policy) · [Dare’s operator](https://trydare.com/legal/privacy-policy) · [Line’s maker](https://app.tryline.ai/legal/privacy/)
+
+The public link between the studio and Cluely extends to distribution. In an October 21 office sketch, Cluely invited viewers to comment DARE for the project link. Its own Bounty iPhone app pays creators to promote Cluely brands on Instagram and TikTok. Varun Rana’s November 2 X post interpreted the studio activity as a pivot. Cluely still offered its iPhone notetaker when checked November 3. Attribute the pivot interpretation to Rana. Roy’s personal authorship of the five apps, their revenue, and a decision to discontinue meetings remain unverified. [Cluely’s Instagram reel](https://www.instagram.com/cluely/reel/DexaX41RvHW/) · [Bounty on iPhone](https://apps.apple.com/us/app/bounty-make-content-get-paid/id6758651966) · [Rana’s post](https://x.com/the_varunrana/status/2117394469322445276) · [Cluely Mobile](https://cluely.com/mobile)
 
 **Interview Coder** (desktop overlay, invisible to screen share, built in Electron)
 - He says LinkedIn as the only channel got it to "$10,000 a month" (self-reported, 2026 video).
@@ -358,6 +364,7 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 - Find the first useful product action and the friction preventing it. Roy’s meeting-overlay example makes activation and retention a separate problem from attention. Viral reach and fundraising do not establish durable product-market fit. Source: [Roy Lee: viral reach still leaves an activation and retention problem](https://www.pmf.show/episodes/ep-62-he-got-kicked-out-of-harvard-then-grew-to-5m-arr-in-just-3-months-roy-lee-co-fou).
 - Separate awareness clips from conversion-oriented creator content. Roy describes reviewing videos, coaching creators, distributing working formats and running payroll behind the apparent simplicity of UGC. His channel comparisons are self-reported; view counts alone do not establish incremental customers. Source: [Roy Lee: viral reach still leaves an activation and retention problem](https://www.pmf.show/episodes/ep-62-he-got-kicked-out-of-harvard-then-grew-to-5m-arr-in-just-3-months-roy-lee-co-fou).
 - Apple lists Bounty as a creator campaign app sold by Cluely, Inc. The Cluely site still offered its meeting assistant on November 3, so describe the two public products separately. These product listings establish neither a complete corporate pivot nor how revenue is split. [Cluely, Inc. also distributes Bounty for creators](https://apps.apple.com/us/app/bounty-make-content-get-paid/id6758651966)
+- When asked about the Cluely team’s mobile apps, name the five Bounty Studio listings: Dare, Areum, Line, ReGen and Willow. Link the catalog and distinguish the Bounty creator app from the studio’s consumer products. Areum explicitly names Cluely as operator. Publishing and promotion alone do not establish Roy’s personal authorship, app revenue, or a shutdown of the meeting assistant. [Which mobile apps are the Cluely guys making? Bounty Studio’s five iOS listings](https://apps.apple.com/us/developer/bounty-studio-inc/id1875124140).
 
 Evidence limits: Current retention, incremental conversion by channel and delivered integrations are not established by the historical interview.
 <!-- mentor-quality-baseline:end -->

@@ -178,10 +178,18 @@
           "answerBoundary": "These product listings establish neither a complete corporate pivot nor how revenue is split.",
           "sourceUrl": "https://apps.apple.com/us/app/bounty-make-content-get-paid/id6758651966",
           "sourceTitle": "Cluely, Inc. also distributes Bounty for creators"
+        },
+        {
+          "sourceId": "bounty-studio-ios-catalog",
+          "question": "Heard the Cluely guys are doing mobile apps now. Which ones are they making?",
+          "guidance": "When asked about the Cluely team’s mobile apps, name the five Bounty Studio listings: Dare, Areum, Line, ReGen and Willow. Link the catalog and distinguish the Bounty creator app from the studio’s consumer products.",
+          "answerBoundary": "Areum explicitly names Cluely as operator. Publishing and promotion alone do not establish Roy’s personal authorship, app revenue, or a shutdown of the meeting assistant.",
+          "sourceUrl": "https://apps.apple.com/us/developer/bounty-studio-inc/id1875124140",
+          "sourceTitle": "Which mobile apps are the Cluely guys making? Bounty Studio’s five iOS listings"
         }
       ],
       "reviewedAt": "2026-11-03",
-      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario."
+      "reviewBasis": "November 3 mobile update checked original U.S. Apple listings, the rendered Areum and Line policies, Dare’s policy, Cluely’s own Instagram caption and the original observer post discovered through Grok. Earlier scenarios retain their source checks."
     },
     {
       "slug": "alex-slater",

@@ -673,7 +673,7 @@
       "title": "Cluely, Inc. also distributes Bounty for creators",
       "type": "article",
       "evidence": "verified",
-      "summary": "Apple’s U.S. store lists Cluely, Inc. as the seller of Bounty: Make Content, Get Paid, ID 6758651966. The listing describes creators finding campaigns and earning for content. It establishes a second product under that seller. It gives no evidence that Cluely closed its meeting assistant or sold the company.",
+      "summary": "Cluely, Inc. is the seller of Bounty: Make Content, Get Paid. Its U.S. iPhone listing says creators choose products, make promotional videos for Cluely brands, post them on Instagram or TikTok and can earn money. This describes one way the company distributes its products. The listing does not identify the campaigns for each studio app or disclose payouts, installs or sales.",
       "checkedAt": "2026-11-03",
       "topics": [
         "Cluely",
@@ -697,6 +697,157 @@
         "shutdown",
         "pivot",
         "availability"
+      ]
+    },
+    {
+      "id": "bounty-studio-ios-catalog",
+      "url": "https://apps.apple.com/us/developer/bounty-studio-inc/id1875124140",
+      "title": "Which mobile apps are the Cluely guys making? Bounty Studio’s five iOS listings",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3, the U.S. App Store listed five consumer apps under Bounty Studio, Inc.: Dare makes AI photos and videos, Areum analyzes facial aesthetics, Line teaches languages through spoken scenarios, ReGen creates dating-profile photos, and Willow offers daily affirmations. The developer page identifies the publisher shared by all five. It gives no individual authorship credit to Roy Lee and no figures for sales or downloads.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cluely",
+        "Roy Lee",
+        "mobile apps",
+        "consumer apps",
+        "micro apps",
+        "app studio",
+        "portfolio",
+        "Bounty Studio",
+        "Dare",
+        "Areum",
+        "Line",
+        "ReGen",
+        "Willow"
+      ]
+    },
+    {
+      "id": "areum-cluely-operator",
+      "url": "https://www.areum.app/legal/privacy-policy",
+      "title": "Areum names Cluely, Inc. as the operator of its facial-analysis app",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Areum’s privacy policy, effective October 7, explicitly identifies Cluely, Inc. as the operator of its app and website. It describes a guided facial scan and a generated report. This is first-party evidence connecting Cluely to the facial-aesthetics app that Apple lists under Bounty Studio. The policy applies to Areum and provides no corporate ownership chart for the studio.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cluely",
+        "Areum",
+        "looksmaxxing",
+        "operator",
+        "Bounty Studio",
+        "facial aesthetics"
+      ],
+      "publishedAt": "2026-10-07"
+    },
+    {
+      "id": "dare-bounty-studio-operator",
+      "url": "https://trydare.com/legal/privacy-policy",
+      "title": "Dare identifies Bounty Studio as its operator",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Dare’s October 30 privacy policy identifies Bounty Studio, Inc. as the operator of its AI image and video service. Users can generate and edit media from prompts and references. The named entity is specific to Dare. This policy does not identify Roy Lee as the app’s personal owner or developer.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Dare",
+        "Bounty Studio",
+        "AI video",
+        "operator"
+      ],
+      "publishedAt": "2026-10-30"
+    },
+    {
+      "id": "line-language-app-maker",
+      "url": "https://app.tryline.ai/legal/privacy/",
+      "title": "Line is the language-learning app made by Bounty Studio",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "The Line iOS app’s September 13 policy names Bounty Studio, Inc. as its maker. It describes speaking to AI characters in short voice scenes and tracking phrases and learning progress. The company attribution and product description distinguish Line: Learn Any Language from the unrelated LINE messaging app.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Line",
+        "Bounty Studio",
+        "language learning",
+        "speaking practice",
+        "consumer apps"
+      ],
+      "publishedAt": "2026-09-13"
+    },
+    {
+      "id": "cluely-dare-instagram-sketch",
+      "url": "https://www.instagram.com/cluely/reel/DexaX41RvHW/",
+      "title": "Cluely used an Instagram office sketch to promote a Dare project",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In episode 36 on Cluely’s own Instagram account, an office-prank sketch invited viewers to comment DARE to get the project link. The reel was published October 21, before the November X discussion. Its caption documents how a comedy post directed interest to a product. It reports no click-throughs, installs or purchases.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cluely",
+        "Dare",
+        "Instagram",
+        "sketch",
+        "creator marketing",
+        "distribution"
+      ],
+      "publishedAt": "2026-10-21"
+    },
+    {
+      "id": "varun-cluely-app-studio-observation",
+      "url": "https://x.com/the_varunrana/status/2117394469322445276",
+      "title": "The X post behind the Cluely app-studio pivot discussion",
+      "type": "x",
+      "evidence": "curated",
+      "summary": "On November 2 UTC, observer Varun Rana reported seeing Dare promoted through Cluely’s Instagram sketches and pointed to a facial-aesthetics app and a language-learning app under Bounty Studio. He interpreted this as a possible pivot. The post records Rana’s observation and interpretation. It is not a founder announcement or evidence that the meeting product closed.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cluely",
+        "studio pivot",
+        "micro apps",
+        "Varun Rana",
+        "Instagram",
+        "Dare"
+      ],
+      "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "cluely-meetings-on-iphone",
+      "url": "https://cluely.com/mobile",
+      "title": "Cluely still offers its meeting assistant on iPhone",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Cluely’s own mobile page, checked November 3, advertised iPhone meeting notes, live assistance and synced notes, and linked to the U.S. App Store. The listing was accessible. This confirms the public offer alongside the studio’s consumer apps. It cannot establish internal headcount or which product earns the most.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cluely",
+        "mobile",
+        "iPhone",
+        "AI Notetaker",
+        "meetings",
+        "app status",
+        "shutdown"
+      ]
+    },
+    {
+      "id": "bounty-studio-ios-release-dates",
+      "url": "https://itunes.apple.com/lookup?id=1875124140&entity=software&country=us",
+      "title": "Bounty Studio’s U.S. iOS release dates preceded the November X thread",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Apple’s U.S. catalog lookup for Bounty Studio returned initial release dates in 2026. Willow was listed from January 7, ReGen from January 16 and Areum from January 21. Line followed on June 26 and Dare on July 14. These dates describe the listings. They do not date a corporate pivot, a transfer between publishers or Roy Lee’s personal involvement.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Bounty Studio",
+        "launch dates",
+        "micro apps",
+        "iOS",
+        "release",
+        "November",
+        "Dare",
+        "Areum",
+        "Line",
+        "ReGen",
+        "Willow"
       ]
     }
   ]
