@@ -556,12 +556,12 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         <div className="relative z-10 border-t border-line bg-bg">
           {!following && messages.length > 0 && <button type="button" onClick={jumpToLatest} className="absolute bottom-full left-1/2 mb-3 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#45454d] bg-[#25252c] px-4 py-2 text-xs font-medium text-text shadow-lg hover:bg-[#33333c]">↓ Jump to latest</button>}
           <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pt-3 pb-4">
-            <button type="button" aria-expanded={composerExpanded} aria-controls="chat-composer-options" onClick={() => setComposerExpanded(value => !value)} className="mb-2 flex min-h-11 w-full items-center gap-2 rounded-xl border border-line bg-panel px-3 text-left text-xs text-muted hover:text-text sm:hidden">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3" fill="var(--bg-2)"/><circle cx="15" cy="17" r="3" fill="var(--bg-2)"/></svg>
-              <span className="min-w-0 flex-1 truncate">{appProfile?.name || 'Chat settings'} · {MODES.find(m => m.id === mode)?.label} · {guests.length + 1} mentor{guests.length ? 's' : ''}</span>
-              <span className="shrink-0 text-sauce">{composerExpanded ? 'Done' : 'Edit'}</span>
+            <button type="button" aria-expanded={composerExpanded} aria-controls="chat-composer-options" onClick={() => setComposerExpanded(value => !value)} className="mb-2 flex min-h-11 w-full items-center gap-2 rounded-xl border border-line bg-panel px-3 text-left text-xs text-muted hover:text-text focus-visible:outline-2 focus-visible:outline-sauce">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" className={`shrink-0 ${composerExpanded ? 'rotate-90' : ''}`}><path d="m9 5 7 7-7 7" /></svg>
+              <span className="shrink-0 font-medium">Chat options</span>
+              <span className="min-w-0 truncate text-dim">{appProfile && `${appProfile.name} · `}{MODES.find(m => m.id === mode)?.label} · {guests.length + 1} mentor{guests.length ? 's' : ''}</span>
             </button>
-            <div id="chat-composer-options" className={`${composerExpanded ? 'block' : 'hidden'} max-sm:max-h-[40dvh] max-sm:overflow-y-auto sm:block`}>
+            <div id="chat-composer-options" hidden={!composerExpanded} className="max-sm:max-h-[40dvh] max-sm:overflow-y-auto">
             <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
               <label htmlFor="chat-app-context" className="text-dim">Product context</label>
               <select id="chat-app-context" value={appProfileId || ''} disabled={streaming} onChange={e => {
