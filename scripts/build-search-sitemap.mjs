@@ -1,23 +1,43 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import { load } from 'cheerio';
 
 const origin = 'https://gimmethesauce.com';
-const { routes } = JSON.parse(await readFile('.next/prerender-manifest.json', 'utf8'));
-const urls = [];
-for (const [path, page] of Object.entries(routes)) {
-  if (page.routeType !== 'page' || (page.initialStatus ?? 200) !== 200 || path.startsWith('/_')) continue;
-  const file = path === '/' ? 'index' : path.slice(1);
-  const $ = load(await readFile(`.next/server/app/${file}.html`, 'utf8'));
-  const robots = $('meta[name="robots" i], meta[name="googlebot" i], meta[name="bingbot" i]')
-    .map((_, tag) => $(tag).attr('content')).get().join(',');
-  if (/\b(?:noindex|none)\b/i.test(robots)) continue;
-  const url = new URL(path, origin);
-  const canonical = $('link[rel="canonical"]').attr('href');
-  if (!canonical) throw new Error(`Missing canonical URL for ${path}`);
-  if (new URL(canonical, origin).href === url.href) urls.push(url.href);
+const roster = JSON.parse(await readFile('content/roster.json', 'utf8'));
+const paths = new Set();
+
+// Match the public App Router tree before Next packages it for the host.
+// Private groups and segments with explicit noindex metadata stay out.
+async function discover(directory, segments) {
+  const entries = await readdir(directory, { withFileTypes: true });
+  let publicPage = false;
+  for (const entry of entries.filter(e => /^(layout|page)\.tsx?$/.test(e.name))) {
+    const source = await readFile(join(directory, entry.name), 'utf8');
+    if (/\brobots\s*:\s*(?:\{[^}]*\bindex\s*:\s*false\b|['"][^'"]*\bnoindex\b)/s.test(source)) {
+      if (entry.name.startsWith('layout.')) return;
+      continue;
+    }
+    if (entry.name.startsWith('page.')) publicPage = true;
+  }
+  const route = '/' + segments.join('/');
+  if (publicPage && route === '/chat/[slug]') {
+    for (const person of roster) paths.add('/chat/' + person.slug);
+  } else if (publicPage) paths.add(route);
+  for (const entry of entries.filter(e => e.isDirectory())) {
+    const name = entry.name;
+    if (name === '[slug]' && route === '/chat') {
+      await discover(join(directory, name), [...segments, name]);
+      continue;
+    }
+    if (name === 'api' || name === 'mcp' || name === '(private)' || /^[\[_@.]/.test(name) || name.startsWith('(.')) continue;
+    await discover(join(directory, name), name.startsWith('(') ? segments : [...segments, name]);
+  }
 }
-if (!urls.includes(origin + '/')) throw new Error('The homepage is missing from the sitemap.');
+await discover('src/app', []);
+if (!paths.has('/')) throw new Error('The homepage is missing from the sitemap.');
 const xml = load('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>', { xmlMode: true });
-for (const url of urls.sort()) xml('urlset').append(xml('<url/>').append(xml('<loc/>').text(url)));
+for (const path of [...paths].sort()) {
+  xml('urlset').append(xml('<url/>').append(xml('<loc/>').text(new URL(path, origin).href)));
+}
 await writeFile('public/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' + xml.xml() + '\n');
-console.log(`Generated a sitemap with ${urls.length} public pages.`);
+console.log(`Generated a sitemap with ${paths.size} public pages.`);

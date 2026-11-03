@@ -5,7 +5,6 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "postbuild": "node scripts/build-search-sitemap.mjs",
     "start": "next start",
     "lint": "eslint",
     "founders": "node scripts/build-founders.mjs",
@@ -15,8 +14,8 @@
     "guidelines:refresh": "node --import tsx scripts/refresh-apple-guidelines.mts",
     "research:refresh": "node --import tsx scripts/refresh-founders.mts",
     "research:check": "node --import tsx --test tests/research-refresh.test.ts",
-    "prebuild": "node scripts/build-founders.mjs && node scripts/prepare-speech.mjs && npm run integrations:sync -- --check",
-    "predev": "node scripts/build-founders.mjs && node scripts/prepare-speech.mjs",
+    "prebuild": "node scripts/build-founders.mjs && node scripts/build-search-sitemap.mjs && node scripts/prepare-speech.mjs && npm run integrations:sync -- --check",
+    "predev": "node scripts/build-founders.mjs && node scripts/build-search-sitemap.mjs && node scripts/prepare-speech.mjs",
     "test": "node --conditions=react-server --import tsx --test tests/*.test.ts",
     "security:check": "node --conditions=react-server --import tsx --test tests/key-security.test.ts tests/providers.test.ts tests/search-abuse.test.ts tests/web-lookup.test.ts",
     "replies:check": "node --conditions=react-server --import tsx --test tests/reply-visuals.test.ts tests/chat-markdown.test.ts",
