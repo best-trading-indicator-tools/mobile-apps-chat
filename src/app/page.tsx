@@ -42,6 +42,7 @@ export default function Home() {
           <a href="#byok" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
             Ways to use
           </a>
+          <Link href="/stats" className="rounded-full px-2 py-2 hover:text-text sm:px-3">Stats</Link>
           <WelcomeButton />
           <Link href="/connect" className="rounded-full border border-line bg-panel px-3 py-2 text-text hover:bg-panel-strong">MCP & skill</Link>
           <Link href="/advertise" className="hidden lg:inline rounded-full px-3 py-2 hover:text-text">Advertise</Link>
@@ -338,6 +339,7 @@ export default function Home() {
             <Link href="/connect" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Use Sauce in your AI: MCP & skill ↗</Link>
             <Link href="/voice" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Voice mode, Fish Audio & setup ↗</Link>
             <Link href="/advertise" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Advertise on GimmeTheSauce ↗</Link>
+            <Link href="/stats" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Public usage dashboard ↗</Link>
             <Link href="/trust" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">How we handle your API key ↗</Link>
           </p>
           <p className="max-w-xl sm:text-right">

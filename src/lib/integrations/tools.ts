@@ -64,6 +64,7 @@ export async function integrationCapabilities() {
   const catalog = listPersonas();
   const skillRevision = createHash('sha256').update(JSON.stringify({ tools, modes: catalog.modes, instructions: INTEGRATION_INSTRUCTIONS, files })).digest('hex').slice(0, 16);
   return { mcp: SAUCE_MCP_URL, directory: { url: `${SAUCE_MCP_URL}/directory`, tools: Object.keys(DIRECTORY_TOOLS), purpose: 'Public mentor and source research for directory clients.' }, tools, modes: catalog.modes, personaCount: catalog.total,
+    publicStats: { url: `${SAUCE_ORIGIN}/stats`, scope: 'Aggregate website text chat starts and mentor usage. Conversations inside host assistants are outside these counts.' },
     sponsorship: SPONSOR_FOOTER_POLICY,
     promptExamples: { tool: 'list_prompt_examples', url: `${SAUCE_ORIGIN}/connect#prompts`, total: PROMPT_EXAMPLES.length, categories: PROMPT_CATEGORIES, note: 'Shared website, MCP and skill templates, including three-mentor teams with distinct assignments and data prompts that use the user’s own tools connected in the host.' },
     team: { recommended: DEFAULT_MENTOR_TEAM_SIZE, websiteMaximum: MAX_GUEST_MENTORS + 1, hostLimit: 'Host assistants may retrieve more mentors on request; keep answers useful and account for the host’s context and usage limits.' },

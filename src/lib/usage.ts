@@ -4,6 +4,7 @@ import { track } from '@vercel/analytics';
 // labels such as a persona slug, mode or provider: never message text, keys, app
 // names, uploads or chat IDs. At most two properties per event (Pro plan limit).
 export type UsageEvent =
+  | { name: 'Connected Chat Started'; props: { persona: string } }
   | { name: 'Message Sent'; props: { persona: string; mode: string } }
   | { name: 'Mentor Round'; props: { mentors: number; attachment: 'none' | 'images' | 'video' } }
   | { name: 'Free Roast'; props: { persona: string; answered: boolean } }

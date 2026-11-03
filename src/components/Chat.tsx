@@ -381,6 +381,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
           setMessages([...history, ...queued]);
           setAudioStatus("");
         }
+        if (conn && !messages.length) countUsage({ name: 'Connected Chat Started', props: { persona: founder.slug } });
         await runMentorRound({ history, hostSlug: founder.slug, participants, connection, mode, signal: ctrl.signal,
           hybridSearch: settings.hybridSearch !== false,
           lookup: { mode: webMode(settings.webMode), connection: searchConnection(settings) },

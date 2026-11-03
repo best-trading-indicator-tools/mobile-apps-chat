@@ -1,0 +1,59 @@
+{
+  "since": "2026-10-30",
+  "updatedAt": "2026-11-03T05:03:46.599Z",
+  "days": [
+    {
+      "date": "2026-10-30",
+      "starts": 2,
+      "mentors": {
+        "jesse-venticinque": 1,
+        "zach-yadegari": 1
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "starts": 1,
+      "mentors": {
+        "marc-louvion": 1,
+        "tibo-maker": 1
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "starts": 8,
+      "mentors": {
+        "marc-louvion": 6,
+        "jacob-rodri": 2,
+        "jesse-venticinque": 1,
+        "tibo-maker": 1
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "starts": 18,
+      "mentors": {
+        "marc-louvion": 8,
+        "julia-pintar": 4,
+        "jacob-rodri": 2,
+        "ernesto-lopez": 2,
+        "sarah-perl": 2,
+        "zach-yadegari": 2,
+        "alex-slater": 1,
+        "apple-reviewer": 1,
+        "ilias-ism": 1,
+        "jake-mor": 1,
+        "lino-leighton": 1
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "starts": 3,
+      "mentors": {
+        "marc-louvion": 1,
+        "julia-pintar": 9,
+        "jesse-venticinque": 1,
+        "ernesto-lopez": 1
+      }
+    }
+  ]
+}

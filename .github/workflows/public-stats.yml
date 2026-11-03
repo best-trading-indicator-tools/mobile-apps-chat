@@ -1,0 +1,28 @@
+name: Refresh public usage dashboard
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: public-usage-stats
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: node --import tsx scripts/refresh-public-stats.mts
+        env:
+          VERCEL_TOKEN: ${{ secrets.SAUCE_VERCEL_DEPLOY_TOKEN }}
+          VERCEL_PROJECT_ID: ${{ vars.SAUCE_VERCEL_PROJECT_ID }}
+          VERCEL_ORG_ID: ${{ vars.SAUCE_VERCEL_ORG_ID }}
+          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
