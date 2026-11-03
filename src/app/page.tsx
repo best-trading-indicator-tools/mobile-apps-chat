@@ -24,7 +24,7 @@ const MODE_SAMPLES: Record<ModeId, string> = {
 export default function Home() {
   const podium = RANKED.slice(0, 3);
   const rest = RANKED.slice(3);
-  const featuredFounders = PERSONA_ROSTER.filter(founder => founder.kind !== "expert").slice(0, 24);
+  const featuredFounders = PERSONA_ROSTER.filter(founder => founder.kind !== "expert" && founder.slug !== "aaron-paul").slice(0, 24);
   const founderRows = [featuredFounders.slice(0, 12), featuredFounders.slice(12)];
   return (
     <div className="relative overflow-x-clip">

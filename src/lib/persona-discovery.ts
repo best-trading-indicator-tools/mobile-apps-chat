@@ -66,7 +66,7 @@ export const PERSONA_DISCOVERY: Record<string, Discovery> = {
   "guillem-ros": { topics: ["organic", "retention", "build"], products: ["mobile"], bestFor: "Balance standalone product value, community, App Store discovery, and pricing trust." },
   "ernesto-lopez": { topics: ["creators", "organic", "operations"], products: ["mobile"], bestFor: "Build repeatable creator systems and share operational learning across apps." },
   nicole: { topics: ["creators", "organic", "build"], products: ["mobile"], bestFor: "Test a visual app concept and build a UGC process with a small team." },
-  "aaron-paul": { topics: ["creators", "build", "organic"], products: ["mobile"], bestFor: "Connect product design, creator content, and bootstrapped consumer-app growth." },
+  "aaron-paul": { topics: ["creators", "build", "organic"], products: ["mobile"], bestFor: "Use Sprout’s UGC playbook to recruit and pay the first creators, test hooks and decide when an app video format is ready to scale.", aliases: ["_aaronpaul25", "sprout", "sprout ugc playbook", "glam up", "founder-led ugc"] },
   "jay-raavi": { topics: ["creators", "organic", "build"], products: ["mobile"], bestFor: "Start with your own content, support early creators, and build word of mouth." },
   "max-hirsch": { topics: ["organic", "paywalls", "retention"], products: ["mobile"], bestFor: "Use founder content and customer feedback to test paywalls and localization." },
   "george-lampropoulos": { topics: ["build", "creators", "paywalls"], products: ["mobile"], bestFor: "Build a focused app with AI and make its value easy to demonstrate through creators." },

@@ -6405,10 +6405,10 @@ export const FOUNDERS: Founder[] = [
     "kind": "founder",
     "name": "Aaron Paul",
     "handle": "_aaronpaul25",
-    "headline": "CEO of Sprout & Glam Up",
+    "headline": "Sprout co-founder & CEO · Early-stage UGC",
     "accent": "#4ade80",
     "avatar": "/avatars/aaron-paul.jpg",
-    "bio": "Builder associated with Sprout and Glam Up. His public posts cover UGC playbooks, product design and bootstrapped consumer-app growth.",
+    "bio": "Aaron Paul co-founded Sprout, a recruiting app, and previously co-founded the beauty app Glam Up. His Sprout playbook covers hiring the first creators, paying them while testing ideas, and deciding when a video format is ready to scale.",
     "apps": [
       {
         "name": "Sprout"
@@ -6427,25 +6427,31 @@ export const FOUNDERS: Founder[] = [
     "exit": null,
     "tags": [
       "UGC",
+      "Creator recruiting",
       "Product design",
       "Bootstrapping"
     ],
     "starters": [
-      "How would you build a repeatable UGC playbook?",
-      "What can I learn from Sprout’s positioning?",
-      "Does my product have a strong before-and-after story?",
-      "Which product details help organic distribution?",
-      "What should I test with my first ten creators?",
-      "Roast my plan to grow without funding."
+      "Is there a moment in my app that would work on camera?",
+      "How would you find my first three UGC creators?",
+      "What should I budget for 90 days of creator videos?",
+      "One video hit 50K views. What do we shoot tomorrow?",
+      "Our creators get views but installs are flat. When do we stop?",
+      "When should I show real product value before the paywall?"
     ],
     "sources": [
       {
-        "title": "Aaron Paul — public X post 1",
+        "title": "Sprout UGC Playbook, Part 1 — Zero to One (40-page PDF via Aaron’s form)",
+        "url": "https://prep-ai.typeform.com/to/X7g0nh6E",
+        "type": "article"
+      },
+      {
+        "title": "Aaron announces the first Sprout UGC playbook",
         "url": "https://x.com/_aaronpaul25/status/2059258328199418126",
         "type": "x"
       },
       {
-        "title": "Aaron Paul — public X post 2",
+        "title": "Aaron explains the charity calls mentioned at launch",
         "url": "https://x.com/_aaronpaul25/status/2059310300436861025",
         "type": "x"
       },
@@ -6472,12 +6478,35 @@ export const FOUNDERS: Founder[] = [
     ],
     "library": [
       {
+        "id": "5e359bad9b5ac063",
+        "title": "Sprout UGC Playbook, Part 1 — Zero to One (40-page PDF via Aaron’s form)",
+        "url": "https://prep-ai.typeform.com/to/X7g0nh6E",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-05-26",
+        "topics": [
+          "UGC",
+          "creator recruiting",
+          "founder scripts",
+          "creator pay",
+          "budget",
+          "hooks",
+          "format testing",
+          "scale criteria",
+          "installs",
+          "creator",
+          "product",
+          "acquisition"
+        ]
+      },
+      {
         "id": "7bd259c24ae9e2e8",
-        "title": "Aaron Paul — public X post 1",
+        "title": "Aaron announces the first Sprout UGC playbook",
         "url": "https://x.com/_aaronpaul25/status/2059258328199418126",
         "type": "x",
-        "evidence": "secondary",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
         "publishedAt": "2026-05-26",
         "topics": [
           "ugc"
@@ -6485,14 +6514,15 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "9ae01e6a69efb9c4",
-        "title": "Aaron Paul — public X post 2",
+        "title": "Aaron explains the charity calls mentioned at launch",
         "url": "https://x.com/_aaronpaul25/status/2059310300436861025",
         "type": "x",
-        "evidence": "secondary",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
         "publishedAt": "2026-05-26",
         "topics": [
-          "ugc"
+          "launch",
+          "creator"
         ]
       },
       {

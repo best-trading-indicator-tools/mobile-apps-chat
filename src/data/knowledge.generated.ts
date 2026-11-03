@@ -5229,23 +5229,44 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
   ],
   "aaron-paul": [
     {
+      "id": "5e359bad9b5ac063",
+      "url": "https://prep-ai.typeform.com/to/X7g0nh6E",
+      "title": "Sprout UGC Playbook, Part 1 — Zero to One (40-page PDF via Aaron’s form)",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-05-26",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "UGC",
+        "creator recruiting",
+        "founder scripts",
+        "creator pay",
+        "budget",
+        "hooks",
+        "format testing",
+        "scale criteria",
+        "installs"
+      ],
+      "summary": "Aaron’s May 2026 guide covers the first 90 days. Pages 10–16: look for an app moment viewers can see and a problem they recognize. Put the app name on screens people share. Film 5–10 posts yourself before recruiting. Pages 16–20: approach roughly 100 prospects for 3–5 places. Scout from personal TikToks with 500–5,000 followers for delivery and responsiveness. Each creator operates a fresh niche account and discloses the partnership. Pages 21–24 and 38: Sprout’s example pays $30–40 per approved post, around $150 extra at 50K views, then a declining rate on additional views. Aaron estimates $4.7K–$6.2K in base pay over 13 weeks, with bonuses on top. Pages 27–35 and 39: the founder scripts the first 4–8 weeks. Test a structure in 5–8 videos while holding the product message steady. Repeat a breakout hook with a different example within 24 hours. Look for 2–3 outsized results across at least two creators before expanding. After three months at full cadence, reconsider the channel if nothing reached 100K, formats show no improvement and installs remain flat. These are Sprout’s working thresholds. Views alone do not establish profitable acquisition."
+    },
+    {
       "id": "7bd259c24ae9e2e8",
       "url": "https://x.com/_aaronpaul25/status/2059258328199418126",
-      "title": "Aaron Paul — public X post 1",
+      "title": "Aaron announces the first Sprout UGC playbook",
       "type": "x",
-      "evidence": "secondary",
-      "summary": "May 26, 2026 (post with 839 likes): “Glam Up hit $1.8m ARR in 8 months. Sprout hit $3m ARR in 7 months. The key to that was our UGC playbook.” Link:",
-      "checkedAt": "2026-10-28",
+      "evidence": "verified",
+      "summary": "On May 26, 2026, Aaron released Part 1 of a planned three-part UGC series. His post links the public request form for the 40-page guide. He describes a separate account-setup module as a bonus. The post establishes authorship and publication. The operating details come from the PDF itself.",
+      "checkedAt": "2026-11-03",
       "publishedAt": "2026-05-26"
     },
     {
       "id": "9ae01e6a69efb9c4",
       "url": "https://x.com/_aaronpaul25/status/2059310300436861025",
-      "title": "Aaron Paul — public X post 2",
+      "title": "Aaron explains the charity calls mentioned at launch",
       "type": "x",
-      "evidence": "secondary",
-      "summary": "May 26, 2026 (post with 839 likes): “Glam Up hit $1.8m ARR in 8 months. Sprout hit $3m ARR in 7 months. The key to that was our UGC playbook.” Link:",
-      "checkedAt": "2026-10-28",
+      "evidence": "verified",
+      "summary": "In a reply on the day of the playbook launch, Aaron says the proceeds of the calls under discussion go to charity and mentions his limited availability. This reply gives no creator-payment terms or program results.",
+      "checkedAt": "2026-11-03",
       "publishedAt": "2026-05-26"
     },
     {

@@ -316,7 +316,8 @@
     {
       "slug": "aaron-paul",
       "gaps": [
-        "The source does not provide experimental assignment, sample sizes or complete retained-revenue cohorts."
+        "The source does not provide experimental assignment, sample sizes or complete retained-revenue cohorts.",
+        "Part 1 covers the first reproducible format. Its payout examples and thresholds are dated operator estimates. It does not supply complete creator-level install or profit data."
       ],
       "decisions": [
         {
@@ -334,10 +335,42 @@
           "answerBoundary": "Do not attribute the whole growth system to Aaron or invent a causal lift from training.",
           "sourceUrl": "https://x.com/_aaronpaul25/status/2054980751922266183",
           "sourceTitle": "Aaron Paul: creator education depends on reliable operations"
+        },
+        {
+          "sourceId": "5e359bad9b5ac063",
+          "sourceUrl": "https://prep-ai.typeform.com/to/X7g0nh6E",
+          "sourceTitle": "Sprout UGC Playbook, Part 1 — Zero to One (40-page PDF via Aaron’s form)",
+          "question": "How do I recruit my first UGC creators if our app has no TikTok audience?",
+          "guidance": "Film a few posts yourself, then recruit 3–5 people you can coach directly. Watch how they speak on camera and handle revisions. Each creator starts a dedicated niche account and discloses the partnership.",
+          "answerBoundary": "The 500–5,000 follower range in the guide describes the personal accounts Aaron scouts. Their followers do not transfer to the new accounts."
+        },
+        {
+          "sourceId": "5e359bad9b5ac063",
+          "sourceUrl": "https://prep-ai.typeform.com/to/X7g0nh6E",
+          "sourceTitle": "Sprout UGC Playbook, Part 1 — Zero to One (40-page PDF via Aaron’s form)",
+          "question": "What base pay and bonus should I budget for a 90-day creator pilot?",
+          "guidance": "Model approved posts per week, weeks and pay per post before adding bonuses. Aaron’s example pays $30–40 per approved post and about $150 extra at 50K views, with declining rates above that.",
+          "answerBoundary": "His $4.7K–$6.2K three-month estimate covers base pay only. Recalculate for your own roster, cadence and payout terms."
+        },
+        {
+          "sourceId": "5e359bad9b5ac063",
+          "sourceUrl": "https://prep-ai.typeform.com/to/X7g0nh6E",
+          "sourceTitle": "Sprout UGC Playbook, Part 1 — Zero to One (40-page PDF via Aaron’s form)",
+          "question": "One of our UGC videos hit 50K views. Is this format ready to scale?",
+          "guidance": "Film a second version within 24 hours using the same hook and a new situation. Test the structure with another creator. Aaron looks for 2–3 breakouts across at least two creators before expanding the roster.",
+          "answerBoundary": "One breakout triggers a follow-up. A view count by itself cannot establish repeatability or install lift."
+        },
+        {
+          "sourceId": "5e359bad9b5ac063",
+          "sourceUrl": "https://prep-ai.typeform.com/to/X7g0nh6E",
+          "sourceTitle": "Sprout UGC Playbook, Part 1 — Zero to One (40-page PDF via Aaron’s form)",
+          "question": "After three months of UGC, when do we stop spending if installs are flat?",
+          "guidance": "Check whether the team sustained its posting cadence, any video cleared 100K, formats improved with iteration, and installs or branded searches moved. If the team posted consistently and all signals are absent, consider stopping or repositioning.",
+          "answerBoundary": "Aaron uses 50K views as an early signal and bonus trigger. His three-month decision also considers the trend and downstream demand."
         }
       ],
-      "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewedAt": "2026-11-03",
+      "reviewBasis": "Reviewed the complete author-supplied 40-page Sprout UGC Playbook Part 1, its launch post and Aaron’s public access form. Older decisions retain their cited post evidence."
     },
     {
       "slug": "ernesto-lopez",
