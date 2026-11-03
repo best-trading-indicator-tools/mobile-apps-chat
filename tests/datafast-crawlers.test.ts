@@ -20,7 +20,7 @@ test('only production crawler document requests send a path and trusted IP in th
   const url = 'https://gimmethesauce.com/chat/david-attias?chat=private-chat';
   const headers = {
     'user-agent': 'ChatGPT-User/1.0',
-    'x-vercel-forwarded-for': '203.0.113.1',
+    'x-forwarded-for': '203.0.113.1',
     'cf-connecting-ip': '192.0.2.42',
     referer: 'https://gimmethesauce.com/?token=private-token',
     cookie: 'session=private-cookie',
@@ -45,6 +45,6 @@ test('only production crawler document requests send a path and trusted IP in th
   assert.doesNotMatch(body, /private-|192\.0\.2\.42/);
   const payload = JSON.parse(body);
   assert.equal(payload.href, url.split('?')[0]);
-  assert.equal(payload.ai.ip, headers['x-vercel-forwarded-for']);
+  assert.equal(payload.ai.ip, headers['x-forwarded-for']);
   assert.equal(payload.ai.userAgent, headers['user-agent']);
 });

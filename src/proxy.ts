@@ -6,9 +6,9 @@ export function proxy(request: NextRequest, event: NextFetchEvent) {
   const { hostname, origin, pathname } = request.nextUrl;
   if (isDatafastHost(hostname) && (request.method === 'GET' || request.method === 'HEAD')) {
     // Chat and checkout URLs can contain secrets, including in the referrer.
-    // Only Vercel's own forwarding header is trusted for crawler verification.
+    // Vercel supplies the forwarding headers used for crawler verification.
     const headers = new Headers();
-    for (const name of ['user-agent', 'sec-fetch-dest', 'x-vercel-forwarded-for']) {
+    for (const name of ['user-agent', 'sec-fetch-dest', 'x-vercel-forwarded-for', 'x-forwarded-for']) {
       const value = request.headers.get(name);
       if (value) headers.set(name, value);
     }
