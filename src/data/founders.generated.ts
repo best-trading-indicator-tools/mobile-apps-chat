@@ -7,10 +7,10 @@ export const FOUNDERS: Founder[] = [
     "kind": "founder",
     "name": "Zach Yadegari",
     "handle": "zach_yadegari",
-    "headline": "Co-founder & CEO of Cal AI",
+    "headline": "Persona founder · Cal AI co-founder",
     "accent": "#ff6a2b",
     "avatar": "/avatars/zach-yadegari.jpg",
-    "bio": "Cal AI co-founder known for rapid consumer-app growth. Explore his public playbook on simple products, influencer distribution and onboarding.",
+    "bio": "Zach co-founded Cal AI, which MyFitnessPal acquired. He left in June 2026 and went on to build Persona, a personal AI assistant. His Cal AI playbook covers product demos, influencer distribution and onboarding.",
     "apps": [
       {
         "name": "Cal AI"
@@ -29,7 +29,7 @@ export const FOUNDERS: Founder[] = [
       "source": "https://x.com/zach_yadegari/status/2052456627845177386"
     },
     "revenueNote": "The post does not name the company behind $300K MRR. It separately says Cal AI was sold at $40M ARR. Do not assign this MRR to Persona or Flow without more evidence.",
-    "exit": null,
+    "exit": "Cal AI acquired by MyFitnessPal · announced March 2026",
     "tags": [
       "Influencers",
       "Onboarding",
@@ -44,6 +44,16 @@ export const FOUNDERS: Founder[] = [
       "How do I validate distribution before building?"
     ],
     "sources": [
+      {
+        "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+        "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+        "type": "article"
+      },
+      {
+        "title": "Zach told TechCrunch he left Cal AI in June to work on Persona",
+        "url": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
+        "type": "article"
+      },
       {
         "title": "The 17-Year-Old Who Built a $1.12M/Month Ai App | Zach Yadegari",
         "url": "https://www.youtube.com/watch?v=t0U3UREdjmo",
@@ -649,6 +659,59 @@ export const FOUNDERS: Founder[] = [
           "onboarding",
           "building"
         ]
+      },
+      {
+        "id": "fd245ac3e794e567",
+        "title": "Persona Band preorder after Cal AI",
+        "url": "https://x.com/zach_yadegari/status/2100637360266346828",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-17",
+        "topics": [
+          "persona",
+          "wearable",
+          "preorder",
+          "hardware",
+          "retention",
+          "revenue"
+        ]
+      },
+      {
+        "id": "20ca0992200c0718",
+        "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+        "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-03-02",
+        "topics": [
+          "Cal AI",
+          "MyFitnessPal",
+          "ownership",
+          "acquisition",
+          "sold",
+          "ai"
+        ]
+      },
+      {
+        "id": "7fc877e49f7054a2",
+        "title": "Zach told TechCrunch he left Cal AI in June to work on Persona",
+        "url": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-08",
+        "topics": [
+          "Persona",
+          "Zach",
+          "Cal AI",
+          "left",
+          "role",
+          "acquisition",
+          "funding",
+          "ai"
+        ]
       }
     ]
   },
@@ -671,7 +734,7 @@ export const FOUNDERS: Founder[] = [
     ],
     "mrr": null,
     "revenueNote": "Current revenue undisclosed; former Cal AI co-founder.",
-    "exit": "Cal AI → MyFitnessPal",
+    "exit": "Cal AI acquired by MyFitnessPal · announced March 2026",
     "tags": [
       "Product",
       "Internal tools",
@@ -686,6 +749,16 @@ export const FOUNDERS: Founder[] = [
       "What can I learn from Cal AI’s execution?"
     ],
     "sources": [
+      {
+        "title": "Rift’s U.S. travel app listing identifies Soar Flights Inc.",
+        "url": "https://apps.apple.com/us/app/rift-secret-flights-travel/id6792154160",
+        "type": "article"
+      },
+      {
+        "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+        "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+        "type": "article"
+      },
       {
         "title": "Henry Langmack — public X post 1",
         "url": "https://x.com/henrylangmack/status/2082188900873961515",
@@ -830,6 +903,40 @@ export const FOUNDERS: Founder[] = [
           "ai",
           "hiring"
         ]
+      },
+      {
+        "id": "20ca0992200c0718",
+        "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+        "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-03-02",
+        "topics": [
+          "Cal AI",
+          "MyFitnessPal",
+          "ownership",
+          "acquisition",
+          "sold",
+          "ai"
+        ]
+      },
+      {
+        "id": "634452dcb8c07a98",
+        "title": "Rift’s U.S. travel app listing identifies Soar Flights Inc.",
+        "url": "https://apps.apple.com/us/app/rift-secret-flights-travel/id6792154160",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Rift",
+          "Soar Flights",
+          "travel",
+          "iOS",
+          "status",
+          "product",
+          "revenue"
+        ]
       }
     ]
   },
@@ -841,7 +948,7 @@ export const FOUNDERS: Founder[] = [
     "headline": "Cal AI co-founder · Creator growth & operations",
     "accent": "#fb923c",
     "avatar": "/avatars/jake-castillo.jpg",
-    "bio": "Cal AI co-founder who led marketing and day-to-day operations. Explore creator selection, influencer deal economics, UGC, and repeatable consumer-app growth through his public Operator’s Notebook playbook.",
+    "bio": "Cal AI co-founder who led marketing and operations and announced his last day on October 23, 2026. His Operator’s Notebook covers creator partnerships, deal economics and how to build a repeatable outreach program.",
     "apps": [
       {
         "name": "Cal AI",
@@ -850,7 +957,7 @@ export const FOUNDERS: Founder[] = [
     ],
     "mrr": null,
     "revenueNote": "Public ARR figures describe Cal AI at the time of the source. They are not audited MRR, personal income or a disclosed acquisition price.",
-    "exit": null,
+    "exit": "Cal AI acquired by MyFitnessPal · announced March 2026",
     "tags": [
       "Creator partnerships",
       "Growth operations",
@@ -867,6 +974,16 @@ export const FOUNDERS: Founder[] = [
       "How would you find the bottleneck between my ads, onboarding and paywall?"
     ],
     "sources": [
+      {
+        "title": "Jake’s last day at Cal AI",
+        "url": "https://x.com/jakecastilloooo/status/2113624243342586026",
+        "type": "x"
+      },
+      {
+        "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+        "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+        "type": "article"
+      },
       {
         "title": "Jake Castillo on audience fit, creator pricing and renewal decisions",
         "url": "https://www.revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
@@ -1114,6 +1231,59 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "revenue"
         ]
+      },
+      {
+        "id": "c85327d9dd2f5c73",
+        "title": "Jake’s last day at Cal AI",
+        "url": "https://x.com/jakecastilloooo/status/2113624243342586026",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-23",
+        "topics": [
+          "Cal AI",
+          "left",
+          "departure",
+          "role",
+          "acquisition",
+          "founder",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "1a3140195dd42b0c",
+        "title": "Cal AI’s downside estimate for a creator deal",
+        "url": "https://x.com/jakecastilloooo/status/2117248068311544038",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "creator pricing",
+          "CPM",
+          "RPM",
+          "influencers",
+          "revenue",
+          "creator"
+        ]
+      },
+      {
+        "id": "20ca0992200c0718",
+        "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+        "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-03-02",
+        "topics": [
+          "Cal AI",
+          "MyFitnessPal",
+          "ownership",
+          "acquisition",
+          "sold",
+          "ai"
+        ]
       }
     ]
   },
@@ -1147,7 +1317,7 @@ export const FOUNDERS: Founder[] = [
       "source": "https://x.com/blakeandersonw/status/2093093103356068204"
     },
     "revenueNote": "The claim is for 10x, not his entire consumer-app portfolio.",
-    "exit": null,
+    "exit": "Cal AI acquired by MyFitnessPal · announced March 2026",
     "tags": [
       "AI apps",
       "Distribution",
@@ -1162,6 +1332,16 @@ export const FOUNDERS: Founder[] = [
       "Roast the positioning in my app screenshots."
     ],
     "sources": [
+      {
+        "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+        "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+        "type": "article"
+      },
+      {
+        "title": "Blake’s investment in 10x after the Cal AI sale",
+        "url": "https://x.com/blakeandersonw/status/2029034072308408361",
+        "type": "x"
+      },
       {
         "title": "Original public revenue statement",
         "url": "https://x.com/blakeandersonw/status/2093093103356068204",
@@ -1430,16 +1610,20 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "4fa8aadea79992a1",
-        "title": "Blake Anderson — hiring, build · 2026-03-04",
+        "title": "Blake’s investment in 10x after the Cal AI sale",
         "url": "https://x.com/blakeandersonw/status/2029034072308408361",
         "type": "x",
-        "evidence": "captured",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
         "publishedAt": "2026-03-04",
         "topics": [
-          "hiring",
-          "build",
-          "ai"
+          "10x",
+          "Cal AI",
+          "acquisition",
+          "reinvestment",
+          "devices",
+          "ai",
+          "hiring"
         ]
       },
       {
@@ -1948,6 +2132,23 @@ export const FOUNDERS: Founder[] = [
           "team",
           "apps"
         ]
+      },
+      {
+        "id": "20ca0992200c0718",
+        "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+        "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-03-02",
+        "topics": [
+          "Cal AI",
+          "MyFitnessPal",
+          "ownership",
+          "acquisition",
+          "sold",
+          "ai"
+        ]
       }
     ]
   },
@@ -2194,6 +2395,25 @@ export const FOUNDERS: Founder[] = [
           "product evolution",
           "voice",
           "product"
+        ]
+      },
+      {
+        "id": "1fa1864873f03f30",
+        "title": "Locket Looks as a shared activity for friends",
+        "url": "https://x.com/thefuturematt/status/2077434072759148625",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-15",
+        "topics": [
+          "Locket",
+          "Looks",
+          "social",
+          "AI",
+          "filters",
+          "launch",
+          "ai",
+          "retention"
         ]
       }
     ]
@@ -2829,6 +3049,22 @@ export const FOUNDERS: Founder[] = [
           "paywall",
           "revenue"
         ]
+      },
+      {
+        "id": "8534ce9e7f98831e",
+        "title": "Superwall’s RevenueCat import tool was in private beta",
+        "url": "https://x.com/jakemor/status/2117424641409241539",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-03",
+        "topics": [
+          "Superwall",
+          "RevenueCat",
+          "migration",
+          "private beta",
+          "import"
+        ]
       }
     ]
   },
@@ -2847,6 +3083,10 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "name": "Interview Coder"
+      },
+      {
+        "name": "Bounty",
+        "note": "Creator campaign app listed under Cluely, Inc."
       }
     ],
     "mrr": {
@@ -2871,6 +3111,11 @@ export const FOUNDERS: Founder[] = [
       "Roast my launch plan and give me a better one."
     ],
     "sources": [
+      {
+        "title": "Cluely, Inc. also distributes Bounty for creators",
+        "url": "https://apps.apple.com/us/app/bounty-make-content-get-paid/id6758651966",
+        "type": "article"
+      },
       {
         "title": "Original public revenue statement",
         "url": "https://x.com/im_roy_lee/status/2029606868369236088",
@@ -3551,6 +3796,41 @@ export const FOUNDERS: Founder[] = [
           "ugc",
           "creator",
           "launch"
+        ]
+      },
+      {
+        "id": "3737836e7ac83e3b",
+        "title": "Cluely, Inc. also distributes Bounty for creators",
+        "url": "https://apps.apple.com/us/app/bounty-make-content-get-paid/id6758651966",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Cluely",
+          "Bounty",
+          "app studio",
+          "creator campaigns",
+          "pivot",
+          "product"
+        ]
+      },
+      {
+        "id": "6a95e8f47b5b0112",
+        "title": "Cluely’s meeting assistant remained publicly offered",
+        "url": "https://cluely.com/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Cluely",
+          "meetings",
+          "shutdown",
+          "pivot",
+          "availability",
+          "product",
+          "ai",
+          "creator",
+          "revenue"
         ]
       }
     ]
@@ -4318,6 +4598,88 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "ugc"
         ]
+      },
+      {
+        "id": "dc293e7ac60a6aaa",
+        "title": "Share-button placement and referral growth",
+        "url": "https://x.com/aslater/status/2091278576326766913",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-08-22",
+        "topics": [
+          "referrals",
+          "share button",
+          "K-factor",
+          "growth",
+          "product"
+        ]
+      },
+      {
+        "id": "634452dcb8c07a98",
+        "title": "Rift’s U.S. travel app listing identifies Soar Flights Inc.",
+        "url": "https://apps.apple.com/us/app/rift-secret-flights-travel/id6792154160",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Rift",
+          "Soar Flights",
+          "travel",
+          "iOS",
+          "status",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "c39f7e9d8fe64b9d",
+        "title": "What happened to QUITTR? Both original U.S. download links were unavailable",
+        "url": "https://quittrapp.com/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "QUITTR",
+          "quittrapp",
+          "app status",
+          "removed",
+          "banned",
+          "shutdown",
+          "iOS",
+          "Android"
+        ]
+      },
+      {
+        "id": "5d469fe3b319fa64",
+        "title": "Apple’s U.S. lookup for the original QUITTR app",
+        "url": "https://itunes.apple.com/lookup?id=6532588521&country=us",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "QUITTR",
+          "App Store",
+          "iOS",
+          "status",
+          "availability",
+          "delisted"
+        ]
+      },
+      {
+        "id": "d34db392efb47386",
+        "title": "QUITTR’s original U.S. Android listing",
+        "url": "https://play.google.com/store/apps/details?id=com.quittrapp.quittr_mobile_application_2&hl=en_US&gl=US",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "QUITTR",
+          "Android",
+          "Google Play",
+          "status",
+          "availability"
+        ]
       }
     ]
   },
@@ -4386,18 +4748,18 @@ export const FOUNDERS: Founder[] = [
         "type": "x"
       },
       {
-        "title": "Connor McLaren — public X post 4",
-        "url": "https://x.com/connormclarenn/status/18890363140471197025",
+        "title": "Structuring an influencer retainer",
+        "url": "https://x.com/connormclarenn/status/1889036314047119702",
         "type": "x"
       },
       {
-        "title": "Connor McLaren — public X post 5",
-        "url": "https://x.com/connormclarenn/status/18890363156031981276",
+        "title": "Managing a creator after signing",
+        "url": "https://x.com/connormclarenn/status/1889036315603198127",
         "type": "x"
       },
       {
-        "title": "Connor McLaren — public X post 6",
-        "url": "https://x.com/connormclarenn/status/18890363173647770387",
+        "title": "Automating creator operations",
+        "url": "https://x.com/connormclarenn/status/1889036317364777038",
         "type": "x"
       }
     ],
@@ -4451,39 +4813,66 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "efe7ef4d7a80ec16",
-        "title": "Connor McLaren — public X post 4",
-        "url": "https://x.com/connormclarenn/status/18890363140471197025",
+        "title": "Structuring an influencer retainer",
+        "url": "https://x.com/connormclarenn/status/1889036314047119702",
         "type": "x",
-        "evidence": "secondary",
-        "checkedAt": "2026-10-28",
-        "topics": []
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "creator partnerships",
+          "influencers",
+          "distribution",
+          "creator",
+          "revenue",
+          "product"
+        ]
       },
       {
         "id": "43cb9d5dbbd3ef1d",
-        "title": "Connor McLaren — public X post 5",
-        "url": "https://x.com/connormclarenn/status/18890363156031981276",
+        "title": "Managing a creator after signing",
+        "url": "https://x.com/connormclarenn/status/1889036315603198127",
         "type": "x",
-        "evidence": "secondary",
-        "checkedAt": "2026-10-28",
-        "topics": []
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "creator partnerships",
+          "influencers",
+          "distribution",
+          "creator"
+        ]
       },
       {
         "id": "e4b430d8709e48e7",
-        "title": "Connor McLaren — public X post 6",
-        "url": "https://x.com/connormclarenn/status/18890363173647770387",
+        "title": "Automating creator operations",
+        "url": "https://x.com/connormclarenn/status/1889036317364777038",
         "type": "x",
-        "evidence": "secondary",
-        "checkedAt": "2026-10-28",
-        "topics": []
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "creator partnerships",
+          "influencers",
+          "distribution",
+          "creator",
+          "onboarding"
+        ]
       },
       {
         "id": "bde6db84bc276cd0",
-        "title": "Connor McLaren — research reference",
-        "url": "https://x.com/connormclarenn/status/18890363192606435388",
+        "title": "A long-term view of creator partnerships",
+        "url": "https://x.com/connormclarenn/status/1889036319260643538",
         "type": "x",
-        "evidence": "secondary",
-        "checkedAt": "2026-10-28",
-        "topics": []
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "creator partnerships",
+          "influencers",
+          "distribution",
+          "creator"
+        ]
       },
       {
         "id": "886ee86ad49cdc9f",
@@ -4828,6 +5217,55 @@ export const FOUNDERS: Founder[] = [
         "publishedAt": "2024-12-31",
         "topics": [
           "distribution"
+        ]
+      },
+      {
+        "id": "c39f7e9d8fe64b9d",
+        "title": "What happened to QUITTR? Both original U.S. download links were unavailable",
+        "url": "https://quittrapp.com/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "QUITTR",
+          "quittrapp",
+          "app status",
+          "removed",
+          "banned",
+          "shutdown",
+          "iOS",
+          "Android"
+        ]
+      },
+      {
+        "id": "5d469fe3b319fa64",
+        "title": "Apple’s U.S. lookup for the original QUITTR app",
+        "url": "https://itunes.apple.com/lookup?id=6532588521&country=us",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "QUITTR",
+          "App Store",
+          "iOS",
+          "status",
+          "availability",
+          "delisted"
+        ]
+      },
+      {
+        "id": "d34db392efb47386",
+        "title": "QUITTR’s original U.S. Android listing",
+        "url": "https://play.google.com/store/apps/details?id=com.quittrapp.quittr_mobile_application_2&hl=en_US&gl=US",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "QUITTR",
+          "Android",
+          "Google Play",
+          "status",
+          "availability"
         ]
       }
     ]
@@ -5361,6 +5799,21 @@ export const FOUNDERS: Founder[] = [
           "social following",
           "creator"
         ]
+      },
+      {
+        "id": "6213ace42d07df64",
+        "title": "Stella turned a personal goal into a narrated visualization",
+        "url": "https://downloadstella.com/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Stella",
+          "manifestation",
+          "product",
+          "trial",
+          "availability"
+        ]
       }
     ]
   },
@@ -5660,9 +6113,13 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/madebycol/status/2081569078406234129",
         "type": "x",
         "evidence": "verified",
-        "checkedAt": "2026-10-28",
+        "checkedAt": "2026-11-03",
         "publishedAt": "2026-07-27",
         "topics": [
+          "creator pay",
+          "UGC",
+          "influencer pricing",
+          "bonuses",
           "creator"
         ]
       },
@@ -5726,6 +6183,22 @@ export const FOUNDERS: Founder[] = [
           "creator",
           "launch",
           "revenue"
+        ]
+      },
+      {
+        "id": "76304d09306816ec",
+        "title": "Sprout’s employer product and the company’s published team roles",
+        "url": "https://employer.usesprout.com/about",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Sprout",
+          "recruiting",
+          "employer",
+          "team",
+          "CEO",
+          "ai"
         ]
       }
     ]
@@ -5815,13 +6288,19 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "6181c79ae570eb3b",
-        "title": "Lucas — public X post 1",
+        "title": "Why a viral English-language video can reach the wrong market",
         "url": "https://x.com/lukecarry_/status/2114255053552791726",
         "type": "x",
-        "evidence": "secondary",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
         "publishedAt": "2026-10-25",
-        "topics": []
+        "topics": [
+          "audience geography",
+          "creator selection",
+          "UGC",
+          "attribution",
+          "creator"
+        ]
       },
       {
         "id": "be46e7c4204b54a1",
@@ -6725,6 +7204,22 @@ export const FOUNDERS: Founder[] = [
           "acquisition",
           "product"
         ]
+      },
+      {
+        "id": "76304d09306816ec",
+        "title": "Sprout’s employer product and the company’s published team roles",
+        "url": "https://employer.usesprout.com/about",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Sprout",
+          "recruiting",
+          "employer",
+          "team",
+          "CEO",
+          "ai"
+        ]
       }
     ]
   },
@@ -7184,6 +7679,23 @@ export const FOUNDERS: Founder[] = [
           "onboarding",
           "creator"
         ]
+      },
+      {
+        "id": "f4f24a90a4cd8fb8",
+        "title": "What happened to Prayer Lock? Ernesto on the iOS ban and Android",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2106799969260687430",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-04",
+        "topics": [
+          "prayerlock",
+          "Prayer Lock",
+          "banned",
+          "removed",
+          "Android",
+          "iOS"
+        ]
       }
     ]
   },
@@ -7508,6 +8020,23 @@ export const FOUNDERS: Founder[] = [
           "milestones",
           "launch",
           "revenue"
+        ]
+      },
+      {
+        "id": "77f6fb52793adb57",
+        "title": "The referral cost of a hard paywall in a social app",
+        "url": "https://x.com/jayvraavi/status/2107546439949643891",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-06",
+        "topics": [
+          "paywall",
+          "freemium",
+          "referrals",
+          "network effects",
+          "product",
+          "experiment"
         ]
       }
     ]
@@ -8153,6 +8682,22 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "product"
         ]
+      },
+      {
+        "id": "616036509ad913cf",
+        "title": "Why Michael stopped buying some developer tools",
+        "url": "https://x.com/michaelque22/status/2090834025036562551",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-08-21",
+        "topics": [
+          "reliability",
+          "tooling",
+          "integrations",
+          "pricing",
+          "ai"
+        ]
       }
     ]
   },
@@ -8742,6 +9287,22 @@ export const FOUNDERS: Founder[] = [
           "founder",
           "business"
         ]
+      },
+      {
+        "id": "611b1cadfc88d4d9",
+        "title": "Risk-based checks in consumer apps",
+        "url": "https://x.com/nikitabier/status/2116246313914479047",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-30",
+        "topics": [
+          "abuse",
+          "spam",
+          "verification",
+          "friction",
+          "retention"
+        ]
       }
     ]
   },
@@ -9093,6 +9654,40 @@ export const FOUNDERS: Founder[] = [
           "marketing",
           "revenue",
           "persistence"
+        ]
+      },
+      {
+        "id": "d13830bd664701a4",
+        "title": "Testing whether viral website traffic yields app installs",
+        "url": "https://x.com/jackfriks/status/2117272311367680392",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "distribution",
+          "referral",
+          "Lovelee",
+          "traffic",
+          "installs"
+        ]
+      },
+      {
+        "id": "80bc07a5a0c5d68b",
+        "title": "The new Lovelee version is built around playing together",
+        "url": "https://x.com/jackfriks/status/2116522206691807523",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-31",
+        "topics": [
+          "Lovelee",
+          "couples",
+          "redesign",
+          "game",
+          "launch",
+          "retention",
+          "revenue"
         ]
       }
     ]
@@ -9529,6 +10124,21 @@ export const FOUNDERS: Founder[] = [
           "niche",
           "product",
           "revenue"
+        ]
+      },
+      {
+        "id": "fcf751b84db92889",
+        "title": "Cozy Cat Home and what session length measures",
+        "url": "https://x.com/adamlyttleapps/status/2115606628498354633",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-29",
+        "topics": [
+          "Cozy Cat Home",
+          "puzzles",
+          "session length",
+          "retention"
         ]
       }
     ]
@@ -10151,6 +10761,22 @@ export const FOUNDERS: Founder[] = [
           "subscriptions",
           "ai",
           "revenue"
+        ]
+      },
+      {
+        "id": "47bc0b64a8aa8012",
+        "title": "The practice behind George’s app promotion videos",
+        "url": "https://x.com/GeorgeLampro20/status/2116667789377446321",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-31",
+        "topics": [
+          "app promotion",
+          "TikTok",
+          "practice",
+          "creative testing",
+          "distribution"
         ]
       }
     ]
@@ -11763,6 +12389,21 @@ export const FOUNDERS: Founder[] = [
           "build",
           "apps"
         ]
+      },
+      {
+        "id": "a7a7a7d85752d469",
+        "title": "A carousel paywall as a product-story test",
+        "url": "https://x.com/MaxHirsch13/status/2117379592587747665",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "carousel",
+          "paywall",
+          "pricing",
+          "conversion"
+        ]
       }
     ]
   },
@@ -11845,7 +12486,7 @@ export const FOUNDERS: Founder[] = [
       "asOf": "September 2026",
       "source": "https://x.com/marclou/status/2105247559690416317"
     },
-    "revenueNote": "Self-reported September 2026 total, including approximately $112K from his HYROX experiment. Mixes subscriptions, one-time sales and other income; not recurring MRR, profit or audited personal income. August: $82,221; July: $98,417. Product-level figures in the posts are rounded.",
+    "revenueNote": "Marc corrected his October 2026 portfolio total to $105,147. The September badge includes approximately $112K from a one-off HYROX experiment. Both are self-reported portfolio receipts across activities. Neither figure measures recurring MRR or personal profit.",
     "exit": null,
     "tags": [
       "Shipping",
@@ -11862,6 +12503,11 @@ export const FOUNDERS: Founder[] = [
       "What can I learn from TrustMRR or MailCheap about building distribution into my product?"
     ],
     "sources": [
+      {
+        "title": "Marc’s corrected October 2026 portfolio revenue",
+        "url": "https://x.com/marclou/status/2116520363660050678",
+        "type": "x"
+      },
       {
         "title": "Marc Lou: September 2026 portfolio revenue report",
         "url": "https://x.com/marclou/status/2105247559690416317",
@@ -12253,6 +12899,39 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "revenue",
           "product"
+        ]
+      },
+      {
+        "id": "12648987f71b5cef",
+        "title": "TrustMRR added Razorpay support",
+        "url": "https://x.com/marclou/status/2116858042704883727",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-01",
+        "topics": [
+          "TrustMRR",
+          "Razorpay",
+          "payment providers",
+          "launch",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "bdc0a0e960fd5980",
+        "title": "Marc corrected his October portfolio revenue total",
+        "url": "https://x.com/marclou/status/2116520363660050678",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-31",
+        "topics": [
+          "October",
+          "portfolio revenue",
+          "correction",
+          "total",
+          "MRR"
         ]
       }
     ]
@@ -12698,6 +13377,23 @@ export const FOUNDERS: Founder[] = [
           "Android",
           "app status"
         ]
+      },
+      {
+        "id": "e5f60d390dbabf4c",
+        "title": "Mau distinguished losing a studio from losing its distribution experience",
+        "url": "https://x.com/maubaron/status/2113302070136582631",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-22",
+        "topics": [
+          "Prayer Lock",
+          "studio",
+          "ban",
+          "portfolio",
+          "distribution",
+          "revenue"
+        ]
       }
     ]
   },
@@ -12975,6 +13671,21 @@ export const FOUNDERS: Founder[] = [
           "operations",
           "product"
         ]
+      },
+      {
+        "id": "e4c1aa80613f9c50",
+        "title": "Ilias distinguishes search crawlers from training and link previews",
+        "url": "https://x.com/illyism/status/2116793959041368471",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-01",
+        "topics": [
+          "robots.txt",
+          "crawlers",
+          "AI search",
+          "citations"
+        ]
       }
     ]
   },
@@ -12997,7 +13708,7 @@ export const FOUNDERS: Founder[] = [
     ],
     "mrr": null,
     "revenueNote": "No comparable current monthly revenue verified in the selected sources. Public audience and lifetime figures are not MRR.",
-    "exit": null,
+    "exit": "Mode Mobile acquired a majority stake in NGL Labs · December 2025",
     "tags": [
       "Viral loops",
       "Consumer apps",
@@ -13013,6 +13724,11 @@ export const FOUNDERS: Founder[] = [
       "Which metrics tell me whether my viral loop actually works?"
     ],
     "sources": [
+      {
+        "title": "Mode Mobile acquired a majority stake in NGL Labs",
+        "url": "https://x.com/hunterjisaacson/status/2001873446675059083",
+        "type": "x"
+      },
       {
         "title": "Superwall — NGL growth lessons · Oct 2025",
         "url": "https://api.superwall.me/blog/what-we-can-learn-from-the-guy-who-solved-growing-apps",
@@ -13155,6 +13871,22 @@ export const FOUNDERS: Founder[] = [
           "retention",
           "launch",
           "product"
+        ]
+      },
+      {
+        "id": "946a27457bec7f6a",
+        "title": "Mode Mobile acquired a majority stake in NGL Labs",
+        "url": "https://x.com/hunterjisaacson/status/2001873446675059083",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2025-12-19",
+        "topics": [
+          "NGL",
+          "Mode Mobile",
+          "acquisition",
+          "ownership",
+          "exit"
         ]
       }
     ]
@@ -13503,6 +14235,21 @@ export const FOUNDERS: Founder[] = [
           "widgets",
           "apple-watch"
         ]
+      },
+      {
+        "id": "94a4c3f3109678ae",
+        "title": "How Wave incorporates user notes into a recording summary",
+        "url": "https://help.wave.co/ai-features/taking-notes-during-a-recording",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Wave",
+          "AI notes",
+          "transcript",
+          "recording",
+          "summary"
+        ]
       }
     ]
   },
@@ -13692,6 +14439,24 @@ export const FOUNDERS: Founder[] = [
           "launch",
           "distribution",
           "product"
+        ]
+      },
+      {
+        "id": "1b9f4a96d65c35eb",
+        "title": "Fitbod’s shared subscription preserves individual workout recommendations",
+        "url": "https://fitbod.me/blog/fitbods-new-family-plan-offering/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-17",
+        "topics": [
+          "Fitbod",
+          "family plan",
+          "Duo",
+          "subscriptions",
+          "retention",
+          "product",
+          "launch"
         ]
       }
     ]
@@ -13942,6 +14707,21 @@ export const FOUNDERS: Founder[] = [
           "fitness content",
           "revenue"
         ]
+      },
+      {
+        "id": "0d4f5821fdebca51",
+        "title": "Hevy’s October 2026 update distinguishes shipped notes from planned gym profiles",
+        "url": "https://www.hevyapp.com/community-updates/october-26/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Hevy",
+          "rollout",
+          "community",
+          "gym profiles",
+          "workout notes"
+        ]
       }
     ]
   },
@@ -14142,6 +14922,22 @@ export const FOUNDERS: Founder[] = [
           "creative adaptation",
           "cash flow",
           "acquisition"
+        ]
+      },
+      {
+        "id": "fb3a00ed80d4aad5",
+        "title": "How Sociaaal describes the apps in its portfolio",
+        "url": "https://www.sociaaal.com/apps",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Sociaaal",
+          "portfolio",
+          "acquisitions",
+          "distribution",
+          "acquisition",
+          "revenue"
         ]
       }
     ]
@@ -14344,6 +15140,23 @@ export const FOUNDERS: Founder[] = [
           "product",
           "paywall"
         ]
+      },
+      {
+        "id": "0554e6d7e5bf2b58",
+        "title": "BoldVoice announced a Matrix-led Series A",
+        "url": "https://www.prnewswire.com/news-releases/boldvoice-raises-21m-series-a-to-give-a-billion-non-native-english-speakers-their-own-ai-voice-coach-302671777.html",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-01-28",
+        "topics": [
+          "BoldVoice",
+          "funding",
+          "Series A",
+          "Matrix",
+          "ARR",
+          "revenue"
+        ]
       }
     ]
   },
@@ -14464,6 +15277,22 @@ export const FOUNDERS: Founder[] = [
         "checkedAt": "2026-10-28",
         "topics": [
           "product"
+        ]
+      },
+      {
+        "id": "b36b182cd1f68621",
+        "title": "Visible’s roadmap prioritized existing markets and early-access testing",
+        "url": "https://www.makevisible.com/blog/whats-next-for-visible",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-17",
+        "topics": [
+          "Visible",
+          "wearable",
+          "roadmap",
+          "markets",
+          "early access"
         ]
       }
     ]
@@ -14737,6 +15566,21 @@ export const FOUNDERS: Founder[] = [
           "product",
           "revenue",
           "acquisition"
+        ]
+      },
+      {
+        "id": "c9bbafcd164ac1c4",
+        "title": "WeWard’s merchant offers and charity partnerships serve different purposes",
+        "url": "https://www.wewardapp.com/partners",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "WeWard",
+          "walking rewards",
+          "affiliate",
+          "partnerships",
+          "charity"
         ]
       }
     ]
@@ -15042,6 +15886,21 @@ export const FOUNDERS: Founder[] = [
           "fitness-apps",
           "paid-acquisition",
           "revenue"
+        ]
+      },
+      {
+        "id": "f5c5e717ea35be2a",
+        "title": "Use reviews to understand an unfamiliar paid niche",
+        "url": "https://x.com/VechAlex/status/2115947538293620898",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-29",
+        "topics": [
+          "reviews",
+          "competitive research",
+          "app ideas",
+          "paying audiences"
         ]
       }
     ]
@@ -15401,6 +16260,37 @@ export const FOUNDERS: Founder[] = [
           "paywalls",
           "paywall"
         ]
+      },
+      {
+        "id": "bc60ddc8ee9bff42",
+        "title": "Android expansion changed Lino’s download-to-paid picture",
+        "url": "https://x.com/LinoLeighton/status/2117273930805493856",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "Android",
+          "platform mix",
+          "download to paid",
+          "conversion",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "f2994764a6564005",
+        "title": "An onboarding experiment with the same price",
+        "url": "https://x.com/LinoLeighton/status/2116196073870086268",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-30",
+        "topics": [
+          "onboarding",
+          "conversion",
+          "pricing",
+          "experiment"
+        ]
       }
     ]
   },
@@ -15619,6 +16509,23 @@ export const FOUNDERS: Founder[] = [
         "checkedAt": "2026-10-28",
         "publishedAt": "2026-10-19",
         "topics": []
+      },
+      {
+        "id": "f6e6c52dd7c894f6",
+        "title": "Playkit’s October change in creator posting strategy",
+        "url": "https://playkit.substack.com/p/playkits-october-recap-the-bar-for",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "Playkit",
+          "UGC",
+          "posting frequency",
+          "carousels",
+          "October",
+          "product"
+        ]
       }
     ]
   },
@@ -16179,6 +17086,22 @@ export const FOUNDERS: Founder[] = [
           "product",
           "ads"
         ]
+      },
+      {
+        "id": "ff89ddc35dd06b8d",
+        "title": "Matt opened a group for founders launching on X",
+        "url": "https://x.com/mattepstein/status/2117357356790993059",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "founder launches",
+          "X",
+          "community",
+          "Shown Media",
+          "launch"
+        ]
       }
     ]
   },
@@ -16485,6 +17408,22 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "revenue"
         ]
+      },
+      {
+        "id": "0a634ce361655126",
+        "title": "What Tibo found in a sample of AI citations",
+        "url": "https://x.com/tibo_maker/status/2117202650856927594",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "AI search",
+          "citations",
+          "SEO",
+          "owned content",
+          "ai"
+        ]
       }
     ]
   },
@@ -16736,6 +17675,22 @@ export const FOUNDERS: Founder[] = [
           "ai",
           "revenue"
         ]
+      },
+      {
+        "id": "e170c1be431dd3a1",
+        "title": "Pieter’s browser port of the Battlefield 1942 demo",
+        "url": "https://x.com/levelsio/status/2117374984192512391",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "browser game",
+          "Battlefield",
+          "multiplayer",
+          "port",
+          "launch"
+        ]
       }
     ]
   },
@@ -16968,6 +17923,21 @@ export const FOUNDERS: Founder[] = [
           "withheld",
           "payment",
           "revenue"
+        ]
+      },
+      {
+        "id": "e348873598338880",
+        "title": "App Review Guideline 2.5.19 covers hidden functionality",
+        "url": "https://developer.apple.com/app-store/review/guidelines/#software-requirements",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "2.5.19",
+          "app review",
+          "hidden features",
+          "termination",
+          "ban"
         ]
       }
     ]
@@ -17497,6 +18467,21 @@ export const FOUNDERS: Founder[] = [
           "product",
           "ai"
         ]
+      },
+      {
+        "id": "d7a8c46e6c0666e0",
+        "title": "The Attention Playbook’s staged rollout",
+        "url": "https://x.com/robj3d3/status/2116669334244475074",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-31",
+        "topics": [
+          "Attention Playbook",
+          "launch",
+          "preorder",
+          "rollout"
+        ]
       }
     ]
   },
@@ -17840,6 +18825,22 @@ export const FOUNDERS: Founder[] = [
           "paywall",
           "properties",
           "experiment"
+        ]
+      },
+      {
+        "id": "tangent-founder-announcement",
+        "title": "Why Tangent joined Superwall",
+        "url": "https://x.com/vahebagdasar/status/2077112692612145405",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-14",
+        "topics": [
+          "Tangent",
+          "Superwall",
+          "acquisition",
+          "services",
+          "paywall"
         ]
       }
     ]
@@ -18272,6 +19273,36 @@ export const FOUNDERS: Founder[] = [
           "publishing",
           "product"
         ]
+      },
+      {
+        "id": "639b03ae5e064fac",
+        "title": "Nevo confirmed Postiz’s AWS migration",
+        "url": "https://x.com/wickedguro/status/2116718393890045961",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-01",
+        "topics": [
+          "Postiz",
+          "AWS",
+          "infrastructure",
+          "migration"
+        ]
+      },
+      {
+        "id": "7e9acc82b9a2c45d",
+        "title": "Postiz’s November ARR claim",
+        "url": "https://x.com/wickedguro/status/2117140985809383847",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "Postiz",
+          "ARR",
+          "November",
+          "revenue"
+        ]
       }
     ]
   },
@@ -18478,6 +19509,22 @@ export const FOUNDERS: Founder[] = [
           "product",
           "operations",
           "ai"
+        ]
+      },
+      {
+        "id": "a4ee1830ca6a95b9",
+        "title": "Robby updated his portfolio revenue claim",
+        "url": "https://x.com/RobbyFrank/status/2116812880922431791",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-01",
+        "topics": [
+          "portfolio",
+          "monthly revenue",
+          "1Lookup",
+          "VoiceDrop",
+          "product"
         ]
       }
     ]
@@ -18908,6 +19955,23 @@ export const FOUNDERS: Founder[] = [
           "onboarding",
           "experiment"
         ]
+      },
+      {
+        "id": "203cbd7be4fcf7c5",
+        "title": "Joseph on how Cal AI’s influencer program scaled",
+        "url": "https://x.com/JosephKChoi/status/2093067710108160205",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-08-27",
+        "topics": [
+          "Cal AI",
+          "influencers",
+          "creator scale",
+          "conversion",
+          "ai",
+          "acquisition"
+        ]
       }
     ]
   },
@@ -19270,6 +20334,24 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "launch"
         ]
+      },
+      {
+        "id": "5cb2fe7322927c10",
+        "title": "Jacob’s test for whether an app has distribution before launch",
+        "url": "https://x.com/jacobrodri_/status/2116949369597612273",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-01",
+        "topics": [
+          "app ideas",
+          "founder distribution",
+          "creator audience",
+          "validation",
+          "creator",
+          "distribution",
+          "revenue"
+        ]
       }
     ]
   },
@@ -19286,6 +20368,10 @@ export const FOUNDERS: Founder[] = [
       {
         "name": "STOPPR",
         "note": "Historical sugar-quitting app project"
+      },
+      {
+        "name": "GimmeTheSauce",
+        "note": "AI mentor directory for app makers"
       }
     ],
     "mrr": null,
@@ -19629,6 +20715,23 @@ export const FOUNDERS: Founder[] = [
           "paywall",
           "revenue"
         ]
+      },
+      {
+        "id": "0e9f78f87ca61768",
+        "title": "David announced GimmeTheSauce access via API key and MCP",
+        "url": "https://x.com/david_attisaas/status/2117314818696954264",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "GimmeTheSauce",
+          "Sauce",
+          "MCP",
+          "launch",
+          "API key",
+          "product"
+        ]
       }
     ]
   },
@@ -19928,6 +21031,23 @@ export const FOUNDERS: Founder[] = [
           "launch",
           "revenue"
         ]
+      },
+      {
+        "id": "2758d8765f00b1f6",
+        "title": "David Park confirmed the sale of Jenni AI",
+        "url": "https://x.com/Davidjpark96/status/2115771167026069600",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-29",
+        "topics": [
+          "Jenni AI",
+          "Digital Science",
+          "acquisition",
+          "exit",
+          "ai",
+          "revenue"
+        ]
       }
     ]
   },
@@ -20207,6 +21327,40 @@ export const FOUNDERS: Founder[] = [
           "testing",
           "creator",
           "distribution"
+        ]
+      },
+      {
+        "id": "3b49c189abe40717",
+        "title": "Can the winning UGC format travel to another account?",
+        "url": "https://x.com/mattgittleson/status/2110485319187665363",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-14",
+        "topics": [
+          "UGC",
+          "creative testing",
+          "replication",
+          "HardLaunch",
+          "creator"
+        ]
+      },
+      {
+        "id": "eeb67e49080b4ee6",
+        "title": "Digital Science acquired Jenni AI, where Matt built UGC",
+        "url": "https://www.digital-science.com/press-releases/digital-science-acquires-jenni-ai/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-29",
+        "topics": [
+          "Jenni AI",
+          "Digital Science",
+          "HardLaunch",
+          "ownership",
+          "acquisition",
+          "ai",
+          "pricing"
         ]
       }
     ]
@@ -20595,6 +21749,37 @@ export const FOUNDERS: Founder[] = [
           "product",
           "brand"
         ]
+      },
+      {
+        "id": "7a8be0d9f02ee8da",
+        "title": "A sorority activation built around a specific customer problem",
+        "url": "https://x.com/jakewilliammo/status/2117250279070384449",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "CampusLaunch",
+          "sorority",
+          "activations",
+          "product market fit"
+        ]
+      },
+      {
+        "id": "f5936176f3dc6f8e",
+        "title": "How CampusLaunch connected brands with sorority creators",
+        "url": "https://x.com/jakewilliammo/status/2115908740087976437",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-29",
+        "topics": [
+          "CampusLaunch",
+          "sororities",
+          "brand activations",
+          "distribution",
+          "creator"
+        ]
       }
     ]
   },
@@ -20913,6 +22098,21 @@ export const FOUNDERS: Founder[] = [
           "business growth",
           "revenue"
         ]
+      },
+      {
+        "id": "78882375dcccd78b",
+        "title": "Bustem relaunched its website and asked for feedback",
+        "url": "https://x.com/oliverbrocato/status/2117394510363631825",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "Bustem",
+          "website",
+          "relaunch",
+          "feedback"
+        ]
       }
     ]
   },
@@ -21215,6 +22415,20 @@ export const FOUNDERS: Founder[] = [
           "service business",
           "arr"
         ]
+      },
+      {
+        "id": "cd5806f4f55c9e3f",
+        "title": "A specific example from Shamus’s cold outreach",
+        "url": "https://x.com/shamusmadan/status/2116635256732160365",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-31",
+        "topics": [
+          "cold email",
+          "outreach",
+          "founder stories"
+        ]
       }
     ]
   },
@@ -21476,6 +22690,36 @@ export const FOUNDERS: Founder[] = [
           "demo",
           "pricing",
           "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "a395947eeae62e7d",
+        "title": "David Im announced Sume’s limited HeyGen promotion",
+        "url": "https://x.com/davidim/status/2117272044924780876",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "Sume",
+          "HeyGen",
+          "launch",
+          "free offer"
+        ]
+      },
+      {
+        "id": "4f773e0cc06eab11",
+        "title": "Sume’s eleven-day annualized run-rate claim",
+        "url": "https://x.com/davidim/status/2117275867676323936",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "Sume",
+          "revenue",
+          "annualized run rate",
           "launch"
         ]
       }
@@ -21886,6 +23130,21 @@ export const FOUNDERS: Founder[] = [
           "attribution",
           "buyer intent",
           "product"
+        ]
+      },
+      {
+        "id": "759cad58ce5bc018",
+        "title": "Dawson’s objection to paying creators by CPM",
+        "url": "https://x.com/evodawson/status/2116622570275442816",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-31",
+        "topics": [
+          "CPM",
+          "creator pay",
+          "UGC",
+          "brand ROI"
         ]
       }
     ]
@@ -22320,6 +23579,25 @@ export const FOUNDERS: Founder[] = [
           "research",
           "discovery",
           "product"
+        ]
+      },
+      {
+        "id": "8c8d9a24c89224e0",
+        "title": "Why Mauro compares acquisition cost with lifetime value by region",
+        "url": "https://x.com/Mauro_Botanes/status/2116949289821737290",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-01",
+        "topics": [
+          "CAC",
+          "LTV",
+          "Europe",
+          "US",
+          "paywall conversion",
+          "paywall",
+          "launch",
+          "acquisition"
         ]
       }
     ]
@@ -22766,6 +24044,55 @@ export const FOUNDERS: Founder[] = [
           "compensation",
           "submission"
         ]
+      },
+      {
+        "id": "62ab2082a45529b0",
+        "title": "Alex described a business sale while still in school",
+        "url": "https://x.com/alexxgrowth/status/2115816583348039740",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-29",
+        "topics": [
+          "business sale",
+          "founder",
+          "Content Rewards",
+          "exit"
+        ]
+      },
+      {
+        "id": "3ce4ad893a35483e",
+        "title": "Content Rewards’ early pool-campaign reach",
+        "url": "https://x.com/alexxgrowth/status/2114413579403501944",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-25",
+        "topics": [
+          "Content Rewards",
+          "clipping",
+          "campaign pools",
+          "views",
+          "launch",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "c0f18cbd57ef61b5",
+        "title": "Yanal’s account of the Virality sale",
+        "url": "https://x.com/alexxgrowth/status/2073040719128801645",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-07-03",
+        "topics": [
+          "Virality",
+          "acquisition",
+          "exit",
+          "clipping",
+          "agency",
+          "revenue"
+        ]
       }
     ]
   },
@@ -22782,6 +24109,10 @@ export const FOUNDERS: Founder[] = [
       {
         "name": "Bannerbear",
         "note": "Founder · image and video automation API"
+      },
+      {
+        "name": "REDACTED",
+        "note": "Browser-based redaction tools"
       }
     ],
     "mrr": {
@@ -23036,6 +24367,23 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "mrr",
           "product"
+        ]
+      },
+      {
+        "id": "efa3297543793d0e",
+        "title": "Jon launched REDACTED, a browser-based redaction toolkit",
+        "url": "https://x.com/yongfook/status/2105584267795599623",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-01",
+        "topics": [
+          "REDACTED",
+          "launch",
+          "privacy",
+          "browser tools",
+          "product",
+          "revenue"
         ]
       }
     ]

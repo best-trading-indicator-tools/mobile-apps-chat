@@ -572,6 +572,58 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "onboarding",
         "building"
       ]
+    },
+    {
+      "id": "fd245ac3e794e567",
+      "url": "https://x.com/zach_yadegari/status/2100637360266346828",
+      "title": "Persona Band preorder after Cal AI",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In September, Zach linked the Persona Band preorder at $179. This establishes what he was offering at the time. A preorder does not establish how many units shipped, customer retention or recurring software revenue.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "persona",
+        "wearable",
+        "preorder",
+        "hardware"
+      ],
+      "publishedAt": "2026-09-17"
+    },
+    {
+      "id": "20ca0992200c0718",
+      "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+      "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "MyFitnessPal announced the acquisition of Cal AI on March 2, 2026. The buyer said it would keep Cal AI as a standalone nutrition app and invest in its development and marketing. This establishes company ownership and the plan at announcement. It does not specify what each founder later chose to do.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cal AI",
+        "MyFitnessPal",
+        "ownership",
+        "acquisition",
+        "sold"
+      ],
+      "publishedAt": "2026-03-02"
+    },
+    {
+      "id": "7fc877e49f7054a2",
+      "url": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
+      "title": "Zach told TechCrunch he left Cal AI in June to work on Persona",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In an October interview, Yadegari said he worked for MyFitnessPal after the acquisition and left in June. He went on to build Persona, a personal AI assistant. The article reported a $10 million financing led by Vine Ventures. The round is funding for Persona, distinct from sales or a price paid for Cal AI.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Persona",
+        "Zach",
+        "Cal AI",
+        "left",
+        "role",
+        "acquisition",
+        "funding"
+      ],
+      "publishedAt": "2026-10-08"
     }
   ],
   "henry-langmack": [
@@ -674,6 +726,39 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Henry’s February 2026 recruiting post emphasizes fast shipping, effective use of AI tools and expertise spanning iOS and backend development. This is a historical hiring preference, not an open role or a universal salary benchmark.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-02-20"
+    },
+    {
+      "id": "20ca0992200c0718",
+      "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+      "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "MyFitnessPal announced the acquisition of Cal AI on March 2, 2026. The buyer said it would keep Cal AI as a standalone nutrition app and invest in its development and marketing. This establishes company ownership and the plan at announcement. It does not specify what each founder later chose to do.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cal AI",
+        "MyFitnessPal",
+        "ownership",
+        "acquisition",
+        "sold"
+      ],
+      "publishedAt": "2026-03-02"
+    },
+    {
+      "id": "634452dcb8c07a98",
+      "url": "https://apps.apple.com/us/app/rift-secret-flights-travel/id6792154160",
+      "title": "Rift’s U.S. travel app listing identifies Soar Flights Inc.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3, Apple’s U.S. store listed Rift under seller Soar Flights Inc., ID 6792154160. The listing described flight search and booking, saved traveler details and trip management. This ties the Rift product to the Soar name and confirms storefront presence. It gives no evidence of revenue or individual ownership shares.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Rift",
+        "Soar Flights",
+        "travel",
+        "iOS",
+        "status"
+      ]
     }
   ],
   "jake-castillo": [
@@ -860,6 +945,57 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "app growth",
         "Cal AI acquisition"
       ]
+    },
+    {
+      "id": "c85327d9dd2f5c73",
+      "url": "https://x.com/jakecastilloooo/status/2113624243342586026",
+      "title": "Jake’s last day at Cal AI",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Castillo said October 23, 2026 was his final day at Cal AI. He recalled managing creator relationships and coordinating a Thanksgiving promotion and thanked the founding team and MyFitnessPal. His September account of continuing to help after the sale describes an earlier period.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cal AI",
+        "left",
+        "departure",
+        "role",
+        "acquisition",
+        "founder"
+      ],
+      "publishedAt": "2026-10-23"
+    },
+    {
+      "id": "1a3140195dd42b0c",
+      "url": "https://x.com/jakecastilloooo/status/2117248068311544038",
+      "title": "Cal AI’s downside estimate for a creator deal",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Castillo describes comparing revenue per thousand views from a pilot with the proposed fee per thousand views if the creator performs near their floor. He estimated that floor from the ten lowest-viewed videos among the last hundred. The comparison tests a deal against weak reach. Profit still depends on margins and attribution.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "creator pricing",
+        "CPM",
+        "RPM",
+        "influencers"
+      ],
+      "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "20ca0992200c0718",
+      "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+      "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "MyFitnessPal announced the acquisition of Cal AI on March 2, 2026. The buyer said it would keep Cal AI as a standalone nutrition app and invest in its development and marketing. This establishes company ownership and the plan at announcement. It does not specify what each founder later chose to do.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cal AI",
+        "MyFitnessPal",
+        "ownership",
+        "acquisition",
+        "sold"
+      ],
+      "publishedAt": "2026-03-02"
     }
   ],
   "blake-anderson": [
@@ -1075,16 +1211,19 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "4fa8aadea79992a1",
       "url": "https://x.com/blakeandersonw/status/2029034072308408361",
-      "title": "Blake Anderson — hiring, build · 2026-03-04",
+      "title": "Blake’s investment in 10x after the Cal AI sale",
       "type": "x",
-      "evidence": "captured",
-      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
-      "checkedAt": "2026-10-28",
+      "evidence": "verified",
+      "summary": "Anderson said he put the majority of his proceeds from selling Cal AI into 10x Apps. He described recruiting engineers in New York for work on AI employees and consumer devices. The post establishes his stated direction at the time and gives no purchase price for Cal AI.",
+      "checkedAt": "2026-11-03",
       "excerpt": "After the sale of Cal AI, I have invested the majority of my earnings in @10x_apps We're hiring engineers to build... > AI employees >",
       "publishedAt": "2026-03-04",
       "topics": [
-        "hiring",
-        "build"
+        "10x",
+        "Cal AI",
+        "acquisition",
+        "reinvestment",
+        "devices"
       ]
     },
     {
@@ -1656,6 +1795,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "team",
         "apps"
       ]
+    },
+    {
+      "id": "20ca0992200c0718",
+      "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+      "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "MyFitnessPal announced the acquisition of Cal AI on March 2, 2026. The buyer said it would keep Cal AI as a standalone nutrition app and invest in its development and marketing. This establishes company ownership and the plan at announcement. It does not specify what each founder later chose to do.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cal AI",
+        "MyFitnessPal",
+        "ownership",
+        "acquisition",
+        "sold"
+      ],
+      "publishedAt": "2026-03-02"
     }
   ],
   "matt-moss": [
@@ -1805,6 +1961,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "checkedAt": "2026-10-30",
       "publishedAt": "2026-04-10"
+    },
+    {
+      "id": "1fa1864873f03f30",
+      "url": "https://x.com/thefuturematt/status/2077434072759148625",
+      "title": "Locket Looks as a shared activity for friends",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Moss presented the launch of Looks as a way for friends to try visual transformations and make one another laugh inside Locket. He described the existing friend network as a place to test consumer AI experiences. He supplied no conversion or retention figures for the feature.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Locket",
+        "Looks",
+        "social",
+        "AI",
+        "filters"
+      ],
+      "publishedAt": "2026-07-15"
     }
   ],
   "jake-mor": [
@@ -2247,6 +2420,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "app attribution",
         "Supervibes"
       ]
+    },
+    {
+      "id": "8534ce9e7f98831e",
+      "url": "https://x.com/jakemor/status/2117424641409241539",
+      "title": "Superwall’s RevenueCat import tool was in private beta",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On November 3, Mor invited people to request access to a one-click migration tool from RevenueCat. The linked Superwall announcement described moving products, entitlements and purchase history. Mor explicitly called it a private beta. Availability, eligibility and savings for an individual customer require separate checks.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Superwall",
+        "RevenueCat",
+        "migration",
+        "private beta",
+        "import"
+      ],
+      "publishedAt": "2026-11-03"
     }
   ],
   "roy-lee": [
@@ -2915,6 +3105,38 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "checkedAt": "2026-11-01",
       "publishedAt": "2025-08-04"
+    },
+    {
+      "id": "3737836e7ac83e3b",
+      "url": "https://apps.apple.com/us/app/bounty-make-content-get-paid/id6758651966",
+      "title": "Cluely, Inc. also distributes Bounty for creators",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Apple’s U.S. store lists Cluely, Inc. as the seller of Bounty: Make Content, Get Paid, ID 6758651966. The listing describes creators finding campaigns and earning for content. It establishes a second product under that seller. It gives no evidence that Cluely closed its meeting assistant or sold the company.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cluely",
+        "Bounty",
+        "app studio",
+        "creator campaigns",
+        "pivot"
+      ]
+    },
+    {
+      "id": "6a95e8f47b5b0112",
+      "url": "https://cluely.com/",
+      "title": "Cluely’s meeting assistant remained publicly offered",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3 Cluely’s product site still offered downloads for its AI meeting assistant and described live responses, meeting notes and next steps. Treat the Bounty creator product as a separate offering. The public product pages alone do not establish the company’s internal allocation of staff or revenue.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cluely",
+        "meetings",
+        "shutdown",
+        "pivot",
+        "availability"
+      ]
     }
   ],
   "alex-slater": [
@@ -3629,6 +3851,90 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pricing"
       ],
       "summary": "In this original written Q&A, Alex describes building with his brother, then Connor funding initial creator promotions. Product Hunt brought little traction; niche community activity gave an early demand signal, but self-promotion led to a ban. He reports shifting toward relevant Instagram creators and testing paid ads, while UGC remained unresolved. The interview also describes a subscription offer and reinvestment, with historical self-reported prices and returns. No publication date is visible, and its profit and spending statements lack consistent accounting definitions. Do not treat those figures as current economics, suggest disguised testimonials, or infer health efficacy from the product description."
+    },
+    {
+      "id": "dc293e7ac60a6aaa",
+      "url": "https://x.com/aslater/status/2091278576326766913",
+      "title": "Share-button placement and referral growth",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Slater said adding text and a highlight above share buttons increased the product’s K-factor. He gave no baseline, cohort or effect size. It is an example of making an existing share action easier to notice. The post does not identify which app received the change.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "referrals",
+        "share button",
+        "K-factor",
+        "growth"
+      ],
+      "publishedAt": "2026-08-22"
+    },
+    {
+      "id": "634452dcb8c07a98",
+      "url": "https://apps.apple.com/us/app/rift-secret-flights-travel/id6792154160",
+      "title": "Rift’s U.S. travel app listing identifies Soar Flights Inc.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3, Apple’s U.S. store listed Rift under seller Soar Flights Inc., ID 6792154160. The listing described flight search and booking, saved traveler details and trip management. This ties the Rift product to the Soar name and confirms storefront presence. It gives no evidence of revenue or individual ownership shares.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Rift",
+        "Soar Flights",
+        "travel",
+        "iOS",
+        "status"
+      ]
+    },
+    {
+      "id": "c39f7e9d8fe64b9d",
+      "url": "https://quittrapp.com/",
+      "title": "What happened to QUITTR? Both original U.S. download links were unavailable",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3 the QUITTR website still linked to Apple ID 6532588521 and Google Play package com.quittrapp.quittr_mobile_application_2. Following those links found no U.S. listing in either store. Apple’s U.S. lookup returned zero results for that ID. These checks establish storefront availability on that date. They do not establish who removed the app, a policy violation, availability worldwide, or a permanent shutdown.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "QUITTR",
+        "quittrapp",
+        "app status",
+        "removed",
+        "banned",
+        "shutdown",
+        "iOS",
+        "Android"
+      ]
+    },
+    {
+      "id": "5d469fe3b319fa64",
+      "url": "https://itunes.apple.com/lookup?id=6532588521&country=us",
+      "title": "Apple’s U.S. lookup for the original QUITTR app",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Apple’s U.S. lookup for the ID linked by QUITTR returned zero results on November 3, 2026. This is direct evidence about the original iOS listing on that date. A search for other apps with similar names cannot establish the status or reason for disappearance of this particular listing.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "QUITTR",
+        "App Store",
+        "iOS",
+        "status",
+        "availability",
+        "delisted"
+      ]
+    },
+    {
+      "id": "d34db392efb47386",
+      "url": "https://play.google.com/store/apps/details?id=com.quittrapp.quittr_mobile_application_2&hl=en_US&gl=US",
+      "title": "QUITTR’s original U.S. Android listing",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3 the U.S. Google Play link published on QUITTR’s own website returned a 404 for package com.quittrapp.quittr_mobile_application_2. This observation concerns new access to the listing. It does not show what happened to existing installations or why the page was unavailable.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "QUITTR",
+        "Android",
+        "Google Play",
+        "status",
+        "availability"
+      ]
     }
   ],
   "connor-mclaren": [
@@ -3679,39 +3985,63 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "efe7ef4d7a80ec16",
-      "url": "https://x.com/connormclarenn/status/18890363140471197025",
-      "title": "Connor McLaren — public X post 4",
+      "url": "https://x.com/connormclarenn/status/1889036314047119702",
+      "title": "Structuring an influencer retainer",
       "type": "x",
-      "evidence": "secondary",
-      "summary": "soyoucankeeppayingthempermonth.Protip:onlypayaportionofthecontractupfront:)”(Feb10,2025; 16likes).Link: 9likes).Link: 18likes).Link: 16likes).Link:",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "McLaren recommended agreeing a monthly post count and a view guarantee with a qualified creator, then paying only part of the fee up front. He placed responsibility for converting that attention into revenue on the product team. This is his February 2025 deal structure.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2025-02-10",
+      "topics": [
+        "creator partnerships",
+        "influencers",
+        "distribution"
+      ]
     },
     {
       "id": "43cb9d5dbbd3ef1d",
-      "url": "https://x.com/connormclarenn/status/18890363156031981276",
-      "title": "Connor McLaren — public X post 5",
+      "url": "https://x.com/connormclarenn/status/1889036315603198127",
+      "title": "Managing a creator after signing",
       "type": "x",
-      "evidence": "secondary",
-      "summary": "soyoucankeeppayingthempermonth.Protip:onlypayaportionofthecontractupfront:)”(Feb10,2025; 16likes).Link: 9likes).Link: 18likes).Link: 16likes).Link:",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "McLaren recommended giving creators briefs, checking posts before publication and using codes to connect downloads to the creator. He emphasized the ongoing relationship as well as tracking views. These were the steps he described for his own program.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2025-02-10",
+      "topics": [
+        "creator partnerships",
+        "influencers",
+        "distribution"
+      ]
     },
     {
       "id": "e4b430d8709e48e7",
-      "url": "https://x.com/connormclarenn/status/18890363173647770387",
-      "title": "Connor McLaren — public X post 6",
+      "url": "https://x.com/connormclarenn/status/1889036317364777038",
+      "title": "Automating creator operations",
       "type": "x",
-      "evidence": "secondary",
-      "summary": "soyoucankeeppayingthempermonth.Protip:onlypayaportionofthecontractupfront:)”(Feb10,2025; 16likes).Link: 9likes).Link: 18likes).Link: 16likes).Link:",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "McLaren said the team used Growi to automate creator onboarding, tracking and payments. This records the tool he reported using in February 2025. It does not establish its current terms or that a new creator program needs the same software.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2025-02-10",
+      "topics": [
+        "creator partnerships",
+        "influencers",
+        "distribution"
+      ]
     },
     {
       "id": "bde6db84bc276cd0",
-      "url": "https://x.com/connormclarenn/status/18890363192606435388",
-      "title": "Connor McLaren — research reference",
+      "url": "https://x.com/connormclarenn/status/1889036319260643538",
+      "title": "A long-term view of creator partnerships",
       "type": "x",
-      "evidence": "secondary",
-      "summary": "soyoucankeeppayingthempermonth.Protip:onlypayaportionofthecontractupfront:)”(Feb10,2025; 16likes).Link: 9likes).Link: 18likes).Link: 16likes).Link:",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "McLaren closed his creator-distribution thread by encouraging teams to track their work, pay attention to views and think beyond a single campaign. The short post supplies principles and no conversion or profitability result.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2025-02-10",
+      "topics": [
+        "creator partnerships",
+        "influencers",
+        "distribution"
+      ]
     },
     {
       "id": "886ee86ad49cdc9f",
@@ -4032,6 +4362,58 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Connor lists several distribution routes and argues that constant searching for a perfect channel can prevent founders from testing any one seriously. His equation of attention with money is rhetorical: measure activation and sales rather than assuming every view has equal commercial value.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2024-12-31"
+    },
+    {
+      "id": "c39f7e9d8fe64b9d",
+      "url": "https://quittrapp.com/",
+      "title": "What happened to QUITTR? Both original U.S. download links were unavailable",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3 the QUITTR website still linked to Apple ID 6532588521 and Google Play package com.quittrapp.quittr_mobile_application_2. Following those links found no U.S. listing in either store. Apple’s U.S. lookup returned zero results for that ID. These checks establish storefront availability on that date. They do not establish who removed the app, a policy violation, availability worldwide, or a permanent shutdown.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "QUITTR",
+        "quittrapp",
+        "app status",
+        "removed",
+        "banned",
+        "shutdown",
+        "iOS",
+        "Android"
+      ]
+    },
+    {
+      "id": "5d469fe3b319fa64",
+      "url": "https://itunes.apple.com/lookup?id=6532588521&country=us",
+      "title": "Apple’s U.S. lookup for the original QUITTR app",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Apple’s U.S. lookup for the ID linked by QUITTR returned zero results on November 3, 2026. This is direct evidence about the original iOS listing on that date. A search for other apps with similar names cannot establish the status or reason for disappearance of this particular listing.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "QUITTR",
+        "App Store",
+        "iOS",
+        "status",
+        "availability",
+        "delisted"
+      ]
+    },
+    {
+      "id": "d34db392efb47386",
+      "url": "https://play.google.com/store/apps/details?id=com.quittrapp.quittr_mobile_application_2&hl=en_US&gl=US",
+      "title": "QUITTR’s original U.S. Android listing",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3 the U.S. Google Play link published on QUITTR’s own website returned a 404 for package com.quittrapp.quittr_mobile_application_2. This observation concerns new access to the listing. It does not show what happened to existing installations or why the page was unavailable.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "QUITTR",
+        "Android",
+        "Google Play",
+        "status",
+        "availability"
+      ]
     }
   ],
   "sarah-perl": [
@@ -4466,6 +4848,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "publishing",
         "social following"
       ]
+    },
+    {
+      "id": "6213ace42d07df64",
+      "url": "https://downloadstella.com/",
+      "title": "Stella turned a personal goal into a narrated visualization",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Stella’s official product page invites users to describe a goal and receive a personalized narrated visualization. It offers links to the iPhone and Android apps and advertises a seven-day trial. This documents the offer seen on November 3. The examples on the page are illustrative user goals, not financial or health outcomes.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Stella",
+        "manifestation",
+        "product",
+        "trial",
+        "availability"
+      ]
     }
   ],
   "nicole": [
@@ -4641,8 +5039,14 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "x",
       "evidence": "verified",
       "summary": "Nicole distinguishes flat-fee influencer placements from creator-content compensation with a base and performance tiers. She warns that weak creator management can consume the budget. Her CPM ranges and example bonuses are dated suggestions, not market-wide rates or a guarantee that a deal will return its cost.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-07-27"
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2026-07-27",
+      "topics": [
+        "creator pay",
+        "UGC",
+        "influencer pricing",
+        "bonuses"
+      ]
     },
     {
       "id": "e81b256b376558fb",
@@ -4693,6 +5097,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "TikTok",
         "Instagram"
       ]
+    },
+    {
+      "id": "76304d09306816ec",
+      "url": "https://employer.usesprout.com/about",
+      "title": "Sprout’s employer product and the company’s published team roles",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sprout’s employer site describes combining its job-seeker network with an AI recruiter that helps employers source candidates. Its team page names Aaron Paul as CEO. This is a company-side source for the employer offering and Aaron’s role. It does not allocate historical growth credit or quantify Nicole’s contribution.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Sprout",
+        "recruiting",
+        "employer",
+        "team",
+        "CEO"
+      ]
     }
   ],
   "lucas-carry": [
@@ -4709,12 +5129,18 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     {
       "id": "6181c79ae570eb3b",
       "url": "https://x.com/lukecarry_/status/2114255053552791726",
-      "title": "Lucas — public X post 1",
+      "title": "Why a viral English-language video can reach the wrong market",
       "type": "x",
-      "evidence": "secondary",
-      "summary": "“one of the biggest mistakes I see people make with organic is paying for the wrong audience most people don't know this but you can estimate the audience demographics of any TikTok account there's a /followers endpoint that returns each follower's location... check WHERE the audience actually is ...lesson learned the hard way :)” (25 Oct 2026, 31 likes) —",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-10-25"
+      "evidence": "verified",
+      "summary": "Carry described a creator whose English-language video drew three million views, yet reached markets he expected to monetize poorly. He recommends checking the geographic mix before funding a promotion or copying a format. Creator-supplied aggregate audience analytics can inform that comparison.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2026-10-25",
+      "topics": [
+        "audience geography",
+        "creator selection",
+        "UGC",
+        "attribution"
+      ]
     },
     {
       "id": "be46e7c4204b54a1",
@@ -5439,6 +5865,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Aaron reports Glam Up users choosing a qualitative color-analysis feature while paywall conversion was comparable across features. He interprets the selection as acquisition and product-value fit. Keep the observation tied to this app’s users; do not generalize preferences to all women or claim that removing numbers causes better monetization.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-05-19"
+    },
+    {
+      "id": "76304d09306816ec",
+      "url": "https://employer.usesprout.com/about",
+      "title": "Sprout’s employer product and the company’s published team roles",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sprout’s employer site describes combining its job-seeker network with an AI recruiter that helps employers source candidates. Its team page names Aaron Paul as CEO. This is a company-side source for the employer offering and Aaron’s role. It does not allocate historical growth credit or quantify Nicole’s contribution.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Sprout",
+        "recruiting",
+        "employer",
+        "team",
+        "CEO"
+      ]
     }
   ],
   "ernesto-lopez": [
@@ -5768,6 +6210,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "distribution",
         "onboarding"
       ]
+    },
+    {
+      "id": "f4f24a90a4cd8fb8",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2106799969260687430",
+      "title": "What happened to Prayer Lock? Ernesto on the iOS ban and Android",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On October 4 a reader asked why the app was missing from the App Store. Ernesto replied that it had recently been banned and they still had Android. The reply identifies the platform distinction at that time and gives no official reason for Apple’s decision.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "prayerlock",
+        "Prayer Lock",
+        "banned",
+        "removed",
+        "Android",
+        "iOS"
+      ],
+      "publishedAt": "2026-10-04"
     }
   ],
   "jay-raavi": [
@@ -6016,6 +6476,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "bootstrapping",
         "milestones"
       ]
+    },
+    {
+      "id": "77f6fb52793adb57",
+      "url": "https://x.com/jayvraavi/status/2107546439949643891",
+      "title": "The referral cost of a hard paywall in a social app",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Responding to an argument that hard paywalls improve conversion, Raavi pointed to a competing cost: fewer people enter the product and invite others. His objection is particularly relevant to a product that needs a local network. The post supplies no NomadTable experiment or measured effect.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "paywall",
+        "freemium",
+        "referrals",
+        "network effects"
+      ],
+      "publishedAt": "2026-10-06"
     }
   ],
   "michael-que": [
@@ -6508,6 +6984,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "616036509ad913cf",
+      "url": "https://x.com/michaelque22/status/2090834025036562551",
+      "title": "Why Michael stopped buying some developer tools",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Que described dropping SaaS purchases when bugs required support and integrations were missing. He compared the price with the work he could do using his existing AI subscription. His account gives a buyer’s reason to pay for reliability and integration, rather than an estimate of demand across all buyers.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "reliability",
+        "tooling",
+        "integrations",
+        "pricing"
+      ],
+      "publishedAt": "2026-08-21"
     }
   ],
   "nikita-bier": [
@@ -7037,6 +7529,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "founder",
         "business"
       ]
+    },
+    {
+      "id": "611b1cadfc88d4d9",
+      "url": "https://x.com/nikitabier/status/2116246313914479047",
+      "title": "Risk-based checks in consumer apps",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Bier described combining risk signals into a score, asking higher-risk users for an additional check, and adjusting the threshold as attackers adapt. He identified an explicit tradeoff: tighter checks also add friction for legitimate users. His post describes an operating approach without reporting a measured impact on retention.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "abuse",
+        "spam",
+        "verification",
+        "friction",
+        "retention"
+      ],
+      "publishedAt": "2026-10-30"
     }
   ],
   "jack-friks": [
@@ -7328,6 +7837,40 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "revenue",
         "persistence"
       ]
+    },
+    {
+      "id": "d13830bd664701a4",
+      "url": "https://x.com/jackfriks/status/2117272311367680392",
+      "title": "Testing whether viral website traffic yields app installs",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Friks attributed 33,000 visits to someone sharing his image collection. He added a small, relevant link using artwork from his couples app to see whether readers would install it. His post records traffic and the test setup. It gives no resulting install count.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "distribution",
+        "referral",
+        "Lovelee",
+        "traffic",
+        "installs"
+      ],
+      "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "80bc07a5a0c5d68b",
+      "url": "https://x.com/jackfriks/status/2116522206691807523",
+      "title": "The new Lovelee version is built around playing together",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Friks described the new version of Lovelee as a couples game set on a boat. Partners run a laundromat, create characters and earn hearts through shared tasks to unlock outfits. This is his description of the redesign, with no retention or revenue result attached.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Lovelee",
+        "couples",
+        "redesign",
+        "game",
+        "launch"
+      ],
+      "publishedAt": "2026-10-31"
     }
   ],
   "adam-lyttle": [
@@ -7620,6 +8163,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "niche",
         "product"
       ]
+    },
+    {
+      "id": "fcf751b84db92889",
+      "url": "https://x.com/adamlyttleapps/status/2115606628498354633",
+      "title": "Cozy Cat Home and what session length measures",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lyttle described puzzle completion unlocking ways to play with adopted cats and decorate their home. He reported sessions ranging from 22 minutes to more than an hour. He did not disclose how sessions were sampled, repeat-day retention or how many players paid.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cozy Cat Home",
+        "puzzles",
+        "session length",
+        "retention"
+      ],
+      "publishedAt": "2026-10-29"
     }
   ],
   "george-lampropoulos": [
@@ -8075,6 +8634,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "App Store",
         "subscriptions"
       ]
+    },
+    {
+      "id": "47bc0b64a8aa8012",
+      "url": "https://x.com/GeorgeLampro20/status/2116667789377446321",
+      "title": "The practice behind George’s app promotion videos",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lampropoulos shared his first app promotion video and said he made more than 500 TikToks for an earlier app four years before this post. He described repeated failed attempts as part of learning distribution. The post gives no install count or return attributable to those clips.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "app promotion",
+        "TikTok",
+        "practice",
+        "creative testing"
+      ],
+      "publishedAt": "2026-10-31"
     }
   ],
   "max-hirsch": [
@@ -9607,6 +10182,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "build",
         "apps"
       ]
+    },
+    {
+      "id": "a7a7a7d85752d469",
+      "url": "https://x.com/MaxHirsch13/status/2117379592587747665",
+      "title": "A carousel paywall as a product-story test",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Hirsch proposed spreading the core benefit, social proof and pricing across successive carousel slides. This makes a specific test possible against the existing purchase screen. The post gives no controlled result, so it cannot establish that a carousel improves paid conversion for another app.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "carousel",
+        "paywall",
+        "pricing",
+        "conversion"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ],
   "adapty": [],
@@ -9914,6 +10505,39 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "checkedAt": "2026-10-30",
       "publishedAt": "2025-07-12"
+    },
+    {
+      "id": "12648987f71b5cef",
+      "url": "https://x.com/marclou/status/2116858042704883727",
+      "title": "TrustMRR added Razorpay support",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc announced Razorpay as TrustMRR’s thirteenth supported payment provider on November 1. He said founders using it could create a public revenue page. This is a product integration update. It does not disclose TrustMRR’s own revenue or certify financial results for every listed company.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "TrustMRR",
+        "Razorpay",
+        "payment providers",
+        "launch"
+      ],
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "id": "bdc0a0e960fd5980",
+      "url": "https://x.com/marclou/status/2116520363660050678",
+      "title": "Marc corrected his October portfolio revenue total",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc corrected his October 2026 portfolio total from $107,142 to $105,147 after identifying $1,995 of overcounting. This is a dated, self-reported total across activities. It cannot be used as a single app’s subscription MRR or as personal profit.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "October",
+        "portfolio revenue",
+        "correction",
+        "total",
+        "MRR"
+      ],
+      "publishedAt": "2026-10-31"
     }
   ],
   "mau-baron": [
@@ -10277,6 +10901,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Android",
         "app status"
       ]
+    },
+    {
+      "id": "e5f60d390dbabf4c",
+      "url": "https://x.com/maubaron/status/2113302070136582631",
+      "title": "Mau distinguished losing a studio from losing its distribution experience",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mau described the sudden loss of a studio that he said had been doing $200,000 per month. He emphasized that the team could use its distribution experience elsewhere. This figure concerns the studio. His separate Prayer Lock retrospective gives the app’s pre-termination revenue including Android.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Prayer Lock",
+        "studio",
+        "ban",
+        "portfolio",
+        "distribution"
+      ],
+      "publishedAt": "2026-10-22"
     }
   ],
   "ilias-ism": [
@@ -10452,6 +11093,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "distribution",
         "operations"
       ]
+    },
+    {
+      "id": "e4c1aa80613f9c50",
+      "url": "https://x.com/illyism/status/2116793959041368471",
+      "title": "Ilias distinguishes search crawlers from training and link previews",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "After reviewing requests across 22 sites, Ilias argued for deciding bot access by purpose. A blanket block can also prevent search retrieval or break link previews. He separated search and user-initiated retrieval from training crawlers. His traffic observations describe his sample and do not predict citations for another site.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "robots.txt",
+        "crawlers",
+        "AI search",
+        "citations"
+      ],
+      "publishedAt": "2026-11-01"
     }
   ],
   "hunter-isaacson": [
@@ -10558,6 +11215,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "checkedAt": "2026-10-30",
       "publishedAt": "2025-04-04"
+    },
+    {
+      "id": "946a27457bec7f6a",
+      "url": "https://x.com/hunterjisaacson/status/2001873446675059083",
+      "title": "Mode Mobile acquired a majority stake in NGL Labs",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Isaacson announced that Mode Mobile acquired a majority stake in NGL Labs in December 2025. He credited the app with reaching more than 300 million people over four years. The announcement identifies a controlling investment and gives no purchase price, percentage beyond a majority, or personal payout.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "NGL",
+        "Mode Mobile",
+        "acquisition",
+        "ownership",
+        "exit"
+      ],
+      "publishedAt": "2025-12-19"
     }
   ],
   "josh-mohrer": [
@@ -10821,6 +11495,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "widgets",
         "apple-watch"
       ]
+    },
+    {
+      "id": "94a4c3f3109678ae",
+      "url": "https://help.wave.co/ai-features/taking-notes-during-a-recording",
+      "title": "How Wave incorporates user notes into a recording summary",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Wave’s help center explains that a user can type notes while recording in its mobile or desktop app. Wave passes those notes alongside the transcript when generating a summary, and includes them in document exports. The workflow is specific to recordings started in the supported apps.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Wave",
+        "AI notes",
+        "transcript",
+        "recording",
+        "summary"
+      ]
     }
   ],
   "jesse-venticinque": [
@@ -10945,6 +11635,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pricing",
         "pitch"
       ]
+    },
+    {
+      "id": "1b9f4a96d65c35eb",
+      "url": "https://fitbod.me/blog/fitbods-new-family-plan-offering/",
+      "title": "Fitbod’s shared subscription preserves individual workout recommendations",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Fitbod cofounder Allen Chen described Duo for two members and Family for up to five. Each member uses their own login, goals, equipment and training history. This lets a household share billing while keeping recommendations personal. Chen described the product design without reporting a retention lift from the launch.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Fitbod",
+        "family plan",
+        "Duo",
+        "subscriptions",
+        "retention"
+      ],
+      "publishedAt": "2026-09-17"
     }
   ],
   "guillem-ros": [
@@ -11131,6 +11838,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "workout programming",
         "fitness content"
       ]
+    },
+    {
+      "id": "0d4f5821fdebca51",
+      "url": "https://www.hevyapp.com/community-updates/october-26/",
+      "title": "Hevy’s October 2026 update distinguishes shipped notes from planned gym profiles",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Hevy reported that exercise, routine and workout notes had shipped for everyone. The team separately described gym profiles with feeds and leaderboards as upcoming work. For questions about local community, distinguish the roadmap from the features members could already use at the time of the update.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Hevy",
+        "rollout",
+        "community",
+        "gym profiles",
+        "workout notes"
+      ]
     }
   ],
   "patrick-stuart-constant": [
@@ -11241,6 +11964,21 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "fb3a00ed80d4aad5",
+      "url": "https://www.sociaaal.com/apps",
+      "title": "How Sociaaal describes the apps in its portfolio",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sociaaal lists consumer apps it operates across several categories, including the Fontmaker keyboard, Cappuccino mini-podcasts for friends and AutoPaste. The studio says they share monetization and distribution infrastructure. Its catalog identifies the products; it does not disclose acquisition prices, a split of revenue or profitability by app.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Sociaaal",
+        "portfolio",
+        "acquisitions",
+        "distribution"
+      ]
     }
   ],
   "anada-lakra": [
@@ -11355,6 +12093,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "annual subscriptions",
         "product strategy"
       ]
+    },
+    {
+      "id": "0554e6d7e5bf2b58",
+      "url": "https://www.prnewswire.com/news-releases/boldvoice-raises-21m-series-a-to-give-a-billion-non-native-english-speakers-their-own-ai-voice-coach-302671777.html",
+      "title": "BoldVoice announced a Matrix-led Series A",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "BoldVoice announced a $21 million Series A led by Matrix in January 2026 and said it had passed five million downloads and $10 million ARR. The funding is a distinct figure from recurring revenue. The operating figures are company-reported milestones at the announcement, not a November revenue update.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "BoldVoice",
+        "funding",
+        "Series A",
+        "Matrix",
+        "ARR"
+      ],
+      "publishedAt": "2026-01-28"
     }
   ],
   "luke-martin-fuller": [
@@ -11411,6 +12166,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "evidence": "verified",
       "summary": "The company’s cofounder video transcript describes beginning with a free app and using that momentum to build a wearable product. Harry Leeming, not Luke, describes his own Long COVID experience. The team emphasizes designing for people with energy-limiting conditions rather than assuming fitness-tracker workflows fit their needs. Reported team, user and research milestones are company claims at publication; the transcript does not establish clinical efficacy. Both founders speak, so do not turn every sentence into a Luke quotation.",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b36b182cd1f68621",
+      "url": "https://www.makevisible.com/blog/whats-next-for-visible",
+      "title": "Visible’s roadmap prioritized existing markets and early-access testing",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Visible’s team said its first Activity Monitor was available in its Early Access Hub. Sleep tracking needed more validation, and near-term work would focus on the U.S. and U.K. It explained that supporting another country requires hardware, shipping and member support to work together. This dates the rollout decision to September.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Visible",
+        "wearable",
+        "roadmap",
+        "markets",
+        "early access"
+      ],
+      "publishedAt": "2026-09-17"
     }
   ],
   "yves-benchimol": [
@@ -11619,6 +12391,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "product-market fit",
         "organic growth",
         "hiring"
+      ]
+    },
+    {
+      "id": "c9bbafcd164ac1c4",
+      "url": "https://www.wewardapp.com/partners",
+      "title": "WeWard’s merchant offers and charity partnerships serve different purposes",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "WeWard’s partner page describes brands reaching walkers through rewarded interactions and charities receiving micro-donations when members convert Wards. The company reports monthly visits to its commerce page. Those visits are traffic to one feature and cannot be treated as total users, completed transactions or profit.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "WeWard",
+        "walking rewards",
+        "affiliate",
+        "partnerships",
+        "charity"
       ]
     }
   ],
@@ -11840,6 +12628,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "fitness-apps",
         "paid-acquisition"
       ]
+    },
+    {
+      "id": "f5c5e717ea35be2a",
+      "url": "https://x.com/VechAlex/status/2115947538293620898",
+      "title": "Use reviews to understand an unfamiliar paid niche",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "After listing niches outside his own daily app use, Vech suggested reading reviews to see which outcome customers value and what still frustrates them. This is a way to investigate a potential competitor. A review alone cannot show how many people pay or which change would increase conversion.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "reviews",
+        "competitive research",
+        "app ideas",
+        "paying audiences"
+      ],
+      "publishedAt": "2026-10-29"
     }
   ],
   "lino-leighton": [
@@ -12113,6 +12917,38 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "conversion",
         "paywalls"
       ]
+    },
+    {
+      "id": "bc60ddc8ee9bff42",
+      "url": "https://x.com/LinoLeighton/status/2117273930805493856",
+      "title": "Android expansion changed Lino’s download-to-paid picture",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Leighton reported a sharp drop in download-to-paid conversion after expanding to Android. He did not publish a platform split, matched acquisition cohorts or an effect size. His account is a reason to segment the result by platform and channel before interpreting a blended conversion rate.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Android",
+        "platform mix",
+        "download to paid",
+        "conversion"
+      ],
+      "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "f2994764a6564005",
+      "url": "https://x.com/LinoLeighton/status/2116196073870086268",
+      "title": "An onboarding experiment with the same price",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Leighton said he moved one onboarding screen and changed one title while keeping pricing fixed. He reported a 7% increase in downloads converting to paid. The post does not distinguish relative lift from percentage points or isolate which of the two edits mattered.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "onboarding",
+        "conversion",
+        "pricing",
+        "experiment"
+      ],
+      "publishedAt": "2026-10-30"
     }
   ],
   "julia-pintar": [
@@ -12236,6 +13072,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "In a short reply, Julia recommends reducing volume to find stronger videos when posts consistently receive little attention. This is a directional diagnostic, not proof of a platform restriction or an absolute view threshold for every audience.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-10-19"
+    },
+    {
+      "id": "f6e6c52dd7c894f6",
+      "url": "https://playkit.substack.com/p/playkits-october-recap-the-bar-for",
+      "title": "Playkit’s October change in creator posting strategy",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Pintar said Playkit asked creators to post less often and spend more time on the idea, hook and edit. She described one campaign where carousels performed best and recommended showing a product screenshot in that format. This was an adjustment to her team’s campaigns, with no controlled comparison across all apps.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Playkit",
+        "UGC",
+        "posting frequency",
+        "carousels",
+        "October"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ],
   "matt-epstein": [
@@ -12683,6 +13536,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "distribution",
         "ai-workflows"
       ]
+    },
+    {
+      "id": "ff89ddc35dd06b8d",
+      "url": "https://x.com/mattepstein/status/2117357356790993059",
+      "title": "Matt opened a group for founders launching on X",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Epstein said he started a group for founders preparing launches on X and invited interested founders to reach out. This is a concrete extension of his launch work. He did not give a membership count, participation requirements or launch results from the group.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "founder launches",
+        "X",
+        "community",
+        "Shown Media"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ],
   "tibo-maker": [
@@ -12833,6 +13702,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "social media growth",
         "marketing"
       ]
+    },
+    {
+      "id": "0a634ce361655126",
+      "url": "https://x.com/tibo_maker/status/2117202650856927594",
+      "title": "What Tibo found in a sample of AI citations",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tibo reported testing four AI systems with 96 questions and reviewing 2,671 citations. He classified 74% as blog content and said nearly all of that content was on the company’s own site. The sample supports testing owned articles as a discovery channel. It does not establish a universal citation rate.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "AI search",
+        "citations",
+        "SEO",
+        "owned content"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ],
   "pieter-levels": [
@@ -12965,6 +13850,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Cloudflare Tunnel",
         "blog archive"
       ]
+    },
+    {
+      "id": "e170c1be431dd3a1",
+      "url": "https://x.com/levelsio/status/2117374984192512391",
+      "title": "Pieter’s browser port of the Battlefield 1942 demo",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Levels published a browser-playable multiplayer port of what he described as the free Battlefield 1942 shareware demo. He said the port was harder than his previous Quake and DOOM work. His post documents a technical project and makes no claim about sales or licensing beyond his description of the demo.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "browser game",
+        "Battlefield",
+        "multiplayer",
+        "port",
+        "launch"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ],
   "apple-reviewer": [
@@ -13139,6 +14041,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "payment"
       ],
       "summary": "In November 2023 Viktor Seraleev reported Apple closing his developer account and removing six apps, with $108,878 in revenue unpaid across three months. He said he had hired a lawyer and was preparing a pre-trial claim. These are his historical assertions, not independently audited balances or proof of a legal entitlement. This source does not establish the cause of closure, a successful appeal, final payment recovery or present status. Do not infer that litigation or a public campaign guarantees a result."
+    },
+    {
+      "id": "e348873598338880",
+      "url": "https://developer.apple.com/app-store/review/guidelines/#software-requirements",
+      "title": "App Review Guideline 2.5.19 covers hidden functionality",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Apple’s published rule requires app functionality to be clear to users and reviewers. It identifies attempts to conceal undocumented features as grounds for app removal and developer-account termination. A public listing that disappears does not, on its own, establish that Apple invoked this rule in a specific case.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "2.5.19",
+        "app review",
+        "hidden features",
+        "termination",
+        "ban"
+      ]
     }
   ],
   "rob-hallam": [
@@ -13512,6 +14430,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "splits",
         "taxes"
       ]
+    },
+    {
+      "id": "d7a8c46e6c0666e0",
+      "url": "https://x.com/robj3d3/status/2116669334244475074",
+      "title": "The Attention Playbook’s staged rollout",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Hallam told buyers that more than half of the modules were live on October 31 and that the rest were scheduled for rollout that week. He directed purchasers who missed the email to contact him. This supports the initial release status and leaves the later completion date open.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Attention Playbook",
+        "launch",
+        "preorder",
+        "rollout"
+      ],
+      "publishedAt": "2026-10-31"
     }
   ],
   "vahe-baghdasaryan": [
@@ -13747,6 +14681,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "properties"
       ],
       "summary": "Vahe recommends using onboarding properties to personalize paywalls in Superwall. This brief post supplies no experiment design or measured lift. Sauce application: carry a user's voluntarily stated goal into a relevant benefit or example, using the existing stack where possible. Do not claim personalization always wins, fabricate personalized results, or transmit unnecessary sensitive answers to a vendor. Test the specific message against a control while preserving privacy, price clarity and the user's ability to choose."
+    },
+    {
+      "id": "tangent-founder-announcement",
+      "url": "https://x.com/vahebagdasar/status/2077112692612145405",
+      "title": "Why Tangent joined Superwall",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Baghdasaryan announced in July that Tangent was joining Superwall. He described starting with paid one-off paywall designs and growing a team that ran monetization experiments. He framed the combination as pairing Tangent’s services with Superwall’s tools. The announcement supplies no deal price.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Tangent",
+        "Superwall",
+        "acquisition",
+        "services",
+        "paywall"
+      ],
+      "publishedAt": "2026-07-14"
     }
   ],
   "adapty-subscriptions": [],
@@ -13997,6 +14948,38 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "publishing"
       ],
       "summary": "Nevo's article adapts Pedro Perez's workflow into separate research, creative, asset-generation and publishing roles with a coordinator. Each receives task-specific context and hands material to the next stage, with approved assets ending in a scheduled calendar. The cited view counts are Pedro's, not Nevo's. Treat this as a workflow example rather than proof that extra agents always improve results. Start with one useful repeatable process, explicit inputs and approval points, and observable failures. Product features, connectors and model availability are dated; do not claim the Sauce chat itself can execute these publishing steps."
+    },
+    {
+      "id": "639b03ae5e064fac",
+      "url": "https://x.com/wickedguro/status/2116718393890045961",
+      "title": "Nevo confirmed Postiz’s AWS migration",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David confirmed on November 1 that Postiz was running on AWS and said it felt faster. This records the move as completed after earlier planning posts. He did not publish before-and-after latency, availability or cost measurements in this announcement.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Postiz",
+        "AWS",
+        "infrastructure",
+        "migration"
+      ],
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "id": "7e9acc82b9a2c45d",
+      "url": "https://x.com/wickedguro/status/2117140985809383847",
+      "title": "Postiz’s November ARR claim",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On November 2, David said Postiz reached $4 million ARR. The post supplies a rounded annual recurring revenue figure on that date. It provides no audited accounts, profit or breakdown of the month’s receipts.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Postiz",
+        "ARR",
+        "November",
+        "revenue"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ],
   "robby-frank": [
@@ -14112,6 +15095,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Israel.com’s own founders page identifies Robby Frank as CTO and Head of Growth at Momentum Labs, a self-taught software builder, founder of 1Lookup and an owner of Prymatica. It describes his partnership with Nadav Boaz and their work on VoiceDrop. Use this first-party biography to disambiguate the intended Robby Frank from similarly named profiles. It establishes professional identity and company relationships, not product performance, current financial results, or participation in this independent AI mentor service.",
       "checkedAt": "2026-11-01"
+    },
+    {
+      "id": "a4ee1830ca6a95b9",
+      "url": "https://x.com/RobbyFrank/status/2116812880922431791",
+      "title": "Robby updated his portfolio revenue claim",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Frank said his companies collectively reached $700,000 per month, replacing his earlier $550,000-plus description. He did not split the total by company or specify the recurring share. Use the separate 1Lookup source for that product’s MRR.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "portfolio",
+        "monthly revenue",
+        "1Lookup",
+        "VoiceDrop"
+      ],
+      "publishedAt": "2026-11-01"
     }
   ],
   "joseph-choi": [
@@ -14410,6 +15409,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "onboarding",
         "experiment"
       ]
+    },
+    {
+      "id": "203cbd7be4fcf7c5",
+      "url": "https://x.com/JosephKChoi/status/2093067710108160205",
+      "title": "Joseph on how Cal AI’s influencer program scaled",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Choi reported that Cal AI had signed more than 2,000 influencers and said later additions were converting better. He presented this as a challenge to his own assumption about saturation. He provided no conversion denominator, acquisition cost or comparison cohort in this post.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cal AI",
+        "influencers",
+        "creator scale",
+        "conversion"
+      ],
+      "publishedAt": "2026-08-27"
     }
   ],
   "jacob-rodri": [
@@ -14652,6 +15667,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "reviews"
       ],
       "summary": "Official public product page and expanded revenue FAQ read in Chrome. AppKittie advertises app discovery by category, launch date, downloads and revenue, alongside competitor ads, organic videos, keywords, reviews and onboarding research. The FAQ explains that revenue is modeled from multiple datasets, rankings, performance and monetization signals. This establishes estimated market intelligence, not access to each app's bank account or independently audited financials. Public sales claims and demo screenshots do not prove accuracy, guaranteed profitable ads or a conversion lift. The persona can explain the research workflow without repeatedly selling the tool or pretending Sauce has private AppKittie access."
+    },
+    {
+      "id": "5cb2fe7322927c10",
+      "url": "https://x.com/jacobrodri_/status/2116949369597612273",
+      "title": "Jacob’s test for whether an app has distribution before launch",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Rodri compared an Irish-learning app built by a teacher with an Instagram following to an astrology app built by an astrology creator. His hypothesis is that an audience already interested in the subject can give a new app distribution. His revenue figures for the examples are estimates about third parties.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "app ideas",
+        "founder distribution",
+        "creator audience",
+        "validation"
+      ],
+      "publishedAt": "2026-11-01"
     }
   ],
   "david-attias": [
@@ -14933,6 +15964,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "interactive demo",
         "benchmarks"
       ]
+    },
+    {
+      "id": "0e9f78f87ca61768",
+      "url": "https://x.com/david_attisaas/status/2117314818696954264",
+      "title": "David announced GimmeTheSauce access via API key and MCP",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Attias directed readers to GimmeTheSauce’s trust page and explained that the service can be used with the reader’s own model-provider key or through MCP. This identifies a product he publicly discussed in November alongside his earlier STOPPR work.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "GimmeTheSauce",
+        "Sauce",
+        "MCP",
+        "launch",
+        "API key"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ],
   "david-park": [
@@ -15132,6 +16180,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "The interviewer’s substantive published notes describe Jenni moving from organic social into SEO, affiliates, paid acquisition and influencer marketing. Park’s advice in the notes favors demonstrating product value, using available AI APIs and improving user experience over building unnecessary model infrastructure. The initial viral event is presented alongside sustained work afterward, rather than as a repeatable launch button. These are publisher-written interview takeaways, not a review of the full audio. The 2024 revenue and user numbers are historical claims; the page’s celebratory account of delaying treatment should not be turned into health or work advice.",
       "publishedAt": "2024-08-25"
+    },
+    {
+      "id": "2758d8765f00b1f6",
+      "url": "https://x.com/Davidjpark96/status/2115771167026069600",
+      "title": "David Park confirmed the sale of Jenni AI",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Park announced that Jenni AI had joined Digital Science on October 29. He described reaching the company’s highest monthly recurring revenue shortly before closing without giving the amount in this post. The announcement documents the sale and his retrospective, rather than a valuation or exit payout.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Jenni AI",
+        "Digital Science",
+        "acquisition",
+        "exit"
+      ],
+      "publishedAt": "2026-10-29"
     }
   ],
   "matt-gittleson": [
@@ -15305,6 +16369,39 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Matt reports 350K downloads from 27M views in four weeks and identifies creator fit, demo-led content, angle testing and distribution across three platforms as the campaign’s priorities. The division is about 1.3%, but it is a claimed campaign ratio, not a controlled incremental conversion rate or a normal benchmark. The app, attribution window details and counterfactual are not supplied. The public post was reviewed; the comment-gated breakdown was not requested or accessed. Original identity, date and numerical opening were verified on X, with the complete text read on a public mirror.",
       "publishedAt": "2026-07-03"
+    },
+    {
+      "id": "3b49c189abe40717",
+      "url": "https://x.com/mattgittleson/status/2110485319187665363",
+      "title": "Can the winning UGC format travel to another account?",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Gittleson said he evaluates a campaign by whether the team can repeat a winning format within an account and across accounts. A single viral post may still depend on that creator or that moment. His post does not report how often replication worked or whether it produced sales.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "UGC",
+        "creative testing",
+        "replication",
+        "HardLaunch"
+      ],
+      "publishedAt": "2026-10-14"
+    },
+    {
+      "id": "eeb67e49080b4ee6",
+      "url": "https://www.digital-science.com/press-releases/digital-science-acquires-jenni-ai/",
+      "title": "Digital Science acquired Jenni AI, where Matt built UGC",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Digital Science announced the acquisition of Jenni AI and said the company would continue under the same name with its team, subscriptions and pricing. This provides context for Gittleson’s past work at Jenni. It establishes no sale of HardLaunch or financial proceeds for Gittleson.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Jenni AI",
+        "Digital Science",
+        "HardLaunch",
+        "ownership",
+        "acquisition"
+      ],
+      "publishedAt": "2026-10-29"
     }
   ],
   "jake-motyl": [
@@ -15614,6 +16711,38 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "ugc",
         "agency model"
       ]
+    },
+    {
+      "id": "7a8be0d9f02ee8da",
+      "url": "https://x.com/jakewilliammo/status/2117250279070384449",
+      "title": "A sorority activation built around a specific customer problem",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Motyl described being paid to take a sorority to Costco after leaving investment banking. He used the example to argue for starting with a gap a company will pay to fill. The post does not identify the payer, campaign results or an endorsement by Costco.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "CampusLaunch",
+        "sorority",
+        "activations",
+        "product market fit"
+      ],
+      "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "f5936176f3dc6f8e",
+      "url": "https://x.com/jakewilliammo/status/2115908740087976437",
+      "title": "How CampusLaunch connected brands with sorority creators",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Motyl said a widely shared sorority dance made him see the overlap between brands seeking Gen Z audiences and students seeking creator opportunities. He described organizing campaigns for brands through CampusLaunch. The 65 million views he cited are self-reported reach across campaigns.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "CampusLaunch",
+        "sororities",
+        "brand activations",
+        "distribution"
+      ],
+      "publishedAt": "2026-10-29"
     }
   ],
   "oliver-brocato": [
@@ -15825,6 +16954,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pressure",
         "business growth"
       ]
+    },
+    {
+      "id": "78882375dcccd78b",
+      "url": "https://x.com/oliverbrocato/status/2117394510363631825",
+      "title": "Bustem relaunched its website and asked for feedback",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Brocato said the Bustem website redesign took 40 days and cost $10,000. He publicly asked people to identify broken or confusing parts of the site. The announcement documents a relaunch and an invitation to test it. It gives no conversion or sales result.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Bustem",
+        "website",
+        "relaunch",
+        "feedback"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ],
   "shamus-madan": [
@@ -16051,6 +17196,21 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "service business",
         "arr"
       ]
+    },
+    {
+      "id": "cd5806f4f55c9e3f",
+      "url": "https://x.com/shamusmadan/status/2116635256732160365",
+      "title": "A specific example from Shamus’s cold outreach",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Madan recalled cold-emailing Mark Cuban at age sixteen and receiving a response within half an hour. It is a founder-reported example of reaching someone directly. He did not share the wording, a commercial outcome or a response rate across his outreach.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "cold email",
+        "outreach",
+        "founder stories"
+      ],
+      "publishedAt": "2026-10-31"
     }
   ],
   "david-im": [
@@ -16226,6 +17386,38 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "David’s authored article describes Sume Remix using low-motion frame padding before generation, then removing added frames to preserve timing and restore the original audio. This is a specific workflow-improvement claim behind the cheaper-tool positioning. The pack has not reproduced the implementation or visually verified the examples. Similar public specifications do not prove a competitor’s internal architecture, and the article’s accusations should remain attributed hypotheses. Its price table is explicitly dated, configuration-specific and excludes some discounts; it also differs from other launch copy. Compare current equivalent configurations before quoting savings. The full article text was read through a public mirror, not a full video or code review.",
       "publishedAt": "2026-10-26"
+    },
+    {
+      "id": "a395947eeae62e7d",
+      "url": "https://x.com/davidim/status/2117272044924780876",
+      "title": "David Im announced Sume’s limited HeyGen promotion",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Im announced a partnership with HeyGen and a promotional allowance of 100 free video generations. He described the offer as limited. Use the announcement to explain the launch positioning. It does not establish a permanent free tier or an entitlement still available to a particular user.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Sume",
+        "HeyGen",
+        "launch",
+        "free offer"
+      ],
+      "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "4f773e0cc06eab11",
+      "url": "https://x.com/davidim/status/2117275867676323936",
+      "title": "Sume’s eleven-day annualized run-rate claim",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On November 2, Im reported a $2 million annualized run rate after eleven days. Annualizing a short period does not show a year of realized revenue or establish how much will recur. No customer or margin breakdown accompanied the claim.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Sume",
+        "revenue",
+        "annualized run rate",
+        "launch"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ],
   "dawson-gibbs": [
@@ -16517,6 +17709,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Gibbs contrasts a trend that draws entertainment seekers with an opening built around a problem the intended buyer recognizes. In his framing, a smaller post can be worth more if the viewers take a meaningful next step. Compare the buyer signal in the opening and the product actions after the click. This is his creative diagnosis. It does not establish how a platform’s ranking algorithm works.",
       "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "759cad58ce5bc018",
+      "url": "https://x.com/evodawson/status/2116622570275442816",
+      "title": "Dawson’s objection to paying creators by CPM",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Responding to a question about base fees and view bonuses, Gibbs said CPM deals favor creators over brands. That is his view of the incentive. He gave no campaign comparison or alternative price in this reply. Views and customer outcomes need separate measurement.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "CPM",
+        "creator pay",
+        "UGC",
+        "brand ROI"
+      ],
+      "publishedAt": "2026-10-31"
     }
   ],
   "mauro-botanes": [
@@ -16825,6 +18033,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "Botanes says that calling roughly 20 customers of his own app clarified his view and recommends The Mom Test for interviews. To investigate a first-workout drop, recruit some people who stopped and walk through their most recent attempt. That recruitment plan is an editorial application. Mauro gives neither the call script nor evidence that 20 interviews is the right sample for every question.",
       "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "8c8d9a24c89224e0",
+      "url": "https://x.com/Mauro_Botanes/status/2116949289821737290",
+      "title": "Why Mauro compares acquisition cost with lifetime value by region",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Botanes argued that a lower European paywall conversion rate alone cannot settle where to launch. He pointed out that acquisition and install costs can also differ, so the relationship between customer value and acquisition cost matters. The reply contains no regional Symmetry cohort results.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "CAC",
+        "LTV",
+        "Europe",
+        "US",
+        "paywall conversion"
+      ],
+      "publishedAt": "2026-11-01"
     }
   ],
   "alexxgrowth": [
@@ -17136,6 +18361,55 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "The platform describes three payment models for creators: eligible views paid per thousand, a flat fee per approved post, and a retainer for agreed deliverables over a cycle. For a retainer, the campaign specifies whether partial delivery qualifies. Compare the stated rate, conditions and remaining budget before promising a payout. These are platform mechanics, separate from Alex’s personal preferences.",
       "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "62ab2082a45529b0",
+      "url": "https://x.com/alexxgrowth/status/2115816583348039740",
+      "title": "Alex described a business sale while still in school",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Alex said he had built and sold a business while in school and described balancing classes with work on campaigns and launches. This post does not name the buyer, company sold or transaction value. It cannot establish a sale of Content Rewards.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "business sale",
+        "founder",
+        "Content Rewards",
+        "exit"
+      ],
+      "publishedAt": "2026-10-29"
+    },
+    {
+      "id": "3ce4ad893a35483e",
+      "url": "https://x.com/alexxgrowth/status/2114413579403501944",
+      "title": "Content Rewards’ early pool-campaign reach",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Alex linked an update reporting more than 80 million views across four pool campaigns three weeks after launch. It is a promotional, cross-campaign total. The post gives no paid acquisition, unique reach or sales numbers that would establish the return for a particular advertiser.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Content Rewards",
+        "clipping",
+        "campaign pools",
+        "views"
+      ],
+      "publishedAt": "2026-10-25"
+    },
+    {
+      "id": "c0f18cbd57ef61b5",
+      "url": "https://x.com/alexxgrowth/status/2073040719128801645",
+      "title": "Yanal’s account of the Virality sale",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "The founder who posts as Alex announced selling Virality for a seven-figure amount. He said the bootstrapped agency had generated more than $3 million in revenue in ten months. The reported revenue and exit value are different measures. Neither supplies his personal proceeds or Content Rewards revenue.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Virality",
+        "acquisition",
+        "exit",
+        "clipping",
+        "agency"
+      ],
+      "publishedAt": "2026-07-03"
     }
   ],
   "jon-yongfook": [
@@ -17317,6 +18591,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "The November 3, 2026 public bio links Bannerbear for image and video automation and Redacted for free data redaction tools. It lists bootstrapped SaaS at $81K MRR. The bio supplies no reporting period, product allocation, expenses or financial verification.",
       "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "efa3297543793d0e",
+      "url": "https://x.com/yongfook/status/2105584267795599623",
+      "title": "Jon launched REDACTED, a browser-based redaction toolkit",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Yongfook announced a free suite for face and video blurring, PDF redaction and chat anonymization. He said files stay on the device. This is the founder’s product description at launch. The source gives no security audit or information about how the tools affect Bannerbear revenue.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "REDACTED",
+        "launch",
+        "privacy",
+        "browser tools"
+      ],
+      "publishedAt": "2026-10-01"
     }
   ]
 };
