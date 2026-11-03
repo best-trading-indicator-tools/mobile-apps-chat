@@ -1,9 +1,12 @@
 ---
-title: Your API demo worked. Did the customer ever run a second real job?
-summary: Separate a successful sample request from a working customer integration. A small event ledger can tell you which onboarding fix deserves the next engineering day.
+title: "How to measure API activation after the first successful request"
+summary: "Count workspaces that retrieve a result from their own input, then return for a second job. Here’s how to tell where an integration stalls."
 date: '2026-11-03'
 audience: SaaS makers
 topic: Developer activation
+imageAlt: "An orange hand-cranked press rolls out two prints, a sunrise and a sailboat."
+imageCaption: "For a publishing API, two retrieved images from two real stories tell you more about adoption than a successful sample call."
+related: [app-store-conversion-traffic-mix, which-search-query-deserves-a-new-page]
 mentors: [jon-yongfook]
 cta: Find where your integration stalls
 prompt: "Help me audit my API onboarding. I’ll describe the job customers hire it for, paste counts from sample request through second real job, and share the most common failure. Help me choose one change and a measure that would show it worked."

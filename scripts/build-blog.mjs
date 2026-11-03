@@ -1,8 +1,12 @@
-import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import sharp from 'sharp';
 import { load, JSON_SCHEMA } from 'js-yaml';
 import { z } from 'zod';
 
 const root = new URL('../content/blog/', import.meta.url);
+const art = new URL('../public/blog-art/', import.meta.url);
+await mkdir(new URL('small/', art), { recursive: true });
 const roster = JSON.parse(await readFile(new URL('../content/roster.json', import.meta.url), 'utf8'));
 const mentors = new Set(roster.map(person => person.slug));
 const schema = z.object({
@@ -11,6 +15,9 @@ const schema = z.object({
   date: z.iso.date(),
   audience: z.enum(['App makers', 'SaaS makers', 'App and SaaS makers']),
   topic: z.string().trim().min(3),
+  imageAlt: z.string().trim().min(12),
+  imageCaption: z.string().trim().min(20),
+  related: z.array(z.string()).max(2).default([]),
   mentors: z.array(z.string().refine(slug => mentors.has(slug), 'Unknown mentor')).min(1).max(2),
   cta: z.string().trim().min(8),
   prompt: z.string().trim().min(40),
@@ -33,7 +40,18 @@ for (const file of (await readdir(root)).filter(f => f.endsWith('.md')).sort()) 
   const count = (dates.get(data.date) || 0) + 1;
   if (count > 2) throw new Error('More than two articles scheduled for ' + data.date);
   dates.set(data.date, count);
-  posts.push({ slug, ...data, body });
+  const cover = fileURLToPath(new URL(slug + '.webp', art));
+  const { width, height, format } = await sharp(cover).metadata();
+  if (format !== 'webp' || width < 1200 || width * 9 !== height * 16 || (await stat(cover)).size > 400000) {
+    throw new Error('Cover must be 16:9 WebP, at least 1200px wide, and under 400 KB: ' + slug);
+  }
+  await sharp(cover).resize(640).webp({ quality: 80 }).toFile(fileURLToPath(new URL('small/' + slug + '.webp', art)));
+  posts.push({ slug, ...data, body, image: { src: '/blog-art/' + slug + '.webp', small: '/blog-art/small/' + slug + '.webp', width, height } });
+}
+for (const post of posts) {
+  if (post.related.some(slug => slug === post.slug || !posts.some(other => other.slug === slug)) || new Set(post.related).size !== post.related.length) {
+    throw new Error('Invalid related article: ' + post.slug);
+  }
 }
 posts.sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
 await writeFile(new URL('../src/data/blog.generated.json', import.meta.url), JSON.stringify(posts) + '\n');

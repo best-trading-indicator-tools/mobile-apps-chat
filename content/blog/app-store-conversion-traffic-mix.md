@@ -1,9 +1,12 @@
 ---
-title: Your App Store conversion rate fell. Check the traffic mix first.
-summary: A drop from 10.4% to 7.2% can happen while every acquisition channel converts just as well. Here’s how to work out whether your screenshots deserve the blame.
+title: "Why did your App Store conversion rate drop?"
+summary: "Recalculate downloads using last week’s rate for each source. The worked example explains how overall conversion falls from 10.4% to 7.2% while both channels hold steady."
 date: '2026-11-03'
 audience: App makers
 topic: Store conversion
+imageAlt: "Orange and blue marbles flow from two tracks into one funnel and weighing pan."
+imageCaption: "The combined rate changes when more visitors arrive from a lower-converting source, even if each source performs exactly as before."
+related: [api-demo-to-second-real-job, reminder-permission-denominator]
 mentors: [alex-vech]
 cta: Find the source of your missing downloads
 prompt: "Help me decide whether to test new store screenshots. I’ll paste unique impressions and downloads by source for two periods, plus any changes to my release, campaigns or store page. Walk me through the mix calculation and suggest one next test."

@@ -1,9 +1,12 @@
 ---
 title: Someone clicked cancel. Which month actually lost the customer?
-summary: A small subscription ledger separates a cancellation request, the end of paid access and a lost account. Use it before you change your SaaS retention offer.
+summary: "Record the request date, the end of paid access and the loss of the account separately. Five sample accounts show how to reconcile a monthly churn report."
 date: '2026-11-06'
 audience: SaaS makers
 topic: Subscription retention
+imageAlt: "A doubled red thread joins two brass pins on opposite pages of a desk calendar."
+imageCaption: "A customer can request cancellation in one month, retain paid access into the next, and still reverse the decision."
+related: [api-demo-to-second-real-job]
 mentors: [marc-louvion]
 cta: Reconcile your last billing month
 prompt: "I’ll describe my subscription terms and paste anonymized counts for requested cancellations, reversals and final paid periods. Help me reconcile the counts, pick a customer-level churn definition, and decide whom to interview about leaving."

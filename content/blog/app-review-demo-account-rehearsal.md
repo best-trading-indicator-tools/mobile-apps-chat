@@ -1,9 +1,12 @@
 ---
 title: Rehearse the App Review login on a phone nobody on your team uses
-summary: A working password is only one part of review access. Give a teammate a fresh install and your submission notes, then see whether they can finish the app’s core job.
+summary: "Give a teammate a clean install and your review notes. Ask them to complete the core paid task twice, using only what a reviewer will receive."
 date: '2026-11-07'
 audience: App makers
 topic: Release operations
+imageAlt: "A paper receipt emerges from an open orange door in a blue phone, with a brass key beside it."
+imageCaption: "For an expense app, a reviewer needs a path from sign-in all the way to an exported receipt."
+related: []
 mentors: [apple-reviewer]
 cta: Rehearse your review instructions
 prompt: "Review my draft App Review notes as if you were opening the app on a fresh device. I’ll describe the paid feature, prerequisites and expected result without sharing passwords. Flag missing steps and help me write a reproducible review path."

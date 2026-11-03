@@ -1,9 +1,12 @@
 ---
 title: Does that search query deserve its own landing page?
-summary: Use the existing result, the reader’s job and one product constraint to decide whether to edit a page, write a new one or leave a query alone.
+summary: "Compare the task behind the query with what your current page actually delivers. Use that comparison to choose between editing the page, creating a new one and passing on the query."
 date: '2026-11-04'
 audience: SaaS makers
 topic: Search intent
+imageAlt: "A magnifying glass enlarges an orange disc fitted to the round opening on one of three cutout sheets."
+imageCaption: "A useful landing page gives the searcher the file, answer or action their query implies."
+related: [api-demo-to-second-real-job]
 mentors: [ilias-ism]
 cta: Decide what to do with your query
 prompt: "I’ll paste a search query, the page Google shows for it, and the action my product can actually deliver. Help me decide whether to revise that page, write a separate one or leave the query alone. Give me the evidence that would change your call."

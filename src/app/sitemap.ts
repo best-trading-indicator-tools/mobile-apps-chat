@@ -6,6 +6,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const origin = 'https://gimmethesauce.com';
   return [
     ...paths.map(path => ({ url: origin + path })),
-    ...(await publishedArticles()).map(post => ({ url: origin + '/blog/' + post.slug, lastModified: post.date })),
+    ...(await publishedArticles()).map(post => ({ url: origin + '/blog/' + post.slug, lastModified: post.date, images: [origin + post.image.src] })),
   ];
 }

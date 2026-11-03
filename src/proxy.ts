@@ -18,12 +18,14 @@ export function proxy(request: NextRequest, event: NextFetchEvent) {
     trackAICrawlerRequest(crawl, event, { ...datafastSite, authToken: process.env.DATAFAST_BOT_TOKEN });
   }
   // Return the status before Next streams a page shell. A scheduled 404 must never be cached past release.
-  const article = /^\/blog\/([^/]+)\/?$/.exec(pathname);
+  const article = /^\/blog\/([^/]+)\/?$/.exec(pathname) ?? /^\/blog-art\/(?:small\/)?([a-z0-9-]+)\.webp$/.exec(pathname);
   if (article) {
     const dates: Record<string, string> = calendar;
     if (!Object.hasOwn(dates, article[1]) || dates[article[1]] > publicationDay()) {
-      return NextResponse.rewrite(new URL('/_not-found', request.url), {
-        status: 404, headers: { 'Cache-Control': 'private, no-store', 'X-Robots-Tag': 'noindex' },
+      // Rewriting to the prerendered site 404 would inherit its year-long CDN cache.
+      const body = pathname.startsWith('/blog-art/') ? null : '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Field note unavailable · GimmeTheSauce</title><main style="max-width:42rem;margin:12vh auto;padding:1.5rem;font:1.15rem/1.6 system-ui"><h1>Field note unavailable</h1><a href="/blog" style="color:#ff964a">Browse published field notes →</a></main></html>';
+      return new NextResponse(body, {
+        status: 404, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'private, no-store', 'X-Robots-Tag': 'noindex' },
       });
     }
   }
@@ -32,5 +34,5 @@ export function proxy(request: NextRequest, event: NextFetchEvent) {
 
 export const config = {
   // Keep discovery files, markdown and missing page requests visible to crawlers.
-  matcher: ['/((?!api(?:/|$)|mcp(?:/|$)|_next/|_vercel/|.*\\.(?:js|css|png|jpe?g|webp|avif|gif|svg|ico|woff2?|mp4|wav|wasm)$).*)'],
+  matcher: ['/blog-art/:path*', '/((?!api(?:/|$)|mcp(?:/|$)|_next/|_vercel/|.*\\.(?:js|css|png|jpe?g|webp|avif|gif|svg|ico|woff2?|mp4|wav|wasm)$).*)'],
 };

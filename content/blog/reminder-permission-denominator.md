@@ -1,9 +1,12 @@
 ---
 title: Measure whether reminders work before optimizing the permission prompt
-summary: A reminder app can nearly double its permission acceptance rate and still reach fewer people. Follow one saved reminder through setup, permission and the promised task.
+summary: "Compare completed tasks per eligible user after the reminders come due. Permission acceptance alone can rise while fewer people follow through."
 date: '2026-11-05'
 audience: App makers
 topic: Activation
+imageAlt: "A watering can drips onto a seedling beside a red service bell."
+imageCaption: "The bell marks the prompt. The watered plant is the outcome the reminder was supposed to help produce."
+related: [app-store-conversion-traffic-mix]
 mentors: [jesse-venticinque]
 cta: Trace your own reminder flow
 prompt: "Help me audit my reminder flow. I’ll describe the task users want to remember, where I ask for permission, and how many eligible users save and complete the task. Help me choose the first change to test and the denominator to keep fixed."
