@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { get, put } from '@vercel/blob';
+import { BlobNotFoundError, get, head, put } from '@vercel/blob';
 import { load } from 'cheerio';
 
 const origin = 'https://gimmethesauce.com';
@@ -26,8 +26,13 @@ for (const url of urls) {
 }
 if ((await getLive(origin + '/' + key + '.txt')).trim() !== key) throw new Error('Live IndexNow key mismatch.');
 
-const saved = await get(checkpoint, { access: 'private', useCache: false });
-if (saved && saved.statusCode !== 200) throw new Error('Could not read the previous submission.');
+// Use the storage API's version for conditional writes. A CDN response can carry a representation-specific ETag.
+const version = await head(checkpoint).catch(error => {
+  if (error instanceof BlobNotFoundError) return null;
+  throw error;
+});
+const saved = version ? await get(checkpoint, { access: 'private', useCache: false }) : null;
+if (version && saved?.statusCode !== 200) throw new Error('Could not read the previous submission.');
 const previous = saved ? await new Response(saved.stream).json() : {};
 const current = {};
 async function fingerprint(url) {
@@ -65,6 +70,7 @@ if (!changes.length) {
   }
   await put(checkpoint, JSON.stringify(current), {
     access: 'private', addRandomSuffix: false, allowOverwrite: !!saved,
-    ...(saved ? { ifMatch: saved.blob.etag } : {}), contentType: 'application/json',
+    ...(version ? { ifMatch: version.etag } : {}), contentType: 'application/json',
   });
+  console.log(`Saved the accepted submission. ${changes.filter(url => new URL(url).pathname.startsWith('/blog/')).length} changed article URLs.`);
 }

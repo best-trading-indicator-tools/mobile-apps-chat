@@ -8,7 +8,7 @@ Read recent and queued articles before choosing the next reader decision. Altern
 
 ## Add an edition
 
-Create one Markdown file per article in `content/blog/`. Use an existing article as the format reference. Its filename is the permanent public slug. Give it a unique title, summary, Paris publication date, audience, topic, one or two current mentor slugs a task-specific CTA heading and an editable first-person discussion prompt. Link original sources next to claims. Match each mentor's actual expertise and tell readers what to bring into the conversation. The website renders the mentor invitation at the end.
+Create one Markdown file per article in `content/blog/`. Use an existing article as the format reference. Its filename is the permanent public slug. Give it a unique title, summary, Paris publication date, audience, topic, one or two current mentor slugs, a task-specific CTA heading and an editable first-person discussion prompt. Link original sources next to claims. Match each mentor's actual expertise and tell readers what to bring into the conversation. The website renders the mentor invitation at the end.
 
 Read the draft once as a skeptical maker. Remove generic advice, unsupported causal claims, invented proof, duplicate coverage and filler. Rewrite or choose a stronger topic if the draft fails. Check upcoming dates and the remote main branch again before committing. Preserve already assigned dates and slugs.
 
@@ -16,4 +16,4 @@ Read the draft once as a skeptical maker. Remove generic advice, unsupported cau
 
 Run `node scripts/build-blog.mjs` and `npm run build`, commit only reviewed blog changes and push directly to main. Dispatch `blog-edition.yml` on main and verify the production release and its search submission. If the knowledge release is deploying the same revision, let it finish and dispatch only the search check. Retry a superseded release from current main after checking intervening changes. The edition workflow uses the existing project-scoped deployment and search infrastructure, without running founder research or embeddings.
 
-On publication day verify the article, canonical, mentor chat destination and its entry in the live sitemap. Google periodically reads the registered sitemap. The search workflow sends changed URLs to Bing IndexNow every six hours and can be dispatched on demand. Check the returned status. Search-engine receipt is distinct from eventual indexing.
+On publication day verify the article, canonical, mentor chat destination and its entry in the live sitemap. Submit the updated sitemap once per changed daily edition in the verified Google Search Console property and check the receipt. Google also periodically reads the registered sitemap. The search workflow sends changed URLs to Bing IndexNow every six hours and can be dispatched on demand. Check the returned status and that the submission checkpoint was saved. Search-engine receipt is distinct from eventual indexing.
