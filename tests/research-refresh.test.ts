@@ -1,4 +1,5 @@
 import { test } from 'node:test';
+import { grokQuestion, parseGrokWeek, pendingGrokUrls } from '../scripts/research/grok-news.mjs';
 import assert from 'node:assert/strict';
 import { BlobError } from '@vercel/blob';
 import { CAP, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, readResearchBlob, type Store } from '../scripts/research/budget.mjs';
@@ -161,4 +162,29 @@ test('explicit publisher timestamps become valid dates without weakening future 
   timestamped.revenue!.publishedAt = timestamped.publishedAt;
   assert.equal(checkedDocument(timestamped, verification, page, '2026-11-01')?.publishedAt, '2026-11-01');
   assert.match(revenueUpdate(meta, timestamped, verification, page, '2026-11-01')!.revenueNote, /published 2026-11-01;/);
+});
+
+test('Grok weekly coverage distinguishes answered, unanswered and invalid handoffs', () => {
+  const week = '2026-11-09', now = new Date('2026-11-09T09:17:00Z');
+  const answered = { slug: 'mau-baron', askedAt: '2026-11-09T07:18:00Z', urls: [] };
+  const parsed = parseGrokWeek({ week, answers: [answered] }, week, now);
+  assert.equal(parsed.has('mau-baron'), true);
+  assert.equal(parsed.has('other-founder'), false);
+  for (const answers of [[answered, answered], [{ ...answered, askedAt: '2026-11-08T07:00:00Z' }],
+    [{ ...answered, askedAt: '2026-11-09T10:30:00Z' }], [{ ...answered, urls: ['https://grok.com/c/private-chat'] }]]) {
+    assert.throws(() => parseGrokWeek({ week, answers }, week, now));
+  }
+  assert.throws(() => parseGrokWeek({ week: '2026-11-02', answers: [] }, week, now));
+  const question = grokQuestion({ name: 'Mau Baron', handle: 'maubaron' }, ['Prayer Lock'], answered.askedAt, new Date('2026-11-23T07:17:00Z'));
+  assert.match(question, /Mau Baron \(@maubaron\).*Prayer Lock.*2026-11-08 through 2026-11-23/);
+});
+
+test('late or budget-deferred Grok leads use the normal source queue once', () => {
+  const slug = 'mau-baron', old = 'https://example.com/old', latest = 'https://example.com/news';
+  const earlier = { slug, askedAt: '2026-11-02T07:18:00Z', urls: [old] };
+  const current = { slug, askedAt: '2026-11-09T07:20:00Z', urls: [latest, old] };
+  assert.deepEqual(pendingGrokUrls(current, [earlier], undefined, [{ url: old }]), [latest]);
+  assert.deepEqual(pendingGrokUrls(undefined, [earlier], undefined, []), [old]);
+  assert.deepEqual(pendingGrokUrls(undefined, [earlier], earlier.askedAt, []), []);
+  assert.deepEqual(pendingGrokUrls(current, [earlier], current.askedAt, current.urls.map(url => ({ url }))), []);
 });

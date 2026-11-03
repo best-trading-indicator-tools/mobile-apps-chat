@@ -1,6 +1,20 @@
 # Founder maintenance in GitHub Actions
 
-`Refresh founder evidence` (`.github/workflows/founder-refresh.yml`) replaces the two local Codex refresh schedules. Revenue: first of each month at **09:17 Europe/Paris**. Knowledge: **Monday at 10:17 Europe/Paris**. GitHub's timezone-aware schedule follows DST. Scheduled jobs may start late; manual dispatch can recover a missed run.
+`Refresh founder evidence` (`.github/workflows/founder-refresh.yml`) owns source verification and publication. Revenue: first of each month at **09:17 Europe/Paris**. Knowledge: **Monday at 10:17 Europe/Paris**. GitHub's timezone-aware schedule follows DST. Scheduled jobs may start late; manual dispatch can recover a missed run.
+
+## Monday founder news
+
+At 08:17 Paris time, the saved “Refresh Sauce founder knowledge” automation uses the owner’s signed-in Chrome Grok session. It asks a separate question about each real founder’s latest news. The roster supplies current names, handles and products. The first query covers 14 days. Later queries start one day before that founder’s last successful Grok answer. A blocked or rate-limited founder stays outstanding.
+
+Use a clean checkout of current main. Run `node --import tsx scripts/weekly-grok.mts` to print the pending questions. Wait for an actual Grok answer per founder and collect exact primary-source links. Record each answered query in `content/research/grok-news/YYYY-MM-DD.json`, using the Monday date printed by the command. Use the following shape.
+
+```json
+{"week":"2026-11-09","answers":[{"slug":"mau-baron","askedAt":"2026-11-09T07:30:00Z","urls":[]}]}
+```
+
+An empty link list means Grok answered and supplied no usable new source. Omit unanswered founders. Save local progress after each answer and resume missing founders. Share only the dated roster entries and public links in this private repository. Keep browser transcripts, conversation URLs, cookies and credentials out of the handoff. Run `node --import tsx scripts/weekly-grok.mts --check` to list missing founders. Commit just the handoff and push directly to main, including a partial handoff when browser access blocks progress. A clean full handoff before 10:17 needs no manual dispatch.
+
+At 10:17, the GitHub knowledge job reads the handoff. The existing original-text, independent verification and spending gates apply to every candidate. The hosted job supplements thin libraries and uses public web search for missing Grok queries. Its report and weekly email distinguish actual Grok coverage from source verification. If the handoff arrives after the scheduled start, dispatch the existing knowledge job once on main. It checks newly supplied links even for already checkpointed founders. Earlier handoffs remain available for founders deferred by the budget. Do not dispatch paid retries for budget or provider failures.
 
 ## Credentials and cost
 

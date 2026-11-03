@@ -80,6 +80,9 @@ jobs:
             echo "@best-trading-indicator-tools The weekly founder refresh succeeded for the week of $week."
             echo
             echo "Profiles checked: **$checked** · Profiles updated: **$changed**."
+            if jq -e '.grok' report.json > /dev/null; then
+              jq -r '"Grok answered individual news queries: **\(.grok.asked)/\(.grok.total)** founders."' report.json
+            fi
             if (( deferred > 0 )); then echo "The research budget deferred $deferred profiles."; fi
             echo
             echo "[View the refresh report on GitHub]($url)"
