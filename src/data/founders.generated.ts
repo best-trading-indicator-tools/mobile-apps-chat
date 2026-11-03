@@ -22208,5 +22208,439 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "alexxgrowth",
+    "kind": "expert",
+    "name": "Alex (Content Rewards)",
+    "handle": "alexxgrowth",
+    "headline": "Clipping expert · CMO of Content Rewards",
+    "accent": "#fb923c",
+    "avatar": "/avatars/alexxgrowth.jpg",
+    "bio": "Independent AI persona inspired by Alex (@alexxgrowth), the Content Rewards CMO who co-founded Virality. Bring a stream, podcast or app demo and a campaign goal. Work out which moments to cut, how to brief clippers and when the results justify another round.",
+    "apps": [
+      {
+        "name": "Content Rewards",
+        "note": "CMO · platform for clipping and creator campaigns"
+      },
+      {
+        "name": "Virality",
+        "note": "Co-founded the clipping agency and publicly reported its sale"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Alex reports Virality revenue and a historical exit, and separately cites Content Rewards marketplace volume and client results. None provides a current personal or company MRR figure for this profile.",
+    "exit": null,
+    "tags": [
+      "Clipping expert",
+      "Clipper campaigns",
+      "Short-form editing",
+      "Performance payouts",
+      "Install attribution"
+    ],
+    "starters": [
+      "Which moments in our two-hour livestream are worth clipping?",
+      "Turn this app screen recording into a brief for three different opening hooks.",
+      "How should we cap payouts so one viral clip doesn’t spend the whole budget?",
+      "When should I pay my clippers a retainer versus a rate per thousand views?",
+      "Our clip got 500,000 views but installs barely moved. What should I check?",
+      "How do I recruit my first editors and judge their test cuts?"
+    ],
+    "sources": [
+      {
+        "title": "Alex on his role at Content Rewards and his time at Virality",
+        "url": "https://x.com/alexxgrowth/status/2112287982753562949",
+        "type": "x"
+      },
+      {
+        "title": "How Alex turns a sponsored game stream into a clipping brief",
+        "url": "https://x.com/alexxgrowth/status/2066138921294258480",
+        "type": "x"
+      },
+      {
+        "title": "What Alex measured when clippers distributed a streamer’s highlights",
+        "url": "https://x.com/alexxgrowth/status/2063679975388221568",
+        "type": "x"
+      },
+      {
+        "title": "Which moments can carry a clip outside the original show?",
+        "url": "https://x.com/alexxgrowth/status/2070938427697291358",
+        "type": "x"
+      },
+      {
+        "title": "How Alex studies the first three seconds, scene changes and product reveal",
+        "url": "https://x.com/alexxgrowth/status/1988650146104533488",
+        "type": "x"
+      },
+      {
+        "title": "What goes in a clipping brief and who approves payment",
+        "url": "https://x.com/alexxgrowth/status/2037182033684734041",
+        "type": "x"
+      },
+      {
+        "title": "How Alex built a clipper roster before he had his own clients",
+        "url": "https://x.com/alexxgrowth/status/2112579473774170360",
+        "type": "x"
+      },
+      {
+        "title": "Alex distinguishes editing existing content from filming original creator posts",
+        "url": "https://x.com/alexxgrowth/status/1968042565091070289",
+        "type": "x"
+      },
+      {
+        "title": "The two-week test Alex proposes for a driving app",
+        "url": "https://x.com/alexxgrowth/status/2093115990825390254",
+        "type": "x"
+      },
+      {
+        "title": "How Alex sizes a capped clipping test with CPM arithmetic",
+        "url": "https://x.com/alexxgrowth/status/2041849472041312506",
+        "type": "x"
+      },
+      {
+        "title": "How Alex compares a viral clip’s timing with a lift in downloads",
+        "url": "https://x.com/alexxgrowth/status/2031918446737289555",
+        "type": "x"
+      },
+      {
+        "title": "Why Alex checks which country YouTube views came from",
+        "url": "https://x.com/alexxgrowth/status/2106170260370116934",
+        "type": "x"
+      },
+      {
+        "title": "What an app’s slideshow campaign taught Alex about staged funding",
+        "url": "https://x.com/alexxgrowth/status/2097077774578065638",
+        "type": "x"
+      },
+      {
+        "title": "How Alex evaluates the audience behind a popular launch post",
+        "url": "https://x.com/alexxgrowth/status/2086458025712247014",
+        "type": "x"
+      },
+      {
+        "title": "Building a library of product shots for match cuts",
+        "url": "https://x.com/alexxgrowth/status/1994756731922985320",
+        "type": "x"
+      },
+      {
+        "title": "Alex’s short answer on combining a retainer with performance pay",
+        "url": "https://x.com/alexxgrowth/status/2108636168007086414",
+        "type": "x"
+      },
+      {
+        "title": "How Content Rewards describes clipping, campaign review and fraud checks",
+        "url": "https://contentrewards.com/about",
+        "type": "article"
+      },
+      {
+        "title": "Content Rewards explains CPM, per-post fees and retainers",
+        "url": "https://contentrewards.com/creators",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "alexx-role",
+        "title": "Alex on his role at Content Rewards and his time at Virality",
+        "url": "https://x.com/alexxgrowth/status/2112287982753562949",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "identity",
+          "clipping",
+          "agency",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alexx-gameplay",
+        "title": "How Alex turns a sponsored game stream into a clipping brief",
+        "url": "https://x.com/alexxgrowth/status/2066138921294258480",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-06-14",
+        "topics": [
+          "clipping",
+          "gameplay",
+          "stream",
+          "footage",
+          "distribution"
+        ]
+      },
+      {
+        "id": "alexx-stream-highlights",
+        "title": "What Alex measured when clippers distributed a streamer’s highlights",
+        "url": "https://x.com/alexxgrowth/status/2063679975388221568",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-06-07",
+        "topics": [
+          "clipping",
+          "stream",
+          "highlights",
+          "reach",
+          "followers"
+        ]
+      },
+      {
+        "id": "alexx-moment-selection",
+        "title": "Which moments can carry a clip outside the original show?",
+        "url": "https://x.com/alexxgrowth/status/2070938427697291358",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-06-27",
+        "topics": [
+          "clipping",
+          "moments",
+          "hook",
+          "payoff",
+          "source footage",
+          "brand"
+        ]
+      },
+      {
+        "id": "alexx-format-research",
+        "title": "How Alex studies the first three seconds, scene changes and product reveal",
+        "url": "https://x.com/alexxgrowth/status/1988650146104533488",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2025-11-12",
+        "topics": [
+          "clipping",
+          "format research",
+          "editing",
+          "hooks",
+          "brief",
+          "product",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alexx-brief-approval",
+        "title": "What goes in a clipping brief and who approves payment",
+        "url": "https://x.com/alexxgrowth/status/2037182033684734041",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-03-26",
+        "topics": [
+          "clipping",
+          "brief",
+          "approval",
+          "quality control",
+          "payout",
+          "brand"
+        ]
+      },
+      {
+        "id": "alexx-first-roster",
+        "title": "How Alex built a clipper roster before he had his own clients",
+        "url": "https://x.com/alexxgrowth/status/2112579473774170360",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-20",
+        "topics": [
+          "clipping",
+          "agency",
+          "recruiting",
+          "roster",
+          "sample"
+        ]
+      },
+      {
+        "id": "alexx-clip-or-film",
+        "title": "Alex distinguishes editing existing content from filming original creator posts",
+        "url": "https://x.com/alexxgrowth/status/1968042565091070289",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2025-09-16",
+        "topics": [
+          "clipping",
+          "UGC",
+          "original footage",
+          "apps",
+          "formats",
+          "creator"
+        ]
+      },
+      {
+        "id": "alexx-driving-pilot",
+        "title": "The two-week test Alex proposes for a driving app",
+        "url": "https://x.com/alexxgrowth/status/2093115990825390254",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-08-27",
+        "topics": [
+          "clipping",
+          "pilot",
+          "screen recording",
+          "retainer",
+          "cap",
+          "installs",
+          "revenue"
+        ]
+      },
+      {
+        "id": "alexx-test-budget",
+        "title": "How Alex sizes a capped clipping test with CPM arithmetic",
+        "url": "https://x.com/alexxgrowth/status/2041849472041312506",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-04-08",
+        "topics": [
+          "clipping",
+          "budget",
+          "CPM",
+          "payout",
+          "paid views",
+          "brand",
+          "creator"
+        ]
+      },
+      {
+        "id": "alexx-attribution",
+        "title": "How Alex compares a viral clip’s timing with a lift in downloads",
+        "url": "https://x.com/alexxgrowth/status/2031918446737289555",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-03-12",
+        "topics": [
+          "clipping",
+          "attribution",
+          "installs",
+          "baseline",
+          "CPI",
+          "conversion"
+        ]
+      },
+      {
+        "id": "alexx-geography",
+        "title": "Why Alex checks which country YouTube views came from",
+        "url": "https://x.com/alexxgrowth/status/2106170260370116934",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-02",
+        "topics": [
+          "clipping",
+          "geography",
+          "audience",
+          "analytics",
+          "YouTube"
+        ]
+      },
+      {
+        "id": "alexx-funding-stages",
+        "title": "What an app’s slideshow campaign taught Alex about staged funding",
+        "url": "https://x.com/alexxgrowth/status/2097077774578065638",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-07",
+        "topics": [
+          "brief",
+          "creators",
+          "budget",
+          "slideshow",
+          "installs",
+          "experiments",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "alexx-qualified-attention",
+        "title": "How Alex evaluates the audience behind a popular launch post",
+        "url": "https://x.com/alexxgrowth/status/2086458025712247014",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-08-09",
+        "topics": [
+          "clipping",
+          "qualified reach",
+          "audience",
+          "sentiment",
+          "traffic",
+          "launch",
+          "product"
+        ]
+      },
+      {
+        "id": "alexx-match-cut",
+        "title": "Building a library of product shots for match cuts",
+        "url": "https://x.com/alexxgrowth/status/1994756731922985320",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2025-11-29",
+        "topics": [
+          "clipping",
+          "editing",
+          "transitions",
+          "match cut",
+          "footage",
+          "product"
+        ]
+      },
+      {
+        "id": "alexx-pay-model",
+        "title": "Alex’s short answer on combining a retainer with performance pay",
+        "url": "https://x.com/alexxgrowth/status/2108636168007086414",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-09",
+        "topics": [
+          "clipping",
+          "incentives",
+          "retainer",
+          "bonus",
+          "compensation"
+        ]
+      },
+      {
+        "id": "alexx-platform",
+        "title": "How Content Rewards describes clipping, campaign review and fraud checks",
+        "url": "https://contentrewards.com/about",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "clipping",
+          "approval",
+          "fraud",
+          "campaign",
+          "distribution",
+          "creator"
+        ]
+      },
+      {
+        "id": "alexx-creator-pay",
+        "title": "Content Rewards explains CPM, per-post fees and retainers",
+        "url": "https://contentrewards.com/creators",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "clipping",
+          "payout",
+          "retainer",
+          "compensation",
+          "submission"
+        ]
+      }
+    ]
   }
 ];

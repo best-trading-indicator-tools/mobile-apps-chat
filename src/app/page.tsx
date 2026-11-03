@@ -146,6 +146,15 @@ export default function Home() {
           </div>
           <span className="shrink-0 rounded-full bg-[#18312b] px-5 py-3 text-sm font-medium text-emerald-200">Chat or call Dawson ↗</span>
         </Link>
+        <Link id="alexxgrowth" href="/chat/alexxgrowth" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] border border-[#65422e] p-6 transition hover:border-[#aa7449] sm:flex-row sm:items-center sm:p-8">
+          <Avatar src="/avatars/alexxgrowth.jpg" name="Alex at Content Rewards" size={60} accent="#fb923c" ring />
+          <div className="flex-1">
+            <p className="text-[11px] uppercase tracking-[0.18em] text-orange-300">Alex (@alexxgrowth) · Clipping expert · Content Rewards CMO</p>
+            <h2 className="mt-2 text-2xl font-semibold">Which 15 seconds of your stream should someone see first?</h2>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Bring a stream, podcast or app demo. Pick a moment worth cutting, write the brief for your editors and work out how to tell whether the clips bring users to your app.</p>
+          </div>
+          <span className="shrink-0 rounded-full bg-[#38281e] px-5 py-3 text-sm font-medium text-orange-200">Chat or call Alex ↗</span>
+        </Link>
         <Link id="mauro-botanes" href="/chat/mauro-botanes" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] border border-[#36556b] p-6 transition hover:border-[#5e8ca7] sm:flex-row sm:items-center sm:p-8">
           <Avatar src="/avatars/mauro-botanes.jpg" name="Mauro Botanes" size={60} accent="#38bdf8" ring />
           <div className="flex-1">

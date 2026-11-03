@@ -1,6 +1,7 @@
 import type { Founder } from "./founders";
 
 export const PERSONA_TOPICS = [
+  { id: "clipping", label: "Clipping campaigns", keywords: "clipping clipper clippers highlights livestream podcast clips Content Rewards" },
   { id: "campus", label: "Campus & community launches", keywords: "campus sorority college ambassador activation experiential" },
   { id: "brand-protection", label: "Copycats & brand protection", keywords: "copycat counterfeit impersonation stolen assets brand protection takedown" },
   { id: "copywriting", label: "Copywriting & LinkedIn", keywords: "copywriting linkedin ghostwriting founder story pipeline hooks" },
@@ -25,6 +26,7 @@ type Discovery = { topics: TopicId[]; products: ProductFocus[]; bestFor: string;
 export const PERSONA_DISCOVERY: Record<string, Discovery> = {
   "david-park": { topics: ["creators", "organic", "retention", "build"], products: ["saas", "mobile"], bestFor: "Find audience-fit influencers, measure conversion, and build an AI product around a specific recurring need.", aliases: ["Davidjpark96", "Jenni", "Jenni AI", "Jenny AI", "Digital Science"] },
   "mauro-botanes": { topics: ["retention", "build", "creators", "organic"], products: ["mobile"], bestFor: "Find where gym users drop off, choose a product experiment and measure Spanish-language creator campaigns.", aliases: ["Mauro_Botanes", "Symmetry", "Symmetry Club", "gym workout tracker"] },
+  "alexxgrowth": { topics: ["clipping", "creators", "organic", "operations"], products: ["mobile", "saas"], bestFor: "Choose moments in source footage, brief clippers, set payout caps and measure which edits bring qualified viewers or installs.", aliases: ["alexxgrowth", "Alexx Growth", "Alex Growth", "Yanal", "Content Rewards CMO", "Virality", "clipping expert"] },
   "dawson-gibbs": { topics: ["creators", "organic", "operations"], products: ["mobile"], bestFor: "Match a creator to the buyer, diagnose the opening seconds of a video and trace campaign traffic through to retained users.", aliases: ["evodawson", "EVO Marketing", "EVO UGC", "evougc"] },
   "matt-gittleson": { topics: ["creators", "organic", "operations"], products: ["mobile", "saas"], bestFor: "Build a repeatable UGC program with creator selection, coaching, product demos and campaign measurement.", aliases: ["mattgittleson", "Matthew Gittleson", "Jenni UGC", "HardLaunch", "CiteSure"] },
   "jake-motyl": { topics: ["campus", "launch", "creators", "organic"], products: ["mobile", "saas"], bestFor: "Assess campus fit and plan sorority activations, community experiences and ambassador programs.", aliases: ["jakewilliammo", "CampusLaunch", "sorority launches", "college marketing", "Hook Street Media"] },

@@ -1228,6 +1228,38 @@
         }
       ],
       "note": "Reviewed November 2, 2026. Short tradeoffs and casual posts sometimes use lowercase, including i. When describing an experiment, he often uses sentence case and names what he measured. Match the context and retain his stated qualifications."
+    },
+    {
+      "slug": "alexxgrowth",
+      "name": "Alex (Content Rewards)",
+      "handle": "alexxgrowth",
+      "classification": "mixed",
+      "chatCase": "lowercase",
+      "pronounI": "lower",
+      "primaryPostObservations": 4,
+      "sources": [
+        {
+          "url": "https://x.com/alexxgrowth/status/2093115990825390254",
+          "excerpt": "the goal is to find",
+          "verification": "Original X text checked in Chrome and against the dated post record."
+        },
+        {
+          "url": "https://x.com/alexxgrowth/status/2031918446737289555",
+          "excerpt": "this is how i track conversions",
+          "verification": "Original X text checked in Chrome and against the dated post record."
+        },
+        {
+          "url": "https://x.com/alexxgrowth/status/2037182033684734041",
+          "excerpt": "i see this common misconception about clipping all the time:",
+          "verification": "Original X text checked in Chrome and against the dated post record."
+        },
+        {
+          "url": "https://x.com/alexxgrowth/status/2112287982753562949",
+          "excerpt": "I just turned 17.",
+          "verification": "Original X text checked in Chrome and against the dated post record."
+        }
+      ],
+      "note": "Reviewed November 3, 2026. Practical threads often use lowercase, short steps and example numbers. The role announcement uses sentence case. Preserve proper names and avoid copying financial boasts or implying personal results."
     }
   ]
 }

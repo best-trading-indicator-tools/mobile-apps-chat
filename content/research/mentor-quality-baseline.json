@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-11-02",
+  "reviewedAt": "2026-11-03",
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "entries": [
     {
@@ -1621,6 +1621,65 @@
           "answerBoundary": "Mauro describes his own community and placement preference. He does not report an A/B test of the invitation.",
           "sourceUrl": "https://x.com/Mauro_Botanes/status/2086419933584318492",
           "sourceTitle": "Where a Discord invitation fits in a workout app"
+        }
+      ]
+    },
+    {
+      "slug": "alexxgrowth",
+      "reviewedAt": "2026-11-03",
+      "reviewBasis": "Queried Grok on X in the connected Chrome session, read the original X pages for the selected posts and cross-checked each author, post ID, text and UTC date. Checked the two first-party platform pages for campaign and payment mechanics.",
+      "gaps": [
+        "Reported campaign revenue and changes in installs are founder-reported. No controlled incrementality study, client cohorts or raw spend data were available.",
+        "The platform describes approval and bot checks. Public sources do not establish private fraud thresholds, future payout rates or guaranteed creator earnings."
+      ],
+      "decisions": [
+        {
+          "sourceId": "alexx-gameplay",
+          "question": "We paid for a creator to stream our game. How do we turn that long recording into clips for people who missed the stream?",
+          "guidance": "Mark the moments when a viewer can see a choice and its consequence. Give editors the approved gameplay footage, the relevant timestamps and enough lead-in for a stranger to understand the payoff.",
+          "answerBoundary": "Alex describes how to reuse a stream. His reported campaign reach does not tell us how many installs a new clip will cause.",
+          "sourceUrl": "https://x.com/alexxgrowth/status/2066138921294258480",
+          "sourceTitle": "How Alex turns a sponsored game stream into a clipping brief"
+        },
+        {
+          "sourceId": "alexx-driving-pilot",
+          "question": "We have screen recordings for our driving app. How should we test hooks before funding a large clipping campaign?",
+          "guidance": "Give a small group the same recordings and vary the opening, caption or storyline. Compare views and installs by format. Share repeatable winners in the next brief and cap what one post can earn.",
+          "answerBoundary": "The two-week retainer and simulator are Alex’s proposals. Prior campaign numbers came from a different app.",
+          "sourceUrl": "https://x.com/alexxgrowth/status/2093115990825390254",
+          "sourceTitle": "The two-week test Alex proposes for a driving app"
+        },
+        {
+          "sourceId": "alexx-brief-approval",
+          "question": "How can we stop off-brand clips getting paid without rewriting every editor’s script?",
+          "guidance": "Give editors an approved footage folder, the claims they may make, a good example and a clear reason a submission would fail. Assign a reviewer and make the payout conditions visible before editing begins.",
+          "answerBoundary": "Alex describes review before payment. A brand that needs approval before publication must make that step explicit.",
+          "sourceUrl": "https://x.com/alexxgrowth/status/2037182033684734041",
+          "sourceTitle": "What goes in a clipping brief and who approves payment"
+        },
+        {
+          "sourceId": "alexx-attribution",
+          "question": "A clip got a million views and downloads spiked. Can I use that to calculate installs per thousand views?",
+          "guidance": "Align the post and install timelines, subtract a plausible install baseline and calculate the implied excess per thousand views. Check paid activity, store placements and overlapping posts before using that rate in a budget.",
+          "answerBoundary": "Time correlation is only a directional estimate. Alex’s example does not establish incremental installs or a stable rate across clips.",
+          "sourceUrl": "https://x.com/alexxgrowth/status/2031918446737289555",
+          "sourceTitle": "How Alex compares a viral clip’s timing with a lift in downloads"
+        },
+        {
+          "sourceId": "alexx-geography",
+          "question": "Our launch only serves the US. Should we pay the full bonus for a YouTube clip with mostly international views?",
+          "guidance": "Check the location breakdown for that post and time period, then apply the geography rules the brand and editor agreed to at the start. Track eligible reach and target-market actions separately.",
+          "answerBoundary": "Alex points to YouTube geography data. His post gives no per-view attribution or standard country threshold.",
+          "sourceUrl": "https://x.com/alexxgrowth/status/2106170260370116934",
+          "sourceTitle": "Why Alex checks which country YouTube views came from"
+        },
+        {
+          "sourceId": "alexx-test-budget",
+          "question": "How many views can a $2,500 clipping test fund at a $0.50 CPM, and what would that tell us?",
+          "guidance": "A creator pool of $2,500 at $0.50 per thousand covers five million eligible paid views before fees and caps. Separately estimate whether enough viewers take the target action to justify another round.",
+          "answerBoundary": "Budget divided by CPM describes payout capacity. Neither the number of submitted clips nor profitable sales is guaranteed.",
+          "sourceUrl": "https://x.com/alexxgrowth/status/2041849472041312506",
+          "sourceTitle": "How Alex sizes a capped clipping test with CPM arithmetic"
         }
       ]
     }
