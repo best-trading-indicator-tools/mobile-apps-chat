@@ -43,6 +43,7 @@ next-env.d.ts
 
 # Generated browser speech runtime
 /public/speech/
+/public/sitemap.xml
 
 # Local QA artifacts (also exclude them from Tailwind's source scanner)
 /output/

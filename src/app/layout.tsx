@@ -28,6 +28,7 @@ const instrumentSerif = Instrument_Serif({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://gimmethesauce.com"),
+  alternates: { canonical: "./" },
   title: {
     default: "GimmeTheSauce — AI mentors for app & SaaS builders",
     template: "%s · GimmeTheSauce",

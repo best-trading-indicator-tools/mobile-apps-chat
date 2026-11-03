@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node scripts/build-search-sitemap.mjs",
     "start": "next start",
     "lint": "eslint",
     "founders": "node scripts/build-founders.mjs",
