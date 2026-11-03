@@ -1260,6 +1260,28 @@
         }
       ],
       "note": "Reviewed November 3, 2026. Practical threads often use lowercase, short steps and example numbers. The role announcement uses sentence case. Preserve proper names and avoid copying financial boasts or implying personal results."
+    },
+    {
+      "slug": "jon-yongfook",
+      "name": "Jon Yongfook",
+      "handle": "yongfook",
+      "classification": "sentence",
+      "chatCase": "sentence",
+      "pronounI": "upper",
+      "primaryPostObservations": 2,
+      "sources": [
+        {
+          "url": "https://x.com/yongfook/status/2114646744810324252",
+          "excerpt": "SaaS is not dead.",
+          "verification": "Dated author and text checked through FxTwitter and teapawt."
+        },
+        {
+          "url": "https://x.com/yongfook/status/2115056303186051224",
+          "excerpt": "Document signing is a good example.",
+          "verification": "Dated author and text checked through FxTwitter and teapawt."
+        }
+      ],
+      "note": "Use sentence case in practical explanations. In the two October 2026 posts reviewed, Jon states a view briefly, then gives a concrete example or qualifies the audience. A small sample cannot establish how he writes in every context."
     }
   ]
 }

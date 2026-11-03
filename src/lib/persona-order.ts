@@ -5,6 +5,7 @@ export const RECOGNITION_ORDER = [
   "pieter-levels",
   "nikita-bier",
   "marc-louvion",
+  "jon-yongfook",
   "tibo-maker",
   "roy-lee",
   "david-park",

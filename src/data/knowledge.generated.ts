@@ -17048,5 +17048,186 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "The platform describes three payment models for creators: eligible views paid per thousand, a flat fee per approved post, and a retainer for agreed deliverables over a cycle. For a retainer, the campaign specifies whether partial delivery qualifies. Compare the stated rate, conditions and remaining budget before promising a payout. These are platform mechanics, separate from Alex’s personal preferences.",
       "checkedAt": "2026-11-03"
     }
+  ],
+  "jon-yongfook": [
+    {
+      "id": "yongfook-cadence",
+      "title": "Why Jon alternates coding weeks and marketing weeks",
+      "url": "https://www.bannerbear.com/blog/why-you-should-do-50-coding-and-50-marketing-as-a-solo-tech-founder/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "marketing",
+        "coding",
+        "distribution",
+        "cadence",
+        "shipping"
+      ],
+      "summary": "Jon describes reserving whole weeks for building and marketing. A feature shipped in one week gives the next week a subject for a tutorial, demo or newsletter. He found the calendar easier to keep than switching tasks every day. His business grew during this period, but several things changed at once.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "yongfook-qualified-signups",
+      "title": "What Bannerbear found inside its signup denominator",
+      "url": "https://www.bannerbear.com/blog/how-i-increased-my-saas-conversion-rate-by-7x/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "conversion",
+        "onboarding",
+        "activation",
+        "bots",
+        "signups",
+        "analytics"
+      ],
+      "summary": "Before redesigning onboarding, Jon examined 200 recent registrations and whether anyone had created a first project. He found suspicious registrations with no activity. Filtering likely automated signups changed the denominator dramatically while the number of new paying customers stayed similar. The percentage in the headline describes a change in the measured rate.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "yongfook-free-tools",
+      "title": "How Jon evaluated free tools and his first hires",
+      "url": "https://www.bannerbear.com/blog/7-lessons-growing-a-bootstrapped-saas-to-50k-mrr/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "distribution",
+        "seo",
+        "backlinks",
+        "tools",
+        "hiring",
+        "traffic"
+      ],
+      "summary": "Jon credits the certificate generator and other free tools with bringing search traffic and inbound links. Visitors who need a single free output may never subscribe. The same retrospective describes hiring for support once he could identify a recurring workload. Its $50K MRR milestone dates to July 2023.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "yongfook-api-pivot",
+      "title": "The product and buyer behind Bannerbear’s API pivot",
+      "url": "https://www.bannerbear.com/journey-to-10k-mrr/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "product",
+        "validation",
+        "api",
+        "positioning",
+        "shopify",
+        "automation"
+      ],
+      "summary": "A rebrand brought attention with few sales. Jon then left the Shopify app store and exposed the template editor through a REST API. Developers could reuse the rendering service in workflows he had never anticipated. He later described the product in terms of the marketing jobs it handled. This was a change of buyer as well as delivery method.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "yongfook-demos",
+      "title": "How a live demo and working examples fit into developer marketing",
+      "url": "https://www.bannerbear.com/blog/one-year-of-marketing-a-saas-from-10k-to-20k-mrr/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "developer",
+        "marketing",
+        "demo",
+        "documentation",
+        "acquisition"
+      ],
+      "summary": "Visitors to Bannerbear could try image generation before opening an account. Jon paired interactive demos with example API requests and wrote about technical problems he had personally debugged. He explicitly says he lacked the tracking to rank these activities by their impact on revenue.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "yongfook-first-customers",
+      "title": "The experiments behind the first 25 paying customers",
+      "url": "https://www.bannerbear.com/blog/how-to-get-your-first-25-saas-customers/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "customers",
+        "acquisition",
+        "feedback",
+        "referral",
+        "launch"
+      ],
+      "summary": "Jon describes talking directly to early users, improving the product and writing tutorials. His referral credit produced no noticeable effect, and his affiliate program helped a little. He could not identify a single repeatable channel responsible for the first 25 customers.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "yongfook-ai-competition",
+      "title": "What Jon thinks a customer will keep paying an API to do",
+      "url": "https://www.bannerbear.com/blog/how-to-pivot-your-saas-company-in-the-age-of-ai/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "ai",
+        "product",
+        "api",
+        "operations",
+        "positioning"
+      ],
+      "summary": "In his September 2026 account of rebuilding Bannerbear, Jon distinguishes writing a feature from operating it reliably. He suggests looking for work a buyer is reluctant to own, and describes packaging several media operations together for customers who would otherwise maintain many tools. These are strategic hypotheses.",
+      "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "yongfook-x-distribution",
+      "title": "Jon questions whether other builders on X are the buyer",
+      "url": "https://x.com/yongfook/status/2114646744810324252",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "x",
+        "audience",
+        "distribution",
+        "positioning"
+      ],
+      "summary": "Jon argues that selling narrow software to a technical X audience has become harder. For an app founder, this suggests checking whether interested followers actually experience the problem and can buy the solution. The post offers a market opinion without conversion or sales data.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2026-10-26"
+    },
+    {
+      "id": "yongfook-x-workflow",
+      "title": "Jon on products that require human participation",
+      "url": "https://x.com/yongfook/status/2115056303186051224",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ai",
+        "workflow",
+        "software",
+        "participation"
+      ],
+      "summary": "Jon uses document signing as an example of a workflow that still depends on another person taking action. A founder can use that distinction to ask who has to participate before a product delivers value. His prediction about competition is an opinion with no published outcome.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2026-10-27"
+    },
+    {
+      "id": "yongfook-interview",
+      "title": "Jon discusses free tools and the build–market rhythm on the Ahrefs Podcast",
+      "url": "https://www.youtube.com/watch?v=ha0QtYVidWQ",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "interview",
+        "marketing",
+        "free",
+        "tools",
+        "coding"
+      ],
+      "summary": "In the Ahrefs Podcast discussion starting at 17:02, Jon explains that a solo founder can always find one more feature or mobile-browser fix to postpone marketing. His alternating-week routine gives marketing a protected place on the calendar. He distinguishes that solo workload from a larger team where people specialize. The same episode covers free tools at 34:18. Its revenue headline refers to 2024.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2024-06-18"
+    },
+    {
+      "id": "yongfook-profile",
+      "title": "Jon’s public profile and self-reported SaaS revenue",
+      "url": "https://x.com/yongfook",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "identity",
+        "founder",
+        "revenue",
+        "mrr"
+      ],
+      "summary": "The November 3, 2026 public bio links Bannerbear for image and video automation and Redacted for free data redaction tools. It lists bootstrapped SaaS at $81K MRR. The bio supplies no reporting period, product allocation, expenses or financial verification.",
+      "checkedAt": "2026-11-03"
+    }
   ]
 };

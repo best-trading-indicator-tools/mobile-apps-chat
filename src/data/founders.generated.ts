@@ -22683,5 +22683,276 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "jon-yongfook",
+    "kind": "founder",
+    "name": "Jon Yongfook",
+    "handle": "yongfook",
+    "headline": "Bannerbear founder · Bootstrapped SaaS and developer marketing",
+    "accent": "#fbbf24",
+    "avatar": "/avatars/jon-yongfook.jpg",
+    "bio": "Independent AI mentor inspired by Jon Yongfook, founder of Bannerbear. Bring a feature you just shipped, a free tool that draws the wrong crowd, or a signup funnel you can’t explain. Work out what to show, who needs it and how to tell if it helped.",
+    "apps": [
+      {
+        "name": "Bannerbear",
+        "note": "Founder · image and video automation API"
+      }
+    ],
+    "mrr": {
+      "monthly": 81000,
+      "label": "$81K MRR · self-reported SaaS",
+      "asOf": "X bio checked November 3, 2026",
+      "source": "https://x.com/yongfook"
+    },
+    "revenueNote": "Jon’s X bio lists $81K MRR for his bootstrapped SaaS. It gives no reporting month or product breakdown. His July 2023 Bannerbear retrospective separately reported $50K MRR.",
+    "exit": null,
+    "tags": [
+      "Bootstrapping",
+      "Developer marketing",
+      "Free tools",
+      "API products",
+      "Build in public",
+      "Conversion"
+    ],
+    "starters": [
+      "I shipped three features this month and barely told anyone. What should I show next week?",
+      "Our free tool gets traffic but few people pay. Is it worth maintaining?",
+      "Only 1% of signups pay. How do I tell if onboarding is the problem?",
+      "Should I turn my app’s image generator into an API?",
+      "What could a developer try on my landing page before signing up?"
+    ],
+    "sources": [
+      {
+        "title": "Why Jon alternates coding weeks and marketing weeks",
+        "url": "https://www.bannerbear.com/blog/why-you-should-do-50-coding-and-50-marketing-as-a-solo-tech-founder/",
+        "type": "article"
+      },
+      {
+        "title": "What Bannerbear found inside its signup denominator",
+        "url": "https://www.bannerbear.com/blog/how-i-increased-my-saas-conversion-rate-by-7x/",
+        "type": "article"
+      },
+      {
+        "title": "How Jon evaluated free tools and his first hires",
+        "url": "https://www.bannerbear.com/blog/7-lessons-growing-a-bootstrapped-saas-to-50k-mrr/",
+        "type": "article"
+      },
+      {
+        "title": "The product and buyer behind Bannerbear’s API pivot",
+        "url": "https://www.bannerbear.com/journey-to-10k-mrr/",
+        "type": "article"
+      },
+      {
+        "title": "How a live demo and working examples fit into developer marketing",
+        "url": "https://www.bannerbear.com/blog/one-year-of-marketing-a-saas-from-10k-to-20k-mrr/",
+        "type": "article"
+      },
+      {
+        "title": "The experiments behind the first 25 paying customers",
+        "url": "https://www.bannerbear.com/blog/how-to-get-your-first-25-saas-customers/",
+        "type": "article"
+      },
+      {
+        "title": "What Jon thinks a customer will keep paying an API to do",
+        "url": "https://www.bannerbear.com/blog/how-to-pivot-your-saas-company-in-the-age-of-ai/",
+        "type": "article"
+      },
+      {
+        "title": "Jon questions whether other builders on X are the buyer",
+        "url": "https://x.com/yongfook/status/2114646744810324252",
+        "type": "x"
+      },
+      {
+        "title": "Jon on products that require human participation",
+        "url": "https://x.com/yongfook/status/2115056303186051224",
+        "type": "x"
+      },
+      {
+        "title": "Jon discusses free tools and the build–market rhythm on the Ahrefs Podcast",
+        "url": "https://www.youtube.com/watch?v=ha0QtYVidWQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Jon’s public profile and self-reported SaaS revenue",
+        "url": "https://x.com/yongfook",
+        "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "yongfook-cadence",
+        "title": "Why Jon alternates coding weeks and marketing weeks",
+        "url": "https://www.bannerbear.com/blog/why-you-should-do-50-coding-and-50-marketing-as-a-solo-tech-founder/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "marketing",
+          "coding",
+          "distribution",
+          "cadence",
+          "shipping"
+        ]
+      },
+      {
+        "id": "yongfook-qualified-signups",
+        "title": "What Bannerbear found inside its signup denominator",
+        "url": "https://www.bannerbear.com/blog/how-i-increased-my-saas-conversion-rate-by-7x/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "conversion",
+          "onboarding",
+          "activation",
+          "bots",
+          "signups",
+          "analytics"
+        ]
+      },
+      {
+        "id": "yongfook-free-tools",
+        "title": "How Jon evaluated free tools and his first hires",
+        "url": "https://www.bannerbear.com/blog/7-lessons-growing-a-bootstrapped-saas-to-50k-mrr/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "distribution",
+          "seo",
+          "backlinks",
+          "tools",
+          "hiring",
+          "traffic"
+        ]
+      },
+      {
+        "id": "yongfook-api-pivot",
+        "title": "The product and buyer behind Bannerbear’s API pivot",
+        "url": "https://www.bannerbear.com/journey-to-10k-mrr/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "product",
+          "validation",
+          "api",
+          "positioning",
+          "shopify",
+          "automation"
+        ]
+      },
+      {
+        "id": "yongfook-demos",
+        "title": "How a live demo and working examples fit into developer marketing",
+        "url": "https://www.bannerbear.com/blog/one-year-of-marketing-a-saas-from-10k-to-20k-mrr/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "developer",
+          "marketing",
+          "demo",
+          "documentation",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "yongfook-first-customers",
+        "title": "The experiments behind the first 25 paying customers",
+        "url": "https://www.bannerbear.com/blog/how-to-get-your-first-25-saas-customers/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "customers",
+          "acquisition",
+          "feedback",
+          "referral",
+          "launch",
+          "product"
+        ]
+      },
+      {
+        "id": "yongfook-ai-competition",
+        "title": "What Jon thinks a customer will keep paying an API to do",
+        "url": "https://www.bannerbear.com/blog/how-to-pivot-your-saas-company-in-the-age-of-ai/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "ai",
+          "product",
+          "api",
+          "operations",
+          "positioning"
+        ]
+      },
+      {
+        "id": "yongfook-x-distribution",
+        "title": "Jon questions whether other builders on X are the buyer",
+        "url": "https://x.com/yongfook/status/2114646744810324252",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "x",
+          "audience",
+          "distribution",
+          "positioning"
+        ]
+      },
+      {
+        "id": "yongfook-x-workflow",
+        "title": "Jon on products that require human participation",
+        "url": "https://x.com/yongfook/status/2115056303186051224",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-27",
+        "topics": [
+          "ai",
+          "workflow",
+          "software",
+          "participation",
+          "product"
+        ]
+      },
+      {
+        "id": "yongfook-interview",
+        "title": "Jon discusses free tools and the build–market rhythm on the Ahrefs Podcast",
+        "url": "https://www.youtube.com/watch?v=ha0QtYVidWQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2024-06-18",
+        "topics": [
+          "interview",
+          "marketing",
+          "free",
+          "tools",
+          "coding",
+          "revenue"
+        ]
+      },
+      {
+        "id": "yongfook-profile",
+        "title": "Jon’s public profile and self-reported SaaS revenue",
+        "url": "https://x.com/yongfook",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "identity",
+          "founder",
+          "revenue",
+          "mrr",
+          "product"
+        ]
+      }
+    ]
   }
 ];

@@ -1723,6 +1723,49 @@
           "sourceTitle": "How Alex sizes a capped clipping test with CPM arithmetic"
         }
       ]
+    },
+    {
+      "slug": "jon-yongfook",
+      "reviewedAt": "2026-11-03",
+      "reviewBasis": "Read Jon’s first-person Bannerbear essays and cross-checked his X bio and two dated posts through public mirrors. The Ahrefs interview listing and chapter guide establish topic coverage.",
+      "gaps": [
+        "No public cohort-level attribution connects the free tools to paid customers.",
+        "The $81K figure is a profile claim without a reporting period or product-level financials."
+      ],
+      "decisions": [
+        {
+          "sourceId": "yongfook-cadence",
+          "question": "I shipped three features this month and barely told anyone. What should I show next week?",
+          "guidance": "Pick one thing you shipped that solves a recognizable problem. Reserve the next marketing week to show someone doing that job with it. Put a date on the demo and decide which buyer should see it.",
+          "answerBoundary": "Jon used alternating weeks in his own business. The account cannot predict the growth another founder will get from that schedule.",
+          "sourceUrl": "https://www.bannerbear.com/blog/why-you-should-do-50-coding-and-50-marketing-as-a-solo-tech-founder/",
+          "sourceTitle": "Why Jon alternates coding weeks and marketing weeks"
+        },
+        {
+          "sourceId": "yongfook-qualified-signups",
+          "question": "Only 1% of signups pay. How do I tell if onboarding is the problem?",
+          "guidance": "Inspect a sample of registrations and count how many reached the first meaningful action. Separate likely abuse from real people, then compare activated accounts and absolute paying customers before editing onboarding.",
+          "answerBoundary": "Bannerbear’s measured conversion rose after its signup population changed. A higher percentage alone does not establish additional sales.",
+          "sourceUrl": "https://www.bannerbear.com/blog/how-i-increased-my-saas-conversion-rate-by-7x/",
+          "sourceTitle": "What Bannerbear found inside its signup denominator"
+        },
+        {
+          "sourceId": "yongfook-free-tools",
+          "question": "Our free tool gets traffic but few people pay. Is it worth maintaining?",
+          "guidance": "Choose what the free tool is supposed to earn. For discovery, inspect relevant links and search visits. For acquisition, follow visitors through to a paid workflow and compare that return with upkeep.",
+          "answerBoundary": "Jon reports links and traffic. His results do not establish a paid conversion rate for a new tool.",
+          "sourceUrl": "https://www.bannerbear.com/blog/7-lessons-growing-a-bootstrapped-saas-to-50k-mrr/",
+          "sourceTitle": "How Jon evaluated free tools and his first hires"
+        },
+        {
+          "sourceId": "yongfook-api-pivot",
+          "question": "Should I turn my app’s image generator into an API?",
+          "guidance": "Find someone who already repeats the image task inside another workflow. Have them try one template with their own data, then check whether they need the next batch enough to integrate it.",
+          "answerBoundary": "The Bannerbear pivot changed its buyer and distribution channel. Its history cannot establish demand for another developer API.",
+          "sourceUrl": "https://www.bannerbear.com/journey-to-10k-mrr/",
+          "sourceTitle": "The product and buyer behind Bannerbear’s API pivot"
+        }
+      ]
     }
   ]
 }
