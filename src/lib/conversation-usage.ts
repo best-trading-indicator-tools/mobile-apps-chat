@@ -1,13 +1,21 @@
+import { trackChatStarted } from './datafast-browser';
 import { countUsage, type UsageEvent } from './usage';
 
-type Milestones = { first?: number; followed?: boolean; pairs: string[] };
+type Channel = 'text' | 'voice';
+type Milestones = { first?: number; voiceStarted?: boolean; followed?: boolean; pairs: string[] };
 const memory = new Map<string, Milestones>();
 const dayMs = 86_400_000;
 
 // The local conversation ID is used only to keep a per-chat receipt in this browser.
-export function advanceMilestones(current: Milestones, participants: string[], firstSend: boolean, now: number) {
+export function advanceMilestones(current: Milestones, participants: string[], firstSend: boolean, now: number, channel: Channel = 'text') {
   const state = { ...current, pairs: [...current.pairs] };
   const events: UsageEvent[] = [];
+  const chatStarted = firstSend && state.first === undefined && !state.voiceStarted;
+  // Voice shares the DataFast goal, while the public Vercel milestones measure text chats.
+  if (channel === 'voice') {
+    if (chatStarted) state.voiceStarted = true;
+    return { state, events, chatStarted };
+  }
   const persona = participants[0];
   if (firstSend && state.first === undefined) {
     state.first = now;
@@ -27,10 +35,10 @@ export function advanceMilestones(current: Milestones, participants: string[], f
       }
     }
   }
-  return { state, events };
+  return { state, events, chatStarted };
 }
 
-export function recordConversationUsage(id: string, participants: string[], firstSend: boolean) {
+export function recordConversationUsage(id: string, participants: string[], firstSend: boolean, channel: Channel = 'text') {
   const key = 'sauce.usage.v1.' + participants[0] + '.' + id;
   const now = Date.now();
   function record() {
@@ -40,15 +48,17 @@ export function recordConversationUsage(id: string, participants: string[], firs
       if (raw) {
         const saved = JSON.parse(raw) as Milestones;
         if (Array.isArray(saved.pairs)) current = {
+          voiceStarted: current.voiceStarted || saved.voiceStarted,
           first: current.first ?? saved.first, followed: current.followed || saved.followed,
           pairs: [...new Set([...current.pairs, ...saved.pairs])],
         };
       }
     } catch { /* Storage can be disabled. Retain milestones in tab memory. */ }
-    const { state, events } = advanceMilestones(current, participants, firstSend, now);
-    if (!events.length) return;
+    const { state, events, chatStarted } = advanceMilestones(current, participants, firstSend, now, channel);
+    if (!events.length && !chatStarted) return;
     memory.set(key, state);
     try { localStorage.setItem(key, JSON.stringify(state)); } catch { /* Tab fallback. */ }
+    if (chatStarted) trackChatStarted(participants[0]);
     events.forEach(countUsage);
   }
   if (navigator.locks) void navigator.locks.request(key, record).catch(() => {});

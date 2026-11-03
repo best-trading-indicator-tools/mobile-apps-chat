@@ -19,3 +19,18 @@ test('counts same-day and exactly-24h second sends, excludes expired and pre-ins
   assert.deepEqual(advanceMilestones(first.state,['a'],false,start+86400001).events,[]);
   assert.deepEqual(advanceMilestones({pairs:[]},['a','b'],false,start).events,[{name:'Mentor Duo',props:{pair:'a|b',first:'a'}}]);
 });
+
+test('the first text or voice submission counts one DataFast goal per conversation', () => {
+  for (const channel of ['text', 'voice'] as const) {
+    const first = advanceMilestones({ pairs: [] }, ['host', 'guest'], true, start, channel);
+    assert.equal(first.chatStarted, true);
+    if (channel === 'voice') assert.deepEqual(first.events, []);
+    const restored = JSON.parse(JSON.stringify(first.state));
+    for (const next of ['text', 'voice'] as const) {
+      assert.equal(advanceMilestones(restored, ['host'], true, start + 1, next).chatStarted, false);
+      assert.equal(advanceMilestones(restored, ['host'], false, start + 1, next).chatStarted, false);
+    }
+  }
+  assert.equal(advanceMilestones({ pairs: [] }, ['host'], false, start).chatStarted, false);
+  assert.equal(advanceMilestones({ first: start, pairs: [] }, ['host'], true, start, 'voice').chatStarted, false);
+});

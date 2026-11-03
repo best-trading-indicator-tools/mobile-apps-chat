@@ -464,7 +464,10 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         setInput(current => guests.filter(person => !people.some(p => p.slug === person.slug)).reduce((text, person) => removeMention(text, person), current));
         setMentionDismissed(true);
         if (people.length >= DEFAULT_MENTOR_TEAM_SIZE) setExpandedTeam(true);
-      }} onMessages={setMessages} onClose={() => setCallOpen(false)} />}
+      }} onMessages={next => {
+        if (next.length === 1 && next[0].role === 'user') recordConversationUsage(thread.id, [founder.slug], true, 'voice');
+        setMessages(next);
+      }} onClose={() => setCallOpen(false)} />}
       <main className="relative flex min-w-0 flex-1 flex-col bg-bg">
         <header className="relative z-10 flex items-center gap-3 border-b border-line px-4 py-3 sm:px-6">
           <button onClick={onOpenHistory} className="lg:hidden rounded-lg p-1.5 text-muted hover:text-text" aria-label="Open chat history"><HistoryIcon name="sidebar" /></button>
