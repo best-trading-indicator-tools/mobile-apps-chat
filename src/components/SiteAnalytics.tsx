@@ -4,21 +4,19 @@ import { Analytics } from '@vercel/analytics/next';
 import { initDataFast } from 'datafast';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef } from 'react';
+import { datafastSite, isDatafastHost } from '@/lib/datafast';
 import { analyticsUrl } from '@/lib/usage';
-
-const domain = 'gimmethesauce.com';
 
 export function SiteAnalytics() {
   const pathname = usePathname();
   const client = useRef<ReturnType<typeof initDataFast> | null>(null);
 
   useEffect(() => {
-    if (location.hostname !== domain && location.hostname !== `www.${domain}`) return;
+    if (!isDatafastHost(location.hostname)) return;
     // Automatic pageviews would send the full chat or checkout query string.
     const url = new URL(analyticsUrl(location.href));
     client.current ??= initDataFast({
-      websiteId: 'dfid_AR2ZIQxw7drcjNVZzlP7y',
-      domain,
+      ...datafastSite,
       cookieless: true,
       autoCapturePageviews: false,
       maxQueueSize: 1,
