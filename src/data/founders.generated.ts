@@ -3076,10 +3076,11 @@ export const FOUNDERS: Founder[] = [
     "headline": "CEO of Cluely",
     "accent": "#22d3ee",
     "avatar": "/avatars/roy-lee.jpg",
-    "bio": "Founder of Cluely, known for provocative launches and founder-led distribution. His public revenue claims have included a correction; the source notes preserve that distinction.",
+    "bio": "Cluely co-founder Roy Lee shares how he launches products through founder videos, sketches and creator campaigns. His research covers Cluely’s meeting assistant, Bounty and the consumer apps published under Bounty Studio.",
     "apps": [
       {
-        "name": "Cluely"
+        "name": "Cluely",
+        "note": "Meeting assistant on desktop and iPhone"
       },
       {
         "name": "Interview Coder"
@@ -3087,6 +3088,26 @@ export const FOUNDERS: Founder[] = [
       {
         "name": "Bounty",
         "note": "Creator campaign app listed under Cluely, Inc."
+      },
+      {
+        "name": "Areum",
+        "note": "Facial aesthetics app operated by Cluely, Inc. and listed under Bounty Studio"
+      },
+      {
+        "name": "Dare",
+        "note": "Bounty Studio AI photo and video app promoted on Cluely’s Instagram"
+      },
+      {
+        "name": "Line: Learn Any Language",
+        "note": "Bounty Studio language practice through spoken scenes"
+      },
+      {
+        "name": "ReGen",
+        "note": "AI dating photos, listed under Bounty Studio"
+      },
+      {
+        "name": "Willow: Daily Affirmations",
+        "note": "Daily affirmations, listed under Bounty Studio"
       }
     ],
     "mrr": {
@@ -3111,6 +3132,21 @@ export const FOUNDERS: Founder[] = [
       "Roast my launch plan and give me a better one."
     ],
     "sources": [
+      {
+        "title": "Which mobile apps are the Cluely guys making? Bounty Studio’s five iOS listings",
+        "url": "https://apps.apple.com/us/developer/bounty-studio-inc/id1875124140",
+        "type": "article"
+      },
+      {
+        "title": "Areum names Cluely, Inc. as the operator of its facial-analysis app",
+        "url": "https://www.areum.app/legal/privacy-policy",
+        "type": "article"
+      },
+      {
+        "title": "Cluely used an Instagram office sketch to promote a Dare project",
+        "url": "https://www.instagram.com/cluely/reel/DexaX41RvHW/",
+        "type": "article"
+      },
       {
         "title": "Cluely, Inc. also distributes Bounty for creators",
         "url": "https://apps.apple.com/us/app/bounty-make-content-get-paid/id6758651966",
@@ -3810,8 +3846,7 @@ export const FOUNDERS: Founder[] = [
           "Bounty",
           "app studio",
           "creator campaigns",
-          "pivot",
-          "product"
+          "pivot"
         ]
       },
       {
@@ -3831,6 +3866,156 @@ export const FOUNDERS: Founder[] = [
           "ai",
           "creator",
           "revenue"
+        ]
+      },
+      {
+        "id": "bounty-studio-ios-catalog",
+        "title": "Which mobile apps are the Cluely guys making? Bounty Studio’s five iOS listings",
+        "url": "https://apps.apple.com/us/developer/bounty-studio-inc/id1875124140",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Cluely",
+          "Roy Lee",
+          "mobile apps",
+          "consumer apps",
+          "micro apps",
+          "app studio",
+          "portfolio",
+          "Bounty Studio",
+          "Dare",
+          "Areum",
+          "Line",
+          "ReGen",
+          "Willow",
+          "ai"
+        ]
+      },
+      {
+        "id": "areum-cluely-operator",
+        "title": "Areum names Cluely, Inc. as the operator of its facial-analysis app",
+        "url": "https://www.areum.app/legal/privacy-policy",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-07",
+        "topics": [
+          "Cluely",
+          "Areum",
+          "looksmaxxing",
+          "operator",
+          "Bounty Studio",
+          "facial aesthetics"
+        ]
+      },
+      {
+        "id": "dare-bounty-studio-operator",
+        "title": "Dare identifies Bounty Studio as its operator",
+        "url": "https://trydare.com/legal/privacy-policy",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-30",
+        "topics": [
+          "Dare",
+          "Bounty Studio",
+          "AI video",
+          "operator",
+          "ai"
+        ]
+      },
+      {
+        "id": "line-language-app-maker",
+        "title": "Line is the language-learning app made by Bounty Studio",
+        "url": "https://app.tryline.ai/legal/privacy/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-09-13",
+        "topics": [
+          "Line",
+          "Bounty Studio",
+          "language learning",
+          "speaking practice",
+          "consumer apps",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "cluely-dare-instagram-sketch",
+        "title": "Cluely used an Instagram office sketch to promote a Dare project",
+        "url": "https://www.instagram.com/cluely/reel/DexaX41RvHW/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-10-21",
+        "topics": [
+          "Cluely",
+          "Dare",
+          "Instagram",
+          "sketch",
+          "creator marketing",
+          "distribution",
+          "product"
+        ]
+      },
+      {
+        "id": "varun-cluely-app-studio-observation",
+        "title": "The X post behind the Cluely app-studio pivot discussion",
+        "url": "https://x.com/the_varunrana/status/2117394469322445276",
+        "type": "x",
+        "evidence": "curated",
+        "checkedAt": "2026-11-03",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "Cluely",
+          "studio pivot",
+          "micro apps",
+          "Varun Rana",
+          "Instagram",
+          "Dare",
+          "product"
+        ]
+      },
+      {
+        "id": "cluely-meetings-on-iphone",
+        "title": "Cluely still offers its meeting assistant on iPhone",
+        "url": "https://cluely.com/mobile",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Cluely",
+          "mobile",
+          "iPhone",
+          "AI Notetaker",
+          "meetings",
+          "app status",
+          "shutdown",
+          "product"
+        ]
+      },
+      {
+        "id": "bounty-studio-ios-release-dates",
+        "title": "Bounty Studio’s U.S. iOS release dates preceded the November X thread",
+        "url": "https://itunes.apple.com/lookup?id=1875124140&entity=software&country=us",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-03",
+        "topics": [
+          "Bounty Studio",
+          "launch dates",
+          "micro apps",
+          "iOS",
+          "release",
+          "November",
+          "Dare",
+          "Areum",
+          "Line",
+          "ReGen",
+          "Willow"
         ]
       }
     ]
