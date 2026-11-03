@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { setImmediate as nextTurn } from 'node:timers/promises';
-import { mentionedMentors, mentionAtCaret, mentorMatches, removeMention, MAX_GUEST_MENTORS } from '../src/lib/mentor-mentions';
+import { referredMentor, mentionedMentors, mentionAtCaret, mentorMatches, removeMention, MAX_GUEST_MENTORS } from '../src/lib/mentor-mentions';
 import { mentorContext, mentorParticipants } from '../src/lib/mentor-context';
 import { runMentorRound, mentorRequestHistory } from '../src/lib/mentor-round';
 import { getFounder, PERSONA_ROSTER } from '../src/lib/founders';
@@ -38,6 +38,16 @@ function controlledResponses() {
  const finish = (slug: string) => { emit(slug, { type: 'done' }); streams.get(slug)!.close(); };
  return { request, streams, cancelled, signals, emit, finish };
 }
+
+test('only bare links to real Sauce mentor profiles offer an in-chat invitation', () => {
+ for (const href of ['/chat/karol-zdebel', 'https://gimmethesauce.com/chat/karol-zdebel/']) {
+  assert.equal(referredMentor(href, PERSONA_ROSTER)?.slug, 'karol-zdebel');
+ }
+ for (const href of [undefined, '/chat/unknown', '/chat/karol-zdebel?chat=saved', 'https://other.com/chat/karol-zdebel',
+  '//other.com/chat/karol-zdebel', 'https://gimmethesauce.com.other.com/chat/karol-zdebel', 'https://x.com/karolzdeb/status/123']) {
+  assert.equal(referredMentor(href, PERSONA_ROSTER), undefined, href);
+ }
+});
 
 test('mentions resolve exact slugs and X handles once, exclude the host and ignore email addresses', () => {
  assert.deepEqual(mentionedMentors('@marc-louvion @marclou @julia-pintar @wickedguro test@marc-louvion @not-a-person', PERSONA_ROSTER, host).map(p => p.slug), ['marc-louvion', 'julia-pintar']);

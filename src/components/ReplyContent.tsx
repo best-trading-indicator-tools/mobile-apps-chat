@@ -3,6 +3,8 @@
 import { useMemo, useState } from 'react';
 import ReactMarkdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import { referredMentor } from '@/lib/mentor-mentions';
+import type { Founder } from '@/lib/founders';
 import { remarkChatLayout } from '@/lib/chat-markdown';
 import { remarkReplyMedia, type ReplyMedia } from '@/lib/remark-reply-media';
 import { parseReplyVisual, publicMediaUrl, youtubeReference, type ReplyVisualSpec } from '@/lib/reply-visuals';
@@ -96,10 +98,17 @@ function MediaCard({ raw }: { raw: string }) {
   return media.type === 'youtube' ? <YoutubeCard key={media.url} {...media} /> : media.type === 'image' ? <ImageCard key={media.url} {...media} /> : null;
 }
 
-export function ReplyContent({ text, pending = false }: { text: string; pending?: boolean }) {
+export function ReplyContent({ text, pending = false, roster, onMentorClick }: {
+  text: string; pending?: boolean; roster: Founder[]; onMentorClick: (mentor: Founder) => void;
+}) {
   // Stable component identities preserve player/image state when the chat scrolls or rerenders.
   const components = useMemo<Components>(() => ({
-        a: ({ href, children }) => <a href={href} target="_blank" rel="noreferrer">{children}</a>,
+        a: ({ href, children }) => {
+          const mentor = referredMentor(href, roster);
+          if (!mentor) return <a href={href} target="_blank" rel="noreferrer">{children}</a>;
+          return <button type="button" className="mentor-referral" aria-haspopup="dialog" title={`Invite ${mentor.name} to this chat`}
+            onClick={() => onMentorClick(mentor)}>{children}</button>;
+        },
         // Defense in depth: media only comes from our validated cards, never raw Markdown image tags.
         img: ({ alt }) => <span>{alt}</span>,
         div: ({ node, children }) => typeof node?.properties['data-reply-media'] === 'string'
@@ -112,7 +121,7 @@ export function ReplyContent({ text, pending = false }: { text: string; pending?
           }
           return <pre>{children}</pre>;
         },
-      }), [pending]);
+      }), [pending, roster, onMentorClick]);
   return <div className="prose-chat reply-content">
     <ReactMarkdown skipHtml remarkPlugins={[remarkGfm, [remarkChatLayout, { splitLongParagraphs: !pending }], [remarkReplyMedia, { pending }]]}
       components={components}>{text}</ReactMarkdown>

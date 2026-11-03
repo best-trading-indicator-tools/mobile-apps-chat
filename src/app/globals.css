@@ -170,7 +170,8 @@ select:not([multiple]):not([size]) {
   color: #fff;
   font-weight: 600;
 }
-.prose-chat a {
+.prose-chat a,
+.prose-chat .mentor-referral {
   color: #ffb08a;
   text-decoration: underline;
   text-underline-offset: 3px;

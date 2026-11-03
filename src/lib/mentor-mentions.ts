@@ -4,6 +4,12 @@ export const DEFAULT_MENTOR_TEAM_SIZE = 3;
 export const MAX_GUEST_MENTORS = 7;
 const TOKEN = /(^|[\s(])@([a-z0-9][a-z0-9_-]*)/gi;
 
+// Only a roster profile is an invitation. Sources and links to a specific saved chat stay ordinary links.
+export function referredMentor(href: string | undefined, roster: Founder[]): Founder | undefined {
+  const slug = href?.match(/^(?:https:\/\/(?:www\.)?gimmethesauce\.com)?\/chat\/([a-z0-9-]+)\/?$/)?.[1];
+  return slug ? roster.find(persona => persona.slug === slug) : undefined;
+}
+
 export function mentionedMentors(text: string, roster: Founder[], hostSlug: string): Founder[] {
   const found: Founder[] = [];
   for (const match of text.matchAll(TOKEN)) {

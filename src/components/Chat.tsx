@@ -4,6 +4,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import Link from 'next/link';
 import { ChatSponsorPlacement } from './ChatSponsorPlacement';
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { MentorInviteDialog } from './MentorInviteDialog';
 import { ReplyContent } from './ReplyContent';
 import { withoutEmDashes } from "@/lib/chat-markdown";
 import { SourceLibrary } from "@/components/SourceLibrary";
@@ -145,6 +146,9 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   const [mentionIndex, setMentionIndex] = useState(0);
   const [mentorSlugs, setMentorSlugs] = useState(thread.mentorSlugs || []);
   const guests = conversationMentors(input, roster, founder.slug, mentorSlugs);
+  const [referral, setReferral] = useState<Founder | null>(null);
+  const referralJoined = !!referral && (referral.slug === founder.slug || mentorSlugs.includes(referral.slug));
+  const referralFull = guests.length >= MAX_GUEST_MENTORS && !guests.some(guest => guest.slug === referral?.slug);
   const [expandedTeam, setExpandedTeam] = useState(() => guests.length >= DEFAULT_MENTOR_TEAM_SIZE);
   const pickerLimit = expandedTeam ? MAX_GUEST_MENTORS : DEFAULT_MENTOR_TEAM_SIZE - 1;
   const mention = !mentionDismissed ? mentionAtCaret(input, caret) : null;
@@ -458,6 +462,13 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
 
   return (
     <>
+      {referral && <MentorInviteDialog mentor={referral} alreadyJoined={referralJoined} full={referralFull}
+        onClose={() => setReferral(null)} onInvite={() => {
+          if (referralJoined || referralFull) return;
+          setMentorSlugs(current => current.includes(referral.slug) ? current : [...current, referral.slug]);
+          if (guests.length >= DEFAULT_MENTOR_TEAM_SIZE - 1) setExpandedTeam(true);
+          setReferral(null);
+        }} />}
       {/* Conversation */}
       {callOpen && <VoiceCallDialog founder={founder} roster={roster} participants={guests} mode={mode} history={messages} appProfile={appProfile} onAppChange={setAppProfileId} onModeChange={setMode} onPeopleChange={people => {
         setMentorSlugs(people.filter(person => person.slug !== founder.slug).map(person => person.slug));
@@ -506,7 +517,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 {messages.map((m, i) => (
                   <div key={i} data-chat-message={i}>
                     <Message
-                      msg={m}
+                      msg={m} roster={roster} onMentorClick={setReferral}
                       founder={roster.find(persona => persona.slug === m.personaSlug) || founder}
                       pending={streaming && m.replyStatus === "pending"}
                       waiting={i > messages.findLastIndex(message => message.role === "user") + 1}
@@ -562,7 +573,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             <button type="button" aria-expanded={composerExpanded} aria-controls="chat-composer-options" onClick={() => setComposerExpanded(value => !value)} className="mb-2 flex min-h-11 w-full items-center gap-2 rounded-xl border border-line bg-panel px-3 text-left text-xs text-muted hover:text-text focus-visible:outline-2 focus-visible:outline-sauce">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" className={`shrink-0 ${composerExpanded ? 'rotate-90' : ''}`}><path d="m9 5 7 7-7 7" /></svg>
               <span className="shrink-0 font-medium">Chat options</span>
-              <span className="min-w-0 truncate text-dim">{appProfile && `${appProfile.name} · `}{MODES.find(m => m.id === mode)?.label} · {guests.length + 1} mentor{guests.length ? 's' : ''}</span>
+              <span className="min-w-0 truncate text-dim">{appProfile && `${appProfile.name} · `}{MODES.find(m => m.id === mode)?.label} · {guests.length + 1} mentor{guests.length ? `s · ${guests.map(person => person.name).join(', ')}` : ''}</span>
             </button>
             <div id="chat-composer-options" hidden={!composerExpanded} className="max-sm:max-h-[40dvh] max-sm:overflow-y-auto">
             <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
@@ -814,7 +825,7 @@ function ThinkingTime({ since }: { since: number }) {
   return <span className="text-xs text-dim" role="status">Thinking… {Math.max(0, Math.round((now - since) / 1000))}s</span>;
 }
 
-function Message({ msg, founder, pending, waiting, onRetry, retryDisabled, app }: { msg: Msg; founder: Founder; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean; app?: AppContext }) {
+function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetry, retryDisabled, app }: { msg: Msg; founder: Founder; roster: Founder[]; onMentorClick: (mentor: Founder) => void; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean; app?: AppContext }) {
   if (msg.role === "user") {
     return (
       <div className="rise">
@@ -853,7 +864,7 @@ function Message({ msg, founder, pending, waiting, onRetry, retryDisabled, app }
           )}
         </p>
         {text ? (
-          <ReplyContent text={text} pending={pending} />
+          <ReplyContent text={text} pending={pending} roster={roster} onMentorClick={onMentorClick} />
         ) : pending ? (
           <div className="flex items-center gap-3 pt-2">
             <div className="typing flex gap-1">
