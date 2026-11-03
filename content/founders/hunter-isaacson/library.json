@@ -104,6 +104,23 @@
       "evidence": "verified",
       "checkedAt": "2026-10-30",
       "publishedAt": "2025-04-04"
+    },
+    {
+      "id": "946a27457bec7f6a",
+      "url": "https://x.com/hunterjisaacson/status/2001873446675059083",
+      "title": "Mode Mobile acquired a majority stake in NGL Labs",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Isaacson announced that Mode Mobile acquired a majority stake in NGL Labs in December 2025. He credited the app with reaching more than 300 million people over four years. The announcement identifies a controlling investment and gives no purchase price, percentage beyond a majority, or personal payout.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "NGL",
+        "Mode Mobile",
+        "acquisition",
+        "ownership",
+        "exit"
+      ],
+      "publishedAt": "2025-12-19"
     }
   ]
 }

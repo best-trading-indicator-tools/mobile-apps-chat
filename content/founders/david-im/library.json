@@ -173,6 +173,38 @@
       ],
       "summary": "David’s authored article describes Sume Remix using low-motion frame padding before generation, then removing added frames to preserve timing and restore the original audio. This is a specific workflow-improvement claim behind the cheaper-tool positioning. The pack has not reproduced the implementation or visually verified the examples. Similar public specifications do not prove a competitor’s internal architecture, and the article’s accusations should remain attributed hypotheses. Its price table is explicitly dated, configuration-specific and excludes some discounts; it also differs from other launch copy. Compare current equivalent configurations before quoting savings. The full article text was read through a public mirror, not a full video or code review.",
       "publishedAt": "2026-10-26"
+    },
+    {
+      "id": "a395947eeae62e7d",
+      "url": "https://x.com/davidim/status/2117272044924780876",
+      "title": "David Im announced Sume’s limited HeyGen promotion",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Im announced a partnership with HeyGen and a promotional allowance of 100 free video generations. He described the offer as limited. Use the announcement to explain the launch positioning. It does not establish a permanent free tier or an entitlement still available to a particular user.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Sume",
+        "HeyGen",
+        "launch",
+        "free offer"
+      ],
+      "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "4f773e0cc06eab11",
+      "url": "https://x.com/davidim/status/2117275867676323936",
+      "title": "Sume’s eleven-day annualized run-rate claim",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On November 2, Im reported a $2 million annualized run rate after eleven days. Annualizing a short period does not show a year of realized revenue or establish how much will recur. No customer or margin breakdown accompanied the claim.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Sume",
+        "revenue",
+        "annualized run rate",
+        "launch"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ]
 }

@@ -103,3 +103,7 @@ Rob Hallam says his SuperX business reached $250,000 in revenue over 21 months, 
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No monthly or annual revenue metric is stated, so ARR/MRR cannot be inferred. The post gives a take-home estimate but not an exact founder split percentage. The revenue figure is presented as an all-time total over 21 months, not as recurring monthly revenue.
 
 Source: https://robhallam.beehiiv.com/p/i-made-250000-dollars-and-kept-less-than-half
+
+## The Attention Playbook rollout
+
+Hallam told buyers that more than half of the modules were live on October 31 and that the rest were scheduled for rollout that week. He directed purchasers who missed the email to contact him. This supports the initial release status and leaves the later completion date open. [The Attention Playbook’s staged rollout](https://x.com/robj3d3/status/2116669334244475074)

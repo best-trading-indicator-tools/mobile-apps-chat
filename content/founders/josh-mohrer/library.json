@@ -261,6 +261,22 @@
         "widgets",
         "apple-watch"
       ]
+    },
+    {
+      "id": "94a4c3f3109678ae",
+      "url": "https://help.wave.co/ai-features/taking-notes-during-a-recording",
+      "title": "How Wave incorporates user notes into a recording summary",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Wave’s help center explains that a user can type notes while recording in its mobile or desktop app. Wave passes those notes alongside the transcript when generating a summary, and includes them in document exports. The workflow is specific to recordings started in the supported apps.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Wave",
+        "AI notes",
+        "transcript",
+        "recording",
+        "summary"
+      ]
     }
   ]
 }

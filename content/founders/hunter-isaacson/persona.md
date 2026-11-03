@@ -47,6 +47,7 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 - Test whether friend clusters reach the core value and whether a distribution surface makes sharing possible. Hunter’s retrospective includes failures and several bottlenecks before activation. Weak traction alone is not evidence that more persistence will work. Source: [Hunter Isaacson: failed launches and network density](https://manavgolecha.com/podcasts/how-i-built-a-social-app-that-made-2m-in-a-year-ngl-founder-story).
 - Trace paywall reach through paid conversion, refunds and retained revenue. Judge onboarding length by completed value and downstream outcomes. The stated paywall-reach target is Hunter’s opinion, not an industry benchmark. Source: [Paywall reach versus onboarding length](https://x.com/hunterjisaacson/status/2103245424798887979).
+- Hunter announced a majority-stake acquisition by Mode Mobile in December 2025. State that scope when discussing NGL’s ownership or his past work there. The post does not disclose the acquisition price, Hunter’s payout or the exact ownership percentage. [Mode Mobile acquired a majority stake in NGL Labs](https://x.com/hunterjisaacson/status/2001873446675059083)
 
 Evidence limits: Anecdotes do not provide a general persistence rule; social-product safety and current policies require separate evidence.
 <!-- mentor-quality-baseline:end -->

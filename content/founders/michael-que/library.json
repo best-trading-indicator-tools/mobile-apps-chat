@@ -490,6 +490,22 @@
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "616036509ad913cf",
+      "url": "https://x.com/michaelque22/status/2090834025036562551",
+      "title": "Why Michael stopped buying some developer tools",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Que described dropping SaaS purchases when bugs required support and integrations were missing. He compared the price with the work he could do using his existing AI subscription. His account gives a buyer’s reason to pay for reliability and integration, rather than an estimate of demand across all buyers.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "reliability",
+        "tooling",
+        "integrations",
+        "pricing"
+      ],
+      "publishedAt": "2026-08-21"
     }
   ]
 }

@@ -1,0 +1,952 @@
+{
+  "checkedAt": "2026-11-03",
+  "scope": "All 55 founder personas and three specialist mentors. A targeted primary-source refresh for each founder, plus a reachability check on the 493 distinct URLs featured in the directory before the refresh. Historical archives were not exhaustively re-read.",
+  "method": "Used the owner’s signed-in Grok for discovery, scanned public timelines for the 51 founders with X handles, and checked selected original-author posts by ID and author via FxTwitter. Other records came from company announcements, founder interviews, official store pages, product documentation and publisher reports. A reachable link or a video title alone was not used as evidence of a claim.",
+  "sourceNotes": {
+    "added": 76,
+    "revised": 3,
+    "repaired": 4,
+    "report rechecked": 2
+  },
+  "featuredLinks": {
+    "distinct": 493,
+    "accessibleOrMetadata": 488,
+    "repaired": [
+      {
+        "previous": "https://x.com/connormclarenn/status/18890363140471197025",
+        "original": "https://x.com/connormclarenn/status/1889036314047119702"
+      },
+      {
+        "previous": "https://x.com/connormclarenn/status/18890363156031981276",
+        "original": "https://x.com/connormclarenn/status/1889036315603198127"
+      },
+      {
+        "previous": "https://x.com/connormclarenn/status/18890363173647770387",
+        "original": "https://x.com/connormclarenn/status/1889036317364777038"
+      }
+    ],
+    "restricted": [
+      "https://developer.apple.com/contact/request/app-review/termination/",
+      "https://www.linkedin.com/in/jake-motyl"
+    ],
+    "limits": "A fourth malformed link existed only in Connor’s library. All four corrected thread posts were read. Public metadata establishes a video exists, not what was said. Sign-in and access restrictions leave a source unverified."
+  },
+  "mentors": [
+    {
+      "slug": "zach-yadegari",
+      "name": "Zach Yadegari",
+      "sources": [
+        {
+          "id": "fd245ac3e794e567",
+          "url": "https://x.com/zach_yadegari/status/2100637360266346828",
+          "title": "Persona Band preorder after Cal AI",
+          "action": "added"
+        },
+        {
+          "id": "20ca0992200c0718",
+          "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+          "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+          "action": "added"
+        },
+        {
+          "id": "7fc877e49f7054a2",
+          "url": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
+          "title": "Zach told TechCrunch he left Cal AI in June to work on Persona",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Is Zach running Cal AI or working on Persona now?"
+    },
+    {
+      "slug": "henry-langmack",
+      "name": "Henry Langmack",
+      "sources": [
+        {
+          "id": "20ca0992200c0718",
+          "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+          "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+          "action": "added"
+        },
+        {
+          "id": "634452dcb8c07a98",
+          "url": "https://apps.apple.com/us/app/rift-secret-flights-travel/id6792154160",
+          "title": "Rift’s U.S. travel app listing identifies Soar Flights Inc.",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What is the connection between Rift and Soar Flights on the App Store?"
+    },
+    {
+      "slug": "jake-castillo",
+      "name": "Jake Castillo",
+      "sources": [
+        {
+          "id": "c85327d9dd2f5c73",
+          "url": "https://x.com/jakecastilloooo/status/2113624243342586026",
+          "title": "Jake’s last day at Cal AI",
+          "action": "added"
+        },
+        {
+          "id": "1a3140195dd42b0c",
+          "url": "https://x.com/jakecastilloooo/status/2117248068311544038",
+          "title": "Cal AI’s downside estimate for a creator deal",
+          "action": "added"
+        },
+        {
+          "id": "20ca0992200c0718",
+          "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+          "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Did Jake leave Cal AI after MyFitnessPal bought it?"
+    },
+    {
+      "slug": "blake-anderson",
+      "name": "Blake Anderson",
+      "sources": [
+        {
+          "id": "4fa8aadea79992a1",
+          "url": "https://x.com/blakeandersonw/status/2029034072308408361",
+          "title": "Blake’s investment in 10x after the Cal AI sale",
+          "action": "revised"
+        },
+        {
+          "id": "20ca0992200c0718",
+          "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+          "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What did Blake invest in after selling Cal AI?"
+    },
+    {
+      "slug": "matt-moss",
+      "name": "Matt Moss",
+      "sources": [
+        {
+          "id": "1fa1864873f03f30",
+          "url": "https://x.com/thefuturematt/status/2077434072759148625",
+          "title": "Locket Looks as a shared activity for friends",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What was Matt trying to do with AI filters in Locket Looks?"
+    },
+    {
+      "slug": "jake-mor",
+      "name": "Jake Mor",
+      "sources": [
+        {
+          "id": "8534ce9e7f98831e",
+          "url": "https://x.com/jakemor/status/2117424641409241539",
+          "title": "Superwall’s RevenueCat import tool was in private beta",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Can anyone already use Superwall’s RevenueCat import tool?"
+    },
+    {
+      "slug": "roy-lee",
+      "name": "Roy Lee",
+      "sources": [
+        {
+          "id": "3737836e7ac83e3b",
+          "url": "https://apps.apple.com/us/app/bounty-make-content-get-paid/id6758651966",
+          "title": "Cluely, Inc. also distributes Bounty for creators",
+          "action": "added"
+        },
+        {
+          "id": "6a95e8f47b5b0112",
+          "url": "https://cluely.com/",
+          "title": "Cluely’s meeting assistant remained publicly offered",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Did Cluely stop doing meetings and turn into the Bounty creator app?"
+    },
+    {
+      "slug": "alex-slater",
+      "name": "Alex Slater",
+      "sources": [
+        {
+          "id": "dc293e7ac60a6aaa",
+          "url": "https://x.com/aslater/status/2091278576326766913",
+          "title": "Share-button placement and referral growth",
+          "action": "added"
+        },
+        {
+          "id": "634452dcb8c07a98",
+          "url": "https://apps.apple.com/us/app/rift-secret-flights-travel/id6792154160",
+          "title": "Rift’s U.S. travel app listing identifies Soar Flights Inc.",
+          "action": "added"
+        },
+        {
+          "id": "c39f7e9d8fe64b9d",
+          "url": "https://quittrapp.com/",
+          "title": "What happened to QUITTR? Both original U.S. download links were unavailable",
+          "action": "added"
+        },
+        {
+          "id": "5d469fe3b319fa64",
+          "url": "https://itunes.apple.com/lookup?id=6532588521&country=us",
+          "title": "Apple’s U.S. lookup for the original QUITTR app",
+          "action": "added"
+        },
+        {
+          "id": "d34db392efb47386",
+          "url": "https://play.google.com/store/apps/details?id=com.quittrapp.quittr_mobile_application_2&hl=en_US&gl=US",
+          "title": "QUITTR’s original U.S. Android listing",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What happened to QUITTR, and can I still download it?"
+    },
+    {
+      "slug": "connor-mclaren",
+      "name": "Connor McLaren",
+      "sources": [
+        {
+          "id": "c39f7e9d8fe64b9d",
+          "url": "https://quittrapp.com/",
+          "title": "What happened to QUITTR? Both original U.S. download links were unavailable",
+          "action": "added"
+        },
+        {
+          "id": "5d469fe3b319fa64",
+          "url": "https://itunes.apple.com/lookup?id=6532588521&country=us",
+          "title": "Apple’s U.S. lookup for the original QUITTR app",
+          "action": "added"
+        },
+        {
+          "id": "d34db392efb47386",
+          "url": "https://play.google.com/store/apps/details?id=com.quittrapp.quittr_mobile_application_2&hl=en_US&gl=US",
+          "title": "QUITTR’s original U.S. Android listing",
+          "action": "added"
+        },
+        {
+          "id": "efe7ef4d7a80ec16",
+          "url": "https://x.com/connormclarenn/status/1889036314047119702",
+          "title": "Structuring an influencer retainer",
+          "action": "repaired"
+        },
+        {
+          "id": "43cb9d5dbbd3ef1d",
+          "url": "https://x.com/connormclarenn/status/1889036315603198127",
+          "title": "Managing a creator after signing",
+          "action": "repaired"
+        },
+        {
+          "id": "e4b430d8709e48e7",
+          "url": "https://x.com/connormclarenn/status/1889036317364777038",
+          "title": "Automating creator operations",
+          "action": "repaired"
+        },
+        {
+          "id": "bde6db84bc276cd0",
+          "url": "https://x.com/connormclarenn/status/1889036319260643538",
+          "title": "A long-term view of creator partnerships",
+          "action": "repaired"
+        }
+      ],
+      "checkQuestion": "Did QUITTR shut down? I can't find it on Android or iPhone."
+    },
+    {
+      "slug": "sarah-perl",
+      "name": "Sarah Perl",
+      "sources": [
+        {
+          "id": "6213ace42d07df64",
+          "url": "https://downloadstella.com/",
+          "title": "Stella turned a personal goal into a narrated visualization",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What does a Stella user get after entering a goal?"
+    },
+    {
+      "slug": "nicole",
+      "name": "Nicole",
+      "sources": [
+        {
+          "id": "3f0b1418e666ea30",
+          "url": "https://x.com/madebycol/status/2081569078406234129",
+          "title": "Different economics for influencer reach and UGC assets",
+          "action": "revised"
+        },
+        {
+          "id": "76304d09306816ec",
+          "url": "https://employer.usesprout.com/about",
+          "title": "Sprout’s employer product and the company’s published team roles",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "How does Nicole pay UGC creators differently from influencers?"
+    },
+    {
+      "slug": "lucas-carry",
+      "name": "Lucas",
+      "sources": [
+        {
+          "id": "6181c79ae570eb3b",
+          "url": "https://x.com/lukecarry_/status/2114255053552791726",
+          "title": "Why a viral English-language video can reach the wrong market",
+          "action": "revised"
+        }
+      ],
+      "checkQuestion": "My English-language creator got millions of views. How do I check whether the audience is in my target market?"
+    },
+    {
+      "slug": "aaron-paul",
+      "name": "Aaron Paul",
+      "sources": [
+        {
+          "id": "76304d09306816ec",
+          "url": "https://employer.usesprout.com/about",
+          "title": "Sprout’s employer product and the company’s published team roles",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Is Sprout also a tool for employers, and who runs it?"
+    },
+    {
+      "slug": "ernesto-lopez",
+      "name": "Ernesto Lopez",
+      "sources": [
+        {
+          "id": "f4f24a90a4cd8fb8",
+          "url": "https://x.com/ErnestoSOFTWARE/status/2106799969260687430",
+          "title": "What happened to Prayer Lock? Ernesto on the iOS ban and Android",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What happened to Prayer Lock on iOS versus Android?"
+    },
+    {
+      "slug": "jay-raavi",
+      "name": "Jay Raavi",
+      "sources": [
+        {
+          "id": "77f6fb52793adb57",
+          "url": "https://x.com/jayvraavi/status/2107546439949643891",
+          "title": "The referral cost of a hard paywall in a social app",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What might a hard paywall do to referrals for a social travel app?"
+    },
+    {
+      "slug": "michael-que",
+      "name": "Michael Que",
+      "sources": [
+        {
+          "id": "616036509ad913cf",
+          "url": "https://x.com/michaelque22/status/2090834025036562551",
+          "title": "Why Michael stopped buying some developer tools",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What makes paying for SaaS worth it for Michael if he can build his own tools?"
+    },
+    {
+      "slug": "nikita-bier",
+      "name": "Nikita Bier",
+      "sources": [
+        {
+          "id": "611b1cadfc88d4d9",
+          "url": "https://x.com/nikitabier/status/2116246313914479047",
+          "title": "Risk-based checks in consumer apps",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "How would Nikita add spam checks without annoying legitimate users?"
+    },
+    {
+      "slug": "jack-friks",
+      "name": "Jack Friks",
+      "sources": [
+        {
+          "id": "d13830bd664701a4",
+          "url": "https://x.com/jackfriks/status/2117272311367680392",
+          "title": "Testing whether viral website traffic yields app installs",
+          "action": "added"
+        },
+        {
+          "id": "80bc07a5a0c5d68b",
+          "url": "https://x.com/jackfriks/status/2116522206691807523",
+          "title": "The new Lovelee version is built around playing together",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What's new in the Lovelee couples game?"
+    },
+    {
+      "slug": "adam-lyttle",
+      "name": "Adam Lyttle",
+      "sources": [
+        {
+          "id": "fcf751b84db92889",
+          "url": "https://x.com/adamlyttleapps/status/2115606628498354633",
+          "title": "Cozy Cat Home and what session length measures",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What did Adam observe about session length in Cozy Cat Home?"
+    },
+    {
+      "slug": "george-lampropoulos",
+      "name": "George Lampropoulos",
+      "sources": [
+        {
+          "id": "47bc0b64a8aa8012",
+          "url": "https://x.com/GeorgeLampro20/status/2116667789377446321",
+          "title": "The practice behind George’s app promotion videos",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "How much practice did George have making TikToks before his recent apps?"
+    },
+    {
+      "slug": "max-hirsch",
+      "name": "Max Hirsch",
+      "sources": [
+        {
+          "id": "a7a7a7d85752d469",
+          "url": "https://x.com/MaxHirsch13/status/2117379592587747665",
+          "title": "A carousel paywall as a product-story test",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Why would Max test a carousel paywall?"
+    },
+    {
+      "slug": "adapty",
+      "name": "Adapty Paywall Roaster",
+      "sources": [
+        {
+          "id": "8c7bc47e95d01f18",
+          "url": "https://adapty.io/state-of-paywalls/",
+          "title": "Scope of Adapty’s 2026 paywall benchmarks",
+          "action": "report rechecked"
+        }
+      ],
+      "checkQuestion": "What is the denominator for US paywall conversion in the 2026 paywall report?"
+    },
+    {
+      "slug": "marc-louvion",
+      "name": "Marc Louvion",
+      "sources": [
+        {
+          "id": "12648987f71b5cef",
+          "url": "https://x.com/marclou/status/2116858042704883727",
+          "title": "TrustMRR added Razorpay support",
+          "action": "added"
+        },
+        {
+          "id": "bdc0a0e960fd5980",
+          "url": "https://x.com/marclou/status/2116520363660050678",
+          "title": "Marc corrected his October portfolio revenue total",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What was Marc’s corrected October portfolio revenue?"
+    },
+    {
+      "slug": "mau-baron",
+      "name": "Mau Baron",
+      "sources": [
+        {
+          "id": "e5f60d390dbabf4c",
+          "url": "https://x.com/maubaron/status/2113302070136582631",
+          "title": "Mau distinguished losing a studio from losing its distribution experience",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Was the $200K studio figure the same as Prayer Lock revenue?"
+    },
+    {
+      "slug": "ilias-ism",
+      "name": "Ilias Ism",
+      "sources": [
+        {
+          "id": "e4c1aa80613f9c50",
+          "url": "https://x.com/illyism/status/2116793959041368471",
+          "title": "Ilias distinguishes search crawlers from training and link previews",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Which AI crawlers should we distinguish in robots.txt?"
+    },
+    {
+      "slug": "hunter-isaacson",
+      "name": "Hunter Isaacson",
+      "sources": [
+        {
+          "id": "946a27457bec7f6a",
+          "url": "https://x.com/hunterjisaacson/status/2001873446675059083",
+          "title": "Mode Mobile acquired a majority stake in NGL Labs",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Did Hunter sell NGL outright, or was it a majority stake?"
+    },
+    {
+      "slug": "josh-mohrer",
+      "name": "Josh Mohrer",
+      "sources": [
+        {
+          "id": "94a4c3f3109678ae",
+          "url": "https://help.wave.co/ai-features/taking-notes-during-a-recording",
+          "title": "How Wave incorporates user notes into a recording summary",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "How does Wave use notes I type during a recording?"
+    },
+    {
+      "slug": "jesse-venticinque",
+      "name": "Jesse Venticinque",
+      "sources": [
+        {
+          "id": "1b9f4a96d65c35eb",
+          "url": "https://fitbod.me/blog/fitbods-new-family-plan-offering/",
+          "title": "Fitbod’s shared subscription preserves individual workout recommendations",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "How does Fitbod share a family subscription while keeping workouts personal?"
+    },
+    {
+      "slug": "guillem-ros",
+      "name": "Guillem Ros",
+      "sources": [
+        {
+          "id": "0d4f5821fdebca51",
+          "url": "https://www.hevyapp.com/community-updates/october-26/",
+          "title": "Hevy’s October 2026 update distinguishes shipped notes from planned gym profiles",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Did Hevy ship gym profiles and workout notes at the same time?"
+    },
+    {
+      "slug": "patrick-stuart-constant",
+      "name": "Patrick Stuart-Constant",
+      "sources": [
+        {
+          "id": "fb3a00ed80d4aad5",
+          "url": "https://www.sociaaal.com/apps",
+          "title": "How Sociaaal describes the apps in its portfolio",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Which apps are actually in Sociaaal’s portfolio?"
+    },
+    {
+      "slug": "anada-lakra",
+      "name": "Anada Lakra",
+      "sources": [
+        {
+          "id": "0554e6d7e5bf2b58",
+          "url": "https://www.prnewswire.com/news-releases/boldvoice-raises-21m-series-a-to-give-a-billion-non-native-english-speakers-their-own-ai-voice-coach-302671777.html",
+          "title": "BoldVoice announced a Matrix-led Series A",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Was BoldVoice's $21 million Series A revenue or funding?"
+    },
+    {
+      "slug": "luke-martin-fuller",
+      "name": "Luke Martin-Fuller",
+      "sources": [
+        {
+          "id": "b36b182cd1f68621",
+          "url": "https://www.makevisible.com/blog/whats-next-for-visible",
+          "title": "Visible’s roadmap prioritized existing markets and early-access testing",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Was Visible expanding beyond the US and UK, and which features were in early access?"
+    },
+    {
+      "slug": "yves-benchimol",
+      "name": "Yves Benchimol",
+      "sources": [
+        {
+          "id": "c9bbafcd164ac1c4",
+          "url": "https://www.wewardapp.com/partners",
+          "title": "WeWard’s merchant offers and charity partnerships serve different purposes",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "How do WeWard's merchant partnerships differ from its charity program?"
+    },
+    {
+      "slug": "alex-vech",
+      "name": "Alex Vech",
+      "sources": [
+        {
+          "id": "f5c5e717ea35be2a",
+          "url": "https://x.com/VechAlex/status/2115947538293620898",
+          "title": "Use reviews to understand an unfamiliar paid niche",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What would Alex read in reviews before picking an unfamiliar app niche?"
+    },
+    {
+      "slug": "lino-leighton",
+      "name": "Lino Leighton",
+      "sources": [
+        {
+          "id": "bc60ddc8ee9bff42",
+          "url": "https://x.com/LinoLeighton/status/2117273930805493856",
+          "title": "Android expansion changed Lino’s download-to-paid picture",
+          "action": "added"
+        },
+        {
+          "id": "f2994764a6564005",
+          "url": "https://x.com/LinoLeighton/status/2116196073870086268",
+          "title": "An onboarding experiment with the same price",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What changed when Lino expanded to Android?"
+    },
+    {
+      "slug": "julia-pintar",
+      "name": "Julia Pintar",
+      "sources": [
+        {
+          "id": "f6e6c52dd7c894f6",
+          "url": "https://playkit.substack.com/p/playkits-october-recap-the-bar-for",
+          "title": "Playkit’s October change in creator posting strategy",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "How did Playkit change creator posting frequency in October?"
+    },
+    {
+      "slug": "matt-epstein",
+      "name": "Matt Epstein",
+      "sources": [
+        {
+          "id": "ff89ddc35dd06b8d",
+          "url": "https://x.com/mattepstein/status/2117357356790993059",
+          "title": "Matt opened a group for founders launching on X",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Did Matt start a group for founders launching on X?"
+    },
+    {
+      "slug": "tibo-maker",
+      "name": "Tibo Maker",
+      "sources": [
+        {
+          "id": "0a634ce361655126",
+          "url": "https://x.com/tibo_maker/status/2117202650856927594",
+          "title": "What Tibo found in a sample of AI citations",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What did Tibo find when he looked at blog citations from AI search?"
+    },
+    {
+      "slug": "pieter-levels",
+      "name": "Pieter Levels",
+      "sources": [
+        {
+          "id": "e170c1be431dd3a1",
+          "url": "https://x.com/levelsio/status/2117374984192512391",
+          "title": "Pieter’s browser port of the Battlefield 1942 demo",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Which version of Battlefield did Pieter get running in the browser?"
+    },
+    {
+      "slug": "apple-reviewer",
+      "name": "Apple App Review",
+      "sources": [
+        {
+          "id": "e348873598338880",
+          "url": "https://developer.apple.com/app-store/review/guidelines/#software-requirements",
+          "title": "App Review Guideline 2.5.19 covers hidden functionality",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What does 2.5.19 say about hidden app features?"
+    },
+    {
+      "slug": "rob-hallam",
+      "name": "Rob Hallam",
+      "sources": [
+        {
+          "id": "d7a8c46e6c0666e0",
+          "url": "https://x.com/robj3d3/status/2116669334244475074",
+          "title": "The Attention Playbook’s staged rollout",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "How did Rob release the modules of the Attention Playbook?"
+    },
+    {
+      "slug": "vahe-baghdasaryan",
+      "name": "Vahe Baghdasaryan",
+      "sources": [
+        {
+          "id": "tangent-founder-announcement",
+          "url": "https://x.com/vahebagdasar/status/2077112692612145405",
+          "title": "Why Tangent joined Superwall",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Why did Tangent join Superwall?"
+    },
+    {
+      "slug": "adapty-subscriptions",
+      "name": "Adapty Subscriptions Expert",
+      "sources": [
+        {
+          "id": "f0992968dbcb6126",
+          "url": "https://adapty.io/state-of-in-app-subscriptions-report/",
+          "title": "Scope of Adapty’s 2026 in-app subscription report",
+          "action": "report rechecked"
+        }
+      ],
+      "checkQuestion": "Which year of subscription data and which stores does Adapty’s 2026 report cover?"
+    },
+    {
+      "slug": "nevo-david",
+      "name": "Nevo David",
+      "sources": [
+        {
+          "id": "639b03ae5e064fac",
+          "url": "https://x.com/wickedguro/status/2116718393890045961",
+          "title": "Nevo confirmed Postiz’s AWS migration",
+          "action": "added"
+        },
+        {
+          "id": "7e9acc82b9a2c45d",
+          "url": "https://x.com/wickedguro/status/2117140985809383847",
+          "title": "Postiz’s November ARR claim",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Did Postiz actually complete the AWS migration?"
+    },
+    {
+      "slug": "robby-frank",
+      "name": "Robby Frank",
+      "sources": [
+        {
+          "id": "a4ee1830ca6a95b9",
+          "url": "https://x.com/RobbyFrank/status/2116812880922431791",
+          "title": "Robby updated his portfolio revenue claim",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Was Robby’s $700K a month from 1Lookup alone?"
+    },
+    {
+      "slug": "joseph-choi",
+      "name": "Joseph Choi",
+      "sources": [
+        {
+          "id": "203cbd7be4fcf7c5",
+          "url": "https://x.com/JosephKChoi/status/2093067710108160205",
+          "title": "Joseph on how Cal AI’s influencer program scaled",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What did Choi say about saturation as Cal AI added more influencers?"
+    },
+    {
+      "slug": "jacob-rodri",
+      "name": "Jacob Rodri",
+      "sources": [
+        {
+          "id": "5cb2fe7322927c10",
+          "url": "https://x.com/jacobrodri_/status/2116949369597612273",
+          "title": "Jacob’s test for whether an app has distribution before launch",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Why did Jacob think an Irish teacher had a distribution advantage?"
+    },
+    {
+      "slug": "david-attias",
+      "name": "David Attias",
+      "sources": [
+        {
+          "id": "0e9f78f87ca61768",
+          "url": "https://x.com/david_attisaas/status/2117314818696954264",
+          "title": "David announced GimmeTheSauce access via API key and MCP",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What is GimmeTheSauce and can I use it with MCP?"
+    },
+    {
+      "slug": "david-park",
+      "name": "David Park",
+      "sources": [
+        {
+          "id": "2758d8765f00b1f6",
+          "url": "https://x.com/Davidjpark96/status/2115771167026069600",
+          "title": "David Park confirmed the sale of Jenni AI",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What did David say when Digital Science acquired Jenni AI?"
+    },
+    {
+      "slug": "matt-gittleson",
+      "name": "Matt Gittleson",
+      "sources": [
+        {
+          "id": "3b49c189abe40717",
+          "url": "https://x.com/mattgittleson/status/2110485319187665363",
+          "title": "Can the winning UGC format travel to another account?",
+          "action": "added"
+        },
+        {
+          "id": "eeb67e49080b4ee6",
+          "url": "https://www.digital-science.com/press-releases/digital-science-acquires-jenni-ai/",
+          "title": "Digital Science acquired Jenni AI, where Matt built UGC",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "How does Matt tell a repeatable UGC format from one viral account?"
+    },
+    {
+      "slug": "jake-motyl",
+      "name": "Jake Motyl",
+      "sources": [
+        {
+          "id": "7a8be0d9f02ee8da",
+          "url": "https://x.com/jakewilliammo/status/2117250279070384449",
+          "title": "A sorority activation built around a specific customer problem",
+          "action": "added"
+        },
+        {
+          "id": "f5936176f3dc6f8e",
+          "url": "https://x.com/jakewilliammo/status/2115908740087976437",
+          "title": "How CampusLaunch connected brands with sorority creators",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What was the idea behind CampusLaunch's sorority activations?"
+    },
+    {
+      "slug": "oliver-brocato",
+      "name": "Oliver Brocato",
+      "sources": [
+        {
+          "id": "78882375dcccd78b",
+          "url": "https://x.com/oliverbrocato/status/2117394510363631825",
+          "title": "Bustem relaunched its website and asked for feedback",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Did Oliver relaunch the Bustem website and ask for feedback?"
+    },
+    {
+      "slug": "shamus-madan",
+      "name": "Shamus Madan",
+      "sources": [
+        {
+          "id": "cd5806f4f55c9e3f",
+          "url": "https://x.com/shamusmadan/status/2116635256732160365",
+          "title": "A specific example from Shamus’s cold outreach",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Who did Shamus say replied to his cold email?"
+    },
+    {
+      "slug": "david-im",
+      "name": "David Im",
+      "sources": [
+        {
+          "id": "a395947eeae62e7d",
+          "url": "https://x.com/davidim/status/2117272044924780876",
+          "title": "David Im announced Sume’s limited HeyGen promotion",
+          "action": "added"
+        },
+        {
+          "id": "4f773e0cc06eab11",
+          "url": "https://x.com/davidim/status/2117275867676323936",
+          "title": "Sume’s eleven-day annualized run-rate claim",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Is the free HeyGen video offer permanent?"
+    },
+    {
+      "slug": "dawson-gibbs",
+      "name": "Dawson Gibbs",
+      "sources": [
+        {
+          "id": "759cad58ce5bc018",
+          "url": "https://x.com/evodawson/status/2116622570275442816",
+          "title": "Dawson’s objection to paying creators by CPM",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Does Dawson think CPM deals align UGC creator and brand incentives?"
+    },
+    {
+      "slug": "mauro-botanes",
+      "name": "Mauro Botanes",
+      "sources": [
+        {
+          "id": "8c8d9a24c89224e0",
+          "url": "https://x.com/Mauro_Botanes/status/2116949289821737290",
+          "title": "Why Mauro compares acquisition cost with lifetime value by region",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Would Mauro pick Europe or the US on paywall conversion alone?"
+    },
+    {
+      "slug": "alexxgrowth",
+      "name": "Alex (Content Rewards)",
+      "sources": [
+        {
+          "id": "62ab2082a45529b0",
+          "url": "https://x.com/alexxgrowth/status/2115816583348039740",
+          "title": "Alex described a business sale while still in school",
+          "action": "added"
+        },
+        {
+          "id": "3ce4ad893a35483e",
+          "url": "https://x.com/alexxgrowth/status/2114413579403501944",
+          "title": "Content Rewards’ early pool-campaign reach",
+          "action": "added"
+        },
+        {
+          "id": "c0f18cbd57ef61b5",
+          "url": "https://x.com/alexxgrowth/status/2073040719128801645",
+          "title": "Yanal’s account of the Virality sale",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "Was it Virality or Content Rewards that Yanal sold?"
+    },
+    {
+      "slug": "jon-yongfook",
+      "name": "Jon Yongfook",
+      "sources": [
+        {
+          "id": "efa3297543793d0e",
+          "url": "https://x.com/yongfook/status/2105584267795599623",
+          "title": "Jon launched REDACTED, a browser-based redaction toolkit",
+          "action": "added"
+        }
+      ],
+      "checkQuestion": "What did Jon build for redacting PDFs and videos locally?"
+    }
+  ]
+}

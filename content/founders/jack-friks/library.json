@@ -289,6 +289,40 @@
         "revenue",
         "persistence"
       ]
+    },
+    {
+      "id": "d13830bd664701a4",
+      "url": "https://x.com/jackfriks/status/2117272311367680392",
+      "title": "Testing whether viral website traffic yields app installs",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Friks attributed 33,000 visits to someone sharing his image collection. He added a small, relevant link using artwork from his couples app to see whether readers would install it. His post records traffic and the test setup. It gives no resulting install count.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "distribution",
+        "referral",
+        "Lovelee",
+        "traffic",
+        "installs"
+      ],
+      "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "80bc07a5a0c5d68b",
+      "url": "https://x.com/jackfriks/status/2116522206691807523",
+      "title": "The new Lovelee version is built around playing together",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Friks described the new version of Lovelee as a couples game set on a boat. Partners run a laundromat, create characters and earn hearts through shared tasks to unlock outfits. This is his description of the redesign, with no retention or revenue result attached.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Lovelee",
+        "couples",
+        "redesign",
+        "game",
+        "launch"
+      ],
+      "publishedAt": "2026-10-31"
     }
   ]
 }

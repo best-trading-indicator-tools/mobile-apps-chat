@@ -296,6 +296,22 @@
         "onboarding",
         "experiment"
       ]
+    },
+    {
+      "id": "203cbd7be4fcf7c5",
+      "url": "https://x.com/JosephKChoi/status/2093067710108160205",
+      "title": "Joseph on how Cal AI’s influencer program scaled",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Choi reported that Cal AI had signed more than 2,000 influencers and said later additions were converting better. He presented this as a challenge to his own assumption about saturation. He provided no conversion denominator, acquisition cost or comparison cohort in this post.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cal AI",
+        "influencers",
+        "creator scale",
+        "conversion"
+      ],
+      "publishedAt": "2026-08-27"
     }
   ]
 }

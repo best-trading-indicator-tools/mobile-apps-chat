@@ -309,6 +309,55 @@
       ],
       "summary": "The platform describes three payment models for creators: eligible views paid per thousand, a flat fee per approved post, and a retainer for agreed deliverables over a cycle. For a retainer, the campaign specifies whether partial delivery qualifies. Compare the stated rate, conditions and remaining budget before promising a payout. These are platform mechanics, separate from Alex’s personal preferences.",
       "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "62ab2082a45529b0",
+      "url": "https://x.com/alexxgrowth/status/2115816583348039740",
+      "title": "Alex described a business sale while still in school",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Alex said he had built and sold a business while in school and described balancing classes with work on campaigns and launches. This post does not name the buyer, company sold or transaction value. It cannot establish a sale of Content Rewards.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "business sale",
+        "founder",
+        "Content Rewards",
+        "exit"
+      ],
+      "publishedAt": "2026-10-29"
+    },
+    {
+      "id": "3ce4ad893a35483e",
+      "url": "https://x.com/alexxgrowth/status/2114413579403501944",
+      "title": "Content Rewards’ early pool-campaign reach",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Alex linked an update reporting more than 80 million views across four pool campaigns three weeks after launch. It is a promotional, cross-campaign total. The post gives no paid acquisition, unique reach or sales numbers that would establish the return for a particular advertiser.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Content Rewards",
+        "clipping",
+        "campaign pools",
+        "views"
+      ],
+      "publishedAt": "2026-10-25"
+    },
+    {
+      "id": "c0f18cbd57ef61b5",
+      "url": "https://x.com/alexxgrowth/status/2073040719128801645",
+      "title": "Yanal’s account of the Virality sale",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "The founder who posts as Alex announced selling Virality for a seven-figure amount. He said the bootstrapped agency had generated more than $3 million in revenue in ten months. The reported revenue and exit value are different measures. Neither supplies his personal proceeds or Content Rewards revenue.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Virality",
+        "acquisition",
+        "exit",
+        "clipping",
+        "agency"
+      ],
+      "publishedAt": "2026-07-03"
     }
   ]
 }

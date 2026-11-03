@@ -121,6 +121,23 @@
       "summary": "In a short reply, Julia recommends reducing volume to find stronger videos when posts consistently receive little attention. This is a directional diagnostic, not proof of a platform restriction or an absolute view threshold for every audience.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-10-19"
+    },
+    {
+      "id": "f6e6c52dd7c894f6",
+      "url": "https://playkit.substack.com/p/playkits-october-recap-the-bar-for",
+      "title": "Playkit’s October change in creator posting strategy",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Pintar said Playkit asked creators to post less often and spend more time on the idea, hook and edit. She described one campaign where carousels performed best and recommended showing a product screenshot in that format. This was an adjustment to her team’s campaigns, with no controlled comparison across all apps.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Playkit",
+        "UGC",
+        "posting frequency",
+        "carousels",
+        "October"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ]
 }

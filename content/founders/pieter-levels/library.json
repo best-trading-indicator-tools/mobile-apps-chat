@@ -130,6 +130,23 @@
         "Cloudflare Tunnel",
         "blog archive"
       ]
+    },
+    {
+      "id": "e170c1be431dd3a1",
+      "url": "https://x.com/levelsio/status/2117374984192512391",
+      "title": "Pieter’s browser port of the Battlefield 1942 demo",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Levels published a browser-playable multiplayer port of what he described as the free Battlefield 1942 shareware demo. He said the port was harder than his previous Quake and DOOM work. His post documents a technical project and makes no claim about sales or licensing beyond his description of the demo.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "browser game",
+        "Battlefield",
+        "multiplayer",
+        "port",
+        "launch"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ]
 }

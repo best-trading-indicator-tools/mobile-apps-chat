@@ -290,6 +290,22 @@
         "niche",
         "product"
       ]
+    },
+    {
+      "id": "fcf751b84db92889",
+      "url": "https://x.com/adamlyttleapps/status/2115606628498354633",
+      "title": "Cozy Cat Home and what session length measures",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lyttle described puzzle completion unlocking ways to play with adopted cats and decorate their home. He reported sessions ranging from 22 minutes to more than an hour. He did not disclose how sessions were sampled, repeat-day retention or how many players paid.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cozy Cat Home",
+        "puzzles",
+        "session length",
+        "retention"
+      ],
+      "publishedAt": "2026-10-29"
     }
   ]
 }

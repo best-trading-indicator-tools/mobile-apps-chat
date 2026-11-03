@@ -184,6 +184,22 @@
         "workout programming",
         "fitness content"
       ]
+    },
+    {
+      "id": "0d4f5821fdebca51",
+      "url": "https://www.hevyapp.com/community-updates/october-26/",
+      "title": "Hevy’s October 2026 update distinguishes shipped notes from planned gym profiles",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Hevy reported that exercise, routine and workout notes had shipped for everyone. The team separately described gym profiles with feeds and leaderboards as upcoming work. For questions about local community, distinguish the roadmap from the features members could already use at the time of the update.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Hevy",
+        "rollout",
+        "community",
+        "gym profiles",
+        "workout notes"
+      ]
     }
   ]
 }

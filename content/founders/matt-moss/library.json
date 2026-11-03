@@ -147,6 +147,23 @@
       "evidence": "verified",
       "checkedAt": "2026-10-30",
       "publishedAt": "2026-04-10"
+    },
+    {
+      "id": "1fa1864873f03f30",
+      "url": "https://x.com/thefuturematt/status/2077434072759148625",
+      "title": "Locket Looks as a shared activity for friends",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Moss presented the launch of Looks as a way for friends to try visual transformations and make one another laugh inside Locket. He described the existing friend network as a place to test consumer AI experiences. He supplied no conversion or retention figures for the feature.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Locket",
+        "Looks",
+        "social",
+        "AI",
+        "filters"
+      ],
+      "publishedAt": "2026-07-15"
     }
   ]
 }

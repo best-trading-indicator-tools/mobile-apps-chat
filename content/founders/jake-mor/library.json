@@ -440,6 +440,23 @@
         "app attribution",
         "Supervibes"
       ]
+    },
+    {
+      "id": "8534ce9e7f98831e",
+      "url": "https://x.com/jakemor/status/2117424641409241539",
+      "title": "Superwall’s RevenueCat import tool was in private beta",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On November 3, Mor invited people to request access to a one-click migration tool from RevenueCat. The linked Superwall announcement described moving products, entitlements and purchase history. Mor explicitly called it a private beta. Availability, eligibility and savings for an individual customer require separate checks.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Superwall",
+        "RevenueCat",
+        "migration",
+        "private beta",
+        "import"
+      ],
+      "publishedAt": "2026-11-03"
     }
   ]
 }

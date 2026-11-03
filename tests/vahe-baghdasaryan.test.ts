@@ -32,7 +32,13 @@ test('Vahe is discoverable for monetization and retention without taking the pin
 
 test('Vahe source retrieval preserves dated evidence and separates funding from exit value', () => {
   const docs = KNOWLEDGE['vahe-baghdasaryan'];
-  assert.equal(docs.length, 13);
+  const requiredSources = [
+    'paywall-principles', 'redesign-case-studies', 'discount-cannibalization', 'lifecycle-segments',
+    'search-ads-economics', 'mature-app-growth', 'involuntary-churn', 'qonversion-interview',
+    'superwall-interview-notes', 'tangent-superwall', 'trial-swap', 'paid-intro-d90',
+    'onboarding-personalization', 'tangent-founder-announcement',
+  ];
+  for (const id of requiredSources) assert.ok(docs.some(doc => doc.id === id), id);
   assert.equal(new Set(docs.map(d => d.url)).size, docs.length);
   for (const doc of docs) assert.ok(PERSONAS['vahe-baghdasaryan'].includes(doc.url));
   for (const [query, id] of [

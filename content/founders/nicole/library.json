@@ -173,8 +173,14 @@
       "type": "x",
       "evidence": "verified",
       "summary": "Nicole distinguishes flat-fee influencer placements from creator-content compensation with a base and performance tiers. She warns that weak creator management can consume the budget. Her CPM ranges and example bonuses are dated suggestions, not market-wide rates or a guarantee that a deal will return its cost.",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-07-27"
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2026-07-27",
+      "topics": [
+        "creator pay",
+        "UGC",
+        "influencer pricing",
+        "bonuses"
+      ]
     },
     {
       "id": "e81b256b376558fb",
@@ -224,6 +230,22 @@
         "UGC creators",
         "TikTok",
         "Instagram"
+      ]
+    },
+    {
+      "id": "76304d09306816ec",
+      "url": "https://employer.usesprout.com/about",
+      "title": "Sprout’s employer product and the company’s published team roles",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sprout’s employer site describes combining its job-seeker network with an AI recruiter that helps employers source candidates. Its team page names Aaron Paul as CEO. This is a company-side source for the employer offering and Aaron’s role. It does not allocate historical growth credit or quantify Nicole’s contribution.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Sprout",
+        "recruiting",
+        "employer",
+        "team",
+        "CEO"
       ]
     }
   ]

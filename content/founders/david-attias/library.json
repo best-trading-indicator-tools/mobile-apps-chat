@@ -279,6 +279,23 @@
         "interactive demo",
         "benchmarks"
       ]
+    },
+    {
+      "id": "0e9f78f87ca61768",
+      "url": "https://x.com/david_attisaas/status/2117314818696954264",
+      "title": "David announced GimmeTheSauce access via API key and MCP",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Attias directed readers to GimmeTheSauce’s trust page and explained that the service can be used with the reader’s own model-provider key or through MCP. This identifies a product he publicly discussed in November alongside his earlier STOPPR work.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "GimmeTheSauce",
+        "Sauce",
+        "MCP",
+        "launch",
+        "API key"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ]
 }

@@ -307,6 +307,38 @@
         "ugc",
         "agency model"
       ]
+    },
+    {
+      "id": "7a8be0d9f02ee8da",
+      "url": "https://x.com/jakewilliammo/status/2117250279070384449",
+      "title": "A sorority activation built around a specific customer problem",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Motyl described being paid to take a sorority to Costco after leaving investment banking. He used the example to argue for starting with a gap a company will pay to fill. The post does not identify the payer, campaign results or an endorsement by Costco.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "CampusLaunch",
+        "sorority",
+        "activations",
+        "product market fit"
+      ],
+      "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "f5936176f3dc6f8e",
+      "url": "https://x.com/jakewilliammo/status/2115908740087976437",
+      "title": "How CampusLaunch connected brands with sorority creators",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Motyl said a widely shared sorority dance made him see the overlap between brands seeking Gen Z audiences and students seeking creator opportunities. He described organizing campaigns for brands through CampusLaunch. The 65 million views he cited are self-reported reach across campaigns.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "CampusLaunch",
+        "sororities",
+        "brand activations",
+        "distribution"
+      ],
+      "publishedAt": "2026-10-29"
     }
   ]
 }

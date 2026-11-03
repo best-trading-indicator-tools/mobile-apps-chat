@@ -173,6 +173,22 @@
         "distribution",
         "operations"
       ]
+    },
+    {
+      "id": "e4c1aa80613f9c50",
+      "url": "https://x.com/illyism/status/2116793959041368471",
+      "title": "Ilias distinguishes search crawlers from training and link previews",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "After reviewing requests across 22 sites, Ilias argued for deciding bot access by purpose. A blanket block can also prevent search retrieval or break link previews. He separated search and user-initiated retrieval from training crawlers. His traffic observations describe his sample and do not predict citations for another site.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "robots.txt",
+        "crawlers",
+        "AI search",
+        "citations"
+      ],
+      "publishedAt": "2026-11-01"
     }
   ]
 }

@@ -1530,6 +1530,22 @@
         "build",
         "apps"
       ]
+    },
+    {
+      "id": "a7a7a7d85752d469",
+      "url": "https://x.com/MaxHirsch13/status/2117379592587747665",
+      "title": "A carousel paywall as a product-story test",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Hirsch proposed spreading the core benefit, social proof and pricing across successive carousel slides. This makes a specific test possible against the existing purchase screen. The post gives no controlled result, so it cannot establish that a carousel improves paid conversion for another app.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "carousel",
+        "paywall",
+        "pricing",
+        "conversion"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ]
 }

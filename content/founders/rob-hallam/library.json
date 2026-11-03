@@ -371,6 +371,22 @@
         "splits",
         "taxes"
       ]
+    },
+    {
+      "id": "d7a8c46e6c0666e0",
+      "url": "https://x.com/robj3d3/status/2116669334244475074",
+      "title": "The Attention Playbook’s staged rollout",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Hallam told buyers that more than half of the modules were live on October 31 and that the rest were scheduled for rollout that week. He directed purchasers who missed the email to contact him. This supports the initial release status and leaves the later completion date open.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Attention Playbook",
+        "launch",
+        "preorder",
+        "rollout"
+      ],
+      "publishedAt": "2026-10-31"
     }
   ]
 }

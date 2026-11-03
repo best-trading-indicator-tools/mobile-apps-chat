@@ -197,6 +197,22 @@
       ],
       "summary": "The interviewer’s substantive published notes describe Jenni moving from organic social into SEO, affiliates, paid acquisition and influencer marketing. Park’s advice in the notes favors demonstrating product value, using available AI APIs and improving user experience over building unnecessary model infrastructure. The initial viral event is presented alongside sustained work afterward, rather than as a repeatable launch button. These are publisher-written interview takeaways, not a review of the full audio. The 2024 revenue and user numbers are historical claims; the page’s celebratory account of delaying treatment should not be turned into health or work advice.",
       "publishedAt": "2024-08-25"
+    },
+    {
+      "id": "2758d8765f00b1f6",
+      "url": "https://x.com/Davidjpark96/status/2115771167026069600",
+      "title": "David Park confirmed the sale of Jenni AI",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Park announced that Jenni AI had joined Digital Science on October 29. He described reaching the company’s highest monthly recurring revenue shortly before closing without giving the amount in this post. The announcement documents the sale and his retrospective, rather than a valuation or exit payout.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Jenni AI",
+        "Digital Science",
+        "acquisition",
+        "exit"
+      ],
+      "publishedAt": "2026-10-29"
     }
   ]
 }

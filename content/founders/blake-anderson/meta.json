@@ -35,8 +35,18 @@
     "asOf": "Aug 2026",
     "source": "https://x.com/blakeandersonw/status/2093093103356068204"
   },
-  "exit": null,
+  "exit": "Cal AI acquired by MyFitnessPal · announced March 2026",
   "sources": [
+    {
+      "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+      "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+      "type": "article"
+    },
+    {
+      "title": "Blake’s investment in 10x after the Cal AI sale",
+      "url": "https://x.com/blakeandersonw/status/2029034072308408361",
+      "type": "x"
+    },
     {
       "title": "Original public revenue statement",
       "url": "https://x.com/blakeandersonw/status/2093093103356068204",

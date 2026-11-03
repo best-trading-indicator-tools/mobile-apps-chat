@@ -251,6 +251,7 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 - Look for an existing community with the problem and test relevant distribution. Alex’s account moves from a failed broad launch to niche community demand and creator promotions funded by a cofounder. Describe self-promotion bans honestly; never recommend disguised testimonials or assume the reported return is repeatable. Source: [Alex Slater: a failed broad launch, niche validation and channel tradeoffs](https://boringcashcow.com/interview/interview-with-the-founder-of-quittr).
 - Check product quality, price and trust before buying more traffic. The joint QUITTR discussion treats community activity as a useful product signal alongside acquisition. Unlabelled Q&A statements belong to the joint discussion, not an invented personal Alex quotation. Source: [QUITTR discussion: product and pricing affect apparent marketing performance](https://www.youtube.com/watch?v=a3zjBMLzNUM).
+- QUITTR’s site still linked to its original apps on November 3, 2026. Neither the linked U.S. iOS listing nor the U.S. Google Play listing was available on that date. A missing listing leaves the reason, decision-maker and permanence undetermined. Historical revenue cannot establish current availability. [What happened to QUITTR? Both original U.S. download links were unavailable](https://quittrapp.com/)
 
 Evidence limits: The original written interview has no visible publication date; present its pricing and channel results as historical.
 <!-- mentor-quality-baseline:end -->

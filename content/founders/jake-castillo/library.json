@@ -184,6 +184,57 @@
         "app growth",
         "Cal AI acquisition"
       ]
+    },
+    {
+      "id": "c85327d9dd2f5c73",
+      "url": "https://x.com/jakecastilloooo/status/2113624243342586026",
+      "title": "Jake’s last day at Cal AI",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Castillo said October 23, 2026 was his final day at Cal AI. He recalled managing creator relationships and coordinating a Thanksgiving promotion and thanked the founding team and MyFitnessPal. His September account of continuing to help after the sale describes an earlier period.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cal AI",
+        "left",
+        "departure",
+        "role",
+        "acquisition",
+        "founder"
+      ],
+      "publishedAt": "2026-10-23"
+    },
+    {
+      "id": "1a3140195dd42b0c",
+      "url": "https://x.com/jakecastilloooo/status/2117248068311544038",
+      "title": "Cal AI’s downside estimate for a creator deal",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Castillo describes comparing revenue per thousand views from a pilot with the proposed fee per thousand views if the creator performs near their floor. He estimated that floor from the ten lowest-viewed videos among the last hundred. The comparison tests a deal against weak reach. Profit still depends on margins and attribution.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "creator pricing",
+        "CPM",
+        "RPM",
+        "influencers"
+      ],
+      "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "20ca0992200c0718",
+      "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+      "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "MyFitnessPal announced the acquisition of Cal AI on March 2, 2026. The buyer said it would keep Cal AI as a standalone nutrition app and invest in its development and marketing. This establishes company ownership and the plan at announcement. It does not specify what each founder later chose to do.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cal AI",
+        "MyFitnessPal",
+        "ownership",
+        "acquisition",
+        "sold"
+      ],
+      "publishedAt": "2026-03-02"
     }
   ]
 }

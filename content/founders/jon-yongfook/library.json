@@ -179,6 +179,22 @@
       ],
       "summary": "The November 3, 2026 public bio links Bannerbear for image and video automation and Redacted for free data redaction tools. It lists bootstrapped SaaS at $81K MRR. The bio supplies no reporting period, product allocation, expenses or financial verification.",
       "checkedAt": "2026-11-03"
+    },
+    {
+      "id": "efa3297543793d0e",
+      "url": "https://x.com/yongfook/status/2105584267795599623",
+      "title": "Jon launched REDACTED, a browser-based redaction toolkit",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Yongfook announced a free suite for face and video blurring, PDF redaction and chat anonymization. He said files stay on the device. This is the founder’s product description at launch. The source gives no security audit or information about how the tools affect Bannerbear revenue.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "REDACTED",
+        "launch",
+        "privacy",
+        "browser tools"
+      ],
+      "publishedAt": "2026-10-01"
     }
   ]
 }

@@ -527,6 +527,23 @@
         "founder",
         "business"
       ]
+    },
+    {
+      "id": "611b1cadfc88d4d9",
+      "url": "https://x.com/nikitabier/status/2116246313914479047",
+      "title": "Risk-based checks in consumer apps",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Bier described combining risk signals into a score, asking higher-risk users for an additional check, and adjusting the threshold as attackers adapt. He identified an explicit tradeoff: tighter checks also add friction for legitimate users. His post describes an operating approach without reporting a measured impact on retention.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "abuse",
+        "spam",
+        "verification",
+        "friction",
+        "retention"
+      ],
+      "publishedAt": "2026-10-30"
     }
   ]
 }

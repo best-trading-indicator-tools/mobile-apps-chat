@@ -247,6 +247,38 @@
         "publishing"
       ],
       "summary": "Nevo's article adapts Pedro Perez's workflow into separate research, creative, asset-generation and publishing roles with a coordinator. Each receives task-specific context and hands material to the next stage, with approved assets ending in a scheduled calendar. The cited view counts are Pedro's, not Nevo's. Treat this as a workflow example rather than proof that extra agents always improve results. Start with one useful repeatable process, explicit inputs and approval points, and observable failures. Product features, connectors and model availability are dated; do not claim the Sauce chat itself can execute these publishing steps."
+    },
+    {
+      "id": "639b03ae5e064fac",
+      "url": "https://x.com/wickedguro/status/2116718393890045961",
+      "title": "Nevo confirmed Postiz’s AWS migration",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David confirmed on November 1 that Postiz was running on AWS and said it felt faster. This records the move as completed after earlier planning posts. He did not publish before-and-after latency, availability or cost measurements in this announcement.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Postiz",
+        "AWS",
+        "infrastructure",
+        "migration"
+      ],
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "id": "7e9acc82b9a2c45d",
+      "url": "https://x.com/wickedguro/status/2117140985809383847",
+      "title": "Postiz’s November ARR claim",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On November 2, David said Postiz reached $4 million ARR. The post supplies a rounded annual recurring revenue figure on that date. It provides no audited accounts, profit or breakdown of the month’s receipts.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Postiz",
+        "ARR",
+        "November",
+        "revenue"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ]
 }

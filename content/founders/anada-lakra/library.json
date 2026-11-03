@@ -112,6 +112,23 @@
         "annual subscriptions",
         "product strategy"
       ]
+    },
+    {
+      "id": "0554e6d7e5bf2b58",
+      "url": "https://www.prnewswire.com/news-releases/boldvoice-raises-21m-series-a-to-give-a-billion-non-native-english-speakers-their-own-ai-voice-coach-302671777.html",
+      "title": "BoldVoice announced a Matrix-led Series A",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "BoldVoice announced a $21 million Series A led by Matrix in January 2026 and said it had passed five million downloads and $10 million ARR. The funding is a distinct figure from recurring revenue. The operating figures are company-reported milestones at the announcement, not a November revenue update.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "BoldVoice",
+        "funding",
+        "Series A",
+        "Matrix",
+        "ARR"
+      ],
+      "publishedAt": "2026-01-28"
     }
   ]
 }

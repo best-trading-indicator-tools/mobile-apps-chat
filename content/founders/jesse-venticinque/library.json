@@ -122,6 +122,23 @@
         "pricing",
         "pitch"
       ]
+    },
+    {
+      "id": "1b9f4a96d65c35eb",
+      "url": "https://fitbod.me/blog/fitbods-new-family-plan-offering/",
+      "title": "Fitbod’s shared subscription preserves individual workout recommendations",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Fitbod cofounder Allen Chen described Duo for two members and Family for up to five. Each member uses their own login, goals, equipment and training history. This lets a household share billing while keeping recommendations personal. Chen described the product design without reporting a retention lift from the launch.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Fitbod",
+        "family plan",
+        "Duo",
+        "subscriptions",
+        "retention"
+      ],
+      "publishedAt": "2026-09-17"
     }
   ]
 }

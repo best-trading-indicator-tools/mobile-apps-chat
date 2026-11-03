@@ -294,6 +294,7 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 - Diagnose overlapping audiences before buying more reach. Test a new audience and paid-specific creative; judge incremental customers using several attribution signals. Do not present channel-off comparisons as clean experiments or the interview’s industry renewal estimate as Cal AI retention. Source: [Zach Yadegari: acquisition saturation and paid creative](https://www.youtube.com/watch?v=5fQ-JyHggBI).
 - Treat organic entertainment and paid conversion as different creative jobs. Zach describes commissioning material specifically for paid acquisition after organic integrations failed to translate. His agency and channel experience is historical and self-reported, not a universal rule. Source: [Zach Yadegari: acquisition saturation and paid creative](https://www.youtube.com/watch?v=5fQ-JyHggBI).
+- Zach told TechCrunch that he left Cal AI in June after its acquisition by MyFitnessPal and went on to build Persona. Date the transition when explaining his current focus. The buyer’s March release described his role at announcement. Persona’s financing does not establish its sales. [Zach told TechCrunch he left Cal AI in June to work on Persona](https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/)
 
 Evidence limits: Renewal rates are undisclosed; additional interview excerpts need full, attributed source notes.
 <!-- mentor-quality-baseline:end -->

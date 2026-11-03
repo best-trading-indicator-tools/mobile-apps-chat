@@ -113,6 +113,22 @@
       ],
       "summary": "Israel.com’s own founders page identifies Robby Frank as CTO and Head of Growth at Momentum Labs, a self-taught software builder, founder of 1Lookup and an owner of Prymatica. It describes his partnership with Nadav Boaz and their work on VoiceDrop. Use this first-party biography to disambiguate the intended Robby Frank from similarly named profiles. It establishes professional identity and company relationships, not product performance, current financial results, or participation in this independent AI mentor service.",
       "checkedAt": "2026-11-01"
+    },
+    {
+      "id": "a4ee1830ca6a95b9",
+      "url": "https://x.com/RobbyFrank/status/2116812880922431791",
+      "title": "Robby updated his portfolio revenue claim",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Frank said his companies collectively reached $700,000 per month, replacing his earlier $550,000-plus description. He did not split the total by company or specify the recurring share. Use the separate 1Lookup source for that product’s MRR.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "portfolio",
+        "monthly revenue",
+        "1Lookup",
+        "VoiceDrop"
+      ],
+      "publishedAt": "2026-11-01"
     }
   ]
 }

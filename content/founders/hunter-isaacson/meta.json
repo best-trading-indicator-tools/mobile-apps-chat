@@ -12,7 +12,7 @@
   ],
   "mrr": null,
   "revenueNote": "No comparable current monthly revenue verified in the selected sources. Public audience and lifetime figures are not MRR.",
-  "exit": null,
+  "exit": "Mode Mobile acquired a majority stake in NGL Labs · December 2025",
   "tags": [
     "Viral loops",
     "Consumer apps",
@@ -28,6 +28,11 @@
     "Which metrics tell me whether my viral loop actually works?"
   ],
   "sources": [
+    {
+      "title": "Mode Mobile acquired a majority stake in NGL Labs",
+      "url": "https://x.com/hunterjisaacson/status/2001873446675059083",
+      "type": "x"
+    },
     {
       "title": "Superwall — NGL growth lessons · Oct 2025",
       "url": "https://api.superwall.me/blog/what-we-can-learn-from-the-guy-who-solved-growing-apps",

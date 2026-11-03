@@ -445,6 +445,22 @@
         "distribution",
         "ai-workflows"
       ]
+    },
+    {
+      "id": "ff89ddc35dd06b8d",
+      "url": "https://x.com/mattepstein/status/2117357356790993059",
+      "title": "Matt opened a group for founders launching on X",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Epstein said he started a group for founders preparing launches on X and invited interested founders to reach out. This is a concrete extension of his launch work. He did not give a membership count, participation requirements or launch results from the group.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "founder launches",
+        "X",
+        "community",
+        "Shown Media"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ]
 }

@@ -207,6 +207,22 @@
         "organic growth",
         "hiring"
       ]
+    },
+    {
+      "id": "c9bbafcd164ac1c4",
+      "url": "https://www.wewardapp.com/partners",
+      "title": "WeWard’s merchant offers and charity partnerships serve different purposes",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "WeWard’s partner page describes brands reaching walkers through rewarded interactions and charities receiving micro-donations when members convert Wards. The company reports monthly visits to its commerce page. Those visits are traffic to one feature and cannot be treated as total users, completed transactions or profit.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "WeWard",
+        "walking rewards",
+        "affiliate",
+        "partnerships",
+        "charity"
+      ]
     }
   ]
 }

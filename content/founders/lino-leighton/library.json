@@ -271,6 +271,38 @@
         "conversion",
         "paywalls"
       ]
+    },
+    {
+      "id": "bc60ddc8ee9bff42",
+      "url": "https://x.com/LinoLeighton/status/2117273930805493856",
+      "title": "Android expansion changed Lino’s download-to-paid picture",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Leighton reported a sharp drop in download-to-paid conversion after expanding to Android. He did not publish a platform split, matched acquisition cohorts or an effect size. His account is a reason to segment the result by platform and channel before interpreting a blended conversion rate.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Android",
+        "platform mix",
+        "download to paid",
+        "conversion"
+      ],
+      "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "f2994764a6564005",
+      "url": "https://x.com/LinoLeighton/status/2116196073870086268",
+      "title": "An onboarding experiment with the same price",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Leighton said he moved one onboarding screen and changed one title while keeping pricing fixed. He reported a 7% increase in downloads converting to paid. The post does not distinguish relative lift from percentage points or isolate which of the two edits mattered.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "onboarding",
+        "conversion",
+        "pricing",
+        "experiment"
+      ],
+      "publishedAt": "2026-10-30"
     }
   ]
 }

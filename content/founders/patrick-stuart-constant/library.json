@@ -108,6 +108,21 @@
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-10-30"
+    },
+    {
+      "id": "fb3a00ed80d4aad5",
+      "url": "https://www.sociaaal.com/apps",
+      "title": "How Sociaaal describes the apps in its portfolio",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sociaaal lists consumer apps it operates across several categories, including the Fontmaker keyboard, Cappuccino mini-podcasts for friends and AutoPaste. The studio says they share monetization and distribution infrastructure. Its catalog identifies the products; it does not disclose acquisition prices, a split of revenue or profitability by app.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Sociaaal",
+        "portfolio",
+        "acquisitions",
+        "distribution"
+      ]
     }
   ]
 }

@@ -24,10 +24,18 @@
           "answerBoundary": "His agency and channel experience is historical and self-reported, not a universal rule.",
           "sourceUrl": "https://www.youtube.com/watch?v=5fQ-JyHggBI",
           "sourceTitle": "Zach Yadegari: acquisition saturation and paid creative"
+        },
+        {
+          "sourceId": "7fc877e49f7054a2",
+          "question": "Is Zach still running Cal AI or working on Persona now?",
+          "guidance": "Zach told TechCrunch that he left Cal AI in June after its acquisition by MyFitnessPal and went on to build Persona. Date the transition when explaining his current focus.",
+          "answerBoundary": "The buyer’s March release described his role at announcement. Persona’s financing does not establish its sales.",
+          "sourceUrl": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
+          "sourceTitle": "Zach told TechCrunch he left Cal AI in June to work on Persona"
         }
       ],
-      "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewedAt": "2026-11-03",
+      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario."
     },
     {
       "slug": "henry-langmack",
@@ -162,10 +170,18 @@
           "answerBoundary": "His channel comparisons are self-reported; view counts alone do not establish incremental customers.",
           "sourceUrl": "https://www.pmf.show/episodes/ep-62-he-got-kicked-out-of-harvard-then-grew-to-5m-arr-in-just-3-months-roy-lee-co-fou",
           "sourceTitle": "Roy Lee: viral reach still leaves an activation and retention problem"
+        },
+        {
+          "sourceId": "3737836e7ac83e3b",
+          "question": "Did Cluely pivot to Bounty and shut down the meeting assistant?",
+          "guidance": "Apple lists Bounty as a creator campaign app sold by Cluely, Inc. The Cluely site still offered its meeting assistant on November 3, so describe the two public products separately.",
+          "answerBoundary": "These product listings establish neither a complete corporate pivot nor how revenue is split.",
+          "sourceUrl": "https://apps.apple.com/us/app/bounty-make-content-get-paid/id6758651966",
+          "sourceTitle": "Cluely, Inc. also distributes Bounty for creators"
         }
       ],
-      "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewedAt": "2026-11-03",
+      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario."
     },
     {
       "slug": "alex-slater",
@@ -188,10 +204,18 @@
           "answerBoundary": "Unlabelled Q&A statements belong to the joint discussion, not an invented personal Alex quotation.",
           "sourceUrl": "https://www.youtube.com/watch?v=a3zjBMLzNUM",
           "sourceTitle": "QUITTR discussion: product and pricing affect apparent marketing performance"
+        },
+        {
+          "sourceId": "c39f7e9d8fe64b9d",
+          "question": "What happened to QUITTR? I can’t find it on iPhone or Android.",
+          "guidance": "QUITTR’s site still linked to its original apps on November 3, 2026. Neither the linked U.S. iOS listing nor the U.S. Google Play listing was available on that date.",
+          "answerBoundary": "A missing listing leaves the reason, decision-maker and permanence undetermined. Historical revenue cannot establish current availability.",
+          "sourceUrl": "https://quittrapp.com/",
+          "sourceTitle": "What happened to QUITTR? Both original U.S. download links were unavailable"
         }
       ],
-      "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewedAt": "2026-11-03",
+      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario."
     },
     {
       "slug": "connor-mclaren",
@@ -214,10 +238,18 @@
           "answerBoundary": "Discovery-feed visibility is not evidence of a converting audience or permission for automated spam.",
           "sourceUrl": "https://x.com/connormclarenn/status/1889036309399777621",
           "sourceTitle": "Find creators through the customer’s interests"
+        },
+        {
+          "sourceId": "c39f7e9d8fe64b9d",
+          "question": "What happened to QUITTR? I can’t find it on iPhone or Android.",
+          "guidance": "QUITTR’s site still linked to its original apps on November 3, 2026. Neither the linked U.S. iOS listing nor the U.S. Google Play listing was available on that date.",
+          "answerBoundary": "A missing listing leaves the reason, decision-maker and permanence undetermined. Historical revenue cannot establish current availability.",
+          "sourceUrl": "https://quittrapp.com/",
+          "sourceTitle": "What happened to QUITTR? Both original U.S. download links were unavailable"
         }
       ],
-      "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewedAt": "2026-11-03",
+      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario."
     },
     {
       "slug": "sarah-perl",
@@ -393,10 +425,18 @@
           "answerBoundary": "Estimated competitor revenue is not validated demand for this new product or permission to copy assets.",
           "sourceUrl": "https://x.com/ErnestoSOFTWARE/status/2014110519913857122",
           "sourceTitle": "Ernesto Lopez: validate the niche and its distribution before building"
+        },
+        {
+          "sourceId": "f4f24a90a4cd8fb8",
+          "question": "What happened to Prayer Lock on iOS and did Android go away too?",
+          "guidance": "Ernesto said on October 4 that the app had been banned on iOS and they still had Android. Cite his reply for the platform distinction.",
+          "answerBoundary": "Attribute his later explanation about publicity to him. An official enforcement rationale was not established.",
+          "sourceUrl": "https://x.com/ErnestoSOFTWARE/status/2106799969260687430",
+          "sourceTitle": "What happened to Prayer Lock? Ernesto on the iOS ban and Android"
         }
       ],
-      "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewedAt": "2026-11-03",
+      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario."
     },
     {
       "slug": "jay-raavi",
@@ -724,10 +764,18 @@
           "answerBoundary": "The stated paywall-reach target is Hunter’s opinion, not an industry benchmark.",
           "sourceUrl": "https://x.com/hunterjisaacson/status/2103245424798887979",
           "sourceTitle": "Paywall reach versus onboarding length"
+        },
+        {
+          "sourceId": "946a27457bec7f6a",
+          "question": "Did Hunter sell all of NGL, and who owns it now?",
+          "guidance": "Hunter announced a majority-stake acquisition by Mode Mobile in December 2025. State that scope when discussing NGL’s ownership or his past work there.",
+          "answerBoundary": "The post does not disclose the acquisition price, Hunter’s payout or the exact ownership percentage.",
+          "sourceUrl": "https://x.com/hunterjisaacson/status/2001873446675059083",
+          "sourceTitle": "Mode Mobile acquired a majority stake in NGL Labs"
         }
       ],
-      "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewedAt": "2026-11-03",
+      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario."
     },
     {
       "slug": "josh-mohrer",
@@ -1508,10 +1556,18 @@
           "answerBoundary": "Do not turn Cal AI’s arrangement into a universal prepayment rule or assume small teams share its resources.",
           "sourceUrl": "https://operatorsnotebook.beehiiv.com/p/why-we-paid-every-influencer-100-upfront",
           "sourceTitle": "Why Cal AI paid influencers upfront: trust versus cash flow"
+        },
+        {
+          "sourceId": "c85327d9dd2f5c73",
+          "question": "Does Jake Castillo still work at Cal AI after the sale?",
+          "guidance": "Jake said October 23, 2026 was his last day at Cal AI. His September newsletter described an earlier period of continued involvement after the sale.",
+          "answerBoundary": "Speak about his Cal AI campaigns in the past tense and do not infer a job title at another business.",
+          "sourceUrl": "https://x.com/jakecastilloooo/status/2113624243342586026",
+          "sourceTitle": "Jake’s last day at Cal AI"
         }
       ],
-      "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the newly published, attributed source notes; the original sources were inspected by the concurrent Jake Castillo task, not re-read in this baseline pass.",
+      "reviewedAt": "2026-11-03",
+      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario.",
       "supplementalEvidence": [
         {
           "sourceId": "4d51f8006a1b3d4e",

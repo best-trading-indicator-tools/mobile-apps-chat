@@ -48,39 +48,63 @@
     },
     {
       "id": "efe7ef4d7a80ec16",
-      "url": "https://x.com/connormclarenn/status/18890363140471197025",
-      "title": "Connor McLaren — public X post 4",
+      "url": "https://x.com/connormclarenn/status/1889036314047119702",
+      "title": "Structuring an influencer retainer",
       "type": "x",
-      "evidence": "secondary",
-      "summary": "soyoucankeeppayingthempermonth.Protip:onlypayaportionofthecontractupfront:)”(Feb10,2025; 16likes).Link: 9likes).Link: 18likes).Link: 16likes).Link:",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "McLaren recommended agreeing a monthly post count and a view guarantee with a qualified creator, then paying only part of the fee up front. He placed responsibility for converting that attention into revenue on the product team. This is his February 2025 deal structure.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2025-02-10",
+      "topics": [
+        "creator partnerships",
+        "influencers",
+        "distribution"
+      ]
     },
     {
       "id": "43cb9d5dbbd3ef1d",
-      "url": "https://x.com/connormclarenn/status/18890363156031981276",
-      "title": "Connor McLaren — public X post 5",
+      "url": "https://x.com/connormclarenn/status/1889036315603198127",
+      "title": "Managing a creator after signing",
       "type": "x",
-      "evidence": "secondary",
-      "summary": "soyoucankeeppayingthempermonth.Protip:onlypayaportionofthecontractupfront:)”(Feb10,2025; 16likes).Link: 9likes).Link: 18likes).Link: 16likes).Link:",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "McLaren recommended giving creators briefs, checking posts before publication and using codes to connect downloads to the creator. He emphasized the ongoing relationship as well as tracking views. These were the steps he described for his own program.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2025-02-10",
+      "topics": [
+        "creator partnerships",
+        "influencers",
+        "distribution"
+      ]
     },
     {
       "id": "e4b430d8709e48e7",
-      "url": "https://x.com/connormclarenn/status/18890363173647770387",
-      "title": "Connor McLaren — public X post 6",
+      "url": "https://x.com/connormclarenn/status/1889036317364777038",
+      "title": "Automating creator operations",
       "type": "x",
-      "evidence": "secondary",
-      "summary": "soyoucankeeppayingthempermonth.Protip:onlypayaportionofthecontractupfront:)”(Feb10,2025; 16likes).Link: 9likes).Link: 18likes).Link: 16likes).Link:",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "McLaren said the team used Growi to automate creator onboarding, tracking and payments. This records the tool he reported using in February 2025. It does not establish its current terms or that a new creator program needs the same software.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2025-02-10",
+      "topics": [
+        "creator partnerships",
+        "influencers",
+        "distribution"
+      ]
     },
     {
       "id": "bde6db84bc276cd0",
-      "url": "https://x.com/connormclarenn/status/18890363192606435388",
-      "title": "Connor McLaren — research reference",
+      "url": "https://x.com/connormclarenn/status/1889036319260643538",
+      "title": "A long-term view of creator partnerships",
       "type": "x",
-      "evidence": "secondary",
-      "summary": "soyoucankeeppayingthempermonth.Protip:onlypayaportionofthecontractupfront:)”(Feb10,2025; 16likes).Link: 9likes).Link: 18likes).Link: 16likes).Link:",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "McLaren closed his creator-distribution thread by encouraging teams to track their work, pay attention to views and think beyond a single campaign. The short post supplies principles and no conversion or profitability result.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2025-02-10",
+      "topics": [
+        "creator partnerships",
+        "influencers",
+        "distribution"
+      ]
     },
     {
       "id": "886ee86ad49cdc9f",
@@ -401,6 +425,58 @@
       "summary": "Connor lists several distribution routes and argues that constant searching for a perfect channel can prevent founders from testing any one seriously. His equation of attention with money is rhetorical: measure activation and sales rather than assuming every view has equal commercial value.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2024-12-31"
+    },
+    {
+      "id": "c39f7e9d8fe64b9d",
+      "url": "https://quittrapp.com/",
+      "title": "What happened to QUITTR? Both original U.S. download links were unavailable",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3 the QUITTR website still linked to Apple ID 6532588521 and Google Play package com.quittrapp.quittr_mobile_application_2. Following those links found no U.S. listing in either store. Apple’s U.S. lookup returned zero results for that ID. These checks establish storefront availability on that date. They do not establish who removed the app, a policy violation, availability worldwide, or a permanent shutdown.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "QUITTR",
+        "quittrapp",
+        "app status",
+        "removed",
+        "banned",
+        "shutdown",
+        "iOS",
+        "Android"
+      ]
+    },
+    {
+      "id": "5d469fe3b319fa64",
+      "url": "https://itunes.apple.com/lookup?id=6532588521&country=us",
+      "title": "Apple’s U.S. lookup for the original QUITTR app",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Apple’s U.S. lookup for the ID linked by QUITTR returned zero results on November 3, 2026. This is direct evidence about the original iOS listing on that date. A search for other apps with similar names cannot establish the status or reason for disappearance of this particular listing.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "QUITTR",
+        "App Store",
+        "iOS",
+        "status",
+        "availability",
+        "delisted"
+      ]
+    },
+    {
+      "id": "d34db392efb47386",
+      "url": "https://play.google.com/store/apps/details?id=com.quittrapp.quittr_mobile_application_2&hl=en_US&gl=US",
+      "title": "QUITTR’s original U.S. Android listing",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3 the U.S. Google Play link published on QUITTR’s own website returned a 404 for package com.quittrapp.quittr_mobile_application_2. This observation concerns new access to the listing. It does not show what happened to existing installations or why the page was unavailable.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "QUITTR",
+        "Android",
+        "Google Play",
+        "status",
+        "availability"
+      ]
     }
   ]
 }

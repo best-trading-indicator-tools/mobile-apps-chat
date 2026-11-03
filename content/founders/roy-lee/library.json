@@ -666,6 +666,38 @@
       "evidence": "verified",
       "checkedAt": "2026-11-01",
       "publishedAt": "2025-08-04"
+    },
+    {
+      "id": "3737836e7ac83e3b",
+      "url": "https://apps.apple.com/us/app/bounty-make-content-get-paid/id6758651966",
+      "title": "Cluely, Inc. also distributes Bounty for creators",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Apple’s U.S. store lists Cluely, Inc. as the seller of Bounty: Make Content, Get Paid, ID 6758651966. The listing describes creators finding campaigns and earning for content. It establishes a second product under that seller. It gives no evidence that Cluely closed its meeting assistant or sold the company.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cluely",
+        "Bounty",
+        "app studio",
+        "creator campaigns",
+        "pivot"
+      ]
+    },
+    {
+      "id": "6a95e8f47b5b0112",
+      "url": "https://cluely.com/",
+      "title": "Cluely’s meeting assistant remained publicly offered",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3 Cluely’s product site still offered downloads for its AI meeting assistant and described live responses, meeting notes and next steps. Treat the Bounty creator product as a separate offering. The public product pages alone do not establish the company’s internal allocation of staff or revenue.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cluely",
+        "meetings",
+        "shutdown",
+        "pivot",
+        "availability"
+      ]
     }
   ]
 }

@@ -212,6 +212,22 @@
       "summary": "Aaron reports Glam Up users choosing a qualitative color-analysis feature while paywall conversion was comparable across features. He interprets the selection as acquisition and product-value fit. Keep the observation tied to this app’s users; do not generalize preferences to all women or claim that removing numbers causes better monetization.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-05-19"
+    },
+    {
+      "id": "76304d09306816ec",
+      "url": "https://employer.usesprout.com/about",
+      "title": "Sprout’s employer product and the company’s published team roles",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sprout’s employer site describes combining its job-seeker network with an AI recruiter that helps employers source candidates. Its team page names Aaron Paul as CEO. This is a company-side source for the employer offering and Aaron’s role. It does not allocate historical growth credit or quantify Nicole’s contribution.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Sprout",
+        "recruiting",
+        "employer",
+        "team",
+        "CEO"
+      ]
     }
   ]
 }

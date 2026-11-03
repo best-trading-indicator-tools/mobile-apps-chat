@@ -233,6 +233,23 @@
         "properties"
       ],
       "summary": "Vahe recommends using onboarding properties to personalize paywalls in Superwall. This brief post supplies no experiment design or measured lift. Sauce application: carry a user's voluntarily stated goal into a relevant benefit or example, using the existing stack where possible. Do not claim personalization always wins, fabricate personalized results, or transmit unnecessary sensitive answers to a vendor. Test the specific message against a control while preserving privacy, price clarity and the user's ability to choose."
+    },
+    {
+      "id": "tangent-founder-announcement",
+      "url": "https://x.com/vahebagdasar/status/2077112692612145405",
+      "title": "Why Tangent joined Superwall",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Baghdasaryan announced in July that Tangent was joining Superwall. He described starting with paid one-off paywall designs and growing a team that ran monetization experiments. He framed the combination as pairing Tangent’s services with Superwall’s tools. The announcement supplies no deal price.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Tangent",
+        "Superwall",
+        "acquisition",
+        "services",
+        "paywall"
+      ],
+      "publishedAt": "2026-07-14"
     }
   ]
 }

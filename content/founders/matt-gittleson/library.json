@@ -171,6 +171,39 @@
       ],
       "summary": "Matt reports 350K downloads from 27M views in four weeks and identifies creator fit, demo-led content, angle testing and distribution across three platforms as the campaign’s priorities. The division is about 1.3%, but it is a claimed campaign ratio, not a controlled incremental conversion rate or a normal benchmark. The app, attribution window details and counterfactual are not supplied. The public post was reviewed; the comment-gated breakdown was not requested or accessed. Original identity, date and numerical opening were verified on X, with the complete text read on a public mirror.",
       "publishedAt": "2026-07-03"
+    },
+    {
+      "id": "3b49c189abe40717",
+      "url": "https://x.com/mattgittleson/status/2110485319187665363",
+      "title": "Can the winning UGC format travel to another account?",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Gittleson said he evaluates a campaign by whether the team can repeat a winning format within an account and across accounts. A single viral post may still depend on that creator or that moment. His post does not report how often replication worked or whether it produced sales.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "UGC",
+        "creative testing",
+        "replication",
+        "HardLaunch"
+      ],
+      "publishedAt": "2026-10-14"
+    },
+    {
+      "id": "eeb67e49080b4ee6",
+      "url": "https://www.digital-science.com/press-releases/digital-science-acquires-jenni-ai/",
+      "title": "Digital Science acquired Jenni AI, where Matt built UGC",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Digital Science announced the acquisition of Jenni AI and said the company would continue under the same name with its team, subscriptions and pricing. This provides context for Gittleson’s past work at Jenni. It establishes no sale of HardLaunch or financial proceeds for Gittleson.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Jenni AI",
+        "Digital Science",
+        "HardLaunch",
+        "ownership",
+        "acquisition"
+      ],
+      "publishedAt": "2026-10-29"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "bio": "Cal AI co-founder known for rapid consumer-app growth. Explore his public playbook on simple products, influencer distribution and onboarding.",
+  "bio": "Zach co-founded Cal AI, which MyFitnessPal acquired. He left in June 2026 and went on to build Persona, a personal AI assistant. His Cal AI playbook covers product demos, influencer distribution and onboarding.",
   "mrr": {
     "monthly": 300000,
     "label": "$300K MRR · current company at the time",
@@ -31,9 +31,19 @@
       "name": "Persona"
     }
   ],
-  "headline": "Co-founder & CEO of Cal AI",
-  "exit": null,
+  "headline": "Persona founder · Cal AI co-founder",
+  "exit": "Cal AI acquired by MyFitnessPal · announced March 2026",
   "sources": [
+    {
+      "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+      "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+      "type": "article"
+    },
+    {
+      "title": "Zach told TechCrunch he left Cal AI in June to work on Persona",
+      "url": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
+      "type": "article"
+    },
     {
       "title": "The 17-Year-Old Who Built a $1.12M/Month Ai App | Zach Yadegari",
       "url": "https://www.youtube.com/watch?v=t0U3UREdjmo",

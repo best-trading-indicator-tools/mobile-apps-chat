@@ -306,6 +306,23 @@
       ],
       "summary": "Botanes says that calling roughly 20 customers of his own app clarified his view and recommends The Mom Test for interviews. To investigate a first-workout drop, recruit some people who stopped and walk through their most recent attempt. That recruitment plan is an editorial application. Mauro gives neither the call script nor evidence that 20 interviews is the right sample for every question.",
       "checkedAt": "2026-11-02"
+    },
+    {
+      "id": "8c8d9a24c89224e0",
+      "url": "https://x.com/Mauro_Botanes/status/2116949289821737290",
+      "title": "Why Mauro compares acquisition cost with lifetime value by region",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Botanes argued that a lower European paywall conversion rate alone cannot settle where to launch. He pointed out that acquisition and install costs can also differ, so the relationship between customer value and acquisition cost matters. The reply contains no regional Symmetry cohort results.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "CAC",
+        "LTV",
+        "Europe",
+        "US",
+        "paywall conversion"
+      ],
+      "publishedAt": "2026-11-01"
     }
   ]
 }

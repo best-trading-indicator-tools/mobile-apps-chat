@@ -54,6 +54,23 @@
       "evidence": "verified",
       "summary": "The company’s cofounder video transcript describes beginning with a free app and using that momentum to build a wearable product. Harry Leeming, not Luke, describes his own Long COVID experience. The team emphasizes designing for people with energy-limiting conditions rather than assuming fitness-tracker workflows fit their needs. Reported team, user and research milestones are company claims at publication; the transcript does not establish clinical efficacy. Both founders speak, so do not turn every sentence into a Luke quotation.",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "b36b182cd1f68621",
+      "url": "https://www.makevisible.com/blog/whats-next-for-visible",
+      "title": "Visible’s roadmap prioritized existing markets and early-access testing",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Visible’s team said its first Activity Monitor was available in its Early Access Hub. Sleep tracking needed more validation, and near-term work would focus on the U.S. and U.K. It explained that supporting another country requires hardware, shipping and member support to work together. This dates the rollout decision to September.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Visible",
+        "wearable",
+        "roadmap",
+        "markets",
+        "early access"
+      ],
+      "publishedAt": "2026-09-17"
     }
   ]
 }

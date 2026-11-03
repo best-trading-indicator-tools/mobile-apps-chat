@@ -213,16 +213,19 @@
     {
       "id": "4fa8aadea79992a1",
       "url": "https://x.com/blakeandersonw/status/2029034072308408361",
-      "title": "Blake Anderson — hiring, build · 2026-03-04",
+      "title": "Blake’s investment in 10x after the Cal AI sale",
       "type": "x",
-      "evidence": "captured",
-      "summary": "Short excerpt from an archived original post. Missing context is not retained; do not extrapolate beyond the excerpt.",
-      "checkedAt": "2026-10-28",
+      "evidence": "verified",
+      "summary": "Anderson said he put the majority of his proceeds from selling Cal AI into 10x Apps. He described recruiting engineers in New York for work on AI employees and consumer devices. The post establishes his stated direction at the time and gives no purchase price for Cal AI.",
+      "checkedAt": "2026-11-03",
       "excerpt": "After the sale of Cal AI, I have invested the majority of my earnings in @10x_apps We're hiring engineers to build... > AI employees >",
       "publishedAt": "2026-03-04",
       "topics": [
-        "hiring",
-        "build"
+        "10x",
+        "Cal AI",
+        "acquisition",
+        "reinvestment",
+        "devices"
       ]
     },
     {
@@ -794,6 +797,23 @@
         "team",
         "apps"
       ]
+    },
+    {
+      "id": "20ca0992200c0718",
+      "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+      "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "MyFitnessPal announced the acquisition of Cal AI on March 2, 2026. The buyer said it would keep Cal AI as a standalone nutrition app and invest in its development and marketing. This establishes company ownership and the plan at announcement. It does not specify what each founder later chose to do.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cal AI",
+        "MyFitnessPal",
+        "ownership",
+        "acquisition",
+        "sold"
+      ],
+      "publishedAt": "2026-03-02"
     }
   ]
 }

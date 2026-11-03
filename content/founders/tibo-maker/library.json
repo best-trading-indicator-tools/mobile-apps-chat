@@ -148,6 +148,22 @@
         "social media growth",
         "marketing"
       ]
+    },
+    {
+      "id": "0a634ce361655126",
+      "url": "https://x.com/tibo_maker/status/2117202650856927594",
+      "title": "What Tibo found in a sample of AI citations",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tibo reported testing four AI systems with 96 questions and reviewing 2,671 citations. He classified 74% as blog content and said nearly all of that content was on the company’s own site. The sample supports testing owned articles as a discovery channel. It does not establish a universal citation rate.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "AI search",
+        "citations",
+        "SEO",
+        "owned content"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ]
 }

@@ -224,6 +224,21 @@
         "service business",
         "arr"
       ]
+    },
+    {
+      "id": "cd5806f4f55c9e3f",
+      "url": "https://x.com/shamusmadan/status/2116635256732160365",
+      "title": "A specific example from Shamus’s cold outreach",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Madan recalled cold-emailing Mark Cuban at age sixteen and receiving a response within half an hour. It is a founder-reported example of reaching someone directly. He did not share the wording, a commercial outcome or a response rate across his outreach.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "cold email",
+        "outreach",
+        "founder stories"
+      ],
+      "publishedAt": "2026-10-31"
     }
   ]
 }

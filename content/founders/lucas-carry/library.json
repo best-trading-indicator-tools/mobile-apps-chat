@@ -14,12 +14,18 @@
     {
       "id": "6181c79ae570eb3b",
       "url": "https://x.com/lukecarry_/status/2114255053552791726",
-      "title": "Lucas — public X post 1",
+      "title": "Why a viral English-language video can reach the wrong market",
       "type": "x",
-      "evidence": "secondary",
-      "summary": "“one of the biggest mistakes I see people make with organic is paying for the wrong audience most people don't know this but you can estimate the audience demographics of any TikTok account there's a /followers endpoint that returns each follower's location... check WHERE the audience actually is ...lesson learned the hard way :)” (25 Oct 2026, 31 likes) —",
-      "checkedAt": "2026-10-28",
-      "publishedAt": "2026-10-25"
+      "evidence": "verified",
+      "summary": "Carry described a creator whose English-language video drew three million views, yet reached markets he expected to monetize poorly. He recommends checking the geographic mix before funding a promotion or copying a format. Creator-supplied aggregate audience analytics can inform that comparison.",
+      "checkedAt": "2026-11-03",
+      "publishedAt": "2026-10-25",
+      "topics": [
+        "audience geography",
+        "creator selection",
+        "UGC",
+        "attribution"
+      ]
     },
     {
       "id": "be46e7c4204b54a1",

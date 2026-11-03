@@ -172,6 +172,22 @@
         "payment"
       ],
       "summary": "In November 2023 Viktor Seraleev reported Apple closing his developer account and removing six apps, with $108,878 in revenue unpaid across three months. He said he had hired a lawyer and was preparing a pre-trial claim. These are his historical assertions, not independently audited balances or proof of a legal entitlement. This source does not establish the cause of closure, a successful appeal, final payment recovery or present status. Do not infer that litigation or a public campaign guarantees a result."
+    },
+    {
+      "id": "e348873598338880",
+      "url": "https://developer.apple.com/app-store/review/guidelines/#software-requirements",
+      "title": "App Review Guideline 2.5.19 covers hidden functionality",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Apple’s published rule requires app functionality to be clear to users and reviewers. It identifies attempts to conceal undocumented features as grounds for app removal and developer-account termination. A public listing that disappears does not, on its own, establish that Apple invoked this rule in a specific case.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "2.5.19",
+        "app review",
+        "hidden features",
+        "termination",
+        "ban"
+      ]
     }
   ]
 }

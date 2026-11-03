@@ -7,6 +7,10 @@
     },
     {
       "name": "Interview Coder"
+    },
+    {
+      "name": "Bounty",
+      "note": "Creator campaign app listed under Cluely, Inc."
     }
   ],
   "tags": [
@@ -31,6 +35,11 @@
   },
   "exit": null,
   "sources": [
+    {
+      "title": "Cluely, Inc. also distributes Bounty for creators",
+      "url": "https://apps.apple.com/us/app/bounty-make-content-get-paid/id6758651966",
+      "type": "article"
+    },
     {
       "title": "Original public revenue statement",
       "url": "https://x.com/im_roy_lee/status/2029606868369236088",

@@ -71,3 +71,7 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Pricing and lifecycle results are historical; native subscription eligibility requires current platform checks.
 <!-- mentor-quality-baseline:end -->
+
+## Tangent joining Superwall
+
+Baghdasaryan announced in July that Tangent was joining Superwall. He described starting with paid one-off paywall designs and growing a team that ran monetization experiments. He framed the combination as pairing Tangent’s services with Superwall’s tools. The announcement supplies no deal price. [Why Tangent joined Superwall](https://x.com/vahebagdasar/status/2077112692612145405)

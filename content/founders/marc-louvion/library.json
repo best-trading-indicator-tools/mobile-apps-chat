@@ -304,6 +304,39 @@
       "evidence": "verified",
       "checkedAt": "2026-10-30",
       "publishedAt": "2025-07-12"
+    },
+    {
+      "id": "12648987f71b5cef",
+      "url": "https://x.com/marclou/status/2116858042704883727",
+      "title": "TrustMRR added Razorpay support",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc announced Razorpay as TrustMRR’s thirteenth supported payment provider on November 1. He said founders using it could create a public revenue page. This is a product integration update. It does not disclose TrustMRR’s own revenue or certify financial results for every listed company.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "TrustMRR",
+        "Razorpay",
+        "payment providers",
+        "launch"
+      ],
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "id": "bdc0a0e960fd5980",
+      "url": "https://x.com/marclou/status/2116520363660050678",
+      "title": "Marc corrected his October portfolio revenue total",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc corrected his October 2026 portfolio total from $107,142 to $105,147 after identifying $1,995 of overcounting. This is a dated, self-reported total across activities. It cannot be used as a single app’s subscription MRR or as personal profit.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "October",
+        "portfolio revenue",
+        "correction",
+        "total",
+        "MRR"
+      ],
+      "publishedAt": "2026-10-31"
     }
   ]
 }

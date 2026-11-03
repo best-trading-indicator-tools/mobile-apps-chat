@@ -246,6 +246,22 @@
         "bootstrapping",
         "milestones"
       ]
+    },
+    {
+      "id": "77f6fb52793adb57",
+      "url": "https://x.com/jayvraavi/status/2107546439949643891",
+      "title": "The referral cost of a hard paywall in a social app",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Responding to an argument that hard paywalls improve conversion, Raavi pointed to a competing cost: fewer people enter the product and invite others. His objection is particularly relevant to a product that needs a local network. The post supplies no NomadTable experiment or measured effect.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "paywall",
+        "freemium",
+        "referrals",
+        "network effects"
+      ],
+      "publishedAt": "2026-10-06"
     }
   ]
 }

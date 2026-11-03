@@ -327,6 +327,24 @@
         "distribution",
         "onboarding"
       ]
+    },
+    {
+      "id": "f4f24a90a4cd8fb8",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2106799969260687430",
+      "title": "What happened to Prayer Lock? Ernesto on the iOS ban and Android",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On October 4 a reader asked why the app was missing from the App Store. Ernesto replied that it had recently been banned and they still had Android. The reply identifies the platform distinction at that time and gives no official reason for Apple’s decision.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "prayerlock",
+        "Prayer Lock",
+        "banned",
+        "removed",
+        "Android",
+        "iOS"
+      ],
+      "publishedAt": "2026-10-04"
     }
   ]
 }

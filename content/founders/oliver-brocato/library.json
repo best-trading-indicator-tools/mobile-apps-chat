@@ -209,6 +209,22 @@
         "pressure",
         "business growth"
       ]
+    },
+    {
+      "id": "78882375dcccd78b",
+      "url": "https://x.com/oliverbrocato/status/2117394510363631825",
+      "title": "Bustem relaunched its website and asked for feedback",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Brocato said the Bustem website redesign took 40 days and cost $10,000. He publicly asked people to identify broken or confusing parts of the site. The announcement documents a relaunch and an invitation to test it. It gives no conversion or sales result.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Bustem",
+        "website",
+        "relaunch",
+        "feedback"
+      ],
+      "publishedAt": "2026-11-02"
     }
   ]
 }

@@ -453,6 +453,22 @@
         "App Store",
         "subscriptions"
       ]
+    },
+    {
+      "id": "47bc0b64a8aa8012",
+      "url": "https://x.com/GeorgeLampro20/status/2116667789377446321",
+      "title": "The practice behind George’s app promotion videos",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lampropoulos shared his first app promotion video and said he made more than 500 TikToks for an earlier app four years before this post. He described repeated failed attempts as part of learning distribution. The post gives no install count or return attributable to those clips.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "app promotion",
+        "TikTok",
+        "practice",
+        "creative testing"
+      ],
+      "publishedAt": "2026-10-31"
     }
   ]
 }

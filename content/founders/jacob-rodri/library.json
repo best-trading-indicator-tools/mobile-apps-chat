@@ -240,6 +240,22 @@
         "reviews"
       ],
       "summary": "Official public product page and expanded revenue FAQ read in Chrome. AppKittie advertises app discovery by category, launch date, downloads and revenue, alongside competitor ads, organic videos, keywords, reviews and onboarding research. The FAQ explains that revenue is modeled from multiple datasets, rankings, performance and monetization signals. This establishes estimated market intelligence, not access to each app's bank account or independently audited financials. Public sales claims and demo screenshots do not prove accuracy, guaranteed profitable ads or a conversion lift. The persona can explain the research workflow without repeatedly selling the tool or pretending Sauce has private AppKittie access."
+    },
+    {
+      "id": "5cb2fe7322927c10",
+      "url": "https://x.com/jacobrodri_/status/2116949369597612273",
+      "title": "Jacob’s test for whether an app has distribution before launch",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Rodri compared an Irish-learning app built by a teacher with an Instagram following to an astrology app built by an astrology creator. His hypothesis is that an audience already interested in the subject can give a new app distribution. His revenue figures for the examples are estimates about third parties.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "app ideas",
+        "founder distribution",
+        "creator audience",
+        "validation"
+      ],
+      "publishedAt": "2026-11-01"
     }
   ]
 }

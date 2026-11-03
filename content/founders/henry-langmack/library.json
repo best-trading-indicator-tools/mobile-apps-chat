@@ -100,6 +100,39 @@
       "summary": "Henry’s February 2026 recruiting post emphasizes fast shipping, effective use of AI tools and expertise spanning iOS and backend development. This is a historical hiring preference, not an open role or a universal salary benchmark.",
       "checkedAt": "2026-10-28",
       "publishedAt": "2026-02-20"
+    },
+    {
+      "id": "20ca0992200c0718",
+      "url": "https://news.myfitnesspal.com/myfitnesspal-expands-its-position-as-the-leading-player-in-digital-nutrition-tracking-with-cal-ai-acquisition/",
+      "title": "MyFitnessPal acquired Cal AI and kept it as a standalone product",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "MyFitnessPal announced the acquisition of Cal AI on March 2, 2026. The buyer said it would keep Cal AI as a standalone nutrition app and invest in its development and marketing. This establishes company ownership and the plan at announcement. It does not specify what each founder later chose to do.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Cal AI",
+        "MyFitnessPal",
+        "ownership",
+        "acquisition",
+        "sold"
+      ],
+      "publishedAt": "2026-03-02"
+    },
+    {
+      "id": "634452dcb8c07a98",
+      "url": "https://apps.apple.com/us/app/rift-secret-flights-travel/id6792154160",
+      "title": "Rift’s U.S. travel app listing identifies Soar Flights Inc.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "On November 3, Apple’s U.S. store listed Rift under seller Soar Flights Inc., ID 6792154160. The listing described flight search and booking, saved traveler details and trip management. This ties the Rift product to the Soar name and confirms storefront presence. It gives no evidence of revenue or individual ownership shares.",
+      "checkedAt": "2026-11-03",
+      "topics": [
+        "Rift",
+        "Soar Flights",
+        "travel",
+        "iOS",
+        "status"
+      ]
     }
   ]
 }
