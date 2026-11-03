@@ -1,12 +1,14 @@
-export type StatsDay = { date: string; starts: number; mentors: Record<string, number> };
-export type StatsSnapshot = { updatedAt: string; since: string; days: StatsDay[] };
+export type Counts = Record<string, number>;
+export type Breakdown = 'modes' | 'sizes' | 'pairs' | 'cohorts' | 'sameDay' | 'nextDay';
+export type StatsDay = { date: string; starts: number; mentors: Counts } & Partial<Record<Breakdown, Counts>>;
+export type StatsSnapshot = { version?: number; updatedAt: string; since: string; days: StatsDay[] };
 export type Interval = 'Daily' | 'Weekly' | 'Monthly';
 
 export const STATS_BLOB = 'public-stats/v1/website.json';
 export const utcDay = (date: Date) => date.toISOString().slice(0, 10);
 const dayDate = (key: string) => new Date(key + 'T00:00:00Z');
 
-function moveDay(key: string, days: number) {
+export function moveDay(key: string, days: number) {
   const date = dayDate(key);
   date.setUTCDate(date.getUTCDate() + days);
   return utcDay(date);
@@ -59,4 +61,68 @@ export function activityWindow(snapshot: StatsSnapshot, interval: Interval) {
     }
   }
   return { from, end, bins, starts, messages, mentors };
+}
+
+export const MIN_FOLLOWUP_CHATS = 20;
+
+export function mentorTrends(snapshot: StatsSnapshot, slugs: string[]) {
+  const today = snapshot.updatedAt.slice(0, 10);
+  const days = new Map(snapshot.days.map(day => [day.date, day.mentors]));
+  const dates = Array.from({ length: 14 }, (_, i) => moveDay(today, i - 14));
+  // The instrumentation launch day and the in-progress UTC day are partial.
+  const readyOn = moveDay(snapshot.since, 15);
+  const trends = new Map(slugs.map(slug => {
+    const values = dates.map(date => date < snapshot.since ? null : days.get(date)?.[slug] ?? 0);
+    const recent = values.slice(7);
+    const sum = (series: (number | null)[]) => series.reduce<number>((n,v) => n + (v ?? 0), 0);
+    const current = sum(recent), previous = sum(values.slice(0,7));
+    return [slug, { recent, current, previous, gain: current - previous }] as const;
+  }));
+  const rising = today < readyOn ? [] : [...trends].filter(([,t]) => t.gain > 0)
+    .sort(([a,x],[b,y]) => y.gain - x.gain || a.localeCompare(b));
+  return { trends, rising, ready: today >= readyOn, readyOn, from: dates[7], to: dates[13] };
+}
+
+function addCounts(total: Counts, counts?: Counts) {
+  for (const [key, n] of Object.entries(counts ?? {})) total[key] = (total[key] ?? 0) + n;
+}
+
+export function reportDetails(snapshot: StatsSnapshot, from: string, end: string) {
+  const modes: Counts = {}, sizes: Counts = {}, pairs: Counts = {}, cohorts: Counts = {}, returns: Counts = {};
+  const matureThrough = moveDay(snapshot.updatedAt.slice(0,10), -2);
+  let pending = 0;
+  for (const day of snapshot.days) {
+    if (day.date >= from && day.date <= end) {
+      addCounts(modes, day.modes);
+      addCounts(sizes, day.sizes);
+      addCounts(pairs, day.pairs);
+      if (day.date <= matureThrough) {
+        addCounts(cohorts, day.cohorts);
+        addCounts(returns, day.sameDay);
+      } else pending += Object.values(day.cohorts ?? {}).reduce((n,v) => n + v, 0);
+    }
+    const prior = moveDay(day.date, -1);
+    if (prior >= from && prior <= end && prior <= matureThrough) addCounts(returns, day.nextDay);
+  }
+  const samples = Object.entries(cohorts).map(([slug, chats]) => ({ slug, chats, followed: returns[slug] ?? 0 }));
+  // If ingestion is incomplete or inconsistent, omit that cohort until a later snapshot reconciles it.
+  const valid = samples.filter(s => s.followed <= s.chats);
+  const eligible = valid.filter(s => s.chats >= MIN_FOLLOWUP_CHATS)
+    .sort((a,b) => b.followed / b.chats - a.followed / a.chats || b.chats - a.chats || a.slug.localeCompare(b.slug));
+  return { modes, sizes, pairs, eligible, matureThrough, pending, samples: valid,
+    chats: valid.reduce((n,s) => n + s.chats, 0), followed: valid.reduce((n,s) => n + s.followed, 0) };
+}
+
+// Keep one dot per round at low volume. At higher volume distribute 100 dots by largest remainder.
+export function roundDots(sizes: Counts) {
+  const entries = Object.entries(sizes).sort(([a],[b]) => Number(a) - Number(b));
+  const total = entries.reduce((n,[,count]) => n + count, 0);
+  const limit = Math.min(100, total);
+  const groups = entries.map(([size, count]) => {
+    const share = total ? count * limit / total : 0;
+    return { size, dots: Math.floor(share), remainder: share % 1 };
+  });
+  const remaining = limit - groups.reduce((n,g) => n + g.dots, 0);
+  for (const group of [...groups].sort((a,b) => b.remainder - a.remainder).slice(0, remaining)) group.dots++;
+  return { total, dots: groups.flatMap(g => Array<string>(g.dots).fill(g.size)) };
 }

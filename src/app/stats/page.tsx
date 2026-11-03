@@ -20,9 +20,12 @@ export const metadata: Metadata = {
 };
 
 const count = z.number().int().nonnegative();
+const breakdown = z.record(z.string(), count);
 const snapshotSchema = z.object({
-  updatedAt: z.iso.datetime(), since: z.iso.date(),
-  days: z.array(z.object({ date: z.iso.date(), starts: count, mentors: z.record(z.string(), count) })),
+  version: z.literal(2), updatedAt: z.iso.datetime(), since: z.iso.date(),
+  days: z.array(z.object({ date: z.iso.date(), starts: count, mentors: breakdown,
+    modes: breakdown.optional(), sizes: breakdown.optional(), pairs: breakdown.optional(),
+    cohorts: breakdown.optional(), sameDay: breakdown.optional(), nextDay: breakdown.optional() })),
 });
 const firstReport = snapshotSchema.parse(baseline);
 

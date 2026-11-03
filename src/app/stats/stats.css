@@ -149,3 +149,46 @@
   .index-masthead p { max-width: 270px; }
   .index-kpis section { padding-inline: 10px; }
 }
+.index-spark { flex: 0 0 54px; width: 54px; height: 24px; color: #dfa57e; }
+.index-rising { padding: 14px 24px 16px; border-top: 1px solid var(--rule); background: #1e1b18; }
+.index-rising h3 { display: flex; align-items: baseline; gap: 7px; font-size: 14px; font-weight: 550; letter-spacing: -.025em; }
+.index-rising h3 span, .index-duo-name i { color: var(--accent); font-style: normal; }
+.index-rising p, .index-caption { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--sub); }
+.index-rising ul, .index-follow-list, .index-samples ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.index-rising li, .index-follow-list li, .index-samples li { display: flex; gap: 9px; align-items: baseline; padding: 6px 0; font-size: 12px; }
+.index-rising li strong, .index-follow-list li strong, .index-samples li span { margin-right: auto; font-weight: 500; }
+.index-rising li span, .index-follow-list li span { color: var(--sub); }
+.index-rising li b, .index-follow-list li b { color: #acd2bd; font-family: var(--mono); }
+.index-detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; margin-block-start: 16px; }
+.index-detail-body { padding: 18px 24px 22px; }
+.index-statline { display: flex; align-items: baseline; flex-wrap: wrap; gap: 9px; }
+.index-statline strong { font-size: 33px; font-weight: 500; line-height: 1.1; letter-spacing: -.045em; }
+.index-statline em { font-size: 21px; font-style: normal; color: var(--quiet); }
+.index-statline > span { font-size: 12px; color: var(--sub); }
+.index-dotfield { display: flex; gap: 4px; flex-wrap: wrap; margin: 14px 0 6px; }
+.index-dotfield i { width: 8px; height: 8px; border-radius: 50%; }
+.index-segments { display: flex; height: 13px; gap: 2px; border-radius: 4px; overflow: hidden; margin: 15px 0 7px; }
+.index-segments i { min-width: 1px; }
+.index-legend-list { display: flex; gap: 8px 17px; flex-wrap: wrap; margin-top: 12px; }
+.index-legend-list span { display: flex; align-items: center; gap: 6px; font-size: 12px; }
+.index-legend-list i { width: 7px; height: 7px; border-radius: 2px; }
+.index-legend-list b { color: var(--sub); font: 10px var(--mono); }
+.index-detail-empty { font-size: 13px; color: var(--sub); line-height: 1.55; }
+.index-duo-row { display: flex; align-items: center; gap: 11px; flex-wrap: wrap; padding: 10px 0; }
+.index-portraits { display: flex; }
+.index-portraits > :last-child { margin-left: -9px; outline: 2px solid var(--card); }
+.index-duo-name { flex: 1; min-width: 125px; }
+.index-duo-name strong { display: block; font-size: 13px; font-weight: 550; }
+.index-duo-name small { color: var(--quiet); font-size: 11px; }
+.index-duo-row button { cursor: pointer; border: 1px solid #65503f; border-radius: 15px; padding: 6px 9px; color: #f6c997; font-size: 11px; }
+.index-duo-row button:hover { background: #35291f; }
+.index-samples { margin: 12px 0; font-size: 12px; }
+.index-samples summary { color: var(--sub); cursor: pointer; }
+@media (max-width: 850px) {
+  .index-rising, .index-detail-body { padding-inline: 16px; }
+  .index-spark { width: 37px; flex-basis: 37px; }
+}
+@media (max-width: 680px) {
+  .index-detail-grid { grid-template-columns: minmax(0,1fr); gap: 13px; margin-block-start: 13px; }
+  .index-spark { width: 48px; flex-basis: 48px; }
+}

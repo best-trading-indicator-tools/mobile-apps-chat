@@ -3,9 +3,9 @@
 import Link from 'next/link';
 import { useState } from 'react';
 import { Avatar } from '@/components/Avatar';
-import { activityWindow, periodStart, periodTotals, shortDate, type Interval, type StatsSnapshot } from '@/lib/public-stats';
+import { activityWindow, mentorTrends, reportDetails, periodStart, periodTotals, shortDate, type Interval, type StatsSnapshot } from '@/lib/public-stats';
 
-type Mentor = { slug: string; name: string; avatar: string };
+import { RisingMentors, Spark, UsageBreakdowns, type Mentor } from './UsageBreakdowns';
 const intervals: Interval[] = ['Daily', 'Weekly', 'Monthly'];
 const num = (n: number) => n.toLocaleString('en-US');
 function rangeLabel(from: string, to: string) {
@@ -48,17 +48,18 @@ function ActivityChart({ bins, interval }: { bins: ReturnType<typeof activityWin
   </div>;
 }
 
-function Leaderboard({ ranks, total, range }: { ranks: (Mentor & { count: number })[]; total: number; range: string }) {
+function Leaderboard({ ranks, total, range, trends, names }: { ranks: (Mentor & { count: number })[]; total: number; range: string; trends: ReturnType<typeof mentorTrends>; names: Map<string, Mentor> }) {
   const [expanded, setExpanded] = useState(false);
   return <section className="index-panel index-leaders" aria-labelledby="leaders-title">
     <div className="index-panel-heading"><div className="index-code">02 <i>/</i> People</div>
       <h2 id="leaders-title">Mentor leaderboard</h2><p>Ranked by messages sent to each chat’s host.</p></div>
-    <div className="index-table-head"><span>Mentor</span><span>Messages</span></div>
+    <div className="index-table-head"><span>Mentor</span><span>7-day trend · Messages</span></div>
     <ol aria-label={'Mentor message ranking, ' + range}>{(expanded ? ranks : ranks.slice(0, 5)).map(mentor => {
       const rank = ranks.findIndex(other => other.count === mentor.count) + 1;
       return <li key={mentor.slug}><Link href={'/chat/' + mentor.slug}>
         <span className="index-rank">{String(rank).padStart(2, '0')}</span><Avatar src={mentor.avatar} name="" size={32} />
         <span className="index-person"><strong>{mentor.name}</strong><span className="index-meter"><i style={{ width: (mentor.count / total * 100) + '%' }} /></span></span>
+        <Spark values={trends.trends.get(mentor.slug)?.recent ?? []} />
         <span className="index-person-count">{num(mentor.count)}</span>
       </Link></li>;
     })}</ol>
@@ -66,6 +67,7 @@ function Leaderboard({ ranks, total, range }: { ranks: (Mentor & { count: number
     {ranks.length > 5 && <button className="index-more" type="button" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>
       {expanded ? 'Show top five' : 'View all ' + ranks.length + ' mentors'} <span aria-hidden="true">{expanded ? '−' : '+'}</span>
     </button>}
+    <RisingMentors report={trends} names={names} />
   </section>;
 }
 
@@ -73,6 +75,9 @@ export function StatsDashboard({ snapshot, roster, delayed }: { snapshot: StatsS
   const [interval, setInterval] = useState<Interval>('Daily');
   const window = activityWindow(snapshot, interval);
   const totals = periodTotals(snapshot);
+  const names = new Map(roster.map(m => [m.slug, m]));
+  const trends = mentorTrends(snapshot, [...names.keys()]);
+  const details = reportDetails(snapshot, window.from, window.end);
   const day = snapshot.updatedAt.slice(0, 10);
   const range = rangeLabel(window.from, window.end);
   const stamp = new Date(snapshot.updatedAt).toLocaleString('en-GB', { timeZone: 'UTC', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
@@ -101,8 +106,9 @@ export function StatsDashboard({ snapshot, roster, delayed }: { snapshot: StatsS
         <ActivityChart key={interval} bins={window.bins} interval={interval} />
         <div className="index-facts">{[[window.starts,'Chat starts'], [window.messages,'Messages sent'], [window.mentors.size,'Active mentors']].map(([value, label]) => <div key={label}><strong>{num(Number(value))}</strong><span>{label}</span></div>)}</div>
       </section>
-      <Leaderboard key={interval} ranks={ranked} total={window.messages} range={range} />
+      <Leaderboard key={interval} ranks={ranked} total={window.messages} range={range} trends={trends} names={names} />
     </div>
+    <UsageBreakdowns details={details} roster={roster} names={names} suggested={ranked} />
     <p className="index-coverage">Free chat starts tracked since Oct 30, 2026 <span>·</span> Connected-key starts since Nov 3, 2026</p>
     <details className="index-notes"><summary>How we count <span aria-hidden="true">+</span></summary>
       <div><p><strong>Chat starts.</strong> A first submitted message opens a conversation. Free first chats appear from October 30, 2026. Tracking for chats started with a connected API key began November 3, 2026. Earlier totals cover free starts only.</p>

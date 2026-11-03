@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { activityWindow, periodTotals, type StatsSnapshot } from '../src/lib/public-stats';
+import { activityWindow, periodTotals, mentorTrends, reportDetails, roundDots, type StatsSnapshot } from '../src/lib/public-stats';
 
 const report: StatsSnapshot = { since: '2026-12-30', updatedAt: '2027-01-04T00:15:00Z', days: [
   { date: '2026-12-30', starts: 4, mentors: { alice: 6 } },
@@ -36,4 +36,43 @@ test('each window filters mentor usage and starts over the same dates', () => {
   assert.equal(monthly.mentors.has('early'), false);
   assert.equal(monthly.mentors.get('middle'), 7);
   assert.equal(activityWindow(extended, 'Weekly').mentors.has('middle'), false);
+});
+
+test('mentor trends use two completed seven-day periods, skip partial launch day and preserve missing coverage', () => {
+  const snapshot = { since: '2026-10-30', updatedAt: '2026-11-14T03:00:00Z', days: [
+    { date: '2026-10-31', starts: 1, mentors: { alice: 3 } },
+    { date: '2026-11-13', starts: 1, mentors: { alice: 7 } },
+    { date: '2026-11-14', starts: 1, mentors: { alice: 101 } },
+  ] };
+  const report = mentorTrends(snapshot, ['alice']);
+  assert.equal(report.readyOn, '2026-11-14');
+  assert.equal(report.rising[0][1].gain, 4);
+  assert.deepEqual(report.trends.get('alice')?.recent, [0,0,0,0,0,0,7]);
+  const early = mentorTrends({ ...snapshot, updatedAt: '2026-11-03T03:00:00Z' }, ['alice']);
+  assert.equal(early.rising.length, 0);
+  assert.deepEqual(early.trends.get('alice')?.recent, [null,null,null,0,3,0,0]);
+});
+
+test('team dots are exact at low volume and limited to 100 proportional units at scale', () => {
+  const dots = roundDots({1:48,3:3,5:1});
+  assert.equal(dots.total,52);
+  assert.equal(dots.dots.length,52);
+  assert.equal(dots.dots.filter(s=>s==='3').length,3);
+  assert.equal(roundDots({1:501,2:300,3:199}).dots.length,100);
+  assert.deepEqual(roundDots({}),{total:0,dots:[]});
+});
+
+test('follow-ups stay with their start date at midnight and only complete cohorts are ranked', () => {
+  const snapshot: StatsSnapshot = { since:'2026-11-03', updatedAt:'2026-11-06T08:00:00Z', days:[
+    {date:'2026-11-03', starts:2, mentors:{}, cohorts:{alice:5}, nextDay:{alice:5}},
+    {date:'2026-11-04', starts:30, mentors:{}, cohorts:{alice:20,bob:8}, sameDay:{alice:3,bob:2}, nextDay:{alice:1}, pairs:{'alice|bob':2}, sizes:{2:2}, modes:{deep:4}},
+    {date:'2026-11-05', starts:2, mentors:{}, cohorts:{alice:2}, nextDay:{alice:4}, sameDay:{alice:2}},
+  ] };
+  const details = reportDetails(snapshot,'2026-11-04','2026-11-06');
+  assert.equal(details.chats,28);
+  assert.equal(details.pending,2);
+  assert.equal(details.followed,9);
+  assert.deepEqual(details.eligible,[{slug:'alice', chats:20, followed:7}]);
+  assert.deepEqual(details.pairs,{'alice|bob':2});
+  assert.equal(reportDetails(snapshot,'2026-11-03','2026-11-03').followed,1);
 });

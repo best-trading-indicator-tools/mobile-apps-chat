@@ -35,6 +35,7 @@ import { APPLE_GUIDELINES_URL } from "@/lib/apple-policy-types";
 import { MentorPicker } from "@/components/MentorPicker";
 import { mentionAtCaret, conversationMentors, mentorMatches, removeMention, MAX_GUEST_MENTORS, DEFAULT_MENTOR_TEAM_SIZE } from "@/lib/mentor-mentions";
 import { runMentorRound } from "@/lib/mentor-round";
+import { recordConversationUsage } from "@/lib/conversation-usage";
 import { countUsage } from "@/lib/usage";
 import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
 import { prepareAppContext } from "@/lib/app-profile-media";
@@ -325,7 +326,8 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
       if ((!content && !images.length && !video) || sendingRef.current || preparingRef.current || transcribing) return;
       if (appProfileId && !appProfile) { setError("This product profile was removed. Choose another product or No product context before sending."); return; }
       // A keyless visitor's first message in a new chat is the free roast.
-      const freeRoast = !conn && !messages.length && !video && !freeRoastUsed();
+      const invited = conversationMentors(text, roster, founder.slug, mentorSlugs);
+      const freeRoast = !conn && !invited.length && !messages.length && !video && !freeRoastUsed();
       let freeAnswered = false;
       const connection = conn ?? (freeRoast ? FREE_CONNECTION : null);
       if (!connection) {
@@ -336,7 +338,6 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         setError("This model cannot read pictures or video frames. Choose a vision-capable model in Settings.");
         return;
       }
-      const invited = conversationMentors(text, roster, founder.slug, mentorSlugs);
       if (invited.length > MAX_GUEST_MENTORS) { setError(`Invite up to ${MAX_GUEST_MENTORS + 1} mentors including your host.`); return; }
       const participants = freeRoast ? [founder.slug] : [founder.slug, ...invited.map(p => p.slug)];
       if (messages.length + 1 + participants.length > 40) { setError("This conversation is full. Start a new chat to keep going."); return; }
@@ -381,6 +382,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
           setMessages([...history, ...queued]);
           setAudioStatus("");
         }
+        recordConversationUsage(thread.id, participants, !messages.length);
         if (conn && !messages.length) countUsage({ name: 'Connected Chat Started', props: { persona: founder.slug } });
         await runMentorRound({ history, hostSlug: founder.slug, participants, connection, mode, signal: ctrl.signal,
           hybridSearch: settings.hybridSearch !== false,
@@ -413,7 +415,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         inputRef.current?.focus({ preventScroll: true });
       }
     },
-    [conn, founder.slug, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo],
+    [thread.id, conn, founder.slug, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo],
   );
 
   async function retryReply(index: number) {
