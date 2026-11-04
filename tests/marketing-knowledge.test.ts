@@ -202,7 +202,7 @@ test('ordinary questions retrieve useful visuals without requiring a founder nam
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 62);
+  assert.equal(allVisuals.length, 104);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {

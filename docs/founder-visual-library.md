@@ -1,15 +1,23 @@
 # Shared founder visual library
 
-The user requested that the previously reviewed founder images be available in relevant chats across mentors. The 2026-11-04 addition saves all 16 images in that shortlist and three Google AdMob slides published with an Adapty webinar recap. With Victor Guo’s six existing cleaned slides, the shared catalog contains 25 visuals.
+The shared catalog contains **104 visuals**: Victor Guo’s six cleaned diagrams, the 16-image founder shortlist and three Adapty slides, 37 podcast/webinar visuals, and 42 additional app case-study references. They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
 
 - Knowledge and selection: `content/research/marketing-knowledge.json`, `src/lib/marketing-knowledge.ts`.
 - Browse: `/research/founder-visuals/index.html`; machine-readable copy: `catalog.json` beside it.
-- Original-file hashes, saved hashes and dimensions: `content/research/founder-visual-provenance.json`.
-- Topic scenarios for every added image: `content/research/founder-visual-scenarios.json`.
+- Original-file hashes, saved hashes and dimensions: `content/research/{founder,podcast,app-case}-visual-provenance.json`.
+- Decision scenarios for the three additions: `content/research/{founder,podcast,app-case}-visual-scenarios.json`.
 
-Images keep source resolution. Existing WebP files are copied unchanged; other files are losslessly converted to WebP with decoded RGB equality checked. The selected source images have no presenter webcam inset. Creator thumbnails in Playkit’s product demonstration are part of the product content. Source attribution, chart labels and numerical evidence remain intact. Mau’s low-resolution collage is useful for flow structure, not individual-screen text critique.
+Publisher stills keep source resolution. Existing WebP files are copied unchanged; other files are losslessly converted to WebP with decoded pixel equality checked. Video crops and the two AI-cleaned Duolingo podcast diagrams have their own recorded extraction details. Saved images have no presenter webcam or stage panel. Creator thumbnails, testimonials and characters inside an actual product or campaign example remain part of that content. Source attribution, chart labels and numerical evidence remain intact. Small originals and dense flow maps are labeled for structural reference; they are not enlarged or reconstructed to invent readable detail.
 
 The records are shared evidence, separate from each mentor’s own library. The website, voice prompts, MCP and HTTP all call the same bounded retrieval function; the portable skill documents the same labels. This library uses free keyword retrieval, not founder embedding-index expansion. Models decide whether a supplied image actually clarifies the answer; retrieval availability is not a guarantee of generated-answer quality or image display in every host.
+
+## App case-study expansion
+
+The 42 new references cover 19 apps: Blinkist, Cal AI, Calm, Coches, Duolingo, Fishbrain, Hosco, Hugosave, Mojo, Photoroom, PlantIn, Quizlet, Rizz App, Robinhood, Shot Pattern, Sonder, Stash, Unscripted and YNAB. Primary publisher articles and original teardown authors supply the stills: RevenueCat, Superwall, Duolingo, Braze and Phiture. This is an image/article review, not a claim to have watched every related podcast.
+
+The addition includes eight acquisition examples, 15 activation examples, 12 retention examples, five monetization examples and two strategy references. Natural-language scenarios cover a useful result before signup, intent-based onboarding, trial reminders, welcome emails, streak recovery, referral sharing, win-back offers, cohort maturity and growth-model priorities. Every case is checked through shared chat retrieval and explicit visual search, including voice context, MCP and HTTP parity.
+
+Evidence labels are deliberately specific. Duolingo’s sensitivity table is a simulation, not an observed 75% lift. Blinkist’s 76% is a reported engagement level, not an uplift. Quizlet’s campaign conversions are not subscription purchases. Stash’s inconsistent rate-versus-increase language is retained as a limitation rather than repeated as an effect size. Screenshots in Daphne Tideman’s web-to-app teardown are design examples without controlled performance results. Historical prices and interfaces remain dated; successful-app examples do not establish that copying a screen will reproduce its results.
 
 ## Podcast and webinar sourcing
 

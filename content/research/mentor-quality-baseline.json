@@ -4,7 +4,7 @@
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "sharedMarketing": {
     "reviewedAt": "2026-11-04",
-    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim.",
+    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim. Added 42 app-case visuals from original publisher stills: articles and images inspected, native resolution and decoded pixels preserved, historical measurements distinguished from UX observations and model scenarios. No generated-answer evaluation.",
     "decisions": [
       {
         "sourceId": "victor-guo-viral-formats-2026-11-03",
@@ -501,6 +501,342 @@
         "question": "How can creator partner links combine an incentive with attribution?",
         "guidance": "Sauce synthesis: Use this figure to discuss how can creator partner links combine an incentive with attribution? Ground any decision in the current product’s own cohorts and constraints.",
         "answerBoundary": "Historical platform-fee discussion is not current fee or policy guidance; verify applicable store terms before implementation."
+      },
+      {
+        "sourceId": "app-case-visual-mojo-seven-day-ltv",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/mojo-60-percent-arpu-growth-five-months",
+        "sourceTitle": "Mojo: seven-day revenue trend",
+        "question": "How should I track seven-day revenue while running monetization experiments?",
+        "guidance": "Sauce synthesis: Use this example to address: How should I track seven-day revenue while running monetization experiments? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "The source hides monetary axis values; the final dotted segment is incomplete. This is a historical reported trend, not an isolated experiment effect."
+      },
+      {
+        "sourceId": "app-case-visual-mojo-annual-plan-default",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/mojo-60-percent-arpu-growth-five-months",
+        "sourceTitle": "Mojo: annual default with other plans accessible",
+        "question": "Should my paywall default to annual while keeping monthly plans accessible?",
+        "guidance": "Sauce synthesis: Use this example to address: Should my paywall default to annual while keeping monthly plans accessible? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "The team reports a 15–20 percentage-point increase in yearly-plan share. The initial variants changed multiple elements; the article cites follow-up tests. No sample or confidence interval is disclosed."
+      },
+      {
+        "sourceId": "app-case-visual-mojo-annual-price-framing",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/mojo-60-percent-arpu-growth-five-months",
+        "sourceTitle": "Mojo: annual price framing comparison",
+        "question": "How can I test monthly-equivalent framing for an annually billed plan?",
+        "guidance": "Sauce synthesis: Use this example to address: How can I test monthly-equivalent framing for an annually billed plan? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Historical test: revenue per paywall impression reportedly increased 45% in Brazil, 26% in Mexico and 8% in the US. These screenshots are not current pricing or platform-policy guidance."
+      },
+      {
+        "sourceId": "app-case-visual-mojo-credit-cannibalization",
+        "sourceUrl": "https://superwall.com/case-studies/mojo",
+        "sourceTitle": "Mojo: credit packs versus subscription-only choice",
+        "question": "Are credit packs cannibalizing my app subscriptions?",
+        "guidance": "Sauce synthesis: Use this example to address: Are credit packs cannibalizing my app subscriptions? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Superwall reports +14% new subscription revenue after one week, without sample size or confidence interval. Credits remained available for existing subscribers; this does not show that credits never work."
+      },
+      {
+        "sourceId": "app-case-visual-cal-ai-product-promise",
+        "sourceUrl": "https://superwall.com/case-studies/cal-ai",
+        "sourceTitle": "Cal AI: communicate the core result in four screens",
+        "question": "How can my App Store screenshots communicate the core result quickly?",
+        "guidance": "Sauce synthesis: Use this example to address: How can my App Store screenshots communicate the core result quickly? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "A historical product-marketing example. The case study’s overall revenue growth cannot be attributed to these screenshots, and this is not a nutrition-accuracy claim."
+      },
+      {
+        "sourceId": "app-case-visual-cal-ai-trial-reminder-sequence",
+        "sourceUrl": "https://superwall.com/case-studies/cal-ai",
+        "sourceTitle": "Cal AI: trial value, reminder and billing sequence",
+        "question": "How can I explain a free trial and its billing reminder during onboarding?",
+        "guidance": "Sauce synthesis: Use this example to address: How can I explain a free trial and its billing reminder during onboarding? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Source screenshots show one historical flow. No isolated result is reported for this exact sequence; retain the billing terms and do not assume every user receives this offer."
+      },
+      {
+        "sourceId": "app-case-visual-cal-ai-experiment-velocity",
+        "sourceUrl": "https://superwall.com/case-studies/cal-ai",
+        "sourceTitle": "Cal AI: experiment cadence and placement coverage",
+        "question": "How should I track experiment cadence across different paywall placements?",
+        "guidance": "Sauce synthesis: Use this example to address: How should I track experiment cadence across different paywall placements? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Historical activity charts, not proof that running more tests causes growth. Multiple time windows appear; counts and variants are different measures. The source composite limits small-label readability."
+      },
+      {
+        "sourceId": "app-case-visual-rizz-explicit-trial-choice",
+        "sourceUrl": "https://superwall.com/case-studies/rizz-god",
+        "sourceTitle": "Rizz App: make the trial an explicit choice",
+        "question": "How can I reduce accidental trial signups with an explicit trial toggle?",
+        "guidance": "Sauce synthesis: Use this example to address: How can I reduce accidental trial signups with an explicit trial toggle? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Superwall reports 10% improvements in onboarding and trial conversion; relative versus percentage-point change and the early-churn magnitude are not specified. The image is one screen, not the complete flow."
+      },
+      {
+        "sourceId": "app-case-visual-unscripted-returning-user-trial",
+        "sourceUrl": "https://superwall.com/case-studies/unscripted",
+        "sourceTitle": "Unscripted: a new trial for returning subscribers",
+        "question": "Should I offer a second trial to active users who previously cancelled?",
+        "guidance": "Sauce synthesis: Use this example to address: Should I offer a second trial to active users who previously cancelled? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Vendor reports >240% more trial starts, >30% higher trial conversion and nearly double proceeds per reactivated user. These are cohort-specific, unaudited results with no sample or window supplied."
+      },
+      {
+        "sourceId": "app-case-visual-duolingo-seven-state-model",
+        "sourceUrl": "https://blog.duolingo.com/growth-model-duolingo/",
+        "sourceTitle": "Duolingo: seven user states behind daily growth",
+        "question": "How can I separate new, retained, reactivated and dormant users in a growth model?",
+        "guidance": "Sauce synthesis: Use this example to address: How can I separate new, retained, reactivated and dormant users in a growth model? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Published in 2023. States depend on Duolingo’s daily, weekly and monthly activity definitions; another product may need a different natural usage interval. Arrows describe transitions, not measured effect sizes."
+      },
+      {
+        "sourceId": "app-case-visual-duolingo-retention-sensitivity",
+        "sourceUrl": "https://blog.duolingo.com/growth-model-duolingo/",
+        "sourceTitle": "Duolingo: simulated impact of different growth levers",
+        "question": "Should I prioritize current-user retention or new-user acquisition in my growth model?",
+        "guidance": "Sauce synthesis: Use this example to address: Should I prioritize current-user retention or new-user acquisition in my growth model? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "The +75% CURR result is a model scenario, not observed lift or a transferable forecast. The small original table is retained at 384 × 410 without upscaling."
+      },
+      {
+        "sourceId": "app-case-visual-blinkist-daily-pick",
+        "sourceUrl": "https://www.braze.com/customers/blinkist-case-study",
+        "sourceTitle": "Blinkist: a useful daily content reminder",
+        "question": "What should a daily content reminder offer free subscribers?",
+        "guidance": "Sauce synthesis: Use this example to address: What should a daily content reminder offer free subscribers? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Braze reports 50% more sessions and 64% more subscription purchases across targeted journeys. The screenshot alone does not isolate the notification’s effect; samples and testing window are absent."
+      },
+      {
+        "sourceId": "app-case-visual-blinkist-personal-year-review",
+        "sourceUrl": "https://www.braze.com/customers/blinkist-personalization-case-study",
+        "sourceTitle": "Blinkist: personalize a year-in-review campaign",
+        "question": "How can a year-in-review campaign re-engage both active and quiet users?",
+        "guidance": "Sauce synthesis: Use this example to address: How can a year-in-review campaign re-engage both active and quiet users? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "The 2021 campaign used different personalization for premium high-use, premium low-use and basic low-use segments. Do not fabricate usage achievements for users with little activity."
+      },
+      {
+        "sourceId": "app-case-visual-blinkist-reengagement-results",
+        "sourceUrl": "https://www.braze.com/customers/blinkist-personalization-case-study",
+        "sourceTitle": "Blinkist: re-engagement lift and one-week follow-through",
+        "question": "How should I measure re-engagement lift and whether returning users stay active a week later?",
+        "guidance": "Sauce synthesis: Use this example to address: How should I measure re-engagement lift and whether returning users stay active a week later? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "The 76% is an engagement level, not a 76% uplift. The write-up describes campaign recipients but omits sample sizes and exact event definitions; these are reported 2021 campaign results."
+      },
+      {
+        "sourceId": "app-case-visual-quizlet-streak-messages",
+        "sourceUrl": "https://www.braze.com/customers/quizlet",
+        "sourceTitle": "Quizlet: streak celebration and at-risk reminders",
+        "question": "How should streak celebrations differ from reminders that a streak is about to end?",
+        "guidance": "Sauce synthesis: Use this example to address: How should streak celebrations differ from reminders that a streak is about to end? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "The 2021 case’s 42% is campaign conversion, not paid-subscription conversion. One billion refers to repeated journey entries in the prose, not unique users. No isolated creative effect is supplied."
+      },
+      {
+        "sourceId": "app-case-visual-robinhood-referral-incentive",
+        "sourceUrl": "https://www.braze.com/resources/articles/robinhood-referral",
+        "sourceTitle": "Robinhood: explain the referral incentive",
+        "question": "How do I explain referral rewards clearly after a push notification?",
+        "guidance": "Sauce synthesis: Use this example to address: How do I explain referral rewards clearly after a push notification? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Observed 2017 marketing flow, not current terms or investment advice. Braze provides no acquisition lift. Preserve eligibility and probability disclosures when studying the design."
+      },
+      {
+        "sourceId": "app-case-visual-robinhood-referral-sharing",
+        "sourceUrl": "https://www.braze.com/resources/articles/robinhood-referral",
+        "sourceTitle": "Robinhood: reduce friction in sharing an invitation",
+        "question": "How can I make a referral invitation easier to share?",
+        "guidance": "Sauce synthesis: Use this example to address: How can I make a referral invitation easier to share? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Historical 2017 interface; no measured lift is established. Contact access must remain optional and a prepared message is not permission to send it."
+      },
+      {
+        "sourceId": "app-case-visual-shot-pattern-trial-cohorts",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/why-i-didnt-sell-my-app-shot-pattern-story",
+        "sourceTitle": "Shot Pattern: inspect trial cohorts before scaling",
+        "question": "How do I compare trial cohorts when some trials are still pending?",
+        "guidance": "Sauce synthesis: Use this example to address: How do I compare trial cohorts when some trials are still pending? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Customer counts are redacted, so denominators cannot be audited. Cohorts differ in maturity and a high conversion rate alone does not establish product-market fit or app valuation."
+      },
+      {
+        "sourceId": "app-case-visual-shot-pattern-price-ltv",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/why-i-didnt-sell-my-app-shot-pattern-story",
+        "sourceTitle": "Shot Pattern: higher price with a conversion trade-off",
+        "question": "Can a higher price be worthwhile even if trial conversion falls?",
+        "guidance": "Sauce synthesis: Use this example to address: Can a higher price be worthwhile even if trial conversion falls? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "The chart hides dollar values and sample sizes; uncertainty and cohort composition are not supplied. It is an observed reported experiment, not a promise that doubling price improves revenue."
+      },
+      {
+        "sourceId": "app-case-visual-calm-web-quiz-map",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/web-to-app-funnel-examples",
+        "sourceTitle": "Calm: the complete web quiz journey",
+        "question": "What does a complete web quiz journey look like before a wellness-app trial?",
+        "guidance": "Sauce synthesis: Use this example to address: What does a complete web quiz journey look like before a wellness-app trial? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Daphne Tideman’s observed 2026 flow and annotations; the article provides no controlled conversion result for this design. Treat it as a product example, not a proven lift or current pricing. This wide map is for sequence and branching; open the full-resolution image for screen text."
+      },
+      {
+        "sourceId": "app-case-visual-calm-intent-segmentation",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/web-to-app-funnel-examples",
+        "sourceTitle": "Calm: personalize around the strongest user intent",
+        "question": "How can I personalize onboarding around the user goal with the strongest intent?",
+        "guidance": "Sauce synthesis: Use this example to address: How can I personalize onboarding around the user goal with the strongest intent? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Daphne Tideman’s observed 2026 flow and annotations; the article provides no controlled conversion result for this design. Treat it as a product example, not a proven lift or current pricing."
+      },
+      {
+        "sourceId": "app-case-visual-blinkist-advertorial-bridge",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/web-to-app-funnel-examples",
+        "sourceTitle": "Blinkist: connect a content ad to an article",
+        "question": "How can a content ad lead into an article before asking for an app subscription?",
+        "guidance": "Sauce synthesis: Use this example to address: How can a content ad lead into an article before asking for an app subscription? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Daphne Tideman’s observed 2026 flow and annotations; the article provides no controlled conversion result for this design. Treat it as a product example, not a proven lift or current pricing. Public-figure references in the creative are not verified endorsements."
+      },
+      {
+        "sourceId": "app-case-visual-plantin-device-routing",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/web-to-app-funnel-examples",
+        "sourceTitle": "PlantIn: route mobile and desktop visitors differently",
+        "question": "How should an ad funnel route mobile visitors differently from desktop visitors?",
+        "guidance": "Sauce synthesis: Use this example to address: How should an ad funnel route mobile visitors differently from desktop visitors? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Daphne Tideman’s observed 2026 flow and annotations; the article provides no controlled conversion result for this design. Treat it as a product example, not a proven lift or current pricing. The reviewer notes that even closing the mobile prompt routes toward the store; this behavior is an observation, not a recommendation."
+      },
+      {
+        "sourceId": "app-case-visual-plantin-landing-value",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/web-to-app-funnel-examples",
+        "sourceTitle": "PlantIn: landing-page value and proof sequence",
+        "question": "How should a landing page sequence benefits, proof and download options?",
+        "guidance": "Sauce synthesis: Use this example to address: How should a landing page sequence benefits, proof and download options? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Daphne Tideman’s observed 2026 flow and annotations; the article provides no controlled conversion result for this design. Treat it as a product example, not a proven lift or current pricing. Tall page: use the original-size asset to read individual sections."
+      },
+      {
+        "sourceId": "app-case-visual-ynab-workshop-acquisition",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/web-to-app-funnel-examples",
+        "sourceTitle": "YNAB: teach a useful skill before the signup",
+        "question": "Could a free practical workshop help acquire users for a complex app?",
+        "guidance": "Sauce synthesis: Use this example to address: Could a free practical workshop help acquire users for a complex app? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Daphne Tideman’s observed 2026 flow and annotations; the article provides no controlled conversion result for this design. Treat it as a product example, not a proven lift or current pricing."
+      },
+      {
+        "sourceId": "app-case-visual-ynab-first-value-stages",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/web-to-app-funnel-examples",
+        "sourceTitle": "YNAB: turn onboarding answers into a usable setup",
+        "question": "How can onboarding move from questions to a usable setup and a first success?",
+        "guidance": "Sauce synthesis: Use this example to address: How can onboarding move from questions to a usable setup and a first success? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Daphne Tideman’s observed 2026 flow and annotations; the article provides no controlled conversion result for this design. Treat it as a product example, not a proven lift or current pricing. Financial product interface shown as a UX reference, not financial guidance."
+      },
+      {
+        "sourceId": "app-case-visual-ynab-welcome-next-step",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/web-to-app-funnel-examples",
+        "sourceTitle": "YNAB: the welcome email gives a next step",
+        "question": "What should my welcome email help a new user do next?",
+        "guidance": "Sauce synthesis: Use this example to address: What should my welcome email help a new user do next? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Daphne Tideman’s observed 2026 flow and annotations; the article provides no controlled conversion result for this design. Treat it as a product example, not a proven lift or current pricing. Source email is 525 pixels wide; do not infer delivery performance."
+      },
+      {
+        "sourceId": "app-case-visual-photoroom-value-before-account",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/web-to-app-funnel-examples",
+        "sourceTitle": "Photoroom: deliver a useful result before signup",
+        "question": "Should users get a useful result before I ask them to create an account?",
+        "guidance": "Sauce synthesis: Use this example to address: Should users get a useful result before I ask them to create an account? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Daphne Tideman’s observed 2026 flow and annotations; the article provides no controlled conversion result for this design. Treat it as a product example, not a proven lift or current pricing."
+      },
+      {
+        "sourceId": "app-case-visual-photoroom-use-case-segments",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/web-to-app-funnel-examples",
+        "sourceTitle": "Photoroom: distinguish personal and business use",
+        "question": "How can I adapt onboarding for personal users, businesses and client work?",
+        "guidance": "Sauce synthesis: Use this example to address: How can I adapt onboarding for personal users, businesses and client work? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Daphne Tideman’s observed 2026 flow and annotations; the article provides no controlled conversion result for this design. Treat it as a product example, not a proven lift or current pricing. It illustrates segmentation questions, not proof that the discovery survey improves activation."
+      },
+      {
+        "sourceId": "app-case-visual-photoroom-team-invite",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/web-to-app-funnel-examples",
+        "sourceTitle": "Photoroom: introduce collaboration during setup",
+        "question": "When should I invite new users to add teammates during onboarding?",
+        "guidance": "Sauce synthesis: Use this example to address: When should I invite new users to add teammates during onboarding? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Daphne Tideman’s observed 2026 flow and annotations; the article provides no controlled conversion result for this design. Treat it as a product example, not a proven lift or current pricing. The example allows skipping; an invitation flow is not permission to contact people automatically."
+      },
+      {
+        "sourceId": "app-case-visual-photoroom-searchable-tools",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/web-to-app-funnel-examples",
+        "sourceTitle": "Photoroom: free tools as acquisition entry points",
+        "question": "Can free searchable tools become entry points into my paid app?",
+        "guidance": "Sauce synthesis: Use this example to address: Can free searchable tools become entry points into my paid app? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Daphne Tideman’s observed 2026 flow and annotations; the article provides no controlled conversion result for this design. Treat it as a product example, not a proven lift or current pricing. The image is a 426 × 403 menu, not evidence of search rankings or traffic."
+      },
+      {
+        "sourceId": "app-case-visual-fishbrain-intent-survey",
+        "sourceUrl": "https://phiture.com/success-stories/fishbrain-crm/",
+        "sourceTitle": "Fishbrain: ask intent and point to relevant value",
+        "question": "How can a short intent survey lead users to a relevant first action?",
+        "guidance": "Sauce synthesis: Use this example to address: How can a short intent survey lead users to a relevant first action? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Phiture reports a broader 2019 CRM program with 40–50 iterations and +50.6% week-six retention over control. This single survey’s isolated contribution is not disclosed."
+      },
+      {
+        "sourceId": "app-case-visual-fishbrain-useful-notifications",
+        "sourceUrl": "https://phiture.com/success-stories/fishbrain-crm/",
+        "sourceTitle": "Fishbrain: explain the value of local notifications",
+        "question": "How can I explain notification value and send relevant local activity reminders?",
+        "guidance": "Sauce synthesis: Use this example to address: How can I explain notification value and send relevant local activity reminders? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Historical messaging from a multi-campaign program; reported retention improvement cannot be assigned to this creative alone. Current permission behavior and product details may differ."
+      },
+      {
+        "sourceId": "app-case-visual-hosco-profile-job-return",
+        "sourceUrl": "https://www.braze.com/customers/hosco-case-study",
+        "sourceTitle": "Hosco: connect profile completion to a useful return",
+        "question": "How can I reconnect inactive users with the value of completing their profile?",
+        "guidance": "Sauce synthesis: Use this example to address: How can I reconnect inactive users with the value of completing their profile? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "The 2021 vendor case reports 10,000 applications and 54% higher unique click-to-open rate over two months, without isolated effects. Its sentiment-gated rating prompt is a historical example, not current store-policy guidance."
+      },
+      {
+        "sourceId": "app-case-visual-stash-dropoff-branches",
+        "sourceUrl": "https://www.braze.com/customers/stash-case-study",
+        "sourceTitle": "Stash: route onboarding by the unfinished step",
+        "question": "How can a lifecycle flow react to the exact onboarding step a user has not finished?",
+        "guidance": "Sauce synthesis: Use this example to address: How can a lifecycle flow react to the exact onboarding step a user has not finished? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "The detailed source map is for flow structure, not legible node-by-node transcription at chat size. The article inconsistently labels conversion figures as rates and increases, so no effect size is asserted here. The publisher image ends mid-flow; lower branches are outside the supplied screenshot."
+      },
+      {
+        "sourceId": "app-case-visual-stash-next-action-messages",
+        "sourceUrl": "https://www.braze.com/customers/stash-case-study",
+        "sourceTitle": "Stash: explain the next action across channels",
+        "question": "How can push and in-app messages explain the same next action consistently?",
+        "guidance": "Sauce synthesis: Use this example to address: How can push and in-app messages explain the same next action consistently? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "A financial-app UX example, not an investing recommendation. Conversion figures in the case have inconsistent rate-versus-lift wording; this screenshot establishes message content only."
+      },
+      {
+        "sourceId": "app-case-visual-sonder-location-context",
+        "sourceUrl": "https://www.braze.com/customers/sonder-case-study",
+        "sourceTitle": "Sonder: location-triggered notification targeting",
+        "question": "When could location context make a notification more useful?",
+        "guidance": "Sauce synthesis: Use this example to address: When could location context make a notification more useful? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "The case reports broader engagement and retention changes, not the isolated effect of this map or campaign. Location-based messaging needs user permission; this is not current local safety advice."
+      },
+      {
+        "sourceId": "app-case-visual-sonder-contextual-push",
+        "sourceUrl": "https://www.braze.com/customers/sonder-case-study",
+        "sourceTitle": "Sonder: make the notification useful in the moment",
+        "question": "What does a notification that is useful at the right moment look like?",
+        "guidance": "Sauce synthesis: Use this example to address: What does a notification that is useful at the right moment look like? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Historical 2024 product example, not current beach-safety guidance. The source’s +43% retention figure covers a wider program and is not an A/B result for this notification."
+      },
+      {
+        "sourceId": "app-case-visual-hugosave-quest-rewards",
+        "sourceUrl": "https://www.braze.com/customers/hugosave-case-study",
+        "sourceTitle": "Hugosave: connect onboarding quests to rewards",
+        "question": "How can onboarding quests teach the product and give visible reward feedback?",
+        "guidance": "Sauce synthesis: Use this example to address: How can onboarding quests teach the product and give visible reward feedback? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "The 2021-launched campaign reportedly increased progression to a full account by over 300%; the case supplies no sample or isolated mechanism test. Historical financial rewards are not current offers or a recommendation to copy prize mechanics."
+      },
+      {
+        "sourceId": "app-case-visual-hugosave-progress-checklist",
+        "sourceUrl": "https://www.braze.com/customers/hugosave-case-study",
+        "sourceTitle": "Hugosave: show completed and remaining steps",
+        "question": "How should an activation checklist distinguish completed and remaining steps?",
+        "guidance": "Sauce synthesis: Use this example to address: How should an activation checklist distinguish completed and remaining steps? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Screenshots illustrate task state, not proof that every rewarded activity is valuable. The reported full-account conversion gain belongs to the overall campaign."
+      },
+      {
+        "sourceId": "app-case-visual-coches-interest-alerts",
+        "sourceUrl": "https://www.braze.com/customers/coches-case-study",
+        "sourceTitle": "Coches: link permission requests to user interests",
+        "question": "How can a marketplace connect notification permission to a user’s search interests?",
+        "guidance": "Sauce synthesis: Use this example to address: How can a marketplace connect notification permission to a user’s search interests? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "The 2023 vendor case combines multiple onboarding interventions. Reported ad replies and ads published are marketplace actions, not paid subscription conversions; isolated creative lift is unknown."
+      },
+      {
+        "sourceId": "app-case-visual-coches-channel-winback",
+        "sourceUrl": "https://www.braze.com/customers/coches-case-study",
+        "sourceTitle": "Coches: coordinate email and push for reactivation",
+        "question": "How can I coordinate email and push to reactivate users around their interests?",
+        "guidance": "Sauce synthesis: Use this example to address: How can I coordinate email and push to reactivate users around their interests? Test against the current product’s audience and meaningful activation or retention outcomes.",
+        "answerBoundary": "Vendor percentages use differing monthly baselines without raw counts; conversions include feature use and article reads, not purchases. The images show messaging patterns, not a transferable forecast."
       }
     ]
   },
