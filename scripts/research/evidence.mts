@@ -22,6 +22,14 @@ export type Meta = { name?: string; apps: { name: string }[]; mrr: null | { mont
 export type Document = { id: string; url: string; title: string; type: 'article' | 'x' | 'youtube'; evidence: string; summary: string; checkedAt: string; publishedAt?: string; topics?: string[] };
 const normalize = (s: string) => s.normalize('NFKC').replace(/[“”]/g, '"').replace(/[‘’]/g, "'").replace(/\s+/g, ' ').trim().toLowerCase();
 export const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
+export function quotedSourceWords(e: Pick<Extraction, 'summary' | 'evidenceQuote' | 'revenue'>) {
+  const quotes = [...e.summary.matchAll(/“([^”]+)”|"([^"\n]+)"|‘([^’]+)’/g)].map(m => normalize(m[1] || m[2] || m[3]));
+  for (const quote of [e.evidenceQuote, e.revenue?.evidenceQuote].filter((q): q is string => !!q)) {
+    const normalized = normalize(quote);
+    if (!quotes.some(q => q.includes(normalized))) quotes.push(normalized);
+  }
+  return [...new Set(quotes)].reduce((n, q) => n + words(q), 0);
+}
 export function containedQuote(text: string, quote: string) { return words(quote) >= 3 && words(quote) <= 25 && normalize(text).includes(normalize(quote)); }
 export function quotedAmount(quote: string, amount: number) {
   const matches = [...quote.matchAll(/(?:\$|USD\s*)([\d,]+(?:\.\d+)?)\s*(k|m|b|thousand|million|billion)?\b/gi),
@@ -70,7 +78,7 @@ export function revenueUpdate(meta: Meta, e: Extraction, v: Verification, page: 
 }
 export function checkedDocument(e: Extraction, v: Verification, page: Page, today: string): Document | null {
   if (!e.relevant || !e.original || !v.faithful || !v.correctPerson || !v.originalSource || !containedQuote(page.text, e.evidenceQuote)
-    || words(e.summary) < 35 || words(e.summary) > 180 || !e.title.trim()) return null;
+    || words(e.summary) < 35 || words(e.summary) > 180 || quotedSourceWords(e) > 25 || !e.title.trim()) return null;
   const type = new URL(page.url).hostname === 'x.com' ? 'x' : new URL(page.url).hostname === 'youtube.com' ? 'youtube' : 'article';
   const publishedAt = e.publishedAt && v.publicationDateSupported ? publicationDay(e.publishedAt, today) : null;
   return { id: digest(canonical(page.url)).slice(0, 16), url: page.url, title: e.title, type, evidence: 'verified',

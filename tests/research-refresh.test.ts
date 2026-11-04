@@ -154,6 +154,12 @@ test('verified knowledge needs original text and attribution; preserves existing
   assert.deepEqual(realPeople([{ slug: 'new-person' }, { slug: 'adapty' }, { slug: 'apple-reviewer' }, { slug: 'adapty-subscriptions' }]), [{ slug: 'new-person' }]);
 });
 
+test('a copied on-screen list cannot exceed the combined source quotation budget', () => {
+  const summary = evidence.summary + ' Examples include “one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty twentyone twentytwo twentythree twentyfour twentyfive twentysix”.';
+  assert.equal(checkedDocument({ ...evidence, summary }, verification, page, '2026-11-01'), null);
+  assert.ok(checkedDocument({ ...evidence, summary: evidence.summary + ' The founder says “' + evidence.evidenceQuote + '”.' }, verification, page, '2026-11-01'));
+});
+
 test('explicit publisher timestamps become valid dates without weakening future or malformed-date gates', () => {
   assert.equal(publicationDay('2026-10-31T13:11:06.000Z', '2026-11-01'), '2026-10-31');
   for (const value of ['2026-11-02T00:00:00Z', '2026-02-31T00:00:00Z', '2026-10-31T99:99:99Z', '2026-10-31 trailing text']) assert.equal(publicationDay(value, '2026-11-01'), null);

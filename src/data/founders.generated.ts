@@ -16734,7 +16734,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x"
       },
       {
-        "title": "Julia Pintar - we’ve posted 250,000 videos for consumer apps here are some hooks we...",
+        "title": "Julia Pintar: choosing opening angles for app UGC",
         "url": "https://x.com/juliapintar/status/2117849144102621289",
         "type": "x"
       }
@@ -16896,7 +16896,7 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "4c378670bb0e644b",
-        "title": "Julia Pintar - we’ve posted 250,000 videos for consumer apps here are some hooks we...",
+        "title": "Julia Pintar: choosing opening angles for app UGC",
         "url": "https://x.com/juliapintar/status/2117849144102621289",
         "type": "x",
         "evidence": "verified",
@@ -16910,7 +16910,9 @@ export const FOUNDERS: Founder[] = [
           "hooks",
           "short-form video",
           "mobile app acquisition",
-          "ugc"
+          "creator",
+          "product",
+          "acquisition"
         ]
       }
     ]

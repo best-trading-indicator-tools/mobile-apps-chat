@@ -1935,16 +1935,24 @@
           "answerBoundary": "Do not invent exact scorecard thresholds or predict campaign reach.",
           "sourceUrl": "https://x.com/juliapintar/status/2113018530626986300",
           "sourceTitle": "Recruit for delivery and improve repeatable formats"
+        },
+        {
+          "sourceId": "4c378670bb0e644b",
+          "question": "Which opening angles can we explore for app UGC videos?",
+          "guidance": "Use Julia’s hook examples as creative candidates: vary the opening around an audience problem, a discovery, a community-specific address or an interview.",
+          "answerBoundary": "The video does not prove conversion lift. Comparing truthful variants on the product’s own acquisition data is an editorial application, not a procedure Julia explicitly describes.",
+          "sourceUrl": "https://x.com/juliapintar/status/2117849144102621289",
+          "sourceTitle": "Julia Pintar: choosing opening angles for app UGC"
         }
       ],
-      "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "reviewedAt": "2026-11-04",
+      "reviewBasis": "Prior sourced decisions retained. Added a video-hook scenario after automatic full-audio transcription, sampled-frame inspection and separate evidence verification, followed by editorial paraphrasing. This is not a human or complete visual review, and older sources were not all re-read.",
       "supplementalEvidence": [
         {
           "sourceId": "4c378670bb0e644b",
           "sourceUrl": "https://x.com/juliapintar/status/2117849144102621289",
           "checkedAt": "2026-11-04",
-          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review. Follow-up editorial paraphrase checked against original sampled frames and the verified extraction; the complete video was not visually reviewed."
         }
       ]
     },
