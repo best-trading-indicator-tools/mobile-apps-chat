@@ -31,9 +31,10 @@ The November 3 maker-question batch is a private editorial lead list. The origin
 | Reader decision (paraphrased) | Useful angle and potential AI mentor | Lead to check |
 | --- | --- | --- |
 | Would someone pay for my vibe-coded app? | Design a small paid pilot that tests delivered value, reliability and support. Josh Mohrer. | [Maker discussion](https://x.com/samongaro_/status/2117319245075771434) |
-| Where can I find ten users if I have no launch budget? | Choose one reachable group, define a successful first use, and track who returns. Jay Raavi. | [Maker discussion](https://x.com/ExactlyJosh/status/2116956438589325572) |
 | How do I get enough people in one place for a new social app to work? | Test local density and useful interactions before expanding the network. Nikita Bier. | [Maker discussion](https://x.com/solopribuilds/status/2116759801157824708) |
 | Apple rejected my screenshots. What should I change? | Compare the actual rejection and assets against the relevant guideline; separate this from account-access issues. Apple Reviewer. | [Maker discussion](https://x.com/nuevo_tokyo/status/2116778150734815486) |
 | My first customer came from Bing. What should I do next? | Trace the query, landing page and conversion; investigate whether the signal repeats. Ilias Ism or Tibo Maker. | [Maker discussion](https://x.com/Nick_333ch/status/2116990643310641184) |
 
 The seven-trials-with-zero-revenue lead is already scheduled as `free-trials-no-paid-subscribers`. The guide uses illustrative outcomes and official billing documentation. A future writer should update it when there is new evidence instead of producing a second version.
+
+The first-ten-users lead is scheduled for November 8 as `first-ten-users-no-marketing-budget`, with Jay Raavi's AI mentor. The original discussion could not be opened on November 4, so the article does not quote or attribute it. Its recruitment example and time budget are original, hypothetical work, informed by Paul Graham's essay and YC's published interview guidance. Check this guide before adding another first-user acquisition article.
