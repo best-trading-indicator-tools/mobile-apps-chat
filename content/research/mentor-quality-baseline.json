@@ -3133,7 +3133,7 @@
     {
       "slug": "max-crakanthorp",
       "reviewedAt": "2026-11-04",
-      "reviewBasis": "Original YouTube metadata and English captions checked at the cited intervals; own LinkedIn video transcript and agency site reviewed. Google official documentation checked for current mechanics. No complete-video viewing, original X-post style audit or independent client-results audit.",
+      "reviewBasis": "Original YouTube caption intervals, LinkedIn text and agency site retained. On 2026-11-04, one signed-in Chrome Grok query discovered 16 original X URLs; all 16 texts were read directly, including one full X article. Twelve distinct substantive publications were added after duplicate/teaser filtering. Attached images and videos were not independently reviewed. Current Google documentation corrects conflicting platform claims. Client results and generated-answer quality remain unaudited.",
       "gaps": [
         "Detailed public instruction is primarily e-commerce. SaaS adaptations are labeled; the unnamed SaaS case is self-reported without cohort data.",
         "No live Google Ads account or generated-answer semantic evaluation was performed."
@@ -3170,6 +3170,70 @@
           "sourceId": "max-agency-case-context",
           "sourceUrl": "https://kraken-digital.com/",
           "sourceTitle": "Kraken Digital’s published Google Ads case-study context"
+        },
+        {
+          "question": "How do I organize Google Ads campaigns so each has a clear purpose and decision metric?",
+          "guidance": "Give each campaign a specific purpose, learning signal and decision metric. Separate brand capture from non-brand acquisition, then match query intent to the destination.",
+          "answerBoundary": "His e-commerce allocation is not a SaaS template. PMax audience signals do not enforce remarketing-only delivery, and Target Impression Share is automated bidding.",
+          "sourceId": "max-campaign-purpose",
+          "sourceUrl": "https://x.com/lifemaximised/status/2097580886695006461",
+          "sourceTitle": "Max: give each Google Ads campaign a purpose, signal and decision metric"
+        },
+        {
+          "question": "How do CPC, paid conversion rate and contribution margin determine an affordable CPA?",
+          "guidance": "Trace CPC through paid conversion rate to CPA, then compare acquisition cost with contribution over a consistent payback window.",
+          "answerBoundary": "Revenue ROAS and MER are not net profit. Include refunds and relevant variable costs; a signup conversion rate is not a paid-customer conversion rate.",
+          "sourceId": "max-unit-economics-metrics",
+          "sourceUrl": "https://x.com/lifemaximised/status/2111000099731968397",
+          "sourceTitle": "Max: connect CPC, paid conversion rate, CPA and contribution margin"
+        },
+        {
+          "question": "Should my Google Ads click go to a product page, quiz or explainer landing page?",
+          "guidance": "Choose the destination from buyer intent: direct offer for a ready buyer, a short finder for genuine fit uncertainty, or an explainer for an unresolved problem. Test the largest mismatch first.",
+          "answerBoundary": "Evaluate downstream paid outcomes and revenue per click. Quiz completion and engagement are not automatically valid bidding goals; SaaS adaptation and reported uplift remain unproven.",
+          "sourceId": "max-landing-destination",
+          "sourceUrl": "https://x.com/lifemaximised/status/2105566479869497457",
+          "sourceTitle": "Max: choose a product page, quiz or explainer from buyer intent"
+        },
+        {
+          "question": "What happens to break-even ROAS when I run a Black Friday discount or promotion?",
+          "guidance": "Recalculate pre-ad contribution margin at the actual sale price before setting a promotional ROAS target. Verify the offer, checkout and tracked purchase value before raising spend.",
+          "answerBoundary": "At $100 revenue and $50 variable cost, break-even ROAS is 2; a 30% price discount raises it to 3.5 if those costs stay fixed. Include all relevant costs and use consistent revenue windows.",
+          "sourceId": "max-promo-margin",
+          "sourceUrl": "https://x.com/lifemaximised/status/2107617132104036607",
+          "sourceTitle": "Max: recalculate break-even ROAS before Black Friday discounts"
+        },
+        {
+          "question": "When should I scale Google Ads beyond my small starter campaigns?",
+          "guidance": "Start with validated economics and tracking, review a short KPI scorecard, and prioritize a few changes. Increase spend only when results meet the business target and budget is the constraint.",
+          "answerBoundary": "His conversion thresholds, campaign allocations and fixed budget increments are heuristics. Self-reported client results and a private prompt-vault offer do not establish a repeatable forecast.",
+          "sourceId": "max-stage-gated-scaling",
+          "sourceUrl": "https://x.com/lifemaximised/status/2111510884178895078",
+          "sourceTitle": "Max: scale in stages after validating economics and tracking"
+        },
+        {
+          "question": "How should I structure a SaaS competitor Search campaign and comparison landing pages?",
+          "guidance": "Use a separate ad group per competitor, one verifiable switching advantage and a relevant comparison page. Test the incentive against qualified paid acquisition and payback.",
+          "answerBoundary": "The ListKit comparisons are hypothetical, not verified client results. Check current product claims and advertising rules; leaving a competitor name out of copy does not guarantee compliance.",
+          "sourceId": "max-saas-competitor-search",
+          "sourceUrl": "https://x.com/lifemaximised/status/2084037853898772966",
+          "sourceTitle": "Max: structure SaaS competitor campaigns around a specific switching reason"
+        },
+        {
+          "question": "How do I make an AI Google Ads audit useful for weekly optimization instead of generic advice?",
+          "guidance": "Supply real customer language, economics, offers and account performance before asking for changes. Compare consistent windows and require evidence, expected impact and risk for each proposed action.",
+          "answerBoundary": "Competitor ad repetition is not proof of profitability. An AI audit proposal does not authorize tool connections, account-data disclosure or campaign mutations; model-performance claims are unverified.",
+          "sourceId": "max-ai-audit-workflow",
+          "sourceUrl": "https://x.com/lifemaximised/status/2094966852887687492",
+          "sourceTitle": "Max: ground AI-assisted Google Ads work in customer evidence and account data"
+        },
+        {
+          "question": "Which YouTube creative mechanism fits my buyer objection: Ridge, Blissy or Bear Balanced?",
+          "guidance": "Choose the creative mechanism from the buyer’s objection: trusted demonstration, a story whose product resolves the problem, or an explanation of a failed alternative. Keep one main objection per creative.",
+          "answerBoundary": "The article text was reviewed, not its embedded ads. Health claims, revenue and inferred profitability are unverified; a SaaS workflow adaptation is an inference, and brand lift alone does not prove incrementality.",
+          "sourceId": "max-youtube-funnel-mechanisms",
+          "sourceUrl": "https://x.com/lifemaximised/status/2111131613027606863",
+          "sourceTitle": "Max: three YouTube creative mechanisms for different buyer objections"
         }
       ]
     }

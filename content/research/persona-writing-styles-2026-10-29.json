@@ -1402,12 +1402,31 @@
       "slug": "max-crakanthorp",
       "name": "Max Crakanthorp",
       "handle": "lifemaximised",
-      "classification": "insufficient",
-      "chatCase": "neutral",
+      "classification": "sentence",
+      "chatCase": "sentence",
       "pronounI": "upper",
-      "primaryPostObservations": 0,
-      "sources": [],
-      "note": "Reviewed 2026-11-04. Original YouTube descriptions explicitly identify @lifemaximised; the instruction and LinkedIn transcript establish practical subject matter, not a representative personal X casing sample. Use conversational sentence case."
+      "primaryPostObservations": 15,
+      "sources": [
+        {
+          "url": "https://x.com/lifemaximised/status/2117964524330352996",
+          "excerpt": "Pay attention to what happens when you Google",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/lifemaximised/status/2097580886695006461",
+          "excerpt": "Every campaign in your Google Ads account needs",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/lifemaximised/status/2111000099731968397",
+          "excerpt": "This is the most boring Google Ads tweet",
+          "verification": "original post text read in Chrome",
+          "pinned": false
+        }
+      ],
+      "note": "Reviewed 2026-11-04: 15 original post texts plus one X article read in signed-in Chrome. Sentence-case explanations, short paragraphs, direct questions and emphatic headings are common in this non-random, long-form-heavy discovery sample. Preserve conversational sentence case without copying promotional claims or engagement bait."
     }
   ]
 }

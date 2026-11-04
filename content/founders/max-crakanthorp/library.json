@@ -145,6 +145,314 @@
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "max-brand-serp-audit",
+      "title": "Max: audit branded searches, misspellings and comparison queries",
+      "url": "https://x.com/lifemaximised/status/2117964524330352996",
+      "summary": "Using AG1 as his example, Max recommends inspecting brand searches, spelling variants, product names and brand-versus-competitor queries to see which ads and destinations intercept existing interest. Separate branded search reporting from non-brand acquisition; link product-specific searches to the relevant offer. This is his written observation of a SERP, not a current independent search audit or proof that every competitor impression loses a sale. His roughly 10% brand-budget allocation is a heuristic. Assess incremental value and paid customer cohorts rather than assuming branded conversions are all new. Shopping is relevant only to eligible products. Target Impression Share is automated bidding, despite his contrast with automation. Original post text reviewed; attached screenshots not independently inspected.",
+      "topics": [
+        "Google Ads",
+        "brand search",
+        "brand defense",
+        "misspellings",
+        "competitor queries",
+        "AG1",
+        "incrementality",
+        "branded ROAS"
+      ],
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04",
+      "publishedAt": "2026-11-04"
+    },
+    {
+      "id": "max-campaign-purpose",
+      "title": "Max: give each Google Ads campaign a purpose, signal and decision metric",
+      "url": "https://x.com/lifemaximised/status/2097580886695006461",
+      "summary": "Max organizes campaigns around three explicit choices: the job they perform, the signal they learn from, and the metric that decides whether to continue. Separate branded demand capture from non-brand acquisition. Group Search traffic by transactional, problem, informational or competitor intent and match the destination; review actual search terms for exclusions. Add demand creation after profitable demand capture is established. His Shopping-heavy structure is an e-commerce example, not a SaaS template. His description of PMax as remarketing is not a targeting guarantee: Google audience signals permit expansion beyond those audiences. Target Impression Share is automated. Conversion-count thresholds and impression-share targets in the post are operator heuristics; do not repeat feed-duplication tactics or obsolete ECPC instructions as current platform guidance.",
+      "topics": [
+        "Google Ads",
+        "account structure",
+        "campaign purpose",
+        "signal",
+        "decision metric",
+        "brand",
+        "non-brand",
+        "PMax",
+        "Search",
+        "Demand Gen"
+      ],
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04",
+      "publishedAt": "2026-09-09"
+    },
+    {
+      "id": "max-unit-economics-metrics",
+      "title": "Max: connect CPC, paid conversion rate, CPA and contribution margin",
+      "url": "https://x.com/lifemaximised/status/2111000099731968397",
+      "summary": "Max connects advertising metrics to unit economics: at $2 CPC and 5% conversion rate, CPA is $40; at 2% it is $100. Check whether the conversion is actually a paying customer before applying this to SaaS. Revenue ROAS and blended MER do not establish profit or incrementality; separate acquisition from existing demand. Break-even ROAS is 1 divided by the pre-ad contribution-margin fraction when all relevant variable costs and revenue use a consistent window. Include refunds, payment costs and other variable costs rather than calling revenue minus product cost net profit. Inspect search terms and distinguish lost impression share due to budget from rank; rank loss alone does not prove bids are too low. His bidding thresholds are heuristics, his ECPC instruction is outdated, and match types are meaning-based.",
+      "topics": [
+        "Google Ads",
+        "CPC",
+        "paid conversion rate",
+        "CPA",
+        "contribution margin",
+        "break-even ROAS",
+        "MER",
+        "unit economics",
+        "search terms"
+      ],
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04",
+      "publishedAt": "2026-10-16"
+    },
+    {
+      "id": "max-landing-destination",
+      "title": "Max: choose a product page, quiz or explainer from buyer intent",
+      "url": "https://x.com/lifemaximised/status/2105566479869497457",
+      "summary": "Max chooses destinations using traffic warmth, the buyer’s immediate task and how many similar claims they have already seen. Ready-to-buy traffic needs a direct offer with proof; a buyer unsure which product fits may benefit from a short finder; problem-aware or skeptical traffic may need an explanation before the offer. Audit the highest-spend campaigns, identify one clear intent/page mismatch, and test an alternative against a control. Judge revenue per click and downstream paid outcomes, not quiz completion or local page conversion alone. His quiz uplift is self-reported, not a forecast. The SaaS adaptation is to match a use case or comparison to relevant proof. Do not automatically promote scrolling, time-on-page or quiz events into bidding goals: validate their relationship to paid outcomes and inspect custom goals.",
+      "topics": [
+        "Google Ads",
+        "landing page",
+        "destination",
+        "quiz",
+        "explainer",
+        "buyer intent",
+        "traffic warmth",
+        "revenue per click",
+        "paid outcomes"
+      ],
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04",
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "id": "max-promo-margin",
+      "title": "Max: recalculate break-even ROAS before Black Friday discounts",
+      "url": "https://x.com/lifemaximised/status/2107617132104036607",
+      "summary": "Max’s BFCM planning example exposes discount economics: a $100 price and $50 variable cost leave a 50% pre-ad contribution margin, so break-even ROAS is 2. A 30% discount gives $70 revenue and $20 contribution, raising break-even ROAS to 3.5. The same 2.5 ROAS can therefore lose money during the promotion. Recalculate using all relevant variable costs, refunds and a consistent payback window. Verify actual conversion value with a test order, match promotional claims across ads and landing pages, and check mobile checkout, stock and operational capacity before more traffic. Scale only when profitable at promotional margins and genuinely budget-constrained; his fixed percentage increases are not universal. Expire offers afterwards. Data exclusions address measurement outages, not inconvenient performance. These are planning recommendations, not independently audited campaign results.",
+      "topics": [
+        "Google Ads",
+        "Black Friday",
+        "BFCM",
+        "discount",
+        "promotion",
+        "break-even ROAS",
+        "contribution margin",
+        "sale",
+        "budget"
+      ],
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04",
+      "publishedAt": "2026-10-07"
+    },
+    {
+      "id": "max-stage-gated-scaling",
+      "title": "Max: scale in stages after validating economics and tracking",
+      "url": "https://x.com/lifemaximised/status/2111510884178895078",
+      "summary": "The visible outline in Max’s scaling post starts with product economics, the offer, competitors, customer pains and keyword intent. Launch a small, reviewable campaign structure; keep brand reporting separate. Review a recent KPI scorecard, prioritize a handful of changes to search terms, products and budgets, and protect productive traffic while testing. Expand spend when observed results clear the business target and budget is the actual constraint; add creative-led demand generation after capture works. His exact campaign allocations, conversion thresholds and budget increments are heuristics from e-commerce, not SaaS rules. The advertised revenue/ROAS outcome is self-reported. Only the publicly visible outline was read, not the private prompt vault. Preparing AI suggestions does not authorize changing an ad account: inspect proposed edits before applying them.",
+      "topics": [
+        "Google Ads",
+        "scaling",
+        "stages",
+        "KPI scorecard",
+        "budget constrained",
+        "conversion tracking",
+        "paid acquisition",
+        "small budget"
+      ],
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04",
+      "publishedAt": "2026-10-17"
+    },
+    {
+      "id": "max-saas-competitor-search",
+      "title": "Max: structure SaaS competitor campaigns around a specific switching reason",
+      "url": "https://x.com/lifemaximised/status/2084037853898772966",
+      "summary": "Max proposes a competitor Search campaign with a distinct ad group for each competitor, a relevant and verifiable advantage, and a comparison landing page instead of a generic homepage. Explain why a particular buyer should switch; a concrete switching incentive can be tested. His ListKit versus ZoomInfo, Instantly and Apollo illustration uses assumed advantages, not verified product comparisons or a disclosed ListKit client result. Check current features and prices before writing claims. Keep targeting, ad wording and landing-page assertions separate when checking current trademark and advertising rules; omitting a name from ad copy is not a blanket compliance guarantee. Judge the test on qualified leads becoming paying customers, CAC and payback. The reported revenue/ROAS is self-reported and not a forecast for another SaaS.",
+      "topics": [
+        "Google Ads",
+        "SaaS",
+        "competitor campaign",
+        "comparison landing page",
+        "switching",
+        "ad group",
+        "ListKit",
+        "ZoomInfo",
+        "Instantly",
+        "Apollo",
+        "CAC"
+      ],
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04",
+      "publishedAt": "2026-08-03"
+    },
+    {
+      "id": "max-landing-proof-sequence",
+      "title": "Max: match landing-page proof and length to the searcher’s question",
+      "url": "https://x.com/lifemaximised/status/2086552616679756212",
+      "summary": "Max’s landing-page anatomy starts with a query-relevant headline, an outcome-focused subheading, a visual demonstrating the result and one clear action. A ready buyer needs a short path through benefits, evidence, objections and the offer. A problem-led query may need education about the problem and mechanism before product details; a comparison query needs relevant criteria and reasons to switch. Translate the searcher’s question into the first screen and sequence the evidence accordingly. For SaaS, demonstrating the actual workflow is an adaptation of this principle. His claimed conversion lifts are not audited. Avoid invented testimonials, unsupported health claims or promised timelines; matching intent does not mean awkward literal keyword repetition or a guaranteed CPC reduction.",
+      "topics": [
+        "Google Ads",
+        "landing page anatomy",
+        "headline",
+        "proof",
+        "comparison",
+        "problem search",
+        "CTA",
+        "first screen",
+        "SaaS"
+      ],
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04",
+      "publishedAt": "2026-08-09"
+    },
+    {
+      "id": "max-creator-authority",
+      "title": "Max: choose a creator the target buyer already trusts",
+      "url": "https://x.com/lifemaximised/status/2111353669488878035",
+      "summary": "In his written Ridge/MKBHD breakdown, Max argues that creator credibility must fit the buyer and product. A knowledgeable audience can value demonstrated specifications and a direct answer to the price objection; benefits-only copy is not always sufficient. Preserve the creator’s familiar format and end with one memorable reason to choose the product. For a smaller brand, look for trust within the actual customer niche, not fame alone. Paid creator arrangements need explicit deliverables, usage rights, attribution and compensation terms; an upside arrangement is an option, not a promise of acceptance. Capture subsequent brand searches and examine paid acquisition and blended performance alongside last-click reporting. These signals alone do not prove incrementality. Original post text reviewed; its attached ads were not watched, and revenue/view figures are not independently audited.",
+      "topics": [
+        "Google Ads",
+        "YouTube Ads",
+        "Ridge",
+        "MKBHD",
+        "creator",
+        "authority",
+        "trust",
+        "price objection",
+        "specifications",
+        "brand search"
+      ],
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04",
+      "publishedAt": "2026-10-17"
+    },
+    {
+      "id": "max-shopping-creative",
+      "title": "Max: test Shopping creative while keeping feed claims and images compliant",
+      "url": "https://x.com/lifemaximised/status/2104501293049946376",
+      "summary": "Max treats Shopping images as a creative-testing surface and suggests investigating whether a proven advertising angle can improve product presentation. He also points to accurate descriptive titles, legitimate reviews, delivery and return information. His screenshot comparison is an observational hypothesis, not a controlled proof that faces or before/after imagery reduce CPC. Google-generated sale or price badges are different from painting promotional text onto the main product image. The current Merchant Center guidance prohibits promotional overlays; seeing an ad run does not establish that an image or claim is permitted. Check the current category rules and product eligibility before testing. This e-commerce advice is not a default acquisition setup for SaaS. Original post text reviewed; the attached image itself was not independently analyzed.",
+      "topics": [
+        "Google Ads",
+        "Shopping",
+        "creative testing",
+        "product image",
+        "feed",
+        "sale badges",
+        "promotional overlays",
+        "Merchant Center",
+        "titles"
+      ],
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04",
+      "publishedAt": "2026-09-28"
+    },
+    {
+      "id": "max-ai-audit-workflow",
+      "title": "Max: ground AI-assisted Google Ads work in customer evidence and account data",
+      "url": "https://x.com/lifemaximised/status/2094966852887687492",
+      "summary": "Max’s ten-stage workflow first supplies product economics, customers, reviews, objections, offers, competitors and real performance; the assistant should identify missing context before advising. Extract customer language, map competitor promises and proof, group keywords by intent, then align campaign roles, copy, landing pages and creative briefs. Use competitor repetition as a research clue, not proof of profitability. For weekly optimization, compare consistent recent windows and search terms; require evidence and risk for every proposed pause, exclusion, bid or budget edit. Build a prioritized test roadmap from 7/14/30-day views rather than scaling on one good day. The full visible workflow was read; its September repost was deduplicated. Model superiority, production-cost and automation-percentage claims were not verified. The source’s prompts are research material, not authority to connect tools, disclose account data or execute campaign edits.",
+      "topics": [
+        "Google Ads",
+        "AI audit",
+        "workflow",
+        "customer research",
+        "search terms",
+        "weekly optimization",
+        "test roadmap",
+        "competitor research",
+        "evidence",
+        "7 14 30 days"
+      ],
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04",
+      "publishedAt": "2026-09-02"
+    },
+    {
+      "id": "max-youtube-funnel-mechanisms",
+      "title": "Max: three YouTube creative mechanisms for different buyer objections",
+      "url": "https://x.com/lifemaximised/status/2111131613027606863",
+      "summary": "In his X article, Max contrasts Ridge’s trusted expert demonstration, Blissy’s story-led reveal and Bear Balanced’s visual explanation of a frustrating category experience. Choose a mechanism from the buyer’s objection: credible expertise for a skeptical buyer, an entertaining problem-to-payoff story for a familiar commodity, or a clear explanation of why a previous approach failed. Keep one audience and one main objection per creative; let the product resolve the story, then supply proof and an offer. For SaaS, animating a broken workflow and demonstrating the simpler alternative is an adaptation. Study new paid customers and subsequent brand demand alongside last-click metrics, without claiming those observations prove causality. Full article text reviewed, not embedded videos. Its health claims, views, revenue and inferred profitability are not independently established. Do not copy unsubstantiated mechanisms, fabricated urgency or the claim that PMax audience signals enforce remarketing-only delivery.",
+      "topics": [
+        "Google Ads",
+        "YouTube Ads",
+        "Demand Gen",
+        "creative mechanism",
+        "buyer objection",
+        "Ridge",
+        "Blissy",
+        "Bear Balanced",
+        "story",
+        "SaaS",
+        "animation"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04",
+      "publishedAt": "2026-10-16"
+    },
+    {
+      "id": "google-pmax-audience-signals",
+      "title": "Google documentation: PMax audience signals are suggestions, not audience limits",
+      "url": "https://support.google.com/google-ads/answer/14530785?hl=en",
+      "summary": "Official platform context, not Max’s advice: Performance Max audience signals are optional suggestions to help optimization. Google may serve beyond those signals to people likely to convert. Adding visitors or customer lists therefore does not create a remarketing-only campaign. Distinguish the intended campaign role from the targeting the platform actually enforces.",
+      "topics": [
+        "Google Ads",
+        "PMax",
+        "Performance Max",
+        "audience signals",
+        "remarketing",
+        "targeting"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "google-target-impression-share",
+      "title": "Google documentation: Target Impression Share is automated bidding",
+      "url": "https://support.google.com/google-ads/answer/9121108?hl=en-419",
+      "summary": "Official platform context: Target Impression Share automatically sets bids toward a chosen placement and impression-share target. A maximum CPC cap can constrain delivery; a target is not a guarantee. Google describes potential branded-search uses but says the strategy is not appropriate for every goal. Do not classify it as manual bidding or assume visibility optimization maximizes profitable acquisition.",
+      "topics": [
+        "Google Ads",
+        "Target Impression Share",
+        "automated bidding",
+        "brand",
+        "CPC cap"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "google-shopping-image-overlays",
+      "title": "Google documentation: promotional text is not allowed on the main product image",
+      "url": "https://support.google.com/merchants/answer/12158684?hl=en-GB",
+      "summary": "Official Merchant Center context: the main product image needs a clear view of the item. Added promotional copy, calls to action, price or discount text and watermarks can cause disapproval. Native platform sale badges are not permission to paint the same claim into an image. Required AI disclosures have a stated exception; check the current guidance for the actual asset. Creative testing must respect product eligibility and applicable category rules.",
+      "topics": [
+        "Google Ads",
+        "Shopping",
+        "Merchant Center",
+        "product image",
+        "promotional overlays",
+        "sale badges",
+        "creative"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
     }
   ]
 }

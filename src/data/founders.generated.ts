@@ -26488,6 +26488,81 @@ export const FOUNDERS: Founder[] = [
         "title": "Google documentation: Enhanced CPC retirement for Search and Display",
         "url": "https://support.google.com/google-ads/answer/2464964?hl=en",
         "type": "article"
+      },
+      {
+        "title": "Max: audit branded searches, misspellings and comparison queries",
+        "url": "https://x.com/lifemaximised/status/2117964524330352996",
+        "type": "x"
+      },
+      {
+        "title": "Max: give each Google Ads campaign a purpose, signal and decision metric",
+        "url": "https://x.com/lifemaximised/status/2097580886695006461",
+        "type": "x"
+      },
+      {
+        "title": "Max: connect CPC, paid conversion rate, CPA and contribution margin",
+        "url": "https://x.com/lifemaximised/status/2111000099731968397",
+        "type": "x"
+      },
+      {
+        "title": "Max: choose a product page, quiz or explainer from buyer intent",
+        "url": "https://x.com/lifemaximised/status/2105566479869497457",
+        "type": "x"
+      },
+      {
+        "title": "Max: recalculate break-even ROAS before Black Friday discounts",
+        "url": "https://x.com/lifemaximised/status/2107617132104036607",
+        "type": "x"
+      },
+      {
+        "title": "Max: scale in stages after validating economics and tracking",
+        "url": "https://x.com/lifemaximised/status/2111510884178895078",
+        "type": "x"
+      },
+      {
+        "title": "Max: structure SaaS competitor campaigns around a specific switching reason",
+        "url": "https://x.com/lifemaximised/status/2084037853898772966",
+        "type": "x"
+      },
+      {
+        "title": "Max: match landing-page proof and length to the searcher’s question",
+        "url": "https://x.com/lifemaximised/status/2086552616679756212",
+        "type": "x"
+      },
+      {
+        "title": "Max: choose a creator the target buyer already trusts",
+        "url": "https://x.com/lifemaximised/status/2111353669488878035",
+        "type": "x"
+      },
+      {
+        "title": "Max: test Shopping creative while keeping feed claims and images compliant",
+        "url": "https://x.com/lifemaximised/status/2104501293049946376",
+        "type": "x"
+      },
+      {
+        "title": "Max: ground AI-assisted Google Ads work in customer evidence and account data",
+        "url": "https://x.com/lifemaximised/status/2094966852887687492",
+        "type": "x"
+      },
+      {
+        "title": "Max: three YouTube creative mechanisms for different buyer objections",
+        "url": "https://x.com/lifemaximised/status/2111131613027606863",
+        "type": "article"
+      },
+      {
+        "title": "Google documentation: PMax audience signals are suggestions, not audience limits",
+        "url": "https://support.google.com/google-ads/answer/14530785?hl=en",
+        "type": "article"
+      },
+      {
+        "title": "Google documentation: Target Impression Share is automated bidding",
+        "url": "https://support.google.com/google-ads/answer/9121108?hl=en-419",
+        "type": "article"
+      },
+      {
+        "title": "Google documentation: promotional text is not allowed on the main product image",
+        "url": "https://support.google.com/merchants/answer/12158684?hl=en-GB",
+        "type": "article"
       }
     ],
     "library": [
@@ -26632,6 +26707,333 @@ export const FOUNDERS: Founder[] = [
           "Search",
           "Display",
           "enhanced conversions"
+        ]
+      },
+      {
+        "id": "max-brand-serp-audit",
+        "title": "Max: audit branded searches, misspellings and comparison queries",
+        "url": "https://x.com/lifemaximised/status/2117964524330352996",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-11-04",
+        "topics": [
+          "Google Ads",
+          "brand search",
+          "brand defense",
+          "misspellings",
+          "competitor queries",
+          "AG1",
+          "incrementality",
+          "branded ROAS",
+          "brand",
+          "product",
+          "ads",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "max-campaign-purpose",
+        "title": "Max: give each Google Ads campaign a purpose, signal and decision metric",
+        "url": "https://x.com/lifemaximised/status/2097580886695006461",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-09-09",
+        "topics": [
+          "Google Ads",
+          "account structure",
+          "campaign purpose",
+          "signal",
+          "decision metric",
+          "brand",
+          "non-brand",
+          "PMax",
+          "Search",
+          "Demand Gen",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "max-unit-economics-metrics",
+        "title": "Max: connect CPC, paid conversion rate, CPA and contribution margin",
+        "url": "https://x.com/lifemaximised/status/2111000099731968397",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-16",
+        "topics": [
+          "Google Ads",
+          "CPC",
+          "paid conversion rate",
+          "CPA",
+          "contribution margin",
+          "break-even ROAS",
+          "MER",
+          "unit economics",
+          "search terms",
+          "revenue",
+          "acquisition",
+          "product"
+        ]
+      },
+      {
+        "id": "max-landing-destination",
+        "title": "Max: choose a product page, quiz or explainer from buyer intent",
+        "url": "https://x.com/lifemaximised/status/2105566479869497457",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-01",
+        "topics": [
+          "Google Ads",
+          "landing page",
+          "destination",
+          "quiz",
+          "explainer",
+          "buyer intent",
+          "traffic warmth",
+          "revenue per click",
+          "paid outcomes",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "max-promo-margin",
+        "title": "Max: recalculate break-even ROAS before Black Friday discounts",
+        "url": "https://x.com/lifemaximised/status/2107617132104036607",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-07",
+        "topics": [
+          "Google Ads",
+          "Black Friday",
+          "BFCM",
+          "discount",
+          "promotion",
+          "break-even ROAS",
+          "contribution margin",
+          "sale",
+          "budget",
+          "revenue",
+          "ads"
+        ]
+      },
+      {
+        "id": "max-stage-gated-scaling",
+        "title": "Max: scale in stages after validating economics and tracking",
+        "url": "https://x.com/lifemaximised/status/2111510884178895078",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-17",
+        "topics": [
+          "Google Ads",
+          "scaling",
+          "stages",
+          "KPI scorecard",
+          "budget constrained",
+          "conversion tracking",
+          "paid acquisition",
+          "small budget",
+          "product",
+          "launch",
+          "brand",
+          "revenue",
+          "ai"
+        ]
+      },
+      {
+        "id": "max-saas-competitor-search",
+        "title": "Max: structure SaaS competitor campaigns around a specific switching reason",
+        "url": "https://x.com/lifemaximised/status/2084037853898772966",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-03",
+        "topics": [
+          "Google Ads",
+          "SaaS",
+          "competitor campaign",
+          "comparison landing page",
+          "switching",
+          "ad group",
+          "ListKit",
+          "ZoomInfo",
+          "Instantly",
+          "Apollo",
+          "CAC",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "max-landing-proof-sequence",
+        "title": "Max: match landing-page proof and length to the searcher’s question",
+        "url": "https://x.com/lifemaximised/status/2086552616679756212",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-09",
+        "topics": [
+          "Google Ads",
+          "landing page anatomy",
+          "headline",
+          "proof",
+          "comparison",
+          "problem search",
+          "CTA",
+          "first screen",
+          "SaaS",
+          "product"
+        ]
+      },
+      {
+        "id": "max-creator-authority",
+        "title": "Max: choose a creator the target buyer already trusts",
+        "url": "https://x.com/lifemaximised/status/2111353669488878035",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-17",
+        "topics": [
+          "Google Ads",
+          "YouTube Ads",
+          "Ridge",
+          "MKBHD",
+          "creator",
+          "authority",
+          "trust",
+          "price objection",
+          "specifications",
+          "brand search",
+          "product",
+          "brand",
+          "acquisition",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "max-shopping-creative",
+        "title": "Max: test Shopping creative while keeping feed claims and images compliant",
+        "url": "https://x.com/lifemaximised/status/2104501293049946376",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-09-28",
+        "topics": [
+          "Google Ads",
+          "Shopping",
+          "creative testing",
+          "product image",
+          "feed",
+          "sale badges",
+          "promotional overlays",
+          "Merchant Center",
+          "titles",
+          "product",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "max-ai-audit-workflow",
+        "title": "Max: ground AI-assisted Google Ads work in customer evidence and account data",
+        "url": "https://x.com/lifemaximised/status/2094966852887687492",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-09-02",
+        "topics": [
+          "Google Ads",
+          "AI audit",
+          "workflow",
+          "customer research",
+          "search terms",
+          "weekly optimization",
+          "test roadmap",
+          "competitor research",
+          "evidence",
+          "7 14 30 days",
+          "product"
+        ]
+      },
+      {
+        "id": "max-youtube-funnel-mechanisms",
+        "title": "Max: three YouTube creative mechanisms for different buyer objections",
+        "url": "https://x.com/lifemaximised/status/2111131613027606863",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-16",
+        "topics": [
+          "Google Ads",
+          "YouTube Ads",
+          "Demand Gen",
+          "creative mechanism",
+          "buyer objection",
+          "Ridge",
+          "Blissy",
+          "Bear Balanced",
+          "story",
+          "SaaS",
+          "animation",
+          "product",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "google-pmax-audience-signals",
+        "title": "Google documentation: PMax audience signals are suggestions, not audience limits",
+        "url": "https://support.google.com/google-ads/answer/14530785?hl=en",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "Google Ads",
+          "PMax",
+          "Performance Max",
+          "audience signals",
+          "remarketing",
+          "targeting"
+        ]
+      },
+      {
+        "id": "google-target-impression-share",
+        "title": "Google documentation: Target Impression Share is automated bidding",
+        "url": "https://support.google.com/google-ads/answer/9121108?hl=en-419",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "Google Ads",
+          "Target Impression Share",
+          "automated bidding",
+          "brand",
+          "CPC cap",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "google-shopping-image-overlays",
+        "title": "Google documentation: promotional text is not allowed on the main product image",
+        "url": "https://support.google.com/merchants/answer/12158684?hl=en-GB",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "Google Ads",
+          "Shopping",
+          "Merchant Center",
+          "product image",
+          "promotional overlays",
+          "sale badges",
+          "creative",
+          "product",
+          "ai"
         ]
       }
     ]
