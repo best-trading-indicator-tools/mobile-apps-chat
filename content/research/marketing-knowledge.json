@@ -4894,5 +4894,48 @@
       }
     ],
     "publishedAt": "2023-11-09"
+  },
+  {
+    "id": "ayo-tiktok-reverse-engineering-2026-11-03",
+    "title": "Ayo O on TikTok recommendation scores, device context and attention recovery",
+    "author": "Ayo O (@ayoships)",
+    "url": "https://x.com/ayoships/status/2117650684774580249",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-03",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "tiktok",
+      "algorithm",
+      "recommendations",
+      "For You feed",
+      "ranking",
+      "recommend scores",
+      "skip",
+      "completion",
+      "watch time",
+      "engagement",
+      "on-device models",
+      "device context",
+      "motion sensors",
+      "gyroscope",
+      "mute",
+      "unsent messages",
+      "attention recovery",
+      "drowsiness",
+      "ayoships"
+    ],
+    "activationTopics": [
+      "tiktok",
+      "ayoships",
+      "gyroscope",
+      "drowsiness",
+      "recommend scores"
+    ],
+    "coverage": "Complete 88.689-second original X video transcribed locally with Whisper and the full transcript read. Frames sampled every four seconds plus eight detailed panels inspected. Post metadata and original media URL recovered through the FxTwitter mirror. This is a narration-and-panel review; the underlying app binary, network captures and model behavior were not independently reproduced.",
+    "summary": "00:00–00:25 — Ayo reports finding more than 25 on-device models and server-provided predictions for skipping, finishing, liking, opening comments and following. His cached-video panel also shows a watch-time field. These are his reverse-engineering claims, not official ranking weights.\n\n00:25–00:47 — He describes motion/activity estimates and device state accompanying feed requests, including walking or lying down, battery, charging, brightness and mute status. He interprets these as context for selecting videos.\n\n00:47–00:59 — He claims unsent message text is collected and connects it to feed personalization. The displayed typing-recommendation interface does not by itself establish that causal connection.\n\n00:59–01:25 — He describes predicted skipping triggering fresh recommendations, repeated quick skips triggering a live-video insertion, drowsiness detection and predicted app reopening. His displayed panels mix iOS requests with Java/Android identifiers; treat the behavior as reported examples rather than a universal, current TikTok specification.",
+    "application": "Sauce synthesis: Treat this as context for forming content experiments. Test a clear opening, understandable silent viewing and delivery of the promised payoff; compare early drop-off, completion and meaningful engagement, then track app visits, installs and paid conversion separately. The video supplies no evidence that targeting a battery level, posture or posting time improves distribution.",
+    "limits": "Original checked means the supplied source was reviewed, not that its technical conclusions were verified. Code names and request fields do not establish ranking causality, collection scope, server retention or deployment across app versions, accounts and platforms. No controlled experiments, creator performance lift, ranking weights or conversion results are provided. Attribute claims to Ayo; do not present unsent-message personalization, exact model counts or attention-recovery rules as independently established facts or a guaranteed virality recipe.",
+    "visuals": []
   }
 ]

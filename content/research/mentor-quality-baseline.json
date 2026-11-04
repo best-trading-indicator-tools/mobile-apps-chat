@@ -4,7 +4,7 @@
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "sharedMarketing": {
     "reviewedAt": "2026-11-04",
-    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim. Added 42 app-case visuals from original publisher stills: articles and images inspected, native resolution and decoded pixels preserved, historical measurements distinguished from UX observations and model scenarios. No generated-answer evaluation.",
+    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim. Added 42 app-case visuals from original publisher stills: articles and images inspected, native resolution and decoded pixels preserved, historical measurements distinguished from UX observations and model scenarios. No generated-answer evaluation. Added Ayo O’s November 3 TikTok breakdown: complete narration transcribed locally and read, sampled video panels inspected; underlying reverse-engineering claims not independently reproduced. Original-source review is distinct from technical validation.",
     "decisions": [
       {
         "sourceId": "victor-guo-viral-formats-2026-11-03",
@@ -837,6 +837,22 @@
         "question": "How can I coordinate email and push to reactivate users around their interests?",
         "guidance": "Sauce synthesis: Use this example to address: How can I coordinate email and push to reactivate users around their interests? Test against the current product’s audience and meaningful activation or retention outcomes.",
         "answerBoundary": "Vendor percentages use differing monthly baselines without raw counts; conversions include feature use and article reads, not purchases. The images show messaging patterns, not a transferable forecast."
+      },
+      {
+        "sourceId": "ayo-tiktok-reverse-engineering-2026-11-03",
+        "sourceUrl": "https://x.com/ayoships/status/2117650684774580249",
+        "sourceTitle": "Ayo O on TikTok recommendation scores, device context and attention recovery",
+        "question": "What does Ayo’s TikTok breakdown say about recommendation scores and device context?",
+        "guidance": "Attribute the reported skip, completion and engagement predictions plus activity/device context to Ayo. Use them to form content experiments while tracking business conversion separately.",
+        "answerBoundary": "His video is a reverse-engineering account, not official ranking weights or a controlled growth experiment. Do not infer a universal TikTok specification or guaranteed reach."
+      },
+      {
+        "sourceId": "ayo-tiktok-reverse-engineering-2026-11-03",
+        "sourceUrl": "https://x.com/ayoships/status/2117650684774580249",
+        "sourceTitle": "Ayo O on TikTok recommendation scores, device context and attention recovery",
+        "question": "Does TikTok reading an unsent message prove it changes my For You feed?",
+        "guidance": "Explain that Ayo claims this connection, but the shown typing-recommendation interface does not establish that unsent text causes feed changes. Keep reported behavior separate from demonstrated causality.",
+        "answerBoundary": "Do not assert universal collection, server retention or feed personalization from field names alone; the underlying capture and runtime behavior were not independently reproduced."
       }
     ]
   },
