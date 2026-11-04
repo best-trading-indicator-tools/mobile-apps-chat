@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "founders": "node scripts/build-founders.mjs",
+    "knowledge:health": "node --conditions=react-server --import tsx scripts/knowledge-health.mts",
     "knowledge:index": "node --conditions=react-server --import tsx scripts/index-knowledge.mts",
     "knowledge:check": "node scripts/build-founders.mjs && node --conditions=react-server --import tsx scripts/index-knowledge.mts --check",
     "knowledge:quality": "node scripts/build-founders.mjs && node --conditions=react-server --import tsx scripts/mentor-quality.mts",

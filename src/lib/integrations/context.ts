@@ -12,6 +12,7 @@ import { APPLE_GUIDELINES_URL } from '@/lib/apple-policy-types';
 import { currentAppleGuidelines } from '@/lib/apple-guidelines';
 import { personaCard } from './catalog';
 import { MARKETING_EVIDENCE_RULES, retrieveMarketingKnowledge } from '../marketing-knowledge';
+import { measureKnowledge } from '../knowledge-health/runtime';
 
 const slug = z.string().min(1).max(80).regex(/^[a-z0-9-]+$/);
 const query = z.string().trim().min(1).max(1000);
@@ -80,37 +81,41 @@ function founderOrThrow(slug: string) {
 
 export function personaContext(input: z.infer<typeof personaSchema>) {
   const founder = founderOrThrow(input.slug);
-  const mode = publicMode(input.mode);
-  const notes = retrieveKnowledge(KNOWLEDGE[input.slug] || [], input.question);
-  const sources = founder.library || [];
-  return {
-    persona: personaCard(founder),
-    mode: input.mode,
-    personaContext: `${founder.name}. ${discoveryPersona(founder).bestFor}`,
-    voice: `${mode.label}: ${mode.blurb}`,
-    ...((founder.slug === 'adapty' || founder.slug === 'adapty-subscriptions')
-      ? { reportEvidence: reportEvidence(founder.slug, input.question) } : {}),
-    sourceNotes: notes,
-    sharedMarketing: { sources: retrieveMarketingKnowledge(input.question), guidance: MARKETING_EVIDENCE_RULES },
-    sourceLinks: founder.sources,
-    researchDates: [...new Set(sources.map(source => source.checkedAt))].sort(),
-    revenueClaim: founder.mrr ? { ...founder.mrr, caveat: founder.revenueNote || 'Dated public claim, not independently audited MRR.' } : null,
-    requiredGuidance: {
-      apple: 'For App Store app topics only, call get_review_guidance(topic="apple", question=<short topic>) before Apple-platform advice. Disclose a failed live check.',
-      paywalls: `For iOS paywalls/subscriptions, call get_review_guidance(topic="paywalls", persona="${founder.slug}", question=<short topic>).`,
-    },
-    // Last field deliberately clarifies host-specific output and capability differences.
-    hostAdapter: HOST_REPLY_GUIDE,
-  };
+  return measureKnowledge('integration_context', () => {
+    const mode = publicMode(input.mode);
+    const notes = retrieveKnowledge(KNOWLEDGE[input.slug] || [], input.question);
+    const sources = founder.library || [];
+    return {
+      persona: personaCard(founder),
+      mode: input.mode,
+      personaContext: `${founder.name}. ${discoveryPersona(founder).bestFor}`,
+      voice: `${mode.label}: ${mode.blurb}`,
+      ...((founder.slug === 'adapty' || founder.slug === 'adapty-subscriptions')
+        ? { reportEvidence: reportEvidence(founder.slug, input.question) } : {}),
+      sourceNotes: notes,
+      sharedMarketing: { sources: retrieveMarketingKnowledge(input.question), guidance: MARKETING_EVIDENCE_RULES },
+      sourceLinks: founder.sources,
+      researchDates: [...new Set(sources.map(source => source.checkedAt))].sort(),
+      revenueClaim: founder.mrr ? { ...founder.mrr, caveat: founder.revenueNote || 'Dated public claim, not independently audited MRR.' } : null,
+      requiredGuidance: {
+        apple: 'For App Store app topics only, call get_review_guidance(topic="apple", question=<short topic>) before Apple-platform advice. Disclose a failed live check.',
+        paywalls: `For iOS paywalls/subscriptions, call get_review_guidance(topic="paywalls", persona="${founder.slug}", question=<short topic>).`,
+      },
+      // Last field deliberately clarifies host-specific output and capability differences.
+      hostAdapter: HOST_REPLY_GUIDE,
+    };
+  });
 }
 
 export function searchSources(input: z.infer<typeof sourcesSchema>) {
   const founder = founderOrThrow(input.slug);
-  return {
-    persona: { slug: founder.slug, name: founder.name },
-    sources: retrieveKnowledge(KNOWLEDGE[input.slug] || [], input.query).slice(0, input.limit),
-    note: 'Only relevant checked/captured/curated notes are returned. An empty result means no matching indexed note, not proof the person never discussed it. Dedicated report personas use their report pack instead.',
-  };
+  return measureKnowledge('integration_sources', () => {
+    return {
+      persona: { slug: founder.slug, name: founder.name },
+      sources: retrieveKnowledge(KNOWLEDGE[input.slug] || [], input.query).slice(0, input.limit),
+      note: 'Only relevant checked/captured/curated notes are returned. An empty result means no matching indexed note, not proof the person never discussed it. Dedicated report personas use their report pack instead.',
+    };
+  });
 }
 
 export async function reviewGuidance(input: z.infer<typeof guidanceSchema>, signal?: AbortSignal) {

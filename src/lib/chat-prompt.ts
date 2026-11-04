@@ -22,6 +22,7 @@ import { CALL_DELIVERY } from './voice';
 import { productCaseContext } from './product-cases';
 import { marketingKnowledgeContext } from './marketing-knowledge';
 import { discoveryPersona } from './persona-discovery';
+import { measureKnowledge } from './knowledge-health/runtime';
 
 // Use the same specialties as discovery. Keep the directory in the cacheable prefix
 // so a follow-up such as “who here knows about that?” can use the full conversation.
@@ -40,29 +41,31 @@ function mentorReferral(voice: boolean) {
 // determine prompt size: whole relevant passages compete for fixed budgets.
 // Pass apple as null when appleRulesApply() is false: no Apple rules or claims check enter the prompt.
 export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: string | undefined, participants: string[], apple: { policy: AppleGuidelines; check: ApplePolicyCheck } | null, visualsOverride = false, selected?: SelectedResearch, delivery?: 'voice') {
-  const raw = PERSONAS[founder.slug];
-  const query = knowledgeQuery(messages);
-  for (const slug of participants) query.focus = query.focus.replaceAll(`@${slug}`, "");
-  const hasVisuals = visualsOverride || messages.some(m => m.images?.length || m.video);
-  const m = getMode(mode);
-  const voice = delivery === 'voice';
-  const stable = personaPrompt(founder, personaCore(raw)) + '\n' + (voice ? CALL_DELIVERY : replyStyle(founder.slug) + '\n' + VISUAL_REPLY_GUIDANCE + '\n' + WEBSITE_VISUAL_FORMAT) + '\n' + REVIEW_JUDGMENT
-    + '\n' + APPLE_POLICY_PRIORITY + (isPaywallExpert(founder) ? '' : '\n' + PAYWALL_REFERENCE_PRIORITY) + WEB_EVIDENCE_RULES
-    + '\nResearch is retrieved from the full source library for this question. Only selected passages follow. Missing evidence is unknown: do not invent examples, numbers or rules. Ask a specific follow-up if the supplied passages do not support an answer.' + mentorReferral(voice);
-  const research = selected?.research ?? relevantResearch(raw, query, 12000, true);
-  const context = (research ? '\nRELEVANT PERSONA SOURCE SECTIONS\n' + research : '')
-    + knowledgeContext(selected?.notes ?? retrieveKnowledge(KNOWLEDGE[founder.slug] || [], query, 8000))
-    + productCaseContext(query)
-    + marketingKnowledgeContext(query)
-    + (hasVisuals ? visualReviewPrompt(founder) : '')
-    + paywallReference(founder, query, hasVisuals)
-    + (apple ? appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals }) + marketingClaimsCheck(founder, messages) : '')
-    + '\n' + (voice ? CALL_DELIVERY : modeDeliveryReminder(m)) + (apple ? "\n" + APPLE_POLICY_PRIORITY : '');
-  return {
-    persona: stable,
-    context,
-    mode: (voice ? `Selected tone: ${m.label}. ${m.instructions}\n${CALL_DELIVERY}` : modePrompt(m, isAdaptyExpert(founder))) + "\nMode changes delivery and depth, not the evidence or verdict. The writing-style rules, evidence standards and REVIEW JUDGMENT override any mode or source template that demands criticism, invented fixes or a fixed number of tests." + mentorRoundPrompt(founder.slug, participants)
-      + (hasVisuals ? ' For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested.' : ''),
-    effort: voice ? 'low' as const : m.effort,
-  };
+  return measureKnowledge('web_context', () => {
+    const raw = PERSONAS[founder.slug];
+    const query = knowledgeQuery(messages);
+    for (const slug of participants) query.focus = query.focus.replaceAll(`@${slug}`, "");
+    const hasVisuals = visualsOverride || messages.some(m => m.images?.length || m.video);
+    const m = getMode(mode);
+    const voice = delivery === 'voice';
+    const stable = personaPrompt(founder, personaCore(raw)) + '\n' + (voice ? CALL_DELIVERY : replyStyle(founder.slug) + '\n' + VISUAL_REPLY_GUIDANCE + '\n' + WEBSITE_VISUAL_FORMAT) + '\n' + REVIEW_JUDGMENT
+      + '\n' + APPLE_POLICY_PRIORITY + (isPaywallExpert(founder) ? '' : '\n' + PAYWALL_REFERENCE_PRIORITY) + WEB_EVIDENCE_RULES
+      + '\nResearch is retrieved from the full source library for this question. Only selected passages follow. Missing evidence is unknown: do not invent examples, numbers or rules. Ask a specific follow-up if the supplied passages do not support an answer.' + mentorReferral(voice);
+    const research = selected?.research ?? relevantResearch(raw, query, 12000, true);
+    const context = (research ? '\nRELEVANT PERSONA SOURCE SECTIONS\n' + research : '')
+      + knowledgeContext(selected?.notes ?? retrieveKnowledge(KNOWLEDGE[founder.slug] || [], query, 8000))
+      + productCaseContext(query)
+      + marketingKnowledgeContext(query)
+      + (hasVisuals ? visualReviewPrompt(founder) : '')
+      + paywallReference(founder, query, hasVisuals)
+      + (apple ? appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals }) + marketingClaimsCheck(founder, messages) : '')
+      + '\n' + (voice ? CALL_DELIVERY : modeDeliveryReminder(m)) + (apple ? "\n" + APPLE_POLICY_PRIORITY : '');
+    return {
+      persona: stable,
+      context,
+      mode: (voice ? `Selected tone: ${m.label}. ${m.instructions}\n${CALL_DELIVERY}` : modePrompt(m, isAdaptyExpert(founder))) + "\nMode changes delivery and depth, not the evidence or verdict. The writing-style rules, evidence standards and REVIEW JUDGMENT override any mode or source template that demands criticism, invented fixes or a fixed number of tests." + mentorRoundPrompt(founder.slug, participants)
+        + (hasVisuals ? ' For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested.' : ''),
+      effort: voice ? 'low' as const : m.effort,
+    };
+  });
 }

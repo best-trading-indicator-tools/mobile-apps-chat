@@ -1,27 +1,20 @@
 import 'server-only';
 import { createHmac, timingSafeEqual } from 'node:crypto';
-import { readFileSync } from 'node:fs';
-import { join } from 'node:path';
 import { PERSONAS } from '@/data/personas.generated';
 import { KNOWLEDGE } from '@/data/knowledge.generated';
 import { knowledgeQuery } from '../knowledge';
 import type { ChatTurn } from '../chat-types';
-import { contentId, personaPassages, type Passage, type SearchIndex } from './corpus';
+import { contentId, personaPassages, type Passage } from './corpus';
 import { EMBEDDING_DIMENSIONS, EMBEDDING_MODEL, embed, embeddingTokens, validVector } from './embeddings';
 import { hybridSelect, type SelectedResearch } from './hybrid';
 import { reserveEmbeddingTokens, blobBudgetStore, type SearchActors } from './budget';
 import { queryEmbeddingCache } from './query-cache';
+import { searchIndex } from './index-store';
+import { measureKnowledge, startKnowledgeTiming } from '../knowledge-health/runtime';
 
-let index: SearchIndex | undefined;
-function searchIndex(): SearchIndex | undefined {
-  try {
-    index ??= JSON.parse(readFileSync(join(process.cwd(), 'content/search/index.json'), 'utf8')) as SearchIndex;
-    return index;
-  } catch { return undefined; }
-}
 const passages = new Map<string, Passage[]>();
 function corpus(slug: string) {
-  if (!passages.has(slug)) passages.set(slug, personaPassages(slug, PERSONAS[slug], KNOWLEDGE[slug] || []));
+  if (!passages.has(slug)) passages.set(slug, measureKnowledge('corpus_prepare', () => personaPassages(slug, PERSONAS[slug], KNOWLEDGE[slug] || [])));
   return passages.get(slug)!;
 }
 const signature = (data: string, secret: string) => createHmac('sha256', secret).update(data).digest('base64url');
@@ -42,22 +35,31 @@ export function readSearchToken(token: unknown, hash: string, secret: string, no
 export async function retrieveHybrid(slug: string, messages: ChatTurn[], participants: string[], userKey: string, token: unknown, signal?: AbortSignal, actors?: SearchActors): Promise<{ selection?: SelectedResearch; token?: string }> {
   const secret = process.env.SAUCE_RETRIEVAL_SECRET;
   if (process.env.SAUCE_HYBRID_SEARCH !== 'enabled' || !secret || !process.env.SAUCE_EMBEDDING_API_KEY || !PERSONAS[slug] || !actors) return {};
-  const index = searchIndex();
-  if (!index || index.model !== EMBEDDING_MODEL || index.dimensions !== EMBEDDING_DIMENSIONS || !index.vectors) return {};
-  const candidates = corpus(slug);
-  if (!candidates.some(p => index.vectors[p.id])) return {};
-  const query = knowledgeQuery(messages);
-  for (const participant of participants) query.focus = query.focus.replaceAll(`@${participant}`, '');
-  const tokens = queryTokens(query.focus, query.previous);
-  if (!tokens.length) return {};
-  const hash = contentId(`${contentId(userKey)}\n${JSON.stringify(tokens)}`);
+  const finish = startKnowledgeTiming('hybrid_total');
+  let outcome: 'ok' | 'fallback' | 'error' = 'fallback';
   try {
+    const index = searchIndex();
+    if (!index || index.model !== EMBEDDING_MODEL || index.dimensions !== EMBEDDING_DIMENSIONS || !index.vectors) return {};
+    const candidates = corpus(slug);
+    if (!candidates.some(p => index.vectors[p.id])) return {};
+    const query = knowledgeQuery(messages);
+    for (const participant of participants) query.focus = query.focus.replaceAll(`@${participant}`, '');
+    const tokens = queryTokens(query.focus, query.previous);
+    if (!tokens.length) return {};
+    const hash = contentId(`${contentId(userKey)}\n${JSON.stringify(tokens)}`);
+    const vectorTimer = startKnowledgeTiming('query_vector');
     let vector = readSearchToken(token, hash, secret);
-    if (!vector) vector = await queryEmbeddingCache.get(hash, async () => (await embed([tokens], { signal,
-      reserve: count => reserveEmbeddingTokens(count, blobBudgetStore, Date.now(), actors) }))?.[0] || null);
+    try {
+      if (!vector) vector = await queryEmbeddingCache.get(hash, async () => (await embed([tokens], { signal,
+        reserve: count => reserveEmbeddingTokens(count, blobBudgetStore, Date.now(), actors) }))?.[0] || null);
+    } finally { vectorTimer(vector ? 'ok' : 'fallback'); }
     if (!vector) return {};
-    return { selection: hybridSelect(candidates, slug, query, vector, index.vectors), token: mintSearchToken(vector, hash, secret) };
-  } catch { return {}; }
+    const selection = measureKnowledge('hybrid_rank', () => hybridSelect(candidates, slug, query, vector!, index.vectors), { passages: candidates.length });
+    const searchToken = mintSearchToken(vector, hash, secret);
+    outcome = 'ok';
+    return { selection, token: searchToken };
+  } catch { outcome = 'error'; return {}; }
+  finally { finish(outcome); }
 }
 
 export function queryTokens(focus: string, previous: string): number[] {

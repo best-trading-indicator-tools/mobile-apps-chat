@@ -1,0 +1,51 @@
+name: Knowledge health
+
+on:
+  schedule:
+    - cron: '43 6 * * *'
+  workflow_run:
+    workflows: ['Update knowledge index']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: knowledge-health-main
+  cancel-in-progress: false
+
+jobs:
+  measure:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.head_branch == 'main' && (github.event.workflow_run.conclusion == 'success' || github.event.workflow_run.conclusion == 'failure'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run founders
+      - name: Check monitoring behavior
+        run: node --conditions=react-server --import tsx --test tests/knowledge-health.test.ts
+      - name: Load previous private report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/knowledge-health/previous.mjs
+      - name: Measure size, startup work and retrieval speed
+        run: npm run knowledge:health -- --previous output/knowledge-health-previous/report.json --history-status output/knowledge-health-previous/status.txt
+      - name: Retain report and rolling history
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: knowledge-health
+          path: output/knowledge-health/
+          retention-days: 90
+          if-no-files-found: error
