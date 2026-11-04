@@ -2857,6 +2857,278 @@
           "sourceTitle": "Compare the economics of TikTok slideshows and AI videos"
         }
       ]
+    },
+    {
+      "slug": "tyler-denk",
+      "reviewedAt": "2026-11-04",
+      "reviewBasis": "Original founder articles and interviews published by their hosts, checked against accessible text and original-language captions. Editorial application is separated from reported results.",
+      "gaps": [
+        "No independent generated-answer evaluation or causal transfer study is included. Historical company examples need validation against the user’s own product."
+      ],
+      "decisions": [
+        {
+          "question": "How should I grow a newsletter with relevant referrals and social previews?",
+          "guidance": "Choose one useful issue, publish a preview and recap, and offer a referral reward that the intended reader wants. Track engaged subscribers by source before scaling paid acquisition.",
+          "answerBoundary": "Tyler’s audience and existing distribution shaped these results. His reported acquisition prices do not forecast another newsletter’s economics.",
+          "sourceId": "denk-growth-loops",
+          "sourceUrl": "https://www.newsletteroperator.com/p/beehiiv-ceo-newsletter-growth-playbook",
+          "sourceTitle": "Tyler’s newsletter growth and referral playbook"
+        },
+        {
+          "question": "Which manual newsletter workflow is worth turning into a SaaS product?",
+          "guidance": "Observe the repeated handoffs in one customer’s publishing workflow. Prototype the step that repeatedly delays delivery, then verify other operators have the same problem before generalizing the tool.",
+          "answerBoundary": "This is a retrospective account of Morning Brew’s workflows. It does not validate demand for a new product or prove automation caused all growth.",
+          "sourceId": "denk-workflow",
+          "sourceUrl": "https://superpath-weekly.beehiiv.com/podcast/s/content_briefly/ceo_tyler_denk_wants_beehiiv_to_be_shopify_not_amazon",
+          "sourceTitle": "The operational problems that led Tyler to build beehiiv"
+        },
+        {
+          "question": "What useful lead magnet could I make for an audience of app founders?",
+          "guidance": "Package a real artifact from work your target readers need to do: an experiment log, launch checklist or annotated decision. Explain when it helped and make the newsletter’s next benefit clear.",
+          "answerBoundary": "Applying the fundraising-content example to app makers is an editorial adaptation. It does not imply access to private decks or guarantee email conversions.",
+          "sourceId": "denk-fundraising",
+          "sourceUrl": "https://mail.bigdeskenergy.com/p/how-i-raised-50m",
+          "sourceTitle": "Tyler shares his fundraising material with his audience"
+        }
+      ]
+    },
+    {
+      "slug": "luis-von-ahn",
+      "reviewedAt": "2026-11-04",
+      "reviewBasis": "Original founder articles and interviews published by their hosts, checked against accessible text and original-language captions. Editorial application is separated from reported results.",
+      "gaps": [
+        "No independent generated-answer evaluation or causal transfer study is included. Historical company examples need validation against the user’s own product."
+      ],
+      "decisions": [
+        {
+          "question": "How should I judge a paywall experiment that improves revenue but hurts retention?",
+          "guidance": "Compare the immediate revenue result with repeat use and the user benefit over a suitable follow-up window. Define acceptable damage before deciding whether the monetization change should continue.",
+          "answerBoundary": "Duolingo’s long investment horizon does not justify ignoring an independent founder’s runway. The interview does not establish a universal retention threshold.",
+          "sourceId": "vonahn-retention",
+          "sourceUrl": "https://news.theleanstartup.com/p/luis-von-ahn",
+          "sourceTitle": "Luis on retention, experimentation and the long view"
+        },
+        {
+          "question": "How can my small team experiment quickly without shipping a poor first experience?",
+          "guidance": "Pick one small user outcome, make that path work well and ship a test with a clear success measure. Review the result before expanding the feature or adding more scope.",
+          "answerBoundary": "The handbook describes Duolingo’s culture. The proposed small-team experiment is an adaptation, not a guarantee that its organizational model transfers.",
+          "sourceId": "vonahn-handbook",
+          "sourceUrl": "https://blog.duolingo.com/handbook/",
+          "sourceTitle": "Duolingo’s published operating principles"
+        },
+        {
+          "question": "How do I make a repeated learning task enjoyable without losing its real benefit?",
+          "guidance": "Start with a meaningful task and identify where effort overwhelms the reward. Test clearer progress and satisfying feedback around task completion, then check whether the intended learning or practical benefit improves.",
+          "answerBoundary": "Enjoyment and return visits alone do not establish learning. Do not present the talk as evidence that any particular streak or notification will work.",
+          "sourceId": "vonahn-learning-fun",
+          "sourceUrl": "https://www.ted.com/talks/luis_von_ahn_how_to_make_learning_as_addictive_as_social_media",
+          "sourceTitle": "Luis explains making learning competitive with social media"
+        }
+      ]
+    },
+    {
+      "slug": "rahul-vohra",
+      "reviewedAt": "2026-11-04",
+      "reviewBasis": "Original founder articles and interviews published by their hosts, checked against accessible text and original-language captions. Editorial application is separated from reported results.",
+      "gaps": [
+        "No independent generated-answer evaluation or causal transfer study is included. Historical company examples need validation against the user’s own product."
+      ],
+      "decisions": [
+        {
+          "question": "How do I turn a product-market-fit survey into a focused roadmap?",
+          "guidance": "Survey people who have experienced the core product. Identify the segment that would miss it most, preserve its main benefit and prioritize barriers reported by people who want that same benefit.",
+          "answerBoundary": "A selected survey percentage can rise without the business improving. Validate decisions against retained use and willingness to pay; the benchmark is not proof of fit.",
+          "sourceId": "vohra-pmf-engine",
+          "sourceUrl": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/",
+          "sourceTitle": "Rahul’s first-person product-market-fit method"
+        },
+        {
+          "question": "How can I make a productivity app satisfying without adding points and badges?",
+          "guidance": "Choose the feeling and clear goal of one frequent workflow. Remove lag and interruptions in its controls, then observe whether users can complete the task smoothly and want to repeat it.",
+          "answerBoundary": "These are Rahul’s design principles, not an experiment proving a retention lift. His long prelaunch development period depended on resources a new founder may lack.",
+          "sourceId": "vohra-game-design",
+          "sourceUrl": "https://saasclub.io/podcast/rahul-vohra-superhuman-342/",
+          "sourceTitle": "Rahul on game design, research and hands-on onboarding"
+        },
+        {
+          "question": "Should I polish every feature before launching my productivity app?",
+          "guidance": "Name the core job and identify the moments where poor quality prevents that job from feeling complete. Concentrate polish there, then learn from real users before expanding the product.",
+          "answerBoundary": "This is an editorial application of the interview’s quality emphasis. It does not establish an ideal launch date or justify indefinite development.",
+          "sourceId": "vohra-customer-delight",
+          "sourceUrl": "https://www.jonobacon.com/2020/05/05/rahul-vohra-on-superhuman-game-theory-and-product-market-fit/",
+          "sourceTitle": "Rahul discusses deliberate delight and product-market fit"
+        }
+      ]
+    },
+    {
+      "slug": "brian-chesky",
+      "reviewedAt": "2026-11-04",
+      "reviewBasis": "Original founder articles and interviews published by their hosts, checked against accessible text and original-language captions. Editorial application is separated from reported results.",
+      "gaps": [
+        "No independent generated-answer evaluation or causal transfer study is included. Historical company examples need validation against the user’s own product."
+      ],
+      "decisions": [
+        {
+          "question": "How can I improve onboarding with the 11-star customer experience exercise?",
+          "guidance": "Walk through one customer’s entire journey. Imagine a dramatically better experience, select one feasible detail and deliver it manually to learn what matters before automating it.",
+          "answerBoundary": "Airbnb’s service examples are thought experiments and retrospective stories. They do not prove that expensive personal service is viable for your app.",
+          "sourceId": "chesky-handcrafted",
+          "sourceUrl": "https://mastersofscale.com/brian-chesky/",
+          "sourceTitle": "Brian’s early customer visits and 11-star exercise"
+        },
+        {
+          "question": "How should product and marketing work together on a coherent launch?",
+          "guidance": "Review the customer promise, product behavior and launch explanation together. Give the work a clear owner and resolve conflicting priorities in the same review before adding more handoffs.",
+          "answerBoundary": "Airbnb’s organizational choices are context-specific. This does not justify eliminating product managers or stopping acquisition channels without examining your own evidence.",
+          "sourceId": "chesky-product-playbook",
+          "sourceUrl": "https://www.lennysnewsletter.com/p/brian-cheskys-contrarian-approach",
+          "sourceTitle": "Brian explains product, marketing and coherent leadership"
+        },
+        {
+          "question": "How should I prioritize a scattered roadmap when resources are shrinking?",
+          "guidance": "Write down the customer promise the business must preserve. Map each initiative to that promise and the capabilities it needs, then pause peripheral projects with explicit owners and consequences.",
+          "answerBoundary": "The letter concerned an extraordinary travel crisis. It is not a general recommendation for layoffs or a template for employment decisions.",
+          "sourceId": "chesky-focus",
+          "sourceUrl": "https://news.airbnb.com/a-message-from-co-founder-and-ceo-brian-chesky",
+          "sourceTitle": "Brian’s 2020 letter on returning to the core business"
+        }
+      ]
+    },
+    {
+      "slug": "jason-fried",
+      "reviewedAt": "2026-11-04",
+      "reviewBasis": "Original founder articles and interviews published by their hosts, checked against accessible text and original-language captions. Editorial application is separated from reported results.",
+      "gaps": [
+        "No independent generated-answer evaluation or causal transfer study is included. Historical company examples need validation against the user’s own product."
+      ],
+      "decisions": [
+        {
+          "question": "How can my SaaS teach its workflow without a long tooltip tour?",
+          "guidance": "Let a new user complete a real action in a safe sample project, then help them create their own. Keep explanations close to the task and observe where they still need help.",
+          "answerBoundary": "Jason describes the design, not a proven conversion uplift for Basecamp 5. Evaluate your own activation and later use before claiming improvement.",
+          "sourceId": "fried-onboarding",
+          "sourceUrl": "https://37signals.com/podcast/start-here-onboarding/",
+          "sourceTitle": "Jason explains Basecamp’s interactive onboarding"
+        },
+        {
+          "question": "Should my collaboration SaaS use flat pricing or per-seat pricing?",
+          "guidance": "Compare who pays with how the product becomes useful. Check whether charging for another participant discourages collaboration, model your costs and explain a small set of options in customer language.",
+          "answerBoundary": "37signals can fund experiments from an established business. Its pricing choices do not establish what your users will pay or what your margins can support.",
+          "sourceId": "fried-pricing",
+          "sourceUrl": "https://37signals.com/podcast/picking-pricing/",
+          "sourceTitle": "Jason and David discuss choosing understandable pricing"
+        },
+        {
+          "question": "Should a detailed request from one customer change my roadmap?",
+          "guidance": "Clarify the underlying problem and look for it across the customer group you serve. Weigh it against the product’s purpose before committing to a feature because the request is persuasive.",
+          "answerBoundary": "Repeated-feedback heuristics are weaker with few customers. Keep needed records and investigate serious bugs even when only one person reports them.",
+          "sourceId": "fried-feedback",
+          "sourceUrl": "https://37signals.com/podcast/dont-write-it-down/",
+          "sourceTitle": "Jason on recurring customer feedback and product judgment"
+        }
+      ]
+    },
+    {
+      "slug": "dharmesh-shah",
+      "reviewedAt": "2026-11-04",
+      "reviewBasis": "Original founder articles and interviews published by their hosts, checked against accessible text and original-language captions. Editorial application is separated from reported results.",
+      "gaps": [
+        "No independent generated-answer evaluation or causal transfer study is included. Historical company examples need validation against the user’s own product."
+      ],
+      "decisions": [
+        {
+          "question": "How do I reduce cancellations from customers who never get value?",
+          "guidance": "Define the result the customer bought, find the first missing step and offer focused onboarding or education that helps them complete it. Measure that result alongside renewal, not just logins.",
+          "answerBoundary": "The essay explains a customer-success principle. It does not isolate the effect of any program or prove that adding education will reduce your churn.",
+          "sourceId": "shah-success",
+          "sourceUrl": "https://www.onstartups.com/secret-to-saas-success-recognize-that-youre-not-selling-software",
+          "sourceTitle": "Dharmesh on delivering success as a service"
+        },
+        {
+          "question": "How do I stop my team turning every founder suggestion into a requirement?",
+          "guidance": "State whether a message is information, an optional suggestion or a considered recommendation. Say who owns the decision and whether a response is expected so the team can use its own context.",
+          "answerBoundary": "The tags are a communication convention, not evidence that a particular management system improves performance. They do not replace clear responsibility.",
+          "sourceId": "shah-flashtags",
+          "sourceUrl": "https://www.onstartups.com/flashtags-a-simple-hack-for-conveying-context-without-confusion",
+          "sourceTitle": "Dharmesh’s method for signaling the strength of advice"
+        },
+        {
+          "question": "How should I choose a small free tool that supports my main SaaS business?",
+          "guidance": "Choose a narrow problem your intended customer already recognizes. Make the tool useful on its own, explain the related paid workflow and evaluate qualified activation against the cost of keeping it useful.",
+          "answerBoundary": "This is an editorial application of the interview’s connected-project approach. It does not provide an experimentally validated conversion rate for free tools.",
+          "sourceId": "shah-frameworks",
+          "sourceUrl": "https://www.onstartups.com/frameworks-to-become-a-billionaire-full-video-transcript",
+          "sourceTitle": "Dharmesh on useful tools, interests and startup frameworks"
+        }
+      ]
+    },
+    {
+      "slug": "guillermo-rauch",
+      "reviewedAt": "2026-11-04",
+      "reviewBasis": "Original founder articles and interviews published by their hosts, checked against accessible text and original-language captions. Editorial application is separated from reported results.",
+      "gaps": [
+        "No independent generated-answer evaluation or causal transfer study is included. Historical company examples need validation against the user’s own product."
+      ],
+      "decisions": [
+        {
+          "question": "What should I test before shipping my small web app?",
+          "guidance": "Identify the customer’s critical path and exercise it on a deployed preview with realistic browser and network behavior. Check whether the result works reliably and quickly before expanding low-value test coverage.",
+          "answerBoundary": "This is a prioritization argument, not a reason to omit security or domain-specific correctness checks. The named tooling may have changed since 2020.",
+          "sourceId": "rauch-preview-test",
+          "sourceUrl": "https://rauchg.com/2020/develop-preview-test",
+          "sourceTitle": "Guillermo on testing deployed customer journeys"
+        },
+        {
+          "question": "When does my AI product need an agent rather than one generated answer?",
+          "guidance": "Map the user’s desired result and the steps needed to reach it. Use a bounded multi-step workflow only where it adds value, and define how completion, delays and failures appear to the user.",
+          "answerBoundary": "The essay is a strategic perspective. It does not establish that agents are appropriate for every task or remove the need to verify outputs and operating costs.",
+          "sourceId": "rauch-ai-cloud",
+          "sourceUrl": "https://rauchg.com/2025/the-ai-cloud",
+          "sourceTitle": "Guillermo’s account of the shift from pages to agent outcomes"
+        },
+        {
+          "question": "Should I open source part of my developer product to drive adoption?",
+          "guidance": "Pick a component that solves a real developer problem and make its first useful result easy to reach. Define the paid service separately and assess real usage and support needs before expanding scope.",
+          "answerBoundary": "Vercel’s history does not prove that open source will create paying customers. License, maintenance and business-model decisions need their own assessment.",
+          "sourceId": "rauch-open-source",
+          "sourceUrl": "https://news.theleanstartup.com/p/inside-vercel-the-3b-giant-that-s-changed-coding-forever",
+          "sourceTitle": "Guillermo on open source and developer adoption"
+        }
+      ]
+    },
+    {
+      "slug": "tobi-lutke",
+      "reviewedAt": "2026-11-04",
+      "reviewBasis": "Original founder articles and interviews published by their hosts, checked against accessible text and original-language captions. Editorial application is separated from reported results.",
+      "gaps": [
+        "No independent generated-answer evaluation or causal transfer study is included. Historical company examples need validation against the user’s own product."
+      ],
+      "decisions": [
+        {
+          "question": "Which metric should I use when signups rise but retention is weak?",
+          "guidance": "Choose a metric that reflects recurring customer value, specify its time window and review what changed it each week. Keep acquisition counts separate so purchased traffic cannot hide a leaking product.",
+          "answerBoundary": "Shopify’s 2013 revenue definition and growth target are historical. They are not current company guidance or a suitable default for every SaaS or commerce app.",
+          "sourceId": "lutke-compass",
+          "sourceUrl": "https://tobi.lutke.com/blogs/news/11280913-pick-your-compass-metric",
+          "sourceTitle": "Tobi on choosing a compass metric and review cadence"
+        },
+        {
+          "question": "How should I choose a product direction when the evidence is incomplete?",
+          "guidance": "Write down the uncertainty, plausible options and consequences before choosing a small next step that produces useful evidence. Record what would make you change your mind.",
+          "answerBoundary": "The structured experiment is an editorial application of Tobi’s principle. The essay itself does not prescribe these steps or guarantee a correct decision.",
+          "sourceId": "lutke-decisions",
+          "sourceUrl": "https://tobi.lutke.com/blogs/news/11280225-good-at-making-decisions",
+          "sourceTitle": "Tobi on decisions when the answer is not known"
+        },
+        {
+          "question": "How can I use AI to challenge a product decision without delegating responsibility?",
+          "guidance": "Ask for competing explanations and the assumptions behind each option. Check consequential claims against evidence, keep the decision owner explicit and try the workflow on a reversible task first.",
+          "answerBoundary": "The interview describes Tobi’s usage and Shopify’s internal system. It does not grant access to River or establish that an AI council is accurate or unbiased.",
+          "sourceId": "lutke-ai-judgment",
+          "sourceUrl": "https://fs.blog/knowledge-project-podcast/tobi-lutke-3/",
+          "sourceTitle": "Tobi on AI colleagues, competing options and judgment"
+        }
+      ]
     }
   ]
 }

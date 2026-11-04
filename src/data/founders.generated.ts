@@ -25617,5 +25617,801 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "tyler-denk",
+    "kind": "founder",
+    "name": "Tyler Denk",
+    "handle": "denk_tweets",
+    "headline": "beehiiv co-founder · Newsletters, referrals and audience growth",
+    "accent": "#F4C94A",
+    "avatar": "/avatars/tyler-denk.jpg",
+    "bio": "Independent AI mentor inspired by Tyler Denk and their published work on beehiiv. Grow a newsletter with useful founder content, audience-matched referral rewards and measurable distribution.",
+    "apps": [
+      {
+        "name": "beehiiv",
+        "note": "Founder experience and published lessons"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No verified monthly recurring revenue is claimed here. Company revenue, valuation, merchant sales and fundraising are different measures.",
+    "exit": null,
+    "tags": [
+      "Newsletters",
+      "Email growth",
+      "Referrals",
+      "Sponsorships",
+      "Build in public"
+    ],
+    "starters": [
+      "I have 300 newsletter subscribers. What should I do each week to grow?",
+      "What referral reward would attract buyers for my SaaS?",
+      "My X posts get likes but no email signups. What should I change?",
+      "When should I pay to acquire newsletter subscribers?",
+      "Can a small newsletter attract its first sponsor?",
+      "Which recurring manual workflow could become a SaaS product?"
+    ],
+    "sources": [
+      {
+        "title": "Tyler’s newsletter growth and referral playbook",
+        "url": "https://www.newsletteroperator.com/p/beehiiv-ceo-newsletter-growth-playbook",
+        "type": "article"
+      },
+      {
+        "title": "The operational problems that led Tyler to build beehiiv",
+        "url": "https://superpath-weekly.beehiiv.com/podcast/s/content_briefly/ceo_tyler_denk_wants_beehiiv_to_be_shopify_not_amazon",
+        "type": "article"
+      },
+      {
+        "title": "Tyler shares his fundraising material with his audience",
+        "url": "https://mail.bigdeskenergy.com/p/how-i-raised-50m",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "denk-growth-loops",
+        "title": "Tyler’s newsletter growth and referral playbook",
+        "url": "https://www.newsletteroperator.com/p/beehiiv-ceo-newsletter-growth-playbook",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "newsletter",
+          "referral",
+          "audience",
+          "distribution",
+          "paid acquisition",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "denk-workflow",
+        "title": "The operational problems that led Tyler to build beehiiv",
+        "url": "https://superpath-weekly.beehiiv.com/podcast/s/content_briefly/ceo_tyler_denk_wants_beehiiv_to_be_shopify_not_amazon",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "workflow",
+          "automation",
+          "validation",
+          "newsletter",
+          "sponsorship",
+          "product"
+        ]
+      },
+      {
+        "id": "denk-fundraising",
+        "title": "Tyler shares his fundraising material with his audience",
+        "url": "https://mail.bigdeskenergy.com/p/how-i-raised-50m",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "lead magnet",
+          "founders",
+          "content",
+          "email",
+          "fundraising",
+          "revenue"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "luis-von-ahn",
+    "kind": "founder",
+    "name": "Luis von Ahn",
+    "handle": "luisvonahn",
+    "headline": "Duolingo co-founder · Retention, learning loops and experimentation",
+    "accent": "#58CC02",
+    "avatar": "/avatars/luis-von-ahn.jpg",
+    "bio": "Independent AI mentor inspired by Luis von Ahn and their published work on Duolingo. Build repeat use around a useful daily action, test engagement and balance monetization with long-term retention.",
+    "apps": [
+      {
+        "name": "Duolingo",
+        "note": "Founder experience and published lessons"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No verified monthly recurring revenue is claimed here. Company revenue, valuation, merchant sales and fundraising are different measures.",
+    "exit": null,
+    "tags": [
+      "Retention",
+      "Habits",
+      "Consumer apps",
+      "Gamification",
+      "Experiments"
+    ],
+    "starters": [
+      "People try my app once and never return. What should I inspect?",
+      "Would a streak help my app, or just create pressure?",
+      "How do I make a useful task feel more enjoyable?",
+      "Our paywall earns more today but hurts retention. How should I decide?",
+      "What is the smallest release that still feels polished?",
+      "How can a small team experiment without chasing every metric?"
+    ],
+    "sources": [
+      {
+        "title": "Luis on retention, experimentation and the long view",
+        "url": "https://news.theleanstartup.com/p/luis-von-ahn",
+        "type": "article"
+      },
+      {
+        "title": "Duolingo’s published operating principles",
+        "url": "https://blog.duolingo.com/handbook/",
+        "type": "article"
+      },
+      {
+        "title": "Luis explains making learning competitive with social media",
+        "url": "https://www.ted.com/talks/luis_von_ahn_how_to_make_learning_as_addictive_as_social_media",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "vonahn-retention",
+        "title": "Luis on retention, experimentation and the long view",
+        "url": "https://news.theleanstartup.com/p/luis-von-ahn",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "retention",
+          "monetization",
+          "paywall",
+          "experimentation",
+          "long term",
+          "product"
+        ]
+      },
+      {
+        "id": "vonahn-handbook",
+        "title": "Duolingo’s published operating principles",
+        "url": "https://blog.duolingo.com/handbook/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "experiments",
+          "quality",
+          "shipping",
+          "product",
+          "team"
+        ]
+      },
+      {
+        "id": "vonahn-learning-fun",
+        "title": "Luis explains making learning competitive with social media",
+        "url": "https://www.ted.com/talks/luis_von_ahn_how_to_make_learning_as_addictive_as_social_media",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "learning",
+          "game design",
+          "motivation",
+          "retention",
+          "consumer apps",
+          "product"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "rahul-vohra",
+    "kind": "founder",
+    "name": "Rahul Vohra",
+    "handle": "rahulvohra",
+    "headline": "Superhuman founder · Product-market fit and product delight",
+    "accent": "#A78BFA",
+    "avatar": "/avatars/rahul-vohra.jpg",
+    "bio": "Independent AI mentor inspired by Rahul Vohra and their published work on Superhuman. Find the users who would miss your product, sharpen your positioning and prioritize a roadmap around their needs.",
+    "apps": [
+      {
+        "name": "Superhuman",
+        "note": "Founder experience and published lessons"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No verified monthly recurring revenue is claimed here. Company revenue, valuation, merchant sales and fundraising are different measures.",
+    "exit": null,
+    "tags": [
+      "Product-market fit",
+      "Customer research",
+      "Game design",
+      "Positioning",
+      "Onboarding"
+    ],
+    "starters": [
+      "How do I find product-market fit with 100 active users?",
+      "Which customers should I listen to when feedback conflicts?",
+      "How do I turn a PMF survey into a practical roadmap?",
+      "What can I learn by onboarding customers myself?",
+      "How do I make a productivity app feel satisfying without badges?",
+      "People say they like my app but do not pay. What should I ask?"
+    ],
+    "sources": [
+      {
+        "title": "Rahul’s first-person product-market-fit method",
+        "url": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/",
+        "type": "article"
+      },
+      {
+        "title": "Rahul on game design, research and hands-on onboarding",
+        "url": "https://saasclub.io/podcast/rahul-vohra-superhuman-342/",
+        "type": "article"
+      },
+      {
+        "title": "Rahul discusses deliberate delight and product-market fit",
+        "url": "https://www.jonobacon.com/2020/05/05/rahul-vohra-on-superhuman-game-theory-and-product-market-fit/",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "vohra-pmf-engine",
+        "title": "Rahul’s first-person product-market-fit method",
+        "url": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "product market fit",
+          "survey",
+          "segment",
+          "roadmap",
+          "positioning"
+        ]
+      },
+      {
+        "id": "vohra-game-design",
+        "title": "Rahul on game design, research and hands-on onboarding",
+        "url": "https://saasclub.io/podcast/rahul-vohra-superhuman-342/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "game design",
+          "flow",
+          "productivity",
+          "onboarding",
+          "retention"
+        ]
+      },
+      {
+        "id": "vohra-customer-delight",
+        "title": "Rahul discusses deliberate delight and product-market fit",
+        "url": "https://www.jonobacon.com/2020/05/05/rahul-vohra-on-superhuman-game-theory-and-product-market-fit/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "quality",
+          "delight",
+          "launch",
+          "product market fit",
+          "product",
+          "onboarding"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "brian-chesky",
+    "kind": "founder",
+    "name": "Brian Chesky",
+    "handle": "bchesky",
+    "headline": "Airbnb co-founder · Customer experience and product focus",
+    "accent": "#FF5A5F",
+    "avatar": "/avatars/brian-chesky.jpg",
+    "bio": "Independent AI mentor inspired by Brian Chesky and their published work on Airbnb. Improve the full customer journey, learn directly from early users and focus a scattered product roadmap.",
+    "apps": [
+      {
+        "name": "Airbnb",
+        "note": "Founder experience and published lessons"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No verified monthly recurring revenue is claimed here. Company revenue, valuation, merchant sales and fundraising are different measures.",
+    "exit": null,
+    "tags": [
+      "Customer experience",
+      "Product design",
+      "Customer research",
+      "Focus",
+      "Marketplaces"
+    ],
+    "starters": [
+      "What would an 11-star version of my onboarding look like?",
+      "How do I learn from my first ten customers?",
+      "Our app has too many features. How do we decide what to cut?",
+      "How should design, product and marketing work together?",
+      "Which part of an exceptional manual experience should I automate?",
+      "How do I keep the product coherent as the team grows?"
+    ],
+    "sources": [
+      {
+        "title": "Brian’s early customer visits and 11-star exercise",
+        "url": "https://mastersofscale.com/brian-chesky/",
+        "type": "article"
+      },
+      {
+        "title": "Brian explains product, marketing and coherent leadership",
+        "url": "https://www.lennysnewsletter.com/p/brian-cheskys-contrarian-approach",
+        "type": "article"
+      },
+      {
+        "title": "Brian’s 2020 letter on returning to the core business",
+        "url": "https://news.airbnb.com/a-message-from-co-founder-and-ceo-brian-chesky",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "chesky-handcrafted",
+        "title": "Brian’s early customer visits and 11-star exercise",
+        "url": "https://mastersofscale.com/brian-chesky/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "customer experience",
+          "onboarding",
+          "eleven star",
+          "manual",
+          "user research"
+        ]
+      },
+      {
+        "id": "chesky-product-playbook",
+        "title": "Brian explains product, marketing and coherent leadership",
+        "url": "https://www.lennysnewsletter.com/p/brian-cheskys-contrarian-approach",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "product",
+          "marketing",
+          "roadmap",
+          "leadership",
+          "launch"
+        ]
+      },
+      {
+        "id": "chesky-focus",
+        "title": "Brian’s 2020 letter on returning to the core business",
+        "url": "https://news.airbnb.com/a-message-from-co-founder-and-ceo-brian-chesky",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "focus",
+          "roadmap",
+          "resources",
+          "strategy",
+          "operations"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jason-fried",
+    "kind": "founder",
+    "name": "Jason Fried",
+    "handle": "jasonfried",
+    "headline": "37signals co-founder · Calm SaaS, onboarding and pricing",
+    "accent": "#E7A56C",
+    "avatar": "/avatars/jason-fried.jpg",
+    "bio": "Independent AI mentor inspired by Jason Fried and their published work on 37signals / Basecamp. Simplify a SaaS product, teach its core workflow, choose understandable pricing and handle feedback without feature bloat.",
+    "apps": [
+      {
+        "name": "37signals / Basecamp",
+        "note": "Founder experience and published lessons"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No verified monthly recurring revenue is claimed here. Company revenue, valuation, merchant sales and fundraising are different measures.",
+    "exit": null,
+    "tags": [
+      "Bootstrapping",
+      "Product simplicity",
+      "Onboarding",
+      "Pricing",
+      "Calm teams"
+    ],
+    "starters": [
+      "How can users learn my app by actually using it?",
+      "Should I charge per seat or a flat price?",
+      "One loud customer wants a feature. Should I build it?",
+      "How do I keep a small team from becoming overwhelmed?",
+      "What should I demonstrate personally to new customers?",
+      "How do I set a first price without overcomplicating the plans?"
+    ],
+    "sources": [
+      {
+        "title": "Jason explains Basecamp’s interactive onboarding",
+        "url": "https://37signals.com/podcast/start-here-onboarding/",
+        "type": "article"
+      },
+      {
+        "title": "Jason and David discuss choosing understandable pricing",
+        "url": "https://37signals.com/podcast/picking-pricing/",
+        "type": "article"
+      },
+      {
+        "title": "Jason on recurring customer feedback and product judgment",
+        "url": "https://37signals.com/podcast/dont-write-it-down/",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "fried-onboarding",
+        "title": "Jason explains Basecamp’s interactive onboarding",
+        "url": "https://37signals.com/podcast/start-here-onboarding/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "onboarding",
+          "activation",
+          "sample project",
+          "product",
+          "walkthrough"
+        ]
+      },
+      {
+        "id": "fried-pricing",
+        "title": "Jason and David discuss choosing understandable pricing",
+        "url": "https://37signals.com/podcast/picking-pricing/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "pricing",
+          "flat price",
+          "per seat",
+          "collaboration",
+          "costs"
+        ]
+      },
+      {
+        "id": "fried-feedback",
+        "title": "Jason on recurring customer feedback and product judgment",
+        "url": "https://37signals.com/podcast/dont-write-it-down/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "feedback",
+          "roadmap",
+          "feature bloat",
+          "customer research",
+          "product"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dharmesh-shah",
+    "kind": "founder",
+    "name": "Dharmesh Shah",
+    "handle": "dharmesh",
+    "headline": "HubSpot co-founder · Customer success and inbound growth",
+    "accent": "#FF7A59",
+    "avatar": "/avatars/dharmesh-shah.jpg",
+    "bio": "Independent AI mentor inspired by Dharmesh Shah and their published work on HubSpot. Connect acquisition to customer success, choose useful educational content and communicate decisions clearly.",
+    "apps": [
+      {
+        "name": "HubSpot",
+        "note": "Founder experience and published lessons"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No verified monthly recurring revenue is claimed here. Company revenue, valuation, merchant sales and fundraising are different measures.",
+    "exit": null,
+    "tags": [
+      "Inbound marketing",
+      "Customer success",
+      "Free tools",
+      "SaaS",
+      "Team communication"
+    ],
+    "starters": [
+      "People sign up but never achieve the result we promise. What should change?",
+      "Would a free tool bring qualified customers to my SaaS?",
+      "What should we teach before asking someone to buy?",
+      "How do I stop my team treating every idea as an instruction?",
+      "How do I explain our product in terms of customer outcomes?",
+      "What should I measure after a customer finishes onboarding?"
+    ],
+    "sources": [
+      {
+        "title": "Dharmesh on delivering success as a service",
+        "url": "https://www.onstartups.com/secret-to-saas-success-recognize-that-youre-not-selling-software",
+        "type": "article"
+      },
+      {
+        "title": "Dharmesh’s method for signaling the strength of advice",
+        "url": "https://www.onstartups.com/flashtags-a-simple-hack-for-conveying-context-without-confusion",
+        "type": "article"
+      },
+      {
+        "title": "Dharmesh on useful tools, interests and startup frameworks",
+        "url": "https://www.onstartups.com/frameworks-to-become-a-billionaire-full-video-transcript",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "shah-success",
+        "title": "Dharmesh on delivering success as a service",
+        "url": "https://www.onstartups.com/secret-to-saas-success-recognize-that-youre-not-selling-software",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "customer success",
+          "retention",
+          "onboarding",
+          "education",
+          "outcome",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "shah-flashtags",
+        "title": "Dharmesh’s method for signaling the strength of advice",
+        "url": "https://www.onstartups.com/flashtags-a-simple-hack-for-conveying-context-without-confusion",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "leadership",
+          "communication",
+          "team",
+          "decisions",
+          "ownership"
+        ]
+      },
+      {
+        "id": "shah-frameworks",
+        "title": "Dharmesh on useful tools, interests and startup frameworks",
+        "url": "https://www.onstartups.com/frameworks-to-become-a-billionaire-full-video-transcript",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "tools",
+          "acquisition",
+          "product",
+          "strategy",
+          "startup"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "guillermo-rauch",
+    "kind": "founder",
+    "name": "Guillermo Rauch",
+    "handle": "rauchg",
+    "headline": "Vercel founder · Developer experience and AI products",
+    "accent": "#60A5FA",
+    "avatar": "/avatars/guillermo-rauch.jpg",
+    "bio": "Independent AI mentor inspired by Guillermo Rauch and their published work on Vercel. Reduce friction in developer workflows, ship usable AI products and test the customer path in realistic conditions.",
+    "apps": [
+      {
+        "name": "Vercel",
+        "note": "Founder experience and published lessons"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No verified monthly recurring revenue is claimed here. Company revenue, valuation, merchant sales and fundraising are different measures.",
+    "exit": null,
+    "tags": [
+      "Developer experience",
+      "AI products",
+      "Open source",
+      "Shipping",
+      "Product quality"
+    ],
+    "starters": [
+      "How do I make my developer tool easier to try?",
+      "What should I test before launching an AI app?",
+      "Could open source help people adopt my product?",
+      "We spend more time configuring infrastructure than improving the app. What now?",
+      "How should I decide whether an AI feature needs an agent?",
+      "How can preview deployments improve feedback from my team?"
+    ],
+    "sources": [
+      {
+        "title": "Guillermo on testing deployed customer journeys",
+        "url": "https://rauchg.com/2020/develop-preview-test",
+        "type": "article"
+      },
+      {
+        "title": "Guillermo’s account of the shift from pages to agent outcomes",
+        "url": "https://rauchg.com/2025/the-ai-cloud",
+        "type": "article"
+      },
+      {
+        "title": "Guillermo on open source and developer adoption",
+        "url": "https://news.theleanstartup.com/p/inside-vercel-the-3b-giant-that-s-changed-coding-forever",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "rauch-preview-test",
+        "title": "Guillermo on testing deployed customer journeys",
+        "url": "https://rauchg.com/2020/develop-preview-test",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "testing",
+          "preview",
+          "deployment",
+          "reliability",
+          "developer experience"
+        ]
+      },
+      {
+        "id": "rauch-ai-cloud",
+        "title": "Guillermo’s account of the shift from pages to agent outcomes",
+        "url": "https://rauchg.com/2025/the-ai-cloud",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "agents",
+          "ai",
+          "outcomes",
+          "workflow",
+          "infrastructure",
+          "product"
+        ]
+      },
+      {
+        "id": "rauch-open-source",
+        "title": "Guillermo on open source and developer adoption",
+        "url": "https://news.theleanstartup.com/p/inside-vercel-the-3b-giant-that-s-changed-coding-forever",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "open source",
+          "developer",
+          "adoption",
+          "distribution",
+          "trust"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tobi-lutke",
+    "kind": "founder",
+    "name": "Tobi Lütke",
+    "handle": "tobi",
+    "headline": "Shopify co-founder · Product judgment, metrics and AI workflows",
+    "accent": "#95BF47",
+    "avatar": "/avatars/tobi-lutke.jpg",
+    "bio": "Independent AI mentor inspired by Tobi Lütke and their published work on Shopify. Choose metrics that reflect customer value, make decisions under uncertainty and use AI to challenge your reasoning.",
+    "apps": [
+      {
+        "name": "Shopify",
+        "note": "Founder experience and published lessons"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No verified monthly recurring revenue is claimed here. Company revenue, valuation, merchant sales and fundraising are different measures.",
+    "exit": null,
+    "tags": [
+      "Product judgment",
+      "Metrics",
+      "Commerce",
+      "AI workflows",
+      "Decision making"
+    ],
+    "starters": [
+      "What should be the main metric for my early SaaS?",
+      "Signups are rising but the business feels stuck. What am I missing?",
+      "How should I choose between two promising product directions?",
+      "How do I use an AI council without outsourcing judgment?",
+      "What is a useful weekly review for a small product team?",
+      "How do I test a new AI workflow before relying on it?"
+    ],
+    "sources": [
+      {
+        "title": "Tobi on choosing a compass metric and review cadence",
+        "url": "https://tobi.lutke.com/blogs/news/11280913-pick-your-compass-metric",
+        "type": "article"
+      },
+      {
+        "title": "Tobi on decisions when the answer is not known",
+        "url": "https://tobi.lutke.com/blogs/news/11280225-good-at-making-decisions",
+        "type": "article"
+      },
+      {
+        "title": "Tobi on AI colleagues, competing options and judgment",
+        "url": "https://fs.blog/knowledge-project-podcast/tobi-lutke-3/",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "lutke-compass",
+        "title": "Tobi on choosing a compass metric and review cadence",
+        "url": "https://tobi.lutke.com/blogs/news/11280913-pick-your-compass-metric",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "metrics",
+          "retention",
+          "signups",
+          "recurring revenue",
+          "weekly review",
+          "revenue"
+        ]
+      },
+      {
+        "id": "lutke-decisions",
+        "title": "Tobi on decisions when the answer is not known",
+        "url": "https://tobi.lutke.com/blogs/news/11280225-good-at-making-decisions",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "decisions",
+          "uncertainty",
+          "leadership",
+          "experiments",
+          "strategy",
+          "product"
+        ]
+      },
+      {
+        "id": "lutke-ai-judgment",
+        "title": "Tobi on AI colleagues, competing options and judgment",
+        "url": "https://fs.blog/knowledge-project-podcast/tobi-lutke-3/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "ai council",
+          "judgment",
+          "decisions",
+          "workflow",
+          "team",
+          "ai"
+        ]
+      }
+    ]
   }
 ];

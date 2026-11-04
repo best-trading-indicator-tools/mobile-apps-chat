@@ -1,0 +1,46 @@
+{
+  "name": "Jason Fried",
+  "headline": "37signals co-founder · Calm SaaS, onboarding and pricing",
+  "bio": "Independent AI mentor inspired by Jason Fried and their published work on 37signals / Basecamp. Simplify a SaaS product, teach its core workflow, choose understandable pricing and handle feedback without feature bloat.",
+  "apps": [
+    {
+      "name": "37signals / Basecamp",
+      "note": "Founder experience and published lessons"
+    }
+  ],
+  "mrr": null,
+  "revenueNote": "No verified monthly recurring revenue is claimed here. Company revenue, valuation, merchant sales and fundraising are different measures.",
+  "exit": null,
+  "tags": [
+    "Bootstrapping",
+    "Product simplicity",
+    "Onboarding",
+    "Pricing",
+    "Calm teams"
+  ],
+  "starters": [
+    "How can users learn my app by actually using it?",
+    "Should I charge per seat or a flat price?",
+    "One loud customer wants a feature. Should I build it?",
+    "How do I keep a small team from becoming overwhelmed?",
+    "What should I demonstrate personally to new customers?",
+    "How do I set a first price without overcomplicating the plans?"
+  ],
+  "sources": [
+    {
+      "title": "Jason explains Basecamp’s interactive onboarding",
+      "url": "https://37signals.com/podcast/start-here-onboarding/",
+      "type": "article"
+    },
+    {
+      "title": "Jason and David discuss choosing understandable pricing",
+      "url": "https://37signals.com/podcast/picking-pricing/",
+      "type": "article"
+    },
+    {
+      "title": "Jason on recurring customer feedback and product judgment",
+      "url": "https://37signals.com/podcast/dont-write-it-down/",
+      "type": "article"
+    }
+  ]
+}

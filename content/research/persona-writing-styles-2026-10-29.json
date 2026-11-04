@@ -1309,6 +1309,94 @@
         }
       ],
       "note": "Karol often opens with an observation and describes a concrete operating decision. Use plain sentence case in explanations. His short replies sometimes use lowercase. Avoid copying his product pitches."
+    },
+    {
+      "slug": "tyler-denk",
+      "name": "Tyler Denk",
+      "handle": "denk_tweets",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "primaryPostObservations": 0,
+      "sources": [],
+      "note": "Reviewed 2026-11-04. Original interviews and articles inform the advice, but no representative recent set of personal X posts was verified for a casing habit. Use conversational sentence case."
+    },
+    {
+      "slug": "luis-von-ahn",
+      "name": "Luis von Ahn",
+      "handle": "luisvonahn",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "primaryPostObservations": 0,
+      "sources": [],
+      "note": "Reviewed 2026-11-04. Original interviews and articles inform the advice, but no representative recent set of personal X posts was verified for a casing habit. Use conversational sentence case."
+    },
+    {
+      "slug": "rahul-vohra",
+      "name": "Rahul Vohra",
+      "handle": "rahulvohra",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "primaryPostObservations": 0,
+      "sources": [],
+      "note": "Reviewed 2026-11-04. Original interviews and articles inform the advice, but no representative recent set of personal X posts was verified for a casing habit. Use conversational sentence case."
+    },
+    {
+      "slug": "brian-chesky",
+      "name": "Brian Chesky",
+      "handle": "bchesky",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "primaryPostObservations": 0,
+      "sources": [],
+      "note": "Reviewed 2026-11-04. Original interviews and articles inform the advice, but no representative recent set of personal X posts was verified for a casing habit. Use conversational sentence case."
+    },
+    {
+      "slug": "jason-fried",
+      "name": "Jason Fried",
+      "handle": "jasonfried",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "primaryPostObservations": 0,
+      "sources": [],
+      "note": "Reviewed 2026-11-04. Original interviews and articles inform the advice, but no representative recent set of personal X posts was verified for a casing habit. Use conversational sentence case."
+    },
+    {
+      "slug": "dharmesh-shah",
+      "name": "Dharmesh Shah",
+      "handle": "dharmesh",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "primaryPostObservations": 0,
+      "sources": [],
+      "note": "Reviewed 2026-11-04. Original interviews and articles inform the advice, but no representative recent set of personal X posts was verified for a casing habit. Use conversational sentence case."
+    },
+    {
+      "slug": "guillermo-rauch",
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "primaryPostObservations": 0,
+      "sources": [],
+      "note": "Reviewed 2026-11-04. Original interviews and articles inform the advice, but no representative recent set of personal X posts was verified for a casing habit. Use conversational sentence case."
+    },
+    {
+      "slug": "tobi-lutke",
+      "name": "Tobi Lütke",
+      "handle": "tobi",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "primaryPostObservations": 0,
+      "sources": [],
+      "note": "Reviewed 2026-11-04. Original interviews and articles inform the advice, but no representative recent set of personal X posts was verified for a casing habit. Use conversational sentence case."
     }
   ]
 }

@@ -10,6 +10,102 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "tyler-denk": {
+    "audio": "/voices/tyler-denk.wav",
+    "source": "https://www.youtube.com/watch?v=EcS6-h05RGk&t=183",
+    "title": "Newsletter Operator — Tyler Denk’s growth playbook",
+    "interval": "3:03.82–3:17.72",
+    "transcript": "And so when I first launched beehiiv or even before launching beehiiv, when it was just a side project on nights and weekends, I had maybe 5000 followers on Twitter, maybe 10,000 on LinkedIn. So by no means was I a large content creator.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-04",
+      "audioSha256": "76aa7fc2028198ccacdddc5168b20fbd1cb699f0fe31f53607bc7a7fa7c5d2b8"
+    }
+  },
+  "luis-von-ahn": {
+    "audio": "/voices/luis-von-ahn.wav",
+    "source": "https://www.youtube.com/watch?v=ZdWQ6-Gw4_0&t=228",
+    "title": "The Eric Ries Show — Luis von Ahn on Duolingo",
+    "interval": "3:48.65–4:07.00",
+    "transcript": "So we've always had a mascot, and it was a green owl. When we started Duolingo, we thought it would be good to have a mascot to encourage learners to continue learning. So there was that. We chose an owl because it's tied, at least in Western civilizations, it's tied to knowledge.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-04",
+      "audioSha256": "2b4cbc3d421d17176775932dbc7e32417c4e96e6841492211b6cb111fa762b91"
+    }
+  },
+  "guillermo-rauch": {
+    "audio": "/voices/guillermo-rauch.wav",
+    "source": "https://www.youtube.com/watch?v=cvsoMMpwXDU&t=199",
+    "title": "The Eric Ries Show — Guillermo Rauch on Vercel",
+    "interval": "3:19.00–3:34.12",
+    "transcript": "And obviously, I mean, we had just barely been able to buy a computer. Buying tools to program the computer was like from American companies. And you might have heard of the dollar to Argentinian peso problems, like completely intractable.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-04",
+      "audioSha256": "c9bb992dd5e988990331a7aa7df32780383e9b4472218f084237dece4a54f405"
+    }
+  },
+  "tobi-lutke": {
+    "audio": "/voices/tobi-lutke.wav",
+    "source": "https://www.youtube.com/watch?v=G9P9D9hptq8&t=291",
+    "title": "The Knowledge Project — Tobi Lütke on AI and decisions",
+    "interval": "4:51.10–5:12.00",
+    "transcript": "An application... Even that word kind of makes sense. It's an application of a computer to a task, right? So you can understand the root. In the AI world, what's an AI? Like, this is sort of like, again, the stuff that has to be redefined at the beginning of every sci-fi book because you never know what kind of capabilities the AI have in every particular scenario when people are cooking up.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-04",
+      "audioSha256": "d7a7d6f022745a4d52d12d0d3de07b3da5416904370bc800ad8f41c3ed15c4df"
+    }
+  },
+  "rahul-vohra": {
+    "audio": "/voices/rahul-vohra.wav",
+    "source": "https://www.youtube.com/watch?v=jgJZs4i0AT0&t=287",
+    "title": "SaaS Club — Rahul Vohra on Superhuman",
+    "interval": "4:47.56–5:11.82",
+    "transcript": "It was also the reason why I taught myself how to program, how to code. It was because I wanted to make my own video games. And what I've said in the past, this may be what you're referring to, is, and what relatively few people know, is that before I was a founder, I was actually a professional game designer. And this has greatly influenced how we build products at Superhuman.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-04",
+      "audioSha256": "05a439c102bfc29383a10739ea3dca57456e7ff4c704ba08308b3a100a2a1576"
+    }
+  },
+  "brian-chesky": {
+    "audio": "/voices/brian-chesky.wav",
+    "source": "https://www.youtube.com/watch?v=4ef0juAMqoE&t=418",
+    "title": "Lenny’s Podcast — Brian Chesky’s new playbook",
+    "interval": "6:58.80–7:12.55",
+    "transcript": "What we did is we combined what one might call the inbound product development responsibilities of product manager with the outbound or marketing responsibilities of product marketing. That's the first thing we did.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-04",
+      "audioSha256": "6f381af40c3e2e2cfd423253069cd14be77abb2bc322114ef830b872ceac5f3a"
+    }
+  },
+  "jason-fried": {
+    "audio": "/voices/jason-fried.wav",
+    "source": "https://www.youtube.com/watch?v=aNP9WQ74Ys8&t=202",
+    "title": "REWORK — Jason Fried on Basecamp onboarding",
+    "interval": "3:22.55–3:37.20",
+    "transcript": "And then the next step is now make your own first project. And you kind of make that and you get to learn that procedure. And you're using the product to learn how to use the product. And there's no stakes here. That's the other thing. You're not like making projects that like matter and you're not going to screw anything up if you play around.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-04",
+      "audioSha256": "ba989207b1003099ece71e83029c3a4a61cd5b0608d5474db9beb31590c059af"
+    }
+  },
+  "dharmesh-shah": {
+    "audio": "/voices/dharmesh-shah.wav",
+    "source": "https://www.youtube.com/watch?v=5WOzdCZRDnU&t=610",
+    "title": "My First Million — Dharmesh Shah’s startup frameworks",
+    "interval": "10:10.55–10:35.85",
+    "transcript": "So Sam is a kind of what I would think of as a kind of type A personality. Um, just like he's out there, he's hustling that's the name of the company, um, which is fine, but it's just not, uh, most of the makeup of HubSpot is not that we're a very, we're a, I don't know what the right, it's kind of overly stereotype us, but we're not type A, we're like a kinder, gentler, humble, just quieter kind of company.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-04",
+      "audioSha256": "3d09a1270235f18c53d1e319feda2e4a32c26542e159dde9aa8c323eeb586a6e"
+    }
+  },
   "jon-yongfook": {
     "audio": "/voices/jon-yongfook.wav",
     "source": "https://www.youtube.com/watch?v=ha0QtYVidWQ&t=1105",

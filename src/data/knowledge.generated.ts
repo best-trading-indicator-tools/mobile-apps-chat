@@ -19718,5 +19718,403 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Pamba identifies Karol Zdebel as cofounder and CTO, alongside CEO Eric Owusu Sekyere. Pamba publishes its fleet size and view totals as company figures. These establish his operating context and commercial interest, without substantiating attributed sales or recurring revenue.",
       "checkedAt": "2026-11-03"
     }
+  ],
+  "tyler-denk": [
+    {
+      "id": "denk-growth-loops",
+      "title": "Tyler’s newsletter growth and referral playbook",
+      "url": "https://www.newsletteroperator.com/p/beehiiv-ceo-newsletter-growth-playbook",
+      "summary": "In his February 2026 interview, Tyler describes stacking social previews, post-send recaps, relevant lead magnets and a simple referral offer. His fundraising decks appeal to his founder audience. Paid acquisition came after organic traction. Reported costs and subscriber totals describe his own newsletter, not universal benchmarks.",
+      "topics": [
+        "newsletter",
+        "referral",
+        "audience",
+        "distribution",
+        "paid acquisition"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "denk-workflow",
+      "title": "The operational problems that led Tyler to build beehiiv",
+      "url": "https://superpath-weekly.beehiiv.com/podcast/s/content_briefly/ceo_tyler_denk_wants_beehiiv_to_be_shopify_not_amazon",
+      "summary": "Tyler describes building Morning Brew’s referral system, an email-specific CMS and advertiser approval workflows. Writers had been copying text into HTML; sponsorship assets and approvals were coordinated manually. Seeing these repeated bottlenecks helped him identify the product opportunity behind beehiiv.",
+      "topics": [
+        "workflow",
+        "automation",
+        "validation",
+        "newsletter",
+        "sponsorship"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "denk-fundraising",
+      "title": "Tyler shares his fundraising material with his audience",
+      "url": "https://mail.bigdeskenergy.com/p/how-i-raised-50m",
+      "summary": "Tyler’s own newsletter presents fundraising experience and materials as useful content for founders. It supplies a concrete example of matching a resource to an audience rather than offering a generic giveaway. The article is historical fundraising context, not a current valuation or revenue report.",
+      "topics": [
+        "lead magnet",
+        "founders",
+        "content",
+        "email",
+        "fundraising"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ],
+  "luis-von-ahn": [
+    {
+      "id": "vonahn-retention",
+      "title": "Luis on retention, experimentation and the long view",
+      "url": "https://news.theleanstartup.com/p/luis-von-ahn",
+      "summary": "In his Eric Ries interview, Luis discusses Duolingo’s early focus on retention, experimenting with product changes and resisting short-term monetization pressure. The episode also explores why its first releases should meet a quality bar. It describes one well-funded consumer business, not a survival plan for every startup.",
+      "topics": [
+        "retention",
+        "monetization",
+        "paywall",
+        "experimentation",
+        "long term"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "vonahn-handbook",
+      "title": "Duolingo’s published operating principles",
+      "url": "https://blog.duolingo.com/handbook/",
+      "summary": "The company’s handbook introduction emphasizes long-term thinking, quality, fast experiments, clear evidence and enjoyment. Its operating model combines capable teams, experimentation and expanding what works. These are company-published principles rather than independently measured causal effects.",
+      "topics": [
+        "experiments",
+        "quality",
+        "shipping",
+        "product",
+        "team"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "vonahn-learning-fun",
+      "title": "Luis explains making learning competitive with social media",
+      "url": "https://www.ted.com/talks/luis_von_ahn_how_to_make_learning_as_addictive_as_social_media",
+      "summary": "Luis’s TED talk frames educational product design as competition for attention with entertainment apps. He describes applying techniques from games and social media to encourage learning while keeping educational access central. The talk establishes a design direction, not a controlled estimate for any individual mechanic.",
+      "topics": [
+        "learning",
+        "game design",
+        "motivation",
+        "retention",
+        "consumer apps"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ],
+  "rahul-vohra": [
+    {
+      "id": "vohra-pmf-engine",
+      "title": "Rahul’s first-person product-market-fit method",
+      "url": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/",
+      "summary": "Rahul describes surveying recent users, isolating those most disappointed to lose Superhuman, understanding their main benefit and studying barriers for adjacent users. His roadmap balanced strengthening the loved benefit with removing those barriers. The 40% benchmark is a diagnostic drawn from prior startup observations.",
+      "topics": [
+        "product market fit",
+        "survey",
+        "segment",
+        "roadmap",
+        "positioning"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "vohra-game-design",
+      "title": "Rahul on game design, research and hands-on onboarding",
+      "url": "https://saasclub.io/podcast/rahul-vohra-superhuman-342/",
+      "summary": "In his SaaS Club interview, Rahul distinguishes game design from adding points and badges. He discusses goals, emotions, responsive controls and flow, alongside direct research and extensive early onboarding. He also explains that prior entrepreneurial success gave him unusual runway for a long development phase.",
+      "topics": [
+        "game design",
+        "flow",
+        "productivity",
+        "onboarding",
+        "retention"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "vohra-customer-delight",
+      "title": "Rahul discusses deliberate delight and product-market fit",
+      "url": "https://www.jonobacon.com/2020/05/05/rahul-vohra-on-superhuman-game-theory-and-product-market-fit/",
+      "summary": "Jono Bacon’s interview with Rahul covers turning game-design thinking into a satisfying email experience, product-market fit and deliberate product quality. It is historical context for the Superhuman approach; the episode landing page does not provide a quantified causal comparison with other onboarding methods.",
+      "topics": [
+        "quality",
+        "delight",
+        "launch",
+        "product market fit"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ],
+  "brian-chesky": [
+    {
+      "id": "chesky-handcrafted",
+      "title": "Brian’s early customer visits and 11-star exercise",
+      "url": "https://mastersofscale.com/brian-chesky/",
+      "summary": "Brian describes visiting early hosts, improving their listings and learning about trust problems directly. His escalating service exercise imagines an extraordinary experience, then looks for realizable elements. The lesson is close observation and thoughtful design before automation, not literal delivery of every extravagant idea.",
+      "topics": [
+        "customer experience",
+        "onboarding",
+        "eleven star",
+        "manual",
+        "user research"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "chesky-product-playbook",
+      "title": "Brian explains product, marketing and coherent leadership",
+      "url": "https://www.lennysnewsletter.com/p/brian-cheskys-contrarian-approach",
+      "summary": "In his 2023 interview with Lenny, Brian discusses reorganizing product work, founder involvement in details, coordinated roadmaps and a different approach to performance marketing. He clarifies that changing product-management responsibilities did not mean removing everyone who helps drive the product.",
+      "topics": [
+        "product",
+        "marketing",
+        "roadmap",
+        "leadership",
+        "launch"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "chesky-focus",
+      "title": "Brian’s 2020 letter on returning to the core business",
+      "url": "https://news.airbnb.com/a-message-from-co-founder-and-ceo-brian-chesky",
+      "summary": "During the pandemic shock, Brian described a narrower business strategy and reduced investment in initiatives outside Airbnb’s core host community. The letter links organizational decisions to future capabilities and explains how affected people would be supported. It is crisis-specific historical evidence.",
+      "topics": [
+        "focus",
+        "roadmap",
+        "resources",
+        "strategy",
+        "operations"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ],
+  "jason-fried": [
+    {
+      "id": "fried-onboarding",
+      "title": "Jason explains Basecamp’s interactive onboarding",
+      "url": "https://37signals.com/podcast/start-here-onboarding/",
+      "summary": "Jason describes a sample Basecamp project that users can safely explore, followed by creating their own project. A small video accompanies the walkthrough. In July 2026 he explicitly says the new version had not been live long enough to compare its outcomes with earlier onboarding.",
+      "topics": [
+        "onboarding",
+        "activation",
+        "sample project",
+        "product",
+        "walkthrough"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "fried-pricing",
+      "title": "Jason and David discuss choosing understandable pricing",
+      "url": "https://37signals.com/podcast/picking-pricing/",
+      "summary": "Jason recounts experiments with fixed project prices, subscriptions, per-seat charges and one-time employee fees. He emphasizes making the offer understandable and acknowledges that Basecamp’s success provided room for other experiments. The discussion does not establish a single best pricing model.",
+      "topics": [
+        "pricing",
+        "flat price",
+        "per seat",
+        "collaboration",
+        "costs"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "fried-feedback",
+      "title": "Jason on recurring customer feedback and product judgment",
+      "url": "https://37signals.com/podcast/dont-write-it-down/",
+      "summary": "Jason says recurring requests become hard to forget in a product with many customers. He cautions against allowing one persuasive anecdote to determine the whole roadmap, while acknowledging there are reasons to record some things. His context is a mature product receiving substantial feedback.",
+      "topics": [
+        "feedback",
+        "roadmap",
+        "feature bloat",
+        "customer research"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ],
+  "dharmesh-shah": [
+    {
+      "id": "shah-success",
+      "title": "Dharmesh on delivering success as a service",
+      "url": "https://www.onstartups.com/secret-to-saas-success-recognize-that-youre-not-selling-software",
+      "summary": "Dharmesh argues that recurring software revenue depends on customers achieving the promised benefit. He describes HubSpot’s investment in onboarding, industry education and community. The 2017 examples are historical; current product availability and community size are not established by this article.",
+      "topics": [
+        "customer success",
+        "retention",
+        "onboarding",
+        "education",
+        "outcome"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "shah-flashtags",
+      "title": "Dharmesh’s method for signaling the strength of advice",
+      "url": "https://www.onstartups.com/flashtags-a-simple-hack-for-conveying-context-without-confusion",
+      "summary": "Dharmesh distinguishes information, suggestions, considered recommendations and unusually strong requests. He explains that colleagues can overvalue a founder’s casual opinion even when the founder has less context. Explicit strength and response expectations help preserve ownership.",
+      "topics": [
+        "leadership",
+        "communication",
+        "team",
+        "decisions",
+        "ownership"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "shah-frameworks",
+      "title": "Dharmesh on useful tools, interests and startup frameworks",
+      "url": "https://www.onstartups.com/frameworks-to-become-a-billionaire-full-video-transcript",
+      "summary": "Dharmesh’s published interview transcript discusses his technical projects, interests and how they connect to HubSpot, alongside startup choices and long-term thinking. The conversation is a source of decision frameworks, not a promise that copying a project or buying a domain creates a business.",
+      "topics": [
+        "tools",
+        "acquisition",
+        "product",
+        "strategy",
+        "startup"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ],
+  "guillermo-rauch": [
+    {
+      "id": "rauch-preview-test",
+      "title": "Guillermo on testing deployed customer journeys",
+      "url": "https://rauchg.com/2020/develop-preview-test",
+      "summary": "Before shipping a small web app, test the critical customer journey in a deployed environment. Guillermo argues for prioritizing end-to-end checks of important customer paths on realistic preview deployments. Reliability and performance matter alongside correctness, while excessive testing also has an opportunity cost. Tool examples belong to the article’s 2020 context.",
+      "topics": [
+        "testing",
+        "preview",
+        "deployment",
+        "reliability",
+        "developer experience"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "rauch-ai-cloud",
+      "title": "Guillermo’s account of the shift from pages to agent outcomes",
+      "url": "https://rauchg.com/2025/the-ai-cloud",
+      "summary": "Guillermo describes moving infrastructure work away from manual configuration and towards customer outcomes. He distinguishes conventional pages from agents with longer, multi-step work and argues for open protocols and model choice. Several claims describe a platform vision rather than independently verified product performance.",
+      "topics": [
+        "agents",
+        "ai",
+        "outcomes",
+        "workflow",
+        "infrastructure"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "rauch-open-source",
+      "title": "Guillermo on open source and developer adoption",
+      "url": "https://news.theleanstartup.com/p/inside-vercel-the-3b-giant-that-s-changed-coding-forever",
+      "summary": "Guillermo’s Eric Ries interview covers open source as a route to participation, developer tools, Vercel’s growth and maintaining speed as a company expands. It connects useful public work with trust and a developer ecosystem, without offering a universal monetization formula.",
+      "topics": [
+        "open source",
+        "developer",
+        "adoption",
+        "distribution",
+        "trust"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ],
+  "tobi-lutke": [
+    {
+      "id": "lutke-compass",
+      "title": "Tobi on choosing a compass metric and review cadence",
+      "url": "https://tobi.lutke.com/blogs/news/11280913-pick-your-compass-metric",
+      "summary": "Tobi’s 2013 essay contrasts returning users with signups that can be purchased without lasting value. He describes Shopify’s historical committed-recurring-revenue metric, a weekly report and a meeting focused on lessons and next actions. The chosen metric and cadence depend on business stage.",
+      "topics": [
+        "metrics",
+        "retention",
+        "signups",
+        "recurring revenue",
+        "weekly review"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "lutke-decisions",
+      "title": "Tobi on decisions when the answer is not known",
+      "url": "https://tobi.lutke.com/blogs/news/11280225-good-at-making-decisions",
+      "summary": "Product direction decisions often have incomplete evidence. Tobi argues that executives earn trust through sound decisions in unfamiliar situations, rather than always knowing the answer. Rapid growth repeatedly changes the operating context. The short essay supplies a leadership principle, not a detailed decision algorithm.",
+      "topics": [
+        "decisions",
+        "uncertainty",
+        "leadership",
+        "experiments",
+        "strategy"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "lutke-ai-judgment",
+      "title": "Tobi on AI colleagues, competing options and judgment",
+      "url": "https://fs.blog/knowledge-project-podcast/tobi-lutke-3/",
+      "summary": "Tobi discusses using an AI council to examine decisions and Shopify’s internal AI colleague, River. He describes shared-channel use that lets colleagues observe effective workflows. Taste, responsibility and choosing among good options remain central as AI contributes more work.",
+      "topics": [
+        "ai council",
+        "judgment",
+        "decisions",
+        "workflow",
+        "team"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
   ]
 };

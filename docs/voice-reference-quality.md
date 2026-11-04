@@ -93,3 +93,11 @@ The English reference comes from Mauro’s answer on Tap & Swipe about Symmetry�
 ## Jon Yongfook, 3 November 2026
 
 Jon’s call voice uses the original English audio from his Ahrefs Podcast interview. In the selected passage, 18:25.65–18:38.72 of the publisher’s audio edition, he explains why a solo founder needs time for marketing. The [voice check record](jon-yongfook-voice-checks-2026-11-03.json) includes the source, measured audio checks, generated English reply and synthesis attempts.
+
+## Eight founder mentors, 4 November 2026
+
+Added original English references for Tyler Denk, Luis von Ahn, Rahul Vohra, Brian Chesky, Jason Fried, Dharmesh Shah, Guillermo Rauch and Tobi Lütke. Each 10–30-second single-speaker excerpt was selected against the interview context and captions, prepared with `voice:prepare` / HTDemucs and transcribed locally after cleanup. Published WAV hashes, source intervals and transcripts are recorded in `docs/eight-founder-voice-checks-2026-11-04.json`. Existing custom voice choices still win; both languages use the new English reference.
+
+All eight references and 16 live Fish replies (English and French per mentor) passed automated music-event screening below 0.05 and clipping checks. Generated replies reached normalized transcription similarity of at least 0.983. Minor French transcription disagreements are retained in the audit. These are screening results, not human listening approval or proof of perceived likeness, accent or naturalness. No live microphone round-trip or generated-answer quality evaluation is claimed.
+
+The incremental run made 16 Fish S2.1 Pro Free requests, totaling 2,384 UTF-8 bytes, with no retries or discarded outputs. Estimated speech API cost: $0 under the official free terms checked on 4 November; request-level billing was unavailable. No paid fallback or fal.ai processing was used. Website, group-chat and voice routing use the canonical roster; MCP and the portable skill discover the same research while keeping their existing website-only voice boundary. The credential used for checks is not in the repository.

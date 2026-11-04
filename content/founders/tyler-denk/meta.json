@@ -1,0 +1,46 @@
+{
+  "name": "Tyler Denk",
+  "headline": "beehiiv co-founder · Newsletters, referrals and audience growth",
+  "bio": "Independent AI mentor inspired by Tyler Denk and their published work on beehiiv. Grow a newsletter with useful founder content, audience-matched referral rewards and measurable distribution.",
+  "apps": [
+    {
+      "name": "beehiiv",
+      "note": "Founder experience and published lessons"
+    }
+  ],
+  "mrr": null,
+  "revenueNote": "No verified monthly recurring revenue is claimed here. Company revenue, valuation, merchant sales and fundraising are different measures.",
+  "exit": null,
+  "tags": [
+    "Newsletters",
+    "Email growth",
+    "Referrals",
+    "Sponsorships",
+    "Build in public"
+  ],
+  "starters": [
+    "I have 300 newsletter subscribers. What should I do each week to grow?",
+    "What referral reward would attract buyers for my SaaS?",
+    "My X posts get likes but no email signups. What should I change?",
+    "When should I pay to acquire newsletter subscribers?",
+    "Can a small newsletter attract its first sponsor?",
+    "Which recurring manual workflow could become a SaaS product?"
+  ],
+  "sources": [
+    {
+      "title": "Tyler’s newsletter growth and referral playbook",
+      "url": "https://www.newsletteroperator.com/p/beehiiv-ceo-newsletter-growth-playbook",
+      "type": "article"
+    },
+    {
+      "title": "The operational problems that led Tyler to build beehiiv",
+      "url": "https://superpath-weekly.beehiiv.com/podcast/s/content_briefly/ceo_tyler_denk_wants_beehiiv_to_be_shopify_not_amazon",
+      "type": "article"
+    },
+    {
+      "title": "Tyler shares his fundraising material with his audience",
+      "url": "https://mail.bigdeskenergy.com/p/how-i-raised-50m",
+      "type": "article"
+    }
+  ]
+}

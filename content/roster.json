@@ -465,5 +465,61 @@
     "handle": "karolzdeb",
     "headline": "Account warm-up & mass posting · Pamba cofounder",
     "accent": "#5eead4"
+  },
+  {
+    "slug": "tyler-denk",
+    "name": "Tyler Denk",
+    "handle": "denk_tweets",
+    "headline": "beehiiv co-founder · Newsletters, referrals and audience growth",
+    "accent": "#F4C94A"
+  },
+  {
+    "slug": "luis-von-ahn",
+    "name": "Luis von Ahn",
+    "handle": "luisvonahn",
+    "headline": "Duolingo co-founder · Retention, learning loops and experimentation",
+    "accent": "#58CC02"
+  },
+  {
+    "slug": "rahul-vohra",
+    "name": "Rahul Vohra",
+    "handle": "rahulvohra",
+    "headline": "Superhuman founder · Product-market fit and product delight",
+    "accent": "#A78BFA"
+  },
+  {
+    "slug": "brian-chesky",
+    "name": "Brian Chesky",
+    "handle": "bchesky",
+    "headline": "Airbnb co-founder · Customer experience and product focus",
+    "accent": "#FF5A5F"
+  },
+  {
+    "slug": "jason-fried",
+    "name": "Jason Fried",
+    "handle": "jasonfried",
+    "headline": "37signals co-founder · Calm SaaS, onboarding and pricing",
+    "accent": "#E7A56C"
+  },
+  {
+    "slug": "dharmesh-shah",
+    "name": "Dharmesh Shah",
+    "handle": "dharmesh",
+    "headline": "HubSpot co-founder · Customer success and inbound growth",
+    "accent": "#FF7A59"
+  },
+  {
+    "slug": "guillermo-rauch",
+    "name": "Guillermo Rauch",
+    "handle": "rauchg",
+    "headline": "Vercel founder · Developer experience and AI products",
+    "accent": "#60A5FA"
+  },
+  {
+    "slug": "tobi-lutke",
+    "name": "Tobi Lütke",
+    "handle": "tobi",
+    "headline": "Shopify co-founder · Product judgment, metrics and AI workflows",
+    "accent": "#95BF47"
   }
 ]

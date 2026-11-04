@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "vohra-pmf-engine",
+      "title": "Rahul’s first-person product-market-fit method",
+      "url": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/",
+      "summary": "Rahul describes surveying recent users, isolating those most disappointed to lose Superhuman, understanding their main benefit and studying barriers for adjacent users. His roadmap balanced strengthening the loved benefit with removing those barriers. The 40% benchmark is a diagnostic drawn from prior startup observations.",
+      "topics": [
+        "product market fit",
+        "survey",
+        "segment",
+        "roadmap",
+        "positioning"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "vohra-game-design",
+      "title": "Rahul on game design, research and hands-on onboarding",
+      "url": "https://saasclub.io/podcast/rahul-vohra-superhuman-342/",
+      "summary": "In his SaaS Club interview, Rahul distinguishes game design from adding points and badges. He discusses goals, emotions, responsive controls and flow, alongside direct research and extensive early onboarding. He also explains that prior entrepreneurial success gave him unusual runway for a long development phase.",
+      "topics": [
+        "game design",
+        "flow",
+        "productivity",
+        "onboarding",
+        "retention"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "vohra-customer-delight",
+      "title": "Rahul discusses deliberate delight and product-market fit",
+      "url": "https://www.jonobacon.com/2020/05/05/rahul-vohra-on-superhuman-game-theory-and-product-market-fit/",
+      "summary": "Jono Bacon’s interview with Rahul covers turning game-design thinking into a satisfying email experience, product-market fit and deliberate product quality. It is historical context for the Superhuman approach; the episode landing page does not provide a quantified causal comparison with other onboarding methods.",
+      "topics": [
+        "quality",
+        "delight",
+        "launch",
+        "product market fit"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ]
+}

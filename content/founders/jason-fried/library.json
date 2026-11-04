@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "fried-onboarding",
+      "title": "Jason explains Basecamp’s interactive onboarding",
+      "url": "https://37signals.com/podcast/start-here-onboarding/",
+      "summary": "Jason describes a sample Basecamp project that users can safely explore, followed by creating their own project. A small video accompanies the walkthrough. In July 2026 he explicitly says the new version had not been live long enough to compare its outcomes with earlier onboarding.",
+      "topics": [
+        "onboarding",
+        "activation",
+        "sample project",
+        "product",
+        "walkthrough"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "fried-pricing",
+      "title": "Jason and David discuss choosing understandable pricing",
+      "url": "https://37signals.com/podcast/picking-pricing/",
+      "summary": "Jason recounts experiments with fixed project prices, subscriptions, per-seat charges and one-time employee fees. He emphasizes making the offer understandable and acknowledges that Basecamp’s success provided room for other experiments. The discussion does not establish a single best pricing model.",
+      "topics": [
+        "pricing",
+        "flat price",
+        "per seat",
+        "collaboration",
+        "costs"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "fried-feedback",
+      "title": "Jason on recurring customer feedback and product judgment",
+      "url": "https://37signals.com/podcast/dont-write-it-down/",
+      "summary": "Jason says recurring requests become hard to forget in a product with many customers. He cautions against allowing one persuasive anecdote to determine the whole roadmap, while acknowledging there are reasons to record some things. His context is a mature product receiving substantial feedback.",
+      "topics": [
+        "feedback",
+        "roadmap",
+        "feature bloat",
+        "customer research"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ]
+}

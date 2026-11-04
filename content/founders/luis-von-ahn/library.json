@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "vonahn-retention",
+      "title": "Luis on retention, experimentation and the long view",
+      "url": "https://news.theleanstartup.com/p/luis-von-ahn",
+      "summary": "In his Eric Ries interview, Luis discusses Duolingo’s early focus on retention, experimenting with product changes and resisting short-term monetization pressure. The episode also explores why its first releases should meet a quality bar. It describes one well-funded consumer business, not a survival plan for every startup.",
+      "topics": [
+        "retention",
+        "monetization",
+        "paywall",
+        "experimentation",
+        "long term"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "vonahn-handbook",
+      "title": "Duolingo’s published operating principles",
+      "url": "https://blog.duolingo.com/handbook/",
+      "summary": "The company’s handbook introduction emphasizes long-term thinking, quality, fast experiments, clear evidence and enjoyment. Its operating model combines capable teams, experimentation and expanding what works. These are company-published principles rather than independently measured causal effects.",
+      "topics": [
+        "experiments",
+        "quality",
+        "shipping",
+        "product",
+        "team"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "vonahn-learning-fun",
+      "title": "Luis explains making learning competitive with social media",
+      "url": "https://www.ted.com/talks/luis_von_ahn_how_to_make_learning_as_addictive_as_social_media",
+      "summary": "Luis’s TED talk frames educational product design as competition for attention with entertainment apps. He describes applying techniques from games and social media to encourage learning while keeping educational access central. The talk establishes a design direction, not a controlled estimate for any individual mechanic.",
+      "topics": [
+        "learning",
+        "game design",
+        "motivation",
+        "retention",
+        "consumer apps"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ]
+}

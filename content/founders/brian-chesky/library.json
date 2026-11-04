@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "chesky-handcrafted",
+      "title": "Brian’s early customer visits and 11-star exercise",
+      "url": "https://mastersofscale.com/brian-chesky/",
+      "summary": "Brian describes visiting early hosts, improving their listings and learning about trust problems directly. His escalating service exercise imagines an extraordinary experience, then looks for realizable elements. The lesson is close observation and thoughtful design before automation, not literal delivery of every extravagant idea.",
+      "topics": [
+        "customer experience",
+        "onboarding",
+        "eleven star",
+        "manual",
+        "user research"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "chesky-product-playbook",
+      "title": "Brian explains product, marketing and coherent leadership",
+      "url": "https://www.lennysnewsletter.com/p/brian-cheskys-contrarian-approach",
+      "summary": "In his 2023 interview with Lenny, Brian discusses reorganizing product work, founder involvement in details, coordinated roadmaps and a different approach to performance marketing. He clarifies that changing product-management responsibilities did not mean removing everyone who helps drive the product.",
+      "topics": [
+        "product",
+        "marketing",
+        "roadmap",
+        "leadership",
+        "launch"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "chesky-focus",
+      "title": "Brian’s 2020 letter on returning to the core business",
+      "url": "https://news.airbnb.com/a-message-from-co-founder-and-ceo-brian-chesky",
+      "summary": "During the pandemic shock, Brian described a narrower business strategy and reduced investment in initiatives outside Airbnb’s core host community. The letter links organizational decisions to future capabilities and explains how affected people would be supported. It is crisis-specific historical evidence.",
+      "topics": [
+        "focus",
+        "roadmap",
+        "resources",
+        "strategy",
+        "operations"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ]
+}

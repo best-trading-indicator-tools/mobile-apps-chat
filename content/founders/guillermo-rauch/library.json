@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "rauch-preview-test",
+      "title": "Guillermo on testing deployed customer journeys",
+      "url": "https://rauchg.com/2020/develop-preview-test",
+      "summary": "Before shipping a small web app, test the critical customer journey in a deployed environment. Guillermo argues for prioritizing end-to-end checks of important customer paths on realistic preview deployments. Reliability and performance matter alongside correctness, while excessive testing also has an opportunity cost. Tool examples belong to the article’s 2020 context.",
+      "topics": [
+        "testing",
+        "preview",
+        "deployment",
+        "reliability",
+        "developer experience"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "rauch-ai-cloud",
+      "title": "Guillermo’s account of the shift from pages to agent outcomes",
+      "url": "https://rauchg.com/2025/the-ai-cloud",
+      "summary": "Guillermo describes moving infrastructure work away from manual configuration and towards customer outcomes. He distinguishes conventional pages from agents with longer, multi-step work and argues for open protocols and model choice. Several claims describe a platform vision rather than independently verified product performance.",
+      "topics": [
+        "agents",
+        "ai",
+        "outcomes",
+        "workflow",
+        "infrastructure"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "rauch-open-source",
+      "title": "Guillermo on open source and developer adoption",
+      "url": "https://news.theleanstartup.com/p/inside-vercel-the-3b-giant-that-s-changed-coding-forever",
+      "summary": "Guillermo’s Eric Ries interview covers open source as a route to participation, developer tools, Vercel’s growth and maintaining speed as a company expands. It connects useful public work with trust and a developer ecosystem, without offering a universal monetization formula.",
+      "topics": [
+        "open source",
+        "developer",
+        "adoption",
+        "distribution",
+        "trust"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "denk-growth-loops",
+      "title": "Tyler’s newsletter growth and referral playbook",
+      "url": "https://www.newsletteroperator.com/p/beehiiv-ceo-newsletter-growth-playbook",
+      "summary": "In his February 2026 interview, Tyler describes stacking social previews, post-send recaps, relevant lead magnets and a simple referral offer. His fundraising decks appeal to his founder audience. Paid acquisition came after organic traction. Reported costs and subscriber totals describe his own newsletter, not universal benchmarks.",
+      "topics": [
+        "newsletter",
+        "referral",
+        "audience",
+        "distribution",
+        "paid acquisition"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "denk-workflow",
+      "title": "The operational problems that led Tyler to build beehiiv",
+      "url": "https://superpath-weekly.beehiiv.com/podcast/s/content_briefly/ceo_tyler_denk_wants_beehiiv_to_be_shopify_not_amazon",
+      "summary": "Tyler describes building Morning Brew’s referral system, an email-specific CMS and advertiser approval workflows. Writers had been copying text into HTML; sponsorship assets and approvals were coordinated manually. Seeing these repeated bottlenecks helped him identify the product opportunity behind beehiiv.",
+      "topics": [
+        "workflow",
+        "automation",
+        "validation",
+        "newsletter",
+        "sponsorship"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "denk-fundraising",
+      "title": "Tyler shares his fundraising material with his audience",
+      "url": "https://mail.bigdeskenergy.com/p/how-i-raised-50m",
+      "summary": "Tyler’s own newsletter presents fundraising experience and materials as useful content for founders. It supplies a concrete example of matching a resource to an audience rather than offering a generic giveaway. The article is historical fundraising context, not a current valuation or revenue report.",
+      "topics": [
+        "lead magnet",
+        "founders",
+        "content",
+        "email",
+        "fundraising"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ]
+}

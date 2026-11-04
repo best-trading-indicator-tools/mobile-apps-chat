@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "lutke-compass",
+      "title": "Tobi on choosing a compass metric and review cadence",
+      "url": "https://tobi.lutke.com/blogs/news/11280913-pick-your-compass-metric",
+      "summary": "Tobi’s 2013 essay contrasts returning users with signups that can be purchased without lasting value. He describes Shopify’s historical committed-recurring-revenue metric, a weekly report and a meeting focused on lessons and next actions. The chosen metric and cadence depend on business stage.",
+      "topics": [
+        "metrics",
+        "retention",
+        "signups",
+        "recurring revenue",
+        "weekly review"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "lutke-decisions",
+      "title": "Tobi on decisions when the answer is not known",
+      "url": "https://tobi.lutke.com/blogs/news/11280225-good-at-making-decisions",
+      "summary": "Product direction decisions often have incomplete evidence. Tobi argues that executives earn trust through sound decisions in unfamiliar situations, rather than always knowing the answer. Rapid growth repeatedly changes the operating context. The short essay supplies a leadership principle, not a detailed decision algorithm.",
+      "topics": [
+        "decisions",
+        "uncertainty",
+        "leadership",
+        "experiments",
+        "strategy"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "lutke-ai-judgment",
+      "title": "Tobi on AI colleagues, competing options and judgment",
+      "url": "https://fs.blog/knowledge-project-podcast/tobi-lutke-3/",
+      "summary": "Tobi discusses using an AI council to examine decisions and Shopify’s internal AI colleague, River. He describes shared-channel use that lets colleagues observe effective workflows. Taste, responsibility and choosing among good options remain central as AI contributes more work.",
+      "topics": [
+        "ai council",
+        "judgment",
+        "decisions",
+        "workflow",
+        "team"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ]
+}

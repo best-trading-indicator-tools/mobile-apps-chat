@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "shah-success",
+      "title": "Dharmesh on delivering success as a service",
+      "url": "https://www.onstartups.com/secret-to-saas-success-recognize-that-youre-not-selling-software",
+      "summary": "Dharmesh argues that recurring software revenue depends on customers achieving the promised benefit. He describes HubSpot’s investment in onboarding, industry education and community. The 2017 examples are historical; current product availability and community size are not established by this article.",
+      "topics": [
+        "customer success",
+        "retention",
+        "onboarding",
+        "education",
+        "outcome"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "shah-flashtags",
+      "title": "Dharmesh’s method for signaling the strength of advice",
+      "url": "https://www.onstartups.com/flashtags-a-simple-hack-for-conveying-context-without-confusion",
+      "summary": "Dharmesh distinguishes information, suggestions, considered recommendations and unusually strong requests. He explains that colleagues can overvalue a founder’s casual opinion even when the founder has less context. Explicit strength and response expectations help preserve ownership.",
+      "topics": [
+        "leadership",
+        "communication",
+        "team",
+        "decisions",
+        "ownership"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "shah-frameworks",
+      "title": "Dharmesh on useful tools, interests and startup frameworks",
+      "url": "https://www.onstartups.com/frameworks-to-become-a-billionaire-full-video-transcript",
+      "summary": "Dharmesh’s published interview transcript discusses his technical projects, interests and how they connect to HubSpot, alongside startup choices and long-term thinking. The conversation is a source of decision frameworks, not a promise that copying a project or buying a domain creates a business.",
+      "topics": [
+        "tools",
+        "acquisition",
+        "product",
+        "strategy",
+        "startup"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ]
+}

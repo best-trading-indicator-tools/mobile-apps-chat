@@ -1,0 +1,122 @@
+{
+  "reviewedAt": "2026-11-04",
+  "mentors": [
+    {
+      "slug": "tyler-denk",
+      "sourceIds": [
+        "denk-growth-loops",
+        "denk-workflow",
+        "denk-fundraising"
+      ],
+      "reviewMethod": "Original articles, host-published interview notes/transcripts and original-language video captions. Summaries paraphrase the sources; guidance identifies editorial adaptations and evidence limits.",
+      "portrait": {
+        "source": "https://x.com/denk_tweets",
+        "retrievedFrom": "https://unavatar.io/twitter/denk_tweets",
+        "bytes": 15810
+      }
+    },
+    {
+      "slug": "luis-von-ahn",
+      "sourceIds": [
+        "vonahn-retention",
+        "vonahn-handbook",
+        "vonahn-learning-fun"
+      ],
+      "reviewMethod": "Original articles, host-published interview notes/transcripts and original-language video captions. Summaries paraphrase the sources; guidance identifies editorial adaptations and evidence limits.",
+      "portrait": {
+        "source": "https://x.com/luisvonahn",
+        "retrievedFrom": "https://unavatar.io/twitter/luisvonahn",
+        "bytes": 22307
+      }
+    },
+    {
+      "slug": "rahul-vohra",
+      "sourceIds": [
+        "vohra-pmf-engine",
+        "vohra-game-design",
+        "vohra-customer-delight"
+      ],
+      "reviewMethod": "Original articles, host-published interview notes/transcripts and original-language video captions. Summaries paraphrase the sources; guidance identifies editorial adaptations and evidence limits.",
+      "portrait": {
+        "source": "https://x.com/rahulvohra",
+        "retrievedFrom": "https://unavatar.io/twitter/rahulvohra",
+        "bytes": 33049
+      }
+    },
+    {
+      "slug": "brian-chesky",
+      "sourceIds": [
+        "chesky-handcrafted",
+        "chesky-product-playbook",
+        "chesky-focus"
+      ],
+      "reviewMethod": "Original articles, host-published interview notes/transcripts and original-language video captions. Summaries paraphrase the sources; guidance identifies editorial adaptations and evidence limits.",
+      "portrait": {
+        "source": "https://x.com/bchesky",
+        "retrievedFrom": "https://unavatar.io/twitter/bchesky",
+        "bytes": 13016
+      }
+    },
+    {
+      "slug": "jason-fried",
+      "sourceIds": [
+        "fried-onboarding",
+        "fried-pricing",
+        "fried-feedback"
+      ],
+      "reviewMethod": "Original articles, host-published interview notes/transcripts and original-language video captions. Summaries paraphrase the sources; guidance identifies editorial adaptations and evidence limits.",
+      "portrait": {
+        "source": "https://x.com/jasonfried",
+        "retrievedFrom": "https://unavatar.io/twitter/jasonfried",
+        "bytes": 158645
+      }
+    },
+    {
+      "slug": "dharmesh-shah",
+      "sourceIds": [
+        "shah-success",
+        "shah-flashtags",
+        "shah-frameworks"
+      ],
+      "reviewMethod": "Original articles, host-published interview notes/transcripts and original-language video captions. Summaries paraphrase the sources; guidance identifies editorial adaptations and evidence limits.",
+      "portrait": {
+        "source": "https://x.com/dharmesh",
+        "retrievedFrom": "https://unavatar.io/twitter/dharmesh",
+        "bytes": 30853
+      }
+    },
+    {
+      "slug": "guillermo-rauch",
+      "sourceIds": [
+        "rauch-preview-test",
+        "rauch-ai-cloud",
+        "rauch-open-source"
+      ],
+      "reviewMethod": "Original articles, host-published interview notes/transcripts and original-language video captions. Summaries paraphrase the sources; guidance identifies editorial adaptations and evidence limits.",
+      "portrait": {
+        "source": "https://x.com/rauchg",
+        "retrievedFrom": "https://unavatar.io/twitter/rauchg",
+        "bytes": 33265
+      }
+    },
+    {
+      "slug": "tobi-lutke",
+      "sourceIds": [
+        "lutke-compass",
+        "lutke-decisions",
+        "lutke-ai-judgment"
+      ],
+      "reviewMethod": "Original articles, host-published interview notes/transcripts and original-language video captions. Summaries paraphrase the sources; guidance identifies editorial adaptations and evidence limits.",
+      "portrait": {
+        "source": "https://x.com/tobi",
+        "retrievedFrom": "https://unavatar.io/twitter/tobi",
+        "bytes": 27996
+      }
+    }
+  ],
+  "revenuePolicy": "No valuation, annual revenue, fundraising or merchant sales is converted into MRR.",
+  "limitations": [
+    "No live generated-answer model evaluation is claimed.",
+    "No latest-X-post coverage is implied. Original articles and interviews supply the initial actionable research."
+  ]
+}

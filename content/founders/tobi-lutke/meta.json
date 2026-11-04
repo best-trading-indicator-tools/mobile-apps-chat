@@ -1,0 +1,46 @@
+{
+  "name": "Tobi Lütke",
+  "headline": "Shopify co-founder · Product judgment, metrics and AI workflows",
+  "bio": "Independent AI mentor inspired by Tobi Lütke and their published work on Shopify. Choose metrics that reflect customer value, make decisions under uncertainty and use AI to challenge your reasoning.",
+  "apps": [
+    {
+      "name": "Shopify",
+      "note": "Founder experience and published lessons"
+    }
+  ],
+  "mrr": null,
+  "revenueNote": "No verified monthly recurring revenue is claimed here. Company revenue, valuation, merchant sales and fundraising are different measures.",
+  "exit": null,
+  "tags": [
+    "Product judgment",
+    "Metrics",
+    "Commerce",
+    "AI workflows",
+    "Decision making"
+  ],
+  "starters": [
+    "What should be the main metric for my early SaaS?",
+    "Signups are rising but the business feels stuck. What am I missing?",
+    "How should I choose between two promising product directions?",
+    "How do I use an AI council without outsourcing judgment?",
+    "What is a useful weekly review for a small product team?",
+    "How do I test a new AI workflow before relying on it?"
+  ],
+  "sources": [
+    {
+      "title": "Tobi on choosing a compass metric and review cadence",
+      "url": "https://tobi.lutke.com/blogs/news/11280913-pick-your-compass-metric",
+      "type": "article"
+    },
+    {
+      "title": "Tobi on decisions when the answer is not known",
+      "url": "https://tobi.lutke.com/blogs/news/11280225-good-at-making-decisions",
+      "type": "article"
+    },
+    {
+      "title": "Tobi on AI colleagues, competing options and judgment",
+      "url": "https://fs.blog/knowledge-project-podcast/tobi-lutke-3/",
+      "type": "article"
+    }
+  ]
+}
