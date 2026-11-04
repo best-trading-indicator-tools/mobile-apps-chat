@@ -53,6 +53,18 @@ test('visual filters preserve publisher, evidence basis, bounds and unrelated-to
   assert.ok(capabilities.sharedMarketing.visualFilters.publishers.includes('Brett Malinowski'));
 });
 
+test('Duolingo visuals answer ordinary questions without naming Duolingo', () => {
+  const examples = [
+    ['How can my free app drive word-of-mouth while still making money?', 'duolingo-growth-loop'],
+    ['Which AI features would make my education app worth paying for?', 'duolingo-learning-gaps'],
+    ['How could I use competition to build a habit?', 'duolingo-leaderboard'],
+  ];
+  for (const [question, visualId] of examples) {
+    assert.ok(retrieveMarketingKnowledge(question).some(note => note.visuals.some(visual => visual.id === visualId)), question);
+    assert.equal(searchVisualKnowledge({ query: question }).visuals[0]?.id, visualId, question);
+  }
+});
+
 test('saved native crops and cleaned diagrams retain reviewed provenance and exact timestamp links', async () => {
   assert.equal(provenance.assets.length, scenarios.length);
   for (const asset of provenance.assets) {

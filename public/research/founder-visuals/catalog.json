@@ -2321,7 +2321,10 @@
         "ai features",
         "learning problem",
         "Natalia Castillejo",
-        "RevenueCat"
+        "RevenueCat",
+        "education",
+        "paid features",
+        "feature prioritization"
       ],
       "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI. AI-assisted presenter cleanup; conceptual labels and arrow directions checked against the source.",
       "summary": "Natalia Castillejo / RevenueCat: premium ideas organized around understanding mistakes, conversation practice and real-world readiness. Presenter inset removed with AI-assisted cleanup; labels checked against the source.",
@@ -2342,7 +2345,10 @@
             "premium value",
             "speaking listening",
             "ai features",
-            "learning problem"
+            "learning problem",
+            "education",
+            "paid features",
+            "feature prioritization"
           ],
           "caption": "Natalia Castillejo / RevenueCat: premium ideas organized around understanding mistakes, conversation practice and real-world readiness. Presenter inset removed with AI-assisted cleanup; labels checked against the source.",
           "decision": "How should an education app choose useful premium AI features?",
