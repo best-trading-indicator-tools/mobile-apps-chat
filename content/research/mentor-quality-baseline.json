@@ -853,6 +853,14 @@
         "question": "Does TikTok reading an unsent message prove it changes my For You feed?",
         "guidance": "Explain that Ayo claims this connection, but the shown typing-recommendation interface does not establish that unsent text causes feed changes. Keep reported behavior separate from demonstrated causality.",
         "answerBoundary": "Do not assert universal collection, server retention or feed personalization from field names alone; the underlying capture and runtime behavior were not independently reproduced."
+      },
+      {
+        "sourceId": "ayo-tiktok-reverse-engineering-2026-11-03",
+        "sourceUrl": "https://x.com/ayoships/status/2117650684774580249",
+        "sourceTitle": "Ayo O on TikTok recommendation scores, device context and attention recovery",
+        "question": "What happens when viewers keep skipping TikTok videos?",
+        "guidance": "Describe Ayo’s reported attention-recovery sequence: predicted skipping can trigger a fresh batch and repeated quick skips can lead to a live-video insertion. Attribute this account to him.",
+        "answerBoundary": "The displayed example is not a universal threshold or independently reproduced runtime rule. Do not convert it into a promised creator-growth tactic."
       }
     ]
   },

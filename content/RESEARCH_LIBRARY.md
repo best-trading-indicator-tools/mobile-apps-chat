@@ -8,7 +8,7 @@ The November 4, 2026 addition covers Victor Guo's November 3 video on identifyin
 
 Shared decision scenarios live in the quality baseline and are checked on the website and host path. These checks establish source and image availability, not generated-answer quality. Run the marketing-knowledge tests, `knowledge:quality`, `knowledge:check` and `integrations:check` when changing this library. Pushes trigger the existing knowledge publication workflow, including the image assets.
 
-Ayo O's November 3, 2026 TikTok reverse-engineering video is part of the shared library. Its full 89-second narration was transcribed and read, with sampled on-screen panels inspected. The note covers reported recommendation scores, device context and attention recovery, and keeps the unsent-message personalization claim distinct from what the displayed interface establishes. The underlying app behavior was not independently reproduced. Two shared decision scenarios check retrieval and preserve those evidence limits; no source video or presenter images are republished.
+Ayo O's November 3, 2026 TikTok reverse-engineering video is part of the shared library. Its full 89-second narration was transcribed and read, with sampled on-screen panels inspected. The note covers reported recommendation scores, device context and attention recovery, and keeps the unsent-message personalization claim distinct from what the displayed interface establishes. The underlying app behavior was not independently reproduced. Three shared decision scenarios check retrieval and preserve those evidence limits; no source video or presenter images are republished.
 
 ## Shared product cases
 
