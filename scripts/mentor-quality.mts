@@ -14,12 +14,13 @@ import paywallSources from '../content/founders/adapty/source.json';
 import { personaContext } from '../src/lib/integrations/context';
 import { personaPassages } from '../src/lib/search/corpus';
 import { hybridSelect } from '../src/lib/search/hybrid';
+import { retrieveMarketingKnowledge } from '../src/lib/marketing-knowledge';
 
 const decision = z.object({ sourceId: z.string().min(1), sourceUrl: z.string().url(), sourceTitle: z.string().min(1),
   sourceSection: z.string().optional(), question: z.string().min(20), guidance: z.string().min(40), answerBoundary: z.string().min(30) });
 const baselineSchema = z.object({ version: z.literal(1), reviewedAt: z.string(), scope: z.string(), entries: z.array(z.object({
   slug: z.string(), reviewedAt: z.string(), reviewBasis: z.string(), gaps: z.array(z.string().min(20)).min(1), decisions: z.array(decision).min(2),
-})) });
+})), sharedMarketing: z.object({ reviewedAt: z.string(), reviewBasis: z.string(), decisions: z.array(decision).min(1) }) });
 export const baseline = baselineSchema.parse(JSON.parse(readFileSync(new URL('../content/research/mentor-quality-baseline.json', import.meta.url), 'utf8')));
 
 export function auditMentorQuality() {
@@ -70,6 +71,19 @@ export function auditMentorQuality() {
       gaps: entry.gaps, reviewBasis: entry.reviewBasis, scenarios };
   });
   const cases = mentors.flatMap(m => m.scenarios);
+  const sharedMarketing = baseline.sharedMarketing.decisions.map(d => {
+    const notes = retrieveMarketingKnowledge(d.question);
+    const source = notes.find(note => note.id === d.sourceId && note.url === d.sourceUrl);
+    const founder = FOUNDERS.find(f => f.slug === 'marc-louvion')!;
+    const web = buildChatPrompt(founder, [{ role: 'user', content: d.question }], 'normal', [founder.slug], null);
+    const host = personaContext({ slug: founder.slug, question: d.question, mode: 'normal' });
+    const websiteHit = !!source && web.context.includes(JSON.stringify(source));
+    const hostHit = host.sharedMarketing.sources.some(note => note.id === d.sourceId && note.url === d.sourceUrl);
+    if (!websiteHit || !hostHit || !source?.author || !source.limits || JSON.stringify(notes).length > 8000) failures.push(`Shared marketing: missing attributed evidence or exceeded budget for ${d.question}`);
+    if (host.sourceNotes.some(note => note.id === d.sourceId)) failures.push('Shared marketing was misattributed to the mentor');
+    return { question: d.question, sourceId: d.sourceId, websiteHit, hostHit,
+      answerRubric: { expectedReasoning: d.guidance, mustRespect: d.answerBoundary }, generatedAnswerQuality: 'not_run' };
+  });
   return { version: 1, baselineDate: baseline.reviewedAt,
     scope: baseline.scope, rosterCount: FOUNDERS.length, reviewedMentors: mentors.length, scenarioCount: cases.length,
     checks: { websiteKeywordPassed: cases.filter(c => c.keywordHit).length, hostKeywordPassed: cases.filter(c => c.hostHit).length,
@@ -77,7 +91,7 @@ export function auditMentorQuality() {
     limits: ['Source presence is necessary but does not prove a model used it accurately.',
       'Each mentor has at least two authored scenarios. Other topics and phrasings may retrieve different evidence.',
       'No popularity ranking was used. Reference links and archived excerpts are counted separately from substantive notes.',
-      'Original source checks were reused except for the explicit new inspections documented in the review.'], failures, mentors };
+      'Original source checks were reused except for the explicit new inspections documented in the review.'], failures, mentors, sharedMarketing };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

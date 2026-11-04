@@ -1,7 +1,37 @@
 {
   "version": 1,
-  "reviewedAt": "2026-11-03",
+  "reviewedAt": "2026-11-04",
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
+  "sharedMarketing": {
+    "reviewedAt": "2026-11-04",
+    "reviewBasis": "Full Victor Guo video narration transcribed and read, with slide inspection and six original-resolution diagram captures. Shared research is checked separately from mentor-specific claims.",
+    "decisions": [
+      {
+        "sourceId": "victor-guo-viral-formats-2026-11-03",
+        "sourceUrl": "https://x.com/victorgu0/status/2117693795076854052",
+        "sourceTitle": "Victor Guo on finding and scaling viral content formats for SaaS and apps",
+        "question": "How do I find viral content formats for my SaaS when I have very few followers?",
+        "guidance": "Look for repeated small-account breakouts within a relevant niche and examine the execution gap. Judge reach relative to the intended audience.",
+        "answerBoundary": "Views relative to followers are a discovery heuristic, not proof of causality or a guarantee of customers. Attribute the framework to Victor Guo."
+      },
+      {
+        "sourceId": "victor-guo-viral-formats-2026-11-03",
+        "sourceUrl": "https://x.com/victorgu0/status/2117693795076854052",
+        "sourceTitle": "Victor Guo on finding and scaling viral content formats for SaaS and apps",
+        "question": "Should I scale a proven video format to 100 UGC creators even if the hit rate falls?",
+        "guidance": "Compare total useful outcomes, creator execution and cost across the portfolio after validating a format. The creator-volume chart can explain the arithmetic.",
+        "answerBoundary": "The 90% and 10% hit rates are illustrative assumptions. Composio reach is self-reported and does not establish conversion rates or program profitability."
+      },
+      {
+        "sourceId": "victor-guo-viral-formats-2026-11-03",
+        "sourceUrl": "https://x.com/victorgu0/status/2117693795076854052",
+        "sourceTitle": "Victor Guo on finding and scaling viral content formats for SaaS and apps",
+        "question": "Our video format is saturated and views are declining. Should we keep scaling it?",
+        "guidance": "Investigate competing supply and execution, test fresh formats and retire weak ones. Use the saturation diagram as a conceptual explanation where helpful.",
+        "answerBoundary": "The saturation curves are conceptual rather than observed analytics. Do not infer that competition alone caused this user's decline or prescribe a fixed format lifespan."
+      }
+    ]
+  },
   "entries": [
     {
       "slug": "zach-yadegari",

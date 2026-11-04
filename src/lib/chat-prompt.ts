@@ -20,6 +20,7 @@ import type { ApplePolicyCheck } from './apple-policy-types';
 import type { SelectedResearch } from './search/hybrid';
 import { CALL_DELIVERY } from './voice';
 import { productCaseContext } from './product-cases';
+import { marketingKnowledgeContext } from './marketing-knowledge';
 import { discoveryPersona } from './persona-discovery';
 
 // Use the same specialties as discovery. Keep the directory in the cacheable prefix
@@ -52,6 +53,7 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
   const context = (research ? '\nRELEVANT PERSONA SOURCE SECTIONS\n' + research : '')
     + knowledgeContext(selected?.notes ?? retrieveKnowledge(KNOWLEDGE[founder.slug] || [], query, 8000))
     + productCaseContext(query)
+    + marketingKnowledgeContext(query)
     + (hasVisuals ? visualReviewPrompt(founder) : '')
     + paywallReference(founder, query, hasVisuals)
     + (apple ? appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals }) + marketingClaimsCheck(founder, messages) : '')

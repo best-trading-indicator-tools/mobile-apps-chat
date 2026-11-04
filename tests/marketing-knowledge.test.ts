@@ -1,0 +1,90 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import sharp from 'sharp';
+import sources from '../content/research/marketing-knowledge.json';
+import { retrieveMarketingKnowledge, marketingKnowledgeContext } from '../src/lib/marketing-knowledge';
+import { publicMediaUrl } from '../src/lib/reply-visuals';
+import { getFounder } from '../src/lib/founders';
+import { buildChatPrompt } from '../src/lib/chat-prompt';
+import { executeIntegrationTool } from '../src/lib/integrations/tools';
+import { POST as apiPost } from '../src/app/api/integrations/route';
+
+const query = (focus: string, previous = '', app = '') => ({ focus, previous, app });
+const video = 'https://x.com/victorgu0/status/2117693795076854052';
+
+test('shared lessons answer SaaS and app marketing questions without leaking into unrelated topics', () => {
+  for (const question of ['How can my SaaS go viral?', 'How should I market a mobile app?', 'How do I find small account outliers?', 'Should I scale UGC creators?', 'How does supply and demand affect content?']) {
+    const notes = retrieveMarketingKnowledge(question);
+    assert.equal(notes[0]?.url, video, question);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+    assert.match(notes[0].author, /Victor Guo/);
+    assert.match(notes[0].application, /Sauce synthesis/);
+    assert.match(notes[0].limits, /self-reported/);
+  }
+  for (const question of ['Fix my CSS layout', 'How should I price my subscription?', 'Why are users cancelling after the trial?', '']) {
+    assert.equal(marketingKnowledgeContext(query(question, 'How do I market my app?', 'We want viral TikTok videos')), '');
+  }
+  assert.equal(retrieveMarketingKnowledge(query('Tell me more', 'How do I scale UGC creators?'))[0]?.url, video);
+  assert.deepEqual(retrieveMarketingKnowledge('viral marketing', 200), []);
+});
+
+test('topic selection exposes the relevant original diagram and preserves its evidence label', async () => {
+  const examples = [
+    ['How do supply and demand shape content?', 'supply-demand'],
+    ['How do niches and formats compete?', 'niches-formats'],
+    ['Find small-account outliers using follower counts', 'small-account-outliers'],
+    ['Should I scale to more UGC creators despite a lower hit rate?', 'creator-scale'],
+    ['Explain the long tail and portfolio distribution of views', 'views-distribution'],
+    ['Why is our format saturated and declining?', 'format-saturation'],
+  ];
+  for (const [question, id] of examples) {
+    const source = retrieveMarketingKnowledge(question)[0];
+    assert.equal(source?.visuals[0]?.id, id, question);
+    assert.ok(source.visuals.length <= 2);
+    assert.ok(JSON.stringify([source]).length <= 8000);
+  }
+  for (const source of sources) {
+    assert.equal(new Set(source.visuals.map(v => v.id)).size, source.visuals.length);
+    for (const visual of source.visuals) {
+      assert.equal(publicMediaUrl(visual.url), visual.url);
+      assert.ok(['conceptual', 'illustrative'].includes(visual.basis));
+      assert.match(visual.caption, /Victor Guo/);
+      assert.ok(visual.timestampSeconds > 0 && visual.timestampSeconds < 533.248);
+      const path = join(process.cwd(), 'public', new URL(visual.url).pathname);
+      const metadata = await sharp(await readFile(path)).metadata();
+      assert.equal(metadata.width, 1920);
+      assert.equal(metadata.height, 1080);
+      assert.equal(metadata.format, 'webp');
+    }
+  }
+});
+
+test('website, voice and host integrations share the source without assigning it to a mentor', async () => {
+  const question = 'How do I scale a proven format with UGC creators?';
+  const expected = retrieveMarketingKnowledge(question);
+  for (const slug of ['marc-louvion', 'julia-pintar', 'karol-zdebel']) {
+    const founder = getFounder(slug)!;
+    assert.ok(founder, slug);
+    for (const delivery of [undefined, 'voice'] as const) {
+      const { context } = buildChatPrompt(founder, [{ role: 'user', content: question }], 'normal', [slug], null, false, undefined, delivery);
+      const actual = JSON.parse(context.split('<marketing_knowledge>\n')[1].split('\n</marketing_knowledge>')[0]);
+      assert.deepEqual(actual, expected);
+      assert.match(context, /not the selected mentor’s experience/);
+      assert.match(context, /Voice replies should explain the concept/);
+    }
+    const host = await executeIntegrationTool('get_persona_context', { slug, question }) as { sourceNotes: { id: string }[]; sharedMarketing: { sources: typeof expected } };
+    assert.deepEqual(host.sharedMarketing.sources, expected);
+    assert.ok(!host.sourceNotes.some(note => note.id === expected[0].id));
+  }
+  const response = await apiPost(new Request('http://localhost/api/integrations', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ tool: 'search_marketing_knowledge', arguments: { query: question } }),
+  }));
+  assert.equal(response.status, 200);
+  assert.deepEqual((await response.json()).sources, expected);
+  for (const args of [{ query: '' }, { query: 'x'.repeat(1001) }, { query: question, apiKey: 'must-not-be-accepted' }]) {
+    await assert.rejects(executeIntegrationTool('search_marketing_knowledge', args));
+  }
+});

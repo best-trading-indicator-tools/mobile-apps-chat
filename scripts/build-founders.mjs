@@ -5,9 +5,10 @@
 //   src/data/knowledge.generated.ts - source notes for local lookup, server-only
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 const ROSTER = JSON.parse(readFileSync(new URL("../content/roster.json", import.meta.url), "utf8"));
 
-const root = new URL("..", import.meta.url).pathname;
+const root = fileURLToPath(new URL("..", import.meta.url));
 const founders = [];
 const personas = {};
 const libraries = {};

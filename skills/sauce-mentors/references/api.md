@@ -32,6 +32,28 @@ The [public API catalog](https://gimmethesauce.com/api/integrations) returns the
 
 <!-- BEGIN GENERATED TOOL REFERENCE -->
 
+### `search_marketing_knowledge`
+
+Search general SaaS and app marketing, viral content and creator-program research without choosing a mentor. Returns attributed source notes and relevant original diagrams with image URLs, timestamps and evidence limits. Send only a short public topic.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    }
+  },
+  "required": [
+    "query"
+  ],
+  "additionalProperties": false
+}
+```
+
 ### `get_capabilities`
 
 Call at the start of a new Sauce session to discover current tools, modes, limits, integration instructions and skill revision. Public metadata only; no model calls.

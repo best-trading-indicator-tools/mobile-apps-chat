@@ -1,5 +1,13 @@
 # Persona source libraries
 
+## Shared marketing knowledge
+
+General SaaS and app marketing research lives in `content/research/marketing-knowledge.json`, separately from founder libraries. It is available to every website and voice mentor for relevant questions, to MCP/HTTP through `search_marketing_knowledge`, and as `sharedMarketing` in `get_persona_context`. Notes retain their original author; they are never assigned to a mentor as personal experience. Local keyword lookup selects up to three complete notes within 8,000 characters, including at most two topic-matched visual references per source. This shared library does not add embedding calls or change founder indexing.
+
+The November 4, 2026 addition covers Victor Guo's November 3 video on identifying and scaling viral content formats. The complete narration was transcribed and read, and slides were inspected across its duration. Six original slide images, extracted losslessly from the 1920 × 1080 source, live under `public/research/victor-guo-viral-formats/`. Each has an exact source timestamp, caption and conceptual/illustrative label. Chat can display the selected image with source attribution when relevant. These images are not measured datasets. Source reach claims remain self-reported, and the application steps are explicitly Sauce synthesis.
+
+Shared decision scenarios live in the quality baseline and are checked on the website and host path. These checks establish source and image availability, not generated-answer quality. Run the marketing-knowledge tests, `knowledge:quality`, `knowledge:check` and `integrations:check` when changing this library. Pushes trigger the existing knowledge publication workflow, including the image assets.
+
 ## Shared product cases
 
 Product comparisons use `content/research/product-cases.json`. Each product has one profile with its niche, audience, platform, business model, stage, and a separately sourced milestone. Add dated decisions under that profile. Attribute each action to the founder, operator or outside observer who described it. Record a measured or reported outcome with its limits, or use `null` when none was reported. Put an analyst’s suggested experiment in `proposedTest`. Roster links identify associated mentors and imply no personal involvement in an outside analysis.

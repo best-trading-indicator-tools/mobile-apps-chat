@@ -20,6 +20,8 @@ Choose relevant personas, retrieve each persona’s own context, and retain sour
 
 ## Prompt library
 
+`search_marketing_knowledge` retrieves shared SaaS/app marketing lessons and relevant source diagrams without a mentor slug. The same records appear as `sharedMarketing` in `get_persona_context`, separate from the selected founder's `sourceNotes`. Sources carry their own author, review coverage, dates, application suggestions and limits. Diagram URLs point to saved original-resolution slides; captions distinguish conceptual diagrams and illustrative calculations from measurements. Hosts can display them with Markdown images and the source-video attribution when relevant. Image display remains a host capability. The restricted directory endpoint retains its existing founder-only allowlist.
+
 The connect page and `list_prompt_examples` share `src/lib/integrations/prompt-examples.ts`. Browse 24 templates across validation, launch, growth, product and retention; use `threeMentorsOnly: true` for teams with separate assignments. The tool returns six examples by default, with a maximum `limit` of 24 and a total matching count. Templates are public data, not model-generated advice. The skill can help users select one and retrieve each mentor's context. Only compact display metadata from the canonical roster reaches the website's client component.
 
 ## Agent Skill

@@ -8,6 +8,10 @@ on:
       - 'content/founders/**'
       - 'content/research/mentor-quality-baseline.json'
       - 'content/research/product-cases.json'
+      - 'content/research/marketing-knowledge.json'
+      - 'public/research/**'
+      - 'src/lib/marketing-knowledge.ts'
+      - 'tests/marketing-knowledge.test.ts'
       - 'src/lib/product-cases.ts'
       - 'content/search/index.json'
       - 'src/data/personas.generated.ts'
@@ -48,7 +52,7 @@ jobs:
       - run: npm ci
       - run: npm run founders
       - name: Check retrieval and indexing behavior without paid API calls
-        run: node --conditions=react-server --import tsx --test tests/indexing.test.ts tests/hybrid-search.test.ts tests/search-abuse.test.ts tests/mentor-quality.test.ts tests/product-cases.test.ts
+        run: node --conditions=react-server --import tsx --test tests/indexing.test.ts tests/hybrid-search.test.ts tests/search-abuse.test.ts tests/mentor-quality.test.ts tests/product-cases.test.ts tests/marketing-knowledge.test.ts
       - name: Recover previously completed batches
         uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
