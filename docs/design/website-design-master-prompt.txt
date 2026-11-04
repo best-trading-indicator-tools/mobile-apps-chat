@@ -1,0 +1,66 @@
+WEBSITE DESIGN MASTER PROMPT
+Saved for Dave · 4 November 2026
+
+PURPOSE
+Use this before designing or materially changing a website page or landing-page section. Dave should not have to repeat “sleek 2026” on every task. Read the current brief, repository instructions and existing product before applying this prompt. A new explicit brief takes precedence.
+
+THE STANDING DIRECTION
+Design with the precision, visual confidence and interaction polish of a premium finance app: sharp hierarchy, rich but controlled color, useful motion, intentional spacing and excellent mobile execution. “Sleek 2026” is the name of this aesthetic preference, not a claim about a documented industry trend. It means considered art direction and a finished product, not a default template with rounded rectangles.
+
+Make the page feel alive and specific to what the product does. Someone should understand the benefit from the composition and visual demonstration before reading a paragraph. Balance polished restraint with enough personality, warmth and color to be memorable.
+
+BEFORE DESIGNING
+1. Inspect the actual page, adjacent sections, components, tokens, available assets and real product behavior. Confirm the intended action and audience from existing context. Keep working without a questionnaire when the task is clear.
+2. Write a short working direction: purpose, hero visual or interaction, color roles, typography, layout rhythm and motion story. Use the user's references when supplied. If you research outside examples, verify the actual examples and extract principles; do not copy another site's identity or pretend a screenshot proves motion quality.
+3. Identify the real failure: weak hierarchy, excess copy, no product demonstration, monotonous repeated cards, dull color, poor spacing, or awkward interaction. Fix the composition before adding decoration.
+4. Respect established brand and product constraints. Do not ship fictitious metrics, testimonials, endorsements, capabilities or live-looking activity to make a layout feel impressive.
+
+COMPOSITION AND COPY
+- Give each section one clear idea, one focal point, and an obvious next action where needed.
+- Use a short, readable headline, a brief explanation, and a visual that earns its space. Break the rhythm between sections: an editorial heading, an interactive demo, a wide feature, a useful comparison. Do not make every section the same card grid.
+- Turn paragraphs describing behavior into tangible mini-scenes: an actual workflow, a product fragment, sources assembling, context carrying forward, perspectives joining, or a before/after supported by evidence.
+- Prefer actual product captures when they communicate clearly. Code-built illustrations are appropriate for simplified explanations. Clearly label conceptual demos and sample outputs where users could confuse them with a real session or result.
+- Aim for one or two sentences per feature. Move secondary explanation and technical limits into well-labeled disclosure rows when appropriate, while keeping material limits discoverable before the associated action.
+- Cut repetitive headings, repeated disclaimers and filler. Do not remove necessary truth or precision to shorten the page.
+- Use real controls for interactions. A selection should visibly change useful content; an arrow should lead somewhere. Do not turn decorative mock UI into misleading buttons.
+
+VISUAL SYSTEM
+- Use a small, coherent palette with explicit roles: base canvas, raised surfaces, readable primary/secondary text, brand accent and two or three supporting colors. Carry the same meanings through controls, scenes and selected states.
+- For Sauce: retain the near-black canvas and orange brand, then use apricot, mint, lilac and occasional soft blue for deliberate areas of color. Warm serif emphasis can sit within otherwise crisp sans-serif typography. Keep accent colors rich enough to register at a glance.
+- For other products: adapt to their brand and audience rather than automatically importing Sauce's dark theme or palette.
+- Solid opaque cards, controls, menus, inputs and backdrops are the Sauce default. No glassmorphism, backdrop blur, translucent panels or decorative grain. Depth comes from overlap, scale, fine borders and restrained shadows.
+- Use a controlled type scale. Headlines should have intentional line breaks; body copy must be comfortable to read at normal size. Small illustrative labels must never carry critical information.
+- Use generous but purposeful whitespace, consistent optical alignment, disciplined corner radii and subtle borders. Avoid giant empty panels and over-rounded pill containers for everything.
+- Prefer meaningful graphics over generic icons. Avoid gratuitous gradients, glowing blobs, dashboard charts unrelated to the product, fake cursors, stock-fintech ornaments, emoji as the primary art direction and oversized brand blocks.
+- A grayscale wall of text is not finished merely because it has clean spacing. A wall of colorful boxes is not finished merely because it has color.
+
+MOTION AND INTERACTION
+- Define what every motion communicates: sequence, connection, progression, selection or feedback. Animate relevant objects and relationships, not just the outer card.
+- Use short, finite entrance sequences when the scene enters the viewport. Stagger related objects so the story can be followed. Add crisp hover, focus, pressed and selected states.
+- Starting ranges: feedback 120–220 ms; object entrances 450–850 ms; deliberate stagger 80–180 ms. Adjust to the scene rather than treating these as universal requirements. Settle smoothly without overshoot that feels toy-like.
+- Prefer transform and opacity. Avoid layout thrashing, heavy animation dependencies for simple effects, endless bobbing, excessive parallax, scroll hijacking, and large movement on every element.
+- Automatic motion should settle within five seconds. If a useful demonstration needs repetition, provide replay/pause controls. Do not auto-rotate important text or require visitors to wait for content.
+- Respect prefers-reduced-motion with a complete, readable static composition. Content and navigation must remain useful without JavaScript wherever feasible. Do not leave invisible initial-state elements when animation fails.
+- Watch the motion in the browser; static screenshots cannot establish smoothness, sequencing or interaction quality.
+
+RESPONSIVE, ACCESSIBLE AND FAST
+- Design mobile as a composition in its own right. Reflow controls and illustrations, preserve readable content, and avoid clipping, accidental horizontal scrolling or tiny touch targets.
+- Check at least a narrow phone, typical phone, tablet and wide desktop. Include long copy and selected states, not only the default view.
+- Use semantic headings, native buttons and disclosure controls, descriptive link names, keyboard support, visible focus and accessible selected state. Keep contrast sufficient in all states; do not rely on color alone.
+- Keep complex visuals out of screen-reader output when the surrounding text already explains them. Announce meaningful user-triggered changes concisely, without noisy repeated announcements.
+- Reuse project tokens and canonical product data. Isolate presentation changes from application logic and avoid loading large data or animation bundles just for decoration.
+- Verify real destination links, no console errors from the change, reduced motion, mobile overflow, image loading and stable layout. Run the relevant repository checks.
+
+MANDATORY SECOND DESIGN PASS
+After implementation, revisit the original complaint and inspect the rendered result separately from coding it.
+- Does it now feel deliberately designed and materially better, rather than lightly recolored?
+- Is there a strong focal point and a clear benefit in each section?
+- Do the visuals demonstrate this product, with enough color and a coherent motion story?
+- Is the content shorter and easier to scan without becoming vague or misleading?
+- Do adjacent sections feel like one site? Is there variety without visual chaos?
+- Is every state polished at desktop and mobile sizes? Are controls readable and keyboard usable?
+- Has motion actually been observed, and does reduced motion preserve the message?
+Fix weak spots before delivery. Never claim a visual or interactive check that was not performed.
+
+DELIVERY
+Show the finished page or a useful preview, and summarize the concrete changes and checks. Save reusable design decisions where future work will actually read them. Keep repository-specific publication rules: for Sauce, run the relevant checks, commit and push directly to main, never create or propose a pull request, and report commit and GitHub push status separately with the hash and remote branch. Verify deployment before claiming the live site has updated.
