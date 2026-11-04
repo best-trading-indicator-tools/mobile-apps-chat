@@ -13409,6 +13409,25 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "October"
       ],
       "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "4c378670bb0e644b",
+      "url": "https://x.com/juliapintar/status/2117849144102621289",
+      "title": "Julia Pintar - we’ve posted 250,000 videos for consumer apps here are some hooks we...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Julia Pintar says the video is a list of 14 UGC hook patterns for app-download content. In the on-screen list, she names hooks such as “wrong for years discovery,” “today years old reveal,” “secret not to share,” “pov: the pain moment,” “unsaid thought,” “tribe callout,” “money in 6 seconds,” “cash-in-hand budget,” “command that stops scroll,” “fake deadline,” “brands to avoid list,” “listicle,” “everyone says X but Y,” and “cold street interview.” The video title and on-screen text frame these as hooks for getting app downloads, and the on-screen caption claims she has generated 1.5B views for brands. The source does not provide evidence that those hooks caused the stated results; it only shows her presenting them as examples.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2.1s, 4.2s, 6.3s, 8.4s, 10.5s, 12.6s, 14.6s, 16.7s, 18.8s, 20.9s, 23s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript and OCR may contain errors. The source shows examples, not measured results for each hook. The 1.5B-views claim appears on screen but is not independently verified here.",
+      "checkedAt": "2026-11-04",
+      "publishedAt": "2026-11-04",
+      "topics": [
+        "UGC",
+        "creators",
+        "content marketing",
+        "app growth",
+        "hooks",
+        "short-form video",
+        "mobile app acquisition"
+      ]
     }
   ],
   "matt-epstein": [

@@ -16732,6 +16732,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Julia Pintar — public X profile",
         "url": "https://x.com/juliapintar",
         "type": "x"
+      },
+      {
+        "title": "Julia Pintar - we’ve posted 250,000 videos for consumer apps here are some hooks we...",
+        "url": "https://x.com/juliapintar/status/2117849144102621289",
+        "type": "x"
       }
     ],
     "library": [
@@ -16887,6 +16892,25 @@ export const FOUNDERS: Founder[] = [
           "carousels",
           "October",
           "product"
+        ]
+      },
+      {
+        "id": "4c378670bb0e644b",
+        "title": "Julia Pintar - we’ve posted 250,000 videos for consumer apps here are some hooks we...",
+        "url": "https://x.com/juliapintar/status/2117849144102621289",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-11-04",
+        "topics": [
+          "UGC",
+          "creators",
+          "content marketing",
+          "app growth",
+          "hooks",
+          "short-form video",
+          "mobile app acquisition",
+          "ugc"
         ]
       }
     ]

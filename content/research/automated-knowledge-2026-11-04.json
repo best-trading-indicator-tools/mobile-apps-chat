@@ -1,0 +1,69 @@
+{
+  "mode": "knowledge",
+  "cycle": "2026-11-02",
+  "people": [
+    {
+      "slug": "julia-pintar",
+      "checkedAt": "2026-11-04",
+      "priorClaim": null,
+      "discovered": [
+        "https://x.com/juliapintar/status/2117849144102621289"
+      ],
+      "checks": [
+        {
+          "url": "https://x.com/juliapintar/status/2117849144102621289",
+          "hash": "abcde1d723415b8f7ba07c02da8013430bd8841ef050856dbb2a532e0fd480ff",
+          "outcome": "video-evidence-checked"
+        }
+      ],
+      "gaps": [],
+      "proposals": [
+        {
+          "document": {
+            "id": "4c378670bb0e644b",
+            "url": "https://x.com/juliapintar/status/2117849144102621289",
+            "title": "Julia Pintar - we’ve posted 250,000 videos for consumer apps here are some hooks we...",
+            "type": "x",
+            "evidence": "verified",
+            "summary": "Julia Pintar says the video is a list of 14 UGC hook patterns for app-download content. In the on-screen list, she names hooks such as “wrong for years discovery,” “today years old reveal,” “secret not to share,” “pov: the pain moment,” “unsaid thought,” “tribe callout,” “money in 6 seconds,” “cash-in-hand budget,” “command that stops scroll,” “fake deadline,” “brands to avoid list,” “listicle,” “everyone says X but Y,” and “cold street interview.” The video title and on-screen text frame these as hooks for getting app downloads, and the on-screen caption claims she has generated 1.5B views for brands. The source does not provide evidence that those hooks caused the stated results; it only shows her presenting them as examples.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2.1s, 4.2s, 6.3s, 8.4s, 10.5s, 12.6s, 14.6s, 16.7s, 18.8s, 20.9s, 23s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript and OCR may contain errors. The source shows examples, not measured results for each hook. The 1.5B-views claim appears on screen but is not independently verified here.",
+            "checkedAt": "2026-11-04",
+            "publishedAt": "2026-11-04",
+            "topics": [
+              "UGC",
+              "creators",
+              "content marketing",
+              "app growth",
+              "hooks",
+              "short-form video",
+              "mobile app acquisition"
+            ]
+          },
+          "revenue": null,
+          "decision": {
+            "question": "What practical action does Julia Pintar recommend in this video?",
+            "guidance": "Use a set of specific, attention-grabbing hook formats for app UGC creative; the video is a catalog of examples, not a tested benchmark or performance proof.",
+            "answerBoundary": "This supports the existence of the hook list and its intended use for app downloads, but not any claimed conversion lift or general effectiveness."
+          },
+          "beforeMetaHash": "4525ac5eb516dea2e622c6a69112a73119ac3c94a6c4c295c0c8a197bd557df3",
+          "validationVersion": 2
+        }
+      ]
+    }
+  ],
+  "changed": [
+    "julia-pintar"
+  ],
+  "errors": [],
+  "targeted": true,
+  "spendBeforeUSD": 6.0154025,
+  "grok": {
+    "asked": 0,
+    "total": 1,
+    "missing": [
+      "julia-pintar"
+    ]
+  },
+  "hubs": [],
+  "spendUSD": 6.0487085,
+  "incrementalSpendUSD": 0.033305999999999614
+}
