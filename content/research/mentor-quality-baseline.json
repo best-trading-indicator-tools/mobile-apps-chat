@@ -4,7 +4,7 @@
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "sharedMarketing": {
     "reviewedAt": "2026-11-04",
-    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated.",
+    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited.",
     "decisions": [
       {
         "sourceId": "victor-guo-viral-formats-2026-11-03",
@@ -85,6 +85,30 @@
         "question": "How should animated charts and product reveals follow the narration in my reel?",
         "guidance": "Choose visuals that explain each spoken idea, anchor readable stages to the final word timings and show a before/after opening state from the first frame.",
         "answerBoundary": "Credit the editor’s animation catalog to Riccardo / Martes AI. It supplies patterns, not measured datasets or permission to invent results."
+      },
+      {
+        "sourceId": "tuan-le-repeatable-video-formats-2026-11-04",
+        "sourceUrl": "https://x.com/tuanle/status/2117796688278532144",
+        "sourceTitle": "Tuan Le: audience-interest research, reference breakdowns and cross-industry video formats",
+        "question": "How can I research audience interests on TikTok beyond my product category?",
+        "guidance": "Search the intended viewer’s interests, collect relevant small-account breakouts, and use a reference beat sheet before producing original material.",
+        "answerBoundary": "Attribute the workflow to Tuan Le. Three to five examples and one million views are discovery heuristics, not niche eligibility rules or proof that content alone caused reach."
+      },
+      {
+        "sourceId": "tuan-le-repeatable-video-formats-2026-11-04",
+        "sourceUrl": "https://x.com/tuanle/status/2117796688278532144",
+        "sourceTitle": "Tuan Le: audience-interest research, reference breakdowns and cross-industry video formats",
+        "question": "How do I break down a reference video second by second and borrow a cross-industry format?",
+        "guidance": "Record the opening, cuts and payoff, then adapt the abstract structure using original footage and truthful examples. The Wired-inspired launch is a dated illustration.",
+        "answerBoundary": "Do not interpret adaptation as permission to copy assets or promises of 450K views. Preserve approved reference pacing and exact-audio constraints."
+      },
+      {
+        "sourceId": "tuan-le-repeatable-video-formats-2026-11-04",
+        "sourceUrl": "https://x.com/tuanle/status/2117796688278532144",
+        "sourceTitle": "Tuan Le: audience-interest research, reference breakdowns and cross-industry video formats",
+        "question": "Before posting a video, how can a one-sentence clarity check and a new-angle remake help?",
+        "guidance": "Ask a viewer to restate the idea; if unclear, revise the communication. Test another angle on a promising format and measure qualified business outcomes separately from reach.",
+        "answerBoundary": "Tuan’s clarity and repetition advice is heuristic. Do not promise shares, imply his reported views were audited, or cut natural speech and intentional pauses just to increase pace."
       }
     ]
   },
