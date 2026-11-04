@@ -296,6 +296,388 @@
         "API key"
       ],
       "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "roast-2026-11-02-visual-proof-and-friction",
+      "title": "November app roast: premium screenshots, useful features and broken sign-in",
+      "publishedAt": "2026-11-04",
+      "topics": [
+        "app roast",
+        "ASO",
+        "screenshots",
+        "visual hierarchy",
+        "onboarding",
+        "account friction",
+        "product demo"
+      ],
+      "summary": "In the November 2 replay, David praises Tube Curator's pause-when-you-look-away feature while criticizing its small phone screenshots, empty space, generic icon treatment and dated first impression (01:25–04:39). He wants the useful interaction and important UI details to be large enough to understand. At 05:37–06:36 he separates a personally useful idea from evidence of paying demand and suggests checking commercially successful alternatives. At 07:03–11:50 he favors a brief productivity onboarding, visual explanations instead of dense text, and moving nonessential sign-in until after commitment; the review stops when Google sign-in fails on his device. Later, for an app that converts saved reels into map locations, he asks for an end-to-end demonstration and clearer paywall benefits (33:01–36:45, 43:56–44:50). These are contextual critiques, not conversion-test results. Examples of rankings, downloads or reviews are not verified facts to copy into marketing. Automatic English transcript and selected passages reviewed; no complete visual review or speaker diarization. Participant claims and the promotional tool demonstration are not adopted as independent evidence.",
+      "url": "https://x.com/david_attisaas/status/2117904936826552419",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-10-19-differentiation-and-price",
+      "title": "October app roast: prove the difference before asking for a premium price",
+      "publishedAt": "2026-10-21",
+      "topics": [
+        "app roast",
+        "positioning",
+        "competition",
+        "pricing",
+        "free trial",
+        "screenshots",
+        "paywall design"
+      ],
+      "summary": "In the October 19 session, David asks Shelver to make its advantage over familiar alternatives such as Google Photos visible in its screenshots, title and preview, rather than requiring a spoken explanation (07:16–08:34). He questions a €60 annual price when that difference is unclear and parts of the experience fail, and suggests weekly and annual offers (16:53–18:13). His opposition to a trial/freemium combination is specific to this early app and his assumptions about its acquisition traffic; at 23:47–24:39 he also acknowledges a trial's risk-reduction role. Later he asks for larger phone frames when screenshots contain dense information (32:57–33:53) and criticizes generic icons and a crowded six-block paywall as giving a cheap impression (36:08–37:33, 40:16–41:39). These are his aesthetic and commercial judgments, not controlled results or universal pricing rules. Do not fabricate comparisons, testimonials or medical credibility. Automatic English transcript and selected passages reviewed; not a complete visual review or diarized transcript.",
+      "url": "https://x.com/david_attisaas/status/2112835030481313940",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-09-14-benefits-and-evidence",
+      "title": "September 14 roast: sell the habit outcome, then use real funnel data",
+      "publishedAt": "2026-09-15",
+      "topics": [
+        "app roast",
+        "ASO",
+        "benefits versus features",
+        "habit tracker",
+        "readability",
+        "onboarding",
+        "validation",
+        "distribution"
+      ],
+      "summary": "At 18:44–20:07 David tells an acne-app maker that the onboarding already looks premium and that the next useful step is relevant acquisition traffic, followed by fixing observed onboarding drop-offs. This is a proposed learning sequence, not evidence that an influencer will deliver profitable customers. In a habit-tracker review (35:02–38:46), he distinguishes interface features such as changing colors, filling a grid or building a proof board from the personal result a user wants. He asks for screenshot copy to explain what the habit enables and for small bubbles and text to remain readable on a phone. At 40:09–41:59 he advocates a clear first-screen promise and identifiable app name; he also mentions others' fabricated social proof. That observation is not permission to invent rankings, ratings, user counts or outcomes. Health-related quality-of-life numbers elsewhere in the call were not validated and are not adopted here. Automatic English transcript and selected passages reviewed; speakers were not diarized and no complete visual review was performed.",
+      "url": "https://x.com/david_attisaas/status/2099899544397816110",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-09-03-marketing-that-shows-value",
+      "title": "Marketing roast: a fast hook, expressive delivery and an app people actually see",
+      "publishedAt": "2026-09-04",
+      "topics": [
+        "marketing roast",
+        "UGC",
+        "hook",
+        "creative quality",
+        "app demonstration",
+        "downloads",
+        "video length"
+      ],
+      "summary": "In the September marketing session, David criticizes a slow introductory setup and a generic creator/app introduction (12:51–13:20). At 14:18–16:37 he wants facial expression to match the spoken emotion, removal of distracting hesitations and long pauses, and decent lighting, image and audio quality. Fast talking alone does not make a creator engaging. He praises a cat-based visual explanation because the unusual image and clear promise arrive quickly (17:00–18:23), without establishing the health claims in the creative. At 21:10–24:52 he questions a roughly 50-second promotion that hides the app until the end, suggests testing a shorter version with earlier product visibility, and distinguishes getting views from getting downloads and purchases. The maker pushes back about viewers recognizing an ad; that disagreement is part of the context. David's suggested 10–15-second length is a test idea, not a universal winning duration. Reuse of others' footage, identity-based outrage tactics and unverified conversion averages discussed elsewhere are not adopted. Automatic English transcript and selected passages reviewed; no full visual review or speaker diarization.",
+      "url": "https://x.com/david_attisaas/status/2095908748283810124",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-07-03-no-audio",
+      "title": "Roast My Marketing episode 2: X replay has no audio track",
+      "url": "https://x.com/david_attisaas/status/2072993503353651652",
+      "type": "x",
+      "evidence": "reference",
+      "publishedAt": "2026-07-03",
+      "checkedAt": "2026-11-04",
+      "topics": [
+        "marketing roast",
+        "coverage gap"
+      ],
+      "summary": "The original X post and its complete 55:49.56 video were located. The MP4 contains one H.264 video stream and no audio stream; X provides no captions. No transcript or spoken opinions were recovered from this copy. No lessons are inferred from its post title or silent frames. This is an explicit coverage gap, excluded from verified chat evidence."
+    },
+    {
+      "id": "roast-2026-09-03-relevance-and-readable-design",
+      "title": "Four-app roast: relevant examples, readable screens and a sharper product angle",
+      "publishedAt": "2026-09-03",
+      "topics": [
+        "app roast",
+        "onboarding personalization",
+        "paywall",
+        "readability",
+        "contrast",
+        "design consistency",
+        "positioning"
+      ],
+      "summary": "In the four-app September replay, David points out that an appearance app asks him about himself but then shows mismatched paywall examples (15:26–16:51). His useful principle is to make collected answers affect the result and persuasion, rather than collecting data and ignoring it. He also asks whether annual and weekly offers communicate a meaningful difference beyond price. In another review he challenges copy describing something as free when the app charges (26:15–26:40). At 37:10–38:02 he asks for a coherent palette and readable text, specifically calling out small light text against a light background; he leaves open whether the light/dark difference follows the phone's settings. At 42:34–43:29 he sees the coffee-related screen as more distinctive than another generic hydration tracker and proposes testing a caffeine-focused angle. That is an unvalidated positioning idea, not proof of demand or health efficacy. Paywall preferences and layout judgments are contextual. Automatic English transcript and selected passages reviewed; no full visual review or diarization, and no support for fabricated before/after results.",
+      "url": "https://x.com/david_attisaas/status/2095461047863767477",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-08-21-purposeful-animation",
+      "title": "August 21 roast: purposeful animation and a demonstrable difference",
+      "publishedAt": "2026-08-21",
+      "topics": [
+        "app roast",
+        "onboarding",
+        "animation",
+        "app preview",
+        "differentiation",
+        "MVP",
+        "functional reliability",
+        "promise versus capability",
+        "rating prompt"
+      ],
+      "summary": "In an exercise-for-screen-time beta, David questions a progressive text/button reveal that adds little, while accepting animation where it has a purpose (02:21–04:15). He likes the product demonstration, asks for a larger phone frame, and suggests it as a store preview (04:39–05:34). He calls the first paywall acceptable for a first version (06:24–07:42), and proposes exercise variations as a possible differentiator rather than another identical push-up app (10:30–11:53). In a speaking-app review, he questions requesting ratings before delivering value and reports repeated taps followed by an unexpected multi-screen advance (34:16–35:34). At 42:20–43:46 he wants a more engaging challenge presentation, then flags a deeper inconsistency: a challenge promises posture/body-language evaluation but asks only for a voice recording. Match the promised result to what the product actually collects and can assess. His revenue rhetoric, fabricated-proof suggestions and store-policy assertions are not adopted. Automatic English transcript and selected passages reviewed; no independent technical audit or complete visual review.",
+      "url": "https://x.com/david_attisaas/status/2090743462589305199",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-08-18-value-beyond-onboarding",
+      "title": "Five-app roast: a polished onboarding still needs a useful product behind it",
+      "publishedAt": "2026-08-18",
+      "topics": [
+        "app roast",
+        "product depth",
+        "usefulness",
+        "retention",
+        "trial",
+        "packaging",
+        "copy quality"
+      ],
+      "summary": "At 05:04–06:25 David likes a boxing-app concept but says grammar mistakes undermine its professional impression, and asks for a short demonstration of what the app does. At 20:02–21:00 he favors explaining meaningful annual-plan entitlements, such as additional capabilities or usage, through a clear comparison rather than relying only on a price difference. In a later app, he praises premium-looking onboarding (30:37–31:33) yet argues that the product feels exhausted after roughly one minute and needs more useful depth (36:05–40:36). He also recommends removing the trial, but that does not itself repair weak product value. His prediction that everyone will cancel is contradicted in the same exchange by the maker's self-reported 25–30% trial-to-paid rate; neither claim is audited. Use the critique to investigate recurring value and cancellation reasons, not to assume universal failure. Fabricated reviews, guaranteed revenue lifts, blanket acquisition-cost claims and ranking assertions elsewhere are not adopted. Automatic English transcript and selected passages reviewed; no complete visual review or speaker diarization.",
+      "url": "https://x.com/david_attisaas/status/2089761491864244644",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-07-01-real-device-first-use",
+      "title": "July replay: readable screenshots and a first-use flow that works on a real phone",
+      "publishedAt": "2026-07-01",
+      "topics": [
+        "app roast",
+        "mobile readability",
+        "onboarding bugs",
+        "app preview",
+        "drop-off",
+        "first use",
+        "purchase flow"
+      ],
+      "summary": "In the July replay, David initially likes a couples app's screenshots but identifies low-contrast small text that is readable on the web view and not on his phone (00:00–00:48, 03:42–04:10). He questions an update prompt immediately after installation and encounters disappearing name-entry controls (04:10–05:01). The broader lesson is to test the actual first-use interaction, not judge only static screens. At 07:45–08:41 he suggests showing a concise product demonstration in the listing and onboarding to make paid value understandable; his view that this removes the need for every trial is an opinion, not a demonstrated substitution. At 10:59–11:27 he asks for a test build to inspect the purchase flow. At 20:54–21:17 he recommends comparing the old and changed screen when reported drop-off worsens, rather than prescribing a generic redesign. Participant metrics, plan-order effects, vendor criticisms and claimed platform shortcuts are not independently established. Automatic English transcript and selected passages reviewed; no complete visual or device test was performed by this research pass.",
+      "url": "https://x.com/david_attisaas/status/2072369642614460667",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-06-15-locate-the-funnel-problem",
+      "title": "June 15 roast: distinguish store downloads from payment before choosing a fix",
+      "publishedAt": "2026-06-16",
+      "topics": [
+        "app roast",
+        "ASO",
+        "funnel diagnosis",
+        "download conversion",
+        "product clarity",
+        "app preview",
+        "benefit copy"
+      ],
+      "summary": "Reviewing a sports trash-talk app, David asks whether the maker's reported roughly 6% conversion refers to store downloads or payment before choosing what to inspect (01:14–03:03). He thinks the text-heavy screenshots fail to explain the concept and proposes a short product demonstration (04:25–05:22). At 15:23–17:13 he prioritizes the listing problem over further paywall polish and points out that supporting indie development is insider language, not a clear customer benefit. The useful method is to identify the funnel stage, inspect comprehension and fix the main obstacle first. His assertions that a good download rate must be 60–70%, that screenshots explain every lost download, or that every viewer prefers video are not established benchmarks or causal findings. Check the metric's actual denominator, audience and channel; use his diagnosis as a hypothesis. He could not install the region-restricted app on his own French storefront and used the maker's demonstration for the in-app portion. Automatic English transcript and selected passages reviewed; no complete visual or independent conversion audit.",
+      "url": "https://x.com/david_attisaas/status/2066854049589457220",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-05-11-friction-and-review-confounders",
+      "title": "May roast: reduce empty onboarding steps and check your own test setup",
+      "publishedAt": "2026-05-11",
+      "topics": [
+        "app roast",
+        "onboarding friction",
+        "AI response formatting",
+        "trial experiment",
+        "MVP scope",
+        "testing",
+        "latency"
+      ],
+      "summary": "In the May 11 recording, David questions adding a separate intermediary screen after every onboarding answer and suggests a smaller inline response where appropriate (06:48–07:46). He flags a long AI wait and an unbroken text block (08:10–09:33), but later attributes the slowness to his own VPN and considers phone-to-Mac sharing as a possible cause of the microphone problem (13:39–14:58, 16:53–17:19). Preserve those corrections rather than reporting confirmed app defects. He praises the post-purchase orientation and learning flow while questioning whether the team built too much for an MVP (15:27–18:46). At 12:17–12:43 he suggests keeping a trial on the annual offer and testing alternatives when traffic permits; this is a more conditional recommendation than his later no-trial roasts. None of the proposed trial lengths is a verified optimum. Medical claims, celebrity likeness/voice permissions and current provider capabilities were not validated by this review. Automatic English transcript and selected passages reviewed; no complete visual or independent technical audit.",
+      "url": "https://x.com/david_attisaas/status/2053888129635864626",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-03-24-benefits-and-borrowed-pricing",
+      "title": "Episode 4: sell time back and avoid copying a mature app’s pricing blindly",
+      "publishedAt": "2026-03-24",
+      "topics": [
+        "app roast",
+        "benefit copy",
+        "time tracking",
+        "pricing",
+        "competition",
+        "social proof",
+        "screenshots"
+      ],
+      "summary": "In episode 4, David questions a mismatch between a screenshot's rating claim and the ratings visible to him (04:09–04:39); that observation should prompt verification, not an assumption of deliberate fraud. At 11:06–12:28 he recognizes a pricing/discount pattern borrowed from Quittr and warns that the larger app has more user knowledge and traffic. Copying its offer sequence does not reproduce those conditions. He also praises another app's screenshots because users can understand what to do, despite elements he personally dislikes (14:48–16:11). In a time-tracking review (24:30–25:56), he separates feature descriptions such as logging blocks from outcomes such as gaining time back or ending the day with clarity. Keep the visible product evidence, but write the headline around the reason to use it. His specific paywall restrictions and trial preferences remain contextual opinions. Automatic English transcript and selected passages reviewed; public rating totals may vary by storefront, and no full visual review or causal test was performed.",
+      "url": "https://x.com/david_attisaas/status/2036490475792900256",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-07-30-setup-and-entitlements",
+      "title": "July 30 roast: reduce account setup and make paid entitlements precise",
+      "publishedAt": "2026-07-30",
+      "topics": [
+        "app roast",
+        "account friction",
+        "differentiation",
+        "readability",
+        "paywall clarity",
+        "AI wrapper",
+        "pricing"
+      ],
+      "summary": "Across the two July 30 recordings, David asks what a music-sharing product adds beyond existing music services (video 1, 04:01–05:19), then abandons its Spotify route when it requires an additional Last.fm account (15:51–16:47). Setup friction can obscure an otherwise interesting feature. He flags a red Live label against a red background (12:35–13:30) and posture screenshots whose small, split presentation is difficult to understand (21:50–24:34), while liking the idea of comparing previous scans without validating medical effectiveness. He explicitly warns that his generated ASO roast can be wrong (11:16–12:10); its output is not automatically his own judgment. For a routine/AI-coaching app in video 2, he asks for value beyond a generic conversation already possible in familiar AI tools (02:14–03:40). He suggests guided answer choices instead of expecting every user to describe their problem from scratch (07:48–09:10). At 11:53–13:17 he criticizes broad usage ranges and unexplained premium personas: users need to understand what they actually receive. Pricing and feature suggestions are hypotheses, not measured effects. Automatic English transcripts and selected passages reviewed; no complete visual review or diarization.",
+      "url": "https://x.com/david_attisaas/status/2082779234301599871",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-07-13-test-your-assumptions",
+      "title": "July 13 roast: check the display, the audience and the actual AI advantage",
+      "publishedAt": "2026-07-14",
+      "topics": [
+        "app roast",
+        "testing",
+        "readability",
+        "differentiation",
+        "AI wrapper",
+        "usefulness",
+        "audience",
+        "pricing"
+      ],
+      "summary": "At 07:47–09:11 David suggests a short feature demonstration and keeping the product name discoverable in the store title. His claimed download lift and proposed duration are untested. During another review, he first calls screenshots blurry, then retracts that criticism after checking his MacBook instead of his external display (14:19–15:40). Do not preserve the initial defect claim without its correction. At 19:58–21:24 he identifies white status icons against a white background but distinguishes that concrete issue from his subjective dislike of the welcome screen, for which he has little specific guidance. In the slide-maker review he initially doubts the need for a phone-based presentation tool and its advantage over established AI products (32:06–35:51). After seeing templates and guided prompt customization, he acknowledges that these make the experience better (37:39–38:33), though he still questions its price and audience (38:33–40:22). The useful method is to test the actual differentiated workflow before treating a category-level objection as decisive. His market-size, willingness-to-pay and universal trial claims are not verified evidence. Automatic English transcript and selected passages reviewed; no complete visual review or diarization.",
+      "url": "https://x.com/david_attisaas/status/2076983231077851291",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-05-26-explain-value-after-onboarding",
+      "title": "May 26 roast: reveal useful depth after onboarding and remove avoidable sign-in friction",
+      "publishedAt": "2026-05-26",
+      "topics": [
+        "app roast",
+        "activation",
+        "feature discovery",
+        "onboarding",
+        "account friction",
+        "paywall layout",
+        "readability",
+        "pricing"
+      ],
+      "summary": "Reviewing a word-of-the-day app, David initially experiences only one word and one audio interaction, which he thinks is insufficient value for the weekly price (14:48–18:02). He proposes a short interactive orientation that reveals the learning menu, quizzes and personalized vocabulary rather than assuming users will explore every submenu. His 95% cancellation prediction is unsupported; the concrete issue is discoverability of existing value. At 11:17–12:37 he advocates testing trial/freemium options but acknowledges that low traffic limits split testing. In a prayer/screen-lock app he asks for stronger screenshot text contrast (19:00–19:27), retracts his initial assumption that prices were not localized (20:45–21:41), and agrees that early sign-in should have a skip option where an account is not yet necessary (23:02–24:29). He likes the paywall's appearance but questions empty space that forces scrolling (26:20–27:12). His claims about Indian users, an entire niche never paying, and near-total signup drop-off are opinions without supporting measurements and must not become demographic rules or revenue facts. Automatic English transcript and selected passages reviewed; no complete visual review or diarization.",
+      "url": "https://x.com/david_attisaas/status/2059232827229511799",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-05-21-personalization-and-first-use",
+      "title": "May 21 roast: make quiz answers matter and show users where to start",
+      "publishedAt": "2026-05-22",
+      "topics": [
+        "app roast",
+        "onboarding personalization",
+        "activation",
+        "widget app",
+        "account friction",
+        "design consistency",
+        "value before signup"
+      ],
+      "summary": "In a widget-app review, David expects selected interests to influence the subsequent experience (06:38–07:34). When the apparent plus control does not create a widget, the maker explains that creation starts in another tab; David asks for an interactive post-onboarding explanation rather than leaving users to infer the navigation (07:34–08:30). After finding the actual features, he enthusiastically praises the all-in-one concept, YouTube/GitHub widgets and polished appearance (08:30–09:56). Preserve that positive assessment alongside the initial friction. For a finance app he objects to mandatory signup before receiving value, unless account data is genuinely required for the product to work (22:33–23:55). He then praises the following screens, coherent visual treatment and animation, while again expecting onboarding answers to be used later (23:55–26:16). The pattern is to repair the obstacle without treating every part of the flow as bad. His age-rating/distribution theories, screenshot-ranking claims and guaranteed video conversion lifts were not verified and are not adopted. Automatic English transcript and selected passages reviewed; no complete visual review or independent device test.",
+      "url": "https://x.com/david_attisaas/status/2057749306153508921",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-03-18-distinctive-marketing-clear-product",
+      "title": "French marketing roast: distinctive creative still needs a recognizable product",
+      "publishedAt": "2026-03-18",
+      "topics": [
+        "marketing roast",
+        "slideshow",
+        "creative differentiation",
+        "CTA",
+        "product demonstration",
+        "creator delivery",
+        "originality"
+      ],
+      "summary": "In this French-language marketing review, David likes a combat-app slideshow's distinctive comic treatment and unobtrusive app mention, but suggests showing the product before the last slides (00:28–03:12). At 04:07–04:35 he draws a useful boundary: subtle promotion still needs a recognizable phone/app presentation, otherwise viewers may think they are only seeing a comic. Reviewing Momentum, he finds the app shown at an unreadable angle and the generic life-coach advice too familiar to hold his attention (07:19–12:00). His criticism is a viewer's judgment, not a measured market-wide rejection of self-improvement content. Later he likes the demonstrated feature while criticizing flat vocal delivery and overlong product exposure (14:44–18:01). His proposed two-to-three-second app appearance belongs to these creatives; it should be tested against clarity and qualified conversions rather than enforced universally. The closing advice favors a more original angle and practice with voice/expression (19:54–21:18). Claims about platform posting limits, mandatory engagement thresholds and guaranteed revenue are unverified. Do not adopt misleading physique edits or assume rights to celebrity material. Automatic French transcript and selected passages reviewed; no complete visual review.",
+      "url": "https://x.com/david_attisaas/status/2034216240382689594",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-03-05-outcomes-and-offer-clarity",
+      "title": "March 5 roast: useful outcomes, search-result readability and clear trial terms",
+      "publishedAt": "2026-03-05",
+      "topics": [
+        "app roast",
+        "benefit copy",
+        "ASO",
+        "screenshots",
+        "readability",
+        "paywall clarity",
+        "permissions",
+        "differentiation"
+      ],
+      "summary": "For a podcast-learning app, David distinguishes feature labels such as tracking progress from the desired result: extracting useful ideas quickly and applying them through actions or quizzes (02:21–03:46). At 07:03–07:58 he asks for screenshot text to remain readable in the store search preview, not only after opening the listing. He prefers branded illustrations to generic emoji and praises explaining notification permission before showing the system request (09:51–11:44). He also cannot tell how long the advertised zero-cost trial lasts and finds an additional paywall after the first offer confusing (11:44–13:40). These are concrete comprehension issues; his broader demand to remove every trial, monthly plan or dismiss button is a contextual opinion, not an established conversion rule. Later he asks how a private social app differs from WhatsApp or Instagram and notes that its name competes with an existing dating brand (26:18–29:06). This raises differentiation and discoverability questions without proving the concept cannot succeed. Two apps were unavailable on his French storefront, limiting his review. Automatic English transcript and selected passages reviewed; screenshot-indexing, ranking and revenue assertions were not independently verified.",
+      "url": "https://x.com/david_attisaas/status/2029617946159411203",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-02-19-consistent-premium-experience",
+      "title": "February roast: preserve a strong onboarding and bring the paywall up to its level",
+      "publishedAt": "2026-02-19",
+      "topics": [
+        "app roast",
+        "visual consistency",
+        "paywall design",
+        "onboarding",
+        "readability",
+        "pricing",
+        "market size"
+      ],
+      "summary": "Reviewing a plane-identification app, David likes most store screenshots and the app icon but finds an empty profile/trophy screenshot less premium (00:55–02:46). He strongly praises the onboarding's imagery, animation and quiz experience (06:34–08:20), then criticizes the abrupt switch to a largely text-only paywall (14:55–15:23). The actionable point is continuity: preserve a successful first impression and make the purchase screen feel like the same product. When inspecting generated paywall variants, he rejects poor contrast between light imagery and text and notices that another lacks prices (19:34–20:54); an attractive background alone is insufficient. He also questions the combination of low apparent search demand and a very low annual price (04:13–05:38, 21:20–22:17). Treat that as a prompt to investigate market size and unit economics, not proof that search scores predict total demand or that one higher price guarantees a business. Automatic English transcript and selected passages reviewed; tool endorsements, pricing suggestions and demand estimates were not independently validated.",
+      "url": "https://x.com/david_attisaas/status/2024494934267744419",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "roast-2026-04-06-reveal-the-use-case",
+      "title": "French episode 6: distinguish personal taste from useful features and reveal the use case sooner",
+      "publishedAt": "2026-04-06",
+      "topics": [
+        "app roast",
+        "landing page",
+        "use case",
+        "product demonstration",
+        "design taste",
+        "social proof",
+        "readability",
+        "validation"
+      ],
+      "summary": "In this French-language review, David dislikes a study app's retro pixel-art direction but praises readable contrast and the group-study feature (02:19–04:09). He asks the maker for actual store-to-download conversion and explicitly allows that his aesthetic judgment could be wrong (04:09–04:37). Later he likes individual settings/store screens (11:38–12:06). Preserve that distinction between his taste, a useful concept and measured user response; his assumptions about generations and willingness to pay are not audience research. In an agent-testing tool's landing page, he only understands the phone-testing use case after scrolling to a demonstration, then becomes enthusiastic (14:21–15:43). He recommends moving that explanatory content higher and showing the result sooner because the demo takes too long to reveal the value (15:43–16:10). He also criticizes placeholder company proof and low-contrast purple-on-purple text (16:10–17:06). He says he has not tested the tool and is endorsing the understood concept, not its verified functionality (17:34–18:01). Automatic French transcript and selected passages reviewed; no complete visual or technical audit, and no universal pricing/trial rule inferred.",
+      "url": "https://x.com/david_attisaas/status/2041136339580514340",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
     }
   ]
 }

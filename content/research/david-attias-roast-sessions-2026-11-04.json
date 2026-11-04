@@ -1,0 +1,496 @@
+{
+  "checkedAt": "2026-11-04",
+  "slug": "david-attias",
+  "purpose": "Sourced app-quality, onboarding, paywall and marketing decision evidence from public X roast recordings.",
+  "discovery": {
+    "checkedAt": "2026-11-04",
+    "method": "Grok in user-authorized Chrome extension, then original X Latest search from:david_attisaas roast filter:videos, scrolled through returned results to February 2026",
+    "longRecordings": 21,
+    "postCount": 20,
+    "grokFound": 13,
+    "directSearchAdditionalRecordings": 8,
+    "excludedShorts": [
+      {
+        "url": "https://x.com/david_attisaas/status/2093769652732313901",
+        "reason": "Colleague-sent entertainment clip, not a David app-review session"
+      },
+      {
+        "url": "https://x.com/david_attisaas/status/2022708997539676299",
+        "reason": "1:43 AI ASO-tool example, not a live session"
+      },
+      {
+        "url": "https://x.com/david_attisaas/status/2022003517557276793",
+        "reason": "2:04 AI ASO-tool example, not a live session"
+      },
+      {
+        "url": "https://x.com/david_attisaas/status/2021301990819541448",
+        "reason": "8:19 AI-tool launch demonstration, not a live app-roast session"
+      }
+    ],
+    "limits": [
+      "Public search inventory, not a guarantee of every session ever held.",
+      "Discord-only, deleted, unindexed and differently titled recordings may be absent.",
+      "Grok cannot access spoken audio here; no Grok transcript used.",
+      "Third Grok follow-up could not be verified after Chrome extension disconnected.",
+      "Episodes 1, 2, 3 and 5 not established by numbered titles; unnumbered recordings are not assigned episode numbers."
+    ]
+  },
+  "recordingsFound": 21,
+  "originalPosts": 20,
+  "completeAutomaticTranscripts": 20,
+  "substantiveSourceNotes": 19,
+  "transcription": {
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "execution": "local",
+    "language": "English default following user confirmation; April 6 and March 18 explicitly transcribed in French after original-language sample checks",
+    "timestamps": "Pause-bounded audio chunks up to 30 seconds, not word-aligned",
+    "speakerDiarization": false,
+    "paidTranscriptionApiUsed": false,
+    "wholeAvailableAudioProcessed": true,
+    "review": "Selected timestamped transcript passages reviewed for attributed advice; automatic continuous-chunk/duration checks across complete tracks. No claim of human-certified verbatim transcripts or full video-motion review.",
+    "shortPassagesReprocessed": 3,
+    "reprocessingNote": "Two excessive filler repetitions and an English creative played inside the French March 18 session were re-decoded in shorter windows. Initial and revised recognition are retained in the user archive; the revised passages remain marked uncertain.",
+    "uncertainPassagesMarked": 14
+  },
+  "publication": "Only distilled notes and source provenance enter the persona library. Full automatic transcripts remain in the local user archive. The silent July 3 recording is a reference-only coverage gap excluded from chat evidence.",
+  "limits": [
+    "This is a public search inventory, not proof that every session ever held was recovered.",
+    "Unindexed, deleted, differently titled and Discord-only recordings may be absent.",
+    "Names, accents, chunk joins, mixed-language passages and overlapping speech may be mistranscribed.",
+    "Do not attribute participant claims or demonstrations to David without speaker context.",
+    "Roast judgments and proposed experiments are not audited conversion effects.",
+    "Unverified revenue, health efficacy, fabricated proof, unlicensed reuse and platform-policy shortcuts are not promoted into recommendations."
+  ],
+  "records": [
+    {
+      "postId": "2117904936826552419",
+      "title": "Roast My App / Marketing — November 2",
+      "publishedAt": "2026-11-04",
+      "sessionDate": "2026-11-02",
+      "url": "https://x.com/david_attisaas/status/2117904936826552419",
+      "mediaId": "2117512480192602112",
+      "durationSeconds": 2796.171,
+      "audioDurationSeconds": 2796.239813,
+      "audioSha256": "218fa6dc034a23f097fb5c09baf85977696e865aaf4a10807edf96ac15ace5f3",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "0e4e0ef4eae3394642219fd7c426f10634d61ed78b7c7874843dacada6a9a293",
+      "sourceNoteId": "roast-2026-11-02-visual-proof-and-friction",
+      "reviewedRanges": [
+        "01:25–11:50",
+        "33:01–36:45",
+        "43:56–44:50"
+      ]
+    },
+    {
+      "postId": "2112835030481313940",
+      "title": "Roast My App — October 19",
+      "publishedAt": "2026-10-21",
+      "sessionDate": "2026-10-19",
+      "url": "https://x.com/david_attisaas/status/2112835030481313940",
+      "mediaId": "2112457575220301825",
+      "durationSeconds": 3370.291,
+      "audioDurationSeconds": 3370.353188,
+      "audioSha256": "3b3a9e96e4b360c9197ea85e983811c3258c9e15bd6fb2ca13b4f61fd366fba3",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "7ab23ba28c7657c989846976835ad2c786db047d0bebd9cf43c89c1c21094565",
+      "sourceNoteId": "roast-2026-10-19-differentiation-and-price",
+      "reviewedRanges": [
+        "07:16–08:34",
+        "16:53–18:13",
+        "23:47–24:39",
+        "32:57–33:53",
+        "36:08–37:33",
+        "40:16–41:39"
+      ]
+    },
+    {
+      "postId": "2099899544397816110",
+      "title": "Roast My App and marketing — September 14",
+      "publishedAt": "2026-09-15",
+      "sessionDate": "2026-09-14",
+      "url": "https://x.com/david_attisaas/status/2099899544397816110",
+      "mediaId": "2099736694547247104",
+      "durationSeconds": 3484.833,
+      "audioDurationSeconds": 3484.89725,
+      "audioSha256": "34c42270cdc978b99b17ae042ca00593f3d0d1c4e41e51d65d80a6c659e02abb",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "0a7f10896b82ad1f4cdcd8679355b7fb7537a51729ceb027a48f2ce0a04560d3",
+      "sourceNoteId": "roast-2026-09-14-benefits-and-evidence",
+      "reviewedRanges": [
+        "18:44–20:07",
+        "35:02–38:46",
+        "40:09–41:59"
+      ]
+    },
+    {
+      "postId": "2095908748283810124",
+      "title": "App marketing content roast — September",
+      "publishedAt": "2026-09-04",
+      "sessionDate": "2026-09-03",
+      "url": "https://x.com/david_attisaas/status/2095908748283810124",
+      "mediaId": "2095757752778018816",
+      "durationSeconds": 3322.213,
+      "audioDurationSeconds": 3322.264688,
+      "audioSha256": "e82cc14035ced6e909bcb7c421cff1827153b3ac0d40e7ab6bf917097ff049e9",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "d156565868da6bd048a37a415fca1dee4ddcf55b222ae741963d3de399081eec",
+      "sourceNoteId": "roast-2026-09-03-marketing-that-shows-value",
+      "reviewedRanges": [
+        "12:51–13:20",
+        "14:18–18:23",
+        "21:10–24:52"
+      ]
+    },
+    {
+      "postId": "2095461047863767477",
+      "title": "Roast My App — four apps, September replay",
+      "publishedAt": "2026-09-03",
+      "url": "https://x.com/david_attisaas/status/2095461047863767477",
+      "mediaId": "2095204598940364801",
+      "durationSeconds": 3834.358,
+      "audioDurationSeconds": 3834.42725,
+      "audioSha256": "da15775570642016cd26aa61c9d2e653438125db960a11e3cafe3fb6e2438266",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "c70a23dc4586b604ad96eb7698bbe2a00a50f1adb291f49770cfc356f0d6c5d5",
+      "sourceNoteId": "roast-2026-09-03-relevance-and-readable-design",
+      "reviewedRanges": [
+        "15:26–16:51",
+        "26:15–26:40",
+        "37:10–38:02",
+        "42:34–43:29"
+      ]
+    },
+    {
+      "postId": "2090743462589305199",
+      "title": "Roast My App — four apps, August 21 replay",
+      "publishedAt": "2026-08-21",
+      "url": "https://x.com/david_attisaas/status/2090743462589305199",
+      "mediaId": "2090486675403120640",
+      "durationSeconds": 2903.005,
+      "audioDurationSeconds": 2903.051625,
+      "audioSha256": "15c20dd7d0c6a64134d50a91f40ecf7be2fc9f7a7ca3978a4873e809a39327ce",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "83ae579975d8eded3188343b2242bcb068c0ceba770d48984d59076b72409d50",
+      "sourceNoteId": "roast-2026-08-21-purposeful-animation",
+      "reviewedRanges": [
+        "02:21–05:34",
+        "06:24–07:42",
+        "10:30–11:53",
+        "34:16–35:34",
+        "42:20–43:46"
+      ]
+    },
+    {
+      "postId": "2089761491864244644",
+      "title": "Roast My App — five apps, August 18 replay",
+      "publishedAt": "2026-08-18",
+      "url": "https://x.com/david_attisaas/status/2089761491864244644",
+      "mediaId": "2089425068375912448",
+      "durationSeconds": 4581.023,
+      "audioDurationSeconds": 4581.088063,
+      "audioSha256": "11bc0df87c1da0b42a44efdf192c84d3b4441c5383e01bd0afb181a00d688e4d",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "8380d329afa26c213e446dd854181ca7f3ff713edc4282cf2f7ee1271438bb07",
+      "sourceNoteId": "roast-2026-08-18-value-beyond-onboarding",
+      "reviewedRanges": [
+        "05:04–06:25",
+        "20:02–21:00",
+        "30:37–31:33",
+        "36:05–40:36"
+      ]
+    },
+    {
+      "postId": "2072993503353651652",
+      "title": "Roast My Marketing — episode 2",
+      "publishedAt": "2026-07-03",
+      "url": "https://x.com/david_attisaas/status/2072993503353651652",
+      "mediaId": "2072736931494998016",
+      "durationSeconds": 3349.56,
+      "transcriptLanguage": "en",
+      "status": "unavailable_no_audio_track",
+      "reason": "ffprobe of the complete X 2160p MP4 reports one H.264 video stream, zero audio streams, duration 3349.56 seconds. X HLS formats likewise expose video only. Exact-title and post-ID search found no alternate indexed copy."
+    },
+    {
+      "postId": "2072369642614460667",
+      "title": "Roast My App — July replay",
+      "publishedAt": "2026-07-01",
+      "url": "https://x.com/david_attisaas/status/2072369642614460667",
+      "mediaId": "2072287394368258048",
+      "durationSeconds": 2620.541,
+      "audioDurationSeconds": 2620.604063,
+      "audioSha256": "ba78a0d84c68b3d15c0b9c38b289c1a043872b2b713b6fb19d0230df37780d0e",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "9cb973d19d57a548e8d6e7f77801da0278ffebdbe457418dabf3bc5688801137",
+      "sourceNoteId": "roast-2026-07-01-real-device-first-use",
+      "reviewedRanges": [
+        "00:00–00:48",
+        "03:42–05:01",
+        "07:45–08:41",
+        "10:59–11:27",
+        "20:54–21:17"
+      ]
+    },
+    {
+      "postId": "2066854049589457220",
+      "title": "Roast My App — June 15",
+      "publishedAt": "2026-06-16",
+      "sessionDate": "2026-06-15",
+      "url": "https://x.com/david_attisaas/status/2066854049589457220",
+      "mediaId": "2066748191916142593",
+      "durationSeconds": 3708.308,
+      "audioDurationSeconds": 3708.366063,
+      "audioSha256": "c77570e24565cce3903fdc47883f79229b2b15a767e5a18da6a94ae3dc0c91e5",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "a02b67954b0d47cae74e6166c458c12fc1c77ce3361d7062cd4564859a97f0f8",
+      "sourceNoteId": "roast-2026-06-15-locate-the-funnel-problem",
+      "reviewedRanges": [
+        "01:14–03:03",
+        "04:25–05:22",
+        "08:33–09:00",
+        "15:23–17:13"
+      ]
+    },
+    {
+      "postId": "2053888129635864626",
+      "title": "Roast My App — three apps, May replay",
+      "publishedAt": "2026-05-11",
+      "url": "https://x.com/david_attisaas/status/2053888129635864626",
+      "mediaId": "2053885401257955329",
+      "durationSeconds": 2801.705,
+      "audioDurationSeconds": 2801.766188,
+      "audioSha256": "1aff4d963e31d210bb540de2b023514fed05dcbfa78bc5e465105037cfad8fc7",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "451af8813fdf1ffabc8643f1c5034db2e5fbe45ca954a27f0033c5c093b81c2f",
+      "sourceNoteId": "roast-2026-05-11-friction-and-review-confounders",
+      "reviewedRanges": [
+        "06:48–09:33",
+        "12:17–12:43",
+        "13:39–18:46"
+      ]
+    },
+    {
+      "postId": "2041136339580514340",
+      "title": "Roast My App — episode 6",
+      "publishedAt": "2026-04-06",
+      "url": "https://x.com/david_attisaas/status/2041136339580514340",
+      "mediaId": "2041045733877690368",
+      "durationSeconds": 1967.357,
+      "audioDurationSeconds": 1967.403563,
+      "audioSha256": "aaaa850056cd0f95248be174af6ecea9339c87ef6d81e619e735da7b028ed872",
+      "transcriptLanguage": "fr",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "379a25371291d6962c76cdebf96d192612214fcb64bfe037afc45bbedf2b105b",
+      "sourceNoteId": "roast-2026-04-06-reveal-the-use-case",
+      "reviewedRanges": [
+        "02:19–04:37",
+        "11:38–12:06",
+        "14:21–18:01"
+      ]
+    },
+    {
+      "postId": "2036490475792900256",
+      "title": "Roast My Apps — episode 4",
+      "publishedAt": "2026-03-24",
+      "url": "https://x.com/david_attisaas/status/2036490475792900256",
+      "mediaId": "2036399818181132288",
+      "durationSeconds": 2205.199,
+      "audioDurationSeconds": 2205.245563,
+      "audioSha256": "5af23177eef2469da0a26f02a253eea65baf8bc51b866593f0b0d70bfd445851",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "bed553859d23e38b0b1555109fb21957622fae2db69a9c8b4d7dcbd123899012",
+      "sourceNoteId": "roast-2026-03-24-benefits-and-borrowed-pricing",
+      "reviewedRanges": [
+        "04:09–04:39",
+        "11:06–12:28",
+        "14:48–16:11",
+        "24:30–25:56"
+      ]
+    },
+    {
+      "postId": "2082779234301599871",
+      "title": "Roast My App — July 30, recording 1",
+      "publishedAt": "2026-07-30",
+      "url": "https://x.com/david_attisaas/status/2082779234301599871",
+      "videoIndex": 1,
+      "mediaId": "2082700978256523264",
+      "durationSeconds": 2913.598,
+      "audioDurationSeconds": 2913.663125,
+      "audioSha256": "e92b5b207faba90628b5b3fae7dc78d36936736ecf50793b17ab6cfec4fccd8b",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "0669d078eb002fe7791207d60e884f6b1343e1843e99df7799603962829486e1",
+      "sourceNoteId": "roast-2026-07-30-setup-and-entitlements",
+      "reviewedRanges": [
+        "video 1: 04:01–05:19",
+        "video 1: 11:16–13:30",
+        "video 1: 15:51–16:47",
+        "video 1: 21:50–24:34",
+        "video 2: 02:14–03:40",
+        "video 2: 07:48–09:10",
+        "video 2: 11:53–13:17"
+      ]
+    },
+    {
+      "postId": "2082779234301599871",
+      "title": "Roast My App — July 30, recording 2",
+      "publishedAt": "2026-07-30",
+      "url": "https://x.com/david_attisaas/status/2082779234301599871",
+      "videoIndex": 2,
+      "mediaId": "2082701013232807936",
+      "durationSeconds": 858.951,
+      "audioDurationSeconds": 858.999,
+      "audioSha256": "fe9d40bb6474208b6d25322ae4a264379bf74fc5ba1063c44935f60dda223b8f",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "2a83289b478a85f0bde66829e27ac19caa6cb987a5c52d301163a38f9c16c5d3",
+      "sourceNoteId": "roast-2026-07-30-setup-and-entitlements",
+      "reviewedRanges": [
+        "video 1: 04:01–05:19",
+        "video 1: 11:16–13:30",
+        "video 1: 15:51–16:47",
+        "video 1: 21:50–24:34",
+        "video 2: 02:14–03:40",
+        "video 2: 07:48–09:10",
+        "video 2: 11:53–13:17"
+      ]
+    },
+    {
+      "postId": "2076983231077851291",
+      "title": "Roast My App — July 13",
+      "publishedAt": "2026-07-14",
+      "sessionDate": "2026-07-13",
+      "url": "https://x.com/david_attisaas/status/2076983231077851291",
+      "mediaId": "2076972849206632448",
+      "durationSeconds": 3328.271,
+      "audioDurationSeconds": 3328.325063,
+      "audioSha256": "4647fe70e0c778be49d47d851d0f2d16bf6f4d6ea5ec9e7460623e925dfabbc4",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "735d004f6018df6c2621718419365db85a1a9c1665124dd8f9439911deef1a80",
+      "sourceNoteId": "roast-2026-07-13-test-your-assumptions",
+      "reviewedRanges": [
+        "07:47–09:11",
+        "14:19–15:40",
+        "19:58–21:24",
+        "32:06–35:51",
+        "37:39–40:22"
+      ]
+    },
+    {
+      "postId": "2059232827229511799",
+      "title": "Roast My App — May 26",
+      "publishedAt": "2026-05-26",
+      "url": "https://x.com/david_attisaas/status/2059232827229511799",
+      "mediaId": "2059231275689353216",
+      "durationSeconds": 2404.095,
+      "audioDurationSeconds": 2404.147688,
+      "audioSha256": "5975731aea2b194fbf6208e0db8c812a639faac0e40937b0c3d71e4a157abcd3",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "ca556fc0b430d511fc9e0f72c21b1baa16aed3f4224d319509a0e05dbf79afc3",
+      "sourceNoteId": "roast-2026-05-26-explain-value-after-onboarding",
+      "reviewedRanges": [
+        "11:17–12:37",
+        "14:48–18:02",
+        "19:00–19:27",
+        "20:45–21:41",
+        "23:02–24:29",
+        "26:20–27:12"
+      ]
+    },
+    {
+      "postId": "2057749306153508921",
+      "title": "Roast My App — May 21",
+      "publishedAt": "2026-05-22",
+      "sessionDate": "2026-05-21",
+      "url": "https://x.com/david_attisaas/status/2057749306153508921",
+      "mediaId": "2057719109173805057",
+      "durationSeconds": 4169.963,
+      "audioDurationSeconds": 4170.02525,
+      "audioSha256": "ae9b55947a563ffaf630ad6323b383c9ac26ba3c38558d1f6043446f8d6c5898",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "4dfd5cce90d552a715ed9e4c9105785cbc9abbad2d590c0924be196eacb7e6fb",
+      "sourceNoteId": "roast-2026-05-21-personalization-and-first-use",
+      "reviewedRanges": [
+        "06:38–09:56",
+        "22:33–26:16"
+      ]
+    },
+    {
+      "postId": "2034216240382689594",
+      "title": "Roast My Mobile App Marketing — March 18",
+      "publishedAt": "2026-03-18",
+      "url": "https://x.com/david_attisaas/status/2034216240382689594",
+      "mediaId": "2034140745859272704",
+      "durationSeconds": 1330.456,
+      "audioDurationSeconds": 1330.503438,
+      "audioSha256": "7ca5899a05c7f77af00dd4b1f80907c95a6f704e3289a79511ec34856cd0e5a0",
+      "transcriptLanguage": "fr",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "097e56d4a9289d9f62a2a173c7050f677a397d5ec4531dcba09362c252c75279",
+      "sourceNoteId": "roast-2026-03-18-distinctive-marketing-clear-product",
+      "reviewedRanges": [
+        "00:28–03:12",
+        "04:07–04:35",
+        "07:19–12:00",
+        "14:44–18:01",
+        "19:54–21:18"
+      ]
+    },
+    {
+      "postId": "2029617946159411203",
+      "title": "Roast My App — three apps, March 5",
+      "publishedAt": "2026-03-05",
+      "url": "https://x.com/david_attisaas/status/2029617946159411203",
+      "mediaId": "2029574468666810368",
+      "durationSeconds": 1783.478,
+      "audioDurationSeconds": 1783.52475,
+      "audioSha256": "5e98a92e943bb3ccdeeacc8b50c7b42c9a8bb1a8e0235043a13f7542cd97fa49",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "fdbbf0ce59e9c5cd3bfae32d7bc7e2698347f14fa99eb9a6b9fd489c007f5537",
+      "sourceNoteId": "roast-2026-03-05-outcomes-and-offer-clarity",
+      "reviewedRanges": [
+        "02:21–03:46",
+        "07:03–07:58",
+        "09:51–13:40",
+        "22:57–23:55",
+        "26:18–29:06"
+      ]
+    },
+    {
+      "postId": "2024494934267744419",
+      "title": "Roasting apps in public — February 19",
+      "publishedAt": "2026-02-19",
+      "url": "https://x.com/david_attisaas/status/2024494934267744419",
+      "mediaId": "2024182713884811264",
+      "durationSeconds": 1345.566,
+      "audioDurationSeconds": 1345.578688,
+      "audioSha256": "39382d49aa5a53d25eca75672c240d8e87f729bbddbf33a2cb2b02aeb2c8efee",
+      "transcriptLanguage": "en",
+      "status": "automatic_transcript_reviewed_in_selected_ranges",
+      "transcriptSha256": "1dbe936f4828316bf7b3e9b848584d79072c7c42cb00fe61cb12bd96a5a9b3d7",
+      "sourceNoteId": "roast-2026-02-19-consistent-premium-experience",
+      "reviewedRanges": [
+        "00:55–02:46",
+        "04:13–05:38",
+        "06:34–08:20",
+        "14:55–15:23",
+        "19:34–20:54",
+        "21:20–22:17"
+      ]
+    }
+  ]
+}
