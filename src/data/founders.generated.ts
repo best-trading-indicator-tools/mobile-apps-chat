@@ -20923,6 +20923,8 @@ export const FOUNDERS: Founder[] = [
           "trial",
           "packaging",
           "copy quality",
+          "ai",
+          "paywall",
           "onboarding",
           "product",
           "revenue",
@@ -21048,7 +21050,8 @@ export const FOUNDERS: Founder[] = [
           "audience",
           "pricing",
           "product",
-          "ai"
+          "ai",
+          "mvp"
         ]
       },
       {
@@ -21115,7 +21118,7 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "roast-2026-03-05-outcomes-and-offer-clarity",
-        "title": "March 5 roast: useful outcomes, search-result readability and clear trial terms",
+        "title": "March 5 app roast: images over emoji, benefit-led screenshots and clear offers",
         "url": "https://x.com/david_attisaas/status/2029617946159411203",
         "type": "x",
         "evidence": "verified",
@@ -21130,6 +21133,12 @@ export const FOUNDERS: Founder[] = [
           "paywall clarity",
           "permissions",
           "differentiation",
+          "images",
+          "emoji",
+          "branded illustrations",
+          "custom icons",
+          "visuals",
+          "onboarding",
           "paywall",
           "brand",
           "revenue"
@@ -21173,6 +21182,1782 @@ export const FOUNDERS: Founder[] = [
           "readability",
           "validation",
           "pricing"
+        ]
+      },
+      {
+        "id": "x-archive-2116224544838926409",
+        "title": "Give value before sending a partnership pitch",
+        "url": "https://x.com/david_attisaas/status/2116224544838926409",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-30",
+        "topics": [
+          "outreach",
+          "influencers",
+          "partnerships",
+          "product"
+        ]
+      },
+      {
+        "id": "x-archive-2116039698921709889",
+        "title": "Split app-building work by responsibility",
+        "url": "https://x.com/david_attisaas/status/2116039698921709889",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-30",
+        "topics": [
+          "AI workflow",
+          "execution",
+          "onboarding",
+          "paywall",
+          "product"
+        ]
+      },
+      {
+        "id": "x-archive-2115877829430972745",
+        "title": "Design a pricing experiment around usage and contribution margin",
+        "url": "https://x.com/david_attisaas/status/2115877829430972745",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-29",
+        "topics": [
+          "pricing",
+          "annual",
+          "weekly",
+          "monthly",
+          "experimentation",
+          "revenue",
+          "retention",
+          "paywall"
+        ]
+      },
+      {
+        "id": "x-archive-2115837563868967114",
+        "title": "Hard paywalls for weak new MVPs, not every app",
+        "url": "https://x.com/david_attisaas/status/2115837563868967114",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-29",
+        "topics": [
+          "hard paywall",
+          "trial",
+          "MVP",
+          "paywall"
+        ]
+      },
+      {
+        "id": "x-archive-2115389345234571295",
+        "title": "Secondary-offer placements and a renewal-transparency boundary",
+        "url": "https://x.com/david_attisaas/status/2115389345234571295",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-28",
+        "topics": [
+          "paywall",
+          "win-back",
+          "pricing"
+        ]
+      },
+      {
+        "id": "x-archive-2112895931062636617",
+        "title": "Paywall timing, personalization and early trial cancellation",
+        "url": "https://x.com/david_attisaas/status/2112895931062636617",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-21",
+        "topics": [
+          "paywall",
+          "trial",
+          "personalization",
+          "benchmarks",
+          "onboarding",
+          "revenue"
+        ]
+      },
+      {
+        "id": "x-archive-2112472390336704764",
+        "title": "A complete personalized paywall experiment prompt",
+        "url": "https://x.com/david_attisaas/status/2112472390336704764",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-20",
+        "topics": [
+          "paywall",
+          "personalization",
+          "experimentation",
+          "revenue",
+          "onboarding",
+          "mvp"
+        ]
+      },
+      {
+        "id": "x-archive-2112226016345337961",
+        "title": "Show what each pricing plan actually includes",
+        "url": "https://x.com/david_attisaas/status/2112226016345337961",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-19",
+        "topics": [
+          "pricing",
+          "comparison table",
+          "annual",
+          "monthly",
+          "weekly",
+          "paywall"
+        ]
+      },
+      {
+        "id": "x-archive-2110394196683071902",
+        "title": "Creator equity requires trust and a credible relationship",
+        "url": "https://x.com/david_attisaas/status/2110394196683071902",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-14",
+        "topics": [
+          "influencers",
+          "equity",
+          "outreach",
+          "creator",
+          "distribution"
+        ]
+      },
+      {
+        "id": "x-archive-2105297360641245415",
+        "title": "Test a jingle as a creative hook",
+        "url": "https://x.com/david_attisaas/status/2105297360641245415",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-09-30",
+        "topics": [
+          "AI video",
+          "creative",
+          "singing ads",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "x-archive-2104917106412106194",
+        "title": "Payment complaints may reveal weak persuasion or targeting",
+        "url": "https://x.com/david_attisaas/status/2104917106412106194",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-09-29",
+        "topics": [
+          "onboarding",
+          "audience",
+          "pricing",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "x-archive-2104804866568618380",
+        "title": "Tapkit mentioned for US-audience account preparation",
+        "url": "https://x.com/david_attisaas/status/2104804866568618380",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-09-29",
+        "topics": [
+          "TikTok",
+          "tools",
+          "product"
+        ]
+      },
+      {
+        "id": "x-archive-2103444062543962252",
+        "title": "Secondary offers and a product-specific referral loop",
+        "url": "https://x.com/david_attisaas/status/2103444062543962252",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-09-25",
+        "topics": [
+          "paywall",
+          "quick actions",
+          "win-back",
+          "referrals"
+        ]
+      },
+      {
+        "id": "x-archive-2103107936226586646",
+        "title": "Distinctive distribution beats easy generic AI output",
+        "url": "https://x.com/david_attisaas/status/2103107936226586646",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-09-24",
+        "topics": [
+          "marketing",
+          "differentiation",
+          "AI",
+          "ai",
+          "ugc"
+        ]
+      },
+      {
+        "id": "x-archive-2102454876605235308",
+        "title": "Clipping rewards: balance budget caps and creator incentive",
+        "url": "https://x.com/david_attisaas/status/2102454876605235308",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-09-22",
+        "topics": [
+          "clipping",
+          "creator rewards",
+          "experiments",
+          "experiment",
+          "brand"
+        ]
+      },
+      {
+        "id": "x-archive-2094390493681438901",
+        "title": "Lead ASO copy with pain points and benefits",
+        "url": "https://x.com/david_attisaas/status/2094390493681438901",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-31",
+        "topics": [
+          "ASO",
+          "benefits"
+        ]
+      },
+      {
+        "id": "x-archive-2093964939622834260",
+        "title": "Study complete onboarding stories and paywalls",
+        "url": "https://x.com/david_attisaas/status/2093964939622834260",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-30",
+        "topics": [
+          "onboarding",
+          "design",
+          "research"
+        ]
+      },
+      {
+        "id": "x-archive-2093662196173591030",
+        "title": "Generate and edit onboarding flows with an agent skill",
+        "url": "https://x.com/david_attisaas/status/2093662196173591030",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-29",
+        "topics": [
+          "onboarding",
+          "tools",
+          "AI workflow"
+        ]
+      },
+      {
+        "id": "x-archive-2093595254633140694",
+        "title": "Consistent audience signals rather than a magic warm-up ritual",
+        "url": "https://x.com/david_attisaas/status/2093595254633140694",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-29",
+        "topics": [
+          "TikTok",
+          "geography",
+          "warm-up",
+          "distribution"
+        ]
+      },
+      {
+        "id": "x-archive-2093352403827638364",
+        "title": "Fix the hook before blaming a shadowban",
+        "url": "https://x.com/david_attisaas/status/2093352403827638364",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-28",
+        "topics": [
+          "TikTok",
+          "hooks",
+          "creative",
+          "delivery"
+        ]
+      },
+      {
+        "id": "x-archive-2093244442283303355",
+        "title": "There is no magic posting hour",
+        "url": "https://x.com/david_attisaas/status/2093244442283303355",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-28",
+        "topics": [
+          "TikTok",
+          "hooks",
+          "posting schedule",
+          "distribution"
+        ]
+      },
+      {
+        "id": "x-archive-2092984228178735571",
+        "title": "RUCKER: a niche app concept and screenshot prototype",
+        "url": "https://x.com/david_attisaas/status/2092984228178735571",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-27",
+        "topics": [
+          "ideas",
+          "ASO",
+          "prototype",
+          "revenue"
+        ]
+      },
+      {
+        "id": "x-archive-2092970134797418797",
+        "title": "Bought engagement is not real distribution",
+        "url": "https://x.com/david_attisaas/status/2092970134797418797",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-27",
+        "topics": [
+          "TikTok",
+          "engagement",
+          "analytics",
+          "distribution"
+        ]
+      },
+      {
+        "id": "x-archive-2084514215977460177",
+        "title": "Quick actions are implemented in the app",
+        "url": "https://x.com/david_attisaas/status/2084514215977460177",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-04",
+        "topics": [
+          "quick actions",
+          "implementation"
+        ]
+      },
+      {
+        "id": "x-archive-2084356756038193542",
+        "title": "A feedback quick action can lead to email or chat",
+        "url": "https://x.com/david_attisaas/status/2084356756038193542",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-03",
+        "topics": [
+          "quick actions",
+          "feedback",
+          "retention"
+        ]
+      },
+      {
+        "id": "x-archive-2084254087575413025",
+        "title": "An 80%-off annual quick-action offer: self-reported result",
+        "url": "https://x.com/david_attisaas/status/2084254087575413025",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-03",
+        "topics": [
+          "quick actions",
+          "annual",
+          "discount"
+        ]
+      },
+      {
+        "id": "x-archive-2084204374721515821",
+        "title": "App-icon quick actions for a targeted discount or trial",
+        "url": "https://x.com/david_attisaas/status/2084204374721515821",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-03",
+        "topics": [
+          "quick actions",
+          "discount",
+          "trial",
+          "win-back",
+          "mvp"
+        ]
+      },
+      {
+        "id": "x-archive-2082091955786231856",
+        "title": "Loading speed is part of perceived quality",
+        "url": "https://x.com/david_attisaas/status/2082091955786231856",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-07-28",
+        "topics": [
+          "performance",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "x-archive-2081656838399922354",
+        "title": "Public copycat and dark-pattern claims can create exposure",
+        "url": "https://x.com/david_attisaas/status/2081656838399922354",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-07-27",
+        "topics": [
+          "build in public",
+          "originality",
+          "revenue"
+        ]
+      },
+      {
+        "id": "x-archive-2079989602832499042",
+        "title": "David’s correction: copying UI one-to-one and swapping mascots is not enough",
+        "url": "https://x.com/david_attisaas/status/2079989602832499042",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-07-22",
+        "topics": [
+          "ideas",
+          "market research",
+          "design",
+          "originality",
+          "copying UI",
+          "one-to-one",
+          "mascot",
+          "original design",
+          "correction",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "x-archive-2071270148271464567",
+        "title": "Apple Ads report figures are aggregate evidence",
+        "url": "https://x.com/david_attisaas/status/2071270148271464567",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-06-28",
+        "topics": [
+          "Apple Ads",
+          "paywall",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "x-archive-2070422814792819080",
+        "title": "A distinct point of view matters when AI makes generic creative easy",
+        "url": "https://x.com/david_attisaas/status/2070422814792819080",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-06-26",
+        "topics": [
+          "creative",
+          "AI",
+          "differentiation",
+          "ai",
+          "ads",
+          "onboarding",
+          "paywall"
+        ]
+      },
+      {
+        "id": "x-archive-2069800715447656518",
+        "title": "Optimize acquisition for revenue rather than cheap installs",
+        "url": "https://x.com/david_attisaas/status/2069800715447656518",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-06-24",
+        "topics": [
+          "paid ads",
+          "ROAS",
+          "LTV",
+          "revenue",
+          "product",
+          "experiment"
+        ]
+      },
+      {
+        "id": "x-archive-2069423596254994872",
+        "title": "Use TikTok Academy as a learning resource",
+        "url": "https://x.com/david_attisaas/status/2069423596254994872",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-06-23",
+        "topics": [
+          "TikTok",
+          "learning"
+        ]
+      },
+      {
+        "id": "x-archive-2059879340880351713",
+        "title": "Use boredom as a creative diagnostic",
+        "url": "https://x.com/david_attisaas/status/2059879340880351713",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-05-28",
+        "topics": [
+          "marketing",
+          "creative review"
+        ]
+      },
+      {
+        "id": "x-archive-2059549958202593746",
+        "title": "A 100-post, 30-day distribution challenge",
+        "url": "https://x.com/david_attisaas/status/2059549958202593746",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-05-27",
+        "topics": [
+          "marketing",
+          "content volume",
+          "experiment"
+        ]
+      },
+      {
+        "id": "x-archive-2059314368890782098",
+        "title": "Eight recurring app-roast mistakes and the weak-MVP paywall rationale",
+        "url": "https://x.com/david_attisaas/status/2059314368890782098",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-05-26",
+        "topics": [
+          "hard paywall",
+          "trial",
+          "ASO",
+          "onboarding",
+          "execution",
+          "acquisition",
+          "paywall",
+          "mvp"
+        ]
+      },
+      {
+        "id": "x-archive-2058456717004824877",
+        "title": "Ask for a review after delivering value",
+        "url": "https://x.com/david_attisaas/status/2058456717004824877",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-05-24",
+        "topics": [
+          "ratings",
+          "onboarding",
+          "aha moment"
+        ]
+      },
+      {
+        "id": "x-archive-2048820483286618458",
+        "title": "Correct outdated competitor comparisons",
+        "url": "https://x.com/david_attisaas/status/2048820483286618458",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-04-27",
+        "topics": [
+          "experimentation",
+          "tools",
+          "corrections",
+          "experiment",
+          "onboarding",
+          "pricing"
+        ]
+      },
+      {
+        "id": "x-archive-2048693383821201440",
+        "title": "Health-app disclaimer advice has a substantive limit",
+        "url": "https://x.com/david_attisaas/status/2048693383821201440",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-04-27",
+        "topics": [
+          "app review",
+          "health"
+        ]
+      },
+      {
+        "id": "x-archive-2048039073340662172",
+        "title": "Test paywall dismissal behavior with attribution intact",
+        "url": "https://x.com/david_attisaas/status/2048039073340662172",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-04-25",
+        "topics": [
+          "paywall",
+          "experimentation",
+          "experiment"
+        ]
+      },
+      {
+        "id": "x-archive-2046925761098154045",
+        "title": "A behavioral-data matching concept",
+        "url": "https://x.com/david_attisaas/status/2046925761098154045",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-04-22",
+        "topics": [
+          "ideas",
+          "validation",
+          "product"
+        ]
+      },
+      {
+        "id": "x-archive-2046861701354827892",
+        "title": "Free ASO, keyword and paywall roast tools",
+        "url": "https://x.com/david_attisaas/status/2046861701354827892",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-04-22",
+        "topics": [
+          "tools",
+          "ASO",
+          "paywall",
+          "revenue"
+        ]
+      },
+      {
+        "id": "x-archive-2039057389706719249",
+        "title": "An early blunt rejection of soft paywall plus trial",
+        "url": "https://x.com/david_attisaas/status/2039057389706719249",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-03-31",
+        "topics": [
+          "paywall",
+          "trial",
+          "launch"
+        ]
+      },
+      {
+        "id": "x-archive-2038567662809178206",
+        "title": "Connect keyword research to Apple Search Ads",
+        "url": "https://x.com/david_attisaas/status/2038567662809178206",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-03-30",
+        "topics": [
+          "ASO",
+          "Apple Ads",
+          "tools",
+          "revenue",
+          "product",
+          "pricing"
+        ]
+      },
+      {
+        "id": "x-archive-2037861509943251315",
+        "title": "Incorporate external ASO critique into a review tool",
+        "url": "https://x.com/david_attisaas/status/2037861509943251315",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-03-28",
+        "topics": [
+          "ASO",
+          "screenshots",
+          "tools"
+        ]
+      },
+      {
+        "id": "x-archive-2037105276910780780",
+        "title": "Rapid remote UI iteration: a newly learned idea",
+        "url": "https://x.com/david_attisaas/status/2037105276910780780",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-03-26",
+        "topics": [
+          "development",
+          "execution"
+        ]
+      },
+      {
+        "id": "x-archive-2036451972190970344",
+        "title": "The original weak-MVP hard-paywall argument",
+        "url": "https://x.com/david_attisaas/status/2036451972190970344",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-03-24",
+        "topics": [
+          "hard paywall",
+          "trial",
+          "MVP",
+          "feedback",
+          "mvp"
+        ]
+      },
+      {
+        "id": "x-archive-2035027361058758690",
+        "title": "For already-monetizing apps, test packaging before adding features",
+        "url": "https://x.com/david_attisaas/status/2035027361058758690",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-03-20",
+        "topics": [
+          "pricing",
+          "experimentation",
+          "retention",
+          "revenue",
+          "paywall",
+          "mvp"
+        ]
+      },
+      {
+        "id": "x-archive-2034683889416097900",
+        "title": "Retention depends on adopted workflows, not feature count",
+        "url": "https://x.com/david_attisaas/status/2034683889416097900",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-03-19",
+        "topics": [
+          "retention",
+          "activation",
+          "product"
+        ]
+      },
+      {
+        "id": "x-archive-2027715428295090305",
+        "title": "A small-size-first app icon workflow",
+        "url": "https://x.com/david_attisaas/status/2027715428295090305",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-02-28",
+        "topics": [
+          "icon",
+          "design",
+          "ASO",
+          "ai"
+        ]
+      },
+      {
+        "id": "x-archive-2027118867353346320",
+        "title": "A content funnel that mixes entertaining and substantive posts",
+        "url": "https://x.com/david_attisaas/status/2027118867353346320",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-02-26",
+        "topics": [
+          "content",
+          "community"
+        ]
+      },
+      {
+        "id": "x-archive-2026987731255992321",
+        "title": "Ship a small idea and test distribution quickly",
+        "url": "https://x.com/david_attisaas/status/2026987731255992321",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-02-26",
+        "topics": [
+          "validation",
+          "execution",
+          "ai"
+        ]
+      },
+      {
+        "id": "x-archive-2026412319467810849",
+        "title": "Twenty narrow-niche concepts, explicitly generated by Grok",
+        "url": "https://x.com/david_attisaas/status/2026412319467810849",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-02-24",
+        "topics": [
+          "ideas",
+          "niche",
+          "AI",
+          "ai"
+        ]
+      },
+      {
+        "id": "x-archive-2026334809199636960",
+        "title": "Promise, proof, mechanism: an ASO screenshot system",
+        "url": "https://x.com/david_attisaas/status/2026334809199636960",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-02-24",
+        "topics": [
+          "ASO",
+          "screenshots",
+          "experimentation",
+          "localization"
+        ]
+      },
+      {
+        "id": "x-archive-2026043143934910743",
+        "title": "Choose a specific profession, hobby or life stage",
+        "url": "https://x.com/david_attisaas/status/2026043143934910743",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-02-23",
+        "topics": [
+          "ideas",
+          "niche",
+          "validation",
+          "distribution"
+        ]
+      },
+      {
+        "id": "x-archive-2025948789861933454",
+        "title": "Operate creator partnerships with shared data and iteration",
+        "url": "https://x.com/david_attisaas/status/2025948789861933454",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-02-23",
+        "topics": [
+          "influencers",
+          "operations",
+          "retention",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "x-archive-2025895962582151546",
+        "title": "Evaluate a creator partnership beyond followers",
+        "url": "https://x.com/david_attisaas/status/2025895962582151546",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-02-23",
+        "topics": [
+          "influencers",
+          "equity",
+          "selection"
+        ]
+      },
+      {
+        "id": "x-archive-2025888414042890352",
+        "title": "A published creator-equity playbook with AI authorship disclosed",
+        "url": "https://x.com/david_attisaas/status/2025888414042890352",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-02-23",
+        "topics": [
+          "influencers",
+          "equity",
+          "outreach",
+          "ai"
+        ]
+      },
+      {
+        "id": "x-archive-2015313183188336823",
+        "title": "An onboarding-CRO prompt resource",
+        "url": "https://x.com/david_attisaas/status/2015313183188336823",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-01-25",
+        "topics": [
+          "onboarding",
+          "tools"
+        ]
+      },
+      {
+        "id": "x-archive-2013568159437996322",
+        "title": "Readable, varied ASO screenshots",
+        "url": "https://x.com/david_attisaas/status/2013568159437996322",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-01-20",
+        "topics": [
+          "ASO",
+          "screenshots",
+          "readability"
+        ]
+      },
+      {
+        "id": "x-archive-2013327424277062021",
+        "title": "Separate listing conversion from acquisition volume",
+        "url": "https://x.com/david_attisaas/status/2013327424277062021",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-01-19",
+        "topics": [
+          "ASO",
+          "conversion",
+          "distribution"
+        ]
+      },
+      {
+        "id": "x-archive-2013258016146227686",
+        "title": "Label modeled business metrics as estimates",
+        "url": "https://x.com/david_attisaas/status/2013258016146227686",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-01-19",
+        "topics": [
+          "analytics",
+          "LTV",
+          "churn",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "x-archive-2013002960394150367",
+        "title": "A weekly ASO keyword refresh concept",
+        "url": "https://x.com/david_attisaas/status/2013002960394150367",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-01-18",
+        "topics": [
+          "ASO",
+          "workflow"
+        ]
+      },
+      {
+        "id": "x-archive-2012955649915936835",
+        "title": "Tool-specific badges and leaderboards as distribution",
+        "url": "https://x.com/david_attisaas/status/2012955649915936835",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-01-18",
+        "topics": [
+          "distribution",
+          "partnerships"
+        ]
+      },
+      {
+        "id": "x-archive-2005959405553025500",
+        "title": "Research marketing along with the product concept",
+        "url": "https://x.com/david_attisaas/status/2005959405553025500",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-12-30",
+        "topics": [
+          "ideas",
+          "distribution",
+          "competitors"
+        ]
+      },
+      {
+        "id": "x-archive-2005741110292107727",
+        "title": "Tailor creative and publishing to each platform",
+        "url": "https://x.com/david_attisaas/status/2005741110292107727",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-12-29",
+        "topics": [
+          "TikTok",
+          "Instagram",
+          "distribution",
+          "launch"
+        ]
+      },
+      {
+        "id": "x-archive-2005695309314224321",
+        "title": "Distribution volume and churn make revenue labor-intensive",
+        "url": "https://x.com/david_attisaas/status/2005695309314224321",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-12-29",
+        "topics": [
+          "distribution",
+          "content volume",
+          "churn",
+          "revenue",
+          "acquisition",
+          "ai"
+        ]
+      },
+      {
+        "id": "x-archive-2004166870480367683",
+        "title": "Shared Opal interview summary: secondary, AI-generated evidence",
+        "url": "https://x.com/david_attisaas/status/2004166870480367683",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-12-25",
+        "topics": [
+          "paywall",
+          "retention",
+          "case study",
+          "ai"
+        ]
+      },
+      {
+        "id": "x-archive-2003519975102026055",
+        "title": "Reference-led onboarding generation and review workflow",
+        "url": "https://x.com/david_attisaas/status/2003519975102026055",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-12-23",
+        "topics": [
+          "onboarding",
+          "paywall",
+          "design",
+          "tools",
+          "mvp",
+          "pricing"
+        ]
+      },
+      {
+        "id": "x-archive-1995258286426181643",
+        "title": "Use freely shared paid-acquisition education",
+        "url": "https://x.com/david_attisaas/status/1995258286426181643",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-11-30",
+        "topics": [
+          "paid ads",
+          "learning"
+        ]
+      },
+      {
+        "id": "x-archive-1995027046922424710",
+        "title": "Find niche creators with native keyword search",
+        "url": "https://x.com/david_attisaas/status/1995027046922424710",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-11-30",
+        "topics": [
+          "influencers",
+          "research"
+        ]
+      },
+      {
+        "id": "x-archive-1995025683077272000",
+        "title": "Channel selection depends on available keyword opportunities",
+        "url": "https://x.com/david_attisaas/status/1995025683077272000",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-11-30",
+        "topics": [
+          "ASO",
+          "distribution",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "x-archive-1994835752354525572",
+        "title": "STOPPR trial conversion and short tenure motivated annual offers",
+        "url": "https://x.com/david_attisaas/status/1994835752354525572",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-11-29",
+        "topics": [
+          "retention",
+          "annual",
+          "trial",
+          "experiment",
+          "mvp",
+          "revenue"
+        ]
+      },
+      {
+        "id": "x-archive-1994430972956196933",
+        "title": "The full young-audience funnel and cost of distribution",
+        "url": "https://x.com/david_attisaas/status/1994430972956196933",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-11-28",
+        "topics": [
+          "acquisition",
+          "unit economics",
+          "trial",
+          "onboarding",
+          "paywall",
+          "mvp"
+        ]
+      },
+      {
+        "id": "x-archive-1993433891072622967",
+        "title": "Revenue from spend is not profitable acquisition",
+        "url": "https://x.com/david_attisaas/status/1993433891072622967",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-11-25",
+        "topics": [
+          "unit economics",
+          "onboarding",
+          "conversion",
+          "paywall"
+        ]
+      },
+      {
+        "id": "x-archive-1973447228841926721",
+        "title": "A nine-second transformation creative prompt",
+        "url": "https://x.com/david_attisaas/status/1973447228841926721",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-10-01",
+        "topics": [
+          "AI video",
+          "creative",
+          "hooks"
+        ]
+      },
+      {
+        "id": "x-archive-1973387172183978098",
+        "title": "Sora 2 enthusiasm was a prediction, not a campaign result",
+        "url": "https://x.com/david_attisaas/status/1973387172183978098",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-10-01",
+        "topics": [
+          "AI video",
+          "UGC",
+          "ugc",
+          "creator"
+        ]
+      },
+      {
+        "id": "x-archive-1973253290025689261",
+        "title": "AI development has a real cost even when cheaper than hiring",
+        "url": "https://x.com/david_attisaas/status/1973253290025689261",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-10-01",
+        "topics": [
+          "AI coding",
+          "costs",
+          "hiring",
+          "pricing"
+        ]
+      },
+      {
+        "id": "x-archive-1973074361415618922",
+        "title": "Screen creators with profile review and trial hooks",
+        "url": "https://x.com/david_attisaas/status/1973074361415618922",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-09-30",
+        "topics": [
+          "influencers",
+          "UGC",
+          "hooks"
+        ]
+      },
+      {
+        "id": "x-archive-1973058288942985715",
+        "title": "Reddit promotion remained an unresolved acquisition question",
+        "url": "https://x.com/david_attisaas/status/1973058288942985715",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-09-30",
+        "topics": [
+          "Reddit",
+          "distribution"
+        ]
+      },
+      {
+        "id": "x-archive-1972935052427460847",
+        "title": "Match a creator angle to audience motivations",
+        "url": "https://x.com/david_attisaas/status/1972935052427460847",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-09-30",
+        "topics": [
+          "influencers",
+          "creative angles"
+        ]
+      },
+      {
+        "id": "x-archive-1962205174144860167",
+        "title": "Specify creator deliverables, rights and feedback expectations",
+        "url": "https://x.com/david_attisaas/status/1962205174144860167",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-08-31",
+        "topics": [
+          "influencers",
+          "contracts",
+          "briefs"
+        ]
+      },
+      {
+        "id": "x-archive-1962190898189504853",
+        "title": "Creator management has an opportunity cost",
+        "url": "https://x.com/david_attisaas/status/1962190898189504853",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-08-31",
+        "topics": [
+          "influencers",
+          "operations"
+        ]
+      },
+      {
+        "id": "x-archive-1962182089874481227",
+        "title": "High creator quotes and professional handling of rejection",
+        "url": "https://x.com/david_attisaas/status/1962182089874481227",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-08-31",
+        "topics": [
+          "influencers",
+          "negotiation",
+          "creator"
+        ]
+      },
+      {
+        "id": "x-archive-1961828007372349445",
+        "title": "Audience-informed brand and product iteration",
+        "url": "https://x.com/david_attisaas/status/1961828007372349445",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-08-30",
+        "topics": [
+          "design",
+          "audience",
+          "recruitment"
+        ]
+      },
+      {
+        "id": "x-archive-1956432374646075411",
+        "title": "Find public creator emails and organize outreach",
+        "url": "https://x.com/david_attisaas/status/1956432374646075411",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-08-15",
+        "topics": [
+          "influencers",
+          "outreach",
+          "tools"
+        ]
+      },
+      {
+        "id": "x-archive-1956398138970796433",
+        "title": "Native niche search and direct paid-collaboration outreach",
+        "url": "https://x.com/david_attisaas/status/1956398138970796433",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-08-15",
+        "topics": [
+          "influencers",
+          "outreach",
+          "creator"
+        ]
+      },
+      {
+        "id": "x-archive-1950532252104081780",
+        "title": "Ambassadors on new accounts versus influencers with an audience",
+        "url": "https://x.com/david_attisaas/status/1950532252104081780",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-07-30",
+        "topics": [
+          "ambassadors",
+          "influencers"
+        ]
+      },
+      {
+        "id": "x-archive-1950459346141213061",
+        "title": "1.2M views but few sales: localize the offer, not just language",
+        "url": "https://x.com/david_attisaas/status/1950459346141213061",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-07-30",
+        "topics": [
+          "localization",
+          "pricing",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "x-archive-1950417459938259176",
+        "title": "Creator marketplaces trade control for convenience",
+        "url": "https://x.com/david_attisaas/status/1950417459938259176",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-07-30",
+        "topics": [
+          "influencers",
+          "marketplaces",
+          "unit economics"
+        ]
+      },
+      {
+        "id": "x-archive-1950264310644855028",
+        "title": "Mission-led outreach and an aggressive persuasion stance",
+        "url": "https://x.com/david_attisaas/status/1950264310644855028",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-07-29",
+        "topics": [
+          "outreach",
+          "creators"
+        ]
+      },
+      {
+        "id": "x-archive-1944693854894170132",
+        "title": "Recruiting inexpensive ambassadors: an early view",
+        "url": "https://x.com/david_attisaas/status/1944693854894170132",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-07-14",
+        "topics": [
+          "influencers",
+          "recruitment"
+        ]
+      },
+      {
+        "id": "x-archive-1944624526022557836",
+        "title": "Negotiated creator cost includes daily management",
+        "url": "https://x.com/david_attisaas/status/1944624526022557836",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-07-14",
+        "topics": [
+          "influencers",
+          "CPM",
+          "creator"
+        ]
+      },
+      {
+        "id": "x-archive-1939789539263832481",
+        "title": "AI video hook followed by the real product",
+        "url": "https://x.com/david_attisaas/status/1939789539263832481",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-30",
+        "topics": [
+          "AI video",
+          "hooks",
+          "UGC",
+          "ugc",
+          "pricing",
+          "product"
+        ]
+      },
+      {
+        "id": "x-archive-1939708002208301098",
+        "title": "Organic distribution costs time even when media spend is zero",
+        "url": "https://x.com/david_attisaas/status/1939708002208301098",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-30",
+        "topics": [
+          "marketing",
+          "execution",
+          "ai",
+          "ads",
+          "experiment"
+        ]
+      },
+      {
+        "id": "x-archive-1939560026953363700",
+        "title": "A dedicated landing page for creator recruitment",
+        "url": "https://x.com/david_attisaas/status/1939560026953363700",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-30",
+        "topics": [
+          "UGC",
+          "influencers",
+          "recruitment",
+          "ugc",
+          "creator"
+        ]
+      },
+      {
+        "id": "x-archive-1939499377472733410",
+        "title": "Study niche videos daily to train creative judgment",
+        "url": "https://x.com/david_attisaas/status/1939499377472733410",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-30",
+        "topics": [
+          "TikTok",
+          "Instagram",
+          "creative research"
+        ]
+      },
+      {
+        "id": "x-archive-1939415323821662596",
+        "title": "A dated storefront keyword observation",
+        "url": "https://x.com/david_attisaas/status/1939415323821662596",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-29",
+        "topics": [
+          "ASO",
+          "keywords"
+        ]
+      },
+      {
+        "id": "x-archive-1939374052495229272",
+        "title": "Customers care about the outcome rather than the inspiration story",
+        "url": "https://x.com/david_attisaas/status/1939374052495229272",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-29",
+        "topics": [
+          "ideas",
+          "competitors"
+        ]
+      },
+      {
+        "id": "x-archive-1939234884557701523",
+        "title": "Views are not downloads or sales",
+        "url": "https://x.com/david_attisaas/status/1939234884557701523",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-29",
+        "topics": [
+          "marketing",
+          "CTA",
+          "benefits"
+        ]
+      },
+      {
+        "id": "x-archive-1939184552850882953",
+        "title": "Anti-persona creative angles: historical brainstorm",
+        "url": "https://x.com/david_attisaas/status/1939184552850882953",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-29",
+        "topics": [
+          "creative",
+          "audience",
+          "product"
+        ]
+      },
+      {
+        "id": "x-archive-1938907795807428662",
+        "title": "Adapt a proven concept to another niche",
+        "url": "https://x.com/david_attisaas/status/1938907795807428662",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-28",
+        "topics": [
+          "ideas",
+          "niche",
+          "distribution"
+        ]
+      },
+      {
+        "id": "x-archive-1938894391172550734",
+        "title": "ASO screenshots should sell benefits and target useful keywords",
+        "url": "https://x.com/david_attisaas/status/1938894391172550734",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-28",
+        "topics": [
+          "ASO",
+          "screenshots",
+          "benefits"
+        ]
+      },
+      {
+        "id": "x-archive-1934407533164110312",
+        "title": "A historical creator CPM target",
+        "url": "https://x.com/david_attisaas/status/1934407533164110312",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-16",
+        "topics": [
+          "influencers",
+          "CPM",
+          "acquisition",
+          "creator"
+        ]
+      },
+      {
+        "id": "x-archive-1934404556336828501",
+        "title": "Historical STOPPR rating-request placements",
+        "url": "https://x.com/david_attisaas/status/1934404556336828501",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-16",
+        "topics": [
+          "ratings",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "x-archive-1934235190953378123",
+        "title": "An early failure with AI UGC",
+        "url": "https://x.com/david_attisaas/status/1934235190953378123",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-15",
+        "topics": [
+          "AI video",
+          "UGC",
+          "experiments",
+          "ai",
+          "ugc"
+        ]
+      },
+      {
+        "id": "x-archive-1934233095139414159",
+        "title": "Early hard-paywall conversion and a planned trial test",
+        "url": "https://x.com/david_attisaas/status/1934233095139414159",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-06-15",
+        "topics": [
+          "hard paywall",
+          "trial",
+          "conversion",
+          "mvp"
+        ]
+      },
+      {
+        "id": "x-archive-1928852980259787043",
+        "title": "Localized ASO work with Astro",
+        "url": "https://x.com/david_attisaas/status/1928852980259787043",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-05-31",
+        "topics": [
+          "ASO",
+          "localization",
+          "tools"
+        ]
+      },
+      {
+        "id": "x-archive-1928457686124798361",
+        "title": "Marketing requires time and delayed feedback",
+        "url": "https://x.com/david_attisaas/status/1928457686124798361",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-05-30",
+        "topics": [
+          "marketing",
+          "execution",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "x-archive-1928397977258717582",
+        "title": "Choose a distribution path instead of waiting for the perfect idea",
+        "url": "https://x.com/david_attisaas/status/1928397977258717582",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-05-30",
+        "topics": [
+          "ideas",
+          "distribution"
+        ]
+      },
+      {
+        "id": "x-archive-1923052322763993279",
+        "title": "Device identifiers: a historical platform hypothesis",
+        "url": "https://x.com/david_attisaas/status/1923052322763993279",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-05-15",
+        "topics": [
+          "TikTok",
+          "operations"
+        ]
+      },
+      {
+        "id": "x-archive-1923045104383586768",
+        "title": "An early three-account-per-device operating limit",
+        "url": "https://x.com/david_attisaas/status/1923045104383586768",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-05-15",
+        "topics": [
+          "TikTok",
+          "operations"
+        ]
+      },
+      {
+        "id": "x-archive-1923028094199153082",
+        "title": "Early multi-device posting experiment",
+        "url": "https://x.com/david_attisaas/status/1923028094199153082",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-05-15",
+        "topics": [
+          "TikTok",
+          "operations"
+        ]
+      },
+      {
+        "id": "x-archive-1918052073775526350",
+        "title": "Fix onboarding, bugs and feedback before chasing features",
+        "url": "https://x.com/david_attisaas/status/1918052073775526350",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-05-01",
+        "topics": [
+          "onboarding",
+          "feedback",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "x-archive-1918018699925082516",
+        "title": "Influencer bio link versus name-only mention: open question",
+        "url": "https://x.com/david_attisaas/status/1918018699925082516",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-05-01",
+        "topics": [
+          "influencers",
+          "attribution",
+          "creator"
+        ]
+      },
+      {
+        "id": "x-archive-1918006513697701989",
+        "title": "Prepare the first-use experience before a traffic spike",
+        "url": "https://x.com/david_attisaas/status/1918006513697701989",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-05-01",
+        "topics": [
+          "onboarding",
+          "virality",
+          "product"
+        ]
+      },
+      {
+        "id": "x-archive-1917991165393093022",
+        "title": "Organic TikTok versus a paid download test",
+        "url": "https://x.com/david_attisaas/status/1917991165393093022",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-05-01",
+        "topics": [
+          "TikTok",
+          "paid ads",
+          "acquisition",
+          "ads",
+          "retention"
+        ]
+      },
+      {
+        "id": "x-archive-1882409426134671513",
+        "title": "Camera-based exercise-form feedback idea",
+        "url": "https://x.com/david_attisaas/status/1882409426134671513",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2025-01-23",
+        "topics": [
+          "ideas",
+          "AI",
+          "visual feature",
+          "ai"
+        ]
+      },
+      {
+        "id": "x-archive-1786304744027205660",
+        "title": "GitHub as an AI app discovery channel",
+        "url": "https://x.com/david_attisaas/status/1786304744027205660",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2024-05-03",
+        "topics": [
+          "AI",
+          "development",
+          "ai"
+        ]
+      },
+      {
+        "id": "x-archive-1785248740632064457",
+        "title": "AI business-idea variety",
+        "url": "https://x.com/david_attisaas/status/1785248740632064457",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2024-04-30",
+        "topics": [
+          "ideas",
+          "AI",
+          "ai"
         ]
       }
     ]
