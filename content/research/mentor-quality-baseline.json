@@ -4,7 +4,7 @@
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "sharedMarketing": {
     "reviewedAt": "2026-11-04",
-    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim. Added 42 app-case visuals from original publisher stills: articles and images inspected, native resolution and decoded pixels preserved, historical measurements distinguished from UX observations and model scenarios. No generated-answer evaluation. Added Ayo O’s November 3 TikTok breakdown: complete narration transcribed locally and read, sampled video panels inspected; underlying reverse-engineering claims not independently reproduced. Original-source review is distinct from technical validation.",
+    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim. Added 42 app-case visuals from original publisher stills: articles and images inspected, native resolution and decoded pixels preserved, historical measurements distinguished from UX observations and model scenarios. No generated-answer evaluation. Added Ayo O’s November 3 TikTok breakdown: complete narration transcribed locally and read, sampled video panels inspected; underlying reverse-engineering claims not independently reproduced. Original-source review is distinct from technical validation. Added Short Form Savages as a shared source, not a persona: Grok discovery through Chrome, timeline and date-bounded X searches yielded 635 of 647 displayed posts. All IDs, authors and full texts resolved through the public FxTwitter mirror; the catalog retains bounded excerpts and 34 notes were reviewed from full text. Attached media, creator profiles, reach and revenue claims were not independently reviewed. Twelve displayed posts remain uncollected; no exhaustive archive or generated-answer evaluation is claimed.",
     "decisions": [
       {
         "sourceId": "victor-guo-viral-formats-2026-11-03",
@@ -861,6 +861,54 @@
         "question": "What happens when viewers keep skipping TikTok videos?",
         "guidance": "Describe Ayo’s reported attention-recovery sequence: predicted skipping can trigger a fresh batch and repeated quick skips can lead to a live-video insertion. Attribute this account to him.",
         "answerBoundary": "The displayed example is not a universal threshold or independently reproduced runtime rule. Do not convert it into a promised creator-growth tactic."
+      },
+      {
+        "sourceId": "shortformsavage-2077669311498309706",
+        "sourceUrl": "https://x.com/shortformsavage/status/2077669311498309706",
+        "sourceTitle": "Short Form Savages: Stronger’s gym selfie followed by a distinctive app screen",
+        "question": "What UGC slideshow format can a gym workout app learn from Stronger?",
+        "guidance": "Test an authentic gym photo followed by a readable app screen that demonstrates a real training insight. Compare qualified visits and activation.",
+        "answerBoundary": "The text describes the structure; attached media was not reviewed. Duplicate-content and shadowban explanations are author speculation."
+      },
+      {
+        "sourceId": "shortformsavage-2108213076147474528",
+        "sourceUrl": "https://x.com/shortformsavage/status/2108213076147474528",
+        "sourceTitle": "Short Form Savages: TrevoAI and Spanish budgeting content",
+        "question": "What can TrevoAI teach a Spanish budgeting app about localized marketing content?",
+        "guidance": "Adapt a useful spending scenario for Spanish speakers with appropriate currency and native review; compare qualified acquisition and activation.",
+        "answerBoundary": "No comparative CAC or conversion data was supplied. Lower competition and cheaper production are author claims, not established outcomes."
+      },
+      {
+        "sourceId": "shortformsavage-2083151437337333914",
+        "sourceUrl": "https://x.com/shortformsavage/status/2083151437337333914",
+        "sourceTitle": "Short Form Savages: B2B web scraping demonstrations with a familiar AI hook",
+        "question": "What short video format could a B2B web scraping SaaS test with a Claude hook?",
+        "guidance": "Show a real developer workflow, the product’s distinct contribution and verifiable output. Measure activated projects rather than views alone.",
+        "answerBoundary": "The company is unnamed and media is unreviewed. Do not invent the company or imply Claude guarantees distribution."
+      },
+      {
+        "sourceId": "shortformsavage-1988562342666211779",
+        "sourceUrl": "https://x.com/shortformsavage/status/1988562342666211779",
+        "sourceTitle": "Short Form Savages: byebossofficial and finding creator partners",
+        "question": "Is byebossofficial a TikTok creator partnership lead for my app?",
+        "guidance": "Treat the handle as a dated discovery lead; check audience fit and recent content before proposing a paid pilot with defined usage rights.",
+        "answerBoundary": "TikTok and the handle are explicit in the source text. Current profile, rates, availability and the author’s monetization interpretation are unverified."
+      },
+      {
+        "sourceId": "shortformsavage-2014172978909688279",
+        "sourceUrl": "https://x.com/shortformsavage/status/2014172978909688279",
+        "sourceTitle": "Short Form Savages: faith quotes as low-effort audience content",
+        "question": "Should a faith app test Biblechat single-image quote content?",
+        "guidance": "Test a meaningful quote or reflection that naturally leads to one genuine app action; compare qualified visits and activation.",
+        "answerBoundary": "Reported reach is unaudited and the source itself warns conversion may be low. Do not equate views with customers."
+      },
+      {
+        "sourceId": "shortformsavage-2115747974303080948",
+        "sourceUrl": "https://x.com/shortformsavage/status/2115747974303080948",
+        "sourceTitle": "Short Form Savages: chat narratives for dating and travel communities",
+        "question": "Should my travel community test the Nomadtable chat narrative format?",
+        "guidance": "Use a labeled dramatization or consented real exchange showing a useful social connection, then demonstrate the real product.",
+        "answerBoundary": "nomadtable_tales is a hypothetical name, not a verified account. Do not invent testimonials or present staged chats as actual customers."
       }
     ]
   },

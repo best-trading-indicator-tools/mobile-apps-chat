@@ -54,6 +54,40 @@ Search general SaaS and app marketing, viral content and creator-program researc
 }
 ```
 
+### `search_marketing_posts`
+
+Search or page through the captured public post catalog, including replies. Research source only, not a persona. Returns at most 20-word excerpts, exact source links, dates and explicit coverage gaps; does not browse X or inspect media. Use search_marketing_knowledge for reviewed formats and app-specific test ideas.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "maxLength": 1000
+    },
+    "offset": {
+      "default": 0,
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "limit": {
+      "default": 20,
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50
+    }
+  },
+  "required": [
+    "offset",
+    "limit"
+  ],
+  "additionalProperties": false
+}
+```
+
 ### `search_visual_knowledge`
 
 Search saved founder and podcast visuals by decision, topic, speaker or metric. Optional publisher, funnel stage, format and evidence filters. Returns original image URLs, exact source timestamps and limitations. Public keywords only; no video watching or model calls.

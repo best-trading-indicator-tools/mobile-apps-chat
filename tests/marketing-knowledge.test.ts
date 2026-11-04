@@ -5,9 +5,11 @@ import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import sharp from 'sharp';
 import sources from '../content/research/marketing-knowledge.json';
+import shortFormArchive from '../content/research/shortformsavage-archive.json';
 import visualScenarios from '../content/research/founder-visual-scenarios.json';
 import visualProvenance from '../content/research/founder-visual-provenance.json';
-import { retrieveMarketingKnowledge, marketingKnowledgeContext } from '../src/lib/marketing-knowledge';
+import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts } from '../src/lib/marketing-knowledge';
+import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
 import { getFounder } from '../src/lib/founders';
 import { buildChatPrompt } from '../src/lib/chat-prompt';
@@ -17,6 +19,101 @@ import { KNOWLEDGE } from '../src/data/knowledge.generated';
 
 const query = (focus: string, previous = '', app = '') => ({ focus, previous, app });
 const video = 'https://x.com/victorgu0/status/2117693795076854052';
+
+test('Short Form Savages remains a source with explicit archive and media coverage', async () => {
+  const { posts, coverage } = shortFormArchive;
+  const reviewed = sources.filter(note => note.id.startsWith('shortformsavage-'));
+  assert.equal(posts.length, coverage.capturedPosts);
+  assert.equal(new Set(posts.map(post => post.id)).size, posts.length);
+  assert.equal(coverage.profilePostCount - posts.length, coverage.missingFromDisplayedCount);
+  assert.equal(coverage.exhaustive, false);
+  assert.equal(reviewed.length, coverage.curatedNotes);
+  assert.equal(posts.filter(post => post.curated).length, reviewed.length);
+  assert.ok(!getFounder('shortformsavage'));
+  assert.ok(!Object.values(KNOWLEDGE).flat().some(note => note.id.startsWith('shortformsavage-')));
+  for (const post of posts) {
+    assert.equal(post.url, `https://x.com/shortformsavage/status/${post.id}`);
+    assert.ok(post.excerpt.split(/\s+/).filter(Boolean).length <= 20);
+    assert.match(post.textSha256, /^[a-f0-9]{64}$/);
+    assert.ok(post.publishedAt >= coverage.oldest && post.publishedAt <= coverage.newest);
+  }
+  for (const note of reviewed) {
+    assert.ok(posts.some(post => post.curated && post.url === note.url));
+    assert.match(note.coverage, /Attached media and creator profiles were not reviewed/);
+    assert.match(note.limits, /unaudited/);
+    assert.match(note.application, /Sauce synthesis/);
+  }
+  const hypotheses = reviewed.find(note => note.id.endsWith('2115747974303080948'))!;
+  assert.match(hypotheses.summary, /nomadtable_tales name is hypothetical/);
+  assert.deepEqual(hypotheses.creatorAccounts, []);
+
+  const seen = new Set<string>();
+  let offset: number | null = 0;
+  while (offset !== null) {
+    const page = await executeIntegrationTool('search_marketing_posts', { offset, limit: 50 }) as ReturnType<typeof searchMarketingPosts>;
+    assert.deepEqual(page.coverage, coverage);
+    assert.equal(page.total, posts.length);
+    for (const post of page.posts) {
+      assert.ok(!seen.has(post.id));
+      seen.add(post.id);
+    }
+    offset = page.nextOffset;
+  }
+  assert.equal(seen.size, posts.length);
+  assert.equal(searchMarketingPosts({ query: posts[0].id }).posts[0].id, posts[0].id);
+  assert.equal(searchMarketingPosts({ query: 'byebossofficial' }).posts[0].id, '1988562342666211779');
+  for (const args of [{ offset: -1 }, { limit: 51 }, { limit: 1.5 }, { query: 'x'.repeat(1001) }, { apiKey: 'not-accepted' }]) {
+    await assert.rejects(executeIntegrationTool('search_marketing_posts', args));
+  }
+  const response = await apiPost(new Request('http://localhost/api/integrations', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ tool: 'search_marketing_posts', arguments: { offset: 50, limit: 20 } }),
+  }));
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), searchMarketingPosts({ offset: 50, limit: 20 }));
+});
+
+test('format recommendations follow the currently selected app in website and voice context', () => {
+  const question = 'Which UGC video formats should I test?';
+  const cases = [
+    ['Fitness workout tracker for gym beginners', '2077669311498309706'],
+    ['Spanish budgeting app for personal finance', '2108213076147474528'],
+    ['B2B web scraping SaaS for developers', '2083151437337333914'],
+  ];
+  const founder = getFounder('marc-louvion')!;
+  let previousApp = { ...emptyAppProfile(), description: cases[0][0], attachedScreenshots: [], screenshotNote: '' };
+  for (const [description, id] of cases) {
+    const appContext = { ...emptyAppProfile(), description, attachedScreenshots: [], screenshotNote: '' };
+    const expected = retrieveMarketingKnowledge(query(question, '', description));
+    assert.ok(expected.some(note => note.id === `shortformsavage-${id}`), description);
+    assert.ok(JSON.stringify(expected).length <= 8000);
+    for (const delivery of [undefined, 'voice'] as const) {
+      const { context } = buildChatPrompt(founder, [
+        { role: 'user', content: 'Give me fitness videos', appContext: previousApp },
+        { role: 'user', content: question, appContext },
+      ], 'normal', [founder.slug], null, false, undefined, delivery);
+      const actual = JSON.parse(context.split('<marketing_knowledge>\n')[1].split('\n</marketing_knowledge>')[0]);
+      assert.deepEqual(actual, expected);
+      assert.match(context, /not the selected mentor’s experience/);
+    }
+    for (const unrelated of ['Fix my CSS layout', 'Why are users cancelling after the trial?']) {
+      assert.ok(!retrieveMarketingKnowledge(query(unrelated, question, description)).some(note => note.id.startsWith('shortformsavage-')));
+    }
+    assert.ok(retrieveMarketingKnowledge(query('Tell me more', question, description)).some(note => note.id === `shortformsavage-${id}`));
+    previousApp = appContext;
+  }
+});
+
+test('public niche keywords retrieve the same attributed creator examples through integrations', async () => {
+  const question = 'What UGC slideshow format can a gym workout app learn from Stronger?';
+  const expected = retrieveMarketingKnowledge(question);
+  assert.ok(expected.some(note => note.id === 'shortformsavage-2077669311498309706'));
+  const host = await executeIntegrationTool('search_marketing_knowledge', { query: question }) as { sources: typeof expected };
+  assert.deepEqual(host.sources, expected);
+  const mentor = await executeIntegrationTool('get_persona_context', { slug: 'marc-louvion', question }) as { sourceNotes: { id: string }[]; sharedMarketing: { sources: typeof expected } };
+  assert.deepEqual(mentor.sharedMarketing.sources, expected);
+  assert.ok(!mentor.sourceNotes.some(note => note.id.startsWith('shortformsavage-')));
+});
 
 test('shared lessons answer SaaS and app marketing questions without leaking into unrelated topics', () => {
   for (const question of ['How can my SaaS go viral?', 'How should I market a mobile app?', 'How do I find small account outliers?', 'Should I scale UGC creators?', 'How does supply and demand affect content?']) {

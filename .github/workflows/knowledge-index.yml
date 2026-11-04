@@ -9,6 +9,7 @@ on:
       - 'content/research/mentor-quality-baseline.json'
       - 'content/research/product-cases.json'
       - 'content/research/marketing-knowledge.json'
+      - 'content/research/shortformsavage-archive.json'
       - 'public/research/**'
       - 'src/lib/marketing-knowledge.ts'
       - 'tests/marketing-knowledge.test.ts'

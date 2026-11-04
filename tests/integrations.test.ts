@@ -35,8 +35,14 @@ for (const mode of ['legacy', 'auto'] as const) {
     try {
       await client.connect(new StreamableHTTPClientTransport(new URL(url), { fetch: mcpFetch }));
       const tools = await client.listTools();
-      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['get_apple_section', 'get_capabilities', 'get_persona_context', 'get_review_guidance', 'get_sponsored_footer', 'list_personas', 'list_prompt_examples', 'search_marketing_knowledge', 'search_product_cases', 'search_sources', 'search_visual_knowledge']);
+      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['get_apple_section', 'get_capabilities', 'get_persona_context', 'get_review_guidance', 'get_sponsored_footer', 'list_personas', 'list_prompt_examples', 'search_marketing_knowledge', 'search_marketing_posts', 'search_product_cases', 'search_sources', 'search_visual_knowledge']);
       assert.ok(tools.tools.every(t => t.annotations?.readOnlyHint && !t.annotations?.destructiveHint));
+      const archive = await client.callTool({ name: 'search_marketing_posts', arguments: { query: 'byebossofficial', limit: 1 } });
+      assert.ok(!archive.isError);
+      const archiveData = JSON.parse((archive.content as { text: string }[])[0].text);
+      assert.equal(archiveData.coverage.role, 'research-source-only');
+      assert.equal(archiveData.coverage.exhaustive, false);
+      assert.equal(archiveData.posts[0].id, '1988562342666211779');
       const prompts = await client.callTool({ name: 'list_prompt_examples', arguments: { category: 'growth', threeMentorsOnly: true, limit: 2 } });
       assert.ok(!prompts.isError);
       const promptData = JSON.parse((prompts.content as { text: string }[])[0].text);
