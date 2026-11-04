@@ -11,6 +11,8 @@ import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 import { openAppProfiles } from "./app-profile-store";
 import { SauceLogo } from "./SauceLogo";
 import { FISH_VOICE_INFO as fish } from '@/lib/voice-info';
+import { getChatHistory } from './chat-history-store';
+import { ROAST_ENTRY } from '@/lib/roast-entry';
 
 const GOALS = [
   { title: "Launch & grow", description: "Ideas, first customers and better products.", persona: "Marc Louvion", slug: "marc-louvion", icon: "↗", prompt: "How would you find the first 10 customers for my product?" },
@@ -47,8 +49,13 @@ export function WelcomeTour() {
       setOpen(true);
     };
     const timer = window.setTimeout(() => {
-      if (WELCOME_PATHS.has(pathname) && needsWelcome()) show();
-      else if (!WELCOME_PATHS.has(pathname)) setOpen(false);
+      const params = new URLSearchParams(window.location.search);
+      const guidedRoast = pathname === '/chat/marc-louvion' && (params.get('starter') === 'free-roast'
+        || getChatHistory(roster.map(persona => persona.slug)).getSnapshot().conversations.some(chat => chat.id === params.get('chat') && chat.slug === 'marc-louvion' && chat.entry === ROAST_ENTRY));
+      const focusedEntry = guidedRoast || (pathname === '/' && window.matchMedia('(max-width: 639px)').matches);
+      // The mobile first-use action must be reachable; the tour stays available on demand.
+      if (!focusedEntry && WELCOME_PATHS.has(pathname) && needsWelcome()) show();
+      else if (focusedEntry || !WELCOME_PATHS.has(pathname)) setOpen(false);
     }, 0);
     window.addEventListener("sauce:open-welcome", show);
     return () => { window.clearTimeout(timer); window.removeEventListener("sauce:open-welcome", show); };

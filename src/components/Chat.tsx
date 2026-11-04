@@ -38,6 +38,8 @@ import { mentionAtCaret, conversationMentors, mentorMatches, removeMention, MAX_
 import { chatRespondents } from "@/lib/call-routing";
 import { runMentorRound } from "@/lib/mentor-round";
 import { recordConversationUsage } from "@/lib/conversation-usage";
+import { recordChatEngagement } from '@/lib/chat-engagement';
+import { hasRoastPlaceholders, openRoastStarter, ROAST_ENTRY } from '@/lib/roast-entry';
 import { countUsage } from "@/lib/usage";
 import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
 import { prepareAppContext } from "@/lib/app-profile-media";
@@ -80,6 +82,7 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
   const closeSidebar = useCallback(() => setMobileOpen(false), []);
   const requestedId = searchParams.get("chat");
   const urlMode = searchParams.get("mode");
+  const roastStarter = searchParams.get('starter') === 'free-roast' && founder.slug === 'marc-louvion';
   const defaultMode: ModeId = MODES.some(mode => mode.id === urlMode) ? urlMode as ModeId : isPaywallExpert(founder) ? "roast" : "normal";
   const chats = personaConversations(snapshot, founder.slug);
   const active = chats.find(chat => chat.id === requestedId);
@@ -87,12 +90,17 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
   useEffect(() => {
     if (!snapshot.ready || !apps.ready || active) return;
     const repository = getChatHistory(slugs);
+    if (roastStarter) {
+      const chat = openRoastStarter(repository);
+      router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
+      return;
+    }
     // Re-read before creating, including during React's development effect replay.
     const existing = personaConversations(repository.getSnapshot(), founder.slug)[0];
     const chat = existing ?? repository.create(founder.slug, defaultMode, apps.defaultId);
     if (urlMode && existing) repository.update(chat.slug, chat.id, { messages: chat.messages, draft: chat.draft, mode: defaultMode });
     router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
-  }, [snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, slugs, router]);
+  }, [snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, roastStarter, slugs, router]);
 
   const selectChat = useCallback((chat: Conversation) => {
     router.push(`/chat/${chat.slug}?chat=${chat.id}`, { scroll: false });
@@ -329,6 +337,11 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
     async (text: string) => {
       const content = text.trim();
       if ((!content && !images.length && !video) || sendingRef.current || preparingRef.current || transcribing) return;
+      if (thread.entry === ROAST_ENTRY && !messages.length && hasRoastPlaceholders(content)) {
+        setError('Replace the bracketed text with your app idea and audience, or write your own question.');
+        inputRef.current?.focus();
+        return;
+      }
       if (appProfileId && !appProfile) { setError("This product profile was removed. Choose another product or No product context before sending."); return; }
       // A keyless visitor's first message in a new chat is the free roast.
       const invited = conversationMentors(text, roster, founder.slug, mentorSlugs);
@@ -336,6 +349,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
       let freeAnswered = false;
       const connection = conn ?? (freeRoast ? FREE_CONNECTION : null);
       if (!connection) {
+        recordChatEngagement(thread.id, founder.slug, 'connection_needed', thread.entry || 'standard', 'connected');
         openSettings();
         return;
       }
@@ -389,7 +403,8 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
           setMessages([...history, ...queued]);
           setAudioStatus("");
         }
-        recordConversationUsage(thread.id, participants, !messages.length);
+        recordConversationUsage(thread.id, participants, !messages.length, 'text', thread.entry || 'standard');
+        recordChatEngagement(thread.id, founder.slug, messages.length ? 'submitted' : 'first_submitted', thread.entry || 'standard', freeRoast ? 'free' : 'connected');
         if (conn && !messages.length) countUsage({ name: 'Connected Chat Started', props: { persona: founder.slug } });
         await runMentorRound({ history, hostSlug: founder.slug, participants, respondents, connection, mode, signal: ctrl.signal,
           hybridSearch: settings.hybridSearch !== false,
@@ -400,7 +415,11 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
             setMessages([...history, ...queued]);
           },
           onReply: (slug, reply) => {
-            if (reply.replyStatus === "complete") freeAnswered = true;
+            if (reply.replyStatus === 'complete' && splitReply(reply.content).text.trim()) {
+              freeAnswered = true;
+              recordChatEngagement(thread.id, founder.slug, 'reply_complete', thread.entry || 'standard', freeRoast ? 'free' : 'connected');
+            }
+            if (reply.replyStatus === 'error') recordChatEngagement(thread.id, founder.slug, 'reply_failed', thread.entry || 'standard', freeRoast ? 'free' : 'connected');
             setMessages(previous => {
               const next = previous.slice();
               next[history.length + respondents.indexOf(slug)] = reply;
@@ -422,7 +441,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
         inputRef.current?.focus({ preventScroll: true });
       }
     },
-    [thread.id, conn, founder, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo],
+    [thread.id, thread.entry, conn, founder, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo],
   );
 
   async function retryReply(index: number) {
@@ -450,7 +469,11 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
       }
       await runMentorRound({ history, hostSlug: founder.slug, participants, respondents: [slug], connection: conn, mode: original.mode || mode, signal: ctrl.signal,
         hybridSearch: settings.hybridSearch !== false,
-        onReply: (_, reply) => setMessages(previous => previous.map((message, i) => i === index ? reply : message)),
+        onReply: (_, reply) => {
+          if (reply.replyStatus === 'complete' && splitReply(reply.content).text.trim()) recordChatEngagement(thread.id, founder.slug, 'reply_complete', thread.entry || 'standard', 'connected');
+          if (reply.replyStatus === 'error') recordChatEngagement(thread.id, founder.slug, 'reply_failed', thread.entry || 'standard', 'connected');
+          setMessages(previous => previous.map((message, i) => i === index ? reply : message));
+        },
       });
     } catch (e) { if (!ctrl.signal.aborted) setError((e as Error).message); } finally { setAudioStatus(""); sendingRef.current = false; setStreaming(false); abortRef.current = null; }
   }
@@ -513,7 +536,15 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
           <div ref={contentRef} className="mx-auto w-full max-w-3xl px-4 sm:px-6 pb-10 pt-8">
             <Link href="/start" className="mb-5 inline-flex rounded-full border border-line px-3 py-2 text-xs text-muted hover:text-text hover:bg-panel-strong bg-panel">Find the right mentors for a problem ↗</Link>
             {historyWarning && <p role="alert" className="mb-5 rounded-xl border border-[#5d492f] bg-[#322819] px-4 py-3 text-xs text-amber-200">{historyWarning}</p>}
-            {messages.length === 0 ? (
+            {messages.length === 0 && thread.entry === ROAST_ENTRY ? (
+              <div className="rounded-2xl border border-line bg-panel p-5">
+                <p className="text-xs font-medium text-sauce">Your first roast with Marc</p>
+                <h1 className="mt-2 text-2xl font-semibold tracking-tight">What are you building?</h1>
+                <p className="mt-3 text-sm leading-relaxed text-muted">Make the draft below yours: add your idea and who it helps. Marc’s AI mentor will challenge the assumptions and suggest a first test.</p>
+                <p className="mt-3 text-xs leading-relaxed text-muted">Screenshots are optional. Your first reply needs no API key; continuing uses your own AI connection. Free replies are subject to daily availability.</p>
+                <button type="button" onClick={() => inputRef.current?.focus()} className="mt-4 rounded-full border border-line bg-panel-strong px-4 py-2.5 text-sm font-medium hover:border-line-strong">Edit my idea ↓</button>
+              </div>
+            ) : messages.length === 0 ? (
               <EmptyState founder={founder} onPick={send} onUpload={() => fileRef.current?.click()} />
             ) : (
               <div className="space-y-7">
@@ -677,7 +708,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                     send(input);
                   }
                 }}
-                rows={1}
+                rows={thread.entry === ROAST_ENTRY && !messages.length ? 4 : 1}
                 placeholder={
                   listening
                     ? "Listening… tap mic to stop"

@@ -9,6 +9,7 @@ import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 import { WhySauce } from "@/components/WhySauce";
 import { DemoVideo } from "@/components/DemoVideo";
 import { VoiceModeSection } from '@/components/VoiceModeSection';
+import { ROAST_ENTRY_URL } from '@/lib/roast-entry';
 
 const MODE_SAMPLES: Record<ModeId, string> = {
   normal: "Post 3 slideshows a day on 5 fresh accounts for 30 days before you touch paid. Most of you quit on day 9.",
@@ -60,7 +61,17 @@ export default function Home() {
           Build your mobile app or SaaS with AI versions of the founders behind Cal AI, ShipFast, Photo AI and more.
           Upload screenshots or videos for advice, feedback or a roast. Free to use, no sign-up.
         </p>
-        <div className="rise mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+        <div className="rise mx-auto mt-8 flex max-w-sm flex-col items-center gap-3 sm:hidden">
+          <Link href={ROAST_ENTRY_URL} className="w-full rounded-full bg-white px-6 py-3.5 text-base font-semibold text-black transition hover:bg-[#e6e6e5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce">
+            Get my free roast 🌶️
+          </Link>
+          <p className="text-sm text-muted">One idea. Honest feedback. A clear next step.</p>
+          <div className="flex items-center gap-5 text-sm">
+            <Link href="/start" className="py-2 text-muted underline underline-offset-4 hover:text-text">Choose a mentor</Link>
+            <a href="#demo" className="py-2 text-muted underline underline-offset-4 hover:text-text">Watch the demo</a>
+          </div>
+        </div>
+        <div className="rise mt-9 hidden items-center justify-center gap-3 sm:flex">
           <Link
             href="/start"
             className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-[#e6e6e5]"
