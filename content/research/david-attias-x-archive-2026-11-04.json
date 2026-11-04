@@ -1,0 +1,1962 @@
+{
+  "checkedAt": "2026-11-04",
+  "account": "david_attisaas",
+  "requestedWindow": "Account creation through 2026-11-04",
+  "observedPostWindow": {
+    "first": "2024-04-30",
+    "last": "2026-11-04"
+  },
+  "method": "User-authorized Grok in Chrome for chronological, monthly, early/mid-month and topic-gap discovery; each included record checked in the original rendered X post/thread through the Chrome extension. Grok answers alone were not accepted as source evidence.",
+  "verifiedPostRecords": 128,
+  "selectedForKnowledge": 121,
+  "searchPasses": [
+    "Account creation through June 2025",
+    "Additional early history and H2 2025",
+    "Monthly H2 2025 gaps",
+    "Monthly H1 2026",
+    "Monthly July–November 4 2026",
+    "Early/mid-month 2026 gaps",
+    "Early/mid-month 2024–2025 and farming-series gaps",
+    "Named long-form guides, quoted parents and first-half-of-month consolidation"
+  ],
+  "completeAccountExport": false,
+  "limits": [
+    "Grok returns ranked or latest matches with result limits, not a complete chronological export. All-ever completeness cannot be guaranteed.",
+    "Deleted, unindexed, media-only and lower-engagement replies can be absent. Early-month searches reduce but do not eliminate result bias.",
+    "Social media farming myths 1–3 were not located. Myths 4–7 were verified.",
+    "Attached media were not transcribed or visually reviewed in this written-post pass; media-only tool names and screenshot details were not inferred.",
+    "The separately completed roast-session archive retains its automatic-transcription and missing-audio limits.",
+    "Self-reported metrics, proposals, illustrative numbers, quoted other authors and disclosed AI-generated material are distinguished in each note. No new campaign, conversion or generated-answer quality evaluation was performed."
+  ],
+  "authorClarifications": {
+    "date": "2026-11-04",
+    "principles": [
+      "Prefer images and branded illustrations over generic emoji.",
+      "Before the paywall show a comparison of actual features/usage per pricing plan, explaining real user advantages of annual over monthly/weekly.",
+      "Use app-icon long-press quick actions for a targeted discount or trial offer.",
+      "Scope hard-paywall/no-trial/no-freemium advice to weak new MVPs from inexperienced makers; limited value may be consumed quickly and trials canceled.",
+      "Give the most recent relevant evidence and current author clarifications greater weight; keep older posts as dated context and preserve materially different circumstances."
+    ]
+  },
+  "slug": "david-attias",
+  "publication": "Distilled dated notes in the canonical persona library; older evidence retained with recency guidance, direct author refinements identified, and non-actionable launch/media-only records retained only in this research inventory.",
+  "newKnowledgeNotes": 121,
+  "totalLibraryDocuments": 159,
+  "records": [
+    {
+      "id": "2117986726060626401",
+      "date": "2026-11-04",
+      "title": "GimmeTheSauce V3 launch record",
+      "topics": [
+        "launch",
+        "product"
+      ],
+      "summary": "A public update about illustrated research, a shared marketing library, mentor routing, group chats and guides. Archived as launch history, not proof of superior answers or independent capability evaluation.",
+      "url": "https://x.com/david_attisaas/status/2117986726060626401",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": false
+    },
+    {
+      "id": "2117700842534887706",
+      "date": "2026-11-03",
+      "title": "GimmeTheSauce V2 launch record",
+      "topics": [
+        "launch",
+        "product"
+      ],
+      "summary": "A public product update describing creator/onboarding video review, mentor calls and advertiser tools. Archived as product history rather than independent evidence of capability, quality or founder endorsement; no distinct tested marketing result.",
+      "url": "https://x.com/david_attisaas/status/2117700842534887706",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": false
+    },
+    {
+      "id": "2116224544838926409",
+      "date": "2026-10-30",
+      "title": "Give value before sending a partnership pitch",
+      "topics": [
+        "outreach",
+        "influencers",
+        "partnerships"
+      ],
+      "summary": "David says a generic claim that the product is great gives a recipient little reason to care. Find a concrete way to create money, visibility or other relevant value before approaching them, then make the partnership fit clear. He labels this personal experience, with no measured response lift. This newer framing takes priority over his older guilt-driven outreach post.",
+      "url": "https://x.com/david_attisaas/status/2116224544838926409",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2116039698921709889",
+      "date": "2026-10-30",
+      "title": "Split app-building work by responsibility",
+      "topics": [
+        "AI workflow",
+        "execution"
+      ],
+      "summary": "David proposes separate threads within one project for onboarding, paywall, the aha feature, and Xcode/App Store Connect. His four-hour masterclass target is a contextual aspiration, not a guarantee for any app or evidence of a completed production build. Shared product context and integration checks still matter.",
+      "url": "https://x.com/david_attisaas/status/2116039698921709889",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2115877829430972745",
+      "date": "2026-10-29",
+      "title": "Design a pricing experiment around usage and contribution margin",
+      "topics": [
+        "pricing",
+        "annual",
+        "weekly",
+        "monthly",
+        "experimentation"
+      ],
+      "summary": "David shares a detailed prompt using category/region evidence plus the app's usage frequency, current offers, purchase mix, renewals, refunds, revenue per install, variable costs and available price points. Propose three configurations; label benchmarks, actuals and proposed numbers; calculate conversion break-even; isolate one first change; monitor refunds, retention and renewals. Clearly show full billed amount/period and genuine savings. Category revenue mix is not proof of the right plan and report winners do not guarantee lift. This recent explicit framework outranks simplistic older universal plan advice. It does not itself specify a pre-paywall feature table; that placement comes from the author's November 4 clarification.",
+      "url": "https://x.com/david_attisaas/status/2115877829430972745",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2115837563868967114",
+      "date": "2026-10-29",
+      "title": "Hard paywalls for weak new MVPs, not every app",
+      "topics": [
+        "hard paywall",
+        "trial",
+        "MVP"
+      ],
+      "summary": "David says to use a hard paywall if the app is weak, particularly for a new maker without a strong proven concept or compelling aha feature. Read with his May 26 explanation: limited value may be consumed quickly and a trial canceled or free app deleted. His current November 4 clarification preserves this narrow scope, not a general ban on trials/freemium in valuable established products. A gate does not excuse misleading promises or eliminate the need to improve value.",
+      "url": "https://x.com/david_attisaas/status/2115837563868967114",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2115389345234571295",
+      "date": "2026-10-28",
+      "title": "Secondary-offer placements and a renewal-transparency boundary",
+      "topics": [
+        "paywall",
+        "win-back"
+      ],
+      "summary": "In a brief reply David lists secondary/abandoned-cart paywalls and withholding notifications to avoid reminding users about renewal. The offer placements are ideas, not measured results. Preserve the historical statement but do not operationalize hiding renewal information; his next-day pricing prompt explicitly calls for clear billing and genuine savings.",
+      "url": "https://x.com/david_attisaas/status/2115389345234571295",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2112895931062636617",
+      "date": "2026-10-21",
+      "title": "Paywall timing, personalization and early trial cancellation",
+      "topics": [
+        "paywall",
+        "trial",
+        "personalization",
+        "benchmarks"
+      ],
+      "summary": "David summarizes report findings on onboarding/later paywall revenue, offer/localization/trial experiments, early cancellation and test frequency. Figures include 44% of trials canceled within 24h and 32% within one hour, plus 38% of subscription revenue from later paywalls. These are published report-summary claims from his account, not his own experiments or a full independent methodology review. They support investigating early value, placement and segmented offers, not guaranteed causal lift or a universal trial ban.",
+      "url": "https://x.com/david_attisaas/status/2112895931062636617",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2112472390336704764",
+      "date": "2026-10-20",
+      "title": "A complete personalized paywall experiment prompt",
+      "topics": [
+        "paywall",
+        "personalization",
+        "experimentation"
+      ],
+      "summary": "David's prompt starts with category, country, channel, aha moment, free/paid boundaries and actual funnel metrics. Its goal is higher day-30 revenue per install without worse refunds, early cancels or scam complaints. Generate ten placement/offer/hero ideas; score clarity, trust, personalization, revenue and feasibility; develop three; compare visual variants using the user's plan/graph, result or genuine relevant review; then test one change at a time. It covers onboarding, after-close, usage limits, later sessions and win-back. Clear prices/charge dates, honest terms and no fake discounts/timers are explicit. Its five-second comprehension, three-plan maximum and numeric scores are heuristics; a generated mockup or report benchmark does not establish compliance or lift. A visible close for a dismissible offer does not imply permanent free access in a weak-MVP hard-gate flow.",
+      "url": "https://x.com/david_attisaas/status/2112472390336704764",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2112226016345337961",
+      "date": "2026-10-19",
+      "title": "Show what each pricing plan actually includes",
+      "topics": [
+        "pricing",
+        "comparison table",
+        "annual",
+        "monthly",
+        "weekly"
+      ],
+      "summary": "David agrees with feedback on his own apps and explicitly endorses a comparison table showing what the user gets with each pricing plan. In the August 18 roast he discusses meaningful annual features/usage versus shorter plans. His direct November 4 author clarification specifies showing the table before the paywall and explaining why yearly is more advantageous to the user. This pre-paywall placement is the current author refinement, not wording invented for the October post. Do not invent extra annual benefits or savings if the actual plans do not differ.",
+      "url": "https://x.com/david_attisaas/status/2112226016345337961",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2110394196683071902",
+      "date": "2026-10-14",
+      "title": "Creator equity requires trust and a credible relationship",
+      "topics": [
+        "influencers",
+        "equity",
+        "outreach"
+      ],
+      "summary": "David says experienced influencers can provide earlier reach but may cost multiple thousands or decline equity when they do not know the maker. He suggests meeting relevant creators at industry events and building real relationships, citing his Cannes access. This more recent account tempers the February creator-equity playbook: equity is neither free distribution nor an easy default. Quoted GojiBerry views belong to Romàn, not David.",
+      "url": "https://x.com/david_attisaas/status/2110394196683071902",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2105297360641245415",
+      "date": "2026-09-30",
+      "title": "Test a jingle as a creative hook",
+      "topics": [
+        "AI video",
+        "creative",
+        "singing ads"
+      ],
+      "summary": "David suggests testing AI-generated singing ads as hook variations, discussing Arcads and his earlier Suno use. His tool/model and scale claims are dated observations; no campaign outcomes for his apps are supplied. Evaluate audience fit and purchases, not novelty alone.",
+      "url": "https://x.com/david_attisaas/status/2105297360641245415",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2104917106412106194",
+      "date": "2026-09-29",
+      "title": "Payment complaints may reveal weak persuasion or targeting",
+      "topics": [
+        "onboarding",
+        "audience",
+        "pricing"
+      ],
+      "summary": "David asks whether one-star complaints about paying reflect unconvincing onboarding or overly broad, unqualified acquisition. This is a diagnostic hypothesis, not proof that every payment complaint is caused by either issue.",
+      "url": "https://x.com/david_attisaas/status/2104917106412106194",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2104804866568618380",
+      "date": "2026-09-29",
+      "title": "Tapkit mentioned for US-audience account preparation",
+      "topics": [
+        "TikTok",
+        "tools"
+      ],
+      "summary": "David proposes Tapkit for TikTok/Instagram account preparation targeting US audiences. The quoted product description belongs to its maker. No measured reach improvement, verified workflow or permission for synthetic engagement.",
+      "url": "https://x.com/david_attisaas/status/2104804866568618380",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2103444062543962252",
+      "date": "2026-09-25",
+      "title": "Secondary offers and a product-specific referral loop",
+      "topics": [
+        "paywall",
+        "quick actions",
+        "win-back",
+        "referrals"
+      ],
+      "summary": "In advice about a couples app, David suggests paywall A/B tests and invitations between partners, with both paying in that particular model. He lists secondary discounted paywalls, relevant email retargeting, push offers, live-activity promotions and app quick actions as possible additional placements. These are ideas to test, not proven lift, universal dual-payment requirements or current platform-policy approval.",
+      "url": "https://x.com/david_attisaas/status/2103444062543962252",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2103107936226586646",
+      "date": "2026-09-24",
+      "title": "Distinctive distribution beats easy generic AI output",
+      "topics": [
+        "marketing",
+        "differentiation",
+        "AI"
+      ],
+      "summary": "David advises against flooding social feeds with generic AI output. His three alternatives: an advantage grounded in real expertise/access/track record/charisma; effortful assets such as original research or events; and displacing an existing habit instead of adding another demand on attention. This newer guidance qualifies his earlier volume-first and AI-UGC enthusiasm: repeatable output should carry a meaningful advantage, not merely be cheap. His absolute wording is opinion, not proof that every simple AI-assisted campaign fails.",
+      "url": "https://x.com/david_attisaas/status/2103107936226586646",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2102454876605235308",
+      "date": "2026-09-22",
+      "title": "Clipping rewards: balance budget caps and creator incentive",
+      "topics": [
+        "clipping",
+        "creator rewards",
+        "experiments"
+      ],
+      "summary": "David says he is starting a clipping experiment with a small initial budget and a higher per-video cap than instinctively comfortable, to keep successful creators motivated. The 28.7M-view clip paid $750 versus a theoretical $43K uncapped payout comes from another brand's story in Adam's guide, not his own result. No completed David campaign results are given.",
+      "url": "https://x.com/david_attisaas/status/2102454876605235308",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2094390493681438901",
+      "date": "2026-08-31",
+      "title": "Lead ASO copy with pain points and benefits",
+      "topics": [
+        "ASO",
+        "benefits"
+      ],
+      "summary": "David explicitly endorses replacing boring feature lists in App Store screenshots with pain points and benefits. The quoted newsletter's other company results are not his. This newer post reinforces his earlier benefit-led screenshot critiques.",
+      "url": "https://x.com/david_attisaas/status/2094390493681438901",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2093964939622834260",
+      "date": "2026-08-30",
+      "title": "Study complete onboarding stories and paywalls",
+      "topics": [
+        "onboarding",
+        "design",
+        "research"
+      ],
+      "summary": "David recommends downloading and analyzing successful apps' onboarding and paywalls to learn taste and a compelling story. The quoted app list is Jake Castillo's research, not David's own app portfolio or outcomes. This attribution does not recreate a Jake persona.",
+      "url": "https://x.com/david_attisaas/status/2093964939622834260",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2093662196173591030",
+      "date": "2026-08-29",
+      "title": "Generate and edit onboarding flows with an agent skill",
+      "topics": [
+        "onboarding",
+        "tools",
+        "AI workflow"
+      ],
+      "summary": "David demonstrates the Adapty flow-generator skill for components, themes, locales and interactivity. A dated capability announcement from an employee, not an independently tested conversion result or instruction to install software without inspection.",
+      "url": "https://x.com/david_attisaas/status/2093662196173591030",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2093595254633140694",
+      "date": "2026-08-29",
+      "title": "Consistent audience signals rather than a magic warm-up ritual",
+      "topics": [
+        "TikTok",
+        "geography",
+        "warm-up"
+      ],
+      "summary": "Myth 7: David argues that a fixed warm-up duration plus any VPN does not ensure US distribution. He discusses consistent network/device/language/region/timezone and genuine US-English niche use, stable login geography, avoiding recycled SMS numbers or shared VPNs, and checking audience-country analytics after an original post. His proposed 3–7 days is a heuristic, not TikTok documentation or a guaranteed distribution recipe. This is newer/more nuanced than his May 2025 simple VPN/device plan; no artificial engagement or access-control bypass is implied.",
+      "url": "https://x.com/david_attisaas/status/2093595254633140694",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2093352403827638364",
+      "date": "2026-08-28",
+      "title": "Fix the hook before blaming a shadowban",
+      "topics": [
+        "TikTok",
+        "hooks",
+        "creative",
+        "delivery"
+      ],
+      "summary": "Myth 6: inspect account eligibility and For You traffic before assuming low views mean restriction. David recommends starting mid-thought, a one-sentence hook, engaged eye contact, expressive face/hands and concise speech. For reaction-to-demo videos, show the real app payoff within 1–3 seconds, use readable result text and purposeful zoom/taps, and ensure the reaction fits the payoff. Rework the opening, avoid mass deletion and judge several videos. His timing/speed multipliers and algorithm explanations are heuristics, not official diagnostics or measured lift. Preserve intelligibility when trimming speech.",
+      "url": "https://x.com/david_attisaas/status/2093352403827638364",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2093244442283303355",
+      "date": "2026-08-28",
+      "title": "There is no magic posting hour",
+      "topics": [
+        "TikTok",
+        "hooks",
+        "posting schedule"
+      ],
+      "summary": "Myth 5: David recommends one or two sustainable posting times in the audience's timezone, then judging completion, qualified reach and shares rather than a single analytics spike or someone else's schedule. Timing may affect initial availability but cannot rescue a weak opening. His 24-hour review window and algorithm explanations are heuristics, not guaranteed distribution rules.",
+      "url": "https://x.com/david_attisaas/status/2093244442283303355",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2092984228178735571",
+      "date": "2026-08-27",
+      "title": "RUCKER: a niche app concept and screenshot prototype",
+      "topics": [
+        "ideas",
+        "ASO",
+        "prototype"
+      ],
+      "summary": "David proposes a rucking tracker and posts concept ASO screenshots under the name RUCKER. Text/quoted context checked; attached screenshots were not visually reviewed. This is an idea/prototype, not a launched app, validated demand or achieved revenue.",
+      "url": "https://x.com/david_attisaas/status/2092984228178735571",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2092970134797418797",
+      "date": "2026-08-27",
+      "title": "Bought engagement is not real distribution",
+      "topics": [
+        "TikTok",
+        "engagement",
+        "analytics"
+      ],
+      "summary": "Myth 4: David rejects buying views/likes/followers as a way to seed durable distribution. He favors actual viewing/completion/shares and, after artificial spikes, stopping purchases, disconnecting bots, checking account status and returning to original posts. His platform-mechanism and recovery timing claims are not official documentation or guaranteed recovery. Do not translate a passing aside into a recommendation to buy deceptive engagement.",
+      "url": "https://x.com/david_attisaas/status/2092970134797418797",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2084514215977460177",
+      "date": "2026-08-04",
+      "title": "Quick actions are implemented in the app",
+      "topics": [
+        "quick actions",
+        "implementation"
+      ],
+      "summary": "Replying in the quick-actions discussion, David says the menu offer is coded in the app source code. This is an implementation direction, not instructions for a specific SDK.",
+      "excerpt": "coded in the app source code",
+      "url": "https://x.com/david_attisaas/status/2084514215977460177",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2084356756038193542",
+      "date": "2026-08-03",
+      "title": "A feedback quick action can lead to email or chat",
+      "topics": [
+        "quick actions",
+        "feedback"
+      ],
+      "summary": "David replies that a feedback action can open an email app or in-app chat. No retention or response-rate result given.",
+      "excerpt": "email app or in-app chat",
+      "url": "https://x.com/david_attisaas/status/2084356756038193542",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2084254087575413025",
+      "date": "2026-08-03",
+      "title": "An 80%-off annual quick-action offer: self-reported result",
+      "topics": [
+        "quick actions",
+        "annual",
+        "discount"
+      ],
+      "summary": "In his reply to the quick-actions post, David says an 80%-discounted annual offer brought extra daily sales in his apps. No exact sales count, baseline, margin, control or causal lift disclosed; the discount is a historical example, not a default prescription.",
+      "excerpt": "it gave me a good bunch of extra sales every day",
+      "url": "https://x.com/david_attisaas/status/2084254087575413025",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2084204374721515821",
+      "date": "2026-08-03",
+      "title": "App-icon quick actions for a targeted discount or trial",
+      "topics": [
+        "quick actions",
+        "discount",
+        "trial",
+        "win-back"
+      ],
+      "summary": "David advises new makers to avoid a default trial for an MVP and instead put a discount or trial offer in the app-icon long-press quick-actions menu, a place users may encounter while considering deletion. This menu is also opened for other reasons; the app is not detecting or intercepting a confirmed uninstall. Original post and author replies checked in Chrome.",
+      "excerpt": "instead do it in the quick actions menu only when the user attempts to delete your app",
+      "url": "https://x.com/david_attisaas/status/2084204374721515821",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2082091955786231856",
+      "date": "2026-07-28",
+      "title": "Loading speed is part of perceived quality",
+      "topics": [
+        "performance",
+        "onboarding"
+      ],
+      "summary": "David argues that users feel loading delays and contrasts a claimed 1.4-second native onboarding render with 5.2 seconds in a webview. This is an Adapty promotional comparison without test conditions, not a universal benchmark; the actionable principle is to measure actual first-use waiting time.",
+      "url": "https://x.com/david_attisaas/status/2082091955786231856",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2082002609850974481",
+      "date": "2026-07-28",
+      "title": "A community for app feedback",
+      "topics": [
+        "community"
+      ],
+      "summary": "An Adapty Discord promotion mentioning ASO, onboarding, paywall and creative feedback and a self-reported 3,600 members. Retained in the research inventory; no distinct tested tactic.",
+      "url": "https://x.com/david_attisaas/status/2082002609850974481",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": false
+    },
+    {
+      "id": "2081656838399922354",
+      "date": "2026-07-27",
+      "title": "Public copycat and dark-pattern claims can create exposure",
+      "topics": [
+        "build in public",
+        "originality"
+      ],
+      "summary": "David uses a hypothetical Bob story to warn against chasing attention by bragging about copying, gray-area monetization and revenue. It is a cautionary scenario, not a verified Apple enforcement case. Read alongside his newer explicit admission that a 1:1 UI copy was a mistake.",
+      "url": "https://x.com/david_attisaas/status/2081656838399922354",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2079989602832499042",
+      "date": "2026-07-22",
+      "title": "David’s correction: copying UI one-to-one and swapping mascots is not enough",
+      "topics": [
+        "ideas",
+        "market research",
+        "design",
+        "originality",
+        "copying UI",
+        "one-to-one",
+        "mascot",
+        "original design",
+        "correction"
+      ],
+      "summary": "David recounts validating the sugar-reduction audience through Trends/TikTok/Instagram after noticing QUITTR, then explicitly calls his own 1:1 UI copy a mistake. He now recommends studying several admired designs/flows and constructing an original product, not a dog-to-cat reskin. This later self-correction supersedes literal-copy rhetoric from 2025. Competitor revenue is his reported estimate, not independently audited validation.",
+      "url": "https://x.com/david_attisaas/status/2079989602832499042",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2071270148271464567",
+      "date": "2026-06-28",
+      "title": "Apple Ads report figures are aggregate evidence",
+      "topics": [
+        "Apple Ads",
+        "paywall",
+        "acquisition"
+      ],
+      "summary": "David summarizes a 2026 Adapty report: install-to-paid 1.92% versus 0.91% for other paid channels; $1K spend associated with 65 subscribers in Brazil versus 15 in the US; tailored paywalls associated with 76% more payers. These are his report-summary claims, not his app results, causal guarantees or a complete methodology review. Compare value/margin and cohorts, not acquisition counts alone.",
+      "url": "https://x.com/david_attisaas/status/2071270148271464567",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2070422814792819080",
+      "date": "2026-06-26",
+      "title": "A distinct point of view matters when AI makes generic creative easy",
+      "topics": [
+        "creative",
+        "AI",
+        "differentiation"
+      ],
+      "summary": "From Cannes Lions, David argues that AI can make ads/onboarding/paywall copy competent but forgettable. He favors a surprising relevant angle and a real point of view. This is his creative judgment, not controlled evidence that novelty alone wins.",
+      "url": "https://x.com/david_attisaas/status/2070422814792819080",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2069800715447656518",
+      "date": "2026-06-24",
+      "title": "Optimize acquisition for revenue rather than cheap installs",
+      "topics": [
+        "paid ads",
+        "ROAS",
+        "LTV"
+      ],
+      "summary": "David promotes revenue-linked UA: connect creative spend with trials, conversions and renewals, rather than cheap installs from cohorts that churn. His descriptions of 24-hour surviving trials, predicted LTV and day-three forecasts are dated Adapty product claims. Predictions are not realized LTV and no experiment result is supplied.",
+      "url": "https://x.com/david_attisaas/status/2069800715447656518",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2069423596254994872",
+      "date": "2026-06-23",
+      "title": "Use TikTok Academy as a learning resource",
+      "topics": [
+        "TikTok",
+        "learning"
+      ],
+      "summary": "David points makers to TikTok Academy content-creation courses. Resource discovery, not a tested personal growth result or review of the entire course.",
+      "url": "https://x.com/david_attisaas/status/2069423596254994872",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2059879340880351713",
+      "date": "2026-05-28",
+      "title": "Use boredom as a creative diagnostic",
+      "topics": [
+        "marketing",
+        "creative review"
+      ],
+      "summary": "David offers app-content roasts and says he can identify when a short video or slideshow bores him. This is a useful qualitative review lens, not a claim that personal taste predicts conversion or that he has measured the campaign.",
+      "url": "https://x.com/david_attisaas/status/2059879340880351713",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2059549958202593746",
+      "date": "2026-05-27",
+      "title": "A 100-post, 30-day distribution challenge",
+      "topics": [
+        "marketing",
+        "content volume"
+      ],
+      "summary": "David proposes 100 pieces of content in 30 days for makers near zero MRR. His forceful phrasing is motivational and he says he would bet it moves the needle; no completed experiment or guaranteed outcome. Pair volume with the newer hook, audience and paid-conversion guidance.",
+      "url": "https://x.com/david_attisaas/status/2059549958202593746",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2059314368890782098",
+      "date": "2026-05-26",
+      "title": "Eight recurring app-roast mistakes and the weak-MVP paywall rationale",
+      "topics": [
+        "hard paywall",
+        "trial",
+        "ASO",
+        "onboarding",
+        "execution"
+      ],
+      "summary": "David explicitly scopes no-trial/no-freemium hard paywalls to newly released apps from inexperienced makers: limited usefulness lets users see everything quickly, cancel a trial or delete the app. He self-reports STOPPR reaching $5K in two weeks. His other points: study successful niche apps and explain reference screens; use the available screenshot slots with varied benefit copy; show the app in a short 10–15s animated store preview; test offers by acquisition intent; add an interactive feature tutorial after onboarding; reuse quiz answers later and in the paywall; ship feedback quickly. He claims screenshot text is indexed and a preview increased download rate, but provides no policy source, controlled comparison or lift. Preserve as dated claims requiring verification, not platform fact. His suggestion to test trials for organic traffic is contextual, not a contradiction of the weak-MVP scope.",
+      "excerpt": "I stand by \"hard paywall + no trial + no freemium\" for newly released apps from inexperienced app makers",
+      "url": "https://x.com/david_attisaas/status/2059314368890782098",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2058456717004824877",
+      "date": "2026-05-24",
+      "title": "Ask for a review after delivering value",
+      "topics": [
+        "ratings",
+        "onboarding",
+        "aha moment"
+      ],
+      "summary": "David suggests asking after a quiz/value moment so the request feels small relative to help received. He specifically mentions five stars, but this does not justify steering sentiment, incentives or bypassing platform prompt limits. The quoted review count belongs to Danny, not David. Newer value-first timing is more useful than the older repeated-popup rationale.",
+      "url": "https://x.com/david_attisaas/status/2058456717004824877",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2048820483286618458",
+      "date": "2026-04-27",
+      "title": "Correct outdated competitor comparisons",
+      "topics": [
+        "experimentation",
+        "tools",
+        "corrections"
+      ],
+      "summary": "David retracts an overly compressed/outdated Adapty-versus-RevenueCat comparison, acknowledges RevenueCat improvements, and restates his comparison around experiment enrollment/variants/weights, in-app onboarding versus web funnels, and support. These are dated claims from an Adapty employee, not a current independent comparison. His correction supersedes the deleted earlier claims; verify live vendor docs for current features/pricing.",
+      "url": "https://x.com/david_attisaas/status/2048820483286618458",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2048693383821201440",
+      "date": "2026-04-27",
+      "title": "Health-app disclaimer advice has a substantive limit",
+      "topics": [
+        "app review",
+        "health"
+      ],
+      "summary": "David suggests entertainment/non-medical disclaimers throughout a proposed peptides app and its listing. This is historical review advice, not proof of approval, safety or compliance. A disclaimer does not make medical recommendations non-medical; do not use it to disguise risky capabilities or evade review.",
+      "url": "https://x.com/david_attisaas/status/2048693383821201440",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2048039073340662172",
+      "date": "2026-04-25",
+      "title": "Test paywall dismissal behavior with attribution intact",
+      "topics": [
+        "paywall",
+        "experimentation"
+      ],
+      "summary": "David says Adapty supports delayed close icons and A/B testing while quoting Sina Sinry's skippable-paywall test. The quoted 84% buyer statistic belongs to Sina, not David, and does not prove the same result for another app. Keep billing and dismissal understandable; this is a tool-capability comment, not David's experiment.",
+      "url": "https://x.com/david_attisaas/status/2048039073340662172",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2046925761098154045",
+      "date": "2026-04-22",
+      "title": "A behavioral-data matching concept",
+      "topics": [
+        "ideas",
+        "validation"
+      ],
+      "summary": "Inspired by a reported Heineken/Spotify gadget, David proposes finding friends/dates through music and other volunteered behavioral signals, such as books, games or activities. This is a concept, not verified API availability, consent design or a successful match product; observed usage is not infallible truth.",
+      "url": "https://x.com/david_attisaas/status/2046925761098154045",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2046861701354827892",
+      "date": "2026-04-22",
+      "title": "Free ASO, keyword and paywall roast tools",
+      "topics": [
+        "tools",
+        "ASO",
+        "paywall"
+      ],
+      "summary": "David links his three WhatsTheApp review tools. A resource mention without independent assessment or measured download/revenue lift; claims about Apple favoring paid listings are not verified here.",
+      "url": "https://x.com/david_attisaas/status/2046861701354827892",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2039057389706719249",
+      "date": "2026-03-31",
+      "title": "An early blunt rejection of soft paywall plus trial",
+      "topics": [
+        "paywall",
+        "trial"
+      ],
+      "summary": "David criticizes a launch paywall combining a soft gate and trial, predicting it will not make money. This is an unsourced forecast on a specific post. His later May/October 2026 explanation narrows the rationale to weak new MVPs and takes precedence over a blanket interpretation.",
+      "url": "https://x.com/david_attisaas/status/2039057389706719249",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2038567662809178206",
+      "date": "2026-03-30",
+      "title": "Connect keyword research to Apple Search Ads",
+      "topics": [
+        "ASO",
+        "Apple Ads",
+        "tools"
+      ],
+      "summary": "David announces Adapty ASO keyword analysis and one-click campaign handoff, with a then-current free-revenue threshold. Treat as a dated promotional product claim from an Adapty employee; verify current capabilities and pricing before implementation.",
+      "url": "https://x.com/david_attisaas/status/2038567662809178206",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2037861509943251315",
+      "date": "2026-03-28",
+      "title": "Incorporate external ASO critique into a review tool",
+      "topics": [
+        "ASO",
+        "screenshots",
+        "tools"
+      ],
+      "summary": "David says he added Paul Solt's screenshot rules to his free ASO roast tool. This post is an endorsement; the detailed rules remain Paul's work and are not fully present here. Do not manufacture their contents or attribute the entire article to David.",
+      "url": "https://x.com/david_attisaas/status/2037861509943251315",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2037105276910780780",
+      "date": "2026-03-26",
+      "title": "Rapid remote UI iteration: a newly learned idea",
+      "topics": [
+        "development",
+        "execution"
+      ],
+      "summary": "David discusses learning about a PWA in a native wrapper and imagines a boilerplate to reduce review delays for UI changes. This is a tentative idea learned in a podcast, not verified App Store policy or a guarantee that remote changes bypass review.",
+      "url": "https://x.com/david_attisaas/status/2037105276910780780",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2036879790913802456",
+      "date": "2026-03-25",
+      "title": "Soft-paywall trial reaction without detailed rationale",
+      "topics": [
+        "paywall",
+        "trial"
+      ],
+      "summary": "A short reaction to soft paywall plus seven-day trial. No detailed argument or results; use the later written weak-MVP rationale for substantive advice.",
+      "url": "https://x.com/david_attisaas/status/2036879790913802456",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": false
+    },
+    {
+      "id": "2036451972190970344",
+      "date": "2026-03-24",
+      "title": "The original weak-MVP hard-paywall argument",
+      "topics": [
+        "hard paywall",
+        "trial",
+        "MVP",
+        "feedback"
+      ],
+      "summary": "David explicitly argues new makers' apps may deliver too little value for users to pay after trying, and says paying users may provide more actionable feedback. It is his hypothesis, not controlled proof. May 26 and October 29 reinforce the narrow weak-MVP rationale; the current author clarification outranks a blanket trial prohibition.",
+      "url": "https://x.com/david_attisaas/status/2036451972190970344",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2035027361058758690",
+      "date": "2026-03-20",
+      "title": "For already-monetizing apps, test packaging before adding features",
+      "topics": [
+        "pricing",
+        "experimentation",
+        "retention"
+      ],
+      "summary": "David discusses apps in a $1K–$10K revenue band and proposes a 90-day set of pricing/trial/paywall experiments, judging revenue per install rather than conversion alone. He links Adapty's report; Grok initially mislabeled it RevenueCat, corrected after original-post verification. Report figures such as 5.4x trial starts and 5.2x RPI are aggregate/selected comparisons, not personal results or causal guarantees. This established-demand scenario differs from his weak-MVP no-trial advice.",
+      "url": "https://x.com/david_attisaas/status/2035027361058758690",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2034683889416097900",
+      "date": "2026-03-19",
+      "title": "Retention depends on adopted workflows, not feature count",
+      "topics": [
+        "retention",
+        "activation",
+        "product"
+      ],
+      "summary": "David recommends auditing adoption of the last 90 days of features and whether cohorts improved after launches. If features add clutter without repeat use, pause expansion and polish activation/core-loop completion. His illustrative 20% adoption threshold, 60-day pause and two-old-features-removed-per-new-one are heuristics, not proven universal cutoffs. Shipping helps when it removes core friction and users adopt the change.",
+      "url": "https://x.com/david_attisaas/status/2034683889416097900",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2027715428295090305",
+      "date": "2026-02-28",
+      "title": "A small-size-first app icon workflow",
+      "topics": [
+        "icon",
+        "design",
+        "ASO"
+      ],
+      "summary": "David proposes a one-sentence icon brief covering category, emotion and one main symbol; a fixed dominant/accent palette; 20–40 AI concepts; rejection of thin lines, microtext and clutter at 48px; grayscale and competitor-grid checks; refinement of three candidates on dark/light backgrounds; and export from a 1024px master with MakeAppIcon. Optimize recognition at actual size, then test clicks. The workflow and sizes are dated heuristics/tool directions, not guaranteed conversion lift or a substitute for current platform asset specifications.",
+      "url": "https://x.com/david_attisaas/status/2027715428295090305",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2027118867353346320",
+      "date": "2026-02-26",
+      "title": "A content funnel that mixes entertaining and substantive posts",
+      "topics": [
+        "content",
+        "community"
+      ],
+      "summary": "Reflecting on an Adapty hackathon, David describes memes/fun posts as a reach booster for substantive content, and repeated app-building/marketing demonstrations as a way to grow a French maker community. His target of helping makers reach $5K MRR quickly is an aspiration, not a demonstrated result or guarantee.",
+      "url": "https://x.com/david_attisaas/status/2027118867353346320",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2026987731255992321",
+      "date": "2026-02-26",
+      "title": "Ship a small idea and test distribution quickly",
+      "topics": [
+        "validation",
+        "execution"
+      ],
+      "summary": "In French, David says AI coding should enable rapid shipping followed by marketing and a little paid advertising to see whether an idea gains traction. One mini app/SaaS per day is a possible cadence in his framing, not a universal delivery promise or proof of demand.",
+      "url": "https://x.com/david_attisaas/status/2026987731255992321",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2026412319467810849",
+      "date": "2026-02-24",
+      "title": "Twenty narrow-niche concepts, explicitly generated by Grok",
+      "topics": [
+        "ideas",
+        "niche",
+        "AI"
+      ],
+      "summary": "David labels this list Grok-generated. Examples include prayer/sermon notes, vinyl valuation, style-specific home decor, faith-based couples, fly fishing, wardrobe planning, creative-worker receipts, foraging, brewing, car restoration, beekeeping, astrophotography, herbal journals, sailing, rare plants, metal detecting, quilting, bird cameras, antique books and urban foraging. Demand, low-competition, LTV and virality descriptions are unvalidated brainstorming claims, not market research. Identification or health/financial suggestions require appropriate reliability checks; do not claim an AI mushroom photo identifies safe food.",
+      "url": "https://x.com/david_attisaas/status/2026412319467810849",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2026334809199636960",
+      "date": "2026-02-24",
+      "title": "Promise, proof, mechanism: an ASO screenshot system",
+      "topics": [
+        "ASO",
+        "screenshots",
+        "experimentation",
+        "localization"
+      ],
+      "summary": "David assigns the first three screenshots to promise, proof and mechanism, later ones to objections, genuine proof and edge cases. Write short concrete headlines first, one message and focal point per slide, strong contrast, readable key UI and a continuous transformation story. Test materially distinct outcome-first, feature-first or proof-first angles with a primary metric and guardrail; avoid declaring winners after one good day. Localize market examples and imagery, not just words. His under-seven-word, 7–14-day and 6–8-week targets are heuristics; traffic/statistical evidence determine confidence, and proof must be real.",
+      "url": "https://x.com/david_attisaas/status/2026334809199636960",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2026043143934910743",
+      "date": "2026-02-23",
+      "title": "Choose a specific profession, hobby or life stage",
+      "topics": [
+        "ideas",
+        "niche",
+        "validation"
+      ],
+      "summary": "David contrasts broad habit/meditation categories with specific professions, hobbies and life stages: plumbers, dentists, quilting, birdwatching, new dads and retirement. His competitor counts and claims of higher loyalty/willingness to pay are illustrative assertions, not verified market data. Use the niche as a research hypothesis and validate audience, problem and distribution before building.",
+      "url": "https://x.com/david_attisaas/status/2026043143934910743",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2025948789861933454",
+      "date": "2026-02-23",
+      "title": "Operate creator partnerships with shared data and iteration",
+      "topics": [
+        "influencers",
+        "operations",
+        "retention"
+      ],
+      "summary": "David proposes weekly check-ins, joint review of installs/revenue/retention, experiments in angles/hooks/formats, meaningful product improvements and open communication. He suggests allowing one-to-three months to learn, not blindly renewing a failing or unaffordable deal. Later retention advice cautions against adding features solely to feed content.",
+      "url": "https://x.com/david_attisaas/status/2025948789861933454",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2025895962582151546",
+      "date": "2026-02-23",
+      "title": "Evaluate a creator partnership beyond followers",
+      "topics": [
+        "influencers",
+        "equity",
+        "selection"
+      ],
+      "summary": "David weighs engagement, content quality, real conversation, niche alignment, responsiveness/professionalism and growth. His 100K-at-2% versus 20K-at-15% comparison is illustrative, not proof of sales. He recommends written obligations for both sides, contribution-based incentives and considering performance/time-based vesting rather than an unconditional equity split. No universal fair valuation or legally reviewed terms.",
+      "url": "https://x.com/david_attisaas/status/2025895962582151546",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2025888414042890352",
+      "date": "2026-02-23",
+      "title": "A published creator-equity playbook with AI authorship disclosed",
+      "topics": [
+        "influencers",
+        "equity",
+        "outreach"
+      ],
+      "summary": "The post favors relevant mid-size creators (illustratively 50K–500K), native niche research, genuine prior interaction, a specific audience/problem pitch and clear written work/equity expectations. It ends by saying Monica wrote the post. Treat it as an account-published AI-assisted playbook, not independent proof of the first-person success claims. A 50/50 split is an example, not a default or guaranteed partnership outcome; the newer October 30 value-upfront guidance takes priority.",
+      "url": "https://x.com/david_attisaas/status/2025888414042890352",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2016892859249725918",
+      "date": "2026-01-29",
+      "title": "Posting to a US audience: media-dependent tool mention",
+      "topics": [
+        "TikTok",
+        "geography"
+      ],
+      "summary": "The text only says he is showing the app he uses to appear as a US TikTok user. The attached media/tool identity was not inspected, so no tool name or setup procedure is inferred from this post.",
+      "url": "https://x.com/david_attisaas/status/2016892859249725918",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": false
+    },
+    {
+      "id": "2015313183188336823",
+      "date": "2026-01-25",
+      "title": "An onboarding-CRO prompt resource",
+      "topics": [
+        "onboarding",
+        "tools"
+      ],
+      "summary": "David endorses the Corey Haines onboarding-cro marketing skill on skills.sh. This establishes his recommendation at the time, not execution, inspection, safety or measured results from that external skill.",
+      "url": "https://x.com/david_attisaas/status/2015313183188336823",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2014376254028341348",
+      "date": "2026-01-22",
+      "title": "Marketplace build and launch plans",
+      "topics": [
+        "marketplace",
+        "execution"
+      ],
+      "summary": "David reports 509 apps added and 85 for sale on a marketplace and plans marketing with Burak. He describes adding Stripe payments using what he calls an escrow API. This is a self-reported build update, not verification of Stripe escrow capability, completed transactions or marketing results.",
+      "url": "https://x.com/david_attisaas/status/2014376254028341348",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": false
+    },
+    {
+      "id": "2013568159437996322",
+      "date": "2026-01-20",
+      "title": "Readable, varied ASO screenshots",
+      "topics": [
+        "ASO",
+        "screenshots",
+        "readability"
+      ],
+      "summary": "David critiques three overly similar screenshots, thin white subtitles with poor contrast and dense text inside the phone frame. He suggests zooming the important UI detail and increasing qualified listing traffic. The 10x traffic phrase is aspirational advice, not a measured result.",
+      "url": "https://x.com/david_attisaas/status/2013568159437996322",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2013327424277062021",
+      "date": "2026-01-19",
+      "title": "Separate listing conversion from acquisition volume",
+      "topics": [
+        "ASO",
+        "conversion",
+        "distribution"
+      ],
+      "summary": "David diagnoses poor listing conversion as possible unclear screenshots/promise, while low impressions call for more distribution. His 500–1,000 daily-download goal and 10x output suggestion are contextual targets, not guaranteed outcomes.",
+      "url": "https://x.com/david_attisaas/status/2013327424277062021",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2013258016146227686",
+      "date": "2026-01-19",
+      "title": "Label modeled business metrics as estimates",
+      "topics": [
+        "analytics",
+        "LTV",
+        "churn"
+      ],
+      "summary": "David explains that marketplace side metrics combine supplied read-only app data with a RevenueCat report to estimate LTV/churn. He calls them best guesses; they are not observed cohort measurements or audited acquisition economics.",
+      "url": "https://x.com/david_attisaas/status/2013258016146227686",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2013002960394150367",
+      "date": "2026-01-18",
+      "title": "A weekly ASO keyword refresh concept",
+      "topics": [
+        "ASO",
+        "workflow"
+      ],
+      "summary": "David describes a scheduled keyword-fetch feature in WhatsTheApp. No methodology, proof of profitability or measured performance is provided. Keep the claim dated.",
+      "url": "https://x.com/david_attisaas/status/2013002960394150367",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2012955649915936835",
+      "date": "2026-01-18",
+      "title": "Tool-specific badges and leaderboards as distribution",
+      "topics": [
+        "distribution",
+        "partnerships"
+      ],
+      "summary": "David proposes Made With badges and tool-specific app leaderboards, benefiting the app directory and the app-building tools through shared visibility. He describes future plans, not shipped outcomes or measured referral growth.",
+      "url": "https://x.com/david_attisaas/status/2012955649915936835",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2005959405553025500",
+      "date": "2025-12-30",
+      "title": "Research marketing along with the product concept",
+      "topics": [
+        "ideas",
+        "distribution",
+        "competitors"
+      ],
+      "summary": "He recommends a niche with already-visible marketing and studying both the app and its organic content. This is a repeatable research direction, not a license to reuse copyrighted footage, branding or assets.",
+      "excerpt": "find an app niche with existing marketing",
+      "url": "https://x.com/david_attisaas/status/2005959405553025500",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2005741110292107727",
+      "date": "2025-12-29",
+      "title": "Tailor creative and publishing to each platform",
+      "topics": [
+        "TikTok",
+        "Instagram",
+        "distribution"
+      ],
+      "summary": "David argues that a post optimized for one platform may fail elsewhere and says non-native publishing hurts TikTok reach as far as he knows. No controlled test; do not claim a universal algorithm penalty. The quoted Crosspost launch belongs to Cameron Petitti.",
+      "excerpt": "what is optimized for one platform doesn't work for others",
+      "url": "https://x.com/david_attisaas/status/2005741110292107727",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2005695309314224321",
+      "date": "2025-12-29",
+      "title": "Distribution volume and churn make revenue labor-intensive",
+      "topics": [
+        "distribution",
+        "content volume",
+        "churn"
+      ],
+      "summary": "David argues that makers should compare their content/ad output with successful apps, not expect high revenue from little distribution. Many viral clips look visually rough; sustained volume matters. He warns that high churn demands constant acquisition and suggests considering an exit once profitable. His top-percentile, churn, tax and future-AI remarks are opinions or illustrative assumptions, not audited benchmarks or financial advice.",
+      "excerpt": "distribution is a quantity problem not a quality problem.",
+      "url": "https://x.com/david_attisaas/status/2005695309314224321",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2005292351472988195",
+      "date": "2025-12-28",
+      "title": "Topical app brainstorm without validation",
+      "topics": [
+        "ideas"
+      ],
+      "summary": "A political/current-event map-app joke, with no validation, build, acquisition method or business result. Retain only in the local coverage log; exclude from actionable mentor evidence.",
+      "excerpt": "new b2c app idea",
+      "url": "https://x.com/david_attisaas/status/2005292351472988195",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": false
+    },
+    {
+      "id": "2004166870480367683",
+      "date": "2025-12-25",
+      "title": "Shared Opal interview summary: secondary, AI-generated evidence",
+      "topics": [
+        "paywall",
+        "retention",
+        "case study"
+      ],
+      "summary": "David explicitly labels this a Gemini-generated summary of Kenneth Schlenker's Opal interview, covering paid-first validation, later freemium, Day-8 ROAS, the Screen Time API, a lean team, gamification and referrals. These are secondhand AI-summary claims about Opal, not David's personal results or an independently checked interview transcript. Do not use its numbers as verified facts.",
+      "url": "https://x.com/david_attisaas/status/2004166870480367683",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "2003519975102026055",
+      "date": "2025-12-23",
+      "title": "Reference-led onboarding generation and review workflow",
+      "topics": [
+        "onboarding",
+        "paywall",
+        "design",
+        "tools"
+      ],
+      "summary": "David describes studying successful niche onboarding, generating an MVP at ScreensDesign, revising with that reference knowledge, reviewing paywalls with PaywallExperiments, and exporting HTML screens as coding context. He discloses one month of free access, no payment. This is his workflow/tool endorsement, not independent conversion evidence or current feature/pricing verification.",
+      "url": "https://x.com/david_attisaas/status/2003519975102026055",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1995258286426181643",
+      "date": "2025-11-30",
+      "title": "Use freely shared paid-acquisition education",
+      "topics": [
+        "paid ads",
+        "learning"
+      ],
+      "summary": "David recommends Desmond's free Meta advertising material before paying for consultants/courses. The quoted $200K/month playbook belongs to Desmond, not David's results; this post alone does not verify its numbers or applicability.",
+      "url": "https://x.com/david_attisaas/status/1995258286426181643",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1995027046922424710",
+      "date": "2025-11-30",
+      "title": "Find niche creators with native keyword search",
+      "topics": [
+        "influencers",
+        "research"
+      ],
+      "summary": "David searches niche keywords directly in TikTok and TopYappers to find relevant creators. A concrete sourcing method without a measured response rate in this reply.",
+      "url": "https://x.com/david_attisaas/status/1995027046922424710",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1995025683077272000",
+      "date": "2025-11-30",
+      "title": "Channel selection depends on available keyword opportunities",
+      "topics": [
+        "ASO",
+        "distribution"
+      ],
+      "summary": "He attributes acquisition to influencers and ambassadors and says he did not pursue ASO because his niche offered few attractive low-hanging keywords. This later allocation statement coexists with his earlier localized-ASO work; it does not establish that he never worked on ASO or that ASO cannot work in other niches.",
+      "url": "https://x.com/david_attisaas/status/1995025683077272000",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1994835752354525572",
+      "date": "2025-11-29",
+      "title": "STOPPR trial conversion and short tenure motivated annual offers",
+      "topics": [
+        "retention",
+        "annual",
+        "trial"
+      ],
+      "summary": "David self-reports 20% trial-to-paid conversion and an average two-to-three-month stay for STOPPR. That motivated annual/discounted annual offers; he suggests community as a retention response, without reporting an experiment result. He explicitly says these shortcomings are his own skill issue and other apps make trials work. Apply the newer 2026 weak-MVP guidance for current advice; do not treat these historical numbers as current benchmarks or confuse prepaid revenue with retention.",
+      "url": "https://x.com/david_attisaas/status/1994835752354525572",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1994430972956196933",
+      "date": "2025-11-28",
+      "title": "The full young-audience funnel and cost of distribution",
+      "topics": [
+        "acquisition",
+        "unit economics",
+        "trial"
+      ],
+      "summary": "David describes a funnel from social views to store visits, installs, completed onboarding and purchases. He self-reports STOPPR paywall reach of 85%, 7% conversion without a trial and 13% after adding one; the trial figure is not established as eventual paid conversion. His 0.1–0.5% social click-through and 50–75% store conversion are contextual expectations, not universal benchmarks. He describes delegating content for an undisclosed share of proceeds and considering higher-priced B2B because repeated virality and fees erode profit. Keep this historical trial account separate from his later 20% trial-to-paid and current weak-MVP advice.",
+      "url": "https://x.com/david_attisaas/status/1994430972956196933",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1993433891072622967",
+      "date": "2025-11-25",
+      "title": "Revenue from spend is not profitable acquisition",
+      "topics": [
+        "unit economics",
+        "onboarding",
+        "conversion"
+      ],
+      "summary": "David illustrates that spending $1,000 to make $200 is an $800 loss, then urges inspecting onboarding leaks and paywall persuasion. His suggested trial/no-trial conversion and 80% paywall-reach thresholds are contextual opinions without cohorts or methodology. More downloads do not repair negative unit economics by themselves; diagnose the funnel and contribution margin before scaling.",
+      "url": "https://x.com/david_attisaas/status/1993433891072622967",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1973447228841926721",
+      "date": "2025-10-01",
+      "title": "A nine-second transformation creative prompt",
+      "topics": [
+        "AI video",
+        "creative",
+        "hooks"
+      ],
+      "summary": "He shares a nine-second TikTok concept: tired woman with candy, a STOPPR screen transition and an energized mirror reflection. This is a prompt, not a tested campaign or proof of health/skin outcomes. Adapt the visible before/after structure only with truthful supported claims.",
+      "excerpt": "Fast TikTok, 9 seconds.",
+      "url": "https://x.com/david_attisaas/status/1973447228841926721",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1973387172183978098",
+      "date": "2025-10-01",
+      "title": "Sora 2 enthusiasm was a prediction, not a campaign result",
+      "topics": [
+        "AI video",
+        "UGC"
+      ],
+      "summary": "On gaining access to Sora 2, David praises its sound and voices and predicts it could replace some UGC work. Preserve this as an early tool reaction; it does not establish actual creator replacement, cost savings or conversions.",
+      "excerpt": "it even handles very well the sounds and voices",
+      "url": "https://x.com/david_attisaas/status/1973387172183978098",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1973253290025689261",
+      "date": "2025-10-01",
+      "title": "AI development has a real cost even when cheaper than hiring",
+      "topics": [
+        "AI coding",
+        "costs"
+      ],
+      "summary": "David recalls a first $800 Cursor bill while building STOPPR with older Claude/GPT models and weak prompting, and considers it cheaper than hiring. Historical personal spend, not current model pricing or a complete development-cost comparison.",
+      "excerpt": "first cursor bill was $800",
+      "url": "https://x.com/david_attisaas/status/1973253290025689261",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1973074361415618922",
+      "date": "2025-09-30",
+      "title": "Screen creators with profile review and trial hooks",
+      "topics": [
+        "influencers",
+        "UGC",
+        "hooks"
+      ],
+      "summary": "David and his marketing assistant review creators' TikTok/Instagram profiles, request one or two simple trial videos by DM and reject performances that feel boring, especially in the first three seconds. He calls the assistant a second opinion and links their taste to extensive niche viewing. No measured conversion lift or universal charisma score.",
+      "excerpt": "we ask them to send us by DM 1 or 2 easy trial video(s)",
+      "url": "https://x.com/david_attisaas/status/1973074361415618922",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1973058288942985715",
+      "date": "2025-09-30",
+      "title": "Reddit promotion remained an unresolved acquisition question",
+      "topics": [
+        "Reddit",
+        "distribution"
+      ],
+      "summary": "David asks how to provide useful niche-subreddit posts with an app mention without readers identifying promotion; he notes account-history scrutiny and doubts about purchased aged accounts. This is an unresolved question, not a successful campaign. Do not turn it into evidence for covert endorsement or moderation evasion; transparent relevant participation is a separate application.",
+      "excerpt": "I'm really trying to provide a lot of value",
+      "url": "https://x.com/david_attisaas/status/1973058288942985715",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1972935052427460847",
+      "date": "2025-09-30",
+      "title": "Match a creator angle to audience motivations",
+      "topics": [
+        "influencers",
+        "creative angles"
+      ],
+      "summary": "He observes religious creators promoting QUITTR and says he is exploring an analogous gluttony/religious angle for STOPPR. His conversion claim about QUITTR is unverified and he reports no STOPPR result. This is audience-angle exploration, not evidence of efficacy.",
+      "excerpt": "which is an angle I’m exploring with stoppr too",
+      "url": "https://x.com/david_attisaas/status/1972935052427460847",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1962205174144860167",
+      "date": "2025-08-31",
+      "title": "Specify creator deliverables, rights and feedback expectations",
+      "topics": [
+        "influencers",
+        "contracts",
+        "briefs"
+      ],
+      "summary": "David lists video/view/language deliverables, dates, salary and bonus, content usage rights, termination, governing law and signatures. He supplies a Notion brief with current niche references and prefers experienced creators over repeatedly training weak performers, valuing his management time. He reports drafting with ChatGPT and wanting perpetual rights and nonpayment for repeated noncompliance. These are his historical contract requests, not evidence of agreed rights or legal enforceability. In a same-thread reply he admits he does not know how to choose governing law. The reusable operational lesson is explicit mutually agreed deliverables, review process, rights and payment terms, not withholding pay by assumption.",
+      "url": "https://x.com/david_attisaas/status/1962205174144860167",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1962190898189504853",
+      "date": "2025-08-31",
+      "title": "Creator management has an opportunity cost",
+      "topics": [
+        "influencers",
+        "operations"
+      ],
+      "summary": "He says he hired marketing help after dealing with ghosting, ignored briefs, time zones, competing partnerships and inconsistent creative. His remarks generalize negatively about creators; record the operational failure modes without treating them as facts about all creators. Low-view output alone is not proof of laziness. This post materially updates the earlier cheap-ambassador enthusiasm.",
+      "url": "https://x.com/david_attisaas/status/1962190898189504853",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1962182089874481227",
+      "date": "2025-08-31",
+      "title": "High creator quotes and professional handling of rejection",
+      "topics": [
+        "influencers",
+        "negotiation"
+      ],
+      "summary": "David interprets an expensive flat video quote as low interest in the partnership. He also acknowledges deleting an earlier post that exposed a creator's name/email and calls his own behavior unprofessional. No proof of the creator's intent; assess deliverables and expected economics, and preserve private contact details when discussing rejected deals.",
+      "url": "https://x.com/david_attisaas/status/1962182089874481227",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1961828007372349445",
+      "date": "2025-08-30",
+      "title": "Audience-informed brand and product iteration",
+      "topics": [
+        "design",
+        "audience",
+        "recruitment"
+      ],
+      "summary": "David hired a marketing assistant with relevant audience and influencer experience, then revised STOPPR colors, logo and ASO screenshots using women's feedback. He says calorie tracking was added and glucose tracking was planned. Distinguish shipped versus planned features and reported design preferences from measured conversion or health benefits.",
+      "url": "https://x.com/david_attisaas/status/1961828007372349445",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1956432374646075411",
+      "date": "2025-08-15",
+      "title": "Find public creator emails and organize outreach",
+      "topics": [
+        "influencers",
+        "outreach",
+        "tools"
+      ],
+      "summary": "David says he finds creators' listed emails on their niche TikTok profiles and uses Lindy for email sending. Tool/workflow mention only, with no measured deliverability or reply outcome; no private addresses are reproduced in this archive.",
+      "url": "https://x.com/david_attisaas/status/1956432374646075411",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1956398138970796433",
+      "date": "2025-08-15",
+      "title": "Native niche search and direct paid-collaboration outreach",
+      "topics": [
+        "influencers",
+        "outreach"
+      ],
+      "summary": "Using STOPPR, David searches no sugar/no sugar challenge/stop sugar on TikTok and Instagram, then contacts relevant creators by DM/email with a clear paid-collaboration opening. He reports preferring under-100K creators and considers 1–2% replies decent. Those are historical preferences/expectations, not audited benchmarks; newer posts broaden creator selection and emphasize delivering value upfront.",
+      "url": "https://x.com/david_attisaas/status/1956398138970796433",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1950532252104081780",
+      "date": "2025-07-30",
+      "title": "Ambassadors on new accounts versus influencers with an audience",
+      "topics": [
+        "ambassadors",
+        "influencers"
+      ],
+      "summary": "David defines ambassadors as creators posting multiple times daily on new accounts, versus influencers posting on their established accounts. He then favored ambassadors for lower cash cost but acknowledged daily oversight, while experienced influencers cost more and offered more predictable reach. Later September 2025 and February 2026 evidence favors proven creators and must outrank this early preference in current advice. Reach is not guaranteed sales.",
+      "url": "https://x.com/david_attisaas/status/1950532252104081780",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1950459346141213061",
+      "date": "2025-07-30",
+      "title": "1.2M views but few sales: localize the offer, not just language",
+      "topics": [
+        "localization",
+        "pricing",
+        "acquisition"
+      ],
+      "summary": "David reports paying $320 for an Ukrainian influencer video with 1.2M views but few sales. He attributes this to misunderstanding the audience and proposes lifetime offers for adults and a three-day trial for younger Russian-speaking users. No follow-up result is supplied. His sweeping language about national/language payment preferences and the $2,000 course comparison are anecdotes, not population facts. The useful lesson is to test purchasing behavior and pricing in the actual local cohort before buying reach.",
+      "url": "https://x.com/david_attisaas/status/1950459346141213061",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1950417459938259176",
+      "date": "2025-07-30",
+      "title": "Creator marketplaces trade control for convenience",
+      "topics": [
+        "influencers",
+        "marketplaces",
+        "unit economics"
+      ],
+      "summary": "David prefers negotiating directly with creators to preserve cost control, feedback and contact. He warns about upfront spend, limited outreach and paying for views without purchases, while allowing marketplaces may suit already-profitable apps. He explicitly says he had not tested most marketplaces except Posted, so this is a perspective with limited comparative evidence, not a vendor-wide performance audit.",
+      "url": "https://x.com/david_attisaas/status/1950417459938259176",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1950264310644855028",
+      "date": "2025-07-29",
+      "title": "Mission-led outreach and an aggressive persuasion stance",
+      "topics": [
+        "outreach",
+        "creators"
+      ],
+      "summary": "David advocates making ambassadors feel the mission and benefit to users, even calling his shame-based framing manipulation. No measured response rate. Preserve the historical wording/context without making guilt or coercion a current default: his newer October 30 2026 post instead prioritizes giving concrete value before outreach.",
+      "url": "https://x.com/david_attisaas/status/1950264310644855028",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1944693854894170132",
+      "date": "2025-07-14",
+      "title": "Recruiting inexpensive ambassadors: an early view",
+      "topics": [
+        "influencers",
+        "recruitment"
+      ],
+      "summary": "David describes finding abundant inexpensive female ambassador candidates through travel and social feeds. This early low-cost approach is historical; later posts put more weight on charisma, reliable output and management time. Appearance and financial need do not establish creative performance.",
+      "url": "https://x.com/david_attisaas/status/1944693854894170132",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1944624526022557836",
+      "date": "2025-07-14",
+      "title": "Negotiated creator cost includes daily management",
+      "topics": [
+        "influencers",
+        "CPM"
+      ],
+      "summary": "David reports different negotiated rates per creator, daily training/follow-up and an average cost below $1 CPM. Self-reported aggregate without campaign data; distinguish media cost from the substantial management labor.",
+      "url": "https://x.com/david_attisaas/status/1944624526022557836",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1939789539263832481",
+      "date": "2025-06-30",
+      "title": "AI video hook followed by the real product",
+      "topics": [
+        "AI video",
+        "hooks",
+        "UGC"
+      ],
+      "summary": "David proposes an eight-second surprising realistic Veo 3 scenario as a hook, followed by app screenshots or UGC. His $0.22/video calculation assumes a then-described $20/month subscription and three videos daily; it is dated subscription arithmetic, not current pricing or a measured effective production cost. No conversion result; truthful product footage must support the hook.",
+      "excerpt": "then you can plug your app screenshots or UGC content",
+      "url": "https://x.com/david_attisaas/status/1939789539263832481",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1939708002208301098",
+      "date": "2025-06-30",
+      "title": "Organic distribution costs time even when media spend is zero",
+      "topics": [
+        "marketing",
+        "execution"
+      ],
+      "summary": "David repeats that AI coding gives immediate progress while marketing may take months to produce a viral video. Paid creators or ads can burn money, and organic promotion takes most of his day. Same core lesson as May 30; deduplicate rather than count as an independent experiment.",
+      "excerpt": "free in money but not in time",
+      "url": "https://x.com/david_attisaas/status/1939708002208301098",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1939560026953363700",
+      "date": "2025-06-30",
+      "title": "A dedicated landing page for creator recruitment",
+      "topics": [
+        "UGC",
+        "influencers",
+        "recruitment"
+      ],
+      "summary": "David links stoppr.app/ugc as a landing page that can onboard prospective UGC creators while he sleeps. The post demonstrates a recruitment workflow, not a measured creator-conversion lift.",
+      "excerpt": "UGC landing page",
+      "url": "https://x.com/david_attisaas/status/1939560026953363700",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1939499377472733410",
+      "date": "2025-06-30",
+      "title": "Study niche videos daily to train creative judgment",
+      "topics": [
+        "TikTok",
+        "Instagram",
+        "creative research"
+      ],
+      "summary": "He describes watching niche TikTok and Instagram content daily to recognize promising creative patterns and recommends founders do the same. This trains judgment; it does not guarantee virality or replace outcome measurement.",
+      "excerpt": "every founder should browse his niche(s) videos TikTok/IG a bit every day",
+      "url": "https://x.com/david_attisaas/status/1939499377472733410",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1939415323821662596",
+      "date": "2025-06-29",
+      "title": "A dated storefront keyword observation",
+      "topics": [
+        "ASO",
+        "keywords"
+      ],
+      "summary": "He reports that X ranked first for a particular adult-content query in the App Store. This is a June 2025 anecdote without storefront or methodology, not a current ranking or evidence of an indexing mechanism.",
+      "excerpt": "The X ASO is killer",
+      "url": "https://x.com/david_attisaas/status/1939415323821662596",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1939374052495229272",
+      "date": "2025-06-29",
+      "title": "Customers care about the outcome rather than the inspiration story",
+      "topics": [
+        "ideas",
+        "competitors"
+      ],
+      "summary": "David says his STOPPR users do not care that it was greatly inspired by QUITTR. A self-reported opinion, with no user-study data and no implication of asset-use rights.",
+      "excerpt": "my users don’t care STOPPR is greatly inspired from QUITTR",
+      "url": "https://x.com/david_attisaas/status/1939374052495229272",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1939234884557701523",
+      "date": "2025-06-29",
+      "title": "Views are not downloads or sales",
+      "topics": [
+        "marketing",
+        "CTA",
+        "benefits"
+      ],
+      "summary": "David says reach alone is insufficient: downloads and sales depend on the call to action and how well the video demonstrates app benefits. Diagnose the install and paid funnel instead of praising vanity metrics. No universal conversion rate supplied.",
+      "excerpt": "views don't automatically translate to downloads nor sales",
+      "url": "https://x.com/david_attisaas/status/1939234884557701523",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1939184552850882953",
+      "date": "2025-06-29",
+      "title": "Anti-persona creative angles: historical brainstorm",
+      "topics": [
+        "creative",
+        "audience"
+      ],
+      "summary": "David brainstorms a contrasting undesirable state for each product category: weight for STOPPR, depression for affirmations, being broke for finances. No test results are given. Preserve the historical tactic without presenting stigmatizing labels as diagnoses or endorsing humiliating real people. A usable adaptation contrasts a problem with a truthful desired outcome.",
+      "excerpt": "who is the anti-persona for a “positive affirmation” app?",
+      "url": "https://x.com/david_attisaas/status/1939184552850882953",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1938907795807428662",
+      "date": "2025-06-28",
+      "title": "Adapt a proven concept to another niche",
+      "topics": [
+        "ideas",
+        "niche",
+        "distribution"
+      ],
+      "summary": "David encourages adapting STOPPR to another niche rather than competing head-on in no-sugar. He self-reports 6.5M views and predicts a 10x increase; that prediction is not an achieved result. He claims his distribution lead would capture category search demand. This is competitive positioning opinion, not permission to copy another app's assets or proof of defensibility.",
+      "excerpt": "please copy my app STOPPR and make it for a different niche",
+      "url": "https://x.com/david_attisaas/status/1938907795807428662",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1938894391172550734",
+      "date": "2025-06-28",
+      "title": "ASO screenshots should sell benefits and target useful keywords",
+      "topics": [
+        "ASO",
+        "screenshots",
+        "benefits"
+      ],
+      "summary": "Reviewing a STOPPR copycat, David criticizes weak screenshots that sell features instead of benefits and poor ranking for popular keywords. These are his observations; no independent ranking audit or conversion results.",
+      "excerpt": "screenshots are lame + selling features instead of benefits",
+      "url": "https://x.com/david_attisaas/status/1938894391172550734",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1934407533164110312",
+      "date": "2025-06-16",
+      "title": "A historical creator CPM target",
+      "topics": [
+        "influencers",
+        "CPM"
+      ],
+      "summary": "David suggests targeting at most $1 CPM and mentions $20–$40 videos in some lower-cost countries. These are dated negotiation targets, not current market rates or proof of profitable acquisition; audience buying intent and creator workload matter.",
+      "url": "https://x.com/david_attisaas/status/1934407533164110312",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1934404556336828501",
+      "date": "2025-06-16",
+      "title": "Historical STOPPR rating-request placements",
+      "topics": [
+        "ratings",
+        "onboarding"
+      ],
+      "summary": "David describes rating requests late in onboarding, after positive in-app actions and from a menu link. He also suggests people give five stars to dismiss a prompt. Preserve the placements as history; prioritize his newer value-first timing and honest voluntary reviews, not annoyance, forced ratings or assumptions about prompt frequency.",
+      "url": "https://x.com/david_attisaas/status/1934404556336828501",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1934235190953378123",
+      "date": "2025-06-15",
+      "title": "An early failure with AI UGC",
+      "topics": [
+        "AI video",
+        "UGC",
+        "experiments"
+      ],
+      "summary": "David says all his AI UGC organic content had flopped at that point. No count, metrics or creative supplied. This precedes Sora enthusiasm and the later emphasis on distinctive truthful creative; do not treat it as proof all current AI video fails.",
+      "url": "https://x.com/david_attisaas/status/1934235190953378123",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1934233095139414159",
+      "date": "2025-06-15",
+      "title": "Early hard-paywall conversion and a planned trial test",
+      "topics": [
+        "hard paywall",
+        "trial",
+        "conversion"
+      ],
+      "summary": "David self-reports moving conversion from 3% to 5.11%, 19 sales in 24 hours and no trial yet, with a trial test planned. Denominator, traffic mix, sample and causal method are absent. A future test is not a result. His impression that the gate feels premium is subjective; use newer weak-MVP scope for current advice.",
+      "url": "https://x.com/david_attisaas/status/1934233095139414159",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1928852980259787043",
+      "date": "2025-05-31",
+      "title": "Localized ASO work with Astro",
+      "topics": [
+        "ASO",
+        "localization",
+        "tools"
+      ],
+      "summary": "David says he is working on localized ASO with Astro. It establishes a historical tool/workflow mention, with no keyword procedure or measured improvement.",
+      "excerpt": "Working on my localized ASO now",
+      "url": "https://x.com/david_attisaas/status/1928852980259787043",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1928457686124798361",
+      "date": "2025-05-30",
+      "title": "Marketing requires time and delayed feedback",
+      "topics": [
+        "marketing",
+        "execution"
+      ],
+      "summary": "David contrasts quick dopamine from AI coding with slow, tedious marketing. He self-reports 30–60 minutes per feature and spending much of his day on organic marketing. Influencers and paid ads can consume cash; organic downloads are free in money, not time. Later June 30 post repeats this lesson. The quoted Jack Friks sentence is another author's.",
+      "excerpt": "FREE in money but not in time",
+      "url": "https://x.com/david_attisaas/status/1928457686124798361",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1928397977258717582",
+      "date": "2025-05-30",
+      "title": "Choose a distribution path instead of waiting for the perfect idea",
+      "topics": [
+        "ideas",
+        "distribution"
+      ],
+      "summary": "David argues that marketing matters more than the idea and calls lack of a good idea an excuse. This is his forceful prioritization, not proof that poor or harmful products become good through promotion.",
+      "excerpt": "The idea really matters way less than the distribution of said idea",
+      "url": "https://x.com/david_attisaas/status/1928397977258717582",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1923052322763993279",
+      "date": "2025-05-15",
+      "title": "Device identifiers: a historical platform hypothesis",
+      "topics": [
+        "TikTok",
+        "operations"
+      ],
+      "summary": "David says TikTok records device identifiers and describes buying another phone for three more accounts. This is his dated hypothesis/workflow, not an official detection specification or a recommendation to evade restrictions.",
+      "url": "https://x.com/david_attisaas/status/1923052322763993279",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1923045104383586768",
+      "date": "2025-05-15",
+      "title": "An early three-account-per-device operating limit",
+      "topics": [
+        "TikTok",
+        "operations"
+      ],
+      "summary": "David says he personally warms at most three accounts per device. This is a self-imposed historical operating choice, not an official platform maximum or verified anti-restriction rule.",
+      "url": "https://x.com/david_attisaas/status/1923045104383586768",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1923028094199153082",
+      "date": "2025-05-15",
+      "title": "Early multi-device posting experiment",
+      "topics": [
+        "TikTok",
+        "operations"
+      ],
+      "summary": "David reports buying two refurbished iPhones and planning a VPN and roughly three TikTok/three Instagram accounts per device. This is an early setup plan, not proof of platform limits or growth. The August 2026 myth series supplies newer guidance and should outrank this simple recipe.",
+      "url": "https://x.com/david_attisaas/status/1923028094199153082",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1918052073775526350",
+      "date": "2025-05-01",
+      "title": "Fix onboarding, bugs and feedback before chasing features",
+      "topics": [
+        "onboarding",
+        "feedback",
+        "product"
+      ],
+      "summary": "He describes spending the first three launch weeks expecting one extra feature to cause growth; instead he credits simpler onboarding, fewer bugs and a real user feedback loop. Self-reported experience with no quantified lift or causal comparison.",
+      "excerpt": "Growth came when I stopped chasing “magic features”",
+      "url": "https://x.com/david_attisaas/status/1918052073775526350",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1918018699925082516",
+      "date": "2025-05-01",
+      "title": "Influencer bio link versus name-only mention: open question",
+      "topics": [
+        "influencers",
+        "attribution"
+      ],
+      "summary": "David asks whether an App Store link in a creator bio drives more downloads than an app-name mention. Preserve it as a question to test, not a proven tactic or answer.",
+      "excerpt": "Wondering if having a link in their bio would drive more downloads",
+      "url": "https://x.com/david_attisaas/status/1918018699925082516",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1918006513697701989",
+      "date": "2025-05-01",
+      "title": "Prepare the first-use experience before a traffic spike",
+      "topics": [
+        "onboarding",
+        "virality"
+      ],
+      "summary": "David says virality cannot be forced, but the onboarding and product should be ready when a TikTok suddenly drives downloads. No traffic or conversion result is given.",
+      "excerpt": "Virality can't be forced, but you can be ready for it.",
+      "url": "https://x.com/david_attisaas/status/1918006513697701989",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1917991165393093022",
+      "date": "2025-05-01",
+      "title": "Organic TikTok versus a paid download test",
+      "topics": [
+        "TikTok",
+        "paid ads",
+        "acquisition"
+      ],
+      "summary": "David self-reports spending $420 on ads in a week for 180 downloads, while a same-day free TikTok brought 230 downloads. His lesson favors creativity before buying traffic. This is one uncontrolled comparison, with no purchase conversion, attribution method, retention or LTV disclosed; organic production still costs time.",
+      "excerpt": "Spent $420 on ads for my app this week.",
+      "url": "https://x.com/david_attisaas/status/1917991165393093022",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1882409426134671513",
+      "date": "2025-01-23",
+      "title": "Camera-based exercise-form feedback idea",
+      "topics": [
+        "ideas",
+        "AI",
+        "visual feature"
+      ],
+      "summary": "He proposes filming an exercise, such as a deadlift, and receiving AI form suggestions. This is an unvalidated feature idea; no accuracy, safety or outcome was demonstrated.",
+      "excerpt": "We film ourselves with the app, it gives suggestions to correct our deadlift",
+      "url": "https://x.com/david_attisaas/status/1882409426134671513",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1786304744027205660",
+      "date": "2024-05-03",
+      "title": "GitHub as an AI app discovery channel",
+      "topics": [
+        "AI",
+        "development"
+      ],
+      "summary": "David observes that AI is attracting new coders and describes GitHub as an AI app store, with git clone used to obtain AI apps. A dated observation, not evidence that an arbitrary repository is safe or production ready.",
+      "excerpt": "GitHub turning into an AI App Store",
+      "url": "https://x.com/david_attisaas/status/1786304744027205660",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    },
+    {
+      "id": "1785248740632064457",
+      "date": "2024-04-30",
+      "title": "AI business-idea variety",
+      "topics": [
+        "ideas",
+        "AI"
+      ],
+      "summary": "David reports an AI brainstorm produced mobile escape rooms, VR travel agencies, AR educational tours and AI health monitoring. This is an ideation example, not validation or a launched business.",
+      "excerpt": "Impressed by the variety and originality.",
+      "url": "https://x.com/david_attisaas/status/1785248740632064457",
+      "verification": "original X post read in Chrome",
+      "checkedAt": "2026-11-04",
+      "includeInKnowledge": true
+    }
+  ]
+}

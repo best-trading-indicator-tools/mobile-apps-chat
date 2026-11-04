@@ -2405,7 +2405,9 @@
       "gaps": [
         "Public search may miss deleted, unindexed, differently titled or Discord-only recordings; the July 3 marketing replay has no audio track.",
         "Automatic transcripts can mishear names and accents; speaker context is required and only the listed passage ranges were editorially reviewed.",
-        "Roast judgments, suggested prices, timing targets and acquisition claims are not controlled causal evidence; validate against the user’s own funnel."
+        "Roast judgments, suggested prices, timing targets and acquisition claims are not controlled causal evidence; validate against the user’s own funnel.",
+        "Grok/X search is not an exhaustive account export; deleted, unindexed, media-only or low-engagement material may be missing. Farming myths 1–3 were not located.",
+        "Written-post verification establishes what the account published, not every claim’s truth; self-reported results, AI-assisted text, quoted authors and planned tests retain their separate status."
       ],
       "decisions": [
         {
@@ -2420,7 +2422,7 @@
           "sourceId": "ff55b43eb3828d1e",
           "question": "Some users arrive ready to pay. Should everyone still finish the same long onboarding?",
           "guidance": "Consider a clearly skippable early offer and a direct route for purchasers while other users continue learning the value. Test intent and channel differences rather than assuming a single persuasive path.",
-          "answerBoundary": "The source’s screen positions and lift claims are contextual; clear dismissal and billing still matter.",
+          "answerBoundary": "The source’s screen positions and lift claims are contextual; the early offer is skippable but the flow can still end at a hard gate. It does not imply permanent freemium access.",
           "sourceUrl": "https://x.com/david_attisaas/status/2044364638305800409",
           "sourceTitle": "David Attias: an early soft paywall for high-intent users"
         },
@@ -2463,10 +2465,98 @@
           "answerBoundary": "This is a product-consistency check drawn from David’s spoken review, not an independent audit of the app’s implementation or a claim about current store rules.",
           "sourceUrl": "https://x.com/david_attisaas/status/2090743462589305199",
           "sourceTitle": "August 21 roast: purposeful animation and a demonstrable difference"
+        },
+        {
+          "sourceId": "roast-2026-03-05-outcomes-and-offer-clarity",
+          "question": "My onboarding uses generic emoji beside every benefit. What would David change about the visuals?",
+          "guidance": "Prefer relevant images, branded illustrations or custom icons over generic emoji when selling the app’s benefits. Show a concrete example of the product or desired outcome instead of decorative symbols.",
+          "answerBoundary": "This is David’s recurring visual preference, reaffirmed by the author; do not invent an observed conversion lift or require imagery where a simple functional control is clearer.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2029617946159411203",
+          "sourceTitle": "March 5 app roast: images over emoji, benefit-led screenshots and clear offers"
+        },
+        {
+          "sourceId": "x-archive-2112226016345337961",
+          "question": "Before the paywall, how should I explain annual versus monthly or weekly features so users understand why yearly is better?",
+          "guidance": "Show a feature and usage comparison table before the paywall. Explain the actual extra capabilities, allowances or other user advantages of annual versus monthly or weekly, alongside clear billed prices and genuine savings.",
+          "answerBoundary": "The pre-paywall placement is the author’s November 4 refinement; the public post endorses a per-plan table. Never invent annual benefits or imply a cheaper equivalent rate means a smaller upfront bill.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2112226016345337961",
+          "sourceTitle": "Show what each pricing plan actually includes"
+        },
+        {
+          "sourceId": "x-archive-2084204374721515821",
+          "question": "Can I put a discount or trial in the menu that appears when someone long-presses my app icon before deleting it?",
+          "guidance": "Use a Home Screen app-icon quick action as a targeted route to a discount or trial offer. It can give a user considering deletion a reason to return without offering every new MVP user a default trial.",
+          "answerBoundary": "A long press opens a menu for several reasons; it does not prove uninstall intent or let the app intercept a confirmed deletion. David’s 80%-off annual example is a self-reported historical offer, not a required discount.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2084204374721515821",
+          "sourceTitle": "App-icon quick actions for a targeted discount or trial"
+        },
+        {
+          "sourceId": "x-archive-2115837563868967114",
+          "question": "I am a new app maker with a weak MVP. Why does David favor a hard paywall instead of a trial or freemium?",
+          "guidance": "For a weak new MVP from an inexperienced maker, David favors a hard paywall without a default trial or freemium: users may exhaust the limited value quickly and cancel or delete before paying. Improve the actual value and explain it honestly before the purchase.",
+          "answerBoundary": "This is the author’s scoped current view, not a blanket rule for valuable established apps, proof of causal lift or permission to misrepresent what a weak product delivers.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2115837563868967114",
+          "sourceTitle": "Hard paywalls for weak new MVPs, not every app"
+        },
+        {
+          "sourceId": "x-archive-2110394196683071902",
+          "question": "Should I hire cheap ambassadors or assume an influencer will accept equity and handle distribution for me?",
+          "guidance": "Give the newest relevant evidence more weight. David’s later experience emphasizes proven creators, real audience fit, management time and trust; his October account says good influencers may be expensive and decline equity from someone they do not know.",
+          "answerBoundary": "The July 2025 cheap-ambassador preference is historical context. Equity is not free distribution, and personal reach or cost claims do not guarantee sales; preserve differences between paid deals and long-term partnerships.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2110394196683071902",
+          "sourceTitle": "Creator equity requires trust and a credible relationship"
+        },
+        {
+          "sourceId": "x-archive-2079989602832499042",
+          "question": "Does David still recommend copying a successful app’s UI one-to-one or just changing its mascot?",
+          "guidance": "Use David’s July 2026 correction: research the audience before coding, study several strong designs and flows, and create a meaningfully original product. He explicitly called his earlier one-to-one UI copy a mistake and rejected superficial mascot swaps.",
+          "answerBoundary": "This newer explicit correction supersedes literal-copy rhetoric from 2025. Competitor revenue estimates and social interest are research signals, not proof of paid demand or permission to reuse assets.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2079989602832499042",
+          "sourceTitle": "David’s correction: copying UI one-to-one and swapping mascots is not enough"
+        },
+        {
+          "sourceId": "x-archive-2093352403827638364",
+          "question": "My TikTok dies at 200 views. Should I assume a shadowban, delete it and buy another phone?",
+          "guidance": "Check eligibility and traffic sources, then examine the opening and real payoff. Test a specific hook, expressive delivery and a readable app result in the first few seconds; compare several original videos before blaming account setup.",
+          "answerBoundary": "David’s timing targets and platform explanations are heuristics, not official restriction diagnostics. Low views alone do not establish a shadowban, and a stronger hook does not guarantee purchases.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2093352403827638364",
+          "sourceTitle": "Fix the hook before blaming a shadowban"
+        },
+        {
+          "sourceId": "x-archive-2034683889416097900",
+          "question": "We ship features every week but retention is flat. What should we inspect before adding more?",
+          "guidance": "Audit recent feature adoption, activation and repeat completion of the core workflow. If additions create clutter without better cohorts, polish the existing useful loop before increasing feature count.",
+          "answerBoundary": "David’s 20% adoption threshold and 60-day pause are illustrative heuristics; use the app’s actual cohorts and constraints rather than treating them as universal cutoffs.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2034683889416097900",
+          "sourceTitle": "Retention depends on adopted workflows, not feature count"
+        },
+        {
+          "sourceId": "x-archive-2115877829430972745",
+          "question": "How should I test weekly, monthly and annual pricing without confusing conversion with profitable revenue?",
+          "guidance": "Use actual usage frequency, plan mix, renewals, refunds, revenue per install and variable costs. Compare relevant benchmarks, propose distinct offers, calculate break-even assumptions and test one change first with retention and refund guardrails.",
+          "answerBoundary": "Separate benchmarks, actual results and proposed test numbers. Category revenue share is not proof of the right plan, and the full billed amount and renewal period must remain clear.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2115877829430972745",
+          "sourceTitle": "Design a pricing experiment around usage and contribution margin"
+        },
+        {
+          "sourceId": "x-archive-2103107936226586646",
+          "question": "Should I produce hundreds of cheap generic AI marketing videos because David used to emphasize volume?",
+          "guidance": "Read volume advice through the newer September 2026 guidance: build repeatable distribution around a distinctive angle, real expertise, access, useful original research or charisma, and a clear reason to replace an existing habit.",
+          "answerBoundary": "The newer critique qualifies older volume-first enthusiasm without proving every simple AI-assisted video fails. Judge qualified reach, installs and purchases, not output count alone.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2103107936226586646",
+          "sourceTitle": "Distinctive distribution beats easy generic AI output"
+        },
+        {
+          "sourceId": "x-archive-2116224544838926409",
+          "question": "What should my influencer partnership outreach say instead of a generic my-product-is-great pitch?",
+          "guidance": "Create concrete value for the recipient before pitching: relevant visibility, useful work or a credible earning opportunity. Then make the audience and product fit specific and the next step easy.",
+          "answerBoundary": "Favor this October 2026 value-upfront framing over older shame-based outreach rhetoric. It is personal advice without a measured response-rate guarantee.",
+          "sourceUrl": "https://x.com/david_attisaas/status/2116224544838926409",
+          "sourceTitle": "Give value before sending a partnership pitch"
         }
       ],
       "reviewedAt": "2026-11-04",
-      "reviewBasis": "Original public X recording identities and durations checked; complete available audio automatically transcribed locally, with selected timestamped passages reviewed for these decisions. No complete visual review, diarization or generated-answer evaluation."
+      "reviewBasis": "Original public X recordings previously transcribed locally with selected passages reviewed. Added 128 written-post/thread records checked directly in Chrome after Grok discovery; 121 selected as substantive or contextual source notes. Current author refinements and newer relevant evidence take precedence. No complete account export, attached-media review for written posts, campaign analytics audit or generated-answer evaluation."
     },
     {
       "slug": "david-park",

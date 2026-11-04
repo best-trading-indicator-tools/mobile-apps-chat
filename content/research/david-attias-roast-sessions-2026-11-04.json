@@ -492,5 +492,10 @@
         "21:20–22:17"
       ]
     }
-  ]
+  ],
+  "authorRefinements": {
+    "checkedAt": "2026-11-04",
+    "relatedAudit": "david-attias-x-archive-2026-11-04.json",
+    "notes": "Clarified images over emoji (March 5 09:51–10:48), annual feature comparison (August 18 20:02–21:29; current author specifies before paywall), weak-new-MVP hard-paywall rationale (May 26 09:50–12:37 and July 13 24:10–26:03). App-icon quick-action advice verified in written August 3 and September 25 X posts, not falsely attributed to an unlocated recording."
+  }
 }
