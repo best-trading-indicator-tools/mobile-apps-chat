@@ -44,12 +44,12 @@ export function WhySauce() {
               <div className={styles.contextDemo} aria-hidden="true">
                 <div className={styles.productCard}>
                   <span className={styles.productIcon}>P.</span>
-                  <div><b>Your product brief</b><span>Product brief · Saved</span></div>
+                  <div><b>Your product brief</b><span>Saved for your chats</span></div>
                   <span className={styles.check}>✓</span>
                 </div>
                 <div className={styles.contextConnector}><span /></div>
-                <div className={styles.contextChips}><span>My audience</span><span>My goals</span><span>My product</span></div>
-                <div className={styles.contextChat}><span>↳</span> Ready for the next conversation <b>✓</b></div>
+                <div className={styles.contextChips}><span>Audience</span><span>Goals</span><span>Product</span></div>
+                <div className={styles.contextChat}><span>↳</span> Ready for your next chat <b>✓</b></div>
               </div>
               <span className={styles.sceneCaption}>Your brief, ready to bring into any chat</span>
             </LandingMotion>
