@@ -60,6 +60,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run founders
+      - run: node scripts/build-blog.mjs
       - name: Check retrieval and indexing behavior without paid API calls
         run: node --conditions=react-server --import tsx --test tests/knowledge-health.test.ts tests/indexing.test.ts tests/hybrid-search.test.ts tests/search-abuse.test.ts tests/mentor-quality.test.ts tests/product-cases.test.ts tests/marketing-knowledge.test.ts tests/podcast-visuals.test.ts tests/app-case-visuals.test.ts
       - name: Recover previously completed batches
