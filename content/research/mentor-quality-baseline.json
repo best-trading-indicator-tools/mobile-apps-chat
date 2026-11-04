@@ -4,7 +4,7 @@
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "sharedMarketing": {
     "reviewedAt": "2026-11-04",
-    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit.",
+    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim.",
     "decisions": [
       {
         "sourceId": "victor-guo-viral-formats-2026-11-03",
@@ -213,6 +213,294 @@
         "question": "Show Adapty’s Google AdMob slide comparing banner interstitial rewarded and native ad formats.",
         "guidance": "Sauce synthesis: Choose one relevant placement and a limited segment, keep a holdout, and compare total revenue per user alongside subscription conversion and retention. Measure the app’s own time-to-purchase window.",
         "answerBoundary": "Conceptual guidance and format examples, not measured outcomes. The 95% purchase-window label is illustrative and specifies no universal number of days. Regions and country highlights are not current market benchmarks. The recap’s broad numeric claims were not independently verified. Publisher slide stills retain credits; ad mockups differ slightly from the animated video frame."
+      },
+      {
+        "sourceId": "podcast-visual-joseph-audience-needs",
+        "sourceUrl": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U&t=75",
+        "sourceTitle": "Audience needs before app scope",
+        "question": "How do I research unmet audience needs before building?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how do I research unmet audience needs before building? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality."
+      },
+      {
+        "sourceId": "podcast-visual-joseph-mvp-scope",
+        "sourceUrl": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U&t=190",
+        "sourceTitle": "A focused quitting-app MVP",
+        "question": "What should the first version of a quitting app include?",
+        "guidance": "Sauce synthesis: Use this figure to discuss what should the first version of a quitting app include? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality."
+      },
+      {
+        "sourceId": "podcast-visual-joseph-creator-brief",
+        "sourceUrl": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U&t=448",
+        "sourceTitle": "A reusable UGC creator brief",
+        "question": "What belongs in a UGC creator onboarding brief?",
+        "guidance": "Sauce synthesis: Use this figure to discuss what belongs in a UGC creator onboarding brief? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality."
+      },
+      {
+        "sourceId": "podcast-visual-joseph-content-market-fit",
+        "sourceUrl": "https://www.youtube.com/watch?v=Qh314MypshM&t=217",
+        "sourceTitle": "Content-market fit research",
+        "question": "How do we find content-market fit for our niche?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how do we find content-market fit for our niche? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality."
+      },
+      {
+        "sourceId": "podcast-visual-joseph-onboarding-payoff",
+        "sourceUrl": "https://www.youtube.com/watch?v=Qh314MypshM&t=390",
+        "sourceTitle": "Show the personal payoff in onboarding",
+        "question": "How can onboarding communicate an emotional payoff instead of listing features?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how can onboarding communicate an emotional payoff instead of listing features? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality."
+      },
+      {
+        "sourceId": "podcast-visual-joseph-study-onboarding",
+        "sourceUrl": "https://www.youtube.com/watch?v=Qh314MypshM&t=445",
+        "sourceTitle": "From student frustration to a relevant study session",
+        "question": "How should a study app connect onboarding questions to its first session?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how should a study app connect onboarding questions to its first session? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality."
+      },
+      {
+        "sourceId": "podcast-visual-joseph-promise-continuity",
+        "sourceUrl": "https://www.youtube.com/watch?v=Qh314MypshM&t=487",
+        "sourceTitle": "Carry the same promise across the acquisition funnel",
+        "question": "How do we keep the same promise from our ad to the App Store and paywall?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how do we keep the same promise from our ad to the App Store and paywall? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality."
+      },
+      {
+        "sourceId": "podcast-visual-joseph-views-to-paid",
+        "sourceUrl": "https://www.youtube.com/watch?v=Qh314MypshM&t=556",
+        "sourceTitle": "Measure beyond views through retained payment",
+        "question": "Which funnel metrics connect video views to customers who stay and pay?",
+        "guidance": "Sauce synthesis: Use this figure to discuss which funnel metrics connect video views to customers who stay and pay? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality."
+      },
+      {
+        "sourceId": "podcast-visual-joseph-ad-economics",
+        "sourceUrl": "https://www.youtube.com/watch?v=0mOLs315i04&t=110",
+        "sourceTitle": "An illustrative paid acquisition return",
+        "question": "How should I interpret a simple return-on-ad-spend example?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how should I interpret a simple return-on-ad-spend example? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality."
+      },
+      {
+        "sourceId": "podcast-visual-joseph-creative-pyramid",
+        "sourceUrl": "https://www.youtube.com/watch?v=0mOLs315i04&t=692",
+        "sourceTitle": "Three approaches to creative development",
+        "question": "How do copying, iteration and referential concepting differ?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how do copying, iteration and referential concepting differ? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality."
+      },
+      {
+        "sourceId": "podcast-visual-hannah-onboarding-experiments",
+        "sourceUrl": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=260",
+        "sourceTitle": "Onboarding experiments and a reported MRR increase",
+        "question": "Why run a series of onboarding experiments instead of one redesign?",
+        "guidance": "Sauce synthesis: Use this figure to discuss why run a series of onboarding experiments instead of one redesign? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Selected slide and nearby auto-captions reviewed; historical case claims and unsourced statistics are not independently verified."
+      },
+      {
+        "sourceId": "podcast-visual-hannah-permission-timing",
+        "sourceUrl": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=460",
+        "sourceTitle": "Ask for permissions at a useful moment",
+        "question": "When should we ask for permissions during onboarding?",
+        "guidance": "Sauce synthesis: Use this figure to discuss when should we ask for permissions during onboarding? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Selected slide and nearby auto-captions reviewed; historical case claims and unsourced statistics are not independently verified."
+      },
+      {
+        "sourceId": "podcast-visual-hannah-personalized-onboarding",
+        "sourceUrl": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=740",
+        "sourceTitle": "Reflect the user’s chosen goal",
+        "question": "How do we reflect a user’s goal in personalized onboarding?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how do we reflect a user’s goal in personalized onboarding? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Selected slide and nearby auto-captions reviewed; historical case claims and unsourced statistics are not independently verified."
+      },
+      {
+        "sourceId": "podcast-visual-hannah-onboarding-trust",
+        "sourceUrl": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=850",
+        "sourceTitle": "Build trust before asking for commitment",
+        "question": "Where can social proof build trust in onboarding?",
+        "guidance": "Sauce synthesis: Use this figure to discuss where can social proof build trust in onboarding? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Selected slide and nearby auto-captions reviewed; historical case claims and unsourced statistics are not independently verified."
+      },
+      {
+        "sourceId": "podcast-visual-hannah-iteration-loop",
+        "sourceUrl": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=1160",
+        "sourceTitle": "Repeat the learning and testing loop",
+        "question": "How do we organize a continuous onboarding learning loop?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how do we organize a continuous onboarding learning loop? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Selected slide and nearby auto-captions reviewed; historical case claims and unsourced statistics are not independently verified."
+      },
+      {
+        "sourceId": "podcast-visual-patrick-renewal-revenue",
+        "sourceUrl": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=250",
+        "sourceTitle": "Renewals and acquisition costs",
+        "question": "How should we distinguish renewal revenue from new-user acquisition economics?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how should we distinguish renewal revenue from new-user acquisition economics? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical speaker claims and illustrative analysis; no independent raw-data verification. Benchmarks are not transferable targets without comparable cohorts."
+      },
+      {
+        "sourceId": "podcast-visual-patrick-paywall-testing",
+        "sourceUrl": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=500",
+        "sourceTitle": "Paywall reach and a sustained testing program",
+        "question": "Why measure paywall reach and test repeatedly?",
+        "guidance": "Sauce synthesis: Use this figure to discuss why measure paywall reach and test repeatedly? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical speaker claims and illustrative analysis; no independent raw-data verification. Benchmarks are not transferable targets without comparable cohorts."
+      },
+      {
+        "sourceId": "podcast-visual-patrick-pricing-trials",
+        "sourceUrl": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=880",
+        "sourceTitle": "Trials and subscription plan choices",
+        "question": "What should we test about free trials and monthly versus annual plans?",
+        "guidance": "Sauce synthesis: Use this figure to discuss what should we test about free trials and monthly versus annual plans? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical speaker claims and illustrative analysis; no independent raw-data verification. Benchmarks are not transferable targets without comparable cohorts."
+      },
+      {
+        "sourceId": "podcast-visual-patrick-retention-compounding",
+        "sourceUrl": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=1230",
+        "sourceTitle": "How retention changes can compound",
+        "question": "How do retention improvements compound into lifetime value?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how do retention improvements compound into lifetime value? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical speaker claims and illustrative analysis; no independent raw-data verification. Benchmarks are not transferable targets without comparable cohorts."
+      },
+      {
+        "sourceId": "podcast-visual-patrick-ltv-experiment-checks",
+        "sourceUrl": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=1675",
+        "sourceTitle": "Check retention before naming an experiment winner",
+        "question": "How do we avoid a local maximum when testing a hard paywall?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how do we avoid a local maximum when testing a hard paywall? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical speaker claims and illustrative analysis; no independent raw-data verification. Benchmarks are not transferable targets without comparable cohorts."
+      },
+      {
+        "sourceId": "podcast-visual-patrick-trial-benchmarks",
+        "sourceUrl": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=1960",
+        "sourceTitle": "Reported install-to-trial comparisons",
+        "question": "Can we use an install-to-trial benchmark as a target?",
+        "guidance": "Sauce synthesis: Use this figure to discuss can we use an install-to-trial benchmark as a target? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical speaker claims and illustrative analysis; no independent raw-data verification. Benchmarks are not transferable targets without comparable cohorts."
+      },
+      {
+        "sourceId": "podcast-visual-andy-audacy-message-match",
+        "sourceUrl": "https://www.youtube.com/watch?v=Tid8-QMfpEE&t=800",
+        "sourceTitle": "Audacy: carry a driving use case into store creative",
+        "question": "How can product usage signals guide App Store screenshots?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how can product usage signals guide App Store screenshots? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical reported example. Do not claim the graphic establishes a general conversion lift."
+      },
+      {
+        "sourceId": "podcast-visual-andy-daily-yoga-personalization",
+        "sourceUrl": "https://www.youtube.com/watch?v=Tid8-QMfpEE&t=1020",
+        "sourceTitle": "Daily Yoga: paywall personalization examples",
+        "question": "What can first-party data change on a personalized paywall?",
+        "guidance": "Sauce synthesis: Use this figure to discuss what can first-party data change on a personalized paywall? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical product examples; do not infer sensitive traits or a causal conversion result from the screenshots."
+      },
+      {
+        "sourceId": "podcast-visual-ladder-pmf-survey",
+        "sourceUrl": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=670",
+        "sourceTitle": "Ladder: product-market-fit and price-sensitivity surveys",
+        "question": "How can a paid-member disappointment survey diagnose product-market fit?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how can a paid-member disappointment survey diagnose product-market fit? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical Ladder data presented by its CEO. No raw cohorts, error bars or causal identification; do not generalize exact pricing or retention to other apps."
+      },
+      {
+        "sourceId": "podcast-visual-ladder-willingness-to-pay",
+        "sourceUrl": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=1030",
+        "sourceTitle": "Ladder: willingness to pay across customer cohorts",
+        "question": "How should willingness-to-pay research compare current, churned and unconverted users?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how should willingness-to-pay research compare current, churned and unconverted users? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical Ladder data presented by its CEO. No raw cohorts, error bars or causal identification; do not generalize exact pricing or retention to other apps."
+      },
+      {
+        "sourceId": "podcast-visual-ladder-workouts-retention",
+        "sourceUrl": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=1130",
+        "sourceTitle": "Ladder: early workouts and six-month retention",
+        "question": "Which early product actions are associated with six-month retention?",
+        "guidance": "Sauce synthesis: Use this figure to discuss which early product actions are associated with six-month retention? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical Ladder data presented by its CEO. No raw cohorts, error bars or causal identification; do not generalize exact pricing or retention to other apps."
+      },
+      {
+        "sourceId": "podcast-visual-ladder-growth-metrics",
+        "sourceUrl": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=1300",
+        "sourceTitle": "Ladder: stage-specific growth objectives and metrics",
+        "question": "Which metric should each stage of a TikTok growth program optimize?",
+        "guidance": "Sauce synthesis: Use this figure to discuss which metric should each stage of a TikTok growth program optimize? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical Ladder data presented by its CEO. No raw cohorts, error bars or causal identification; do not generalize exact pricing or retention to other apps."
+      },
+      {
+        "sourceId": "podcast-visual-ladder-onboarding-map",
+        "sourceUrl": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=1079",
+        "sourceTitle": "Ladder: a personalized onboarding sequence",
+        "question": "How does a fitness quiz map users into a personalized onboarding sequence?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how does a fitness quiz map users into a personalized onboarding sequence? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical Ladder data presented by its CEO. No raw cohorts, error bars or causal identification; do not generalize exact pricing or retention to other apps."
+      },
+      {
+        "sourceId": "podcast-visual-duolingo-growth-loop",
+        "sourceUrl": "https://www.youtube.com/watch?v=fDJ5qzjSZXI&t=610",
+        "sourceTitle": "Duolingo’s free-product growth loop",
+        "question": "How can a free product and monetization reinforce word-of-mouth growth?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how can a free product and monetization reinforce word-of-mouth growth? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Conceptual operating model, not evidence that removing a paywall will produce growth in another app."
+      },
+      {
+        "sourceId": "podcast-visual-duolingo-learning-gaps",
+        "sourceUrl": "https://www.youtube.com/watch?v=fDJ5qzjSZXI&t=1770",
+        "sourceTitle": "Duolingo: map premium value to learning gaps",
+        "question": "How should an education app choose useful premium AI features?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how should an education app choose useful premium AI features? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Product strategy examples; no isolated retention or revenue effect is established."
+      },
+      {
+        "sourceId": "podcast-visual-duolingo-leaderboard",
+        "sourceUrl": "https://www.youtube.com/watch?v=fDJ5qzjSZXI&t=1180",
+        "sourceTitle": "Duolingo: a reachable peer competition",
+        "question": "What does reachable peer competition look like in a habit app?",
+        "guidance": "Sauce synthesis: Use this figure to discuss what does reachable peer competition look like in a habit app? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "The screen does not prove that leaderboards improve retention in every audience."
+      },
+      {
+        "sourceId": "podcast-visual-loseit-platform-warning",
+        "sourceUrl": "https://www.youtube.com/watch?v=n6f0UVbATng&t=300",
+        "sourceTitle": "Lose It!: long-term Android warning signals",
+        "question": "What risks should we monitor after paywalling a formerly free feature?",
+        "guidance": "Sauce synthesis: Use this figure to discuss what risks should we monitor after paywalling a formerly free feature? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Platform-specific retrospective; early iOS results did not establish long-term Android performance."
+      },
+      {
+        "sourceId": "podcast-visual-loseit-rating-recovery",
+        "sourceUrl": "https://www.youtube.com/watch?v=n6f0UVbATng&t=595",
+        "sourceTitle": "Lose It!: platform ratings after different interventions",
+        "question": "How should we compare rating recovery across iOS and Android?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how should we compare rating recovery across iOS and Android? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical snapshot with multiple interventions; not a controlled test or current ratings. Preserve the not-to-scale warning."
+      },
+      {
+        "sourceId": "podcast-visual-brett-acquisition-funnel",
+        "sourceUrl": "https://www.youtube.com/watch?v=y-eBAr1uRDQ&t=500",
+        "sourceTitle": "Brett: finding an onboarding drop-off in a small launch",
+        "question": "How do we find the largest onboarding leak in a small launch funnel?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how do we find the largest onboarding leak in a small launch funnel? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Displayed founder dashboard, not audited. Trial credit-card entry is not collected revenue or profitability. Excludes the AI-generated benchmark table, whose numbers are not verified."
+      },
+      {
+        "sourceId": "podcast-visual-brett-mobile-form",
+        "sourceUrl": "https://www.youtube.com/watch?v=y-eBAr1uRDQ&t=555",
+        "sourceTitle": "Brett: inspect real mobile form friction",
+        "question": "Why should we test mobile form inputs before buying more traffic?",
+        "guidance": "Sauce synthesis: Use this figure to discuss why should we test mobile form inputs before buying more traffic? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Speaker reports location/time input bugs and subsequent trial entries. No causal test; astrology product claims are not validated."
+      },
+      {
+        "sourceId": "podcast-visual-cardpointers-partner-links",
+        "sourceUrl": "https://www.youtube.com/watch?v=k2t0nNHQDzI&t=1000",
+        "sourceTitle": "CardPointers: incentives and attributable partner links",
+        "question": "How can creator partner links combine an incentive with attribution?",
+        "guidance": "Sauce synthesis: Use this figure to discuss how can creator partner links combine an incentive with attribution? Ground any decision in the current product’s own cohorts and constraints.",
+        "answerBoundary": "Historical platform-fee discussion is not current fee or policy guidance; verify applicable store terms before implementation."
       }
     ]
   },

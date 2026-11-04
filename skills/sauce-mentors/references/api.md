@@ -54,6 +54,74 @@ Search general SaaS and app marketing, viral content and creator-program researc
 }
 ```
 
+### `search_visual_knowledge`
+
+Search saved founder and podcast visuals by decision, topic, speaker or metric. Optional publisher, funnel stage, format and evidence filters. Returns original image URLs, exact source timestamps and limitations. Public keywords only; no video watching or model calls.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "query": {
+      "default": "",
+      "type": "string",
+      "maxLength": 1000
+    },
+    "publisher": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "validation",
+        "acquisition",
+        "activation",
+        "monetization",
+        "retention",
+        "operations",
+        "strategy"
+      ]
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "chart",
+        "flow",
+        "framework",
+        "comparison",
+        "example",
+        "checklist"
+      ]
+    },
+    "basis": {
+      "type": "string",
+      "enum": [
+        "conceptual",
+        "illustrative",
+        "observed",
+        "self-reported",
+        "product-example",
+        "reference"
+      ]
+    },
+    "limit": {
+      "default": 3,
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 8
+    }
+  },
+  "required": [
+    "query",
+    "limit"
+  ],
+  "additionalProperties": false
+}
+```
+
 ### `get_capabilities`
 
 Call at the start of a new Sauce session to discover current tools, modes, limits, integration instructions and skill revision. Public metadata only; no model calls.

@@ -52,7 +52,12 @@
           "economy",
           "marketing"
         ],
-        "caption": "Victor Guo's conceptual attention-market model; not a measured algorithm or forecast."
+        "caption": "Victor Guo's conceptual attention-market model; not a measured algorithm or forecast.",
+        "publisher": "Victor Guo",
+        "speaker": "Victor Guo",
+        "stage": "acquisition",
+        "kind": "framework",
+        "metrics": []
       },
       {
         "id": "niches-formats",
@@ -68,7 +73,12 @@
           "tutorial",
           "news"
         ],
-        "caption": "Victor Guo's distinction between a niche and the formats competing within it."
+        "caption": "Victor Guo's distinction between a niche and the formats competing within it.",
+        "publisher": "Victor Guo",
+        "speaker": "Victor Guo",
+        "stage": "acquisition",
+        "kind": "framework",
+        "metrics": []
       },
       {
         "id": "small-account-outliers",
@@ -84,7 +94,12 @@
           "research",
           "discovery"
         ],
-        "caption": "Victor Guo's illustrative views-versus-followers comparison; a discovery signal, not causal proof."
+        "caption": "Victor Guo's illustrative views-versus-followers comparison; a discovery signal, not causal proof.",
+        "publisher": "Victor Guo",
+        "speaker": "Victor Guo",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": []
       },
       {
         "id": "creator-scale",
@@ -100,7 +115,12 @@
           "hit rate",
           "ugc"
         ],
-        "caption": "Victor Guo's hypothetical 1 × 90% versus 100 × 10% calculation; not measured success-rate benchmarks."
+        "caption": "Victor Guo's hypothetical 1 × 90% versus 100 × 10% calculation; not measured success-rate benchmarks.",
+        "publisher": "Victor Guo",
+        "speaker": "Victor Guo",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": []
       },
       {
         "id": "views-distribution",
@@ -116,7 +136,14 @@
           "skew",
           "views"
         ],
-        "caption": "Victor Guo's illustrative distribution of creator-video views; not an observed dataset or universal 90/10 rule."
+        "caption": "Victor Guo's illustrative distribution of creator-video views; not an observed dataset or universal 90/10 rule.",
+        "publisher": "Victor Guo",
+        "speaker": "Victor Guo",
+        "stage": "acquisition",
+        "kind": "chart",
+        "metrics": [
+          "views"
+        ]
       },
       {
         "id": "format-saturation",
@@ -134,7 +161,12 @@
           "window",
           "fatigue"
         ],
-        "caption": "Victor Guo's conceptual saturation curve; not a forecast of a format's lifespan or expected views."
+        "caption": "Victor Guo's conceptual saturation curve; not a forecast of a format's lifespan or expected views.",
+        "publisher": "Victor Guo",
+        "speaker": "Victor Guo",
+        "stage": "acquisition",
+        "kind": "chart",
+        "metrics": []
       }
     ]
   },
@@ -494,7 +526,12 @@
           "landing",
           "leak"
         ],
-        "caption": "Marc Lou — historical last-30-days funnel, from 17.6k landing visitors to 10 payments. Preserve each stage denominator; exact calendar dates are not shown."
+        "caption": "Marc Lou — historical last-30-days funnel, from 17.6k landing visitors to 10 payments. Preserve each stage denominator; exact calendar dates are not shown.",
+        "publisher": "Marc Lou",
+        "speaker": "Marc Lou",
+        "stage": "activation",
+        "kind": "flow",
+        "metrics": []
       }
     ]
   },
@@ -532,7 +569,12 @@
           "payment provider",
           "three steps"
         ],
-        "caption": "Marc Lou — DataFast onboarding example: add website, install script, connect payments. This illustrates a product flow, not a measured conversion lift."
+        "caption": "Marc Lou — DataFast onboarding example: add website, install script, connect payments. This illustrates a product flow, not a measured conversion lift.",
+        "publisher": "Marc Lou",
+        "speaker": "Marc Lou",
+        "stage": "activation",
+        "kind": "flow",
+        "metrics": []
       }
     ],
     "activationTopics": [
@@ -579,7 +621,14 @@
           "retention cliff",
           "strong weak"
         ],
-        "caption": "From Matt Epstein’s article — conceptual strong/weak hook curves, not measured retention or a promised uplift. Original graphic designer unverified."
+        "caption": "From Matt Epstein’s article — conceptual strong/weak hook curves, not measured retention or a promised uplift. Original graphic designer unverified.",
+        "publisher": "Matt Epstein",
+        "speaker": "Matt Epstein",
+        "stage": "acquisition",
+        "kind": "chart",
+        "metrics": [
+          "retention"
+        ]
       },
       {
         "id": "matt-title-thumbnail-opening",
@@ -593,7 +642,12 @@
           "initial visuals",
           "promise"
         ],
-        "caption": "From Matt Epstein’s article — a conceptual consistency check across title, thumbnail and initial visuals."
+        "caption": "From Matt Epstein’s article — a conceptual consistency check across title, thumbnail and initial visuals.",
+        "publisher": "Matt Epstein",
+        "speaker": "Matt Epstein",
+        "stage": "acquisition",
+        "kind": "flow",
+        "metrics": []
       }
     ],
     "publishedAt": "2026-07-15",
@@ -641,7 +695,14 @@
           "paywall",
           "correlation"
         ],
-        "caption": "Jake Mor / Superwall, Dec 17 2025 — filtered sample of 1,000+ apps; day-one paywall exposure versus 30-day net ARPU. Correlation, not an optimal-exposure prescription."
+        "caption": "Jake Mor / Superwall, Dec 17 2025 — filtered sample of 1,000+ apps; day-one paywall exposure versus 30-day net ARPU. Correlation, not an optimal-exposure prescription.",
+        "publisher": "Superwall",
+        "speaker": "Jake Mor",
+        "stage": "monetization",
+        "kind": "chart",
+        "metrics": [
+          "ARPU"
+        ]
       },
       {
         "id": "jake-paywall-buckets",
@@ -656,7 +717,12 @@
           "installs",
           "paywall"
         ],
-        "caption": "Jake Mor / Superwall, Dec 17 2025 — grouped paywall-rate table and ARPU bars. Bucket ARPU uses proceeds divided by installs; retain the source’s sample and revenue filters."
+        "caption": "Jake Mor / Superwall, Dec 17 2025 — grouped paywall-rate table and ARPU bars. Bucket ARPU uses proceeds divided by installs; retain the source’s sample and revenue filters.",
+        "publisher": "Superwall",
+        "speaker": "Jake Mor",
+        "stage": "monetization",
+        "kind": "comparison",
+        "metrics": []
       }
     ],
     "publishedAt": "2025-12-17"
@@ -693,7 +759,14 @@
           "timing",
           "conversion curve"
         ],
-        "caption": "Vahe Baghdasaryan / RevenueCat — conceptual conversion curve. The illustrated day-15 plateau is not a universal discount trigger."
+        "caption": "Vahe Baghdasaryan / RevenueCat — conceptual conversion curve. The illustrated day-15 plateau is not a universal discount trigger.",
+        "publisher": "RevenueCat",
+        "speaker": "Vahe Baghdasaryan",
+        "stage": "monetization",
+        "kind": "framework",
+        "metrics": [
+          "conversion"
+        ]
       }
     ],
     "publishedAt": "2025-01-09"
@@ -734,7 +807,14 @@
           "ARPU",
           "paying"
         ],
-        "caption": "Vahe Baghdasaryan, Jul 25 2026 — reported ten-app D90 comparison: ARPU $2.23→$2.89; paying conversion 10.2%→12.7%. Not an independently audited or universal uplift."
+        "caption": "Vahe Baghdasaryan, Jul 25 2026 — reported ten-app D90 comparison: ARPU $2.23→$2.89; paying conversion 10.2%→12.7%. Not an independently audited or universal uplift.",
+        "publisher": "RevenueCat",
+        "speaker": "Vahe Baghdasaryan",
+        "stage": "monetization",
+        "kind": "chart",
+        "metrics": [
+          "ARPU"
+        ]
       }
     ],
     "publishedAt": "2026-07-25"
@@ -775,7 +855,12 @@
           "historical",
           "bots"
         ],
-        "caption": "Jon Yongfook / Bannerbear — May–July 2023 signup and customer counts before bot filtering. Preserve the month and denominator."
+        "caption": "Jon Yongfook / Bannerbear — May–July 2023 signup and customer counts before bot filtering. Preserve the month and denominator.",
+        "publisher": "Jon Yongfook",
+        "speaker": "Jon Yongfook",
+        "stage": "activation",
+        "kind": "comparison",
+        "metrics": []
       },
       {
         "id": "jon-signup-drop",
@@ -790,7 +875,12 @@
           "bot",
           "signups"
         ],
-        "caption": "Jon Yongfook / Bannerbear — daily signups fall after bot filtering in 2023. Lower signup volume is not automatically lower legitimate demand."
+        "caption": "Jon Yongfook / Bannerbear — daily signups fall after bot filtering in 2023. Lower signup volume is not automatically lower legitimate demand.",
+        "publisher": "Jon Yongfook",
+        "speaker": "Jon Yongfook",
+        "stage": "activation",
+        "kind": "chart",
+        "metrics": []
       },
       {
         "id": "jon-after-bot-filter",
@@ -805,7 +895,12 @@
           "result",
           "bots"
         ],
-        "caption": "Jon Yongfook / Bannerbear — August 2023: 754 signups, 64 new customers, 8% rounded conversion. The denominator changed; this does not show sevenfold customer growth."
+        "caption": "Jon Yongfook / Bannerbear — August 2023: 754 signups, 64 new customers, 8% rounded conversion. The denominator changed; this does not show sevenfold customer growth.",
+        "publisher": "Jon Yongfook",
+        "speaker": "Jon Yongfook",
+        "stage": "activation",
+        "kind": "comparison",
+        "metrics": []
       }
     ]
   },
@@ -847,7 +942,12 @@
           "PrayScreen",
           "Clear30"
         ],
-        "caption": "Mau Baron — onboarding reference collage (1024×500). Use for overall structure; individual screens need higher-resolution sources. No causal performance claim."
+        "caption": "Mau Baron — onboarding reference collage (1024×500). Use for overall structure; individual screens need higher-resolution sources. No causal performance claim.",
+        "publisher": "Mau Baron",
+        "speaker": "Mau Baron",
+        "stage": "activation",
+        "kind": "flow",
+        "metrics": []
       }
     ],
     "publishedAt": "2025-12-19"
@@ -887,7 +987,12 @@
           "Playkit"
         ],
         "caption": "Julia Pintar / Playkit — public product demo at 00:02. A reference-gallery interface, not a measured growth result.",
-        "timestampSeconds": 2
+        "timestampSeconds": 2,
+        "publisher": "Julia Pintar",
+        "speaker": "Julia Pintar",
+        "stage": "acquisition",
+        "kind": "example",
+        "metrics": []
       }
     ],
     "publishedAt": "2025-06-13"
@@ -928,7 +1033,14 @@
           "expense",
           "forecast"
         ],
-        "caption": "Pieter Levels, Nov 3 2026 — self-reported monthly costs by year. 2026 covers Jan–Oct; 2027 is an estimate. The roughly $300 claim excludes the GPU bill."
+        "caption": "Pieter Levels, Nov 3 2026 — self-reported monthly costs by year. 2026 covers Jan–Oct; 2027 is an estimate. The roughly $300 claim excludes the GPU bill.",
+        "publisher": "Pieter Levels",
+        "speaker": "Pieter Levels",
+        "stage": "operations",
+        "kind": "chart",
+        "metrics": [
+          "cost"
+        ]
       }
     ],
     "publishedAt": "2026-11-03"
@@ -969,7 +1081,12 @@
           "morale",
           "enthusiasm"
         ],
-        "caption": "Shared by Tibo Maker — conceptual founder journey. Original designer unverified; eventual product-market fit is not guaranteed."
+        "caption": "Shared by Tibo Maker — conceptual founder journey. Original designer unverified; eventual product-market fit is not guaranteed.",
+        "publisher": "Tibo Maker",
+        "speaker": "Tibo Maker — shared figure; original designer unverified",
+        "stage": "strategy",
+        "kind": "framework",
+        "metrics": []
       }
     ],
     "publishedAt": "2024-02-22"
@@ -1008,7 +1125,12 @@
           "18m",
           "30 days"
         ],
-        "caption": "Julia Pintar / Playkit — reported Quizlet campaign: 8 creators, 30 days, 18m+ views. Reach case study; no installs or revenue established."
+        "caption": "Julia Pintar / Playkit — reported Quizlet campaign: 8 creators, 30 days, 18m+ views. Reach case study; no installs or revenue established.",
+        "publisher": "Julia Pintar",
+        "speaker": "Julia Pintar",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": []
       }
     ],
     "publishedAt": "2026-06-24"
@@ -1052,7 +1174,12 @@
         ],
         "caption": "Google AdMob slide published by Adapty — ad-format examples. Corresponding slide inspected at 05:05 in the Feb 6 2026 webinar; publisher still has slightly different mockup frames.",
         "timestampSeconds": 305,
-        "sourceUrl": "https://www.youtube.com/watch?v=0LTIqlAkSS0"
+        "sourceUrl": "https://www.youtube.com/watch?v=0LTIqlAkSS0",
+        "publisher": "Adapty",
+        "speaker": "Google AdMob / Adapty",
+        "stage": "monetization",
+        "kind": "comparison",
+        "metrics": []
       },
       {
         "id": "adapty-purchase-window",
@@ -1068,7 +1195,12 @@
         ],
         "caption": "Google AdMob / Adapty — conceptual purchase-window decision tree, inspected at 06:25. The 95% label does not establish a universal purchase window or fixed day to start ads.",
         "timestampSeconds": 385,
-        "sourceUrl": "https://www.youtube.com/watch?v=0LTIqlAkSS0"
+        "sourceUrl": "https://www.youtube.com/watch?v=0LTIqlAkSS0",
+        "publisher": "Adapty",
+        "speaker": "Google AdMob / Adapty",
+        "stage": "monetization",
+        "kind": "flow",
+        "metrics": []
       },
       {
         "id": "adapty-regional-testing",
@@ -1086,9 +1218,1744 @@
         ],
         "caption": "Google AdMob / Adapty — conceptual regional-testing diagram, inspected at 07:20. Compare audience volume and ARPDAU; no measured regional benchmark or guaranteed uplift.",
         "timestampSeconds": 440,
-        "sourceUrl": "https://www.youtube.com/watch?v=0LTIqlAkSS0"
+        "sourceUrl": "https://www.youtube.com/watch?v=0LTIqlAkSS0",
+        "publisher": "Adapty",
+        "speaker": "Google AdMob / Adapty",
+        "stage": "monetization",
+        "kind": "framework",
+        "metrics": []
       }
     ],
     "publishedAt": "2026-02-12"
+  },
+  {
+    "id": "podcast-visual-joseph-audience-needs",
+    "title": "Audience needs before app scope",
+    "author": "Joseph Choi; published by Superwall",
+    "url": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U&t=75",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-10-11",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "audience research",
+      "validation",
+      "frustrations",
+      "underserved",
+      "needs",
+      "Joseph Choi",
+      "Superwall"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Joseph Choi / Superwall: questions for understanding an underserved audience. A research checklist, not measured demand.",
+    "application": "Sauce synthesis: Use this figure to discuss how do I research unmet audience needs before building? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality.",
+    "visuals": [
+      {
+        "id": "joseph-audience-needs",
+        "title": "Audience needs before app scope",
+        "timestampSeconds": 75,
+        "publisher": "Superwall",
+        "speaker": "Joseph Choi",
+        "stage": "validation",
+        "kind": "checklist",
+        "basis": "conceptual",
+        "topics": [
+          "audience research",
+          "validation",
+          "frustrations",
+          "underserved",
+          "needs"
+        ],
+        "caption": "Joseph Choi / Superwall: questions for understanding an underserved audience. A research checklist, not measured demand.",
+        "decision": "How do I research unmet audience needs before building?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/joseph-audience-needs.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U&t=75",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-joseph-mvp-scope",
+    "title": "A focused quitting-app MVP",
+    "author": "Joseph Choi; published by Superwall",
+    "url": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U&t=190",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-10-11",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "mvp",
+      "scope",
+      "quitting",
+      "core idea",
+      "minimum viable",
+      "Joseph Choi",
+      "Superwall"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Joseph Choi / Superwall: an illustrative three-part quitting-app scope; this is a proposed product, not a validated clinical intervention.",
+    "application": "Sauce synthesis: Use this figure to discuss what should the first version of a quitting app include? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality.",
+    "visuals": [
+      {
+        "id": "joseph-mvp-scope",
+        "title": "A focused quitting-app MVP",
+        "timestampSeconds": 190,
+        "publisher": "Superwall",
+        "speaker": "Joseph Choi",
+        "stage": "validation",
+        "kind": "framework",
+        "basis": "illustrative",
+        "topics": [
+          "mvp",
+          "scope",
+          "quitting",
+          "core idea",
+          "minimum viable"
+        ],
+        "caption": "Joseph Choi / Superwall: an illustrative three-part quitting-app scope; this is a proposed product, not a validated clinical intervention.",
+        "decision": "What should the first version of a quitting app include?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/joseph-mvp-scope.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U&t=190",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-joseph-creator-brief",
+    "title": "A reusable UGC creator brief",
+    "author": "Joseph Choi; published by Superwall",
+    "url": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U&t=448",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-10-11",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "creator briefing",
+      "ugc",
+      "audience",
+      "problem",
+      "creative brief",
+      "onboarding creators",
+      "Joseph Choi",
+      "Superwall"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Joseph Choi / Superwall: audience, problem and content direction for briefing creators after learning what works.",
+    "application": "Sauce synthesis: Use this figure to discuss what belongs in a UGC creator onboarding brief? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality.",
+    "visuals": [
+      {
+        "id": "joseph-creator-brief",
+        "title": "A reusable UGC creator brief",
+        "timestampSeconds": 448,
+        "publisher": "Superwall",
+        "speaker": "Joseph Choi",
+        "stage": "acquisition",
+        "kind": "checklist",
+        "basis": "conceptual",
+        "topics": [
+          "creator briefing",
+          "ugc",
+          "audience",
+          "problem",
+          "creative brief",
+          "onboarding creators"
+        ],
+        "caption": "Joseph Choi / Superwall: audience, problem and content direction for briefing creators after learning what works.",
+        "decision": "What belongs in a UGC creator onboarding brief?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/joseph-creator-brief.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U&t=448",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-joseph-content-market-fit",
+    "title": "Content-market fit research",
+    "author": "Joseph Choi; published by Superwall",
+    "url": "https://www.youtube.com/watch?v=Qh314MypshM&t=217",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-10-08",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "content market fit",
+      "niche research",
+      "comments",
+      "creators",
+      "audience",
+      "Joseph Choi",
+      "Superwall"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Joseph Choi / Superwall: use audience viewing, questions and shared outcomes to investigate content-market fit.",
+    "application": "Sauce synthesis: Use this figure to discuss how do we find content-market fit for our niche? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality.",
+    "visuals": [
+      {
+        "id": "joseph-content-market-fit",
+        "title": "Content-market fit research",
+        "timestampSeconds": 217,
+        "publisher": "Superwall",
+        "speaker": "Joseph Choi",
+        "stage": "acquisition",
+        "kind": "framework",
+        "basis": "conceptual",
+        "topics": [
+          "content market fit",
+          "niche research",
+          "comments",
+          "creators",
+          "audience"
+        ],
+        "caption": "Joseph Choi / Superwall: use audience viewing, questions and shared outcomes to investigate content-market fit.",
+        "decision": "How do we find content-market fit for our niche?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/joseph-content-market-fit.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=Qh314MypshM&t=217",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-joseph-onboarding-payoff",
+    "title": "Show the personal payoff in onboarding",
+    "author": "Joseph Choi; published by Superwall",
+    "url": "https://www.youtube.com/watch?v=Qh314MypshM&t=390",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-10-08",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "emotional payoff",
+      "onboarding",
+      "stress",
+      "feature checklist",
+      "benefits",
+      "Joseph Choi",
+      "Superwall"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Joseph Choi / Superwall: a stress-related onboarding example contrasts a personal outcome with a feature checklist; not measured app performance.",
+    "application": "Sauce synthesis: Use this figure to discuss how can onboarding communicate an emotional payoff instead of listing features? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality.",
+    "visuals": [
+      {
+        "id": "joseph-onboarding-payoff",
+        "title": "Show the personal payoff in onboarding",
+        "timestampSeconds": 390,
+        "publisher": "Superwall",
+        "speaker": "Joseph Choi",
+        "stage": "activation",
+        "kind": "example",
+        "basis": "illustrative",
+        "topics": [
+          "emotional payoff",
+          "onboarding",
+          "stress",
+          "feature checklist",
+          "benefits"
+        ],
+        "caption": "Joseph Choi / Superwall: a stress-related onboarding example contrasts a personal outcome with a feature checklist; not measured app performance.",
+        "decision": "How can onboarding communicate an emotional payoff instead of listing features?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/joseph-onboarding-payoff.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=Qh314MypshM&t=390",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-joseph-study-onboarding",
+    "title": "From student frustration to a relevant study session",
+    "author": "Joseph Choi; published by Superwall",
+    "url": "https://www.youtube.com/watch?v=Qh314MypshM&t=445",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-10-08",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "study app",
+      "student",
+      "personalization",
+      "onboarding sequence",
+      "frustration",
+      "Joseph Choi",
+      "Superwall"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Joseph Choi / Superwall: a study-app sequence connects questions and frustration to a personalized first session.",
+    "application": "Sauce synthesis: Use this figure to discuss how should a study app connect onboarding questions to its first session? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality.",
+    "visuals": [
+      {
+        "id": "joseph-study-onboarding",
+        "title": "From student frustration to a relevant study session",
+        "timestampSeconds": 445,
+        "publisher": "Superwall",
+        "speaker": "Joseph Choi",
+        "stage": "activation",
+        "kind": "flow",
+        "basis": "illustrative",
+        "topics": [
+          "study app",
+          "student",
+          "personalization",
+          "onboarding sequence",
+          "frustration"
+        ],
+        "caption": "Joseph Choi / Superwall: a study-app sequence connects questions and frustration to a personalized first session.",
+        "decision": "How should a study app connect onboarding questions to its first session?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/joseph-study-onboarding.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=Qh314MypshM&t=445",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-joseph-promise-continuity",
+    "title": "Carry the same promise across the acquisition funnel",
+    "author": "Joseph Choi; published by Superwall",
+    "url": "https://www.youtube.com/watch?v=Qh314MypshM&t=487",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-10-08",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "message match",
+      "promise continuity",
+      "cal ai",
+      "video app store onboarding paywall",
+      "funnel consistency",
+      "Joseph Choi",
+      "Superwall"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Joseph Choi / Superwall: Cal AI screens illustrate continuity from video to store, onboarding and paywall; no conversion result is established.",
+    "application": "Sauce synthesis: Use this figure to discuss how do we keep the same promise from our ad to the App Store and paywall? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality.",
+    "visuals": [
+      {
+        "id": "joseph-promise-continuity",
+        "title": "Carry the same promise across the acquisition funnel",
+        "timestampSeconds": 487,
+        "publisher": "Superwall",
+        "speaker": "Joseph Choi",
+        "stage": "activation",
+        "kind": "flow",
+        "basis": "product-example",
+        "topics": [
+          "message match",
+          "promise continuity",
+          "cal ai",
+          "video app store onboarding paywall",
+          "funnel consistency"
+        ],
+        "caption": "Joseph Choi / Superwall: Cal AI screens illustrate continuity from video to store, onboarding and paywall; no conversion result is established.",
+        "decision": "How do we keep the same promise from our ad to the App Store and paywall?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/joseph-promise-continuity.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=Qh314MypshM&t=487",
+        "metrics": [
+          "conversion"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-joseph-views-to-paid",
+    "title": "Measure beyond views through retained payment",
+    "author": "Joseph Choi; published by Superwall",
+    "url": "https://www.youtube.com/watch?v=Qh314MypshM&t=556",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-10-08",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "views to paid",
+      "qualified audience",
+      "trial conversion",
+      "funnel metrics",
+      "stayed paid",
+      "Joseph Choi",
+      "Superwall"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Joseph Choi / Superwall: conceptual stages from attention through onboarding, trial and retained payment; widths do not encode measured conversion rates.",
+    "application": "Sauce synthesis: Use this figure to discuss which funnel metrics connect video views to customers who stay and pay? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality.",
+    "visuals": [
+      {
+        "id": "joseph-views-to-paid",
+        "title": "Measure beyond views through retained payment",
+        "timestampSeconds": 556,
+        "publisher": "Superwall",
+        "speaker": "Joseph Choi",
+        "stage": "acquisition",
+        "kind": "flow",
+        "basis": "conceptual",
+        "topics": [
+          "views to paid",
+          "qualified audience",
+          "trial conversion",
+          "funnel metrics",
+          "stayed paid"
+        ],
+        "caption": "Joseph Choi / Superwall: conceptual stages from attention through onboarding, trial and retained payment; widths do not encode measured conversion rates.",
+        "decision": "Which funnel metrics connect video views to customers who stay and pay?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/joseph-views-to-paid.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=Qh314MypshM&t=556",
+        "metrics": [
+          "conversion",
+          "views"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-joseph-ad-economics",
+    "title": "An illustrative paid acquisition return",
+    "author": "Joseph Choi; published by Superwall",
+    "url": "https://www.youtube.com/watch?v=0mOLs315i04&t=110",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-09-23",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "roas",
+      "ad spend",
+      "paid acquisition economics",
+      "return on ad spend",
+      "Joseph Choi",
+      "Superwall"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Joseph Choi / Superwall: $10 in and $13 out is an illustration, not a profit calculation including fees, service costs, churn or attribution.",
+    "application": "Sauce synthesis: Use this figure to discuss how should I interpret a simple return-on-ad-spend example? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality.",
+    "visuals": [
+      {
+        "id": "joseph-ad-economics",
+        "title": "An illustrative paid acquisition return",
+        "timestampSeconds": 110,
+        "publisher": "Superwall",
+        "speaker": "Joseph Choi",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "basis": "illustrative",
+        "topics": [
+          "roas",
+          "ad spend",
+          "paid acquisition economics",
+          "return on ad spend"
+        ],
+        "caption": "Joseph Choi / Superwall: $10 in and $13 out is an illustration, not a profit calculation including fees, service costs, churn or attribution.",
+        "decision": "How should I interpret a simple return-on-ad-spend example?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/joseph-ad-economics.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=0mOLs315i04&t=110",
+        "metrics": [
+          "ROAS"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-joseph-creative-pyramid",
+    "title": "Three approaches to creative development",
+    "author": "Joseph Choi; published by Superwall",
+    "url": "https://www.youtube.com/watch?v=0mOLs315i04&t=692",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-09-23",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "creative strategy pyramid",
+      "iteration",
+      "referential concepting",
+      "copying",
+      "cross niche",
+      "Joseph Choi",
+      "Superwall"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Joseph Choi / Superwall: reproduction, one-variable iteration and transferring a concept across niches. A strategic model, not permission to reuse assets.",
+    "application": "Sauce synthesis: Use this figure to discuss how do copying, iteration and referential concepting differ? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Joseph’s explanatory examples; no independently audited conversion lift or guarantee of virality.",
+    "visuals": [
+      {
+        "id": "joseph-creative-pyramid",
+        "title": "Three approaches to creative development",
+        "timestampSeconds": 692,
+        "publisher": "Superwall",
+        "speaker": "Joseph Choi",
+        "stage": "acquisition",
+        "kind": "framework",
+        "basis": "conceptual",
+        "topics": [
+          "creative strategy pyramid",
+          "iteration",
+          "referential concepting",
+          "copying",
+          "cross niche"
+        ],
+        "caption": "Joseph Choi / Superwall: reproduction, one-variable iteration and transferring a concept across niches. A strategic model, not permission to reuse assets.",
+        "decision": "How do copying, iteration and referential concepting differ?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/joseph-creative-pyramid.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=0mOLs315i04&t=692",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-hannah-onboarding-experiments",
+    "title": "Onboarding experiments and a reported MRR increase",
+    "author": "Hannah Parvaz; published by Adapty",
+    "url": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=260",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-04-06",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "onboarding experiments",
+      "mrr",
+      "iteration",
+      "59 percent",
+      "Hannah Parvaz",
+      "Adapty"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Hannah Parvaz / Adapty: a client timeline reports +59% MRR through onboarding experiments. Company, year, raw data and causal controls are not disclosed.",
+    "application": "Sauce synthesis: Use this figure to discuss why run a series of onboarding experiments instead of one redesign? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Selected slide and nearby auto-captions reviewed; historical case claims and unsourced statistics are not independently verified.",
+    "visuals": [
+      {
+        "id": "hannah-onboarding-experiments",
+        "title": "Onboarding experiments and a reported MRR increase",
+        "timestampSeconds": 260,
+        "publisher": "Adapty",
+        "speaker": "Hannah Parvaz",
+        "stage": "activation",
+        "kind": "chart",
+        "basis": "self-reported",
+        "topics": [
+          "onboarding experiments",
+          "mrr",
+          "iteration",
+          "59 percent"
+        ],
+        "caption": "Hannah Parvaz / Adapty: a client timeline reports +59% MRR through onboarding experiments. Company, year, raw data and causal controls are not disclosed.",
+        "decision": "Why run a series of onboarding experiments instead of one redesign?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/hannah-onboarding-experiments.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=260",
+        "metrics": [
+          "MRR"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-hannah-permission-timing",
+    "title": "Ask for permissions at a useful moment",
+    "author": "Hannah Parvaz; published by Adapty",
+    "url": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=460",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-04-06",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "permission timing",
+      "system dialogs",
+      "att",
+      "pushy onboarding",
+      "Hannah Parvaz",
+      "Adapty"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Hannah Parvaz / Adapty: avoid stacking permission prompts before users understand their value; a design principle, not a measured lift.",
+    "application": "Sauce synthesis: Use this figure to discuss when should we ask for permissions during onboarding? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Selected slide and nearby auto-captions reviewed; historical case claims and unsourced statistics are not independently verified.",
+    "visuals": [
+      {
+        "id": "hannah-permission-timing",
+        "title": "Ask for permissions at a useful moment",
+        "timestampSeconds": 460,
+        "publisher": "Adapty",
+        "speaker": "Hannah Parvaz",
+        "stage": "activation",
+        "kind": "checklist",
+        "basis": "conceptual",
+        "topics": [
+          "permission timing",
+          "system dialogs",
+          "att",
+          "pushy onboarding"
+        ],
+        "caption": "Hannah Parvaz / Adapty: avoid stacking permission prompts before users understand their value; a design principle, not a measured lift.",
+        "decision": "When should we ask for permissions during onboarding?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/hannah-permission-timing.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=460",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-hannah-personalized-onboarding",
+    "title": "Reflect the user’s chosen goal",
+    "author": "Hannah Parvaz; published by Adapty",
+    "url": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=740",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-04-06",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "personalized onboarding",
+      "goals",
+      "tailored experience",
+      "Hannah Parvaz",
+      "Adapty"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Hannah Parvaz / Adapty: a goal-specific acknowledgement illustrates personalization; the slide does not establish conversion causality.",
+    "application": "Sauce synthesis: Use this figure to discuss how do we reflect a user’s goal in personalized onboarding? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Selected slide and nearby auto-captions reviewed; historical case claims and unsourced statistics are not independently verified.",
+    "visuals": [
+      {
+        "id": "hannah-personalized-onboarding",
+        "title": "Reflect the user’s chosen goal",
+        "timestampSeconds": 740,
+        "publisher": "Adapty",
+        "speaker": "Hannah Parvaz",
+        "stage": "activation",
+        "kind": "example",
+        "basis": "product-example",
+        "topics": [
+          "personalized onboarding",
+          "goals",
+          "tailored experience"
+        ],
+        "caption": "Hannah Parvaz / Adapty: a goal-specific acknowledgement illustrates personalization; the slide does not establish conversion causality.",
+        "decision": "How do we reflect a user’s goal in personalized onboarding?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/hannah-personalized-onboarding.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=740",
+        "metrics": [
+          "conversion"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-hannah-onboarding-trust",
+    "title": "Build trust before asking for commitment",
+    "author": "Hannah Parvaz; published by Adapty",
+    "url": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=850",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-04-06",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "onboarding trust",
+      "social proof",
+      "testimonials",
+      "reviews",
+      "Hannah Parvaz",
+      "Adapty"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Hannah Parvaz / Adapty: reviews and product proof within onboarding. The displayed user count is an example, not independently verified evidence.",
+    "application": "Sauce synthesis: Use this figure to discuss where can social proof build trust in onboarding? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Selected slide and nearby auto-captions reviewed; historical case claims and unsourced statistics are not independently verified.",
+    "visuals": [
+      {
+        "id": "hannah-onboarding-trust",
+        "title": "Build trust before asking for commitment",
+        "timestampSeconds": 850,
+        "publisher": "Adapty",
+        "speaker": "Hannah Parvaz",
+        "stage": "activation",
+        "kind": "example",
+        "basis": "product-example",
+        "topics": [
+          "onboarding trust",
+          "social proof",
+          "testimonials",
+          "reviews"
+        ],
+        "caption": "Hannah Parvaz / Adapty: reviews and product proof within onboarding. The displayed user count is an example, not independently verified evidence.",
+        "decision": "Where can social proof build trust in onboarding?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/hannah-onboarding-trust.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=850",
+        "metrics": [
+          "views"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-hannah-iteration-loop",
+    "title": "Repeat the learning and testing loop",
+    "author": "Hannah Parvaz; published by Adapty",
+    "url": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=1160",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-04-06",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "iteration loop",
+      "continuous experimentation",
+      "learn test",
+      "onboarding testing",
+      "Hannah Parvaz",
+      "Adapty"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Hannah Parvaz / Adapty: repeated learning and testing as an ongoing loop, not a one-time onboarding redesign.",
+    "application": "Sauce synthesis: Use this figure to discuss how do we organize a continuous onboarding learning loop? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Selected slide and nearby auto-captions reviewed; historical case claims and unsourced statistics are not independently verified.",
+    "visuals": [
+      {
+        "id": "hannah-iteration-loop",
+        "title": "Repeat the learning and testing loop",
+        "timestampSeconds": 1160,
+        "publisher": "Adapty",
+        "speaker": "Hannah Parvaz",
+        "stage": "activation",
+        "kind": "flow",
+        "basis": "conceptual",
+        "topics": [
+          "iteration loop",
+          "continuous experimentation",
+          "learn test",
+          "onboarding testing"
+        ],
+        "caption": "Hannah Parvaz / Adapty: repeated learning and testing as an ongoing loop, not a one-time onboarding redesign.",
+        "decision": "How do we organize a continuous onboarding learning loop?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/hannah-iteration-loop.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=kYFmKH30YE8&t=1160",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-patrick-renewal-revenue",
+    "title": "Renewals and acquisition costs",
+    "author": "Patrick Falzon; published by Adapty",
+    "url": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=250",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-04-06",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "renewal revenue",
+      "recurring revenue",
+      "renewal cac",
+      "Patrick Falzon",
+      "Adapty"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Patrick Falzon / Adapty: a roughly 70% renewal-revenue share is a speaker claim; $0 renewal CAC does not mean zero retention or servicing cost.",
+    "application": "Sauce synthesis: Use this figure to discuss how should we distinguish renewal revenue from new-user acquisition economics? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical speaker claims and illustrative analysis; no independent raw-data verification. Benchmarks are not transferable targets without comparable cohorts.",
+    "visuals": [
+      {
+        "id": "patrick-renewal-revenue",
+        "title": "Renewals and acquisition costs",
+        "timestampSeconds": 250,
+        "publisher": "Adapty",
+        "speaker": "Patrick Falzon",
+        "stage": "retention",
+        "kind": "comparison",
+        "basis": "self-reported",
+        "topics": [
+          "renewal revenue",
+          "recurring revenue",
+          "renewal cac"
+        ],
+        "caption": "Patrick Falzon / Adapty: a roughly 70% renewal-revenue share is a speaker claim; $0 renewal CAC does not mean zero retention or servicing cost.",
+        "decision": "How should we distinguish renewal revenue from new-user acquisition economics?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/patrick-renewal-revenue.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=250",
+        "metrics": [
+          "retention"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-patrick-paywall-testing",
+    "title": "Paywall reach and a sustained testing program",
+    "author": "Patrick Falzon; published by Adapty",
+    "url": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=500",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-04-06",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "paywall testing",
+      "day zero",
+      "paywall reach",
+      "test frequency",
+      "Patrick Falzon",
+      "Adapty"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Patrick Falzon / Adapty: reported day-zero conversions and test-frequency comparisons; the slide supplies no cohort definitions or causal experiment.",
+    "application": "Sauce synthesis: Use this figure to discuss why measure paywall reach and test repeatedly? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical speaker claims and illustrative analysis; no independent raw-data verification. Benchmarks are not transferable targets without comparable cohorts.",
+    "visuals": [
+      {
+        "id": "patrick-paywall-testing",
+        "title": "Paywall reach and a sustained testing program",
+        "timestampSeconds": 500,
+        "publisher": "Adapty",
+        "speaker": "Patrick Falzon",
+        "stage": "monetization",
+        "kind": "comparison",
+        "basis": "self-reported",
+        "topics": [
+          "paywall testing",
+          "day zero",
+          "paywall reach",
+          "test frequency"
+        ],
+        "caption": "Patrick Falzon / Adapty: reported day-zero conversions and test-frequency comparisons; the slide supplies no cohort definitions or causal experiment.",
+        "decision": "Why measure paywall reach and test repeatedly?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/patrick-paywall-testing.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=500",
+        "metrics": [
+          "conversion"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-patrick-pricing-trials",
+    "title": "Trials and subscription plan choices",
+    "author": "Patrick Falzon; published by Adapty",
+    "url": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=880",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-04-06",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "pricing strategy",
+      "free trial",
+      "monthly annual",
+      "ltv",
+      "plan duration",
+      "Patrick Falzon",
+      "Adapty"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Patrick Falzon / Adapty: reported trial/plan comparisons; the under-10% cross-app price-shopping figure is explicitly marked opinion.",
+    "application": "Sauce synthesis: Use this figure to discuss what should we test about free trials and monthly versus annual plans? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical speaker claims and illustrative analysis; no independent raw-data verification. Benchmarks are not transferable targets without comparable cohorts.",
+    "visuals": [
+      {
+        "id": "patrick-pricing-trials",
+        "title": "Trials and subscription plan choices",
+        "timestampSeconds": 880,
+        "publisher": "Adapty",
+        "speaker": "Patrick Falzon",
+        "stage": "monetization",
+        "kind": "comparison",
+        "basis": "self-reported",
+        "topics": [
+          "pricing strategy",
+          "free trial",
+          "monthly annual",
+          "ltv",
+          "plan duration"
+        ],
+        "caption": "Patrick Falzon / Adapty: reported trial/plan comparisons; the under-10% cross-app price-shopping figure is explicitly marked opinion.",
+        "decision": "What should we test about free trials and monthly versus annual plans?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/patrick-pricing-trials.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=880",
+        "metrics": [
+          "LTV"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-patrick-retention-compounding",
+    "title": "How retention changes can compound",
+    "author": "Patrick Falzon; published by Adapty",
+    "url": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=1230",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-04-06",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "retention compounding",
+      "churn",
+      "lifetime value",
+      "ltv sensitivity",
+      "Patrick Falzon",
+      "Adapty"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Patrick Falzon / Adapty: illustrative LTV sensitivity to retention improvements; not an observed cohort curve or forecast for another app.",
+    "application": "Sauce synthesis: Use this figure to discuss how do retention improvements compound into lifetime value? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical speaker claims and illustrative analysis; no independent raw-data verification. Benchmarks are not transferable targets without comparable cohorts.",
+    "visuals": [
+      {
+        "id": "patrick-retention-compounding",
+        "title": "How retention changes can compound",
+        "timestampSeconds": 1230,
+        "publisher": "Adapty",
+        "speaker": "Patrick Falzon",
+        "stage": "retention",
+        "kind": "chart",
+        "basis": "illustrative",
+        "topics": [
+          "retention compounding",
+          "churn",
+          "lifetime value",
+          "ltv sensitivity"
+        ],
+        "caption": "Patrick Falzon / Adapty: illustrative LTV sensitivity to retention improvements; not an observed cohort curve or forecast for another app.",
+        "decision": "How do retention improvements compound into lifetime value?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/patrick-retention-compounding.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=1230",
+        "metrics": [
+          "LTV",
+          "retention"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-patrick-ltv-experiment-checks",
+    "title": "Check retention before naming an experiment winner",
+    "author": "Patrick Falzon; published by Adapty",
+    "url": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=1675",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-04-06",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "local maxima",
+      "retention guardrail",
+      "ltv experiment",
+      "hard paywall",
+      "Patrick Falzon",
+      "Adapty"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Patrick Falzon / Adapty: evaluate monetization choices with retention sensitivity and avoid stopping at a local optimum.",
+    "application": "Sauce synthesis: Use this figure to discuss how do we avoid a local maximum when testing a hard paywall? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical speaker claims and illustrative analysis; no independent raw-data verification. Benchmarks are not transferable targets without comparable cohorts.",
+    "visuals": [
+      {
+        "id": "patrick-ltv-experiment-checks",
+        "title": "Check retention before naming an experiment winner",
+        "timestampSeconds": 1675,
+        "publisher": "Adapty",
+        "speaker": "Patrick Falzon",
+        "stage": "monetization",
+        "kind": "checklist",
+        "basis": "conceptual",
+        "topics": [
+          "local maxima",
+          "retention guardrail",
+          "ltv experiment",
+          "hard paywall"
+        ],
+        "caption": "Patrick Falzon / Adapty: evaluate monetization choices with retention sensitivity and avoid stopping at a local optimum.",
+        "decision": "How do we avoid a local maximum when testing a hard paywall?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/patrick-ltv-experiment-checks.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=1675",
+        "metrics": [
+          "LTV",
+          "retention"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-patrick-trial-benchmarks",
+    "title": "Reported install-to-trial comparisons",
+    "author": "Patrick Falzon; published by Adapty",
+    "url": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=1960",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-04-06",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "install trial conversion",
+      "benchmark comparison",
+      "trial start",
+      "Patrick Falzon",
+      "Adapty"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Patrick Falzon / Adapty: slide contrasts 3–7% with a reported 15%+ internal benchmark; populations, platforms and dates are unspecified.",
+    "application": "Sauce synthesis: Use this figure to discuss can we use an install-to-trial benchmark as a target? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical speaker claims and illustrative analysis; no independent raw-data verification. Benchmarks are not transferable targets without comparable cohorts.",
+    "visuals": [
+      {
+        "id": "patrick-trial-benchmarks",
+        "title": "Reported install-to-trial comparisons",
+        "timestampSeconds": 1960,
+        "publisher": "Adapty",
+        "speaker": "Patrick Falzon",
+        "stage": "monetization",
+        "kind": "comparison",
+        "basis": "self-reported",
+        "topics": [
+          "install trial conversion",
+          "benchmark comparison",
+          "trial start"
+        ],
+        "caption": "Patrick Falzon / Adapty: slide contrasts 3–7% with a reported 15%+ internal benchmark; populations, platforms and dates are unspecified.",
+        "decision": "Can we use an install-to-trial benchmark as a target?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/patrick-trial-benchmarks.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=DWUwTC_HuG8&t=1960",
+        "metrics": [
+          "conversion"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-andy-audacy-message-match",
+    "title": "Audacy: carry a driving use case into store creative",
+    "author": "Andy Carvell; published by Adapty",
+    "url": "https://www.youtube.com/watch?v=Tid8-QMfpEE&t=800",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-08-31",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "audacy",
+      "app store creative",
+      "driving",
+      "seasonal screenshots",
+      "message match",
+      "Andy Carvell",
+      "Adapty"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Andy Carvell / Phiture, published by Adapty: Audacy creative variants with a displayed +7.1% result; sample, metric definition and test window are absent.",
+    "application": "Sauce synthesis: Use this figure to discuss how can product usage signals guide App Store screenshots? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical reported example. Do not claim the graphic establishes a general conversion lift.",
+    "visuals": [
+      {
+        "id": "andy-audacy-message-match",
+        "title": "Audacy: carry a driving use case into store creative",
+        "timestampSeconds": 800,
+        "publisher": "Adapty",
+        "speaker": "Andy Carvell",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "basis": "self-reported",
+        "topics": [
+          "audacy",
+          "app store creative",
+          "driving",
+          "seasonal screenshots",
+          "message match"
+        ],
+        "caption": "Andy Carvell / Phiture, published by Adapty: Audacy creative variants with a displayed +7.1% result; sample, metric definition and test window are absent.",
+        "decision": "How can product usage signals guide App Store screenshots?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/andy-audacy-message-match.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=Tid8-QMfpEE&t=800",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-andy-daily-yoga-personalization",
+    "title": "Daily Yoga: paywall personalization examples",
+    "author": "Andy Carvell; published by Adapty",
+    "url": "https://www.youtube.com/watch?v=Tid8-QMfpEE&t=1020",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-08-31",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "daily yoga",
+      "paywall personalization",
+      "first party data",
+      "segmentation",
+      "Andy Carvell",
+      "Adapty"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Andy Carvell / Phiture, published by Adapty; slide credits Adapty imagery. Two Daily Yoga paywalls illustrate segmentation, not measured uplift.",
+    "application": "Sauce synthesis: Use this figure to discuss what can first-party data change on a personalized paywall? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical product examples; do not infer sensitive traits or a causal conversion result from the screenshots.",
+    "visuals": [
+      {
+        "id": "andy-daily-yoga-personalization",
+        "title": "Daily Yoga: paywall personalization examples",
+        "timestampSeconds": 1020,
+        "publisher": "Adapty",
+        "speaker": "Andy Carvell",
+        "stage": "monetization",
+        "kind": "comparison",
+        "basis": "product-example",
+        "topics": [
+          "daily yoga",
+          "paywall personalization",
+          "first party data",
+          "segmentation"
+        ],
+        "caption": "Andy Carvell / Phiture, published by Adapty; slide credits Adapty imagery. Two Daily Yoga paywalls illustrate segmentation, not measured uplift.",
+        "decision": "What can first-party data change on a personalized paywall?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/andy-daily-yoga-personalization.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=Tid8-QMfpEE&t=1020",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-ladder-pmf-survey",
+    "title": "Ladder: product-market-fit and price-sensitivity surveys",
+    "author": "Greg Stewart; published by RevenueCat",
+    "url": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=670",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-10-21",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "ladder pmf survey",
+      "very disappointed",
+      "superhuman framework",
+      "product market fit",
+      "Greg Stewart",
+      "RevenueCat",
+      "ladder price segments",
+      "disappointment",
+      "price sensitivity",
+      "nps",
+      "pmf pricing"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Greg Stewart / RevenueCat: Ladder’s paid-member PMF survey shows 50% very, 44% somewhat and 6% not disappointed; selected paid members, not all downloads. Greg Stewart / RevenueCat: “somewhat” versus “very disappointed” member segments differ in price feedback and NPS; observational survey comparisons.",
+    "application": "Sauce synthesis: Use this figure to discuss how can a paid-member disappointment survey diagnose product-market fit? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical Ladder data presented by its CEO. No raw cohorts, error bars or causal identification; do not generalize exact pricing or retention to other apps.",
+    "visuals": [
+      {
+        "id": "ladder-pmf-survey",
+        "title": "Ladder: the product-market-fit survey",
+        "timestampSeconds": 670,
+        "publisher": "RevenueCat",
+        "speaker": "Greg Stewart",
+        "stage": "validation",
+        "kind": "chart",
+        "basis": "self-reported",
+        "topics": [
+          "ladder pmf survey",
+          "very disappointed",
+          "superhuman framework",
+          "product market fit"
+        ],
+        "caption": "Greg Stewart / RevenueCat: Ladder’s paid-member PMF survey shows 50% very, 44% somewhat and 6% not disappointed; selected paid members, not all downloads.",
+        "decision": "How can a paid-member disappointment survey diagnose product-market fit?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/ladder-pmf-survey.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=670",
+        "metrics": []
+      },
+      {
+        "id": "ladder-price-segments",
+        "title": "Ladder: price sensitivity differs across PMF segments",
+        "timestampSeconds": 670,
+        "publisher": "RevenueCat",
+        "speaker": "Greg Stewart",
+        "stage": "monetization",
+        "kind": "comparison",
+        "basis": "self-reported",
+        "topics": [
+          "ladder price segments",
+          "disappointment",
+          "price sensitivity",
+          "nps",
+          "pmf pricing"
+        ],
+        "caption": "Greg Stewart / RevenueCat: “somewhat” versus “very disappointed” member segments differ in price feedback and NPS; observational survey comparisons.",
+        "decision": "How can price objections differ between our strongest and weaker customer segments?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/ladder-price-segments.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=670",
+        "metrics": [
+          "NPS"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-ladder-willingness-to-pay",
+    "title": "Ladder: willingness to pay across customer cohorts",
+    "author": "Greg Stewart; published by RevenueCat",
+    "url": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=1030",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-10-21",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "ladder willingness pay",
+      "van westendorp",
+      "churned members",
+      "unconverted trials",
+      "pricing research",
+      "Greg Stewart",
+      "RevenueCat"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Greg Stewart / RevenueCat: Van Westendorp price ranges differ for current, churned and unconverted users and product bundles; historical survey estimates.",
+    "application": "Sauce synthesis: Use this figure to discuss how should willingness-to-pay research compare current, churned and unconverted users? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical Ladder data presented by its CEO. No raw cohorts, error bars or causal identification; do not generalize exact pricing or retention to other apps.",
+    "visuals": [
+      {
+        "id": "ladder-willingness-to-pay",
+        "title": "Ladder: willingness to pay across customer cohorts",
+        "timestampSeconds": 1030,
+        "publisher": "RevenueCat",
+        "speaker": "Greg Stewart",
+        "stage": "monetization",
+        "kind": "chart",
+        "basis": "self-reported",
+        "topics": [
+          "ladder willingness pay",
+          "van westendorp",
+          "churned members",
+          "unconverted trials",
+          "pricing research"
+        ],
+        "caption": "Greg Stewart / RevenueCat: Van Westendorp price ranges differ for current, churned and unconverted users and product bundles; historical survey estimates.",
+        "decision": "How should willingness-to-pay research compare current, churned and unconverted users?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/ladder-willingness-to-pay.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=1030",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-ladder-workouts-retention",
+    "title": "Ladder: early workouts and six-month retention",
+    "author": "Greg Stewart; published by RevenueCat",
+    "url": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=1130",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-10-21",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "ladder early workouts",
+      "six month retention",
+      "activation event",
+      "trial workouts",
+      "first week",
+      "Greg Stewart",
+      "RevenueCat"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Greg Stewart / RevenueCat: more trial and first-week workouts correlate with six-month retention. The chart omits numeric y-axis values and cohort counts.",
+    "application": "Sauce synthesis: Use this figure to discuss which early product actions are associated with six-month retention? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical Ladder data presented by its CEO. No raw cohorts, error bars or causal identification; do not generalize exact pricing or retention to other apps.",
+    "visuals": [
+      {
+        "id": "ladder-workouts-retention",
+        "title": "Ladder: early workouts and six-month retention",
+        "timestampSeconds": 1130,
+        "publisher": "RevenueCat",
+        "speaker": "Greg Stewart",
+        "stage": "retention",
+        "kind": "chart",
+        "basis": "self-reported",
+        "topics": [
+          "ladder early workouts",
+          "six month retention",
+          "activation event",
+          "trial workouts",
+          "first week"
+        ],
+        "caption": "Greg Stewart / RevenueCat: more trial and first-week workouts correlate with six-month retention. The chart omits numeric y-axis values and cohort counts.",
+        "decision": "Which early product actions are associated with six-month retention?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/ladder-workouts-retention.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=1130",
+        "metrics": [
+          "retention"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-ladder-growth-metrics",
+    "title": "Ladder: stage-specific growth objectives and metrics",
+    "author": "Greg Stewart; published by RevenueCat",
+    "url": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=1300",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-10-21",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "ladder growth objectives",
+      "tiktok funnel",
+      "ctr",
+      "conversion events",
+      "trial workouts",
+      "paid members",
+      "Greg Stewart",
+      "RevenueCat"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Greg Stewart / RevenueCat: objective-to-metric mapping from TikTok learning through creative, activation and paid membership; a process, not universal thresholds.",
+    "application": "Sauce synthesis: Use this figure to discuss which metric should each stage of a TikTok growth program optimize? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical Ladder data presented by its CEO. No raw cohorts, error bars or causal identification; do not generalize exact pricing or retention to other apps.",
+    "visuals": [
+      {
+        "id": "ladder-growth-metrics",
+        "title": "Ladder: stage-specific growth objectives and metrics",
+        "timestampSeconds": 1300,
+        "publisher": "RevenueCat",
+        "speaker": "Greg Stewart",
+        "stage": "acquisition",
+        "kind": "framework",
+        "basis": "conceptual",
+        "topics": [
+          "ladder growth objectives",
+          "tiktok funnel",
+          "ctr",
+          "conversion events",
+          "trial workouts",
+          "paid members"
+        ],
+        "caption": "Greg Stewart / RevenueCat: objective-to-metric mapping from TikTok learning through creative, activation and paid membership; a process, not universal thresholds.",
+        "decision": "Which metric should each stage of a TikTok growth program optimize?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/ladder-growth-metrics.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=1300",
+        "metrics": [
+          "CTR",
+          "conversion"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-ladder-onboarding-map",
+    "title": "Ladder: a personalized onboarding sequence",
+    "author": "Greg Stewart; published by RevenueCat",
+    "url": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=1079",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-10-21",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "ladder onboarding sequence",
+      "fitness quiz",
+      "personalized onboarding",
+      "program matching",
+      "Greg Stewart",
+      "RevenueCat"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Greg Stewart / RevenueCat: Ladder’s branching onboarding overview. Small screen text is a sequence reference, not suitable for detailed copy critique.",
+    "application": "Sauce synthesis: Use this figure to discuss how does a fitness quiz map users into a personalized onboarding sequence? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical Ladder data presented by its CEO. No raw cohorts, error bars or causal identification; do not generalize exact pricing or retention to other apps.",
+    "visuals": [
+      {
+        "id": "ladder-onboarding-map",
+        "title": "Ladder: a personalized onboarding sequence",
+        "timestampSeconds": 1079,
+        "publisher": "RevenueCat",
+        "speaker": "Greg Stewart",
+        "stage": "activation",
+        "kind": "flow",
+        "basis": "product-example",
+        "topics": [
+          "ladder onboarding sequence",
+          "fitness quiz",
+          "personalized onboarding",
+          "program matching"
+        ],
+        "caption": "Greg Stewart / RevenueCat: Ladder’s branching onboarding overview. Small screen text is a sequence reference, not suitable for detailed copy critique.",
+        "decision": "How does a fitness quiz map users into a personalized onboarding sequence?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/ladder-onboarding-map.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=HiVO4RK7KAw&t=1079",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-duolingo-growth-loop",
+    "title": "Duolingo’s free-product growth loop",
+    "author": "Natalia Castillejo; published by RevenueCat",
+    "url": "https://www.youtube.com/watch?v=fDJ5qzjSZXI&t=610",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-10-21",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "duolingo flywheel",
+      "free product",
+      "word mouth",
+      "brand love",
+      "monetization loop",
+      "Natalia Castillejo",
+      "RevenueCat"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI. AI-assisted presenter cleanup; conceptual labels and arrow directions checked against the source.",
+    "summary": "Natalia Castillejo / RevenueCat: monetization supports the free experience, brand affinity, word of mouth and user growth. A causal hypothesis, not a measured effect size. Presenter inset removed with AI-assisted cleanup; labels checked against the source.",
+    "application": "Sauce synthesis: Use this figure to discuss how can a free product and monetization reinforce word-of-mouth growth? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Conceptual operating model, not evidence that removing a paywall will produce growth in another app.",
+    "visuals": [
+      {
+        "id": "duolingo-growth-loop",
+        "title": "Duolingo’s free-product growth loop",
+        "timestampSeconds": 610,
+        "publisher": "RevenueCat",
+        "speaker": "Natalia Castillejo",
+        "stage": "strategy",
+        "kind": "flow",
+        "basis": "conceptual",
+        "topics": [
+          "duolingo flywheel",
+          "free product",
+          "word mouth",
+          "brand love",
+          "monetization loop"
+        ],
+        "caption": "Natalia Castillejo / RevenueCat: monetization supports the free experience, brand affinity, word of mouth and user growth. A causal hypothesis, not a measured effect size. Presenter inset removed with AI-assisted cleanup; labels checked against the source.",
+        "decision": "How can a free product and monetization reinforce word-of-mouth growth?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/duolingo-growth-loop.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=fDJ5qzjSZXI&t=610",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-duolingo-learning-gaps",
+    "title": "Duolingo: map premium value to learning gaps",
+    "author": "Natalia Castillejo; published by RevenueCat",
+    "url": "https://www.youtube.com/watch?v=fDJ5qzjSZXI&t=1770",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-10-21",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "duolingo learning gaps",
+      "premium value",
+      "speaking listening",
+      "ai features",
+      "learning problem",
+      "Natalia Castillejo",
+      "RevenueCat"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI. AI-assisted presenter cleanup; conceptual labels and arrow directions checked against the source.",
+    "summary": "Natalia Castillejo / RevenueCat: premium ideas organized around understanding mistakes, conversation practice and real-world readiness. Presenter inset removed with AI-assisted cleanup; labels checked against the source.",
+    "application": "Sauce synthesis: Use this figure to discuss how should an education app choose useful premium AI features? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Product strategy examples; no isolated retention or revenue effect is established.",
+    "visuals": [
+      {
+        "id": "duolingo-learning-gaps",
+        "title": "Duolingo: map premium value to learning gaps",
+        "timestampSeconds": 1770,
+        "publisher": "RevenueCat",
+        "speaker": "Natalia Castillejo",
+        "stage": "monetization",
+        "kind": "framework",
+        "basis": "conceptual",
+        "topics": [
+          "duolingo learning gaps",
+          "premium value",
+          "speaking listening",
+          "ai features",
+          "learning problem"
+        ],
+        "caption": "Natalia Castillejo / RevenueCat: premium ideas organized around understanding mistakes, conversation practice and real-world readiness. Presenter inset removed with AI-assisted cleanup; labels checked against the source.",
+        "decision": "How should an education app choose useful premium AI features?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/duolingo-learning-gaps.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=fDJ5qzjSZXI&t=1770",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-duolingo-leaderboard",
+    "title": "Duolingo: a reachable peer competition",
+    "author": "Natalia Castillejo; published by RevenueCat",
+    "url": "https://www.youtube.com/watch?v=fDJ5qzjSZXI&t=1180",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-10-21",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "duolingo leaderboard",
+      "peer competition",
+      "gamification",
+      "xp",
+      "habit",
+      "Natalia Castillejo",
+      "RevenueCat"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Natalia Castillejo / RevenueCat: a league screen illustrates competition among peers with comparable progress. Historical product example, not a retention test.",
+    "application": "Sauce synthesis: Use this figure to discuss what does reachable peer competition look like in a habit app? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "The screen does not prove that leaderboards improve retention in every audience.",
+    "visuals": [
+      {
+        "id": "duolingo-leaderboard",
+        "title": "Duolingo: a reachable peer competition",
+        "timestampSeconds": 1180,
+        "publisher": "RevenueCat",
+        "speaker": "Natalia Castillejo",
+        "stage": "retention",
+        "kind": "example",
+        "basis": "product-example",
+        "topics": [
+          "duolingo leaderboard",
+          "peer competition",
+          "gamification",
+          "xp",
+          "habit"
+        ],
+        "caption": "Natalia Castillejo / RevenueCat: a league screen illustrates competition among peers with comparable progress. Historical product example, not a retention test.",
+        "decision": "What does reachable peer competition look like in a habit app?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/duolingo-leaderboard.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=fDJ5qzjSZXI&t=1180",
+        "metrics": [
+          "retention"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-loseit-platform-warning",
+    "title": "Lose It!: long-term Android warning signals",
+    "author": "Danielle Goryl and Burton; published by RevenueCat",
+    "url": "https://www.youtube.com/watch?v=n6f0UVbATng&t=300",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-10-21",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "lose it barcode",
+      "android ratings",
+      "platform difference",
+      "free feature paywall",
+      "negative reviews",
+      "Danielle Goryl and Burton",
+      "RevenueCat"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Danielle Goryl and Burton / RevenueCat: moving a free barcode feature behind payment preceded Android rating and acquisition problems. Directional retrospective, not effect sizes.",
+    "application": "Sauce synthesis: Use this figure to discuss what risks should we monitor after paywalling a formerly free feature? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Platform-specific retrospective; early iOS results did not establish long-term Android performance.",
+    "visuals": [
+      {
+        "id": "loseit-platform-warning",
+        "title": "Lose It!: long-term Android warning signals",
+        "timestampSeconds": 300,
+        "publisher": "RevenueCat",
+        "speaker": "Danielle Goryl and Burton",
+        "stage": "monetization",
+        "kind": "framework",
+        "basis": "self-reported",
+        "topics": [
+          "lose it barcode",
+          "android ratings",
+          "platform difference",
+          "free feature paywall",
+          "negative reviews"
+        ],
+        "caption": "Danielle Goryl and Burton / RevenueCat: moving a free barcode feature behind payment preceded Android rating and acquisition problems. Directional retrospective, not effect sizes.",
+        "decision": "What risks should we monitor after paywalling a formerly free feature?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/loseit-platform-warning.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=n6f0UVbATng&t=300",
+        "metrics": [
+          "ratings",
+          "views"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-loseit-rating-recovery",
+    "title": "Lose It!: platform ratings after different interventions",
+    "author": "Danielle Goryl and Burton; published by RevenueCat",
+    "url": "https://www.youtube.com/watch?v=n6f0UVbATng&t=595",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-10-21",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "lose it rating recovery",
+      "app store play store",
+      "platform parity",
+      "ratings",
+      "Danielle Goryl and Burton",
+      "RevenueCat"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Lose It! / RevenueCat: displayed 4.76 App Store and 4.44 Play Store ratings. Slide credits Sensor Tower and explicitly says the graph is not to scale.",
+    "application": "Sauce synthesis: Use this figure to discuss how should we compare rating recovery across iOS and Android? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical snapshot with multiple interventions; not a controlled test or current ratings. Preserve the not-to-scale warning.",
+    "visuals": [
+      {
+        "id": "loseit-rating-recovery",
+        "title": "Lose It!: platform ratings after different interventions",
+        "timestampSeconds": 595,
+        "publisher": "RevenueCat",
+        "speaker": "Danielle Goryl and Burton",
+        "stage": "retention",
+        "kind": "comparison",
+        "basis": "self-reported",
+        "topics": [
+          "lose it rating recovery",
+          "app store play store",
+          "platform parity",
+          "ratings"
+        ],
+        "caption": "Lose It! / RevenueCat: displayed 4.76 App Store and 4.44 Play Store ratings. Slide credits Sensor Tower and explicitly says the graph is not to scale.",
+        "decision": "How should we compare rating recovery across iOS and Android?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/loseit-rating-recovery.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=n6f0UVbATng&t=595",
+        "metrics": [
+          "ratings"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-brett-acquisition-funnel",
+    "title": "Brett: finding an onboarding drop-off in a small launch",
+    "author": "Brett Malinowski; published by Brett Malinowski",
+    "url": "https://www.youtube.com/watch?v=y-eBAr1uRDQ&t=500",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-07-29",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "brett whop",
+      "acquisition funnel",
+      "chart cast",
+      "onboarding dropoff",
+      "visited",
+      "small sample",
+      "Brett Malinowski",
+      "Brett Malinowski"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Brett Malinowski: a displayed 14-day funnel starts at 160 visitors; 50 begin and 14 generate a chart. Percentages use all visits, not previous-step denominators.",
+    "application": "Sauce synthesis: Use this figure to discuss how do we find the largest onboarding leak in a small launch funnel? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Displayed founder dashboard, not audited. Trial credit-card entry is not collected revenue or profitability. Excludes the AI-generated benchmark table, whose numbers are not verified.",
+    "visuals": [
+      {
+        "id": "brett-acquisition-funnel",
+        "title": "Brett: finding an onboarding drop-off in a small launch",
+        "timestampSeconds": 500,
+        "publisher": "Brett Malinowski",
+        "speaker": "Brett Malinowski",
+        "stage": "activation",
+        "kind": "chart",
+        "basis": "self-reported",
+        "topics": [
+          "brett whop",
+          "acquisition funnel",
+          "chart cast",
+          "onboarding dropoff",
+          "visited",
+          "small sample"
+        ],
+        "caption": "Brett Malinowski: a displayed 14-day funnel starts at 160 visitors; 50 begin and 14 generate a chart. Percentages use all visits, not previous-step denominators.",
+        "decision": "How do we find the largest onboarding leak in a small launch funnel?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/brett-acquisition-funnel.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=y-eBAr1uRDQ&t=500",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-brett-mobile-form",
+    "title": "Brett: inspect real mobile form friction",
+    "author": "Brett Malinowski; published by Brett Malinowski",
+    "url": "https://www.youtube.com/watch?v=y-eBAr1uRDQ&t=555",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-07-29",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "brett whop",
+      "mobile form friction",
+      "birth time",
+      "input validation",
+      "disabled button",
+      "Brett Malinowski",
+      "Brett Malinowski"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Brett Malinowski: the mobile birth-time form illustrates a reported input-validation problem; this frame shows the field, not a controlled before/after result.",
+    "application": "Sauce synthesis: Use this figure to discuss why should we test mobile form inputs before buying more traffic? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Speaker reports location/time input bugs and subsequent trial entries. No causal test; astrology product claims are not validated.",
+    "visuals": [
+      {
+        "id": "brett-mobile-form",
+        "title": "Brett: inspect real mobile form friction",
+        "timestampSeconds": 555,
+        "publisher": "Brett Malinowski",
+        "speaker": "Brett Malinowski",
+        "stage": "activation",
+        "kind": "example",
+        "basis": "product-example",
+        "topics": [
+          "brett whop",
+          "mobile form friction",
+          "birth time",
+          "input validation",
+          "disabled button"
+        ],
+        "caption": "Brett Malinowski: the mobile birth-time form illustrates a reported input-validation problem; this frame shows the field, not a controlled before/after result.",
+        "decision": "Why should we test mobile form inputs before buying more traffic?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/brett-mobile-form.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=y-eBAr1uRDQ&t=555",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "podcast-visual-cardpointers-partner-links",
+    "title": "CardPointers: incentives and attributable partner links",
+    "author": "Emmanuel Crouvisier; published by RevenueCat",
+    "url": "https://www.youtube.com/watch?v=k2t0nNHQDzI&t=1000",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2025-10-29",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "cardpointers",
+      "partner links",
+      "creator rev share",
+      "discount attribution",
+      "affiliate checkout",
+      "Emmanuel Crouvisier",
+      "RevenueCat"
+    ],
+    "coverage": "Selected native video frame and surrounding auto-captions reviewed; storyboard screening is not full-video review. Presenter panels removed; product-screen people remain where they are part of the demonstrated UI.",
+    "summary": "Emmanuel Crouvisier / RevenueCat: partner discounts and memorable links connect creator incentives with attribution. Historical strategy slide.",
+    "application": "Sauce synthesis: Use this figure to discuss how can creator partner links combine an incentive with attribution? Ground any decision in the current product’s own cohorts and constraints.",
+    "limits": "Historical platform-fee discussion is not current fee or policy guidance; verify applicable store terms before implementation.",
+    "visuals": [
+      {
+        "id": "cardpointers-partner-links",
+        "title": "CardPointers: incentives and attributable partner links",
+        "timestampSeconds": 1000,
+        "publisher": "RevenueCat",
+        "speaker": "Emmanuel Crouvisier",
+        "stage": "acquisition",
+        "kind": "checklist",
+        "basis": "conceptual",
+        "topics": [
+          "cardpointers",
+          "partner links",
+          "creator rev share",
+          "discount attribution",
+          "affiliate checkout"
+        ],
+        "caption": "Emmanuel Crouvisier / RevenueCat: partner discounts and memorable links connect creator incentives with attribution. Historical strategy slide.",
+        "decision": "How can creator partner links combine an incentive with attribution?",
+        "url": "https://gimmethesauce.com/research/podcast-visuals/cardpointers-partner-links.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=k2t0nNHQDzI&t=1000",
+        "metrics": []
+      }
+    ]
   }
 ]

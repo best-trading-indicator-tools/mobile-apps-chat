@@ -14,7 +14,7 @@
     "guidelines:refresh": "node --import tsx scripts/refresh-apple-guidelines.mts",
     "research:refresh": "node --import tsx scripts/refresh-founders.mts",
     "research:check": "node --import tsx --test tests/research-refresh.test.ts",
-    "prebuild": "node scripts/build-founders.mjs && node scripts/build-blog.mjs && node scripts/build-search-sitemap.mjs && node scripts/prepare-speech.mjs && npm run integrations:sync -- --check",
+    "prebuild": "node scripts/build-founders.mjs && node scripts/build-blog.mjs && node scripts/build-search-sitemap.mjs && node scripts/prepare-speech.mjs && npm run integrations:sync -- --check && npm run visuals:check",
     "predev": "node scripts/build-founders.mjs && node scripts/build-blog.mjs && node scripts/build-search-sitemap.mjs && node scripts/prepare-speech.mjs",
     "test": "node --conditions=react-server --import tsx --test tests/*.test.ts",
     "pretest": "node scripts/build-blog.mjs",
@@ -24,7 +24,9 @@
     "integrations:check": "npm run integrations:sync -- --check && node --conditions=react-server --import tsx --test tests/integrations.test.ts tests/integration-sponsors.test.ts",
     "voice:prepare": "node --import tsx scripts/prepare-mentor-voice.mts",
     "voice:check": "node --conditions=react-server --import tsx --test tests/voice.test.ts tests/call-routing.test.ts tests/voice-call.test.ts tests/voice-worker.test.ts tests/prepared-voices.test.ts tests/voice-cost.test.ts tests/voice-stream.test.ts tests/provider-completion.test.ts",
-    "dev:voice": "vercel dev"
+    "dev:voice": "vercel dev",
+    "visuals:build": "node scripts/build-visual-library.mjs",
+    "visuals:check": "node scripts/build-visual-library.mjs --check"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.3.0",

@@ -8,6 +8,8 @@
 
 ## Knowledge publication
 
+- Saved research visuals must exclude presenter webcam or stage panels. Preserve complete chart labels, values, axes and source credits; crop a self-contained figure or clean the presenter area, then inspect the saved result. Keep source links, timestamps, evidence limits and any AI-assisted cleanup in provenance.
+
 - The weekly Chrome Grok collector supplies one discovery query per real founder before the hosted verification run. Its handoff is documented in `docs/founder-refresh-actions.md`. Scheduled verification and publication run in `.github/workflows/founder-refresh.yml`: monthly revenue and weekly knowledge, sharing a separate hard $10/month AI/search budget. See `docs/founder-refresh-actions.md`. Keep durable reservations, source-evidence gates and explicit indexing dispatch intact; never recreate duplicate local schedules or silently raise the cap.
 
 - Knowledge changes pushed to `main` trigger the **Update knowledge index** workflow. It rebuilds source modules, embeds only changed or new passages, commits derived files directly to `main`, and deploys the knowledge and index together to the existing Sauce project.

@@ -1,0 +1,2813 @@
+{
+  "checkedAt": "2026-11-04",
+  "scope": "Public channel inventories and selected episode screening, not exhaustive viewing. Brett Malinowski is the user-confirmed Whop-related channel; publisher remains Brett.",
+  "videos": [
+    {
+      "videoId": "CKuGt5LWiSE",
+      "title": "If I started building apps with AI in 2026, this is what I’d do | Jaco Bosman, Impala Studios",
+      "url": "https://www.youtube.com/watch?v=CKuGt5LWiSE",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "39FSZVeIo2E",
+      "title": "Former Uber Exec: How I Built a 40k Subscriber Business Alone | Josh Mohrer, Wave AI",
+      "url": "https://www.youtube.com/watch?v=39FSZVeIo2E",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "s8Rped5LuWw",
+      "title": "How two ex-engineers built a $140K/month social skills app | Gleam AI",
+      "url": "https://www.youtube.com/watch?v=s8Rped5LuWw",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "flZSSe5gr34",
+      "title": "How apps actually grow in 2026 when anyone can build one | Roi Mulia",
+      "url": "https://www.youtube.com/watch?v=flZSSe5gr34",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "2bgpqMAOTnA",
+      "title": "ASO, Pricing & AI App Discovery in 2026: What Actually Grows Revenue | Kevser Imirogullari",
+      "url": "https://www.youtube.com/watch?v=2bgpqMAOTnA",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "QiCPORhbCcI",
+      "title": "They win when you leave. Dating app monetization strategy at Smitten.",
+      "url": "https://www.youtube.com/watch?v=QiCPORhbCcI",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "KqlWFAiUGhY",
+      "title": "Performance Creative: The Only Way to Lower Costs in 2026",
+      "url": "https://www.youtube.com/watch?v=KqlWFAiUGhY",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "OxE79rpGioI",
+      "title": "Cal AI's $40M ARR | Jake Castillo on the Truth About Scaling Apps in 2026",
+      "url": "https://www.youtube.com/watch?v=OxE79rpGioI",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "5GzaNLwcBQo",
+      "title": "Claude Code Built My Paywall From One Screenshot",
+      "url": "https://www.youtube.com/watch?v=5GzaNLwcBQo",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "KwruKC1uFX4",
+      "title": "Transform ANY Figma Screen into an App Flow with this ONE TOOL",
+      "url": "https://www.youtube.com/watch?v=KwruKC1uFX4",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "0LF3o9ukTg8",
+      "title": "How to Build a TikTok Farm and Get Millions of Views for Your App | An Nayal",
+      "url": "https://www.youtube.com/watch?v=0LF3o9ukTg8",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "QdIGi-tKr28",
+      "title": "Scaling Subscription Apps Past $100K MRR: Advanced UA Tactics for Subscription Apps",
+      "url": "https://www.youtube.com/watch?v=QdIGi-tKr28",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "8SfXEIFdB2M",
+      "title": "Why Your Meta Campaigns Attract Users Who Never Pay | Anas Maqsood",
+      "url": "https://www.youtube.com/watch?v=8SfXEIFdB2M",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Tid8-QMfpEE",
+      "title": "Why your paywall is failing (and how to fix it) | Andy Carvell, Phiture",
+      "url": "https://www.youtube.com/watch?v=Tid8-QMfpEE",
+      "discoveryChannel": "adapty",
+      "status": "ingested-selected-frames"
+    },
+    {
+      "videoId": "_otKRaM5DRI",
+      "title": "We Studied 18,000+ Apps and Turned Their Onboardings Into Templates",
+      "url": "https://www.youtube.com/watch?v=_otKRaM5DRI",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "VOsvJwtRCsc",
+      "title": "Don't Build Retention Before You've Done This | Chris Bick, CEO Bickster",
+      "url": "https://www.youtube.com/watch?v=VOsvJwtRCsc",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "oyrQ-L4nziY",
+      "title": "$500K From a Single Video? Here's How UGC Actually Works",
+      "url": "https://www.youtube.com/watch?v=oyrQ-L4nziY",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "7JJ7BBx6kVI",
+      "title": "How to Build a Paywall (No Code)",
+      "url": "https://www.youtube.com/watch?v=7JJ7BBx6kVI",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "XOzHCln6dRM",
+      "title": "How to Build an Onboarding Flow (No Code)",
+      "url": "https://www.youtube.com/watch?v=XOzHCln6dRM",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "nMNPkcjLWjM",
+      "title": "Building app flows just got EASIER. Try this if you're working with apps in 2026",
+      "url": "https://www.youtube.com/watch?v=nMNPkcjLWjM",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "GBqNvwA-KG4",
+      "title": "AI Now Runs App Pricing on Autopilot (+74% MRR)",
+      "url": "https://www.youtube.com/watch?v=GBqNvwA-KG4",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "ZRVB9O3vOX4",
+      "title": "Turn Apple Ads into a revenue channel",
+      "url": "https://www.youtube.com/watch?v=ZRVB9O3vOX4",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "k00jz1xscNQ",
+      "title": "Adapty April Updates: Adapty Mail, Growth Autopilot Updates, and More!",
+      "url": "https://www.youtube.com/watch?v=k00jz1xscNQ",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "s57oUEogLIw",
+      "title": "Mastering Google Ads for Subscription Apps - Adapty Talks #7 Ashley Black",
+      "url": "https://www.youtube.com/watch?v=s57oUEogLIw",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "JQzO7-usGnY",
+      "title": "Monetizing AI Apps: Hybrid Models, Paywall Strategy & Apple Compliance",
+      "url": "https://www.youtube.com/watch?v=JQzO7-usGnY",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "LChLWitcLJg",
+      "title": "Building a kids app parents love - Readmio - Adapty Talks #6",
+      "url": "https://www.youtube.com/watch?v=LChLWitcLJg",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "kIwZu6Y8S1I",
+      "title": "How a side project made $10.000 – The indie builder story - Adapty Talks #5",
+      "url": "https://www.youtube.com/watch?v=kIwZu6Y8S1I",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "QXaMNQVr-_E",
+      "title": "Building a profitable app business in 2026 - Adapty Talks Podcast #4",
+      "url": "https://www.youtube.com/watch?v=QXaMNQVr-_E",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "E_Amf9go2sg",
+      "title": "Boost Your Onboarding & Paywalls",
+      "url": "https://www.youtube.com/watch?v=E_Amf9go2sg",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "0LTIqlAkSS0",
+      "title": "Hybrid monetization strategies for subscription apps",
+      "url": "https://www.youtube.com/watch?v=0LTIqlAkSS0",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "kXXFtl0ocU0",
+      "title": "LTV mastery: Getting high-value subscribers from Meta",
+      "url": "https://www.youtube.com/watch?v=kXXFtl0ocU0",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "0PWDQUTj-fk",
+      "title": "Indie App Growth Guide. Idea Validation, First Users, and Monetization - Adapty Talks #2",
+      "url": "https://www.youtube.com/watch?v=0PWDQUTj-fk",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "erc5rbf84Ho",
+      "title": "How to grow +30% without the pain of A/B testing: practical breakdown of Autopilot",
+      "url": "https://www.youtube.com/watch?v=erc5rbf84Ho",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "wc6QyFKIEXM",
+      "title": "Adapty Talks #1 - How Glam AI Grew from MVP to $60K MRR using TikTok",
+      "url": "https://www.youtube.com/watch?v=wc6QyFKIEXM",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "omjkuJMZeIc",
+      "title": "How to add Adapty Flutter SDK - Quickstart guide",
+      "url": "https://www.youtube.com/watch?v=omjkuJMZeIc",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "xKylkeca_EI",
+      "title": "What apps get wrong about Apple Ads? Kevser Imirogullari at SubHub #9",
+      "url": "https://www.youtube.com/watch?v=xKylkeca_EI",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "5ST2PjX2VeU",
+      "title": "Boost my ASO: Live Teardown",
+      "url": "https://www.youtube.com/watch?v=5ST2PjX2VeU",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "WEUnlaAjSI0",
+      "title": "How to add Adapty iOS SDK with UIKit – Quickstart guide",
+      "url": "https://www.youtube.com/watch?v=WEUnlaAjSI0",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "cSChHc8k2zA",
+      "title": "How to add Adapty iOS SDK with SwiftUI – Quickstart guide",
+      "url": "https://www.youtube.com/watch?v=cSChHc8k2zA",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "TtCJswpt2ms",
+      "title": "How to add in-app purchases to your Expo app – Quickstart guide",
+      "url": "https://www.youtube.com/watch?v=TtCJswpt2ms",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "FAwRDcQlUsM",
+      "title": "How to use the 2025 data to grow your app",
+      "url": "https://www.youtube.com/watch?v=FAwRDcQlUsM",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "66sQe96KojM",
+      "title": "CapCut Hacks: A Step-by-Step Guide to Engaging Video Creatives",
+      "url": "https://www.youtube.com/watch?v=66sQe96KojM",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "b6ccW_xlxvA",
+      "title": "What makes an app worth buying? Evelin Herrera at SubHub #8",
+      "url": "https://www.youtube.com/watch?v=b6ccW_xlxvA",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "ALWiXrWQqoc",
+      "title": "The greatest app growth hacks in the world",
+      "url": "https://www.youtube.com/watch?v=ALWiXrWQqoc",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "nwuhWpIE53k",
+      "title": "Enable web payments for your iOS apps - tutorial",
+      "url": "https://www.youtube.com/watch?v=nwuhWpIE53k",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "5_Jq-T4_fKc",
+      "title": "Why Korean apps do onboarding & paywalls differently — and what you can learn",
+      "url": "https://www.youtube.com/watch?v=5_Jq-T4_fKc",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "pcGo0dUEOCU",
+      "title": "[Webinar] State of in-app subscriptions 2024",
+      "url": "https://www.youtube.com/watch?v=pcGo0dUEOCU",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "T-fYaabrsPc",
+      "title": "State of mobile subscriptions 2024 - Vitaly Davydov",
+      "url": "https://www.youtube.com/watch?v=T-fYaabrsPc",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "kYFmKH30YE8",
+      "title": "Creating onboarding flows that convert: analytics, insights and best practices - Hannah Parvaz",
+      "url": "https://www.youtube.com/watch?v=kYFmKH30YE8",
+      "discoveryChannel": "adapty",
+      "status": "ingested-selected-frames"
+    },
+    {
+      "videoId": "rCgID3laJYE",
+      "title": "Roast your paywall for more revenue - Nathan Hudson",
+      "url": "https://www.youtube.com/watch?v=rCgID3laJYE",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "s-sIzzLRx-8",
+      "title": "Experimentation: How curiosity drives growth at FEELD - Divya Gundlapalli",
+      "url": "https://www.youtube.com/watch?v=s-sIzzLRx-8",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "zs9Z9FWXqT4",
+      "title": "App revenue rocket fuel: scaling web-to-web - Volha Samoilava",
+      "url": "https://www.youtube.com/watch?v=zs9Z9FWXqT4",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "CF5OTqPCAnc",
+      "title": "3 data-backed strategies to acquire & retain your web-to-app customers - Robbie McCartney",
+      "url": "https://www.youtube.com/watch?v=CF5OTqPCAnc",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "HkTq0nxbv64",
+      "title": "Build a web funnel in 30 minutes with FunnelFox - Sergey Muratov",
+      "url": "https://www.youtube.com/watch?v=HkTq0nxbv64",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "v4G5XdFhyJ0",
+      "title": "App Market Trends and Predictions for 2024-2025 - Panel discussion",
+      "url": "https://www.youtube.com/watch?v=v4G5XdFhyJ0",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "JvBAGzdyuuU",
+      "title": "Adapty Deep Dive with Mike Gorokhov",
+      "url": "https://www.youtube.com/watch?v=JvBAGzdyuuU",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "lnBV2nam1_o",
+      "title": "5 Strategies for Successful Web-to-App Funnels",
+      "url": "https://www.youtube.com/watch?v=lnBV2nam1_o",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "tKtzY__QDmA",
+      "title": "Avoiding Store rejections: key compliance tips",
+      "url": "https://www.youtube.com/watch?v=tKtzY__QDmA",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "DWUwTC_HuG8",
+      "title": "Pricing strategies for scaling subscription mobile apps",
+      "url": "https://www.youtube.com/watch?v=DWUwTC_HuG8",
+      "discoveryChannel": "adapty",
+      "status": "ingested-selected-frames"
+    },
+    {
+      "videoId": "EWAq4L6M_DY",
+      "title": "Adapty February 2025 Product Updates",
+      "url": "https://www.youtube.com/watch?v=EWAq4L6M_DY",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "mFrYUmaoFTU",
+      "title": "Why one-size-fits-all doesn’t work: paywall & onboarding strategies for Japan",
+      "url": "https://www.youtube.com/watch?v=mFrYUmaoFTU",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "n401moJDZjE",
+      "title": "Adapty's iOS SDK Setup & Walkthrough",
+      "url": "https://www.youtube.com/watch?v=n401moJDZjE",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "kj_xbISqMdg",
+      "title": "Adapty December Updates: Refund Saver, Paywall Upgrades, and More!",
+      "url": "https://www.youtube.com/watch?v=kj_xbISqMdg",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "9Xs8d0lt_RY",
+      "title": "Migrate to SDK v.3.3.0 for iOS",
+      "url": "https://www.youtube.com/watch?v=9Xs8d0lt_RY",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "i-TNRxuVdMY",
+      "title": "Workshop: Boost my paywall (with Hannah Parvaz, Aperture)",
+      "url": "https://www.youtube.com/watch?v=i-TNRxuVdMY",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "uCo0rhxNYY0",
+      "title": "Weekly Subscriptions: Which App Categories Benefit the Most? | Industry Insights",
+      "url": "https://www.youtube.com/watch?v=uCo0rhxNYY0",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "18MZTqqGxYY",
+      "title": "Why A/B Testing is Crucial for App Success | Insights for Developers",
+      "url": "https://www.youtube.com/watch?v=18MZTqqGxYY",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "qfFkUt3Q8hg",
+      "title": "Why a 3-Day Trial is Ideal for AI Applications | Analysis & Insights",
+      "url": "https://www.youtube.com/watch?v=qfFkUt3Q8hg",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "0KYr5q3omvs",
+      "title": "Adapty's Paywall Builder: How to Сreate Custom Paywalls in Minutes",
+      "url": "https://www.youtube.com/watch?v=0KYr5q3omvs",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "K7HJSOjWx2o",
+      "title": "Adapty Products, Offers, Paywalls and Placements Explained",
+      "url": "https://www.youtube.com/watch?v=K7HJSOjWx2o",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "vgzLv552Txc",
+      "title": "The Complete Guide to iOS App Fees: What Every Developer Must Know",
+      "url": "https://www.youtube.com/watch?v=vgzLv552Txc",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "8uytnxPxIHk",
+      "title": "Web2app Tutorial: How to Boost Your App Downloads",
+      "url": "https://www.youtube.com/watch?v=8uytnxPxIHk",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "_pbzvlvP5E0",
+      "title": "New App Store Terms in EU: What You Need to Know",
+      "url": "https://www.youtube.com/watch?v=_pbzvlvP5E0",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "E2idm8Fp0R4",
+      "title": "New App Store Rules for the EU: Is It Worth Updating?",
+      "url": "https://www.youtube.com/watch?v=E2idm8Fp0R4",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "UqdzwIsYrcE",
+      "title": "Understanding Mobile Funnel Metrics",
+      "url": "https://www.youtube.com/watch?v=UqdzwIsYrcE",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "ua6uARW7I5Y",
+      "title": "Understanding the Mobile Marketing Funnel",
+      "url": "https://www.youtube.com/watch?v=ua6uARW7I5Y",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "YhtqXkncp-Y",
+      "title": "A/B Test Prediction, New Paywall Builder Features and More: February 2024 Updates",
+      "url": "https://www.youtube.com/watch?v=YhtqXkncp-Y",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "nZLNCeIs4GQ",
+      "title": "What's Adapty?",
+      "url": "https://www.youtube.com/watch?v=nZLNCeIs4GQ",
+      "discoveryChannel": "adapty",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "E0WGLoVtNE4",
+      "title": "I Gave AI 7 Days to Sell AI Ads",
+      "url": "https://www.youtube.com/watch?v=E0WGLoVtNE4",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "uX6zwf4b8sM",
+      "title": "I Gave AI 7 Days to Sell Ethiopian Bibles",
+      "url": "https://www.youtube.com/watch?v=uX6zwf4b8sM",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "y-eBAr1uRDQ",
+      "title": "I Gave AI 7 Days to Get App Users",
+      "url": "https://www.youtube.com/watch?v=y-eBAr1uRDQ",
+      "discoveryChannel": "brett",
+      "status": "ingested-selected-frames"
+    },
+    {
+      "videoId": "8V05zvCaqZE",
+      "title": "Watch me build a $10,000+ App with AI in 1 Hour",
+      "url": "https://www.youtube.com/watch?v=8V05zvCaqZE",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Y8kHj8LJ2sU",
+      "title": "The $20M Business Hidden Inside Video Games",
+      "url": "https://www.youtube.com/watch?v=Y8kHj8LJ2sU",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "McO_xcf4IYw",
+      "title": "How to Start an AI Services Business (Full Course)",
+      "url": "https://www.youtube.com/watch?v=McO_xcf4IYw",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "AArGhYdcJXk",
+      "title": "The Most Profitable AI Business Isn’t Software",
+      "url": "https://www.youtube.com/watch?v=AArGhYdcJXk",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "5fQ-JyHggBI",
+      "title": "Zach Yadegari: Selling Cal Ai for millions at 18-years-old",
+      "url": "https://www.youtube.com/watch?v=5fQ-JyHggBI",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Y4u7e0BlUPc",
+      "title": "YC Was Right: AI Can Run an Entire Business Now",
+      "url": "https://www.youtube.com/watch?v=Y4u7e0BlUPc",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "qsMKnpj2eWI",
+      "title": "Start a $30k/month Clipping Agency on Whop (step-by-step)",
+      "url": "https://www.youtube.com/watch?v=qsMKnpj2eWI",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "1Q__sf--tl4",
+      "title": "The 22-Year-old director shooting ai commercials for major brands",
+      "url": "https://www.youtube.com/watch?v=1Q__sf--tl4",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "AtBztnM1oYY",
+      "title": "Gen-Z vs The Job Market: The Future of Work",
+      "url": "https://www.youtube.com/watch?v=AtBztnM1oYY",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "XulqKxSMeOM",
+      "title": "How to Launch Your App and Get Users Everytime",
+      "url": "https://www.youtube.com/watch?v=XulqKxSMeOM",
+      "discoveryChannel": "brett",
+      "status": "storyboard-screened"
+    },
+    {
+      "videoId": "jHQDCple6DI",
+      "title": "Growth Expert: Build a Profitable SaaS from Scratch Everytime",
+      "url": "https://www.youtube.com/watch?v=jHQDCple6DI",
+      "discoveryChannel": "brett",
+      "status": "storyboard-screened"
+    },
+    {
+      "videoId": "EPzqp4a2ZiU",
+      "title": "Make $2,600,000 with a business you can duplicate - step by step",
+      "url": "https://www.youtube.com/watch?v=EPzqp4a2ZiU",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "kdlf2TKuLK4",
+      "title": "The 22-year-old that built a $1.5M Ai app while homeless | Kelechi Onyeama",
+      "url": "https://www.youtube.com/watch?v=kdlf2TKuLK4",
+      "discoveryChannel": "brett",
+      "status": "storyboard-screened"
+    },
+    {
+      "videoId": "tRLVXvvuiHk",
+      "title": "Scaling SaaS from 0-$800M with No Marketing | Hunter Dickinson",
+      "url": "https://www.youtube.com/watch?v=tRLVXvvuiHk",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "jxQyRwV94qk",
+      "title": "How I Built a $100k/month Micro SaaS in 60 Days",
+      "url": "https://www.youtube.com/watch?v=jxQyRwV94qk",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "U48dckKCK4g",
+      "title": "The 21-year-old who built a $500k/month Ai SaaS in 2 Months | Roy Lee",
+      "url": "https://www.youtube.com/watch?v=U48dckKCK4g",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "HFrHMHXrYaI",
+      "title": "His Ai App Builder Went From $0 to $43M in 5 Months | Lovable",
+      "url": "https://www.youtube.com/watch?v=HFrHMHXrYaI",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "R2v5TzSC90g",
+      "title": "How Iman Gadzhi Really Made $100M",
+      "url": "https://www.youtube.com/watch?v=R2v5TzSC90g",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "H9x2MkiZqIo",
+      "title": "The 25-Year-Old App Designer Who Got 250 Million Downloads",
+      "url": "https://www.youtube.com/watch?v=H9x2MkiZqIo",
+      "discoveryChannel": "brett",
+      "status": "storyboard-screened"
+    },
+    {
+      "videoId": "AY4R2p2i8nM",
+      "title": "The 19-year-old Making Millions with His Ai Mobile App",
+      "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "E7MkrwIrsDI",
+      "title": "Memecoin Millionaire: How to Get RICH with Memecoins in 2025",
+      "url": "https://www.youtube.com/watch?v=E7MkrwIrsDI",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "5sBQuCb5-T8",
+      "title": "The 23-Year-Old Making Normal People Rich",
+      "url": "https://www.youtube.com/watch?v=5sBQuCb5-T8",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "1ig-3Gvh5ZE",
+      "title": "Discord's 200M User Growth Strategies",
+      "url": "https://www.youtube.com/watch?v=1ig-3Gvh5ZE",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "15bi_qRKbtI",
+      "title": "CEO of Whop: Building A Billion Dollar Company at 26",
+      "url": "https://www.youtube.com/watch?v=15bi_qRKbtI",
+      "discoveryChannel": "brett",
+      "status": "storyboard-screened"
+    },
+    {
+      "videoId": "t0U3UREdjmo",
+      "title": "The 17-Year-Old Who Built a $1.12M/Month Ai App | Zach Yadegari",
+      "url": "https://www.youtube.com/watch?v=t0U3UREdjmo",
+      "discoveryChannel": "brett",
+      "status": "storyboard-screened"
+    },
+    {
+      "videoId": "VHYTAVW5iaY",
+      "title": "From $0 to $1,000,000 in 3 Months Selling on TikTok Shop",
+      "url": "https://www.youtube.com/watch?v=VHYTAVW5iaY",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Wx7XykZYAgI",
+      "title": "The Underground Marketer Getting Billions of Views on Autopilot",
+      "url": "https://www.youtube.com/watch?v=Wx7XykZYAgI",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "M3lFSBAQtqY",
+      "title": "The Kid Making Millions Destroying Your Attention Span",
+      "url": "https://www.youtube.com/watch?v=M3lFSBAQtqY",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "pBtBCf-2WC4",
+      "title": "Social Media Advice That Will Blow Up Your Business",
+      "url": "https://www.youtube.com/watch?v=pBtBCf-2WC4",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Ba-gMcAjQ4U",
+      "title": "The Business Model Making 20-Year-Olds RICH",
+      "url": "https://www.youtube.com/watch?v=Ba-gMcAjQ4U",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "9IfpbkoYqqo",
+      "title": "How to Make $600K a Month With Ai SaaS",
+      "url": "https://www.youtube.com/watch?v=9IfpbkoYqqo",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "O0wEbk157to",
+      "title": "The 17-year-old Making $500,000 a Year",
+      "url": "https://www.youtube.com/watch?v=O0wEbk157to",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "ivR5zVKbq2o",
+      "title": "He Started a $10M+ SaaS With No Experience",
+      "url": "https://www.youtube.com/watch?v=ivR5zVKbq2o",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "mGMDyPTR7QU",
+      "title": "The 23-year-old That Made $2.4M with His FIRST App",
+      "url": "https://www.youtube.com/watch?v=mGMDyPTR7QU",
+      "discoveryChannel": "brett",
+      "status": "storyboard-screened"
+    },
+    {
+      "videoId": "9WwxsVN3ipA",
+      "title": "CIA Spy: How To Get Anything You Want From Anyone",
+      "url": "https://www.youtube.com/watch?v=9WwxsVN3ipA",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "7MpAQeeep-U",
+      "title": "5 Micro SaaS Making $100,000/Month (Ai + No Code)",
+      "url": "https://www.youtube.com/watch?v=7MpAQeeep-U",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "uVU3tU1UhSo",
+      "title": "How to Make $150,000/Month Renting Super Cars",
+      "url": "https://www.youtube.com/watch?v=uVU3tU1UhSo",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "uENJxeVIgyE",
+      "title": "How These Entrepreneurs Brainwash You For Views",
+      "url": "https://www.youtube.com/watch?v=uENJxeVIgyE",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "vf5v2WPajE8",
+      "title": "How to Grow a Drink Brand to $1 Billion",
+      "url": "https://www.youtube.com/watch?v=vf5v2WPajE8",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "iCodmS9cLCU",
+      "title": "Quit Your Job and Make $10k-$100k/Month As A Writer",
+      "url": "https://www.youtube.com/watch?v=iCodmS9cLCU",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "xlYvxKWPS9k",
+      "title": "Easiest Way to Make $100k/Month In Real Estate as a Beginner",
+      "url": "https://www.youtube.com/watch?v=xlYvxKWPS9k",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "-hQP6_rsfrk",
+      "title": "From Trailer Park to $2.3M (By Mastering One Skill)",
+      "url": "https://www.youtube.com/watch?v=-hQP6_rsfrk",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "I0-uds8FF8k",
+      "title": "How To Make $2,400,000 Without Selling Anything",
+      "url": "https://www.youtube.com/watch?v=I0-uds8FF8k",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "vBXCdVHBK3o",
+      "title": "7 Productized Services That Will Make You $100,000/month (One Person Business)",
+      "url": "https://www.youtube.com/watch?v=vBXCdVHBK3o",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "eBHMrFoB_QY",
+      "title": "Starting A $250,000,000 Software Business In 48 Hours with $50",
+      "url": "https://www.youtube.com/watch?v=eBHMrFoB_QY",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "oUZsCS-N0QA",
+      "title": "The 19-year-old Who Built a $1.5M Ai SaaS in 7 Days",
+      "url": "https://www.youtube.com/watch?v=oUZsCS-N0QA",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "GcpoGyzsGSU",
+      "title": "Start A SaaS in 5 Simple Steps (I did it)",
+      "url": "https://www.youtube.com/watch?v=GcpoGyzsGSU",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "2IxU_s-D4Bs",
+      "title": "The 20-year-old making $100k/month with No Code",
+      "url": "https://www.youtube.com/watch?v=2IxU_s-D4Bs",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "8nHhtdT6zOA",
+      "title": "Making $500,000 Per Month With This Cold Email Funnel",
+      "url": "https://www.youtube.com/watch?v=8nHhtdT6zOA",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "C0BX_ffNSg4",
+      "title": "Digital Dropshipping: The New Way to Start A SaaS Business",
+      "url": "https://www.youtube.com/watch?v=C0BX_ffNSg4",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "bTPHzSPVtEc",
+      "title": "The Man That Can Make Anyone Go Viral",
+      "url": "https://www.youtube.com/watch?v=bTPHzSPVtEc",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "NVRR0TH2gaU",
+      "title": "How to Start a Business With an Influencer",
+      "url": "https://www.youtube.com/watch?v=NVRR0TH2gaU",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "EJK5GueVSB0",
+      "title": "The Easiest Way to Sell Digital Products - Whop",
+      "url": "https://www.youtube.com/watch?v=EJK5GueVSB0",
+      "discoveryChannel": "brett",
+      "status": "storyboard-screened"
+    },
+    {
+      "videoId": "sSLuP0PoYuM",
+      "title": "How to Start a Newsletter Business in 2025 (With $0)",
+      "url": "https://www.youtube.com/watch?v=sSLuP0PoYuM",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Xbjdezp47yw",
+      "title": "Making $5 Million Dropshipping On TikTok Shop",
+      "url": "https://www.youtube.com/watch?v=Xbjdezp47yw",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "dMp3J5DPzy8",
+      "title": "Starting A $1.4M Home Service in 5 Weeks",
+      "url": "https://www.youtube.com/watch?v=dMp3J5DPzy8",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Dc4CGW6loPQ",
+      "title": "How To Make $500,000 A Month In SAAS - Beehiiv Founder",
+      "url": "https://www.youtube.com/watch?v=Dc4CGW6loPQ",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "ab6H-9fxlPI",
+      "title": "The Only Marketing Strategy You Need to Make $1,000,000",
+      "url": "https://www.youtube.com/watch?v=ab6H-9fxlPI",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "KBFBcVMNu_M",
+      "title": "Making $500,000 A Month At 15",
+      "url": "https://www.youtube.com/watch?v=KBFBcVMNu_M",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "owsyR7Fb64I",
+      "title": "How to Make $1,000,000 A Month Without A Product - Anthony Sarandrea",
+      "url": "https://www.youtube.com/watch?v=owsyR7Fb64I",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "YJSayjacZUM",
+      "title": "4 Steps To Make Your First Million Dollars (I did it)",
+      "url": "https://www.youtube.com/watch?v=YJSayjacZUM",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "K9o2NOueAwg",
+      "title": "He Sold His First Software Business For Millions with No Experience",
+      "url": "https://www.youtube.com/watch?v=K9o2NOueAwg",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "HCM6ae9IH8E",
+      "title": "How to Start an Ai Automation Agency with $0 in 2023",
+      "url": "https://www.youtube.com/watch?v=HCM6ae9IH8E",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "4sqiPJYMsLA",
+      "title": "Ai Automation Will Make You Rich in 2023 - Here's How",
+      "url": "https://www.youtube.com/watch?v=4sqiPJYMsLA",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "16revbI1pTg",
+      "title": "Make Millions-a-Month With The Killer Mentality | Amir Zandifar",
+      "url": "https://www.youtube.com/watch?v=16revbI1pTg",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "_T4Kk7c0QRM",
+      "title": "Make $3,000,000 With A Business You Can Duplicate - Step by Step",
+      "url": "https://www.youtube.com/watch?v=_T4Kk7c0QRM",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "IvZxfvECZnA",
+      "title": "Make Millions With a One-Person Business - Here's How",
+      "url": "https://www.youtube.com/watch?v=IvZxfvECZnA",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Vt7ZWcyNc18",
+      "title": "From Idea to $11M in 18 Months | Oliver Brocato - Tabs",
+      "url": "https://www.youtube.com/watch?v=Vt7ZWcyNc18",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "lGf5zYjsPHM",
+      "title": "The Ai Problem No One is Talking About",
+      "url": "https://www.youtube.com/watch?v=lGf5zYjsPHM",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "rD7HEjB8tQk",
+      "title": "Businesses of The Future: This Generations Opportunity",
+      "url": "https://www.youtube.com/watch?v=rD7HEjB8tQk",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "3B-qQ96ytqs",
+      "title": "Luke Belmar vs The Matrix - Ai, Making $16 Million Drop Shipping and 3 Simple Steps to Becoming Rich",
+      "url": "https://www.youtube.com/watch?v=3B-qQ96ytqs",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "QA6ebemXDwE",
+      "title": "The 7 Best AI Businesses to Start with Chat GPT",
+      "url": "https://www.youtube.com/watch?v=QA6ebemXDwE",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "qZaTEjNzUbM",
+      "title": "Luke Belmar: Crypto Conspiracies, The Biggest Web3 Opportunities and How He Sees NFTs Evolving",
+      "url": "https://www.youtube.com/watch?v=qZaTEjNzUbM",
+      "discoveryChannel": "brett",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "g6RoPxoCqLA",
+      "title": "How Praktika built a profitable $50M ARR AI business — Adam Turaev, Praktika",
+      "url": "https://www.youtube.com/watch?v=g6RoPxoCqLA",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "22wFjjVyXUI",
+      "title": "How Cal AI turned creators into a growth machine — Jake Castillo, Cal AI",
+      "url": "https://www.youtube.com/watch?v=22wFjjVyXUI",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "L-W6tm-Yk5E",
+      "title": "The case for (and against) hard paywalls",
+      "url": "https://www.youtube.com/watch?v=L-W6tm-Yk5E",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "yQraAt48sec",
+      "title": "What a real buyer would actually pay for your app",
+      "url": "https://www.youtube.com/watch?v=yQraAt48sec",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Q_9DVdKR8xw",
+      "title": "How WeWard hit 20M users without paid ads — Yves Benchimol, WeWard",
+      "url": "https://www.youtube.com/watch?v=Q_9DVdKR8xw",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "gzg95loDpf0",
+      "title": "How to crowdfund your app startup instead of raising VC",
+      "url": "https://www.youtube.com/watch?v=gzg95loDpf0",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "IhEY1B0PaIw",
+      "title": "The affiliate marketing playbook for apps",
+      "url": "https://www.youtube.com/watch?v=IhEY1B0PaIw",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "-5zgc14t2gc",
+      "title": "Why BoldVoice charged from day 1 and ignored the Duolingo freemium playbook — Anada Lakra",
+      "url": "https://www.youtube.com/watch?v=-5zgc14t2gc",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "E9NF-6AjQhs",
+      "title": "Before you spend more on Meta Ads, watch this",
+      "url": "https://www.youtube.com/watch?v=E9NF-6AjQhs",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "EyoYQU6JyV8",
+      "title": "Why 90% of their paid traffic goes to a quiz, not the App Store",
+      "url": "https://www.youtube.com/watch?v=EyoYQU6JyV8",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "DnzG2OvRflI",
+      "title": "$10M ARR without ever testing a paywall — Luke Martin-Fuller, Visible",
+      "url": "https://www.youtube.com/watch?v=DnzG2OvRflI",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "sKonOtcJFTU",
+      "title": "He left Google to build the Google Maps for boats — Jelte Liebrand, Savvy Navvy",
+      "url": "https://www.youtube.com/watch?v=sKonOtcJFTU",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "jzlPf100vy4",
+      "title": "Make Ugly Ads to Grow Your App – Yuliya Lennox (Solid Starts)",
+      "url": "https://www.youtube.com/watch?v=jzlPf100vy4",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "1R1_ZbmLyJI",
+      "title": "The Bootstrapper's Path to $10M ARR Without Venture Capital – Andrew Maguire, Volo Ventures",
+      "url": "https://www.youtube.com/watch?v=1R1_ZbmLyJI",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "VJvUpeZhSwU",
+      "title": "How We Grew Our App to $1M ARR with Zero Paid Ads",
+      "url": "https://www.youtube.com/watch?v=VJvUpeZhSwU",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "G4cahCIrIgY",
+      "title": "The 5 Biggest Meta Ads Mistakes Apps Make (And How to Fix Them)",
+      "url": "https://www.youtube.com/watch?v=G4cahCIrIgY",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Xv04J1cr16Q",
+      "title": "How Simply Finally Cracked Facebook Ads with Web Funnels – Yoav Sharon, Simply",
+      "url": "https://www.youtube.com/watch?v=Xv04J1cr16Q",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "rdLCU3Q4hb8",
+      "title": "Why Natal Converts 68% of Trials to Paid — and it Has Nothing to Do With the Paywall",
+      "url": "https://www.youtube.com/watch?v=rdLCU3Q4hb8",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "08MBmONP89w",
+      "title": "How Life360 Thinks About Freemium vs. Hard Paywall (With 100M Users)",
+      "url": "https://www.youtube.com/watch?v=08MBmONP89w",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "gqN6Z5WAeiI",
+      "title": "How Removing the Free Trial Grew Monthly Subs 2000% – Nancy Anderson, Natal",
+      "url": "https://www.youtube.com/watch?v=gqN6Z5WAeiI",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "rskuoYgoQzs",
+      "title": "How Coconote hit $6.7M ARR Without Spending a Dollar on Ads | Sub Club tl;dr",
+      "url": "https://www.youtube.com/watch?v=rskuoYgoQzs",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "hPwt12zZMCY",
+      "title": "Protecting Freemium at 100M Users AND Driving $500M Revenue – Giordano Contestabile, Life360",
+      "url": "https://www.youtube.com/watch?v=hPwt12zZMCY",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "rvoPibwyPZs",
+      "title": "How Duolingo Built a $1BN/Year \"Free\" App | Sub Club tl;dr",
+      "url": "https://www.youtube.com/watch?v=rvoPibwyPZs",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "tJnJflSXaE4",
+      "title": "Why Opal Stopped Chasing Revenue to Build a Billion-User App – Kenneth Schlenker",
+      "url": "https://www.youtube.com/watch?v=tJnJflSXaE4",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "UYIgu02h8cs",
+      "title": "The AI Growth Playbook for Subscription Apps – Phil Carter, Elemental Growth",
+      "url": "https://www.youtube.com/watch?v=UYIgu02h8cs",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Y16aBkMc6hk",
+      "title": "How the World’s #1 VPN App Reached 1 Billion Downloads – Tanuj Chatterjee, Super Unlimited",
+      "url": "https://www.youtube.com/watch?v=Y16aBkMc6hk",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Wg70HlO-5gY",
+      "title": "$6.7M ARR, No Paid Ads, and an Exit to Quizlet in 2 Years – Brett Bauman & Zack Hargett, Coconote",
+      "url": "https://www.youtube.com/watch?v=Wg70HlO-5gY",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "fp_ld0mrNMg",
+      "title": "How ElevenLabs Turns Feature Launches Into a Growth Engine",
+      "url": "https://www.youtube.com/watch?v=fp_ld0mrNMg",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "eKVHg2z3E_8",
+      "title": "Why App Economy Disruption Won’t Happen As Fast As You Think  – Eric Seufert",
+      "url": "https://www.youtube.com/watch?v=eKVHg2z3E_8",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "UCiGz2aBUhU",
+      "title": "The Art of Driving Retention Through Product – Ben Gammon, Ladder",
+      "url": "https://www.youtube.com/watch?v=UCiGz2aBUhU",
+      "discoveryChannel": "revenuecat",
+      "status": "storyboard-screened"
+    },
+    {
+      "videoId": "UO0NQNfICwo",
+      "title": "The Top 10% of Apps Grew 306%. Everyone Else? Barely Beat Inflation | SOSA 2026",
+      "url": "https://www.youtube.com/watch?v=UO0NQNfICwo",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "_HnZIIf8H2o",
+      "title": "How One Offline Event Turned Into 4 Million Online Views – Larissa Morimoto, PhotoRoom",
+      "url": "https://www.youtube.com/watch?v=_HnZIIf8H2o",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "0Rx4S-TvZdI",
+      "title": "Why Web Onboarding Should Sell The Problem, Not The Solution – Leon Sasson, Rise Science",
+      "url": "https://www.youtube.com/watch?v=0Rx4S-TvZdI",
+      "discoveryChannel": "revenuecat",
+      "status": "storyboard-screened"
+    },
+    {
+      "videoId": "sckREcCQQys",
+      "title": "Dynamic Paywalls That Drove Millions in New Revenue – Shawn Gong, Tinder",
+      "url": "https://www.youtube.com/watch?v=sckREcCQQys",
+      "discoveryChannel": "revenuecat",
+      "status": "storyboard-screened"
+    },
+    {
+      "videoId": "Vv2h5If8gGU",
+      "title": "The Hidden Cost of Underpricing Your Subscription – Patrick Rills, Lose It!",
+      "url": "https://www.youtube.com/watch?v=Vv2h5If8gGU",
+      "discoveryChannel": "revenuecat",
+      "status": "storyboard-screened"
+    },
+    {
+      "videoId": "ml2ofz2TfIU",
+      "title": "The Counterintuitive Way To Nudge Users Into Free Trials – Anmol Tiwari, Duolingo",
+      "url": "https://www.youtube.com/watch?v=ml2ofz2TfIU",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "plEgbUsVzV8",
+      "title": "How Mojo Increased ARPU 60% In Just Five Months – Michal Parizek, Mojo",
+      "url": "https://www.youtube.com/watch?v=plEgbUsVzV8",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "f_pNVYDlaBc",
+      "title": "Stop Celebrating Conversion Wins Before Checking Renewals – Sara Grana, Yousician",
+      "url": "https://www.youtube.com/watch?v=f_pNVYDlaBc",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "VPtNcQ2ySHg",
+      "title": "App Revenue Is Booming and It's Not Just AI Apps – Olivia Moore, Andreessen Horowitz",
+      "url": "https://www.youtube.com/watch?v=VPtNcQ2ySHg",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "AilakPuHdf4",
+      "title": "How Skylight Doubled Subscription Prices to $79 – Michael Segal & Mark Ungerer",
+      "url": "https://www.youtube.com/watch?v=AilakPuHdf4",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "3r8pr9w_lDQ",
+      "title": "How ElevenLabs Ships So Fast With Small Teams",
+      "url": "https://www.youtube.com/watch?v=3r8pr9w_lDQ",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "pqbbyRMssbQ",
+      "title": "Why Your Free Users Are Your Real Growth Engine – Cem Kansu (Duolingo CPO)",
+      "url": "https://www.youtube.com/watch?v=pqbbyRMssbQ",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "5qWhNLUR3MA",
+      "title": "From Tinder to VC: Jeff Morris on Product-Market Fit, Monetization, and AI-Driven Growth",
+      "url": "https://www.youtube.com/watch?v=5qWhNLUR3MA",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "FF2GKgBi6ZI",
+      "title": "Creative Testing, Data-Driven Decisions, and Growing Mobile Apps – Alper Taner’s Approach",
+      "url": "https://www.youtube.com/watch?v=FF2GKgBi6ZI",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "PSu9ZrwKHLo",
+      "title": "Pivots, Funding, and Building Apps That Last – Greg Cohn, Burner",
+      "url": "https://www.youtube.com/watch?v=PSu9ZrwKHLo",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "AWI3rofh0BA",
+      "title": "How Tinder Captures More Value With Tiered Pricing and Consumables — Ravi Mehta",
+      "url": "https://www.youtube.com/watch?v=AWI3rofh0BA",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "IGxuXkPXEco",
+      "title": "Why AI Probably Won’t Kill Your App (But Ignoring It Will) — Eric Crowley, GP Bullhound",
+      "url": "https://www.youtube.com/watch?v=IGxuXkPXEco",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "0qt-wHxiFMY",
+      "title": "How Condé Nast Experiments, Bundles, and Wins — Michael Ribero,  Condé Nast",
+      "url": "https://www.youtube.com/watch?v=0qt-wHxiFMY",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "hWrMKeKDsKU",
+      "title": "3 TikTok growth secrets for virality | Sub Club tl;dr",
+      "url": "https://www.youtube.com/watch?v=hWrMKeKDsKU",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "T3YIc-clWo0",
+      "title": "Buying vs. Building: Scaling Beyond a Single App — Josh Peleg, BlueThrone",
+      "url": "https://www.youtube.com/watch?v=T3YIc-clWo0",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "02I_G-Gm8sA",
+      "title": "Stop Saying “Link in Bio” — How Real App Marketing Works on TikTok",
+      "url": "https://www.youtube.com/watch?v=02I_G-Gm8sA",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "nKBjv5viero",
+      "title": "What Subscription Apps Can Learn: Monetization From Gaming — Mathias Gredal Nørvig, Subway Surfers",
+      "url": "https://www.youtube.com/watch?v=nKBjv5viero",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "CdlajgDk_tw",
+      "title": "Value-Driven Growth: LinkedIn's Billion-Dollar Subscription Strategy — Ora Levit, LinkedIn",
+      "url": "https://www.youtube.com/watch?v=CdlajgDk_tw",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "0dZ-wwsNLWY",
+      "title": "The Post-Attribution Playbook for Growth — Eric Seufert, Mobile Dev Memo",
+      "url": "https://www.youtube.com/watch?v=0dZ-wwsNLWY",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "RgSs-hZ8M6M",
+      "title": "Strategic Data Filtering for Better Ad Performance — Thomas Petit, Independent Consultant",
+      "url": "https://www.youtube.com/watch?v=RgSs-hZ8M6M",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "-GHpDJm8MgY",
+      "title": "Optimizing Funnels, Pricing, and Retention at Zumba — Nicole Page & Lucy Levy, Zumba",
+      "url": "https://www.youtube.com/watch?v=-GHpDJm8MgY",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "4h2x6DMgVzU",
+      "title": "The Past, Present, and Future of Building on Apple — John Gruber, Daring Fireball",
+      "url": "https://www.youtube.com/watch?v=4h2x6DMgVzU",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "V04KKC-s_cQ",
+      "title": "Turning a Side Project into a Six-Figure Subscription Business – Eric Duffett, Shot Pattern",
+      "url": "https://www.youtube.com/watch?v=V04KKC-s_cQ",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "R3gbKaowcq4",
+      "title": "External Payment Link vs In-App Purchase: RevenueCat’s $40k Experiment Explained",
+      "url": "https://www.youtube.com/watch?v=R3gbKaowcq4",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "1AX89fxL5FU",
+      "title": "Building Apps Faster: How AI and React Native are Changing the Game – Charlie Cheever, Expo",
+      "url": "https://www.youtube.com/watch?v=1AX89fxL5FU",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "gk2YqZuGP9g",
+      "title": "What Reading.com Learned Testing Prices and Funnels — Tim Dikun, Teaching.com",
+      "url": "https://www.youtube.com/watch?v=gk2YqZuGP9g",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "nlSS7uFb2XI",
+      "title": "Freemium Done Right: Lessons From a Multi-Billion-Dollar App — Chris Hulls, Life360",
+      "url": "https://www.youtube.com/watch?v=nlSS7uFb2XI",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "bvD3Ps7vSA0",
+      "title": "The Pros and Cons of Google App Campaigns (UAC)",
+      "url": "https://www.youtube.com/watch?v=bvD3Ps7vSA0",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "6aRgV8ntAnc",
+      "title": "Boost Conversion and Retention with Jobs to Be Done — Daphne Tideman, Growth Advisor",
+      "url": "https://www.youtube.com/watch?v=6aRgV8ntAnc",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "XfcY_SdZaH8",
+      "title": "The Growth Formula: Churn, Retention Wins, & Smart Product Bets — Dan Layfield, Subscription Index",
+      "url": "https://www.youtube.com/watch?v=XfcY_SdZaH8",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "p4C6i3xJKV0",
+      "title": "Fueling Growth with AI and Viral Product Features — Ajay Mehta, Portola: Sub Club Podcast",
+      "url": "https://www.youtube.com/watch?v=p4C6i3xJKV0",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "gWBRt5pNgLI",
+      "title": "Welcome to Sub Club Podcast by RevenueCat",
+      "url": "https://www.youtube.com/watch?v=gWBRt5pNgLI",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "NWT7wIxDkLY",
+      "title": "The 2025 State of Subscription Apps Report: Sub Club Podcast",
+      "url": "https://www.youtube.com/watch?v=NWT7wIxDkLY",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "zza9ZIB8jyk",
+      "title": "Building More Successful Paywalls in Subscription Apps - Sylvain Gauchet",
+      "url": "https://www.youtube.com/watch?v=zza9ZIB8jyk",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "j2Drz5BRTbo",
+      "title": "How to Optimize User Acquisition Across Major Ad Channels — Shane Ly, AppsFlyer",
+      "url": "https://www.youtube.com/watch?v=j2Drz5BRTbo",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "4cg-cFP3zJs",
+      "title": "How to Maximize Web Subscriptions for Sustainable Growth — Lucas Lovell, Paddle",
+      "url": "https://www.youtube.com/watch?v=4cg-cFP3zJs",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "DHD3SnHR2oM",
+      "title": "How to Unlock Revenue Growth on Google Play — Tammy Taw, Google",
+      "url": "https://www.youtube.com/watch?v=DHD3SnHR2oM",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "glwYYVsCNPM",
+      "title": "How to Succeed on iOS vs. Android — Matt Rouif, Photoroom: Sub Club Podcast",
+      "url": "https://www.youtube.com/watch?v=glwYYVsCNPM",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "H70Kcp83Oxs",
+      "title": "How to Use Segmentation to Maximize LTV — Greg Stewart, Ladder",
+      "url": "https://www.youtube.com/watch?v=H70Kcp83Oxs",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "kPcedpX1LOw",
+      "title": "App Growth Strategy: Re-engaging Churned Users — Caroline Walthall, Quizlet App",
+      "url": "https://www.youtube.com/watch?v=kPcedpX1LOw",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "kaA-7OQz07c",
+      "title": "Increasing Monetization with Targeted Upsells - Sub Club Podcast by Revenue Cat",
+      "url": "https://www.youtube.com/watch?v=kaA-7OQz07c",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "mplRJHyNn60",
+      "title": "App Growth Strategy: Reactivation Campaigns for Maximum Impact — Jackson Shuttleworth, Duolingo App",
+      "url": "https://www.youtube.com/watch?v=mplRJHyNn60",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "dITpBPf66NM",
+      "title": "Sub Club Podcast: Turning Gamification Into a Retention Powerhouse for App Growth— Anton Derlyatka",
+      "url": "https://www.youtube.com/watch?v=dITpBPf66NM",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "EenRStcmZvw",
+      "title": "Sub Club Podcast: Maximize Revenue with Regional Pricing — Dmitry Gurski, Flo App",
+      "url": "https://www.youtube.com/watch?v=EenRStcmZvw",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "CUUPVF6LK5Q",
+      "title": "Sub Club Podcast: Optimizing Trial-to-Paid Conversions — Rachel Chukura, The Weather Company",
+      "url": "https://www.youtube.com/watch?v=CUUPVF6LK5Q",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "0ZrKNzakTLk",
+      "title": "The Right (and Wrong) Way to Grow with Google App Campaigns — Ashley Black, CandidConsulting LLC",
+      "url": "https://www.youtube.com/watch?v=0ZrKNzakTLk",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "G_NFsGVtejU",
+      "title": "Sub Club Podcast: Level Up Your App Marketing: Measurement, Brand-Building, and Taking Risks",
+      "url": "https://www.youtube.com/watch?v=G_NFsGVtejU",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "z-DvsM5-VVU",
+      "title": "Sub Club Podcast: Should You Ditch Freemium for a Free Trial Model?",
+      "url": "https://www.youtube.com/watch?v=z-DvsM5-VVU",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "vGQUPvDHB_4",
+      "title": "Bootstrapping a Subscription App to 5M MAU and 2X+ Revenue Growth — Bruno Virlet, Genius Scan",
+      "url": "https://www.youtube.com/watch?v=vGQUPvDHB_4",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "f8E5GoWbTKo",
+      "title": "Making Web2App Work: From Basic Landing Pages to Complex Sales Funnels — Nathan Hudson, Perceptycs",
+      "url": "https://www.youtube.com/watch?v=f8E5GoWbTKo",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "7QA-UtGCGJY",
+      "title": "Using Subscription App Benchmarks to Make Better Growth Decisions — Phil Carter, Elemental Growth",
+      "url": "https://www.youtube.com/watch?v=7QA-UtGCGJY",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "hQ3Sbnrr3FM",
+      "title": "Why Most Apps Hit a Revenue Ceiling (and How to Plan for It) — Patrick Falzon, The App Shop",
+      "url": "https://www.youtube.com/watch?v=hQ3Sbnrr3FM",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "GiZ_xBcAMVs",
+      "title": "Sub Club Podcast: How V1 Sports Doubled Revenue with Bold Bets — Alex Prasad, V1 Sports",
+      "url": "https://www.youtube.com/watch?v=GiZ_xBcAMVs",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Woz2m8b8wno",
+      "title": "How to Go Viral on TikTok (and Profit From It)  — Joseph Choi, Viral App Founders",
+      "url": "https://www.youtube.com/watch?v=Woz2m8b8wno",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "un0t53BDKXs",
+      "title": "Sub Club Podcast: Drive Revenue and Retention - Ryan Beck, Pray.com",
+      "url": "https://www.youtube.com/watch?v=un0t53BDKXs",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "XVfcICd2jok",
+      "title": "How to Reduce Churn & Boost Growth with Fast, Empathetic Customer Support — Eli Winderbaum, Captions",
+      "url": "https://www.youtube.com/watch?v=XVfcICd2jok",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "z8gqzjefXmk",
+      "title": "The Subscription App Industry Rebound — Eric Crowley, GP Bullhound",
+      "url": "https://www.youtube.com/watch?v=z8gqzjefXmk",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Zutp27WEYd0",
+      "title": "The Advantages of Working On an App You Care About — Christian Selig, Apollo",
+      "url": "https://www.youtube.com/watch?v=Zutp27WEYd0",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "86etr70XVJU",
+      "title": "Marketing Your App More Efficiently with Apple Search Ads — Dilip Reddy, Search Ads Optimization",
+      "url": "https://www.youtube.com/watch?v=86etr70XVJU",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "SsFIj8IVJwI",
+      "title": "Understanding When to Use Web2App and How to Do It Well — Thomas Petit, Independent App Consultant",
+      "url": "https://www.youtube.com/watch?v=SsFIj8IVJwI",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "bRQUlMpdDfI",
+      "title": "Marketing an Award-Winning Language App Through Offline Channels",
+      "url": "https://www.youtube.com/watch?v=bRQUlMpdDfI",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "ReoC3jQkXqk",
+      "title": "Sub Club Podcast: News Corp's Data Strategy Can Teach Small Businesses",
+      "url": "https://www.youtube.com/watch?v=ReoC3jQkXqk",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "wlNbb4veyfM",
+      "title": "Growing to $1M MRR with Paywall and Pricing Experiments — Francescu Santoni, Mojo",
+      "url": "https://www.youtube.com/watch?v=wlNbb4veyfM",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "RGUh3odS8wY",
+      "title": "From Corporate Web Developer to Full-Time Indie Hacker — Sebastian Röhl, HabitKit",
+      "url": "https://www.youtube.com/watch?v=RGUh3odS8wY",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "ZH3jkj2WbM8",
+      "title": "WWDC 2024: What Apps Need to Know — David Barnard, Jacob Eiting, & Charlie Chapman, RevenueCat",
+      "url": "https://www.youtube.com/watch?v=ZH3jkj2WbM8",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "fLcgyUS4qjU",
+      "title": "Why Duolingo’s App Engagement Strategy Won’t Work For Every App — Asya Paloni, Welltory",
+      "url": "https://www.youtube.com/watch?v=fLcgyUS4qjU",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "3k4C4JqG44M",
+      "title": "Insider Tips for Building Better, More Profitable Android Apps  — Sarah Karam, Google",
+      "url": "https://www.youtube.com/watch?v=3k4C4JqG44M",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "fPenDf1Wj2I",
+      "title": "Optimizing your Keywords and Monetization -- Part 2 with Ramit Arora, Microsoft",
+      "url": "https://www.youtube.com/watch?v=fPenDf1Wj2I",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "ClaqLrboX2I",
+      "title": "Operating Like a Start-up inside the World’s Biggest Company — Ramit Arora, Microsoft",
+      "url": "https://www.youtube.com/watch?v=ClaqLrboX2I",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "ikMjQ-asevU",
+      "title": "Learning and Profiting from Black Swan Events — Val Agostino, Monarch Money",
+      "url": "https://www.youtube.com/watch?v=ikMjQ-asevU",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Pb5TuG77O7M",
+      "title": "Scaling Your Subscription App with Meta Ads – Marcus Burke, Independent Consultant",
+      "url": "https://www.youtube.com/watch?v=Pb5TuG77O7M",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "p15schrqNzo",
+      "title": "Lessons from a Lackluster Launch — David Barnard, Weather Up",
+      "url": "https://www.youtube.com/watch?v=p15schrqNzo",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "uo5EjSoQhUg",
+      "title": "The Future of Subscription Apps (Why We’re So Excited For 2024)",
+      "url": "https://www.youtube.com/watch?v=uo5EjSoQhUg",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "HALDkO4UiLQ",
+      "title": "Building a Content Marketing Flywheel — Fares Ksebati, MySwimPro",
+      "url": "https://www.youtube.com/watch?v=HALDkO4UiLQ",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "5LjcT4HZ8BU",
+      "title": "App Growth: Defining Addressable Market for Apps — TAM SAM SOM explanation",
+      "url": "https://www.youtube.com/watch?v=5LjcT4HZ8BU",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "TM7g8ZK6kc8",
+      "title": "Apple’s Response to the EU’s DMA: What Developers Need to Know",
+      "url": "https://www.youtube.com/watch?v=TM7g8ZK6kc8",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "3HqbctsBrCw",
+      "title": "App Strategy: Succeeding with Freemium and Hybrid Monetization — Paul Ganev, Surfline",
+      "url": "https://www.youtube.com/watch?v=3HqbctsBrCw",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "4le1GR2BF6M",
+      "title": "Sub Club Podcast: Lessons from 121 A/B Tests - Kenneth Schlenker, Opal",
+      "url": "https://www.youtube.com/watch?v=4le1GR2BF6M",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "r9eCBn3Ralc",
+      "title": "How to Pitch Your App to TechCrunch",
+      "url": "https://www.youtube.com/watch?v=r9eCBn3Ralc",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "CXiVgq0X4x8",
+      "title": "Pitch Your App to the Press – Matthew Panzarino, TechCrunch",
+      "url": "https://www.youtube.com/watch?v=CXiVgq0X4x8",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "6dYQ3AHhOiM",
+      "title": "TikTok as a Growth Loop for Ladder: How the Fitness App Pivoted from Instagram to TikTok",
+      "url": "https://www.youtube.com/watch?v=6dYQ3AHhOiM",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Zi1PREAhrFw",
+      "title": "The Subscription Value Loop: A Formula for Growth – Phil Carter, Elemental Growth",
+      "url": "https://www.youtube.com/watch?v=Zi1PREAhrFw",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "rVUi0yFno5I",
+      "title": "How Ladder Cracked TikTok and Grew 500% — Greg Stewart, Ladder",
+      "url": "https://www.youtube.com/watch?v=rVUi0yFno5I",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "TWnS7Fegf7s",
+      "title": "Sub Club Podcast: App Growth Through Strategic Partnerships: Adam Allore, Wavve Boating App",
+      "url": "https://www.youtube.com/watch?v=TWnS7Fegf7s",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "x5fcgrSp9s0",
+      "title": "From Idea to 8-Figure Exit in 10 Years Flat — Aaron Foss, Nomorobo",
+      "url": "https://www.youtube.com/watch?v=x5fcgrSp9s0",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "uQEXTUuHOZU",
+      "title": "Sub Club Podcast: App Optimization Through Experimentation — Hannah Parvaz, Aperture App",
+      "url": "https://www.youtube.com/watch?v=uQEXTUuHOZU",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "e8GJ1XnIKOc",
+      "title": "VC Funding vs. Bootstrapping for Subscription Apps — Martín Siniawski, Podcast App",
+      "url": "https://www.youtube.com/watch?v=e8GJ1XnIKOc",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "1gbJPWlAPLE",
+      "title": "Building the Berkshire Hathaway of Consumer Subscriptions — Eric Crowley, GP Bullhound",
+      "url": "https://www.youtube.com/watch?v=1gbJPWlAPLE",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "-7LdgMnxG5M",
+      "title": "Sub Club Podcast: Raising App Prices the RIGHT Way — Reid DeRamus, Substack",
+      "url": "https://www.youtube.com/watch?v=-7LdgMnxG5M",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "w9HAwvWKJQc",
+      "title": "App Store Ethics, Dark Patterns, and Rule-Breakers — Steve P. Young, App Masters: Sub Club Podcast",
+      "url": "https://www.youtube.com/watch?v=w9HAwvWKJQc",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "RJbtWjEgN4g",
+      "title": "Sub Club Podcast: From Consultancy to $10M in ARR — Vince Mayfield, Talking Parents",
+      "url": "https://www.youtube.com/watch?v=RJbtWjEgN4g",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "i_XoG6I2RiM",
+      "title": "What it Takes to Succeed with Paid User Acquisition — Thomas Petit",
+      "url": "https://www.youtube.com/watch?v=i_XoG6I2RiM",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "RzfWafWZ3yY",
+      "title": "Achieving Mission & Profit with Freemium Apps: Sub Club Podcast",
+      "url": "https://www.youtube.com/watch?v=RzfWafWZ3yY",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "weFP-s6oe-E",
+      "title": "Sub Club Podcast: Tinder: From Free App to $1B in Revenue - Phil Schwarz, Corazon Capital",
+      "url": "https://www.youtube.com/watch?v=weFP-s6oe-E",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "cP4KyUY8D4E",
+      "title": "Brand Marketing, Product-Market Fit, & App Growth — Gessica Bicego, Paired",
+      "url": "https://www.youtube.com/watch?v=cP4KyUY8D4E",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "n6MlBd1qeIw",
+      "title": "Running Effective In-App Experiments — Giancarlo Musetti, Ad Hoc Labs",
+      "url": "https://www.youtube.com/watch?v=n6MlBd1qeIw",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "RFS1SFuw0Nw",
+      "title": "Top 5 Considerations for Paywall Optimization — Live at App Promotion Summit NYC",
+      "url": "https://www.youtube.com/watch?v=RFS1SFuw0Nw",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "L7CSRQxpSGY",
+      "title": "Sub Club Podcast: Building a Community that Demands an App — Mark Kennedy & Jeff Bailey",
+      "url": "https://www.youtube.com/watch?v=L7CSRQxpSGY",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "di0XmS2-j6o",
+      "title": "Sub Club Podcast: 8 Principles for Sustainable Growth — Sean Ellis & Ethan Garr",
+      "url": "https://www.youtube.com/watch?v=di0XmS2-j6o",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "8pwJkHKPhw8",
+      "title": "Sub Club Podcast: Creative App Marketing Strategies — Cliff Weitzman, Speechify",
+      "url": "https://www.youtube.com/watch?v=8pwJkHKPhw8",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "TUeZNeedP6c",
+      "title": "Sub Club Podcast: The Rise of Consumer SaaS — Eric Stromberg, Bedrock",
+      "url": "https://www.youtube.com/watch?v=TUeZNeedP6c",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "vVDXKSG36Vw",
+      "title": "How To Legally Bypass Apple’s 30% Fee - Ariel Michaeli: Sub Club Podcast",
+      "url": "https://www.youtube.com/watch?v=vVDXKSG36Vw",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "QdpK3cotWR8",
+      "title": "Sub Club Podcast by Revenue Cat: From Indie Side Project to $1M in ARR",
+      "url": "https://www.youtube.com/watch?v=QdpK3cotWR8",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "JxaxueDCd0s",
+      "title": "Sub Club Podcast: Lessons from Buying and Operating 40 Apps — Michael Ritter, Maple Media",
+      "url": "https://www.youtube.com/watch?v=JxaxueDCd0s",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "4VRfqsOr0vI",
+      "title": "How To Make a Living as a Solo App Developer in 2022",
+      "url": "https://www.youtube.com/watch?v=4VRfqsOr0vI",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "m_4VUFKI_KE",
+      "title": "On this episode of the Sub Club podcast, Subscription App Trends",
+      "url": "https://www.youtube.com/watch?v=m_4VUFKI_KE",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "gyKqV7FnlhY",
+      "title": "Sub Club Podcast: Unlocking Higher Prosumer Subscription Retention — Colette Nataf",
+      "url": "https://www.youtube.com/watch?v=gyKqV7FnlhY",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "rxuZb-mZlRI",
+      "title": "Growth, Revenue, and Marketing Strategies for Your App — Lisa Kennelly, Fishbrain",
+      "url": "https://www.youtube.com/watch?v=rxuZb-mZlRI",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Xjha8GsOFUM",
+      "title": "How To Not Screw Up Switching Your App to Subscriptions — Matt Ronge, Astropad App",
+      "url": "https://www.youtube.com/watch?v=Xjha8GsOFUM",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Pwe2V891fL8",
+      "title": "Robbie Kellman Baxter, Peninsula Strategies - Generating Recurring Revenue and Predictable Cash Flow",
+      "url": "https://www.youtube.com/watch?v=Pwe2V891fL8",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "yDl35hu1esQ",
+      "title": "Sub Club Podcast: Thriving as an App Developer Despite Apple’s ATT: Eric Seufert, Heracles",
+      "url": "https://www.youtube.com/watch?v=yDl35hu1esQ",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "ZYW6_DqEM7A",
+      "title": "Sub Club Podcast: Growing Your App to 1M Paid Subscribers - Ron Schneidermann, AllTrails App",
+      "url": "https://www.youtube.com/watch?v=ZYW6_DqEM7A",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "5enDhwv6tew",
+      "title": "Sub Club Podcast: Optimizing Your Subscription App for Growth: Eric Crowley, GP Bullhound App",
+      "url": "https://www.youtube.com/watch?v=5enDhwv6tew",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "n_1ruMSNh9E",
+      "title": "Sub Club Podcast: From Bootstrapping Your App to Partnering With Sony - Seth Miller, Rapchat",
+      "url": "https://www.youtube.com/watch?v=n_1ruMSNh9E",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "lPxP3EeGcMA",
+      "title": "Matthieu Rouif, PhotoRoom - Building, Refining, and Pricing a Top-Level App",
+      "url": "https://www.youtube.com/watch?v=lPxP3EeGcMA",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Sbz8pvKZwLI",
+      "title": "Sub Club Podcast: How Apple’s App Tracking Transparency Affects Developers",
+      "url": "https://www.youtube.com/watch?v=Sbz8pvKZwLI",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "hhSRx2p2COQ",
+      "title": "Sub Club Podcast by Revevnue Cat:  Marketing Your App on TikTok",
+      "url": "https://www.youtube.com/watch?v=hhSRx2p2COQ",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Vjmp0gFhwHg",
+      "title": "Andy Carvell, Phiture - Proven Growth and Retention Strategies for App Developers",
+      "url": "https://www.youtube.com/watch?v=Vjmp0gFhwHg",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "wzzNG1ye_xw",
+      "title": "App Growth Strategy: Alex Ross, Gregarious, Inc. - Next-Level App Marketing Tips and Strategies",
+      "url": "https://www.youtube.com/watch?v=wzzNG1ye_xw",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "pjfD3llaSF8",
+      "title": "Reaching 50 Million App Downloads! Sub Club Podcast: David Smith, Widgetsmith",
+      "url": "https://www.youtube.com/watch?v=pjfD3llaSF8",
+      "discoveryChannel": "revenuecat",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "7yLgHeYeQAE",
+      "title": "Meet the ex-wrestler making $41k/mo with AI apps",
+      "url": "https://www.youtube.com/watch?v=7yLgHeYeQAE",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "TCRUvJ-Fq9U",
+      "title": "If I Had to Start a $1M App From Scratch, I'd Do This",
+      "url": "https://www.youtube.com/watch?v=TCRUvJ-Fq9U",
+      "discoveryChannel": "superwall",
+      "status": "ingested-selected-frames"
+    },
+    {
+      "videoId": "Qh314MypshM",
+      "title": "What 500M App Downloads Taught Me About Human Psychology",
+      "url": "https://www.youtube.com/watch?v=Qh314MypshM",
+      "discoveryChannel": "superwall",
+      "status": "ingested-selected-frames"
+    },
+    {
+      "videoId": "VGJWRjz6nq8",
+      "title": "The 1 Billion Views Content Strategy Every App Should Steal in 2026",
+      "url": "https://www.youtube.com/watch?v=VGJWRjz6nq8",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "SuUJgmbQrVc",
+      "title": "How To Grow Your App 23x Faster Than The Competition",
+      "url": "https://www.youtube.com/watch?v=SuUJgmbQrVc",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "0mOLs315i04",
+      "title": "1,000 Hours of Studying The Most Profitable Apps in 17 Minutes",
+      "url": "https://www.youtube.com/watch?v=0mOLs315i04",
+      "discoveryChannel": "superwall",
+      "status": "ingested-selected-frames"
+    },
+    {
+      "videoId": "ka3gqzmUuvc",
+      "title": "The NEW App Content Strategy Dominating in 2026",
+      "url": "https://www.youtube.com/watch?v=ka3gqzmUuvc",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "tv5hEdmbUTM",
+      "title": "How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)",
+      "url": "https://www.youtube.com/watch?v=tv5hEdmbUTM",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "l0vswWcGmMs",
+      "title": "Meet The Marketing Genius Behind Cal AI",
+      "url": "https://www.youtube.com/watch?v=l0vswWcGmMs",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "F2dVvzvwtBY",
+      "title": "#1 UGC EXPERT Reveals How To Market Consumer Apps",
+      "url": "https://www.youtube.com/watch?v=F2dVvzvwtBY",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "oxr_Dz1vhdU",
+      "title": "$16M AI CEOs: How to Make $1.3M/Month With AI Apps",
+      "url": "https://www.youtube.com/watch?v=oxr_Dz1vhdU",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Y6RstwPUWdU",
+      "title": "Beginners Guide to Buying & Selling Apps 2026",
+      "url": "https://www.youtube.com/watch?v=Y6RstwPUWdU",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "u4tpE9AvBpc",
+      "title": "$172M of App Building Advice in 50 Minutes",
+      "url": "https://www.youtube.com/watch?v=u4tpE9AvBpc",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "mOpYezjqU9c",
+      "title": "I speedran an ai app to $100k in 70 days.",
+      "url": "https://www.youtube.com/watch?v=mOpYezjqU9c",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "GUkXzJ2S6Z8",
+      "title": "How to Build a $2M/Month App (Copy Me)",
+      "url": "https://www.youtube.com/watch?v=GUkXzJ2S6Z8",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "qYYeu0E-1SI",
+      "title": "The 14-Year-Old Who Built a $14k/Month AI App",
+      "url": "https://www.youtube.com/watch?v=qYYeu0E-1SI",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "qnDdabj8Fok",
+      "title": "I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App",
+      "url": "https://www.youtube.com/watch?v=qnDdabj8Fok",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "CdBuMyrqWCs",
+      "title": "The EXACT System to Go From 0-$10M+ With Your App",
+      "url": "https://www.youtube.com/watch?v=CdBuMyrqWCs",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "eh1SDHX84vQ",
+      "title": "The NEW Short Form Strategy Dominating For App Growth",
+      "url": "https://www.youtube.com/watch?v=eh1SDHX84vQ",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Bf12MNPO-Js",
+      "title": "she makes $400k/mo from ai apps (while in college)",
+      "url": "https://www.youtube.com/watch?v=Bf12MNPO-Js",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "ukGtpnfBpvU",
+      "title": "I speedran a new app from 0 to $2m/year in 6 months (here's how)",
+      "url": "https://www.youtube.com/watch?v=ukGtpnfBpvU",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "7JtttjbTRAQ",
+      "title": "Copy This Facebook Ads Strategy, It'll Blow Up Your App",
+      "url": "https://www.youtube.com/watch?v=7JtttjbTRAQ",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "s9qQPM92JNs",
+      "title": "How I built a $500k/mo ai app (so you can just copy me)",
+      "url": "https://www.youtube.com/watch?v=s9qQPM92JNs",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "E_4gRy4O03w",
+      "title": "COPY this ai app's $6.7m/yr marketing strategy",
+      "url": "https://www.youtube.com/watch?v=E_4gRy4O03w",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "PFfo4JySptw",
+      "title": "0 to $300k/mo in 45 days with my ai app (just copy me)",
+      "url": "https://www.youtube.com/watch?v=PFfo4JySptw",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "zFfBuyKoaDM",
+      "title": "I speedran an ai app from 0 to $1m/yr in 10 months",
+      "url": "https://www.youtube.com/watch?v=zFfBuyKoaDM",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "I10xtUiXfeY",
+      "title": "The Stupid Simple Content Strategy That's Making Apps Go Viral",
+      "url": "https://www.youtube.com/watch?v=I10xtUiXfeY",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "yw5iIgO4PbY",
+      "title": "I speedran an ai app from 0 to $100k exit in 26 days",
+      "url": "https://www.youtube.com/watch?v=yw5iIgO4PbY",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "szgT-8gXd3s",
+      "title": "Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks)",
+      "url": "https://www.youtube.com/watch?v=szgT-8gXd3s",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "RVnnqTrSKZY",
+      "title": "Copy This UGC Strategy, It'll Make Your App Go Viral",
+      "url": "https://www.youtube.com/watch?v=RVnnqTrSKZY",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "pb4JIH8FubE",
+      "title": "Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive",
+      "url": "https://www.youtube.com/watch?v=pb4JIH8FubE",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "lkwX_kc0NS8",
+      "title": "I made 4,000 app paywalls and learned this",
+      "url": "https://www.youtube.com/watch?v=lkwX_kc0NS8",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "FIgn-1kbzZw",
+      "title": "this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)",
+      "url": "https://www.youtube.com/watch?v=FIgn-1kbzZw",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "_aNVPMvd8WU",
+      "title": "Meet The Guy Who Solved App Growth on TikTok",
+      "url": "https://www.youtube.com/watch?v=_aNVPMvd8WU",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "DcDOgWGh4bc",
+      "title": "Meet The Guy Dominating The App Store",
+      "url": "https://www.youtube.com/watch?v=DcDOgWGh4bc",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "SyVVLbMgAXc",
+      "title": "The App Marketing Strategy No One Talks About",
+      "url": "https://www.youtube.com/watch?v=SyVVLbMgAXc",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "CyaWU1qxQg4",
+      "title": "he had nothing.. until he built a stupid simple $30k/mo app with AI",
+      "url": "https://www.youtube.com/watch?v=CyaWU1qxQg4",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "CtqEbgutSb4",
+      "title": "He Went From Struggling to Make $1 From His App to Turning Down $1M",
+      "url": "https://www.youtube.com/watch?v=CtqEbgutSb4",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "zpTXi8WxeM0",
+      "title": "This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How",
+      "url": "https://www.youtube.com/watch?v=zpTXi8WxeM0",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "jZ1W85VdIBk",
+      "title": "How I Built the #1 App on The App Store (Twice)",
+      "url": "https://www.youtube.com/watch?v=jZ1W85VdIBk",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "CAi50V_eIRA",
+      "title": "How I make $42k/mo passively with simple no-code apps (copy me)",
+      "url": "https://www.youtube.com/watch?v=CAi50V_eIRA",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Ca_VnMTosRo",
+      "title": "Our app makes $750k/mo thanks to this UGC strategy",
+      "url": "https://www.youtube.com/watch?v=Ca_VnMTosRo",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "9655E10fxsk",
+      "title": "He went from 0 to $150k by building an ai fashion app (no-code)",
+      "url": "https://www.youtube.com/watch?v=9655E10fxsk",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "24QMRDXck70",
+      "title": "Our No-Code Apps Made $50M Using THIS Paywall",
+      "url": "https://www.youtube.com/watch?v=24QMRDXck70",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "zdbimhZjm7k",
+      "title": "this ai study app makes $100k/mo. here's how (no-code)",
+      "url": "https://www.youtube.com/watch?v=zdbimhZjm7k",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "2cDIFx4WWD0",
+      "title": "He made $2.2M from building simple apps. Here's how (no-code)",
+      "url": "https://www.youtube.com/watch?v=2cDIFx4WWD0",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "D7eaHcznLZU",
+      "title": "Copy This Growth Strategy, It'll Blow Up Your App",
+      "url": "https://www.youtube.com/watch?v=D7eaHcznLZU",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "PdudtXwEsOQ",
+      "title": "Our App Makes $30K/Month Profit Using This Simple Strategy (copy us)",
+      "url": "https://www.youtube.com/watch?v=PdudtXwEsOQ",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "kMO0VYTBC7U",
+      "title": "How to Make Viral Content 100% Using AI in 2025",
+      "url": "https://www.youtube.com/watch?v=kMO0VYTBC7U",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "NmIHgCRd04E",
+      "title": "He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures!",
+      "url": "https://www.youtube.com/watch?v=NmIHgCRd04E",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "MsJNJfFeOCg",
+      "title": "This 20yr old girl is a marketing genius…",
+      "url": "https://www.youtube.com/watch?v=MsJNJfFeOCg",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "cYcU4_HQdIk",
+      "title": "I Built a $30k/mo App That Helps You Quit Smoking",
+      "url": "https://www.youtube.com/watch?v=cYcU4_HQdIk",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "si3HzkBTPl4",
+      "title": "My App Makes $600k/Year Using This Easy Growth Strategy (copy me)",
+      "url": "https://www.youtube.com/watch?v=si3HzkBTPl4",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "r_JUxa3RZgM",
+      "title": "This app makes $2m/year using this ridiculously easy strategy",
+      "url": "https://www.youtube.com/watch?v=r_JUxa3RZgM",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "DTree0unT_0",
+      "title": "Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview)",
+      "url": "https://www.youtube.com/watch?v=DTree0unT_0",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "_a4ch3pk_U0",
+      "title": "The Secret Behind Weirdly Viral Apps",
+      "url": "https://www.youtube.com/watch?v=_a4ch3pk_U0",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "AtYlYzw40vo",
+      "title": "This App Makes $2M/Year With This Viral TikTok Strategy",
+      "url": "https://www.youtube.com/watch?v=AtYlYzw40vo",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "lXGmWdFLsuM",
+      "title": "How I Grow Viral Apps to 1M+ Downloads (just copy me)",
+      "url": "https://www.youtube.com/watch?v=lXGmWdFLsuM",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "_9agAuKOOPg",
+      "title": "The Secrets of Consumer Club: Insights from Joseph Choi - Superwall Podcast",
+      "url": "https://www.youtube.com/watch?v=_9agAuKOOPg",
+      "discoveryChannel": "superwall",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "LlIrXztEGz4",
+      "title": "Inside Jake Paul's $100M Social Media Empire",
+      "url": "https://www.youtube.com/watch?v=LlIrXztEGz4",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "O05vbLxi5IE",
+      "title": "Inside Sean O'Malley's $10,000,000 UFC Empire",
+      "url": "https://www.youtube.com/watch?v=O05vbLxi5IE",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "9EI6R23j5Zo",
+      "title": "Inside Tfue's $10M Retired Life After Fortnite",
+      "url": "https://www.youtube.com/watch?v=9EI6R23j5Zo",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "16NnLz3QOSU",
+      "title": "Inside JasonTheWeen's $1M/Month Streaming Empire",
+      "url": "https://www.youtube.com/watch?v=16NnLz3QOSU",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "bcAJn8AUSaI",
+      "title": "Inside Lacy’s $10M Streaming Empire",
+      "url": "https://www.youtube.com/watch?v=bcAJn8AUSaI",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "614RsObHRn4",
+      "title": "Inside The Private Life of a $10M Streamer (Stable Ronaldo)",
+      "url": "https://www.youtube.com/watch?v=614RsObHRn4",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "teEwGeJA43s",
+      "title": "Inside the $10M Vault of Watch Dealer Vookum",
+      "url": "https://www.youtube.com/watch?v=teEwGeJA43s",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "6JhsbbmLUOU",
+      "title": "Inside Clix's $20M Fortnite Empire",
+      "url": "https://www.youtube.com/watch?v=6JhsbbmLUOU",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "VEqCgVQBvh0",
+      "title": "Inside WhistlinDiesel’s $10M Garage",
+      "url": "https://www.youtube.com/watch?v=VEqCgVQBvh0",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "GcR0Z7A8wPc",
+      "title": "A Day In Brez Scales' $4M Miami Lifestyle",
+      "url": "https://www.youtube.com/watch?v=GcR0Z7A8wPc",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "_NKwuFt5yOw",
+      "title": "Inside Moses The Jeweler's $1M/Day Watch Business",
+      "url": "https://www.youtube.com/watch?v=_NKwuFt5yOw",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "ab8uXdIu57Y",
+      "title": "Investigating The 22/yo Who Got Rich Pretending To Be Dumb",
+      "url": "https://www.youtube.com/watch?v=ab8uXdIu57Y",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "bfAgEs1lRfA",
+      "title": "Behind Shelby Sapp's $1M a Month Sales Operation",
+      "url": "https://www.youtube.com/watch?v=bfAgEs1lRfA",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "EVL7FY1chUU",
+      "title": "Inside TJR's $1,000,000 A Month Trading Business",
+      "url": "https://www.youtube.com/watch?v=EVL7FY1chUU",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "7O90O0VtBig",
+      "title": "Inside Jordan Welch's $10,000,000 Online Business",
+      "url": "https://www.youtube.com/watch?v=7O90O0VtBig",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "SZoZyChDey4",
+      "title": "Behind Brez Scales' $400K/Month Online Business",
+      "url": "https://www.youtube.com/watch?v=SZoZyChDey4",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "U2YTfXSM1Bs",
+      "title": "Inside Blake Rocha's $40,000,000 Airbnb Business",
+      "url": "https://www.youtube.com/watch?v=U2YTfXSM1Bs",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "JUvP2JVEwIQ",
+      "title": "A Rare Look Into Marko’s Private Art Studio (Exclusive Interview)",
+      "url": "https://www.youtube.com/watch?v=JUvP2JVEwIQ",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "5xsffqUTQ8Q",
+      "title": "Inside NeelTPT's $500M Celebrity Watch Business",
+      "url": "https://www.youtube.com/watch?v=5xsffqUTQ8Q",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "1ECT7fs_pJ0",
+      "title": "A Day in Orangie's $10M Crypto Empire",
+      "url": "https://www.youtube.com/watch?v=1ECT7fs_pJ0",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "bba_vEkOiKs",
+      "title": "A Day In TJR's $1,000,000/Month Trading Empire",
+      "url": "https://www.youtube.com/watch?v=bba_vEkOiKs",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "Ho1Gemp0wSQ",
+      "title": "A Day in Brian Jung's $10M Trading Business",
+      "url": "https://www.youtube.com/watch?v=Ho1Gemp0wSQ",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "CL52Mr9HPZs",
+      "title": "How Vookum Makes $1,000,000 Selling Watches",
+      "url": "https://www.youtube.com/watch?v=CL52Mr9HPZs",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "AbjEgK68QoY",
+      "title": "He Built a $200M Brand from A Starbucks Cafe",
+      "url": "https://www.youtube.com/watch?v=AbjEgK68QoY",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "CuX1qHngRjo",
+      "title": "How Marshall Crews Sold $100K Worth of Clothes in 30 Minutes",
+      "url": "https://www.youtube.com/watch?v=CuX1qHngRjo",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "O7VKpLqX2lU",
+      "title": "How This European Kid Got Rich Pretending To Be Rich",
+      "url": "https://www.youtube.com/watch?v=O7VKpLqX2lU",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "S5KTiK0CIHo",
+      "title": "How He Used Chat GPT To Make $10,000,000",
+      "url": "https://www.youtube.com/watch?v=S5KTiK0CIHo",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "QrBMBGxODBM",
+      "title": "How This 21 Year Old Made $164,743 With A 2 Hour Work Week",
+      "url": "https://www.youtube.com/watch?v=QrBMBGxODBM",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "pa1BoBu2Ebc",
+      "title": "How He Makes Your Yearly Salary In A Month (At 24)",
+      "url": "https://www.youtube.com/watch?v=pa1BoBu2Ebc",
+      "discoveryChannel": "whop",
+      "status": "metadata-only"
+    },
+    {
+      "videoId": "fDJ5qzjSZXI",
+      "title": "From free to paid: Lessons in value creation at Duolingo  | App Growth Annual 2025",
+      "url": "https://www.youtube.com/watch?v=fDJ5qzjSZXI",
+      "discoveryChannel": "RevenueCat",
+      "status": "ingested-selected-frames"
+    },
+    {
+      "videoId": "HiVO4RK7KAw",
+      "title": "How Ladder became the #1 grossing fitness app in the US  | App Growth Annual 2025",
+      "url": "https://www.youtube.com/watch?v=HiVO4RK7KAw",
+      "discoveryChannel": "RevenueCat",
+      "status": "ingested-selected-frames"
+    },
+    {
+      "videoId": "k2t0nNHQDzI",
+      "title": "Rev-share partnerships — how to grow with creators and communities | App Growth Annual 2025",
+      "url": "https://www.youtube.com/watch?v=k2t0nNHQDzI",
+      "discoveryChannel": "RevenueCat",
+      "status": "ingested-selected-frames"
+    },
+    {
+      "videoId": "n6f0UVbATng",
+      "title": "The risks and rewards of paywalling a free feature — lessons from Lose It!  | App Growth Annual 2025",
+      "url": "https://www.youtube.com/watch?v=n6f0UVbATng",
+      "discoveryChannel": "RevenueCat",
+      "status": "ingested-selected-frames"
+    }
+  ]
+}

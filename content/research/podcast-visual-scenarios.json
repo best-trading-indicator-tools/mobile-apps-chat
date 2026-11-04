@@ -1,0 +1,187 @@
+[
+  {
+    "question": "How do I research unmet audience needs before building?",
+    "sourceId": "podcast-visual-joseph-audience-needs",
+    "visualId": "joseph-audience-needs"
+  },
+  {
+    "question": "What should the first version of a quitting app include?",
+    "sourceId": "podcast-visual-joseph-mvp-scope",
+    "visualId": "joseph-mvp-scope"
+  },
+  {
+    "question": "What belongs in a UGC creator onboarding brief?",
+    "sourceId": "podcast-visual-joseph-creator-brief",
+    "visualId": "joseph-creator-brief"
+  },
+  {
+    "question": "How do we find content-market fit for our niche?",
+    "sourceId": "podcast-visual-joseph-content-market-fit",
+    "visualId": "joseph-content-market-fit"
+  },
+  {
+    "question": "How can onboarding communicate an emotional payoff instead of listing features?",
+    "sourceId": "podcast-visual-joseph-onboarding-payoff",
+    "visualId": "joseph-onboarding-payoff"
+  },
+  {
+    "question": "How should a study app connect onboarding questions to its first session?",
+    "sourceId": "podcast-visual-joseph-study-onboarding",
+    "visualId": "joseph-study-onboarding"
+  },
+  {
+    "question": "How do we keep the same promise from our ad to the App Store and paywall?",
+    "sourceId": "podcast-visual-joseph-promise-continuity",
+    "visualId": "joseph-promise-continuity"
+  },
+  {
+    "question": "Which funnel metrics connect video views to customers who stay and pay?",
+    "sourceId": "podcast-visual-joseph-views-to-paid",
+    "visualId": "joseph-views-to-paid"
+  },
+  {
+    "question": "How should I interpret a simple return-on-ad-spend example?",
+    "sourceId": "podcast-visual-joseph-ad-economics",
+    "visualId": "joseph-ad-economics"
+  },
+  {
+    "question": "How do copying, iteration and referential concepting differ?",
+    "sourceId": "podcast-visual-joseph-creative-pyramid",
+    "visualId": "joseph-creative-pyramid"
+  },
+  {
+    "question": "Why run a series of onboarding experiments instead of one redesign?",
+    "sourceId": "podcast-visual-hannah-onboarding-experiments",
+    "visualId": "hannah-onboarding-experiments"
+  },
+  {
+    "question": "When should we ask for permissions during onboarding?",
+    "sourceId": "podcast-visual-hannah-permission-timing",
+    "visualId": "hannah-permission-timing"
+  },
+  {
+    "question": "How do we reflect a user’s goal in personalized onboarding?",
+    "sourceId": "podcast-visual-hannah-personalized-onboarding",
+    "visualId": "hannah-personalized-onboarding"
+  },
+  {
+    "question": "Where can social proof build trust in onboarding?",
+    "sourceId": "podcast-visual-hannah-onboarding-trust",
+    "visualId": "hannah-onboarding-trust"
+  },
+  {
+    "question": "How do we organize a continuous onboarding learning loop?",
+    "sourceId": "podcast-visual-hannah-iteration-loop",
+    "visualId": "hannah-iteration-loop"
+  },
+  {
+    "question": "How should we distinguish renewal revenue from new-user acquisition economics?",
+    "sourceId": "podcast-visual-patrick-renewal-revenue",
+    "visualId": "patrick-renewal-revenue"
+  },
+  {
+    "question": "Why measure paywall reach and test repeatedly?",
+    "sourceId": "podcast-visual-patrick-paywall-testing",
+    "visualId": "patrick-paywall-testing"
+  },
+  {
+    "question": "What should we test about free trials and monthly versus annual plans?",
+    "sourceId": "podcast-visual-patrick-pricing-trials",
+    "visualId": "patrick-pricing-trials"
+  },
+  {
+    "question": "How do retention improvements compound into lifetime value?",
+    "sourceId": "podcast-visual-patrick-retention-compounding",
+    "visualId": "patrick-retention-compounding"
+  },
+  {
+    "question": "How do we avoid a local maximum when testing a hard paywall?",
+    "sourceId": "podcast-visual-patrick-ltv-experiment-checks",
+    "visualId": "patrick-ltv-experiment-checks"
+  },
+  {
+    "question": "Can we use an install-to-trial benchmark as a target?",
+    "sourceId": "podcast-visual-patrick-trial-benchmarks",
+    "visualId": "patrick-trial-benchmarks"
+  },
+  {
+    "question": "How can product usage signals guide App Store screenshots?",
+    "sourceId": "podcast-visual-andy-audacy-message-match",
+    "visualId": "andy-audacy-message-match"
+  },
+  {
+    "question": "What can first-party data change on a personalized paywall?",
+    "sourceId": "podcast-visual-andy-daily-yoga-personalization",
+    "visualId": "andy-daily-yoga-personalization"
+  },
+  {
+    "question": "How can a paid-member disappointment survey diagnose product-market fit?",
+    "sourceId": "podcast-visual-ladder-pmf-survey",
+    "visualId": "ladder-pmf-survey"
+  },
+  {
+    "question": "How can price objections differ between our strongest and weaker customer segments?",
+    "sourceId": "podcast-visual-ladder-pmf-survey",
+    "visualId": "ladder-price-segments"
+  },
+  {
+    "question": "How should willingness-to-pay research compare current, churned and unconverted users?",
+    "sourceId": "podcast-visual-ladder-willingness-to-pay",
+    "visualId": "ladder-willingness-to-pay"
+  },
+  {
+    "question": "Which early product actions are associated with six-month retention?",
+    "sourceId": "podcast-visual-ladder-workouts-retention",
+    "visualId": "ladder-workouts-retention"
+  },
+  {
+    "question": "Which metric should each stage of a TikTok growth program optimize?",
+    "sourceId": "podcast-visual-ladder-growth-metrics",
+    "visualId": "ladder-growth-metrics"
+  },
+  {
+    "question": "How does a fitness quiz map users into a personalized onboarding sequence?",
+    "sourceId": "podcast-visual-ladder-onboarding-map",
+    "visualId": "ladder-onboarding-map"
+  },
+  {
+    "question": "How can a free product and monetization reinforce word-of-mouth growth?",
+    "sourceId": "podcast-visual-duolingo-growth-loop",
+    "visualId": "duolingo-growth-loop"
+  },
+  {
+    "question": "How should an education app choose useful premium AI features?",
+    "sourceId": "podcast-visual-duolingo-learning-gaps",
+    "visualId": "duolingo-learning-gaps"
+  },
+  {
+    "question": "What does reachable peer competition look like in a habit app?",
+    "sourceId": "podcast-visual-duolingo-leaderboard",
+    "visualId": "duolingo-leaderboard"
+  },
+  {
+    "question": "What risks should we monitor after paywalling a formerly free feature?",
+    "sourceId": "podcast-visual-loseit-platform-warning",
+    "visualId": "loseit-platform-warning"
+  },
+  {
+    "question": "How should we compare rating recovery across iOS and Android?",
+    "sourceId": "podcast-visual-loseit-rating-recovery",
+    "visualId": "loseit-rating-recovery"
+  },
+  {
+    "question": "How do we find the largest onboarding leak in a small launch funnel?",
+    "sourceId": "podcast-visual-brett-acquisition-funnel",
+    "visualId": "brett-acquisition-funnel"
+  },
+  {
+    "question": "Why should we test mobile form inputs before buying more traffic?",
+    "sourceId": "podcast-visual-brett-mobile-form",
+    "visualId": "brett-mobile-form"
+  },
+  {
+    "question": "How can creator partner links combine an incentive with attribution?",
+    "sourceId": "podcast-visual-cardpointers-partner-links",
+    "visualId": "cardpointers-partner-links"
+  }
+]

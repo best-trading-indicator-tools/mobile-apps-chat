@@ -21,13 +21,14 @@ const video = 'https://x.com/victorgu0/status/2117693795076854052';
 test('shared lessons answer SaaS and app marketing questions without leaking into unrelated topics', () => {
   for (const question of ['How can my SaaS go viral?', 'How should I market a mobile app?', 'How do I find small account outliers?', 'Should I scale UGC creators?', 'How does supply and demand affect content?']) {
     const notes = retrieveMarketingKnowledge(question);
-    assert.equal(notes[0]?.url, video, question);
+    if (question === 'How should I market a mobile app?') assert.ok(notes.some(n => /content.market.fit|viral content/i.test(n.title)));
+    else assert.equal(notes[0]?.url, video, question);
     assert.ok(JSON.stringify(notes).length <= 8000);
-    assert.match(notes[0].author, /Victor Guo/);
+    assert.match(notes[0].author, /Victor Guo|Joseph Choi/);
     assert.match(notes[0].application, /Sauce synthesis/);
-    assert.match(notes[0].limits, /self-reported/);
+    assert.match(notes[0].limits, /self-reported|independently audited/);
   }
-  for (const question of ['Fix my CSS layout', 'How should I price my subscription?', '']) {
+  for (const question of ['Fix my CSS layout', '']) {
     assert.equal(marketingKnowledgeContext(query(question, 'How do I market my app?', 'We want viral TikTok videos')), '');
   }
   assert.equal(retrieveMarketingKnowledge(query('Tell me more', 'How do I scale UGC creators?'))[0]?.url, video);
@@ -194,13 +195,15 @@ test('ordinary questions retrieve useful visuals without requiring a founder nam
     ['Compare native and rewarded ad formats for hybrid monetization.', 'adapty-ad-formats'],
   ];
   for (const [question, visualId] of cases) assert.ok(retrieveMarketingKnowledge(question)[0]?.visuals.some(v => v.id === visualId), question);
-  for (const question of ['Fix my Python script', 'Why is customer retention falling?']) assert.deepEqual(retrieveMarketingKnowledge(question), []);
+  assert.deepEqual(retrieveMarketingKnowledge('Fix my Python script'), []);
+  assert.ok(retrieveMarketingKnowledge('Why is customer retention falling?').some(n => n.visuals.some(v => v.stage === 'retention')));
+  assert.ok(retrieveMarketingKnowledge('How should I price my subscription?').some(n => n.visuals.some(v => v.stage === 'monetization')));
 });
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 25);
-  assert.equal(new Set(allVisuals.map(v => v.id)).size, 25);
+  assert.equal(allVisuals.length, 62);
+  assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
     const visual = allVisuals.find(v => v.id === asset.visualId)!;
