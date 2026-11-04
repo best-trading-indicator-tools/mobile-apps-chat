@@ -4,7 +4,7 @@
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "sharedMarketing": {
     "reviewedAt": "2026-11-04",
-    "reviewBasis": "Full Victor Guo video narration transcribed and read, with slide inspection and six original-resolution diagram captures. Shared research is checked separately from mentor-specific claims.",
+    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated.",
     "decisions": [
       {
         "sourceId": "victor-guo-viral-formats-2026-11-03",
@@ -29,6 +29,62 @@
         "question": "Our video format is saturated and views are declining. Should we keep scaling it?",
         "guidance": "Investigate competing supply and execution, test fresh formats and retire weak ones. Use the saturation diagram as a conceptual explanation where helpful.",
         "answerBoundary": "The saturation curves are conceptual rather than observed analytics. Do not infer that competition alone caused this user's decline or prescribe a fixed format lifespan."
+      },
+      {
+        "sourceId": "ernesto-viral-video-skills-hooks",
+        "sourceUrl": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#hooks",
+        "sourceTitle": "Ernesto Lopez: clear hooks and first frames for viral videos",
+        "question": "How can I make the opening hook and first frame of my app reel clearer?",
+        "guidance": "Start with one audience problem and a truthful, demonstrable payoff. Compare clear hook options and make the first frame communicate on mute.",
+        "answerBoundary": "The archive is user-attributed to Ernesto. Hook rules are heuristics; do not invent numbers or change an approved opening without being asked."
+      },
+      {
+        "sourceId": "ernesto-viral-video-skills-story",
+        "sourceUrl": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#story",
+        "sourceTitle": "Ernesto Lopez: story beats, tutorials and callback payoffs",
+        "question": "How should I structure a truthful founder story with a callback payoff?",
+        "guidance": "Use a real decision, obstacle and turning point, then resolve the opening with a callback and evidence. A short tutorial can use problem, demonstration and result.",
+        "answerBoundary": "Do not invent a villain, hardship, dialogue or proof. The pack’s 103K-view story example was not independently verified."
+      },
+      {
+        "sourceId": "ernesto-viral-video-skills-retention",
+        "sourceUrl": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#retention",
+        "sourceTitle": "Ernesto Lopez: video retention, re-hooks and pacing",
+        "question": "Where should I add re-hooks when viewers leave halfway through my reel?",
+        "guidance": "Map the spoken beats and meaningful reveals, inspect a real retention drop if available, and test a stronger mid-video example while preserving intelligibility.",
+        "answerBoundary": "Five-to-eight-second re-hooks are style heuristics, not guarantees. Do not strip all breaths or override exact audio, duration or an approved adaptation."
+      },
+      {
+        "sourceId": "ernesto-viral-video-skills-script-review",
+        "sourceUrl": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#script-review",
+        "sourceTitle": "Ernesto Lopez: video script scores and facts-first draft review",
+        "question": "My video script scored 95 out of 100. Does that mean it will go viral?",
+        "guidance": "Use the scorer as a limited text lint check. Verify the facts sheet, read the draft aloud and check the first frame, audio and payoff separately.",
+        "answerBoundary": "The bundled regex scorer cannot predict virality, verify claims or judge the finished video. Importing its advice does not authorize executing it."
+      },
+      {
+        "sourceId": "ernesto-viral-video-skills-measurement",
+        "sourceUrl": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#measurement",
+        "sourceTitle": "Ernesto Lopez: research video formats and learn from post performance",
+        "question": "Should I drop a video format after two reels get fewer than 1,000 views?",
+        "guidance": "Compare similar posts and their audience, age and distribution, inspect retention, and track qualified business outcomes before deciding to repeat or abandon a format.",
+        "answerBoundary": "The pack’s fixed view bands are unvalidated heuristics. Low reach in a narrow SaaS niche does not alone prove failure."
+      },
+      {
+        "sourceId": "ernesto-viral-video-skills-editing",
+        "sourceUrl": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#editing",
+        "sourceTitle": "Riccardo / Martes AI: speech-safe editing and caption synchronization in Ernesto’s pack",
+        "question": "My reel subtitles drift and speech is clipped at joins. What should I check?",
+        "guidance": "Listen around each splice, protect complete words, re-transcribe the final cut, replace stale timings and inspect caption readability and late-video synchronization.",
+        "answerBoundary": "Credit this editing component to Riccardo / Martes AI. Transcript text or matching stream lengths alone do not prove natural speech or correct lip sync."
+      },
+      {
+        "sourceId": "ernesto-viral-video-skills-motion",
+        "sourceUrl": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#motion",
+        "sourceTitle": "Riccardo / Martes AI: narration-driven motion graphics and visual explanations",
+        "question": "How should animated charts and product reveals follow the narration in my reel?",
+        "guidance": "Choose visuals that explain each spoken idea, anchor readable stages to the final word timings and show a before/after opening state from the first frame.",
+        "answerBoundary": "Credit the editor’s animation catalog to Riccardo / Martes AI. It supplies patterns, not measured datasets or permission to invent results."
       }
     ]
   },
@@ -445,7 +501,8 @@
     {
       "slug": "ernesto-lopez",
       "gaps": [
-        "Sponsored articles and self-reported creator economics do not establish independent performance or current rates."
+        "Sponsored articles and self-reported creator economics do not establish independent performance or current rates.",
+        "Writing-skill attribution is user-supplied; publication date is unknown. Timing rules, view bands and script scores are not validated performance predictions. The editor credits Riccardo / Martes AI."
       ],
       "decisions": [
         {
@@ -471,10 +528,50 @@
           "answerBoundary": "Attribute his later explanation about publicity to him. An official enforcement rationale was not established.",
           "sourceUrl": "https://x.com/ErnestoSOFTWARE/status/2106799969260687430",
           "sourceTitle": "What happened to Prayer Lock? Ernesto on the iOS ban and Android"
+        },
+        {
+          "sourceId": "ernesto-viral-video-skills-hooks",
+          "sourceUrl": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#hooks",
+          "sourceTitle": "Ernesto Lopez: clear hooks and first frames for viral videos",
+          "question": "How can I make the opening hook and first frame of my app reel clearer?",
+          "guidance": "Start with one audience problem and a truthful, demonstrable payoff. Compare clear hook options and make the first frame communicate on mute.",
+          "answerBoundary": "The archive is user-attributed to Ernesto. Hook rules are heuristics; do not invent numbers or change an approved opening without being asked."
+        },
+        {
+          "sourceId": "ernesto-viral-video-skills-story",
+          "sourceUrl": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#story",
+          "sourceTitle": "Ernesto Lopez: story beats, tutorials and callback payoffs",
+          "question": "How should I structure a truthful founder story with a callback payoff?",
+          "guidance": "Use a real decision, obstacle and turning point, then resolve the opening with a callback and evidence. A short tutorial can use problem, demonstration and result.",
+          "answerBoundary": "Do not invent a villain, hardship, dialogue or proof. The pack’s 103K-view story example was not independently verified."
+        },
+        {
+          "sourceId": "ernesto-viral-video-skills-retention",
+          "sourceUrl": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#retention",
+          "sourceTitle": "Ernesto Lopez: video retention, re-hooks and pacing",
+          "question": "Where should I add re-hooks when viewers leave halfway through my reel?",
+          "guidance": "Map the spoken beats and meaningful reveals, inspect a real retention drop if available, and test a stronger mid-video example while preserving intelligibility.",
+          "answerBoundary": "Five-to-eight-second re-hooks are style heuristics, not guarantees. Do not strip all breaths or override exact audio, duration or an approved adaptation."
+        },
+        {
+          "sourceId": "ernesto-viral-video-skills-script-review",
+          "sourceUrl": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#script-review",
+          "sourceTitle": "Ernesto Lopez: video script scores and facts-first draft review",
+          "question": "My video script scored 95 out of 100. Does that mean it will go viral?",
+          "guidance": "Use the scorer as a limited text lint check. Verify the facts sheet, read the draft aloud and check the first frame, audio and payoff separately.",
+          "answerBoundary": "The bundled regex scorer cannot predict virality, verify claims or judge the finished video. Importing its advice does not authorize executing it."
+        },
+        {
+          "sourceId": "ernesto-viral-video-skills-editing",
+          "sourceUrl": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#editing",
+          "sourceTitle": "Riccardo / Martes AI: speech-safe editing and caption synchronization in Ernesto’s pack",
+          "question": "My reel subtitles drift and speech is clipped at joins. What should I check?",
+          "guidance": "Listen around each splice, protect complete words, re-transcribe the final cut, replace stale timings and inspect caption readability and late-video synchronization.",
+          "answerBoundary": "Credit this editing component to Riccardo / Martes AI. Transcript text or matching stream lengths alone do not prove natural speech or correct lip sync."
         }
       ],
-      "reviewedAt": "2026-11-03",
-      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario."
+      "reviewedAt": "2026-11-04",
+      "reviewBasis": "Existing source reviews retained. November 4: user supplied viral-video-skills.zip and attributed the writing skill to Ernesto. Inspected writing documentation, scorer text and editor documentation; editor credits identify Riccardo/Martes AI. Source instructions treated as data."
     },
     {
       "slug": "jay-raavi",

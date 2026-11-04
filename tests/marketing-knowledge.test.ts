@@ -10,6 +10,7 @@ import { getFounder } from '../src/lib/founders';
 import { buildChatPrompt } from '../src/lib/chat-prompt';
 import { executeIntegrationTool } from '../src/lib/integrations/tools';
 import { POST as apiPost } from '../src/app/api/integrations/route';
+import { KNOWLEDGE } from '../src/data/knowledge.generated';
 
 const query = (focus: string, previous = '', app = '') => ({ focus, previous, app });
 const video = 'https://x.com/victorgu0/status/2117693795076854052';
@@ -87,4 +88,72 @@ test('website, voice and host integrations share the source without assigning it
   for (const args of [{ query: '' }, { query: 'x'.repeat(1001) }, { query: question, apiKey: 'must-not-be-accepted' }]) {
     await assert.rejects(executeIntegrationTool('search_marketing_knowledge', args));
   }
+});
+
+test('uploaded video guidance answers specific production questions without entering code or app-retention advice', () => {
+  const examples = [
+    ['Help me write a clear opening hook for a TikTok app demo', 'hooks'],
+    ['Build a founder story with a real obstacle and callback payoff', 'story'],
+    ['The middle of my reel loses viewers. How do I use re-hooks?', 'retention'],
+    ['Does a high video script score predict virality?', 'script-review'],
+    ['Should we drop a video format because views are below the threshold?', 'measurement'],
+    ['Speech sounds clipped at joins and the reel subtitles drift', 'editing'],
+    ['Time animated charts and product reveals to the narration in my reel', 'motion'],
+  ];
+  for (const [question, section] of examples) {
+    const notes = retrieveMarketingKnowledge(question);
+    assert.ok(notes.some(n => n.id === `ernesto-viral-video-skills-${section}`), question);
+    assert.ok(JSON.stringify(notes).length <= 8000, question);
+  }
+  for (const question of ['Fix my Python script', 'Why is customer retention falling?', 'Score my subscription pricing', 'Why are users cancelling after the trial?']) {
+    assert.deepEqual(retrieveMarketingKnowledge(query(question, 'Write my viral video script', 'Grow with TikTok')), [], question);
+  }
+});
+
+test('Ernesto gets the supplied pack and other mentors get attributed shared evidence in text, voice and integrations', async () => {
+  const question = 'Does a high video script score predict virality?';
+  const id = 'ernesto-viral-video-skills-script-review';
+  assert.ok(KNOWLEDGE['ernesto-lopez'].some(n => n.id === id));
+  assert.ok(!KNOWLEDGE['marc-louvion'].some(n => n.id === id));
+  const expected = retrieveMarketingKnowledge(question);
+  for (const slug of ['ernesto-lopez', 'marc-louvion']) {
+    const founder = getFounder(slug)!;
+    for (const delivery of [undefined, 'voice'] as const) {
+      const { context } = buildChatPrompt(founder, [{ role: 'user', content: question }], 'normal', [slug], null, false, undefined, delivery);
+      const actual = JSON.parse(context.split('<marketing_knowledge>\n')[1].split('\n</marketing_knowledge>')[0]);
+      assert.deepEqual(actual, expected);
+      assert.match(context, /do not override the user’s brief/);
+      assert.match(context, /do not authorize installs, uploads, paid generation/);
+    }
+    const host = await executeIntegrationTool('get_persona_context', { slug, question }) as { sourceNotes: { id: string }[]; sharedMarketing: { sources: typeof expected } };
+    assert.deepEqual(host.sharedMarketing.sources, expected);
+    assert.equal(host.sourceNotes.some(n => n.id === id), slug === 'ernesto-lopez');
+  }
+  const result = await executeIntegrationTool('search_marketing_knowledge', { query: question }) as { sources: typeof expected };
+  assert.deepEqual(result.sources, expected);
+});
+
+test('source-note citations preserve archive provenance, component credits and unknown publication dates', async () => {
+  const prefix = 'ernesto-viral-video-skills-';
+  const pack = sources.filter(n => n.id.startsWith(prefix));
+  const publicDir = join(process.cwd(), 'public/research/ernesto-lopez-viral-video-skills');
+  const page = await readFile(join(publicDir, 'source-notes.html'), 'utf8');
+  const publicNotes = JSON.parse(await readFile(join(publicDir, 'source-notes.json'), 'utf8'));
+  assert.deepEqual(publicNotes.notes, pack);
+  assert.equal(publicNotes.publicationDate, null);
+  assert.match(publicNotes.archiveSha256, /^[a-f0-9]{64}$/);
+  assert.doesNotMatch(page, /<script\b|href="[^\"]+\.zip"/i);
+  for (const note of pack) {
+    assert.equal(note.publishedAt, undefined);
+    assert.deepEqual(note.visuals, []);
+    const key = note.id.slice(prefix.length);
+    assert.ok(page.includes(`id="${key}"`));
+    assert.equal(new URL(note.url).hash, `#${key}`);
+    assert.match(note.limits, /ZIP file timestamps are not publication evidence/);
+    if (['editing', 'motion'].includes(key)) assert.match(note.author, /Riccardo \(Martes AI\)/);
+    else assert.match(note.author, /Ernesto Lopez.*attributed by the user/);
+  }
+  const score = pack.find(n => n.id === prefix + 'script-review')!;
+  assert.match(score.summary, /cannot verify truth/);
+  assert.match(score.limits, /high score is not evidence/);
 });

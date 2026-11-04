@@ -7481,6 +7481,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Ernesto Lopez — public X post 6",
         "url": "https://x.com/ErnestoSOFTWARE/status/2103125405888618871",
         "type": "x"
+      },
+      {
+        "title": "Viral video writing skill — user-supplied Ernesto resource, with separate editor credits",
+        "url": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html",
+        "type": "article"
       }
     ],
     "library": [
@@ -7880,6 +7885,178 @@ export const FOUNDERS: Founder[] = [
           "removed",
           "Android",
           "iOS"
+        ]
+      },
+      {
+        "id": "ernesto-viral-video-skills-hooks",
+        "title": "Ernesto Lopez: clear hooks and first frames for viral videos",
+        "url": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#hooks",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "hook",
+          "video",
+          "reels",
+          "shorts",
+          "tiktok",
+          "curiosity",
+          "scroll",
+          "first frame",
+          "opening",
+          "clarity",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ernesto-viral-video-skills-story",
+        "title": "Ernesto Lopez: story beats, tutorials and callback payoffs",
+        "url": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#story",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "story",
+          "storytelling",
+          "narrative",
+          "video",
+          "reels",
+          "callback",
+          "payoff",
+          "villain",
+          "structure",
+          "story arc",
+          "beats",
+          "experiment",
+          "product"
+        ]
+      },
+      {
+        "id": "ernesto-viral-video-skills-retention",
+        "title": "Ernesto Lopez: video retention, re-hooks and pacing",
+        "url": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#retention",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "video",
+          "reels",
+          "shorts",
+          "pacing",
+          "rehook",
+          "watchtime",
+          "viewer",
+          "narration",
+          "re-hooks",
+          "retention",
+          "drop-off",
+          "middle",
+          "halfway",
+          "attention"
+        ]
+      },
+      {
+        "id": "ernesto-viral-video-skills-script-review",
+        "title": "Ernesto Lopez: video script scores and facts-first draft review",
+        "url": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#script-review",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "video",
+          "reels",
+          "shorts",
+          "scriptwriting",
+          "voiceover",
+          "scorer",
+          "hook",
+          "cta",
+          "script",
+          "score",
+          "scored",
+          "review",
+          "checklist",
+          "facts",
+          "truth",
+          "ai"
+        ]
+      },
+      {
+        "id": "ernesto-viral-video-skills-measurement",
+        "title": "Ernesto Lopez: research video formats and learn from post performance",
+        "url": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#measurement",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "video",
+          "views",
+          "watchtime",
+          "format",
+          "outlier",
+          "tiktok",
+          "reels",
+          "creator",
+          "drop",
+          "test",
+          "performance",
+          "threshold",
+          "repeat",
+          "post",
+          "retention",
+          "product",
+          "distribution",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "ernesto-viral-video-skills-editing",
+        "title": "Riccardo / Martes AI: speech-safe editing and caption synchronization in Ernesto’s pack",
+        "url": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#editing",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "video",
+          "reels",
+          "shorts",
+          "caption",
+          "subtitle",
+          "transcription",
+          "footage",
+          "narration",
+          "lip sync",
+          "speech",
+          "clipped",
+          "drift",
+          "synchronization",
+          "joins",
+          "ai"
+        ]
+      },
+      {
+        "id": "ernesto-viral-video-skills-motion",
+        "title": "Riccardo / Martes AI: narration-driven motion graphics and visual explanations",
+        "url": "https://gimmethesauce.com/research/ernesto-lopez-viral-video-skills/source-notes.html#motion",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "video",
+          "reels",
+          "shorts",
+          "animation",
+          "motion graphics",
+          "storyboard",
+          "broll",
+          "visual pacing",
+          "animated",
+          "charts",
+          "reveal",
+          "narration",
+          "timing",
+          "ai",
+          "product"
         ]
       }
     ]

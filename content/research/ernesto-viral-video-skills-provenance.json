@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "receivedAt": "2026-11-04",
+  "archive": "viral-video-skills.zip",
+  "archiveSha256": "4bba7bbcf761632a31b7527c0449c442a0812595ad6bf2c414bfea5c927edbb2",
+  "sourceKind": "user-supplied archive",
+  "writingAttribution": "Ernesto Lopez, explicitly attributed by the supplying user; no public release URL supplied.",
+  "editorAttribution": "Riccardo (Martes AI), explicitly credited in the archive README and editor README.",
+  "publicationDate": null,
+  "reviewedFiles": [
+    "README.md",
+    "viral-video-writing/SKILL.md",
+    "viral-video-writing/hook-craft.md",
+    "viral-video-writing/story.md",
+    "viral-video-writing/retention.md",
+    "viral-video-writing/writing.md",
+    "viral-video-writing/checks.md",
+    "viral-video-writing/tools.md",
+    "viral-video-writing/scripts/score.py",
+    "famous-reel-editor/README.md",
+    "famous-reel-editor/SKILL.md",
+    "famous-reel-editor/references/style.md",
+    "famous-reel-editor/references/animation-library.md"
+  ],
+  "inventory": [
+    {
+      "path": "README.md",
+      "bytes": 1570,
+      "sha256": "0ae5628cf2fe12714267d1d4e545cb94e1fd41c3180a094ffc4381d12416c071",
+      "reviewedAsText": true
+    },
+    {
+      "path": "viral-video-writing/hook-craft.md",
+      "bytes": 2607,
+      "sha256": "3a05e75a78380d849195c482c7549d540432b6361ac7be38ff6277ffe9933258",
+      "reviewedAsText": true
+    },
+    {
+      "path": "viral-video-writing/retention.md",
+      "bytes": 2792,
+      "sha256": "350cfe11e3e7d362a68b04ac7eb2959358d72cf7c0c66802ea3fd648ca2aac62",
+      "reviewedAsText": true
+    },
+    {
+      "path": "viral-video-writing/writing.md",
+      "bytes": 4220,
+      "sha256": "eb9d926d9ab65579e8129e12845dcb4f9af79796181341ebf6d5f3785f481f36",
+      "reviewedAsText": true
+    },
+    {
+      "path": "viral-video-writing/scripts/score.py",
+      "bytes": 3596,
+      "sha256": "c917b8105809def32816849aaaeeed5337a047175d6f6e771f0957ff685d7374",
+      "reviewedAsText": true
+    },
+    {
+      "path": "viral-video-writing/SKILL.md",
+      "bytes": 5711,
+      "sha256": "239403707fb83a8737b7e586c0890ba8490d64545e6a4e615b3ac6adfa338639",
+      "reviewedAsText": true
+    },
+    {
+      "path": "viral-video-writing/story.md",
+      "bytes": 3858,
+      "sha256": "d0f75488792dae662ec611cbddcb644a03ba3dd9d0ac470b25f5643a10105333",
+      "reviewedAsText": true
+    },
+    {
+      "path": "viral-video-writing/tools.md",
+      "bytes": 3060,
+      "sha256": "12a90cacc50ae330d359bb166dcce8d630c43833f51fe9b430b436f4dcee02b2",
+      "reviewedAsText": true
+    },
+    {
+      "path": "viral-video-writing/checks.md",
+      "bytes": 2904,
+      "sha256": "d437cf07bba88360c6e8f63fa0b501f08879eb4d9a86a9863ecd00cae3f6fdea",
+      "reviewedAsText": true
+    },
+    {
+      "path": "famous-reel-editor/SETUP.md",
+      "bytes": 5126,
+      "sha256": "7ec1697978a826877d1a3524c247a6782d03bf5b02e3d86066d55d1bfa2f7c7e",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/references/card-snippets.md",
+      "bytes": 10561,
+      "sha256": "1fa2d1c9b6179c09a6643f66020ae8769d039473642c56f88920a4346123c782",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/references/style.md",
+      "bytes": 3524,
+      "sha256": "81f7cbc4b89732b42565c3ede0a1b4f5e67df4472573d96e10eb17da09dd830c",
+      "reviewedAsText": true
+    },
+    {
+      "path": "famous-reel-editor/references/animation-library.md",
+      "bytes": 8748,
+      "sha256": "116debdfb4513414a73baf512212cc8bea08714c856be6f54fea16240c520fee",
+      "reviewedAsText": true
+    },
+    {
+      "path": "famous-reel-editor/references/examples/gen-shortvid-15skills.py",
+      "bytes": 13644,
+      "sha256": "9f412a04a8114dc00c8162576f8fd65293170626eb40f590820e2d32a6ea5b35",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/references/examples/gen-c0886-website.py",
+      "bytes": 21856,
+      "sha256": "545c0f360309a805c6fbbe794120ee0912b08258087f31b545c22e2449656d70",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/references/examples/captions-shadow-standalone.py",
+      "bytes": 1963,
+      "sha256": "1b1499af1624e1e914f8507aa61605e3ef1fd139ae52438ee88f8d56847bbfa1",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/references/examples/gen-reel1-skills.py",
+      "bytes": 17966,
+      "sha256": "13aec7683c99860081f859d111c63ec1138ff358d630b03fd2070345d81280b0",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/references/examples/compose-broll.sh",
+      "bytes": 2187,
+      "sha256": "4456771cd28aa552e89078798e32d96329067c7e397ab61898b8d1d62811122b",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/references/examples/gen-reel2-claude.py",
+      "bytes": 30847,
+      "sha256": "67fdfe544884e2c8cb07bc84fd3f1eb44cbe29f2d87798fcdd04d74e2f89d877",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/README.md",
+      "bytes": 3961,
+      "sha256": "7561700692ac7043839c3cba256c506dc1f3140f5ae032e1f8c0adfcb3483235",
+      "reviewedAsText": true
+    },
+    {
+      "path": "famous-reel-editor/scripts/transcribe_groq.py",
+      "bytes": 5624,
+      "sha256": "c0e312f436f42af1e2a16603cc0744f47b20eed7b04de488baefcac13704de12",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/scripts/gen.py",
+      "bytes": 20416,
+      "sha256": "c0c341f4ec3b2fb5fe40b84b06201171267cedd7c2fc5bfa0b041a3b240ac9bb",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/scripts/transcribe_local.py",
+      "bytes": 3811,
+      "sha256": "b43482f7597b527a0a1c473d6c212a39e76be9d29020270210a87f53943eba89",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/scripts/transcribe.py",
+      "bytes": 5352,
+      "sha256": "15e1d13536b99154d919ea97e1c6d4948895a9919e7064ef5fd4ce1c03eac1da",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/scripts/compose.sh",
+      "bytes": 1920,
+      "sha256": "a03a5889081474f1afdbf870b876516f08fb8659d05d6ac31daca966d23257fd",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/scripts/captions.py",
+      "bytes": 3725,
+      "sha256": "4b4d5e0f793eafcd82aa39c56e3cf86be4baf6312c12b9526fa07ef187c93a92",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/scripts/silence_keep.py",
+      "bytes": 2764,
+      "sha256": "0bdc9949a8f4c439801f8056baec308ae747a47bc09e23dcc32cfc7bb8588721",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/scripts/make_edl.py",
+      "bytes": 1562,
+      "sha256": "fb2732b74d202106406f234cdf98ab586a4f37bc2372ea0836ff210a17770ea9",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/scripts/cutjoin.py",
+      "bytes": 3199,
+      "sha256": "c6a930891bf3948db85b43793e9d200222af72417fdea16706f745434ea86c00",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/SKILL.md",
+      "bytes": 35610,
+      "sha256": "df40d2f8dc51d6dfb6dd57849c20ede013bb9605844e00a7b35d4c1a13d4aee1",
+      "reviewedAsText": true
+    },
+    {
+      "path": "famous-reel-editor/assets/logos/claude.svg",
+      "bytes": 1696,
+      "sha256": "a3101f3047a119aa11825ad9369510f0c472428c8c52d420e31bc62db44a8364",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/assets/logos/github.svg",
+      "bytes": 960,
+      "sha256": "c33c94f9f4855378a327faa9d556c43bc0793fdd9fc2f899aa1b60c026917b17",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/assets/logos/openai.svg",
+      "bytes": 1687,
+      "sha256": "a595df6b423920c67a7f8f73c063e4bfb72d415948097b6cac063a2366bb5186",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/assets/logos/whatsapp.svg",
+      "bytes": 2501,
+      "sha256": "dd6a4db2c394ca11aa8ab087369f2f50a12e6f874e49db7b1d5609d0a8fb28ca",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/assets/fonts/Montserrat-VariableFont_wght.ttf",
+      "bytes": 688600,
+      "sha256": "498dc34d0fa45288e0ac5345bd385c98bf81c56ee70209aacfb4a22a6510697c",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/assets/bg-music.m4a",
+      "bytes": 11626465,
+      "sha256": "8707aa3edd246b39d0528a326bb548760695ce42da3652492b42ad8014292474",
+      "reviewedAsText": false
+    },
+    {
+      "path": "famous-reel-editor/INSTALL-PROMPT.md",
+      "bytes": 2026,
+      "sha256": "4d0dbcb760676c9f0b03afc0f44e09c636a08a0b2b4d866d18da9bf48eb76201",
+      "reviewedAsText": false
+    }
+  ],
+  "reviewLimits": "Read the listed documentation and score.py as text. Setup instructions, renderer/transcriber implementations, example code, reference reels, font and audio assets were not evaluated. No bundled code run, installation, paid generation or playback review.",
+  "publishedMaterial": "Editorial source notes only. The full ZIP, executable files, font, logos and placeholder music are not republished.",
+  "noteIds": [
+    "ernesto-viral-video-skills-hooks",
+    "ernesto-viral-video-skills-story",
+    "ernesto-viral-video-skills-retention",
+    "ernesto-viral-video-skills-script-review",
+    "ernesto-viral-video-skills-measurement",
+    "ernesto-viral-video-skills-editing",
+    "ernesto-viral-video-skills-motion"
+  ]
+}
