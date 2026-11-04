@@ -9,12 +9,13 @@ import { getFounder, PERSONA_ROSTER } from '@/lib/founders';
 import { BlogMentorLink } from '@/components/BlogMentorLink';
 import { BlogCover } from '@/components/BlogCover';
 import { Avatar } from '@/components/Avatar';
+import { articleTopics, isReleasedBlogLink } from '@/lib/blog-navigation';
 
 const articleFor = cache(async (slug: string) => {
   const published = await publishedArticles();
   const post = published.find(item => item.slug === slug);
   if (!post) notFound();
-  return { post, related: published.filter(item => post.related.includes(item.slug)) };
+  return { post, published, related: published.filter(item => post.related.includes(item.slug)) };
 });
 
 export async function generateMetadata({ params }: PageProps<'/blog/[slug]'>): Promise<Metadata> {
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: PageProps<'/blog/[slug]'>): P
   const preview = { url: post.image.src, width: post.image.width, height: post.image.height, alt: post.imageAlt, type: 'image/webp' };
   return { title: post.title, description: post.summary, alternates: { canonical: '/blog/' + post.slug },
     robots: { 'max-image-preview': 'large' },
-    openGraph: { type: 'article', siteName: 'GimmeTheSauce', title: post.title, description: post.summary, url: '/blog/' + post.slug, publishedTime: post.date, images: [preview] },
+    openGraph: { type: 'article', siteName: 'GimmeTheSauce', title: post.title, description: post.summary, url: '/blog/' + post.slug, publishedTime: post.date, modifiedTime: post.updated || post.date, images: [preview] },
     twitter: { card: 'summary_large_image', title: post.title, description: post.summary, images: [preview] } };
 }
 
@@ -30,14 +31,15 @@ export async function generateMetadata({ params }: PageProps<'/blog/[slug]'>): P
 export const instant = false;
 
 export default async function BlogPost({ params }: PageProps<'/blog/[slug]'>) {
-  const { post, related } = await articleFor((await params).slug);
+  const { post, related, published } = await articleFor((await params).slug);
+  const topic = articleTopics(published).find(topic => topic.slug === post.section);
   const mentors = post.mentors.map(slug => getFounder(slug)!);
   const names = mentors.map(person => person.name).join(' and ');
   const origin = 'https://gimmethesauce.com';
   const articleData = {
     '@context': 'https://schema.org', '@type': 'BlogPosting',
     mainEntityOfPage: origin + '/blog/' + post.slug, headline: post.title, description: post.summary,
-    datePublished: post.date, articleSection: post.topic, inLanguage: 'en',
+    datePublished: post.date, dateModified: post.updated || post.date, articleSection: post.topic, inLanguage: 'en',
     author: { '@type': 'Organization', name: 'GimmeTheSauce editorial', url: origin + '/blog' },
     publisher: { '@type': 'Organization', name: 'GimmeTheSauce', url: origin },
     image: { '@type': 'ImageObject', url: origin + post.image.src, width: post.image.width, height: post.image.height, caption: post.imageCaption },
@@ -45,6 +47,7 @@ export default async function BlogPost({ params }: PageProps<'/blog/[slug]'>) {
   return <main className="mx-auto max-w-3xl px-5 pb-20 pt-9 sm:px-8 sm:pt-14">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData).replace(/</g, '\\u003c') }} />
     <Link href="/blog" className="text-sm text-muted hover:text-text">← All field notes</Link>
+    {topic && <span className="text-sm text-muted"> / <Link href={'/blog/topics/' + topic.slug} className="hover:text-text">{topic.title}</Link></span>}
     <article>
       <header className="mt-8">
         <p className="text-sm font-semibold text-sauce">{post.audience} · {post.topic}</p>
@@ -57,7 +60,15 @@ export default async function BlogPost({ params }: PageProps<'/blog/[slug]'>) {
         <figcaption className="mt-3 text-sm leading-6 text-muted">{post.imageCaption}</figcaption>
       </figure>
       <div className="mt-8 space-y-5 text-[1.075rem] leading-8 text-[#d8d7d5] [&_h2]:pt-5 [&_h2]:text-2xl [&_h2]:font-semibold [&_h2]:tracking-tight [&_h2]:text-text [&_a]:text-sauce [&_a]:underline [&_a]:underline-offset-4 [&_strong]:text-text [&_ol]:list-decimal [&_ul]:list-disc [&_li]:ms-6 [&_li]:mb-2 [&_code]:text-[0.9em] [&_pre]:overflow-x-auto [&_pre]:rounded-lg [&_pre]:bg-panel [&_pre]:p-4 [&_th]:text-left [&_th]:text-text [&_th]:p-2 [&_td]:p-2 [&_tr]:border-b [&_tr]:border-line">
-        <Markdown remarkPlugins={[remarkGfm]} components={{ table: ({ children }) => <div className="overflow-x-auto"><table className="w-full text-sm">{children}</table></div> }}>{post.body}</Markdown>
+        <Markdown remarkPlugins={[remarkGfm]} components={{
+          table: ({ children }) => <div className="overflow-x-auto"><table className="w-full text-sm">{children}</table></div>,
+          a: ({ href = '', children }) => {
+            if (!isReleasedBlogLink(href, published)) return <>{children}</>;
+            const mentor = post.mentors.find(slug => href === '/chat/' + slug);
+            if (mentor) return <BlogMentorLink inline mentors={[mentor, ...post.mentors.filter(slug => slug !== mentor)]} roster={PERSONA_ROSTER.map(person => person.slug)} prompt={post.prompt} title={post.title} label={children} />;
+            return <a href={href}>{children}</a>;
+          },
+        }}>{post.body}</Markdown>
       </div>
       {related.length > 0 && <nav aria-label="Related articles" className="mt-10 border-t border-line pt-5">
         <h2 className="text-sm font-semibold text-muted">Related field notes</h2>

@@ -4,6 +4,8 @@ summary: "Give a teammate a clean install and your review notes. Ask them to com
 date: '2026-11-07'
 audience: App makers
 topic: Release operations
+section: app-review
+guideNote: "Use this when the review login works but the paid feature is still hard to reach. Rehearse the complete path twice on a clean device."
 imageAlt: "A paper receipt emerges from an open orange door in a blue phone, with a brass key beside it."
 imageCaption: "For an expense app, a reviewer needs a path from sign-in all the way to an exported receipt."
 related: []
@@ -29,6 +31,8 @@ Here is a sample note for that fictional expense app:
 > Sign in with the review account in the credentials fields. Open the Sample Studio workspace. Under Expenses, open October travel, which contains an approved sample receipt. Tap Export PDF. The preview should show a one-page report with the receipt total. The workspace contains synthetic expenses and can be reused after export.
 
 Put review credentials in Apple’s designated submission fields. Use synthetic records that make the feature visible without exposing customer data. If your app requires unusual hardware or another resource, spell out the dependency and follow Apple’s instructions for supplying access. [Apple’s submission overview](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/overview-of-submitting-for-review/)
+
+Before submitting, [rehearse these notes with the Apple Reviewer AI mentor](/chat/apple-reviewer). Describe the prerequisites and expected export, and leave credentials in Apple’s designated fields. The rehearsal is a diagnostic, not an approval guarantee.
 
 ## Test it twice
 

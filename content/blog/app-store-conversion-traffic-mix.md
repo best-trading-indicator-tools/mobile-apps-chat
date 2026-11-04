@@ -2,11 +2,14 @@
 title: "Why did your App Store conversion rate drop?"
 summary: "Recalculate downloads using last week’s rate for each source. The worked example explains how overall conversion falls from 10.4% to 7.2% while both channels hold steady."
 date: '2026-11-03'
+updated: '2026-11-04'
 audience: App makers
 topic: Store conversion
+section: acquisition
+guideNote: "Use this when downloads fall after a store-page change. Rebuild the total by traffic source before choosing a screenshot test."
 imageAlt: "Orange and blue marbles flow from two tracks into one funnel and weighing pan."
 imageCaption: "The combined rate changes when more visitors arrive from a lower-converting source, even if each source performs exactly as before."
-related: [api-demo-to-second-real-job, reminder-permission-denominator]
+related: [free-trials-no-paid-subscribers, reminder-permission-denominator]
 mentors: [alex-vech]
 cta: Find the source of your missing downloads
 prompt: "Help me decide whether to test new store screenshots. I’ll paste unique impressions and downloads by source for two periods, plus any changes to my release, campaigns or store page. Walk me through the mix calculation and suggest one next test."
@@ -35,8 +38,12 @@ Use Apple’s definitions when you copy the figures. Its store conversion metric
 3. For each source, multiply this period’s impressions by last period’s rate. Subtract that expected count from the downloads you actually saw. Rank sources by the number of missing downloads, rather than by the biggest percentage swing. A new source has no historical rate. Keep it separate.
 4. Check your reconstruction against Apple’s reported total. Unique devices can show up in more than one segment. If the totals do not reconcile, use the rows to locate a change and resist claiming an exact decomposition.
 
+Once the rows reconcile, [review the source mix with Alex Vech’s AI mentor](/chat/alex-vech) before choosing the screenshot to test. Bring the two periods and the release or campaign changes.
+
 ## Make the next decision in downloads
 
 Suppose search delivered **360** downloads from those 4,000 impressions instead of 480. That leaves 120 fewer search downloads than the old rate predicts. Now there’s a specific audience to investigate. Look at what search visitors actually see, which terms or markets changed where that information is available, and whether the release changed the promise on the page.
+
+If downloads recover but revenue does not, [check when your trials reach their first billing date](/blog/free-trials-no-paid-subscribers). Store conversion and first payment need separate denominators.
 
 If the leading explanation is a screenshot, write the hypothesis before designing it. For a receipt scanner, try “show the exported expense report first” against the current opening image. Hold the icon and the other screenshots steady. Apple’s product page optimization report gives you a baseline, estimated lift and confidence for a treatment. A single Monday total gives you none of those controls. [Apple’s product page optimization guide](https://developer.apple.com/app-store/product-page-optimization/)

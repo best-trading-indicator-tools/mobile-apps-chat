@@ -4,9 +4,11 @@ summary: "Compare the task behind the query with what your current page actually
 date: '2026-11-04'
 audience: SaaS makers
 topic: Search intent
+section: acquisition
+guideNote: "Use this when a query gets impressions but you are unsure whether to edit, create or skip a page. Test the promised deliverable first."
 imageAlt: "A magnifying glass enlarges an orange disc fitted to the round opening on one of three cutout sheets."
 imageCaption: "A useful landing page gives the searcher the file, answer or action their query implies."
-related: [api-demo-to-second-real-job]
+related: [first-ten-users-no-marketing-budget]
 mentors: [ilias-ism]
 cta: Decide what to do with your query
 prompt: "I’ll paste a search query, the page Google shows for it, and the action my product can actually deliver. Help me decide whether to revise that page, write a separate one or leave the query alone. Give me the evidence that would change your call."
@@ -30,8 +32,12 @@ Complete this sentence in terms a customer could verify: “After using this pag
 
 Two writers can independently fill in that sentence for the proposed page and the existing page. If they write the same answer for both, give one page the work of serving that intent.
 
+If two pages seem to serve the same job, [compare their promises with Ilias Ism’s AI mentor](/chat/ilias-ism). Bring the query, both URLs and the artifact each page actually delivers.
+
 ## Decide what would change your mind
 
 Before editing, save the page, query, dates and current downstream event. For the spreadsheet page, a useful event is a completed template download. For the hosted invoice tool, it might be a first invoice exported. Keep them separate. A visitor taking the free download has completed the search task even if they never create a SaaS account.
+
+For a developer tool, [measure a retrieved real result and a second job](/blog/api-demo-to-second-real-job) to distinguish a successful sample from ongoing use. Choose the equivalent completed task for your own product.
 
 After Google recrawls the change and you have a comparable observation period, check which URL is showing, whether visitors complete the promised action, and what they do next. If downloads rise while first invoices stay flat, investigate whether the template attracts people who want a standalone file. That finding can justify keeping a genuinely useful free page while putting your next acquisition effort elsewhere.

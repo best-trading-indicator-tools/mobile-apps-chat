@@ -4,9 +4,11 @@ summary: "Record the request date, the end of paid access and the loss of the ac
 date: '2026-11-06'
 audience: SaaS makers
 topic: Subscription retention
+section: subscriptions
+guideNote: "Use this when cancel clicks and reported churn disagree. Reconcile request dates, reversals and the last paid period on each account."
 imageAlt: "A doubled red thread joins two brass pins on opposite pages of a desk calendar."
 imageCaption: "A customer can request cancellation in one month, retain paid access into the next, and still reverse the decision."
-related: [api-demo-to-second-real-job]
+related: [free-trials-no-paid-subscribers]
 mentors: [marc-louvion]
 cta: Reconcile your last billing month
 prompt: "I’ll describe my subscription terms and paste anonymized counts for requested cancellations, reversals and final paid periods. Help me reconcile the counts, pick a customer-level churn definition, and decide whom to interview about leaving."
@@ -28,6 +30,8 @@ Stripe supports an immediate cancellation and cancellation at the end of the pai
 
 An account with two products can cancel one and keep paying for the other. That can reduce recurring revenue while your count of paying accounts stays unchanged. Specify whether the chart on the wall measures subscriptions, accounts or recurring revenue.
 
+If the account has never paid, start by [separating unfinished trials from first-payment outcomes](/blog/free-trials-no-paid-subscribers). That guide uses app-store examples; map the principle to your own billing provider before applying it.
+
 ## Reconcile five rows before trusting a dashboard
 
 Take five anonymized accounts: one immediate cancellation, one scheduled cancellation, one reversal, one customer with two subscriptions, and one whose renewal payment failed. For each, reconstruct the state from the billing records and your entitlement history. Mark what happened at the end of the month. Apply your actual retry and grace-period policy to the failed payment.
@@ -35,6 +39,8 @@ Take five anonymized accounts: one immediate cancellation, one scheduled cancell
 A worked example: 100 accounts were paying at the start of January. Ten clicked cancel. Four reversed before their terms ended, three have access through February, and three lost their last paid subscription in January. With no other losses, that cohort’s January paid-account churn is **3/100**. The ten requests still belong in a separate measure of cancellation intent. For the three with February end dates, wait to see what happens.
 
 Deduplicate webhook deliveries by event ID. When deliveries arrive out of order, reconcile the relevant subscription state before changing access. Keep historical transitions for reporting so that a later reversal does not erase the original request. [Stripe’s webhook delivery guidance](https://docs.stripe.com/webhooks)
+
+When the five cases are ready, [challenge your churn definition with Marc Louvion’s AI mentor](/chat/marc-louvion). Share anonymized states and dates, including the account with two subscriptions.
 
 ## Choose the interview from the right list
 

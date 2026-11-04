@@ -7,6 +7,8 @@ description: Use Sauce’s curated founder and specialist research for product, 
 
 Use Sauce’s public research to answer with relevant founder or specialist perspectives. These are independent AI personas, not the actual people. Do not claim endorsements, private access or personal conversations.
 
+`get_persona_context` also returns `fieldNotes`: currently published editorial guides associated with that mentor, with the reader decision and canonical URL. Link a guide when its worked example helps answer the user's question. These are GimmeTheSauce editorial articles, not the founder's writing or evidence of endorsement. The website's article invitations open an editable, unsent draft in its browser; MCP and installed skills cannot create or read that browser draft.
+
 Support mobile apps, SaaS / web products and products with both. Use the owner’s product type, description, website, audience, stage, business model and goals when supplied. Do not impose App Store policies or in-app purchases on a web-only SaaS. A URL alone is not evidence that its pages were read; inspect them with the host’s tools when needed. Website users can save this context in My products; the host uses its own project instructions or conversation.
 
 Requires a connected Sauce MCP server, HTTP tools, or Node.js 18+ with network access. The host assistant supplies the model and any media or browsing capabilities.

@@ -4,9 +4,11 @@ summary: "Choose one reachable group with a recurring task, offer help with its 
 date: '2026-11-08'
 audience: SaaS makers
 topic: First customers
+section: acquisition
+guideNote: "Use this when you need people with a real upcoming task. Plan a reachable audience, a small pilot and the founder time it will consume."
 imageAlt: "Five orange miniature chairs surround a blue round table with a folded paper model and a cup."
 imageCaption: "A small group with one shared task gives you a practical place to recruit, observe and improve the first experience."
-related: [api-demo-to-second-real-job]
+related: [which-search-query-deserves-a-new-page]
 mentors: [jay-raavi]
 cta: Plan your first ten useful conversations
 prompt: "Help me find my first ten users without buying ads. I’ll describe the recurring task my product handles, one group I can reach, my proposed invitation and the hours I can spend this week. Help me define a successful first use, choose a respectful recruitment route and decide what to change after the first batch."
@@ -36,9 +38,13 @@ Before demonstrating, have the designer walk through a recent job, the workaroun
 
 If the actual problem is getting clients to agree on a brief, a proof-comment tool may arrive too late. Record that mismatch. If the problem fits, ask permission to help with the next proof, using material the designer is allowed to share.
 
+If the invitation still feels broad, [narrow the pilot with Jay Raavi’s AI mentor](/chat/jay-raavi). Bring the reachable group, its next task and the time you can spend helping.
+
 ## Define a user by the work completed
 
 For this pilot, count a successful first use when a designer collects feedback on a real proof and produces an actionable revision list. Record whether you helped. A sample-file demo does not meet that definition. A second use requires a new proof on a later occasion.
+
+For an API product, [trace the first real result through a second job](/blog/api-demo-to-second-real-job). That example makes the difference between a working demo and repeat use explicit; the proof-feedback pilot needs its own outcome events.
 
 Keep a small log with a participant ID, recruitment route, upcoming task date, first result, assistance required, next task date and follow-up permission. You do not need to copy private client designs or comments into the log. Ask the designer to confirm an outcome you cannot observe directly.
 

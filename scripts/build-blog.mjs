@@ -9,12 +9,17 @@ const art = new URL('../public/blog-art/', import.meta.url);
 await mkdir(new URL('small/', art), { recursive: true });
 const roster = JSON.parse(await readFile(new URL('../content/roster.json', import.meta.url), 'utf8'));
 const mentors = new Set(roster.map(person => person.slug));
+const topics = JSON.parse(await readFile(new URL('../content/blog-topics.json', import.meta.url), 'utf8'));
+const sections = new Set(topics.map(topic => topic.slug));
 const schema = z.object({
   title: z.string().trim().min(10),
   summary: z.string().trim().min(30),
   date: z.iso.date(),
+  updated: z.iso.date().optional(),
   audience: z.enum(['App makers', 'SaaS makers', 'App and SaaS makers']),
   topic: z.string().trim().min(3),
+  section: z.string().refine(slug => sections.has(slug), 'Unknown topic guide'),
+  guideNote: z.string().trim().min(30),
   imageAlt: z.string().trim().min(12),
   imageCaption: z.string().trim().min(20),
   related: z.array(z.string()).max(2).default([]),
@@ -33,6 +38,7 @@ for (const file of (await readdir(root)).filter(f => f.endsWith('.md')).sort()) 
   const meta = schema.safeParse(load(parts[1], { schema: JSON_SCHEMA }));
   if (!meta.success) throw new Error(file + ': ' + meta.error.message);
   const data = meta.data;
+  if (data.updated && data.updated < data.date) throw new Error('Update predates publication: ' + file);
   const body = parts[2].trim();
   if (!/^## /m.test(body) || !/\]\(https:\/\//.test(body)) throw new Error('Missing article sections or source link: ' + file);
   if (new Set(data.mentors).size !== data.mentors.length) throw new Error('Duplicate mentor: ' + file);
@@ -56,5 +62,9 @@ for (const post of posts) {
 posts.sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
 await writeFile(new URL('../src/data/blog.generated.json', import.meta.url), JSON.stringify(posts) + '\n');
 const calendar = Object.fromEntries(posts.map(post => [post.slug, post.date]));
+for (const topic of topics) {
+  const dates = posts.filter(post => post.section === topic.slug).map(post => post.date).sort();
+  if (dates.length >= 2) calendar['topics/' + topic.slug] = dates[1];
+}
 await writeFile(new URL('../src/data/blog-calendar.generated.json', import.meta.url), JSON.stringify(calendar) + '\n');
 console.log('Validated ' + posts.length + ' articles and their mentor links.');

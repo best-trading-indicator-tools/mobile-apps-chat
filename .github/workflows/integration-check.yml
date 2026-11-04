@@ -17,6 +17,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run founders
+      - run: npm run blog:links
+      - run: node --conditions=react-server --import tsx --test tests/blog-navigation.test.ts tests/datafast-crawlers.test.ts
       - run: npm run integrations:check
       - run: npm run security:check
       - run: npm run replies:check

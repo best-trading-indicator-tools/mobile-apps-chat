@@ -4,9 +4,11 @@ summary: "Work out how many trials reached their first billing date. Then separa
 date: '2026-11-04'
 audience: App makers
 topic: Trial conversion
+section: subscriptions
+guideNote: "Use this before changing a paywall because revenue is zero. Account for trial maturity, offer exposure and payment state first."
 imageAlt: "An amber hourglass beside an open, empty cash box and an admission ticket."
 imageCaption: "An empty cash box has a different meaning before the first billing date than it does after a renewal attempt."
-related: [app-store-conversion-traffic-mix, scheduled-cancellations-vs-churn]
+related: [scheduled-cancellations-vs-churn]
 mentors: [adapty-subscriptions]
 cta: Trace your first seven trials
 prompt: "I’ll share my trial length, the number of eligible users who saw the offer, and anonymized counts for trials still running, renewals disabled, billing retries and first payments. Help me identify which step I can diagnose and one change worth testing."
@@ -28,6 +30,10 @@ Suppose only 70 of the 350 people were eligible and saw the offer. If all seven 
 
 Pick one recent path through the app and follow it on a clean device. Does the user reach the thing they came for? When the offer appears, can they tell what the trial unlocks, what it costs afterward and when billing starts? Does the production purchase complete, and is the entitlement available afterward? Record the first step that fails.
 
+If fewer suitable users are reaching the app in the first place, [rebuild the store conversion rate by traffic source](/blog/app-store-conversion-traffic-mix) before blaming the paywall. That check addresses acquisition, not whether an individual trial should have paid.
+
+You can [sort your seven outcomes with the Adapty Subscriptions AI mentor](/chat/adapty-subscriptions). Bring anonymous counts and billing dates rather than customer records.
+
 ## Pick the fix your seven rows support
 
 | What you find | What to do next |
@@ -37,5 +43,9 @@ Pick one recent path through the app and follow it on a clean device. Does the u
 | Mature trials ended with renewal disabled | Ask a few users what they wanted to accomplish and where they stopped. Compare their answers with actual feature use. |
 | Payments are in retry | Check billing state and recovery separately from voluntary cancellation. |
 | The store collected money that your dashboard missed | Fix reporting and recheck the same transactions before judging conversion. |
+
+If your paid feature promises useful reminders, [measure completed tasks after the reminders come due](/blog/reminder-permission-denominator). Permission acceptance alone cannot tell you whether a trial user received that benefit.
+
+For subscribers who already paid, [separate a cancellation request from the end of paid access](/blog/scheduled-cancellations-vs-churn) before counting a lost customer. Billing providers use different states, so map this distinction to your own store’s events and access rules.
 
 With seven trials, one additional payer changes a seven-person rate by about 14 percentage points. That is enough reason to look at individual outcomes before declaring a winning paywall. The useful result of this exercise is a short list of things you can explain and one uncertainty your next batch of trials can resolve.

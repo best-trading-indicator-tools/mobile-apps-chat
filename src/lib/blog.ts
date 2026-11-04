@@ -1,13 +1,11 @@
 import 'server-only';
 import { cache } from 'react';
 import { connection } from 'next/server';
-import catalog from '@/data/blog.generated.json';
-import { publicationDay } from './blog-calendar';
+import { readPublishedArticles } from './blog-catalog';
 
 export const publishedArticles = cache(async () => {
   await connection();
-  const today = publicationDay();
-  return catalog.filter(article => article.date <= today);
+  return readPublishedArticles();
 });
 
 export function displayArticleDate(date: string) {

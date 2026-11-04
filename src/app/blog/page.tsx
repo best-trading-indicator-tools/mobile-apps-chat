@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { BlogCover } from '@/components/BlogCover';
 import { displayArticleDate, publishedArticles } from '@/lib/blog';
+import { articleTopics } from '@/lib/blog-navigation';
 
 export const instant = false;
 
@@ -18,10 +19,18 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function Blog() {
   const posts = await publishedArticles();
   const months = [...new Set(posts.map(post => post.date.slice(0, 7)))];
+  const topics = articleTopics(posts);
   return <main className="mx-auto max-w-5xl px-5 pb-20 pt-8 sm:px-8 sm:pt-12">
     <p className="text-sm font-semibold text-sauce">GimmeTheSauce / Blog</p>
     <h1 className="mt-4 max-w-3xl text-5xl font-semibold tracking-tight sm:text-7xl">Field notes for <span className="font-serif font-normal italic">makers.</span></h1>
     <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">Practical guides to finding customers, measuring what they do, and deciding what to build next.</p>
+    {topics.length > 0 && <nav aria-label="Guides by problem" className="mt-8 rounded-2xl border border-line bg-panel p-5 sm:p-6">
+      <h2 className="text-sm font-semibold text-muted">Start with a problem</h2>
+      <ul className="mt-3 grid gap-5 sm:grid-cols-2">{topics.map(topic => <li key={topic.slug}>
+        <Link href={'/blog/topics/' + topic.slug} className="font-semibold text-sauce underline underline-offset-4">{topic.title} →</Link>
+        <p className="mt-1 text-sm leading-6 text-muted">{topic.summary}</p>
+      </li>)}</ul>
+    </nav>}
     <div className="mt-8 sm:mt-10">{months.map(month => <section key={month} aria-label={month} className="mb-12 border-t border-line">
     <h2 className="py-4 text-sm font-semibold text-muted">{new Intl.DateTimeFormat('en', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(month + '-01T00:00:00Z'))}</h2>
     <div className="grid gap-x-7 gap-y-10 sm:grid-cols-2">

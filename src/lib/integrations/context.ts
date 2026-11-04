@@ -13,6 +13,8 @@ import { currentAppleGuidelines } from '@/lib/apple-guidelines';
 import { personaCard } from './catalog';
 import { MARKETING_EVIDENCE_RULES, retrieveMarketingKnowledge } from '../marketing-knowledge';
 import { measureKnowledge } from '../knowledge-health/runtime';
+import { readPublishedArticles } from '../blog-catalog';
+import { mentorFieldNotes } from '../blog-navigation';
 
 const slug = z.string().min(1).max(80).regex(/^[a-z0-9-]+$/);
 const query = z.string().trim().min(1).max(1000);
@@ -95,6 +97,7 @@ export function personaContext(input: z.infer<typeof personaSchema>) {
       sourceNotes: notes,
       sharedMarketing: { sources: retrieveMarketingKnowledge(input.question), guidance: MARKETING_EVIDENCE_RULES },
       sourceLinks: founder.sources,
+      fieldNotes: mentorFieldNotes(readPublishedArticles(), founder.slug),
       researchDates: [...new Set(sources.map(source => source.checkedAt))].sort(),
       revenueClaim: founder.mrr ? { ...founder.mrr, caveat: founder.revenueNote || 'Dated public claim, not independently audited MRR.' } : null,
       requiredGuidance: {

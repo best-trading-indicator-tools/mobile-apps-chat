@@ -1,4 +1,6 @@
 "use client";
+import type { FieldNote } from '@/lib/blog-navigation';
+import { MentorFieldNotes } from './MentorFieldNotes';
 
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from 'next/link';
@@ -72,7 +74,7 @@ function getRecognition(): (new () => Recognition) | null {
   return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
 }
 
-export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] }) {
+export function Chat({ founder, roster, guides = [] }: { founder: Founder; roster: Founder[]; guides?: FieldNote[] }) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const slugs = useMemo(() => roster.map(persona => persona.slug), [roster]);
@@ -127,14 +129,20 @@ export function Chat({ founder, roster }: { founder: Founder; roster: Founder[] 
       onRename={(chat, title) => getChatHistory(slugs).rename(chat.slug, chat.id, title)}
       onDelete={chat => getChatHistory(slugs).trash(chat.slug, chat.id)}
       onRestore={chat => getChatHistory(slugs).restore(chat.slug, chat.id)} />
-    {active ? <ConversationView key={`${founder.slug}/${active.id}`} founder={founder} roster={roster} thread={active}
+    {active ? <ConversationView key={`${founder.slug}/${active.id}`} founder={founder} roster={roster} guides={guides} thread={active}
       onSave={saveChat} onTitle={titleChat} onNew={() => newChat(founder.slug)} onOpenHistory={() => setMobileOpen(true)} historyWarning={snapshot.error} />
-      : <main className="flex flex-1 items-center justify-center text-sm text-dim" role="status">Opening your conversation…</main>}
+      : <main className="min-w-0 flex-1 overflow-y-auto p-6 sm:p-10"><div className="mx-auto max-w-xl">
+          <p className="text-sm text-muted">AI mentor</p>
+          <h1 className="mt-2 text-3xl font-semibold">{founder.name}</h1>
+          <p className="mt-4 leading-7 text-muted">{founder.bio}</p>
+          <p className="mt-5 text-sm text-dim" role="status">Opening your conversation…</p>
+          <MentorFieldNotes guides={guides} />
+        </div></main>}
   </div>;
 }
 
-function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onOpenHistory, historyWarning }: {
-  founder: Founder; roster: Founder[]; thread: Conversation; onSave: (changes: ConversationChanges) => void;
+function ConversationView({ founder, roster, guides, thread, onSave, onTitle, onNew, onOpenHistory, historyWarning }: {
+  founder: Founder; roster: Founder[]; guides: FieldNote[]; thread: Conversation; onSave: (changes: ConversationChanges) => void;
   onTitle: (changes: ConversationChanges, connection: TitleConnection) => void;
   onNew: () => void; onOpenHistory: () => void; historyWarning: string | null;
 }) {
@@ -545,7 +553,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
                 <button type="button" onClick={() => inputRef.current?.focus()} className="mt-4 rounded-full border border-line bg-panel-strong px-4 py-2.5 text-sm font-medium hover:border-line-strong">Edit my idea ↓</button>
               </div>
             ) : messages.length === 0 ? (
-              <EmptyState founder={founder} onPick={send} onUpload={() => fileRef.current?.click()} />
+              <EmptyState founder={founder} guides={guides} onPick={send} onUpload={() => fileRef.current?.click()} />
             ) : (
               <div className="space-y-7">
                 {messages.map((m, i) => (
@@ -802,7 +810,7 @@ function ConversationView({ founder, roster, thread, onSave, onTitle, onNew, onO
   );
 }
 
-function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (q: string) => void; onUpload: () => void }) {
+function EmptyState({ founder, guides, onPick, onUpload }: { founder: Founder; guides: FieldNote[]; onPick: (q: string) => void; onUpload: () => void }) {
   return (
     <div className="rise flex flex-col items-center pt-6 text-center">
       <Avatar src={founder.avatar} name={founder.name} size={88} accent={founder.accent} ring eager />
@@ -836,6 +844,7 @@ function EmptyState({ founder, onPick, onUpload }: { founder: Founder; onPick: (
           Upload images or a video
         </button>
       </div>
+      <MentorFieldNotes guides={guides} />
       <details className="xl:hidden mt-7 w-full rounded-2xl border border-line p-4 text-left bg-panel">
         <summary className="cursor-pointer text-sm text-muted">About this persona & sources</summary>
         <div className="mt-5"><Dossier founder={founder} /></div>

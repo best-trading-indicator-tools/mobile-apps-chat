@@ -18,7 +18,7 @@ export function proxy(request: NextRequest, event: NextFetchEvent) {
     trackAICrawlerRequest(crawl, event, { ...datafastSite, authToken: process.env.DATAFAST_BOT_TOKEN });
   }
   // Return the status before Next streams a page shell. A scheduled 404 must never be cached past release.
-  const article = /^\/blog\/([^/]+)\/?$/.exec(pathname) ?? /^\/blog-art\/(?:small\/)?([a-z0-9-]+)\.webp$/.exec(pathname);
+  const article = /^\/blog\/((?:topics\/)?[a-z0-9-]+)\/?$/.exec(pathname) ?? /^\/blog-art\/(?:small\/)?([a-z0-9-]+)\.webp$/.exec(pathname);
   if (article) {
     const dates: Record<string, string> = calendar;
     if (!Object.hasOwn(dates, article[1]) || dates[article[1]] > publicationDay()) {

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "acquisition",
+    "title": "Find your next customers",
+    "summary": "Choose an acquisition task: reach a first user, deliver what a searcher wants, or explain a change in store downloads.",
+    "introduction": "Start with the point where evidence is missing. If you have nobody using the product, work on a reachable audience and a real task. If people already find you, check the promise they arrive for and the outcome they can finish. A higher visit count does not answer either question."
+  },
+  {
+    "slug": "activation",
+    "title": "Help users reach first value",
+    "summary": "Define the useful result, find the step that blocks it, and measure whether people return for another real task.",
+    "introduction": "A successful request or an accepted permission prompt is a milestone. Decide what the person wanted to accomplish before choosing your activation event. These worked examples show how a seemingly successful intermediate step can hide a missing outcome."
+  },
+  {
+    "slug": "subscriptions",
+    "title": "Understand trials and cancellations",
+    "summary": "Separate unfinished trials, first payments, cancellation requests and the actual end of paid access.",
+    "introduction": "Put the relevant dates beside the events before interpreting a conversion or churn rate. A trial that has not reached billing and a cancellation that has not ended access both need time to resolve. Use the guide that matches the billing stage you are investigating."
+  },
+  {
+    "slug": "app-review",
+    "title": "Prepare for App Review",
+    "summary": "Make the submitted build and review instructions reproducible for someone outside your team.",
+    "introduction": "Begin with the exact feature a reviewer must reach. Rehearse its prerequisites, account access and expected result on a clean device, then compare any review feedback with the applicable Apple guidance."
+  }
+]
