@@ -20773,6 +20773,407 @@ export const FOUNDERS: Founder[] = [
           "API key",
           "product"
         ]
+      },
+      {
+        "id": "roast-2026-11-02-visual-proof-and-friction",
+        "title": "November app roast: premium screenshots, useful features and broken sign-in",
+        "url": "https://x.com/david_attisaas/status/2117904936826552419",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-11-04",
+        "topics": [
+          "app roast",
+          "ASO",
+          "screenshots",
+          "visual hierarchy",
+          "onboarding",
+          "account friction",
+          "product demo",
+          "paywall"
+        ]
+      },
+      {
+        "id": "roast-2026-10-19-differentiation-and-price",
+        "title": "October app roast: prove the difference before asking for a premium price",
+        "url": "https://x.com/david_attisaas/status/2112835030481313940",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-10-21",
+        "topics": [
+          "app roast",
+          "positioning",
+          "competition",
+          "pricing",
+          "free trial",
+          "screenshots",
+          "paywall design",
+          "acquisition",
+          "paywall"
+        ]
+      },
+      {
+        "id": "roast-2026-09-14-benefits-and-evidence",
+        "title": "September 14 roast: sell the habit outcome, then use real funnel data",
+        "url": "https://x.com/david_attisaas/status/2099899544397816110",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-09-15",
+        "topics": [
+          "app roast",
+          "ASO",
+          "benefits versus features",
+          "habit tracker",
+          "readability",
+          "onboarding",
+          "validation",
+          "distribution",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "roast-2026-09-03-marketing-that-shows-value",
+        "title": "Marketing roast: a fast hook, expressive delivery and an app people actually see",
+        "url": "https://x.com/david_attisaas/status/2095908748283810124",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-09-04",
+        "topics": [
+          "marketing roast",
+          "UGC",
+          "hook",
+          "creative quality",
+          "app demonstration",
+          "downloads",
+          "video length",
+          "creator",
+          "product"
+        ]
+      },
+      {
+        "id": "roast-2026-07-03-no-audio",
+        "title": "Roast My Marketing episode 2: X replay has no audio track",
+        "url": "https://x.com/david_attisaas/status/2072993503353651652",
+        "type": "x",
+        "evidence": "reference",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-07-03",
+        "topics": [
+          "marketing roast",
+          "coverage gap"
+        ]
+      },
+      {
+        "id": "roast-2026-09-03-relevance-and-readable-design",
+        "title": "Four-app roast: relevant examples, readable screens and a sharper product angle",
+        "url": "https://x.com/david_attisaas/status/2095461047863767477",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-09-03",
+        "topics": [
+          "app roast",
+          "onboarding personalization",
+          "paywall",
+          "readability",
+          "contrast",
+          "design consistency",
+          "positioning"
+        ]
+      },
+      {
+        "id": "roast-2026-08-21-purposeful-animation",
+        "title": "August 21 roast: purposeful animation and a demonstrable difference",
+        "url": "https://x.com/david_attisaas/status/2090743462589305199",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-21",
+        "topics": [
+          "app roast",
+          "onboarding",
+          "animation",
+          "app preview",
+          "differentiation",
+          "MVP",
+          "functional reliability",
+          "promise versus capability",
+          "rating prompt",
+          "product",
+          "paywall",
+          "revenue"
+        ]
+      },
+      {
+        "id": "roast-2026-08-18-value-beyond-onboarding",
+        "title": "Five-app roast: a polished onboarding still needs a useful product behind it",
+        "url": "https://x.com/david_attisaas/status/2089761491864244644",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-08-18",
+        "topics": [
+          "app roast",
+          "product depth",
+          "usefulness",
+          "retention",
+          "trial",
+          "packaging",
+          "copy quality",
+          "onboarding",
+          "product",
+          "revenue",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "roast-2026-07-01-real-device-first-use",
+        "title": "July replay: readable screenshots and a first-use flow that works on a real phone",
+        "url": "https://x.com/david_attisaas/status/2072369642614460667",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-07-01",
+        "topics": [
+          "app roast",
+          "mobile readability",
+          "onboarding bugs",
+          "app preview",
+          "drop-off",
+          "first use",
+          "purchase flow",
+          "product",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "roast-2026-06-15-locate-the-funnel-problem",
+        "title": "June 15 roast: distinguish store downloads from payment before choosing a fix",
+        "url": "https://x.com/david_attisaas/status/2066854049589457220",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-06-16",
+        "topics": [
+          "app roast",
+          "ASO",
+          "funnel diagnosis",
+          "download conversion",
+          "product clarity",
+          "app preview",
+          "benefit copy",
+          "product",
+          "paywall"
+        ]
+      },
+      {
+        "id": "roast-2026-05-11-friction-and-review-confounders",
+        "title": "May roast: reduce empty onboarding steps and check your own test setup",
+        "url": "https://x.com/david_attisaas/status/2053888129635864626",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-05-11",
+        "topics": [
+          "app roast",
+          "onboarding friction",
+          "AI response formatting",
+          "trial experiment",
+          "MVP scope",
+          "testing",
+          "latency",
+          "onboarding",
+          "ai",
+          "mvp"
+        ]
+      },
+      {
+        "id": "roast-2026-03-24-benefits-and-borrowed-pricing",
+        "title": "Episode 4: sell time back and avoid copying a mature app’s pricing blindly",
+        "url": "https://x.com/david_attisaas/status/2036490475792900256",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-03-24",
+        "topics": [
+          "app roast",
+          "benefit copy",
+          "time tracking",
+          "pricing",
+          "competition",
+          "social proof",
+          "screenshots",
+          "product",
+          "paywall"
+        ]
+      },
+      {
+        "id": "roast-2026-07-30-setup-and-entitlements",
+        "title": "July 30 roast: reduce account setup and make paid entitlements precise",
+        "url": "https://x.com/david_attisaas/status/2082779234301599871",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-07-30",
+        "topics": [
+          "app roast",
+          "account friction",
+          "differentiation",
+          "readability",
+          "paywall clarity",
+          "AI wrapper",
+          "pricing",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "roast-2026-07-13-test-your-assumptions",
+        "title": "July 13 roast: check the display, the audience and the actual AI advantage",
+        "url": "https://x.com/david_attisaas/status/2076983231077851291",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-07-14",
+        "topics": [
+          "app roast",
+          "testing",
+          "readability",
+          "differentiation",
+          "AI wrapper",
+          "usefulness",
+          "audience",
+          "pricing",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "roast-2026-05-26-explain-value-after-onboarding",
+        "title": "May 26 roast: reveal useful depth after onboarding and remove avoidable sign-in friction",
+        "url": "https://x.com/david_attisaas/status/2059232827229511799",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-05-26",
+        "topics": [
+          "app roast",
+          "activation",
+          "feature discovery",
+          "onboarding",
+          "account friction",
+          "paywall layout",
+          "readability",
+          "pricing",
+          "paywall",
+          "revenue"
+        ]
+      },
+      {
+        "id": "roast-2026-05-21-personalization-and-first-use",
+        "title": "May 21 roast: make quiz answers matter and show users where to start",
+        "url": "https://x.com/david_attisaas/status/2057749306153508921",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-05-22",
+        "topics": [
+          "app roast",
+          "onboarding personalization",
+          "activation",
+          "widget app",
+          "account friction",
+          "design consistency",
+          "value before signup",
+          "onboarding",
+          "product",
+          "distribution"
+        ]
+      },
+      {
+        "id": "roast-2026-03-18-distinctive-marketing-clear-product",
+        "title": "French marketing roast: distinctive creative still needs a recognizable product",
+        "url": "https://x.com/david_attisaas/status/2034216240382689594",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-03-18",
+        "topics": [
+          "marketing roast",
+          "slideshow",
+          "creative differentiation",
+          "CTA",
+          "product demonstration",
+          "creator delivery",
+          "originality",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "roast-2026-03-05-outcomes-and-offer-clarity",
+        "title": "March 5 roast: useful outcomes, search-result readability and clear trial terms",
+        "url": "https://x.com/david_attisaas/status/2029617946159411203",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-03-05",
+        "topics": [
+          "app roast",
+          "benefit copy",
+          "ASO",
+          "screenshots",
+          "readability",
+          "paywall clarity",
+          "permissions",
+          "differentiation",
+          "paywall",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "roast-2026-02-19-consistent-premium-experience",
+        "title": "February roast: preserve a strong onboarding and bring the paywall up to its level",
+        "url": "https://x.com/david_attisaas/status/2024494934267744419",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-02-19",
+        "topics": [
+          "app roast",
+          "visual consistency",
+          "paywall design",
+          "onboarding",
+          "readability",
+          "pricing",
+          "market size",
+          "paywall",
+          "product"
+        ]
+      },
+      {
+        "id": "roast-2026-04-06-reveal-the-use-case",
+        "title": "French episode 6: distinguish personal taste from useful features and reveal the use case sooner",
+        "url": "https://x.com/david_attisaas/status/2041136339580514340",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "publishedAt": "2026-04-06",
+        "topics": [
+          "app roast",
+          "landing page",
+          "use case",
+          "product demonstration",
+          "design taste",
+          "social proof",
+          "readability",
+          "validation",
+          "pricing"
+        ]
       }
     ]
   },
