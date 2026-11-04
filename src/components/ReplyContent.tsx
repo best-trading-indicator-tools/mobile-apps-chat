@@ -82,13 +82,11 @@ function ImageCard({ url, label }: { url: string; label: string }) {
   const [failed, setFailed] = useState(false);
   const safe = publicMediaUrl(url);
   if (!safe) return null;
-  const host = new URL(safe).hostname;
   return <figure className="reply-media" aria-label={label}>
     {!failed ? <a href={safe} target="_blank" rel="noreferrer" className="reply-image-link">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img className="reply-reference-image" src={safe} alt={label} loading="lazy" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
     </a> : <p className="reply-image-error" role="status">The source couldn’t deliver this image. <a href={safe} target="_blank" rel="noreferrer">Open original ↗</a></p>}
-    <figcaption className="reply-media-caption"><a href={safe} target="_blank" rel="noreferrer">{label} ↗</a><span className="reply-media-help">{host}</span></figcaption>
   </figure>;
 }
 
