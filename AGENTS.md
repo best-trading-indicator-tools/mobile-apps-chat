@@ -5,6 +5,7 @@
 - After completing each new feature, run the relevant checks, commit the completed changes and push directly to `main`.
 - Never create, open or propose a pull request. Do not force-push or overwrite unrelated work.
 - Keep API keys, environment files, deployment credentials and local build artifacts out of commits.
+- Jake Castillo requested removal on November 4, 2026. Do not restore his persona, profile, avatar or voice reference in future roster or research updates.
 
 ## Knowledge publication
 

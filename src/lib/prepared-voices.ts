@@ -349,18 +349,6 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
       "audioSha256": "33aab8b1a3943dd717c53d9a77ffbfbb38ce510f12c5fe5e645152ee0efe2424"
     }
   },
-  "jake-castillo": {
-    "audio": "/voices/jake-castillo.wav",
-    "source": "https://www.youtube.com/watch?v=_uEoWEQV5O0&t=147",
-    "title": "App Masters — Jake Castillo",
-    "interval": "2:27.56–2:44.70",
-    "transcript": "Let's test this out with this influencer marketing strategy that Blake pioneered with UMAX. And we did it with Cal AI at the start and it just took off like we couldn't have imagined. And then it was our job then to just take the ball and run with it and scale it up as high as we could.",
-    "cleanup": {
-      "method": "htdemucs-vocals",
-      "checkedOn": "2026-11-01",
-      "audioSha256": "cf627102f401290b56cca674d435542d04cd07e0473e7864cc36a45af08297a1"
-    }
-  },
   "jake-mor": {
     "audio": "/voices/jake-mor.wav",
     "source": "https://www.youtube.com/watch?v=ZuA_DU0wLEw&t=84",

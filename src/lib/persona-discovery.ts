@@ -55,7 +55,6 @@ export const PERSONA_DISCOVERY: Record<string, Discovery> = {
   "tibo-maker": { topics: ["search", "paywalls", "ads", "retention", "operations"], products: ["saas"], bestFor: "Grow SaaS through search, pricing, retention, and repeatable marketing workflows.", aliases: ["thibault louis lucas", "tibo_maker"] },
   "roy-lee": { topics: ["launch", "organic"], products: ["saas", "mobile"], bestFor: "Sharpen positioning and plan a founder-led launch that earns attention." },
   "zach-yadegari": { topics: ["creators", "organic", "paywalls"], products: ["mobile"], bestFor: "Connect a clear app promise with creator distribution and effective onboarding." },
-  "jake-castillo": { topics: ["creators", "operations", "organic", "paywalls", "retention"], products: ["mobile"], bestFor: "Choose audience-fit creators, price influencer deals with RPM and CPM, and build repeatable app growth operations.", aliases: ["jakecastilloooo", "Cal AI", "CalAI", "ex Cal AI", "Operator's Notebook", "creator economics", "influencer operations"] },
   "blake-anderson": { topics: ["build", "organic", "operations"], products: ["mobile"], bestFor: "Explore consumer AI app ideas, distribution, and finding the right building partners." },
   "matt-moss": { topics: ["creators", "organic", "retention", "operations"], products: ["mobile"], bestFor: "Build a social product people return to and grow it with a small content team." },
   "sarah-perl": { topics: ["organic", "build"], products: ["mobile"], bestFor: "Turn audience insight into a product promise and founder-led content." },

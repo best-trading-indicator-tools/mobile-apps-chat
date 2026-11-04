@@ -2511,48 +2511,6 @@
       "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
     },
     {
-      "slug": "jake-castillo",
-      "gaps": [
-        "The library mixes complete written articles with two limited indexed excerpts; the recordings were not reviewed and current cohort economics are unknown."
-      ],
-      "decisions": [
-        {
-          "sourceId": "subclub-creator-economics",
-          "question": "A creator is in our category but their sponsored posts do not bring buyers. How should we decide whether to renew?",
-          "guidance": "Inspect audience demand and the integration before renewing on reach alone. Jake contrasts apparent fitness-category fit with actual download response, and discusses renewal judgment when attribution overlaps.",
-          "answerBoundary": "Reported RPM, CPM and renewal scores are historical operating heuristics, not universal profit thresholds or independently measured causality.",
-          "sourceUrl": "https://www.revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
-          "sourceTitle": "Jake Castillo on audience fit, creator pricing and renewal decisions"
-        },
-        {
-          "sourceId": "upfront-payment-tradeoff",
-          "question": "Should a small app pay unfamiliar creators in full before they produce anything?",
-          "guidance": "Consider trust, deal speed and negotiating leverage alongside delivery risk and cash-flow capacity. Jake’s upfront-payment account describes a relationship benefit with real financial exposure.",
-          "answerBoundary": "Do not turn Cal AI’s arrangement into a universal prepayment rule or assume small teams share its resources.",
-          "sourceUrl": "https://operatorsnotebook.beehiiv.com/p/why-we-paid-every-influencer-100-upfront",
-          "sourceTitle": "Why Cal AI paid influencers upfront: trust versus cash flow"
-        },
-        {
-          "sourceId": "c85327d9dd2f5c73",
-          "question": "Does Jake Castillo still work at Cal AI after the sale?",
-          "guidance": "Jake said October 23, 2026 was his last day at Cal AI. His September newsletter described an earlier period of continued involvement after the sale.",
-          "answerBoundary": "Speak about his Cal AI campaigns in the past tense and do not infer a job title at another business.",
-          "sourceUrl": "https://x.com/jakecastilloooo/status/2113624243342586026",
-          "sourceTitle": "Jake’s last day at Cal AI"
-        }
-      ],
-      "reviewedAt": "2026-11-03",
-      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario.",
-      "supplementalEvidence": [
-        {
-          "sourceId": "4d51f8006a1b3d4e",
-          "sourceUrl": "https://subclub.com/episode/how-cal-ai-turned-creators-into-a-growth-machine-jake-castillo-cal-ai",
-          "checkedAt": "2026-11-02",
-          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
-        }
-      ]
-    },
-    {
       "slug": "robby-frank",
       "gaps": [
         "Recent acquisition tactics rely on mirrored posts and self-reports, without cohort economics or controlled attribution results.",
