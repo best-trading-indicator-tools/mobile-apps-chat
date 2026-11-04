@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-11-04",
+  "slug": "nevo-david",
+  "requestedUrl": "https://nevo.md/",
+  "method": [
+    "Read the public landing page, MCP documentation and linked terms directly.",
+    "Refreshed the existing site entry without creating a duplicate URL.",
+    "Added public documentation, updated dated profile revenue, and maintained sourced decisions for website, MCP and portable-skill retrieval."
+  ],
+  "sources": [
+    {
+      "id": "dated-revenue",
+      "url": "https://nevo.md/",
+      "evidence": "verified"
+    },
+    {
+      "id": "nevo-brain-public-docs",
+      "url": "https://mcp.nevo.md/",
+      "evidence": "verified"
+    },
+    {
+      "url": "https://nevo.md/terms",
+      "purpose": "Access and reuse scope; not imported as marketing advice."
+    }
+  ],
+  "limits": [
+    "No sign-in, newsletter registration, MCP installation, authenticated query or private corpus import.",
+    "Public service documentation was read; tool behavior was not tested.",
+    "Terms prohibit systematic corpus extraction and offering its service through another product. This update contains brief public-page summaries only.",
+    "Revenue remains a dated founder-page claim; no billing audit was performed.",
+    "Existing third-party and historical source notes were preserved, not re-verified."
+  ],
+  "validation": {
+    "sourceBuild": "passed",
+    "offlineCoverage": {
+      "passages": 1821,
+      "indexedBeforePublication": 1818,
+      "changedOrNew": 3,
+      "obsolete": 2
+    },
+    "decisionRetrieval": {
+      "website": 206,
+      "connectedAssistants": 206,
+      "hybridKeyword": 206,
+      "failures": 0
+    },
+    "integrationTests": 17,
+    "knowledgeAndMentorTests": 19,
+    "generatedAnswerEvaluation": "not_run",
+    "semanticIndex": "pending hosted publication workflow"
+  }
+}

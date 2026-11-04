@@ -14823,19 +14823,30 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "dated-revenue",
-      "title": "Nevo's own site: dated Postiz revenue and distribution overview",
+      "title": "Nevo's Brain: public distribution playbook and dated Postiz revenue",
       "url": "https://nevo.md/",
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-10-29",
+      "checkedAt": "2026-11-04",
       "topics": [
-        "revenue",
-        "MRR",
-        "ARR",
+        "Nevo's Brain",
         "Postiz",
-        "Nevo's Brain"
+        "positioning",
+        "niche",
+        "distribution",
+        "hype",
+        "n8n",
+        "MCP",
+        "AI agents",
+        "launch",
+        "Reddit",
+        "conversion",
+        "checkout",
+        "retention",
+        "MRR",
+        "ARR"
       ],
-      "summary": "Nevo's site displays $331,970 Postiz MRR and $3,983,640 ARR as of October 28, 2026. It says ARR is MRR multiplied by twelve and describes its recent figures as coming through TrustMRR, scaled to match Stripe's MRR. This research checked the founder-controlled page, not the underlying billing account, so retain self-reported attribution. It is a dated recurring-revenue claim, not personal take-home pay, cumulative revenue or profit. The page also presents Nevo's Brain, his separate marketing knowledge service. Sauce has not connected to that service or imported its private corpus."
+      "summary": "The public overview recommends finding overlooked buyers in proven categories, launching useful integrations as new ecosystems emerge, and improving conversion before seeking more traffic. Examples include developer-focused positioning, n8n/MCP/agent integrations, repository-led Reddit updates, outcome videos and simpler checkout. These are founder recommendations, not controlled experiments or universal channel rankings. The page reports $348,727 Postiz MRR and $4,184,724 ARR as of October 31, 2026, using TrustMRR figures adjusted to Stripe's definition; earlier chart points are approximations. This verifies the published claim, not billing records, profit or causal attribution. Nevo's Brain is a separate service; Sauce reviewed this public page without accessing its authenticated playbook corpus."
     },
     {
       "id": "open-source-foundation",
@@ -15082,6 +15093,25 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "revenue"
       ],
       "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "nevo-brain-public-docs",
+      "title": "Nevo's Brain: public service documentation and access boundary",
+      "url": "https://mcp.nevo.md/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04",
+      "topics": [
+        "Nevo's Brain",
+        "MCP",
+        "search_brain",
+        "list_sources",
+        "marketing",
+        "distribution",
+        "source attribution",
+        "access"
+      ],
+      "summary": "The public documentation describes a separate, free marketing-research service with email sign-in. Its read-only search_brain tool returns relevant passages with titles and source links; list_sources lists its articles, talks and interviews. The docs recommend focused, single-topic queries and keeping private product context in the host assistant. Signing in also subscribes the account to Nevo's newsletter. Sauce has not connected, signed in, called these tools or imported their results. This note documents advertised capabilities, not tested access or the full playbooks. Refer users to the original service when they request its authenticated material."
     }
   ],
   "robby-frank": [

@@ -2325,7 +2325,8 @@
     {
       "slug": "nevo-david",
       "gaps": [
-        "Product and distribution accounts contain historical self-reports and a chronology inconsistency; current cohort retention is unavailable."
+        "Product and distribution accounts contain historical self-reports and a chronology inconsistency; current cohort retention is unavailable.",
+        "Nevo's Brain authenticated corpus was not queried or imported; public documentation does not establish live Sauce access."
       ],
       "decisions": [
         {
@@ -2343,10 +2344,26 @@
           "answerBoundary": "Do not recommend ranking manipulation or infer profitability from traffic alone.",
           "sourceUrl": "https://x.com/wickedguro/status/2022361200932315279",
           "sourceTitle": "Postiz at $20K MRR: underserved audiences and distribution"
+        },
+        {
+          "sourceId": "dated-revenue",
+          "question": "Should we chase the AI-agent hype with an MCP integration or improve checkout conversion first?",
+          "guidance": "Compare a useful integration with fixing conversion friction; choose the experiment that addresses the observed bottleneck.",
+          "answerBoundary": "The overview does not isolate causal lift or establish a universal channel ranking.",
+          "sourceUrl": "https://nevo.md/",
+          "sourceTitle": "Nevo's Brain: public distribution playbook and dated Postiz revenue"
+        },
+        {
+          "sourceId": "nevo-brain-public-docs",
+          "question": "Can this Nevo David persona call Nevo's Brain search_brain and list_sources for me?",
+          "guidance": "Explain that this persona uses its own reviewed public notes. Link to Nevo's separate service for authenticated playbook access.",
+          "answerBoundary": "Do not claim Sauce connected to Nevo's Brain, queried its tools or imported the full corpus.",
+          "sourceUrl": "https://mcp.nevo.md/",
+          "sourceTitle": "Nevo's Brain: public service documentation and access boundary"
         }
       ],
-      "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewedAt": "2026-11-04",
+      "reviewBasis": "Existing decision evidence retained. Directly read nevo.md, its public MCP documentation and terms on November 4; no authenticated corpus access or independent revenue audit."
     },
     {
       "slug": "joseph-choi",

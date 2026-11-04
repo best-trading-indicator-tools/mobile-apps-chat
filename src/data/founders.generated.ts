@@ -18966,12 +18966,12 @@ export const FOUNDERS: Founder[] = [
       }
     ],
     "mrr": {
-      "monthly": 331970,
-      "label": "$332K MRR · Postiz (reported)",
-      "asOf": "October 28, 2026",
+      "monthly": 348727,
+      "label": "$349K MRR · Postiz (reported)",
+      "asOf": "October 31, 2026",
       "source": "https://nevo.md/"
     },
-    "revenueNote": "Nevo's own site reports $331,970 Postiz MRR as of October 28, 2026. Its chart says recent figures come through TrustMRR and are scaled to match Stripe's MRR. We checked the published claim, not the underlying billing account. This is recurring revenue, not profit or personal income; $3,983,640 ARR on the same page is MRR multiplied by twelve.",
+    "revenueNote": "Founder-reported October 31 snapshot; see the linked source for its Stripe/TrustMRR methodology. The published claim was checked November 4, 2026; underlying billing records were not audited. MRR is recurring business revenue, not personal income or profit.",
     "exit": null,
     "tags": [
       "Distribution",
@@ -18997,7 +18997,7 @@ export const FOUNDERS: Founder[] = [
         "type": "article"
       },
       {
-        "title": "Nevo's own site: dated Postiz revenue and distribution overview",
+        "title": "Nevo's Brain: public distribution playbook and dated Postiz revenue",
         "url": "https://nevo.md/",
         "type": "article"
       },
@@ -19055,6 +19055,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Postiz article: narrow AI marketing roles and approval before publishing",
         "url": "https://postiz.com/blog/grok-bot-ai-marketing-team-ai-ugc-postiz",
         "type": "article"
+      },
+      {
+        "title": "Nevo's Brain: public service documentation and access boundary",
+        "url": "https://mcp.nevo.md/",
+        "type": "article"
       }
     ],
     "library": [
@@ -19078,17 +19083,28 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "dated-revenue",
-        "title": "Nevo's own site: dated Postiz revenue and distribution overview",
+        "title": "Nevo's Brain: public distribution playbook and dated Postiz revenue",
         "url": "https://nevo.md/",
         "type": "article",
         "evidence": "verified",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2026-11-04",
         "topics": [
-          "revenue",
-          "MRR",
-          "ARR",
+          "Nevo's Brain",
           "Postiz",
-          "Nevo's Brain"
+          "positioning",
+          "niche",
+          "distribution",
+          "hype",
+          "n8n",
+          "MCP",
+          "AI agents",
+          "launch",
+          "Reddit",
+          "conversion",
+          "checkout",
+          "retention",
+          "MRR",
+          "ARR"
         ]
       },
       {
@@ -19343,6 +19359,25 @@ export const FOUNDERS: Founder[] = [
           "ARR",
           "November",
           "revenue"
+        ]
+      },
+      {
+        "id": "nevo-brain-public-docs",
+        "title": "Nevo's Brain: public service documentation and access boundary",
+        "url": "https://mcp.nevo.md/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "Nevo's Brain",
+          "MCP",
+          "search_brain",
+          "list_sources",
+          "marketing",
+          "distribution",
+          "source attribution",
+          "access",
+          "product"
         ]
       }
     ]
