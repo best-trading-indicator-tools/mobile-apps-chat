@@ -8,6 +8,7 @@ import type { Founder } from '@/lib/founders';
 import { remarkChatLayout } from '@/lib/chat-markdown';
 import { remarkReplyMedia, type ReplyMedia } from '@/lib/remark-reply-media';
 import { parseReplyVisual, publicMediaUrl, youtubeReference, type ReplyVisualSpec } from '@/lib/reply-visuals';
+import { prettyReplyJson } from '@/lib/reply-json';
 
 function StepIcon({ name }: { name?: string }) {
   const paths: Record<string, React.ReactNode> = {
@@ -50,7 +51,7 @@ function VisualBlock({ raw, pending, limited }: { raw: string; pending: boolean;
   if (pending) return <p className="text-xs text-dim" role="status">Preparing visual…</p>;
   const spec = parseReplyVisual(raw);
   if (spec && !limited) return <NativeVisual spec={spec} />;
-  return <details className="reply-visual text-xs text-muted"><summary className="cursor-pointer">{limited ? 'Additional visual details' : 'Visual unavailable · view details'}</summary><pre>{raw.slice(0, 6000)}</pre></details>;
+  return <details className="reply-visual text-xs text-muted"><summary className="cursor-pointer">{limited ? 'Additional visual details' : 'Visual unavailable · view details'}</summary><pre className="reply-json">{prettyReplyJson(raw) ?? raw.slice(0, 6000)}</pre></details>;
 }
 
 function YoutubeCard({ url, label }: { url: string; label: string }) {
@@ -119,7 +120,7 @@ export function ReplyContent({ text, pending = false, roster, onMentorClick }: {
             const raw = code.children.map(child => child.type === 'text' ? child.value : '').join('');
             return <VisualBlock raw={raw} pending={pending} limited={!!code.properties['data-visual-limit']} />;
           }
-          return <pre>{children}</pre>;
+          return <pre className={code?.type === 'element' && code.properties['data-reply-json'] ? 'reply-json' : undefined}>{children}</pre>;
         },
       }), [pending, roster, onMentorClick]);
   return <div className="prose-chat reply-content">

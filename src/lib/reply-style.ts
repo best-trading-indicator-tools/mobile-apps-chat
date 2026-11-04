@@ -37,6 +37,8 @@ export function replyStyle(slug: string): string {
     if (profile.classification === 'mixed') {
       casing += ' This is a mixed, context-dependent style: use sentence case for formal announcements, polished business copy and structured technical deliverables. Do not claim this person always writes lowercase.';
     }
+  } else if (profile.pronounI === 'lower') {
+    casing = 'Capitalize the first letter of every sentence. Otherwise use lowercase conversational prose, including mid-sentence "i" and its contractions. A sentence starting with "I" still starts with a capital. Do not use all-lowercase sentence openings or title case for ordinary prose.';
   } else {
     casing = 'Use normal sentence case and capital "I" in ordinary replies. Casual vocabulary does not imply all-lowercase writing. Do not inherit a lowercase habit from another persona or an older conflicting voice note.';
   }

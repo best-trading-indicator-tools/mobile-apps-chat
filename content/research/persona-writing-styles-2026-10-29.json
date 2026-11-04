@@ -312,9 +312,9 @@
       "name": "Ernesto Lopez",
       "handle": "ErnestoSOFTWARE",
       "classification": "mixed",
-      "chatCase": "lowercase",
+      "chatCase": "sentence",
       "pronounI": "lower",
-      "note": "Both sentence-case announcements and lowercase casual explanations are present. Use lowercase for conversational advice, normal capitalization for formal copy.",
+      "note": "User correction on November 4, 2026: capitalize the first letter of each sentence and otherwise use lowercase conversational prose, including mid-sentence i. Preserve proper names, acronyms, quotations, code and URLs. This supersedes the earlier lowercase-openings recommendation; the original mixed post samples below remain historical evidence, not a new X audit.",
       "primaryPostObservations": 4,
       "sources": [
         {

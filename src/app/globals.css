@@ -218,6 +218,11 @@ select:not([multiple]):not([size]) {
   background: var(--bg-2);
   padding: 0;
 }
+.prose-chat pre.reply-json {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  tab-size: 2;
+}
 .prose-chat blockquote {
   border-left: 2px solid var(--sauce);
   padding-left: 0.9em;

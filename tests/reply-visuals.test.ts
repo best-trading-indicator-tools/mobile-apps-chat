@@ -9,6 +9,7 @@ import { parseReplyVisual, publicMediaUrl, youtubeReference, VISUAL_REPLY_GUIDAN
 import { buildChatPrompt } from '../src/lib/chat-prompt';
 import { getFounder } from '../src/lib/founders';
 import { personaContext } from '../src/lib/integrations/context';
+import { prettyReplyJson } from '../src/lib/reply-json';
 
 const video = 'M7lc1UVf-VE';
 const parse = (text: string, pending = false) => {
@@ -82,6 +83,40 @@ test('flow diagrams are bounded plain data and extra visual blocks are collapsed
   const codes = descendants(parse([block, block, block].join('\n\n'))).filter(n => n.type === 'code');
   assert.equal(codes[0].data?.hProperties?.['data-visual-limit'], undefined);
   assert.equal(codes[2].data?.hProperties?.['data-visual-limit'], true);
+});
+
+test('JSON and unlabeled diagram fences use the validated renderer and share its visual limit', () => {
+  const flow = { type: 'flow', title: 'Hook before the scroll', steps: [{ label: 'Name the subject' }, { label: 'Show the payoff' }] };
+  const raw = JSON.stringify(flow);
+  const blocks = ['json', '', 'sauce-visual'].map(lang => `\`\`\`${lang}\n${raw}\n\`\`\``).join('\n\n');
+  const codes = descendants(parse(blocks)).filter(n => n.type === 'code');
+  assert.ok(codes.every(n => n.lang === 'sauce-visual'));
+  assert.equal(codes[2].data?.hProperties?.['data-visual-limit'], true);
+  assert.equal(codes[0].data?.hProperties?.['data-visual-limit'], undefined);
+  for (const [language, payload] of [['javascript', raw], ['json', JSON.stringify({ ...flow, html: '<script>alert(1)</script>' })], ['json', '{"type":"flow"']]) {
+    const code = descendants(parse(`\`\`\`${language}\n${payload}\n\`\`\``)).find(n => n.type === 'code')!;
+    assert.notEqual(code.lang, 'sauce-visual');
+  }
+  const streamed = descendants(parse(blocks, true)).filter(n => n.type === 'code');
+  assert.equal(streamed[0].lang, 'json');
+  assert.equal(streamed[0].value, raw);
+});
+
+test('ordinary JSON gains readable indentation without changing numeric literals, strings or key order', () => {
+  const raw = '{"z":2117796688278532144,"a":-0,"precise":1.2300e+20,"text":"A, [bracket]: \\"quote\\" and \\\\ slash","items":[{},[],true,null]}';
+  const pretty = prettyReplyJson(raw)!;
+  assert.match(pretty, /\n  "z": 2117796688278532144,/);
+  assert.match(pretty, /"a": -0,/);
+  assert.match(pretty, /"precise": 1\.2300e\+20,/);
+  assert.deepEqual(JSON.parse(pretty), JSON.parse(raw));
+  assert.equal(prettyReplyJson(pretty), pretty);
+  const code = descendants(parse(`\`\`\`json\n${raw}\n\`\`\``)).find(n => n.type === 'code')!;
+  assert.equal(code.value, pretty);
+  assert.equal(code.data?.hProperties?.['data-reply-json'], true);
+  const invalid = '{"items":[';
+  assert.equal(prettyReplyJson(invalid), null);
+  assert.equal(prettyReplyJson('['.repeat(41) + '0' + ']'.repeat(41)), null);
+  assert.equal(prettyReplyJson(' '.repeat(100_001)), null);
 });
 
 test('website and MCP share relevance and evidence rules, with renderer-specific instructions', () => {

@@ -1,5 +1,6 @@
 import type { Nodes, Root, RootContent, Paragraph } from 'mdast';
-import { publicMediaUrl, youtubeReference } from './reply-visuals';
+import { parseReplyVisual, publicMediaUrl, youtubeReference } from './reply-visuals';
+import { prettyReplyJson } from './reply-json';
 
 export type ReplyMedia = { type: 'youtube'; url: string; label: string } | { type: 'image'; url: string; label: string };
 const plainText = (node: Nodes): string => 'value' in node ? node.value : 'children' in node ? node.children.map(plainText).join('') : '';
@@ -12,7 +13,20 @@ export function remarkReplyMedia({ pending = false }: { pending?: boolean } = {}
     let videos = 0, images = 0, visuals = 0;
     function visit(node: Nodes, cards: ReplyMedia[]): void {
       if (node.type === 'code') {
-        if (node.lang === 'sauce-visual' && ++visuals > 2) node.data = { hProperties: { 'data-visual-limit': true } };
+        const language = node.lang?.toLowerCase();
+        // Some models omit our fence label or call the diagram JSON. Infer only
+        // complete, strictly validated specs; other code languages stay literal.
+        if (!pending && (!language || language === 'json') && parseReplyVisual(node.value)) node.lang = 'sauce-visual';
+        if (node.lang === 'sauce-visual') {
+          if (++visuals > 2) node.data = { hProperties: { 'data-visual-limit': true } };
+        } else if (!pending && (!language || language === 'json')) {
+          const pretty = prettyReplyJson(node.value);
+          if (pretty !== null) {
+            node.value = pretty;
+            node.lang = 'json';
+            node.data = { hProperties: { 'data-reply-json': true } };
+          }
+        }
         return;
       }
       if (node.type === 'inlineCode' || node.type === 'html') return;
