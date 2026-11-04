@@ -22,7 +22,7 @@ export function WhySauce() {
           </div>
         </div>
         <div className={styles.ingredientGrid}>
-          <article className={`${styles.ingredient} ${styles.peach}`}>
+          <article className={styles.ingredient}>
             <LandingMotion className={styles.ingredientScene}>
               <div className={styles.sceneOverline}><span>01 / THE RESEARCH</span><span aria-hidden="true">↗</span></div>
               <div className={styles.sourceStack} aria-hidden="true">
@@ -38,13 +38,13 @@ export function WhySauce() {
               <span className={styles.featureTag}>Public sources. Distinct perspectives.</span>
             </div>
           </article>
-          <article className={`${styles.ingredient} ${styles.lilac}`}>
+          <article className={styles.ingredient}>
             <LandingMotion className={styles.ingredientScene}>
               <div className={styles.sceneOverline}><span>02 / YOUR CONTEXT</span><span aria-hidden="true">↗</span></div>
               <div className={styles.contextDemo} aria-hidden="true">
                 <div className={styles.productCard}>
-                  <span className={styles.productIcon}>✳</span>
-                  <div><b>Your next big thing</b><span>Product brief · Saved</span></div>
+                  <span className={styles.productIcon}>P.</span>
+                  <div><b>Your product brief</b><span>Product brief · Saved</span></div>
                   <span className={styles.check}>✓</span>
                 </div>
                 <div className={styles.contextConnector}><span /></div>
@@ -59,7 +59,7 @@ export function WhySauce() {
               <span className={styles.featureTag}>Less re-explaining. More useful context.</span>
             </div>
           </article>
-          <article className={`${styles.ingredient} ${styles.mint}`}>
+          <article className={styles.ingredient}>
             <LandingMotion className={styles.ingredientScene}>
               <div className={styles.sceneOverline}><span>03 / THE PERSPECTIVES</span><span aria-hidden="true">↗</span></div>
               <div className={styles.mentorDemo}>

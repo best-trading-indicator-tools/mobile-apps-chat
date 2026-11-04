@@ -4,37 +4,29 @@ import Link from "next/link";
 import { useState } from "react";
 import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
 import { LandingMotion } from "./LandingMotion";
+import { UploadIllustration, UploadIcon } from "./UploadIllustrations";
 import styles from "./LandingFeatures.module.css";
 
 type ExampleId = (typeof UPLOAD_EXAMPLES)[number]["id"];
-const PRESENTATION: Record<ExampleId, { label: string; symbol: string; title: string; body: string; keep: string; test: string; color: string }> = {
-  app: { label: "App & SaaS", symbol: "▦", title: "Make the next tap obvious.", body: "Bring your screens. Get a fresh take on the layout, navigation and what deserves the spotlight.", keep: "A clear primary action", test: "Simplify the navigation", color: "peach" },
-  aso: { label: "Store listings", symbol: "↗", title: "Make the first impression count.", body: "See whether your screenshots, listing copy and preview video make the value clear.", keep: "Show the product in action", test: "Lead with the main benefit", color: "lilac" },
-  onboarding: { label: "Onboarding", symbol: "⇢", title: "Every screen. A clearer next step.", body: "Share your screens in order or an onboarding recording. Explore the flow, copy and path to the paywall.", keep: "Show value before asking", test: "Move permissions to the right moment", color: "mint" },
-  walkthrough: { label: "Product demos", symbol: "▷", title: "Show what makes it click.", body: "Find out whether your walkthrough makes the product’s value and navigation easy to follow.", keep: "A visible product outcome", test: "Shorten the route to first value", color: "blue" },
-  ugc: { label: "Marketing & UGC", symbol: "✳", title: "A stronger hook. A clearer story.", body: "Get perspective on your hook, product moment, framing and call to action.", keep: "A natural product moment", test: "Bring the hook forward", color: "peach" },
-  influencer: { label: "Creator videos", symbol: "◎", title: "Make the product feel at home.", body: "Review creator–product fit, believable integration and whether the message comes through.", keep: "The creator’s own style", test: "Make the next step clearer", color: "lilac" },
+const PRESENTATION: Record<ExampleId, { label: string; title: string; body: string; keep: string; test: string }> = {
+  app: { label: "App & SaaS", title: "Make the next tap obvious.", body: "Bring your screens. Get a fresh take on the layout, navigation and what deserves the spotlight.", keep: "A clear primary action", test: "Simplify the navigation" },
+  aso: { label: "Store listings", title: "Make the first impression count.", body: "See whether your screenshots, listing copy and preview video make the value clear.", keep: "Show the product in action", test: "Lead with the main benefit" },
+  onboarding: { label: "Onboarding", title: "Every screen. A clearer next step.", body: "Share your screens in order or an onboarding recording. Explore the flow, copy and path to the paywall.", keep: "Show value before asking", test: "Move permissions to the right moment" },
+  walkthrough: { label: "Product demos", title: "Show what makes it click.", body: "Find out whether your walkthrough makes the product’s value and navigation easy to follow.", keep: "A visible product outcome", test: "Shorten the route to first value" },
+  ugc: { label: "Marketing & UGC", title: "A stronger hook. A clearer story.", body: "Get perspective on your hook, product moment, framing and call to action.", keep: "A natural product moment", test: "Bring the hook forward" },
+  influencer: { label: "Creator videos", title: "Make the product feel at home.", body: "Review creator–product fit, believable integration and whether the message comes through.", keep: "The creator’s own style", test: "Make the next step clearer" },
 };
 
 function ReviewScene({ id }: { id: ExampleId }) {
   const data = PRESENTATION[id];
   const video = id === "ugc" || id === "influencer" || id === "walkthrough";
-  return <div className={`${styles.reviewScene} ${styles[data.color]}`}>
+  return <div className={styles.reviewScene}>
     <div className={styles.reviewSceneTop}><span>YOUR {video ? "VIDEO" : "SCREENS"}</span><span>Illustrative preview</span></div>
     <div className={styles.reviewArtwork} aria-hidden="true">
-      {video ? <div className={styles.videoMock}>
-        <div className={styles.videoTop}><span>YOUR PRODUCT, IN MOTION</span><span>↗</span></div>
-        <div className={styles.videoComposition}><span className={styles.orbitOne} /><span className={styles.orbitTwo} /><div className={styles.videoProduct}><span>✳</span><b>The useful part.</b><span>Show it. Make it click.</span></div><div className={styles.playDisc}>▶</div></div>
-        <div className={styles.videoTimeline}><span>▶</span><div className={styles.timelineTrack}><i /></div><span>↗</span></div>
-      </div> : <div className={`${styles.phoneGroup} ${id === "aso" ? styles.storeGroup : ""}`}>
-        <div className={`${styles.phone} ${styles.phoneFirst}`}><div className={styles.phoneNotch} /><span className={styles.phoneStep}>01 / WELCOME</span><span className={styles.phoneArt}>✳</span><b>A little more<br />possibility.</b><span className={styles.phoneLine} /><span className={styles.phoneCta}>Let’s start →</span></div>
-        <div className={`${styles.phone} ${styles.phoneSecond}`}><div className={styles.phoneNotch} /><span className={styles.phoneStep}>02 / YOUR GOAL</span><b>Make it<br />yours.</b><div className={styles.phoneOptions}><span>Find my focus <i>✓</i></span><span>Build a habit <i>○</i></span><span>Try something new <i>○</i></span></div><span className={styles.phoneCta}>Continue →</span></div>
-        <div className={`${styles.phone} ${styles.phoneThird}`}><div className={styles.phoneNotch} /><span className={styles.phoneStep}>03 / FIRST VALUE</span><span className={styles.phoneComplete}>✓</span><b>Your next step,<br />made simple.</b><span className={styles.phoneLine} /><span className={styles.phoneCta}>See my plan →</span></div>
-      </div>}
-      <span className={styles.annotation}><span>↳</span> {video ? "Does the hook land?" : id === "aso" ? "Is the benefit clear?" : "Where does the value click?"}</span>
+      <UploadIllustration id={id} />
     </div>
     <div className={styles.reviewResult}>
-      <div className={styles.resultHeading}><span>✳</span> A fresh perspective <small>Example review</small></div>
+      <div className={styles.resultHeading}><UploadIcon id={id} /> {data.label} review <small>Example feedback</small></div>
       <div className={styles.resultLine}><span className={styles.keep}>KEEP</span><p>{data.keep}</p><span aria-hidden="true">✓</span></div>
       <div className={styles.resultLine}><span className={styles.test}>EXPLORE</span><p>{data.test}</p><span aria-hidden="true">↗</span></div>
     </div>
@@ -56,8 +48,8 @@ export function UploadShowcase() {
         <div className={styles.reviewControls}>
           <p className={styles.selectorLabel}>WHAT ARE YOU WORKING ON?</p>
           <div className={styles.exampleChoices} role="group" aria-label="Choose a review example">
-            {UPLOAD_EXAMPLES.map(example => <button key={example.id} type="button" aria-pressed={selected === example.id} aria-controls="review-example" onClick={() => setSelected(example.id)} className={`${styles.exampleChoice} ${styles[PRESENTATION[example.id].color]}`}>
-              <span className={styles.choiceIcon} aria-hidden="true">{PRESENTATION[example.id].symbol}</span><span>{PRESENTATION[example.id].label}</span><span className={styles.choiceArrow} aria-hidden="true">↗</span>
+            {UPLOAD_EXAMPLES.map(example => <button key={example.id} type="button" aria-pressed={selected === example.id} aria-controls="review-example" onClick={() => setSelected(example.id)} className={styles.exampleChoice}>
+              <span className={styles.choiceIcon}><UploadIcon id={example.id} /></span><span>{PRESENTATION[example.id].label}</span><span className={styles.choiceArrow} aria-hidden="true">↗</span>
             </button>)}
           </div>
           <div id="review-example" className={styles.selectedCopy} aria-live="polite" aria-atomic="true">
