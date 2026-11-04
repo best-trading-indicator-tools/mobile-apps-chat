@@ -1,0 +1,214 @@
+{
+  "checkedAt": "2026-11-04",
+  "assets": [
+    {
+      "visualId": "marc-onboarding-funnel",
+      "originalFilename": "marc-funnel.webp",
+      "originalSha256": "5387f3b8445b55d550e8ff34ef8fe811b9d63293b3779dc4c2184f65239328be",
+      "savedSha256": "5387f3b8445b55d550e8ff34ef8fe811b9d63293b3779dc4c2184f65239328be",
+      "width": 1400,
+      "height": 566,
+      "bytes": 17054,
+      "transformation": "unchanged copy",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "marc-aha-flow",
+      "originalFilename": "marc-flow.webp",
+      "originalSha256": "3a1b0dfc9400a2884f38fa537259981194363f403ec77a05b1b7bd91348bed5b",
+      "savedSha256": "3a1b0dfc9400a2884f38fa537259981194363f403ec77a05b1b7bd91348bed5b",
+      "width": 1178,
+      "height": 394,
+      "bytes": 33440,
+      "transformation": "unchanged copy",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "matt-strong-weak-hook",
+      "originalFilename": "matt-2077481872926650368.jpg",
+      "originalSha256": "66c52ae15d1093aad994d0ebb5fcee3962fd946b2a4e03f10f5e63e0e322ccf1",
+      "savedSha256": "1f8afdd1d35db3af8c510ff5db666750ef41dbbd3c189c8672719934e4846a77",
+      "width": 1024,
+      "height": 445,
+      "bytes": 233516,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "matt-title-thumbnail-opening",
+      "originalFilename": "matt-2077482320324620289.jpg",
+      "originalSha256": "af35a9eff88493d884a2456a51943ae1f9b8df604dd68544b732c6dfcb3d652a",
+      "savedSha256": "003f63cd46190d952f4e6d4cf0e0c0f814798cdcf3812243f45700578bd27997",
+      "width": 3226,
+      "height": 1334,
+      "bytes": 185200,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "jake-paywall-scatter",
+      "originalFilename": "jake-paywall-0.jpg",
+      "originalSha256": "e54b62ec60b1059bb54d5fe1767f29c07cbf642bfd521a6e050ed064e6c54b6f",
+      "savedSha256": "39f2e4471374c8822897a9f4438d08a260c2d23c1ebd4046a98f5ec981563ef4",
+      "width": 1200,
+      "height": 748,
+      "bytes": 40700,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "jake-paywall-buckets",
+      "originalFilename": "jake-paywall-1.jpg",
+      "originalSha256": "634fca94e291b11c50f01144d38f347286df33d633b88f7a81f9f809972b42d7",
+      "savedSha256": "4e3ed6400d34d792f4dccd50e85f3c795aeb2d868a634847b945c5b478c0810b",
+      "width": 1199,
+      "height": 438,
+      "bytes": 83746,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "vahe-discount-plateau",
+      "originalFilename": "vahe-discount.png",
+      "originalSha256": "ac3b3731d53f8ebd7005508a8f414e2ede097944a08b2aa196f42590c8c79473",
+      "savedSha256": "e3490e8b0230094bbb0c49a0a42889273147e5d68949214a43c9c5d0b215cded",
+      "width": 1200,
+      "height": 683,
+      "bytes": 53100,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "vahe-intro-offer",
+      "originalFilename": "vahe-trial-0.jpg",
+      "originalSha256": "0923c8acd6eeb9c29d8934735280ea1bd088d8c35133f6e502dddc55d7cb99c7",
+      "savedSha256": "a1ce39cbe95874ac610e72ef4902a1fa200cdf172922da83eaa7be886104e725",
+      "width": 1634,
+      "height": 284,
+      "bytes": 34562,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "jon-before-bot-filter",
+      "originalFilename": "jon-before.png",
+      "originalSha256": "e586903a81c86c83c50a8e496cbf32b75da174710fa298af22d063deeec75ddf",
+      "savedSha256": "d8893da3c9c2dafcf8d5b5ff75905dacae46a474a5b482872a5f603c1db16b14",
+      "width": 2140,
+      "height": 838,
+      "bytes": 91820,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "jon-signup-drop",
+      "originalFilename": "jon-signups.png",
+      "originalSha256": "91c3f70696c137540304e21bfce5c8ee299fcfb938eea42eaafd891a0a644d22",
+      "savedSha256": "ecbc42f8dc72f400b1bb7cc1be0a09f8e854dcdecce324b43bafb0117b1565d8",
+      "width": 2086,
+      "height": 1008,
+      "bytes": 260928,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "jon-after-bot-filter",
+      "originalFilename": "jon-final.png",
+      "originalSha256": "629bc2edc4726dbe63676bb6418e691d56b26fe66b8fcd048eadb53c63453588",
+      "savedSha256": "a4123f334b188f6a0a1ddfbf91e920d483157a1194cf525039b9d987d5b6e752",
+      "width": 2174,
+      "height": 282,
+      "bytes": 11772,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "mau-onboarding-map",
+      "originalFilename": "mau-onboarding-0.jpg",
+      "originalSha256": "7ef05d27ac237342dec96719608dfadfd66dfe5f3c1959f81a84218c26ec4ddc",
+      "savedSha256": "f346877f81fa72f3f3d5ca1fee54eb1e8fc7f9854dbdb34022f2ccef22ccec54",
+      "width": 1024,
+      "height": 500,
+      "bytes": 264922,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "julia-creator-gallery",
+      "originalFilename": "julia-gallery-2s.png",
+      "originalSha256": "6244a12e6be6af6fe42aec36bfa58479691e66c4072e9dc10b69c6e5db7c748a",
+      "savedSha256": "49aa13b1d20ba4ede2ef32c6e059007fe970bfaa5c2d34d8b386fc62cf9b9d81",
+      "width": 2644,
+      "height": 1334,
+      "bytes": 1616534,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "pieter-operating-costs",
+      "originalFilename": "pieter-costs-0.jpg",
+      "originalSha256": "acd645fa3ab16b3443d37a8e39495acbc56c32b54a44200c11084784fd205b75",
+      "savedSha256": "d879325242e75c09a3f98c5c15caa1d730377fb7c3ff136bd5a7b550ea8f3fc9",
+      "width": 2212,
+      "height": 1092,
+      "bytes": 119580,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "tibo-founder-journey",
+      "originalFilename": "tibo-journey-0.jpg",
+      "originalSha256": "c0e133d11127111079a278b777f472cc363d0af71ec6654de4095386743bc648",
+      "savedSha256": "bb22854aa98d74ab9ebe844bb0d49a2ae224a041994bb2ae159579066096ab6e",
+      "width": 680,
+      "height": 466,
+      "bytes": 93778,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "julia-quizlet-case",
+      "originalFilename": "julia-case-0.jpg",
+      "originalSha256": "5345eb6635ccdd18967349da0781ff723bebf058cef9ef9a5899542fa40eccce",
+      "savedSha256": "55b3a4b370795ab347236773cf190aac567f78a1f8da588311415c180314c219",
+      "width": 1144,
+      "height": 1436,
+      "bytes": 691270,
+      "transformation": "lossless WebP conversion; decoded RGB pixels identical",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "adapty-ad-formats",
+      "originalFilename": "adapty-ad-formats.webp",
+      "originalSha256": "edd194168f10fe708fd3c9f3a2db49829bf767a9001dc8ade48e6841e281ed52",
+      "savedSha256": "edd194168f10fe708fd3c9f3a2db49829bf767a9001dc8ade48e6841e281ed52",
+      "width": 1268,
+      "height": 706,
+      "bytes": 69536,
+      "transformation": "unchanged copy",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "adapty-purchase-window",
+      "originalFilename": "adapty-purchase-window.webp",
+      "originalSha256": "57d2ace34fa80949382a0e0fb4a42b68f83efb2acefbea72004423c08eeab273",
+      "savedSha256": "57d2ace34fa80949382a0e0fb4a42b68f83efb2acefbea72004423c08eeab273",
+      "width": 1268,
+      "height": 708,
+      "bytes": 42400,
+      "transformation": "unchanged copy",
+      "presenterInset": "none in selected source image"
+    },
+    {
+      "visualId": "adapty-regional-testing",
+      "originalFilename": "adapty-regional-testing.webp",
+      "originalSha256": "91f8f348a916e8e629a8b8b413638a29a3906377535bfb04bcb04ed6aad0b229",
+      "savedSha256": "91f8f348a916e8e629a8b8b413638a29a3906377535bfb04bcb04ed6aad0b229",
+      "width": 1272,
+      "height": 712,
+      "bytes": 41994,
+      "transformation": "unchanged copy",
+      "presenterInset": "none in selected source image"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "question": "Show Marc Lou’s onboarding funnel from landing visitors through signups and trials to payment.",
+    "visualId": "marc-onboarding-funnel",
+    "sourceId": "marc-lou-onboarding-funnel-visual"
+  },
+  {
+    "question": "Show Marc Lou’s DataFast three-step aha flow for connecting a website and payment provider.",
+    "visualId": "marc-aha-flow",
+    "sourceId": "marc-lou-aha-flow-visual"
+  },
+  {
+    "question": "Show Matt Epstein’s strong versus weak hook retention diagram.",
+    "visualId": "matt-strong-weak-hook",
+    "sourceId": "matt-epstein-video-hook-visuals"
+  },
+  {
+    "question": "Show Matt Epstein’s title, thumbnail and initial visuals consistency diagram.",
+    "visualId": "matt-title-thumbnail-opening",
+    "sourceId": "matt-epstein-video-hook-visuals"
+  },
+  {
+    "question": "Show Jake Mor’s scatter of paywall exposure versus ARPU.",
+    "visualId": "jake-paywall-scatter",
+    "sourceId": "jake-mor-paywall-exposure-visuals"
+  },
+  {
+    "question": "Show Jake Mor’s grouped paywall rate buckets table with installs and proceeds.",
+    "visualId": "jake-paywall-buckets",
+    "sourceId": "jake-mor-paywall-exposure-visuals"
+  },
+  {
+    "question": "Show Vahe’s conversion plateau diagram for choosing when to offer a discount.",
+    "visualId": "vahe-discount-plateau",
+    "sourceId": "vahe-discount-timing-visual"
+  },
+  {
+    "question": "Show Vahe’s D90 trial versus paid introductory offer comparison.",
+    "visualId": "vahe-intro-offer",
+    "sourceId": "vahe-intro-offer-comparison-visual"
+  },
+  {
+    "question": "Show Jon Yongfook’s May June July signup metrics before bot filtering.",
+    "visualId": "jon-before-bot-filter",
+    "sourceId": "jon-yongfook-signup-bots-visuals"
+  },
+  {
+    "question": "Show Jon Yongfook’s daily signup line chart after CAPTCHA bot filtering.",
+    "visualId": "jon-signup-drop",
+    "sourceId": "jon-yongfook-signup-bots-visuals"
+  },
+  {
+    "question": "Show Jon Yongfook’s August result of 754 signups and 64 customers after bot filtering.",
+    "visualId": "jon-after-bot-filter",
+    "sourceId": "jon-yongfook-signup-bots-visuals"
+  },
+  {
+    "question": "Show Mau Baron’s onboarding map comparing QUITTR and Clear30 sequences.",
+    "visualId": "mau-onboarding-map",
+    "sourceId": "mau-baron-onboarding-map-visual"
+  },
+  {
+    "question": "Show Julia Pintar’s Playkit creator training reference gallery.",
+    "visualId": "julia-creator-gallery",
+    "sourceId": "julia-pintar-creator-gallery-visual"
+  },
+  {
+    "question": "Show Pieter Levels’ operating costs chart including GPU spending and the 2027 forecast.",
+    "visualId": "pieter-operating-costs",
+    "sourceId": "pieter-levels-operating-costs-visual"
+  },
+  {
+    "question": "Show the trough of sorrow founder journey illustration shared by Tibo.",
+    "visualId": "tibo-founder-journey",
+    "sourceId": "tibo-maker-founder-journey-visual"
+  },
+  {
+    "question": "Show Julia Pintar’s Quizlet Playkit creator campaign case study card.",
+    "visualId": "julia-quizlet-case",
+    "sourceId": "julia-pintar-quizlet-case-visual"
+  },
+  {
+    "question": "Show Adapty’s Google AdMob slide comparing banner interstitial rewarded and native ad formats.",
+    "visualId": "adapty-ad-formats",
+    "sourceId": "adapty-admob-hybrid-monetization-visuals"
+  },
+  {
+    "question": "Show Adapty’s purchase window decision tree for segmenting rewarded ads by IAP behavior.",
+    "visualId": "adapty-purchase-window",
+    "sourceId": "adapty-admob-hybrid-monetization-visuals"
+  },
+  {
+    "question": "Show Adapty’s regional testing diagram comparing DAU and ARPDAU for hybrid monetization.",
+    "visualId": "adapty-regional-testing",
+    "sourceId": "adapty-admob-hybrid-monetization-visuals"
+  }
+]

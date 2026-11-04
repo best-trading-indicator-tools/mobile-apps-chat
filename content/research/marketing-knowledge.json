@@ -457,5 +457,638 @@
     "application": "Sauce synthesis: For an app or SaaS, list the intended viewer’s interests, collect relevant breakout references and annotate one as a timestamped beat sheet. Create original footage and examples around a transferable structure. Draft truthful hook options, run a one-sentence comprehension check, and plan a new-angle variant of a promising post. Compare qualified visits, installs, activation or sales as well as reach. Keep captions readable and preserve natural speech, intentional pauses, approved reference pacing, exact audio and the user’s editing brief.",
     "limits": "Tuan self-reports 4B+ brand views, a launch with 450K X views and no ads, and follow-ups of 600K and 300K to a 1.8M-view video. These are unaudited reach claims, not conversion or causal evidence. The shortlist size and million-view threshold are discovery heuristics, not requirements for a narrow niche. Small-account reach does not isolate content quality from promotion or other distribution. Clarity checks and remakes do not guarantee sharing or virality. Adapting structure does not grant rights to reuse someone else’s footage, script or branding; credentials must be real.",
     "visuals": []
+  },
+  {
+    "id": "marc-lou-onboarding-funnel-visual",
+    "title": "Marc Lou: diagnose the onboarding funnel",
+    "author": "Marc Lou",
+    "url": "https://marclou.com/p/how-i-grew-my-saas-to-5k-mrr",
+    "type": "article",
+    "evidence": "verified",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "onboarding",
+      "funnel",
+      "activation",
+      "signup",
+      "trial",
+      "landing",
+      "leak",
+      "Marc Lou"
+    ],
+    "coverage": "Original public source and selected attached images inspected during the 2026-11-04 visual audit. Source review, not an independent analytics audit.",
+    "summary": "The screenshot shows a last-30-days funnel: 17.6k landing visitors, 1.1k signup-page visitors, 444 signups, 301 website creations, 19 trial starts and 10 payments. The largest drop after website creation is before the trial. Stage counts describe the displayed historical product funnel.",
+    "application": "Sauce synthesis: Trace each stage and its denominator before choosing the bottleneck to test. Compare activation and payment cohorts separately.",
+    "limits": "Historical single-product screenshot. Exact calendar window is not supplied in the image. The article summary and screenshot use different denominators; do not mix them or infer current performance.",
+    "visuals": [
+      {
+        "id": "marc-onboarding-funnel",
+        "title": "Onboarding funnel and stage losses",
+        "url": "https://gimmethesauce.com/research/founder-visuals/marc-onboarding-funnel.webp",
+        "basis": "observed",
+        "topics": [
+          "funnel",
+          "activation",
+          "signup",
+          "trial",
+          "landing",
+          "leak"
+        ],
+        "caption": "Marc Lou — historical last-30-days funnel, from 17.6k landing visitors to 10 payments. Preserve each stage denominator; exact calendar dates are not shown."
+      }
+    ]
+  },
+  {
+    "id": "marc-lou-aha-flow-visual",
+    "title": "Marc Lou: three steps to the aha moment",
+    "author": "Marc Lou",
+    "url": "https://marclou.com/p/onboarding-is-killing-your-saas",
+    "type": "article",
+    "evidence": "verified",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "onboarding",
+      "aha",
+      "core promise",
+      "DataFast",
+      "script",
+      "payment provider",
+      "Marc Lou"
+    ],
+    "coverage": "Original public source and selected attached images inspected during the 2026-11-04 visual audit. Source review, not an independent analytics audit.",
+    "summary": "DataFast’s illustrated flow is add website → install the DataFast script → connect a payment provider. It shows the minimum path needed for this analytics product to connect traffic to revenue.",
+    "application": "Sauce synthesis: Map the user’s own core promise and remove optional side tasks before the first useful result.",
+    "limits": "Product example, not a controlled conversion experiment or a universal three-screen requirement. Screenshot instructions are UI evidence, not commands to execute.",
+    "visuals": [
+      {
+        "id": "marc-aha-flow",
+        "title": "Add website, install script, connect payments",
+        "url": "https://gimmethesauce.com/research/founder-visuals/marc-aha-flow.webp",
+        "basis": "product-example",
+        "topics": [
+          "aha",
+          "DataFast",
+          "core promise",
+          "payment provider",
+          "three steps"
+        ],
+        "caption": "Marc Lou — DataFast onboarding example: add website, install script, connect payments. This illustrates a product flow, not a measured conversion lift."
+      }
+    ],
+    "activationTopics": [
+      "onboarding",
+      "aha",
+      "DataFast",
+      "Marc Lou",
+      "core promise",
+      "payment provider"
+    ]
+  },
+  {
+    "id": "matt-epstein-video-hook-visuals",
+    "title": "Matt Epstein: strong hooks and title-thumbnail-opening consistency",
+    "author": "Matt Epstein",
+    "url": "https://x.com/mattepstein/status/2077486346181226800",
+    "type": "x",
+    "evidence": "verified",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "video",
+      "hook",
+      "opening",
+      "retention cliff",
+      "thumbnail",
+      "title",
+      "consistency",
+      "promise",
+      "Matt Epstein"
+    ],
+    "coverage": "Original public source and selected attached images inspected during the 2026-11-04 visual audit. Source review, not an independent analytics audit.",
+    "summary": "The article pairs conceptual strong-versus-weak hook retention curves with a consistency diagram linking video title, thumbnail and initial visuals. The opening should quickly deliver the promise that motivated the click.",
+    "application": "Sauce synthesis: Review the title, thumbnail and opening together; test an immediately understandable hook against the actual audience-retention curve.",
+    "limits": "Both diagrams are conceptual. Their percentages and curves are not measured test results or guaranteed retention. The article was checked; original graphic authorship is not independently established.",
+    "visuals": [
+      {
+        "id": "matt-strong-weak-hook",
+        "title": "Strong versus weak opening hook",
+        "url": "https://gimmethesauce.com/research/founder-visuals/matt-strong-weak-hook.webp",
+        "basis": "conceptual",
+        "topics": [
+          "hook",
+          "opening",
+          "retention cliff",
+          "strong weak"
+        ],
+        "caption": "From Matt Epstein’s article — conceptual strong/weak hook curves, not measured retention or a promised uplift. Original graphic designer unverified."
+      },
+      {
+        "id": "matt-title-thumbnail-opening",
+        "title": "Title, thumbnail and opening consistency",
+        "url": "https://gimmethesauce.com/research/founder-visuals/matt-title-thumbnail-opening.webp",
+        "basis": "conceptual",
+        "topics": [
+          "title",
+          "thumbnail",
+          "consistency",
+          "initial visuals",
+          "promise"
+        ],
+        "caption": "From Matt Epstein’s article — a conceptual consistency check across title, thumbnail and initial visuals."
+      }
+    ],
+    "publishedAt": "2026-07-15",
+    "activationTopics": [
+      "video",
+      "reel",
+      "hook",
+      "thumbnail",
+      "opening",
+      "Matt Epstein"
+    ]
+  },
+  {
+    "id": "jake-mor-paywall-exposure-visuals",
+    "title": "Jake Mor / Superwall: paywall exposure and net ARPU",
+    "author": "Jake Mor / Superwall",
+    "url": "https://x.com/jakemor/status/2001335591317680367",
+    "type": "x",
+    "evidence": "verified",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "paywall",
+      "exposure",
+      "ARPU",
+      "scatter",
+      "buckets",
+      "onboarding",
+      "Superwall",
+      "Jake Mor"
+    ],
+    "coverage": "Original public source and selected attached images inspected during the 2026-11-04 visual audit. Source review, not an independent analytics audit.",
+    "summary": "Jake compares day-one paywall exposure with 30-day net ARPU across more than 1,000 apps. The scatter shows large variation; the grouped table aggregates installs and proceeds by paywall-rate bucket. Reported filters: users installed 45 to 15 days before analysis, at least 385 paywalled users per app, only Superwall-generated revenue, refunds deducted, and the outer 5% at each end removed.",
+    "application": "Sauce synthesis: Check how many users actually encounter a paywall, then test exposure with activation, net revenue and retention guardrails. Inspect scatter and grouped denominators together.",
+    "limits": "Observed association in a filtered platform sample, not causal evidence that 40–70% exposure is optimal. Day-one exposure is a proxy, not verified onboarding placement. Superwall-generated revenue is not necessarily all app revenue.",
+    "visuals": [
+      {
+        "id": "jake-paywall-scatter",
+        "title": "Paywall exposure versus ARPU: app scatter",
+        "url": "https://gimmethesauce.com/research/founder-visuals/jake-paywall-scatter.webp",
+        "basis": "observed",
+        "topics": [
+          "scatter",
+          "exposure",
+          "ARPU",
+          "paywall",
+          "correlation"
+        ],
+        "caption": "Jake Mor / Superwall, Dec 17 2025 — filtered sample of 1,000+ apps; day-one paywall exposure versus 30-day net ARPU. Correlation, not an optimal-exposure prescription."
+      },
+      {
+        "id": "jake-paywall-buckets",
+        "title": "Paywall-rate buckets, installs and proceeds",
+        "url": "https://gimmethesauce.com/research/founder-visuals/jake-paywall-buckets.webp",
+        "basis": "observed",
+        "topics": [
+          "bucket",
+          "table",
+          "grouped",
+          "proceeds",
+          "installs",
+          "paywall"
+        ],
+        "caption": "Jake Mor / Superwall, Dec 17 2025 — grouped paywall-rate table and ARPU bars. Bucket ARPU uses proceeds divided by installs; retain the source’s sample and revenue filters."
+      }
+    ],
+    "publishedAt": "2025-12-17"
+  },
+  {
+    "id": "vahe-discount-timing-visual",
+    "title": "Vahe Baghdasaryan: discount timing and the conversion plateau",
+    "author": "Vahe Baghdasaryan / RevenueCat",
+    "url": "https://www.revenuecat.com/blog/growth/smart-discounting-strategies",
+    "type": "article",
+    "evidence": "verified",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "discount",
+      "timing",
+      "plateau",
+      "conversion curve",
+      "offer",
+      "Vahe"
+    ],
+    "coverage": "Original public source and selected attached images inspected during the 2026-11-04 visual audit. Source review, not an independent analytics audit.",
+    "summary": "The article illustrates conversion declining from above 3% toward a 1% plateau around day 15. It uses the curve to explain why discounts should follow an app’s conversion timing instead of being shown immediately to everyone.",
+    "application": "Sauce synthesis: Measure time-to-conversion in the relevant cohort, then test discount timing against a holdout and net revenue.",
+    "limits": "Illustrative conversion curve, not an observed cohort dataset. Day 15 and 1% are not universal benchmarks or a recommended schedule for every app.",
+    "visuals": [
+      {
+        "id": "vahe-discount-plateau",
+        "title": "Conversion plateau and discount timing",
+        "url": "https://gimmethesauce.com/research/founder-visuals/vahe-discount-plateau.webp",
+        "basis": "conceptual",
+        "topics": [
+          "discount",
+          "plateau",
+          "timing",
+          "conversion curve"
+        ],
+        "caption": "Vahe Baghdasaryan / RevenueCat — conceptual conversion curve. The illustrated day-15 plateau is not a universal discount trigger."
+      }
+    ],
+    "publishedAt": "2025-01-09"
+  },
+  {
+    "id": "vahe-intro-offer-comparison-visual",
+    "title": "Vahe Baghdasaryan: free trial versus paid introductory offer",
+    "author": "Vahe Baghdasaryan",
+    "url": "https://x.com/vahebagdasar/status/2081138329391931452",
+    "type": "x",
+    "evidence": "verified",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "trial",
+      "introductory",
+      "intro offer",
+      "D90",
+      "ARPU",
+      "paying conversion",
+      "Vahe",
+      "fitness"
+    ],
+    "coverage": "Original public source and selected attached images inspected during the 2026-11-04 visual audit. Source review, not an independent analytics audit.",
+    "summary": "Vahe reports pooled D90 results from ten health and fitness apps, each described as $500k+ MRR. Combo A: annual with seven-day free trial plus monthly. Combo B: same annual plus a $1.99 first-30-days introductory offer. Reported ARPU rises from $2.23 to $2.89 (+30%) and conversion to paying from 10.2% to 12.7% (+2.5 percentage points).",
+    "application": "Sauce synthesis: Compare offer variants on revenue per user and paying conversion together, then track renewal, refunds and acquisition mix.",
+    "limits": "Author-reported pooled comparison, not independently audited or proof of a universal uplift. The card does not provide full assignment, sample-size or uncertainty details. Percentage points and relative percentages differ.",
+    "visuals": [
+      {
+        "id": "vahe-intro-offer",
+        "title": "D90 introductory-offer comparison",
+        "url": "https://gimmethesauce.com/research/founder-visuals/vahe-intro-offer.webp",
+        "basis": "self-reported",
+        "topics": [
+          "D90",
+          "introductory",
+          "intro offer",
+          "trial",
+          "ARPU",
+          "paying"
+        ],
+        "caption": "Vahe Baghdasaryan, Jul 25 2026 — reported ten-app D90 comparison: ARPU $2.23→$2.89; paying conversion 10.2%→12.7%. Not an independently audited or universal uplift."
+      }
+    ],
+    "publishedAt": "2026-07-25"
+  },
+  {
+    "id": "jon-yongfook-signup-bots-visuals",
+    "title": "Jon Yongfook: signup bots distort conversion rates",
+    "author": "Jon Yongfook / Bannerbear",
+    "url": "https://www.bannerbear.com/blog/how-i-increased-my-saas-conversion-rate-by-7x/",
+    "type": "article",
+    "evidence": "verified",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "signup",
+      "bots",
+      "captcha",
+      "conversion",
+      "denominator",
+      "data quality",
+      "Bannerbear",
+      "Jon Yongfook"
+    ],
+    "coverage": "Original public source and selected attached images inspected during the 2026-11-04 visual audit. Source review, not an independent analytics audit.",
+    "summary": "Bannerbear’s screenshots show May 2023: 2,978 signups / 60 new customers; June: 3,228 / 61; July: 2,930 / 42. A daily signup chart drops sharply after adding bot filtering. The completed August result is 754 signups and 64 new customers (8% rounded conversion). Cleaner signup counts change the denominator substantially.",
+    "application": "Sauce synthesis: Audit signup legitimacy and metric definitions before attributing conversion gains to onboarding. Compare absolute new customers alongside rates.",
+    "limits": "Historical self-published product metrics, not independently audited. The article’s 7x headline does not mean seven times as many paying customers. Monthly cohorts and rounded displayed percentages are not interchangeable with a controlled experiment.",
+    "visuals": [
+      {
+        "id": "jon-before-bot-filter",
+        "title": "Before filtering: May–July signup metrics",
+        "url": "https://gimmethesauce.com/research/founder-visuals/jon-before-bot-filter.webp",
+        "basis": "observed",
+        "topics": [
+          "before",
+          "May",
+          "June",
+          "July",
+          "historical",
+          "bots"
+        ],
+        "caption": "Jon Yongfook / Bannerbear — May–July 2023 signup and customer counts before bot filtering. Preserve the month and denominator."
+      },
+      {
+        "id": "jon-signup-drop",
+        "title": "Daily signups fall after bot filtering",
+        "url": "https://gimmethesauce.com/research/founder-visuals/jon-signup-drop.webp",
+        "basis": "observed",
+        "topics": [
+          "daily",
+          "line",
+          "captcha",
+          "drop",
+          "bot",
+          "signups"
+        ],
+        "caption": "Jon Yongfook / Bannerbear — daily signups fall after bot filtering in 2023. Lower signup volume is not automatically lower legitimate demand."
+      },
+      {
+        "id": "jon-after-bot-filter",
+        "title": "After filtering: August signup metrics",
+        "url": "https://gimmethesauce.com/research/founder-visuals/jon-after-bot-filter.webp",
+        "basis": "observed",
+        "topics": [
+          "August",
+          "after",
+          "754",
+          "64",
+          "result",
+          "bots"
+        ],
+        "caption": "Jon Yongfook / Bannerbear — August 2023: 754 signups, 64 new customers, 8% rounded conversion. The denominator changed; this does not show sevenfold customer growth."
+      }
+    ]
+  },
+  {
+    "id": "mau-baron-onboarding-map-visual",
+    "title": "Mau Baron: compare complete onboarding sequences",
+    "author": "Mau Baron",
+    "url": "https://x.com/maubaron/status/2001843972340142561",
+    "type": "x",
+    "evidence": "verified",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "onboarding",
+      "sequence",
+      "map",
+      "collage",
+      "QUITTR",
+      "touchgrass",
+      "PrayScreen",
+      "Clear30",
+      "Mau Baron"
+    ],
+    "coverage": "Original public source and selected attached images inspected during the 2026-11-04 visual audit. Source review, not an independent analytics audit.",
+    "summary": "The reference collage maps several app onboarding sequences, including QUITTR, touch grass, PrayScreen and Clear30. It makes flow length and ordering visible at a broad level.",
+    "application": "Sauce synthesis: Map the sequence of value, questions, proof and commitment in the user’s app, then inspect full-size individual screens before detailed UI changes.",
+    "limits": "1024×500 source collage; individual screens are too small for reliable text or pixel critique. It does not establish that longer onboarding or 10–15 minutes is always better.",
+    "visuals": [
+      {
+        "id": "mau-onboarding-map",
+        "title": "Several complete onboarding sequences",
+        "url": "https://gimmethesauce.com/research/founder-visuals/mau-onboarding-map.webp",
+        "basis": "reference",
+        "topics": [
+          "onboarding",
+          "map",
+          "collage",
+          "QUITTR",
+          "touchgrass",
+          "PrayScreen",
+          "Clear30"
+        ],
+        "caption": "Mau Baron — onboarding reference collage (1024×500). Use for overall structure; individual screens need higher-resolution sources. No causal performance claim."
+      }
+    ],
+    "publishedAt": "2025-12-19"
+  },
+  {
+    "id": "julia-pintar-creator-gallery-visual",
+    "title": "Julia Pintar / Playkit: a searchable creator reference gallery",
+    "author": "Julia Pintar / Playkit",
+    "url": "https://x.com/juliapintar/status/1933313577152311610",
+    "type": "x",
+    "evidence": "verified",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "creator",
+      "gallery",
+      "brief",
+      "training",
+      "examples",
+      "Playkit",
+      "Julia Pintar"
+    ],
+    "coverage": "Original public source and selected attached images inspected during the 2026-11-04 visual audit. Source review, not an independent analytics audit.",
+    "summary": "The public Playkit demo shows a gallery of creator posts with campaign/date filters and sort choices including most views, most likes and most comments. The saved frame is at 00:02 of the 7.94-second demo.",
+    "application": "Sauce synthesis: Give creators concrete approved examples and explain what to learn from each; curate examples by audience fit and execution, not view count alone.",
+    "limits": "Product demonstration, not evidence of campaign profitability or proof that copying the gallery makes a new video viral. Faces are part of the demonstrated creator content, not a presenter webcam inset.",
+    "visuals": [
+      {
+        "id": "julia-creator-gallery",
+        "title": "Playkit creator reference gallery",
+        "url": "https://gimmethesauce.com/research/founder-visuals/julia-creator-gallery.webp",
+        "basis": "product-example",
+        "topics": [
+          "gallery",
+          "brief",
+          "training",
+          "reference examples",
+          "Playkit"
+        ],
+        "caption": "Julia Pintar / Playkit — public product demo at 00:02. A reference-gallery interface, not a measured growth result.",
+        "timestampSeconds": 2
+      }
+    ],
+    "publishedAt": "2025-06-13"
+  },
+  {
+    "id": "pieter-levels-operating-costs-visual",
+    "title": "Pieter Levels: operating costs, GPU spending and forecasts",
+    "author": "Pieter Levels",
+    "url": "https://x.com/levelsio/status/2117694259558293692",
+    "type": "x",
+    "evidence": "verified",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "cost",
+      "operating",
+      "GPU",
+      "compute",
+      "expense",
+      "forecast",
+      "Pieter",
+      "Levels"
+    ],
+    "coverage": "Original public source and selected attached images inspected during the 2026-11-04 visual audit. Source review, not an independent analytics audit.",
+    "summary": "The source chart shows monthly operating costs by year from 2013 to 2027. The 2026 bar is explicitly Jan–Oct; 2027 is an estimate of $8k/month. The accompanying roughly $300 operating-cost claim excludes a roughly $7k GPU bill; all-in spending is closer to the displayed $8k estimate.",
+    "application": "Sauce synthesis: Separate recurring infrastructure, AI compute and other expenses, and label forecasts separately from historical actuals.",
+    "limits": "Self-reported business costs, not independently audited. Partial 2026 period and future 2027 estimate are not full-year actuals. Never describe the roughly $300 figure as all-in AI operating costs.",
+    "visuals": [
+      {
+        "id": "pieter-operating-costs",
+        "title": "Operating costs by year, with forecast",
+        "url": "https://gimmethesauce.com/research/founder-visuals/pieter-operating-costs.webp",
+        "basis": "self-reported",
+        "topics": [
+          "operating",
+          "GPU",
+          "compute",
+          "cost",
+          "expense",
+          "forecast"
+        ],
+        "caption": "Pieter Levels, Nov 3 2026 — self-reported monthly costs by year. 2026 covers Jan–Oct; 2027 is an estimate. The roughly $300 claim excludes the GPU bill."
+      }
+    ],
+    "publishedAt": "2026-11-03"
+  },
+  {
+    "id": "tibo-maker-founder-journey-visual",
+    "title": "A founder-journey illustration shared by Tibo Maker",
+    "author": "Tibo Maker — shared figure; original designer unverified",
+    "url": "https://x.com/tibo_maker/status/1760709802714448018",
+    "type": "x",
+    "evidence": "verified",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "founder",
+      "journey",
+      "trough",
+      "sorrow",
+      "experimentation",
+      "pivot",
+      "morale",
+      "Tibo"
+    ],
+    "coverage": "Original public source and selected attached images inspected during the 2026-11-04 visual audit. Source review, not an independent analytics audit.",
+    "summary": "The conceptual founder-journey curve shows initial enthusiasm, a trough of sorrow, experimentation and pivoting, then possible product-market fit and scale. Tibo shared the figure.",
+    "application": "Sauce synthesis: Use it to normalize uncertainty while defining concrete learning milestones and stopping rules.",
+    "limits": "Conceptual emotional journey, not measured wellbeing data, a guaranteed path to product-market fit or Tibo’s verified original framework. The original designer has not been established.",
+    "visuals": [
+      {
+        "id": "tibo-founder-journey",
+        "title": "The uneven founder journey",
+        "url": "https://gimmethesauce.com/research/founder-visuals/tibo-founder-journey.webp",
+        "basis": "conceptual",
+        "topics": [
+          "founder journey",
+          "trough",
+          "sorrow",
+          "pivot",
+          "morale",
+          "enthusiasm"
+        ],
+        "caption": "Shared by Tibo Maker — conceptual founder journey. Original designer unverified; eventual product-market fit is not guaranteed."
+      }
+    ],
+    "publishedAt": "2024-02-22"
+  },
+  {
+    "id": "julia-pintar-quizlet-case-visual",
+    "title": "Julia Pintar / Playkit: Quizlet creator-campaign case card",
+    "author": "Julia Pintar / Playkit",
+    "url": "https://x.com/juliapintar/status/2069757181054931175",
+    "type": "x",
+    "evidence": "verified",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "Quizlet",
+      "campaign",
+      "creators",
+      "case study",
+      "Playkit",
+      "Julia Pintar",
+      "views"
+    ],
+    "coverage": "Original public source and selected attached images inspected during the 2026-11-04 visual audit. Source review, not an independent analytics audit.",
+    "summary": "Playkit’s promotional Quizlet case card reports 8 creators, 30 days and 18 million-plus views for an education/study app campaign.",
+    "application": "Sauce synthesis: Use the case to discuss creator capacity and campaign cadence, then ask for spend, attribution, installs and paying cohorts before estimating acquisition economics.",
+    "limits": "Promotional self-reported case, not independently audited, representative performance or a forecast for another app. Views do not establish installs, retained users or revenue.",
+    "visuals": [
+      {
+        "id": "julia-quizlet-case",
+        "title": "Quizlet × Playkit campaign card",
+        "url": "https://gimmethesauce.com/research/founder-visuals/julia-quizlet-case.webp",
+        "basis": "self-reported",
+        "topics": [
+          "Quizlet",
+          "campaign",
+          "case study",
+          "18m",
+          "30 days"
+        ],
+        "caption": "Julia Pintar / Playkit — reported Quizlet campaign: 8 creators, 30 days, 18m+ views. Reach case study; no installs or revenue established."
+      }
+    ],
+    "publishedAt": "2026-06-24"
+  },
+  {
+    "id": "adapty-admob-hybrid-monetization-visuals",
+    "title": "Adapty / Google AdMob: hybrid monetization, segmentation and regional testing",
+    "author": "Arina Biriukova and Berk Ulusoy / Google AdMob; webinar hosted by Adapty",
+    "url": "https://adapty.io/blog/hybrid-monetization-for-subscription-apps/",
+    "type": "article",
+    "evidence": "verified",
+    "checkedAt": "2026-11-04",
+    "topics": [
+      "hybrid monetization",
+      "rewarded ads",
+      "ad formats",
+      "purchase window",
+      "IAP",
+      "regional testing",
+      "ARPDAU",
+      "AdMob",
+      "Adapty"
+    ],
+    "coverage": "Read the publisher’s webinar recap and inspected its three clean slide images. Verified the matching video slides at 05:05, 06:25 and 07:20 of the Feb 6 2026 App Leaders by Adapty webinar. Sampled frames and recap review, not a full-video viewing or narration audit.",
+    "summary": "Three Google AdMob slides published with Adapty’s webinar recap show ad formats, a purchase-window decision tree and a regional testing diagram. Match ads to the user’s flow, segment by purchase behavior, and test with enough traffic while monitoring subscription conversion and retention. The regional graph is a conceptual comparison of audience volume and ARPDAU, not country benchmark data.",
+    "application": "Sauce synthesis: Choose one relevant placement and a limited segment, keep a holdout, and compare total revenue per user alongside subscription conversion and retention. Measure the app’s own time-to-purchase window.",
+    "limits": "Conceptual guidance and format examples, not measured outcomes. The 95% purchase-window label is illustrative and specifies no universal number of days. Regions and country highlights are not current market benchmarks. The recap’s broad numeric claims were not independently verified. Publisher slide stills retain credits; ad mockups differ slightly from the animated video frame.",
+    "visuals": [
+      {
+        "id": "adapty-ad-formats",
+        "title": "Compare mobile ad formats",
+        "url": "https://gimmethesauce.com/research/founder-visuals/adapty-ad-formats.webp",
+        "basis": "product-example",
+        "topics": [
+          "ad formats",
+          "banner",
+          "interstitial",
+          "native",
+          "rewarded",
+          "app open"
+        ],
+        "caption": "Google AdMob slide published by Adapty — ad-format examples. Corresponding slide inspected at 05:05 in the Feb 6 2026 webinar; publisher still has slightly different mockup frames.",
+        "timestampSeconds": 305,
+        "sourceUrl": "https://www.youtube.com/watch?v=0LTIqlAkSS0"
+      },
+      {
+        "id": "adapty-purchase-window",
+        "title": "Segment rewarded ads by purchase behavior",
+        "url": "https://gimmethesauce.com/research/founder-visuals/adapty-purchase-window.webp",
+        "basis": "conceptual",
+        "topics": [
+          "purchase window",
+          "IAP",
+          "segmentation",
+          "rewarded",
+          "nonpaying"
+        ],
+        "caption": "Google AdMob / Adapty — conceptual purchase-window decision tree, inspected at 06:25. The 95% label does not establish a universal purchase window or fixed day to start ads.",
+        "timestampSeconds": 385,
+        "sourceUrl": "https://www.youtube.com/watch?v=0LTIqlAkSS0"
+      },
+      {
+        "id": "adapty-regional-testing",
+        "title": "Choose a regional ad test using volume and ARPDAU",
+        "url": "https://gimmethesauce.com/research/founder-visuals/adapty-regional-testing.webp",
+        "basis": "conceptual",
+        "topics": [
+          "regional",
+          "region",
+          "ARPDAU",
+          "DAU",
+          "geography",
+          "testing",
+          "hybrid"
+        ],
+        "caption": "Google AdMob / Adapty — conceptual regional-testing diagram, inspected at 07:20. Compare audience volume and ARPDAU; no measured regional benchmark or guaranteed uplift.",
+        "timestampSeconds": 440,
+        "sourceUrl": "https://www.youtube.com/watch?v=0LTIqlAkSS0"
+      }
+    ],
+    "publishedAt": "2026-02-12"
   }
 ]

@@ -34,7 +34,7 @@ The [public API catalog](https://gimmethesauce.com/api/integrations) returns the
 
 ### `search_marketing_knowledge`
 
-Search general SaaS and app marketing, viral content and creator-program research without choosing a mentor. Returns attributed source notes and relevant original diagrams with image URLs, timestamps and evidence limits. Send only a short public topic.
+Search general SaaS and app marketing, viral content and creator-program research without choosing a mentor. Returns attributed source notes and relevant source visuals with image URLs, optional video timestamps and evidence limits. Send only a short public topic.
 
 ```json
 {

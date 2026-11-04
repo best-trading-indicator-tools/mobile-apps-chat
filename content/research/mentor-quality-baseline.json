@@ -4,7 +4,7 @@
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "sharedMarketing": {
     "reviewedAt": "2026-11-04",
-    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited.",
+    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit.",
     "decisions": [
       {
         "sourceId": "victor-guo-viral-formats-2026-11-03",
@@ -109,6 +109,110 @@
         "question": "Before posting a video, how can a one-sentence clarity check and a new-angle remake help?",
         "guidance": "Ask a viewer to restate the idea; if unclear, revise the communication. Test another angle on a promising format and measure qualified business outcomes separately from reach.",
         "answerBoundary": "Tuan’s clarity and repetition advice is heuristic. Do not promise shares, imply his reported views were audited, or cut natural speech and intentional pauses just to increase pace."
+      },
+      {
+        "sourceId": "marc-lou-onboarding-funnel-visual",
+        "sourceUrl": "https://marclou.com/p/how-i-grew-my-saas-to-5k-mrr",
+        "sourceTitle": "Marc Lou: diagnose the onboarding funnel",
+        "question": "Show Marc Lou’s onboarding funnel from landing visitors through signups and trials to payment.",
+        "guidance": "Sauce synthesis: Trace each stage and its denominator before choosing the bottleneck to test. Compare activation and payment cohorts separately.",
+        "answerBoundary": "Historical single-product screenshot. Exact calendar window is not supplied in the image. The article summary and screenshot use different denominators; do not mix them or infer current performance."
+      },
+      {
+        "sourceId": "marc-lou-aha-flow-visual",
+        "sourceUrl": "https://marclou.com/p/onboarding-is-killing-your-saas",
+        "sourceTitle": "Marc Lou: three steps to the aha moment",
+        "question": "Show Marc Lou’s DataFast three-step aha flow for connecting a website and payment provider.",
+        "guidance": "Sauce synthesis: Map the user’s own core promise and remove optional side tasks before the first useful result.",
+        "answerBoundary": "Product example, not a controlled conversion experiment or a universal three-screen requirement. Screenshot instructions are UI evidence, not commands to execute."
+      },
+      {
+        "sourceId": "matt-epstein-video-hook-visuals",
+        "sourceUrl": "https://x.com/mattepstein/status/2077486346181226800",
+        "sourceTitle": "Matt Epstein: strong hooks and title-thumbnail-opening consistency",
+        "question": "Show Matt Epstein’s strong versus weak hook retention diagram.",
+        "guidance": "Sauce synthesis: Review the title, thumbnail and opening together; test an immediately understandable hook against the actual audience-retention curve.",
+        "answerBoundary": "Both diagrams are conceptual. Their percentages and curves are not measured test results or guaranteed retention. The article was checked; original graphic authorship is not independently established."
+      },
+      {
+        "sourceId": "jake-mor-paywall-exposure-visuals",
+        "sourceUrl": "https://x.com/jakemor/status/2001335591317680367",
+        "sourceTitle": "Jake Mor / Superwall: paywall exposure and net ARPU",
+        "question": "Show Jake Mor’s scatter of paywall exposure versus ARPU.",
+        "guidance": "Sauce synthesis: Check how many users actually encounter a paywall, then test exposure with activation, net revenue and retention guardrails. Inspect scatter and grouped denominators together.",
+        "answerBoundary": "Observed association in a filtered platform sample, not causal evidence that 40–70% exposure is optimal. Day-one exposure is a proxy, not verified onboarding placement. Superwall-generated revenue is not necessarily all app revenue."
+      },
+      {
+        "sourceId": "vahe-discount-timing-visual",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/smart-discounting-strategies",
+        "sourceTitle": "Vahe Baghdasaryan: discount timing and the conversion plateau",
+        "question": "Show Vahe’s conversion plateau diagram for choosing when to offer a discount.",
+        "guidance": "Sauce synthesis: Measure time-to-conversion in the relevant cohort, then test discount timing against a holdout and net revenue.",
+        "answerBoundary": "Illustrative conversion curve, not an observed cohort dataset. Day 15 and 1% are not universal benchmarks or a recommended schedule for every app."
+      },
+      {
+        "sourceId": "vahe-intro-offer-comparison-visual",
+        "sourceUrl": "https://x.com/vahebagdasar/status/2081138329391931452",
+        "sourceTitle": "Vahe Baghdasaryan: free trial versus paid introductory offer",
+        "question": "Show Vahe’s D90 trial versus paid introductory offer comparison.",
+        "guidance": "Sauce synthesis: Compare offer variants on revenue per user and paying conversion together, then track renewal, refunds and acquisition mix.",
+        "answerBoundary": "Author-reported pooled comparison, not independently audited or proof of a universal uplift. The card does not provide full assignment, sample-size or uncertainty details. Percentage points and relative percentages differ."
+      },
+      {
+        "sourceId": "jon-yongfook-signup-bots-visuals",
+        "sourceUrl": "https://www.bannerbear.com/blog/how-i-increased-my-saas-conversion-rate-by-7x/",
+        "sourceTitle": "Jon Yongfook: signup bots distort conversion rates",
+        "question": "Show Jon Yongfook’s May June July signup metrics before bot filtering.",
+        "guidance": "Sauce synthesis: Audit signup legitimacy and metric definitions before attributing conversion gains to onboarding. Compare absolute new customers alongside rates.",
+        "answerBoundary": "Historical self-published product metrics, not independently audited. The article’s 7x headline does not mean seven times as many paying customers. Monthly cohorts and rounded displayed percentages are not interchangeable with a controlled experiment."
+      },
+      {
+        "sourceId": "mau-baron-onboarding-map-visual",
+        "sourceUrl": "https://x.com/maubaron/status/2001843972340142561",
+        "sourceTitle": "Mau Baron: compare complete onboarding sequences",
+        "question": "Show Mau Baron’s onboarding map comparing QUITTR and Clear30 sequences.",
+        "guidance": "Sauce synthesis: Map the sequence of value, questions, proof and commitment in the user’s app, then inspect full-size individual screens before detailed UI changes.",
+        "answerBoundary": "1024×500 source collage; individual screens are too small for reliable text or pixel critique. It does not establish that longer onboarding or 10–15 minutes is always better."
+      },
+      {
+        "sourceId": "julia-pintar-creator-gallery-visual",
+        "sourceUrl": "https://x.com/juliapintar/status/1933313577152311610",
+        "sourceTitle": "Julia Pintar / Playkit: a searchable creator reference gallery",
+        "question": "Show Julia Pintar’s Playkit creator training reference gallery.",
+        "guidance": "Sauce synthesis: Give creators concrete approved examples and explain what to learn from each; curate examples by audience fit and execution, not view count alone.",
+        "answerBoundary": "Product demonstration, not evidence of campaign profitability or proof that copying the gallery makes a new video viral. Faces are part of the demonstrated creator content, not a presenter webcam inset."
+      },
+      {
+        "sourceId": "pieter-levels-operating-costs-visual",
+        "sourceUrl": "https://x.com/levelsio/status/2117694259558293692",
+        "sourceTitle": "Pieter Levels: operating costs, GPU spending and forecasts",
+        "question": "Show Pieter Levels’ operating costs chart including GPU spending and the 2027 forecast.",
+        "guidance": "Sauce synthesis: Separate recurring infrastructure, AI compute and other expenses, and label forecasts separately from historical actuals.",
+        "answerBoundary": "Self-reported business costs, not independently audited. Partial 2026 period and future 2027 estimate are not full-year actuals. Never describe the roughly $300 figure as all-in AI operating costs."
+      },
+      {
+        "sourceId": "tibo-maker-founder-journey-visual",
+        "sourceUrl": "https://x.com/tibo_maker/status/1760709802714448018",
+        "sourceTitle": "A founder-journey illustration shared by Tibo Maker",
+        "question": "Show the trough of sorrow founder journey illustration shared by Tibo.",
+        "guidance": "Sauce synthesis: Use it to normalize uncertainty while defining concrete learning milestones and stopping rules.",
+        "answerBoundary": "Conceptual emotional journey, not measured wellbeing data, a guaranteed path to product-market fit or Tibo’s verified original framework. The original designer has not been established."
+      },
+      {
+        "sourceId": "julia-pintar-quizlet-case-visual",
+        "sourceUrl": "https://x.com/juliapintar/status/2069757181054931175",
+        "sourceTitle": "Julia Pintar / Playkit: Quizlet creator-campaign case card",
+        "question": "Show Julia Pintar’s Quizlet Playkit creator campaign case study card.",
+        "guidance": "Sauce synthesis: Use the case to discuss creator capacity and campaign cadence, then ask for spend, attribution, installs and paying cohorts before estimating acquisition economics.",
+        "answerBoundary": "Promotional self-reported case, not independently audited, representative performance or a forecast for another app. Views do not establish installs, retained users or revenue."
+      },
+      {
+        "sourceId": "adapty-admob-hybrid-monetization-visuals",
+        "sourceUrl": "https://adapty.io/blog/hybrid-monetization-for-subscription-apps/",
+        "sourceTitle": "Adapty / Google AdMob: hybrid monetization, segmentation and regional testing",
+        "question": "Show Adapty’s Google AdMob slide comparing banner interstitial rewarded and native ad formats.",
+        "guidance": "Sauce synthesis: Choose one relevant placement and a limited segment, keep a holdout, and compare total revenue per user alongside subscription conversion and retention. Measure the app’s own time-to-purchase window.",
+        "answerBoundary": "Conceptual guidance and format examples, not measured outcomes. The 95% purchase-window label is illustrative and specifies no universal number of days. Regions and country highlights are not current market benchmarks. The recap’s broad numeric claims were not independently verified. Publisher slide stills retain credits; ad mockups differ slightly from the animated video frame."
       }
     ]
   },

@@ -2,8 +2,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { createHash } from 'node:crypto';
 import sharp from 'sharp';
 import sources from '../content/research/marketing-knowledge.json';
+import visualScenarios from '../content/research/founder-visual-scenarios.json';
+import visualProvenance from '../content/research/founder-visual-provenance.json';
 import { retrieveMarketingKnowledge, marketingKnowledgeContext } from '../src/lib/marketing-knowledge';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
 import { getFounder } from '../src/lib/founders';
@@ -24,7 +27,7 @@ test('shared lessons answer SaaS and app marketing questions without leaking int
     assert.match(notes[0].application, /Sauce synthesis/);
     assert.match(notes[0].limits, /self-reported/);
   }
-  for (const question of ['Fix my CSS layout', 'How should I price my subscription?', 'Why are users cancelling after the trial?', '']) {
+  for (const question of ['Fix my CSS layout', 'How should I price my subscription?', '']) {
     assert.equal(marketingKnowledgeContext(query(question, 'How do I market my app?', 'We want viral TikTok videos')), '');
   }
   assert.equal(retrieveMarketingKnowledge(query('Tell me more', 'How do I scale UGC creators?'))[0]?.url, video);
@@ -46,12 +49,13 @@ test('topic selection exposes the relevant original diagram and preserves its ev
     assert.ok(source.visuals.length <= 2);
     assert.ok(JSON.stringify([source]).length <= 8000);
   }
-  for (const source of sources) {
+  for (const source of sources.filter(s => s.url === video)) {
     assert.equal(new Set(source.visuals.map(v => v.id)).size, source.visuals.length);
     for (const visual of source.visuals) {
       assert.equal(publicMediaUrl(visual.url), visual.url);
       assert.ok(['conceptual', 'illustrative'].includes(visual.basis));
       assert.match(visual.caption, /Victor Guo/);
+      assert.ok('timestampSeconds' in visual);
       assert.ok(visual.timestampSeconds > 0 && visual.timestampSeconds < 533.248);
       const path = join(process.cwd(), 'public', new URL(visual.url).pathname);
       const metadata = await sharp(await readFile(path)).metadata();
@@ -106,7 +110,7 @@ test('uploaded video guidance answers specific production questions without ente
     assert.ok(JSON.stringify(notes).length <= 8000, question);
   }
   for (const question of ['Fix my Python script', 'Why is customer retention falling?', 'Score my subscription pricing', 'Why are users cancelling after the trial?']) {
-    assert.deepEqual(retrieveMarketingKnowledge(query(question, 'Write my viral video script', 'Grow with TikTok')), [], question);
+    assert.ok(!retrieveMarketingKnowledge(query(question, 'Write my viral video script', 'Grow with TikTok')).some(n => n.id.startsWith('ernesto-viral-video-skills-')), question);
   }
 });
 
@@ -156,4 +160,69 @@ test('source-note citations preserve archive provenance, component credits and u
   const score = pack.find(n => n.id === prefix + 'script-review')!;
   assert.match(score.summary, /cannot verify truth/);
   assert.match(score.limits, /high score is not evidence/);
+});
+
+test('all 19 added visuals are reachable by topic with the same web, voice and integration evidence', async () => {
+  assert.equal(visualScenarios.length, 19);
+  const founder = getFounder('karol-zdebel')!;
+  for (const scenario of visualScenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    const source = notes.find(n => n.id === scenario.sourceId);
+    assert.ok(source, scenario.sourceId);
+    assert.ok(source.visuals.some(v => v.id === scenario.visualId), scenario.visualId);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+    assert.ok(source.author && source.coverage && source.limits);
+    for (const delivery of [undefined, 'voice'] as const) {
+      const { context } = buildChatPrompt(founder, [{ role: 'user', content: scenario.question }], 'normal', [founder.slug], null, false, undefined, delivery);
+      const actual = JSON.parse(context.split('<marketing_knowledge>\n')[1].split('\n</marketing_knowledge>')[0]);
+      assert.deepEqual(actual, notes);
+    }
+    const result = await executeIntegrationTool('search_marketing_knowledge', { query: scenario.question }) as { sources: typeof notes };
+    assert.deepEqual(result.sources, notes);
+    assert.ok(!KNOWLEDGE[founder.slug].some(n => n.id === source.id));
+  }
+});
+
+test('ordinary questions retrieve useful visuals without requiring a founder name', () => {
+  const cases = [
+    ['Where does our onboarding funnel leak between landing and trial?', 'marc-onboarding-funnel'],
+    ['Our title and thumbnail promise something the opening never delivers.', 'matt-title-thumbnail-opening'],
+    ['Does higher paywall exposure cause higher ARPU?', 'jake-paywall-scatter'],
+    ['Do discounts need to wait until conversion plateaus?', 'vahe-discount-plateau'],
+    ['Our signup conversion jumped after filtering bots. What does it mean?', 'jon-after-bot-filter'],
+    ['What if our operating costs exclude GPU compute?', 'pieter-operating-costs'],
+    ['Compare native and rewarded ad formats for hybrid monetization.', 'adapty-ad-formats'],
+  ];
+  for (const [question, visualId] of cases) assert.ok(retrieveMarketingKnowledge(question)[0]?.visuals.some(v => v.id === visualId), question);
+  for (const question of ['Fix my Python script', 'Why is customer retention falling?']) assert.deepEqual(retrieveMarketingKnowledge(question), []);
+});
+
+test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
+  const allVisuals = sources.flatMap(n => n.visuals);
+  assert.equal(allVisuals.length, 25);
+  assert.equal(new Set(allVisuals.map(v => v.id)).size, 25);
+  assert.equal(visualProvenance.assets.length, 19);
+  for (const asset of visualProvenance.assets) {
+    const visual = allVisuals.find(v => v.id === asset.visualId)!;
+    assert.equal(publicMediaUrl(visual.url), visual.url);
+    const bytes = await readFile(join(process.cwd(), 'public', new URL(visual.url).pathname));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.equal(metadata.width, asset.width);
+    assert.equal(metadata.height, asset.height);
+    assert.equal(metadata.format, 'webp');
+    assert.ok(visual.caption.length > 60);
+  }
+  const catalog = JSON.parse(await readFile(join(process.cwd(), 'public/research/founder-visuals/catalog.json'), 'utf8'));
+  assert.deepEqual(catalog.notes, sources.filter(n => n.visuals.length));
+  assert.match(allVisuals.find(v => v.id === 'jake-paywall-scatter')!.caption, /Correlation/);
+  assert.match(allVisuals.find(v => v.id === 'pieter-operating-costs')!.caption, /2027 is an estimate/);
+  assert.match(allVisuals.find(v => v.id === 'jon-after-bot-filter')!.caption, /does not show sevenfold/);
+  assert.match(allVisuals.find(v => v.id === 'tibo-founder-journey')!.caption, /Original designer unverified/);
+  assert.equal(allVisuals.find(v => v.id === 'vahe-discount-plateau')!.basis, 'conceptual');
+  assert.equal(allVisuals.find(v => v.id === 'marc-onboarding-funnel')!.basis, 'observed');
+  assert.equal(allVisuals.find(v => v.id === 'julia-quizlet-case')!.basis, 'self-reported');
+  const context = marketingKnowledgeContext(query('Does higher paywall exposure cause higher ARPU?'));
+  assert.match(context, /observed data retains its sample, date window and denominator/);
+  assert.match(context, /conceptual and illustrative diagrams are not measurements/);
 });
