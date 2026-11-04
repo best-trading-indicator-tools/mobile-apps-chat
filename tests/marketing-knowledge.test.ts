@@ -20,6 +20,37 @@ import { KNOWLEDGE } from '../src/data/knowledge.generated';
 const query = (focus: string, previous = '', app = '') => ({ focus, previous, app });
 const video = 'https://x.com/victorgu0/status/2117693795076854052';
 
+test('removed Jake Castillo remains a shared source without restoring his persona or voice', async () => {
+  const { PERSONAS } = await import('../src/data/personas.generated');
+  const { PREPARED_VOICES } = await import('../src/lib/prepared-voices');
+  assert.equal(getFounder('jake-castillo'), undefined);
+  for (const registry of [PERSONAS, KNOWLEDGE, PREPARED_VOICES]) assert.equal(registry['jake-castillo'], undefined);
+  for (const path of ['public/avatars/jake-castillo.jpg', 'public/voices/jake-castillo.wav', 'content/founders/jake-castillo/persona.md']) {
+    await assert.rejects(readFile(join(process.cwd(), path)), { code: 'ENOENT' });
+  }
+  await assert.rejects(executeIntegrationTool('get_persona_context', { slug: 'jake-castillo', question: 'influencers for app' }), /Unknown persona/);
+  assert.ok(!retrieveMarketingKnowledge('How do I find my first SaaS customers?').some(note => note.id === 'jake-castillo-shared-cancellation-user-research'));
+
+  for (const question of ['influencers for app', 'Should I pay influencers upfront?', 'How do I compare creator RPM and CPM before renewing an influencer deal?']) {
+    const expected = retrieveMarketingKnowledge(question);
+    assert.ok(expected.some(note => note.id.startsWith('jake-castillo-shared-')), question);
+    const result = await executeIntegrationTool('search_marketing_knowledge', { query: question }) as { sources: typeof expected };
+    assert.deepEqual(result.sources, expected);
+    for (const slug of ['marc-louvion', 'julia-pintar']) {
+      const web = buildChatPrompt(getFounder(slug)!, [{ role: 'user', content: question }], 'normal', [slug], null);
+      const host = await executeIntegrationTool('get_persona_context', { slug, question }) as { sourceNotes: { id: string }[]; sharedMarketing: { sources: typeof expected } };
+      assert.deepEqual(host.sharedMarketing.sources, expected);
+      assert.ok(!host.sourceNotes.some(note => note.id.startsWith('jake-castillo-shared-')));
+      for (const note of expected.filter(note => note.id.startsWith('jake-castillo-shared-'))) {
+        assert.ok(web.context.includes(JSON.stringify(note)));
+        assert.match(note.author, /Jake Castillo/);
+        assert.match(note.coverage, /No new source or media review/);
+        assert.match(note.limits, /not the selected mentor’s experience/);
+      }
+    }
+  }
+});
+
 test('Short Form Savages remains a source with explicit archive and media coverage', async () => {
   const { posts, coverage } = shortFormArchive;
   const reviewed = sources.filter(note => note.id.startsWith('shortformsavage-'));

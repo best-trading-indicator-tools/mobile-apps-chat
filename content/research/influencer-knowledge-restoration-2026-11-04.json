@@ -1,0 +1,84 @@
+{
+  "restoredAt": "2026-11-04",
+  "sourceRevision": "857b9f588bc91ed61e0bcad3759423a3df680aca",
+  "sourcePath": "content/founders/jake-castillo/library.json",
+  "destination": "content/research/marketing-knowledge.json",
+  "scope": "Public influencer and app-marketing knowledge only. No persona, identity pack, avatar, voice, roster entry or impersonation guidance restored.",
+  "review": "Archived source summaries, URLs, evidence levels and original check dates retained; no fresh source or media review. Application guidance is Sauce synthesis.",
+  "restored": [
+    {
+      "previousId": "subclub-creator-economics",
+      "sharedId": "jake-castillo-shared-subclub-creator-economics",
+      "url": "https://www.revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "previousId": "native-creator-integration",
+      "sharedId": "jake-castillo-shared-native-creator-integration",
+      "url": "https://operatorsnotebook.beehiiv.com/p/influencer-marketing-alchemy",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "previousId": "upfront-payment-tradeoff",
+      "sharedId": "jake-castillo-shared-upfront-payment-tradeoff",
+      "url": "https://operatorsnotebook.beehiiv.com/p/why-we-paid-every-influencer-100-upfront",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "previousId": "creator-screening-and-repeatability",
+      "sharedId": "jake-castillo-shared-creator-screening-and-repeatability",
+      "url": "https://operatorsnotebook.beehiiv.com/p/i-exposed-the-entire-cal-ai-playbook-on-a-podcast",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "previousId": "funnel-and-operating-bottlenecks",
+      "sharedId": "jake-castillo-shared-funnel-and-operating-bottlenecks",
+      "url": "https://operatorsnotebook.beehiiv.com/p/34-truths-nobody-tells-you-about-scaling-consumer-apps",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "previousId": "platform-pricing-context",
+      "sharedId": "jake-castillo-shared-platform-pricing-context",
+      "url": "https://operatorsnotebook.beehiiv.com/p/my-controversial-platform-tier-list",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "previousId": "public-playbook-index",
+      "sharedId": "jake-castillo-shared-public-playbook-index",
+      "url": "https://operatorsnotebook.beehiiv.com/p/new-post",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "previousId": "cancellation-user-research",
+      "sharedId": "jake-castillo-shared-cancellation-user-research",
+      "url": "https://operatorsnotebook.beehiiv.com/p/the-cheat-code-to-market-research-is-sitting-in-your-database",
+      "checkedAt": "2026-11-01"
+    },
+    {
+      "previousId": "4d51f8006a1b3d4e",
+      "sharedId": "jake-castillo-shared-4d51f8006a1b3d4e",
+      "url": "https://subclub.com/episode/how-cal-ai-turned-creators-into-a-growth-machine-jake-castillo-cal-ai",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "previousId": "1a3140195dd42b0c",
+      "sharedId": "jake-castillo-shared-1a3140195dd42b0c",
+      "url": "https://x.com/jakecastilloooo/status/2117248068311544038",
+      "checkedAt": "2026-11-03"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "post-exit-role-update",
+      "reason": "Role, departure or acquisition identity context; not needed for shared influencer-marketing guidance."
+    },
+    {
+      "id": "c85327d9dd2f5c73",
+      "reason": "Role, departure or acquisition identity context; not needed for shared influencer-marketing guidance."
+    },
+    {
+      "id": "20ca0992200c0718",
+      "reason": "Role, departure or acquisition identity context; not needed for shared influencer-marketing guidance."
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "sharedMarketing": {
     "reviewedAt": "2026-11-04",
-    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim. Added 42 app-case visuals from original publisher stills: articles and images inspected, native resolution and decoded pixels preserved, historical measurements distinguished from UX observations and model scenarios. No generated-answer evaluation. Added Ayo O’s November 3 TikTok breakdown: complete narration transcribed locally and read, sampled video panels inspected; underlying reverse-engineering claims not independently reproduced. Original-source review is distinct from technical validation. Added Short Form Savages as a shared source, not a persona: Grok discovery through Chrome, timeline and date-bounded X searches yielded 635 of 647 displayed posts. All IDs, authors and full texts resolved through the public FxTwitter mirror; the catalog retains bounded excerpts and 34 notes were reviewed from full text. Attached media, creator profiles, reach and revenue claims were not independently reviewed. Twelve displayed posts remain uncollected; no exhaustive archive or generated-answer evaluation is claimed.",
+    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim. Added 42 app-case visuals from original publisher stills: articles and images inspected, native resolution and decoded pixels preserved, historical measurements distinguished from UX observations and model scenarios. No generated-answer evaluation. Added Ayo O’s November 3 TikTok breakdown: complete narration transcribed locally and read, sampled video panels inspected; underlying reverse-engineering claims not independently reproduced. Original-source review is distinct from technical validation. Added Short Form Savages as a shared source, not a persona: Grok discovery through Chrome, timeline and date-bounded X searches yielded 635 of 647 displayed posts. All IDs, authors and full texts resolved through the public FxTwitter mirror; the catalog retains bounded excerpts and 34 notes were reviewed from full text. Attached media, creator profiles, reach and revenue claims were not independently reviewed. Twelve displayed posts remain uncollected; no exhaustive archive or generated-answer evaluation is claimed. Restored ten previously reviewed Jake Castillo source notes from repository history as shared influencer/app-marketing research. Original check dates, source summaries and text-only or partial-excerpt limits are preserved. No fresh source review, full-media review or generated-answer evaluation is claimed; his persona and likeness/voice assets remain removed.",
     "decisions": [
       {
         "sourceId": "victor-guo-viral-formats-2026-11-03",
@@ -909,6 +909,86 @@
         "question": "Should my travel community test the Nomadtable chat narrative format?",
         "guidance": "Use a labeled dramatization or consented real exchange showing a useful social connection, then demonstrate the real product.",
         "answerBoundary": "nomadtable_tales is a hypothetical name, not a verified account. Do not invent testimonials or present staged chats as actual customers."
+      },
+      {
+        "sourceId": "jake-castillo-shared-subclub-creator-economics",
+        "sourceUrl": "https://www.revenuecat.com/blog/growth/jake-castillo-cal-ai-sub-club-podcast-2026",
+        "sourceTitle": "Jake Castillo on audience fit, creator pricing and renewal decisions",
+        "question": "How should I judge influencer audience fit and renewal when views do not produce downloads?",
+        "guidance": "Inspect audience intent and substantive comments, then compare attributed revenue per thousand views with the proposed fee and review renewals across a suitable window.",
+        "answerBoundary": "UFC audience mismatch, delayed breakout and renewal scores are attributed accounts, not controlled experiments. RPM is revenue, not profit; overlapping campaigns limit attribution."
+      },
+      {
+        "sourceId": "jake-castillo-shared-native-creator-integration",
+        "sourceUrl": "https://operatorsnotebook.beehiiv.com/p/influencer-marketing-alchemy",
+        "sourceTitle": "Influencer Marketing Alchemy: evaluate the integration before increasing spend",
+        "question": "Our sponsored product demonstration gets fewer views than the creator’s normal posts. Is the integration awkward?",
+        "guidance": "Compare the sponsored post with the creator’s typical content and isolate audience fit from an awkward product integration. Test a clear, quickly understandable app payoff while preserving sponsorship disclosure.",
+        "answerBoundary": "Native creative is a heuristic, not permission to hide sponsorship. Views do not establish installs or purchases, and the linked media was not reviewed."
+      },
+      {
+        "sourceId": "jake-castillo-shared-upfront-payment-tradeoff",
+        "sourceUrl": "https://operatorsnotebook.beehiiv.com/p/why-we-paid-every-influencer-100-upfront",
+        "sourceTitle": "Why Cal AI paid influencers upfront: trust versus cash flow",
+        "question": "Should a small app pay influencers fully upfront despite the cash flow and non-delivery risk?",
+        "guidance": "Weigh creator trust and negotiation speed against cash flow and non-delivery risk. Match payment terms to the available budget, delivery checks and relationship rather than copying full prepayment.",
+        "answerBoundary": "The essay offers an attributed founder explanation without a quantified comparison of payment terms. It does not establish that full upfront payment is right for every app."
+      },
+      {
+        "sourceId": "jake-castillo-shared-creator-screening-and-repeatability",
+        "sourceUrl": "https://operatorsnotebook.beehiiv.com/p/i-exposed-the-entire-cal-ai-playbook-on-a-podcast",
+        "sourceTitle": "Jake’s podcast recap: creator screening, outreach and repeating working formats",
+        "question": "How should I screen creators, write outreach and repeat a winning influencer format?",
+        "guidance": "Review typical reach, substantive comments and audience relationships. Keep paid-opportunity outreach concise and separate expanding a working format from testing new niches.",
+        "answerBoundary": "The historical 25,000-view threshold is contextual, not a universal eligibility rule. The newsletter was reviewed, not its linked hour-long podcast or inaccessible X posts."
+      },
+      {
+        "sourceId": "jake-castillo-shared-funnel-and-operating-bottlenecks",
+        "sourceUrl": "https://operatorsnotebook.beehiiv.com/p/34-truths-nobody-tells-you-about-scaling-consumer-apps",
+        "sourceTitle": "34 Truths: diagnose funnel stages and understand operations before automation",
+        "question": "How do I diagnose creator campaign funnel bottlenecks before automating influencer operations?",
+        "guidance": "Separate attention, store visits, onboarding, purchase and continued usage. Locate the failed stage and understand the manual creator workflow before automating or buying more reach.",
+        "answerBoundary": "Authored operating judgments do not establish causal lift. Historical ARR is a company self-report, not audited MRR, personal income or evidence that a tactic caused growth."
+      },
+      {
+        "sourceId": "jake-castillo-shared-platform-pricing-context",
+        "sourceUrl": "https://operatorsnotebook.beehiiv.com/p/my-controversial-platform-tier-list",
+        "sourceTitle": "Platform selection: creator supply, competition and distribution format",
+        "question": "How should I compare influencer platform pricing and creator supply on X, TikTok and Snapchat?",
+        "guidance": "Investigate relevant audiences, distribution formats and current creator quotes. Separate a creator’s own following from anonymous UGC and include outreach friction in a channel test.",
+        "answerBoundary": "The July 2026 platform ordering is a personal historical assessment, not a current benchmark or complete comparative dataset. Low creator pricing does not prove conversion."
+      },
+      {
+        "sourceId": "jake-castillo-shared-public-playbook-index",
+        "sourceUrl": "https://operatorsnotebook.beehiiv.com/p/new-post",
+        "sourceTitle": "Jake’s public reading list and limits of copying the Cal AI playbook",
+        "question": "Can I copy Cal AI’s public influencer playbook unchanged for my app?",
+        "guidance": "Use the public reading list to find original material and adapt only the lessons supported by reviewed notes to the app’s audience, economics and product payoff.",
+        "answerBoundary": "This source establishes a reading list and a warning against copying, not review of every linked page. Inaccessible X threads and historical ARR claims remain unverified beyond the saved coverage."
+      },
+      {
+        "sourceId": "jake-castillo-shared-cancellation-user-research",
+        "sourceUrl": "https://operatorsnotebook.beehiiv.com/p/the-cheat-code-to-market-research-is-sitting-in-your-database",
+        "sourceTitle": "Cancellation research: an annual subscriber may still value the product",
+        "question": "Annual subscribers cancel renewal soon after purchase but keep using the app. What user research should I do?",
+        "guidance": "Interview cancellers and inspect actual usage before treating disabled annual renewal as immediate abandonment. Check whether renewal anxiety differs from dissatisfaction.",
+        "answerBoundary": "Only a public indexed excerpt was available. Power-user interviews may not represent all cancellers; no retention rate or causal lift was established."
+      },
+      {
+        "sourceId": "jake-castillo-shared-4d51f8006a1b3d4e",
+        "sourceUrl": "https://subclub.com/episode/how-cal-ai-turned-creators-into-a-growth-machine-jake-castillo-cal-ai",
+        "sourceTitle": "How Cal AI turned creators into a growth machine — Jake Castillo, Cal AI | Sub Club Podcast",
+        "question": "How can fitness influencers demonstrate a calorie-scanning app’s magic moment without a long explanation?",
+        "guidance": "Match the app to viewers who want to track meals and test a short scan-analyze-result demonstration inside a suitable creator format. Compare qualified installs and paying users, not reach alone.",
+        "answerBoundary": "The archived review covers the first 70,000 of 70,113 extracted transcript characters; no video was watched. Pricing and growth accounts are historical reports, not current benchmarks or independently audited results."
+      },
+      {
+        "sourceId": "jake-castillo-shared-1a3140195dd42b0c",
+        "sourceUrl": "https://x.com/jakecastilloooo/status/2117248068311544038",
+        "sourceTitle": "Cal AI’s downside estimate for a creator deal",
+        "question": "How do I compare a creator deal’s CPM against pilot RPM using the ten lowest-viewed videos as a downside floor?",
+        "guidance": "Estimate weak-reach exposure from the ten lowest-viewed videos among the last hundred and compare the resulting proposed fee per thousand views with revenue per thousand views from a pilot.",
+        "answerBoundary": "This is Castillo’s reported downside heuristic, not a guaranteed revenue floor. Include margins, fees, refunds, attribution and sample uncertainty; RPM above CPM does not by itself prove profitability."
       }
     ]
   },
