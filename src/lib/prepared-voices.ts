@@ -10,6 +10,18 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "max-crakanthorp": {
+    "audio": "/voices/max-crakanthorp.wav",
+    "source": "https://www.youtube.com/watch?v=UM2Q-OBwGCQ&t=884",
+    "title": "Max Crakanthorp — Google Ads brand and prospecting campaigns",
+    "interval": "14:44.52–15:10.72",
+    "transcript": "Now, critical step, make sure that you build a master brand negatives list and apply it to campaigns two and three. So your branded search campaign should be the only campaign in your account that captures branded traffic. You need to keep it siloed from everything else, because if you don't, it will dilute your data. It will send the wrong signals back to Google and will give you a fake read on your performance. It will tell you that you're performing a lot better than you actually are. So all branded traffic goes in your branded search campaign. You target your brand name only in your branded search campaign.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-04",
+      "audioSha256": "0f99d42e76952a9c578a216d24a896bb2091473e904201d24db478a30311ebe5"
+    }
+  },
   "tyler-denk": {
     "audio": "/voices/tyler-denk.wav",
     "source": "https://www.youtube.com/watch?v=EcS6-h05RGk&t=183",

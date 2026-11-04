@@ -13,6 +13,7 @@ export const PERSONA_TOPICS = [
   { id: "organic", label: "Organic growth", keywords: "organic viral distribution audience aso app store word of mouth" },
   { id: "x-growth", label: "X growth & virality", keywords: "twitter x posts tweets threads replies hooks audience attention virality" },
   { id: "ads", label: "Paid acquisition", keywords: "ads paid acquisition creative testing spark meta" },
+  { id: "google-ads", label: "Google Ads", keywords: "google ads adwords paid search ppc performance max pmax youtube demand gen conversion tracking landing pages publicite" },
   { id: "search", label: "SEO & AI search", keywords: "seo geo aeo search intent rankings ai citations" },
   { id: "launch", label: "Launches & video", keywords: "launch video demos storytelling positioning" },
   { id: "retention", label: "Retention & research", keywords: "retention churn activation feedback user research customer fit" },
@@ -25,6 +26,7 @@ type Discovery = { topics: TopicId[]; products: ProductFocus[]; bestFor: string;
 // Editorial matches to the existing research packs, not inferred from revenue or fame.
 // Multiple product focuses mean the persona has relevant material for either.
 export const PERSONA_DISCOVERY: Record<string, Discovery> = {
+  "max-crakanthorp": { topics: ["google-ads", "ads"], products: ["mobile", "saas"], bestFor: "Google Ads tracking, keywords and ROAS.", aliases: ["lifemaximised", "Max Google Ads", "Kraken Digital", "PPC", "AdWords", "Performance Max", "PMax", "YouTube Ads"] },
   "tyler-denk": {"topics": ["organic", "x-growth", "launch", "operations"], "products": ["mobile", "saas"], "bestFor": "Grow a newsletter with useful founder content, audience-matched referral rewards and measurable distribution.", "aliases": ["beehiiv", "denk_tweets"]},
   "luis-von-ahn": {"topics": ["retention", "build", "organic", "paywalls"], "products": ["mobile", "saas"], "bestFor": "Build repeat use around a useful daily action, test engagement and balance monetization with long-term retention.", "aliases": ["Duolingo", "luisvonahn"]},
   "rahul-vohra": {"topics": ["build", "retention", "paywalls"], "products": ["mobile", "saas"], "bestFor": "Find the users who would miss your product, sharpen your positioning and prioritize a roadmap around their needs.", "aliases": ["Superhuman", "rahulvohra"]},

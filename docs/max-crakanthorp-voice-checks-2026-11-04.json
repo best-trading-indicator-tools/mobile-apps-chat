@@ -1,0 +1,291 @@
+{
+  "checkedAt": "2026-11-04",
+  "slug": "max-crakanthorp",
+  "source": {
+    "audio": "public/voices/max-crakanthorp.wav",
+    "audioSha256": "0f99d42e76952a9c578a216d24a896bb2091473e904201d24db478a30311ebe5",
+    "transcript": "Now, critical step, make sure that you build a master brand negatives list and apply it to campaigns two and three. So your branded search campaign should be the only campaign in your account that captures branded traffic. You need to keep it siloed from everything else, because if you don't, it will dilute your data. It will send the wrong signals back to Google and will give you a fake read on your performance. It will tell you that you're performing a lot better than you actually are. So all branded traffic goes in your branded search campaign. You target your brand name only in your branded search campaign.",
+    "duration": 26.1990625,
+    "start": 884.52,
+    "end": 910.72,
+    "source": "https://www.youtube.com/watch?v=UM2Q-OBwGCQ",
+    "title": "Max Crakanthorp — Google Ads brand and prospecting campaigns",
+    "interval": "14:44.52–15:10.72",
+    "selection": "Original English track; original YouTube captions and local 45-second-context ASR read, selected speaker frame visually inspected. Excerpt starts on Now, critical step and ends after campaign before And then.",
+    "referenceReview": {
+      "file": "max-crakanthorp.wav",
+      "duration": 26.1990625,
+      "peak": 0.822784423828125,
+      "clippedSamples": 0,
+      "musicMax": 0.012604417279362679,
+      "text": "Now, critical step, make sure that you build a master brand negatives list and apply it to campaigns two and three. So your branded search campaign should be the only campaign in your account that captures branded traffic. You need to keep it siloed from everything else, because if you don't, it will dilute your data. It will send the wrong signals back to Google and will give you a fake read on your performance. It will tell you that you're performing a lot better than you actually are. So all branded traffic goes in your branded search campaign. You target your brand name only in your branded search campaign.",
+      "language": "en",
+      "windows": [
+        {
+          "start": 0.0,
+          "music": 0.003185177454724908,
+          "top": [
+            [
+              "Speech",
+              0.8159056305885315
+            ],
+            [
+              "Computer keyboard",
+              0.042962342500686646
+            ],
+            [
+              "Tick-tock",
+              0.041674282401800156
+            ],
+            [
+              "Narration, monologue",
+              0.03522797301411629
+            ]
+          ]
+        },
+        {
+          "start": 5.0,
+          "music": 0.004675207659602165,
+          "top": [
+            [
+              "Speech",
+              0.8759018778800964
+            ],
+            [
+              "Speech synthesizer",
+              0.07528115063905716
+            ],
+            [
+              "Narration, monologue",
+              0.05294575169682503
+            ],
+            [
+              "Male speech, man speaking",
+              0.039045628160238266
+            ]
+          ]
+        },
+        {
+          "start": 10.0,
+          "music": 0.005369577556848526,
+          "top": [
+            [
+              "Speech",
+              0.8556342124938965
+            ],
+            [
+              "Speech synthesizer",
+              0.14279259741306305
+            ],
+            [
+              "Narration, monologue",
+              0.0842520222067833
+            ],
+            [
+              "Male speech, man speaking",
+              0.06890912353992462
+            ]
+          ]
+        },
+        {
+          "start": 15.0,
+          "music": 0.005904588848352432,
+          "top": [
+            [
+              "Speech",
+              0.9063692688941956
+            ],
+            [
+              "Speech synthesizer",
+              0.14785434305667877
+            ],
+            [
+              "Male speech, man speaking",
+              0.12812089920043945
+            ],
+            [
+              "Narration, monologue",
+              0.1014934554696083
+            ]
+          ]
+        },
+        {
+          "start": 20.0,
+          "music": 0.012604417279362679,
+          "top": [
+            [
+              "Speech",
+              0.743588924407959
+            ],
+            [
+              "Male speech, man speaking",
+              0.0478513203561306
+            ],
+            [
+              "Narration, monologue",
+              0.02657119557261467
+            ],
+            [
+              "Animal",
+              0.017173361033201218
+            ]
+          ]
+        }
+      ],
+      "reviewLimits": "Automated transcription, clipping and music screening only; no human listening or voice-similarity approval."
+    },
+    "pitch": {
+      "medianHz": 97.84391240308976,
+      "finalVoicedTime": 26.176316964285714,
+      "last400msMedianSemitones": -1.5097318813487588,
+      "last400msEndMinusStartSemitones": -6.246482885459439,
+      "limits": "Automatic pitch estimate, not a human prosody judgment."
+    },
+    "processing": {
+      "method": "htdemucs vocals stem, 16 kHz mono PCM",
+      "sourceSha256": "02765e7c3deca6538802f08f86e72ce252804bf0ecca592c0b6e404c4dfa653b",
+      "outputSha256": "0f99d42e76952a9c578a216d24a896bb2091473e904201d24db478a30311ebe5",
+      "duration": 26.1990625,
+      "speechDenoiser": null,
+      "review": "Candidate only. Check identity, complete words, transcript, residual music/other voices and separation artifacts. Then test generated speech. Do not publish an unsuitable reference."
+    }
+  },
+  "synthesisAttempts": [
+    {
+      "name": "max-crakanthorp-en",
+      "text": "Check your conversion tracking before raising the budget. Separate branded searches from new customer acquisition, then compare how many people actually pay.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 157,
+      "referenceSha256": "0f99d42e76952a9c578a216d24a896bb2091473e904201d24db478a30311ebe5",
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official free model pricing and offer checked 2026-11-04, through 2026-11-30. No paid fallback. No request-level invoice available.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "httpStatus": 200,
+      "requestId": null,
+      "audioSeconds": 6.6844166666666665,
+      "elapsedSeconds": 17.47,
+      "review": {
+        "file": "max-crakanthorp-en.wav",
+        "duration": 6.6844166666666665,
+        "peak": 0.3594970703125,
+        "clippedSamples": 0,
+        "musicMax": 0.015040361322462559,
+        "text": "Check your conversion tracking before raising the budget. Separate branded searches from new customer acquisition, then compare how many people actually pay.",
+        "language": "en",
+        "reviewLimits": "Automated transcription, clipping and music screening only; no human listening or voice-similarity approval."
+      },
+      "normalizedTranscriptSimilarity": 1.0,
+      "selectedPreview": true,
+      "outputSha256": "c04c889ba0c1e7b38b6a71131a85325d3bb504949ed38241db19b8a4d0c8a935",
+      "reviewNote": "Selected automatic screening result; no subjective likeness or listening approval."
+    },
+    {
+      "name": "max-crakanthorp-fr",
+      "text": "Vérifie le suivi des conversions avant de monter le budget. Sépare les recherches de marque, puis mesure combien de nouveaux clients passent vraiment au paiement.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 164,
+      "referenceSha256": "0f99d42e76952a9c578a216d24a896bb2091473e904201d24db478a30311ebe5",
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official free model pricing and offer checked 2026-11-04, through 2026-11-30. No paid fallback. No request-level invoice available.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "httpStatus": 200,
+      "requestId": null,
+      "audioSeconds": 6.6844166666666665,
+      "elapsedSeconds": 17.23,
+      "review": {
+        "file": "max-crakanthorp-fr.wav",
+        "duration": 6.6844166666666665,
+        "peak": 0.4986572265625,
+        "clippedSamples": 0,
+        "musicMax": 0.011906081810593605,
+        "text": "«Vérité de suivre les conversions avant de monter le budget. Sépare les recherches de marque, puis mesure combien de nouveaux clients passent vraiment au pain. »",
+        "language": "fr",
+        "reviewLimits": "Automated transcription, clipping and music screening only; no human listening or voice-similarity approval."
+      },
+      "normalizedTranscriptSimilarity": 0.9474,
+      "selectedPreview": false,
+      "outputSha256": "b2397efda6efc13c68a0e52d0136025c907dbe4f32ae4f9178a13b9b3470107e",
+      "reviewNote": "Discarded comparison: French ASR word differences prompted a simpler diagnostic sentence. Retained in full cost ledger."
+    },
+    {
+      "name": "max-crakanthorp-fr",
+      "text": "Avant de monter le budget, regarde combien de nouveaux clients paient vraiment. Les clics ne suffisent pas. Il faut mesurer les ventes.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 135,
+      "referenceSha256": "0f99d42e76952a9c578a216d24a896bb2091473e904201d24db478a30311ebe5",
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official free model pricing and offer checked 2026-11-04, through 2026-11-30. No paid fallback. No request-level invoice available.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "httpStatus": 200,
+      "requestId": null,
+      "audioSeconds": 5.198333333333333,
+      "elapsedSeconds": 17.06,
+      "review": {
+        "file": "max-crakanthorp-fr.wav",
+        "duration": 5.198333333333333,
+        "peak": 0.508575439453125,
+        "clippedSamples": 0,
+        "musicMax": 0.02346690185368061,
+        "text": "Avant de monter le budget, regarde comment un nouveau client paye vraiment. Les clics ne suffisent pas, il faut miser les ventes.",
+        "language": "fr",
+        "reviewLimits": "Automated transcription, clipping and music screening only; no human listening or voice-similarity approval."
+      },
+      "normalizedTranscriptSimilarity": 0.9159,
+      "selectedPreview": false,
+      "outputSha256": "550deef50ec7d50e3a724d877d7ff9654eb680a6e1506ac2a91fa02b6180fca9",
+      "reviewNote": "Discarded comparison: French ASR word differences prompted a simpler diagnostic sentence. Retained in full cost ledger."
+    },
+    {
+      "name": "max-crakanthorp-fr",
+      "text": "Commence par un client précis et un problème concret. Construis une première version utile, puis vérifie si les gens reviennent et acceptent de payer.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 154,
+      "referenceSha256": "0f99d42e76952a9c578a216d24a896bb2091473e904201d24db478a30311ebe5",
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official free model pricing and offer checked 2026-11-04, through 2026-11-30. No paid fallback. No request-level invoice available.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "httpStatus": 200,
+      "requestId": null,
+      "audioSeconds": 6.173541666666667,
+      "elapsedSeconds": 19.01,
+      "review": {
+        "file": "max-crakanthorp-fr.wav",
+        "duration": 6.173541666666667,
+        "peak": 0.539703369140625,
+        "clippedSamples": 0,
+        "musicMax": 0.015906741842627525,
+        "text": "Commence par un client précis et un problème concret construit une première version utile, puis vérifie si les gens reviennent et acceptent de payer.",
+        "language": "fr",
+        "reviewLimits": "Automated transcription, clipping and music screening only; no human listening or voice-similarity approval."
+      },
+      "normalizedTranscriptSimilarity": 0.9919,
+      "selectedPreview": true,
+      "outputSha256": "045f80c911836cc14f09e1f54d62e2f81f878dfb4028189a09653bdcf39faceb",
+      "reviewNote": "Selected automatic screening result; no subjective likeness or listening approval."
+    }
+  ],
+  "cost": {
+    "provider": "Fish Audio",
+    "model": "s2.1-pro-free",
+    "requests": 4,
+    "submittedUtf8Bytes": 610,
+    "estimatedUsd": 0,
+    "actualInvoiceAvailable": false,
+    "basis": "Official $0 / million UTF-8 bytes and free offer through November 30, 2026, checked November 4. Includes two discarded French attempts; no paid fallback. Local preparation/ASR/classification did not call a paid provider.",
+    "pricingSources": [
+      "https://fish.audio/blog/s2-1-pro-free-api/",
+      "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+    ],
+    "scope": "Incremental Max persona run only, separate from prior founder expansion.",
+    "falRequests": 0
+  },
+  "limits": [
+    "Automatic ASR/music/clipping/pitch checks do not establish perceived likeness, naturalness or accent quality. No human listening approval or assistant direct-listening judgment is claimed.",
+    "English and French test audio use the same original English reference. The final French ASR differs at the homophone construit/construis.",
+    "No live browser microphone round-trip or generated-answer quality evaluation was performed. Custom voice overrides remain unchanged."
+  ]
+}

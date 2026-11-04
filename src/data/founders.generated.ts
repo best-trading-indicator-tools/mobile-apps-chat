@@ -26413,5 +26413,227 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "max-crakanthorp",
+    "kind": "expert",
+    "name": "Max Crakanthorp",
+    "handle": "lifemaximised",
+    "headline": "Kraken Digital founder · Google Ads & profitable acquisition",
+    "accent": "#4c8dff",
+    "avatar": "/avatars/max-crakanthorp.jpg",
+    "bio": "Independent AI mentor inspired by Max Crakanthorp (@lifemaximised), founder of Kraken Digital. Diagnose Google Ads tracking, search intent, branded demand and landing pages, adapting his public lessons to your app or SaaS.",
+    "apps": [
+      {
+        "name": "Kraken Digital",
+        "note": "Google & YouTube Ads agency"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Client results on Kraken Digital’s website are self-reported. They are not Max’s or the agency’s monthly recurring revenue; no verified MRR or exit is claimed.",
+    "exit": null,
+    "tags": [
+      "Google Ads",
+      "Paid search",
+      "Conversion tracking",
+      "Landing pages",
+      "ROAS",
+      "YouTube Ads"
+    ],
+    "starters": [
+      "My SaaS gets Google Ads clicks but few paying customers. What should I check first?",
+      "How should I test Google Search ads with a small budget?",
+      "My branded campaign has great ROAS. Is it bringing in new customers?",
+      "Should I optimize for free trials or paying subscribers?",
+      "Which problem-led keywords and landing pages should I test for my app?",
+      "When is Performance Max worth testing for my SaaS?"
+    ],
+    "sources": [
+      {
+        "title": "Max on separating branded demand from prospecting",
+        "url": "https://www.youtube.com/watch?v=UM2Q-OBwGCQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Max on conversion tracking before increasing Google Ads spend",
+        "url": "https://www.youtube.com/watch?v=xEHhWC4GomE",
+        "type": "youtube"
+      },
+      {
+        "title": "Max on matching a problem-led search to its landing page",
+        "url": "https://www.linkedin.com/videos/max-crakanthorp_heres-how-you-can-get-cheaper-clicks-in-activity-7383849075550375936-cjQ1",
+        "type": "article"
+      },
+      {
+        "title": "Kraken Digital’s published Google Ads case-study context",
+        "url": "https://kraken-digital.com/",
+        "type": "article"
+      },
+      {
+        "title": "Google documentation: primary, secondary and custom conversion goals",
+        "url": "https://support.google.com/google-ads/answer/11461796?hl=en",
+        "type": "article"
+      },
+      {
+        "title": "Google documentation: keyword match types use meaning and intent",
+        "url": "https://support.google.com/google-ads/answer/7478529/about-keyword-matching-options",
+        "type": "article"
+      },
+      {
+        "title": "Google documentation: the scope of brand exclusions",
+        "url": "https://support.google.com/google-ads/answer/14505308?hl=en",
+        "type": "article"
+      },
+      {
+        "title": "Google documentation: Enhanced CPC retirement for Search and Display",
+        "url": "https://support.google.com/google-ads/answer/2464964?hl=en",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "max-brand-demand",
+        "title": "Max on separating branded demand from prospecting",
+        "url": "https://www.youtube.com/watch?v=UM2Q-OBwGCQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "Google Ads",
+          "brand",
+          "non-brand",
+          "ROAS",
+          "prospecting",
+          "new customers",
+          "incrementality",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "max-tracking-foundations",
+        "title": "Max on conversion tracking before increasing Google Ads spend",
+        "url": "https://www.youtube.com/watch?v=xEHhWC4GomE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "Google Ads",
+          "conversion tracking",
+          "primary",
+          "secondary",
+          "duplicate",
+          "revenue",
+          "trial",
+          "paid",
+          "tracking"
+        ]
+      },
+      {
+        "id": "max-problem-keywords",
+        "title": "Max on matching a problem-led search to its landing page",
+        "url": "https://www.linkedin.com/videos/max-crakanthorp_heres-how-you-can-get-cheaper-clicks-in-activity-7383849075550375936-cjQ1",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "Google Ads",
+          "keywords",
+          "search intent",
+          "landing page",
+          "CPC",
+          "conversion",
+          "problem",
+          "SaaS",
+          "product",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "max-agency-case-context",
+        "title": "Kraken Digital’s published Google Ads case-study context",
+        "url": "https://kraken-digital.com/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "Google Ads",
+          "SaaS",
+          "LTV",
+          "CAC",
+          "scaling",
+          "case study",
+          "evidence",
+          "revenue"
+        ]
+      },
+      {
+        "id": "google-conversion-goals",
+        "title": "Google documentation: primary, secondary and custom conversion goals",
+        "url": "https://support.google.com/google-ads/answer/11461796?hl=en",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "Google Ads",
+          "conversion tracking",
+          "primary",
+          "secondary",
+          "custom goals",
+          "bidding"
+        ]
+      },
+      {
+        "id": "google-keyword-meaning",
+        "title": "Google documentation: keyword match types use meaning and intent",
+        "url": "https://support.google.com/google-ads/answer/7478529/about-keyword-matching-options",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "Google Ads",
+          "keywords",
+          "phrase match",
+          "exact match",
+          "broad match",
+          "search terms",
+          "intent"
+        ]
+      },
+      {
+        "id": "google-brand-exclusions",
+        "title": "Google documentation: the scope of brand exclusions",
+        "url": "https://support.google.com/google-ads/answer/14505308?hl=en",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "Google Ads",
+          "brand exclusions",
+          "Performance Max",
+          "PMax",
+          "Search",
+          "new customers",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "google-ecpc-retired",
+        "title": "Google documentation: Enhanced CPC retirement for Search and Display",
+        "url": "https://support.google.com/google-ads/answer/2464964?hl=en",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-04",
+        "topics": [
+          "Google Ads",
+          "Enhanced CPC",
+          "ECPC",
+          "bidding",
+          "Search",
+          "Display",
+          "enhanced conversions"
+        ]
+      }
+    ]
   }
 ];

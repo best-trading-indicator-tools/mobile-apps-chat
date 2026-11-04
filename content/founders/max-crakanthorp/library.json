@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "max-brand-demand",
+      "title": "Max on separating branded demand from prospecting",
+      "url": "https://www.youtube.com/watch?v=UM2Q-OBwGCQ",
+      "summary": "At 14:44–15:52, Max separates brand searches from prospecting so blended ROAS does not hide weak acquisition. His examples are e-commerce campaigns. Brand exclusions do not prove a customer is new or a sale incremental. Review branded/non-branded results alongside actual customer cohorts and paid outcomes; his campaign mix and impression-share targets are not universal defaults.",
+      "topics": [
+        "Google Ads",
+        "brand",
+        "non-brand",
+        "ROAS",
+        "prospecting",
+        "new customers",
+        "incrementality"
+      ],
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "max-tracking-foundations",
+      "title": "Max on conversion tracking before increasing Google Ads spend",
+      "url": "https://www.youtube.com/watch?v=xEHhWC4GomE",
+      "summary": "At 5:13–7:25, Max checks purchase tracking, duplicate reporting and conversion values before scaling. His one-primary-purchase rule describes an e-commerce setup, not a platform restriction. For SaaS trials or qualified leads, adapt the goal to the actual paid outcome and avoid counting the same event twice. His revenue-discrepancy threshold is a heuristic, not a diagnostic guarantee.",
+      "topics": [
+        "Google Ads",
+        "conversion tracking",
+        "primary",
+        "secondary",
+        "duplicate",
+        "revenue",
+        "trial",
+        "paid",
+        "tracking"
+      ],
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "max-problem-keywords",
+      "title": "Max on matching a problem-led search to its landing page",
+      "url": "https://www.linkedin.com/videos/max-crakanthorp_heres-how-you-can-get-cheaper-clicks-in-activity-7383849075550375936-cjQ1",
+      "summary": "In his own video, Max describes testing searches about a customer problem, then explaining on a dedicated landing page how the product addresses it. He emphasizes truthful claims. Adapt this to a specific SaaS job or app use case and measure paid conversion, not cheap clicks alone. His mattress example supplies a hypothesis, not proof that problem keywords always lower acquisition cost.",
+      "topics": [
+        "Google Ads",
+        "keywords",
+        "search intent",
+        "landing page",
+        "CPC",
+        "conversion",
+        "problem",
+        "SaaS"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "max-agency-case-context",
+      "title": "Kraken Digital’s published Google Ads case-study context",
+      "url": "https://kraken-digital.com/",
+      "summary": "Kraken Digital publishes e-commerce, lead-generation and an unnamed SaaS case. The SaaS example reports spend increasing from $11,000 to $222,000 per month while meeting an LTV:CAC target, with no raw cohort data or target supplied. These are agency-reported client outcomes, not Max’s revenue, independently audited results or forecasts for another app.",
+      "topics": [
+        "Google Ads",
+        "SaaS",
+        "LTV",
+        "CAC",
+        "scaling",
+        "case study",
+        "evidence"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "google-conversion-goals",
+      "title": "Google documentation: primary, secondary and custom conversion goals",
+      "url": "https://support.google.com/google-ads/answer/11461796?hl=en",
+      "summary": "Official platform context, not a quote from Max: primary actions guide bidding when their goal is selected by the campaign. Secondary actions normally support observation in All conversions, but custom goals can use secondary actions for bidding. Audit the actual campaign goal and event definitions before changing budgets; multiple legitimate primary outcomes are possible.",
+      "topics": [
+        "Google Ads",
+        "conversion tracking",
+        "primary",
+        "secondary",
+        "custom goals",
+        "bidding"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "google-keyword-meaning",
+      "title": "Google documentation: keyword match types use meaning and intent",
+      "url": "https://support.google.com/google-ads/answer/7478529/about-keyword-matching-options",
+      "summary": "Official platform context: phrase match can include the meaning of a keyword; exact match can include the same meaning or intent. Neither promises a literal character-for-character query. Review actual search terms and relevant exclusions when evaluating traffic quality; choose match types and bidding using the account’s goals and conversion evidence.",
+      "topics": [
+        "Google Ads",
+        "keywords",
+        "phrase match",
+        "exact match",
+        "broad match",
+        "search terms",
+        "intent"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "google-brand-exclusions",
+      "title": "Google documentation: the scope of brand exclusions",
+      "url": "https://support.google.com/google-ads/answer/14505308?hl=en",
+      "summary": "Official platform context: brand exclusions restrict branded queries in supported inventory. Performance Max exclusions apply to Search, Shopping and YouTube search inventory, with an option to allow Shopping for excluded-brand searches. Search brand settings are moving into AI Max. These controls do not exclude every existing customer or establish incrementality; check current campaign settings before prescribing setup steps.",
+      "topics": [
+        "Google Ads",
+        "brand exclusions",
+        "Performance Max",
+        "PMax",
+        "Search",
+        "new customers"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    },
+    {
+      "id": "google-ecpc-retired",
+      "title": "Google documentation: Enhanced CPC retirement for Search and Display",
+      "url": "https://support.google.com/google-ads/answer/2464964?hl=en",
+      "summary": "Official platform context: Enhanced CPC is no longer available for Search and Display from the week of March 31, 2025. Do not repeat older tutorials that instruct users to enable or disable ECPC for these campaigns. Enhanced conversions is a separate measurement feature. Choose a supported bidding strategy based on the campaign goal and observed conversion data.",
+      "topics": [
+        "Google Ads",
+        "Enhanced CPC",
+        "ECPC",
+        "bidding",
+        "Search",
+        "Display",
+        "enhanced conversions"
+      ],
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-04"
+    }
+  ]
+}

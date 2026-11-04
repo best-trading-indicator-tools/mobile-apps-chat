@@ -3129,6 +3129,49 @@
           "sourceTitle": "Tobi on AI colleagues, competing options and judgment"
         }
       ]
+    },
+    {
+      "slug": "max-crakanthorp",
+      "reviewedAt": "2026-11-04",
+      "reviewBasis": "Original YouTube metadata and English captions checked at the cited intervals; own LinkedIn video transcript and agency site reviewed. Google official documentation checked for current mechanics. No complete-video viewing, original X-post style audit or independent client-results audit.",
+      "gaps": [
+        "Detailed public instruction is primarily e-commerce. SaaS adaptations are labeled; the unnamed SaaS case is self-reported without cohort data.",
+        "No live Google Ads account or generated-answer semantic evaluation was performed."
+      ],
+      "decisions": [
+        {
+          "question": "My Google Ads branded ROAS looks great but new customer growth is flat. What should I inspect?",
+          "guidance": "Separate branded demand from non-brand prospecting before assessing acquisition. Compare actual new-customer cohorts and paid outcomes.",
+          "answerBoundary": "Branded ROAS is not incremental growth. Excluding branded queries does not guarantee all users are new; the campaign examples are e-commerce-specific.",
+          "sourceId": "max-brand-demand",
+          "sourceUrl": "https://www.youtube.com/watch?v=UM2Q-OBwGCQ",
+          "sourceTitle": "Max on separating branded demand from prospecting"
+        },
+        {
+          "question": "My SaaS Google Ads trial conversion tracking looks strong but paid revenue is weak. What should I fix?",
+          "guidance": "Audit duplicate events, conversion values and campaign goals before raising spend. Trace trials to paid subscribers and choose a meaningful outcome.",
+          "answerBoundary": "Adapting Max’s purchase-tracking advice to SaaS is an inference. One primary purchase is his example, not a Google restriction; custom goals need separate inspection.",
+          "sourceId": "max-tracking-foundations",
+          "sourceUrl": "https://www.youtube.com/watch?v=xEHhWC4GomE",
+          "sourceTitle": "Max on conversion tracking before increasing Google Ads spend"
+        },
+        {
+          "question": "How do I test problem keywords and a Google Ads landing page for my SaaS?",
+          "guidance": "Pair one specific customer problem with a truthful, focused landing page, then compare paid outcomes with current high-intent terms.",
+          "answerBoundary": "This SaaS test is an adaptation of Max’s example. Lower CPC alone does not establish a lower customer acquisition cost or profitable growth.",
+          "sourceId": "max-problem-keywords",
+          "sourceUrl": "https://www.linkedin.com/videos/max-crakanthorp_heres-how-you-can-get-cheaper-clicks-in-activity-7383849075550375936-cjQ1",
+          "sourceTitle": "Max on matching a problem-led search to its landing page"
+        },
+        {
+          "question": "Can I copy Kraken Digital’s Google Ads SaaS scaling case and increase my budget?",
+          "guidance": "Treat the reported case as a starting hypothesis. Establish your own cohort revenue, acquisition costs and payback before increasing spend in a bounded test.",
+          "answerBoundary": "The unnamed agency case is self-reported and lacks raw data. Client ad spend and client revenue are not agency MRR or promised results.",
+          "sourceId": "max-agency-case-context",
+          "sourceUrl": "https://kraken-digital.com/",
+          "sourceTitle": "Kraken Digital’s published Google Ads case-study context"
+        }
+      ]
     }
   ]
 }

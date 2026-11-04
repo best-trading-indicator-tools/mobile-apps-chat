@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-11-04",
+  "slug": "max-crakanthorp",
+  "identity": {
+    "name": "Max Crakanthorp",
+    "handle": "lifemaximised",
+    "evidence": [
+      "https://www.youtube.com/watch?v=UM2Q-OBwGCQ",
+      "https://www.youtube.com/watch?v=xEHhWC4GomE",
+      "https://au.linkedin.com/in/max-crakanthorp"
+    ],
+    "method": "Original YouTube channel named Max Crakanthorp, both video descriptions link @lifemaximised; Q4 introduction identifies Kraken Digital; own LinkedIn profile states founder."
+  },
+  "portrait": {
+    "source": "https://x.com/lifemaximised",
+    "retrievedFrom": "https://unavatar.io/twitter/lifemaximised",
+    "method": "Public profile image retrieved and visually inspected."
+  },
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=UM2Q-OBwGCQ",
+      "id": "max-brand-demand",
+      "review": "Selected original captions"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xEHhWC4GomE",
+      "id": "max-tracking-foundations",
+      "review": "Selected original captions"
+    },
+    {
+      "url": "https://www.linkedin.com/videos/max-crakanthorp_heres-how-you-can-get-cheaper-clicks-in-activity-7383849075550375936-cjQ1",
+      "id": "max-problem-keywords",
+      "review": "Original publisher text"
+    },
+    {
+      "url": "https://kraken-digital.com/",
+      "id": "max-agency-case-context",
+      "review": "Original publisher text"
+    },
+    {
+      "url": "https://support.google.com/google-ads/answer/11461796?hl=en",
+      "id": "google-conversion-goals",
+      "review": "Original publisher text"
+    },
+    {
+      "url": "https://support.google.com/google-ads/answer/7478529/about-keyword-matching-options",
+      "id": "google-keyword-meaning",
+      "review": "Original publisher text"
+    },
+    {
+      "url": "https://support.google.com/google-ads/answer/14505308?hl=en",
+      "id": "google-brand-exclusions",
+      "review": "Original publisher text"
+    },
+    {
+      "url": "https://support.google.com/google-ads/answer/2464964?hl=en",
+      "id": "google-ecpc-retired",
+      "review": "Original publisher text"
+    }
+  ],
+  "limits": [
+    "X profile fetch was blocked; mirrors used for discovery only, no X-post excerpts included.",
+    "Client numbers are self-reported and not independently audited.",
+    "No full-video viewing or generated-answer evaluation."
+  ]
+}
