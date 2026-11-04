@@ -1,0 +1,107 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { digest, ledger, spent, CAP, reserve, type Store } from '../scripts/research/budget.mjs';
+import { assertTranscriptionPrice, createTranscriber, transcriptionCost, transcriptionReservation, TRANSCRIPTION_MINUTE } from '../scripts/research/transcription.mjs';
+import { mediaPlatform, allowedMediaUrl, validateMediaInfo, selectFormat, frameTimes, videoPage, type MediaInfo } from '../scripts/research/media.mjs';
+import { pendingInboxUrls } from '../scripts/research/source-inbox.mjs';
+import { inspectSource } from '../scripts/refresh-founders.mjs';
+import { grokQuestion } from '../scripts/research/grok-news.mjs';
+import type { createResearchClient } from '../scripts/research/provider.mjs';
+
+function memoryStore(): Store {
+  const values = new Map<string, { value: unknown; etag: string }>(); let revision = 0;
+  return { async read(p) { return structuredClone(values.get(p) || null); }, async write(p, v, etag) {
+    if (values.get(p)?.etag !== etag) return false;
+    values.set(p, { value: structuredClone(v), etag: String(++revision) }); return true;
+  } };
+}
+const url = 'https://x.com/founder/status/123456';
+const info: MediaInfo = { webpage_url: url, extractor_key: 'Twitter', title: 'Practical examples', uploader: 'Founder', uploader_id: 'founder',
+  duration: 23.5, upload_date: '20261104', formats: [{ url: 'https://video.twimg.com/original.mp4', protocol: 'https', height: 720 }] };
+
+test('video discovery covers all roster questions and requires exact original URLs', () => {
+  const question = grokQuestion({ name: 'New Founder' }, ['New Product'], undefined, new Date('2026-11-09T08:00:00Z'));
+  assert.match(question, /New Founder.*New Product/);
+  assert.match(question, /X, YouTube, Instagram and TikTok/);
+  assert.match(question, /exact original video\/post URLs/);
+});
+test('only recognized original video routes and CDN files can be inspected', () => {
+  assert.equal(mediaPlatform(url), 'Twitter');
+  assert.equal(mediaPlatform('https://youtu.be/abcdefghijk'), 'Youtube');
+  assert.equal(mediaPlatform('https://instagram.com/reel/abc/'), 'Instagram');
+  assert.equal(mediaPlatform('https://tiktok.com/@founder/video/123'), 'TikTok');
+  for (const u of ['https://x.com/founder', 'https://youtube.com/playlist?list=abc', 'https://example.com/video', 'https://x.com.evil.org/founder/status/123']) assert.equal(mediaPlatform(u), null);
+  for (const u of ['file:///etc/passwd', 'https://127.0.0.1/video.mp4', 'https://video.twimg.com.evil.org/a', 'https://user:secret@video.twimg.com/a']) assert.equal(allowedMediaUrl(u, 'Twitter'), false);
+  assert.equal(allowedMediaUrl('https://video.twimg.com/a', 'Twitter'), true);
+  assert.throws(() => selectFormat({ ...info, formats: [{ url: 'https://video.twimg.com/manifest.m3u8', protocol: 'm3u8_native' }] }, 'Twitter'));
+  assert.throws(() => selectFormat({ ...info, formats: [{ ...info.formats[0], acodec: 'none' }] }, 'Twitter'));
+});
+test('media metadata binds exact post and uploader, rejects live, long and multi-video results', () => {
+  assert.equal(validateMediaInfo(info, url, 'Twitter'), info);
+  for (const patch of [{ webpage_url: url + '9' }, { uploader_id: 'another' }, { duration: 1801 }, { duration: 0 }, { duration: NaN }, { is_live: true }, { entries: [] }, { extractor_key: 'Generic' }]) {
+    assert.throws(() => validateMediaInfo({ ...info, ...patch }, url, 'Twitter'));
+  }
+});
+test('video evidence keeps metadata, audio and on-screen text separate and states sampling limits', () => {
+  const times = frameTimes(info.duration);
+  assert.equal(times.length, 12); assert.equal(times[0], 0); assert.equal(times.at(-1), 23);
+  assert.equal(frameTimes(1800).length, 12);
+  const page = videoPage(url, { ...info, description: 'My promotional post caption' }, 'Try one audience-specific hook at a time.',
+    [{ time: 23, text: 'Show the pain moment', image: 'data:image/jpeg;base64,a' }], true);
+  assert.match(page.text, /Post description \(NOT spoken audio\)/);
+  assert.match(page.text, /speakers are NOT diarized/);
+  assert.match(page.text, /Published: 2026-11-04/);
+  assert.match(page.coverage, /not a complete visual viewing or human review/);
+  assert.ok(page.images?.length);
+});
+test('duration pricing fails closed and unknown usage never becomes zero cost', async () => {
+  await assertTranscriptionPrice(async () => new Response('Model ID: `gpt-transcribe`\n| Price | $0.0045 | minute |'));
+  for (const body of ['Model ID: `gpt-transcribe`\n| Price | $0.01 | minute |', 'Model ID: `gpt-transcribe`\nStatus: Deprecated\n| Price | $0.0045 | minute |']) {
+    await assert.rejects(assertTranscriptionPrice(async () => new Response(body)), /changed/);
+  }
+  for (const seconds of [0, -1, NaN, Infinity, 1801]) assert.throws(() => transcriptionReservation(seconds));
+  assert.equal(transcriptionCost({ text: 'Test' }, 23.5), transcriptionReservation(23.5));
+  assert.equal(transcriptionCost({ text: 'Test', usage: { type: 'duration', seconds: 23.5 } }, 23.5), TRANSCRIPTION_MINUTE);
+  assert.throws(() => transcriptionCost({ text: 'Test', usage: { type: 'duration', seconds: 99 } }, 23.5));
+});
+test('transcription caches across runs and retains reservations on failed uploads', async () => {
+  const store = memoryStore(); let calls = 0;
+  const transcribe = createTranscriber(store, async () => { calls++; return { text: 'One useful source lesson.', usage: { type: 'duration', seconds: 24 } }; });
+  assert.equal(await transcribe(url, 'fake.mp3', digest('audio'), 24), 'One useful source lesson.');
+  assert.equal(await transcribe(url, 'fake.mp3', digest('audio'), 24), 'One useful source lesson.');
+  assert.equal(calls, 1); assert.equal(spent((await ledger(store)).value), TRANSCRIPTION_MINUTE);
+  const failed = createTranscriber(store, async () => { calls++; throw new Error('timeout'); });
+  await assert.rejects(failed(url, 'fake.mp3', digest('different audio'), 60), /reservation retained/);
+  await assert.rejects(failed(url, 'fake.mp3', digest('different audio'), 60), /already reserved/);
+  assert.equal(calls, 2);
+  assert.equal(spent((await ledger(store)).value), TRANSCRIPTION_MINUTE + transcriptionReservation(60));
+});
+test('shared monthly cap stops transcription before any upload', async () => {
+  const store = memoryStore(); await reserve(store, digest('other research'), 'knowledge', CAP);
+  let called = false;
+  const transcribe = createTranscriber(store, async () => { called = true; return { text: '' }; });
+  await assert.rejects(transcribe(url, 'fake.mp3', digest('audio'), 24), /cap/);
+  assert.equal(called, false);
+});
+test('explicit inbox survives prior text-only coverage and is not dependent on Grok discovery', () => {
+  const rows = [{ slug: 'founder', url, addedAt: '2026-11-04', reason: 'User supplied' }];
+  assert.deepEqual(pendingInboxUrls(rows, 'founder', [], [{ url, outcome: 'original-text-checked' }]), [url]);
+  assert.deepEqual(pendingInboxUrls(rows, 'founder', [], [{ url, outcome: 'already-in-library', mediaGap: 'blocked' }]), [url]);
+  assert.deepEqual(pendingInboxUrls(rows, 'founder', [{ url }], []), []);
+  assert.deepEqual(pendingInboxUrls(rows, 'founder', [], [{ url, outcome: 'video-evidence-checked' }]), []);
+});
+test('extraction and independent verifier both inspect the same original frames', async () => {
+  const page = videoPage(url, info, 'Show the pain moment in the opening.', [{ time: 2, text: 'Show the pain moment', image: 'data:image/jpeg;base64,a' }], true);
+  const seen: string[][] = [];
+  const call = (async (_step: string, prompt: string, _schema: unknown, web: boolean, images: string[]) => {
+    assert.equal(web, false); seen.push(images);
+    assert.match(prompt, /source|SOURCE|ORIGINAL/);
+    if (seen.length === 1) return { data: { relevant: true, original: true, speaker: 'Founder', title: 'Hook examples', publishedAt: '2026-11-04',
+      summary: 'The founder presents opening hooks as examples for app marketing. One example shows the audience’s pain moment before presenting the product. These are creative directions for a test, rather than verified evidence of higher installs or proof that any one format will outperform another.',
+      evidenceQuote: 'Show the pain moment', topics: ['hooks'], decision: { question: 'How to open?', guidance: 'Show the pain moment.', answerBoundary: 'Test, not a guarantee.' }, revenue: null, limitations: [] }, sources: [] };
+    return { data: { faithful: true, correctPerson: true, originalSource: true, publicationDateSupported: true, revenueSupported: false, comparableToPrior: false, decisionSupported: true, reason: 'Source supported' }, sources: [] };
+  }) as ReturnType<typeof createResearchClient>;
+  const result = await inspectSource({ slug: 'founder', name: 'Founder' }, { apps: [], sources: [], mrr: null, revenueNote: '' }, page, '2026-11-04', call);
+  assert.equal(seen.length, 2); assert.deepEqual(seen[0], page.images); assert.deepEqual(seen[1], page.images);
+  assert.match(result.document!.summary, /Full audio automatically transcribed/);
+});

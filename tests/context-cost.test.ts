@@ -44,7 +44,10 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   assert.ok(!a.context.includes('<paywall_reference_data>'));
   assert.ok(b.context.includes('<paywall_reference_data>'));
   assert.ok(b.context.includes('2026-10-29T13:00:00Z'));
-  assert.ok(a.persona.length + a.context.length + a.mode.length < 65000);
+  // Includes the expanded canonical mentor directory; source-section budgets
+  // are asserted separately above so roster growth cannot hide unbounded research.
+  assert.ok(a.persona.length < 40000);
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 70000);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));
 });

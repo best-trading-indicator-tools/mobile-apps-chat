@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import vm from 'node:vm';
+import { fileURLToPath } from 'node:url';
 import * as ort from 'onnxruntime-web';
 
 test('the actual speech detector rejects silence, harmonic tones and steady noise before Whisper runs', async () => {
@@ -19,7 +20,7 @@ test('the actual speech detector rejects silence, harmonic tones and steady nois
       ort: {
         Tensor: ort.Tensor,
         env: { wasm: {} },
-        InferenceSession: { create: () => ort.InferenceSession.create(new URL('../node_modules/@ricky0123/vad-web/dist/silero_vad_v6.onnx', import.meta.url).pathname, { executionProviders: ['wasm'] }) },
+        InferenceSession: { create: () => ort.InferenceSession.create(fileURLToPath(new URL('../node_modules/@ricky0123/vad-web/dist/silero_vad_v6.onnx', import.meta.url)), { executionProviders: ['wasm'] }) },
       },
       postMessage: (message: typeof result) => { result = message; },
       onmessage: undefined as unknown as (event: { data: { audio: Float32Array } }) => Promise<void>,

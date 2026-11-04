@@ -14,6 +14,14 @@ on:
         options: [smoke, storage-check, revenue-test, revenue, knowledge]
         default: smoke
         required: true
+      founder:
+        description: Optional single founder slug for an incremental source check
+        type: string
+        default: ''
+      inbox_only:
+        description: Check only this founder's explicit source inbox (requires founder)
+        type: boolean
+        default: false
 
 # Both jobs share the same durable $10 ledger. Serialize source publication too.
 concurrency:
@@ -37,6 +45,12 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci
+      - name: Install bounded public-media readers
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg tesseract-ocr
+          python3 -m pip install 'yt-dlp==2026.8.19'
+
       - name: Test budget, evidence gates and source handling without paid calls
         run: npm run research:check
       - name: Refresh with a shared durable spending cap
@@ -44,6 +58,8 @@ jobs:
         env:
           SAUCE_RESEARCH_API_KEY: ${{ secrets.SAUCE_RESEARCH_API_KEY }}
           BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+          FOUNDER: ${{ inputs.founder }}
+          INBOX_ONLY: ${{ inputs.inbox_only }}
           MODE: ${{ inputs.mode || (github.event.schedule == '17 9 1 * *' && 'revenue' || 'knowledge') }}
         run: |
           if [ "$MODE" = storage-check ]; then
@@ -51,7 +67,10 @@ jobs:
           elif [ "$MODE" = revenue-test ]; then
             node --import tsx scripts/check-revenue-integration.mts
           else
-            npm run research:refresh -- --mode="$MODE"
+            args=("--mode=$MODE")
+            if [ -n "$FOUNDER" ]; then args+=("--founder=$FOUNDER"); fi
+            if [ "$INBOX_ONLY" = true ]; then args+=(--inbox-only); fi
+            npm run research:refresh -- "${args[@]}"
           fi
       - name: Validate generated data, retrieval and all integration boundaries
         if: steps.research.outputs.changed == 'true'

@@ -23,7 +23,8 @@ export function canonical(value: string) {
   if (u.hostname === 'x.com') u.search = '';
   return u.href.replace(/\/$/, '');
 }
-export type Page = { url: string; title: string; text: string; hash: string; coverage: string; links: string[] };
+export type Page = { url: string; title: string; text: string; hash: string; coverage: string; links: string[];
+  media?: { duration: number; transcribed: boolean; frameTimes: number[] }; images?: string[] };
 async function download(value: string, allowJson = false): Promise<{ url: string; html: string; type: string }> {
   let url = value;
   for (let redirects = 0; redirects < 5; redirects++) {

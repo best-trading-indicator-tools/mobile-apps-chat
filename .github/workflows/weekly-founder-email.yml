@@ -63,6 +63,8 @@ jobs:
           unzip -p report.zip report.json > report.json
           mode=$(jq -er .mode report.json)
           [[ "$mode" == knowledge ]] || exit 0
+          # A targeted source check must not consume the weekly notification receipt.
+          if jq -e '.targeted == true' report.json > /dev/null; then exit 0; fi
           jq -e '.errors == [] and (.people | type == "array") and (.changed | type == "array")' report.json > /dev/null
           week=$(jq -er '.cycle | select(test("^[0-9]{4}-[0-9]{2}-[0-9]{2}$"))' report.json)
           marker="<!-- weekly-founder-refresh:$week -->"
