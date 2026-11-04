@@ -5,7 +5,7 @@ import remarkParse from 'remark-parse';
 import remarkGfm from 'remark-gfm';
 import type { Nodes, Root } from 'mdast';
 import { remarkReplyMedia } from '../src/lib/remark-reply-media';
-import { parseReplyVisual, publicMediaUrl, youtubeReference, VISUAL_REPLY_GUIDANCE, WEBSITE_VISUAL_FORMAT } from '../src/lib/reply-visuals';
+import { parseReplyVisual, publicMediaUrl, youtubeReference, xPostReference, VISUAL_REPLY_GUIDANCE, WEBSITE_VISUAL_FORMAT } from '../src/lib/reply-visuals';
 import { buildChatPrompt } from '../src/lib/chat-prompt';
 import { getFounder } from '../src/lib/founders';
 import { personaContext } from '../src/lib/integrations/context';
@@ -20,6 +20,32 @@ const descendants = (node: Nodes): Nodes[] => [node, ...('children' in node ? no
 const cards = (tree: Root) => descendants(tree).flatMap(node => {
   const raw = node.data?.hProperties?.['data-reply-media'];
   return typeof raw === 'string' ? [JSON.parse(raw)] : [];
+});
+
+test('X post references accept only exact public status paths and remove tracking', () => {
+  const id = '2083151437337333914';
+  for (const url of [`https://x.com/shortformsavage/status/${id}`, `https://twitter.com/shortformsavage/status/${id}?s=20`, `https://mobile.twitter.com/shortformsavage/status/${id}/video/1`, `https://x.com/i/web/status/${id}`, `https://x.com/i/status/${id}`]) {
+    const post = xPostReference(url)!;
+    assert.equal(post.id, id);
+    assert.equal(new URL(post.url).search, '');
+  }
+  for (const url of [`http://x.com/a/status/${id}`, `https://x.com.evil.example/a/status/${id}`, `https://x.com@evil.example/a/status/${id}`, `https://x.com:444/a/status/${id}`, 'https://x.com/shortformsavage', 'https://x.com/i/status/0', `https://x.com/a/status/${id}/extra`, 'https://x.com/a/status/123456789012345678901', 'javascript:alert(1)']) {
+    assert.equal(xPostReference(url), null, url);
+  }
+});
+
+test('X cards preserve citations, deduplicate aliases, respect streaming and bound mixed media', () => {
+  const id = '2083151437337333914';
+  const text = `[Workflow](https://x.com/shortformsavage/status/${id})\n\n[Again][post]\n\n[post]: https://twitter.com/shortformsavage/status/${id}?s=20`;
+  assert.deepEqual(cards(parse(text)), [{ type: 'x-post', url: `https://x.com/shortformsavage/status/${id}`, label: 'Workflow' }]);
+  assert.equal(descendants(parse(text)).filter(n => n.type === 'link' || n.type === 'linkReference').length, 1);
+  assert.equal(descendants(parse(`Read [the example](https://x.com/a/status/${id}) for context.`)).filter(n => n.type === 'link').length, 1);
+  assert.deepEqual(cards(parse(text, true)), []);
+  assert.deepEqual(cards(parse('`https://x.com/a/status/20`\n\n```js\nhttps://x.com/a/status/20\n```\n\n<iframe src="https://x.com/a/status/20"></iframe>')), []);
+  const many = Array.from({ length: 5 }, (_, i) => `[Post ${i}](https://x.com/a/status/${20 + i})`).join('\n\n');
+  assert.equal(cards(parse(many)).length, 2);
+  const mixed = `${many}\n\n![Image](https://images.example/a.png)\n\n[Video](https://youtu.be/${video})\n\n![Extra](https://images.example/b.png)`;
+  assert.equal(cards(parse(mixed)).length, 4);
 });
 
 test('YouTube URLs accept watch, short, mobile, Shorts, live and embed forms, preserving valid timestamps only', () => {

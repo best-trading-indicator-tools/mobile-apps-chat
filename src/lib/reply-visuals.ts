@@ -29,6 +29,18 @@ export function youtubeReference(value: unknown): YoutubeReference | null {
   return { id, start, url: `https://www.youtube.com/watch?v=${id}${start ? `&t=${start}s` : ''}` };
 }
 
+export type XPostReference = { id: string; url: string; handle?: string };
+export function xPostReference(value: unknown): XPostReference | null {
+  const safe = publicMediaUrl(value);
+  if (!safe) return null;
+  const url = new URL(safe);
+  if (!['x.com', 'www.x.com', 'twitter.com', 'www.twitter.com', 'mobile.twitter.com', 'm.twitter.com'].includes(url.hostname)) return null;
+  const match = /^\/(?:(\w{1,15})\/status|i\/(?:web\/)?status)\/([1-9]\d{0,19})(?:\/(?:photo|video)\/[1-4])?\/?$/.exec(url.pathname);
+  if (!match) return null;
+  const [, handle, id] = match;
+  return { id, url: `https://x.com/${handle || 'i'}/status/${id}`, ...(handle ? { handle } : {}) };
+}
+
 const text = (max: number) => z.string().trim().min(1).max(max);
 const common = { title: text(120), caption: text(300).optional() };
 const flow = z.object({ type: z.literal('flow'), ...common,
@@ -48,7 +60,7 @@ export function parseReplyVisual(raw: string): ReplyVisualSpec | null {
 // Format-independent principles also travel to MCP/skill hosts.
 export const VISUAL_REPLY_GUIDANCE = `RELEVANT VISUALS
 Use a visual when it makes this answer easier to understand: a flow for a sequence or funnel, a chart for a meaningful numerical comparison, a table for tradeoffs, or a relevant image/video reference. Give the reasoned advice the question needs, then use visuals to make a specific mechanism, comparison or example easier to grasp. The reader should understand the recommendation, why it fits and what to do next from the prose alone. Do not replace this explanation with a one-sentence caption. Short answers can stay text-only. Usually one visual is enough; combine a diagram and a source image when each explains something distinct. Do not decorate every reply, repeat the previous mentor's visual, or pad the answer.
-Use only image and YouTube URLs actually supplied by the user or present in the available research/web evidence. Never invent an image URL, video ID, thumbnail, screenshot, quote or timestamp. Link a relevant YouTube video with a descriptive title; a mention without an exact source URL must stay text. A preview does not mean you watched the video. Images must illustrate the point, not be filler portraits. Preserve attribution and explain what the reference demonstrates.
+Use only image, YouTube and X post URLs actually supplied by the user or present in the available research/web evidence. Never invent an image URL, video ID, post ID, thumbnail, screenshot, quote or timestamp. Link a relevant video or example post with a descriptive title; a mention without an exact source URL must stay text. A preview does not mean you watched the video. Images must illustrate the point, not be filler portraits. Preserve attribution and explain what the reference demonstrates.
 Chart values must come from the user's figures or a cited source. Clearly label any explicitly hypothetical worked example as illustrative; never invent measurements, imply causation or draw quantitative bars for unsupported guesses. Do not make image-generation calls or promise generated artwork unless the user's request and available tools support that.`;
 
 export const WEBSITE_VISUAL_FORMAT = `WEBSITE VISUAL FORMAT
@@ -56,4 +68,4 @@ The website renders two optional native visuals from a fenced code block whose l
 Flow: {"type":"flow","title":"Activation path","steps":[{"label":"First useful result","detail":"Help them complete one meaningful action."},{"label":"Return visit","detail":"Give them a reason to come back."}]}
 Bar chart: {"type":"bars","title":"Illustrative funnel","unit":"people","basis":"illustrative","items":[{"label":"Visits","value":1000},{"label":"Trials","value":100},{"label":"Paid","value":20}],"caption":"Example numbers, not measured results."}
 Flows take 2–6 steps (label, optional detail and optional icon: target, browser, cursor, message, spark or flag). Choose an icon only when it fits the step. Bar charts take 2–8 non-negative values in one unit. Set basis to user for user-supplied numbers, source for sourced figures (also include source with the exact HTTPS citation URL), or illustrative for an explicitly hypothetical example. Titles, labels and captions are plain text. Prefer a Markdown table when numbers are negative or units differ. Keep all essential conclusions in prose too.
-Use ordinary Markdown image syntax ![descriptive caption](exact HTTPS image URL) for a known image reference. Known public HTTPS images display inline automatically after the reply finishes. Ordinary YouTube links become preview cards automatically. Use these supported formats, not Mermaid, HTML iframes, ASCII art or raw SVG. If none fits, use clear prose or a Markdown table.`;
+Use ordinary Markdown image syntax ![descriptive caption](exact HTTPS image URL) for a known image reference. Known public HTTPS images display inline automatically after the reply finishes. Ordinary YouTube links become preview cards automatically. Cite a relevant X example with an ordinary Markdown link to its exact post URL: up to two distinct posts per reply get a View post here card after the reply finishes. Users can load a native preview of the public post and its available photos/video inside the chat. Long posts may be truncated in the provider’s preview. Do not promise that every post or external Instagram/TikTok link will play; private, deleted, restricted or blocked posts may be unavailable. Do not output embed HTML or claim displayed media was reviewed. Use these supported formats, not Mermaid, HTML iframes, ASCII art or raw SVG. If none fits, use clear prose or a Markdown table.`;

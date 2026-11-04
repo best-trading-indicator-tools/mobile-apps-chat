@@ -9,6 +9,7 @@ import { remarkChatLayout } from '@/lib/chat-markdown';
 import { remarkReplyMedia, type ReplyMedia } from '@/lib/remark-reply-media';
 import { parseReplyVisual, publicMediaUrl, youtubeReference, type ReplyVisualSpec } from '@/lib/reply-visuals';
 import { prettyReplyJson } from '@/lib/reply-json';
+import { XPostCard } from './XPostCard';
 
 function StepIcon({ name }: { name?: string }) {
   const paths: Record<string, React.ReactNode> = {
@@ -94,7 +95,7 @@ function MediaCard({ raw }: { raw: string }) {
   let media: ReplyMedia;
   try { media = JSON.parse(raw) as ReplyMedia; } catch { return null; }
   if (!media || typeof media.label !== 'string' || typeof media.url !== 'string') return null;
-  return media.type === 'youtube' ? <YoutubeCard key={media.url} {...media} /> : media.type === 'image' ? <ImageCard key={media.url} {...media} /> : null;
+  return media.type === 'youtube' ? <YoutubeCard key={media.url} {...media} /> : media.type === 'image' ? <ImageCard key={media.url} {...media} /> : media.type === 'x-post' ? <XPostCard key={media.url} {...media} /> : null;
 }
 
 export function ReplyContent({ text, pending = false, roster, onMentorClick }: {

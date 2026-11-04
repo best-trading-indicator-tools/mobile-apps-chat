@@ -283,6 +283,26 @@ select:not([multiple]):not([size]) {
 .reply-media-caption { display: grid; gap: 5px; padding: 14px 18px; font-size: 13px; line-height: 1.5; }
 .reply-media-kind { font-size: 10px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--dim); }
 .reply-media-help { font-size: 11px; color: var(--muted); }
+.reply-post-title { color: var(--text); font-size: 15px; font-weight: 550; }
+.reply-post-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; margin-top: 8px; }
+.reply-post-toggle { padding: 8px 12px; border: 1px solid #45474e; border-radius: 8px; color: #f5ede7; background: #25262c; font-size: 12px; cursor: pointer; }
+.reply-post-toggle:hover { background: #34353c; border-color: #77717a; }
+.reply-post-toggle:focus-visible, .reply-post-gallery button:focus-visible { outline: 2px solid var(--sauce); outline-offset: 3px; }
+.reply-post-body { padding: 18px; border-top: 1px solid #303238; }
+.reply-post-author { display: flex; align-items: center; gap: 10px; }
+.reply-post-author img { width: 36px; height: 36px; border-radius: 50%; }
+.reply-post-author > div { display: grid; min-width: 0; }
+.reply-post-author strong { font-size: 13px; color: #eeedf1; }
+.reply-post-author span, .reply-post-author time { color: var(--muted); font-size: 11px; }
+.reply-post-author time { margin-left: auto; text-align: right; }
+.prose-chat .reply-post-text { white-space: pre-wrap; font-size: 14px; line-height: 1.65; margin: 18px 0; }
+.prose-chat .reply-post-status { margin: 0; padding: 12px 0; color: var(--muted); font-size: 12px; }
+.reply-post-media { overflow: hidden; border: 1px solid #303238; border-radius: 12px; background: #09090b; }
+.reply-post-media img, .reply-post-media video { display: block; width: 100%; height: auto; max-height: 580px; object-fit: contain; }
+.reply-post-gallery { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; border-top: 1px solid #303238; color: var(--muted); font-size: 12px; background: #1b1d22; }
+.reply-post-gallery button { width: 40px; height: 36px; border: 1px solid #45474e; border-radius: 8px; background: #25262c; color: #f5ede7; cursor: pointer; }
+.reply-post-gallery button:hover:not(:disabled) { background: #34353c; }
+.reply-post-gallery button:disabled { color: #666873; cursor: default; }
 .reply-image-link { display: block; background: #0c0d10; }
 .reply-reference-image { display: block; max-height: 440px; width: 100%; object-fit: contain; }
 .prose-chat .reply-image-error { margin: 0; padding: 20px; font-size: 13px; color: var(--muted); }
