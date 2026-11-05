@@ -10,6 +10,7 @@ import { cycleAt, readGrokWeek, earlierGrokWeeks, pendingGrokUrls } from './rese
 import { createTranscriber, assertTranscriptionPrice } from './research/transcription.mjs';
 import { readVideo, MediaUnavailable, mediaPlatform } from './research/media.mjs';
 import { readSourceInbox, pendingInboxUrls } from './research/source-inbox.mjs';
+import { discoverWatchedBlog, hasWatchedBlog, pendingBlogUrls } from './research/blog-watches.mjs';
 import { writeState } from './research/state.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -155,13 +156,25 @@ export async function main() {
         try { const page = await fetchPage(url); hubs.push(page); report.hubs.push({ url, outcome: 'read-public-index', hash: page.hash }); }
         catch { report.hubs.push({ url, outcome: 'unavailable', reason: 'Public index inaccessible; no logged-in browser session on GitHub.' }); }
       }
+      // Direct first-party discovery runs even when Grok reports no news or a
+      // same-week checkpoint exists. No AI call is needed to read the sitemap.
+      const blogs = new Map<string, Awaited<ReturnType<typeof discoverWatchedBlog>>>();
+      if (mode === 'knowledge' && !inboxOnly) for (const person of roster.filter(p => hasWatchedBlog(p.slug))) {
+        const library = await json<{ documents: Document[] }>(`content/founders/${person.slug}/library.json`);
+        const blog = await discoverWatchedBlog(person.slug, library.documents);
+        blogs.set(person.slug, blog);
+        if (blog) report.hubs.push(blog.check);
+      }
+      roster.sort((a, b) => Number(!!grok?.get(b.slug)?.urls.length || !!blogs.get(b.slug)?.urls.length)
+        - Number(!!grok?.get(a.slug)?.urls.length || !!blogs.get(a.slug)?.urls.length));
       for (const person of roster) {
         let result = state.people[person.slug];
         const grokAnswer = grok?.get(person.slug);
         const earlier = earlierWeeks.flatMap(week => week.get(person.slug) || []);
         const newGrokUrls = pendingGrokUrls(grokAnswer, earlier, history[person.slug]?.grokThrough, result?.checks || []);
         const inboxUrls = pendingInboxUrls(inbox, person.slug, result?.checks || [], history[person.slug]?.sources || []);
-        if (!result || newGrokUrls.length || inboxUrls.length) {
+        const blogUrls = pendingBlogUrls(blogs.get(person.slug)?.urls || [], result?.checks || []);
+        if (!result || newGrokUrls.length || inboxUrls.length || blogUrls.length) {
           const dir = `content/founders/${person.slug}`, meta = await json<Meta>(`${dir}/meta.json`), library = await json<{ documents: Document[] }>(`${dir}/library.json`);
           const since = new Date(`${history[person.slug]?.lastSearch || today}T12:00:00Z`);
           since.setUTCDate(since.getUTCDate() - (history[person.slug]?.lastSearch ? 7 : mode === 'revenue' ? 45 : 14));
@@ -183,7 +196,7 @@ Return up to ${mode === 'knowledge' && priority.has(person.slug) ? 4 : 2} best e
           const unresolved = (history[person.slug]?.sources || []).filter(c => (['unavailable', 'needs-review'].includes(c.outcome) || !!c.mediaGap)).map(c => c.url);
           const currentRevenueSource = mode === 'revenue' && meta.mrr ? safeUrl(meta.mrr.source) : null;
           const otherUrls = result ? [] : [...new Set([...discovered, ...(currentRevenueSource ? [currentRevenueSource] : []), ...unresolved])].slice(0, 6);
-          const urls = [...new Set([...inboxUrls, ...(inboxOnly ? [] : [...newGrokUrls, ...otherUrls])])];
+          const urls = [...new Set([...inboxUrls, ...(inboxOnly ? [] : [...blogUrls, ...newGrokUrls, ...otherUrls])])];
           result ??= { slug: person.slug, checkedAt: today, priorClaim: meta.mrr, discovered: [], checks: [], gaps: [...found.data.gaps], proposals: [] };
           result.discovered = [...new Set([...result.discovered, ...urls])];
           if (found.data.urls.length > discovered.length) result.gaps.push('Some proposed URLs were missing from search provenance and were discarded.');

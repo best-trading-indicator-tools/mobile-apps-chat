@@ -25,7 +25,7 @@ export function canonical(value: string) {
 }
 export type Page = { url: string; title: string; text: string; hash: string; coverage: string; links: string[];
   media?: { duration: number; transcribed: boolean; frameTimes: number[] }; images?: string[] };
-async function download(value: string, allowJson = false): Promise<{ url: string; html: string; type: string }> {
+async function download(value: string, allowJson = false, allowXml = false): Promise<{ url: string; html: string; type: string }> {
   let url = value;
   for (let redirects = 0; redirects < 5; redirects++) {
     canonical(url); // Validate without changing a publisher's routing/query.
@@ -46,10 +46,23 @@ async function download(value: string, allowJson = false): Promise<{ url: string
       req.on('error', reject); req.on('close', () => clearTimeout(timer)); req.end();
     });
     if ([301, 302, 303, 307, 308].includes(result.status) && result.location) { url = new URL(result.location, url).href; continue; }
-    if (result.status !== 200 || !(/text\/html|application\/xhtml\+xml|text\/plain|(?:rss|atom)\+xml/i.test(result.type) || (allowJson && /application\/json/i.test(result.type)))) throw new Error(`Source inaccessible (${result.status})`);
+    if (result.status !== 200 || !(/text\/html|application\/xhtml\+xml|text\/plain|(?:rss|atom)\+xml/i.test(result.type) || (allowJson && /application\/json/i.test(result.type)) || (allowXml && /(?:text|application)\/xml/i.test(result.type)))) throw new Error(`Source inaccessible (${result.status})`);
     return { url, html: result.html, type: result.type };
   }
   throw new Error('Too many source redirects');
+}
+export function extractSitemap(url: string, xml: string) {
+  const $ = load(xml, { xml: true });
+  // A changed sitemap layout must surface as a coverage gap, not zero new posts.
+  if (!$.root().children().first().is('urlset') || $('sitemapindex').length) throw new Error('Expected a flat URL sitemap');
+  const locations = $('urlset > url > loc').map((_, element) => $(element).text().trim()).get();
+  if (!locations.length || locations.length > 2000) throw new Error('Unexpected sitemap size');
+  const urls = [...new Set(locations.map(canonical))];
+  return { url: canonical(url), urls, hash: digest(xml) };
+}
+export async function fetchSitemap(url: string) {
+  const result = await download(url, false, true);
+  return extractSitemap(result.url, result.html);
 }
 export function extractPage(url: string, html: string): Page {
   const $ = load(html), title = $('title').first().text().trim();

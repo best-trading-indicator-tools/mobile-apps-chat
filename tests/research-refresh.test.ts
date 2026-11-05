@@ -1,9 +1,11 @@
 import { test } from 'node:test';
+import { readFileSync } from 'node:fs';
+import { discoverWatchedBlog, pendingBlogUrls } from '../scripts/research/blog-watches.mjs';
 import { grokQuestion, parseGrokWeek, pendingGrokUrls } from '../scripts/research/grok-news.mjs';
 import assert from 'node:assert/strict';
 import { BlobError } from '@vercel/blob';
 import { CAP, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, readResearchBlob, type Store } from '../scripts/research/budget.mjs';
-import { canonical, publicAddress, extractPage, extractPostEmbed } from '../scripts/research/sources.mjs';
+import { canonical, publicAddress, extractPage, extractPostEmbed, extractSitemap } from '../scripts/research/sources.mjs';
 import { claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
 import { writeState } from '../scripts/research/state.mjs';
@@ -15,6 +17,41 @@ function memoryStore(): Store {
     values.set(p, { value: structuredClone(v), etag: String(++revision) }); return true;
   } };
 }
+test('Tibo blog watch finds a new article without reimporting the archive or following foreign links', async () => {
+  const library = JSON.parse(readFileSync(new URL('../content/founders/tibo-maker/library.json', import.meta.url), 'utf8'));
+  const archive = JSON.parse(readFileSync(new URL('../content/research/tibo-blog-archive-2026-11-05.json', import.meta.url), 'utf8'));
+  const fresh = 'https://tmaker.io/blog/a-new-weekly-lesson';
+  const urls = [...archive.articles.map((a: { requestedUrl: string }) => a.requestedUrl), fresh, fresh,
+    'https://elsewhere.com/blog/not-tibo', 'https://tmaker.io/blog/all', 'https://tmaker.io/blog?page=2', 'https://tmaker.io/blog/category/ai'];
+  const sitemap = extractSitemap('https://www.tmaker.io/_feather/blog/sitemap-posts.xml', `<urlset>${urls.map(url => `<url><loc>${url}</loc></url>`).join('')}</urlset>`);
+  const result = await discoverWatchedBlog('tibo-maker', library.documents, async () => sitemap);
+  assert.deepEqual(result?.urls, [fresh]);
+  assert.equal(result?.articleCount, 112);
+  assert.equal(result?.check.outcome, 'read-watched-blog-sitemap');
+  const retained = archive.articles.find((a: { requestedUrl: string; url: string }) => a.requestedUrl !== a.url);
+  const missing = await discoverWatchedBlog('tibo-maker', library.documents.filter((d: { id: string }) => d.id !== retained.sourceId), async () => sitemap);
+  assert.ok(missing?.urls.includes(canonical(retained.requestedUrl)), 'an archive manifest cannot hide a removed source note');
+});
+test('blog discovery reports unavailable coverage and does not turn sitemap links into source evidence', async () => {
+  let calls = 0;
+  const broken = async () => { calls++; throw new Error('source unavailable'); };
+  assert.equal(await discoverWatchedBlog('other-founder', [], broken), undefined);
+  assert.equal(calls, 0);
+  const result = await discoverWatchedBlog('tibo-maker', [], broken);
+  assert.equal(result?.check.outcome, 'unavailable');
+  assert.equal(result?.articleCount, null);
+  assert.deepEqual(result?.urls, []);
+  assert.throws(() => extractSitemap('https://tmaker.io/sitemap.xml', '<sitemapindex><sitemap/></sitemapindex>'));
+  assert.throws(() => extractSitemap('https://tmaker.io/sitemap.xml', '<html>Access denied</html>'));
+  assert.throws(() => extractSitemap('https://tmaker.io/sitemap.xml', '<urlset><url><loc>https://127.0.0.1/</loc></url></urlset>'));
+});
+test('same-week blog checkpoints skip completed articles but allow new links and unavailable retries', () => {
+  const urls = ['https://tmaker.io/blog/checked', 'https://tmaker.io/blog/held', 'https://tmaker.io/blog/failed', 'https://tmaker.io/blog/new'];
+  assert.deepEqual(pendingBlogUrls(urls, [
+    { url: urls[0], outcome: 'original-text-checked' }, { url: urls[1], outcome: 'needs-review' },
+    { url: urls[2], outcome: 'unavailable' },
+  ]), urls.slice(2));
+});
 test('a transient Blob 500 retries the GET and returns the saved checkpoint', async () => {
   let attempts = 0;
   const checkpoint = { people: { first: { complete: true } } };

@@ -4,7 +4,9 @@
   "checkedAt": "2026-11-05",
   "discoverySources": [
     "https://www.tmaker.io/blog",
-    "https://www.tmaker.io/sitemap.xml"
+    "https://www.tmaker.io/robots.txt",
+    "https://www.tmaker.io/_feather/blog/sitemap.xml",
+    "https://www.tmaker.io/_feather/blog/sitemap-posts.xml"
   ],
   "sitemapArticleEntries": 112,
   "uniqueArticles": 111,
