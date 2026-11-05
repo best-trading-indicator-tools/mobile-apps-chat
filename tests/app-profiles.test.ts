@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseStoreUrl, storeCountryFromUrl, cleanAppProfile, cleanAppContext, appContextText, type AppProfile } from '../src/lib/app-profile';
-import { parseAppleListing, parseGoogleListing, boundedFetch, importStoreListing } from '../src/lib/store-import';
+import { parseAppleListing, parseApplePageListing, parseGoogleListing, boundedFetch, importStoreListing } from '../src/lib/store-import';
 import { AppProfileLibrary, APP_PROFILE_PREFIX } from '../src/lib/app-profile-library';
 import { ChatHistory, savedMessages, type HistoryMessage } from '../src/lib/chat-history';
 import { mentorRequestHistory, runMentorRound } from '../src/lib/mentor-round';
@@ -44,6 +44,27 @@ test('Apple preserves download vs purchase prices, source/date and reports missi
  assert.match(listing.pricingNote, /Billing periods/);
  assert.match(parseAppleListing(lookup, '', appleLink).warnings.join(), /not exposed/);
  assert.throws(() => parseAppleListing({ results: [] }, '', appleLink));
+});
+
+test('an empty Apple lookup falls back only to the same app and storefront on its public page', async () => {
+ const schema = { '@type':'SoftwareApplication', name:'Example fitness', description:'A workout tracker.', author:{name:'Example Ltd'} };
+ const html = `<link rel="canonical" href="${appleLink.url}"><h1>Example fitness</h1><script type="application/ld+json">${JSON.stringify(schema)}</script><dt>Category</dt><dd>Health &amp; Fitness</dd>`;
+ const result = await importStoreListing(appleLink.url, 'us', signal(), async url => String(url).startsWith('https://itunes.apple.com/') ? Response.json({resultCount:0,results:[]}) : new Response(html));
+ assert.equal(result.category, 'Health & Fitness');
+ assert.equal(result.name, 'Example fitness');
+ assert.match(result.warnings.join(), /matching public App Store page/);
+ assert.throws(() => parseApplePageListing(html.replace('id123456789','id999999999'),appleLink));
+ assert.throws(() => parseApplePageListing(html.replace('/us/app/','/gb/app/'),appleLink));
+ assert.throws(() => parseApplePageListing(html.replace('Health &amp; Fitness',''),appleLink));
+ assert.throws(() => parseApplePageListing(html.replace('<h1>Example fitness</h1>','<h1>Another app</h1>'),appleLink));
+ const networkFallback = await importStoreListing(appleLink.url, 'us', signal(), async url => String(url).startsWith('https://itunes.apple.com/') ? new Response(null,{status:503}) : new Response(html));
+ assert.equal(networkFallback.name,'Example fitness');
+});
+
+test('the supplied QUITTR URL preserves its ID and reports unavailable data without inventing a category', async () => {
+ const url='https://apps.apple.com/us/app/quittr-quit-porn-now/id6532588521';
+ assert.equal(parseStoreUrl(url).appId, '6532588521');
+ await assert.rejects(importStoreListing(url,'us',signal(),async url=>String(url).startsWith('https://itunes.apple.com/') ? Response.json({resultCount:0,results:[]}) : new Response(null,{status:404})), /Apple returned no listing for app ID 6532588521 in the US storefront/);
 });
 
 test('Play uses app-specific structured data and description, never recommendations or script execution', () => {

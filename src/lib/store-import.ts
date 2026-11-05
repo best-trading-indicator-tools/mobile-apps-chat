@@ -49,6 +49,27 @@ function softwareJson(html: string): Record<string, unknown> {
 }
 const str = (value: unknown) => typeof value === 'string' || typeof value === 'number' ? String(value) : '';
 
+// Apple's lookup can omit an app that still has a public product page. Only
+// accept structured data tied to the exact requested app and storefront.
+export function parseApplePageListing(html: string, link: ReturnType<typeof parseStoreUrl>): StoreListing {
+  const $ = load(html), app = softwareJson(html);
+  const canonical = parseStoreUrl($('link[rel="canonical"]').attr('href'));
+  if (canonical.platform !== 'apple' || canonical.appId !== link.appId || canonical.country !== link.country || !str(app.name) || !str(app.description) || $('h1').first().text().trim() !== str(app.name).trim()) {
+    throw new Error('The public page did not identify the requested app.');
+  }
+  if (app.url && parseStoreUrl(app.url).appId !== link.appId) throw new Error('The public page describes a different app.');
+  const category = $('dt').filter((_, el) => $(el).text().trim() === 'Category').next('dd').text().trim();
+  if (!category || category.length > 100) throw new Error('The public page did not expose a category.');
+  const author = app.author as Record<string, unknown> | undefined;
+  const image = typeof app.image === 'string' ? app.image : '';
+  const result = parseAppleListing({ results: [{ kind: 'software', trackId: link.appId,
+    trackName: app.name, description: app.description, primaryGenreName: category,
+    sellerName: author?.name, artworkUrl512: image,
+  }] }, html, link);
+  result.warnings.push('Apple’s lookup did not return this app. Details were read from its matching public App Store page.');
+  return result;
+}
+
 export function parseAppleListing(raw: unknown, html: string, link: ReturnType<typeof parseStoreUrl>, now = new Date().toISOString()): StoreListing {
   const results = (raw as { results?: Record<string, unknown>[] })?.results;
   const app = results?.find(a => String(a.trackId) === link.appId && a.kind === 'software');
@@ -96,8 +117,19 @@ export async function importStoreListing(input: unknown, country: string, signal
     boundedFetch(`https://itunes.apple.com/lookup?id=${link.appId}&country=${link.country}&entity=software`, combined, 'listing', request),
     boundedFetch(link.url, combined, 'listing', request),
   ]);
-  if (lookup.status === 'rejected') throw lookup.reason;
   let raw: unknown;
-  try { raw = JSON.parse(decode(lookup.value)); } catch { throw new Error('Apple returned an unreadable lookup. Try again later.'); }
-  return parseAppleListing(raw, page.status === 'fulfilled' ? decode(page.value) : '', link);
+  if (lookup.status === 'fulfilled') {
+    try { raw = JSON.parse(decode(lookup.value)); } catch { /* The public page can still supply verified details. */ }
+    const results = (raw as { results?: Record<string, unknown>[] })?.results;
+    if (Array.isArray(results) && results.some(app => String(app.trackId) === link.appId && app.kind === 'software')) {
+      return parseAppleListing(raw, page.status === 'fulfilled' ? decode(page.value) : '', link);
+    }
+  }
+  if (page.status === 'fulfilled') {
+    try { return parseApplePageListing(decode(page.value), link); } catch { /* Never substitute a recommendation or another app. */ }
+  }
+  if ((raw as { resultCount?: number })?.resultCount === 0) {
+    throw new Error(`Apple returned no listing for app ID ${link.appId} in the ${link.country.toUpperCase()} storefront, and its public page could not verify the app. It may be unavailable there. Try a current listing URL or select a category manually.`);
+  }
+  throw new Error('Apple’s listing services could not be read right now. Retry later or select a category manually.');
 }

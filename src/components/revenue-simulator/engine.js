@@ -1,4 +1,4 @@
-import { FORMATS, DEFAULTS, MONTHS, convRate, simulate, normalizeScenario } from "@/lib/revenue-simulator-model";
+import { FORMATS, DEFAULTS, MONTHS, PLAN_INTERVALS, convRate, simulate, normalizeScenario, subscriptionPlans, setPlanShare } from "@/lib/revenue-simulator-model";
 
 export function mountRevenueSimulator(root, onChange) {
   const $ = (id) => root.querySelector(`#${id}`);
@@ -34,12 +34,10 @@ export function mountRevenueSimulator(root, onChange) {
       hint: () => "Downloads that start a free trial." },
     tPaid: { label: "Trial to paid", suf: "%", w: 4, min: 5, max: 90, hmin: 0, hmax: 100, snap: Math.round, dec: 1,
       hint: (v, s) => `So ${(s.tStart * v / 100).toFixed(2)}% of downloads end up paying.` },
-    price: { label: "Revenue per subscriber a month", pre: "$", w: 6, min: 0.99, max: 49.99, hmin: 0, hmax: 1e5, snap: (v) => Math.max(0.99, Math.round(v) - 0.01), dec: 2, minDec: 2,
-      hint: (v) => `${money2(v * 12)} a year. For an annual plan, divide its price by 12.` },
     churn: { label: "Monthly churn", suf: "%", w: 4, min: 1, max: 60, hmin: 0.1, hmax: 100, snap: (v) => Math.round(v * 2) / 2, dec: 1,
-      hint: (v, s) => `Subscribers stay about ${(100 / v).toFixed(1)} months, so each is worth about ${money(s.price / (v / 100))}.` }
+      hint: (v, s) => `Blended monthly loss across your active subscribers. At a fixed plan mix, estimated lifetime revenue is ${money(s.price / (v / 100))} per subscriber.` }
   };
-  const ORDER = ["conv", "tStart", "tPaid", "price", "churn"];
+  const ORDER = ["conv", "tStart", "tPaid", "churn"];
   const VIEW_DEF = { min: 1000, max: 50000000, hmin: 0, hmax: 1e12, dec: 0 };
   const RATE_DEF = { hmin: 0, hmax: 100, dec: 3, minDec: 2 };
   const CPM_DEF = { hmin: 0, hmax: 1e5, dec: 2, minDec: 2 };
@@ -50,7 +48,7 @@ export function mountRevenueSimulator(root, onChange) {
   let S = { ...DEFAULTS };
   try {
     const saved = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
-    if (saved && typeof saved === "object") for (const k of Object.keys(DEFAULTS)) if (typeof saved[k] === "number" && isFinite(saved[k])) S[k] = saved[k];
+    if (saved && typeof saved === "object") S = normalizeScenario(saved);
   } catch { /* storage unavailable */ }
   S = normalizeScenario(S);
 
@@ -149,6 +147,78 @@ export function mountRevenueSimulator(root, onChange) {
     <p class="hint">Choose the effective fee for your scenario. Eligibility, subscription tenure and region can change it. 0% excludes payment processing; it does not mean checkout is free.</p>`;
   sub.appendChild(feeEl);
 
+  const planBox = el('section', 'plan-mix');
+  planBox.setAttribute('aria-label', 'Subscription offers');
+  sub.insertBefore(planBox, ctlEls.churn.wrap);
+  const planTitle = el('h3', null, 'Your subscription offers');
+  const planIntro = el('p', 'hint', 'Add weekly, monthly or annual offers, including different tiers. Enter the full price and your expected share of active paying subscribers.');
+  const planRows = el('div', 'plan-rows');
+  const planSummary = el('p', 'plan-summary');
+  planSummary.setAttribute('role', 'status');
+  const addPlan = el('button', 'btn-ghost', '+ Add another offer');
+  addPlan.type = 'button';
+  planBox.append(planTitle, planIntro, planRows, addPlan, planSummary,
+    el('p', 'hint', 'Shares always total 100%; editing one redistributes the others. Annual ÷ 12; weekly × 52 ÷ 12. This estimates MRR with a fixed active plan mix and blended monthly churn, not renewal dates or upfront cash. Lifetime purchases are excluded from MRR.'));
+  let planFields = [];
+  function buildPlans() {
+    planRows.textContent = '';
+    planFields = subscriptionPlans(S).map((plan, i) => {
+      const row = el('fieldset', 'plan-offer');
+      row.append(el('legend', null, `Offer ${i+1}`));
+      const fields = {};
+      for (const [key, label] of [['interval','Billing'], ['price','Full price ($)'], ['share','Active subscribers (%)']]) {
+        const wrap = el('label', 'plan-field', label);
+        const input = document.createElement(key === 'interval' ? 'select' : 'input');
+        input.setAttribute('aria-label', `Offer ${i+1} ${label}`);
+        if (key === 'interval') {
+          PLAN_INTERVALS.forEach(period => { const option = el('option', null, period.label); option.value = period.value; input.append(option); });
+        } else {
+          input.type = 'number'; input.inputMode = 'decimal'; input.min = 0;
+          input.max = key === 'share' ? 100 : 100000; input.step = key === 'share' ? 'any' : 0.01;
+        }
+        input.value = plan[key];
+        input.addEventListener(key === 'interval' ? 'change' : 'input', () => {
+          if (input.value === '' || !input.validity.valid) return;
+          const v = Number(input.value);
+          S = key === 'share' ? setPlanShare(S, i, v) : { ...S, ['p'+i+'_'+key]: v };
+          render();
+        });
+        input.addEventListener('change', () => { syncPlans(); });
+        input.addEventListener('blur', () => { input.value = key === 'share' ? +S['p'+i+'_'+key].toFixed(2) : S['p'+i+'_'+key]; });
+        fields[key] = input; wrap.append(input); row.append(wrap);
+      }
+      if (S.planCount > 1) {
+        const remove = el('button', 'btn-ghost', 'Remove'); remove.type = 'button';
+        remove.setAttribute('aria-label', `Remove offer ${i+1}`);
+        remove.addEventListener('click', () => {
+          const remaining = subscriptionPlans(S).filter((_, n) => n !== i);
+          S.planCount = remaining.length;
+          remaining.forEach((p, n) => { for (const key of ['price','interval','share']) S['p'+n+'_'+key] = p[key]; });
+          S = normalizeScenario(S); buildPlans(); render();
+        });
+        row.append(remove);
+      }
+      planRows.append(row); return fields;
+    });
+    syncPlans();
+  }
+  function syncPlans() {
+    subscriptionPlans(S).forEach((p, i) => { for (const key of ['price','interval','share']) {
+      const field = planFields[i]?.[key];
+      if (field && document.activeElement !== field) field.value = key === 'share' ? +p[key].toFixed(2) : p[key];
+    } });
+    addPlan.disabled = S.planCount >= 4;
+    planSummary.textContent = `${money2(S.price)} blended monthly revenue per subscriber · ${S.planCount} ${S.planCount === 1 ? 'offer' : 'offers'}`;
+  }
+  addPlan.addEventListener('click', () => {
+    if (S.planCount >= 4) return;
+    const i = S.planCount++;
+    S['p'+i+'_price'] = 59.99; S['p'+i+'_interval'] = 2; S['p'+i+'_share'] = 0;
+    S = normalizeScenario(setPlanShare(S, i, 50)); buildPlans(); render();
+    planFields[i].price.focus();
+  });
+  buildPlans();
+
   // Sync inputs from state
   function syncFormat(f) {
     const e = fmtEls[f.key];
@@ -167,6 +237,8 @@ export function mountRevenueSimulator(root, onChange) {
     if (document.activeElement !== e.field) e.field.value = fmtField(d, S[id]);
   }
   function syncAll() {
+    S = normalizeScenario(S);
+    buildPlans();
     FORMATS.forEach(syncFormat);
     ORDER.forEach(syncControl);
     for (const [name, val] of [["fee", S.fee], ["trial", S.trial ? 1 : 0], ["tlen", S.tLen]]) { const r = $(`${name}-${val}`); if (r) r.checked = true; }
@@ -213,7 +285,9 @@ export function mountRevenueSimulator(root, onChange) {
   let last = null;
 
   function render() {
+    S = normalizeScenario(S);
     const s = S;
+    syncPlans();
     onChange?.({ ...s });
     const rows = simulate(s);
     const cv = convRate(s), ch = s.churn / 100, keep = 1 - s.fee / 100;

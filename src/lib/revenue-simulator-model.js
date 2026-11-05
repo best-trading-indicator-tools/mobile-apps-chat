@@ -11,6 +11,28 @@ export const FORMATS = [
 export const DEFAULTS = { conv: 3, trial: 0, tStart: 10, tPaid: 30, tLen: 7, price: 9.99, churn: 12, fee: 15, target: 10000 };
   for (const f of FORMATS) { DEFAULTS["v_" + f.key] = f.views; DEFAULTS["r_" + f.key] = f.rate; DEFAULTS["c_" + f.key] = f.cpm; }
 export const convRate = (s) => (s.trial ? (s.tStart / 100) * (s.tPaid / 100) : s.conv / 100);
+export const PLAN_INTERVALS = [
+  { value: 0, label: 'Weekly', months: 12 / 52 },
+  { value: 1, label: 'Monthly', months: 1 },
+  { value: 2, label: 'Annual', months: 12 },
+];
+// Shares describe the active paying subscriber mix. One blended monthly churn
+// assumption is used by this monthly-equivalent MRR model, not renewal cash flows.
+export function subscriptionPlans(s) {
+  return Array.from({ length: s.planCount || 1 }, (_, i) => ({
+    price: s['p'+i+'_price'] ?? s.price,
+    interval: s['p'+i+'_interval'] ?? 1,
+    share: s['p'+i+'_share'] ?? 100,
+  }));
+}
+export function setPlanShare(s, index, value) {
+  const plans = subscriptionPlans(s), share = Math.max(0, Math.min(100, value));
+  if (plans.length === 1) return { ...s, p0_share: 100 };
+  const others = plans.reduce((sum, p, i) => sum + (i === index ? 0 : p.share), 0);
+  const next = { ...s, ['p'+index+'_share']: share };
+  plans.forEach((p, i) => { if (i !== index) next['p'+i+'_share'] = others > 0 ? (100-share)*p.share/others : (100-share)/(plans.length-1); });
+  return next;
+}
 export function normalizeScenario(input) {
   const clean = { ...DEFAULTS };
   const ranges = { conv: [0, 100], trial: [0, 1], tStart: [0, 100], tPaid: [0, 100], tLen: [0, 30], price: [0, 100000], churn: [0.1, 100], fee: [0, 100], target: [1, 1e10] };
@@ -21,7 +43,29 @@ export function normalizeScenario(input) {
   clean.trial = clean.trial === 1 ? 1 : 0;
   if (![3, 7, 14, 30].includes(clean.tLen)) clean.tLen = DEFAULTS.tLen;
   if (![0, 15, 30].includes(clean.fee)) clean.fee = DEFAULTS.fee;
+  clean.planCount = Number.isInteger(input?.planCount) ? Math.max(1, Math.min(4, input.planCount)) : 1;
+  let shareTotal = 0;
+  for (let i = 0; i < clean.planCount; i++) {
+    const number = (key, fallback, max) => typeof input?.[key] === 'number' && Number.isFinite(input[key]) ? Math.max(0, Math.min(max, input[key])) : fallback;
+    clean['p'+i+'_price'] = number('p'+i+'_price', clean.price, 100000);
+    clean['p'+i+'_interval'] = [0,1,2].includes(input?.['p'+i+'_interval']) ? input['p'+i+'_interval'] : 1;
+    clean['p'+i+'_share'] = number('p'+i+'_share', 100 / clean.planCount, 100);
+    shareTotal += clean['p'+i+'_share'];
+  }
+  clean.price = 0;
+  for (let i = 0; i < clean.planCount; i++) {
+    clean['p'+i+'_share'] = shareTotal > 0 ? clean['p'+i+'_share'] / shareTotal * 100 : 100 / clean.planCount;
+    clean.price += clean['p'+i+'_price'] / PLAN_INTERVALS[clean['p'+i+'_interval']].months * clean['p'+i+'_share'] / 100;
+  }
   return clean;
+}
+
+export function exampleScenario(kind) {
+  const noViews = Object.fromEntries(FORMATS.map(f => ['v_'+f.key, 0]));
+  const values = kind === 'creator' ? { v_ugc: 100000, r_ugc: 0.3, c_ugc: 5 }
+    : kind === 'trial' ? { v_short: 1000000, r_short: 0.2, trial: 1, tStart: 10, tPaid: 20 }
+      : { v_short: 1000000, r_short: 0.2, target: 10000 };
+  return normalizeScenario({ ...DEFAULTS, ...noViews, ...values });
 }
 export function simulate(input) {
     const s = normalizeScenario(input);
