@@ -8,7 +8,7 @@ section: app-review
 guideNote: "Use this when the review login works but the paid feature is still hard to reach. Rehearse the complete path twice on a clean device."
 imageAlt: "A paper receipt emerges from an open orange door in a blue phone, with a brass key beside it."
 imageCaption: "For an expense app, a reviewer needs a path from sign-in all the way to an exported receipt."
-related: []
+related: [app-store-screenshot-majority-check]
 mentors: [apple-reviewer]
 cta: Rehearse your review instructions
 prompt: "Review my draft App Review notes as if you were opening the app on a fresh device. I’ll describe the paid feature, prerequisites and expected result without sharing passwords. Flag missing steps and help me write a reproducible review path."
@@ -33,6 +33,8 @@ Here is a sample note for that fictional expense app:
 Put review credentials in Apple’s designated submission fields. Use synthetic records that make the feature visible without exposing customer data. If your app requires unusual hardware or another resource, spell out the dependency and follow Apple’s instructions for supplying access. [Apple’s submission overview](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/overview-of-submitting-for-review/)
 
 Before submitting, [rehearse these notes with the Apple Reviewer AI mentor](/chat/apple-reviewer). Describe the prerequisites and expected export, and leave credentials in Apple’s designated fields. The rehearsal is a diagnostic, not an approval guarantee.
+
+Once the feature is reachable, [check that the submitted screenshots show the app in use](/blog/app-store-screenshot-majority-check). A working review account and accurate store assets answer separate review questions.
 
 ## Test it twice
 

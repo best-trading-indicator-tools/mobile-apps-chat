@@ -20,7 +20,7 @@
   {
     "slug": "app-review",
     "title": "Prepare for App Review",
-    "summary": "Make the submitted build and review instructions reproducible for someone outside your team.",
-    "introduction": "Begin with the exact feature a reviewer must reach. Rehearse its prerequisites, account access and expected result on a clean device, then compare any review feedback with the applicable Apple guidance."
+    "summary": "Check that reviewers can reach the advertised feature and that your store assets show what the submitted app actually does.",
+    "introduction": "Begin with the review message and the exact build and assets submitted. An inaccessible feature calls for a reproducible review path; a screenshot issue calls for an audit of the relevant device and language set. Choose the guide that matches the evidence before changing the app or its marketing."
   }
 ]

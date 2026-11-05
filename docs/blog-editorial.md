@@ -48,7 +48,6 @@ The November 3 maker-question batch is a private editorial lead list. The origin
 | --- | --- | --- |
 | Would someone pay for my vibe-coded app? | Design a small paid pilot that tests delivered value, reliability and support. Josh Mohrer. | [Maker discussion](https://x.com/samongaro_/status/2117319245075771434) |
 | How do I get enough people in one place for a new social app to work? | Test local density and useful interactions before expanding the network. Nikita Bier. | [Maker discussion](https://x.com/solopribuilds/status/2116759801157824708) |
-| Apple rejected my screenshots. What should I change? | Compare the actual rejection and assets against the relevant guideline; separate this from account-access issues. Apple Reviewer. | [Maker discussion](https://x.com/nuevo_tokyo/status/2116778150734815486) |
 | My first customer came from Bing. What should I do next? | Trace the query, landing page and conversion; investigate whether the signal repeats. Ilias Ism or Tibo Maker. | [Maker discussion](https://x.com/Nick_333ch/status/2116990643310641184) |
 
 The seven-trials-with-zero-revenue lead is already scheduled as `free-trials-no-paid-subscribers`. The guide uses illustrative outcomes and official billing documentation. A future writer should update it when there is new evidence instead of producing a second version.
@@ -58,3 +57,9 @@ The first-ten-users lead is scheduled for November 8 as `first-ten-users-no-mark
 ## November 4 linking review
 
 All four published articles now have a relevant incoming body link. The four queued guides have been reviewed too. The App Review rehearsal remains linked through its mentor introduction and the archive when released; the current articles do not naturally call for a review-account rehearsal, so no contextual backlink was forced. Revisit this when another release-operations article is added. The first topic hub is acquisition; activation and subscriptions unlock with their second published guides.
+
+## November 5 edition review
+
+The screenshot-rejection lead is covered by `app-store-screenshot-majority-check`, scheduled November 9 with the Apple App Review AI mentor. The original X post could not be opened, so it is not quoted or attributed. Apple’s current 2.3.3 help page explicitly describes a majority for each device set and localization. The article uses an original hypothetical four-image expense-app inventory, independently checked 2/4 and 3/4 arithmetic, and separate checks for purchase disclosure, fictional data and creative-asset placement. Official guideline, screenshot, asset-management and October 5 announcement pages were opened November 5. The obsolete upload-guide URL returned a not-found page; the article links the current asset-management guide.
+
+The queued November 7 review-account guide now supplies a contextual incoming link after its reachability check; the November 9 article links back for an inaccessible featured function. Those two different reader decisions unlock the app-review topic guide on November 9. Its introduction and summary now cover both decisions. No forced link was added from unrelated live articles. The new cover is an original explanatory diagram: two of four app views versus three of four, with captioned limits. Upcoming dates remain November 6–9; no second article was added today.
