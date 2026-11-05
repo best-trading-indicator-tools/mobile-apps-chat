@@ -48,4 +48,6 @@ If downloads recover but revenue does not, [check when your trials reach their f
 
 For a paid creator campaign, [model the downloads, subscription revenue and content payback](/tools/views-to-mrr) before buying more views. Use downloads attributed to that content divided by its social views, with a matched measurement period. The App Store impression-to-download percentages above have a different denominator and do not belong in the calculator’s view-to-download field.
 
+If the source is a creator offering a retainer plus revenue share, [compare the payer threshold with a fixed-fee offer](/blog/creator-retainer-revenue-share-break-even). Better store conversion and a cheaper creator contract are different levers; the worked comparison holds customer behavior fixed so you can inspect the terms separately.
+
 If the leading explanation is a screenshot, write the hypothesis before designing it. For a receipt scanner, try “show the exported expense report first” against the current opening image. Hold the icon and the other screenshots steady. Apple’s product page optimization report gives you a baseline, estimated lift and confidence for a treatment. A single Monday total gives you none of those controls. [Apple’s product page optimization guide](https://developer.apple.com/app-store/product-page-optimization/)

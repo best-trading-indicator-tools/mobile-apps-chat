@@ -13,6 +13,12 @@ function ToolIcon({ slug }: { slug: typeof GROWTH_TOOLS[number]['slug'] }) {
       <rect x="15" y="25" width="4" height="9" rx="1.5" fill="#b46742" />
       <rect x="22" y="20" width="4" height="14" rx="1.5" fill="#ef9562" />
       <rect x="29" y="14" width="4" height="20" rx="1.5" fill="#ffd3b5" stroke="#221b17" strokeWidth="2" paintOrder="stroke" />
+    </> : slug === 'creator-deal' ? <>
+      <rect x="5" y="5" width="21" height="28" rx="4" fill="#34231c" stroke="#d78357" strokeWidth="1.5" />
+      <path d="M10 12h10M10 17h7M10 23h5" stroke="#ffc09b" strokeWidth="1.5" strokeLinecap="round" />
+      <circle cx="28" cy="27" r="10" fill="#ffd3b5" stroke="#221b17" strokeWidth="2" />
+      <path d="m24 31 8-8" stroke="#56301e" strokeWidth="2" strokeLinecap="round" />
+      <circle cx="25" cy="24" r="1.5" fill="#56301e" /><circle cx="31" cy="30" r="1.5" fill="#56301e" />
     </> : <>
       <path d="M10 6h15a3 3 0 0 1 3 3v25l-4-2.5-4 2.5-4-2.5-4 2.5-4-2.5V9a3 3 0 0 1 2-3Z" fill="#243d35" stroke="#77bda5" strokeWidth="1.5" strokeLinejoin="round" />
       <path d="M13 12h9m-9 5h5" stroke="#b2e9d5" strokeWidth="1.5" strokeLinecap="round" />
