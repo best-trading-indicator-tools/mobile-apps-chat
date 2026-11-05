@@ -7,9 +7,9 @@ import { mountRevenueSimulator } from './engine';
 import { simulatorMarkup } from './markup';
 import './simulator.css';
 import { BenchmarkPanel } from './BenchmarkPanel';
-import type { TrialBenchmark } from '@/lib/revenue-benchmarks';
+import type { TrialBenchmark, InstallBenchmark } from '@/lib/revenue-benchmarks';
 
-export function RevenueSimulator({ roster, benchmarks }: { roster: string[]; benchmarks: TrialBenchmark[] }) {
+export function RevenueSimulator({ roster, benchmarks, installBenchmarks }: { roster: string[]; benchmarks: TrialBenchmark[]; installBenchmarks: InstallBenchmark[] }) {
   const root = useRef<HTMLDivElement>(null);
   const current = useRef<Record<string, number>>({ ...DEFAULTS });
   const engine = useRef<ReturnType<typeof mountRevenueSimulator> | null>(null);
@@ -44,7 +44,7 @@ export function RevenueSimulator({ roster, benchmarks }: { roster: string[]; ben
         <button className="rounded-full border border-line px-3 py-2 hover:border-sauce" onClick={() => example('target')}>Views needed for $10k MRR</button>
       </div>
     </div>
-    <BenchmarkPanel benchmarks={benchmarks} getScenario={() => current.current} applyMedian={value => engine.current?.loadScenario({ ...current.current, trial: 1, tPaid: value })} />
+    <BenchmarkPanel benchmarks={benchmarks} installBenchmarks={installBenchmarks} getScenario={() => current.current} applyMedian={value => engine.current?.loadScenario({ ...current.current, trial: 1, tPaid: value })} />
     <div id="revenue-simulator" data-theme="dark" ref={root} dangerouslySetInnerHTML={{ __html: simulatorMarkup }} />
     <noscript><p className="mx-auto max-w-3xl p-6">Enable JavaScript to change inputs and calculate the forecast. The model’s assumptions and limits are listed above.</p></noscript>
     <section className="mx-auto mb-24 max-w-3xl rounded-2xl border border-line bg-panel p-6 sm:p-8" aria-label="Discuss your revenue scenario">

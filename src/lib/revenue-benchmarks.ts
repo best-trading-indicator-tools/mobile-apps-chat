@@ -1,6 +1,16 @@
 export type TrialBenchmark = { category: string; region: string; plan: string; median: number; p25: number; p75: number; p90: number };
 export const BENCHMARK_SOURCE = 'https://adapty.io/state-of-paywalls/';
 export const BENCHMARK_PERIOD = 'October 2025–September 2026';
+export type InstallBenchmark = { category: string; value: number };
+export const SUBSCRIPTIONS_SOURCE = 'https://adapty.io/state-of-in-app-subscriptions-report/';
+
+export function parseInstallBenchmarks(skill: string): InstallBenchmark[] {
+  const section = skill.split('### Install LTV (12-month, global median)')[1]?.split('### Trial impact')[0];
+  if (!section) throw new Error('Canonical install LTV table is missing.');
+  const rows = [...section.matchAll(/^\| ([^|]+) \| \$([\d.]+) \|$/gm)].map(match => ({ category: match[1].trim(), value: Number(match[2]) }));
+  if (rows.length !== 8 || rows.some(row => !Number.isFinite(row.value) || row.value <= 0)) throw new Error('Invalid install LTV benchmarks.');
+  return rows;
+}
 
 // Read the same canonical report as the subscription mentor; no copied numeric table.
 export function parseTrialBenchmarks(skill: string): TrialBenchmark[] {

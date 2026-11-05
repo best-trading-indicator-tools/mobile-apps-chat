@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { DEFAULTS, FORMATS, simulate, normalizeScenario } from '../src/lib/revenue-simulator-model';
-import { parseTrialBenchmarks, benchmarkCategory, benchmarkPosition } from '../src/lib/revenue-benchmarks';
+import { parseTrialBenchmarks, parseInstallBenchmarks, benchmarkCategory, benchmarkPosition } from '../src/lib/revenue-benchmarks';
 
 const scenario = () => ({ ...DEFAULTS, ...Object.fromEntries(FORMATS.map(f => ['v_'+f.key, 0])), v_slides: 10000, r_slides: 1, c_slides: 1, conv: 10, price: 10, churn: 20, fee: 15 });
 test('the forecast reconciles subscriber cohorts, fees and cumulative contribution', () => {
@@ -49,4 +49,13 @@ test('invalid saved inputs cannot inject fields or create non-finite forecasts',
   assert.equal(clean.tPaid, 100);
   assert.equal('privateNote' in clean, false);
   assert.ok(simulate(clean).every(row => Number.isFinite(row.mrr) && row.mrr >= 0));
+});
+
+test('subscription report install LTV is category-specific and distinct from trial conversion', () => {
+  const data = parseInstallBenchmarks(readFileSync('content/founders/adapty-subscriptions/persona.md', 'utf8'));
+  assert.equal(data.length, 8);
+  assert.equal(data.find(row => row.category === 'Health & Fitness')!.value, 1.21);
+  assert.equal(data.find(row => row.category === 'Productivity')!.value, 1.10);
+  assert.equal(data.find(row => row.category === 'All categories'), undefined);
+  assert.throws(() => parseInstallBenchmarks('missing table'));
 });
