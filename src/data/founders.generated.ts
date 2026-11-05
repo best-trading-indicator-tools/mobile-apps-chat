@@ -17320,53 +17320,72 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "353a166dfbe98d75",
-        "title": "Tibo — AI-search citations · Oct 22, 2026",
+        "title": "Tibo: How to get ChatGPT to cite your website",
         "url": "https://www.tmaker.io/blog/how-to-get-chatgpt-to-cite-your-website",
         "type": "article",
-        "evidence": "curated",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-10-22",
         "topics": [
-          "ai",
+          "SEO",
+          "AEO",
+          "GEO",
+          "AI citations",
+          "buyer questions",
+          "comparisons",
+          "product",
           "pricing"
         ]
       },
       {
         "id": "8cbd621bf75e3692",
-        "title": "Tibo — X audience growth · Oct 15, 2026",
+        "title": "Tibo: I have 200k followers on X. This is how you can too.",
         "url": "https://www.tmaker.io/blog/i-have-200k-followers-on-x.-this-is-how-you-can-too",
         "type": "article",
-        "evidence": "curated",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-10-15",
         "topics": [
-          "product",
-          "revenue"
+          "X growth",
+          "content hooks",
+          "replies",
+          "bookmarks",
+          "personal brand"
         ]
       },
       {
         "id": "ddd810319e6efcdf",
-        "title": "Tibo: changing his mind about paid acquisition",
+        "title": "Tibo: Does running ads actually make money?",
         "url": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
         "type": "article",
         "evidence": "verified",
-        "checkedAt": "2026-10-30",
+        "checkedAt": "2026-11-05",
         "publishedAt": "2026-10-01",
         "topics": [
           "paid acquisition",
-          "cash management",
           "attribution",
+          "ROAS",
+          "cash management",
           "creative testing",
+          "ads",
           "acquisition",
-          "ads"
+          "revenue"
         ]
       },
       {
         "id": "bb008fbb95fe307f",
-        "title": "Tibo — AI workflows · Sep 24, 2026",
+        "title": "Tibo: How to make the most of AI",
         "url": "https://www.tmaker.io/blog/how-to-make-the-most-of-ai",
         "type": "article",
-        "evidence": "curated",
-        "checkedAt": "2026-10-28",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-09-24",
         "topics": [
+          "AI agents",
+          "operations",
+          "support triage",
+          "affiliate updates",
+          "product demos",
           "product"
         ]
       },
@@ -17432,22 +17451,14 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "7cc6b3ad8bacc06d",
-        "title": "Tibo's Blog",
+        "title": "Tibo's blog archive — coverage checked November 5, 2026",
         "url": "https://tmaker.io/blog",
         "type": "article",
         "evidence": "verified",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-11-05",
         "topics": [
-          "blog",
-          "creator growth",
-          "SEO",
-          "SaaS growth",
-          "AI workflows",
-          "social media growth",
-          "marketing",
-          "ai",
-          "ads",
-          "revenue"
+          "archive coverage",
+          "source discovery"
         ]
       },
       {
@@ -17464,6 +17475,1804 @@ export const FOUNDERS: Founder[] = [
           "SEO",
           "owned content",
           "ai"
+        ]
+      },
+      {
+        "id": "4ff5a3671f4d3608",
+        "title": "Tibo: How to use AI in marketing (no slop)",
+        "url": "https://www.tmaker.io/blog/how-to-use-ai-in-marketing-no-slop",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-10-29",
+        "topics": [
+          "AI marketing",
+          "content workflow",
+          "creative research",
+          "UGC",
+          "editorial review",
+          "product",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "7abde5223d86605d",
+        "title": "Tibo: $36,000 of coaching for $0",
+        "url": "https://www.tmaker.io/blog/36-000-of-coaching-for-0",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-10-08",
+        "topics": [
+          "Nikita Bier",
+          "activation",
+          "consumer apps",
+          "network density",
+          "monetization",
+          "product",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "98b1b5239cbe044c",
+        "title": "Tibo: How to generate world class work with AI",
+        "url": "https://www.tmaker.io/blog/how-to-generate-world-class-work-with-ai",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-09-17",
+        "topics": [
+          "AI context",
+          "reference library",
+          "swipe files",
+          "creative quality"
+        ]
+      },
+      {
+        "id": "ed10c2befde6f65c",
+        "title": "Tibo: This will be my first BILLION dollar product",
+        "url": "https://www.tmaker.io/blog/this-will-be-my-first-billion-dollar-product",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-09-10",
+        "topics": [
+          "Squad",
+          "AI teammates",
+          "recurring workflows",
+          "partnerships",
+          "product"
+        ]
+      },
+      {
+        "id": "768991bb5530a4dc",
+        "title": "Tibo: How I keep my customers forever",
+        "url": "https://www.tmaker.io/blog/how-i-keep-my-customers-forever",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-09-03",
+        "topics": [
+          "retention",
+          "feature requests",
+          "product positioning",
+          "pricing",
+          "customization",
+          "product"
+        ]
+      },
+      {
+        "id": "a408750233a0cdec",
+        "title": "Tibo: I spent $12,000 on a meme",
+        "url": "https://www.tmaker.io/blog/i-spent-12-000-on-a-meme",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-08-27",
+        "topics": [
+          "Outbid",
+          "sponsorship economics",
+          "LTV",
+          "incrementality",
+          "marketplaces",
+          "revenue"
+        ]
+      },
+      {
+        "id": "7db5f82141335f3e",
+        "title": "Tibo: How to get strangers to make you money",
+        "url": "https://www.tmaker.io/blog/how-to-get-strangers-to-make-you-money",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-08-20",
+        "topics": [
+          "affiliate recruitment",
+          "audience fit",
+          "partnership outreach",
+          "creator enablement",
+          "product"
+        ]
+      },
+      {
+        "id": "fa37003dac602844",
+        "title": "Tibo: I burned $500k of VC money",
+        "url": "https://www.tmaker.io/blog/i-burned-500k-of-vc-money",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-08-13",
+        "topics": [
+          "MagiCats",
+          "failure",
+          "distribution fit",
+          "product demand",
+          "bootstrapping",
+          "product"
+        ]
+      },
+      {
+        "id": "7897df4afb8ff1f7",
+        "title": "Tibo: AI just saved me $10,000",
+        "url": "https://www.tmaker.io/blog/ai-just-saved-me-10-000",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-08-06",
+        "topics": [
+          "AI automation",
+          "support",
+          "affiliate newsletter",
+          "ad analysis",
+          "chargebacks",
+          "ads"
+        ]
+      },
+      {
+        "id": "1b8d86a96e207927",
+        "title": "Tibo: Bad feedback should make you happy.",
+        "url": "https://www.tmaker.io/blog/bad-feedback-should-make-you-happy",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-07-30",
+        "topics": [
+          "customer feedback",
+          "ICP",
+          "roadmap",
+          "capacity",
+          "Bazzly"
+        ]
+      },
+      {
+        "id": "6747580de9dca9dc",
+        "title": "Tibo: Strangers made me $30,000 last month",
+        "url": "https://www.tmaker.io/blog/strangers-made-me-30-000-last-month",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-07-23",
+        "topics": [
+          "affiliate program",
+          "recurring commission",
+          "branded bidding",
+          "coupon attribution",
+          "margins",
+          "product",
+          "brand",
+          "revenue"
+        ]
+      },
+      {
+        "id": "c4a9b5201ef508a4",
+        "title": "Tibo: $0 to $15,000/mo in 36 hours",
+        "url": "https://www.tmaker.io/blog/0-to-15-000/mo-in-36-hours",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-07-16",
+        "topics": [
+          "launch planning",
+          "waitlist",
+          "community",
+          "capacity",
+          "early users",
+          "launch",
+          "revenue"
+        ]
+      },
+      {
+        "id": "0159256135ce849c",
+        "title": "Tibo: You don’t need 10,000 followers to win",
+        "url": "https://www.tmaker.io/blog/you-don-t-need-10-000-followers-to-win",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-07-09",
+        "topics": [
+          "build in public",
+          "proof",
+          "specificity",
+          "consistency",
+          "distribution",
+          "product",
+          "creator",
+          "revenue"
+        ]
+      },
+      {
+        "id": "87b8129555801058",
+        "title": "Tibo: SEO is NOT dead.",
+        "url": "https://www.tmaker.io/blog/seo-is-not-dead",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-07-02",
+        "topics": [
+          "SEO",
+          "GEO",
+          "brand mentions",
+          "independent coverage",
+          "backlinks",
+          "acquisition",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "334dbdd14b0d3be9",
+        "title": "Tibo: How to copy your way to $1M",
+        "url": "https://www.tmaker.io/blog/how-to-copy-your-way-to-1m",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-06-25",
+        "topics": [
+          "competitive positioning",
+          "underserved customers",
+          "idea selection",
+          "switching"
+        ]
+      },
+      {
+        "id": "d9e4ef7b74d8d2d0",
+        "title": "Tibo: How to find a $1M SaaS idea",
+        "url": "https://www.tmaker.io/blog/how-to-find-a-1m-saas-idea",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-06-18",
+        "topics": [
+          "SaaS ideas",
+          "validation",
+          "founder fit",
+          "repeat use",
+          "shipping experiments",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "e51d657ef7fedfb0",
+        "title": "Tibo: I’ll never raise VC money again.",
+        "url": "https://www.tmaker.io/blog/i-ll-never-raise-vc-money-again",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-06-11",
+        "topics": [
+          "venture capital",
+          "bootstrapping",
+          "ownership",
+          "incentives",
+          "product"
+        ]
+      },
+      {
+        "id": "14b9ce14f8b2bca1",
+        "title": "Tibo: I made $10m+ from software. Ask me Anything.",
+        "url": "https://www.tmaker.io/blog/i-made-10m-from-software.-ask-me-anything",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-06-04",
+        "topics": [
+          "founder questions",
+          "growth plateau",
+          "distribution",
+          "acquisition stages",
+          "product",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "59243dce4b3a92fa",
+        "title": "Tibo: You spend more on AI than it makes you",
+        "url": "https://www.tmaker.io/blog/you-spend-more-on-ai-than-it-makes-you",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-05-28",
+        "topics": [
+          "AI agent economics",
+          "automation ROI",
+          "skepticism",
+          "trading analogy",
+          "acquisition",
+          "product"
+        ]
+      },
+      {
+        "id": "f50582fc959bcf85",
+        "title": "Tibo: Internet money is lonely (Here’s the fix)",
+        "url": "https://www.tmaker.io/blog/internet-money-is-lonely-here-s-the-fix",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-05-21",
+        "topics": [
+          "cofounders",
+          "remote work",
+          "relationships",
+          "founder community",
+          "product"
+        ]
+      },
+      {
+        "id": "adef4fc3f6a931d2",
+        "title": "Tibo: This pricing advice will make you millions",
+        "url": "https://www.tmaker.io/blog/this-pricing-advice-will-make-you-millions",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-05-14",
+        "topics": [
+          "pricing",
+          "credit card trial",
+          "free tier",
+          "support capacity",
+          "experiments",
+          "retention",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "2317ee49f6df6311",
+        "title": "Tibo: Why you can’t scale your software business",
+        "url": "https://www.tmaker.io/blog/why-you-can-t-scale-your-software-business",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-05-07",
+        "topics": [
+          "operating systems",
+          "pricing",
+          "focus",
+          "dogfooding",
+          "iteration"
+        ]
+      },
+      {
+        "id": "d7cf3ec24b9ede55",
+        "title": "Tibo: The only tools I use to run a $1M per month business",
+        "url": "https://www.tmaker.io/blog/the-only-tools-i-use-to-run-a-1m-per-month-business",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-04-30",
+        "topics": [
+          "tool stack",
+          "distribution",
+          "analytics",
+          "SEO",
+          "operations",
+          "product",
+          "seo"
+        ]
+      },
+      {
+        "id": "69fb3478dbd767f7",
+        "title": "Tibo: How we turned $300 into $3 million",
+        "url": "https://www.tmaker.io/blog/how-we-turned-300-into-3-million",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-04-23",
+        "topics": [
+          "Outrank",
+          "positioning",
+          "SEO automation",
+          "backlink network",
+          "acquisition",
+          "ai",
+          "distribution",
+          "revenue"
+        ]
+      },
+      {
+        "id": "32f3efd6dc606990",
+        "title": "Tibo: I’ve killed more products than most people launch",
+        "url": "https://www.tmaker.io/blog/i-ve-killed-more-products-than-most-people-launch",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-04-16",
+        "topics": [
+          "failed products",
+          "recurring demand",
+          "product format",
+          "kill criteria",
+          "launch"
+        ]
+      },
+      {
+        "id": "06922e965df8f1fc",
+        "title": "Tibo: 7 free tools to boost your marketing",
+        "url": "https://www.tmaker.io/blog/7-free-tools-to-boost-your-marketing",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-04-09",
+        "topics": [
+          "free tools",
+          "mini tools",
+          "SEO",
+          "content gaps",
+          "idea validation",
+          "seo",
+          "product"
+        ]
+      },
+      {
+        "id": "31e48506b93a6eea",
+        "title": "Tibo: How to win at social media with 0 followers",
+        "url": "https://www.tmaker.io/blog/how-to-win-at-social-media-with-0-followers",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-04-02",
+        "topics": [
+          "zero audience",
+          "distribution",
+          "community conversations",
+          "launch research"
+        ]
+      },
+      {
+        "id": "5e51faabfb9ba7c7",
+        "title": "Tibo: If I had to start over…",
+        "url": "https://www.tmaker.io/blog/if-i-had-to-start-over",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-03-26",
+        "topics": [
+          "starting over",
+          "validation",
+          "MVP",
+          "repeat use",
+          "acquisition sequencing",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "3a9792f446c1bb98",
+        "title": "Tibo: How I handle legal structure without losing my mind",
+        "url": "https://www.tmaker.io/blog/how-i-handle-legal-structure-without-losing-my-mind",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-03-19",
+        "topics": [
+          "legal structure",
+          "portfolio operations",
+          "ownership",
+          "profit sharing",
+          "revenue"
+        ]
+      },
+      {
+        "id": "a16149456ecb3b53",
+        "title": "Tibo: Why I'm Betting Against VC Money in 2026",
+        "url": "https://www.tmaker.io/blog/why-i-m-betting-against-vc-money-in-2026",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-03-12",
+        "topics": [
+          "bootstrapping",
+          "AI build costs",
+          "venture capital",
+          "distribution"
+        ]
+      },
+      {
+        "id": "66b565a2476142d4",
+        "title": "Tibo: SEO isn’t dead. Here’s the proof.",
+        "url": "https://www.tmaker.io/blog/seo-isn-t-dead.-here-s-the-proof",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-03-05",
+        "topics": [
+          "SEO",
+          "earned links",
+          "original data",
+          "launches",
+          "directories",
+          "link spam",
+          "product"
+        ]
+      },
+      {
+        "id": "3e2f068da8960917",
+        "title": "Tibo: Escape competition through authenticity",
+        "url": "https://www.tmaker.io/blog/escape-competition-through-authenticity",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-02-26",
+        "topics": [
+          "authenticity",
+          "curation",
+          "firsthand evidence",
+          "editorial judgment",
+          "ai"
+        ]
+      },
+      {
+        "id": "2d3232687924b3f8",
+        "title": "Tibo: Google will win the AI race",
+        "url": "https://www.tmaker.io/blog/google-will-win-the-ai-race",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-01-22",
+        "topics": [
+          "Google",
+          "AI competition",
+          "infrastructure",
+          "distribution",
+          "strategy",
+          "ai"
+        ]
+      },
+      {
+        "id": "99ef78a3178d0956",
+        "title": "Tibo: My Goals For 2026",
+        "url": "https://www.tmaker.io/blog/my-goals-for-2026",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-01-15",
+        "topics": [
+          "annual planning",
+          "portfolio experiments",
+          "personal priorities",
+          "defensibility",
+          "product",
+          "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "9952e2f592e55364",
+        "title": "Tibo: 5.6x Revenue Growth in 1 year (My 2025 Review)",
+        "url": "https://www.tmaker.io/blog/5.6x-revenue-growth-in-1-year-my-2025-review",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2026-01-09",
+        "topics": [
+          "annual review",
+          "portfolio revenue",
+          "growth attribution",
+          "product performance",
+          "product",
+          "distribution",
+          "revenue"
+        ]
+      },
+      {
+        "id": "a5fa49d3179055c7",
+        "title": "Tibo: Million Dollar Mindset Shift Going Into 2026",
+        "url": "https://www.tmaker.io/blog/million-dollar-mindset-shift-going-into-2026",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-12-18",
+        "topics": [
+          "AI commoditization",
+          "workflow value",
+          "integrations",
+          "defensibility",
+          "product"
+        ]
+      },
+      {
+        "id": "63e60115344b3d07",
+        "title": "Tibo: 5 Biggest Mistakes of 2025",
+        "url": "https://www.tmaker.io/blog/5-biggest-mistakes-of-2025",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-12-04",
+        "topics": [
+          "annual mistakes",
+          "Feather",
+          "portfolio focus",
+          "partnerships",
+          "opportunity cost"
+        ]
+      },
+      {
+        "id": "812f00f593369760",
+        "title": "Tibo: My First Ever Black Friday Deal",
+        "url": "https://www.tmaker.io/blog/my-first-ever-black-friday-deal",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-11-27",
+        "topics": [
+          "Black Friday",
+          "discounts",
+          "pricing",
+          "first month",
+          "customer selection",
+          "product",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "e8e7549e8967513a",
+        "title": "Tibo: I need your help",
+        "url": "https://www.tmaker.io/blog/i-need-your-help",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-11-20",
+        "topics": [
+          "umbrella brand",
+          "positioning",
+          "portfolio audience",
+          "naming"
+        ]
+      },
+      {
+        "id": "a6e103c9c667d8df",
+        "title": "Tibo: 15 Startup Truths You Need To Hear",
+        "url": "https://www.tmaker.io/blog/15-startup-truths-you-need-to-hear",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-11-13",
+        "topics": [
+          "startup principles",
+          "customer interviews",
+          "scope",
+          "shipping",
+          "affiliates",
+          "product",
+          "experiment",
+          "pricing"
+        ]
+      },
+      {
+        "id": "cdbb44fe9b95c19f",
+        "title": "Tibo: ChatGPT recommended your business!",
+        "url": "https://www.tmaker.io/blog/chatgpt-recommended-your-business",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-11-06",
+        "topics": [
+          "AI discovery",
+          "SEO",
+          "positioning",
+          "AI referral conversion",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "570f24a41f8b9a40",
+        "title": "Tibo: This will be my next $200k product",
+        "url": "https://www.tmaker.io/blog/this-will-be-my-next-200k-product",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-10-30",
+        "topics": [
+          "SuperX",
+          "cofounder fit",
+          "product execution",
+          "positioning",
+          "retention",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "eada66a08a2596cf",
+        "title": "Tibo: Is 360 degree marketing what you need?",
+        "url": "https://www.tmaker.io/blog/is-360-degree-marketing-what-you-need",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-10-23",
+        "topics": [
+          "founder-market fit",
+          "channel choice",
+          "delegation",
+          "marketing focus",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "d1862d3e093d1214",
+        "title": "Tibo: Are you building the cart before the horse?",
+        "url": "https://www.tmaker.io/blog/are-you-building-the-cart-before-the-horse",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-10-16",
+        "topics": [
+          "product-market fit",
+          "onboarding",
+          "activation",
+          "customer interviews",
+          "product"
+        ]
+      },
+      {
+        "id": "5580eb114403de23",
+        "title": "Tibo: We are all about to be jobless",
+        "url": "https://www.tmaker.io/blog/we-are-all-about-to-be-jobless",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-10-09",
+        "topics": [
+          "AI employment",
+          "causal inference",
+          "career resilience",
+          "distribution",
+          "ai"
+        ]
+      },
+      {
+        "id": "f61ef19dc851fe13",
+        "title": "Tibo: The social media game just changed",
+        "url": "https://www.tmaker.io/blog/the-social-media-game-just-changed",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-10-02",
+        "topics": [
+          "multi-platform content",
+          "distribution",
+          "platform risk",
+          "repurposing"
+        ]
+      },
+      {
+        "id": "4f3dc07d64ce9b45",
+        "title": "Tibo: The rules of software success",
+        "url": "https://www.tmaker.io/blog/the-rules-of-software-success",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-09-25",
+        "topics": [
+          "Nikita Bier",
+          "niche audience",
+          "early product",
+          "design",
+          "private beta",
+          "product"
+        ]
+      },
+      {
+        "id": "309f870a891c5c00",
+        "title": "Tibo: Trolling is the new trend",
+        "url": "https://www.tmaker.io/blog/trolling-is-the-new-trend",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-09-18",
+        "topics": [
+          "humor",
+          "attention",
+          "personal brand",
+          "content positioning",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "ac6bcbf339f59d5e",
+        "title": "Tibo: Why you can’t grow on X (until now)",
+        "url": "https://www.tmaker.io/blog/why-you-can-t-grow-on-x-until-now",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-09-11",
+        "topics": [
+          "content strategy",
+          "X growth",
+          "personal stories",
+          "sales content",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "ab56a7e729e10c8b",
+        "title": "Tibo: I bought a new product and made it free",
+        "url": "https://www.tmaker.io/blog/i-bought-a-new-product-and-made-it-free",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-09-04",
+        "topics": [
+          "free resource",
+          "small acquisition",
+          "audience overlap",
+          "lead generation",
+          "product",
+          "paywall",
+          "experiment",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "991ca1280d59a4b8",
+        "title": "Tibo: App Mafia is Real (they are stealing your money)",
+        "url": "https://www.tmaker.io/blog/app-mafia-is-real-they-are-stealing-your-money",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-08-28",
+        "topics": [
+          "educational products",
+          "course quality",
+          "student outcomes",
+          "income claims"
+        ]
+      },
+      {
+        "id": "4ad9e2d34bdf8818",
+        "title": "Tibo: I just raised brains (not money)",
+        "url": "https://www.tmaker.io/blog/i-just-raised-brains-not-money",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-08-21",
+        "topics": [
+          "creator partnerships",
+          "micro equity",
+          "profit sharing",
+          "distribution"
+        ]
+      },
+      {
+        "id": "af4022f199c355e3",
+        "title": "Tibo: It’s my birthday! (you get a gift)",
+        "url": "https://www.tmaker.io/blog/it-s-my-birthday-you-get-a-gift",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-08-14",
+        "topics": [
+          "personal voice",
+          "birthday",
+          "community engagement",
+          "family",
+          "ai"
+        ]
+      },
+      {
+        "id": "2200a90405023fc6",
+        "title": "Tibo: Short video is the new oil",
+        "url": "https://www.tmaker.io/blog/short-video-is-the-new-oil",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-08-07",
+        "topics": [
+          "short video",
+          "TikTok",
+          "hooks",
+          "product demonstration",
+          "acquisition",
+          "experiment",
+          "product",
+          "creator",
+          "revenue",
+          "retention"
+        ]
+      },
+      {
+        "id": "81092c6284fcc8c5",
+        "title": "Tibo: Kill that project this summer",
+        "url": "https://www.tmaker.io/blog/kill-that-project-this-summer",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-07-31",
+        "topics": [
+          "project shutdown",
+          "opportunity cost",
+          "revenue",
+          "founder commitment",
+          "experiment"
+        ]
+      },
+      {
+        "id": "cfd8098ec86129d5",
+        "title": "Tibo: You are doing marketing wrong",
+        "url": "https://www.tmaker.io/blog/you-are-doing-marketing-wrong",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-07-24",
+        "topics": [
+          "acquisition model",
+          "sales cycle",
+          "launches",
+          "embedded software",
+          "acquisition",
+          "retention"
+        ]
+      },
+      {
+        "id": "fa7822405272af66",
+        "title": "Tibo: Ready for growth on X?",
+        "url": "https://www.tmaker.io/blog/ready-for-growth-on-x",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-07-17",
+        "topics": [
+          "SuperX",
+          "product history",
+          "X workflows",
+          "content discovery",
+          "product"
+        ]
+      },
+      {
+        "id": "c24c085dee005449",
+        "title": "Tibo: Mark Zuck just spent $100m on this?",
+        "url": "https://www.tmaker.io/blog/mark-zuck-just-spent-100m-on-this",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-07-10",
+        "topics": [
+          "AI talent",
+          "Meta",
+          "competition",
+          "applied products",
+          "ai",
+          "retention",
+          "product"
+        ]
+      },
+      {
+        "id": "66204e21d3aeb0a8",
+        "title": "Tibo: My 6 month recap…",
+        "url": "https://www.tmaker.io/blog/my-6-month-recap",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-07-03",
+        "topics": [
+          "portfolio review",
+          "distribution",
+          "SEO",
+          "AEO",
+          "GEO",
+          "product",
+          "ai",
+          "revenue",
+          "seo"
+        ]
+      },
+      {
+        "id": "a8afbbb8dc4be847",
+        "title": "Tibo: Small builders are in danger",
+        "url": "https://www.tmaker.io/blog/small-builders-are-in-danger",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-06-26",
+        "topics": [
+          "trust",
+          "brand",
+          "product proliferation",
+          "partnerships",
+          "product"
+        ]
+      },
+      {
+        "id": "dfa1920568bd5eb5",
+        "title": "Tibo: Outrank just hit $60,000/month",
+        "url": "https://www.tmaker.io/blog/outrank-just-hit-60-000/month",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-06-18",
+        "topics": [
+          "Outrank",
+          "AI discovery",
+          "backlinks",
+          "network effects",
+          "roadmap",
+          "revenue"
+        ]
+      },
+      {
+        "id": "8176c627cfabe73d",
+        "title": "Tibo: I'm Competing in Public (Here's Why)",
+        "url": "https://www.tmaker.io/blog/i-m-competing-in-public-here-s-why",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-06-12",
+        "topics": [
+          "PostSyncer",
+          "competition",
+          "build in public",
+          "positioning",
+          "acquisition",
+          "product",
+          "experiment"
+        ]
+      },
+      {
+        "id": "d9dc972d67cd4eb3",
+        "title": "Tibo: AI is beating humans. FAST.",
+        "url": "https://www.tmaker.io/blog/ai-is-beating-humans.-fast",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-06-04",
+        "topics": [
+          "AI progress",
+          "relationships",
+          "adaptability",
+          "founder skills",
+          "ai"
+        ]
+      },
+      {
+        "id": "949b84f692f63dd3",
+        "title": "Tibo: Stop building in vaccum",
+        "url": "https://www.tmaker.io/blog/stop-building-in-vaccum",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-05-28",
+        "topics": [
+          "validation",
+          "same audience",
+          "shipping experiments",
+          "distribution",
+          "product",
+          "creator",
+          "launch"
+        ]
+      },
+      {
+        "id": "0bf2a98520ea0df1",
+        "title": "Tibo: You can’t fail if you do this",
+        "url": "https://www.tmaker.io/blog/you-can-t-fail-if-you-do-this",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-05-22",
+        "topics": [
+          "failure",
+          "resilience",
+          "learning",
+          "founder mindset"
+        ]
+      },
+      {
+        "id": "4dd0995215e44e53",
+        "title": "Tibo: Your business will extinct in 3 years",
+        "url": "https://www.tmaker.io/blog/your-business-will-extinct-in-3-years",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-05-15",
+        "topics": [
+          "content",
+          "distribution",
+          "free resources",
+          "customer education",
+          "product"
+        ]
+      },
+      {
+        "id": "9bcf94bcf677dabc",
+        "title": "Tibo: Learning won’t save you. This will:",
+        "url": "https://www.tmaker.io/blog/learning-won-t-save-you.-this-will",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-05-08",
+        "topics": [
+          "active learning",
+          "shipping",
+          "feedback loops",
+          "focus"
+        ]
+      },
+      {
+        "id": "148693d22d047bf7",
+        "title": "Tibo: You don’t need a new prompt",
+        "url": "https://www.tmaker.io/blog/you-don-t-need-a-new-prompt",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-05-01",
+        "topics": [
+          "AI prompting",
+          "context",
+          "first-party data",
+          "examples",
+          "ai"
+        ]
+      },
+      {
+        "id": "4e8390f2af6a079e",
+        "title": "Tibo: You can just do things",
+        "url": "https://www.tmaker.io/blog/you-can-just-do-things",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-04-24",
+        "topics": [
+          "agency",
+          "initiative",
+          "small experiments",
+          "work samples"
+        ]
+      },
+      {
+        "id": "7361ec53d5565685",
+        "title": "Tibo: My app makes $850 per day",
+        "url": "https://www.tmaker.io/blog/my-app-makes-850-per-day",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-04-17",
+        "topics": [
+          "Outrank",
+          "customer outcome",
+          "positioning",
+          "SEO education",
+          "acquisition",
+          "revenue"
+        ]
+      },
+      {
+        "id": "c219adf93009cf6c",
+        "title": "Tibo: Why I reject $1k/mo clients",
+        "url": "https://www.tmaker.io/blog/why-i-reject-1k/mo-clients",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-04-10",
+        "topics": [
+          "service scope",
+          "unit economics",
+          "SaaS versus agency",
+          "customer fit",
+          "product"
+        ]
+      },
+      {
+        "id": "1b35ebc71b7635d2",
+        "title": "Tibo: Is this the end of Revid?",
+        "url": "https://www.tmaker.io/blog/is-this-the-end-of-revid",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-04-03",
+        "topics": [
+          "AI platform risk",
+          "workflow differentiation",
+          "integrations",
+          "Revid"
+        ]
+      },
+      {
+        "id": "cdb6ff67e8ee1cbb",
+        "title": "Tibo: I put $100k behind this bet",
+        "url": "https://www.tmaker.io/blog/why-i-am-investing-100k-into-google-and-meta",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-03-27",
+        "topics": [
+          "historical investment thesis",
+          "advertising platforms",
+          "AI economics",
+          "product",
+          "distribution",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "02d8fa68e7bff103",
+        "title": "Tibo: I’m afraid",
+        "url": "https://www.tmaker.io/blog/i-m-afraid",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-03-20",
+        "topics": [
+          "founder uncertainty",
+          "risk",
+          "small actions",
+          "resilience",
+          "ai",
+          "experiment"
+        ]
+      },
+      {
+        "id": "1511e83083e1a599",
+        "title": "Tibo: $100,000 in 2 weeks",
+        "url": "https://www.tmaker.io/blog/100-000-in-2-weeks",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-03-12",
+        "topics": [
+          "Pieter Levels",
+          "AI-built game",
+          "storytelling",
+          "launch narrative",
+          "launch",
+          "product",
+          "revenue",
+          "retention"
+        ]
+      },
+      {
+        "id": "2efc2dba8c4ccd2c",
+        "title": "Tibo: 7 steps to building a business",
+        "url": "https://www.tmaker.io/blog/7-steps-to-building-a-business",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-03-05",
+        "topics": [
+          "idea discovery",
+          "MVP",
+          "validation",
+          "acquisition",
+          "retention"
+        ]
+      },
+      {
+        "id": "fa7cc498cb21309a",
+        "title": "Tibo: How I raised $500k and wasted them",
+        "url": "https://www.tmaker.io/blog/how-i-raised-500k-and-wasted-them",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-02-26",
+        "topics": [
+          "MagiCats",
+          "funding",
+          "failure",
+          "willingness to pay",
+          "team size"
+        ]
+      },
+      {
+        "id": "755de4a1102d087d",
+        "title": "Tibo: Your SEO strategy just got busted",
+        "url": "https://www.tmaker.io/blog/your-seo-strategy-just-got-busted",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-02-19",
+        "topics": [
+          "SEO",
+          "original experience",
+          "technical detail",
+          "AI summaries",
+          "ai"
+        ]
+      },
+      {
+        "id": "5dfbe25a3cf184e6",
+        "title": "Tibo: Can you copy a product and outgrow them?",
+        "url": "https://www.tmaker.io/blog/can-you-copy-a-product-and-outgrow-them",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-02-12",
+        "topics": [
+          "education",
+          "workflow differentiation",
+          "customer success",
+          "competition",
+          "product"
+        ]
+      },
+      {
+        "id": "f027777431d10886",
+        "title": "Tibo: 100k MRR loading…",
+        "url": "https://www.tmaker.io/blog/100k-mrr-loading",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-02-05",
+        "topics": [
+          "cofounder hiring",
+          "work samples",
+          "trial project",
+          "communication",
+          "hiring"
+        ]
+      },
+      {
+        "id": "c13c1165a474f82f",
+        "title": "Tibo: Product Hunt just did an Undertaker",
+        "url": "https://www.tmaker.io/blog/product-hunt-just-did-an-undertaker",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-01-29",
+        "topics": [
+          "Product Hunt",
+          "Uneed",
+          "launch attribution",
+          "audience fit",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "ef4e1f8d1f9a90d1",
+        "title": "Tibo: Adding dark mode added 10k revenue",
+        "url": "https://www.tmaker.io/blog/adding-dark-mode-added-10k-revenue",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-01-15",
+        "topics": [
+          "prioritization",
+          "first users",
+          "busywork",
+          "product validation",
+          "revenue",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "e757f9746d355435",
+        "title": "Tibo: New year, New me (I’m back!)",
+        "url": "https://www.tmaker.io/blog/new-year-new-me-i-m-back",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2025-01-08",
+        "topics": [
+          "annual review",
+          "portfolio priorities",
+          "AI strategy",
+          "family",
+          "distribution",
+          "ai",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "544eb21440b1a882",
+        "title": "Tibo: Can 2 hours change your 2025?",
+        "url": "https://www.tmaker.io/blog/can-2-hours-change-your-2025",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-12-18",
+        "topics": [
+          "annual review",
+          "content audit",
+          "shipping review",
+          "decision journal",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "c97be433cd92466d",
+        "title": "Tibo: You’re not late to the party",
+        "url": "https://www.tmaker.io/blog/you-re-not-late-to-the-party",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-12-12",
+        "topics": [
+          "AI adoption",
+          "underserved niches",
+          "customer education",
+          "market timing"
+        ]
+      },
+      {
+        "id": "c0a6b5599f0f2298",
+        "title": "Tibo: People trolling your product is a good thing",
+        "url": "https://www.tmaker.io/blog/people-trolling-your-product-is-a-good-thing",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-12-04",
+        "topics": [
+          "feedback triage",
+          "product focus",
+          "small fixes",
+          "Outrank",
+          "product"
+        ]
+      },
+      {
+        "id": "bd2aac6d97d5f1bc",
+        "title": "Tibo: Launching a new SaaS!",
+        "url": "https://www.tmaker.io/blog/launching-a-new-saas",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-11-27",
+        "topics": [
+          "Outrank launch",
+          "service to software",
+          "customer problem",
+          "SEO",
+          "launch"
+        ]
+      },
+      {
+        "id": "f3e4a5061f2ca16f",
+        "title": "Tibo: What is the ideal pricing for a SaaS",
+        "url": "https://www.tmaker.io/blog/what-is-the-ideal-pricing-for-a-saas",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-11-20",
+        "topics": [
+          "SaaS pricing",
+          "value",
+          "cohorts",
+          "grandfathering",
+          "trial conversion",
+          "product"
+        ]
+      },
+      {
+        "id": "7daaae656d093dd1",
+        "title": "Tibo: All SaaS businesses will go to $0",
+        "url": "https://www.tmaker.io/blog/all-saas-businesses-will-go-to-0",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-11-13",
+        "topics": [
+          "AI commoditization",
+          "distribution",
+          "portfolio risk",
+          "founder responsibilities"
+        ]
+      },
+      {
+        "id": "af4f2f7791e4fe94",
+        "title": "Tibo: I just lost $20,000.",
+        "url": "https://www.tmaker.io/blog/i-just-lost-20-000",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-11-07",
+        "topics": [
+          "failed project",
+          "screen recorder",
+          "hiring",
+          "scope",
+          "audience fit"
+        ]
+      },
+      {
+        "id": "dac028f33d89a0b3",
+        "title": "Tibo: Why am I building 5 companies at once?",
+        "url": "https://www.tmaker.io/blog/why-am-i-building-5-companies-at-once",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-10-31",
+        "topics": [
+          "portfolio strategy",
+          "shared audience",
+          "cofounders",
+          "small teams",
+          "creator",
+          "product",
+          "distribution",
+          "launch"
+        ]
+      },
+      {
+        "id": "4e31968e464cafb9",
+        "title": "Tibo: A New Era Begins!",
+        "url": "https://www.tmaker.io/blog/a-new-era-begins",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-10-24",
+        "topics": [
+          "portfolio transition",
+          "partnerships",
+          "distribution",
+          "experimentation",
+          "product"
+        ]
+      },
+      {
+        "id": "c2019da754686c18",
+        "title": "Tibo: Now’s the time!",
+        "url": "https://www.tmaker.io/blog/now-is-the-time",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-10-17",
+        "topics": [
+          "AI tools",
+          "early entrepreneurship",
+          "global distribution",
+          "small teams",
+          "distribution"
+        ]
+      },
+      {
+        "id": "0bbf6f20345751cb",
+        "title": "Tibo: We’re going ALL IN!",
+        "url": "https://www.tmaker.io/blog/we-are-going-all-in",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-10-10",
+        "topics": [
+          "Feather",
+          "newsletter",
+          "dogfooding",
+          "product expansion",
+          "product"
+        ]
+      },
+      {
+        "id": "847503317582f4f5",
+        "title": "Tibo: A new chapter for Typeframes",
+        "url": "https://www.tmaker.io/blog/a-new-chapter-for-typeframes",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-10-03",
+        "topics": [
+          "Typeframes",
+          "Revid",
+          "product shutdown",
+          "shared code",
+          "focus"
+        ]
+      },
+      {
+        "id": "aab0cc0574bbb4d2",
+        "title": "Tibo: Does your marketing follow the rules?",
+        "url": "https://www.tmaker.io/blog/does-your-marketing-follow-the-rules",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-09-26",
+        "topics": [
+          "SaaS marketing",
+          "sales cycles",
+          "launch cadence",
+          "trust",
+          "acquisition",
+          "launch"
+        ]
+      },
+      {
+        "id": "6ddecc735976aacd",
+        "title": "Tibo: The secret to shipping more",
+        "url": "https://www.tmaker.io/blog/the-secret-to-shipping-more",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-09-19",
+        "topics": [
+          "rapid experiments",
+          "weekly shipping",
+          "same audience",
+          "paid validation",
+          "product",
+          "experiment"
+        ]
+      },
+      {
+        "id": "54ba654981e27124",
+        "title": "Tibo: 50% growth in 3 months!",
+        "url": "https://www.tmaker.io/blog/50-growth-in-3-months",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-09-12",
+        "topics": [
+          "Feather",
+          "Notion Sites",
+          "editorial review",
+          "SEO cadence",
+          "acquisition",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "f4a050edab19e1f9",
+        "title": "Tibo: Are schools still relevant?",
+        "url": "https://www.tmaker.io/blog/are-schools-still-relevant",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-09-05",
+        "topics": [
+          "hiring",
+          "demonstrated ability",
+          "SEO contributor",
+          "credentials",
+          "seo",
+          "product"
+        ]
+      },
+      {
+        "id": "8b2db7f289da3dcb",
+        "title": "Tibo: This advice can save your business",
+        "url": "https://www.tmaker.io/blog/this-advice-can-save-your-business",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-08-29",
+        "topics": [
+          "AI product design",
+          "model upgrades",
+          "workflow value",
+          "specialization",
+          "product"
+        ]
+      },
+      {
+        "id": "676bd787cec90a78",
+        "title": "Tibo: Should you create content?",
+        "url": "https://www.tmaker.io/blog/should-you-create-content",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-08-29",
+        "topics": [
+          "founder content",
+          "small audience",
+          "trust",
+          "build in public",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "a9c0e33021248414",
+        "title": "Tibo: Social media growth in 2024",
+        "url": "https://www.tmaker.io/blog/social-media-growth-in-2024",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-08-24",
+        "topics": [
+          "social media",
+          "discovery",
+          "content quality",
+          "platform change",
+          "retention"
+        ]
+      },
+      {
+        "id": "92431c5ce5f84f6d",
+        "title": "Tibo: Smartness doesn’t lead to business growth. This does:",
+        "url": "https://www.tmaker.io/blog/smartness-doesn-t-lead-to-business-growth.-this-does",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-08-15",
+        "topics": [
+          "mini tools",
+          "consistency",
+          "experiments",
+          "SEO",
+          "process",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "12f27a2ac2c7d66f",
+        "title": "Tibo: Productivity as a Dad",
+        "url": "https://www.tmaker.io/blog/productivity-as-a-dad",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-08-07",
+        "topics": [
+          "parenting",
+          "operations",
+          "SEO",
+          "scheduled content",
+          "delegation",
+          "product",
+          "seo",
+          "ai"
+        ]
+      },
+      {
+        "id": "faf139a4d855120f",
+        "title": "Tibo: The Myth of Generalist Software",
+        "url": "https://www.tmaker.io/blog/the-myth-of-generalist-software",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2024-07-31",
+        "topics": [
+          "specialization",
+          "generalist software",
+          "customer jobs",
+          "product scope",
+          "product"
+        ]
+      },
+      {
+        "id": "a3306c2d4be7a05c",
+        "title": "Tibo: How I acquired Typeframes",
+        "url": "https://www.tmaker.io/blog/how-i-acquired-typeframes",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2023-10-27",
+        "topics": [
+          "Typeframes",
+          "acquisition",
+          "product opportunity",
+          "video",
+          "product"
+        ]
+      },
+      {
+        "id": "6fd4ba3f95d2b6c9",
+        "title": "Tibo: 😻 Sharing my Product Hunt Guide",
+        "url": "https://www.tmaker.io/blog/sharing-my-product-hunt-guide",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-05",
+        "publishedAt": "2023-10-18",
+        "topics": [
+          "Product Hunt",
+          "launch",
+          "idea feedback",
+          "discovery",
+          "product"
         ]
       }
     ]
