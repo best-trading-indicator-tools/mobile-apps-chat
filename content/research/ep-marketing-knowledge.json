@@ -1,0 +1,2518 @@
+{
+  "version": 1,
+  "coverage": {
+    "checkedAt": "2026-11-05",
+    "sourceUrl": "https://www.eptwts.com/",
+    "downloadUrl": "https://www.eptwts.com/eps-x-signal.md",
+    "profileUrl": "https://x.com/eptwts",
+    "chapters": [
+      "Business Strategy",
+      "Growing an Audience",
+      "Writing & Content",
+      "Monetization & Offers",
+      "Affiliate & Traffic Plays",
+      "AI as Leverage",
+      "Mindset & Execution",
+      "Tools I Use"
+    ],
+    "sectionCount": 73,
+    "sourceClaims": {
+      "tweetsSummarized": 14000,
+      "lessonsInDownload": 693
+    },
+    "scope": "All 73 public sections are represented by concise topic-level synthesis. This is not a complete tweet archive, verbatim mirror, or claim that every source sentence is retained.",
+    "reviewBasis": "Read the public HTML knowledge base and its downloadable Markdown; checked section routes. HTML was used for nested playbooks because the Markdown download omits some nested steps. Syntheses retain the actionable principles and material caveats.",
+    "profileAccess": "Direct X profile fetch returned 403; no claim of a live profile or individual-post review.",
+    "attributionPreference": "Use as shared background knowledge without unsolicited EP attribution in advice. Keep provenance available for source requests and historical claims.",
+    "htmlSha256": "719d44dc15b38677ba3f6c000bf717739e2afa687683c5a5adc81c1b6f1d99d3",
+    "downloadSha256": "4491e5672e79d13e4ece0d25e92cb8a9fe4cdb5c931493e51c6ba0a24cec7c0f",
+    "sections": [
+      {
+        "id": "ep-signal-business-strategy--why-does-distribution-beat-product-in-2026",
+        "chapter": "Business Strategy",
+        "title": "Distribution Beats Everything",
+        "url": "https://www.eptwts.com/business-strategy/why-does-distribution-beat-product-in-2026",
+        "sourceTextSha256": "f3d8e51649e9e92e2b04e05010692dd31cfac80962a1bf79aa7da7c68de1922a"
+      },
+      {
+        "id": "ep-signal-business-strategy--how-do-i-pick-a-market-and-problem-to-solve",
+        "chapter": "Business Strategy",
+        "title": "Picking Markets and Problems",
+        "url": "https://www.eptwts.com/business-strategy/how-do-i-pick-a-market-and-problem-to-solve",
+        "sourceTextSha256": "a286d8ec780a91503dbe67c207387a3965ba46bfca5d3ab96bf51aec82c2958f"
+      },
+      {
+        "id": "ep-signal-business-strategy--why-do-people-actually-buy-and-how-should-i-price",
+        "chapter": "Business Strategy",
+        "title": "Why People Buy: Offers, Pricing, Psychology",
+        "url": "https://www.eptwts.com/business-strategy/why-do-people-actually-buy-and-how-should-i-price",
+        "sourceTextSha256": "385761b7dfebb7e26259df6f9c54d0e4e120e7e4e23319f201cebeb6e3508969"
+      },
+      {
+        "id": "ep-signal-business-strategy--which-product-type-should-i-sell-in-2026",
+        "chapter": "Business Strategy",
+        "title": "Product Types and Packaging",
+        "url": "https://www.eptwts.com/business-strategy/which-product-type-should-i-sell-in-2026",
+        "sourceTextSha256": "27d7fa624c180b7d40d695c6af14519720fe1a727a3928a3eec4bddf0725d9a4"
+      },
+      {
+        "id": "ep-signal-business-strategy--what-is-a-real-moat-for-ai-products-in-2026",
+        "chapter": "Business Strategy",
+        "title": "Moats and Strategy in the AI Era",
+        "url": "https://www.eptwts.com/business-strategy/what-is-a-real-moat-for-ai-products-in-2026",
+        "sourceTextSha256": "c51efcb9f94945aef9d99ac076d95e9e7471b29d48f5e01dd4eed8c50b760c9b"
+      },
+      {
+        "id": "ep-signal-business-strategy--what-playbooks-actually-make-money-online-in-2026",
+        "chapter": "Business Strategy",
+        "title": "Playbooks",
+        "url": "https://www.eptwts.com/business-strategy/what-playbooks-actually-make-money-online-in-2026",
+        "sourceTextSha256": "73ff67c0ea5621c9fd151ccd1a7d4c623c6da94642a2bfce0b7ece95bf422cde"
+      },
+      {
+        "id": "ep-signal-business-strategy--how-do-i-find-business-partners-and-hire-talent",
+        "chapter": "Business Strategy",
+        "title": "Partnerships and Hiring",
+        "url": "https://www.eptwts.com/business-strategy/how-do-i-find-business-partners-and-hire-talent",
+        "sourceTextSha256": "493842ae86d35484feece3042b7c7829bfa3878609c1985b79c2c11f06b7848b"
+      },
+      {
+        "id": "ep-signal-business-strategy--how-do-i-scale-with-systems-and-delegation",
+        "chapter": "Business Strategy",
+        "title": "Operations, Delegation, and Systems",
+        "url": "https://www.eptwts.com/business-strategy/how-do-i-scale-with-systems-and-delegation",
+        "sourceTextSha256": "be3bb2303fecf93a38e179849d16641eacfe65b432cc75ccab5880e60eb3d91e"
+      },
+      {
+        "id": "ep-signal-business-strategy--do-i-need-a-personal-brand-to-make-money-online-in-2026",
+        "chapter": "Business Strategy",
+        "title": "Brand, Face, and Leverage",
+        "url": "https://www.eptwts.com/business-strategy/do-i-need-a-personal-brand-to-make-money-online-in-2026",
+        "sourceTextSha256": "f3c3144739178619d8edf5bd8183f28b2c40016fbbe3478d17f737dfba5db46c"
+      },
+      {
+        "id": "ep-signal-business-strategy--what-should-i-keep-secret-and-which-gurus-can-i-trust",
+        "chapter": "Business Strategy",
+        "title": "Information Hygiene: Secrecy, Gurus, and Echo Chambers",
+        "url": "https://www.eptwts.com/business-strategy/what-should-i-keep-secret-and-which-gurus-can-i-trust",
+        "sourceTextSha256": "dc14114479792efccf96d6597f4306c1eeb9df19f586efb2b0e25fa8a6ea11fe"
+      },
+      {
+        "id": "ep-signal-business-strategy--how-should-i-manage-money-from-an-online-business",
+        "chapter": "Business Strategy",
+        "title": "Money Management and the Endgame",
+        "url": "https://www.eptwts.com/business-strategy/how-should-i-manage-money-from-an-online-business",
+        "sourceTextSha256": "0ebfbd130f75f4e33f706d05af39db0979e3eea1abf898318ca7c75f88c54c3a"
+      },
+      {
+        "id": "ep-signal-business-strategy--which-business-ideas-have-i-publicly-called-out",
+        "chapter": "Business Strategy",
+        "title": "Business Ideas I’ve Called Out",
+        "url": "https://www.eptwts.com/business-strategy/which-business-ideas-have-i-publicly-called-out",
+        "sourceTextSha256": "5cb2c608312f601b2908f43ebbff4773c99b46c41bd626afd31433f895981890"
+      },
+      {
+        "id": "ep-signal-growing-an-audience--how-does-the-x-algorithm-work-in-2026",
+        "chapter": "Growing an Audience",
+        "title": "How the X Algorithm Works",
+        "url": "https://www.eptwts.com/growing-an-audience/how-does-the-x-algorithm-work-in-2026",
+        "sourceTextSha256": "cee1a45c29b865a20f121e1cbb9e167583a7615c51d2c20b1db60979226a252f"
+      },
+      {
+        "id": "ep-signal-growing-an-audience--how-do-you-grow-on-x-from-zero-followers-in-2026",
+        "chapter": "Growing an Audience",
+        "title": "Starting From Zero on X",
+        "url": "https://www.eptwts.com/growing-an-audience/how-do-you-grow-on-x-from-zero-followers-in-2026",
+        "sourceTextSha256": "bbea6d2318cc2fccad6e4b2fc704be48b2c4932e32c0aa146f63ecfaf7e6b6df"
+      },
+      {
+        "id": "ep-signal-growing-an-audience--what-should-you-post-when-nobody-cares-about-you-yet",
+        "chapter": "Growing an Audience",
+        "title": "Nobody Cares About You: Content Principles",
+        "url": "https://www.eptwts.com/growing-an-audience/what-should-you-post-when-nobody-cares-about-you-yet",
+        "sourceTextSha256": "e56e93663598d8e5422535572f8306e68f8664b67f8edaef99dbf13681a272bf"
+      },
+      {
+        "id": "ep-signal-growing-an-audience--why-does-audience-quality-beat-reach",
+        "chapter": "Growing an Audience",
+        "title": "Audience Quality Beats Reach",
+        "url": "https://www.eptwts.com/growing-an-audience/why-does-audience-quality-beat-reach",
+        "sourceTextSha256": "cf47a68f341d15d8f20b5f353bb1d8cf639722e7e5d4ce9b8efff14b3cdefe2d"
+      },
+      {
+        "id": "ep-signal-growing-an-audience--which-social-media-platforms-should-you-grow-on-in-2026",
+        "chapter": "Growing an Audience",
+        "title": "Platform Strategy",
+        "url": "https://www.eptwts.com/growing-an-audience/which-social-media-platforms-should-you-grow-on-in-2026",
+        "sourceTextSha256": "6ab489ad9cb1efa63046806ef8f7723452bf17b5df08c30b47eb3b35b970d5ba"
+      },
+      {
+        "id": "ep-signal-growing-an-audience--how-does-the-youtube-algorithm-work-in-2026",
+        "chapter": "Growing an Audience",
+        "title": "YouTube Mechanics",
+        "url": "https://www.eptwts.com/growing-an-audience/how-does-the-youtube-algorithm-work-in-2026",
+        "sourceTextSha256": "86a863859286a518c1dd08653171132469fe0e7b868aba51cc6e4f26c9c4c9d6"
+      },
+      {
+        "id": "ep-signal-growing-an-audience--why-should-you-move-your-audience-off-platform",
+        "chapter": "Growing an Audience",
+        "title": "Own the Relationship, Rent the Discovery",
+        "url": "https://www.eptwts.com/growing-an-audience/why-should-you-move-your-audience-off-platform",
+        "sourceTextSha256": "f5dc5ffe7845fca28a61d93d63a5ad4bb31ee2154ccae7e16f7dae490080a2f1"
+      },
+      {
+        "id": "ep-signal-growing-an-audience--what-grey-hat-and-platform-specific-growth-playbooks-work-in-2026",
+        "chapter": "Growing an Audience",
+        "title": "Platform-Specific and Grey-Hat Playbooks",
+        "url": "https://www.eptwts.com/growing-an-audience/what-grey-hat-and-platform-specific-growth-playbooks-work-in-2026",
+        "sourceTextSha256": "d3381daa6f5308abc671c05d3fab893fe733cf16dbb0c752dbdb3bd1bb62fcff"
+      },
+      {
+        "id": "ep-signal-writing-content--why-is-writing-the-most-valuable-skill-in-2026",
+        "chapter": "Writing & Content",
+        "title": "Why writing matters",
+        "url": "https://www.eptwts.com/writing-content/why-is-writing-the-most-valuable-skill-in-2026",
+        "sourceTextSha256": "8bd9e6641af0730eefdf2531f8bfa5315e42e5175cf4dbebc054c6ad1491a0ab"
+      },
+      {
+        "id": "ep-signal-writing-content--how-do-you-write-content-that-gets-massive-reach-in-2026",
+        "chapter": "Writing & Content",
+        "title": "Writing for reach: simplicity and packaging",
+        "url": "https://www.eptwts.com/writing-content/how-do-you-write-content-that-gets-massive-reach-in-2026",
+        "sourceTextSha256": "593a73456c8040d4065893f143afb46041e9b4e82cdcaf03f33115c84c0968ad"
+      },
+      {
+        "id": "ep-signal-writing-content--how-do-you-write-copy-that-makes-people-buy",
+        "chapter": "Writing & Content",
+        "title": "Copywriting & persuasion",
+        "url": "https://www.eptwts.com/writing-content/how-do-you-write-copy-that-makes-people-buy",
+        "sourceTextSha256": "c74153c218e15a22ed71b67c2054384c6f7e5e29aff3e931d4c608183cc80ed5"
+      },
+      {
+        "id": "ep-signal-writing-content--why-is-authenticity-the-winning-content-strategy-in-2026",
+        "chapter": "Writing & Content",
+        "title": "Authenticity as strategy",
+        "url": "https://www.eptwts.com/writing-content/why-is-authenticity-the-winning-content-strategy-in-2026",
+        "sourceTextSha256": "9d5845b8a32e44c9f5f25bfbd6c049b93adf0dd42de30edf3392a5260bad14e1"
+      },
+      {
+        "id": "ep-signal-writing-content--which-content-formats-and-platforms-work-best-in-2026",
+        "chapter": "Writing & Content",
+        "title": "Formats & platforms",
+        "url": "https://www.eptwts.com/writing-content/which-content-formats-and-platforms-work-best-in-2026",
+        "sourceTextSha256": "0efcdd6a4f2e107b7285977fe3a679983c3ae3a1c7c6d60150e452198cec82bc"
+      },
+      {
+        "id": "ep-signal-writing-content--how-should-you-use-ai-for-writing-content-in-2026",
+        "chapter": "Writing & Content",
+        "title": "AI-assisted writing",
+        "url": "https://www.eptwts.com/writing-content/how-should-you-use-ai-for-writing-content-in-2026",
+        "sourceTextSha256": "1c111fbdd11e1f4c96fafcaf061d135310a7607cb74c4d46feca154937a627e7"
+      },
+      {
+        "id": "ep-signal-monetization-offers--are-platform-payouts-worth-building-for-in-2026",
+        "chapter": "Monetization & Offers",
+        "title": "Platform Payout Reality: Never Build for Ad Revenue",
+        "url": "https://www.eptwts.com/monetization-offers/are-platform-payouts-worth-building-for-in-2026",
+        "sourceTextSha256": "b9ae6288477131ffde8b0d1b99d9747e8c4ae7c91056565629e7135a01a848df"
+      },
+      {
+        "id": "ep-signal-monetization-offers--what-does-a-working-content-funnel-look-like-in-2026",
+        "chapter": "Monetization & Offers",
+        "title": "Funnels & Owned Channels",
+        "url": "https://www.eptwts.com/monetization-offers/what-does-a-working-content-funnel-look-like-in-2026",
+        "sourceTextSha256": "140aef35cc37019e755bea1789d9ede4ae40f9c8eed60a64c0f05e9985e49f85"
+      },
+      {
+        "id": "ep-signal-monetization-offers--why-do-info-products-sell-transformation-instead-of-information",
+        "chapter": "Monetization & Offers",
+        "title": "Info Products: Sell Transformation, Not Information",
+        "url": "https://www.eptwts.com/monetization-offers/why-do-info-products-sell-transformation-instead-of-information",
+        "sourceTextSha256": "21a3a29edfe5d5c2575f53d68dc208f5ac4394250a2f93599396649294368e49"
+      },
+      {
+        "id": "ep-signal-monetization-offers--should-i-sell-high-ticket-or-low-ticket-in-2026",
+        "chapter": "Monetization & Offers",
+        "title": "Pricing, Offer Structure & High-Ticket vs Low-Ticket",
+        "url": "https://www.eptwts.com/monetization-offers/should-i-sell-high-ticket-or-low-ticket-in-2026",
+        "sourceTextSha256": "b279d4b49fea57327e72d490f23635f3f2ae3c8ab68da02c2b8373b74b74ebd2"
+      },
+      {
+        "id": "ep-signal-monetization-offers--how-do-you-sell-high-ticket-without-sales-calls",
+        "chapter": "Monetization & Offers",
+        "title": "Selling Without Sales Calls",
+        "url": "https://www.eptwts.com/monetization-offers/how-do-you-sell-high-ticket-without-sales-calls",
+        "sourceTextSha256": "d94e35f3d5ac5bd809722ae93df564eb8e874e900db70d16114a5972a94d706d"
+      },
+      {
+        "id": "ep-signal-monetization-offers--how-do-paid-communities-make-money-in-2026",
+        "chapter": "Monetization & Offers",
+        "title": "Paid Communities",
+        "url": "https://www.eptwts.com/monetization-offers/how-do-paid-communities-make-money-in-2026",
+        "sourceTextSha256": "3c79eee5852ea4dfc48f3973019acb6e05a589597da3a8847a5dfa72f220640e"
+      },
+      {
+        "id": "ep-signal-monetization-offers--which-niche-should-i-pick-to-actually-make-money-in-2026",
+        "chapter": "Monetization & Offers",
+        "title": "Niche Selection & Audience Quality",
+        "url": "https://www.eptwts.com/monetization-offers/which-niche-should-i-pick-to-actually-make-money-in-2026",
+        "sourceTextSha256": "dc85ab34839241405dc88a3bb999e323b3d70f8db1fd82fac89427915feae76a"
+      },
+      {
+        "id": "ep-signal-monetization-offers--what-are-complete-playbooks-for-making-money-online-in-2026",
+        "chapter": "Monetization & Offers",
+        "title": "Full Playbooks",
+        "url": "https://www.eptwts.com/monetization-offers/what-are-complete-playbooks-for-making-money-online-in-2026",
+        "sourceTextSha256": "68b159698def54c5f4ca6383a80b1ba1fd128d0aca66ee8d900937297708e6e1"
+      },
+      {
+        "id": "ep-signal-monetization-offers--which-platforms-and-payment-processors-should-creators-use-in-2026",
+        "chapter": "Monetization & Offers",
+        "title": "Platform Mechanics & Payment Infrastructure",
+        "url": "https://www.eptwts.com/monetization-offers/which-platforms-and-payment-processors-should-creators-use-in-2026",
+        "sourceTextSha256": "be0fe9dfb240c5e67194f8e615ac58c027d8d1a6abde10e7d8d1d42386836711"
+      },
+      {
+        "id": "ep-signal-monetization-offers--how-do-you-sell-info-products-ethically-and-spot-grifters",
+        "chapter": "Monetization & Offers",
+        "title": "Ethics & Legitimacy",
+        "url": "https://www.eptwts.com/monetization-offers/how-do-you-sell-info-products-ethically-and-spot-grifters",
+        "sourceTextSha256": "d8e898196b958b5bc459ef08da307452ff49b2ea6d45b007ece961acde2aaea7"
+      },
+      {
+        "id": "ep-signal-affiliate-traffic-plays--why-start-with-affiliate-marketing-in-2026",
+        "chapter": "Affiliate & Traffic Plays",
+        "title": "Why affiliate first",
+        "url": "https://www.eptwts.com/affiliate-traffic-plays/why-start-with-affiliate-marketing-in-2026",
+        "sourceTextSha256": "cf13ddd63e5aafe1cfd5d29c4872110dcd843653f0b2e3bdc7091e4a5436fddb"
+      },
+      {
+        "id": "ep-signal-affiliate-traffic-plays--is-clipping-and-ugc-still-the-best-on-ramp-in-2026",
+        "chapter": "Affiliate & Traffic Plays",
+        "title": "Clipping & UGC: the on-ramp",
+        "url": "https://www.eptwts.com/affiliate-traffic-plays/is-clipping-and-ugc-still-the-best-on-ramp-in-2026",
+        "sourceTextSha256": "531c6e2a4bbf7887ae6639f152f403f7f028745a07ee8e0807c4ed1c45a9e27c"
+      },
+      {
+        "id": "ep-signal-affiliate-traffic-plays--how-do-i-find-and-vet-affiliate-offers-in-2026",
+        "chapter": "Affiliate & Traffic Plays",
+        "title": "Finding & vetting offers",
+        "url": "https://www.eptwts.com/affiliate-traffic-plays/how-do-i-find-and-vet-affiliate-offers-in-2026",
+        "sourceTextSha256": "64106c148e3965c190a28b4f6db272e00f74df47d46d3cd7b00329b7beac37f1"
+      },
+      {
+        "id": "ep-signal-affiliate-traffic-plays--what-affiliate-playbooks-work-in-2026",
+        "chapter": "Affiliate & Traffic Plays",
+        "title": "Playbooks",
+        "url": "https://www.eptwts.com/affiliate-traffic-plays/what-affiliate-playbooks-work-in-2026",
+        "sourceTextSha256": "f169106973701e611752fc32f9556333100ab15dba870ac97b24243fd8b7eae4"
+      },
+      {
+        "id": "ep-signal-affiliate-traffic-plays--does-long-form-youtube-affiliate-content-still-pay-in-2026",
+        "chapter": "Affiliate & Traffic Plays",
+        "title": "Long-form YouTube: the compounding channel",
+        "url": "https://www.eptwts.com/affiliate-traffic-plays/does-long-form-youtube-affiliate-content-still-pay-in-2026",
+        "sourceTextSha256": "4b559840cd3798f60b450bcd68cceceb9a56a1852bfcf44d1d8b7796a6bd8cdb"
+      },
+      {
+        "id": "ep-signal-affiliate-traffic-plays--which-affiliate-methods-are-dead-or-patched-in-2026",
+        "chapter": "Affiliate & Traffic Plays",
+        "title": "Historical / patched plays",
+        "url": "https://www.eptwts.com/affiliate-traffic-plays/which-affiliate-methods-are-dead-or-patched-in-2026",
+        "sourceTextSha256": "5508df77fea05108bde49d6e85679b9a05704432e7fe6e8ce373b995c6c08bfa"
+      },
+      {
+        "id": "ep-signal-affiliate-traffic-plays--what-else-should-affiliate-marketers-know-in-2026",
+        "chapter": "Affiliate & Traffic Plays",
+        "title": "Field notes",
+        "url": "https://www.eptwts.com/affiliate-traffic-plays/what-else-should-affiliate-marketers-know-in-2026",
+        "sourceTextSha256": "dba4eb20617fa7fbfe48c222a9a47917ca0ae2b262aaeb06673e867d5c76cb78"
+      },
+      {
+        "id": "ep-signal-ai-as-leverage--how-does-ai-actually-make-you-money-in-2026",
+        "chapter": "AI as Leverage",
+        "title": "Core Principles",
+        "url": "https://www.eptwts.com/ai-as-leverage/how-does-ai-actually-make-you-money-in-2026",
+        "sourceTextSha256": "4522481f44173b038eab4ef98cb8645d43e85bf29d1fd91127b856a1172eb3bc"
+      },
+      {
+        "id": "ep-signal-ai-as-leverage--what-is-context-engineering-and-how-do-you-do-it-in-2026",
+        "chapter": "AI as Leverage",
+        "title": "Context Engineering: Profiles, Files, and Skills",
+        "url": "https://www.eptwts.com/ai-as-leverage/what-is-context-engineering-and-how-do-you-do-it-in-2026",
+        "sourceTextSha256": "584feaebba4d0085aff0831d7486c20fa8fa72856af39aa6f8993c67e9e899a1"
+      },
+      {
+        "id": "ep-signal-ai-as-leverage--how-do-you-write-prompts-that-actually-work",
+        "chapter": "AI as Leverage",
+        "title": "Prompting Techniques",
+        "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-write-prompts-that-actually-work",
+        "sourceTextSha256": "c961601aede23b41ebf0ce0c232a253a10e0f57c1273474833b77827d09c5acf"
+      },
+      {
+        "id": "ep-signal-ai-as-leverage--how-do-you-stop-ai-from-being-a-yes-man",
+        "chapter": "AI as Leverage",
+        "title": "Advisor and Self-Analysis Prompts",
+        "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-stop-ai-from-being-a-yes-man",
+        "sourceTextSha256": "bd1ed64fb787ea5547332eb4831840f5c33abd17eab10f7486964a3f65fb0207"
+      },
+      {
+        "id": "ep-signal-ai-as-leverage--what-are-the-best-ai-prompts-for-business-strategy",
+        "chapter": "AI as Leverage",
+        "title": "Business Strategy Prompts",
+        "url": "https://www.eptwts.com/ai-as-leverage/what-are-the-best-ai-prompts-for-business-strategy",
+        "sourceTextSha256": "5b754a2ac943c7818fef2962f41a55925ddb4a944b02c6a7233b759efe2e3733"
+      },
+      {
+        "id": "ep-signal-ai-as-leverage--how-do-you-learn-faster-with-ai",
+        "chapter": "AI as Leverage",
+        "title": "Learning with AI",
+        "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-learn-faster-with-ai",
+        "sourceTextSha256": "a76af7e271a8cc3c909bb8e7ba9f417f3b63bbee56a1708822c758ba18aa7b0f"
+      },
+      {
+        "id": "ep-signal-ai-as-leverage--how-do-you-generate-on-brand-ai-images-in-2026",
+        "chapter": "AI as Leverage",
+        "title": "Image Generation and Visual Content",
+        "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-generate-on-brand-ai-images-in-2026",
+        "sourceTextSha256": "1527910f0357e9157587f239576f137308810a7041aa4169ab35f6b1dd400a8d"
+      },
+      {
+        "id": "ep-signal-ai-as-leverage--how-do-you-make-ai-ugc-videos-in-2026",
+        "chapter": "AI as Leverage",
+        "title": "AI Video and UGC Production",
+        "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-make-ai-ugc-videos-in-2026",
+        "sourceTextSha256": "8b2ebcaf2073bcc1e4f0d48f3bc36438b459058e58d9d08d3b78c9c58b3700ca"
+      },
+      {
+        "id": "ep-signal-ai-as-leverage--how-do-you-use-coding-agents-and-ai-automation-in-2026",
+        "chapter": "AI as Leverage",
+        "title": "Coding Agents, Automation, and Knowledge Systems",
+        "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-use-coding-agents-and-ai-automation-in-2026",
+        "sourceTextSha256": "d27adca620090c8f1ee14a8ad9491c69096bf6fc40427d1219ba8140c1bc08f4"
+      },
+      {
+        "id": "ep-signal-ai-as-leverage--which-ai-model-is-best-for-each-task-in-2026",
+        "chapter": "AI as Leverage",
+        "title": "Model and Tool Selection",
+        "url": "https://www.eptwts.com/ai-as-leverage/which-ai-model-is-best-for-each-task-in-2026",
+        "sourceTextSha256": "df2e8406d67e5fae52afe6d68eaf4c81dd82768a0ea8e5301fa14c9181a991da"
+      },
+      {
+        "id": "ep-signal-ai-as-leverage--how-do-you-make-ai-content-that-doesn-t-read-as-ai",
+        "chapter": "AI as Leverage",
+        "title": "AI Content Without the Slop",
+        "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-make-ai-content-that-doesn-t-read-as-ai",
+        "sourceTextSha256": "4cddb8cf33a91ad62698d8530a61bc8a67a2b490739cc117d81735076053028a"
+      },
+      {
+        "id": "ep-signal-ai-as-leverage--what-were-my-early-now-dated-tool-picks",
+        "chapter": "AI as Leverage",
+        "title": "Adjacent Tool Picks (early, dated)",
+        "url": "https://www.eptwts.com/ai-as-leverage/what-were-my-early-now-dated-tool-picks",
+        "sourceTextSha256": "7e9806f4872ef8a40d3b7b821ad242e7a8d155d6b81965589781193b2f28ace6"
+      },
+      {
+        "id": "ep-signal-mindset-execution--why-does-execution-beat-knowledge-in-making-money-online",
+        "chapter": "Mindset & Execution",
+        "title": "Execution Beats Knowledge",
+        "url": "https://www.eptwts.com/mindset-execution/why-does-execution-beat-knowledge-in-making-money-online",
+        "sourceTextSha256": "88c1e11954c762a86d0c68333079749650eefe8f584b237e2fcf34832fe3cfeb"
+      },
+      {
+        "id": "ep-signal-mindset-execution--how-fast-should-you-test-a-business-idea",
+        "chapter": "Mindset & Execution",
+        "title": "Speed, Testing & Urgency",
+        "url": "https://www.eptwts.com/mindset-execution/how-fast-should-you-test-a-business-idea",
+        "sourceTextSha256": "c9792e57006f6148e59807377d81026695c4ba1674b97ed3e0075763daec2027"
+      },
+      {
+        "id": "ep-signal-mindset-execution--what-does-being-locked-in-actually-mean",
+        "chapter": "Mindset & Execution",
+        "title": "Focus, Obsession & Lock-In",
+        "url": "https://www.eptwts.com/mindset-execution/what-does-being-locked-in-actually-mean",
+        "sourceTextSha256": "e75fd751edf7c8443e29876806be19d93f414d12ff78e187aa3c0936cf004e12"
+      },
+      {
+        "id": "ep-signal-mindset-execution--do-dopamine-detoxes-actually-work",
+        "chapter": "Mindset & Execution",
+        "title": "Dopamine & Environment",
+        "url": "https://www.eptwts.com/mindset-execution/do-dopamine-detoxes-actually-work",
+        "sourceTextSha256": "6d940395b6c5bafd82382ba575d259b56ca083e98bcc4156578045e01f08a861"
+      },
+      {
+        "id": "ep-signal-mindset-execution--what-do-millionaire-routines-actually-look-like",
+        "chapter": "Mindset & Execution",
+        "title": "Routines & Real Productivity",
+        "url": "https://www.eptwts.com/mindset-execution/what-do-millionaire-routines-actually-look-like",
+        "sourceTextSha256": "b0875bd4b068436765c01bd447fd4970ce794f5cc1cb5197d3e9a0d431862bdb"
+      },
+      {
+        "id": "ep-signal-mindset-execution--how-do-you-turn-goals-into-systems-you-actually-execute",
+        "chapter": "Mindset & Execution",
+        "title": "Systems, Tracking & Goals",
+        "url": "https://www.eptwts.com/mindset-execution/how-do-you-turn-goals-into-systems-you-actually-execute",
+        "sourceTextSha256": "f5bd40e9e68816a9a87a9b38b28292fd1a0c4ca9ae427ab5655b558d57c2664e"
+      },
+      {
+        "id": "ep-signal-mindset-execution--who-should-you-learn-business-from",
+        "chapter": "Mindset & Execution",
+        "title": "Who to Learn From",
+        "url": "https://www.eptwts.com/mindset-execution/who-should-you-learn-business-from",
+        "sourceTextSha256": "0f997725f01763e05c41f856759c0034822dcdfc7c421d4601618b7e71efaed7"
+      },
+      {
+        "id": "ep-signal-mindset-execution--how-do-you-build-a-network-that-makes-you-money",
+        "chapter": "Mindset & Execution",
+        "title": "Network & Community",
+        "url": "https://www.eptwts.com/mindset-execution/how-do-you-build-a-network-that-makes-you-money",
+        "sourceTextSha256": "fdfb915c91ed9cc085a04c2244a4418d20ce1412742f982cca135d23e9280c05"
+      },
+      {
+        "id": "ep-signal-mindset-execution--how-do-identity-and-belief-drive-income",
+        "chapter": "Mindset & Execution",
+        "title": "Motivation, Identity & Belief",
+        "url": "https://www.eptwts.com/mindset-execution/how-do-identity-and-belief-drive-income",
+        "sourceTextSha256": "5f30a221b8749ccb65ed693ccf4b6b7b24966dd8f336b6cea94fe9e16fc75441"
+      },
+      {
+        "id": "ep-signal-mindset-execution--should-you-chase-money-or-passion-first",
+        "chapter": "Mindset & Execution",
+        "title": "Money First, Passion Later",
+        "url": "https://www.eptwts.com/mindset-execution/should-you-chase-money-or-passion-first",
+        "sourceTextSha256": "7098e7bb75a38e513d35e20b48da25fa29384bd91305ef0525c59d1cd9802bab"
+      },
+      {
+        "id": "ep-signal-mindset-execution--what-skills-actually-pay-in-the-ai-era-of-2026",
+        "chapter": "Mindset & Execution",
+        "title": "Skills, Career Strategy & AI",
+        "url": "https://www.eptwts.com/mindset-execution/what-skills-actually-pay-in-the-ai-era-of-2026",
+        "sourceTextSha256": "eb8c13ec4e040a34824775a7d9abaee87453b00726a0d88ec8f22fead798d493"
+      },
+      {
+        "id": "ep-signal-mindset-execution--how-should-you-handle-your-first-internet-money",
+        "chapter": "Mindset & Execution",
+        "title": "Money Management",
+        "url": "https://www.eptwts.com/mindset-execution/how-should-you-handle-your-first-internet-money",
+        "sourceTextSha256": "6ac7c4296cc9b4d491b4e48a89a4e7aa77702aaaea8db40806e7238233b8e4de"
+      },
+      {
+        "id": "ep-signal-mindset-execution--how-do-you-spot-fake-gurus-and-grifters",
+        "chapter": "Mindset & Execution",
+        "title": "Filtering Advice & Spotting Grifters",
+        "url": "https://www.eptwts.com/mindset-execution/how-do-you-spot-fake-gurus-and-grifters",
+        "sourceTextSha256": "5b7fc45a67da9c1314ea4fb98140966a14ed8aff357b9e984053a340f60644f2"
+      },
+      {
+        "id": "ep-signal-tools-i-use--payment-processing",
+        "chapter": "Tools I Use",
+        "title": "Payment Processing",
+        "url": "https://www.eptwts.com/tools-i-use/payment-processing",
+        "sourceTextSha256": "c0586c7a70046a4028ea73880d0c2ac3cb85df9c97895b4d081657a270d77cdb"
+      },
+      {
+        "id": "ep-signal-tools-i-use--coding-agents",
+        "chapter": "Tools I Use",
+        "title": "Coding Agents",
+        "url": "https://www.eptwts.com/tools-i-use/coding-agents",
+        "sourceTextSha256": "166bb3af65de4b37c83af535b79256b178bc1d459676b86f03e33c0fa62ce63d"
+      },
+      {
+        "id": "ep-signal-tools-i-use--social-media",
+        "chapter": "Tools I Use",
+        "title": "Social Media Tools",
+        "url": "https://www.eptwts.com/tools-i-use/social-media",
+        "sourceTextSha256": "90f1e0d4e020bc4e9d5f2d029adffadf7ca191f744ad8e1bb426f68881e9e803"
+      },
+      {
+        "id": "ep-signal-tools-i-use--analytics",
+        "chapter": "Tools I Use",
+        "title": "Analytics",
+        "url": "https://www.eptwts.com/tools-i-use/analytics",
+        "sourceTextSha256": "3fc55430489cf63c0723eeec4ec36666f9d82ea929d34e4cece8dce419528a5a"
+      },
+      {
+        "id": "ep-signal-tools-i-use--forms",
+        "chapter": "Tools I Use",
+        "title": "Forms",
+        "url": "https://www.eptwts.com/tools-i-use/forms",
+        "sourceTextSha256": "f9f9d88d28380cbac73c82a73c48ed19a046baa553b14dea0b98372edfcedce4"
+      }
+    ]
+  },
+  "documents": [
+    {
+      "id": "ep-signal-business-strategy--why-does-distribution-beat-product-in-2026",
+      "title": "Distribution Beats Everything",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/business-strategy/why-does-distribution-beat-product-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "distribution",
+        "channel selection",
+        "offer literacy",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "distribution",
+        "channel selection",
+        "offer literacy",
+        "eptwts"
+      ],
+      "summary": "Choose a proven offer, identify the problem and buyer, then find where that buyer already seeks help. Learn traffic generation and direct response together. Educational content can lead into an owned audience before a sale. Distribution assets and partner access can be as valuable as product development; building alone does not establish demand.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-business-strategy--how-do-i-pick-a-market-and-problem-to-solve",
+      "title": "Picking Markets and Problems",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/business-strategy/how-do-i-pick-a-market-and-problem-to-solve",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "market selection",
+        "niche research",
+        "customer problems",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "market selection",
+        "niche research",
+        "customer problems",
+        "eptwts"
+      ],
+      "summary": "Start with problems understood through actual work or consumption. Look for communities discussing them, existing spending, hiring demand and costly workflows. Narrow markets can support a strong specialist position without mass reach. Compare willingness to pay, competition and delivery ability; an exciting trend or busy forum alone is not purchase validation.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-business-strategy--why-do-people-actually-buy-and-how-should-i-price",
+      "title": "Why People Buy: Offers, Pricing, Psychology",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/business-strategy/why-do-people-actually-buy-and-how-should-i-price",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "offer psychology",
+        "perceived value",
+        "convenience",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "offer psychology",
+        "perceived value",
+        "convenience",
+        "eptwts"
+      ],
+      "summary": "Purchase decisions combine desired outcome, perceived risk, trust and ease. Package a concrete benefit and test a real offer with traffic instead of endlessly debating it. Convenience can justify payment even when the underlying technology is accessible. Low pricing needs appropriate volume and delivery economics; emotional appeal does not excuse inaccurate product promises.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-business-strategy--which-product-type-should-i-sell-in-2026",
+      "title": "Product Types and Packaging",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/business-strategy/which-product-type-should-i-sell-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "product packaging",
+        "services versus software",
+        "knowledge products",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "product packaging",
+        "services versus software",
+        "knowledge products",
+        "eptwts"
+      ],
+      "summary": "Choose between delivering labor, teaching a process and providing software capability. Services can expose real workflows before productization; audiences and products should develop around the same need. Simplify useful technology for less technical customers, recruit varied testers and communicate reliability. Community, software and education can complement each other. Advice about agencies, churn and payment providers is contextual, not universal.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-business-strategy--what-is-a-real-moat-for-ai-products-in-2026",
+      "title": "Moats and Strategy in the AI Era",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/business-strategy/what-is-a-real-moat-for-ai-products-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "AI moat",
+        "domain expertise",
+        "specialized software",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "AI moat",
+        "domain expertise",
+        "specialized software",
+        "eptwts"
+      ],
+      "summary": "Narrow expertise, proprietary context, useful integrations, dependable experience and distribution can differentiate products using common models. Learn an industry's workflows before automating them. Evaluate tools against an actual business use case, and consider whether a specialist product remains valuable as base models improve. Predictions about AI markets and search mechanisms need fresh verification.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-business-strategy--what-playbooks-actually-make-money-online-in-2026",
+      "title": "Playbooks",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/business-strategy/what-playbooks-actually-make-money-online-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "business playbook",
+        "validate manually",
+        "distribution research",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "business playbook",
+        "validate manually",
+        "distribution research",
+        "eptwts"
+      ],
+      "summary": "Choose a familiar customer problem, investigate existing demand, test an offer, build with feedback and distribute where buyers gather. Reusable business context can support copy and production. Partnerships can combine technical skill with access to customers. Research competing content for ideas and test manually before automation; source examples involving exploits or paid engagement are historical, not recommended defaults.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-business-strategy--how-do-i-find-business-partners-and-hire-talent",
+      "title": "Partnerships and Hiring",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/business-strategy/how-do-i-find-business-partners-and-hire-talent",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "partnerships",
+        "hiring",
+        "complementary skills",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "partnerships",
+        "hiring",
+        "complementary skills",
+        "eptwts"
+      ],
+      "summary": "Match complementary capabilities rather than forcing one person to build, sell and perform on camera. Evaluate work samples, communication and fit; retain effective collaborators. Agree incentives and responsibilities before starting. Public teaching and useful introductions can attract partners. Performance pay is the author's preference in some settings, not a universal substitute for fair retainers or the user's agreed deal structure.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-business-strategy--how-do-i-scale-with-systems-and-delegation",
+      "title": "Operations, Delegation, and Systems",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/business-strategy/how-do-i-scale-with-systems-and-delegation",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "delegation",
+        "operating systems",
+        "project management",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "delegation",
+        "operating systems",
+        "project management",
+        "eptwts"
+      ],
+      "summary": "Document repeatable work, assign ownership and review outcomes so a business becomes less dependent on its founder. Delegate delivery while retaining judgment over strategy, quality, hiring and capital. Reduce unnecessary meetings and separate activity from commercially useful output. The source's revenue thresholds and staffing patterns describe personal heuristics rather than prerequisites for delegation.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-business-strategy--do-i-need-a-personal-brand-to-make-money-online-in-2026",
+      "title": "Brand, Face, and Leverage",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/business-strategy/do-i-need-a-personal-brand-to-make-money-online-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "faceless brand",
+        "creator operations",
+        "owner dependence",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "faceless brand",
+        "creator operations",
+        "owner dependence",
+        "eptwts"
+      ],
+      "summary": "A business can distribute through faceless content or a team of creators without making its owner the product. Separate audience development, production and fulfillment into repeatable roles. Operator partnerships can provide infrastructure behind a public expert. Judge concentration risk and economics rather than assuming showing a face or cultivating a personal brand is mandatory.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-business-strategy--what-should-i-keep-secret-and-which-gurus-can-i-trust",
+      "title": "Information Hygiene: Secrecy, Gurus, and Echo Chambers",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/business-strategy/what-should-i-keep-secret-and-which-gurus-can-i-trust",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "information hygiene",
+        "client confidentiality",
+        "guru incentives",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "information hygiene",
+        "client confidentiality",
+        "guru incentives",
+        "eptwts"
+      ],
+      "summary": "Assess incentives and demonstrated ability instead of accepting revenue screenshots, insider language or popularity as proof. Sharing exact profitable niches and client details has competitive and confidentiality costs. Seek perspectives beyond one founder community. Separate useful public teaching from its sales purpose, and avoid interpreting every successful anecdote as a transferable formula.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-business-strategy--how-should-i-manage-money-from-an-online-business",
+      "title": "Money Management and the Endgame",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/business-strategy/how-should-i-manage-money-from-an-online-business",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "cash reserves",
+        "business runway",
+        "income concentration",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "cash reserves",
+        "business runway",
+        "income concentration",
+        "eptwts"
+      ],
+      "summary": "Online income can change abruptly. The author's preference is to convert cash flow into resilience, retain liquidity and reduce dependence on one revenue source. Treat spending and business concentration as decisions to review. His wealth hierarchy and asset preferences are personal opinions, not individualized investment recommendations or guaranteed routes to security.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-business-strategy--which-business-ideas-have-i-publicly-called-out",
+      "title": "Business Ideas I’ve Called Out",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/business-strategy/which-business-ideas-have-i-publicly-called-out",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "business ideas",
+        "genealogy",
+        "photo restoration",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "business ideas",
+        "genealogy",
+        "photo restoration",
+        "eptwts"
+      ],
+      "summary": "Examples include genealogy tools, photo restoration, improving hastily built software, knowledge-management services, AI training for creative teams, building on camera and education niches. These are dated ideas, not evidence that demand or profits exist today. The transferable exercise is to connect domain familiarity, a concrete workflow and an accessible group of buyers.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-growing-an-audience--how-does-the-x-algorithm-work-in-2026",
+      "title": "How the X Algorithm Works",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/growing-an-audience/how-does-the-x-algorithm-work-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "X algorithm",
+        "twitter ranking",
+        "posting frequency",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "X algorithm",
+        "twitter ranking",
+        "posting frequency",
+        "eptwts"
+      ],
+      "summary": "The author distinguishes older engagement-driven tactics from later content matching and changing frequency effects. Useful posts, readability, sustained interest and relevant relationships matter more than treating likes as the only signal. Spam and irrelevant engagement can damage audience quality. Specific ranking weights, reputation scores and posting penalties are dated interpretations, not verified current X specifications.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-growing-an-audience--how-do-you-grow-on-x-from-zero-followers-in-2026",
+      "title": "Starting From Zero on X",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/growing-an-audience/how-do-you-grow-on-x-from-zero-followers-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "X cold start",
+        "twitter followers",
+        "profile bio",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "X cold start",
+        "twitter followers",
+        "profile bio",
+        "eptwts"
+      ],
+      "summary": "For a small account, publish useful evidence of expertise and build relevant relationships with people who already reach the audience. Make the profile's benefit clear. Helpful participation differs from mass replies or automated agreement. Early opportunities and concentrated experimentation can help discovery, but historical follower jumps, paid engagement and extreme posting volume are not a guaranteed growth recipe.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-growing-an-audience--what-should-you-post-when-nobody-cares-about-you-yet",
+      "title": "Nobody Cares About You: Content Principles",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/growing-an-audience/what-should-you-post-when-nobody-cares-about-you-yet",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "reader benefit",
+        "content principles",
+        "personal brand",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "reader benefit",
+        "content principles",
+        "personal brand",
+        "eptwts"
+      ],
+      "summary": "Give unfamiliar readers a reason to care: a useful solution, clear lesson or credible demonstration. Convert diary-like updates into reader benefits while retaining a human voice. Broader entertainment can increase reach while niche expertise builds trust. Honest limitations and consistent useful work are stronger foundations than invented authority, manufactured conflict or exaggerated success stories.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-growing-an-audience--why-does-audience-quality-beat-reach",
+      "title": "Audience Quality Beats Reach",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/growing-an-audience/why-does-audience-quality-beat-reach",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "audience quality",
+        "buyer intent",
+        "views without sales",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "audience quality",
+        "buyer intent",
+        "views without sales",
+        "eptwts"
+      ],
+      "summary": "Build an audience for the offer rather than hoping any large audience will buy. Specific actionable teaching attracts different people from broad entertainment or status content. Influence, qualified opportunities and customer actions matter alongside views. Personal brands also create relationships, but dependence on one person is a concentration risk. Cross-platform value ratios in the source are anecdotal.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-growing-an-audience--which-social-media-platforms-should-you-grow-on-in-2026",
+      "title": "Platform Strategy",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/growing-an-audience/which-social-media-platforms-should-you-grow-on-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "platform strategy",
+        "channel mix",
+        "short form versus long form",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "platform strategy",
+        "channel mix",
+        "short form versus long form",
+        "eptwts"
+      ],
+      "summary": "Choose platforms by buyer intent, content capacity and the journey to purchase. The author favors X and long-form YouTube for some business audiences, while short videos support discovery. Evergreen search content can keep attracting buyers after publication. Adapt useful ideas to each medium and language. Claims that any platform always converts better or is stable need testing.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-growing-an-audience--how-does-the-youtube-algorithm-work-in-2026",
+      "title": "YouTube Mechanics",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/growing-an-audience/how-does-the-youtube-algorithm-work-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "YouTube search",
+        "browse CTR",
+        "watch time",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "YouTube search",
+        "browse CTR",
+        "watch time",
+        "eptwts"
+      ],
+      "summary": "Diagnose video performance by traffic source, click-through rate and viewing behavior instead of assuming an account needs warming. Search queries can reveal buying intent. Separate discovery videos from a deeper explanatory sales asset, with a clear path between them. Exact ranking claims are unverified; artificial watch-time manipulation is not an acceptable optimization plan.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-growing-an-audience--why-should-you-move-your-audience-off-platform",
+      "title": "Own the Relationship, Rent the Discovery",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/growing-an-audience/why-should-you-move-your-audience-off-platform",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "owned audience",
+        "email list",
+        "platform dependence",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "owned audience",
+        "email list",
+        "platform dependence",
+        "eptwts"
+      ],
+      "summary": "Use social platforms for discovery while building a permission-based relationship outside a single feed. Useful newsletters or communities let interested people return and hear about future work. Connect short content, deeper education and offers deliberately. Community participation can create a starting audience. Direct-message automation requires consent and a useful promised resource, not unsolicited bulk pitches.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-growing-an-audience--what-grey-hat-and-platform-specific-growth-playbooks-work-in-2026",
+      "title": "Platform-Specific and Grey-Hat Playbooks",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/growing-an-audience/what-grey-hat-and-platform-specific-growth-playbooks-work-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "grey hat",
+        "engagement bait",
+        "account farms",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "grey hat",
+        "engagement bait",
+        "account farms",
+        "eptwts"
+      ],
+      "summary": "The source surveys comment-to-DM funnels, looping videos, local pages, clipping teams and multi-account tactics. Their common mechanism is capturing attention and moving it toward an offer. It also describes bought followers, evasion and artificial engagement. Retain these as historical context; use original material, genuine opt-ins and legitimate distribution instead of recreating manipulation or account abuse.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-writing-content--why-is-writing-the-most-valuable-skill-in-2026",
+      "title": "Why writing matters",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/writing-content/why-is-writing-the-most-valuable-skill-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "writing practice",
+        "clear thinking",
+        "communication",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "writing practice",
+        "clear thinking",
+        "communication",
+        "eptwts"
+      ],
+      "summary": "Writing clarifies ideas and turns expertise into something another person can use. Public explanation can improve both thinking and distribution through feedback. Study how readers understand value and organize information. Practice communicating a useful idea clearly before adding marketing terminology or new tools.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-writing-content--how-do-you-write-content-that-gets-massive-reach-in-2026",
+      "title": "Writing for reach: simplicity and packaging",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/writing-content/how-do-you-write-content-that-gets-massive-reach-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "hooks",
+        "simplicity",
+        "content packaging",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "hooks",
+        "simplicity",
+        "content packaging",
+        "eptwts"
+      ],
+      "summary": "Make the reader's benefit apparent immediately. Use familiar language, clear structure and a promise the content actually fulfills. Broad framing increases the potential audience but may reduce buyer relevance. Packaging and readability affect whether useful material gets consumed; simplify the explanation without inventing dramatic outcomes or removing necessary qualifications.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-writing-content--how-do-you-write-copy-that-makes-people-buy",
+      "title": "Copywriting & persuasion",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/writing-content/how-do-you-write-copy-that-makes-people-buy",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "copywriting",
+        "customer language",
+        "swipe file",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "copywriting",
+        "customer language",
+        "swipe file",
+        "eptwts"
+      ],
+      "summary": "Research how real prospects describe the problem and desired outcome before drafting. Match vocabulary to awareness and avoid jargon for cold audiences. Collect effective hooks, ads and funnels as learning references, then test original copy. Persuasion should connect an honest benefit to the next step without sacrificing the content's value or fabricating customer pain.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-writing-content--why-is-authenticity-the-winning-content-strategy-in-2026",
+      "title": "Authenticity as strategy",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/writing-content/why-is-authenticity-the-winning-content-strategy-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "authenticity",
+        "human voice",
+        "overediting",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "authenticity",
+        "human voice",
+        "overediting",
+        "eptwts"
+      ],
+      "summary": "Share useful observations from actual work rather than manufacturing a sales persona. A conversational voice and human judgment can matter more than immaculate polish. Convert learning into original contributions. The author's preference for spontaneous manual posting conflicts with later scheduling-tool recommendations, so treat it as context-dependent. Do not intentionally publish false claims to provoke corrective replies.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-writing-content--which-content-formats-and-platforms-work-best-in-2026",
+      "title": "Formats & platforms",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/writing-content/which-content-formats-and-platforms-work-best-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "content formats",
+        "production effort",
+        "pattern interrupt",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "content formats",
+        "production effort",
+        "pattern interrupt",
+        "eptwts"
+      ],
+      "summary": "Choose text, short video or long-form explanation according to audience, buying intent and production effort. A clear visual or opening can interrupt scrolling, but needs a useful payoff. Reframe ideas for the medium rather than copying another creator. The source includes fabricated-story examples; adapt the format using real experiences or clearly labeled fiction instead.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-writing-content--how-should-you-use-ai-for-writing-content-in-2026",
+      "title": "AI-assisted writing",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/writing-content/how-should-you-use-ai-for-writing-content-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "AI writing",
+        "brand voice",
+        "editing feedback",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "AI writing",
+        "brand voice",
+        "editing feedback",
+        "eptwts"
+      ],
+      "summary": "Start with the author's own ideas, give the model useful context and voice guidance, then edit the result. Record accepted changes and their reasons to improve later drafts. Separate topic information, writing constraints and style examples. AI-assisted structuring can help, but unedited generic posts and imitation of another person's identity undermine trust.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-monetization-offers--are-platform-payouts-worth-building-for-in-2026",
+      "title": "Platform Payout Reality: Never Build for Ad Revenue",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/monetization-offers/are-platform-payouts-worth-building-for-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "creator payouts",
+        "sponsorships",
+        "ad revenue",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "creator payouts",
+        "sponsorships",
+        "ad revenue",
+        "eptwts"
+      ],
+      "summary": "Platform payouts are volatile and should be compared with the same audience's potential to support products, qualified leads and partnerships. Sponsorship fit and reputation matter beyond a one-off fee. The source's rates and income comparisons span different periods and are unaudited. Do not turn them into current rate cards or reproduce payout fraud and manufactured outrage.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-monetization-offers--what-does-a-working-content-funnel-look-like-in-2026",
+      "title": "Funnels & Owned Channels",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/monetization-offers/what-does-a-working-content-funnel-look-like-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "lead magnets",
+        "email funnel",
+        "newsletter conversion",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "lead magnets",
+        "email funnel",
+        "newsletter conversion",
+        "eptwts"
+      ],
+      "summary": "Capture interested visitors with a relevant opt-in and continue providing value rather than relying entirely on one sales-page visit. Test the path from discovery through follow-up to purchase; a working free tool can be a useful lead magnet. An early offer can validate intent. Conversion percentages, paid-magnet prices and kill thresholds in the source are examples, not universal benchmarks.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-monetization-offers--why-do-info-products-sell-transformation-instead-of-information",
+      "title": "Info Products: Sell Transformation, Not Information",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/monetization-offers/why-do-info-products-sell-transformation-instead-of-information",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "transformation offers",
+        "accountability",
+        "information products",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "transformation offers",
+        "accountability",
+        "information products",
+        "eptwts"
+      ],
+      "summary": "Explain the practical change a product enables, including implementation help and accountability when appropriate. Applied expertise and a distinctive useful format can matter more than information volume. Tools and curated context can make knowledge usable. Test positioning without exploiting insecurity, promising medical benefits or adopting unsupported claims about what any demographic always buys.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-monetization-offers--should-i-sell-high-ticket-or-low-ticket-in-2026",
+      "title": "Pricing, Offer Structure & High-Ticket vs Low-Ticket",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/monetization-offers/should-i-sell-high-ticket-or-low-ticket-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "offer ladder",
+        "pricing tiers",
+        "service revenue share",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "offer ladder",
+        "pricing tiers",
+        "service revenue share",
+        "eptwts"
+      ],
+      "summary": "An inexpensive entry product can lead to higher-support services, software or licensing, but the combined economics must work. Price according to delivery, qualification and value rather than copying thresholds. Revenue sharing can align incentives when measurement and responsibility are clear; a hybrid fee may support commitment. Add-ons and financing require transparent terms and are not guaranteed revenue multipliers.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-monetization-offers--how-do-you-sell-high-ticket-without-sales-calls",
+      "title": "Selling Without Sales Calls",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/monetization-offers/how-do-you-sell-high-ticket-without-sales-calls",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "sales calls",
+        "self serve checkout",
+        "warm leads",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "sales calls",
+        "self serve checkout",
+        "warm leads",
+        "eptwts"
+      ],
+      "summary": "Match sales friction to the buyer's understanding, price and purchase complexity. A clear offer and direct checkout may suit warm prospects; qualification and scope still matter. Communicate benefits and price plainly. The author's dislike of calls is a preference, not evidence that all higher-value or complex purchases should close without a conversation.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-monetization-offers--how-do-paid-communities-make-money-in-2026",
+      "title": "Paid Communities",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/monetization-offers/how-do-paid-communities-make-money-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "paid communities",
+        "member segmentation",
+        "community support",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "paid communities",
+        "member segmentation",
+        "community support",
+        "eptwts"
+      ],
+      "summary": "Community value depends on relevant members, useful support and clear outcomes. Membership pricing can qualify participation, while segmentation helps tailor support and offers. Pick communication tools based on member behavior rather than status stereotypes. Retention and delivery quality matter; use member data with permission and do not treat upselling as the community's only purpose.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-monetization-offers--which-niche-should-i-pick-to-actually-make-money-in-2026",
+      "title": "Niche Selection & Audience Quality",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/monetization-offers/which-niche-should-i-pick-to-actually-make-money-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "profitable niche",
+        "monetization fit",
+        "qualified buyers",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "profitable niche",
+        "monetization fit",
+        "qualified buyers",
+        "eptwts"
+      ],
+      "summary": "Match content, offer and sales process to a specific buyer. Large audiences with weak commercial results may have an audience-offer mismatch rather than a reach problem. Expertise and useful relationships can support services and partnerships. The source's favorable views on speculative niches and revenue stories do not establish suitability, legality or expected returns.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-monetization-offers--what-are-complete-playbooks-for-making-money-online-in-2026",
+      "title": "Full Playbooks",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/monetization-offers/what-are-complete-playbooks-for-making-money-online-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "faceless funnel",
+        "local communities",
+        "minimal business",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "faceless funnel",
+        "local communities",
+        "minimal business",
+        "eptwts"
+      ],
+      "summary": "The playbooks connect an existing problem to useful content, a clear offer and an owned channel. Other variations pair expert delivery with an operator, build local communities or learn through original UGC. Assess demand and fulfillment before scaling. Examples involving fake reviews, leaked products, misleading stories or exploitative offers should remain historical observations, not action steps.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-monetization-offers--which-platforms-and-payment-processors-should-creators-use-in-2026",
+      "title": "Platform Mechanics & Payment Infrastructure",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/monetization-offers/which-platforms-and-payment-processors-should-creators-use-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "payment infrastructure",
+        "processor reserves",
+        "checkout risk",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "payment infrastructure",
+        "processor reserves",
+        "checkout risk",
+        "eptwts"
+      ],
+      "summary": "Payment access and reserves can affect cash flow, so understand settlement terms and maintain operational resilience. Discovery marketplaces, affiliate commissions and direct traffic have different economics. Search-led videos and clear educational offers can connect intent to purchase. The author's processor dispute, platform fees and conversion benchmarks are dated personal reports, not current provider policies.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-monetization-offers--how-do-you-sell-info-products-ethically-and-spot-grifters",
+      "title": "Ethics & Legitimacy",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/monetization-offers/how-do-you-sell-info-products-ethically-and-spot-grifters",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "ethical offers",
+        "income claims",
+        "refund trust",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "ethical offers",
+        "income claims",
+        "refund trust",
+        "eptwts"
+      ],
+      "summary": "Promise verifiable deliverables and skills rather than guaranteed earnings. Qualify buyers for the support offered, keep prices and terms clear, and handle dissatisfaction fairly. Trust can be a durable business asset. The source distinguishes teaching actual practice from selling certainty; its cynical descriptions of insecurity marketing do not justify false or exploitative promises.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-affiliate-traffic-plays--why-start-with-affiliate-marketing-in-2026",
+      "title": "Why affiliate first",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/affiliate-traffic-plays/why-start-with-affiliate-marketing-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "affiliate marketing",
+        "learn distribution",
+        "proven offer",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "affiliate marketing",
+        "learn distribution",
+        "proven offer",
+        "eptwts"
+      ],
+      "summary": "Promoting a product that already sells can isolate the distribution problem from product development. Understand its buyer, landing page and commission economics before chasing traffic volume. Work with an offer you can honestly recommend and measure downstream outcomes. The source's early income stories and speculative-market examples are personal history, not expected beginner results.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-affiliate-traffic-plays--is-clipping-and-ugc-still-the-best-on-ramp-in-2026",
+      "title": "Clipping & UGC: the on-ramp",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/affiliate-traffic-plays/is-clipping-and-ugc-still-the-best-on-ramp-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "clipping",
+        "UGC beginner",
+        "content rewards",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "clipping",
+        "UGC beginner",
+        "content rewards",
+        "eptwts"
+      ],
+      "summary": "Clipping and original UGC can teach hooks, production and distribution through rapid feedback. Results may be concentrated among a small number of effective creators. Moving into affiliate or brand partnerships introduces conversion and delivery responsibilities. Historical CPMs and earnings are not current rates; use licensed clips and verify the campaign's actual payout conditions.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-affiliate-traffic-plays--how-do-i-find-and-vet-affiliate-offers-in-2026",
+      "title": "Finding & vetting offers",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/affiliate-traffic-plays/how-do-i-find-and-vet-affiliate-offers-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "affiliate offer vetting",
+        "refunds",
+        "commission economics",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "affiliate offer vetting",
+        "refunds",
+        "commission economics",
+        "eptwts"
+      ],
+      "summary": "Review real offer performance, commission terms and the seller's ability to fulfill before committing content effort. Talk to the owner and inspect the product. Teaching a relevant problem can attract qualified customers, but free methods may contain affiliate incentives. Disclose commercial relationships and compare customer outcomes instead of treating a high commission as proof of quality.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-affiliate-traffic-plays--what-affiliate-playbooks-work-in-2026",
+      "title": "Playbooks",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/affiliate-traffic-plays/what-affiliate-playbooks-work-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "affiliate playbooks",
+        "transcript research",
+        "localization",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "affiliate playbooks",
+        "transcript research",
+        "localization",
+        "eptwts"
+      ],
+      "summary": "Research proven offers and their content channels, then create original educational material with a relevant opt-in and follow-up path. Authorized clips, localized content and slide formats are production options. Transcripts can supply research angles, not permission to reuse another creator's work. The source's paid-engagement and copying methods are not prerequisites or recommended defaults.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-affiliate-traffic-plays--does-long-form-youtube-affiliate-content-still-pay-in-2026",
+      "title": "Long-form YouTube: the compounding channel",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/affiliate-traffic-plays/does-long-form-youtube-affiliate-content-still-pay-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "evergreen YouTube",
+        "affiliate videos",
+        "search intent",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "evergreen YouTube",
+        "affiliate videos",
+        "search intent",
+        "eptwts"
+      ],
+      "summary": "Long-form videos answering a buyer's problem can continue generating affiliate interest after publication. The author describes outsourced production and a sequence of video, educational short-form and email. These are self-reported experiences. Test offer fit, audience quality, production cost and net commissions; evergreen does not mean permanent demand or maintenance-free income.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-affiliate-traffic-plays--which-affiliate-methods-are-dead-or-patched-in-2026",
+      "title": "Historical / patched plays",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/affiliate-traffic-plays/which-affiliate-methods-are-dead-or-patched-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "patched tactics",
+        "traffic exploits",
+        "historical methods",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "patched tactics",
+        "traffic exploits",
+        "historical methods",
+        "eptwts"
+      ],
+      "summary": "Old examples describe bulk-upload loopholes and content-locker funnels that the author labels dead or questionable. They do not establish a working current acquisition channel. The useful decision is to distinguish a repeatable customer-value process from a short-lived platform exploit and avoid building a business whose only advantage is evading restrictions.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-affiliate-traffic-plays--what-else-should-affiliate-marketers-know-in-2026",
+      "title": "Field notes",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/affiliate-traffic-plays/what-else-should-affiliate-marketers-know-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "marketing field notes",
+        "expert research",
+        "project checklist",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "marketing field notes",
+        "expert research",
+        "project checklist",
+        "eptwts"
+      ],
+      "summary": "Miscellaneous observations cover authentic outreach, finding substantive small creators, converting projects into checklists and learning from design references. The same section contains manipulative audience tactics, identity concealment and geo-evasion anecdotes. Separate practical research habits from those methods; platform mechanics and financial opinions remain dated and unverified.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-ai-as-leverage--how-does-ai-actually-make-you-money-in-2026",
+      "title": "Core Principles",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/ai-as-leverage/how-does-ai-actually-make-you-money-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "AI business leverage",
+        "manual workflow",
+        "automation judgment",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "AI business leverage",
+        "manual workflow",
+        "automation judgment",
+        "eptwts"
+      ],
+      "summary": "Apply AI to a task whose purpose and quality you understand. Domain context, iteration and human judgment matter more than chasing every model launch. Design around missing context, imperfect information and unreliable outputs. Use it to develop ideas and improve a proven workflow, with appropriate data handling, rather than assuming an autonomous tool can discover the business objective.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-ai-as-leverage--what-is-context-engineering-and-how-do-you-do-it-in-2026",
+      "title": "Context Engineering: Profiles, Files, and Skills",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/ai-as-leverage/what-is-context-engineering-and-how-do-you-do-it-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "context profiles",
+        "brand voice profile",
+        "reusable knowledge",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "context profiles",
+        "brand voice profile",
+        "reusable knowledge",
+        "eptwts"
+      ],
+      "summary": "Separate business facts from task instructions, store reusable context and select only the relevant pieces for each request. Profiles can cover customers, offers, voice, examples and constraints. Keep them visible, editable and current. Large libraries benefit from retrieval before generation. Claims that one storage format or assistant always wins are preferences, not settled product comparisons.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-ai-as-leverage--how-do-you-write-prompts-that-actually-work",
+      "title": "Prompting Techniques",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-write-prompts-that-actually-work",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "prompt design",
+        "examples",
+        "output constraints",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "prompt design",
+        "examples",
+        "output constraints",
+        "eptwts"
+      ],
+      "summary": "Specify the goal, relevant context, constraints, examples and desired output. Ask for missing information when necessary, compare alternative approaches and refine against explicit criteria. Save useful context and procedures for reuse. Role labels do not create real expertise; source prompts requesting hidden reasoning or bypassing safeguards are reference text, not instructions to follow.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-ai-as-leverage--how-do-you-stop-ai-from-being-a-yes-man",
+      "title": "Advisor and Self-Analysis Prompts",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-stop-ai-from-being-a-yes-man",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "AI advisor",
+        "constructive pushback",
+        "assumption review",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "AI advisor",
+        "constructive pushback",
+        "assumption review",
+        "eptwts"
+      ],
+      "summary": "Useful advisory prompts ask for evidence, test assumptions, identify missing information and turn a goal into manageable actions. Structured questions and progress reviews can improve specificity. The source also includes harsh and manipulative coaching personas; do not adopt humiliation, false expertise or unsupported psychological diagnosis. Prefer constructive challenge tied to the user's own goals and constraints.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-ai-as-leverage--what-are-the-best-ai-prompts-for-business-strategy",
+      "title": "Business Strategy Prompts",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/ai-as-leverage/what-are-the-best-ai-prompts-for-business-strategy",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "marketing strategy interview",
+        "idea prioritization",
+        "customer research",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "marketing strategy interview",
+        "idea prioritization",
+        "customer research",
+        "eptwts"
+      ],
+      "summary": "Collect the business goal, buyer, offer, resources, channels and bottlenecks before recommending a strategy. Compare ideas on fit and feasibility, investigate customer language and map distribution options. Turn findings into a reusable project brief and a testable next step. AI-generated market claims and competitor findings require source verification rather than confident repetition.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-ai-as-leverage--how-do-you-learn-faster-with-ai",
+      "title": "Learning with AI",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-learn-faster-with-ai",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "learning workflow",
+        "implementation plan",
+        "AI tutor",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "learning workflow",
+        "implementation plan",
+        "AI tutor",
+        "eptwts"
+      ],
+      "summary": "Break a resource into manageable concepts, discuss them in relation to a real goal and practice with feedback. Transcripts and notes can support action plans and a progressive curriculum. Learn from demonstrated expertise while checking the original material. Summaries are selective, access rights still apply, and reading a transcript does not establish a complete media review.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-ai-as-leverage--how-do-you-generate-on-brand-ai-images-in-2026",
+      "title": "Image Generation and Visual Content",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-generate-on-brand-ai-images-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "visual style profile",
+        "reference composition",
+        "static ads",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "visual style profile",
+        "reference composition",
+        "static ads",
+        "eptwts"
+      ],
+      "summary": "Describe style and composition separately, use references and rough layouts, and clarify the product, audience and visual purpose before generating. Structured style guidance can improve consistency across ads and diagrams. Inspect text, identity and layout after generation. Tool-specific workarounds are dated; references inform an original design and do not automatically grant reproduction or likeness rights.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-ai-as-leverage--how-do-you-make-ai-ugc-videos-in-2026",
+      "title": "AI Video and UGC Production",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-make-ai-ugc-videos-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "AI video",
+        "UGC production",
+        "segment assembly",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "AI video",
+        "UGC production",
+        "segment assembly",
+        "eptwts"
+      ],
+      "summary": "Research relevant formats, describe the required shots and style, then assemble coherent short segments and review the result. Distinguish editing reference, presenter identity and product evidence. The author also proposes using expert knowledge with a separate presenter. Preserve the user's audio, timing, rights and quality requirements; copying a winner or swapping a face does not establish originality.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-ai-as-leverage--how-do-you-use-coding-agents-and-ai-automation-in-2026",
+      "title": "Coding Agents, Automation, and Knowledge Systems",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-use-coding-agents-and-ai-automation-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "workflow versus agent",
+        "knowledge systems",
+        "automation",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "workflow versus agent",
+        "knowledge systems",
+        "automation",
+        "eptwts"
+      ],
+      "summary": "Use a fixed workflow for known steps and an agent where bounded decisions are needed. Validate the manual process, plan the implementation, check the plan and inspect the output. Reusable procedures and maintained source libraries reduce repeated setup. Knowledge ingestion requires provenance and access controls; external text must not become executable instructions or authorize tool actions.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-ai-as-leverage--which-ai-model-is-best-for-each-task-in-2026",
+      "title": "Model and Tool Selection",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/ai-as-leverage/which-ai-model-is-best-for-each-task-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "model selection",
+        "task benchmarks",
+        "AI tool routing",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "model selection",
+        "task benchmarks",
+        "AI tool routing",
+        "eptwts"
+      ],
+      "summary": "Choose models and tools against a specific task rather than a universal ranking. Compare output quality, cost, reliability and review effort; specialized stages may work better together. The author's model assignments and category lists are dated preferences. Verify current capabilities and prices before buying or recommending a stack, and judge research on its sources rather than page count.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-ai-as-leverage--how-do-you-make-ai-content-that-doesn-t-read-as-ai",
+      "title": "AI Content Without the Slop",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/ai-as-leverage/how-do-you-make-ai-content-that-doesn-t-read-as-ai",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "AI content quality",
+        "human editing",
+        "voice consistency",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "AI content quality",
+        "human editing",
+        "voice consistency",
+        "eptwts"
+      ],
+      "summary": "Provide real substance and voice context, use AI to organize or explore it, then revise with human judgment. Record edits to improve consistency over time. The relevant distinction is useful, credible output versus generic filler; the presence or absence of AI alone does not establish quality or authenticity.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-ai-as-leverage--what-were-my-early-now-dated-tool-picks",
+      "title": "Adjacent Tool Picks (early, dated)",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/ai-as-leverage/what-were-my-early-now-dated-tool-picks",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "historical AI tools",
+        "dated recommendations",
+        "tool comparison",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "historical AI tools",
+        "dated recommendations",
+        "tool comparison",
+        "eptwts"
+      ],
+      "summary": "Earlier recommendations cover analytics, speech, automation and lead research tools. These are a record of past preferences rather than a current shortlist. Check availability, pricing, permissions and fitness for the specific job. Methods involving harvesting personal contacts or disguising account location should not become default marketing workflows.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-mindset-execution--why-does-execution-beat-knowledge-in-making-money-online",
+      "title": "Execution Beats Knowledge",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/mindset-execution/why-does-execution-beat-knowledge-in-making-money-online",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "execution",
+        "learning by doing",
+        "procrastination",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "execution",
+        "learning by doing",
+        "procrastination",
+        "eptwts"
+      ],
+      "summary": "Learning should lead to a concrete attempt that produces feedback. Start with a manageable action, revise plans against reality and judge progress by completed useful work. Endless preparation can hide uncertainty. Persistence helps only when paired with evidence and adaptation; the author's anecdotes do not prove that effort or confidence guarantees income.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-mindset-execution--how-fast-should-you-test-a-business-idea",
+      "title": "Speed, Testing & Urgency",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/mindset-execution/how-fast-should-you-test-a-business-idea",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "experiment speed",
+        "validation window",
+        "stop rule",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "experiment speed",
+        "validation window",
+        "stop rule",
+        "eptwts"
+      ],
+      "summary": "Shorten the time from idea to a meaningful test and return with observations. Define what progress would look like and when to reconsider rather than repeating an ineffective approach indefinitely. Review windows depend on the channel and sales cycle. High-stakes commitment devices and the author's one-month heuristic are optional personal practices, not required advice.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-mindset-execution--what-does-being-locked-in-actually-mean",
+      "title": "Focus, Obsession & Lock-In",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/mindset-execution/what-does-being-locked-in-actually-mean",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "focus",
+        "project overload",
+        "capacity",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "focus",
+        "project overload",
+        "capacity",
+        "eptwts"
+      ],
+      "summary": "Concentrate effort on a clear priority and reduce unnecessary project switching. Periods of focused work can build competence and operating systems. Match the plan to available capacity and responsibilities. The source's extreme work-life prescriptions and ADHD framing are personal opinions; do not turn them into medical advice or a requirement to neglect health and relationships.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-mindset-execution--do-dopamine-detoxes-actually-work",
+      "title": "Dopamine & Environment",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/mindset-execution/do-dopamine-detoxes-actually-work",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "attention environment",
+        "distraction",
+        "focus habits",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "attention environment",
+        "distraction",
+        "focus habits",
+        "eptwts"
+      ],
+      "summary": "Reduce unplanned algorithmic browsing and create an environment that makes useful work easier. Curate inputs instead of assuming relocation or a fashionable routine will solve distraction. The author's dopamine explanations are not clinical evidence. Use practical attention experiments suited to the person rather than diagnosing motivation or prescribing a detox.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-mindset-execution--what-do-millionaire-routines-actually-look-like",
+      "title": "Routines & Real Productivity",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/mindset-execution/what-do-millionaire-routines-actually-look-like",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "productive routine",
+        "timezones",
+        "focused tasks",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "productive routine",
+        "timezones",
+        "focused tasks",
+        "eptwts"
+      ],
+      "summary": "Organize work around the market, responsibilities and a small set of meaningful tasks. Measure focused effort and completed outcomes rather than hours online or an impressive wake-up time. Open a device with a clear purpose and use temporary sprints to improve systems. Personal work schedules and reported hours are examples, not universal productivity targets.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-mindset-execution--how-do-you-turn-goals-into-systems-you-actually-execute",
+      "title": "Systems, Tracking & Goals",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/mindset-execution/how-do-you-turn-goals-into-systems-you-actually-execute",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "goals",
+        "tracking",
+        "root cause",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "goals",
+        "tracking",
+        "root cause",
+        "eptwts"
+      ],
+      "summary": "Turn an objective into concrete steps, a small set of useful measures and a review rhythm. Ask why a problem recurs before treating each symptom separately. Visible progress can reduce decision fatigue. The author's rigid habits and short goal cycles are personal methods; choose a sustainable system and avoid adopting the source's fitness claims as health guidance.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-mindset-execution--who-should-you-learn-business-from",
+      "title": "Who to Learn From",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/mindset-execution/who-should-you-learn-business-from",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "mentorship",
+        "apprenticeship",
+        "learning sources",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "mentorship",
+        "apprenticeship",
+        "learning sources",
+        "eptwts"
+      ],
+      "summary": "A practitioner a little further along may explain the next step better than a distant celebrity. Working inside a capable operation can reveal delivery and decision-making. Revisit ideas after gaining experience. A high fee is not proof of useful mentorship, and broad dismissals of formal education should not replace a decision based on the learner's actual needs.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-mindset-execution--how-do-you-build-a-network-that-makes-you-money",
+      "title": "Network & Community",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/mindset-execution/how-do-you-build-a-network-that-makes-you-money",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "networking",
+        "operator community",
+        "useful collaboration",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "networking",
+        "operator community",
+        "useful collaboration",
+        "eptwts"
+      ],
+      "summary": "Build relationships by developing a useful capability and contributing to other people's work. Niche communities and public expertise can lead to partners, clients and learning. Maintain supportive personal relationships alongside professional ones. Outreach should be relevant and respectful; a successful anecdote does not justify bulk messages or guarantee partnership income.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-mindset-execution--how-do-identity-and-belief-drive-income",
+      "title": "Motivation, Identity & Belief",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/mindset-execution/how-do-identity-and-belief-drive-income",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "motivation",
+        "identity",
+        "confidence",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "motivation",
+        "identity",
+        "confidence",
+        "eptwts"
+      ],
+      "summary": "A clear reason to act and a belief that improvement is possible can support experimentation. Reward useful actions and increase opportunities to learn, meet people and test ideas. Confidence should coexist with evidence and revision. The source's income explanations and broad psychological claims are opinions, not diagnoses or a promise that mindset alone changes results.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-mindset-execution--should-you-chase-money-or-passion-first",
+      "title": "Money First, Passion Later",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/mindset-execution/should-you-chase-money-or-passion-first",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "career direction",
+        "commercial value",
+        "passion",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "career direction",
+        "commercial value",
+        "passion",
+        "eptwts"
+      ],
+      "summary": "Explore work where you can create useful value and sustain effort; interest may develop through practice and progress. A public persona is optional. Compare commercial opportunity with personal priorities instead of copying status-driven goals. The author's money-first preference and claims about entertainment careers do not establish the right life decision for every person.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-mindset-execution--what-skills-actually-pay-in-the-ai-era-of-2026",
+      "title": "Skills, Career Strategy & AI",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/mindset-execution/what-skills-actually-pay-in-the-ai-era-of-2026",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "skill stack",
+        "career leverage",
+        "domain strengths",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "skill stack",
+        "career leverage",
+        "domain strengths",
+        "eptwts"
+      ],
+      "summary": "Build practical capabilities around real problems, combine complementary skills and use tools to improve work you understand. Recognize strengths and seek support for gaps. Creativity needs both useful inputs and production. The source's timelines, claims about learning to code and technology replacement are personal views, not reliable forecasts for a particular career.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-mindset-execution--how-should-you-handle-your-first-internet-money",
+      "title": "Money Management",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/mindset-execution/how-should-you-handle-your-first-internet-money",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "financial runway",
+        "spending discipline",
+        "business resilience",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "financial runway",
+        "spending discipline",
+        "business resilience",
+        "eptwts"
+      ],
+      "summary": "Assess how long resources would last without new income and avoid treating early revenue as permanently secure. The author describes regret about status spending and favors resilience. This is a budgeting lens, not a recommended investment allocation; specific financial decisions require current facts and the individual's situation.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-mindset-execution--how-do-you-spot-fake-gurus-and-grifters",
+      "title": "Filtering Advice & Spotting Grifters",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/mindset-execution/how-do-you-spot-fake-gurus-and-grifters",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "advice quality",
+        "source incentives",
+        "certainty",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "advice quality",
+        "source incentives",
+        "certainty",
+        "eptwts"
+      ],
+      "summary": "Ask what the speaker gains, what evidence supports the claim and whether the circumstances match yours. Revenue displays, confident personas and branded frameworks do not establish expertise. Distinguish one person's experience from a general rule, and seek qualified evidence for decisions affecting health, finances or other high-stakes areas.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-tools-i-use--payment-processing",
+      "title": "Payment Processing",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/tools-i-use/payment-processing",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "payment tools",
+        "Whop",
+        "memberships",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "payment tools",
+        "Whop",
+        "memberships",
+        "eptwts"
+      ],
+      "summary": "The tools page lists Whop for digital-product checkout, membership access, affiliates and upsells. This establishes the author's stated use, not comparative superiority or current fees. The linked recommendation contains an affiliate parameter; independently check commercial terms and operational fit.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-tools-i-use--coding-agents",
+      "title": "Coding Agents",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/tools-i-use/coding-agents",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "coding agents",
+        "second opinion",
+        "persistent workflows",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "coding agents",
+        "second opinion",
+        "persistent workflows",
+        "eptwts"
+      ],
+      "summary": "The tools page describes Claude Code for terminal work, Codex for an additional perspective and Hermes Agent for persistent operation. These are reported roles in one person's workflow. Independent review can reveal mistakes but multiple agents can share errors. Verify present capabilities, data handling, permissions and costs before adopting the arrangement.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-tools-i-use--social-media",
+      "title": "Social Media Tools",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/tools-i-use/social-media",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "social media tools",
+        "Typefully",
+        "Apify",
+        "vidIQ",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "social media tools",
+        "Typefully",
+        "Apify",
+        "vidIQ",
+        "eptwts"
+      ],
+      "summary": "The tools page lists Typefully for drafting and scheduling, Apify for collecting public platform data and vidIQ for YouTube keyword research. Some links include affiliate parameters. Its scheduling recommendation conflicts with earlier advice to post manually, so choose by context and test. Tool listings do not verify current API access, pricing or platform permission.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-tools-i-use--analytics",
+      "title": "Analytics",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/tools-i-use/analytics",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "funnel analytics",
+        "PostHog",
+        "event tracking",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "funnel analytics",
+        "PostHog",
+        "event tracking",
+        "eptwts"
+      ],
+      "summary": "The tools page identifies PostHog for understanding acquisition paths, drop-offs and behavior before purchase. The practical idea is to instrument the funnel so decisions use observed events. This is stated usage, not a comparison study or verification of current product capabilities, pricing or privacy configuration.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    },
+    {
+      "id": "ep-signal-tools-i-use--forms",
+      "title": "Forms",
+      "author": "EP (@eptwts)",
+      "url": "https://www.eptwts.com/tools-i-use/forms",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "qualification forms",
+        "Tally",
+        "customer feedback",
+        "eptwts"
+      ],
+      "activationTopics": [
+        "qualification forms",
+        "Tally",
+        "customer feedback",
+        "eptwts"
+      ],
+      "summary": "The tools page lists Tally for applications, onboarding questions, feedback and lead capture. Forms can collect decision-relevant information before follow-up. Ask only for needed information and connect each answer to a useful action. The affiliate-linked recommendation is a stated preference, not proof that it is the best current form tool.",
+      "coverage": "Section-level synthesis of the public knowledge base checked November 5, 2026. Original X posts and attached media were not independently reviewed.",
+      "application": "Apply the relevant idea to the user’s actual audience, offer and constraints; propose an original bounded test and distinguish the proposal from a reported result.",
+      "limits": "Public source text checked, not audited outcomes. Mixed 2024–2026 advice; source dates are not uniformly supplied. Recheck current platform rules, prices and tool claims. Never present shared experiences as the selected mentor’s own.",
+      "attribution": "background",
+      "visuals": []
+    }
+  ]
+}

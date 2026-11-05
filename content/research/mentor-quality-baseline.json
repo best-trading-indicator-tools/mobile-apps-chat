@@ -3,8 +3,8 @@
   "reviewedAt": "2026-11-04",
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "sharedMarketing": {
-    "reviewedAt": "2026-11-04",
-    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim. Added 42 app-case visuals from original publisher stills: articles and images inspected, native resolution and decoded pixels preserved, historical measurements distinguished from UX observations and model scenarios. No generated-answer evaluation. Added Ayo O’s November 3 TikTok breakdown: complete narration transcribed locally and read, sampled video panels inspected; underlying reverse-engineering claims not independently reproduced. Original-source review is distinct from technical validation. Added Short Form Savages as a shared source, not a persona: Grok discovery through Chrome, timeline and date-bounded X searches yielded 635 of 647 displayed posts. All IDs, authors and full texts resolved through the public FxTwitter mirror; the catalog retains bounded excerpts and 34 notes were reviewed from full text. Attached media, creator profiles, reach and revenue claims were not independently reviewed. Twelve displayed posts remain uncollected; no exhaustive archive or generated-answer evaluation is claimed. Restored ten previously reviewed Jake Castillo source notes from repository history as shared influencer/app-marketing research. Original check dates, source summaries and text-only or partial-excerpt limits are preserved. No fresh source review, full-media review or generated-answer evaluation is claimed; his persona and likeness/voice assets remain removed.",
+    "reviewedAt": "2026-11-05",
+    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim. Added 42 app-case visuals from original publisher stills: articles and images inspected, native resolution and decoded pixels preserved, historical measurements distinguished from UX observations and model scenarios. No generated-answer evaluation. Added Ayo O’s November 3 TikTok breakdown: complete narration transcribed locally and read, sampled video panels inspected; underlying reverse-engineering claims not independently reproduced. Original-source review is distinct from technical validation. Added Short Form Savages as a shared source, not a persona: Grok discovery through Chrome, timeline and date-bounded X searches yielded 635 of 647 displayed posts. All IDs, authors and full texts resolved through the public FxTwitter mirror; the catalog retains bounded excerpts and 34 notes were reviewed from full text. Attached media, creator profiles, reach and revenue claims were not independently reviewed. Twelve displayed posts remain uncollected; no exhaustive archive or generated-answer evaluation is claimed. Restored ten previously reviewed Jake Castillo source notes from repository history as shared influencer/app-marketing research. Original check dates, source summaries and text-only or partial-excerpt limits are preserved. No fresh source review, full-media review or generated-answer evaluation is claimed; his persona and likeness/voice assets remain removed. November 5: EP public knowledge-base section syntheses checked against the site and download; all eight chapters represented, original X posts unavailable. Six new retrieval scenarios; no generated-answer review claimed.",
     "decisions": [
       {
         "sourceId": "victor-guo-viral-formats-2026-11-03",
@@ -989,6 +989,54 @@
         "question": "How do I compare a creator deal’s CPM against pilot RPM using the ten lowest-viewed videos as a downside floor?",
         "guidance": "Estimate weak-reach exposure from the ten lowest-viewed videos among the last hundred and compare the resulting proposed fee per thousand views with revenue per thousand views from a pilot.",
         "answerBoundary": "This is Castillo’s reported downside heuristic, not a guaranteed revenue floor. Include margins, fees, refunds, attribution and sample uncertainty; RPM above CPM does not by itself prove profitability."
+      },
+      {
+        "sourceId": "ep-signal-growing-an-audience--why-does-audience-quality-beat-reach",
+        "question": "How can I improve audience quality and buyer intent when views bring no sales?",
+        "guidance": "Compare qualified customer actions and audience-offer fit before buying more reach.",
+        "answerBoundary": "Shared background principles need no unsolicited EP attribution. Do not claim the selected mentor personally used the tactic; source claims and platform mechanics are dated and unaudited.",
+        "sourceUrl": "https://www.eptwts.com/growing-an-audience/why-does-audience-quality-beat-reach",
+        "sourceTitle": "Audience Quality Beats Reach"
+      },
+      {
+        "sourceId": "ep-signal-growing-an-audience--how-does-the-youtube-algorithm-work-in-2026",
+        "question": "How should I choose between YouTube search and browse traffic using CTR and watch time?",
+        "guidance": "Inspect traffic-source-specific performance and search intent before changing the video strategy.",
+        "answerBoundary": "Shared background principles need no unsolicited EP attribution. Do not claim the selected mentor personally used the tactic; source claims and platform mechanics are dated and unaudited.",
+        "sourceUrl": "https://www.eptwts.com/growing-an-audience/how-does-the-youtube-algorithm-work-in-2026",
+        "sourceTitle": "YouTube Mechanics"
+      },
+      {
+        "sourceId": "ep-signal-monetization-offers--what-does-a-working-content-funnel-look-like-in-2026",
+        "question": "How should I pick a lead magnet and an email funnel?",
+        "guidance": "Connect a relevant opt-in, useful follow-up and a real offer, then measure the steps.",
+        "answerBoundary": "Shared background principles need no unsolicited EP attribution. Do not claim the selected mentor personally used the tactic; source claims and platform mechanics are dated and unaudited.",
+        "sourceUrl": "https://www.eptwts.com/monetization-offers/what-does-a-working-content-funnel-look-like-in-2026",
+        "sourceTitle": "Funnels & Owned Channels"
+      },
+      {
+        "sourceId": "ep-signal-ai-as-leverage--what-is-context-engineering-and-how-do-you-do-it-in-2026",
+        "question": "How do I create reusable context profiles and a brand voice profile?",
+        "guidance": "Store editable business context and retrieve only the relevant facts and style guidance for each task.",
+        "answerBoundary": "Shared background principles need no unsolicited EP attribution. Do not claim the selected mentor personally used the tactic; source claims and platform mechanics are dated and unaudited.",
+        "sourceUrl": "https://www.eptwts.com/ai-as-leverage/what-is-context-engineering-and-how-do-you-do-it-in-2026",
+        "sourceTitle": "Context Engineering: Profiles, Files, and Skills"
+      },
+      {
+        "sourceId": "ep-signal-affiliate-traffic-plays--how-do-i-find-and-vet-affiliate-offers-in-2026",
+        "question": "How do I vet an affiliate offer and its commission economics?",
+        "guidance": "Inspect fulfillment, real conversion evidence, refunds and commission terms before scaling traffic.",
+        "answerBoundary": "Shared background principles need no unsolicited EP attribution. Do not claim the selected mentor personally used the tactic; source claims and platform mechanics are dated and unaudited.",
+        "sourceUrl": "https://www.eptwts.com/affiliate-traffic-plays/how-do-i-find-and-vet-affiliate-offers-in-2026",
+        "sourceTitle": "Finding & vetting offers"
+      },
+      {
+        "sourceId": "ep-signal-tools-i-use--social-media",
+        "question": "Should I post manually or use Typefully for scheduling?",
+        "guidance": "Keep the source’s conflicting manual-posting and scheduling advice explicit and choose based on the actual workflow.",
+        "answerBoundary": "Shared background principles need no unsolicited EP attribution. Do not claim the selected mentor personally used the tactic; source claims and platform mechanics are dated and unaudited.",
+        "sourceUrl": "https://www.eptwts.com/tools-i-use/social-media",
+        "sourceTitle": "Social Media Tools"
       }
     ]
   },
