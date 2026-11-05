@@ -1,0 +1,1135 @@
+{
+  "version": 1,
+  "mentorSlug": "tibo-maker",
+  "checkedAt": "2026-11-05",
+  "discoverySources": [
+    "https://www.tmaker.io/blog",
+    "https://www.tmaker.io/sitemap.xml"
+  ],
+  "sitemapArticleEntries": 112,
+  "uniqueArticles": 111,
+  "successfulArticleFetches": 111,
+  "failedArticleFetches": 0,
+  "existingArticleNotesUpdated": 4,
+  "newArticleNotes": 107,
+  "duplicateHandling": "One repeated sitemap entry for I just raised brains was deduplicated by URL. Canonical URLs were checked for every fetched article.",
+  "coverage": "Original article text was extracted, reviewed and paraphrased into individual attributed notes. Raw article bodies are not stored in the repository. Site navigation and exposed publishing metadata are excluded from the summaries.",
+  "evidenceLimits": [
+    "Verified indicates inspection of public source text, not independent verification of reported outcomes.",
+    "Embedded media, linked downloads and external resources were not reviewed as part of this import.",
+    "Historical claims retain article dates. Product promotions and unsupported generalizations are qualified in the individual notes.",
+    "Offline source and retrieval checks do not constitute semantic retrieval or generated-answer quality evaluation."
+  ],
+  "articles": [
+    {
+      "sourceId": "4ff5a3671f4d3608",
+      "url": "https://www.tmaker.io/blog/how-to-use-ai-in-marketing-no-slop",
+      "requestedUrl": "https://www.tmaker.io/blog/how-to-use-ai-in-marketing-no-slop",
+      "responseUrl": "https://www.tmaker.io/blog/how-to-use-ai-in-marketing-no-slop",
+      "title": "How to use AI in marketing (no slop)",
+      "publishedAt": "2026-10-29",
+      "httpStatus": 200,
+      "extractedTextSha256": "1bfee076d43d27b527c560634e3f1e7795044d4990c47c7867de58b155dfcbc4"
+    },
+    {
+      "sourceId": "353a166dfbe98d75",
+      "url": "https://www.tmaker.io/blog/how-to-get-chatgpt-to-cite-your-website",
+      "requestedUrl": "https://www.tmaker.io/blog/how-to-get-chatgpt-to-cite-your-website",
+      "responseUrl": "https://www.tmaker.io/blog/how-to-get-chatgpt-to-cite-your-website",
+      "title": "How to get ChatGPT to cite your website",
+      "publishedAt": "2026-10-22",
+      "httpStatus": 200,
+      "extractedTextSha256": "50a39716d87f625e253704ccd1d8968929a7563ae1ed6a39f162446bb57ae92e"
+    },
+    {
+      "sourceId": "8cbd621bf75e3692",
+      "url": "https://www.tmaker.io/blog/i-have-200k-followers-on-x.-this-is-how-you-can-too",
+      "requestedUrl": "https://www.tmaker.io/blog/i-have-200k-followers-on-x.-this-is-how-you-can-too.",
+      "responseUrl": "https://www.tmaker.io/blog/i-have-200k-followers-on-x.-this-is-how-you-can-too",
+      "title": "I have 200k followers on X. This is how you can too.",
+      "publishedAt": "2026-10-15",
+      "httpStatus": 200,
+      "extractedTextSha256": "d5dbabe9ef902e35c14a408d537efde9d1e739ea3a5ee5fc759db054b27ed57f"
+    },
+    {
+      "sourceId": "7abde5223d86605d",
+      "url": "https://www.tmaker.io/blog/36-000-of-coaching-for-0",
+      "requestedUrl": "https://www.tmaker.io/blog/36-000-of-coaching-for-0",
+      "responseUrl": "https://www.tmaker.io/blog/36-000-of-coaching-for-0",
+      "title": "$36,000 of coaching for $0",
+      "publishedAt": "2026-10-08",
+      "httpStatus": 200,
+      "extractedTextSha256": "a9ed319604eaf82785c792ae354107d30cdb5c53386d0e22769660ffaa853b14"
+    },
+    {
+      "sourceId": "ddd810319e6efcdf",
+      "url": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
+      "requestedUrl": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
+      "responseUrl": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
+      "title": "Does running ads actually make money?",
+      "publishedAt": "2026-10-01",
+      "httpStatus": 200,
+      "extractedTextSha256": "0048173a3066da85628d20407ac716fd0dab8f114123a951ba4392f8c2ab9e3f"
+    },
+    {
+      "sourceId": "bb008fbb95fe307f",
+      "url": "https://www.tmaker.io/blog/how-to-make-the-most-of-ai",
+      "requestedUrl": "https://www.tmaker.io/blog/how-to-make-the-most-of-ai",
+      "responseUrl": "https://www.tmaker.io/blog/how-to-make-the-most-of-ai",
+      "title": "How to make the most of AI",
+      "publishedAt": "2026-09-24",
+      "httpStatus": 200,
+      "extractedTextSha256": "7b58ed6051a4ca6b76459ea369442868262fddd4cd83e30dc5626ccfd9e22d8e"
+    },
+    {
+      "sourceId": "98b1b5239cbe044c",
+      "url": "https://www.tmaker.io/blog/how-to-generate-world-class-work-with-ai",
+      "requestedUrl": "https://www.tmaker.io/blog/how-to-generate-world-class-work-with-ai",
+      "responseUrl": "https://www.tmaker.io/blog/how-to-generate-world-class-work-with-ai",
+      "title": "How to generate world class work with AI",
+      "publishedAt": "2026-09-17",
+      "httpStatus": 200,
+      "extractedTextSha256": "258eccd8b72401f5beb76df3dbb9df2bfa777a9e0629e058fe92583c17917168"
+    },
+    {
+      "sourceId": "ed10c2befde6f65c",
+      "url": "https://www.tmaker.io/blog/this-will-be-my-first-billion-dollar-product",
+      "requestedUrl": "https://www.tmaker.io/blog/this-will-be-my-first-billion-dollar-product",
+      "responseUrl": "https://www.tmaker.io/blog/this-will-be-my-first-billion-dollar-product",
+      "title": "This will be my first BILLION dollar product",
+      "publishedAt": "2026-09-10",
+      "httpStatus": 200,
+      "extractedTextSha256": "6cd33275ad603aa4c5825e12dc4f790f6e51c3a444c18ef37cbae74388792741"
+    },
+    {
+      "sourceId": "768991bb5530a4dc",
+      "url": "https://www.tmaker.io/blog/how-i-keep-my-customers-forever",
+      "requestedUrl": "https://www.tmaker.io/blog/how-i-keep-my-customers-forever",
+      "responseUrl": "https://www.tmaker.io/blog/how-i-keep-my-customers-forever",
+      "title": "How I keep my customers forever",
+      "publishedAt": "2026-09-03",
+      "httpStatus": 200,
+      "extractedTextSha256": "1a7f629a92763613cef8a02013170bfeb360bf80c78c91e693fdff3d8c017e56"
+    },
+    {
+      "sourceId": "a408750233a0cdec",
+      "url": "https://www.tmaker.io/blog/i-spent-12-000-on-a-meme",
+      "requestedUrl": "https://www.tmaker.io/blog/i-spent-12-000-on-a-meme",
+      "responseUrl": "https://www.tmaker.io/blog/i-spent-12-000-on-a-meme",
+      "title": "I spent $12,000 on a meme",
+      "publishedAt": "2026-08-27",
+      "httpStatus": 200,
+      "extractedTextSha256": "3f31aa86e7c63364c5cb46cd46997a4f55e6b8793d616f8fc753deeef7abc571"
+    },
+    {
+      "sourceId": "7db5f82141335f3e",
+      "url": "https://www.tmaker.io/blog/how-to-get-strangers-to-make-you-money",
+      "requestedUrl": "https://www.tmaker.io/blog/how-to-get-strangers-to-make-you-money",
+      "responseUrl": "https://www.tmaker.io/blog/how-to-get-strangers-to-make-you-money",
+      "title": "How to get strangers to make you money",
+      "publishedAt": "2026-08-20",
+      "httpStatus": 200,
+      "extractedTextSha256": "35463aeccfeb203e79ae6341f45f3ca0353629e65d9b842683c0de15b701684c"
+    },
+    {
+      "sourceId": "fa37003dac602844",
+      "url": "https://www.tmaker.io/blog/i-burned-500k-of-vc-money",
+      "requestedUrl": "https://www.tmaker.io/blog/i-burned-500k-of-vc-money",
+      "responseUrl": "https://www.tmaker.io/blog/i-burned-500k-of-vc-money",
+      "title": "I burned $500k of VC money",
+      "publishedAt": "2026-08-13",
+      "httpStatus": 200,
+      "extractedTextSha256": "8271a5472ee754114431b8b70ace4c24f7ae31685c4eb55639f85298800cd185"
+    },
+    {
+      "sourceId": "7897df4afb8ff1f7",
+      "url": "https://www.tmaker.io/blog/ai-just-saved-me-10-000",
+      "requestedUrl": "https://www.tmaker.io/blog/ai-just-saved-me-10-000",
+      "responseUrl": "https://www.tmaker.io/blog/ai-just-saved-me-10-000",
+      "title": "AI just saved me $10,000",
+      "publishedAt": "2026-08-06",
+      "httpStatus": 200,
+      "extractedTextSha256": "b6cfc4abf9700ea27dfd39fce97dd79948b48b62751758ea4da7f6ea4a98a003"
+    },
+    {
+      "sourceId": "1b8d86a96e207927",
+      "url": "https://www.tmaker.io/blog/bad-feedback-should-make-you-happy",
+      "requestedUrl": "https://www.tmaker.io/blog/bad-feedback-should-make-you-happy",
+      "responseUrl": "https://www.tmaker.io/blog/bad-feedback-should-make-you-happy",
+      "title": "Bad feedback should make you happy.",
+      "publishedAt": "2026-07-30",
+      "httpStatus": 200,
+      "extractedTextSha256": "4a01f89a0c52e3d54dcdcf08cf58bb246a26d4b4d144eb7bd1d97e1214fe3514"
+    },
+    {
+      "sourceId": "6747580de9dca9dc",
+      "url": "https://www.tmaker.io/blog/strangers-made-me-30-000-last-month",
+      "requestedUrl": "https://www.tmaker.io/blog/strangers-made-me-30-000-last-month",
+      "responseUrl": "https://www.tmaker.io/blog/strangers-made-me-30-000-last-month",
+      "title": "Strangers made me $30,000 last month",
+      "publishedAt": "2026-07-23",
+      "httpStatus": 200,
+      "extractedTextSha256": "d8a19302d7fc0b013640bce27ea214b45d48a714aaf7786300b7659dfad0e7a6"
+    },
+    {
+      "sourceId": "c4a9b5201ef508a4",
+      "url": "https://www.tmaker.io/blog/0-to-15-000/mo-in-36-hours",
+      "requestedUrl": "https://www.tmaker.io/blog/0-to-15-000/mo-in-36-hours",
+      "responseUrl": "https://www.tmaker.io/blog/0-to-15-000/mo-in-36-hours",
+      "title": "$0 to $15,000/mo in 36 hours",
+      "publishedAt": "2026-07-16",
+      "httpStatus": 200,
+      "extractedTextSha256": "345702b17dd829f5faab0880ef5c370a7f9bd040fed714b2c4553cbeff3b78d4"
+    },
+    {
+      "sourceId": "0159256135ce849c",
+      "url": "https://www.tmaker.io/blog/you-don-t-need-10-000-followers-to-win",
+      "requestedUrl": "https://www.tmaker.io/blog/you-don-t-need-10-000-followers-to-win",
+      "responseUrl": "https://www.tmaker.io/blog/you-don-t-need-10-000-followers-to-win",
+      "title": "You don’t need 10,000 followers to win",
+      "publishedAt": "2026-07-09",
+      "httpStatus": 200,
+      "extractedTextSha256": "25f2b687e47f2f1b10b831e996f94faedd1c53f906d64524e83cb82ff4574359"
+    },
+    {
+      "sourceId": "87b8129555801058",
+      "url": "https://www.tmaker.io/blog/seo-is-not-dead",
+      "requestedUrl": "https://www.tmaker.io/blog/seo-is-not-dead.",
+      "responseUrl": "https://www.tmaker.io/blog/seo-is-not-dead",
+      "title": "SEO is NOT dead.",
+      "publishedAt": "2026-07-02",
+      "httpStatus": 200,
+      "extractedTextSha256": "cb90675a639bf54a2cd593bf2461aef8ed2421e2898bfce0f8fc9f8dc69c844b"
+    },
+    {
+      "sourceId": "334dbdd14b0d3be9",
+      "url": "https://www.tmaker.io/blog/how-to-copy-your-way-to-1m",
+      "requestedUrl": "https://www.tmaker.io/blog/how-to-copy-your-way-to-1m",
+      "responseUrl": "https://www.tmaker.io/blog/how-to-copy-your-way-to-1m",
+      "title": "How to copy your way to $1M",
+      "publishedAt": "2026-06-25",
+      "httpStatus": 200,
+      "extractedTextSha256": "a027718ca9518c54607df789ae3398b8926c60bda3edfe8e677f560bd5feecab"
+    },
+    {
+      "sourceId": "d9e4ef7b74d8d2d0",
+      "url": "https://www.tmaker.io/blog/how-to-find-a-1m-saas-idea",
+      "requestedUrl": "https://www.tmaker.io/blog/how-to-find-a-1m-saas-idea",
+      "responseUrl": "https://www.tmaker.io/blog/how-to-find-a-1m-saas-idea",
+      "title": "How to find a $1M SaaS idea",
+      "publishedAt": "2026-06-18",
+      "httpStatus": 200,
+      "extractedTextSha256": "194125ae442b1c74985ec27f468c944b017fc316d97b6e269e0309c56469fae8"
+    },
+    {
+      "sourceId": "e51d657ef7fedfb0",
+      "url": "https://www.tmaker.io/blog/i-ll-never-raise-vc-money-again",
+      "requestedUrl": "https://www.tmaker.io/blog/i-ll-never-raise-vc-money-again.",
+      "responseUrl": "https://www.tmaker.io/blog/i-ll-never-raise-vc-money-again",
+      "title": "I’ll never raise VC money again.",
+      "publishedAt": "2026-06-11",
+      "httpStatus": 200,
+      "extractedTextSha256": "0d67bde99d45e7a00c8633e266e5d13c7c8fe33a16c870ee0da9f70db231e9f9"
+    },
+    {
+      "sourceId": "14b9ce14f8b2bca1",
+      "url": "https://www.tmaker.io/blog/i-made-10m-from-software.-ask-me-anything",
+      "requestedUrl": "https://www.tmaker.io/blog/i-made-10m-from-software.-ask-me-anything",
+      "responseUrl": "https://www.tmaker.io/blog/i-made-10m-from-software.-ask-me-anything",
+      "title": "I made $10m+ from software. Ask me Anything.",
+      "publishedAt": "2026-06-04",
+      "httpStatus": 200,
+      "extractedTextSha256": "1cfdf2c4011fa20c8c27b45b82d929bebd55bdb7046af9a821ebe14bcb48daa4"
+    },
+    {
+      "sourceId": "59243dce4b3a92fa",
+      "url": "https://www.tmaker.io/blog/you-spend-more-on-ai-than-it-makes-you",
+      "requestedUrl": "https://www.tmaker.io/blog/you-spend-more-on-ai-than-it-makes-you",
+      "responseUrl": "https://www.tmaker.io/blog/you-spend-more-on-ai-than-it-makes-you",
+      "title": "You spend more on AI than it makes you",
+      "publishedAt": "2026-05-28",
+      "httpStatus": 200,
+      "extractedTextSha256": "87cb880784505b5a47631a1958504eca3d31347e5cc70fda1bd8db9c37a82c18"
+    },
+    {
+      "sourceId": "f50582fc959bcf85",
+      "url": "https://www.tmaker.io/blog/internet-money-is-lonely-here-s-the-fix",
+      "requestedUrl": "https://www.tmaker.io/blog/internet-money-is-lonely-here-s-the-fix",
+      "responseUrl": "https://www.tmaker.io/blog/internet-money-is-lonely-here-s-the-fix",
+      "title": "Internet money is lonely (Here’s the fix)",
+      "publishedAt": "2026-05-21",
+      "httpStatus": 200,
+      "extractedTextSha256": "9df22baa44dff22e51b28df17182d2803fb03206b1c90daa00b20db228f2171b"
+    },
+    {
+      "sourceId": "adef4fc3f6a931d2",
+      "url": "https://www.tmaker.io/blog/this-pricing-advice-will-make-you-millions",
+      "requestedUrl": "https://www.tmaker.io/blog/this-pricing-advice-will-make-you-millions",
+      "responseUrl": "https://www.tmaker.io/blog/this-pricing-advice-will-make-you-millions",
+      "title": "This pricing advice will make you millions",
+      "publishedAt": "2026-05-14",
+      "httpStatus": 200,
+      "extractedTextSha256": "ad1fde91275a064314453b684635dcfcf387b71e8700ea3808293b27f842799f"
+    },
+    {
+      "sourceId": "2317ee49f6df6311",
+      "url": "https://www.tmaker.io/blog/why-you-can-t-scale-your-software-business",
+      "requestedUrl": "https://www.tmaker.io/blog/why-you-can-t-scale-your-software-business",
+      "responseUrl": "https://www.tmaker.io/blog/why-you-can-t-scale-your-software-business",
+      "title": "Why you can’t scale your software business",
+      "publishedAt": "2026-05-07",
+      "httpStatus": 200,
+      "extractedTextSha256": "b7abf3df6dae3f002676a39df2651283d18309579614192ec45a14536f5bf9dd"
+    },
+    {
+      "sourceId": "d7cf3ec24b9ede55",
+      "url": "https://www.tmaker.io/blog/the-only-tools-i-use-to-run-a-1m-per-month-business",
+      "requestedUrl": "https://www.tmaker.io/blog/the-only-tools-i-use-to-run-a-1m-per-month-business",
+      "responseUrl": "https://www.tmaker.io/blog/the-only-tools-i-use-to-run-a-1m-per-month-business",
+      "title": "The only tools I use to run a $1M per month business",
+      "publishedAt": "2026-04-30",
+      "httpStatus": 200,
+      "extractedTextSha256": "e099c41724ddbd933866f14678f8c66c40a98056ae7f1f22eb121b34f48cc5d2"
+    },
+    {
+      "sourceId": "69fb3478dbd767f7",
+      "url": "https://www.tmaker.io/blog/how-we-turned-300-into-3-million",
+      "requestedUrl": "https://www.tmaker.io/blog/how-we-turned-300-into-3-million",
+      "responseUrl": "https://www.tmaker.io/blog/how-we-turned-300-into-3-million",
+      "title": "How we turned $300 into $3 million",
+      "publishedAt": "2026-04-23",
+      "httpStatus": 200,
+      "extractedTextSha256": "7f70eba09793aad204e557dfb42c2be8162943fc06399959052d74ba83261712"
+    },
+    {
+      "sourceId": "32f3efd6dc606990",
+      "url": "https://www.tmaker.io/blog/i-ve-killed-more-products-than-most-people-launch",
+      "requestedUrl": "https://www.tmaker.io/blog/i-ve-killed-more-products-than-most-people-launch",
+      "responseUrl": "https://www.tmaker.io/blog/i-ve-killed-more-products-than-most-people-launch",
+      "title": "I’ve killed more products than most people launch",
+      "publishedAt": "2026-04-16",
+      "httpStatus": 200,
+      "extractedTextSha256": "7f212f72c71ec9f691e1a76f3a9d77eac7ad23db1628015935822416aabd508b"
+    },
+    {
+      "sourceId": "06922e965df8f1fc",
+      "url": "https://www.tmaker.io/blog/7-free-tools-to-boost-your-marketing",
+      "requestedUrl": "https://www.tmaker.io/blog/7-free-tools-to-boost-your-marketing",
+      "responseUrl": "https://www.tmaker.io/blog/7-free-tools-to-boost-your-marketing",
+      "title": "7 free tools to boost your marketing",
+      "publishedAt": "2026-04-09",
+      "httpStatus": 200,
+      "extractedTextSha256": "320f7b70eba7b3aa71bfa989b71ae86480f51770e2ae96e3557f090fbaf0cc79"
+    },
+    {
+      "sourceId": "31e48506b93a6eea",
+      "url": "https://www.tmaker.io/blog/how-to-win-at-social-media-with-0-followers",
+      "requestedUrl": "https://www.tmaker.io/blog/how-to-win-at-social-media-with-0-followers",
+      "responseUrl": "https://www.tmaker.io/blog/how-to-win-at-social-media-with-0-followers",
+      "title": "How to win at social media with 0 followers",
+      "publishedAt": "2026-04-02",
+      "httpStatus": 200,
+      "extractedTextSha256": "cb605e9d941ad3b0776b342b6d53de93c1ba5502fbdda0bc750c326de3de78bf"
+    },
+    {
+      "sourceId": "5e51faabfb9ba7c7",
+      "url": "https://www.tmaker.io/blog/if-i-had-to-start-over",
+      "requestedUrl": "https://www.tmaker.io/blog/if-i-had-to-start-over",
+      "responseUrl": "https://www.tmaker.io/blog/if-i-had-to-start-over",
+      "title": "If I had to start over…",
+      "publishedAt": "2026-03-26",
+      "httpStatus": 200,
+      "extractedTextSha256": "42ab8bdd3618c4aa4f2731cd6c0490f6aa4cab9305d6dec431fe7a07ea888c6f"
+    },
+    {
+      "sourceId": "3a9792f446c1bb98",
+      "url": "https://www.tmaker.io/blog/how-i-handle-legal-structure-without-losing-my-mind",
+      "requestedUrl": "https://www.tmaker.io/blog/how-i-handle-legal-structure-without-losing-my-mind",
+      "responseUrl": "https://www.tmaker.io/blog/how-i-handle-legal-structure-without-losing-my-mind",
+      "title": "How I handle legal structure without losing my mind",
+      "publishedAt": "2026-03-19",
+      "httpStatus": 200,
+      "extractedTextSha256": "4718a0ad2724251c03bbea6dd090bb945aed9e4e4721eedc645af91f7fa9495d"
+    },
+    {
+      "sourceId": "a16149456ecb3b53",
+      "url": "https://www.tmaker.io/blog/why-i-m-betting-against-vc-money-in-2026",
+      "requestedUrl": "https://www.tmaker.io/blog/why-i-m-betting-against-vc-money-in-2026",
+      "responseUrl": "https://www.tmaker.io/blog/why-i-m-betting-against-vc-money-in-2026",
+      "title": "Why I'm Betting Against VC Money in 2026",
+      "publishedAt": "2026-03-12",
+      "httpStatus": 200,
+      "extractedTextSha256": "68b55ee746101505db1d0a4bc987305a8abdcd362e244ab980b7b4a1e85a2e25"
+    },
+    {
+      "sourceId": "66b565a2476142d4",
+      "url": "https://www.tmaker.io/blog/seo-isn-t-dead.-here-s-the-proof",
+      "requestedUrl": "https://www.tmaker.io/blog/seo-isn-t-dead.-here-s-the-proof",
+      "responseUrl": "https://www.tmaker.io/blog/seo-isn-t-dead.-here-s-the-proof",
+      "title": "SEO isn’t dead. Here’s the proof.",
+      "publishedAt": "2026-03-05",
+      "httpStatus": 200,
+      "extractedTextSha256": "24d396fa20c4e715bf23ed4580de1955dd85a5655b47f02e326b6a411ba6df51"
+    },
+    {
+      "sourceId": "3e2f068da8960917",
+      "url": "https://www.tmaker.io/blog/escape-competition-through-authenticity",
+      "requestedUrl": "https://www.tmaker.io/blog/escape-competition-through-authenticity",
+      "responseUrl": "https://www.tmaker.io/blog/escape-competition-through-authenticity",
+      "title": "Escape competition through authenticity",
+      "publishedAt": "2026-02-26",
+      "httpStatus": 200,
+      "extractedTextSha256": "bf6236fb283bf3a452570733607b704f9f86cdff5f243d36f7f35c8c50fde1f8"
+    },
+    {
+      "sourceId": "2d3232687924b3f8",
+      "url": "https://www.tmaker.io/blog/google-will-win-the-ai-race",
+      "requestedUrl": "https://www.tmaker.io/blog/google-will-win-the-ai-race",
+      "responseUrl": "https://www.tmaker.io/blog/google-will-win-the-ai-race",
+      "title": "Google will win the AI race",
+      "publishedAt": "2026-01-22",
+      "httpStatus": 200,
+      "extractedTextSha256": "a3a311b4341b2badd3865c52a2ff22c039e480c19e935f2c4d66383221c068e5"
+    },
+    {
+      "sourceId": "99ef78a3178d0956",
+      "url": "https://www.tmaker.io/blog/my-goals-for-2026",
+      "requestedUrl": "https://www.tmaker.io/blog/my-goals-for-2026",
+      "responseUrl": "https://www.tmaker.io/blog/my-goals-for-2026",
+      "title": "My Goals For 2026",
+      "publishedAt": "2026-01-15",
+      "httpStatus": 200,
+      "extractedTextSha256": "7aa247e6e291d1274b57ed6fd9721108294e77476bf974b21ab12164eea07906"
+    },
+    {
+      "sourceId": "9952e2f592e55364",
+      "url": "https://www.tmaker.io/blog/5.6x-revenue-growth-in-1-year-my-2025-review",
+      "requestedUrl": "https://www.tmaker.io/blog/5.6x-revenue-growth-in-1-year-my-2025-review",
+      "responseUrl": "https://www.tmaker.io/blog/5.6x-revenue-growth-in-1-year-my-2025-review",
+      "title": "5.6x Revenue Growth in 1 year (My 2025 Review)",
+      "publishedAt": "2026-01-09",
+      "httpStatus": 200,
+      "extractedTextSha256": "747590c66465ed33340157940b343a62f08bbe19fcebc3534ddcd9424b891a8c"
+    },
+    {
+      "sourceId": "a5fa49d3179055c7",
+      "url": "https://www.tmaker.io/blog/million-dollar-mindset-shift-going-into-2026",
+      "requestedUrl": "https://www.tmaker.io/blog/million-dollar-mindset-shift-going-into-2026",
+      "responseUrl": "https://www.tmaker.io/blog/million-dollar-mindset-shift-going-into-2026",
+      "title": "Million Dollar Mindset Shift Going Into 2026",
+      "publishedAt": "2025-12-18",
+      "httpStatus": 200,
+      "extractedTextSha256": "b8798f4e3990f1f98745e204696b1184bba42513c18aea723a00c3626c0ea8b3"
+    },
+    {
+      "sourceId": "63e60115344b3d07",
+      "url": "https://www.tmaker.io/blog/5-biggest-mistakes-of-2025",
+      "requestedUrl": "https://www.tmaker.io/blog/5-biggest-mistakes-of-2025",
+      "responseUrl": "https://www.tmaker.io/blog/5-biggest-mistakes-of-2025",
+      "title": "5 Biggest Mistakes of 2025",
+      "publishedAt": "2025-12-04",
+      "httpStatus": 200,
+      "extractedTextSha256": "9d6e7e5ce6ad8401ec04d7172754818b8cc85179f92ce561c0a270486639dae5"
+    },
+    {
+      "sourceId": "812f00f593369760",
+      "url": "https://www.tmaker.io/blog/my-first-ever-black-friday-deal",
+      "requestedUrl": "https://www.tmaker.io/blog/my-first-ever-black-friday-deal",
+      "responseUrl": "https://www.tmaker.io/blog/my-first-ever-black-friday-deal",
+      "title": "My First Ever Black Friday Deal",
+      "publishedAt": "2025-11-27",
+      "httpStatus": 200,
+      "extractedTextSha256": "dcc5f832defe21adfcf4218cb7bea958a80ef0f9a1224b09823d947caec6a3c7"
+    },
+    {
+      "sourceId": "e8e7549e8967513a",
+      "url": "https://www.tmaker.io/blog/i-need-your-help",
+      "requestedUrl": "https://www.tmaker.io/blog/i-need-your-help",
+      "responseUrl": "https://www.tmaker.io/blog/i-need-your-help",
+      "title": "I need your help",
+      "publishedAt": "2025-11-20",
+      "httpStatus": 200,
+      "extractedTextSha256": "ddc4b2506e87cbd0c6f32fc651c6daccd29bd5bc2bcc5f234f147bb830b27130"
+    },
+    {
+      "sourceId": "a6e103c9c667d8df",
+      "url": "https://www.tmaker.io/blog/15-startup-truths-you-need-to-hear",
+      "requestedUrl": "https://www.tmaker.io/blog/15-startup-truths-you-need-to-hear",
+      "responseUrl": "https://www.tmaker.io/blog/15-startup-truths-you-need-to-hear",
+      "title": "15 Startup Truths You Need To Hear",
+      "publishedAt": "2025-11-13",
+      "httpStatus": 200,
+      "extractedTextSha256": "4b34e1b626d4a711cefa5ebd998974c6f4cb7e5477521b340c53bc53a4d67287"
+    },
+    {
+      "sourceId": "cdbb44fe9b95c19f",
+      "url": "https://www.tmaker.io/blog/chatgpt-recommended-your-business",
+      "requestedUrl": "https://www.tmaker.io/blog/chatgpt-recommended-your-business",
+      "responseUrl": "https://www.tmaker.io/blog/chatgpt-recommended-your-business",
+      "title": "ChatGPT recommended your business!",
+      "publishedAt": "2025-11-06",
+      "httpStatus": 200,
+      "extractedTextSha256": "05f8cbdfbfb0b0d08dc74ad440a5fea29cb360a52752181a6175a4721315e8ba"
+    },
+    {
+      "sourceId": "570f24a41f8b9a40",
+      "url": "https://www.tmaker.io/blog/this-will-be-my-next-200k-product",
+      "requestedUrl": "https://www.tmaker.io/blog/this-will-be-my-next-200k-product",
+      "responseUrl": "https://www.tmaker.io/blog/this-will-be-my-next-200k-product",
+      "title": "This will be my next $200k product",
+      "publishedAt": "2025-10-30",
+      "httpStatus": 200,
+      "extractedTextSha256": "1db5fdaaf46c68237a100367d2ec2c9949d5cba67984aef42a556616162dea50"
+    },
+    {
+      "sourceId": "eada66a08a2596cf",
+      "url": "https://www.tmaker.io/blog/is-360-degree-marketing-what-you-need",
+      "requestedUrl": "https://www.tmaker.io/blog/is-360-degree-marketing-what-you-need",
+      "responseUrl": "https://www.tmaker.io/blog/is-360-degree-marketing-what-you-need",
+      "title": "Is 360 degree marketing what you need?",
+      "publishedAt": "2025-10-23",
+      "httpStatus": 200,
+      "extractedTextSha256": "acbbf2b90703dad97e2ee12b2e8661e419dc183f818d881c1e5aaa85857815a4"
+    },
+    {
+      "sourceId": "d1862d3e093d1214",
+      "url": "https://www.tmaker.io/blog/are-you-building-the-cart-before-the-horse",
+      "requestedUrl": "https://www.tmaker.io/blog/are-you-building-the-cart-before-the-horse",
+      "responseUrl": "https://www.tmaker.io/blog/are-you-building-the-cart-before-the-horse",
+      "title": "Are you building the cart before the horse?",
+      "publishedAt": "2025-10-16",
+      "httpStatus": 200,
+      "extractedTextSha256": "5915eb9bc270101e9a2e8beabd433c4ccf3743f370ce809477f50a79574b9514"
+    },
+    {
+      "sourceId": "5580eb114403de23",
+      "url": "https://www.tmaker.io/blog/we-are-all-about-to-be-jobless",
+      "requestedUrl": "https://www.tmaker.io/blog/we-are-all-about-to-be-jobless",
+      "responseUrl": "https://www.tmaker.io/blog/we-are-all-about-to-be-jobless",
+      "title": "We are all about to be jobless",
+      "publishedAt": "2025-10-09",
+      "httpStatus": 200,
+      "extractedTextSha256": "5d1501261de9b84d9fdcc43b78fbd943196f71c0672e72f9dd4e539579ea1647"
+    },
+    {
+      "sourceId": "f61ef19dc851fe13",
+      "url": "https://www.tmaker.io/blog/the-social-media-game-just-changed",
+      "requestedUrl": "https://www.tmaker.io/blog/the-social-media-game-just-changed",
+      "responseUrl": "https://www.tmaker.io/blog/the-social-media-game-just-changed",
+      "title": "The social media game just changed",
+      "publishedAt": "2025-10-02",
+      "httpStatus": 200,
+      "extractedTextSha256": "99a90754f7dd12424a2f5717fd0f7602ca23f57649f7a05208c58962b4998b57"
+    },
+    {
+      "sourceId": "4f3dc07d64ce9b45",
+      "url": "https://www.tmaker.io/blog/the-rules-of-software-success",
+      "requestedUrl": "https://www.tmaker.io/blog/the-rules-of-software-success",
+      "responseUrl": "https://www.tmaker.io/blog/the-rules-of-software-success",
+      "title": "The rules of software success",
+      "publishedAt": "2025-09-25",
+      "httpStatus": 200,
+      "extractedTextSha256": "7725618c284130eade091c6492b1294f70843c8ac4059feb5537106ed4389a6d"
+    },
+    {
+      "sourceId": "309f870a891c5c00",
+      "url": "https://www.tmaker.io/blog/trolling-is-the-new-trend",
+      "requestedUrl": "https://www.tmaker.io/blog/trolling-is-the-new-trend",
+      "responseUrl": "https://www.tmaker.io/blog/trolling-is-the-new-trend",
+      "title": "Trolling is the new trend",
+      "publishedAt": "2025-09-18",
+      "httpStatus": 200,
+      "extractedTextSha256": "2d28cb25bbdec473bc46ad015c283c0addd6116868b5036926bfd387d4ae9009"
+    },
+    {
+      "sourceId": "ac6bcbf339f59d5e",
+      "url": "https://www.tmaker.io/blog/why-you-can-t-grow-on-x-until-now",
+      "requestedUrl": "https://www.tmaker.io/blog/why-you-can-t-grow-on-x-until-now",
+      "responseUrl": "https://www.tmaker.io/blog/why-you-can-t-grow-on-x-until-now",
+      "title": "Why you can’t grow on X (until now)",
+      "publishedAt": "2025-09-11",
+      "httpStatus": 200,
+      "extractedTextSha256": "4bb3846b99f0525f2fa7b37e579761cd6512f209805ecbc9f3c8cff8691c5ffb"
+    },
+    {
+      "sourceId": "ab56a7e729e10c8b",
+      "url": "https://www.tmaker.io/blog/i-bought-a-new-product-and-made-it-free",
+      "requestedUrl": "https://www.tmaker.io/blog/i-bought-a-new-product-and-made-it-free",
+      "responseUrl": "https://www.tmaker.io/blog/i-bought-a-new-product-and-made-it-free",
+      "title": "I bought a new product and made it free",
+      "publishedAt": "2025-09-04",
+      "httpStatus": 200,
+      "extractedTextSha256": "891c49e74df1c2f08cbb91ae1f55f89da688c69c135a757b25e48639ec6871e9"
+    },
+    {
+      "sourceId": "991ca1280d59a4b8",
+      "url": "https://www.tmaker.io/blog/app-mafia-is-real-they-are-stealing-your-money",
+      "requestedUrl": "https://www.tmaker.io/blog/app-mafia-is-real-they-are-stealing-your-money",
+      "responseUrl": "https://www.tmaker.io/blog/app-mafia-is-real-they-are-stealing-your-money",
+      "title": "App Mafia is Real (they are stealing your money)",
+      "publishedAt": "2025-08-28",
+      "httpStatus": 200,
+      "extractedTextSha256": "00971566da244dbd79b3bbab652338e2c1618577376dea805452ed5f72eb338a"
+    },
+    {
+      "sourceId": "4ad9e2d34bdf8818",
+      "url": "https://www.tmaker.io/blog/i-just-raised-brains-not-money",
+      "requestedUrl": "https://www.tmaker.io/blog/i-just-raised-brains-not-money",
+      "responseUrl": "https://www.tmaker.io/blog/i-just-raised-brains-not-money",
+      "title": "I just raised brains (not money)",
+      "publishedAt": "2025-08-21",
+      "httpStatus": 200,
+      "extractedTextSha256": "1837097586820e21f28c9cddfa4b5de2eb1948068cc56f685bb691e5ad92bb01"
+    },
+    {
+      "sourceId": "af4022f199c355e3",
+      "url": "https://www.tmaker.io/blog/it-s-my-birthday-you-get-a-gift",
+      "requestedUrl": "https://www.tmaker.io/blog/it-s-my-birthday-you-get-a-gift",
+      "responseUrl": "https://www.tmaker.io/blog/it-s-my-birthday-you-get-a-gift",
+      "title": "It’s my birthday! (you get a gift)",
+      "publishedAt": "2025-08-14",
+      "httpStatus": 200,
+      "extractedTextSha256": "9e332a2886b4b094c153ed85bcc8330e289e58c981a7e562cae6ab45970dd6c4"
+    },
+    {
+      "sourceId": "2200a90405023fc6",
+      "url": "https://www.tmaker.io/blog/short-video-is-the-new-oil",
+      "requestedUrl": "https://www.tmaker.io/blog/short-video-is-the-new-oil",
+      "responseUrl": "https://www.tmaker.io/blog/short-video-is-the-new-oil",
+      "title": "Short video is the new oil",
+      "publishedAt": "2025-08-07",
+      "httpStatus": 200,
+      "extractedTextSha256": "c8e8c29773a96fa05a5f6e61b7a890d5358e94039b6897d5fbeaeb17940c0bd7"
+    },
+    {
+      "sourceId": "81092c6284fcc8c5",
+      "url": "https://www.tmaker.io/blog/kill-that-project-this-summer",
+      "requestedUrl": "https://www.tmaker.io/blog/kill-that-project-this-summer",
+      "responseUrl": "https://www.tmaker.io/blog/kill-that-project-this-summer",
+      "title": "Kill that project this summer",
+      "publishedAt": "2025-07-31",
+      "httpStatus": 200,
+      "extractedTextSha256": "296060c71c4a33de9d42533b6582465c8693f37fed8ab76bc52a52235452886c"
+    },
+    {
+      "sourceId": "cfd8098ec86129d5",
+      "url": "https://www.tmaker.io/blog/you-are-doing-marketing-wrong",
+      "requestedUrl": "https://www.tmaker.io/blog/you-are-doing-marketing-wrong",
+      "responseUrl": "https://www.tmaker.io/blog/you-are-doing-marketing-wrong",
+      "title": "You are doing marketing wrong",
+      "publishedAt": "2025-07-24",
+      "httpStatus": 200,
+      "extractedTextSha256": "0d4af78543cac287782529e12f2ca3e7b8e21295c779172e43af462279e0b4f4"
+    },
+    {
+      "sourceId": "fa7822405272af66",
+      "url": "https://www.tmaker.io/blog/ready-for-growth-on-x",
+      "requestedUrl": "https://www.tmaker.io/blog/ready-for-growth-on-x",
+      "responseUrl": "https://www.tmaker.io/blog/ready-for-growth-on-x",
+      "title": "Ready for growth on X?",
+      "publishedAt": "2025-07-17",
+      "httpStatus": 200,
+      "extractedTextSha256": "6ed1bbf9e7ac638c21989cfc26c2ed9ff00bb7cdf266c1f2f5fbfa565028ea27"
+    },
+    {
+      "sourceId": "c24c085dee005449",
+      "url": "https://www.tmaker.io/blog/mark-zuck-just-spent-100m-on-this",
+      "requestedUrl": "https://www.tmaker.io/blog/mark-zuck-just-spent-100m-on-this",
+      "responseUrl": "https://www.tmaker.io/blog/mark-zuck-just-spent-100m-on-this",
+      "title": "Mark Zuck just spent $100m on this?",
+      "publishedAt": "2025-07-10",
+      "httpStatus": 200,
+      "extractedTextSha256": "a625a1c552e1fd414746b13493dd9008daa97839a04b68b05246c9cb94903398"
+    },
+    {
+      "sourceId": "66204e21d3aeb0a8",
+      "url": "https://www.tmaker.io/blog/my-6-month-recap",
+      "requestedUrl": "https://www.tmaker.io/blog/my-6-month-recap",
+      "responseUrl": "https://www.tmaker.io/blog/my-6-month-recap",
+      "title": "My 6 month recap…",
+      "publishedAt": "2025-07-03",
+      "httpStatus": 200,
+      "extractedTextSha256": "c4d233bc9a92e5b8e92363d6af59109cfda15ddc4a976779ca31314ead036752"
+    },
+    {
+      "sourceId": "a8afbbb8dc4be847",
+      "url": "https://www.tmaker.io/blog/small-builders-are-in-danger",
+      "requestedUrl": "https://www.tmaker.io/blog/small-builders-are-in-danger",
+      "responseUrl": "https://www.tmaker.io/blog/small-builders-are-in-danger",
+      "title": "Small builders are in danger",
+      "publishedAt": "2025-06-26",
+      "httpStatus": 200,
+      "extractedTextSha256": "47b4fe1e7231707f869b8bd088fae7940eadd7d921d34fed614b4b306ac08cab"
+    },
+    {
+      "sourceId": "dfa1920568bd5eb5",
+      "url": "https://www.tmaker.io/blog/outrank-just-hit-60-000/month",
+      "requestedUrl": "https://www.tmaker.io/blog/outrank-just-hit-60-000/month",
+      "responseUrl": "https://www.tmaker.io/blog/outrank-just-hit-60-000/month",
+      "title": "Outrank just hit $60,000/month",
+      "publishedAt": "2025-06-18",
+      "httpStatus": 200,
+      "extractedTextSha256": "153d28ac231a260e1d8dc6dc92fcd93d563cb465169ca46c67b6b2d36f863af3"
+    },
+    {
+      "sourceId": "8176c627cfabe73d",
+      "url": "https://www.tmaker.io/blog/i-m-competing-in-public-here-s-why",
+      "requestedUrl": "https://www.tmaker.io/blog/i-m-competing-in-public-here-s-why",
+      "responseUrl": "https://www.tmaker.io/blog/i-m-competing-in-public-here-s-why",
+      "title": "I'm Competing in Public (Here's Why)",
+      "publishedAt": "2025-06-12",
+      "httpStatus": 200,
+      "extractedTextSha256": "a1f083a7fb8eb7365d7ac83f335fc4b36ac28e759b70d5b898df994010cb94ce"
+    },
+    {
+      "sourceId": "d9dc972d67cd4eb3",
+      "url": "https://www.tmaker.io/blog/ai-is-beating-humans.-fast",
+      "requestedUrl": "https://www.tmaker.io/blog/ai-is-beating-humans.-fast",
+      "responseUrl": "https://www.tmaker.io/blog/ai-is-beating-humans.-fast",
+      "title": "AI is beating humans. FAST.",
+      "publishedAt": "2025-06-04",
+      "httpStatus": 200,
+      "extractedTextSha256": "0357568cd72373d126a884753022ba30e7f6a7757a7681a5d7666590109c7213"
+    },
+    {
+      "sourceId": "949b84f692f63dd3",
+      "url": "https://www.tmaker.io/blog/stop-building-in-vaccum",
+      "requestedUrl": "https://www.tmaker.io/blog/stop-building-in-vaccum",
+      "responseUrl": "https://www.tmaker.io/blog/stop-building-in-vaccum",
+      "title": "Stop building in vaccum",
+      "publishedAt": "2025-05-28",
+      "httpStatus": 200,
+      "extractedTextSha256": "9ff1a45e531fa61f084d73792a84b5b1b867f62aa8d528289c505fb2b412d7c7"
+    },
+    {
+      "sourceId": "0bf2a98520ea0df1",
+      "url": "https://www.tmaker.io/blog/you-can-t-fail-if-you-do-this",
+      "requestedUrl": "https://www.tmaker.io/blog/you-can-t-fail-if-you-do-this",
+      "responseUrl": "https://www.tmaker.io/blog/you-can-t-fail-if-you-do-this",
+      "title": "You can’t fail if you do this",
+      "publishedAt": "2025-05-22",
+      "httpStatus": 200,
+      "extractedTextSha256": "ffc849ecd0131be3141215b8837b6260332ac3b6461875a550456fc6352b3c77"
+    },
+    {
+      "sourceId": "4dd0995215e44e53",
+      "url": "https://www.tmaker.io/blog/your-business-will-extinct-in-3-years",
+      "requestedUrl": "https://www.tmaker.io/blog/your-business-will-extinct-in-3-years",
+      "responseUrl": "https://www.tmaker.io/blog/your-business-will-extinct-in-3-years",
+      "title": "Your business will extinct in 3 years",
+      "publishedAt": "2025-05-15",
+      "httpStatus": 200,
+      "extractedTextSha256": "680baab4149f410336e35066fec4a0405ce2f944584bf24a470c48751e006605"
+    },
+    {
+      "sourceId": "9bcf94bcf677dabc",
+      "url": "https://www.tmaker.io/blog/learning-won-t-save-you.-this-will",
+      "requestedUrl": "https://www.tmaker.io/blog/learning-won-t-save-you.-this-will",
+      "responseUrl": "https://www.tmaker.io/blog/learning-won-t-save-you.-this-will",
+      "title": "Learning won’t save you. This will:",
+      "publishedAt": "2025-05-08",
+      "httpStatus": 200,
+      "extractedTextSha256": "6de88588cd7c81f623c7ac9f2a43568e17f0a2e59a549ae33388061d9e69a95c"
+    },
+    {
+      "sourceId": "148693d22d047bf7",
+      "url": "https://www.tmaker.io/blog/you-don-t-need-a-new-prompt",
+      "requestedUrl": "https://www.tmaker.io/blog/you-don-t-need-a-new-prompt",
+      "responseUrl": "https://www.tmaker.io/blog/you-don-t-need-a-new-prompt",
+      "title": "You don’t need a new prompt",
+      "publishedAt": "2025-05-01",
+      "httpStatus": 200,
+      "extractedTextSha256": "18da6103a2ef49626b8e2806ef1516280259b77dba34be966e467905239e823b"
+    },
+    {
+      "sourceId": "4e8390f2af6a079e",
+      "url": "https://www.tmaker.io/blog/you-can-just-do-things",
+      "requestedUrl": "https://www.tmaker.io/blog/you-can-just-do-things",
+      "responseUrl": "https://www.tmaker.io/blog/you-can-just-do-things",
+      "title": "You can just do things",
+      "publishedAt": "2025-04-24",
+      "httpStatus": 200,
+      "extractedTextSha256": "2695f8af97bd163ecd4f4f4ef41256cebafbff5be6faaaae75612b088cc421d3"
+    },
+    {
+      "sourceId": "7361ec53d5565685",
+      "url": "https://www.tmaker.io/blog/my-app-makes-850-per-day",
+      "requestedUrl": "https://www.tmaker.io/blog/my-app-makes-850-per-day",
+      "responseUrl": "https://www.tmaker.io/blog/my-app-makes-850-per-day",
+      "title": "My app makes $850 per day",
+      "publishedAt": "2025-04-17",
+      "httpStatus": 200,
+      "extractedTextSha256": "938f20b0b82840ed1ba3fd9a6b32ac1064bc607a29bf66a6f265e48bd42a28b6"
+    },
+    {
+      "sourceId": "c219adf93009cf6c",
+      "url": "https://www.tmaker.io/blog/why-i-reject-1k/mo-clients",
+      "requestedUrl": "https://www.tmaker.io/blog/why-i-reject-1k/mo-clients",
+      "responseUrl": "https://www.tmaker.io/blog/why-i-reject-1k/mo-clients",
+      "title": "Why I reject $1k/mo clients",
+      "publishedAt": "2025-04-10",
+      "httpStatus": 200,
+      "extractedTextSha256": "5b31f99213f851c075a2bdde29c619d9680365e08448ca4a2f679c8b2cf05171"
+    },
+    {
+      "sourceId": "1b35ebc71b7635d2",
+      "url": "https://www.tmaker.io/blog/is-this-the-end-of-revid",
+      "requestedUrl": "https://www.tmaker.io/blog/is-this-the-end-of-revid",
+      "responseUrl": "https://www.tmaker.io/blog/is-this-the-end-of-revid",
+      "title": "Is this the end of Revid?",
+      "publishedAt": "2025-04-03",
+      "httpStatus": 200,
+      "extractedTextSha256": "0956d347ae91ed11c79fe430701c8dfcd815d595d0fc05998f3fb8d8221da05f"
+    },
+    {
+      "sourceId": "cdb6ff67e8ee1cbb",
+      "url": "https://www.tmaker.io/blog/why-i-am-investing-100k-into-google-and-meta",
+      "requestedUrl": "https://www.tmaker.io/blog/why-i-am-investing-100k-into-google-and-meta",
+      "responseUrl": "https://www.tmaker.io/blog/why-i-am-investing-100k-into-google-and-meta",
+      "title": "I put $100k behind this bet",
+      "publishedAt": "2025-03-27",
+      "httpStatus": 200,
+      "extractedTextSha256": "d0e9f574573a13b90fe533f79bea5a75205c2d0784d2e0907f6efa550bea086e"
+    },
+    {
+      "sourceId": "02d8fa68e7bff103",
+      "url": "https://www.tmaker.io/blog/i-m-afraid",
+      "requestedUrl": "https://www.tmaker.io/blog/i-m-afraid",
+      "responseUrl": "https://www.tmaker.io/blog/i-m-afraid",
+      "title": "I’m afraid",
+      "publishedAt": "2025-03-20",
+      "httpStatus": 200,
+      "extractedTextSha256": "076ec7798ce0e264499038ed326d9545c8c51a13e11d3fc2319a4f4136be3237"
+    },
+    {
+      "sourceId": "1511e83083e1a599",
+      "url": "https://www.tmaker.io/blog/100-000-in-2-weeks",
+      "requestedUrl": "https://www.tmaker.io/blog/100-000-in-2-weeks",
+      "responseUrl": "https://www.tmaker.io/blog/100-000-in-2-weeks",
+      "title": "$100,000 in 2 weeks",
+      "publishedAt": "2025-03-12",
+      "httpStatus": 200,
+      "extractedTextSha256": "f8835f143363b8bdf79dc2125c63987d410bd4e0b8b19b7e32c613e329ae46a7"
+    },
+    {
+      "sourceId": "2efc2dba8c4ccd2c",
+      "url": "https://www.tmaker.io/blog/7-steps-to-building-a-business",
+      "requestedUrl": "https://www.tmaker.io/blog/7-steps-to-building-a-business",
+      "responseUrl": "https://www.tmaker.io/blog/7-steps-to-building-a-business",
+      "title": "7 steps to building a business",
+      "publishedAt": "2025-03-05",
+      "httpStatus": 200,
+      "extractedTextSha256": "b1f8685451146169a67b5776aa468957329a736bb30a3f5cba8014ecf3993a20"
+    },
+    {
+      "sourceId": "fa7cc498cb21309a",
+      "url": "https://www.tmaker.io/blog/how-i-raised-500k-and-wasted-them",
+      "requestedUrl": "https://www.tmaker.io/blog/how-i-raised-500k-and-wasted-them",
+      "responseUrl": "https://www.tmaker.io/blog/how-i-raised-500k-and-wasted-them",
+      "title": "How I raised $500k and wasted them",
+      "publishedAt": "2025-02-26",
+      "httpStatus": 200,
+      "extractedTextSha256": "7efb9ccd0dacbfbaa914a7c9747e8a29994ea5b811d833410fbcde6249d5008c"
+    },
+    {
+      "sourceId": "755de4a1102d087d",
+      "url": "https://www.tmaker.io/blog/your-seo-strategy-just-got-busted",
+      "requestedUrl": "https://www.tmaker.io/blog/your-seo-strategy-just-got-busted",
+      "responseUrl": "https://www.tmaker.io/blog/your-seo-strategy-just-got-busted",
+      "title": "Your SEO strategy just got busted",
+      "publishedAt": "2025-02-19",
+      "httpStatus": 200,
+      "extractedTextSha256": "133b72c03bcaf765dfdc37e70632d21e38273720c50caaaa98a06160da22dba6"
+    },
+    {
+      "sourceId": "5dfbe25a3cf184e6",
+      "url": "https://www.tmaker.io/blog/can-you-copy-a-product-and-outgrow-them",
+      "requestedUrl": "https://www.tmaker.io/blog/can-you-copy-a-product-and-outgrow-them",
+      "responseUrl": "https://www.tmaker.io/blog/can-you-copy-a-product-and-outgrow-them",
+      "title": "Can you copy a product and outgrow them?",
+      "publishedAt": "2025-02-12",
+      "httpStatus": 200,
+      "extractedTextSha256": "59df79489e9d9be7d5dd944cc1f095c7f1bb75dbf4478804c1f075dba95e857e"
+    },
+    {
+      "sourceId": "f027777431d10886",
+      "url": "https://www.tmaker.io/blog/100k-mrr-loading",
+      "requestedUrl": "https://www.tmaker.io/blog/100k-mrr-loading",
+      "responseUrl": "https://www.tmaker.io/blog/100k-mrr-loading",
+      "title": "100k MRR loading…",
+      "publishedAt": "2025-02-05",
+      "httpStatus": 200,
+      "extractedTextSha256": "854f9008ea20dff04f433429cc6803ef3b4378a5d6f19143866afc82de1a3eb0"
+    },
+    {
+      "sourceId": "c13c1165a474f82f",
+      "url": "https://www.tmaker.io/blog/product-hunt-just-did-an-undertaker",
+      "requestedUrl": "https://www.tmaker.io/blog/product-hunt-just-did-an-undertaker",
+      "responseUrl": "https://www.tmaker.io/blog/product-hunt-just-did-an-undertaker",
+      "title": "Product Hunt just did an Undertaker",
+      "publishedAt": "2025-01-29",
+      "httpStatus": 200,
+      "extractedTextSha256": "4f8a61c4ca8b9815bf0f0b3848ea4f969e0f07fa4b4153a2b313796078946b9a"
+    },
+    {
+      "sourceId": "ef4e1f8d1f9a90d1",
+      "url": "https://www.tmaker.io/blog/adding-dark-mode-added-10k-revenue",
+      "requestedUrl": "https://www.tmaker.io/blog/adding-dark-mode-added-10k-revenue",
+      "responseUrl": "https://www.tmaker.io/blog/adding-dark-mode-added-10k-revenue",
+      "title": "Adding dark mode added 10k revenue",
+      "publishedAt": "2025-01-15",
+      "httpStatus": 200,
+      "extractedTextSha256": "ccc3f1c208856d2802d4d4dae623d464a2f1d3444ef82f48dd8fcd40c5c7acc4"
+    },
+    {
+      "sourceId": "e757f9746d355435",
+      "url": "https://www.tmaker.io/blog/new-year-new-me-i-m-back",
+      "requestedUrl": "https://www.tmaker.io/blog/new-year-new-me-i-m-back",
+      "responseUrl": "https://www.tmaker.io/blog/new-year-new-me-i-m-back",
+      "title": "New year, New me (I’m back!)",
+      "publishedAt": "2025-01-08",
+      "httpStatus": 200,
+      "extractedTextSha256": "e8c9f1b96b344213edb400fa800e80f85d2d34f232d671d87387832124764219"
+    },
+    {
+      "sourceId": "544eb21440b1a882",
+      "url": "https://www.tmaker.io/blog/can-2-hours-change-your-2025",
+      "requestedUrl": "https://www.tmaker.io/blog/can-2-hours-change-your-2025",
+      "responseUrl": "https://www.tmaker.io/blog/can-2-hours-change-your-2025",
+      "title": "Can 2 hours change your 2025?",
+      "publishedAt": "2024-12-18",
+      "httpStatus": 200,
+      "extractedTextSha256": "c5dc74ae1802350cebbf9d26b963d44c2b2077d7a7fd76327565a35fe2ffe4ab"
+    },
+    {
+      "sourceId": "c97be433cd92466d",
+      "url": "https://www.tmaker.io/blog/you-re-not-late-to-the-party",
+      "requestedUrl": "https://www.tmaker.io/blog/you-re-not-late-to-the-party",
+      "responseUrl": "https://www.tmaker.io/blog/you-re-not-late-to-the-party",
+      "title": "You’re not late to the party",
+      "publishedAt": "2024-12-12",
+      "httpStatus": 200,
+      "extractedTextSha256": "89825771eb985ac96afd2a0a5db6f8496357ca67e262a77e831e1d7634badc9e"
+    },
+    {
+      "sourceId": "c0a6b5599f0f2298",
+      "url": "https://www.tmaker.io/blog/people-trolling-your-product-is-a-good-thing",
+      "requestedUrl": "https://www.tmaker.io/blog/people-trolling-your-product-is-a-good-thing",
+      "responseUrl": "https://www.tmaker.io/blog/people-trolling-your-product-is-a-good-thing",
+      "title": "People trolling your product is a good thing",
+      "publishedAt": "2024-12-04",
+      "httpStatus": 200,
+      "extractedTextSha256": "ff2ac416499853e63583de645c265e1b43c2c872b1a671418ccc8e9501a1f72f"
+    },
+    {
+      "sourceId": "bd2aac6d97d5f1bc",
+      "url": "https://www.tmaker.io/blog/launching-a-new-saas",
+      "requestedUrl": "https://www.tmaker.io/blog/launching-a-new-saas",
+      "responseUrl": "https://www.tmaker.io/blog/launching-a-new-saas",
+      "title": "Launching a new SaaS!",
+      "publishedAt": "2024-11-27",
+      "httpStatus": 200,
+      "extractedTextSha256": "3c3030fa31ea834febc2758d9c222416fdeafdaaa4c850f4bdcb147eabff0713"
+    },
+    {
+      "sourceId": "f3e4a5061f2ca16f",
+      "url": "https://www.tmaker.io/blog/what-is-the-ideal-pricing-for-a-saas",
+      "requestedUrl": "https://www.tmaker.io/blog/what-is-the-ideal-pricing-for-a-saas",
+      "responseUrl": "https://www.tmaker.io/blog/what-is-the-ideal-pricing-for-a-saas",
+      "title": "What is the ideal pricing for a SaaS",
+      "publishedAt": "2024-11-20",
+      "httpStatus": 200,
+      "extractedTextSha256": "4c87518f3dbca4c0493449035a25db97eb10b69aeeee14d78b188d541fb21763"
+    },
+    {
+      "sourceId": "7daaae656d093dd1",
+      "url": "https://www.tmaker.io/blog/all-saas-businesses-will-go-to-0",
+      "requestedUrl": "https://www.tmaker.io/blog/all-saas-businesses-will-go-to-0",
+      "responseUrl": "https://www.tmaker.io/blog/all-saas-businesses-will-go-to-0",
+      "title": "All SaaS businesses will go to $0",
+      "publishedAt": "2024-11-13",
+      "httpStatus": 200,
+      "extractedTextSha256": "839c1179df2eb276622a35fe437e8ac6457f6fa34b0327d80a784d26c090cf69"
+    },
+    {
+      "sourceId": "af4f2f7791e4fe94",
+      "url": "https://www.tmaker.io/blog/i-just-lost-20-000",
+      "requestedUrl": "https://www.tmaker.io/blog/i-just-lost-20-000.",
+      "responseUrl": "https://www.tmaker.io/blog/i-just-lost-20-000",
+      "title": "I just lost $20,000.",
+      "publishedAt": "2024-11-07",
+      "httpStatus": 200,
+      "extractedTextSha256": "44b14ad8f4724b1719a6afe7d1c36992e92d2022ffc5bb3e3e78bbf51ad61a0f"
+    },
+    {
+      "sourceId": "dac028f33d89a0b3",
+      "url": "https://www.tmaker.io/blog/why-am-i-building-5-companies-at-once",
+      "requestedUrl": "https://www.tmaker.io/blog/why-am-i-building-5-companies-at-once",
+      "responseUrl": "https://www.tmaker.io/blog/why-am-i-building-5-companies-at-once",
+      "title": "Why am I building 5 companies at once?",
+      "publishedAt": "2024-10-31",
+      "httpStatus": 200,
+      "extractedTextSha256": "62f29037a0baf300e14c1728588e1430d2180aa2e382a529d483046981930bab"
+    },
+    {
+      "sourceId": "4e31968e464cafb9",
+      "url": "https://www.tmaker.io/blog/a-new-era-begins",
+      "requestedUrl": "https://www.tmaker.io/blog/a-new-era-begins",
+      "responseUrl": "https://www.tmaker.io/blog/a-new-era-begins",
+      "title": "A New Era Begins!",
+      "publishedAt": "2024-10-24",
+      "httpStatus": 200,
+      "extractedTextSha256": "bb988db985a8fe6986596702f466afb2d3c2b13c9c3e3891650152a08f9e2978"
+    },
+    {
+      "sourceId": "c2019da754686c18",
+      "url": "https://www.tmaker.io/blog/now-is-the-time",
+      "requestedUrl": "https://www.tmaker.io/blog/now-is-the-time",
+      "responseUrl": "https://www.tmaker.io/blog/now-is-the-time",
+      "title": "Now’s the time!",
+      "publishedAt": "2024-10-17",
+      "httpStatus": 200,
+      "extractedTextSha256": "6475fc65b8f5f125e2160d61fdaf1c9a5dd05f5875424c6e389695e0ee45e07b"
+    },
+    {
+      "sourceId": "0bbf6f20345751cb",
+      "url": "https://www.tmaker.io/blog/we-are-going-all-in",
+      "requestedUrl": "https://www.tmaker.io/blog/we-are-going-all-in",
+      "responseUrl": "https://www.tmaker.io/blog/we-are-going-all-in",
+      "title": "We’re going ALL IN!",
+      "publishedAt": "2024-10-10",
+      "httpStatus": 200,
+      "extractedTextSha256": "fa86ea55e0686686cc847d312d1d7a6710707044bf029a6d47ff646d373db84e"
+    },
+    {
+      "sourceId": "847503317582f4f5",
+      "url": "https://www.tmaker.io/blog/a-new-chapter-for-typeframes",
+      "requestedUrl": "https://www.tmaker.io/blog/a-new-chapter-for-typeframes",
+      "responseUrl": "https://www.tmaker.io/blog/a-new-chapter-for-typeframes",
+      "title": "A new chapter for Typeframes",
+      "publishedAt": "2024-10-03",
+      "httpStatus": 200,
+      "extractedTextSha256": "4a40a686526df8af3cfc10cb779113ad01617382556a40c7350ed8832c2ad549"
+    },
+    {
+      "sourceId": "aab0cc0574bbb4d2",
+      "url": "https://www.tmaker.io/blog/does-your-marketing-follow-the-rules",
+      "requestedUrl": "https://www.tmaker.io/blog/does-your-marketing-follow-the-rules",
+      "responseUrl": "https://www.tmaker.io/blog/does-your-marketing-follow-the-rules",
+      "title": "Does your marketing follow the rules?",
+      "publishedAt": "2024-09-26",
+      "httpStatus": 200,
+      "extractedTextSha256": "9b708f50843e61dfd05112864988793bceab1a2ec313b9bbb7a889505d489b06"
+    },
+    {
+      "sourceId": "6ddecc735976aacd",
+      "url": "https://www.tmaker.io/blog/the-secret-to-shipping-more",
+      "requestedUrl": "https://www.tmaker.io/blog/the-secret-to-shipping-more",
+      "responseUrl": "https://www.tmaker.io/blog/the-secret-to-shipping-more",
+      "title": "The secret to shipping more",
+      "publishedAt": "2024-09-19",
+      "httpStatus": 200,
+      "extractedTextSha256": "3f44ab64ec004db7b2462c8915dcbee974969ac8ade421494fcd600cd43c1096"
+    },
+    {
+      "sourceId": "54ba654981e27124",
+      "url": "https://www.tmaker.io/blog/50-growth-in-3-months",
+      "requestedUrl": "https://www.tmaker.io/blog/50-growth-in-3-months",
+      "responseUrl": "https://www.tmaker.io/blog/50-growth-in-3-months",
+      "title": "50% growth in 3 months!",
+      "publishedAt": "2024-09-12",
+      "httpStatus": 200,
+      "extractedTextSha256": "36c5fe159fbd37c5286c3b6df464df8bdfb632831a4dfd5b9d3353a50e9b5f60"
+    },
+    {
+      "sourceId": "f4a050edab19e1f9",
+      "url": "https://www.tmaker.io/blog/are-schools-still-relevant",
+      "requestedUrl": "https://www.tmaker.io/blog/are-schools-still-relevant",
+      "responseUrl": "https://www.tmaker.io/blog/are-schools-still-relevant",
+      "title": "Are schools still relevant?",
+      "publishedAt": "2024-09-05",
+      "httpStatus": 200,
+      "extractedTextSha256": "0c6baa028213bbd969e3c64d7604a263166558ccaf1e30d3607eff1d529767f7"
+    },
+    {
+      "sourceId": "8b2db7f289da3dcb",
+      "url": "https://www.tmaker.io/blog/this-advice-can-save-your-business",
+      "requestedUrl": "https://www.tmaker.io/blog/this-advice-can-save-your-business",
+      "responseUrl": "https://www.tmaker.io/blog/this-advice-can-save-your-business",
+      "title": "This advice can save your business",
+      "publishedAt": "2024-08-29",
+      "httpStatus": 200,
+      "extractedTextSha256": "e6a54255873fc60110f005ea9062be5dd84f3333e802b23228a95d35eb4dc101"
+    },
+    {
+      "sourceId": "676bd787cec90a78",
+      "url": "https://www.tmaker.io/blog/should-you-create-content",
+      "requestedUrl": "https://www.tmaker.io/blog/should-you-create-content",
+      "responseUrl": "https://www.tmaker.io/blog/should-you-create-content",
+      "title": "Should you create content?",
+      "publishedAt": "2024-08-29",
+      "httpStatus": 200,
+      "extractedTextSha256": "62aee201494669b00d3bc6d4392cb98ea9322d813eba4306435b8d38e66bfc1d"
+    },
+    {
+      "sourceId": "a9c0e33021248414",
+      "url": "https://www.tmaker.io/blog/social-media-growth-in-2024",
+      "requestedUrl": "https://www.tmaker.io/blog/social-media-growth-in-2024",
+      "responseUrl": "https://www.tmaker.io/blog/social-media-growth-in-2024",
+      "title": "Social media growth in 2024",
+      "publishedAt": "2024-08-24",
+      "httpStatus": 200,
+      "extractedTextSha256": "3b15e5f33c5176b81f2bc2da067cdba40857cdd56b143833d735025733b351fa"
+    },
+    {
+      "sourceId": "92431c5ce5f84f6d",
+      "url": "https://www.tmaker.io/blog/smartness-doesn-t-lead-to-business-growth.-this-does",
+      "requestedUrl": "https://www.tmaker.io/blog/smartness-doesn-t-lead-to-business-growth.-this-does",
+      "responseUrl": "https://www.tmaker.io/blog/smartness-doesn-t-lead-to-business-growth.-this-does",
+      "title": "Smartness doesn’t lead to business growth. This does:",
+      "publishedAt": "2024-08-15",
+      "httpStatus": 200,
+      "extractedTextSha256": "236eef1e2a5a0f76cccfc1b6579becf9f5a8c2844bf11da9aca95e0039ba5eb4"
+    },
+    {
+      "sourceId": "12f27a2ac2c7d66f",
+      "url": "https://www.tmaker.io/blog/productivity-as-a-dad",
+      "requestedUrl": "https://www.tmaker.io/blog/productivity-as-a-dad",
+      "responseUrl": "https://www.tmaker.io/blog/productivity-as-a-dad",
+      "title": "Productivity as a Dad",
+      "publishedAt": "2024-08-07",
+      "httpStatus": 200,
+      "extractedTextSha256": "d48de53349294f24702584f855d97cb836f2916d3f9ed3c271f076faf11a1dfe"
+    },
+    {
+      "sourceId": "faf139a4d855120f",
+      "url": "https://www.tmaker.io/blog/the-myth-of-generalist-software",
+      "requestedUrl": "https://www.tmaker.io/blog/the-myth-of-generalist-software",
+      "responseUrl": "https://www.tmaker.io/blog/the-myth-of-generalist-software",
+      "title": "The Myth of Generalist Software",
+      "publishedAt": "2024-07-31",
+      "httpStatus": 200,
+      "extractedTextSha256": "948ab614b570155b8743392343a5526ee4d8ffd23362dff2533251997f001d9d"
+    },
+    {
+      "sourceId": "a3306c2d4be7a05c",
+      "url": "https://www.tmaker.io/blog/how-i-acquired-typeframes",
+      "requestedUrl": "https://www.tmaker.io/blog/how-i-acquired-typeframes",
+      "responseUrl": "https://www.tmaker.io/blog/how-i-acquired-typeframes",
+      "title": "How I acquired Typeframes",
+      "publishedAt": "2023-10-27",
+      "httpStatus": 200,
+      "extractedTextSha256": "5b2bf74165f841506ead8f967d0215e0c55cc81d39cc4db449eb466ef2a6d3e6"
+    },
+    {
+      "sourceId": "6fd4ba3f95d2b6c9",
+      "url": "https://www.tmaker.io/blog/sharing-my-product-hunt-guide",
+      "requestedUrl": "https://www.tmaker.io/blog/sharing-my-product-hunt-guide",
+      "responseUrl": "https://www.tmaker.io/blog/sharing-my-product-hunt-guide",
+      "title": "😻 Sharing my Product Hunt Guide",
+      "publishedAt": "2023-10-18",
+      "httpStatus": 200,
+      "extractedTextSha256": "bd4bca0d49afa80b62e0f0f44d4f5cb3104bc5cba2b14c78b4e389d57850f8aa"
+    }
+  ]
+}

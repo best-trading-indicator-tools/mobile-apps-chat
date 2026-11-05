@@ -2137,7 +2137,9 @@
     {
       "slug": "tibo-maker",
       "gaps": [
-        "Pricing, product and customer mix changed together; historical attribution data does not establish current channel payback."
+        "Pricing, product and customer mix changed together; historical attribution data does not establish current channel payback.",
+        "Business outcomes are dated author self-reports; vendor promotions, citation samples and forecasts are not independently verified results or universal ranking rules.",
+        "The archive review covers article text, not embedded media, linked guides, private analytics or experiments validating the advice for a particular product."
       ],
       "decisions": [
         {
@@ -2155,16 +2157,48 @@
           "answerBoundary": "Do not claim price alone caused retention improvements or stereotype low-budget customers.",
           "sourceUrl": "https://x.com/tibo_maker/status/2091095568005116164",
           "sourceTitle": "Tibo — pricing and churn · Aug 22, 2026"
+        },
+        {
+          "sourceId": "ab56a7e729e10c8b",
+          "question": "Should we buy a free resource to attract leads if its visitors may not match our product?",
+          "guidance": "Before buying or building a free resource, check audience overlap, where its traffic comes from and whether that traffic is likely to persist. Test email signups and downstream customer conversion, not visits alone.",
+          "answerBoundary": "Tibo describes an acquisition experiment; the article does not establish completed return on investment or make buying a resource necessary.",
+          "sourceUrl": "https://www.tmaker.io/blog/i-bought-a-new-product-and-made-it-free",
+          "sourceTitle": "Tibo: I bought a new product and made it free"
+        },
+        {
+          "sourceId": "6747580de9dca9dc",
+          "question": "Our affiliates buy ads on our brand name and claim coupon sales. Are they bringing new customers?",
+          "guidance": "Review branded bidding, coupon placements, attribution and commission margins before treating affiliate revenue as incremental growth. Give suitable partners useful materials and a product that already converts.",
+          "answerBoundary": "Tibo’s commission rates and revenue are historical self-reports; attributed sales do not by themselves prove new demand.",
+          "sourceUrl": "https://www.tmaker.io/blog/strangers-made-me-30-000-last-month",
+          "sourceTitle": "Tibo: Strangers made me $30,000 last month"
+        },
+        {
+          "sourceId": "98b1b5239cbe044c",
+          "question": "AI keeps producing generic creative despite longer prompts. How should we use examples and context?",
+          "guidance": "Build an inspected reference library and explain the audience, desired result and specific patterns worth adapting. Evaluate the draft against those examples instead of adding more vague adjectives to the prompt.",
+          "answerBoundary": "References provide context, not permission to copy; Tibo’s explanation of model behavior is not a controlled quality benchmark.",
+          "sourceUrl": "https://www.tmaker.io/blog/how-to-generate-world-class-work-with-ai",
+          "sourceTitle": "Tibo: How to generate world class work with AI"
+        },
+        {
+          "sourceId": "353a166dfbe98d75",
+          "question": "How do we get cited by ChatGPT for buyer questions, and what should we measure?",
+          "guidance": "Identify real buyer questions, publish useful answers with accessible product facts, and repeat the same discovery queries over time. Track citations, qualified visits and customer outcomes separately.",
+          "answerBoundary": "Tibo’s citation survey is a limited author sample. Domain rating, automation, link exchanges and special schema do not guarantee inclusion in AI answers.",
+          "sourceUrl": "https://www.tmaker.io/blog/how-to-get-chatgpt-to-cite-your-website",
+          "sourceTitle": "Tibo: How to get ChatGPT to cite your website"
         }
       ],
-      "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "reviewedAt": "2026-11-05",
+      "reviewBasis": "Reviewed extracted original text for all 111 unique public blog articles, authored individual summaries and evidence limits, and refreshed sourced decision principles. Coverage and canonical URLs are recorded in tibo-blog-archive-2026-11-05.json. Embedded media and linked resources were not reviewed. Retrieval checks are separate from unperformed generated-answer evaluations.",
       "supplementalEvidence": [
         {
           "sourceId": "7cc6b3ad8bacc06d",
           "sourceUrl": "https://tmaker.io/blog",
-          "checkedAt": "2026-11-02",
-          "verification": "Automated original-text extraction plus separate evidence check; no human or generated-answer review."
+          "checkedAt": "2026-11-05",
+          "verification": "111 unique article bodies fetched and summarized individually; canonical URLs and coverage recorded in tibo-blog-archive-2026-11-05.json. No media playback or generated-answer evaluation."
         }
       ]
     },

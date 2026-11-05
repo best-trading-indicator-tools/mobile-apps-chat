@@ -43,33 +43,51 @@
     {
       "id": "353a166dfbe98d75",
       "url": "https://www.tmaker.io/blog/how-to-get-chatgpt-to-cite-your-website",
-      "title": "Tibo — AI-search citations · Oct 22, 2026",
+      "title": "Tibo: How to get ChatGPT to cite your website",
       "type": "article",
-      "evidence": "curated",
-      "summary": "His October 22 article targets buyer questions, comparisons, alternatives and practical guides for AI-search discovery. It emphasizes accessible pages on an owned domain, clear answers, useful pricing/docs and measuring repeated buyer queries. His citation survey is an author study, not universal evidence about every engine. Domain-authority scores, schema and third-party mentions must not become guaranteed citation requirements.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Tibo proposes listing real buyer questions, choosing the appropriate comparison, alternatives list or procedural guide, and publishing useful answers on an owned domain. He recommends accessible product and pricing information, crawl basics, external recognition and repeating the same discovery questions over time. His reported test used 96 questions and 2,671 citations; those sample-specific proportions are not universal engine rules. Domain rating is a third-party metric, not a documented eligibility threshold. Keep source mentions, citations, visits and customer outcomes distinct. His Outrank promotion does not establish that automation or its link network is necessary, and IndexNow submissions do not guarantee indexing.",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "SEO",
+        "AEO",
+        "GEO",
+        "AI citations",
+        "buyer questions",
+        "comparisons"
+      ],
+      "publishedAt": "2026-10-22"
     },
     {
       "id": "8cbd621bf75e3692",
       "url": "https://www.tmaker.io/blog/i-have-200k-followers-on-x.-this-is-how-you-can-too",
-      "title": "Tibo — X audience growth · Oct 15, 2026",
+      "title": "Tibo: I have 200k followers on X. This is how you can too.",
       "type": "article",
-      "evidence": "curated",
-      "summary": "His October 15 newsletter emphasizes helpful replies, substantive posts, practical guides, real product stories and consistency. It treats hooks as something to revise when a useful post fails to attract attention. These are personal observations about growth, not verified platform ranking weights. Use truthful progress, actual examples and relevant conversations; do not fabricate revenue, copy creators or manufacture engagement.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Drawing on his own X posting history, Tibo favors helpful replies or quote posts in existing conversations, substantive posts, concrete financial details when true, useful material worth saving, and personal experiences. He suggests revisiting a weak opening rather than abandoning a useful idea immediately. These are observations from his account, not measured platform ranking rules or a guarantee that a new account will reproduce his reach. Use the structure of effective content without copying it; distinguish original posts from replies and judge downstream audience fit as well as engagement.",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "X growth",
+        "content hooks",
+        "replies",
+        "bookmarks",
+        "personal brand"
+      ],
+      "publishedAt": "2026-10-15"
     },
     {
       "id": "ddd810319e6efcdf",
       "url": "https://www.tmaker.io/blog/does-running-ads-actually-make-money",
-      "title": "Tibo: changing his mind about paid acquisition",
+      "title": "Tibo: Does running ads actually make money?",
       "type": "article",
       "evidence": "verified",
-      "summary": "Tibo describes starting paid acquisition after organic traction and profitability, reinvesting only what ads generate, and stopping channels he cannot make work. He explicitly allows that other founders may validate with ads earlier. His team tests distinct creative concepts with variants, then promotes winners. Tracking needed repeated repairs: platforms claimed overlapping credit, YouTube views counted as conversions, and affiliates ran search ads. He therefore emphasizes paying customers while acknowledging direct traffic can hide earlier ad exposure. Historical acquisition costs and payback describe his portfolio, not mobile subscription benchmarks.",
-      "checkedAt": "2026-10-30",
+      "summary": "Tibo describes adding ads after organic traction and profitability, funding further experiments from what the business can afford, and testing distinct creative concepts with variants. He acknowledges that other businesses may validate with ads earlier. Tracking required repairs because platforms claimed overlapping credit, video views were counted as conversions and affiliates ran search ads. Reconcile reported conversions with actual paying customers, attribution windows and acquisition costs. Direct or last-click attribution may still miss earlier influence. Historical portfolio costs and his preferred revenue threshold are not mobile-app benchmarks or mandatory rules.",
+      "checkedAt": "2026-11-05",
       "topics": [
         "paid acquisition",
-        "cash management",
         "attribution",
+        "ROAS",
+        "cash management",
         "creative testing"
       ],
       "publishedAt": "2026-10-01"
@@ -77,11 +95,19 @@
     {
       "id": "bb008fbb95fe307f",
       "url": "https://www.tmaker.io/blog/how-to-make-the-most-of-ai",
-      "title": "Tibo — AI workflows · Sep 24, 2026",
+      "title": "Tibo: How to make the most of AI",
       "type": "article",
-      "evidence": "curated",
-      "summary": "His September 24 article describes bounded recurring workflows: support summaries, evidence-backed bug briefs, newsletters, product-update videos and ad-analysis reports. These are examples of organizing information around repeatable work. Treat claimed time savings as his experience. Design human review and explicit permissions around external actions; do not pretend this chat can run his agents or access tools, accounts or private customer data.",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "Tibo describes recurring agents that organize support conversations, investigate issues, research affiliates, prepare updates and turn shipped changes into product videos. The useful pattern is a bounded recurring job with access to relevant data and an inspectable result. The examples concern his own operating setup and promote Squad; they do not establish universal savings or grant an assistant access to accounts. Separate drafts and recommendations from external execution, check source material and permissions, and do not claim that a generated summary proves a bug or shipped feature.",
+      "checkedAt": "2026-11-05",
+      "topics": [
+        "AI agents",
+        "operations",
+        "support triage",
+        "affiliate updates",
+        "product demos"
+      ],
+      "publishedAt": "2026-09-24"
     },
     {
       "id": "455005f14f8c6bbe",
@@ -134,19 +160,14 @@
     {
       "id": "7cc6b3ad8bacc06d",
       "url": "https://tmaker.io/blog",
-      "title": "Tibo's Blog",
+      "title": "Tibo's blog archive — coverage checked November 5, 2026",
       "type": "article",
       "evidence": "verified",
-      "summary": "This is Tibo Maker’s blog page on tmaker.io. The page identifies him as “Tibo,” and says he is a maker and entrepreneur building products to help creators grow their products and businesses. The page lists recent posts with explicit dates, including pieces about AI in marketing, getting ChatGPT to cite a website, growing an X following, a $36,000 coaching item offered for $0, paid ads profitability, and making the most of AI. The page also shows the site section is a blog and does not provide any revenue metric on the page text supplied.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only the blog index text was provided; individual post bodies were not available. No revenue figure, metric, scope, or measurement month was stated in the supplied page text. Coverage note indicates scripts and navigation were excluded. The page lists posts and dates, but does not by itself give detailed evidence for the post contents beyond titles.",
-      "checkedAt": "2026-11-02",
+      "summary": "Archive coverage note: 111 unique public articles dated October 18, 2023 through October 29, 2026 were fetched and their extracted text reviewed on November 5, 2026. The sitemap contained 112 article entries with one repeated URL. Each unique article now has its own dated, attributed summary in this library. Retrieve the individual article when supporting advice; this index is a discovery and coverage reference. Embedded media, linked downloads and external resources were not reviewed as part of this archive import. Reported business outcomes remain dated author claims, not audited results.",
+      "checkedAt": "2026-11-05",
       "topics": [
-        "blog",
-        "creator growth",
-        "SEO",
-        "SaaS growth",
-        "AI workflows",
-        "social media growth",
-        "marketing"
+        "archive coverage",
+        "source discovery"
       ]
     },
     {
@@ -164,6 +185,1753 @@
         "owned content"
       ],
       "publishedAt": "2026-11-02"
+    },
+    {
+      "id": "4ff5a3671f4d3608",
+      "url": "https://www.tmaker.io/blog/how-to-use-ai-in-marketing-no-slop",
+      "title": "Tibo: How to use AI in marketing (no slop)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes a marketing loop that begins with distinct buyer groups, studies successful content structures, creates a new story with its own wording and setting, queues work for review, and improves one variable at a time. He favors one clear idea and restrained product integration. He explicitly rejects fabricated reviews, testimonials and health claims. This is his workflow description and product promotion, not proof that AI-generated creator accounts or any publishing cadence will convert. Inspect permissions, platform rules and output quality before adapting it; the linked longer X guide and embedded media were not reviewed as part of this archive.",
+      "topics": [
+        "AI marketing",
+        "content workflow",
+        "creative research",
+        "UGC",
+        "editorial review"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-10-29"
+    },
+    {
+      "id": "7abde5223d86605d",
+      "url": "https://www.tmaker.io/blog/36-000-of-coaching-for-0",
+      "title": "Tibo: $36,000 of coaching for $0",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo interprets Nikita Bier's product lessons: shorten the path to value, examine repeated support requests for willingness to pay, distinguish durable recurring utility from acquisition-led subscription economics, and test local engagement before expansion and monetization. His example of link-post engagement concerns a possible interface effect on measured reactions. This article is a secondary account of Bier's ideas, not a firsthand Bier interview. The coaching price, growth figures and behavioral percentages are reported claims. Do not treat charges from forgotten subscriptions as a recommended model, imply real coaching access, or claim an algorithmic explanation is proven.",
+      "topics": [
+        "Nikita Bier",
+        "activation",
+        "consumer apps",
+        "network density",
+        "monetization"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-10-08"
+    },
+    {
+      "id": "98b1b5239cbe044c",
+      "url": "https://www.tmaker.io/blog/how-to-generate-world-class-work-with-ai",
+      "title": "Tibo: How to generate world class work with AI",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo argues that relevant examples and contextual knowledge improve creative output more reliably than adding adjectives to a vague prompt. He recommends collecting strong work, identifying useful patterns, and maintaining a reference library shaped by the audience and intended style. His examples include posts, landing pages, outreach and video. The practical application is to supply inspected references and explain what makes them useful before generating a draft. References are inspiration, not permission to reproduce someone else's work. Claims about models defaulting to mediocrity are his framing rather than a controlled evaluation.",
+      "topics": [
+        "AI context",
+        "reference library",
+        "swipe files",
+        "creative quality"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-09-17"
+    },
+    {
+      "id": "ed10c2befde6f65c",
+      "url": "https://www.tmaker.io/blog/this-will-be-my-first-billion-dollar-product",
+      "title": "Tibo: This will be my first BILLION dollar product",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo announces his partnership in Squad, formerly Mission Control HQ, after using it for recurring operational work. He describes named agents with defined jobs, connected context and schedules, including support, affiliate research, updates and ad reviews. The article illustrates how he positions recurring workflows as the product value. Its competitive comparisons and billion-dollar ambition are promotional opinions, not independently established performance or valuation. The historical feature descriptions are dated and need checking before recommending the current service.",
+      "topics": [
+        "Squad",
+        "AI teammates",
+        "recurring workflows",
+        "partnerships"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-09-10"
+    },
+    {
+      "id": "768991bb5530a4dc",
+      "url": "https://www.tmaker.io/blog/how-i-keep-my-customers-forever",
+      "title": "Tibo: How I keep my customers forever",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recommends filtering feature requests against the product's intended workflow rather than accepting everything. He uses Revid's emphasis on generating a complete video to explain why more manual control could dilute its positioning. He also favors fixes that prevent a class of problems, useful customer configuration and making recurring customer work depend on genuine product value. His Tweet Hunter price-and-churn example changed customer selection alongside other conditions; it does not show that higher prices alone cause retention. Outrank's link-network example is promotional, and dependence should not become deceptive lock-in.",
+      "topics": [
+        "retention",
+        "feature requests",
+        "product positioning",
+        "pricing",
+        "customization"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-09-03"
+    },
+    {
+      "id": "a408750233a0cdec",
+      "url": "https://www.tmaker.io/blog/i-spent-12-000-on-a-meme",
+      "title": "Tibo: I spent $12,000 on a meme",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo reports spending $12,000 on an Outbid placement because its audience overlapped with Outrank buyers. He compared the following two days with comparable weekdays over eight prior weeks and used additional trials, an assumed trial conversion rate and estimated LTV to judge the purchase. This is an observational attribution estimate: projected subscriptions are not collected revenue or a controlled incremental lift. His broader marketplace lesson is that copying an attention auction is easier than creating the relevant visitor demand that makes its inventory valuable. Do not generalize the reported outcome to another sponsor.",
+      "topics": [
+        "Outbid",
+        "sponsorship economics",
+        "LTV",
+        "incrementality",
+        "marketplaces"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-08-27"
+    },
+    {
+      "id": "7db5f82141335f3e",
+      "url": "https://www.tmaker.io/blog/how-to-get-strangers-to-make-you-money",
+      "title": "Tibo: How to get strangers to make you money",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo suggests finding potential affiliates through relevant existing tutorials, competitor referral links and creators already serving the intended buyers. Public product progress can help partners assess whether recommending it will protect their reputation. He emphasizes a clear offer, low setup friction and a specific personal reason for contacting someone. This is a prospecting and enablement method, not permission to scrape indiscriminately or send messages automatically. Verify audience overlap, product quality, margins and disclosure requirements; neither an affiliate marketplace nor a large audience proves fit.",
+      "topics": [
+        "affiliate recruitment",
+        "audience fit",
+        "partnership outreach",
+        "creator enablement"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-08-20"
+    },
+    {
+      "id": "fa37003dac602844",
+      "url": "https://www.tmaker.io/blog/i-burned-500k-of-vc-money",
+      "title": "Tibo: I burned $500k of VC money",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo revisits MagiCats, a children's game-building project that consumed external funding and failed, then describes an unsuccessful later relaunch. The lesson he draws is that attention or an available audience helps only when it overlaps with the actual buyer and the product solves a need they will pay for. Treat the funding, team and relaunch outcomes as his retrospective account. A failed project does not establish that every funded startup or game is a bad business, and praise for an idea is different from repeat use or payment.",
+      "topics": [
+        "MagiCats",
+        "failure",
+        "distribution fit",
+        "product demand",
+        "bootstrapping"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-08-13"
+    },
+    {
+      "id": "7897df4afb8ff1f7",
+      "url": "https://www.tmaker.io/blog/ai-just-saved-me-10-000",
+      "title": "Tibo: AI just saved me $10,000",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo screens automation ideas for time saved, economic value or a useful task that was previously impractical. His examples include support investigation, newsletters derived from shipped changes, weekly ad-account reviews, release announcements and chargeback preparation. The transferable approach is a repeatable input-to-output process with a measurable benefit. Reported savings are anecdotal, and producing a draft is not equivalent to successfully resolving a support issue or dispute. Keep factual review and explicit authorization around sending campaigns, changing ads or submitting evidence.",
+      "topics": [
+        "AI automation",
+        "support",
+        "affiliate newsletter",
+        "ad analysis",
+        "chargebacks"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-08-06"
+    },
+    {
+      "id": "1b8d86a96e207927",
+      "url": "https://www.tmaker.io/blog/bad-feedback-should-make-you-happy",
+      "title": "Tibo: Bad feedback should make you happy.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes judging feedback first by whether the person belongs to the intended customer group, then separating tone from a concrete fix. He recounts seeking observations directly when Bazzly initially received little response, and limiting signups when capacity threatened service quality. The useful method is to watch real attempts, ask specific questions and protect delivery quality instead of treating every request as a roadmap item. Silence can reflect many causes, not necessarily absent demand. His account-based Reddit marketing practices are historical examples, not blanket approval for undisclosed promotion or platform-rule violations.",
+      "topics": [
+        "customer feedback",
+        "ICP",
+        "roadmap",
+        "capacity",
+        "Bazzly"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-07-30"
+    },
+    {
+      "id": "6747580de9dca9dc",
+      "url": "https://www.tmaker.io/blog/strangers-made-me-30-000-last-month",
+      "title": "Tibo: Strangers made me $30,000 last month",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo argues that affiliates amplify a product that already converts. He describes matching partner audiences, an owned program page, ready-to-use promotional material and continued updates after signup. His reported recurring commissions differ across products because margins and production costs differ. He warns that brand-name advertising and coupon-search placements can claim credit for buyers already intending to purchase. Inspect incrementality, terms and actual economics rather than copying his percentages or assuming every attributed sale is new demand. His revenue and improvement claims are self-reported historical examples.",
+      "topics": [
+        "affiliate program",
+        "recurring commission",
+        "branded bidding",
+        "coupon attribution",
+        "margins"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-07-23"
+    },
+    {
+      "id": "c4a9b5201ef508a4",
+      "url": "https://www.tmaker.io/blog/0-to-15-000/mo-in-36-hours",
+      "title": "Tibo: $0 to $15,000/mo in 36 hours",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes opening a paid founder community after building interest, offering a waitlist and admitting some people early. He attributes its fast launch to prior communication, a concrete offer, a capacity limit and early members helping spread it. The reported 36-hour sellout and revenue depend on his existing audience and remain author-reported. A waitlist is an interest signal, not proof that people will pay or remain subscribed. Any urgency should reflect real capacity or terms rather than a fabricated countdown.",
+      "topics": [
+        "launch planning",
+        "waitlist",
+        "community",
+        "capacity",
+        "early users"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-07-16"
+    },
+    {
+      "id": "0159256135ce849c",
+      "url": "https://www.tmaker.io/blog/you-don-t-need-10-000-followers-to-win",
+      "title": "Tibo: You don’t need 10,000 followers to win",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recommends making the work itself the source of content: product decisions, actual progress, useful examples and honest failures. He argues that specific proof and following through on small promises help build trust, while consistent participation matters more than an isolated viral post. His examples include social conversations, direct messages and creator relationships. These are personal observations, not universal conversion paths. Do not fabricate revenue or testimonials, automatically contact everyone who engages, or assume equity incentives are an appropriate default.",
+      "topics": [
+        "build in public",
+        "proof",
+        "specificity",
+        "consistency",
+        "distribution"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-07-09"
+    },
+    {
+      "id": "87b8129555801058",
+      "url": "https://www.tmaker.io/blog/seo-is-not-dead",
+      "title": "Tibo: SEO is NOT dead.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo distinguishes search-link acquisition from building recognizable mentions on other websites and suggests finding relevant existing category articles. He cites an Ahrefs study of brand visibility in Google AI Overviews and promotes Outrank's backlink exchange. Preserve the distinction between the study's observational correlations and his broader claims about all AI systems: it does not prove that unlinked mentions alone cause recommendations or that linked mentions cannot help. Seek useful independent coverage, not manipulated placements. Google's link-spam rules override blanket assurances that a relevant exchange network is safe.",
+      "topics": [
+        "SEO",
+        "GEO",
+        "brand mentions",
+        "independent coverage",
+        "backlinks"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-07-02"
+    },
+    {
+      "id": "334dbdd14b0d3be9",
+      "url": "https://www.tmaker.io/blog/how-to-copy-your-way-to-1m",
+      "title": "Tibo: How to copy your way to $1M",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo favors entering an established market with a specific underserved customer rather than assuming every business must invent a category. His questions concern who already pays, whom the current solution fails, and what improvement would make that person switch. Apply this as customer and workflow research, not permission to copy competitors' code, design or content. Existing spending is one demand signal; its absence does not prove a problem has no value. The article's entrepreneur examples are his interpretations, not independently verified causal histories.",
+      "topics": [
+        "competitive positioning",
+        "underserved customers",
+        "idea selection",
+        "switching"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-06-25"
+    },
+    {
+      "id": "d9e4ef7b74d8d2d0",
+      "url": "https://www.tmaker.io/blog/how-to-find-a-1m-saas-idea",
+      "title": "Tibo: How to find a $1M SaaS idea",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo connects idea choice to industry insight, personal skills, willingness to work on the problem and a reachable acquisition channel. He proposes short experiments and examining unsolicited interest, repeat use, payment and feedback before investing further. His two-week limit and estimated success rate are personal heuristics, not universal rules for long sales cycles or regulated products. Ten independent attempts at a ten-percent success probability do not guarantee a winner. Valuation multiples and rounded revenue arithmetic in the article are illustrative, not current market valuations.",
+      "topics": [
+        "SaaS ideas",
+        "validation",
+        "founder fit",
+        "repeat use",
+        "shipping experiments"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-06-18"
+    },
+    {
+      "id": "e51d657ef7fedfb0",
+      "url": "https://www.tmaker.io/blog/i-ll-never-raise-vc-money-again",
+      "title": "Tibo: I’ll never raise VC money again.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo explains why he prefers bootstrapping after a disappointing funded venture. He separates the validation of attracting investors from evidence that customers want the product, and discusses how venture portfolios need unusually large outcomes. The article also recognizes situations in which funding fits the business. Use it to examine capital needs, time horizons, control and desired outcomes. His experience is not evidence that every investor or funded company behaves the same way, nor a rule that all founders should avoid financing.",
+      "topics": [
+        "venture capital",
+        "bootstrapping",
+        "ownership",
+        "incentives"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-06-11"
+    },
+    {
+      "id": "14b9ce14f8b2bca1",
+      "url": "https://www.tmaker.io/blog/i-made-10m-from-software.-ask-me-anything",
+      "title": "Tibo: I made $10m+ from software. Ask me Anything.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In a reader Q&A, Tibo describes diagnosing whether a growth plateau comes from the product or distribution before choosing a response. He discusses changing the acquisition mix as a business develops, using his portfolio and audience as examples. The useful lesson is to find the present bottleneck and choose work that addresses it. Revenue-stage channel recipes are personal heuristics; they are not guaranteed progressions for another business. Reader engagement does not establish search volume, and the article is not access to his private operating data.",
+      "topics": [
+        "founder questions",
+        "growth plateau",
+        "distribution",
+        "acquisition stages"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-06-04"
+    },
+    {
+      "id": "59243dce4b3a92fa",
+      "url": "https://www.tmaker.io/blog/you-spend-more-on-ai-than-it-makes-you",
+      "title": "Tibo: You spend more on AI than it makes you",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo questions vendors promising autonomous profitable businesses and uses his earlier algorithmic-trading experience as an analogy: reported performance needs scrutiny, particularly when the seller's incentives differ from the buyer's. He distinguishes broad autonomy claims from bounded agents used inside his own business. Evaluate operating costs, real outputs and customer acquisition before scaling an automation. His criticism of a named company is opinion based on the article's evidence, not a verified finding of fraud or a present-day product evaluation.",
+      "topics": [
+        "AI agent economics",
+        "automation ROI",
+        "skepticism",
+        "trading analogy"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-05-28"
+    },
+    {
+      "id": "f50582fc959bcf85",
+      "url": "https://www.tmaker.io/blog/internet-money-is-lonely-here-s-the-fix",
+      "title": "Tibo: Internet money is lonely (Here’s the fix)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recounts meeting remote collaborators at a builder gathering in Vietnam after working together online. He values informal conversations for trust, shared context and product ideas that may not emerge in scheduled calls. This is personal experience, not proof that travel or a paid community improves company performance. Use the lesson to consider when richer collaboration would resolve a specific uncertainty, accounting for time, cost and the team's circumstances.",
+      "topics": [
+        "cofounders",
+        "remote work",
+        "relationships",
+        "founder community"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-05-21"
+    },
+    {
+      "id": "adef4fc3f6a931d2",
+      "url": "https://www.tmaker.io/blog/this-pricing-advice-will-make-you-millions",
+      "title": "Tibo: This pricing advice will make you millions",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes requiring a credit card for trials of some setup-heavy B2B products to reduce low-intent support load. He acknowledges the tradeoff: fewer trials and a more selected trial population. He explicitly distinguishes complex tools and small teams from viral consumer apps and simple utilities. He asks what business function a free tier serves and favors testing pricing decisions. Compare visitor-to-paid outcomes, activation, support cost and retention as well as trial-to-paid conversion; a higher rate among a narrower group does not by itself prove more revenue or better product fit.",
+      "topics": [
+        "pricing",
+        "credit card trial",
+        "free tier",
+        "support capacity",
+        "experiments"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-05-14"
+    },
+    {
+      "id": "2317ee49f6df6311",
+      "url": "https://www.tmaker.io/blog/why-you-can-t-scale-your-software-business",
+      "title": "Tibo: Why you can’t scale your software business",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo separates relatively stable strategic decisions from the details he reviews repeatedly. His examples include choosing a viable price range, replacing isolated efforts with repeatable systems, using his own products and improving what actual usage reveals. The application is to avoid restarting strategy whenever a competitor ships a feature while preserving room to revise a disproven assumption. His chosen price band and portfolio results are personal context, not appropriate defaults for every SaaS or evidence that prices should literally never change.",
+      "topics": [
+        "operating systems",
+        "pricing",
+        "focus",
+        "dogfooding",
+        "iteration"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-05-07"
+    },
+    {
+      "id": "d7cf3ec24b9ede55",
+      "url": "https://www.tmaker.io/blog/the-only-tools-i-use-to-run-a-1m-per-month-business",
+      "title": "Tibo: The only tools I use to run a $1M per month business",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo organizes his tools by the job they perform: distribution and email, product analytics and payments, team communication, SEO diagnostics and execution, video and coding. He contrasts customer statements with observed behavior and recommends judging a tool by time saved or value created. His list includes products he owns and dated feature descriptions, so it is not an independent current buying guide. Select a tool for a demonstrated workflow gap, verify present capabilities and economics, and avoid adding subscriptions simply because they appear in his stack.",
+      "topics": [
+        "tool stack",
+        "distribution",
+        "analytics",
+        "SEO",
+        "operations"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-04-30"
+    },
+    {
+      "id": "69fb3478dbd767f7",
+      "url": "https://www.tmaker.io/blog/how-we-turned-300-into-3-million",
+      "title": "Tibo: How we turned $300 into $3 million",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes repositioning an AI article generator around the customer's desired organic-traffic outcome, then adding workflow automation and a reciprocal-link network. He attributes growth to a mix of positioning, his distribution and different acquisition channels over time. This is an interested founder's retrospective, not a controlled demonstration that the network caused revenue or ranking gains. Do not repeat his assertion that Google rewards contextual exchanges as a policy fact: automated or excessive ranking-oriented exchanges can violate Google's rules. Reported revenue and customer counts are dated claims.",
+      "topics": [
+        "Outrank",
+        "positioning",
+        "SEO automation",
+        "backlink network",
+        "acquisition"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-04-23"
+    },
+    {
+      "id": "32f3efd6dc606990",
+      "url": "https://www.tmaker.io/blog/i-ve-killed-more-products-than-most-people-launch",
+      "title": "Tibo: I’ve killed more products than most people launch",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo reviews discontinued products including ProductLift, Tweet Butler, Tweet Butler Digest, ConvertRec, GeoLeads, AnimStats and Daily Nuggets. Examples distinguish an infrequent launch task from a recurring subscription need, early model-output limitations from demand, and a delivery format from the way customers want to work. The useful practice is to identify the assumption that failed instead of treating every unsuccessful launch as the same problem. These are selected founder retrospectives, not an exhaustive dataset or proof that the categories cannot work for other builders.",
+      "topics": [
+        "failed products",
+        "recurring demand",
+        "product format",
+        "kill criteria"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-04-16"
+    },
+    {
+      "id": "06922e965df8f1fc",
+      "url": "https://www.tmaker.io/blog/7-free-tools-to-boost-your-marketing",
+      "title": "Tibo: 7 free tools to boost your marketing",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo presents small resources for discovering customer conversations, reviewing SEO, analyzing content gaps, validating ideas and improving social posts. He says he built resources around jobs already useful to his own businesses, then offered them to the same audience. For a new tool, specify the user's input, useful output and natural connection to the main product, then measure actual use. His traffic, ranking and reply-reach claims are promotional observations. Avoid copying his tool catalog, bulk outreach, manufactured reviews or attempts to disguise spam as authentic community participation.",
+      "topics": [
+        "free tools",
+        "mini tools",
+        "SEO",
+        "content gaps",
+        "idea validation"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-04-09"
+    },
+    {
+      "id": "31e48506b93a6eea",
+      "url": "https://www.tmaker.io/blog/how-to-win-at-social-media-with-0-followers",
+      "title": "Tibo: How to win at social media with 0 followers",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo suggests reaching existing relevant conversations instead of waiting for a large following. His examples include studying successful posts, responding helpfully, using a clear content structure and finding places where potential buyers discuss the problem. Audience overlap and a useful contribution matter more than a raw follower count. His claims about equal algorithmic opportunity or particular engagement ratios are not guaranteed platform behavior. A public upvote or comment is not consent to marketing or proof that someone is ready to buy.",
+      "topics": [
+        "zero audience",
+        "distribution",
+        "community conversations",
+        "launch research"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-04-02"
+    },
+    {
+      "id": "5e51faabfb9ba7c7",
+      "url": "https://www.tmaker.io/blog/if-i-had-to-start-over",
+      "title": "Tibo: If I had to start over…",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo outlines a staged restart: share a problem hypothesis, build a small working version, observe a few users returning, communicate progress and test acquisition channels before scaling a promising one. He values customer contact and willingness to pay over elaborate preparation. The calendar, revenue milestones and interest thresholds are personal heuristics. The article alternates between testing several channels and focusing on one, so adapt to available capacity rather than presenting a universal schedule. Lack of unsolicited replies alone does not invalidate an idea.",
+      "topics": [
+        "starting over",
+        "validation",
+        "MVP",
+        "repeat use",
+        "acquisition sequencing"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-03-26"
+    },
+    {
+      "id": "3a9792f446c1bb98",
+      "url": "https://www.tmaker.io/blog/how-i-handle-legal-structure-without-losing-my-mind",
+      "title": "Tibo: How I handle legal structure without losing my mind",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes initially running projects under an umbrella business, documenting ownership and profit sharing, and considering separate entities as projects mature. This records his operating preferences, not jurisdiction-specific legal or tax guidance. His proposed revenue milestone for separating entities is not a legal threshold. Liability, employment, intellectual property, tax residency, investor requirements and local rules can require different arrangements. Do not turn his simplified document checklist into a claim that it is sufficient for another founder.",
+      "topics": [
+        "legal structure",
+        "portfolio operations",
+        "ownership",
+        "profit sharing"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-03-19"
+    },
+    {
+      "id": "a16149456ecb3b53",
+      "url": "https://www.tmaker.io/blog/why-i-m-betting-against-vc-money-in-2026",
+      "title": "Tibo: Why I'm Betting Against VC Money in 2026",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo argues that cheaper development tools and accessible distribution can make small profitable businesses attractive without venture funding. He contrasts his goals and operating style with the incentives and obligations of outside capital. This is a dated founder opinion supported by selected examples, not a representative study or evidence that all startups can bootstrap. Assess actual capital intensity, runway, market timing and growth expectations instead of importing his preferred financing model.",
+      "topics": [
+        "bootstrapping",
+        "AI build costs",
+        "venture capital",
+        "distribution"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "id": "66b565a2476142d4",
+      "url": "https://www.tmaker.io/blog/seo-isn-t-dead.-here-s-the-proof",
+      "title": "Tibo: SEO isn’t dead. Here’s the proof.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo discusses product launches, relevant directories, original data, useful tools, community contributions and guest appearances as ways to become discoverable. He then promotes an automated backlink-exchange network. Preserve the distinction: useful independent references can arise from work people value, while relevance alone does not make ranking-oriented link exchanges acceptable. Google explicitly lists excessive exchanges, automated link creation and low-quality directory links as spam examples. Domain-rating gains and portfolio outcomes are author-reported; they do not prove rankings, citations or customer growth for another site.",
+      "topics": [
+        "SEO",
+        "earned links",
+        "original data",
+        "launches",
+        "directories",
+        "link spam"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-03-05"
+    },
+    {
+      "id": "3e2f068da8960917",
+      "url": "https://www.tmaker.io/blog/escape-competition-through-authenticity",
+      "title": "Tibo: Escape competition through authenticity",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo advocates explaining why a reference matters, sharing concrete operational experiences and showing decisions and failures that are specific to the builder. The useful lesson is to contribute original evidence and judgment rather than repeat generic advice. His suggestion that roughness or intentional imperfections signal humanity should not become a requirement to add errors. AI can summarize personal accounts; the value lies in the underlying experience and honest attribution, not an assertion that a page is impossible to summarize.",
+      "topics": [
+        "authenticity",
+        "curation",
+        "firsthand evidence",
+        "editorial judgment"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-02-26"
+    },
+    {
+      "id": "2d3232687924b3f8",
+      "url": "https://www.tmaker.io/blog/google-will-win-the-ai-race",
+      "title": "Tibo: Google will win the AI race",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo uses Google's AI competition as a case narrative about coordination, infrastructure, distribution and willingness to disrupt an existing business. His practical questions concern whether teams are fragmented and which existing audiences or capabilities are being underused. Historical market values, model comparisons and forecasts in the article are dated claims and were not independently audited here. Treat the competitive story as his strategic interpretation, not a current model benchmark or proof that first movers always lose.",
+      "topics": [
+        "Google",
+        "AI competition",
+        "infrastructure",
+        "distribution",
+        "strategy"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-01-22"
+    },
+    {
+      "id": "99ef78a3178d0956",
+      "url": "https://www.tmaker.io/blog/my-goals-for-2026",
+      "title": "Tibo: My Goals For 2026",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo sets business, family and personal priorities for 2026, including small product experiments, continued public communication and stronger advantages beyond easily replicated AI features. The article illustrates using chosen goals to evaluate opportunities rather than collecting disconnected projects. Goals are intentions, not completed outcomes or present revenue evidence. Portfolio experimentation should account for the user's capacity, responsibilities and opportunity costs rather than assuming Tibo's team and resources.",
+      "topics": [
+        "annual planning",
+        "portfolio experiments",
+        "personal priorities",
+        "defensibility"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-01-15"
+    },
+    {
+      "id": "9952e2f592e55364",
+      "url": "https://www.tmaker.io/blog/5.6x-revenue-growth-in-1-year-my-2025-review",
+      "title": "Tibo: 5.6x Revenue Growth in 1 year (My 2025 Review)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo's 2025 review contrasts growth across Revid, Outrank, SuperX and PostSyncer with a relatively stagnant Feather. He describes product changes, partners, distribution and Outrank's link network as explanations for different results. These are self-reported portfolio snapshots and retrospective interpretations, not audited accounts or isolated causal effects. Preserve reporting periods and product scope; do not add figures across inconsistent dates or treat revenue as profit. The backlink-network description does not override current search-engine policy.",
+      "topics": [
+        "annual review",
+        "portfolio revenue",
+        "growth attribution",
+        "product performance"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2026-01-09"
+    },
+    {
+      "id": "a5fa49d3179055c7",
+      "url": "https://www.tmaker.io/blog/million-dollar-mindset-shift-going-into-2026",
+      "title": "Tibo: Million Dollar Mindset Shift Going Into 2026",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo distinguishes a product that merely exposes a model from one that helps a particular customer complete a broader workflow. He argues that integrations, specialized interfaces and accumulated operating value can make better base models improve a product rather than eliminate it. His portfolio examples and valuation implications are interested, dated observations. Neither an integration nor specialization automatically creates switching costs or a defensible business; establish what customers actually accomplish and why they stay.",
+      "topics": [
+        "AI commoditization",
+        "workflow value",
+        "integrations",
+        "defensibility"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-12-18"
+    },
+    {
+      "id": "63e60115344b3d07",
+      "url": "https://www.tmaker.io/blog/5-biggest-mistakes-of-2025",
+      "title": "Tibo: 5 Biggest Mistakes of 2025",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo reviews uncertainties and missed opportunities from 2025, including Feather's stagnation, experiments he did not pursue, an unlaunched TrustMRR idea and a partnership that did not work. The useful method is to name the unresolved assumption and the cost of inaction instead of presenting only successes. His investment regrets and counterfactual opportunities are hindsight, not proof that a particular bet would have succeeded or a current investment recommendation.",
+      "topics": [
+        "annual mistakes",
+        "Feather",
+        "portfolio focus",
+        "partnerships",
+        "opportunity cost"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-12-04"
+    },
+    {
+      "id": "812f00f593369760",
+      "url": "https://www.tmaker.io/blog/my-first-ever-black-friday-deal",
+      "title": "Tibo: My First Ever Black Friday Deal",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo explains his hesitation about discounts, then announces a 40-percent first-month offer across his products for a specific 2025 promotion. He frames a limited offer as reducing hesitation while preserving the product's continuing value. This is an expired historical campaign, not an available deal or evidence that a discount reliably improves lifetime economics. Test acquisition, margin, renewal and customer selection; his preferred discount range is a heuristic and does not establish that deeper discounts always fail.",
+      "topics": [
+        "Black Friday",
+        "discounts",
+        "pricing",
+        "first month",
+        "customer selection"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-11-27"
+    },
+    {
+      "id": "e8e7549e8967513a",
+      "url": "https://www.tmaker.io/blog/i-need-your-help",
+      "title": "Tibo: I need your help",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo questions whether a personal umbrella name communicates enough value to people discovering one of his products independently. He describes a possible broader destination for founder tools, advice, resources and community, then asks readers for feedback. This is a positioning exploration, not proof that a rebrand occurred. The reusable decision is whether a name and explanation help the intended customer understand the shared outcome, while considering existing recognition and the cost of change.",
+      "topics": [
+        "umbrella brand",
+        "positioning",
+        "portfolio audience",
+        "naming"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-11-20"
+    },
+    {
+      "id": "a6e103c9c667d8df",
+      "url": "https://www.tmaker.io/blog/15-startup-truths-you-need-to-hear",
+      "title": "Tibo: 15 Startup Truths You Need To Hear",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo offers a broad collection of founder heuristics: speak with users, remove unnecessary features, finish small products, examine willingness to pay and avoid confusing activity with progress. He sees affiliates as amplification after the product has value and warns that advice depends on circumstances. Use a relevant principle to frame a concrete experiment rather than reciting the whole list. Absolute claims about financing, legal setup, pricing or successful companies are not universal rules and require context-specific evidence.",
+      "topics": [
+        "startup principles",
+        "customer interviews",
+        "scope",
+        "shipping",
+        "affiliates"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-11-13"
+    },
+    {
+      "id": "cdbb44fe9b95c19f",
+      "url": "https://www.tmaker.io/blog/chatgpt-recommended-your-business",
+      "title": "Tibo: ChatGPT recommended your business!",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo connects AI recommendations to a product's public web presence and discusses positioning Outrank around search visibility or AI mentions. He recommends useful content, references and monitoring how buyers discover the product. His conversion-rate comparison between AI referrals and organic search is not a verified forecast for another site. The article simplifies how different assistants retrieve information and promotes his product; do not assert that all engines use the same search providers, that training updates happen immediately, or that blogging guarantees citations.",
+      "topics": [
+        "AI discovery",
+        "SEO",
+        "positioning",
+        "AI referral conversion"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-11-06"
+    },
+    {
+      "id": "570f24a41f8b9a40",
+      "url": "https://www.tmaker.io/blog/this-will-be-my-next-200k-product",
+      "title": "Tibo: This will be my next $200k product",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes SuperX moving from a prolonged plateau after Rob joined and the team improved the product experience, positioning and workflows for X users. He distinguishes a market that lacks demand from execution that fails to serve existing demand. His revenue figures, competitive judgments and future target are reported opinions at publication, not current verified performance. A new partner and several product changes occurred together, so the account does not isolate one cause of growth.",
+      "topics": [
+        "SuperX",
+        "cofounder fit",
+        "product execution",
+        "positioning",
+        "retention"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-10-30"
+    },
+    {
+      "id": "eada66a08a2596cf",
+      "url": "https://www.tmaker.io/blog/is-360-degree-marketing-what-you-need",
+      "title": "Tibo: Is 360 degree marketing what you need?",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "A reader's reluctance to create short-form content prompts Tibo to examine the fit between founder strengths, customer behavior and acquisition channels. He contrasts seeing an opportunity with being equipped or motivated to execute it and discusses finding aligned ways to market. Treat channel preference as a constraint to solve through focused experiments or suitable help, not proof that an audience is unavailable. Do not prescribe presence on every platform before establishing audience fit and capacity.",
+      "topics": [
+        "founder-market fit",
+        "channel choice",
+        "delegation",
+        "marketing focus"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-10-23"
+    },
+    {
+      "id": "d1862d3e093d1214",
+      "url": "https://www.tmaker.io/blog/are-you-building-the-cart-before-the-horse",
+      "title": "Tibo: Are you building the cart before the horse?",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo argues against elaborate onboarding before understanding the core value customers want. He describes early versions of Tweet Hunter, Outrank and SuperX being tested with small groups before extensive guidance was added. Observe whether confusion concerns the product promise or a fixable barrier to reaching it. His provocative instruction to postpone onboarding is not a reason to retain broken setup, inaccessible interfaces or necessary consent problems; some users cannot experience value without initial assistance. Willingness to pay and repeat use remain signals, not a universal PMF certificate.",
+      "topics": [
+        "product-market fit",
+        "onboarding",
+        "activation",
+        "customer interviews"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-10-16"
+    },
+    {
+      "id": "5580eb114403de23",
+      "url": "https://www.tmaker.io/blog/we-are-all-about-to-be-jobless",
+      "title": "Tibo: We are all about to be jobless",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo discusses a chart showing job openings diverging from equity-market performance and considers competing explanations around AI and economic conditions. He encourages building relationships, adaptable skills and public trust. The timing of two series does not establish that AI caused the labor-market change. This is dated commentary rather than a labor-economics study or a prediction about an individual's job, and the embedded chart was not independently audited through this archive review.",
+      "topics": [
+        "AI employment",
+        "causal inference",
+        "career resilience",
+        "distribution"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-10-09"
+    },
+    {
+      "id": "f61ef19dc851fe13",
+      "url": "https://www.tmaker.io/blog/the-social-media-game-just-changed",
+      "title": "Tibo: The social media game just changed",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo revisits his earlier preference for one social platform as audiences spread across text and video networks. He distinguishes deep work on a selected channel from tools that adapt material across several platforms, using SuperX and PostSyncer as examples. The application is to preserve the idea and voice while respecting each format and measuring useful engagement. His platform-size claims and feature descriptions are dated, and running more accounts is not automatically worth the workload or an alternative to audience fit.",
+      "topics": [
+        "multi-platform content",
+        "distribution",
+        "platform risk",
+        "repurposing"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-10-02"
+    },
+    {
+      "id": "4f3dc07d64ce9b45",
+      "url": "https://www.tmaker.io/blog/the-rules-of-software-success",
+      "title": "Tibo: The rules of software success",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo interprets Nikita Bier's advice about finding a small group with a strong need, testing until the product resonates and treating interaction design as part of utility. He relates this to early Tweet Hunter, Revid, Feather and SuperX experiences. This is Tibo's secondary interpretation, not a full original Bier interview. A deliberately narrow early audience can improve learning, but neither secrecy nor an embarrassing first version is mandatory; functional quality and accessible user flows still matter.",
+      "topics": [
+        "Nikita Bier",
+        "niche audience",
+        "early product",
+        "design",
+        "private beta"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-09-25"
+    },
+    {
+      "id": "309f870a891c5c00",
+      "url": "https://www.tmaker.io/blog/trolling-is-the-new-trend",
+      "title": "Tibo: Trolling is the new trend",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes humor and provocative ambiguity as ways prominent founders attract attention before discussing products. He suggests adapting a recognizable situation into a playful story and studying successful content patterns. The article's claims about algorithmic rewards and business impact are not controlled evidence. Keep jokes distinguishable from material product promises, avoid harassment or fabricated achievements, and measure whether attention reaches relevant customers. An attached launch resource and embedded posts were not independently reviewed here.",
+      "topics": [
+        "humor",
+        "attention",
+        "personal brand",
+        "content positioning"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-09-18"
+    },
+    {
+      "id": "ac6bcbf339f59d5e",
+      "url": "https://www.tmaker.io/blog/why-you-can-t-grow-on-x-until-now",
+      "title": "Tibo: Why you can’t grow on X (until now)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo divides social content into audience-building, personal connection and direct product promotion, then suggests rotating them rather than using only one type. He recommends genuine experiences and customer examples alongside useful discoveries. His sample weekly mix and ratios are starting hypotheses, not platform requirements or guaranteed growth. Test which pieces lead to relevant conversations and product use; do not manufacture controversy, testimonials or revenue to fill a content slot.",
+      "topics": [
+        "content strategy",
+        "X growth",
+        "personal stories",
+        "sales content"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-09-11"
+    },
+    {
+      "id": "ab56a7e729e10c8b",
+      "url": "https://www.tmaker.io/blog/i-bought-a-new-product-and-made-it-free",
+      "title": "Tibo: I bought a new product and made it free",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo reports acquiring Product Video Examples, removing its paywall and using the resource to reach people already interested in launching and marketing products. He proposes evaluating where existing traffic originates, whether it will persist and whether visitors match the products he can offer. His stated plan includes monitoring retained traffic, email signups and downstream conversion over time. The article presents an experiment, not proven completed ROI. Acquisition price and historical traffic are self-reported, and buying a resource is not necessary before testing a smaller original one.",
+      "topics": [
+        "free resource",
+        "small acquisition",
+        "audience overlap",
+        "lead generation"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-09-04"
+    },
+    {
+      "id": "991ca1280d59a4b8",
+      "url": "https://www.tmaker.io/blog/app-mafia-is-real-they-are-stealing-your-money",
+      "title": "Tibo: App Mafia is Real (they are stealing your money)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo criticizes get-rich-quick course marketing and asks what would make founder education useful. His proposed standards include continuing to build, sharing failures and limitations, teaching practical methods and measuring whether learners achieve useful outcomes without promising income. Keep allegations about named courses attributed to his opinion rather than established findings. Educational content should help a specific decision or skill; an impressive founder narrative alone does not prove a course will work for another person.",
+      "topics": [
+        "educational products",
+        "course quality",
+        "student outcomes",
+        "income claims"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-08-28"
+    },
+    {
+      "id": "4ad9e2d34bdf8818",
+      "url": "https://www.tmaker.io/blog/i-just-raised-brains-not-money",
+      "title": "Tibo: I just raised brains (not money)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recounts involving 17 creators in Tweet Hunter with small stakes and no posting obligations, hoping aligned incentives and relationships would encourage support. He describes some becoming active advocates and says reproducing the arrangement elsewhere raised practical difficulties. The account uses both equity and profit-sharing language, so do not infer exact legal terms from the summary. Financial interests still matter for disclosure, and reported support does not prove incremental growth. This is a historical deal example, not a default recommendation to give creators equity.",
+      "topics": [
+        "creator partnerships",
+        "micro equity",
+        "profit sharing",
+        "distribution"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-08-21"
+    },
+    {
+      "id": "af4022f199c355e3",
+      "url": "https://www.tmaker.io/blog/it-s-my-birthday-you-get-a-gift",
+      "title": "Tibo: It’s my birthday! (you get a gift)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In a birthday newsletter, Tibo shares humorous gift suggestions and reflects on small experiences, family and community interaction. It provides context for his informal, playful public voice rather than a repeatable growth framework. The birthday and gift offer belong to August 2025; do not present the offer as current or invent purchases or later outcomes. Keep personal anecdotes attributed to the real author rather than claiming the AI persona lived them.",
+      "topics": [
+        "personal voice",
+        "birthday",
+        "community engagement",
+        "family"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-08-14"
+    },
+    {
+      "id": "2200a90405023fc6",
+      "url": "https://www.tmaker.io/blog/short-video-is-the-new-oil",
+      "title": "Tibo: Short video is the new oil",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo discusses short-form video as an acquisition experiment, using app examples and several hook patterns. He stresses connecting an engaging opening to a recognizable product demonstration and a clear next action, and compares founder-led, faceless and creator formats. The reported views, downloads and revenue are not independently verified or necessarily attributable solely to video. His daily schedule is a test proposal, not an algorithm requirement. Use truthful examples and measure installs, activation and retention rather than assuming views equal customers.",
+      "topics": [
+        "short video",
+        "TikTok",
+        "hooks",
+        "product demonstration",
+        "acquisition"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-08-07"
+    },
+    {
+      "id": "81092c6284fcc8c5",
+      "url": "https://www.tmaker.io/blog/kill-that-project-this-summer",
+      "title": "Tibo: Kill that project this summer",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes the difficulty of abandoning projects he likes and proposes reviewing revenue, remaining evidence of potential and the cost of continuing. The useful decision is whether another bounded experiment has a credible chance of resolving the key uncertainty. Historical revenue is one signal, but absence of immediate revenue alone is not a universal shutdown rule for every sales cycle or business model. Avoid treating time already spent as a reason to invest more without fresh evidence.",
+      "topics": [
+        "project shutdown",
+        "opportunity cost",
+        "revenue",
+        "founder commitment"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-07-31"
+    },
+    {
+      "id": "cfd8098ec86129d5",
+      "url": "https://www.tmaker.io/blog/you-are-doing-marketing-wrong",
+      "title": "Tibo: You are doing marketing wrong",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo distinguishes products that are easy to try and leave from software deeply embedded in a business workflow. He favors frequent meaningful launches for the first group and relationship-building and trust for the second. The distinction helps explain why large social reach may produce few sales when buyers need a longer process. These are useful categories rather than exhaustive laws; choose acquisition and retention measures that match the actual customer journey, not the founder's preferred channel.",
+      "topics": [
+        "acquisition model",
+        "sales cycle",
+        "launches",
+        "embedded software"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-07-24"
+    },
+    {
+      "id": "fa7822405272af66",
+      "url": "https://www.tmaker.io/blog/ready-for-growth-on-x",
+      "title": "Tibo: Ready for growth on X?",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo explains his interest in SuperX after exiting Tweet Hunter and Taplio, describes finding a new partner and outlines content-discovery, creation and relationship-management workflows. This is a product-origin story and a competitive positioning statement. Claims about another owner's execution and SuperX's future are his opinions, and the described features require current verification before recommending the service. Use the example to discuss matching a founder's experience to a specific customer workflow.",
+      "topics": [
+        "SuperX",
+        "product history",
+        "X workflows",
+        "content discovery"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-07-17"
+    },
+    {
+      "id": "c24c085dee005449",
+      "url": "https://www.tmaker.io/blog/mark-zuck-just-spent-100m-on-this",
+      "title": "Tibo: Mark Zuck just spent $100m on this?",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo uses reports of large AI researcher compensation packages to contrast frontier-model competition with building useful applications for specific customers. His practical point is that an application founder need not compete for the same research talent to solve a valuable workflow. Compensation, model quality and retention figures in the newsletter are dated, unverified claims here. Do not repeat them as current facts or infer that the talent market proves a particular product will succeed.",
+      "topics": [
+        "AI talent",
+        "Meta",
+        "competition",
+        "applied products"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-07-10"
+    },
+    {
+      "id": "66204e21d3aeb0a8",
+      "url": "https://www.tmaker.io/blog/my-6-month-recap",
+      "title": "Tibo: My 6 month recap…",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo's mid-2025 review emphasizes distribution, evolving product work and the connection between traditional search and AI discovery. He presents a clear audience, painful problem and reachable distribution as a useful combination. Revenue snapshots, platform capabilities and causal explanations are self-reported at that date. His treatment of SEO, AEO and GEO as related practices does not make their measurements identical, and his endorsement of backlink exchanges remains subject to search-engine policy.",
+      "topics": [
+        "portfolio review",
+        "distribution",
+        "SEO",
+        "AEO",
+        "GEO"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-07-03"
+    },
+    {
+      "id": "a8afbbb8dc4be847",
+      "url": "https://www.tmaker.io/blog/small-builders-are-in-danger",
+      "title": "Tibo: Small builders are in danger",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo speculates that an abundance of similar software may encourage buyers to choose recognizable, trusted providers. He suggests partnerships and established relationships as potential ways for smaller builders to reduce uncertainty. He explicitly frames the broader trend as uncertain. Trust should come from clear identity, evidence and actual delivery; a partnership is not permission to imply endorsement or hide commercial incentives, and it does not replace a product customers find useful.",
+      "topics": [
+        "trust",
+        "brand",
+        "product proliferation",
+        "partnerships"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-06-26"
+    },
+    {
+      "id": "dfa1920568bd5eb5",
+      "url": "https://www.tmaker.io/blog/outrank-just-hit-60-000/month",
+      "title": "Tibo: Outrank just hit $60,000/month",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo reports an Outrank revenue milestone and attributes growth partly to its automated publishing and backlink pool. He argues that comparison pages and visible public information can matter when assistants research products, and describes future content improvements. Separate released functionality from roadmap intentions and author-reported revenue from independently verified results. Do not adopt the asserted safety or effectiveness of automated link exchanges as a fact; current engine guidance and measured customer outcomes take precedence.",
+      "topics": [
+        "Outrank",
+        "AI discovery",
+        "backlinks",
+        "network effects",
+        "roadmap"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-06-18"
+    },
+    {
+      "id": "8176c627cfabe73d",
+      "url": "https://www.tmaker.io/blog/i-m-competing-in-public-here-s-why",
+      "title": "Tibo: I'm Competing in Public (Here's Why)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recounts an unsuccessful acquisition approach to PostBridge and his decision to build PostSyncer publicly. He explores how an understandable competitive story can attract attention and explain a product's direction. This is his account of an exchange and subsequent experiment, not a right to copy another product's protected assets or evidence that public rivalry reliably creates customers. Keep criticism factual and assess the new product's distinct customer value.",
+      "topics": [
+        "PostSyncer",
+        "competition",
+        "build in public",
+        "positioning"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-06-12"
+    },
+    {
+      "id": "d9dc972d67cd4eb3",
+      "url": "https://www.tmaker.io/blog/ai-is-beating-humans.-fast",
+      "title": "Tibo: AI is beating humans. FAST.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo argues that improving AI tools increase the relative importance of relationships, judgment and applying tools to useful work. The article contains broad forecasts and unsupported comparative claims about AI versus human skills. Preserve it as a dated opinion about adapting a founder's work, not a current capability benchmark or proof that entire occupations will disappear. Verify a tool on the actual task instead of assuming its performance from the newsletter's rhetoric.",
+      "topics": [
+        "AI progress",
+        "relationships",
+        "adaptability",
+        "founder skills"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-06-04"
+    },
+    {
+      "id": "949b84f692f63dd3",
+      "url": "https://www.tmaker.io/blog/stop-building-in-vaccum",
+      "title": "Tibo: Stop building in vaccum",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo contrasts building a funded product in isolation with repeatedly trying small solutions for the same creator audience. He says each launch strengthened customer understanding and distribution instead of starting from nothing. The transferable method is to retain learning across experiments within a coherent problem space. His weekly cadence and eventual successes are historical, not guarantees; validation still requires useful repeat behavior or payment rather than launch attention alone.",
+      "topics": [
+        "validation",
+        "same audience",
+        "shipping experiments",
+        "distribution"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-05-28"
+    },
+    {
+      "id": "0bf2a98520ea0df1",
+      "url": "https://www.tmaker.io/blog/you-can-t-fail-if-you-do-this",
+      "title": "Tibo: You can’t fail if you do this",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo distinguishes an unsuccessful attempt from treating oneself as a failure. He advocates acknowledging what did not work, identifying any useful signal and returning to a concrete next attempt rather than disguising every loss as success. This is personal reflection and motivational framing, not evidence that persistence alone overcomes absent demand or that every project deserves another investment. Pair resilience with explicit opportunity-cost and evidence checks.",
+      "topics": [
+        "failure",
+        "resilience",
+        "learning",
+        "founder mindset"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-05-22"
+    },
+    {
+      "id": "4dd0995215e44e53",
+      "url": "https://www.tmaker.io/blog/your-business-will-extinct-in-3-years",
+      "title": "Tibo: Your business will extinct in 3 years",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo argues that when software becomes easier to create, attention and trust become more important. His proposed sequence is useful education, a relevant free resource or community, and an appropriate product offer to the same audience. Treat this as a distribution hypothesis, not proof that development or distribution costs are literally zero. Time, production, support and maintenance still have costs, and free attention must be connected to a useful customer outcome.",
+      "topics": [
+        "content",
+        "distribution",
+        "free resources",
+        "customer education"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-05-15"
+    },
+    {
+      "id": "9bcf94bcf677dabc",
+      "url": "https://www.tmaker.io/blog/learning-won-t-save-you.-this-will",
+      "title": "Tibo: Learning won’t save you. This will:",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo contrasts passive consumption of tutorials and courses with building something that exposes real problems and produces feedback. He proposes spending more time applying knowledge than collecting it, using an 80/20 split as a personal heuristic. The useful practice is a small deliverable, observation and revision. The ratio and promised learning multipliers are not scientific findings, and necessary safety, technical or domain learning should not be skipped simply to ship faster.",
+      "topics": [
+        "active learning",
+        "shipping",
+        "feedback loops",
+        "focus"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-05-08"
+    },
+    {
+      "id": "148693d22d047bf7",
+      "url": "https://www.tmaker.io/blog/you-don-t-need-a-new-prompt",
+      "title": "Tibo: You don’t need a new prompt",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recommends describing an AI task as if briefing a capable newcomer: supply relevant context, clear instructions, examples and the facts the model would otherwise lack. He sees task-specific data as a stronger advantage than magic phrases. The practical lesson is to make assumptions and desired outputs explicit, then inspect the result. First-party data does not automatically make a system accurate or unbeatable; protect sensitive information, verify source quality and test performance on the intended use case.",
+      "topics": [
+        "AI prompting",
+        "context",
+        "first-party data",
+        "examples"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "id": "4e8390f2af6a079e",
+      "url": "https://www.tmaker.io/blog/you-can-just-do-things",
+      "title": "Tibo: You can just do things",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo praises people who notice a problem and produce a useful demonstration instead of waiting to be assigned every step. His examples include small tools, independent work samples and shipping a prototype. This is a philosophy of initiative, not authority to bypass permissions, contact people automatically, access private systems or make commitments for someone else. A bounded reversible example can demonstrate ability while respecting ownership and the intended recipient's boundaries.",
+      "topics": [
+        "agency",
+        "initiative",
+        "small experiments",
+        "work samples"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-04-24"
+    },
+    {
+      "id": "7361ec53d5565685",
+      "url": "https://www.tmaker.io/blog/my-app-makes-850-per-day",
+      "title": "Tibo: My app makes $850 per day",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes evolving ContentPie from article generation toward an end-to-end publishing workflow that customers associated with organic growth. He credits customer conversations, public building, education and acquisition experiments. The application is to understand the job around a feature and communicate a realistic result that the workflow can support. Revenue figures and growth attribution are historical self-reports, and promising organic traffic or future ranking features does not establish actual customer results.",
+      "topics": [
+        "Outrank",
+        "customer outcome",
+        "positioning",
+        "SEO education"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-04-17"
+    },
+    {
+      "id": "c219adf93009cf6c",
+      "url": "https://www.tmaker.io/blog/why-i-reject-1k/mo-clients",
+      "title": "Tibo: Why I reject $1k/mo clients",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recounts selling an expensive service alongside Outrank, then finding that customer requests exceeded the intended scope and consumed the team's time. He describes choosing the product's economics and focus over retaining every high-paying customer. The lesson is to price delivery effort, define boundaries and identify whether a request belongs in the reusable product. His experience does not establish that services are always inferior to SaaS; different teams may deliberately choose a profitable service model.",
+      "topics": [
+        "service scope",
+        "unit economics",
+        "SaaS versus agency",
+        "customer fit"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-04-10"
+    },
+    {
+      "id": "1b35ebc71b7635d2",
+      "url": "https://www.tmaker.io/blog/is-this-the-end-of-revid",
+      "title": "Tibo: Is this the end of Revid?",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Following a model release, Tibo considers which specialized products could lose value when a general assistant gains similar generation features. He argues that complete workflows, integrations and specific audiences can still matter. The article contains predictions about named products rather than verified later outcomes. Reassess the current task and user experience before making a competitive claim, and do not assume integrations alone prevent commoditization or guarantee customers will stay.",
+      "topics": [
+        "AI platform risk",
+        "workflow differentiation",
+        "integrations",
+        "Revid"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-04-03"
+    },
+    {
+      "id": "cdb6ff67e8ee1cbb",
+      "url": "https://www.tmaker.io/blog/why-i-am-investing-100k-into-google-and-meta",
+      "title": "Tibo: I put $100k behind this bet",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo presents a personal bullish thesis about Google and Meta, linking cheaper product development to increased demand for distribution and advertising. He also speculates about capital flows into public markets. This is a dated investment opinion, not a verified economic model, current forecast or recommendation to buy securities. The contemplated purchase and expected returns are not evidence of realized performance. Keep any strategic discussion of acquisition channels separate from financial advice.",
+      "topics": [
+        "historical investment thesis",
+        "advertising platforms",
+        "AI economics"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-03-27"
+    },
+    {
+      "id": "02d8fa68e7bff103",
+      "url": "https://www.tmaker.io/blog/i-m-afraid",
+      "title": "Tibo: I’m afraid",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes anxiety about personal commitments, new products and AI competition. His coping method is to name a specific fear, consider the downside and take one manageable action rather than waiting for certainty. This is personal reflection, not a guarantee that feared outcomes are harmless. Adapt the size of an experiment to actual responsibilities, runway and reversibility rather than treating optimism as evidence of commercial demand.",
+      "topics": [
+        "founder uncertainty",
+        "risk",
+        "small actions",
+        "resilience"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-03-20"
+    },
+    {
+      "id": "1511e83083e1a599",
+      "url": "https://www.tmaker.io/blog/100-000-in-2-weeks",
+      "title": "Tibo: $100,000 in 2 weeks",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo uses Pieter Levels' flying-game launch to discuss how a public building story can attract attention around an imperfect product. He emphasizes documenting the process, speed and a memorable narrative. Reported impressions, sales and annualized revenue are secondary claims with different definitions, not audited recurring revenue. Do not repeat the article's rhetoric that repetition makes a story true or that product quality does not matter. A truthful narrative can aid discovery but cannot establish lasting demand or retention.",
+      "topics": [
+        "Pieter Levels",
+        "AI-built game",
+        "storytelling",
+        "launch narrative"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-03-12"
+    },
+    {
+      "id": "2efc2dba8c4ccd2c",
+      "url": "https://www.tmaker.io/blog/7-steps-to-building-a-business",
+      "title": "Tibo: 7 steps to building a business",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo proposes identifying a personal advantage, gathering problems from real complaints, testing interest, building a small version and then working on acquisition and retention. He includes small tools, public progress and partnerships as possible channels. The useful sequence is to reduce uncertainty with actual customer behavior. Email signups alone do not validate willingness to pay, a one-week build is a constraint rather than a universal deadline, and neither retention nor acquisition should be postponed when it prevents a meaningful test.",
+      "topics": [
+        "idea discovery",
+        "MVP",
+        "validation",
+        "acquisition",
+        "retention"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-03-05"
+    },
+    {
+      "id": "fa7cc498cb21309a",
+      "url": "https://www.tmaker.io/blog/how-i-raised-500k-and-wasted-them",
+      "title": "Tibo: How I raised $500k and wasted them",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recounts raising roughly half a million euros for MagiCats Builder and learning that enthusiasm, downloads and attractive design did not translate into sufficient payment. He identifies expanding scope and team size before validating the core as mistakes. Preserve the amounts and outcomes as his retrospective account. His preferred lesson is to observe real buying behavior and limit commitments while uncertainty is high, not to claim that delightful design or externally funded products cannot succeed.",
+      "topics": [
+        "MagiCats",
+        "funding",
+        "failure",
+        "willingness to pay",
+        "team size"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-02-26"
+    },
+    {
+      "id": "755de4a1102d087d",
+      "url": "https://www.tmaker.io/blog/your-seo-strategy-just-got-busted",
+      "title": "Tibo: Your SEO strategy just got busted",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recommends specific experiences, practical demonstrations, visuals and technical examples instead of interchangeable explanations. He frames this as adapting to AI answers reducing some clicks. His attribution of particular companies' traffic losses and claim that AI cannot summarize nuanced or personal content are not established by the article. Use original evidence to make a page useful and worth citing; do not deliberately add typos, promise rankings or assume every informational query has stopped producing visits.",
+      "topics": [
+        "SEO",
+        "original experience",
+        "technical detail",
+        "AI summaries"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-02-19"
+    },
+    {
+      "id": "5dfbe25a3cf184e6",
+      "url": "https://www.tmaker.io/blog/can-you-copy-a-product-and-outgrow-them",
+      "title": "Tibo: Can you copy a product and outgrow them?",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo argues that a competitor copying features does not automatically reproduce customer understanding, education and relationships. He recommends teaching a complete workflow so users can achieve the outcome, using Revid's content-growth positioning as an example. This is a strategic perspective, not evidence of an uncopyable moat. Educational material needs to be useful, accurate and connected to actual product capabilities, and customer success should be measured rather than inferred from published tutorials.",
+      "topics": [
+        "education",
+        "workflow differentiation",
+        "customer success",
+        "competition"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-02-12"
+    },
+    {
+      "id": "f027777431d10886",
+      "url": "https://www.tmaker.io/blog/100k-mrr-loading",
+      "title": "Tibo: 100k MRR loading…",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes evaluating candidates for SuperX through initial contact, a relevant project and a short trial before choosing a collaborator. He values evidence of shipping, responsiveness to feedback and clear, concise communication more than a list of credentials. The application is to define role-relevant work and mutually clear expectations. His funnel counts and preferences are personal history, not a universal hiring benchmark or justification for uncompensated speculative labor.",
+      "topics": [
+        "cofounder hiring",
+        "work samples",
+        "trial project",
+        "communication"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-02-05"
+    },
+    {
+      "id": "c13c1165a474f82f",
+      "url": "https://www.tmaker.io/blog/product-hunt-just-did-an-undertaker",
+      "title": "Tibo: Product Hunt just did an Undertaker",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo compares his reported launches on Product Hunt and Uneed, then questions whether the smaller platform's conversions came from its own discovery or from his existing audience following his promotion. That attribution uncertainty is the important lesson: visits and subscriptions around a launch do not by themselves establish incremental demand from the directory. His historical counts and prediction of niche launch communities are not current platform benchmarks. Test where the intended buyers actually discover and use the product.",
+      "topics": [
+        "Product Hunt",
+        "Uneed",
+        "launch attribution",
+        "audience fit"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-01-29"
+    },
+    {
+      "id": "ef4e1f8d1f9a90d1",
+      "url": "https://www.tmaker.io/blog/adding-dark-mode-added-10k-revenue",
+      "title": "Tibo: Adding dark mode added 10k revenue",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Despite its headline, the article argues against treating secondary interface polish as evidence of business progress. Tibo recommends manually finding a small group of users, learning their problem and improving the offer before spending heavily on peripheral systems. It does not report a controlled revenue lift from adding dark mode. Apply the principle to the actual bottleneck; necessary accessibility, reliability or onboarding work can be essential to learning rather than mere polish.",
+      "topics": [
+        "prioritization",
+        "first users",
+        "busywork",
+        "product validation"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-01-15"
+    },
+    {
+      "id": "e757f9746d355435",
+      "url": "https://www.tmaker.io/blog/new-year-new-me-i-m-back",
+      "title": "Tibo: New year, New me (I’m back!)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo reviews his 2024 portfolio, describing different outcomes for Revid, Outrank, Feather and SuperX while setting intentions for 2025. He emphasizes problems and distribution over adopting AI for its own sake and discusses balancing family with several projects. The snapshots are historical self-reports, not current revenue figures or guarantees that diversification works. Preserve product and date context rather than combining this review with later metrics into an implied audited growth series.",
+      "topics": [
+        "annual review",
+        "portfolio priorities",
+        "AI strategy",
+        "family"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2025-01-08"
+    },
+    {
+      "id": "544eb21440b1a882",
+      "url": "https://www.tmaker.io/blog/can-2-hours-change-your-2025",
+      "title": "Tibo: Can 2 hours change your 2025?",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo suggests reviewing shipped projects, content performance, individual product decisions and personal priorities before planning another year. He describes analyzing exports for patterns and examining both successes and failures. The method is to connect observed outcomes with decisions and identify what to change, not simply celebrate activity. Protect private information in exports, check any AI analysis and avoid inferring causality from engagement correlations or selective retrospective examples.",
+      "topics": [
+        "annual review",
+        "content audit",
+        "shipping review",
+        "decision journal"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-12-18"
+    },
+    {
+      "id": "c97be433cd92466d",
+      "url": "https://www.tmaker.io/blog/you-re-not-late-to-the-party",
+      "title": "Tibo: You’re not late to the party",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recalls feeling late to GPT-3 and argues that a technology may be familiar in a founder's online circle while still unfamiliar to potential customers elsewhere. He sees opportunities in specific workflows and helping users adopt useful tools. This is a market-discovery perspective, not proof that every niche is available or that being late never matters. Verify customer needs and willingness to change rather than relying on the author's optimism or outdated capability examples.",
+      "topics": [
+        "AI adoption",
+        "underserved niches",
+        "customer education",
+        "market timing"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-12-12"
+    },
+    {
+      "id": "c0a6b5599f0f2298",
+      "url": "https://www.tmaker.io/blog/people-trolling-your-product-is-a-good-thing",
+      "title": "Tibo: People trolling your product is a good thing",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo distinguishes useful customer friction from requests that would erase the product's intended workflow. He discusses quick fixes, recurring requests and problems important enough for customers to pay to solve. The article uses early Outrank experiences and a preferred publishing cadence. Treat complaint frequency as a signal to investigate, not an automatic feature-vote rule, and do not let a time-boxed heuristic override security or reliability work. Daily publication does not itself prove content quality or search safety.",
+      "topics": [
+        "feedback triage",
+        "product focus",
+        "small fixes",
+        "Outrank"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-12-04"
+    },
+    {
+      "id": "bd2aac6d97d5f1bc",
+      "url": "https://www.tmaker.io/blog/launching-a-new-saas",
+      "title": "Tibo: Launching a new SaaS!",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes moving from a managed blogging service toward software for customers who wanted a more affordable and repeatable publishing process. He reports an early beta, paying users and a waitlist, then explains a workflow involving topic research, drafting and publication. The launch claims and prices are historical, promotional information. Customer demand for less manual work does not establish that generated posts will rank, and automation must still deliver original value and accurate sourcing.",
+      "topics": [
+        "Outrank launch",
+        "service to software",
+        "customer problem",
+        "SEO"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-11-27"
+    },
+    {
+      "id": "f3e4a5061f2ca16f",
+      "url": "https://www.tmaker.io/blog/what-is-the-ideal-pricing-for-a-saas",
+      "title": "Tibo: What is the ideal pricing for a SaaS",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo advocates designing an offer around valuable customer problems rather than competing only on a low monthly price. He recounts increasing Tweet Hunter's price for new customers while improving the product, with conversion and churn changing during the same period. Preserve the confounding changes: price, product quality and customer selection moved together. His preferred range is not a universal SaaS price, and users with smaller budgets should not be stereotyped. Compare cohorts, margin and delivered value before adapting the example.",
+      "topics": [
+        "SaaS pricing",
+        "value",
+        "cohorts",
+        "grandfathering",
+        "trial conversion"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-11-20"
+    },
+    {
+      "id": "7daaae656d093dd1",
+      "url": "https://www.tmaker.io/blog/all-saas-businesses-will-go-to-0",
+      "title": "Tibo: All SaaS businesses will go to $0",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo discusses the possibility that cheaper software creation reduces some technical advantages while customer relationships and distribution retain value. He also connects appetite for concentrated risk to a founder's personal responsibilities. The claim that all SaaS prices will collapse is a provocative thesis, not a measured forecast. Evaluate the specific workflow, switching costs and economic constraints; neither diversification nor an audience guarantees protection from competition.",
+      "topics": [
+        "AI commoditization",
+        "distribution",
+        "portfolio risk",
+        "founder responsibilities"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-11-13"
+    },
+    {
+      "id": "af4f2f7791e4fe94",
+      "url": "https://www.tmaker.io/blog/i-just-lost-20-000",
+      "title": "Tibo: I just lost $20,000.",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recounts losing money on a screen-recording project and identifies building too quietly, underestimating complexity, mismatched staffing and reaching an audience different from his existing followers. He discusses sunk cost as a reason founders keep investing after the original hypothesis weakens. This is his historical diagnosis, not proof that any one factor caused the loss. Expose a small working version to relevant users, match support to the hire's experience and reassess the remaining work before expanding commitments.",
+      "topics": [
+        "failed project",
+        "screen recorder",
+        "hiring",
+        "scope",
+        "audience fit"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-11-07"
+    },
+    {
+      "id": "dac028f33d89a0b3",
+      "url": "https://www.tmaker.io/blog/why-am-i-building-5-companies-at-once",
+      "title": "Tibo: Why am I building 5 companies at once?",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo explains running several products around a common creator-and-founder audience and a shared growth problem. He pairs product builders with his distribution and ideation work, while describing small teams as a way to limit coordination overhead. The lesson is that related projects may reuse customer understanding and distribution; unrelated ideas may not. His operating model depends on partners and resources and is not a prescription for a solo beginner to launch five companies simultaneously.",
+      "topics": [
+        "portfolio strategy",
+        "shared audience",
+        "cofounders",
+        "small teams"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-10-31"
+    },
+    {
+      "id": "4e31968e464cafb9",
+      "url": "https://www.tmaker.io/blog/a-new-era-begins",
+      "title": "Tibo: A New Era Begins!",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "After exiting earlier companies, Tibo outlines a new portfolio approach: work with capable partners, serve related customers, communicate publicly, run fast experiments and concentrate on promising results. This is a statement of intent and operating philosophy at publication. Do not treat goals as completed achievements or speed as a substitute for functional quality, permissions and credible evidence that a customer needs the product.",
+      "topics": [
+        "portfolio transition",
+        "partnerships",
+        "distribution",
+        "experimentation"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-10-24"
+    },
+    {
+      "id": "c2019da754686c18",
+      "url": "https://www.tmaker.io/blog/now-is-the-time",
+      "title": "Tibo: Now’s the time!",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo encourages aspiring builders by describing lower barriers to prototyping, online distribution and working with small teams. He emphasizes making an attempt rather than assuming technical credentials or a large organization are prerequisites. The article is motivational and its tool claims are dated; it does not establish zero costs, eliminate reliability work or prove demand. Choose a small actual customer problem and verify whether present tools can meet its requirements.",
+      "topics": [
+        "AI tools",
+        "early entrepreneurship",
+        "global distribution",
+        "small teams"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-10-17"
+    },
+    {
+      "id": "0bbf6f20345751cb",
+      "url": "https://www.tmaker.io/blog/we-are-going-all-in",
+      "title": "Tibo: We’re going ALL IN!",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo announces using Feather for his own newsletter and expanding its email capabilities, positioning his switch from another provider as a way to learn through real use. The reusable lesson is to expose a product to the workflow its builder actually depends on and use that experience to improve it. The beta invitation, service comparison and capabilities describe October 2024, not necessarily the current offering or a proven migration outcome for other users.",
+      "topics": [
+        "Feather",
+        "newsletter",
+        "dogfooding",
+        "product expansion"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-10-10"
+    },
+    {
+      "id": "847503317582f4f5",
+      "url": "https://www.tmaker.io/blog/a-new-chapter-for-typeframes",
+      "title": "Tibo: A new chapter for Typeframes",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo explains retiring Typeframes while continuing Revid, despite the two sharing substantial underlying code. He argues that maintaining separate positioning, marketing and customer expectations still divided effort, and recounts redirecting the old domain. The important distinction is between shared infrastructure and the remaining business workload. His transition experience does not prove that any domain redirect preserves traffic or customer value; a shutdown needs attention to promises, access, support and migration details.",
+      "topics": [
+        "Typeframes",
+        "Revid",
+        "product shutdown",
+        "shared code",
+        "focus"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-10-03"
+    },
+    {
+      "id": "aab0cc0574bbb4d2",
+      "url": "https://www.tmaker.io/blog/does-your-marketing-follow-the-rules",
+      "title": "Tibo: Does your marketing follow the rules?",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo contrasts easily tried and easily abandoned software with tools embedded in an organization's workflow. He describes recurring launches and visible improvements for the former, and relationship-building and trust for the latter. Use the distinction to choose a realistic acquisition process and time horizon. The categories overlap, and a fixed launch cadence is not evidence of growth. Partnerships or paid endorsements require clear terms and honest disclosure, not assumptions that attention automatically converts.",
+      "topics": [
+        "SaaS marketing",
+        "sales cycles",
+        "launch cadence",
+        "trust"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-09-26"
+    },
+    {
+      "id": "6ddecc735976aacd",
+      "url": "https://www.tmaker.io/blog/the-secret-to-shipping-more",
+      "title": "Tibo: The secret to shipping more",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recounts repeatedly shipping small solutions for a consistent audience and problem before Tweet Hunter succeeded. He recommends reducing interface and scope, reusing components one is entitled to use, and learning from actual customer commitments. The process aims to make failed assumptions cheap to discover. A weekly deadline is his constraint, not a universal product standard; shipping more does not guarantee success, and an experiment still needs to function well enough to test the intended value.",
+      "topics": [
+        "rapid experiments",
+        "weekly shipping",
+        "same audience",
+        "paid validation"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-09-19"
+    },
+    {
+      "id": "54ba654981e27124",
+      "url": "https://www.tmaker.io/blog/50-growth-in-3-months",
+      "title": "Tibo: 50% growth in 3 months!",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo reports Feather growth after acquisition and interprets attention around Notion Sites, product differences and his content work as contributors. He describes AI-assisted drafts receiving human editing before publication. The useful process is to inspect content for accuracy and usefulness, not infer search-engine approval from publishing once per day. The growth figure is author-reported and several changes occurred together; subfolder hosting or a human-looking schedule does not guarantee better rankings.",
+      "topics": [
+        "Feather",
+        "Notion Sites",
+        "editorial review",
+        "SEO cadence"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-09-12"
+    },
+    {
+      "id": "f4a050edab19e1f9",
+      "url": "https://www.tmaker.io/blog/are-schools-still-relevant",
+      "title": "Tibo: Are schools still relevant?",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes hiring a young contributor for SEO work and values demonstrated initiative and useful results over assuming formal education alone determines capability. He reports substantial traffic growth after the hire. The account is anecdotal and cannot isolate the employee's effect from concurrent product, content or market changes. Use a relevant, fair work sample and clear expectations to assess a candidate; age and credentials alone do not establish competence or likely outcomes.",
+      "topics": [
+        "hiring",
+        "demonstrated ability",
+        "SEO contributor",
+        "credentials"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-09-05"
+    },
+    {
+      "id": "8b2db7f289da3dcb",
+      "url": "https://www.tmaker.io/blog/this-advice-can-save-your-business",
+      "title": "Tibo: This advice can save your business",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recommends keeping room to adopt improved underlying models, providing product value beyond a single generation feature and focusing on a distinctive customer use case. He uses Revid and Feather to illustrate workflow and specialization choices. These are strategic heuristics, not guaranteed defenses against platform competition. Verify the model's task performance and the user's complete workflow rather than assuming a newer model or a narrow label automatically improves the business.",
+      "topics": [
+        "AI product design",
+        "model upgrades",
+        "workflow value",
+        "specialization"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-08-29"
+    },
+    {
+      "id": "676bd787cec90a78",
+      "url": "https://www.tmaker.io/blog/should-you-create-content",
+      "title": "Tibo: Should you create content?",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo encourages founders with small audiences to share actual progress and useful work, arguing that public familiarity can support later conversations and acquisition. He distinguishes building in public from publishing only polished success claims. His assertion that content has no downside is too broad: time, privacy, accuracy and audience fit matter. Treat any claimed improvement in paid conversion as a hypothesis to measure rather than an automatic result of posting regularly.",
+      "topics": [
+        "founder content",
+        "small audience",
+        "trust",
+        "build in public"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-08-29"
+    },
+    {
+      "id": "a9c0e33021248414",
+      "url": "https://www.tmaker.io/blog/social-media-growth-in-2024",
+      "title": "Tibo: Social media growth in 2024",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo interprets 2024 social-platform changes as giving individual posts more opportunity beyond the author's existing followers. He emphasizes useful engaging material, testing formats and continuing long enough to learn. This is a dated interpretation, not verified current ranking weights or a promise of equal reach. Compare results within the actual audience and channel, and separate views and reactions from qualified visits, activation and customer retention.",
+      "topics": [
+        "social media",
+        "discovery",
+        "content quality",
+        "platform change"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-08-24"
+    },
+    {
+      "id": "92431c5ce5f84f6d",
+      "url": "https://www.tmaker.io/blog/smartness-doesn-t-lead-to-business-growth.-this-does",
+      "title": "Tibo: Smartness doesn’t lead to business growth. This does:",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo uses a sports analogy to argue that repeated attempts matter more than expecting every effort to work. His concrete acquisition example is making small tools for Tweet Hunter and Taplio at a manageable recurring pace, rather than treating a large catalog as one daunting project. Reported cumulative traffic is self-reported, and the article's counts and timing should not be treated as an audited cohort. Choose useful audience-aligned tools, inspect use and maintenance cost, and do not promise that a release schedule guarantees search traffic.",
+      "topics": [
+        "mini tools",
+        "consistency",
+        "experiments",
+        "SEO",
+        "process"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-08-15"
+    },
+    {
+      "id": "12f27a2ac2c7d66f",
+      "url": "https://www.tmaker.io/blog/productivity-as-a-dad",
+      "title": "Tibo: Productivity as a Dad",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo describes systems that let his businesses continue while he spends time with his children: existing search content, scheduled posts, product partners and freelance help. The application is to reduce dependence on daily founder attention with clear responsibilities and recurring processes. The post does not establish that SEO becomes maintenance-free or that delegation has no cost. Preserve the dated family context and avoid presenting the AI persona as having lived his personal experience.",
+      "topics": [
+        "parenting",
+        "operations",
+        "SEO",
+        "scheduled content",
+        "delegation"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-08-07"
+    },
+    {
+      "id": "faf139a4d855120f",
+      "url": "https://www.tmaker.io/blog/the-myth-of-generalist-software",
+      "title": "Tibo: The Myth of Generalist Software",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo argues that a founder juggling many jobs should not assume every customer wants one product that does everything. He favors finding a specific audience and doing a particular job especially well, while acknowledging reasons broader products can exist. The practical question is which complete customer outcome justifies the chosen scope. Narrowing features alone does not establish differentiation, and specialization should not force users into an incomplete or unusable workflow.",
+      "topics": [
+        "specialization",
+        "generalist software",
+        "customer jobs",
+        "product scope"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2024-07-31"
+    },
+    {
+      "id": "a3306c2d4be7a05c",
+      "url": "https://www.tmaker.io/blog/how-i-acquired-typeframes",
+      "title": "Tibo: How I acquired Typeframes",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo recounts discovering Typeframes through its maker's public work and acquiring it as an individual. The article provides historical context for his interest in video tools and partnering with builders whose work he admires. It does not provide a complete acquisition diligence record or current product status. Later sources describe the transition to Revid, so do not present this early acquisition story as proof that Typeframes remains independently available or that the investment succeeded.",
+      "topics": [
+        "Typeframes",
+        "acquisition",
+        "product opportunity",
+        "video"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2023-10-27"
+    },
+    {
+      "id": "6fd4ba3f95d2b6c9",
+      "url": "https://www.tmaker.io/blog/sharing-my-product-hunt-guide",
+      "title": "Tibo: 😻 Sharing my Product Hunt Guide",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tibo shares a Product Hunt launch guide and describes the platform as a possible source of early feedback, discovery and search references after receiving a maker award. The linked guide itself was not reviewed in this archive import, so its detailed steps are not known from this article. A weak launch is not conclusive proof of absent customer demand, and his 2023 assessment is not a current platform-performance benchmark. Check audience fit and useful product outcomes.",
+      "topics": [
+        "Product Hunt",
+        "launch",
+        "idea feedback",
+        "discovery"
+      ],
+      "checkedAt": "2026-11-05",
+      "publishedAt": "2023-10-18"
     }
   ]
 }
