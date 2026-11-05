@@ -4,6 +4,24 @@ import Link from 'next/link';
 import { useEffect, useId, useRef, useState } from 'react';
 import { GROWTH_TOOLS } from '@/lib/growth-tools';
 
+function ToolIcon({ slug }: { slug: typeof GROWTH_TOOLS[number]['slug'] }) {
+  return <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true" focusable="false">
+    {slug === 'views-to-mrr' ? <>
+      <rect x="5" y="6" width="26" height="19" rx="5" fill="#34231c" stroke="#d78357" strokeWidth="1.5" />
+      <path d="m15 11 7 4.5-7 4.5v-9Z" fill="#ffc09b" />
+      <path d="M12 27h23v8H12z" fill="#221b17" />
+      <rect x="15" y="25" width="4" height="9" rx="1.5" fill="#b46742" />
+      <rect x="22" y="20" width="4" height="14" rx="1.5" fill="#ef9562" />
+      <rect x="29" y="14" width="4" height="20" rx="1.5" fill="#ffd3b5" stroke="#221b17" strokeWidth="2" paintOrder="stroke" />
+    </> : <>
+      <path d="M10 6h15a3 3 0 0 1 3 3v25l-4-2.5-4 2.5-4-2.5-4 2.5-4-2.5V9a3 3 0 0 1 2-3Z" fill="#243d35" stroke="#77bda5" strokeWidth="1.5" strokeLinejoin="round" />
+      <path d="M13 12h9m-9 5h5" stroke="#b2e9d5" strokeWidth="1.5" strokeLinecap="round" />
+      <circle cx="28" cy="25" r="9" fill="#b2e9d5" stroke="#16231e" strokeWidth="2" />
+      <path d="m24 25 2.5 2.5L32 22" stroke="#173c2f" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    </>}
+  </svg>;
+}
+
 export function ToolsMenu({ active = false }: { active?: boolean }) {
   const [open, setOpen] = useState(false);
   const container = useRef<HTMLDivElement>(null);
@@ -27,7 +45,7 @@ export function ToolsMenu({ active = false }: { active?: boolean }) {
     <div id={id} hidden={!open} className="absolute left-0 top-full z-50 mt-2 w-[min(300px,calc(100vw-32px))] rounded-2xl border border-[#38383e] bg-[#141418] p-2 shadow-xl sm:left-auto sm:right-0">
       <p className="px-3 pt-2 pb-1 text-xs text-muted">Free tools for makers</p>
       {GROWTH_TOOLS.map(tool => <Link key={tool.slug} href={'/tools/'+tool.slug} onClick={() => setOpen(false)} className="group flex items-center gap-3 rounded-xl px-3 py-3 hover:bg-[#232329] focus-visible:outline-2 focus-visible:outline-sauce">
-        <span aria-hidden="true" className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border ${tool.accent === 'mint' ? 'border-[#30554d] bg-[#192b27] text-[#9be5ca]' : 'border-[#65402e] bg-[#2f211b] text-[#ff8c55]'}`}>{tool.accent === 'mint' ? '↗' : '↝'}</span>
+        <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border transition-colors ${tool.accent === 'mint' ? 'border-[#2e433b] bg-[#16231e] group-hover:border-[#527d6c]' : 'border-[#493328] bg-[#221b17] group-hover:border-[#936144]'}`}><ToolIcon slug={tool.slug} /></span>
         <span><span className="block text-sm font-medium text-text">{tool.name}</span><span className="mt-1 block text-xs text-muted">{tool.short}</span></span>
       </Link>)}
       <Link href="/tools" onClick={() => setOpen(false)} className="mt-1 block rounded-xl border-t border-line px-3 py-3 text-sm text-muted hover:bg-[#232329] hover:text-text">Explore all tools <span aria-hidden="true">↗</span></Link>
