@@ -13,7 +13,7 @@ export default function ConnectPage() {
     const person = getFounder(slug);
     return person ? [{ slug: person.slug, name: person.name, avatar: person.avatar, accent: person.accent }] : [];
   }) }));
-  // Data prompts get their own section with the connections they need.
+  // Keep data prompts together, before the connection setup cards.
   const dataExamples = examples.filter(example => example.category === 'data');
   const libraryExamples = examples.filter(example => example.category !== 'data');
   const libraryCategories = PROMPT_CATEGORIES.filter(category => category.id !== 'data');
@@ -55,8 +55,17 @@ export default function ConnectPage() {
         </section>
       </div>
 
+      <section id="prompts" className="mt-16 scroll-mt-8" aria-labelledby="try-heading">
+        <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.18em] text-sauce">03 / Ask</p>
+        <h2 id="try-heading" className="text-3xl font-semibold tracking-tight">Start with something <span className="font-serif font-normal italic sauce-text">real.</span></h2>
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">{examples.length} ways to put your mentors to work. Go deep with one, compare two, or give three mentors a different job. Copy a prompt into your connected assistant and make it yours.</p>
+        <ConnectionPromptLibrary examples={libraryExamples} categories={libraryCategories} />
+        <h3 className="mt-12 text-xl font-semibold tracking-tight">Prompts that use your data</h3>
+        <DataPromptList examples={dataExamples} />
+      </section>
+
       <section id="your-data" className="mt-16 scroll-mt-8" aria-labelledby="data-heading">
-        <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.18em] text-sauce">03 / Add your numbers</p>
+        <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.18em] text-sauce">04 / Add your numbers</p>
         <h2 id="data-heading" className="text-3xl font-semibold tracking-tight">Mentors who read your <span className="font-serif font-normal italic sauce-text">real numbers.</span></h2>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">Connect your revenue, analytics, store, ad or creator data in the same assistant. Your assistant reads the figures and your Sauce mentors interpret them. The numbers stay in your assistant: Sauce only receives a short topic.</p>
         <ul aria-label="Data you can connect" className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 sm:[&>li:last-child:nth-child(odd)]:col-span-2 lg:[&>li:last-child:nth-child(odd)]:col-span-1">
@@ -67,7 +76,6 @@ export default function ConnectPage() {
             {source.links.length ? <p className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs">{source.links.map(link => <a key={link.name} href={link.url} target="_blank" rel="noreferrer" className="text-text underline underline-offset-4 hover:text-sauce">{link.name} ↗</a>)}</p> : null}
           </li>)}
         </ul>
-        <DataPromptList examples={dataExamples} />
         <div className="mt-6 grid gap-6 rounded-3xl border border-[#684632] bg-panel p-6 sm:p-7 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
             <h3 className="text-xl font-semibold tracking-tight">Give your mentors the context once.</h3>
@@ -77,13 +85,6 @@ export default function ConnectPage() {
           <pre className="overflow-x-auto whitespace-pre-wrap rounded-2xl border border-line-strong bg-bg p-4 text-xs leading-relaxed text-muted">{APP_CONTEXT_TEMPLATE}</pre>
         </div>
         <p className="mt-4 text-xs leading-relaxed text-dim">Sauce isn’t affiliated with these providers. You connect them in your own assistant, with their permissions, terms and data policies. Use read-only access where the provider offers it.</p>
-      </section>
-
-      <section id="prompts" className="mt-16 scroll-mt-8" aria-labelledby="try-heading">
-        <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.18em] text-sauce">04 / Ask</p>
-        <h2 id="try-heading" className="text-3xl font-semibold tracking-tight">Start with something <span className="font-serif font-normal italic sauce-text">real.</span></h2>
-        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">{libraryExamples.length} more ways to put your mentors to work. Go deep with one, compare two, or give three mentors a different job. Copy a prompt into your connected assistant and make it yours.</p>
-        <ConnectionPromptLibrary examples={libraryExamples} categories={libraryCategories} />
       </section>
 
       <section className="mt-12 grid gap-8 border-t border-line pt-8 sm:grid-cols-2">

@@ -19,7 +19,7 @@ function ShowMore({ count, onClick }: { count: number; onClick: () => void }) {
   return <div className="mt-7 text-center"><button type="button" onClick={onClick} className="min-h-11 rounded-full border border-line-strong bg-panel px-5 py-3 text-sm font-medium text-text transition-colors hover:border-sauce hover:text-sauce focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce">Show {count} more prompts <span aria-hidden="true">↓</span></button></div>;
 }
 
-// Data prompts open on a short first page so the app card below stays close.
+// Data prompts open on a short first page so the connection cards below stay close.
 export function DataPromptList({ examples }: { examples: Example[] }) {
   const [visible, setVisible] = useState(DATA_PAGE_SIZE);
   return <>
