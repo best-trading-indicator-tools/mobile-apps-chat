@@ -243,6 +243,8 @@ select:not([multiple]):not([size]) {
 /* Bounded reply visuals use native elements; model output never supplies styles or HTML. */
 .reply-content { container-type: inline-size; overflow-wrap: anywhere; min-width: 0; }
 .reply-content > table { display: block; overflow-x: auto; }
+.reply-content th { white-space: nowrap; overflow-wrap: normal; word-break: normal; }
+.reply-content td { min-width: 9ch; overflow-wrap: normal; word-break: normal; }
 .reply-visual, .reply-media { margin: 1.4rem 0; border: 1px solid #303238; border-radius: 20px; background: #111215; overflow: hidden; }
 .reply-visual { padding: 24px; }
 .reply-visual-eyebrow { display: flex; justify-content: space-between; gap: 16px; color: #9a9ba3; font-size: 10px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; }

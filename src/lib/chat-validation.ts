@@ -34,7 +34,7 @@ export function cleanVideo(raw: unknown): VideoAttachment {
     times:v.times,frames:v.frames.map(f=>cleanImage(f,MAX_VIDEO_FRAME_BYTES)),transcript:v.transcript.trim(),transcriptSource:v.transcript.trim()?v.transcriptSource:'none',reviewType:v.reviewType,...(storeVideoUrl(v.storePreviewUrl) || youtubePreviewUrl(v.storePreviewUrl) ? { storePreviewUrl: storeVideoUrl(v.storePreviewUrl) || youtubePreviewUrl(v.storePreviewUrl) } : {}),...(v.audio ? {audio:cleanAudioEvidence(v.audio,v.duration)} : {})};
 }
 
-export function cleanMessages(raw: unknown): ChatTurn[] {
+export function cleanMessages(raw: unknown, allowedFinalMentors: string[] = []): ChatTurn[] {
   if (!Array.isArray(raw) || !raw.length || raw.length>40) throw new Error('Send between 1 and 40 messages.');
   const turns: ChatTurn[]=[];
   let totalBytes=0,imageCount=0,videoCount=0;
@@ -66,6 +66,8 @@ export function cleanMessages(raw: unknown): ChatTurn[] {
       if(video) previous.video=video;
     } else turns.push({role:m.role,content,...(contextAppId?{contextAppId}:{}),...(appContext?{appContext}:{}),...(webLookup?{webLookup}:{}),...(m.personaSlug ? {personaSlug:m.personaSlug} : {}),...(images.length?{images}:{}),...(video?{video}:{})});
   }
-  if(!turns.length || turns[0].role!=='user' || turns.at(-1)?.role!=='user') throw new Error('The conversation must start and end with a user message.');
+  const last = turns.at(-1);
+  const completedTeamTurn = last?.role === 'assistant' && !!last.personaSlug && allowedFinalMentors.includes(last.personaSlug);
+  if(!turns.length || turns[0].role!=='user' || (last?.role!=='user' && !completedTeamTurn)) throw new Error('The conversation must start and end with a user message.');
   return turns;
 }

@@ -58,7 +58,7 @@ type RoundOptions = {
   request?: typeof fetch;
 };
 
-/** Stream opinions in display order from one input snapshot, with independent reply state. */
+/** Share the brief and completed earlier opinions; the final text turn synthesizes the decision. */
 export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, hybridSearch = true, delivery, onCost, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
   const history = originalHistory.slice();
   if (lookup) {
@@ -70,14 +70,14 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
       onLookup?.(result);
     } finally { onLookupStatus?.(''); }
   }
-  const messages = mentorRequestHistory(history);
   let retrievalToken: string | undefined;
-  for (const slug of respondents) {
+  for (const [index, slug] of respondents.entries()) {
     let reply: HistoryMessage = { role: 'assistant', personaSlug: slug, content: '', mode, replyStatus: 'pending' };
     if (signal.aborted) { onReply(slug, { ...reply, replyStatus: 'stopped' }); continue; }
     onReply(slug, reply);
     try {
-      const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch, ...(delivery ? { delivery } : {}), ...(connection.free ? { free: true } : {}) });
+      const messages = mentorRequestHistory(history);
+      const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch, ...(!delivery ? { round: { respondents, index } } : {}), ...(delivery ? { delivery } : {}), ...(connection.free ? { free: true } : {}) });
       if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new Error('This chat is too large. Start a new chat or use fewer pictures/videos.');
       const res = await request('/api/chat', {
         method: 'POST', signal, headers: { 'Content-Type': 'application/json', ...(connection.free ? {} : { Authorization: `Bearer ${connection.apiKey}` }),
@@ -99,7 +99,8 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
         if (event.type === 'error') throw new Error(event.message);
         if (event.type === 'done') completed = true;
         if (event.type === 'delta' && typeof event.text === 'string') reply = { ...reply, content: reply.content + event.text };
-        if (event.type === 'thinking') reply = { ...reply, thinkingSince: Date.now() };
+        if (event.type === 'thinking') reply = { ...reply, thinkingSince: reply.thinkingSince || Date.now() };
+        if (event.type === 'checking') reply = { ...reply, checking: true };
         if (event.type === 'apple-policy') reply = { ...reply, applePolicy: cleanApplePolicyCheck(event.check) };
         if (event.type === 'retrieval-context' && typeof event.token === 'string' && event.token.length <= 24000) retrievalToken = event.token;
       };
@@ -122,7 +123,10 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
         signal.removeEventListener('abort', cancelReader);
         await reader.cancel().catch(() => {});
       }
-      onReply(slug, { ...reply, replyStatus: 'complete' });
+      const completedReply: HistoryMessage = { ...reply, checking: false, replyStatus: 'complete' };
+      onReply(slug, completedReply);
+      // Calls retain their conversational delivery; written teams get the completed work to synthesize.
+      if (!delivery) history.push(completedReply);
     } catch (error) {
       onReply(slug, { ...reply, replyStatus: signal.aborted ? 'stopped' : 'error',
         ...(!signal.aborted ? { replyError: error instanceof Error ? error.message : 'This reply could not finish.' } : {}),

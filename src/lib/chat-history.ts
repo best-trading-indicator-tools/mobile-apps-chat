@@ -26,6 +26,8 @@ export type HistoryMessage = {
   applePolicy?: ApplePolicyCheck;
   // Live only, never saved: when a reasoning model started thinking on this pending reply.
   thinkingSince?: number;
+  // Live only. No quality badge is persisted or presented as independent verification.
+  checking?: boolean;
 };
 
 export type Conversation = {

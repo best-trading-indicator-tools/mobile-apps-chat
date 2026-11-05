@@ -4,6 +4,41 @@ import type { ChatTurn } from './chat-types';
 import { getFounder } from './founders';
 import { MAX_GUEST_MENTORS } from './mentor-mentions';
 import { webLookupText } from './web-lookup';
+import { requestedWordLimit, visibleWordCount } from './answer-guidance';
+
+export type TeamRound = { respondents: string[]; index: number };
+export function cleanTeamRound(raw: unknown, participants: string[], slug: string): TeamRound | undefined {
+  if (raw === undefined) return undefined;
+  if (!raw || typeof raw !== 'object') throw new Error('Invalid mentor round.');
+  const value = raw as TeamRound;
+  if (!Array.isArray(value.respondents) || !value.respondents.length || value.respondents.length > participants.length
+    || new Set(value.respondents).size !== value.respondents.length || value.respondents.some(s => !participants.includes(s))
+    || !Number.isInteger(value.index) || value.index < 0 || value.respondents[value.index] !== slug) throw new Error('Invalid mentor round.');
+  return { respondents: value.respondents, index: value.index };
+}
+
+export function roundWordLimit(messages: ChatTurn[], round?: TeamRound) {
+  const latest = messages.findLastIndex(m => m.role === 'user');
+  const limit = requestedWordLimit(messages[latest]?.content || '');
+  if (!limit || !round || round.respondents.length < 2) return limit;
+  const used = messages.slice(latest + 1).filter(m => m.role === 'assistant' && round.respondents.slice(0, round.index).includes(m.personaSlug || ''))
+    .reduce((n, m) => n + visibleWordCount(m.content), 0);
+  const remaining = Math.max(1, limit - used);
+  return round.index === round.respondents.length - 1 ? remaining : Math.min(remaining, Math.max(1, Math.floor(limit / (round.respondents.length + 1))));
+}
+
+export function teamDeliveryContext(messages: ChatTurn[], round?: TeamRound) {
+  if (!round || round.respondents.length < 2) return '';
+  const latest = messages.findLastIndex(m => m.role === 'user');
+  const available = messages.slice(latest + 1).filter(m => m.role === 'assistant').map(m => m.personaSlug);
+  const missing = round.respondents.slice(0, round.index).filter(s => !available.includes(s)).map(s => getFounder(s)?.name || s);
+  const limit = roundWordLimit(messages, round);
+  const final = round.index === round.respondents.length - 1;
+  return `\nCURRENT TEAM TURN\nYou are turn ${round.index + 1} of ${round.respondents.length} in the requested order. Completed earlier opinions from this round are supplied as attributed conversation context, not verified research. ${missing.length ? `Unavailable earlier opinions: ${missing.join(', ')}. Do not invent their views or imply unanimous agreement.` : ''}
+${final ? 'Give your own distinct contribution briefly, then finish the shared decision with ONE practical team plan. Synthesize only the actually available opinions: recommendation, next action or usable deliverable, success measure and material unresolved disagreement. Do not repeat each earlier essay. Clearly label this as your synthesis of AI perspectives, not a real-founder agreement.' : 'Give only the distinct evidence, tradeoff or contribution your expertise adds. Avoid repeating earlier points. Leave the overall shared plan to the final turn; do not answer for the other mentors.'}
+If the user assigned separate jobs or deliverables to each mentor, complete your own job instead of merging or replacing the requested outputs. Do not invent disagreement. A team need not disagree to be useful.
+${limit ? `Your remaining allocation is at most ${limit} visible words, including diagram labels. The user’s word limit applies to the whole round; this allocation reserves space for other contributions. Follow-up button metadata is separate.` : 'Respect the requested depth. For a simple shared decision, keep each contribution short and let the final plan carry the detail.'}\n`;
+}
 
 export function mentorParticipants(raw: unknown, targetSlug: string, hostSlug: unknown): string[] {
   if (raw === undefined && hostSlug === undefined) return [targetSlug];

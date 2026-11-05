@@ -13,18 +13,20 @@ const RATES: Record<string, { input: number; output: number; write: number }> = 
 export type CostRow = { slug: string; name: string; inputTokens: number; low: number | null; high: number | null };
 export type RequestCost = { rows: CostRow[]; low: number | null; high: number | null; model: string; mediaCount: number; checkedAt: string; source: string };
 
-export function estimateTextReply(provider: string, model: string, stable: string, dynamic: string, now = Date.now()): Omit<CostRow, 'slug' | 'name'> {
+export function estimateTextReply(provider: string, model: string, stable: string, dynamic: string, now = Date.now(), reviewed = false): Omit<CostRow, 'slug' | 'name'> {
   // A range, not a tokenizer: UTF-8 bytes / 4 to / 2 allows for code and non-English text.
   const bytes = (s: string) => new TextEncoder().encode(s).length;
   const stableBytes = bytes(stable), dynamicBytes = bytes(dynamic) + 400;
-  const inputTokens = Math.ceil((stableBytes + dynamicBytes) / 3);
+  const inputTokens = Math.ceil((stableBytes + dynamicBytes) / 3) * (reviewed ? 2 : 1) + (reviewed ? 2500 : 0);
   const rate = provider === 'openai' && now - Date.parse(PRICE_CHECKED_AT) < 30 * 86400000 ? RATES[model] : undefined;
   if (!rate) return { inputTokens, low: null, high: null };
   const price = (divisor: number, output: number) => {
     const cachedPrefix = Math.ceil(stableBytes / divisor), rest = Math.ceil(dynamicBytes / divisor);
     const long = cachedPrefix + rest > 272000;
     // Assume a fresh cache write, never promise a cache hit. Dynamic text is not written.
-    return ((cachedPrefix * rate.write + rest * rate.input) * (long ? 2 : 1) + output * rate.output * (long ? 1.5 : 1)) / 1e6;
+    const generation = ((cachedPrefix * rate.write + rest * rate.input) * (long ? 2 : 1) + output * rate.output * (long ? 1.5 : 1)) / 1e6;
+    // Two calls, plus the review instructions and draft read back as input. No cache hit promised.
+    return reviewed ? generation * 2 + (output + 1200) * rate.input * (long ? 2 : 1) / 1e6 : generation;
   };
   return { inputTokens, low: price(4, 512), high: price(2, MAX_MENTOR_OUTPUT_TOKENS) };
 }

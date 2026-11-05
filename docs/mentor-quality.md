@@ -49,3 +49,51 @@ Bier episode show notes (not its full transcript or recording). Alex gained one
 original source; Roy's existing note was deepened and dated; Nikita's existing
 episode note gained publisher corroboration while retaining its curated label.
 These are not three new independent interviews. No videos were claimed watched.
+
+## Decision quality and checked written answers
+
+Connected website text replies now use two calls on the selected provider/model:
+a draft and one review. Neither draft is displayed before the review and final
+deterministic checks complete. The review receives the same source context and
+user constraints, including media attached to the request. It checks claim support,
+image identity, units, decisions, past product experiments and requested deliverables.
+This is model-assisted checking, not an independent source audit or a correctness
+guarantee. A malformed visual, unprovided Markdown citation/image URL, detectable
+explicit arithmetic error or over-budget answer fails with an actionable retry
+message. The checks do not fetch arbitrary URLs or run model-generated code.
+
+The owner-funded first free reply and voice retain one generation and the shared
+evidence/decision rules. Text cost estimates and the composer disclose two calls.
+Cancellation propagates to either call; no hidden correction/retry loop is added.
+Provider SDK transport retry behavior remains unchanged.
+
+Visual evidence is selected independently of the prose-note budget, with product,
+source, date, coverage and limitations intact. Weak matches are omitted; topical
+stage hints do not suppress a strongly matched cross-stage comparison. Explicit
+streak/missed-day requests exclude unrelated activation/acquisition images. Relevant
+confirmed memories lead recency without crossing product boundaries. The decision
+summary has six bounded memory excerpts and visuals are limited to two; existing
+whole persona source-section budgets and provenance are preserved.
+
+Written teams receive the completed earlier opinions from the same round. Failed
+opinions are excluded. For a shared decision the final responding mentor supplies
+one synthesis; separate explicitly assigned jobs remain separate. A total word
+limit is allocated across the round, reserving more space for the final synthesis.
+Voice keeps its conversational delivery. MCP/HTTP and the portable skill expose
+the same research and behavioral guidance, but rely on the host for review,
+calculations, synthesis and rendering; they cannot read browser product memories.
+
+Run `npm run answers:check` for offline regressions. The eight frozen fictional
+scenarios live in `tests/fixtures/answer-quality-cases.json`. `npm run answers:evaluate`
+is a free dry run. A deliberate live run requires an in-memory `SAUCE_EVAL_API_KEY`,
+`--run`, a fresh `--output=/absolute/path` and an estimate budget at most $10 via
+`--budget=10`. It uses Astra, low reasoning and keyword retrieval, records every
+draft/review output and returned usage, and does not use the weekly research budget.
+Never put keys in files, command arguments or committed outputs.
+
+An optional `--baseline=/absolute/path` reads the preserved earlier paired outputs
+and produces randomized A/B `blind-review.json`, with a separate `blind-key.json`.
+A reviewer should record preferences and rubric reasons before opening the key.
+Generation, schema checks and an unscored review pack do not establish a blind
+win rate or superiority over consumer ChatGPT. Record limitations and failures,
+including any missing semantic, end-to-end rendering or independent human review.

@@ -2,7 +2,7 @@ import 'server-only';
 import products from '../../content/research/product-cases.json';
 import { knowledgeTokens, type KnowledgeQuery } from './knowledge';
 
-export const CASE_EVIDENCE_RULES = 'Credit the named source and link the dated case when using it. Keep company milestones separate from tactic outcomes. A null outcome means no result was reported. A proposed test has no measured result here. External analysis belongs to its author, even when a mentor helped build the product. Explain which similarities and differences matter for this maker.';
+export const CASE_EVIDENCE_RULES = 'Credit the named source and link the dated case when using it. Keep company milestones separate from tactic outcomes. A null outcome means no result was reported. A proposed test has no measured result here. External analysis belongs to its author, even when a mentor helped build the product. Explain which similarities and differences matter for this maker. Compare the actual action, its operating conditions and the outcome; say what changes in your recommendation because of this case. Match metadata is a retrieval hint, not proof that the businesses are equivalent. A stage, audience or budget mismatch limits transfer; do not invent missing conditions.';
 
 const peerRequest = /\b(similar|comparable|competitors?|case stud(?:y|ies)|examples?|peers?|analogues?|alternatives?|others)\b|\b(?:which|what) (?:other )?(?:apps|products|companies)\b|\b(?:apps|products|companies) in (?:my|our|this|the same) (?:niche|space|market|category)\b|\b(?:other|successful)\s+(?:(?:mobile|saas|web)\s+)?(?:apps?|products?|companies|startups?|businesses)\b|\b(?:apps?|products?|saas|companies)\s+like\b/i;
 const normalize = (text: string) => ' ' + text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim() + ' ';
@@ -40,7 +40,12 @@ export function searchProductCases(query: KnowledgeQuery, limit = 3, forChat = f
       : forChat && !comparison ? decisionMatch && niche + contextNiche + model > 0
       : niche + topic + model > 0 || comparison && contextNiche + contextTopic > 0;
     const score = relevant ? 20 * Number(named) + 6 * niche + 4 * topic + 4 * Number(phraseMatch) + 2 * model + 3 * contextNiche + contextTopic : 0;
-    return { ...row, score };
+    return { ...row, score, match: { problemTerms: [...focus].filter(t => row.topic.has(t)),
+      audienceTerms: [...new Set([...focus, ...background])].filter(t => row.niche.has(t)),
+      businessTerms: [...new Set([...focus, ...background])].filter(t => row.model.has(t)),
+      conditions: { stage: row.record.product.stage, businessModel: row.record.product.businessModel, audience: row.record.product.audience },
+      budget: 'Not established by this record; do not assume it matches the user.',
+    } };
   }).filter(row => row.score > 0).sort((a, b) => b.score - a.score);
 
   // A comparison should surface different businesses before repeating another case from one.
@@ -52,7 +57,7 @@ export function searchProductCases(query: KnowledgeQuery, limit = 3, forChat = f
     return true;
   });
   const rest = matches.filter(row => !first.includes(row));
-  return [...first, ...rest].slice(0, limit).map(row => row.record);
+  return [...first, ...rest].slice(0, limit).map(row => ({ ...row.record, match: row.match }));
 }
 
 export function productCaseContext(query: KnowledgeQuery) {

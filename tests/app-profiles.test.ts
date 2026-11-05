@@ -158,7 +158,7 @@ test('all mentors receive app context and current screenshots; repeated turns do
  assert.equal(final.at(-1)!.images?.[0].dataUrl, image.dataUrl);
  const requests: unknown[] = [];
  await runMentorRound({ history, hostSlug: 'marc-louvion', participants: ['marc-louvion', 'julia-pintar'], connection: { provider: 'deepseek', model: 'deepseek-flash', apiKey: 'fake-test-key' }, mode: 'roast', signal: signal(), onReply: () => {}, request: async (_url, init) => { requests.push(JSON.parse(String(init?.body)).messages); return new Response('{"type":"delta","text":"Keep it."}\n{"type":"done"}\n'); } });
- assert.deepEqual(requests[0], requests[1]);
+ assert.deepEqual(requests[0], (requests[1] as unknown[]).slice(0, (requests[0] as unknown[]).length));
  const afterReload = mentorRequestHistory(savedMessages(history));
  assert.equal(afterReload[2].images, undefined); assert.deepEqual(afterReload[2].appContext?.attachedScreenshots, []);
  assert.match(afterReload[2].appContext!.screenshotNote, /not saved/);

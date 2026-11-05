@@ -783,7 +783,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
             <p className="mt-2 text-center text-[11px] text-dim">
               {conn ? (
                 <>
-                  {PROVIDER_INFO[conn.provider].label}<span className="hidden sm:inline"> · {conn.model} · key saved in this browser</span> ·{" "}
+                  {PROVIDER_INFO[conn.provider].label}<span className="hidden sm:inline"> · {conn.model} · key saved in this browser</span> · <span title="Each written reply uses one draft call and one review call on your selected model. Both are billed by your provider; checks do not guarantee accuracy.">Draft + review · 2 AI calls per reply</span> ·{" "}
                 </>
               ) : (
                 <>
@@ -917,7 +917,7 @@ function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetr
               <span className="h-1.5 w-1.5 rounded-full bg-muted" />
               <span className="h-1.5 w-1.5 rounded-full bg-muted" />
             </div>
-            {msg.thinkingSince && <ThinkingTime since={msg.thinkingSince} />}
+            {msg.checking ? <span className="text-xs text-muted" role="status">Checking the answer…</span> : msg.thinkingSince && <ThinkingTime since={msg.thinkingSince} />}
           </div>
         ) : null}
         {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <ShareReplyButton founder={founder} text={text} mode={msg.mode} app={app} />}

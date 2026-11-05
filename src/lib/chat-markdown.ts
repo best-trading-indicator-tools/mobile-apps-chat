@@ -85,6 +85,14 @@ function splitParagraph(node: Paragraph): Paragraph[] {
 
 export function remarkChatLayout(options: { splitLongParagraphs?: boolean } = {}) {
   return (tree: Root) => {
+    // Models commonly use plain <br> inside GFM table cells. Convert only that
+    // exact inert tag to a Markdown break; never enable raw HTML or attributes.
+    const lineBreaks = (node: Nodes) => {
+      if (node.type === 'paragraph' || node.type === 'tableCell') node.children = node.children.map(child =>
+        child.type === 'html' && /^<br\s*\/?>$/i.test(child.value.trim()) ? { type: 'break' } : child);
+      if ('children' in node) node.children.forEach(lineBreaks);
+    };
+    lineBreaks(tree);
     cleanPunctuation(tree);
     if (options.splitLongParagraphs === false) return;
     // Only regular top-level prose. Lists, tables, quotes and code retain structure.

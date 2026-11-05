@@ -158,7 +158,7 @@ test('two earlier uploads survive role merging with their distinct transcripts a
  assert.equal(video.transcript, 'Try the app');
 });
 
-test('one round sends independent, identical context with media to every mentor, retaining completed replies through a guest failure', async () => {
+test('written rounds preserve the brief/media and share only completed opinions through a guest failure', async () => {
  const requests: Record<string, unknown>[] = [];
  const replies = new Map<string, HistoryMessage>();
  await runMentorRound({ history, hostSlug: host, participants, connection, mode: 'roast', signal: new AbortController().signal,
@@ -171,9 +171,11 @@ test('one round sends independent, identical context with media to every mentor,
   },
  });
  assert.deepEqual(requests.map(r => r.slug), participants);
- assert.deepEqual(requests[0].messages, requests[2].messages);
+ assert.deepEqual((requests[2].messages as unknown[]).slice(0, (requests[0].messages as unknown[]).length), requests[0].messages);
  assert.ok(JSON.stringify(requests[2].messages).includes(image.dataUrl));
- assert.ok(!JSON.stringify(requests[2].messages).includes('Opinion from nevo'));
+ assert.ok(JSON.stringify(requests[2].messages).includes('Opinion from nevo'));
+ assert.ok(!JSON.stringify(requests[2].messages).includes('Opinion from marc'));
+ assert.deepEqual(requests[2].round, { respondents: participants, index: 2 });
  assert.equal(replies.get(host)?.replyStatus, 'complete');
  assert.equal(replies.get('marc-louvion')?.replyStatus, 'error');
  assert.equal(replies.get('julia-pintar')?.replyStatus, 'complete');

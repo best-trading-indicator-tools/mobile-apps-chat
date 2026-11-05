@@ -8,7 +8,8 @@ import { MAX_REQUEST_BYTES, supportsImages } from "@/lib/chat-types";
 import { PERSONAS } from "@/data/personas.generated";
 import { appleRulesApply, currentAppleGuidelines } from "@/lib/apple-guidelines";
 import { FREE_MAX_OUTPUT_TOKENS, FREE_MODEL, FREE_PROVIDER, freeRoastKey, reserveFreeRoast } from "@/lib/free-roast";
-import { mentorParticipants, mentorContext } from "@/lib/mentor-context";
+import { mentorParticipants, mentorContext, cleanTeamRound, teamDeliveryContext, roundWordLimit } from "@/lib/mentor-context";
+import { streamCheckedChat } from '@/lib/answer-quality';
 import { retrieveHybrid } from '@/lib/search/retrieval';
 import { authorizeSearch } from '@/lib/search/access';
 
@@ -59,9 +60,11 @@ export async function POST(request: Request) {
   if (!founder || !persona) return error("Unknown persona.", 404);
   let messages;
   let participants;
+  let round;
   try {
     participants = mentorParticipants(body.participants, slug, body.hostSlug);
-    messages = cleanMessages(body.messages);
+    round = cleanTeamRound(body.round, participants, slug);
+    messages = cleanMessages(body.messages, body.delivery === 'voice' ? [] : round?.respondents.slice(0, round.index));
   }
   catch (e) { return error((e as Error).message, 400); }
   if (free && (participants.length > 1 || messages.length !== 1 || messages[0].role !== "user" || messages[0].video)) {
@@ -88,6 +91,7 @@ export async function POST(request: Request) {
   let markThinking = () => {};
   const thinking = new Promise<"thinking">(resolve => { markThinking = () => resolve("thinking"); });
   const prompt = buildChatPrompt(founder, messages, typeof mode === "string" ? mode : undefined, participants, apple, false, retrieval.selection, body.delivery === 'voice' ? 'voice' : undefined);
+  if (body.delivery !== 'voice') prompt.mode += teamDeliveryContext(messages, round);
   if (free) {
     // Worst-case cost: bytes / 2 per token, plus 1,500 tokens per screenshot.
     const inputTokens = Math.ceil(new TextEncoder().encode(prompt.persona + prompt.mode + (prompt.context || "") + JSON.stringify(conversation.map(m => m.content))).length / 2)
@@ -100,11 +104,14 @@ export async function POST(request: Request) {
     }
   }
   let usageCost: CallReplyCost | undefined;
-  const deltas = streamChat(provider, {
+  let checking = false;
+  const chatRequest = {
     apiKey, model, ...prompt, messages: conversation, signal: abort.signal,
-    ...(free ? { maxOutputTokens: FREE_MAX_OUTPUT_TOKENS } : body.delivery === 'voice' ? { maxOutputTokens: VOICE_MAX_OUTPUT, onUsage: usage => { usageCost = priceVoiceUsage(provider, usage); } } : {}),
+    ...(free ? { maxOutputTokens: FREE_MAX_OUTPUT_TOKENS } : body.delivery === 'voice' ? { maxOutputTokens: VOICE_MAX_OUTPUT, onUsage: (usage: import('@/lib/voice-cost').TokenUsage) => { usageCost = priceVoiceUsage(provider, usage); } } : {}),
     onThinking: () => markThinking(),
-  });
+  };
+  const deltas = free || body.delivery === 'voice' ? streamChat(provider, chatRequest)
+    : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), onChecking: () => { checking = true; } });
   // Reasoning can take minutes. Once it starts the provider has accepted the request, so stream progress now.
   const first = deltas.next();
   let started: IteratorResult<string> | "thinking";
@@ -122,7 +129,14 @@ export async function POST(request: Request) {
     },
     async pull(controller) {
       try {
-        const chunk = firstPending ? await first : await deltas.next();
+        const next = firstPending ? first : deltas.next();
+        // Keep the connection live and show progress while drafts are held for review.
+        let timer: ReturnType<typeof setInterval> | undefined;
+        if (!free && body.delivery !== 'voice') timer = setInterval(() => {
+          if (!abort.signal.aborted) controller.enqueue(encode({ type: checking ? 'checking' : 'thinking' }));
+        }, 4000);
+        let chunk;
+        try { chunk = await next; } finally { if (timer) clearInterval(timer); }
         firstPending = false;
         if (chunk.done) {
           if (usageCost) controller.enqueue(encode({ type: 'call-cost', cost: usageCost }));

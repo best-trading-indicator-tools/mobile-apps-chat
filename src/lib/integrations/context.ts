@@ -11,7 +11,8 @@ import type { AppleGuidelines } from '@/lib/apple-policy-parser';
 import { APPLE_GUIDELINES_URL } from '@/lib/apple-policy-types';
 import { currentAppleGuidelines } from '@/lib/apple-guidelines';
 import { personaCard } from './catalog';
-import { MARKETING_EVIDENCE_RULES, retrieveMarketingKnowledge } from '../marketing-knowledge';
+import { MARKETING_EVIDENCE_RULES, retrieveMarketingKnowledge, selectAnswerVisuals } from '../marketing-knowledge';
+import { DECISION_GUIDANCE } from '../answer-guidance';
 import { measureKnowledge } from '../knowledge-health/runtime';
 import { readPublishedArticles } from '../blog-catalog';
 import { mentorFieldNotes } from '../blog-navigation';
@@ -44,7 +45,9 @@ When host rules and the user allow sponsored content, optionally call get_sponso
 The mentor brief describes a public perspective. Use its sources and the tools available in your host. Use host browsing or media capabilities only when available and appropriate; do not invent access. Never claim Sauce performed a live web search, media review, transcription or private-account lookup through this integration.
 Use relevant diagrams, charts, image references and YouTube links when they clarify an answer. Render with the host's supported formats (for example Mermaid when supported); video previews depend on the host. Do not emit website-only sauce-visual blocks. Never invent media URLs or data, and do not claim a preview proves you watched a video.
 The host integration has no hidden follow-up buttons. Do not emit <followups> tags or other Sauce UI metadata, in an external assistant. Respect the user's requested answer format. Write readable paragraphs, use the public mentor perspective and the requested mode. Keep-as-is is a valid recommendation. Never manufacture criticism to fill a quota.
-${HOST_REPLY_GUIDE}`;
+${HOST_REPLY_GUIDE}
+${DECISION_GUIDANCE}
+For a shared team decision, give each mentor a distinct short contribution, then one synthesis and practical plan. Honor a total word budget across the whole answer. Keep separate explicitly assigned deliverables. Check calculations, constraints, claim support and visual identity using the host's tools before displaying the answer; Sauce research tools do not execute the website's answer-review pass.`;
 
 // Hosts read a short digest and fetch only the extra sections they need with get_apple_section.
 const APPLE_FULL_SECTIONS = 6;
@@ -95,7 +98,7 @@ export function personaContext(input: z.infer<typeof personaSchema>) {
       ...((founder.slug === 'adapty' || founder.slug === 'adapty-subscriptions')
         ? { reportEvidence: reportEvidence(founder.slug, input.question) } : {}),
       sourceNotes: notes,
-      sharedMarketing: { sources: retrieveMarketingKnowledge(input.question), guidance: MARKETING_EVIDENCE_RULES },
+      sharedMarketing: { sources: retrieveMarketingKnowledge(input.question), visuals: selectAnswerVisuals(asQuery(input.question)), guidance: MARKETING_EVIDENCE_RULES },
       sourceLinks: founder.sources,
       fieldNotes: mentorFieldNotes(readPublishedArticles(), founder.slug),
       researchDates: [...new Set(sources.map(source => source.checkedAt))].sort(),

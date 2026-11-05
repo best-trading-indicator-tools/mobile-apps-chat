@@ -62,3 +62,12 @@ test('streaming does not reshuffle paragraphs; completed replies format determin
   assert.deepEqual(again, completed);
   assert.equal(content(completed), content(streaming));
 });
+
+test('script-table line breaks render without enabling arbitrary HTML', () => {
+  const tree = renderTree('| Timing | Copy |\n| --- | --- |\n| 0–3s | First line<br>Second line<br />Third line |');
+  assert.equal(nodes(tree, 'break').length, 2);
+  assert.equal(nodes(tree, 'html').length, 0);
+  const unsafe = renderTree('Text <br onclick="alert(1)"> remains untrusted.');
+  assert.equal(nodes(unsafe, 'break').length, 0);
+  assert.equal(nodes(unsafe, 'html').length, 1);
+});

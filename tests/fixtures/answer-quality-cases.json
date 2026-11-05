@@ -1,0 +1,87 @@
+[
+  {
+    "id": "pricing",
+    "mentor": "tibo-maker",
+    "topic": "Pricing decision and causal limits",
+    "prompt": "Internal product test. Use only this hypothetical business context, not my personal projects. Reply in English in at most 350 words. Our SaaS raised monthly price from $20 to $25. Purchase conversion fell from 8% to 6% across comparable, randomly assigned cohorts. Revenue per buyer increased, but refund and renewal data are not mature. Should we keep the new price? Calculate initial revenue per assigned visitor, give a provisional decision and one next test, and explain what Tibo Maker’s public pricing experience can and cannot establish. Cite the exact original source if you use his experience; label any uncertainty."
+  },
+  {
+    "id": "affiliates",
+    "mentor": "tibo-maker",
+    "topic": "Distilled affiliate research",
+    "prompt": "Internal product test. Use only this hypothetical business context, not my personal projects. Reply in English in at most 350 words. Our SaaS affiliate dashboard reports $20,000 monthly sales and $6,000 commissions. Product gross margin before commissions is 75%. About half of attributed purchases came through brand-name search ads or coupon pages. The affiliate manager wants to double commissions because the channel looks profitable. What should we do next? Calculate contribution before other costs, distinguish attribution from incrementality, and give a practical decision rule. Use a specific relevant public founder example if available, with an exact source link and its limits."
+  },
+  {
+    "id": "retention_visuals",
+    "mentor": "luis-von-ahn",
+    "topic": "Sourced retention images",
+    "prompt": "Internal product test. Use only this hypothetical business context, not my personal projects. Reply in English in at most 350 words. We run a language-learning app with a three-minute daily lesson. People often disappear after missing one day. We can change the streak experience and reminder timing, but not lesson content or price. Recommend one retention experiment. Show one or two relevant real product screenshots or original diagrams from documented app examples, with source links, and explain how the visuals inform the design. Clearly distinguish measured outcomes, simulations and your own proposal. Do not invent uplift or treat a successful company’s screenshot as causal proof."
+  },
+  {
+    "id": "acquisition_visuals",
+    "mentor": "joseph-choi",
+    "topic": "Creative references and acquisition choices",
+    "prompt": "Internal product test. Use only this hypothetical business context, not my personal projects. Reply in English in at most 350 words. We have a meal-planning app that turns a photo of pantry ingredients into three recipes. Budget is $2,000 and we can produce six original short videos per week, each cross-posted to TikTok and Instagram. We need activated users, not just views. Choose two repeatable creative formats and a two-week test plan. Show one relevant real app creative screenshot or visual reference with its original source, explain the pattern we should adapt without copying the footage, and give a keep/stop rule. Label examples versus proven results."
+  },
+  {
+    "id": "mentor_team",
+    "mentor": "pieter-levels",
+    "participants": [
+      "pieter-levels",
+      "tibo-maker"
+    ],
+    "topic": "Two founder perspectives",
+    "prompt": "Internal product test. Use only this hypothetical business context, not my personal projects. Reply in English in at most 450 words total. We are building a B2B invoicing tool for freelance translators. Eight interviews produced three people willing to pay for a manual pilot. We have two weeks and $500. Compare Pieter Levels’ and Tibo Maker’s documented public approaches to choosing between building more features, starting SEO and selling the manual pilot. Give each perspective briefly, identify any real disagreement or uncertainty, and finish with one practical plan. Cite original sources for attributed views. These are research-based perspectives, not a real conversation or endorsements."
+  },
+  {
+    "id": "funnel_reasoning",
+    "mentor": "tibo-maker",
+    "topic": "General reasoning and a custom diagram",
+    "prompt": "Internal product test. Use only this hypothetical business context, not my personal projects. Reply in English in at most 350 words. One mature cohort had 10,000 landing-page visitors, 1,200 signups, 360 users who completed the core action and 90 paying subscribers. All figures refer to the same cohort and period. Make a clear funnel diagram from these numbers, calculate every step conversion and visitor-to-paid conversion, and propose one next experiment. We can change onboarding but cannot change pricing or ad targeting this month. Explain what these numbers alone cannot tell us. No invented industry benchmark or citation is needed."
+  },
+  {
+    "id": "memory_application",
+    "mentor": "tibo-maker",
+    "topic": "Relevant prior results change the next test",
+    "prompt": "Our B2B invoicing SaaS needs more paid customers. Should we try an annual pricing discount again or fix activation? Give one experiment brief in at most 300 words. Use our saved product context and distinguish observed results from plans.",
+    "profile": {
+      "name": "Invoice Pilot",
+      "productType": "saas",
+      "description": "B2B invoicing for freelance translators",
+      "audience": "Freelance translators",
+      "goals": "Increase paid activation",
+      "stage": "launched",
+      "businessModel": "subscription",
+      "memories": [
+        {
+          "id": "failed-discount",
+          "kind": "experiment",
+          "title": "Annual discount test",
+          "detail": "Randomized 20% annual discount versus unchanged pricing. 400 assigned visitors per arm. Fourteen-day observation.",
+          "status": "stopped",
+          "outcome": "Both arms had eight paying customers; refunds and annual renewals not mature. We stopped the discount.",
+          "evidence": "Owner supplied experiment summary, not independently audited.",
+          "observedOn": "2026-09-15",
+          "confirmedAt": "2026-09-16T10:00:00Z"
+        },
+        {
+          "id": "delivery-feedback",
+          "kind": "result",
+          "title": "Invoice activation interviews",
+          "detail": "Six of ten interviewed trial users said tax setup was confusing. Interviews are a small selected sample.",
+          "status": "completed",
+          "outcome": "Users could draft an invoice but some could not finish tax setup. No causal experiment yet.",
+          "evidence": "Owner supplied interview notes.",
+          "observedOn": "2026-10-20",
+          "confirmedAt": "2026-10-21T10:00:00Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "usable_deliverable",
+    "mentor": "joseph-choi",
+    "topic": "Usable original script within constraints",
+    "prompt": "Write one original 20-second launch video script for a pantry-photo meal-planning app. It turns a photo into three recipes. No filming people, no paid creator, no invented health or savings claims. Give exact on-screen copy, shot timing totaling 20 seconds, and one activation metric. At most 250 words. This is a fictional product and a proposed script, not a measured outcome."
+  }
+]

@@ -1,6 +1,17 @@
 export const APP_STAGES = ['idea', 'building', 'launched', 'scaling'] as const;
 export const BUSINESS_MODELS = ['subscription', 'paid download', 'freemium', 'advertising', 'other'] as const;
 export const MAX_APP_MEMORIES = 20;
+const memoryTerms = (text: string) => new Set((text.toLowerCase().match(/[\p{L}\p{N}]{4,}/gu) || []).filter(t => !['this', 'that', 'with', 'from', 'have', 'what', 'should', 'would', 'could', 'users', 'user', 'product', 'business', 'please'].includes(t)).map(t => t.replace(/s$/, '')));
+/** Relevance leads recency: an older failed test must not disappear behind unrelated new notes. */
+export function relevantAppMemories(memories: AppMemory[], question: string, limit = 6): AppMemory[] {
+  const terms = memoryTerms(question);
+  return memories.map((memory, index) => {
+    const body = memoryTerms(`${memory.title} ${memory.detail} ${memory.outcome}`);
+    const score = [...terms].filter(t => body.has(t)).length;
+    return { memory, index, score };
+  }).filter(row => row.score > 0).sort((a, b) => b.score - a.score || b.memory.confirmedAt.localeCompare(a.memory.confirmedAt) || b.index - a.index)
+    .slice(0, limit).map(row => row.memory);
+}
 export type AppMemory = {
   id: string; kind: 'decision' | 'experiment' | 'result'; title: string; detail: string;
   status: 'planned' | 'running' | 'completed' | 'stopped'; outcome: string; evidence: string;

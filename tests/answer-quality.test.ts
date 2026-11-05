@@ -1,0 +1,96 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { answerFindings, streamCheckedChat } from '../src/lib/answer-quality';
+import { requestedWordLimit, visibleWordCount } from '../src/lib/answer-guidance';
+import { relevantAppMemories, type AppMemory } from '../src/lib/app-memory';
+import { decisionContext } from '../src/lib/decision-context';
+import { selectAnswerVisuals } from '../src/lib/marketing-knowledge';
+import { buildChatPrompt } from '../src/lib/chat-prompt';
+import { getFounder } from '../src/lib/founders';
+import { cleanTeamRound, roundWordLimit, teamDeliveryContext } from '../src/lib/mentor-context';
+import { emptyAppProfile } from '../src/lib/app-profile';
+import type { ChatRequest, streamChat } from '../src/lib/providers';
+import type { ChatTurn } from '../src/lib/chat-types';
+import { cleanMessages } from '../src/lib/chat-validation';
+
+const query = (focus: string) => ({ focus, previous: '', app: '' });
+const retention = 'We run a language-learning app with a three-minute daily lesson. People disappear after missing one day. We can change the streak experience and reminder timing, but not lesson content or price. Recommend one retention experiment. Show relevant real product screenshots with source links.';
+
+test('a missed-day learning question retrieves real streak evidence, not a Photoroom segmentation image', () => {
+  const visuals = selectAnswerVisuals(query(retention));
+  assert.ok(visuals.some(v => v.id === 'quizlet-streak-messages'));
+  assert.ok(visuals.every(v => !v.id.startsWith('photoroom')));
+  assert.ok(visuals.every(v => v.sourceUrl && v.coverage && v.limits));
+  assert.deepEqual(selectAnswerVisuals(query('How do I fix my PostgreSQL database deadlock?')), []);
+  assert.ok(!selectAnswerVisuals(query(retention), visuals.map(v => v.url)).some(v => visuals.some(old => old.url === v.url)));
+  const prompt = buildChatPrompt(getFounder('luis-von-ahn')!, [{ role: 'user', content: retention }], 'normal', ['luis-von-ahn'], null);
+  assert.match(prompt.context, /<visual_evidence>[\s\S]*quizlet-streak-messages/);
+  assert.match(prompt.mode, /actual copy/);
+});
+
+const memory = (id: string, title: string, confirmedAt: string): AppMemory => ({ id, title, confirmedAt, kind: 'experiment', status: 'stopped', detail: title, outcome: 'No improvement in the observed sample.', evidence: 'User report; limited sample', observedOn: '2026-09-01' });
+test('an old relevant failed experiment outranks recent unrelated history and does not leak across products', () => {
+  const older = memory('pricing', 'Annual pricing discount test', '2026-09-01');
+  const memories = [older, ...Array.from({ length: 8 }, (_, i) => memory(`social-${i}`, 'TikTok influencer marketing', '2026-11-01'))];
+  assert.equal(relevantAppMemories(memories, 'Should I test annual pricing discounts?')[0].id, 'pricing');
+  const profile = { ...emptyAppProfile(), name: 'Selected SaaS', memories, attachedScreenshots: [], screenshotNote: '' };
+  const earlier: ChatTurn = { role: 'user', content: 'pricing', appContext: profile };
+  assert.equal(decisionContext([earlier, { role: 'user', content: 'What is next?' }]), '');
+  assert.equal(decisionContext([{ ...earlier, content: 'Use only this hypothetical business context, not my personal projects.' }]), '');
+  const result = decisionContext([{ ...earlier, content: 'Should I test annual pricing discounts?' }]);
+  assert.match(result, /No improvement/); assert.ok(!result.includes('TikTok'));
+});
+
+test('team word allocation reserves final synthesis and excludes missing opinions', () => {
+  const respondents = ['pieter-levels', 'tibo-maker'];
+  const messages: ChatTurn[] = [{ role: 'user', content: 'Compare your approaches in at most 450 words total.' }];
+  assert.equal(requestedWordLimit(messages[0].content), 450);
+  assert.equal(roundWordLimit(messages, { respondents, index: 0 }), 150);
+  messages.push({ role: 'assistant', personaSlug: respondents[0], content: Array(140).fill('word').join(' ') });
+  assert.throws(() => cleanMessages(messages));
+  assert.equal(cleanMessages(messages, [respondents[0]]).length, 2);
+  assert.throws(() => cleanMessages(messages, [respondents[1]]));
+  assert.equal(roundWordLimit(messages, { respondents, index: 1 }), 310);
+  assert.match(teamDeliveryContext(messages, { respondents, index: 1 }), /ONE practical team plan/);
+  assert.match(teamDeliveryContext(messages.slice(0, 1), { respondents, index: 1 }), /Unavailable earlier opinions: Pieter Levels/);
+  assert.throws(() => cleanTeamRound({ respondents, index: 0 }, respondents, 'tibo-maker'));
+  assert.throws(() => cleanTeamRound({ respondents: ['fake'], index: 0 }, respondents, 'fake'));
+  assert.equal(visibleWordCount('Useful answer.\n<followups>["What next?"]</followups>'), 2);
+});
+
+test('checks supported links, real-image URLs, schema, arithmetic and requested length', () => {
+  const source = 'https://example.com/source';
+  assert.deepEqual(answerFindings(`$20 × 8% = $1.60. [Source](${source})`, source), []);
+  assert.deepEqual(answerFindings('1,200 / 10,000 = 12%. 20 * 0.08 = 1.60.', ''), []);
+  assert.equal(answerFindings('20 × 0.08 = 2.60', '')[0].kind, 'arithmetic');
+  assert.equal(answerFindings('1 / 0 = 2', '')[0].kind, 'arithmetic');
+  assert.equal(answerFindings('![Quizlet](https://invented.test/streak.png)', '')[0].kind, 'media');
+  assert.equal(answerFindings('[Invented study](https://invented.test/study)', '')[0].kind, 'source');
+  assert.equal(answerFindings('```sauce-visual\n{"type":"bogus"}\n```', '')[0].kind, 'diagram');
+  assert.equal(answerFindings('one two three', '', 2)[0].kind, 'length');
+});
+
+const request: ChatRequest = { apiKey: 'fake-test-key', model: 'gpt-6-astra', persona: 'Evidence rules', context: '', mode: 'normal', effort: 'low', messages: [{ role: 'user', content: 'Calculate initial revenue per visitor: price $20, purchase conversion 8%.' }] };
+test('holds the bad draft, reviews on the same model, and only releases corrected final text', async () => {
+  const calls: ChatRequest[] = [];
+  const stream: typeof streamChat = async function* (_provider, req) { calls.push(req); yield calls.length === 1 ? '20 × 0.08 = 2.60' : '20 × 0.08 = 1.60'; };
+  const output: string[] = []; let checking = false;
+  for await (const delta of streamCheckedChat('openai', request, { stream, onChecking: () => { checking = true; assert.deepEqual(output, []); } })) output.push(delta);
+  assert.deepEqual(output, ['20 × 0.08 = 1.60']); assert.equal(checking, true);
+  assert.equal(calls.length, 2); assert.ok(calls.every(c => c.model === request.model));
+  assert.match(calls[1].messages.at(-1)!.content, /deterministicFindings/);
+  assert.ok(!JSON.stringify(calls[1].messages).includes(request.apiKey));
+});
+test('a failed review, unresolved error or cancellation never displays the unchecked draft', async () => {
+  for (const failure of ['provider', 'unresolved', 'empty', 'abort']) {
+    let calls = 0; const abort = new AbortController(); const output: string[] = [];
+    const stream: typeof streamChat = async function* () {
+      calls++;
+      if (calls === 1) { yield '20 × 0.08 = 2.60'; if (failure === 'abort') abort.abort(); return; }
+      if (failure === 'provider') throw new Error('Test provider failed');
+      yield failure === 'empty' ? '' : '20 × 0.08 = 2.60';
+    };
+    await assert.rejects(async () => { for await (const delta of streamCheckedChat('openai', { ...request, signal: abort.signal }, { stream })) output.push(delta); });
+    assert.deepEqual(output, [], failure); assert.equal(calls, failure === 'abort' ? 1 : 2);
+  }
+});

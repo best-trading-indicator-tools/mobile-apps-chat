@@ -1,6 +1,7 @@
 // This module has no provider or network dependency: library lookup is local.
 import type { ChatTurn } from './chat-types';
 import { detectProblemTopics } from './problem-brief';
+import { relevantAppMemories } from './app-memory';
 export type Evidence = "verified" | "captured" | "curated" | "secondary" | "reference";
 export type KnowledgeSource = {
   id: string;
@@ -57,7 +58,7 @@ export function knowledgeQuery(messages: ChatTurn[]): KnowledgeQuery {
   }
   return { focus: latest?.content || '', previous: previous.join('\n'), app: profile ? [profile.productType, profile.description?.slice(0, 800), profile.stage, profile.businessModel,
     profile.goals, profile.audience || profile.listings.map(l => l.description.slice(0, 600)).join('\n'), profile.notes.slice(0, 2000), ...profile.listings.map(l => l.category),
-    ...(profile.memories || []).slice(-4).map(m => `${m.kind} ${m.status}: ${m.title} ${m.detail.slice(0, 250)} ${m.outcome.slice(0, 250)}`)
+    ...relevantAppMemories(profile.memories || [], latest?.content || '').map(m => `${m.kind} ${m.status} ${m.observedOn}: ${m.title} ${m.detail.slice(0, 250)} ${m.outcome.slice(0, 250)}`)
   ].filter(Boolean).join('\n').slice(0, 5000) : '' };
 }
 export { tokens as knowledgeTokens };

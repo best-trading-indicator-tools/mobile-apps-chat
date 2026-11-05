@@ -26,7 +26,8 @@ export async function POST(request: Request) {
       const founder = getFounder(slug)!;
       const prompt = buildChatPrompt(founder, messages, body.mode as string, participants, appleRulesApply(founder, messages) ? apple : null, (body.mediaCount as number) > 0, undefined, body.delivery === 'voice' ? 'voice' : undefined);
       const history = mentorContext(messages, slug, body.hostSlug as string);
-      return { slug, name: founder.name, ...(body.delivery === 'voice' ? estimateVoiceReply(body.provider as string, body.model as string, prompt.persona, prompt.mode + prompt.context + JSON.stringify(history), (body.mediaCount as number) > 0) : estimateTextReply(body.provider as string, body.model as string, prompt.persona, prompt.mode + prompt.context + JSON.stringify(history))) };
+      const teamContextAllowance = body.delivery === 'voice' ? '' : ' '.repeat(Math.min(100000, participants.indexOf(slug) * 12000));
+      return { slug, name: founder.name, ...(body.delivery === 'voice' ? estimateVoiceReply(body.provider as string, body.model as string, prompt.persona, prompt.mode + prompt.context + JSON.stringify(history), (body.mediaCount as number) > 0) : estimateTextReply(body.provider as string, body.model as string, prompt.persona, prompt.mode + prompt.context + JSON.stringify(history) + teamContextAllowance, Date.now(), true)) };
     });
     return Response.json({ rows, ...totalCost(rows), model: body.model, mediaCount: body.mediaCount, checkedAt: body.delivery === 'voice' ? VOICE_PRICE_DATE : PRICE_CHECKED_AT, source: body.delivery === 'voice' ? VOICE_PRICE_SOURCES[body.provider] : PRICE_SOURCE }, { headers });
   } catch { return Response.json({ error: 'Could not estimate this request. Nothing has been sent to an AI provider.' }, { status: 400, headers }); }

@@ -27,4 +27,5 @@ jobs:
       - run: npm run integrations:check
       - run: npm run security:check
       - run: npm run replies:check
+      - run: npm run answers:check
       - run: npm run voice:check
