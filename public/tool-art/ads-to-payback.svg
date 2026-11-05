@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Ads to Payback</title><desc id="desc">Illustrative acquisition cost and cash return curves meet at a highlighted payback point. This diagram is not a benchmark or forecast.</desc>
+<rect width="960" height="600" fill="#171d1c"/><path d="M80 0V600M880 0V600M0 506H960" stroke="#29322f"/>
+<text x="100" y="152" font-family="Arial,sans-serif" font-size="50" font-weight="600" fill="#e5f6ec">Spend. Recover. Decide.</text>
+<g transform="translate(100 205)"><rect width="760" height="252" rx="20" fill="#101715" stroke="#3b5248" stroke-width="2"/>
+<path d="M34 198H724M34 141H724M34 84H724" stroke="#26362f"/>
+<path d="M34 212 144 200 254 179 364 148 474 105 584 64 724 24V219H34Z" fill="#20372d"/>
+<path d="M34 105H724" stroke="#ffad7e" stroke-width="3" stroke-dasharray="8 8"/>
+<path d="M34 212 144 200 254 179 364 148 474 105 584 64 724 24" fill="none" stroke="#a7ebcc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="474" cy="105" r="16" fill="#101715" stroke="#a7ebcc" stroke-width="2"/><circle cx="474" cy="105" r="6" fill="#a7ebcc"/>
+<path d="M474 105V57" stroke="#a7ebcc" stroke-width="2"/>
+<rect x="379" y="-6" width="190" height="58" rx="29" fill="#b6f0d6"/><text x="474" y="32" text-anchor="middle" font-family="Arial,sans-serif" font-weight="600" font-size="36" fill="#14291e">Payback</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="40" fill="#c8d9d0"><text x="100" y="557">Cash in</text><text x="294" y="557" fill="#a7ebcc">−</text><text x="374" y="557">Costs</text><text x="550" y="557" fill="#a7ebcc">=</text><text x="640" y="557">Cash left</text></g>
+</svg>

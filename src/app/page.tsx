@@ -10,6 +10,7 @@ import { WhySauce } from "@/components/WhySauce";
 import { DemoVideo } from "@/components/DemoVideo";
 import { VoiceModeSection } from '@/components/VoiceModeSection';
 import { ROAST_ENTRY_URL } from '@/lib/roast-entry';
+import { ToolsMenu } from '@/components/ToolsMenu';
 
 const MODE_SAMPLES: Record<ModeId, string> = {
   normal: "Post 3 slideshows a day on 5 fresh accounts for 30 days before you touch paid. Most of you quit on day 9.",
@@ -29,7 +30,7 @@ export default function Home() {
   const founderRows = [featuredFounders.slice(0, 12), featuredFounders.slice(12)];
   return (
     <div className="relative overflow-x-clip">
-      <header className="relative z-10 mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-y-3 px-4 sm:px-6 py-5">
+      <header className="relative z-30 mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-y-3 px-4 sm:px-6 py-5">
         <Link href="/" aria-label="Sauce home" className="shrink-0">
           <SauceLogo />
         </Link>
@@ -43,7 +44,7 @@ export default function Home() {
           <a href="#byok" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
             Ways to use
           </a>
-          <Link href="/tools" className="rounded-full px-2 py-2 hover:text-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sauce sm:px-3">Tools</Link>
+          <ToolsMenu />
           <Link href="/stats" className="rounded-full px-2 py-2 hover:text-text sm:px-3">Stats</Link>
           <WelcomeButton />
           <Link href="/connect" className="rounded-full border border-line bg-panel px-3 py-2 text-text hover:bg-panel-strong">MCP & skill</Link>

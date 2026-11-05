@@ -23,4 +23,5 @@ test('attribution accepts released public sources and drops private or malformed
   assert.equal(cleanContentAttribution({ ...source, slug: 'https://private.example/?key=secret' }), undefined);
   assert.equal(cleanContentAttribution({ kind: 'tool', slug: 'unknown-tool', placement: 'tool' }), undefined);
   assert.deepEqual(releasedContentAttribution({ kind: 'tool', slug: 'views-to-mrr', placement: 'tool' }, []), { kind: 'tool', slug: 'views-to-mrr', placement: 'tool' });
+  assert.deepEqual(releasedContentAttribution({ kind: 'tool', slug: 'ads-to-payback', placement: 'tool' }, []), { kind: 'tool', slug: 'ads-to-payback', placement: 'tool' });
 });

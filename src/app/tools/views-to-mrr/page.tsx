@@ -12,7 +12,7 @@ const plex = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variabl
 
 const title = 'Views to MRR Calculator for Subscription Apps';
 const description = 'Turn content views into a subscription revenue forecast. Model downloads, trials, churn, creator costs and payback, with a copyable monthly table.';
-export const metadata: Metadata = { title, description, alternates: { canonical: '/tools/views-to-mrr' }, openGraph: { title, description, url: '/tools/views-to-mrr', type: 'website' } };
+export const metadata: Metadata = { title, description, alternates: { canonical: '/tools/views-to-mrr' }, openGraph: { title, description, url: '/tools/views-to-mrr', type: 'website', images: [{ url:'/tool-art/views-to-mrr.png', width:1200, height:750, alt:'Views to MRR: an illustrative content-to-subscription-revenue journey.' }] } };
 
 export const instant = false;
 

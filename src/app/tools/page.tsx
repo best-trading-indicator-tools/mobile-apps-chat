@@ -1,9 +1,17 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import type { Metadata } from 'next';
+import { GROWTH_TOOLS } from '@/lib/growth-tools';
+import './tools.css';
 
-export const metadata: Metadata = { title: 'Free tools for app makers', description: 'Work through app growth and subscription decisions with useful, transparent calculators.', alternates: { canonical: '/tools' } };
+export const metadata: Metadata = { title: 'Free growth tools for app & SaaS makers', description: 'Forecast content revenue and calculate advertising payback with free, transparent tools for app and SaaS makers.', alternates: { canonical: '/tools' } };
 export default function ToolsPage() {
-  return <main className="mx-auto max-w-4xl px-5 py-14"><p className="text-sm text-sauce">For app & SaaS makers</p><h1 className="mt-3 text-4xl font-semibold">Put numbers on your next move.</h1>
-    <Link href="/tools/views-to-mrr" className="mt-10 block rounded-2xl border border-line bg-panel p-7 hover:border-sauce"><p className="text-sm text-sauce">Free calculator</p><h2 className="mt-2 text-3xl font-semibold">Views → MRR</h2><p className="mt-4 max-w-xl leading-7 text-muted">Model content views, downloads, trials and churn. Compare revenue, content costs and time to payback with assumptions you can edit.</p><p className="mt-5 text-sauce">Open the simulator ↗</p></Link>
+  return <main className="tools-directory">
+    <section className="tools-intro"><div><p className="tools-eyebrow">The maker’s workbench</p><h1>Make your next move<br /><em>make sense.</em></h1><p>Before you buy the views or scale the ads, run the numbers.</p></div><div className="tools-intro-note"><span aria-hidden="true">↗</span><p>Free to use.<br />Your numbers stay in your browser.</p></div></section>
+    <div className="tools-grid">{GROWTH_TOOLS.map((tool, i) => <Link href={'/tools/'+tool.slug} key={tool.slug} className={`tool-preview tool-preview-${tool.accent}`}>
+      <div className="tool-preview-art"><Image src={tool.image} alt={tool.alt} width={960} height={600} unoptimized priority={i === 0} /><span className="tool-preview-caption">Illustrative preview</span><span className="tool-preview-open" aria-hidden="true">↗</span></div>
+      <div className="tool-preview-copy"><p className="tools-eyebrow">{tool.eyebrow}</p><h2>{tool.name}</h2><p>{tool.description}</p><span className="tool-preview-link">Run the numbers <span aria-hidden="true">↗</span></span></div>
+    </Link>)}</div>
+    <section className="tools-next"><span className="tools-next-mark" aria-hidden="true">?</span><div><h2>The calculation is the beginning.</h2><p>Each tool can turn your scenario into an editable draft for a relevant AI mentor. Work out what to test next.</p></div><Link href="/start">Find your mentors ↗</Link></section>
   </main>;
 }

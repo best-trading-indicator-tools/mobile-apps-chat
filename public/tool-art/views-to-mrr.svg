@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Views to MRR</title><desc id="desc">An illustrative journey from content views through downloads to recurring revenue. Figures are not benchmarks.</desc>
+<rect width="960" height="600" fill="#19191e"/>
+<path d="M0 506H960M80 0V600M880 0V600" stroke="#28282f"/>
+<g transform="translate(96 84) rotate(-7 128 194)"><rect x="10" y="12" width="230" height="352" rx="26" fill="#101013"/><rect width="230" height="352" rx="26" fill="#25252b" stroke="#55515a" stroke-width="2"/>
+<rect x="14" y="14" width="202" height="278" rx="18" fill="#35251f"/>
+<circle cx="115" cy="125" r="54" fill="#4b3025" stroke="#986446"/>
+<path d="m104 103 34 22-34 22z" fill="#ff9664"/>
+<rect x="36" y="218" width="133" height="7" rx="3" fill="#bc8d76"/><rect x="36" y="234" width="95" height="7" rx="3" fill="#765344"/>
+<circle cx="115" cy="323" r="9" fill="#ff9664"/>
+</g>
+<path d="M330 275h66" stroke="#ff9b6b" stroke-width="3"/><path d="m385 266 12 9-12 9" fill="none" stroke="#ff9b6b" stroke-width="3"/>
+<g transform="translate(411 148)"><rect width="445" height="288" rx="20" fill="#101014" stroke="#49424a" stroke-width="2"/><text x="28" y="72" font-family="Arial,sans-serif" font-size="48" font-weight="600" fill="#fff1e7">Your trajectory.</text>
+<path d="M30 232H413M30 184H413M30 136H413" stroke="#2b2930"/>
+<path d="M32 230 80 221 128 196 176 182 224 160 272 146 320 129 370 113 412 101V244H32Z" fill="#39271f"/>
+<path d="M32 230 80 221 128 196 176 182 224 160 272 146 320 129 370 113 412 101" fill="none" stroke="#ff9b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="412" cy="101" r="7" fill="#ffd0b5"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="40" fill="#c9b7aa"><text x="96" y="557">Views</text><text x="290" y="557" fill="#ff9b6b">→</text><text x="396" y="557">Installs</text><text x="610" y="557" fill="#ff9b6b">→</text><text x="720" y="557">MRR</text></g>
+</svg>
