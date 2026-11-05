@@ -17,6 +17,8 @@ import { mentorVoiceFor } from '@/lib/prepared-voices';
 import type { CallRecipient } from '@/lib/call-routing';
 import { splitReply } from '@/lib/chat-followups';
 import { CallWorkspaceDialog, type CallWorkspaceTab } from './CallWorkspaceDialog';
+import { CallAttachmentDialog } from './CallAttachmentDialog';
+import { videoTime } from '@/lib/video-types';
 import './voice-call.css';
 
 const labels: Record<CallState, string> = { connecting: 'Preparing the call', listening: 'Listening to you', hearing: 'You’re speaking', transcribing: 'Transcribing on your device', thinking: 'Preparing a reply', synthesizing: 'Waiting for Fish Audio', speaking: 'Speaking', ended: 'Call ended' };
@@ -38,7 +40,8 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   const [timing, setTiming] = useState<CallTiming>();
   const [error, setError] = useState(''), [level, setLevel] = useState(0), [seconds, setSeconds] = useState(0), [bytes, setBytes] = useState(0);
   const [text, setText] = useState(''), [messages, setMessages] = useState(history);
-  const [workspace, setWorkspace] = useState<CallWorkspaceTab | null>(null);
+  const [workspace, setWorkspace] = useState<CallWorkspaceTab | 'attachments' | null>(null);
+  const [attachmentNotice, setAttachmentNotice] = useState('');
   const [nextReplyNote, setNextReplyNote] = useState(false), speed = settings.voiceSpeed ?? 1;
   const [spoken, setSpoken] = useState<SpokenReply | null>(null), [revealed, setRevealed] = useState(0);
   const caption = useRef<HTMLDivElement>(null), followCaption = useRef(true);
@@ -81,12 +84,13 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   }, [active]);
   function start() {
     if (!ready || active) { if (!ready) setSetup(true); return; }
+    controlsEpoch.current++; setWorkspace(null); setAttachmentNotice('');
     asrClock.current = { start: 0, elapsed: 0 }; setAsrSeconds(0); setReplyCosts({}); setDraft('');
     setCallHistoryStart(messages.length);
     setError(''); setSetup(false); setFocusedSlug(founder.slug); setSpeakingSlug(null); setMuted(false); setPaused(false); setBytes(0); setSeconds(0); setTiming(undefined); started.current = 0;
     const call = new MentorCall({ founder, participants: people, mode, settings, history: messages, appProfile,
       onState: (next, message) => { setState(next); setDetail(message || ''); if (next === 'listening') { setNextReplyNote(false); if (!started.current) started.current = Date.now(); } },
-      onDraft: setDraft, onSpeaker: setSpeakingSlug, onSpoken: reply => { followCaption.current = true; setRevealed(0); setSpoken(reply); }, onPaused: setPaused, onFocus: setFocusedSlug, onRecipientUsed: () => setRecipient('auto'),
+      onDraft: setDraft, onSpeaker: setSpeakingSlug, onAttachmentNotice: setAttachmentNotice, onSpoken: reply => { followCaption.current = true; setRevealed(0); setSpoken(reply); }, onPaused: setPaused, onFocus: setFocusedSlug, onRecipientUsed: () => setRecipient('auto'),
       onCost: (id, cost) => setReplyCosts(previous => ({ ...previous, [id]: cost })),
       onAsrBilling: active => {
         const clock = asrClock.current;
@@ -102,7 +106,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   // A reply already being written or spoken keeps its mode and pace.
   function chooseMode(next: ModeId) { onModeChange(next); if (replying) setNextReplyNote(true); }
   function chooseSpeed(next: number) { writeSettings({ ...settings, voiceSpeed: next }); if (replying) setNextReplyNote(true); }
-  function openWorkspace(tab: CallWorkspaceTab) {
+  function openWorkspace(tab: CallWorkspaceTab | 'attachments') {
     if (state === 'connecting') return;
     controlsEpoch.current++;
     mutedBeforeControls.current = muted;
@@ -111,7 +115,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
       setDraft(''); setMuted(true);
       pauseOperation.current = session.current.setMuted(true).catch(() => { setError('Could not pause the microphone. End and reconnect the call.'); session.current?.stop(); });
     }
-    setWorkspace(tab);
+    setError(''); setWorkspace(tab);
   }
   function closeWorkspace() {
     setWorkspace(null);
@@ -129,9 +133,9 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   const latest = messages.length > callHistoryStart ? messages.at(-1) : undefined;
   // A reply whose voice failed shows its full text instead of a frozen partial caption.
   // The caption takes the space left under the portrait, so short screens still show what's being said.
-  const showCaption = captions && !setup && !!(draft || latest) && connected;
+  const showCaption = captions && !setup && !!(draft || latest || attachmentNotice) && connected;
   const following = spoken && latest?.role === 'assistant' && latest.replyStatus !== 'error' && spoken.index === messages.length - 1 ? spoken : null;
-  const captionText = draft || (following ? following.text.slice(0, revealed) : spokenText(latest?.content || ''));
+  const captionText = attachmentNotice || draft || (following ? following.text.slice(0, revealed) : spokenText(latest?.content || ''));
   useEffect(() => { const element = caption.current; if (element && followCaption.current) element.scrollTop = element.scrollHeight; }, [captionText]);
   const featuredSlug = speakingSlug || (!draft && latest?.role === 'assistant' ? latest.personaSlug : focusedSlug);
   const featured = roster.find(person => person.slug === featuredSlug) || founder;
@@ -184,7 +188,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
           {state === 'connecting' && <p className="mt-7 max-w-sm text-center text-xs leading-relaxed text-[#a1a1aa]">{detail}<br /><span className="text-[#85858f]">{settings.callTranscription === 'fish' ? 'Live transcription uses your Fish account.' : 'The first call downloads a speech model to your device.'}</span></p>}
           {state === 'synthesizing' && <p className="mt-5 max-w-sm text-center text-xs leading-relaxed text-muted">The reply is ready to speak. Fish’s free tier can have variable wait times.</p>}
           {showCaption && <div className="mt-5 flex min-h-[7rem] w-full max-w-[640px] flex-1 flex-col text-center sm:mt-6">
-            <p className="mb-2 text-[10px] font-medium uppercase tracking-[0.16em] text-[#85858f]">{draft ? 'You · live' : speaker(latest!)}</p>
+            <p className="mb-2 text-[10px] font-medium uppercase tracking-[0.16em] text-[#85858f]">{attachmentNotice ? featured.name : draft ? 'You · live' : speaker(latest!)}</p>
             <div ref={caption} onScroll={event => { const element = event.currentTarget; followCaption.current = element.scrollHeight - element.scrollTop - element.clientHeight < 24; }} className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-1">
               <p className="text-base leading-[1.75] tracking-[-0.01em] text-[#e4e4e7] sm:text-lg">{captionText || '…'}</p>
             </div>
@@ -203,7 +207,8 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
               </button>
             </> : <button onClick={() => setSetup(true)} className="flex h-11 items-center gap-2.5 rounded-full bg-[#f4f4f5] px-6 text-[13px] font-medium text-[#18181b] transition-colors hover:bg-white"><CallIcon size={16} />{ready ? state === 'ended' ? 'Call again' : 'Start call' : 'Set up call'}</button>}
           </div>
-          {connected && <form className="mx-auto mt-5 flex max-w-[440px] items-center gap-2 rounded-2xl border border-[#29292e] bg-[#111113] p-1.5 pl-4" onSubmit={event => { event.preventDefault(); if (text.trim()) { setError(''); void session.current?.send(text); setText(''); } }}>
+          {connected && <form className="mx-auto mt-5 flex max-w-[440px] items-center gap-2 rounded-2xl border border-[#29292e] bg-[#111113] p-1.5" onSubmit={event => { event.preventDefault(); if (text.trim()) { setError(''); void session.current?.send(text); setText(''); } }}>
+            <button type="button" aria-label="Attach pictures or video to call" title="Attach pictures or video" onClick={() => openWorkspace('attachments')} className="grid h-11 w-11 shrink-0 place-items-center rounded-xl text-zinc-300 hover:bg-[#222225]"><CallIcon name="attach" size={19} /></button>
             <input aria-label="Type during call" value={text} maxLength={12000} onChange={event => setText(event.target.value)} placeholder="Or type a message…" className="min-w-0 flex-1 bg-[#111113] py-2 text-[13px] text-[#e4e4e7] outline-none placeholder:text-[#85858f]" />
             <button aria-label="Send" disabled={!text.trim()} className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-[#f4f4f5] text-[#18181b] transition-opacity disabled:bg-[#222225] disabled:text-[#85858f]"><CallIcon name="send" size={17} /></button>
           </form>}
@@ -228,12 +233,21 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
           <div className="flex items-center justify-between border-b border-[#242428] px-5 py-5"><div><h3 className="text-[13px] font-medium">Transcript</h3><p className="mt-1 text-[11px] text-[#85858f]">Saved to this chat</p></div><span className="text-[#85858f]"><CallIcon name="captions" size={17} /></span></div>
           <div ref={scroll} className="min-h-0 flex-1 space-y-7 overflow-y-auto p-5">{messages.length ? messages.map((message, i) => <div key={i}>
             <p className="mb-2 text-[11px] font-medium text-[#85858f]">{speaker(message)}{message.replyStatus === 'stopped' ? ' · interrupted' : message.replyStatus === 'error' ? ' · incomplete' : ''}</p>
+            {message.images?.length ? <div className="mb-2 flex gap-2 overflow-x-auto">{message.images.map(image => <a key={image.id} href={image.dataUrl} download={image.name} aria-label={`Download ${image.name}`} className="shrink-0">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={image.dataUrl} alt={image.name} className="h-20 w-20 rounded-lg border border-[#35353c] bg-[#151517] object-contain" />
+            </a>)}</div> : message.imageNames?.length ? <p className="mb-2 text-xs text-zinc-400">Earlier pictures need reattaching to review again.</p> : null}
+            {message.video && <div className="mb-2 rounded-xl border border-[#35353c] bg-[#151517] p-3"><p className="break-words text-xs text-zinc-200">{message.video.name} · {videoTime(message.video.duration)}</p><p className="mt-1 text-xs leading-relaxed text-zinc-400">{message.video.times.length} sampled frames{message.video.transcript ? ' · transcript included' : ' · no transcript'}</p></div>}
+            {message.videoName && !message.video && <p className="mb-2 break-words text-xs text-zinc-400">Earlier video: {message.videoName}. Reattach to review again.</p>}
             <p className={`whitespace-pre-wrap text-[13px] leading-[1.8] ${message.role === 'user' ? 'rounded-xl bg-[#202023] px-3.5 py-2.5 text-[#e4e4e7]' : 'text-[#c4c4cc]'}`}>{message.role === 'assistant' ? <LinkedText text={splitReply(message.content).text || '…'} /> : message.content || '…'}</p>
             {message.replyStatus === 'error' && message.replyError && <p className="mt-2 text-xs leading-relaxed text-rose-300">{message.replyError}</p>}
           </div>) : <p className="text-[13px] leading-relaxed text-[#85858f]">Start with what’s on your mind. Your conversation will appear here.</p>}</div>
         </aside>}
     </div>
-    {workspace && <CallWorkspaceDialog initialTab={workspace} founder={founder} people={people} roster={roster} appProfile={appProfile} connected={connected} fast={settings.callTranscription === 'fish'} onAppChange={onAppChange} onPeopleChange={onPeopleChange} onClose={closeWorkspace} />}
+    {workspace === 'attachments' ? connected && <CallAttachmentDialog history={messages} appProfile={appProfile} connection={activeConnection(settings)} initialText={text} error={error} notice={attachmentNotice} fast={settings.callTranscription === 'fish'}
+      onSend={async (content, attachments, onSent, progress) => { setError(''); await pauseOperation.current; await session.current?.sendWithAttachments(content, attachments, onSent, progress); }}
+      onCancelSend={() => session.current?.interrupt()} onClose={sent => { if (sent) setText(''); closeWorkspace(); }} />
+      : workspace && <CallWorkspaceDialog initialTab={workspace} founder={founder} people={people} roster={roster} appProfile={appProfile} connected={connected} fast={settings.callTranscription === 'fish'} onAppChange={onAppChange} onPeopleChange={onPeopleChange} onClose={closeWorkspace} />}
   </dialog>;
 }
 // Markdown source links read as short clickable labels instead of raw URLs.

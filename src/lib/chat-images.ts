@@ -27,6 +27,7 @@ export async function prepareChatImages(sources: (File | ImageAttachment)[], {
     throw new Error(`This review exceeds ${MAX_VISUAL_IMAGES} pictures, store screenshots and video frames combined. Start a new chat or remove some attachments. Nothing was added or sent.`);
   }
   let bytesLeft = MAX_TOTAL_IMAGE_BYTES - retained.reduce((sum, image) => sum + imageBytes(image), 0);
+  if (bytesLeft < 0) throw new Error('These pictures and video frames exceed the media size limit. Try a shorter video or a new chat. Nothing was added or sent.');
   const result: ImageAttachment[] = [];
   // Only decode two files at a time, even when a full screen flow is selected.
   for (let start = 0; start < sources.length; start += 2) {

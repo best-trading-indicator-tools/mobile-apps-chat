@@ -58,3 +58,11 @@ test('unreadable files, oversize output and cancellation reject the whole batch 
     controller.abort(); return image(file.name, 1000);
   }), { name: 'AbortError' });
 });
+
+test('a video-only draft cannot exceed the remaining media budget with earlier images', async () => {
+  const old = image('earlier-screen', MAX_TOTAL_IMAGE_BYTES - 1000);
+  await assert.rejects(prepareChatImages([], {
+    ...options(), history: [{ role: 'user', content: 'Earlier', images: [old] }],
+    video: { frames: [image('new-video-frame', 2000)] } as VideoAttachment,
+  }), /media size limit.*Nothing was added/);
+});

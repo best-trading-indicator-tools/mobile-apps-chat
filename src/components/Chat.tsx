@@ -513,6 +513,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
         if (people.length >= DEFAULT_MENTOR_TEAM_SIZE) setExpandedTeam(true);
       }} onMessages={next => {
         if (next.length === 1 && next[0].role === 'user') recordConversationUsage(thread.id, [founder.slug], true, 'voice', thread.entry || 'standard', contentSource);
+        for (const message of next) for (const url of [message.video?.previewUrl, message.video?.audioPreviewUrl]) if (url?.startsWith('blob:')) videoUrls.current.add(url);
         setMessages(next);
       }} onClose={() => setCallOpen(false)} />}
       <main className="relative flex min-w-0 flex-1 flex-col bg-bg">

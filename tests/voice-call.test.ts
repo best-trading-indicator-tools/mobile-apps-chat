@@ -688,3 +688,116 @@ test('an eager transcript resumed by the speaker keeps whole-team selection for 
     assert.deepEqual(history.filter(m => m.role === 'user').map(m => m.content), ['Review my launch and pricing.']);
   } finally { session.stop(); globalThis.fetch = original; env.restore(); }
 });
+
+const callImage = { id: 'call-picture', name: 'paywall.png', mediaType: 'image/png' as const, dataUrl: 'data:image/png;base64,aGVsbG8=' };
+const acknowledgement = 'Ok, let me check what you sent now real quick.';
+
+for (const fast of [false, true]) {
+  test(`${fast ? 'live' : 'local'} call acknowledges an attachment once, shares it with the team and keeps it for spoken follow-ups`, async () => {
+    const env = environment(), original = globalThis.fetch;
+    const requests: { slug: string; messages: HistoryMessage[] }[] = [], speech: { text: string; voice: { id: string }; speed?: number }[] = [];
+    let history: HistoryMessage[] = [], accepted = 0, usage = 0;
+    const errors: string[] = [];
+    globalThis.fetch = async (input, init) => {
+      if (String(input) === '/api/chat') {
+        requests.push(JSON.parse(String(init?.body)));
+        return new Response(JSON.stringify({ type: 'delta', text: 'Make the headline easier to read.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n');
+      }
+      if (String(input) === '/api/voice/speak') { speech.push(JSON.parse(String(init?.body))); return new Response(new Uint8Array(480)); }
+      throw new Error('Unexpected request');
+    };
+    const founder = getFounder('marc-louvion')!, guest = getFounder('alex-slater')!;
+    assert.ok(guest);
+    const session = new MentorCall({ founder, participants: [founder, guest], mode: 'normal', history: [], settings: {
+      provider: 'openai', keys: { openai: 'synthetic' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic', hybridSearch: false,
+      callTranscription: fast ? 'fish' : 'local', voiceSpeed: 1.25,
+    }, onState: () => {}, onMessages: next => { history = next; }, onError: error => errors.push(error), onLevel: () => {}, onUsage: amount => { usage += amount; } });
+    try {
+      await session.start(); session.setRecipient('team');
+      await session.sendWithAttachments('', { images: [callImage], video: null }, () => { accepted++; });
+      assert.equal(accepted, 1); assert.equal(requests.length, 2); assert.deepEqual(errors, []);
+      assert.deepEqual(requests.map(request => request.slug), [founder.slug, guest.slug]);
+      for (const request of requests) { assert.deepEqual(request.messages[0].images, [callImage]); assert.equal(request.messages[0].content, 'Review these pictures.'); }
+      assert.deepEqual(history[0].images, [callImage]);
+      assert.equal(history.filter(message => message.content === acknowledgement).length, 0, 'The status line is not another model conversation turn');
+      await session.send('What would you change first?');
+      assert.equal(requests.length, 4); assert.deepEqual(requests[3].messages[0].images, [callImage]);
+      const spoken = fast ? env.sockets.filter(socket => socket.mode === 'tts').flatMap(socket => socket.sent.filter(event => event.event === 'text').map(event => String(event.text))) : speech.map(item => item.text);
+      assert.equal(spoken.filter(text => text === acknowledgement).length, 1);
+      assert.equal(spoken[0], acknowledgement); assert.ok(usage >= new TextEncoder().encode(acknowledgement).length);
+      if (!fast) { assert.equal(speech[0].voice.id, founder.slug); assert.equal(speech[0].speed, 1.25); }
+    } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+  });
+}
+
+test('call video evidence reaches the mentor without local files, audio buffers or blob URLs', async () => {
+  const env = environment(), original = globalThis.fetch;
+  let request = '', history: HistoryMessage[] = [];
+  globalThis.fetch = async (input, init) => {
+    if (String(input) === '/api/voice/speak') return new Response(new Uint8Array(480));
+    if (String(input) === '/api/chat') { request = String(init?.body); return new Response(JSON.stringify({ type: 'done' }) + '\n'); }
+    throw new Error('Unexpected request');
+  };
+  const session = call(() => {}, next => { history = next; });
+  try {
+    await session.start();
+    await session.sendWithAttachments('Review the hook.', { images: [], video: {
+      id: 'clip', name: 'demo.mp4', duration: 2, width: 1080, height: 1920, times: [0, 1.95], frames: [callImage],
+      transcript: 'Try this app.', transcriptSource: 'provided', reviewType: 'ugc',
+      previewUrl: 'blob:local-preview', file: new File(['private original'], 'demo.mp4'), audioSamples: new Float32Array([0.1]),
+    } }, () => {});
+    const body = JSON.parse(request); assert.equal(body.messages[0].video.transcript, 'Try this app.');
+    assert.deepEqual(body.messages[0].video.frames, [callImage]); assert.equal(body.messages[0].video.reviewType, 'ugc');
+    assert.doesNotMatch(request, /blob:|audioSamples|private original|previewUrl|"file"/);
+    assert.equal(history[0].video?.previewUrl, 'blob:local-preview');
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+test('invalid call attachment counts are rejected before acknowledgement or a model request', async () => {
+  const env = environment(), original = globalThis.fetch; let accepted = false, requested = false;
+  globalThis.fetch = async () => { requested = true; throw new Error('Unexpected request'); };
+  const errors: string[] = [];
+  const session = new MentorCall({ founder: getFounder('marc-louvion')!, mode: 'normal', history: [], settings: {
+    provider: 'openai', keys: { openai: 'synthetic' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic',
+  }, onState: () => {}, onMessages: () => {}, onError: error => errors.push(error), onLevel: () => {}, onUsage: () => {} });
+  try {
+    await session.start();
+    await session.sendWithAttachments('', { images: Array.from({ length: 101 }, (_, index) => ({ ...callImage, id: String(index) })), video: null }, () => { accepted = true; });
+    assert.equal(accepted, false); assert.equal(requested, false); assert.match(errors[0], /exceeds 100/);
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+for (const end of [false, true]) {
+  test(`${end ? 'hanging up' : 'cancelling'} during attachment acknowledgement keeps the unsent draft out of history and leaves the earlier reply intact`, async () => {
+    const env = environment(), original = globalThis.fetch; let acknowledged = false, accepted = false, aborted = false;
+    let history: HistoryMessage[] = [];
+    globalThis.fetch = async (input, init) => {
+      if (String(input) === '/api/chat') return new Response(JSON.stringify({ type: 'delta', text: 'Try a simpler headline.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n');
+      if (String(input) === '/api/voice/speak') {
+        if (JSON.parse(String(init?.body)).text !== acknowledgement) return new Response(new Uint8Array(480));
+        acknowledged = true;
+        return new Promise<Response>((_, reject) => { init?.signal?.addEventListener('abort', () => { aborted = true; reject(new DOMException('Cancelled', 'AbortError')); }, { once: true }); queueMicrotask(() => end ? session.stop() : session.interrupt()); });
+      }
+      throw new Error('Unexpected request');
+    };
+    const session = call(() => {}, next => { history = next; });
+    try {
+      await session.start(); await session.send('What first?');
+      const previous = structuredClone(history);
+      await session.sendWithAttachments('', { images: [callImage], video: null }, () => { accepted = true; });
+      assert.equal(acknowledged, true); assert.equal(aborted, true); assert.equal(accepted, false); assert.deepEqual(history, previous);
+    } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+  });
+}
+
+test('an unavailable spoken acknowledgement does not drop the attachment or block the review', async () => {
+  const env = environment(), original = globalThis.fetch; let accepted = false, requests = 0;
+  globalThis.fetch = async (input, init) => {
+    if (String(input) === '/api/voice/speak') return new Response('unavailable', { status: 503 });
+    if (String(input) === '/api/chat') { requests++; assert.deepEqual(JSON.parse(String(init?.body)).messages[0].images, [callImage]); return new Response(JSON.stringify({ type: 'done' }) + '\n'); }
+    throw new Error('Unexpected request');
+  };
+  const session = call();
+  try { await session.start(); await session.sendWithAttachments('', { images: [callImage], video: null }, () => { accepted = true; }); assert.equal(accepted, true); assert.equal(requests, 1); }
+  finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});

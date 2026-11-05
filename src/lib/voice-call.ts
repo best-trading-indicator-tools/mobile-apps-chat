@@ -13,6 +13,14 @@ import { callVoiceFor, mentorVoiceFor } from './prepared-voices';
 import { callRespondents, type CallRecipient } from './call-routing';
 import { prepareAppContext } from './app-profile-media';
 import type { AppProfile } from './app-profile';
+import { supportsImages, type ImageAttachment } from './chat-types';
+import { prepareChatImages } from './chat-images';
+import { reviewVideoAudio } from './video-audio-review';
+import { videoForRequest, type PreparedVideo } from './video-types';
+
+export const ATTACHMENT_ACKNOWLEDGEMENT = 'Ok, let me check what you sent now real quick.';
+export type CallAttachments = { images: ImageAttachment[]; video: PreparedVideo | null };
+type AttachmentSubmission = CallAttachments & { onSent: () => void; onProgress?: (text: string) => void };
 
 export type CallState = 'connecting' | 'listening' | 'hearing' | 'transcribing' | 'thinking' | 'synthesizing' | 'speaking' | 'ended';
 export type CallTiming = { recognitionMs: number; replyMs: number; speechMs: number; totalMs: number };
@@ -113,6 +121,7 @@ type Options = {
   onRecipientUsed?: () => void;
   onSpoken?: (reply: SpokenReply) => void;
   onPaused?: (paused: boolean) => void;
+  onAttachmentNotice?: (text: string) => void;
 };
 
 /** One session owns every microphone track, worker, request and playback source. */
@@ -121,6 +130,7 @@ export class MentorCall {
   // Mentor speech plays on its own context so pausing it never stops the microphone.
   private output: AudioContext;
   private paused = false;
+  private acknowledging = false;
   private people: Founder[];
   private focused: string;
   private recipient: CallRecipient = 'auto';
@@ -287,9 +297,10 @@ export class MentorCall {
     this.streaming?.speaking(false);
     this.epoch++; this.controller?.abort(); this.player?.stop(); this.player = undefined;
     const last = this.history.at(-1);
-    if (last?.role === 'assistant' && (last.replyStatus === 'pending' || this.status === 'speaking')) {
+    if (!this.acknowledging && last?.role === 'assistant' && (last.replyStatus === 'pending' || this.status === 'speaking')) {
       this.history[this.history.length - 1] = { ...last, replyStatus: 'stopped' }; this.publish();
     }
+    this.acknowledging = false; this.options.onAttachmentNotice?.('');
     this.options.onSpeaker?.(null);
     if (!this.ended) this.state('listening');
   }
@@ -305,8 +316,13 @@ export class MentorCall {
     } catch (error) { if (!this.ended && epoch === this.epoch) { this.options.onError((error as Error).message); this.state('listening'); } }
     finally { if (epoch === this.epoch) this.transcribing = false; }
   }
-  async send(text: string, recognitionMs = 0, turnStarted = performance.now(), fromLiveTranscript = false) {
-    text = text.trim(); if (!text || this.ended || text.length > 12000) return;
+  sendWithAttachments(text: string, attachments: CallAttachments, onSent: () => void, onProgress?: (text: string) => void) {
+    return this.send(text, 0, performance.now(), false, { ...attachments, onSent, onProgress });
+  }
+  async send(text: string, recognitionMs = 0, turnStarted = performance.now(), fromLiveTranscript = false, submission?: AttachmentSubmission) {
+    const hasMedia = !!(submission?.images.length || submission?.video);
+    text = text.trim() || (hasMedia ? submission?.video ? 'Review this video.' : 'Review these pictures.' : '');
+    if (!text || this.ended || text.length > 12000) return;
     if (!fromLiveTranscript) { this.eager = undefined; this.userTurn = undefined; this.options.onDraft?.(''); }
     this.interrupt(); const epoch = this.epoch;
     // Re-enable interruption as soon as recognition has completed.
@@ -317,17 +333,40 @@ export class MentorCall {
     // Whole-team mode is a call preference, not a one-question override.
     if (this.recipient !== 'team') { this.recipient = 'auto'; this.options.onRecipientUsed?.(); }
     if (!connection || !this.options.settings.fishKey) { this.options.onError('Reconnect your AI provider and Fish Audio.'); return; }
+    if ((hasMedia || this.history.some(message => message.images?.length || message.video)) && !supportsImages(connection.provider, connection.model)) {
+      this.options.onError('This model cannot read pictures or video frames. Choose a vision-capable model in Settings.'); return;
+    }
     const missing = this.people.filter(person => respondents.includes(person.slug) && !mentorVoiceFor(person.slug, this.options.settings.mentorVoices));
     if (missing.length) { this.options.onError(`Set up a voice for ${missing.map(person => person.name).join(', ')} before asking them to speak.`); return; }
     if (this.history.length + 1 + respondents.length > 40) { this.options.onError('This conversation is full. End this call and start a new chat.'); return; }
     const controller = new AbortController(); this.controller = controller;
     try {
       this.state('thinking');
-      const appContext = !profile ? undefined : this.preparedApp?.profile === profile ? this.preparedApp.context
-        : await prepareAppContext(profile, this.history, connection, controller.signal);
+      const user: HistoryMessage = { role: 'user', content: text };
+      if (hasMedia && submission) {
+        const images = await prepareChatImages(submission.images, { history: this.history, video: submission.video,
+          reservedScreenshots: profile?.includeScreenshots ? profile.selectedScreenshots.length : 0,
+          signal: controller.signal, onProgress: submission.onProgress });
+        if (images.length) user.images = images;
+      }
+      controller.signal.throwIfAborted();
+      // One short acknowledgement per upload, spoken by the first addressed mentor, without an LLM request.
+      const acknowledgement = hasMedia ? this.acknowledgeAttachment(respondents[0], controller, epoch) : Promise.resolve();
+      const prepare = async () => {
+        if (submission?.video) {
+          const video = await reviewVideoAudio(submission.video, connection, controller.signal, submission.onProgress || (() => {}));
+          user.video = { ...videoForRequest(video), previewUrl: video.previewUrl, ...(video.audioPreviewUrl ? { audioPreviewUrl: video.audioPreviewUrl } : {}) };
+        }
+        // New uploads change the screenshot allowance, even when the selected product is unchanged.
+        return !profile ? undefined : !hasMedia && this.preparedApp?.profile === profile ? this.preparedApp.context
+          : await prepareAppContext(profile, [...this.history, user], connection, controller.signal);
+      };
+      const appContext = hasMedia ? (await Promise.all([prepare(), acknowledgement]))[0]
+        : !profile ? undefined : this.preparedApp?.profile === profile ? this.preparedApp.context
+          : await prepareAppContext(profile, this.history, connection, controller.signal);
       if (this.ended || epoch !== this.epoch || controller.signal.aborted) return;
       if (profile && appContext) this.preparedApp = { profile, context: appContext };
-      this.history.push({ role: 'user', content: text, ...(appContext || {}) }); this.publish();
+      this.history.push({ ...user, ...(appContext || {}) }); this.publish(); submission?.onSent();
       // Every mentor answers the same submitted question, as in a text round.
       // Keep replies in saved history without appending them to this round's requests.
       const roundHistory = this.history.slice();
@@ -340,7 +379,44 @@ export class MentorCall {
       if (!this.ended && epoch === this.epoch && !controller.signal.aborted) this.options.onError(error instanceof Error ? error.message : 'Product context could not be prepared. Try again.');
     } finally {
       controller.abort();
-      if (!this.ended && epoch === this.epoch) { this.streaming?.speaking(false); this.controller = undefined; this.options.onSpeaker?.(null); this.state('listening'); }
+      // Also stops already scheduled acknowledgement audio if media preparation failed.
+      if (epoch === this.epoch && this.acknowledging) this.player?.stop();
+      if (!this.ended && epoch === this.epoch) { this.options.onAttachmentNotice?.(''); this.streaming?.speaking(false); this.controller = undefined; this.options.onSpeaker?.(null); this.state('listening'); }
+    }
+  }
+  private async acknowledgeAttachment(slug: string, controller: AbortController, epoch: number) {
+    const text = ATTACHMENT_ACKNOWLEDGEMENT, voice = callVoiceFor(slug, this.options.settings.mentorVoices, text);
+    const speed = this.options.settings.voiceSpeed ?? 1;
+    const player = new VoicePlayer(this.output); this.player = player;
+    this.acknowledging = true; this.options.onSpeaker?.(slug); this.options.onAttachmentNotice?.(text);
+    let speaker: StreamingSpeaker | undefined;
+    const speaking = () => { if (epoch === this.epoch && !controller.signal.aborted) { this.state('speaking'); this.streaming?.speaking(true); } };
+    try {
+      this.state('synthesizing');
+      if (this.streaming) {
+        speaker = new StreamingSpeaker(this.options.settings.fishKey!, this.options.settings.fishModel || 's2.1-pro-free', voice, speed, controller.signal, this.options.onUsage);
+        // Observe playback rejection immediately while the connection is still opening.
+        const playback = player.play(speaker.response, controller.signal, speaking).then(() => null, error => error as Error);
+        await speaker.text(text); await speaker.finish();
+        const error = await playback; if (error) throw error;
+      } else {
+        this.options.onUsage(new TextEncoder().encode(text).length);
+        const response = await fetch('/api/voice/speak', { method: 'POST', signal: controller.signal,
+          headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${this.options.settings.fishKey}` },
+          body: JSON.stringify({ text, voice, model: this.options.settings.fishModel || 's2.1-pro-free', ...(speed !== 1 ? { speed } : {}) }) });
+        if (!response.ok) throw new Error('The attachment acknowledgement could not be spoken.');
+        await player.play(response, controller.signal, speaking);
+      }
+      await player.drain(controller.signal);
+    } catch {
+      player.stop();
+      if (!this.ended && epoch === this.epoch && !controller.signal.aborted) this.options.onError('The upload acknowledgement could not be spoken. Continuing with the review.');
+    } finally {
+      speaker?.close();
+      if (epoch === this.epoch) {
+        this.acknowledging = false; this.options.onAttachmentNotice?.(''); this.streaming?.speaking(false);
+        if (!this.ended && !controller.signal.aborted) this.state('thinking');
+      }
     }
   }
   private async reply(slug: string, history: HistoryMessage[], participants: string[], connection: NonNullable<ReturnType<typeof activeConnection>>, controller: AbortController, epoch: number, recognitionMs: number, turnStarted: number) {

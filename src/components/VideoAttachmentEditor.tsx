@@ -34,8 +34,8 @@ export function VideoAttachmentEditor({video,onChange,onRemove,onBusy,provider}:
   },[]);
   const summary = video.transcript ? `${video.transcriptSource === 'provided' ? 'Speech transcript' : 'Speech transcribed automatically'} · included in your review` : video.audio?.speech === 'not-detected' ? 'No speech detected · no transcript needed' : 'No transcript available · you can still get feedback';
   return <div className="mb-3 rounded-2xl border border-line bg-panel p-3 text-xs">
-    <div className="flex items-start gap-3">
-      <VideoPlayer src={video.previewUrl} audioSrc={video.audioPreviewUrl} label={`Preview ${video.name}`} className="max-h-40 w-32 shrink-0 rounded-lg bg-black" />
+    <div className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-3 sm:grid-cols-[auto_minmax(0,1fr)_auto]">
+      <VideoPlayer src={video.previewUrl} audioSrc={video.audioPreviewUrl} label={`Preview ${video.name}`} className="col-span-2 max-h-48 w-full rounded-lg bg-black sm:col-span-1 sm:max-h-40 sm:w-32" />
       <div className="min-w-0 flex-1">
         <p className="truncate font-medium" title={video.name}>{video.name}</p>
         <p className="mt-1 text-dim">{videoTime(video.duration)} · {video.width} × {video.height}</p>
