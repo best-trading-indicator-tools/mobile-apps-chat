@@ -49,6 +49,7 @@ async function FounderChat({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const founder = getFounder(slug);
   if (!founder) notFound();
-  const guides = mentorFieldNotes(await publishedArticles(), slug);
-  return <Chat key={slug} founder={founder} roster={PERSONA_ROSTER} guides={guides} />;
+  const articles = await publishedArticles();
+  const guides = mentorFieldNotes(articles, slug);
+  return <Chat key={slug} founder={founder} roster={PERSONA_ROSTER} guides={guides} attributionArticles={articles.map(article => article.slug)} />;
 }

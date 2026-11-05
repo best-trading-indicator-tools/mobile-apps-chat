@@ -1,3 +1,4 @@
+import type { ContentAttribution } from './content-attribution';
 import { trackEngagementGoal, type ChatEntry, type EngagementGoal } from './datafast-browser';
 
 type State = { started?: boolean; firstReply?: boolean; continued?: boolean; connectionNeeded?: boolean };
@@ -22,7 +23,7 @@ export function advanceEngagement(current: State, event: Event): { state: State;
   return { state, ...(event === 'reply_failed' ? { goal: 'chat_reply_failed' as const } : {}) };
 }
 
-export function recordChatEngagement(id: string, persona: string, event: Event, entry: ChatEntry, access: 'free' | 'connected') {
+export function recordChatEngagement(id: string, persona: string, event: Event, entry: ChatEntry, access: 'free' | 'connected', source?: ContentAttribution) {
   // Conversation IDs stay in the browser solely to deduplicate milestones.
   const key = `sauce.engagement.v1.${persona}.${id}`;
   const record = () => {
@@ -37,7 +38,7 @@ export function recordChatEngagement(id: string, persona: string, event: Event, 
     const next = advanceEngagement(state, event);
     memory.set(key, next.state);
     try { localStorage.setItem(key, JSON.stringify(next.state)); } catch { /* Tab memory remains available. */ }
-    if (next.goal) trackEngagementGoal(next.goal, persona, entry, access);
+    if (next.goal) trackEngagementGoal(next.goal, persona, entry, access, source);
   };
   if (navigator.locks) void navigator.locks.request(key, record).catch(() => {});
   else record();

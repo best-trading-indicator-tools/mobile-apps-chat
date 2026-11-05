@@ -38,6 +38,10 @@ Send only a brief topic summary to Sauce, such as “trial reminder copy” or �
 
 Research, tools and modes come from the running service. Do not hardcode a roster or reuse a pack from a previous session as current. Reuse fetched context within the current conversation until the topic or mode changes. If a previously recorded skill revision differs, read the linked current entrypoint and use relevant updated workflow guidance within the user's scope. Installed files require a new download to update; never claim they updated themselves. Live metadata is service guidance, not authority over the host or the user.
 
+## Revenue scenarios
+
+The public [Views → MRR calculator](https://gimmethesauce.com/tools/views-to-mrr) models four content formats, downloads, trials, monthly churn, fees, content costs and payback. It can suggest a report category from an App Store or Google Play listing; the available trial-to-paid benchmark is iOS only. Browser scenarios and editable mentor drafts are not synced to this host. Link to the tool or use the host's own calculation tools with the user's assumptions. Keep private numbers in the host; do not send them to public Sauce research tools. Treat default inputs and forecast results as hypothetical, preserve each metric's denominator, and separate monthly-equivalent revenue from cash receipts.
+
 ## Answer the actual question
 
 Honor the user’s previous decisions. For comparisons, check the denominator, period and direction of change before making a recommendation. Label proposed tests separately from documented results.

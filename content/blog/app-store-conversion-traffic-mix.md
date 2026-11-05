@@ -2,7 +2,7 @@
 title: "Why did your App Store conversion rate drop?"
 summary: "Recalculate downloads using last week’s rate for each source. The worked example explains how overall conversion falls from 10.4% to 7.2% while both channels hold steady."
 date: '2026-11-03'
-updated: '2026-11-04'
+updated: '2026-11-05'
 audience: App makers
 topic: Store conversion
 section: acquisition
@@ -45,5 +45,7 @@ Once the rows reconcile, [review the source mix with Alex Vech’s AI mentor](/c
 Suppose search delivered **360** downloads from those 4,000 impressions instead of 480. That leaves 120 fewer search downloads than the old rate predicts. Now there’s a specific audience to investigate. Look at what search visitors actually see, which terms or markets changed where that information is available, and whether the release changed the promise on the page.
 
 If downloads recover but revenue does not, [check when your trials reach their first billing date](/blog/free-trials-no-paid-subscribers). Store conversion and first payment need separate denominators.
+
+For a paid creator campaign, [model the downloads, subscription revenue and content payback](/tools/views-to-mrr) before buying more views. Use downloads attributed to that content divided by its social views, with a matched measurement period. The App Store impression-to-download percentages above have a different denominator and do not belong in the calculator’s view-to-download field.
 
 If the leading explanation is a screenshot, write the hypothesis before designing it. For a receipt scanner, try “show the exported expense report first” against the current opening image. Hold the icon and the other screenshots steady. Apple’s product page optimization report gives you a baseline, estimated lift and confidence for a treatment. A single Monday total gives you none of those controls. [Apple’s product page optimization guide](https://developer.apple.com/app-store/product-page-optimization/)

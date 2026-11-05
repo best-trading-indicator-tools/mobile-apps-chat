@@ -1,3 +1,4 @@
+import type { ContentAttribution } from './content-attribution';
 import { trackChatStarted, type ChatEntry } from './datafast-browser';
 import { countUsage, type UsageEvent } from './usage';
 
@@ -38,7 +39,7 @@ export function advanceMilestones(current: Milestones, participants: string[], f
   return { state, events, chatStarted };
 }
 
-export function recordConversationUsage(id: string, participants: string[], firstSend: boolean, channel: Channel = 'text', entry: ChatEntry = 'standard') {
+export function recordConversationUsage(id: string, participants: string[], firstSend: boolean, channel: Channel = 'text', entry: ChatEntry = 'standard', source?: ContentAttribution) {
   const key = 'sauce.usage.v1.' + participants[0] + '.' + id;
   const now = Date.now();
   function record() {
@@ -58,7 +59,7 @@ export function recordConversationUsage(id: string, participants: string[], firs
     if (!events.length && !chatStarted) return;
     memory.set(key, state);
     try { localStorage.setItem(key, JSON.stringify(state)); } catch { /* Tab fallback. */ }
-    if (chatStarted) trackChatStarted(participants[0], channel, entry);
+    if (chatStarted) trackChatStarted(participants[0], channel, entry, source);
     events.forEach(countUsage);
   }
   if (navigator.locks) void navigator.locks.request(key, record).catch(() => {});

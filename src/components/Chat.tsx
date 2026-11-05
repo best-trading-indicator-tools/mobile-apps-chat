@@ -40,6 +40,7 @@ import { mentionAtCaret, conversationMentors, mentorMatches, removeMention, MAX_
 import { chatRespondents } from "@/lib/call-routing";
 import { runMentorRound } from "@/lib/mentor-round";
 import { recordConversationUsage } from "@/lib/conversation-usage";
+import { releasedContentAttribution } from '@/lib/content-attribution';
 import { recordChatEngagement } from '@/lib/chat-engagement';
 import { hasRoastPlaceholders, openRoastStarter, ROAST_ENTRY } from '@/lib/roast-entry';
 import { countUsage } from "@/lib/usage";
@@ -74,7 +75,7 @@ function getRecognition(): (new () => Recognition) | null {
   return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
 }
 
-export function Chat({ founder, roster, guides = [] }: { founder: Founder; roster: Founder[]; guides?: FieldNote[] }) {
+export function Chat({ founder, roster, guides = [], attributionArticles = [] }: { founder: Founder; roster: Founder[]; guides?: FieldNote[]; attributionArticles?: string[] }) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const slugs = useMemo(() => roster.map(persona => persona.slug), [roster]);
@@ -129,7 +130,7 @@ export function Chat({ founder, roster, guides = [] }: { founder: Founder; roste
       onRename={(chat, title) => getChatHistory(slugs).rename(chat.slug, chat.id, title)}
       onDelete={chat => getChatHistory(slugs).trash(chat.slug, chat.id)}
       onRestore={chat => getChatHistory(slugs).restore(chat.slug, chat.id)} />
-    {active ? <ConversationView key={`${founder.slug}/${active.id}`} founder={founder} roster={roster} guides={guides} thread={active}
+    {active ? <ConversationView key={`${founder.slug}/${active.id}`} founder={founder} roster={roster} guides={guides} attributionArticles={attributionArticles} thread={active}
       onSave={saveChat} onTitle={titleChat} onNew={() => newChat(founder.slug)} onOpenHistory={() => setMobileOpen(true)} historyWarning={snapshot.error} />
       : <main className="min-w-0 flex-1 overflow-y-auto p-6 sm:p-10"><div className="mx-auto max-w-xl">
           <p className="text-sm text-muted">AI mentor</p>
@@ -141,8 +142,8 @@ export function Chat({ founder, roster, guides = [] }: { founder: Founder; roste
   </div>;
 }
 
-function ConversationView({ founder, roster, guides, thread, onSave, onTitle, onNew, onOpenHistory, historyWarning }: {
-  founder: Founder; roster: Founder[]; guides: FieldNote[]; thread: Conversation; onSave: (changes: ConversationChanges) => void;
+function ConversationView({ founder, roster, guides, attributionArticles, thread, onSave, onTitle, onNew, onOpenHistory, historyWarning }: {
+  founder: Founder; roster: Founder[]; guides: FieldNote[]; attributionArticles: string[]; thread: Conversation; onSave: (changes: ConversationChanges) => void;
   onTitle: (changes: ConversationChanges, connection: TitleConnection) => void;
   onNew: () => void; onOpenHistory: () => void; historyWarning: string | null;
 }) {
@@ -320,6 +321,7 @@ function ConversationView({ founder, roster, guides, thread, onSave, onTitle, on
     if (rec) { rec.onresult = null; rec.onend = null; rec.onerror = null; rec.abort(); }
   }, []);
 
+  const contentSource = useMemo(() => releasedContentAttribution(thread.contentSource, attributionArticles), [thread.contentSource, attributionArticles]);
   const latestConversation = useRef<ConversationChanges>({ messages: thread.messages, mode: thread.mode, draft: thread.draft, appProfileId: thread.appProfileId || null, mentorSlugs: thread.mentorSlugs });
   useEffect(() => {
     latestConversation.current = { messages, mode, draft: input, appProfileId, mentorSlugs };
@@ -357,7 +359,7 @@ function ConversationView({ founder, roster, guides, thread, onSave, onTitle, on
       let freeAnswered = false;
       const connection = conn ?? (freeRoast ? FREE_CONNECTION : null);
       if (!connection) {
-        recordChatEngagement(thread.id, founder.slug, 'connection_needed', thread.entry || 'standard', 'connected');
+        recordChatEngagement(thread.id, founder.slug, 'connection_needed', thread.entry || 'standard', 'connected', contentSource);
         openSettings();
         return;
       }
@@ -411,8 +413,8 @@ function ConversationView({ founder, roster, guides, thread, onSave, onTitle, on
           setMessages([...history, ...queued]);
           setAudioStatus("");
         }
-        recordConversationUsage(thread.id, participants, !messages.length, 'text', thread.entry || 'standard');
-        recordChatEngagement(thread.id, founder.slug, messages.length ? 'submitted' : 'first_submitted', thread.entry || 'standard', freeRoast ? 'free' : 'connected');
+        recordConversationUsage(thread.id, participants, !messages.length, 'text', thread.entry || 'standard', contentSource);
+        recordChatEngagement(thread.id, founder.slug, messages.length ? 'submitted' : 'first_submitted', thread.entry || 'standard', freeRoast ? 'free' : 'connected', contentSource);
         if (conn && !messages.length) countUsage({ name: 'Connected Chat Started', props: { persona: founder.slug } });
         await runMentorRound({ history, hostSlug: founder.slug, participants, respondents, connection, mode, signal: ctrl.signal,
           hybridSearch: settings.hybridSearch !== false,
@@ -425,9 +427,9 @@ function ConversationView({ founder, roster, guides, thread, onSave, onTitle, on
           onReply: (slug, reply) => {
             if (reply.replyStatus === 'complete' && splitReply(reply.content).text.trim()) {
               freeAnswered = true;
-              recordChatEngagement(thread.id, founder.slug, 'reply_complete', thread.entry || 'standard', freeRoast ? 'free' : 'connected');
+              recordChatEngagement(thread.id, founder.slug, 'reply_complete', thread.entry || 'standard', freeRoast ? 'free' : 'connected', contentSource);
             }
-            if (reply.replyStatus === 'error') recordChatEngagement(thread.id, founder.slug, 'reply_failed', thread.entry || 'standard', freeRoast ? 'free' : 'connected');
+            if (reply.replyStatus === 'error') recordChatEngagement(thread.id, founder.slug, 'reply_failed', thread.entry || 'standard', freeRoast ? 'free' : 'connected', contentSource);
             setMessages(previous => {
               const next = previous.slice();
               next[history.length + respondents.indexOf(slug)] = reply;
@@ -449,7 +451,7 @@ function ConversationView({ founder, roster, guides, thread, onSave, onTitle, on
         inputRef.current?.focus({ preventScroll: true });
       }
     },
-    [thread.id, thread.entry, conn, founder, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo],
+    [thread.id, thread.entry, contentSource, conn, founder, roster, mentorSlugs, messages, mode, images, video, transcribing, appProfile, appProfileId, settings, beginReply, setImages, setVideo],
   );
 
   async function retryReply(index: number) {
@@ -478,8 +480,8 @@ function ConversationView({ founder, roster, guides, thread, onSave, onTitle, on
       await runMentorRound({ history, hostSlug: founder.slug, participants, respondents: [slug], connection: conn, mode: original.mode || mode, signal: ctrl.signal,
         hybridSearch: settings.hybridSearch !== false,
         onReply: (_, reply) => {
-          if (reply.replyStatus === 'complete' && splitReply(reply.content).text.trim()) recordChatEngagement(thread.id, founder.slug, 'reply_complete', thread.entry || 'standard', 'connected');
-          if (reply.replyStatus === 'error') recordChatEngagement(thread.id, founder.slug, 'reply_failed', thread.entry || 'standard', 'connected');
+          if (reply.replyStatus === 'complete' && splitReply(reply.content).text.trim()) recordChatEngagement(thread.id, founder.slug, 'reply_complete', thread.entry || 'standard', 'connected', contentSource);
+          if (reply.replyStatus === 'error') recordChatEngagement(thread.id, founder.slug, 'reply_failed', thread.entry || 'standard', 'connected', contentSource);
           setMessages(previous => previous.map((message, i) => i === index ? reply : message));
         },
       });
@@ -510,7 +512,7 @@ function ConversationView({ founder, roster, guides, thread, onSave, onTitle, on
         setMentionDismissed(true);
         if (people.length >= DEFAULT_MENTOR_TEAM_SIZE) setExpandedTeam(true);
       }} onMessages={next => {
-        if (next.length === 1 && next[0].role === 'user') recordConversationUsage(thread.id, [founder.slug], true, 'voice');
+        if (next.length === 1 && next[0].role === 'user') recordConversationUsage(thread.id, [founder.slug], true, 'voice', thread.entry || 'standard', contentSource);
         setMessages(next);
       }} onClose={() => setCallOpen(false)} />}
       <main className="relative flex min-w-0 flex-1 flex-col bg-bg">

@@ -1,3 +1,4 @@
+import { contentGoalMetadata, type ContentAttribution } from './content-attribution';
 import { initDataFast } from 'datafast';
 import { datafastSite, isDatafastHost } from './datafast';
 
@@ -20,13 +21,24 @@ export function getBrowserDataFast() {
 export type ChatEntry = 'standard' | 'mobile_roast_v1';
 export type EngagementGoal = 'chat_first_reply' | 'chat_continued' | 'chat_reply_failed' | 'chat_connection_needed';
 
-export function trackChatStarted(persona: string, channel = 'text', entry: ChatEntry = 'standard') {
-  void getBrowserDataFast()?.then(datafast => datafast.track('chat_started', { persona, channel, entry }))
+export function trackChatStarted(persona: string, channel = 'text', entry: ChatEntry = 'standard', source?: ContentAttribution) {
+  void getBrowserDataFast()?.then(datafast => datafast.track('chat_started', { persona, channel, entry, ...contentGoalMetadata(source) }))
     .catch(() => { /* Analytics must not interrupt a chat. */ });
 }
 
-export function trackEngagementGoal(goal: EngagementGoal, persona: string, entry: ChatEntry, access: 'free' | 'connected') {
+export function trackEngagementGoal(goal: EngagementGoal, persona: string, entry: ChatEntry, access: 'free' | 'connected', source?: ContentAttribution) {
   // Fixed metadata only: no messages, errors, keys, product names or conversation IDs.
-  void getBrowserDataFast()?.then(datafast => datafast.track(goal, { persona, channel: 'text', entry, access }))
+  void getBrowserDataFast()?.then(datafast => datafast.track(goal, { persona, channel: 'text', entry, access, ...contentGoalMetadata(source) }))
     .catch(() => { /* Analytics must not interrupt a chat. */ });
+}
+
+export function trackArticleView(slug: string) {
+  void getBrowserDataFast()?.then(datafast => datafast.track('article_view', { content_type: 'article', content_slug: slug }))
+    .catch(() => {});
+}
+
+export function trackContentMentorClick(persona: string, source?: ContentAttribution) {
+  if (!source) return;
+  void getBrowserDataFast()?.then(datafast => datafast.track('content_mentor_click', { persona, ...contentGoalMetadata(source) }))
+    .catch(() => {});
 }

@@ -1,3 +1,4 @@
+import { ArticleAnalytics } from '@/components/ArticleAnalytics';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -48,6 +49,7 @@ export default async function BlogPost({ params }: PageProps<'/blog/[slug]'>) {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData).replace(/</g, '\\u003c') }} />
     <Link href="/blog" className="text-sm text-muted hover:text-text">← All field notes</Link>
     {topic && <span className="text-sm text-muted"> / <Link href={'/blog/topics/' + topic.slug} className="hover:text-text">{topic.title}</Link></span>}
+    <ArticleAnalytics slug={post.slug} />
     <article>
       <header className="mt-8">
         <p className="text-sm font-semibold text-sauce">{post.audience} · {post.topic}</p>
@@ -65,7 +67,7 @@ export default async function BlogPost({ params }: PageProps<'/blog/[slug]'>) {
           a: ({ href = '', children }) => {
             if (!isReleasedBlogLink(href, published)) return <>{children}</>;
             const mentor = post.mentors.find(slug => href === '/chat/' + slug);
-            if (mentor) return <BlogMentorLink inline mentors={[mentor, ...post.mentors.filter(slug => slug !== mentor)]} roster={PERSONA_ROSTER.map(person => person.slug)} prompt={post.prompt} title={post.title} label={children} />;
+            if (mentor) return <BlogMentorLink source={{ kind: 'article', slug: post.slug, placement: 'inline' }} inline mentors={[mentor, ...post.mentors.filter(slug => slug !== mentor)]} roster={PERSONA_ROSTER.map(person => person.slug)} prompt={post.prompt} title={post.title} label={children} />;
             return <a href={href}>{children}</a>;
           },
         }}>{post.body}</Markdown>
@@ -78,7 +80,7 @@ export default async function BlogPost({ params }: PageProps<'/blog/[slug]'>) {
         <div className="flex items-center gap-3">{mentors.map(person => <Avatar key={person.slug} src={person.avatar} name={person.name} size={44} />)}<span className="text-sm text-muted">Discuss this with {mentors.length === 1 ? 'an AI mentor' : 'AI mentors'}</span></div>
         <h2 className="mt-5 text-2xl font-semibold">{post.cta}</h2>
         <p className="mt-3 leading-7 text-muted">{post.prompt}</p>
-        <BlogMentorLink mentors={post.mentors} roster={PERSONA_ROSTER.map(person => person.slug)} prompt={post.prompt} title={post.title} label={'Chat with ' + names} />
+        <BlogMentorLink source={{ kind: 'article', slug: post.slug, placement: 'final' }} mentors={post.mentors} roster={PERSONA_ROSTER.map(person => person.slug)} prompt={post.prompt} title={post.title} label={'Chat with ' + names} />
       </aside>
     </article>
   </main>;

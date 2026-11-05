@@ -2,6 +2,7 @@
 title: "350 users, seven free trials, zero revenue. What should you check first?"
 summary: "Work out how many trials reached their first billing date. Then separate the people who never saw the offer, the ones who declined renewal and any payments still in retry."
 date: '2026-11-04'
+updated: '2026-11-05'
 audience: App makers
 topic: Trial conversion
 section: subscriptions
@@ -49,3 +50,5 @@ If your paid feature promises useful reminders, [measure completed tasks after t
 For subscribers who already paid, [separate a cancellation request from the end of paid access](/blog/scheduled-cancellations-vs-churn) before counting a lost customer. Billing providers use different states, so map this distinction to your own store’s events and access rules.
 
 With seven trials, one additional payer changes a seven-person rate by about 14 percentage points. That is enough reason to look at individual outcomes before declaring a winning paywall. The useful result of this exercise is a short list of things you can explain and one uncertainty your next batch of trials can resolve.
+
+Once you have a mature trial-to-paid rate, [test what it changes in a revenue forecast](/tools/views-to-mrr). Keep the download-to-trial rate separate, enter your trial length and compare a conservative case with your measured case. The calculator’s category benchmark is an iOS trial-to-paid reference; it cannot tell you whether these seven trials should already have paid.
