@@ -49,3 +49,5 @@ For feedback on the cancellation experience, talk to people who requested cancel
 You can run this reconciliation in a spreadsheet before touching the dashboard. If five rows cannot be explained in plain language, a fancier churn chart will only hide the ambiguity.
 
 When deciding whether to buy more customers, [model acquisition payback using the renewal loss at the actual billing boundary](/tools/ads-to-payback). Counting a scheduled cancellation as an immediate loss would change both the paid-access period and the service costs you expect to incur.
+
+If the decision is a monthly versus annual offer, [compare the discount with renewal timing and service obligations](/blog/annual-discount-cash-versus-contribution). Earlier cash and higher contribution are different outcomes; the worked example holds the customer horizon fixed.

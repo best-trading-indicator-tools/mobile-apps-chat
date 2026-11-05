@@ -23,6 +23,11 @@ function ToolIcon({ slug }: { slug: string }) {
       <rect x="8" y="8" width="24" height="24" rx="6" fill="#243d35" stroke="#77bda5" strokeWidth="1.5" />
       <path d="M14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5m24-12h5m-5 6h5m-5 6h5" stroke="#77bda5" strokeWidth="1.5" />
       <path d="m23 12-9 10h6l-3 6 10-11h-7l3-5Z" fill="#b2e9d5" />
+    </> : slug === 'subscription-pricing' ? <>
+      <rect x="4" y="8" width="23" height="24" rx="4" fill="#34231c" stroke="#d78357" strokeWidth="1.5" />
+      <path d="M4 15h23M11 5v6M21 5v6" stroke="#ffc09b" strokeWidth="1.5" strokeLinecap="round" />
+      <path d="M10 21h3m4 0h3m-10 5h3" stroke="#ffc09b" strokeWidth="2" strokeLinecap="round" />
+      <rect x="22" y="20" width="13" height="15" rx="3" fill="#ffd3b5" stroke="#221b17" strokeWidth="1.5" /><path d="M26 25h5m-5 5h5" stroke="#56301e" strokeWidth="1.5" />
     </> : <>
       <path d="M10 6h15a3 3 0 0 1 3 3v25l-4-2.5-4 2.5-4-2.5-4 2.5-4-2.5V9a3 3 0 0 1 2-3Z" fill="#243d35" stroke="#77bda5" strokeWidth="1.5" strokeLinejoin="round" />
       <path d="M13 12h9m-9 5h5" stroke="#b2e9d5" strokeWidth="1.5" strokeLinecap="round" />
@@ -59,7 +64,7 @@ export function ToolsMenu({ active = false }: { active?: boolean }) {
       className={`inline-flex min-h-10 items-center gap-1.5 rounded-full px-2 py-2 text-sm transition-colors hover:bg-panel-strong hover:text-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sauce sm:px-3 ${active || open ? 'text-sauce' : 'text-muted'}`}>
       Tools <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" className={`transition-transform motion-reduce:transition-none ${open ? 'rotate-180' : ''}`}><path d="m3 4.5 3 3 3-3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
     </button>
-    <div id={id} hidden={!open} className="absolute left-0 top-full z-50 mt-2 w-[min(300px,calc(100vw-32px))] rounded-2xl border border-[#38383e] bg-[#141418] p-2 shadow-xl sm:left-auto sm:right-0">
+    <div id={id} hidden={!open} className="absolute left-0 top-full z-50 mt-2 max-h-[calc(100dvh-160px)] w-[min(300px,calc(100vw-32px))] overflow-y-auto rounded-2xl border border-[#38383e] bg-[#141418] p-2 shadow-xl sm:left-auto sm:right-0">
       <p className="px-3 pt-2 pb-1 text-xs text-muted">Free tools for makers</p>
       {toolList.map(tool => <Link key={tool.slug} href={'/tools/'+tool.slug} onClick={() => setOpen(false)} className="group flex items-center gap-3 rounded-xl px-3 py-3 hover:bg-[#232329] focus-visible:outline-2 focus-visible:outline-sauce">
         <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border transition-colors ${tool.accent === 'mint' ? 'border-[#2e433b] bg-[#16231e] group-hover:border-[#527d6c]' : 'border-[#493328] bg-[#221b17] group-hover:border-[#936144]'}`}><ToolIcon slug={tool.slug} /></span>

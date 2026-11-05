@@ -42,3 +42,9 @@ export function trackContentMentorClick(persona: string, source?: ContentAttribu
   void getBrowserDataFast()?.then(datafast => datafast.track('content_mentor_click', { persona, ...contentGoalMetadata(source) }))
     .catch(() => {});
 }
+
+export function trackToolAction(goal:'tool_interacted'|'tool_saved'|'tool_exported',slug:string){
+  const metadata=contentGoalMetadata({kind:'tool',slug,placement:'tool'});
+  if(!metadata.content_slug)return;
+  void getBrowserDataFast()?.then(datafast=>datafast.track(goal,metadata)).catch(()=>{});
+}
