@@ -69,6 +69,7 @@ test('background attribution is consistent while historical claims retain proven
 test('EP advice respects topic changes, budget and HTTP tool parity', async () => {
   const question = scenarios[0].question;
   assert.deepEqual(retrieveMarketingKnowledge({ focus: 'Fix my Python script', previous: question, app: 'Marketing on X with eptwts' }), []);
+  assert.ok(!retrieveMarketingKnowledge('How do I find my first SaaS customers?').some(d => d.id.startsWith(prefix)), 'One generic customer match must not add unrelated writing or strategy notes');
   assert.ok(retrieveMarketingKnowledge({ focus: 'Tell me more', previous: question, app: '' }).some(d => d.id.startsWith(prefix)));
   assert.deepEqual(retrieveMarketingKnowledge(question, 100), []);
   const response = await POST(new Request('https://gimmethesauce.com/api/integrations', {

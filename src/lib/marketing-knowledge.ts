@@ -28,6 +28,15 @@ const archivedDocuments: MarketingKnowledgeDocument[] = shortFormArchive.posts.f
   limits: 'Partial public archive; no claim of all tweets. A short reply may lack context. Claims and metrics are unaudited; the post’s X engagement is not the referenced creator’s reach. Do not infer account handles, platform rules or video content from an excerpt.', visuals: [],
 }));
 const documents = [...sources as MarketingKnowledgeDocument[], ...epKnowledge.documents as MarketingKnowledgeDocument[], ...archivedDocuments];
+// A broad background library must not fill the prompt on one incidental word.
+const broadBackgroundTerms = new Set(['customer', 'content', 'marketing', 'audience', 'product', 'software', 'tool', 'social', 'growth', 'sale', 'writing', 'research', 'platform', 'traffic', 'offer', 'brand', 'workflow', 'context', 'learning']);
+
+function matchesActiveTopic(document: MarketingKnowledgeDocument, active: Set<string>) {
+  const matches = knowledgeTokens((document.activationTopics || [...(document.topics || []), ...document.visuals.flatMap(v => v.topics)]).join(' ')).filter(term => active.has(term));
+  return document.attribution === 'background'
+    ? matches.length >= 2 || matches.some(term => !broadBackgroundTerms.has(term))
+    : matches.length > 0;
+}
 
 /** Browse the captured public history without a persona or a paid model call. */
 export function searchMarketingPosts(input: { query?: string; offset?: number; limit?: number }) {
@@ -135,7 +144,7 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   const active = new Set(knowledgeTokens(continuation ? input.previous : input.focus).filter(term => !['mobile', 'saas', 'business'].includes(term)));
   // A video's retention or script score should not activate for app churn or code.
   // Narrow activation terms gate the source; full topic tags still rank it once relevant.
-  const eligible = documents.filter(document => knowledgeTokens((document.activationTopics || [...(document.topics || []), ...document.visuals.flatMap(v => v.topics)]).join(' ')).some(term => active.has(term)))
+  const eligible = documents.filter(document => matchesActiveTopic(document, active))
     .map(document => ({ ...document, topics: [...new Set([...(document.topics || []), ...document.visuals.flatMap(visual => visual.topics)])], visuals: document.visuals.map(visual => ({ visual,
       score: answerVisualScore(visual, continuation ? input.previous : input.focus),
     })).filter(row => row.score > 0).sort((a, b) => b.score - a.score).slice(0, 2).map(row => row.visual) }));
