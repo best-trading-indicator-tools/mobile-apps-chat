@@ -51,3 +51,5 @@ If developers consistently mistake acceptance for completion, revise the quickst
 If you still need people with a real job to try, [recruit a small batch around an upcoming task](/blog/first-ten-users-no-marketing-budget) and record the assistance you provide.
 
 For the next mature cohort, compare retrievals per finished first real render. The starting point in this example is **6/15**. Also watch repeats per eligible workspace. With fifteen renders, inspect individual traces before assigning meaning to a small rate change. If retrieval improves and repeat use stays flat across several comparable cohorts, the next question is whether the image fits the customer’s publishing routine. Another rewrite of the authentication docs won’t answer that.
+
+If each completed job incurs AI costs, [compare the typical and heavy-user cost before setting an allowance](/blog/ai-app-heavy-users-usage-cap). The useful job you just defined is the denominator; counting retries as extra delivered value would hide the cost of failed work.

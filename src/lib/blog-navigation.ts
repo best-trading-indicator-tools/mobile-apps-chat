@@ -1,4 +1,5 @@
 import topics from '../../content/blog-topics.json';
+import { isReleasedToolPath } from './tool-calendar';
 
 export type ArticleNavigation = { slug: string; section: string; date: string; updated?: string; title: string; guideNote: string; mentors: string[] };
 export type FieldNote = { title: string; url: string; decision: string };
@@ -18,6 +19,7 @@ export function mentorFieldNotes(published: ArticleNavigation[], slug: string): 
 }
 
 export function isReleasedBlogLink(href: string, published: ArticleNavigation[]) {
+  if (!isReleasedToolPath(href)) return false;
   if (!href.startsWith('/blog/')) return true;
   const path = href.split('#')[0];
   if (path.startsWith('/blog/topics/')) return articleTopics(published).some(topic => path === '/blog/topics/' + topic.slug);

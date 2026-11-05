@@ -13,9 +13,9 @@
   },
   {
     "slug": "subscriptions",
-    "title": "Understand trials and cancellations",
-    "summary": "Separate unfinished trials, first payments, cancellation requests and the actual end of paid access.",
-    "introduction": "Put the relevant dates beside the events before interpreting a conversion or churn rate. A trial that has not reached billing and a cancellation that has not ended access both need time to resolve. Use the guide that matches the billing stage you are investigating."
+    "title": "Make subscription economics work",
+    "summary": "Understand trial outcomes and paid access, then check whether pricing and usage can support the offer.",
+    "introduction": "Begin with a defined customer group and a useful time horizon. Unfinished trials, cancellation requests and heavy usage answer different questions. Choose the worked guide that matches the billing or pricing decision, and keep cash receipts separate from recurring revenue."
   },
   {
     "slug": "app-review",

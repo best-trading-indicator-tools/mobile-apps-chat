@@ -3,6 +3,7 @@ import { NextResponse, type NextFetchEvent, type NextRequest } from 'next/server
 import { datafastSite, isDatafastHost } from './lib/datafast';
 import calendar from './data/blog-calendar.generated.json';
 import { publicationDay } from './lib/blog-calendar';
+import { isReleasedToolPath } from './lib/tool-calendar';
 
 export function proxy(request: NextRequest, event: NextFetchEvent) {
   const { hostname, origin, pathname } = request.nextUrl;
@@ -18,6 +19,7 @@ export function proxy(request: NextRequest, event: NextFetchEvent) {
     trackAICrawlerRequest(crawl, event, { ...datafastSite, authToken: process.env.DATAFAST_BOT_TOKEN });
   }
   // Return the status before Next streams a page shell. A scheduled 404 must never be cached past release.
+  if (!isReleasedToolPath(pathname)) return new NextResponse(pathname.startsWith('/tool-art/')?null:'This tool is not available. Browse /tools for published calculators.',{status:404,headers:{'Cache-Control':'private, no-store','X-Robots-Tag':'noindex'}});
   const article = /^\/blog\/((?:topics\/)?[a-z0-9-]+)\/?$/.exec(pathname) ?? /^\/blog-art\/(?:small\/)?([a-z0-9-]+)\.webp$/.exec(pathname);
   if (article) {
     const dates: Record<string, string> = calendar;
@@ -34,5 +36,5 @@ export function proxy(request: NextRequest, event: NextFetchEvent) {
 
 export const config = {
   // Keep discovery files, markdown and missing page requests visible to crawlers.
-  matcher: ['/blog-art/:path*', '/((?!api(?:/|$)|mcp(?:/|$)|_next/|_vercel/|.*\\.(?:js|css|png|jpe?g|webp|avif|gif|svg|ico|woff2?|mp4|wav|wasm)$).*)'],
+  matcher: ['/blog-art/:path*', '/tool-art/:path*', '/((?!api(?:/|$)|mcp(?:/|$)|_next/|_vercel/|.*\\.(?:js|css|png|jpe?g|webp|avif|gif|svg|ico|woff2?|mp4|wav|wasm)$).*)'],
 };

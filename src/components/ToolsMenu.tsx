@@ -2,9 +2,9 @@
 
 import Link from 'next/link';
 import { useEffect, useId, useRef, useState } from 'react';
-import { GROWTH_TOOLS } from '@/lib/growth-tools';
+import { GROWTH_TOOLS, type GrowthTool } from '@/lib/growth-tools';
 
-function ToolIcon({ slug }: { slug: typeof GROWTH_TOOLS[number]['slug'] }) {
+function ToolIcon({ slug }: { slug: string }) {
   return <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true" focusable="false">
     {slug === 'views-to-mrr' ? <>
       <rect x="5" y="6" width="26" height="19" rx="5" fill="#34231c" stroke="#d78357" strokeWidth="1.5" />
@@ -19,6 +19,10 @@ function ToolIcon({ slug }: { slug: typeof GROWTH_TOOLS[number]['slug'] }) {
       <circle cx="28" cy="27" r="10" fill="#ffd3b5" stroke="#221b17" strokeWidth="2" />
       <path d="m24 31 8-8" stroke="#56301e" strokeWidth="2" strokeLinecap="round" />
       <circle cx="25" cy="24" r="1.5" fill="#56301e" /><circle cx="31" cy="30" r="1.5" fill="#56301e" />
+    </> : slug === 'ai-app-profit' ? <>
+      <rect x="8" y="8" width="24" height="24" rx="6" fill="#243d35" stroke="#77bda5" strokeWidth="1.5" />
+      <path d="M14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5m24-12h5m-5 6h5m-5 6h5" stroke="#77bda5" strokeWidth="1.5" />
+      <path d="m23 12-9 10h6l-3 6 10-11h-7l3-5Z" fill="#b2e9d5" />
     </> : <>
       <path d="M10 6h15a3 3 0 0 1 3 3v25l-4-2.5-4 2.5-4-2.5-4 2.5-4-2.5V9a3 3 0 0 1 2-3Z" fill="#243d35" stroke="#77bda5" strokeWidth="1.5" strokeLinejoin="round" />
       <path d="M13 12h9m-9 5h5" stroke="#b2e9d5" strokeWidth="1.5" strokeLinecap="round" />
@@ -30,9 +34,16 @@ function ToolIcon({ slug }: { slug: typeof GROWTH_TOOLS[number]['slug'] }) {
 
 export function ToolsMenu({ active = false }: { active?: boolean }) {
   const [open, setOpen] = useState(false);
+  const [toolList,setToolList]=useState<readonly GrowthTool[]>(GROWTH_TOOLS);
   const container = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const id = useId();
+  useEffect(()=>{
+    if(!open)return;
+    const controller=new AbortController();
+    fetch('/api/growth-tools',{cache:'no-store',signal:controller.signal}).then(r=>r.ok?r.json():null).then((items:GrowthTool[]|null)=>{if(items)setToolList(items);}).catch(()=>{});
+    return()=>controller.abort();
+  },[open]);
   useEffect(() => {
     if (!open) return;
     const closeOutside = (event: PointerEvent) => { if (!container.current?.contains(event.target as Node)) setOpen(false); };
@@ -50,7 +61,7 @@ export function ToolsMenu({ active = false }: { active?: boolean }) {
     </button>
     <div id={id} hidden={!open} className="absolute left-0 top-full z-50 mt-2 w-[min(300px,calc(100vw-32px))] rounded-2xl border border-[#38383e] bg-[#141418] p-2 shadow-xl sm:left-auto sm:right-0">
       <p className="px-3 pt-2 pb-1 text-xs text-muted">Free tools for makers</p>
-      {GROWTH_TOOLS.map(tool => <Link key={tool.slug} href={'/tools/'+tool.slug} onClick={() => setOpen(false)} className="group flex items-center gap-3 rounded-xl px-3 py-3 hover:bg-[#232329] focus-visible:outline-2 focus-visible:outline-sauce">
+      {toolList.map(tool => <Link key={tool.slug} href={'/tools/'+tool.slug} onClick={() => setOpen(false)} className="group flex items-center gap-3 rounded-xl px-3 py-3 hover:bg-[#232329] focus-visible:outline-2 focus-visible:outline-sauce">
         <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border transition-colors ${tool.accent === 'mint' ? 'border-[#2e433b] bg-[#16231e] group-hover:border-[#527d6c]' : 'border-[#493328] bg-[#221b17] group-hover:border-[#936144]'}`}><ToolIcon slug={tool.slug} /></span>
         <span><span className="block text-sm font-medium text-text">{tool.name}</span><span className="mt-1 block text-xs text-muted">{tool.short}</span></span>
       </Link>)}
