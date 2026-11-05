@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { answerFindings, streamCheckedChat } from '../src/lib/answer-quality';
-import { requestedWordLimit, visibleWordCount } from '../src/lib/answer-guidance';
+import { KNOWLEDGE_CONFLICT_GUIDANCE, requestedWordLimit, visibleWordCount } from '../src/lib/answer-guidance';
 import { relevantAppMemories, type AppMemory } from '../src/lib/app-memory';
 import { decisionContext } from '../src/lib/decision-context';
 import { selectAnswerVisuals } from '../src/lib/marketing-knowledge';
@@ -12,9 +12,29 @@ import { emptyAppProfile } from '../src/lib/app-profile';
 import type { ChatRequest, streamChat } from '../src/lib/providers';
 import type { ChatTurn } from '../src/lib/chat-types';
 import { cleanMessages } from '../src/lib/chat-validation';
+import { executeIntegrationTool } from '../src/lib/integrations/tools';
 
 const query = (focus: string) => ({ focus, previous: '', app: '' });
 const retention = 'We run a language-learning app with a three-minute daily lesson. People disappear after missing one day. We can change the streak experience and reminder timing, but not lesson content or price. Recommend one retention experiment. Show relevant real product screenshots with source links.';
+
+test('conflict guidance reaches founder and expert replies, calls and direct research hosts', async () => {
+  const question = 'Two sources disagree about optimizing for views or paying customers. Which applies to an early paid app?';
+  for (const slug of ['marc-louvion', 'adapty', 'adapty-subscriptions']) {
+    for (const mode of ['normal', 'hype']) {
+      for (const delivery of [undefined, 'voice'] as const) {
+        const prompt = buildChatPrompt(getFounder(slug)!, [{ role: 'user', content: question }], mode, [slug], null, false, undefined, delivery);
+        assert.ok(prompt.mode.includes(KNOWLEDGE_CONFLICT_GUIDANCE), `${slug}/${mode}/${delivery || 'written'}`);
+      }
+    }
+  }
+  const capabilities = await executeIntegrationTool('get_capabilities', {}) as { instructions: string; knowledgeConflicts: { policy: string } };
+  assert.ok(capabilities.instructions.includes(KNOWLEDGE_CONFLICT_GUIDANCE));
+  assert.equal(capabilities.knowledgeConflicts.policy, KNOWLEDGE_CONFLICT_GUIDANCE);
+  const direct = await executeIntegrationTool('get_persona_context', { slug: 'marc-louvion', question }) as { decisionGuidance: string };
+  assert.ok(direct.decisionGuidance.includes(KNOWLEDGE_CONFLICT_GUIDANCE));
+  const shared = await executeIntegrationTool('search_marketing_knowledge', { query: question }) as { conflictGuidance: string };
+  assert.equal(shared.conflictGuidance, KNOWLEDGE_CONFLICT_GUIDANCE);
+});
 
 test('a missed-day learning question retrieves real streak evidence, not a Photoroom segmentation image', () => {
   const visuals = selectAnswerVisuals(query(retention));

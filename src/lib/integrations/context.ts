@@ -98,6 +98,7 @@ export function personaContext(input: z.infer<typeof personaSchema>) {
       ...((founder.slug === 'adapty' || founder.slug === 'adapty-subscriptions')
         ? { reportEvidence: reportEvidence(founder.slug, input.question) } : {}),
       sourceNotes: notes,
+      decisionGuidance: DECISION_GUIDANCE,
       sharedMarketing: { sources: retrieveMarketingKnowledge(input.question), visuals: selectAnswerVisuals(asQuery(input.question)), guidance: MARKETING_EVIDENCE_RULES },
       sourceLinks: founder.sources,
       fieldNotes: mentorFieldNotes(readPublishedArticles(), founder.slug),

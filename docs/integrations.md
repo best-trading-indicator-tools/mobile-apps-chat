@@ -28,6 +28,8 @@ The connect page and `list_prompt_examples` share `src/lib/integrations/prompt-e
 
 ## Agent Skill
 
+Conflicting advice follows the shared policy in `src/lib/answer-guidance.ts`. A mentor's newer dated and attributed position supersedes their earlier advice on the same issue; it does not rewrite historical outcomes. Shared or cross-author conflicts are resolved by contextual fit and evidence quality, with recency relevant to changed conditions rather than an automatic winner. The website applies this in written and voice prompts. MCP/HTTP expose it in capability instructions, `get_persona_context.decisionGuidance` and `search_marketing_knowledge.conflictGuidance`; the portable skill mirrors the process. Hosts generate their own answers. These instructions do not independently verify evidence or guarantee a particular model judgment.
+
 The portable [Agent Skill](https://agentskills.io/specification) lives in [`skills/sauce-mentors`](../skills/sauce-mentors). Download the complete ZIP from `/api/integrations/skill`, upload it to a skills-enabled host, or extract the `sauce-mentors` directory into the host’s skill directory. Client-specific installation locations vary. `/api/integrations/skill?format=markdown` previews the entrypoint.
 
 The skill prefers MCP, but includes a dependency-free Node.js 18+ HTTP helper. It can also use the host’s HTTP tool. See [`references/api.md`](../skills/sauce-mentors/references/api.md) for exact tool inputs and HTTP examples. For a self-hosted deployment, set `SAUCE_URL` for the helper and use your deployment’s MCP URL; default links in the supplied skill point to the hosted Sauce service.
