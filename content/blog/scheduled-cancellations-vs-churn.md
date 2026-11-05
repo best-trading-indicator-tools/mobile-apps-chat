@@ -47,3 +47,5 @@ When the five cases are ready, [challenge your churn definition with Marc Louvio
 For feedback on the cancellation experience, talk to people who requested cancellation, including some who stayed. For feedback on why customers stopped paying, sample accounts after their last paid term ended. Keep failed payments in a separate column from voluntary departures. An expired card and a product that no longer solves the job call for different follow-up questions.
 
 You can run this reconciliation in a spreadsheet before touching the dashboard. If five rows cannot be explained in plain language, a fancier churn chart will only hide the ambiguity.
+
+When deciding whether to buy more customers, [model acquisition payback using the renewal loss at the actual billing boundary](/tools/ads-to-payback). Counting a scheduled cancellation as an immediate loss would change both the paid-access period and the service costs you expect to incur.
