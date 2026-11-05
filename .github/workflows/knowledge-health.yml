@@ -33,6 +33,7 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run founders
+      - run: node scripts/build-blog.mjs
       - name: Check monitoring behavior
         run: node --conditions=react-server --import tsx --test tests/knowledge-health.test.ts
       - name: Load previous private report
