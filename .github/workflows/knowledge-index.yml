@@ -59,6 +59,9 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci
+        env:
+          # Browser speech assets are bundled; indexing/builds do not use CUDA.
+          ONNXRUNTIME_NODE_INSTALL: skip
       - run: npm run founders
       - run: node scripts/build-blog.mjs
       - name: Check retrieval and indexing behavior without paid API calls

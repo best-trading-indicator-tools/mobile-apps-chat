@@ -45,6 +45,9 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci
+        env:
+          # Browser speech assets are bundled; research checks do not use CUDA.
+          ONNXRUNTIME_NODE_INSTALL: skip
       - name: Install bounded public-media readers
         run: |
           sudo apt-get update -qq

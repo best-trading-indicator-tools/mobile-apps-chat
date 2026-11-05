@@ -16,9 +16,14 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci
+        env:
+          # Browser speech assets are bundled; these checks do not use CUDA.
+          ONNXRUNTIME_NODE_INSTALL: skip
       - run: npm run founders
       - run: npm run blog:links
       - run: node --conditions=react-server --import tsx --test tests/blog-navigation.test.ts tests/datafast-crawlers.test.ts
+      - name: Check publishing supersession and failure handling
+        run: node --import tsx --test tests/publishing.test.ts
       - run: npm run integrations:check
       - run: npm run security:check
       - run: npm run replies:check

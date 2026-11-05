@@ -17,43 +17,80 @@ async function run(command, args) {
   }
 }
 const git = (...args) => run('git', args);
-async function assertCurrent() {
+class SupersededPublication extends Error {
+  constructor(stage, revision, current) {
+    super(`Main advanced ${stage}. Publication skipped; this run will not overwrite or promote an older revision.`);
+    this.revision = revision;
+    this.current = current;
+  }
+}
+async function assertCurrent(stage) {
   await git('fetch', 'origin', 'main');
-  if (await git('rev-parse', 'HEAD') !== await git('rev-parse', 'origin/main')) {
-    throw new Error('Main changed during this run. Nothing will be force-pushed or promoted. Rerun against current main.');
+  const revision = await git('rev-parse', 'HEAD');
+  const current = await git('rev-parse', 'origin/main');
+  if (revision !== current) {
+    throw new SupersededPublication(stage, revision, current);
   }
 }
-await assertCurrent();
-// Blog editions use the same current-main check and guarded promotion.
-const siteOnly = process.argv.includes('--site-only');
-if (!siteOnly) {
-  await git('add', 'content/search/index.json', 'src/data/founders.generated.ts', 'src/data/personas.generated.ts', 'src/data/knowledge.generated.ts');
-  if (await git('diff', '--cached', '--name-only')) {
-    await git('config', 'user.name', 'github-actions[bot]');
-    await git('config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com');
-    await git('commit', '-m', 'Update derived knowledge and incremental search index');
-    await git('push', 'origin', 'HEAD:main');
+async function output(status) {
+  if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `status=${status}\npublished=${status === 'published'}\n`);
+}
+
+async function publish() {
+  await assertCurrent('before publication');
+  // Blog editions use the same current-main check and guarded promotion.
+  const siteOnly = process.argv.includes('--site-only');
+  if (!siteOnly) {
+    await git('add', 'content/search/index.json', 'src/data/founders.generated.ts', 'src/data/personas.generated.ts', 'src/data/knowledge.generated.ts');
+    if (await git('diff', '--cached', '--name-only')) {
+      const base = await git('rev-parse', 'HEAD');
+      await git('config', 'user.name', 'github-actions[bot]');
+      await git('config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com');
+      await git('commit', '-m', 'Update derived knowledge and incremental search index');
+      try {
+        await git('push', 'origin', 'HEAD:main');
+      } catch (error) {
+        // A concurrent main update can race the check above. Only a verified
+        // remote change is supersession; permission/network failures still fail.
+        await git('fetch', 'origin', 'main');
+        const current = await git('rev-parse', 'origin/main');
+        const revision = await git('rev-parse', 'HEAD');
+        if (current !== base && current !== revision) throw new SupersededPublication('while pushing derived files', revision, current);
+        throw error;
+      }
+    }
   }
+  await assertCurrent('before deployment');
+  const sha = await git('rev-parse', 'HEAD');
+  const result = JSON.parse(await run('npx', ['--yes', 'vercel@65.7.0', 'deploy', '--prod', '--skip-domain', '--yes', '--json']));
+  // The CLI wraps the deployment in { status, deployment } only for detected agents; Actions gets the bare deployment.
+  const deployment = result.deployment ?? result;
+  if ((result.status ?? 'ok') !== 'ok' || deployment.error || deployment.readyState !== 'READY') throw new Error('Deployment did not become ready; production was not promoted.');
+  const url = deployment.url;
+  if (typeof url !== 'string' || !/^https:\/\/[a-z0-9-]+\.vercel\.app$/.test(url)) throw new Error('Invalid deployment URL');
+  // Building can take minutes. A newer main must never be replaced by this run.
+  await assertCurrent('during deployment');
+  // `vercel promote` first loads a user, which the project-scoped CI token cannot do, so call its API directly.
+  const api = (path, init) => fetch(`https://api.vercel.com${path}?teamId=${process.env.VERCEL_ORG_ID}`, { ...init, headers: { Authorization: `Bearer ${process.env.VERCEL_TOKEN}`, 'Content-Type': 'application/json' } });
+  const project = `/v9/projects/${process.env.VERCEL_PROJECT_ID}`;
+  const promotion = await api(`/v10/projects/${process.env.VERCEL_PROJECT_ID}/promote/${deployment.id}`, { method: 'POST', body: '{}' });
+  if (!promotion.ok) throw new Error(`Promotion request failed (${promotion.status}); production is unchanged.`);
+  for (let attempt = 1; (await (await api(project)).json()).targets?.production?.id !== deployment.id; attempt++) {
+    if (attempt === 36) throw new Error('Promotion was requested but production did not switch within 3 minutes.');
+    await new Promise((resolve) => setTimeout(resolve, 5000));
+  }
+  const publication = siteOnly ? 'Blog edition' : 'Knowledge and index';
+  console.log(`Published ${publication} from ${sha.slice(0, 7)}.`);
+  if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `## ${publication} published\n\nRevision: ${sha}\n`);
+  await output('published');
 }
-await assertCurrent();
-const sha = await git('rev-parse', 'HEAD');
-const result = JSON.parse(await run('npx', ['--yes', 'vercel@65.7.0', 'deploy', '--prod', '--skip-domain', '--yes', '--json']));
-// The CLI wraps the deployment in { status, deployment } only for detected agents; Actions gets the bare deployment.
-const deployment = result.deployment ?? result;
-if ((result.status ?? 'ok') !== 'ok' || deployment.error || deployment.readyState !== 'READY') throw new Error('Deployment did not become ready; production was not promoted.');
-const url = deployment.url;
-if (typeof url !== 'string' || !/^https:\/\/[a-z0-9-]+\.vercel\.app$/.test(url)) throw new Error('Invalid deployment URL');
-// Building can take minutes. A newer main must never be replaced by this run.
-await assertCurrent();
-// `vercel promote` first loads a user, which the project-scoped CI token cannot do, so call its API directly.
-const api = (path, init) => fetch(`https://api.vercel.com${path}?teamId=${process.env.VERCEL_ORG_ID}`, { ...init, headers: { Authorization: `Bearer ${process.env.VERCEL_TOKEN}`, 'Content-Type': 'application/json' } });
-const project = `/v9/projects/${process.env.VERCEL_PROJECT_ID}`;
-const promotion = await api(`/v10/projects/${process.env.VERCEL_PROJECT_ID}/promote/${deployment.id}`, { method: 'POST', body: '{}' });
-if (!promotion.ok) throw new Error(`Promotion request failed (${promotion.status}); production is unchanged.`);
-for (let attempt = 1; (await (await api(project)).json()).targets?.production?.id !== deployment.id; attempt++) {
-  if (attempt === 36) throw new Error('Promotion was requested but production did not switch within 3 minutes.');
-  await new Promise((resolve) => setTimeout(resolve, 5000));
+
+try {
+  await publish();
+} catch (error) {
+  if (!(error instanceof SupersededPublication)) throw error;
+  console.log(`::notice title=Publication superseded::${error.message}`);
+  if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY,
+    `## Publication skipped: superseded\n\n${error.message}\n\nThis run: ${error.revision}\nCurrent main: ${error.current}\n\nThis is not a completed publication. Check the publishing run for current main; if none is queued, rerun this workflow against main.\n`);
+  await output('superseded');
 }
-const publication = siteOnly ? 'Blog edition' : 'Knowledge and index';
-console.log(`Published ${publication} from ${sha.slice(0, 7)}.`);
-if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `## ${publication} published\n\nRevision: ${sha}\n`);
