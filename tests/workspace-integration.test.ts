@@ -100,3 +100,10 @@ test("sign-in return destinations cannot redirect to arbitrary or protocol-relat
   );
   assert.equal(safeNext("/workspace?product=test"), "/workspace?product=test");
 });
+
+
+test('OAuth accepts provider-issued opaque authorization IDs and UUID client IDs without allowing path injection', async () => {
+  const { workspaceOAuthId } = await import('../src/lib/workspace/oauth-input');
+  for (const id of ['abc7xyzabcdefghijklmnopqrstuvw123', 'c548c205-e880-4940-9c74-c3db202f8e45', 'opaque_id-123']) assert.equal(workspaceOAuthId.parse(id), id);
+  for (const id of ['', '../admin', 'id/approve', 'id?query=1', 'id#fragment', 'id\n', 'x'.repeat(129)]) assert.equal(workspaceOAuthId.safeParse(id).success, false);
+});
