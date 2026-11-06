@@ -126,6 +126,7 @@ export async function* streamCheckedChat(provider: ProviderId, request: ChatRequ
         'Check that sequential plans are executable: cohort counts, eligibility, time, budget and dependencies must agree. If a later stage needs more participants than the earlier stage supplies, explicitly recruit an additional sample or resize the stage. Cover boundary outcomes in proposed decision thresholds.',
         'Separate a short diagnostic checkpoint from a mature outcome. A two-week plan cannot promise monthly or annual renewals; state what must be observed later. Missing sample sizes and uncertainty prevent declaring an experiment winner.',
         'A funnel drop or cancellation reason is a diagnostic signal, not proof of its cause or the best fix. Prioritize expected customer value, evidence, effort and risk; label proposed explanations and thresholds as hypotheses.',
+        'Check the whole answer for contradictions. Carry prerequisites and caveats into every recommendation, example and closing sentence. Do not warn that a signal cannot establish an outcome and later treat it as proof: a recorded claim is not completed work, attention is not repeat use, and a stated cancellation reason is not an established cause. Explicitly qualify shortcuts by the conditions that make them valid. Keep timing consistent with the existing conversation; if a plan needs a longer observation window, say so.',
       ] }).replace(/</g, '\\u003c') }],
   };
   let final = '';
