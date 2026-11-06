@@ -127,6 +127,31 @@ test('an evidence review cannot silently return the same uncited historical asse
   const stream: typeof streamChat = async function* () { yield 'I raised prices and reported higher revenue, so keep the price.'; };
   await assert.rejects(async () => { for await (const _ of streamCheckedChat('deepseek', req, { stream })) void _; }, /source checks/);
 });
+test('a pricing citation does not excuse a separate uncited platform-policy claim', async () => {
+  const req = { ...request, messages: [{ role: 'user' as const, content: 'What does the library support about pricing and Google policy? Cite sources.' }], context: 'Pricing https://example.com/pricing\nPolicy https://example.com/policy' };
+  const bad = 'I raised prices while changing the product. [Pricing](https://example.com/pricing)\n\nGoogle says this file is mandatory.';
+  const unresolved: typeof streamChat = async function* () { yield bad; };
+  await assert.rejects(async () => { for await (const _ of streamCheckedChat('deepseek', req, { stream: unresolved })) void _; }, /source checks/);
+  const calls: ChatRequest[] = [];
+  const repaired: typeof streamChat = async function* (_provider, data) {
+    calls.push(data);
+    yield calls.length === 1 ? bad : 'I raised prices while changing the product. [Pricing](https://example.com/pricing)\n\nGoogle guidance does not require this file.\n\n[Policy](https://example.com/policy)';
+  };
+  for await (const text of streamCheckedChat('deepseek', req, { stream: repaired })) assert.match(text, /does not require/);
+  assert.match(calls[1].messages.at(-1)!.content, /citation elsewhere/);
+});
+test('a decision from randomized conversion rates must address uncertainty, unlike arithmetic alone', async () => {
+  const question = 'Our randomized cohorts converted at 8% for $20 and 6% for $25. Should we keep the new price?';
+  const req = { ...request, messages: [{ role: 'user' as const, content: question }] };
+  let calls = 0;
+  const stream: typeof streamChat = async function* () { yield ++calls === 1 ? 'The control wins: 20 × 8% = 1.60 versus 25 × 6% = 1.50.' : 'The control is directionally ahead: 20 × 8% = 1.60 versus 25 × 6% = 1.50. Sample sizes and uncertainty are missing, so preserve the control while the randomized comparison matures.'; };
+  for await (const text of streamCheckedChat('deepseek', req, { stream })) assert.match(text, /uncertainty/);
+  const unresolved: typeof streamChat = async function* () { yield 'The control wins. Keep it.'; };
+  await assert.rejects(async () => { for await (const _ of streamCheckedChat('deepseek', req, { stream: unresolved })) void _; }, /source checks/);
+  const calculateOnly = { ...req, messages: [{ role: 'user' as const, content: 'Calculate initial revenue at $20 and 8%, versus $25 and 6%, for these cohorts.' }] };
+  const arithmetic: typeof streamChat = async function* () { yield '20 × 8% = 1.60; 25 × 6% = 1.50.'; };
+  for await (const text of streamCheckedChat('deepseek', calculateOnly, { stream: arithmetic })) assert.match(text, /1.60/);
+});
 test('a failed review, unresolved error or cancellation never displays the unchecked draft', async () => {
   for (const failure of ['provider', 'unresolved', 'empty', 'abort']) {
     let calls = 0; const abort = new AbortController(); const output: string[] = [];
