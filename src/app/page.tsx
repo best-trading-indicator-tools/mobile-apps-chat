@@ -236,17 +236,17 @@ export default function Home() {
       <section id="demo" aria-labelledby="demo-title" className="relative z-10 mx-auto max-w-6xl scroll-mt-8 px-4 pb-24 sm:px-6">
         <div className="mb-7 flex flex-col gap-4 sm:mb-9 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
           <div>
-            <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-sauce">The 57-second tour</p>
+            <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-sauce">The 65-second tour</p>
             <h2 id="demo-title" className="mt-3 text-3xl font-semibold leading-[1.12] tracking-tight sm:text-5xl">
               See the <span className="font-serif font-normal italic sauce-text">sauce</span> in action.
             </h2>
           </div>
           <p id="demo-description" className="max-w-md text-sm leading-relaxed text-muted sm:text-base">
-            One pet-app idea. Marc Lou roasts it, Zach from Cal AI finds the distribution angles, and Matt Epstein builds the investor story and launch plan. Three AI mentors in one chat.
+            One pet-app idea. Chat or call an AI mentor, invite the mentors they recommend, and bring your whole cohort into the chat and call.
           </p>
         </div>
         <DemoVideo />
-        <p className="mt-4 text-center text-xs text-muted">Scripted demo using researched AI personas. Selected excerpts from detailed replies.</p>
+        <p className="mt-4 text-center text-xs text-muted">Scripted examples using researched AI personas. Music-only demo; call voices aren’t included.</p>
       </section>
 
       {/* Leaderboard */}
