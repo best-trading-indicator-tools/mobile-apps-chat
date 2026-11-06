@@ -26,7 +26,7 @@ test('Vahe is discoverable for monetization and retention without taking the pin
     assert.ok(filterPersonas(personas, { ...DEFAULT_PERSONA_FILTERS, topic, product: 'mobile', kind: 'founder' }).some(p => p.slug === vahe.slug));
   }
   assert.deepEqual(PERSONA_ROSTER.slice(0, 2).map(p => p.slug), ['apple-reviewer', 'pieter-levels']);
-  assert.equal(PERSONA_ROSTER.at(-3)?.slug, 'ilias-ism');
+  assert.deepEqual(PERSONA_ROSTER.filter(p => ['ilias-ism', 'adapty', 'adapty-subscriptions', 'adapty-meta-ads'].includes(p.slug)).map(p => p.slug), ['ilias-ism', 'adapty', 'adapty-subscriptions', 'adapty-meta-ads']);
   assert.match(personaUploadQuestions(vahe)[1].prompt, /onboarding.*paywall.*screenshots in order.*screen recording/);
 });
 

@@ -29,7 +29,7 @@ test('Rob is an X specialist discoverable by handle, product and topic without c
     assert.deepEqual(filterPersonas(personas, { ...DEFAULT_PERSONA_FILTERS, topic: 'x-growth', product, kind: 'expert' }).map(p => p.slug), ['rob-hallam']);
   }
   assert.deepEqual(PERSONA_ROSTER.slice(0, 2).map(p => p.slug), ['apple-reviewer', 'pieter-levels']);
-  assert.equal(PERSONA_ROSTER.at(-3)?.slug, 'ilias-ism');
+  assert.deepEqual(PERSONA_ROSTER.filter(p => ['ilias-ism', 'adapty', 'adapty-subscriptions', 'adapty-meta-ads'].includes(p.slug)).map(p => p.slug), ['ilias-ism', 'adapty', 'adapty-subscriptions', 'adapty-meta-ads']);
 });
 
 test('Rob research retrieves relevant original notes and preserves attribution and evidence limits', () => {

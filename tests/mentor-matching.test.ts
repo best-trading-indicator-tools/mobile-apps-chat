@@ -118,7 +118,7 @@ test('a mentor without the requested specialty can refer to the current roster i
   for (const delivery of [undefined, 'voice'] as const) {
     const prompt = buildChatPrompt(host, messages, 'normal', [host.slug], null, false, undefined, delivery);
     for (const mentor of PERSONA_ROSTER) {
-      assert.ok(prompt.persona.includes(`${mentor.name} | /chat/${mentor.slug} | ${discoveryPersona(mentor).bestFor}`), mentor.slug);
+      assert.ok(prompt.persona.includes(`${mentor.name} | /chat/${mentor.slug}: ${discoveryPersona(mentor).bestFor}`), mentor.slug);
     }
     assert.match(prompt.persona, /If nobody covers it, say so/);
     assert.ok(prompt.persona.includes(delivery === 'voice' ? 'Say the mentor’s name' : 'Markdown link on the mentor’s name'));
