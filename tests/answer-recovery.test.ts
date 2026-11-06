@@ -269,7 +269,7 @@ test('a stage timeout preserves a same-model recovery and never releases the par
     for await (const text of streamCheckedChat('deepseek', req, { stream: mockAuditStream(stream), callTimeoutMs: 10 })) output.push(text);
     assert.deepEqual(output, ['Complete reviewed answer.']);
     assert.equal(calls.length, 3);
-    assert.equal(calls[2].reviewReasoning, false); assert.equal(calls[2].effort, 'low');
+    assert.equal(calls[2].reviewReasoning, true); assert.equal(calls[2].effort, 'low');
     assert.ok(calls[stalledCall - 1].signal!.aborted);
     assert.ok(!calls[2].signal!.aborted);
   }

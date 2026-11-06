@@ -90,7 +90,7 @@ test('DeepSeek adapter supports bounded thinking and fast JSON while reasoning s
     }
     assert.deepEqual(bodies[0].thinking, { type: 'enabled' });
     assert.deepEqual(bodies[0].response_format, { type: 'json_object' });
-    assert.equal(bodies[0].reasoning_effort, 'high');
+    assert.equal(bodies[0].reasoning_effort, 'low');
     assert.equal(bodies[0].max_tokens, 16000);
     assert.deepEqual(bodies[1].thinking, { type: 'disabled' });
     assert.equal(bodies[1].reasoning_effort, undefined);

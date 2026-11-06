@@ -1,17 +1,19 @@
+import { claimAuditPassages } from '../../src/lib/claim-audit';
 import { REVIEW_TASK } from '../../src/lib/answer-review-policy';
 import type { streamChat } from '../../src/lib/providers';
 
 // Transport fixtures specify a desired answer, not a real model judgment. Adapt
 // those fixtures to the audit protocol. Semantic quality is evaluated live.
 export function mockAuditOutput(input: unknown, answer: string): string {
-  function payload(value: unknown): { draft: string } | undefined {
+  function payload(value: unknown): { passages: {id:number; text:string}[] } | undefined {
     if (typeof value === 'string' && value.startsWith(REVIEW_TASK)) return JSON.parse(value.slice(REVIEW_TASK.length));
     if (Array.isArray(value)) return value.map(payload).find(Boolean);
     if (value && typeof value === 'object') return Object.values(value).map(payload).find(Boolean);
   }
   const audit = payload(input);
   if (!audit || !answer.trim() || answer.length > 16000 || /^<followups>/.test(answer)) return answer;
-  return JSON.stringify({ issues: answer === audit.draft ? [] : [{ quote: audit.draft, reason: 'Synthetic transport fixture correction', replacement: answer }] });
+  const draft = audit.passages.map(p => p.text).join('');
+  return JSON.stringify({ passages: claimAuditPassages(draft).map(p => ({ id:p.id, basis:'Synthetic transport fixture, not semantic evaluation', issues: p.id === 0 && answer !== draft ? [{ quote: draft, reason: 'Synthetic transport fixture correction', replacement: answer }] : [] })) });
 }
 
 export function mockAuditStream(stream: typeof streamChat): typeof streamChat {

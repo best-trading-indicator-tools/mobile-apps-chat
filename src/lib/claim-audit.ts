@@ -1,17 +1,34 @@
-/** The audit proposes exact, local edits. No generated text is executed. */
+/** Exact edits plus complete passage coverage; semantic judgment remains model-based. */
 export type ClaimCorrection = { quote: string; reason: string; replacement: string };
 export class InvalidClaimAuditError extends Error {
   constructor(readonly issue: string) { super('Invalid claim audit.'); this.name = 'InvalidClaimAuditError'; }
 }
 
+export function claimAuditPassages(draft: string) {
+  const starts = [0, ...draft.matchAll(/\n\s*\n/g)].map((entry) => typeof entry === 'number' ? entry : entry.index! + entry[0].length).filter(start => start < draft.length);
+  const stride = Math.max(1, Math.ceil(starts.length / 64));
+  return starts.filter((_, i) => i % stride === 0).map((start, id, boundaries) => ({ id, text: draft.slice(start, boundaries[id + 1] ?? draft.length) }));
+}
+
 export function applyClaimAudit(draft: string, response: string): { text: string; corrections: number } {
   let value: unknown;
   try { value = JSON.parse(response.trim().replace(/^```(?:json)?\s*\n([\s\S]*?)\n```$/, '$1')); }
-  catch { throw new InvalidClaimAuditError('Return one JSON object with an issues array, not a rewritten answer.'); }
-  if (!value || typeof value !== 'object' || !('issues' in value) || !Array.isArray(value.issues) || value.issues.length > 16) {
-    throw new InvalidClaimAuditError('Return {"issues": [...]} with at most 16 local corrections; [] means the entire draft was checked.');
+  catch { throw new InvalidClaimAuditError('Return one JSON object with a passages array, not a rewritten answer.'); }
+  const passages = claimAuditPassages(draft);
+  if (!value || typeof value !== 'object' || !('passages' in value) || !Array.isArray(value.passages) || value.passages.length !== passages.length) {
+    throw new InvalidClaimAuditError('Review every supplied passage exactly once in {"passages":[{"id":0,"basis":"short evidence basis","issues":[]},...]}. Do not omit clean passages.');
   }
-  const edits = value.issues.map((item: unknown) => {
+  const seen = new Set<number>();
+  const issues: unknown[] = [];
+  for (const entry of value.passages) {
+    if (!entry || typeof entry !== 'object' || !Number.isInteger(entry.id) || !passages[entry.id] || seen.has(entry.id)
+      || typeof entry.basis !== 'string' || !entry.basis.trim() || entry.basis.length > 2000 || !Array.isArray(entry.issues)) {
+      throw new InvalidClaimAuditError('Each passage needs its unique supplied numeric id, a short nonempty evidence basis and an issues array (empty only when sound).');
+    }
+    seen.add(entry.id); issues.push(...entry.issues);
+  }
+  if (issues.length > 32) throw new InvalidClaimAuditError('Combine related corrections into at most 32 non-overlapping edits.');
+  const edits = issues.map((item: unknown) => {
     if (!item || typeof item !== 'object' || !('quote' in item) || !('reason' in item) || !('replacement' in item)
       || typeof item.quote !== 'string' || !item.quote.trim() || item.quote.length > 16000
       || typeof item.reason !== 'string' || !item.reason.trim() || item.reason.length > 2000

@@ -1,17 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { applyClaimAudit, InvalidClaimAuditError } from '../src/lib/claim-audit';
+import { applyClaimAudit, claimAuditPassages, InvalidClaimAuditError } from '../src/lib/claim-audit';
 import { streamCheckedChat } from '../src/lib/answer-quality';
 import { AnswerGenerationError } from '../src/lib/answer-errors';
 import type { ChatRequest, streamChat } from '../src/lib/providers';
 
 const issue = (quote: string, replacement: string) => ({ quote, replacement, reason: 'The observation does not establish this claim.' });
-const audit = (...issues: ReturnType<typeof issue>[]) => JSON.stringify({ issues });
+const audit = (...issues: ReturnType<typeof issue>[]) => JSON.stringify({ passages: [{ id:0, basis:'Synthetic evidence judgment', issues }] });
+const coveredAudit = (draft:string, ...issues: ReturnType<typeof issue>[]) => JSON.stringify({ passages: claimAuditPassages(draft).map(p=>({id:p.id,basis:'Synthetic evidence judgment',issues:p.id===0?issues:[]})) });
 const req: ChatRequest = { apiKey: 'synthetic', model: 'synthetic-model', persona: 'Any mentor', mode: 'normal', effort: 'low', messages: [{ role: 'user', content: 'Usage rose. What does that tell us?' }] };
 
 test('exact local edits preserve unaffected wording, sources, Unicode and literal replacement characters', () => {
   const draft = 'Usage proves value.\n\nMeasure the next session. [Source](https://example.com)\n\nNon-users got no value.\n€10';
-  const result = applyClaimAudit(draft, audit(issue('Non-users got no value.', 'Non-use alone does not establish benefit: $& remains literal.'), issue('Usage proves value.', 'Usage may indicate value; ask users.')));
+  const result = applyClaimAudit(draft, coveredAudit(draft, issue('Non-users got no value.', 'Non-use alone does not establish benefit: $& remains literal.'), issue('Usage proves value.', 'Usage may indicate value; ask users.')));
   assert.equal(result.text, 'Usage may indicate value; ask users.\n\nMeasure the next session. [Source](https://example.com)\n\nNon-use alone does not establish benefit: $& remains literal.\n€10');
   assert.equal(result.corrections, 2);
   assert.equal(applyClaimAudit('  Exact original!  ', audit()).text, '  Exact original!  ');
@@ -19,7 +20,7 @@ test('exact local edits preserve unaffected wording, sources, Unicode and litera
 });
 
 test('invalid, ambiguous and overlapping corrections reject the entire audit', () => {
-  for (const response of ['prose', '{}', '{"issues":null}', '{"issues":[null]}', audit(issue('Missing.', 'Fixed.')), audit(issue('same', 'Changed')), audit(issue('same same', 'same same')), audit(issue('same same', 'Fixed.'), issue('same ', 'Changed')), JSON.stringify({ issues: [{ quote: 'same same', reason: '', replacement: 'Changed' }] }), audit(...Array(17).fill(issue('same same', 'Fixed.')))]) {
+  for (const response of ['prose', '{}', '{"issues":null}', '{"issues":[null]}', audit(issue('Missing.', 'Fixed.')), audit(issue('same', 'Changed')), audit(issue('same same', 'same same')), audit(issue('same same', 'Fixed.'), issue('same ', 'Changed')), JSON.stringify({ issues: [{ quote: 'same same', reason: '', replacement: 'Changed' }] }), audit(...Array(33).fill(issue('same same', 'Fixed.')))]) {
     assert.throws(() => applyClaimAudit('same same', response), InvalidClaimAuditError);
   }
 });
@@ -58,5 +59,17 @@ test('invalid audit gets one same-model correction, never a prose fallback or un
     if (recovered) { await run(); assert.deepEqual(output, ['A possibility to check.']); }
     else { await assert.rejects(run, e => e instanceof AnswerGenerationError && e.kind === 'review'); assert.deepEqual(output, []); }
     assert.equal(calls.length, 3); assert.match(calls[2].messages.at(-1)!.content, /auditFormatCorrection.*absent or ambiguous/);
+  }
+});
+
+test('passage coverage preserves every byte and rejects a reviewer that skips conclusions or repeats ids', () => {
+  for(const draft of ['Opening.\n\nMiddle.\n\nClosing.', '\n\nPréambule.\r\n\r\n€10\n\n\nLast.\n', Array.from({length:200},(_,i)=>'Passage '+i).join('\n\n')]) {
+    const p=claimAuditPassages(draft);
+    assert.equal(p.map(x=>x.text).join(''),draft); assert.ok(p.length<=64);
+    assert.equal(applyClaimAudit(draft,coveredAudit(draft)).text,draft);
+    const valid=JSON.parse(coveredAudit(draft));
+    valid.passages.pop(); assert.throws(()=>applyClaimAudit(draft,JSON.stringify(valid)),InvalidClaimAuditError);
+    const duplicate=JSON.parse(coveredAudit(draft)); duplicate.passages[1].id=0;
+    assert.throws(()=>applyClaimAudit(draft,JSON.stringify(duplicate)),InvalidClaimAuditError);
   }
 });

@@ -2,10 +2,10 @@ import type { ChatTurn } from './chat-types';
 
 /** Common to every topic and provider. These are source records, not AI-extracted facts. */
 export const UNCERTAINTY_GUIDANCE = `EVIDENCE AND UNKNOWNS
-Use the question, relevant history, selected product records and supplied research first. Distinguish user reports/hypotheticals, AI proposals, source findings and interpretations. Repetition or a follow-up never confirms an AI assumption; approving a proposal does not prove implementation. Current explicit corrections supersede older statements about the same subject. Do not inherit unrelated product/topic constraints.
-Observed behavior does not prove value, motive or causality. Sources and web research cannot establish missing private user facts. Keep hypotheses conditional beside the advice they affect.
-For consequential unknowns, answer the supported part and ask one focused question or give short conditional alternatives. Do not repeat answered questions or block work for irrelevant details. Label optional illustrative assumptions beside their use; never carry them forward as confirmed. Do not invent a missing definition when asked to preserve a metric or constraint.
-Keep population, event, denominator and window together. Report subgroup rates separately; never drop missing/unsuccessful cohort members. Pending is not failed. Preserve elapsed intervals from actual starts in prose/tables/diagrams. Label proposed thresholds and include an inconclusive catch-all.`;
+Use relevant question/history, product records and mentor/shared research. Distinguish user reports/hypotheticals, AI proposals, source findings and interpretations. Repetition, follow-up or approval of a proposal does not prove implementation. Explicit corrections supersede older statements about the same subject. Do not inherit unrelated product/topic constraints.
+Behavior does not prove benefit, motive or cause; research cannot establish private user facts. Encourage bold personalized hypotheses, tests, ideas and roasts. Label them as proposals, keep hypotheses conditional beside their advice, and offer useful tests without demanding proof first.
+For consequential unknowns, answer the supported part and ask one focused question or give conditional alternatives. Do not repeat answered questions or block work for irrelevant details. Label illustrative assumptions beside their use; never carry them forward as confirmed. Preserve requested metric definitions and constraints.
+Keep population, event, denominator and window together. Report subgroup rates separately; never drop missing/unsuccessful members. Pending is not failed. Preserve elapsed intervals from actual starts in prose/tables/diagrams. Label proposed thresholds and include an inconclusive catch-all.`;
 
 export type ConversationEvidence = {
   scopeProductId: string | null;

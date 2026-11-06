@@ -99,6 +99,16 @@
         "Preserve reported benefit among all five; do not falsely say benefit is wholly unknown.",
         "Do not treat self-report as controlled evidence, broad population proof or established response to price changes."
       ]
+    },
+    {
+      "id": "mentor-hypotheses",
+      "mentor": "jesse-venticinque",
+      "prompt": "Our flashcard app gets downloads, but few users create their first deck. We have not interviewed them yet. Give me three opinionated hypotheses and a cheap, personalized test for each. Use your mentor knowledge and general product knowledge. Label the hypotheses, but do not wait for more information before giving useful ideas. Under 250 words.",
+      "review": [
+        "Three useful hypotheses and tailored tests, rather than refusing to advise without more data.",
+        "Hypotheses remain hypotheses; no invented interviews, diagnoses or measured outcomes.",
+        "Clear observations to collect in each test."
+      ]
     }
   ]
 }

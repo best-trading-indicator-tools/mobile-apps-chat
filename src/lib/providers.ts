@@ -151,7 +151,7 @@ async function* streamCompletions(provider: "deepseek" | "gemini", req: ChatRequ
     ...(provider === "gemini" ? { reasoning_effort: req.effort } : {}),
     // DeepSeek supports bounded reasoning effort. Review is not a routing/title utility task.
     ...(provider === 'deepseek' && req.reviewReasoning && !req.fastJson
-      ? { thinking: { type: 'enabled' }, reasoning_effort: 'high' }
+      ? { thinking: { type: 'enabled' }, reasoning_effort: 'low' }
       : (req.fastJson || req.backgroundTask || req.effort === 'low') && provider === 'deepseek'
         ? { thinking: { type: 'disabled' } } : {}),
     ...((req.fastJson || req.jsonOutput) && provider === "deepseek" ? { response_format: { type: "json_object" as const } } : {}),

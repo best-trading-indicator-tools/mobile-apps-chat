@@ -9,7 +9,7 @@ import { AnswerCheckError, AnswerGenerationError, type AnswerCheckKind, type Ans
 import { MAX_CHECKED_ANSWER_CALLS } from './request-cost';
 import { withConversationEvidence } from './conversation-evidence';
 import type { ChatTurn } from './chat-types';
-import { applyClaimAudit, InvalidClaimAuditError } from './claim-audit';
+import { applyClaimAudit, claimAuditPassages, InvalidClaimAuditError } from './claim-audit';
 import { ANSWER_REVIEW, REVIEW_TASK, ANSWER_CALL_TIMEOUTS } from './answer-review-policy';
 export { ANSWER_REVIEW, REVIEW_TASK, ANSWER_CALL_TIMEOUTS } from './answer-review-policy';
 
@@ -172,11 +172,11 @@ export async function* streamCheckedChat(provider: ProviderId, request: ChatRequ
   let auditIssue: string | undefined;
   const reviewRequest = (draft: string, findings: Finding[]): ChatRequest => ({ ...request, context: groundedContext, backgroundTask: true,
     persona: 'You are the evidence editor for Sauce. The mentor_reference supplies source, style and format reference, not your identity. Audit claims rather than endorsing a confident mentor voice.',
-    fastJson: false, jsonOutput: true, reviewReasoning: calls < 2, effort: calls < 2 ? 'medium' : 'low',
+    fastJson: false, jsonOutput: true, reviewReasoning: true, effort: calls < 2 ? 'medium' : 'low',
     maxOutputTokens: calls < 2 ? 16000 : 6000, maxRetries: 0,
     mode: ANSWER_REVIEW,
     messages: [...request.messages, { role: 'user' as const, content: REVIEW_TASK
-      + JSON.stringify({ originalQuestion: reviewEvidence.question, draft, deterministicFindings: findings,
+      + JSON.stringify({ originalQuestion: reviewEvidence.question, passages: claimAuditPassages(draft), deterministicFindings: findings,
         selectedEvidence: reviewEvidence.selectedEvidence, wordLimit: options.wordLimit, auditFormatCorrection: auditIssue }).replace(/</g, '\\u003c') }],
   });
   let usable: { text: string; notices: AnswerNotice[] } | undefined;
