@@ -30,6 +30,8 @@ export type ChatRequest = {
   // Short routing requests should return JSON without DeepSeek's default high-effort thinking.
   fastJson?: boolean;
   backgroundTask?: boolean;
+  // Planning reviews can use bounded low-effort thinking while utility calls stay fast.
+  reviewReasoning?: boolean;
   // Checked replies own a bounded retry budget instead of stacking SDK retries.
   maxRetries?: number;
   requireComplete?: boolean;
@@ -145,8 +147,11 @@ async function* streamCompletions(provider: "deepseek" | "gemini", req: ChatRequ
     ],
     max_tokens: req.maxOutputTokens ?? MAX_MENTOR_OUTPUT_TOKENS,
     ...(provider === "gemini" ? { reasoning_effort: req.effort } : {}),
-    // DeepSeek ignores effort and thinks at high effort for minutes, so low-effort modes skip thinking.
-    ...((req.fastJson || req.backgroundTask || req.effort === "low") && provider === "deepseek" ? { thinking: { type: "disabled" } } : {}),
+    // DeepSeek supports low-effort thinking. Review is not a routing/title utility task.
+    ...(provider === 'deepseek' && req.reviewReasoning && !req.fastJson
+      ? { thinking: { type: 'enabled' }, reasoning_effort: 'low' }
+      : (req.fastJson || req.backgroundTask || req.effort === 'low') && provider === 'deepseek'
+        ? { thinking: { type: 'disabled' } } : {}),
     ...(req.fastJson && provider === "deepseek" ? { response_format: { type: "json_object" as const } } : {}),
     stream: true,
     ...(req.onUsage ? { stream_options: { include_usage: true } } : {}),

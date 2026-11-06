@@ -7,7 +7,7 @@ import { buildChatPrompt } from '../src/lib/chat-prompt';
 import { getFounder } from '../src/lib/founders';
 import { executeIntegrationTool } from '../src/lib/integrations/tools';
 import { estimateTextReply } from '../src/lib/request-cost';
-import type { ChatRequest, streamChat } from '../src/lib/providers';
+import { streamChat as providerStream, type ChatRequest, type streamChat } from '../src/lib/providers';
 
 const question = 'Assume exactly five people paid and no new recruitment. Plan the repeat-use check.';
 const turns = [{ role: 'user' as const, content: 'We offered the pilot to 12 qualified prospects.' }, { role: 'assistant' as const, content: 'A proposed target is 3 payments.' }, { role: 'user' as const, content: question }];
@@ -30,11 +30,11 @@ test('planning returns a reviewed ordinary answer on the selected model without 
   };
   const output: string[] = [];
   for await (const text of streamCheckedChat('deepseek', req, { stream, planningConversation: turns })) output.push(text);
-  assert.deepEqual(output, [answer]); assert.equal(calls.length, 2); assert.notEqual(calls[1].fastJson, true);
+  assert.deepEqual(output, [answer]); assert.equal(calls.length, 2); assert.notEqual(calls[1].fastJson, true); assert.equal(calls[1].reviewReasoning, true);
   const content = calls[1].messages.at(-1)!.content;
   const review = JSON.parse(content.slice(content.indexOf('{')));
   assert.deepEqual(review.planningEvidence, planningEvidence(turns, question));
-  assert.ok(calls[1].mode.includes(PLANNING_REVIEW_GUIDANCE));
+  assert.ok(content.startsWith(PLANNING_REVIEW_GUIDANCE));
   assert.ok(!content.includes(req.apiKey));
 });
 
@@ -64,4 +64,28 @@ test('cost preview includes added review context and leaves unavailable DeepSeek
   const planning = estimateTextReply('openai', 'gpt-6-astra', 'persona', 'context', now, true, 18000);
   assert.ok(planning.inputTokens > ordinary.inputTokens && planning.high! > ordinary.high!);
   assert.equal(estimateTextReply('deepseek', 'deepseek-v4-pro', 'persona', 'context', now, true, 18000).low, null);
+});
+
+
+test('DeepSeek planning review uses low thinking while utility JSON stays fast and reasoning stays private', async () => {
+  const original = globalThis.fetch;
+  const bodies: Record<string, unknown>[] = [];
+  globalThis.fetch = async (url, init) => {
+    assert.equal(String(url), 'https://api.deepseek.com/chat/completions');
+    bodies.push(JSON.parse(String(init?.body)));
+    const events = [{ choices: [{ delta: { reasoning_content: 'private reasoning' } }] }, { choices: [{ delta: { content: 'Finished answer.' }, finish_reason: 'stop' }] }];
+    return new Response(events.map(e => 'data: ' + JSON.stringify(e) + '\n\n').join('') + 'data: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+  };
+  try {
+    for (const fastJson of [false, true]) {
+      let answer = '';
+      for await (const text of providerStream('deepseek', { apiKey: 'synthetic-key', model: 'deepseek-v4-pro', persona: 'Mentor', mode: 'Normal', effort: 'low', backgroundTask: true, reviewReasoning: true, fastJson, messages: [{ role: 'user', content: 'Plan this.' }] })) answer += text;
+      assert.equal(answer, 'Finished answer.');
+    }
+    assert.deepEqual(bodies[0].thinking, { type: 'enabled' });
+    assert.equal(bodies[0].reasoning_effort, 'low');
+    assert.equal(bodies[0].max_tokens, 16000);
+    assert.deepEqual(bodies[1].thinking, { type: 'disabled' });
+    assert.equal(bodies[1].reasoning_effort, undefined);
+  } finally { globalThis.fetch = original; }
 });
