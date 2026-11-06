@@ -148,9 +148,9 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
     text: 'Use Sauce to diagnose why my videos get views but few installs. Matt Gittleson: the demo and creator execution. Joseph Choi: audience intent and the content-to-product journey. Zach Yadegari: whether the value is immediately understandable. Give separate diagnoses and three testable revisions. My video, store page and funnel numbers: [add context].',
   },
   {
-    id: 'paywall-team', label: 'Three eyes on your paywall', category: 'product', mentors: ['jake-mor', 'vahe-baghdasaryan', 'apple-reviewer'],
+    id: 'paywall-team', label: 'Three eyes on your paywall', category: 'product', mentors: ['adapty', 'vahe-baghdasaryan', 'apple-reviewer'],
     chat: { label: 'Improve a paywall', question: 'What should I change on this paywall, if anything?', roles: ['Review the offer and conversion hypothesis.', 'Check pricing and the experiment design.', 'Identify applicable App Store rule risks.'], outcome: 'Keep what works, review the dismissal flow, and rank supported changes. Finish with one experiment and its guardrail metric.', context: 'My iOS screenshots, audience, plans, trial terms and conversion numbers' },
-    text: 'Review my iOS paywall with three Sauce perspectives. Jake Mor: the offer and conversion hypothesis. Vahe Baghdasaryan: pricing, lifecycle context and experiment design. Apple App Review: the applicable guideline risks. Review the dismissal flow too, keep what works and rank supported changes. My screenshots, plans and trial terms: [add context].',
+    text: 'Review my iOS paywall with three Sauce perspectives. Adapty Paywall Roaster: the offer and conversion hypothesis. Vahe Baghdasaryan: pricing, lifecycle context and experiment design. Apple App Review: the applicable guideline risks. Review the dismissal flow too, keep what works and rank supported changes. My screenshots, plans and trial terms: [add context].',
   },
   {
     id: 'price-experiment', label: 'Can I charge more?', category: 'product', mentors: ['jake-mor', 'marc-louvion'],
