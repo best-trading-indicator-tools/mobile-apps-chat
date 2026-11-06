@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-06",
-  "count": 109,
+  "count": 115,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -4577,6 +4577,359 @@
         }
       ],
       "publishedAt": "2023-11-09"
+    },
+    {
+      "id": "gessica-meta-2026-spend-ladder",
+      "title": "Gessica Bicego: Meta ads strategy: choose the playbook by monthly spend",
+      "author": "Gessica Bicego, fractional CMO",
+      "url": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-10-21",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "facebook ads",
+        "instagram ads",
+        "strategy",
+        "spend",
+        "budget",
+        "scale",
+        "scaling",
+        "recommendations"
+      ],
+      "sourceSlides": [
+        2,
+        26
+      ],
+      "recommendationPriority": {
+        "scope": "meta-ads",
+        "level": "high",
+        "basis": "User-designated priority source on 2026-11-06; editorial preference, not independent validation."
+      },
+      "coverage": "All 27 slides visually reviewed in Figma Slides on 2026-11-06, including visible presenter notes relevant to these sections. Source: RevenueCat App Growth Annual, dated October 21, 2026. No talk recording or account analytics reviewed. Visual follow-up: selected slides captured through Chrome on 2026-11-06, with black side margins removed and the rendered slide pixels and credits preserved.",
+      "summary": "Bicego frames Meta acquisition around three monthly-spend stages: below $50K, $50K–$300K, and $300K+. At the first stage, find one working campaign direction, consolidate delivery, usually optimize for sales-event conversions, and keep operations lean. In the middle, separate creative types when affordable and consider additional campaign types around $100K/month. At the highest stage, diversify campaign types, segment by persona and creative type, and separate partnership ads. Budget control, value optimization, measurement and creative capacity should evolve with spend. The closing ladder explicitly presents patterns rather than universal rules. Its creative-volume shorthand is not fully consistent with the detailed testing-cost slides.",
+      "application": "Sauce synthesis: Identify monthly spend, CPA, business model and measurement maturity before choosing a Meta playbook. Use the matching tier as a starting point and adjust to the account’s observed economics.",
+      "limits": "Budget bands are the speaker’s operating heuristics, not Meta eligibility requirements or proven breakpoints. Do not impose the large-account structure or creative quota on a small advertiser. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience.",
+      "visuals": [
+        {
+          "id": "gessica-monthly-spend-ladder",
+          "title": "Gessica Bicego: adapt Meta strategy to monthly spend",
+          "url": "https://gimmethesauce.com/research/gessica-meta-2026/monthly-spend-ladder.webp",
+          "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026?node-id=11011-372",
+          "sourceSlide": 26,
+          "basis": "conceptual",
+          "topics": [
+            "meta ads",
+            "spend ladder",
+            "monthly spend",
+            "strategy",
+            "scale",
+            "budget tiers"
+          ],
+          "caption": "Gessica Bicego, slide 26: operating heuristics, not Meta requirements. The closing 15+ concepts/week above $300K does not match slide 21’s detailed testing assumptions; reconcile the budget before using a quota.",
+          "publisher": "Gessica Bicego",
+          "speaker": "Gessica Bicego",
+          "stage": "strategy",
+          "kind": "framework",
+          "metrics": [
+            "monthly ad spend"
+          ],
+          "decision": "Choose account complexity and testing capacity appropriate to the monthly budget."
+        }
+      ]
+    },
+    {
+      "id": "gessica-meta-2026-optimization",
+      "title": "Gessica Bicego: Meta max conversions, ROAS, predicted LTV and bid caps",
+      "author": "Gessica Bicego, fractional CMO",
+      "url": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-10-21",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta",
+        "facebook",
+        "max conversions",
+        "roas",
+        "pltv",
+        "ltv",
+        "bid caps",
+        "bidding",
+        "mixed trials",
+        "purchase",
+        "value",
+        "proceeds"
+      ],
+      "sourceSlides": [
+        11,
+        12
+      ],
+      "recommendationPriority": {
+        "scope": "meta-ads",
+        "level": "high",
+        "basis": "User-designated priority source on 2026-11-06; editorial preference, not independent validation."
+      },
+      "coverage": "All 27 slides visually reviewed in Figma Slides on 2026-11-06, including visible presenter notes relevant to these sections. Source: RevenueCat App Growth Annual, dated October 21, 2026. No talk recording or account analytics reviewed. Visual follow-up: selected slides captured through Chrome on 2026-11-06, with black side margins removed and the rendered slide pixels and credits preserved.",
+      "summary": "Bicego’s core is maximum conversions on a sales event: she reports about 60% of spend in larger accounts and nearly all spend for small advertisers. Day-zero predicted-LTV ROAS campaigns can complement this at scale. She warns that bid caps often restrict delivery and uses them cautiously on proven winners for additional spend. Value optimization can lead when user revenue is highly uneven, or when a combined event mixes trials and direct purchases. In the mixed-event example, conversion maximization counts a trial and a purchase equally and can favor cheap low-quality trials. Her proposed value signal combines actual purchase proceeds with expected trial proceeds based on eventual payment probability.",
+      "application": "Sauce synthesis: Check whether the event rewards volume or economic value. For mixed trial/purchase flows, test a calibrated expected-proceeds signal against downstream net revenue and paid conversion; distinguish forecasts from realized proceeds.",
+      "limits": "The spend shares and gaming revenue concentration are illustrations from her practice, not benchmarks. Estimated trial values require calibration. Bid-cap warnings are not a prohibition or a guaranteed delivery outcome. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience.",
+      "visuals": [
+        {
+          "id": "gessica-mixed-event-value-signal",
+          "title": "Gessica Bicego: value signals for mixed trial and purchase events",
+          "url": "https://gimmethesauce.com/research/gessica-meta-2026/mixed-event-value-signal.webp",
+          "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026?node-id=11007-516",
+          "sourceSlide": 12,
+          "basis": "conceptual",
+          "topics": [
+            "meta ads",
+            "optimization",
+            "mixed event",
+            "trial",
+            "purchase",
+            "value signal",
+            "ROAS",
+            "proceeds"
+          ],
+          "caption": "Gessica Bicego, slide 12: a proposed value signal combining actual purchase proceeds and estimated trial proceeds. Forecasts require calibration; this is not a measured ROAS uplift.",
+          "publisher": "Gessica Bicego",
+          "speaker": "Gessica Bicego",
+          "stage": "acquisition",
+          "kind": "flow",
+          "metrics": [
+            "expected trial proceeds",
+            "purchase proceeds"
+          ],
+          "decision": "Choose a meaningful optimization signal when trials and purchases share an event."
+        }
+      ]
+    },
+    {
+      "id": "gessica-meta-2026-measurement",
+      "title": "Gessica Bicego: Meta attribution and incrementality: MMP, blended results and measurement by scale",
+      "author": "Gessica Bicego, fractional CMO",
+      "url": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-10-21",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta",
+        "facebook",
+        "attribution",
+        "mmp",
+        "blended",
+        "measurement",
+        "incrementality",
+        "incremental",
+        "geo",
+        "dashboard",
+        "roas",
+        "view through",
+        "cpa"
+      ],
+      "sourceSlides": [
+        17,
+        18,
+        26
+      ],
+      "recommendationPriority": {
+        "scope": "meta-ads",
+        "level": "high",
+        "basis": "User-designated priority source on 2026-11-06; editorial preference, not independent validation."
+      },
+      "coverage": "All 27 slides visually reviewed in Figma Slides on 2026-11-06, including visible presenter notes relevant to these sections. Source: RevenueCat App Growth Annual, dated October 21, 2026. No talk recording or account analytics reviewed. Visual follow-up: selected slides captured through Chrome on 2026-11-06, with black side margins removed and the rendered slide pixels and credits preserved.",
+      "summary": "Bicego triangulates Meta reports, mobile measurement partner (MMP) attribution and blended business results. She shows a 20–40% Meta–MMP gap; the visible speaker note explicitly says this comes from her accounts and is not an industry benchmark. She includes view-through in redirect-campaign analysis, especially video, while rejecting any single source as complete truth. Below roughly $5K/day she suggests a new-country advertising test, assessing incremental uplift and working backward to a profitable Meta-reported CPA. Above that level she advocates an internal dashboard with historical modeled ROAS per asset and platform, rather than decisions based on one platform’s view.",
+      "application": "Sauce synthesis: Compare attribution windows and denominators, then reconcile channel reports with paid cohorts and business totals. Design a geo test with a credible comparison and predeclared metric; use modeled asset ROAS only after validation.",
+      "limits": "The 20–40% gap is self-reported account experience. View-through does not prove causality. A country launch alone is not a controlled incrementality study; the comparison design is Sauce synthesis. The $5K/day boundary is a heuristic. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience.",
+      "visuals": [
+        {
+          "id": "gessica-attribution-triangulation",
+          "title": "Gessica Bicego: compare Meta, MMP and blended attribution",
+          "url": "https://gimmethesauce.com/research/gessica-meta-2026/attribution-triangulation.webp",
+          "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026?node-id=11009-693",
+          "sourceSlide": 17,
+          "basis": "self-reported",
+          "topics": [
+            "meta ads",
+            "attribution",
+            "MMP",
+            "blended",
+            "measurement",
+            "view-through",
+            "incrementality"
+          ],
+          "caption": "Gessica Bicego, slide 17: the 20–40% gap is her self-reported account experience, not an industry benchmark. Including view-through does not establish incremental impact.",
+          "publisher": "Gessica Bicego",
+          "speaker": "Gessica Bicego",
+          "stage": "acquisition",
+          "kind": "comparison",
+          "metrics": [
+            "Meta–MMP gap"
+          ],
+          "decision": "Reconcile attribution windows and business results before judging acquisition value."
+        }
+      ]
+    },
+    {
+      "id": "gessica-meta-2026-creative-testing",
+      "title": "Gessica Bicego: Meta creative testing budget: concept costs, iterations and small-budget alternatives",
+      "author": "Gessica Bicego, fractional CMO",
+      "url": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-10-21",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta",
+        "facebook",
+        "creative testing",
+        "concepts",
+        "iterations",
+        "test budget",
+        "cpa",
+        "small budget",
+        "variations",
+        "formula"
+      ],
+      "sourceSlides": [
+        21,
+        22,
+        23,
+        26
+      ],
+      "recommendationPriority": {
+        "scope": "meta-ads",
+        "level": "high",
+        "basis": "User-designated priority source on 2026-11-06; editorial preference, not independent validation."
+      },
+      "coverage": "All 27 slides visually reviewed in Figma Slides on 2026-11-06, including visible presenter notes relevant to these sections. Source: RevenueCat App Growth Annual, dated October 21, 2026. No talk recording or account analytics reviewed. Visual follow-up: selected slides captured through Chrome on 2026-11-06, with black side margins removed and the rendered slide pixels and credits preserved.",
+      "summary": "Bicego sizes the creative plan from affordable test spend and CPA. Slide 21 illustrates a $40 CPA, $480 per concept per day and $1,440 for three days, with 20% of spend allocated to testing. The table gives $50K monthly spend / $10K testing / about 7 concepts monthly / 2 weekly / $1,440 per test; $500K / $100K / 41 / 10 / $2,400; and $1M / $200K / 83 / 20 / $2,400. The larger rows use a different per-test cost without explaining the change. Her normal setup uses one testing campaign, one ad set per concept, 5–10 iterations and the same optimization event as business-as-usual. When unaffordable, she prefers fewer variants and multiple concepts per ad set; an upper-funnel proxy is a last resort because it can produce false positives. Slide 22 says the math weakens beyond $1M spent without specifying a period. The closing ladder’s 15+ weekly concepts above $300K also differs from the detailed table.",
+      "application": "Sauce synthesis: Calculate testing budget divided by an explicitly chosen cost per concept, distinguish concepts from variants, and round down for a hard budget. Preserve the production/test capacity constraint and adapt the structure to a small budget.",
+      "limits": "These are illustrative planning assumptions, not significance thresholds or guaranteed success rates. The source’s rounded counts, changing test cost and closing-ladder mismatch must not become a universal formula. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience.",
+      "visuals": [
+        {
+          "id": "gessica-creative-testing-budget",
+          "title": "Gessica Bicego: size creative testing from budget and CPA",
+          "url": "https://gimmethesauce.com/research/gessica-meta-2026/creative-testing-budget.webp",
+          "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026?node-id=11010-841",
+          "sourceSlide": 21,
+          "basis": "illustrative",
+          "topics": [
+            "meta ads",
+            "creative testing",
+            "testing budget",
+            "CPA",
+            "concepts",
+            "iterations",
+            "cost per test"
+          ],
+          "caption": "Gessica Bicego, slide 21: illustrative test planning, not statistical significance. The table changes from $1,440 to $2,400 per test without explanation; preserve that difference and the rounded counts.",
+          "publisher": "Gessica Bicego",
+          "speaker": "Gessica Bicego",
+          "stage": "acquisition",
+          "kind": "comparison",
+          "metrics": [
+            "monthly spend",
+            "testing budget",
+            "concepts per week",
+            "cost per test"
+          ],
+          "decision": "Calculate affordable concept tests before choosing variants and production volume."
+        }
+      ]
+    },
+    {
+      "id": "gessica-meta-2026-creative-capacity",
+      "title": "Gessica Bicego: Meta creative pipeline, fatigue and observed success rates",
+      "author": "Gessica Bicego, fractional CMO",
+      "url": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-10-21",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta",
+        "facebook",
+        "creative pipeline",
+        "creative volume",
+        "fatigue",
+        "winners",
+        "hit rate",
+        "success rate",
+        "production",
+        "capacity"
+      ],
+      "sourceSlides": [
+        20,
+        22
+      ],
+      "recommendationPriority": {
+        "scope": "meta-ads",
+        "level": "high",
+        "basis": "User-designated priority source on 2026-11-06; editorial preference, not independent validation."
+      },
+      "coverage": "All 27 slides visually reviewed in Figma Slides on 2026-11-06, including visible presenter notes relevant to these sections. Source: RevenueCat App Growth Annual, dated October 21, 2026. No talk recording or account analytics reviewed. Visual follow-up: selected slides captured through Chrome on 2026-11-06, with black side margins removed and the rendered slide pixels and credits preserved.",
+      "summary": "Bicego argues that a bigger media budget requires enough creative capacity to replace fading winners, and that the pipeline should be planned before raising spend. A spend/CPT chart supports her narrative but lacks the numeric axis detail needed to infer a causal effect size. Slide 22 shows seven monthly rows, January–July 2026: totals of 28, 14, 22, 17, 40, 51 and 32 concepts, with 7, 4, 4, 5, 12, 6 and 9 successes respectively. Displayed success rates range from 11.76% to 30%. These rows illustrate variability in one example; they do not establish a universal expected hit rate. She advises revisiting tested concept volume when creative success misses the target.",
+      "application": "Sauce synthesis: Budget for production as well as delivery. Track concept-level successes, total tests, CPA and downstream value by period; investigate fatigue, creative quality and the test design before merely increasing output.",
+      "limits": "The success definition, account identity, spend by month and causal controls are absent. Do not treat the example as a benchmark or promise that more creative production will scale profit. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience.",
+      "visuals": [
+        {
+          "id": "gessica-creative-capacity-spend",
+          "title": "Gessica Bicego: plan creative capacity before increasing spend",
+          "url": "https://gimmethesauce.com/research/gessica-meta-2026/creative-capacity-spend.webp",
+          "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026?node-id=11010-808",
+          "sourceSlide": 20,
+          "basis": "self-reported",
+          "topics": [
+            "meta ads",
+            "creative capacity",
+            "pipeline",
+            "fatigue",
+            "spend",
+            "CPT"
+          ],
+          "caption": "Gessica Bicego, slide 20: an anonymous spend/CPT example. Numeric value axes, account identity and a controlled comparison are absent; the chart cannot establish an effect size or causality.",
+          "publisher": "Gessica Bicego",
+          "speaker": "Gessica Bicego",
+          "stage": "acquisition",
+          "kind": "chart",
+          "metrics": [
+            "amount spent",
+            "cost per trial"
+          ],
+          "decision": "Plan a replacement pipeline for fading winners before raising the media budget."
+        },
+        {
+          "id": "gessica-creative-success-rates",
+          "title": "Gessica Bicego: monthly creative success rates vary",
+          "url": "https://gimmethesauce.com/research/gessica-meta-2026/creative-success-rates.webp",
+          "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026?node-id=11011-147",
+          "sourceSlide": 22,
+          "basis": "self-reported",
+          "topics": [
+            "meta ads",
+            "creative success rates",
+            "monthly concepts",
+            "success",
+            "testing volume",
+            "hit rate"
+          ],
+          "caption": "Gessica Bicego, slide 22: January–July 2026 example, 14–51 concepts monthly and 11.76–30% reported success. Success criteria, account and spend are undisclosed; this is not a universal hit rate.",
+          "publisher": "Gessica Bicego",
+          "speaker": "Gessica Bicego",
+          "stage": "acquisition",
+          "kind": "chart",
+          "metrics": [
+            "concepts tested",
+            "successes",
+            "success rate"
+          ],
+          "decision": "Use the account’s measured creative hit rate and total tests when planning capacity."
+        }
+      ]
     },
     {
       "id": "marcus-meta-workflows-2026-architecture",

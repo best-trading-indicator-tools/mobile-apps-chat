@@ -10,6 +10,7 @@ import shortFormArchive from '../content/research/shortformsavage-archive.json';
 import visualScenarios from '../content/research/founder-visual-scenarios.json';
 import visualProvenance from '../content/research/founder-visual-provenance.json';
 import marcusProvenance from '../content/research/marcus-meta-workflows-provenance.json';
+import gessicaVisualProvenance from '../content/research/gessica-meta-visual-provenance.json';
 import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
@@ -21,6 +22,59 @@ import { KNOWLEDGE } from '../src/data/knowledge.generated';
 
 const query = (focus: string, previous = '', app = '') => ({ focus, previous, app });
 const video = 'https://x.com/victorgu0/status/2117693795076854052';
+
+test('Gessica slide visuals preserve captured pixels, evidence limits and shared delivery', async () => {
+  const notes = sources.filter(note => note.id.startsWith('gessica-meta-2026-'));
+  assert.equal(notes.length, 11);
+  assert.equal(notes.flatMap(note => note.visuals).length, 6);
+  for (const asset of gessicaVisualProvenance.assets) {
+    const note = notes.find(note => note.id === asset.sourceId)!;
+    const visual = note.visuals.find(visual => visual.id === asset.visualId)!;
+    assert.ok(visual && 'sourceSlide' in visual && 'sourceUrl' in visual);
+    assert.equal(visual.sourceSlide, asset.sourceSlide);
+    assert.ok(note.sourceSlides?.includes(asset.sourceSlide));
+    assert.equal(visual.sourceUrl, asset.sourceUrl);
+    assert.ok(new URL(asset.sourceUrl).searchParams.get('node-id'));
+    assert.equal(visual.basis, asset.basis);
+    assert.equal(publicMediaUrl(visual.url), visual.url);
+    assert.match(visual.caption, /Gessica Bicego, slide/);
+    const bytes = await readFile(join(process.cwd(), asset.path));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.equal(metadata.width, asset.width);
+    assert.equal(metadata.height, asset.height);
+    assert.equal(metadata.format, 'webp');
+    assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
+    const selected = selectAnswerVisuals(query(asset.question));
+    assert.equal(selected[0]?.id, asset.visualId, asset.question);
+    const prose = retrieveMarketingKnowledge(asset.question);
+    assert.equal(prose[0]?.id, asset.sourceId);
+    assert.equal(prose[0].recommendationPriority?.level, 'high');
+    assert.ok(JSON.stringify(prose).length <= 8000);
+    const host = await executeIntegrationTool('get_persona_context', { slug: 'marc-louvion', question: asset.question }) as { sharedMarketing: { visuals: typeof selected } };
+    assert.deepEqual(host.sharedMarketing.visuals, selected);
+    const search = await executeIntegrationTool('search_visual_knowledge', { query: asset.question, publisher: 'Gessica Bicego' }) as { visuals: { id: string }[] };
+    assert.equal(search.visuals[0]?.id, asset.visualId);
+    for (const delivery of [undefined, 'voice'] as const) {
+      const web = buildChatPrompt(getFounder('marc-louvion')!, [{ role: 'user', content: asset.question }], 'normal', ['marc-louvion'], null, false, undefined, delivery);
+      assert.ok(web.context.includes(visual.url));
+      assert.ok(web.context.includes(visual.caption));
+    }
+  }
+  for (const question of ['Fix my HTML meta tags', 'How do I find my first SaaS customers?', 'How do I grow organically on Instagram?']) {
+    assert.ok(!selectAnswerVisuals(query(question, 'Gessica Meta ads spend ladder')).some(visual => visual.id.startsWith('gessica-')));
+  }
+  const visuals = notes.flatMap(note => note.visuals);
+  assert.match(visuals.find(v => v.id === 'gessica-attribution-triangulation')!.caption, /not an industry benchmark/);
+  assert.match(visuals.find(v => v.id === 'gessica-creative-testing-budget')!.caption, /without explanation/);
+  assert.match(visuals.find(v => v.id === 'gessica-monthly-spend-ladder')!.caption, /does not match slide 21/);
+  const response = await apiPost(new Request('http://localhost/api/integrations', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ tool: 'search_visual_knowledge', arguments: { publisher: 'Gessica Bicego', limit: 8 } }),
+  }));
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).visuals.length, 6);
+});
 
 test('Marcus workflows remain shared and available across website, voice, MCP and HTTP', async () => {
   const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => d.sourceId.startsWith('marcus-meta-workflows-2026-'));
@@ -474,7 +528,7 @@ test('ordinary questions retrieve useful visuals without requiring a founder nam
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 109);
+  assert.equal(allVisuals.length, 115);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {

@@ -158,6 +158,9 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   // Saved marketing goals cannot pull video advice into an unrelated new question.
   const continuation = /^(?:and\s+)?(?:what next|what about (?:that|this)|tell me more|go on|continue|how (?:so|would (?:i|we) do (?:that|this))|give me (?:an )?example)[?.!\s]*$/i.test(input.focus.trim());
   const question = continuation ? input.previous : input.focus;
+  // Follow-ups keep the actual topic as the primary ranking signal. Expanded
+  // history alone can otherwise let a newly illustrated topic displace it.
+  const rankingQuery = continuation ? { ...input, focus: question, previous: '' } : input;
   const active = new Set(knowledgeTokens(question).filter(term => !['mobile', 'saas', 'business'].includes(term)));
   const metaAds = isMetaAdsQuestion(question);
   // A video's retention or script score should not activate for app churn or code.
@@ -177,12 +180,12 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   })) : [];
   // Reserve the first slot for the best matching user-prioritized source within
   // its channel. Keep other perspectives, URL deduplication and the same budget.
-  const preferred = retrieveKnowledge(eligible.filter(note => note.recommendationPriority?.level === 'high'), input, Math.max(0, maxChars - 2)).slice(0, 1);
+  const preferred = retrieveKnowledge(eligible.filter(note => note.recommendationPriority?.level === 'high'), rankingQuery, Math.max(0, maxChars - 2)).slice(0, 1);
   const exampleBudget = Math.max(0, maxChars - JSON.stringify(preferred).length - 1);
-  const examples = retrieveKnowledge(fitted.filter(note => !preferred.some(p => p.url === note.url)), input, exampleBudget).slice(0, 2 - preferred.length);
+  const examples = retrieveKnowledge(fitted.filter(note => !preferred.some(p => p.url === note.url)), rankingQuery, exampleBudget).slice(0, 2 - preferred.length);
   const leading = [...preferred, ...examples];
   const remaining = Math.max(0, maxChars - JSON.stringify(leading).length - 1);
-  const selected = [...leading, ...retrieveKnowledge(eligible.filter(note => !leading.some(example => example.url === note.url)), input, remaining)].slice(0, 3);
+  const selected = [...leading, ...retrieveKnowledge(eligible.filter(note => !leading.some(example => example.url === note.url)), rankingQuery, remaining)].slice(0, 3);
   return selected.map(note => eligible.find(document => document.id === note.id)!);
 }
 
