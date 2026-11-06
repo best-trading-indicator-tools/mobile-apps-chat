@@ -29,8 +29,10 @@ export type ChatRequest = {
   maxOutputTokens?: number;
   // Short routing requests should return JSON without DeepSeek's default high-effort thinking.
   fastJson?: boolean;
+  // Output format is independent of reasoning; audits need both.
+  jsonOutput?: boolean;
   backgroundTask?: boolean;
-  // Planning reviews can use bounded thinking while utility calls stay fast.
+  // Claim audits can use bounded thinking while utility calls stay fast.
   reviewReasoning?: boolean;
   // Checked replies own a bounded retry budget instead of stacking SDK retries.
   maxRetries?: number;
@@ -152,7 +154,7 @@ async function* streamCompletions(provider: "deepseek" | "gemini", req: ChatRequ
       ? { thinking: { type: 'enabled' }, reasoning_effort: 'high' }
       : (req.fastJson || req.backgroundTask || req.effort === 'low') && provider === 'deepseek'
         ? { thinking: { type: 'disabled' } } : {}),
-    ...(req.fastJson && provider === "deepseek" ? { response_format: { type: "json_object" as const } } : {}),
+    ...((req.fastJson || req.jsonOutput) && provider === "deepseek" ? { response_format: { type: "json_object" as const } } : {}),
     stream: true,
     ...(req.onUsage ? { stream_options: { include_usage: true } } : {}),
   }, { signal: req.signal });

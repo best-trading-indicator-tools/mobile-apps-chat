@@ -172,7 +172,8 @@ export async function* streamCheckedChat(provider: ProviderId, request: ChatRequ
   let auditIssue: string | undefined;
   const reviewRequest = (draft: string, findings: Finding[]): ChatRequest => ({ ...request, context: groundedContext, backgroundTask: true,
     persona: 'You are the evidence editor for Sauce. The mentor_reference supplies source, style and format reference, not your identity. Audit claims rather than endorsing a confident mentor voice.',
-    fastJson: true, reviewReasoning: false, effort: 'low', maxOutputTokens: 6000, maxRetries: 0,
+    fastJson: false, jsonOutput: true, reviewReasoning: calls < 2, effort: calls < 2 ? 'medium' : 'low',
+    maxOutputTokens: calls < 2 ? 16000 : 6000, maxRetries: 0,
     mode: ANSWER_REVIEW,
     messages: [...request.messages, { role: 'user' as const, content: REVIEW_TASK
       + JSON.stringify({ originalQuestion: reviewEvidence.question, draft, deterministicFindings: findings,

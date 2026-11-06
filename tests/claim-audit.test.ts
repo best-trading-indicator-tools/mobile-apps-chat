@@ -34,7 +34,7 @@ for (const provider of ['deepseek', 'openai', 'grok', 'anthropic', 'gemini'] as 
     };
     for await (const text of streamCheckedChat(provider, req, { stream })) output.push(text);
     assert.deepEqual(output, ['Usage rose, but benefit is not yet established. Check retention next.']);
-    assert.equal(calls.length, 2); assert.equal(calls[1].fastJson, true); assert.equal(calls[1].maxOutputTokens, 6000);
+    assert.equal(calls.length, 2); assert.equal(calls[1].fastJson, false); assert.equal(calls[1].jsonOutput, true); assert.equal(calls[1].reviewReasoning, true); assert.equal(calls[1].maxOutputTokens, 16000);
     assert.doesNotMatch(output[0], /issues|replacement|observation does not/);
   });
 }

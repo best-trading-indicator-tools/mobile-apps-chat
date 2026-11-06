@@ -34,7 +34,7 @@ test('planning returns a reviewed ordinary answer on the selected model without 
   };
   const output: string[] = [];
   for await (const text of streamCheckedChat('deepseek', req, { stream: mockAuditStream(stream), originalConversation: turns })) output.push(text);
-  assert.deepEqual(output, [answer]); assert.equal(calls.length, 2); assert.equal(calls[1].fastJson, true); assert.equal(calls[1].reviewReasoning, false);
+  assert.deepEqual(output, [answer]); assert.equal(calls.length, 2); assert.equal(calls[1].jsonOutput, true); assert.equal(calls[1].fastJson, false); assert.equal(calls[1].reviewReasoning, true);
   const content = calls[1].messages.at(-1)!.content;
   const review = JSON.parse(content.slice(content.indexOf('{')));
   assert.equal(review.originalQuestion, question);
@@ -85,10 +85,11 @@ test('DeepSeek adapter supports bounded thinking and fast JSON while reasoning s
   try {
     for (const fastJson of [false, true]) {
       let answer = '';
-      for await (const text of providerStream('deepseek', { apiKey: 'synthetic-key', model: 'deepseek-v4-pro', persona: 'Mentor', mode: 'Normal', effort: 'low', backgroundTask: true, reviewReasoning: true, fastJson, messages: [{ role: 'user', content: 'Plan this.' }] })) answer += text;
+      for await (const text of providerStream('deepseek', { apiKey: 'synthetic-key', model: 'deepseek-v4-pro', persona: 'Mentor', mode: 'Normal', effort: 'low', backgroundTask: true, reviewReasoning: true, fastJson, jsonOutput: true, messages: [{ role: 'user', content: 'Plan this.' }] })) answer += text;
       assert.equal(answer, 'Finished answer.');
     }
     assert.deepEqual(bodies[0].thinking, { type: 'enabled' });
+    assert.deepEqual(bodies[0].response_format, { type: 'json_object' });
     assert.equal(bodies[0].reasoning_effort, 'high');
     assert.equal(bodies[0].max_tokens, 16000);
     assert.deepEqual(bodies[1].thinking, { type: 'disabled' });
