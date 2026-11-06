@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { answerFindings, streamCheckedChat } from '../src/lib/answer-quality';
+import { answerFindings, answerReviewEvidence, streamCheckedChat } from '../src/lib/answer-quality';
 import { KNOWLEDGE_CONFLICT_GUIDANCE, requestedWordLimit, visibleWordCount } from '../src/lib/answer-guidance';
 import { relevantAppMemories, type AppMemory } from '../src/lib/app-memory';
 import { decisionContext } from '../src/lib/decision-context';
@@ -100,6 +100,32 @@ test('holds the bad draft, reviews on the same model, and only releases correcte
   assert.equal(calls.length, 2); assert.ok(calls.every(c => c.model === request.model));
   assert.match(calls[1].messages.at(-1)!.content, /deterministicFindings/);
   assert.ok(!JSON.stringify(calls[1].messages).includes(request.apiKey));
+});
+
+test('a multi-decision evidence request carries the actual omitted cases into review', async () => {
+  const question = 'Should we shorten onboarding, replace the 3-day free trial with a paid introduction, add ads for non-payers, or move where the paywall appears? Compare the evidence from the library.';
+  const prompt = buildChatPrompt(getFounder('marc-louvion')!, [{ role: 'user', content: question }], 'normal', ['marc-louvion'], null);
+  const req = { ...request, ...prompt, messages: [{ role: 'user' as const, content: question }] };
+  const evidence = answerReviewEvidence(req);
+  assert.equal(evidence.required.length, 4);
+  assert.ok(evidence.selectedEvidence.every(n => n.summary && n.limits && n.author && n.url));
+  const calls: ChatRequest[] = [];
+  const stream: typeof streamChat = async function* (_provider, data) {
+    calls.push(data);
+    if (calls.length === 1) yield 'One practitioner reported a revenue gain. Try the paid introduction.';
+    else yield evidence.required.map(n => `[Relevant ${n.decision} case](${n.source}) has limited transferability.`).join('\n');
+  };
+  for await (const delta of streamCheckedChat('deepseek', req, { stream })) assert.ok(delta.includes('case'));
+  const reviewData = calls[1].messages.at(-1)!.content;
+  for (const item of evidence.required) assert.ok(reviewData.includes(item.source));
+  assert.match(reviewData, /originalQuestion/);
+  assert.match(reviewData, /Do not omit/);
+});
+
+test('an evidence review cannot silently return the same uncited historical assertion', async () => {
+  const req = { ...request, messages: [{ role: 'user' as const, content: 'Cite your public pricing experience and explain its limits.' }], context: 'Verified pricing source https://example.com/pricing' };
+  const stream: typeof streamChat = async function* () { yield 'I raised prices and reported higher revenue, so keep the price.'; };
+  await assert.rejects(async () => { for await (const _ of streamCheckedChat('deepseek', req, { stream })) void _; }, /source checks/);
 });
 test('a failed review, unresolved error or cancellation never displays the unchecked draft', async () => {
   for (const failure of ['provider', 'unresolved', 'empty', 'abort']) {
