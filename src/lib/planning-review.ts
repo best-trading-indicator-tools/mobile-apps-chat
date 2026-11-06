@@ -49,14 +49,17 @@ const equal = (a: number, b: number) => Math.abs(a - b) <= 1e-8 * Math.max(1, Ma
 
 /** Validate a compact decision record, not hidden reasoning or a self-awarded score.
  * Semantic relevance still needs the model; structural contradictions cannot pass. */
-export function readPlanningReview(raw: string, sources: PlanningEvidence[], question: string): { answer: string; findings: PlanningFinding[]; record?: PlanningReview } {
+export function readPlanningReview(raw: string, sources: PlanningEvidence[], question: string): { answer: string; findings: PlanningFinding[]; record?: PlanningReview; diagnostics: Record<string, number> } {
   let data: unknown;
   try { data = JSON.parse(raw.trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '')); } catch { /* Return a fixed finding, never the unchecked envelope. */ }
   const parsed = schema.safeParse(data);
   if (!parsed.success) {
     // Only schema paths/codes, never raw output, are echoed into the private repair request.
     const fields = parsed.error.issues.slice(0, 10).map(i => `${i.path.join('.') || 'root'}: ${i.code}`).join('; ');
-    return { answer: '', findings: [{ kind: 'planning', detail: `Return the complete planning JSON record with every required array and the finished answer string. The previous record was missing or malformed. Invalid fields: ${fields}. Omit inapplicable optional keys instead of setting them to null.` }] };
+    const diagnostics: Record<string, number> = { json_format: data === undefined ? 1 : 0, schema_errors: parsed.error.issues.length };
+    for (const field of ['quantities', 'allocations', 'comparisons', 'decisions', 'timing', 'assumptions', 'constraints', 'answer']) diagnostics[`schema_${field}`] = parsed.error.issues.filter(i => i.path[0] === field).length;
+    for (const expected of ['string', 'number', 'array', 'object']) diagnostics[`expected_${expected}`] = parsed.error.issues.filter(i => i.code === 'invalid_type' && i.expected === expected).length;
+    return { answer: '', diagnostics, findings: [{ kind: 'planning', detail: `Return the complete planning JSON record with every required array and the finished answer string. The previous record was missing or malformed. Invalid fields: ${fields}. Omit inapplicable optional keys instead of setting them to null.` }] };
   }
   const r = parsed.data;
   const findings: PlanningFinding[] = [];
@@ -134,7 +137,8 @@ export function readPlanningReview(raw: string, sources: PlanningEvidence[], que
   const explicit = question.split(/(?<=[.!?])\s+/).filter(s => /\b(?:no new|without|exactly|only|must|cannot|can't|do not|don't|at most|no more than)\b/i.test(s) && !/\b(?:words?|mots?)\b/i.test(s));
   for (const s of explicit) if (!r.constraints.some(c => normalized(s).includes(normalized(c.evidence.quote)))) fail(`Account for this current user constraint: ${s.slice(0, 400)}`);
   for (const n of new Set(numbers(question))) if (!r.quantities.some(q => q.basis === 'user' && q.value !== null && equal(q.value, n))) fail(`Preserve the user-supplied quantity ${n} with its actual population/unit; don't replace it with an inferred cohort.`);
-  return { answer: r.answer, findings, record: r };
+  const checks = { quote: /exact user quote|quoted earlier proposal/, label: /copy the population/, quantity: /Preserve the user-supplied quantity/, constraint: /current user constraint|user constraint needs/i, timing: /observation cannot finish/, boundary: /decision ranges|decision rules|count decision/, calculation: /calculation|unknown inputs|dependency/, comparison: /threshold result|comparison|establish that a threshold/, allocation: /allocat|subset/, assumption: /visibly qualify/ };
+  return { answer: r.answer, findings, record: r, diagnostics: { structural_errors: findings.length, ...Object.fromEntries(Object.entries(checks).map(([key, re]) => [key, findings.filter(f => re.test(f.detail)).length])) } };
 }
 
 export const PLANNING_REVIEW_PROTOCOL = `PLANNING OUTPUT CONTRACT

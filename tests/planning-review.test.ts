@@ -106,3 +106,13 @@ test('cost preview includes planning-record input without adding a model call or
   assert.ok(planning.inputTokens > ordinary.inputTokens && planning.high! > ordinary.high!);
   assert.equal(estimateTextReply('deepseek', 'deepseek-v4-pro', 'persona', 'context', now, true, 18000).low, null);
 });
+
+
+test('failure diagnostics contain only fixed numeric counters, never the question or answer', () => {
+  const malformed = readPlanningReview('{"answer": 123}', sources, question);
+  assert.equal(malformed.diagnostics.expected_string, 1);
+  assert.ok(Object.values(malformed.diagnostics).every(n => typeof n === 'number'));
+  const invalid = record(); invalid.comparisons[0].result = false;
+  assert.equal(check(invalid).diagnostics.comparison, 1);
+  assert.ok(!JSON.stringify(check(invalid).diagnostics).includes('people'));
+});

@@ -109,6 +109,7 @@ export type AnswerQualityOptions = {
   wordLimit?: number;
   originalQuestion?: string;
   planningConversation?: ChatTurn[];
+  onPlanningDiagnostics?: (counts: Record<string, number>) => void;
   onChecking?: () => void;
   onRepairing?: () => void;
   onNotice?: (notice: AnswerNotice) => void;
@@ -194,6 +195,7 @@ export async function* streamCheckedChat(provider: ProviderId, request: ChatRequ
       throw failure(error, true);
     }
     const planning = structuredPlanning ? readPlanningReview(final, planSources, reviewEvidence.question) : undefined;
+    if (planning?.findings.length) options.onPlanningDiagnostics?.(planning.diagnostics);
     const rawReview = final;
     if (planning) final = planning.answer;
     const unresolved = [...(planning && !planning.answer ? [] : inspect(final)), ...(planning?.findings || [])];
