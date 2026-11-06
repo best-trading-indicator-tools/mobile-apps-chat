@@ -5,6 +5,7 @@ import { Chat } from "@/components/Chat";
 import { getFounder, PERSONA_ROSTER } from "@/lib/founders";
 import { publishedArticles } from '@/lib/blog';
 import { mentorFieldNotes } from '@/lib/blog-navigation';
+import { teamStartersFor } from '@/lib/team-prompt-catalog';
 
 export function generateStaticParams() {
   return PERSONA_ROSTER.map((f) => ({ slug: f.slug }));
@@ -51,5 +52,5 @@ async function FounderChat({ params }: { params: Promise<{ slug: string }> }) {
   if (!founder) notFound();
   const articles = await publishedArticles();
   const guides = mentorFieldNotes(articles, slug);
-  return <Chat key={slug} founder={founder} roster={PERSONA_ROSTER} guides={guides} attributionArticles={articles.map(article => article.slug)} />;
+  return <Chat key={slug} founder={founder} roster={PERSONA_ROSTER} guides={guides} attributionArticles={articles.map(article => article.slug)} teamStarters={teamStartersFor(slug)} />;
 }

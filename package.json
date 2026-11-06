@@ -24,7 +24,7 @@
     "answers:check": "node --conditions=react-server --import tsx --test tests/answer-quality.test.ts tests/mentors.test.ts tests/app-profiles.test.ts tests/marketing-knowledge.test.ts tests/product-cases.test.ts tests/context-cost.test.ts",
     "answers:evaluate": "node --conditions=react-server --import tsx scripts/evaluate-answer-quality.mts",
     "integrations:sync": "node scripts/build-blog.mjs && node --conditions=react-server --import tsx scripts/sync-integration-reference.mts",
-    "integrations:check": "npm run integrations:sync -- --check && node --conditions=react-server --import tsx --test tests/integrations.test.ts tests/integration-sponsors.test.ts",
+    "integrations:check": "npm run integrations:sync -- --check && node --conditions=react-server --import tsx --test tests/integrations.test.ts tests/integration-sponsors.test.ts tests/team-starters.test.ts",
     "voice:prepare": "node --import tsx scripts/prepare-mentor-voice.mts",
     "voice:check": "node --conditions=react-server --import tsx --test tests/voice.test.ts tests/call-routing.test.ts tests/voice-call.test.ts tests/voice-worker.test.ts tests/prepared-voices.test.ts tests/voice-cost.test.ts tests/voice-stream.test.ts tests/provider-completion.test.ts",
     "dev:voice": "vercel dev",

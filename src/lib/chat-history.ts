@@ -43,6 +43,7 @@ export type Conversation = {
   messages: HistoryMessage[];
   draft: string;
   entry?: 'mobile_roast_v1';
+  promptExampleId?: string;
   contentSource?: ContentAttribution;
   appProfileId?: string | null;
   mentorSlugs?: string[];
@@ -108,6 +109,7 @@ function parseConversation(raw: string | null, slugs: Set<string>): Conversation
     id: value.id, slug: value.slug, messages, draft,
     ...(cleanContentAttribution(value.contentSource) ? { contentSource: cleanContentAttribution(value.contentSource) } : {}),
     ...(value.entry === 'mobile_roast_v1' ? { entry: value.entry } : {}),
+    ...(typeof value.promptExampleId === 'string' && /^[a-z0-9-]{1,80}$/.test(value.promptExampleId) ? { promptExampleId: value.promptExampleId } : {}),
     ...(Array.isArray(value.mentorSlugs) ? { mentorSlugs: savedMentors(value.mentorSlugs, value.slug, slugs) } : {}),
     ...(value.appProfileId === null || (typeof value.appProfileId === "string" && /^[\w-]{1,100}$/.test(value.appProfileId)) ? { appProfileId: value.appProfileId } : {}),
     title: (value.renamed === true || value.generatedTitle === true) && typeof value.title === "string" && value.title.trim() ? value.title.slice(0, 100) : conversationTitle(messages),
@@ -193,10 +195,10 @@ export class ChatHistory {
     this.publish([...this.snapshot.conversations.filter(item => !(item.slug === chat.slug && item.id === chat.id)), chat], error);
   }
 
-  create(slug: string, mode: ModeId, appProfileId?: string | null, starter?: { entry?: 'mobile_roast_v1'; draft: string; contentSource?: ContentAttribution }) {
+  create(slug: string, mode: ModeId, appProfileId?: string | null, starter?: { entry?: 'mobile_roast_v1'; draft: string; promptExampleId?: string; contentSource?: ContentAttribution }) {
     if (!this.slugs.has(slug)) throw new Error("Unknown persona");
     const time = this.now();
-    const chat: Conversation = { id: this.makeId(), slug, appProfileId: appProfileId || null, title: "New chat", renamed: false, createdAt: time, updatedAt: time, mode, messages: [], draft: starter?.draft || "", ...(starter?.entry ? { entry: starter.entry } : {}), ...(cleanContentAttribution(starter?.contentSource) ? { contentSource: cleanContentAttribution(starter?.contentSource) } : {}) };
+    const chat: Conversation = { id: this.makeId(), slug, appProfileId: appProfileId || null, title: "New chat", renamed: false, createdAt: time, updatedAt: time, mode, messages: [], draft: starter?.draft || "", ...(starter?.entry ? { entry: starter.entry } : {}), ...(starter?.promptExampleId && /^[a-z0-9-]{1,80}$/.test(starter.promptExampleId) ? { promptExampleId: starter.promptExampleId } : {}), ...(cleanContentAttribution(starter?.contentSource) ? { contentSource: cleanContentAttribution(starter?.contentSource) } : {}) };
     this.save(chat);
     return chat;
   }

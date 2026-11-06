@@ -43,6 +43,7 @@ import { recordConversationUsage } from "@/lib/conversation-usage";
 import { releasedContentAttribution } from '@/lib/content-attribution';
 import { recordChatEngagement } from '@/lib/chat-engagement';
 import { hasRoastPlaceholders, openRoastStarter, ROAST_ENTRY } from '@/lib/roast-entry';
+import { openTeamStarter, type TeamStarter } from '@/lib/team-starters';
 import { countUsage } from "@/lib/usage";
 import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
 import { prepareAppContext } from "@/lib/app-profile-media";
@@ -75,7 +76,7 @@ function getRecognition(): (new () => Recognition) | null {
   return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
 }
 
-export function Chat({ founder, roster, guides = [], attributionArticles = [] }: { founder: Founder; roster: Founder[]; guides?: FieldNote[]; attributionArticles?: string[] }) {
+export function Chat({ founder, roster, guides = [], attributionArticles = [], teamStarters = [] }: { founder: Founder; roster: Founder[]; guides?: FieldNote[]; attributionArticles?: string[]; teamStarters?: TeamStarter[] }) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const slugs = useMemo(() => roster.map(persona => persona.slug), [roster]);
@@ -86,6 +87,7 @@ export function Chat({ founder, roster, guides = [], attributionArticles = [] }:
   const requestedId = searchParams.get("chat");
   const urlMode = searchParams.get("mode");
   const roastStarter = searchParams.get('starter') === 'free-roast' && founder.slug === 'marc-louvion';
+  const teamStarter = teamStarters.find(example => example.id === searchParams.get('team') && example.mentors[0] === founder.slug);
   const defaultMode: ModeId = MODES.some(mode => mode.id === urlMode) ? urlMode as ModeId : isPaywallExpert(founder) ? "roast" : "normal";
   const chats = personaConversations(snapshot, founder.slug);
   const active = chats.find(chat => chat.id === requestedId);
@@ -93,6 +95,11 @@ export function Chat({ founder, roster, guides = [], attributionArticles = [] }:
   useEffect(() => {
     if (!snapshot.ready || !apps.ready || active) return;
     const repository = getChatHistory(slugs);
+    if (teamStarter) {
+      const chat = openTeamStarter(repository, teamStarter, apps.defaultId);
+      router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
+      return;
+    }
     if (roastStarter) {
       const chat = openRoastStarter(repository);
       router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
@@ -103,7 +110,7 @@ export function Chat({ founder, roster, guides = [], attributionArticles = [] }:
     const chat = existing ?? repository.create(founder.slug, defaultMode, apps.defaultId);
     if (urlMode && existing) repository.update(chat.slug, chat.id, { messages: chat.messages, draft: chat.draft, mode: defaultMode });
     router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
-  }, [snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, roastStarter, slugs, router]);
+  }, [snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, roastStarter, teamStarter, slugs, router]);
 
   const selectChat = useCallback((chat: Conversation) => {
     router.push(`/chat/${chat.slug}?chat=${chat.id}`, { scroll: false });

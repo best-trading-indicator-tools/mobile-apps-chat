@@ -4,6 +4,7 @@ export const PROMPT_CATEGORIES = [
   { id: 'growth', label: 'Growth & creators' },
   { id: 'product', label: 'Onboarding & pricing' },
   { id: 'retention', label: 'Retention & focus' },
+  { id: 'acquisitions', label: 'Buy & sell apps' },
   { id: 'data', label: 'With your data' },
 ] as const;
 
@@ -14,6 +15,14 @@ export type PromptExample = {
   category: PromptCategory;
   mentors: string[];
   text: string;
+  /** Website draft uses the same team, with direct assignments and no connector instructions. */
+  chat?: {
+    label: string;
+    question: string;
+    roles: string[];
+    outcome: string;
+    context: string;
+  };
   icon?: string;
   /** Data tools the user connects in their own assistant, by DATA_SOURCES id. */
   sources?: DataSourceId[];
@@ -66,11 +75,17 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
     text: 'What have apps or SaaS products like mine tried? Find comparable products in the Sauce case library. Explain what each team did, who it served and which outcomes were reported. Cite the original sources. My niche, audience and decision: [add context].',
   },
   {
+    id: 'acquisition-review', label: 'Should I buy this app?', category: 'acquisitions', mentors: ['andrew-gazdecki', 'david-attias'],
+    text: 'Use Sauce with Andrew Gazdecki and David Attias to assess an app or SaaS acquisition. Andrew Gazdecki: normalized earnings, valuation and cash versus conditional payments. David Attias: mobile-app diligence, store transfers and the handover. Separate seller claims from verified evidence, flag the deal-breakers and give me the five questions to resolve before an offer. If I am selling, apply the same checks to my asking price and sale preparation. My business, buyer or seller role, financials and proposed terms: [add context].',
+    chat: { label: 'Buy or sell an app', question: 'Is this app worth the asking price?', roles: ['Test the valuation and deal terms.', 'Check diligence, transfers and handover.'], outcome: 'Separate verified facts from claims. Give me the deal-breakers and five questions to resolve before an offer. If I am selling, use the same checks to prepare my exit.', context: 'My app or SaaS, whether I am buying or selling, financials and proposed terms' },
+  },
+  {
     id: 'creator-strategy', label: 'Creator strategy', category: 'launch', mentors: ['julia-pintar', 'marc-louvion'],
     text: 'Use Sauce to review my creator strategy with Julia Pintar and Marc Louvion. Julia: improve the creator brief and measurement. Marc: challenge whether the offer is clear enough to sell. Give me distinct perspectives, sourced examples and a first test. My product and current plan: [add context].',
   },
   {
     id: 'indie-shark-tank', label: 'Indie Shark Tank', category: 'validate', mentors: ['pieter-levels', 'marc-louvion', 'jacob-rodri'],
+    chat: { label: 'Validate an idea', question: 'Is this idea worth a weekend of my life?', roles: ['Cut it to the smallest useful product.', 'Challenge the reason someone would pay.', 'Check demand and competing apps.'], outcome: 'Give me distinct verdicts, then one cheap test to run before I build. Say what evidence would change your mind.', context: 'My idea, audience, skills and constraints' },
     text: 'Build my three-mentor Shark Tank with Sauce. Pieter Levels: cut the idea to a small MVP. Marc Louvion: challenge the path to my first paying customers. Jacob Rodri: inspect the demand and competing apps. Give each a separate verdict, then help me choose what to test first. My pitch: [add context].',
   },
   {
@@ -79,10 +94,12 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
   },
   {
     id: 'ugc-growth-team', label: 'Your UGC growth team', category: 'growth', mentors: ['julia-pintar', 'matt-gittleson', 'david-park'],
+    chat: { label: 'Grow with creators', question: 'How do I turn creator views into paying users?', roles: ['Choose creators and sharpen the brief.', 'Build a repeatable demo and coaching plan.', 'Connect the content to the right buyer.'], outcome: 'Build one coordinated two-week test: the brief, the format, the budget and the result that earns another round.', context: 'My product, audience, current results and budget' },
     text: 'Use Sauce with three mentors to build my UGC plan. Julia Pintar: creator selection and a clear brief. Matt Gittleson: repeatable demo formats and creator coaching. David Park: positioning and the path from views to paying users. Finish with one coordinated two-week test. My product, audience and budget: [add context].',
   },
   {
     id: 'retention-rescue', label: 'Retention rescue', category: 'retention', mentors: ['jesse-venticinque', 'guillem-ros', 'matt-moss'],
+    chat: { label: 'Keep users coming back', question: 'People try my app. Why don’t they come back?', roles: ['Find where users miss the first value.', 'Test whether the product stays useful.', 'Examine the reason to return and share.'], outcome: 'Separate evidence from hypotheses. Choose one retention test and explain what to measure before adding more features.', context: 'My product, activation funnel, cohorts and customer feedback' },
     text: 'Use Sauce in Deep dive mode to understand why users leave. Jesse Venticinque: activation and product research. Guillem Ros: recurring utility and community. Matt Moss: the reason to come back and share. Separate what my data shows from hypotheses, then propose a focused retention test. My cohorts and feedback: [add context].',
   },
   {
@@ -91,6 +108,7 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
   },
   {
     id: 'launch-team', label: 'Your launch team', category: 'launch', mentors: ['matt-epstein', 'david-attias', 'sarah-perl'],
+    chat: { label: 'Plan a launch', question: 'What would make someone stop and watch my launch?', roles: ['Shape the story and video structure.', 'Find the demo that works with sound off.', 'Connect the promise to the audience.'], outcome: 'Turn the three perspectives into one launch concept, three hooks and a practical shot list. Use only claims my product can support.', context: 'My app or SaaS, audience, launch goal and available footage' },
     text: 'Build my launch with three Sauce mentors. Matt Epstein: the story and video structure. David Attias: a product demo people understand with the sound off. Sarah Perl: the audience need and emotional value. Turn their distinct perspectives into a launch concept, three hooks and a shot list. My app or SaaS: [add context].',
   },
   {
@@ -131,6 +149,7 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
   },
   {
     id: 'paywall-team', label: 'Three eyes on your paywall', category: 'product', mentors: ['jake-mor', 'vahe-baghdasaryan', 'apple-reviewer'],
+    chat: { label: 'Improve a paywall', question: 'What should I change on this paywall, if anything?', roles: ['Review the offer and conversion hypothesis.', 'Check pricing and the experiment design.', 'Identify applicable App Store rule risks.'], outcome: 'Keep what works, review the dismissal flow, and rank supported changes. Finish with one experiment and its guardrail metric.', context: 'My iOS screenshots, audience, plans, trial terms and conversion numbers' },
     text: 'Review my iOS paywall with three Sauce perspectives. Jake Mor: the offer and conversion hypothesis. Vahe Baghdasaryan: pricing, lifecycle context and experiment design. Apple App Review: the applicable guideline risks. Review the dismissal flow too, keep what works and rank supported changes. My screenshots, plans and trial terms: [add context].',
   },
   {

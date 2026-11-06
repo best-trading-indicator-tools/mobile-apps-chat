@@ -102,7 +102,13 @@ test('public catalog and filtered tools use the canonical roster without model c
     assert.equal(capabilities.sponsorship.maximumPerConversation, 1);
     assert.equal(capabilities.sponsorship.frequencyOwner, 'host');
     assert.equal(capabilities.promptExamples.tool, 'list_prompt_examples');
-    const prompts = await (await apiPost(apiRequest('list_prompt_examples', { limit: 40 }))).json();
+    assert.equal(capabilities.promptExamples.websiteTeams.url, 'https://gimmethesauce.com/#mentor-teams');
+    assert.match(capabilities.promptExamples.websiteTeams.boundary, /browser/i);
+    const acquisitions = await (await apiPost(apiRequest('list_prompt_examples', { category: 'acquisitions' }))).json();
+    assert.equal(acquisitions.examples.length, 1);
+    assert.deepEqual(acquisitions.examples[0].mentors, ['andrew-gazdecki', 'david-attias']);
+    assert.equal(acquisitions.examples[0].websiteChatUrl, 'https://gimmethesauce.com/chat/andrew-gazdecki?team=acquisition-review');
+    const prompts = await (await apiPost(apiRequest('list_prompt_examples', { limit: 50 }))).json();
     assert.equal(prompts.total, capabilities.promptExamples.total);
     assert.equal(prompts.examples.length, prompts.total);
     assert.equal(new Set(prompts.examples.map((example: { id: string }) => example.id)).size, prompts.total);
@@ -120,7 +126,7 @@ test('public catalog and filtered tools use the canonical roster without model c
       assert.match(example.text, /send Sauce only a short topic/);
     }
     assert.match(prompts.contextTemplate, /send Sauce only a short topic/);
-    for (const args of [{ category: 'invented' }, { limit: 41 }, { threeMentorsOnly: 'yes' }, { apiKey: 'must-not-be-accepted' }]) {
+    for (const args of [{ category: 'invented' }, { limit: 51 }, { threeMentorsOnly: 'yes' }, { apiKey: 'must-not-be-accepted' }]) {
       assert.equal((await apiPost(apiRequest('list_prompt_examples', args))).status, 400);
     }
     assert.equal(capabilities.team.websiteMaximum, 8);

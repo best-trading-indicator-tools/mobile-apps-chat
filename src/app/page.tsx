@@ -11,6 +11,8 @@ import { DemoVideo } from "@/components/DemoVideo";
 import { VoiceModeSection } from '@/components/VoiceModeSection';
 import { ROAST_ENTRY_URL } from '@/lib/roast-entry';
 import { ToolsMenu } from '@/components/ToolsMenu';
+import { MentorTeamPrompts } from '@/components/MentorTeamPrompts';
+import { websiteTeamPrompts } from '@/lib/team-prompt-catalog';
 
 const MODE_SAMPLES: Record<ModeId, string> = {
   normal: "Post 3 slideshows a day on 5 fresh accounts for 30 days before you touch paid. Most of you quit on day 9.",
@@ -35,6 +37,7 @@ export default function Home() {
           <SauceLogo />
         </Link>
         <nav aria-label="Main navigation" className="flex w-full flex-wrap items-center justify-between gap-1 sm:w-auto sm:justify-start sm:gap-2 text-sm text-muted">
+          <a href="#mentor-teams" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">Teams</a>
           <a href="#founders" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
             Founders
           </a>
@@ -104,6 +107,8 @@ export default function Home() {
           </div>)}
         </nav>
       </section>
+
+      <MentorTeamPrompts teams={websiteTeamPrompts()} />
 
       <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pb-16">
         <div className="surface-panel rounded-[28px] border border-[#31584a] p-6 sm:p-8">

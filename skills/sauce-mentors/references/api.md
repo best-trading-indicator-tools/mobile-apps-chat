@@ -208,6 +208,7 @@ Get ready-to-use prompts for one, two or three mentors from the website’s shar
         "growth",
         "product",
         "retention",
+        "acquisitions",
         "data"
       ]
     },
@@ -217,7 +218,7 @@ Get ready-to-use prompts for one, two or three mentors from the website’s shar
     "limit": {
       "type": "integer",
       "minimum": 1,
-      "maximum": 40
+      "maximum": 50
     }
   },
   "additionalProperties": false
