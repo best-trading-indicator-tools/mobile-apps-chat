@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "andrew-profile",
+      "title": "Andrew Gazdecki: founder and CEO of Acquire.com",
+      "url": "https://x.com/agazdecki",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "identity",
+        "Acquire.com",
+        "MicroAcquire",
+        "SaaS acquisitions"
+      ],
+      "summary": "Original X profile checked through signed-in Chrome. Andrew identifies himself as founder and CEO of Acquire.com. The profile’s $500M-plus closed-deal figure is company-reported transaction volume, not his income, Acquire.com MRR or a current verified exit price. The pinned August 2025 platform statistics remain dated self-reports."
+    },
+    {
+      "id": "andrew-profit-valuation",
+      "title": "Andrew Gazdecki: SaaS valuation starts with durable normalized profit",
+      "url": "https://blog.acquire.com/saas-valuation-multiples/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "SaaS valuation",
+        "annual profit",
+        "ARR",
+        "multiples",
+        "SDE",
+        "add-backs"
+      ],
+      "summary": "Andrew’s September 2026 guide starts with normalized annual profit, then growth, retention, concentration, margins, founder dependence and product risk. Its reported 3.9x median describes confirmed Acquire.com SaaS profit multiples in 2024 and 2025; 3–5x profit and 1–3x annual revenue are directional marketplace ranges, not a valuation for every app. Use comparable size, economics and buyer type. Verify add-backs against financial records; recurring costs are not one-off expenses. ARR does not reveal the cost of maintaining revenue. Revenue multiples require an appropriate growth/reinvestment context.",
+      "publishedAt": "2026-09-10"
+    },
+    {
+      "id": "andrew-earnings-basis",
+      "title": "Andrew Gazdecki: match the multiple to SDE, EBITDA or revenue",
+      "url": "https://blog.acquire.com/business-valuation-multiples-by-industry/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "valuation",
+        "SDE",
+        "EBITDA",
+        "profit",
+        "revenue",
+        "owner salary"
+      ],
+      "summary": "The September 28 guide, updated October 9, separates owner-operator SDE from EBITDA after market-rate management expense and from annual revenue. These denominators and their multiples are not interchangeable. Normalize documented earnings and compare businesses of similar scale; public-company multiples are poor direct comparables for a small app or SaaS. Concentration, declining revenue, weak records and dependence on the seller can reduce value. Compare payment certainty and deferred consideration alongside the nominal multiple.",
+      "publishedAt": "2026-09-28"
+    },
+    {
+      "id": "andrew-buyer-underwriting",
+      "title": "Andrew Gazdecki: buy a business you can operate and preserve working capital",
+      "url": "https://blog.acquire.com/how-to-buy-an-online-business/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "buyer acquisition",
+        "due diligence",
+        "working capital",
+        "operator fit",
+        "post acquisition"
+      ],
+      "summary": "The October 2026 guide matches acquisition criteria to the buyer’s skills, time and operator/portfolio/strategic goals. Budget for legal, accounting, escrow, working capital and transition surprises. Reconcile financial records and test ownership, concentration, retention, dependencies and founder workload. A listing is a claim to verify. After handover, understand the working system before major changes, track the economics that justified the purchase and choose a few focused improvements. Timelines and financing availability are deal-specific; current lender eligibility requires separate verification.",
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "id": "andrew-acquisition-process",
+      "title": "Andrew Gazdecki: the acquisition process from preparation to transition",
+      "url": "https://blog.acquire.com/introducing-the-acquire-guided-acquisition-process-and-workflow/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "acquisition process",
+        "LOI",
+        "NDA",
+        "APA",
+        "escrow",
+        "handover",
+        "transition"
+      ],
+      "summary": "Updated October 29, 2026: prepare records and criteria, find a match, use an NDA for controlled disclosure, negotiate an LOI, verify during diligence, finalize the purchase agreement, fund escrow, transfer and validate assets, then deliver the agreed transition. Define cash, seller financing, earnouts, holdbacks, conditions and included assets early. An LOI is not a completed exit. The guide describes 60–90 days for many prepared deals and often 30–90 days of transition; these are contingent examples, not promised deadlines. Legal, financial, technical and operational reviews have distinct scopes.",
+      "publishedAt": "2026-09-07"
+    },
+    {
+      "id": "andrew-listing-evidence",
+      "title": "Andrew’s webinar: build buyer confidence without oversharing",
+      "url": "https://blog.acquire.com/from-listing-to-loi-how-startups-get-acquired-webinar-recap/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "seller readiness",
+        "data room",
+        "buyer confidence",
+        "confidentiality",
+        "Bizness Apps"
+      ],
+      "summary": "Acquire.com’s August 2025 recap by Veronica Buratini attributes the session to Andrew. Use a clear Q&A document, a concise walkthrough, cohort retention, CAC/payback and understandable financial records to reduce buyer uncertainty. Prepare the data room while staging sensitive access: avoid exposing customer lists, credentials, code or supplier relationships in a public listing or too early in an unqualified conversation. This is a publisher recap, not a full-video review or proof that preparation guarantees a premium. The biography reports Bizness Apps reaching $10M ARR historically before a private-equity sale; it does not establish current MRR or sale consideration.",
+      "publishedAt": "2025-08-07"
+    },
+    {
+      "id": "andrew-podcast-deal-schedule",
+      "title": "Andrew on SaaS Club: coordinate buyers and verify the business",
+      "url": "https://www.youtube.com/watch?v=g3lPoOBLyog",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "podcast",
+        "deal schedule",
+        "buyer competition",
+        "negotiation",
+        "due diligence"
+      ],
+      "summary": "Original English YouTube captions checked for selected passages. Around 16:48–20:10, Andrew recommends an explicit next step after buyer calls and a common deal schedule; his Revenue Accelerator story describes competing offers, not a guaranteed doubling of value. Around 23:47–25:28, inspect product use, public reviews, connected financials, churn and concentration; a missing review is a question, not proof of fraud. Later technical discussion distinguishes a working business from code aesthetics, without excusing security or maintainability failures. The publisher transcript uses different timestamps from this video. Only selected passage text and the voice excerpt were reviewed, not the full video in motion.",
+      "publishedAt": "2025-03-20"
+    },
+    {
+      "id": "andrew-x-2113603036614738276",
+      "title": "Andrew: Cash at closing versus a higher conditional offer",
+      "url": "https://x.com/agazdecki/status/2113603036614738276",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "cash",
+        "at",
+        "closing",
+        "earnout",
+        "seller",
+        "financing",
+        "deal",
+        "structure"
+      ],
+      "summary": "Andrew contrasts a hypothetical $4M cash closing with a $5M headline comprising $3M upfront, $1M deferred and $1M contingent, plus three years of work. His point is to compare collectable proceeds, conditions and time obligations. He explicitly allows that financing and earnouts can fit some deals. These numbers illustrate a preference, not an observed completed sale. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
+      "publishedAt": "2026-10-23"
+    },
+    {
+      "id": "andrew-x-2116508666476245480",
+      "title": "Andrew: Negotiate the transition as carefully as the price",
+      "url": "https://x.com/agazdecki/status/2116508666476245480",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "transition",
+        "support",
+        "handover",
+        "earnout",
+        "founder",
+        "goals"
+      ],
+      "summary": "Andrew would consider $2M with a 30-day transition over $3M requiring three years with the buyer. The example values freedom and the ability to build again, while acknowledging other founders may prefer staying. Specify the role, support hours, duration, compensation and payment dependencies; do not universalize his personal preference or call the example a real offer. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
+      "publishedAt": "2026-10-31"
+    },
+    {
+      "id": "andrew-x-2118330417459958110",
+      "title": "Andrew: Qualified competing buyers improve negotiating options",
+      "url": "https://x.com/agazdecki/status/2118330417459958110",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "multiple",
+        "buyers",
+        "competition",
+        "offers",
+        "negotiation",
+        "exit"
+      ],
+      "summary": "Andrew compares hypothetical $3M and $3.5M offers with a $3.2M all-cash offer requiring a shorter transition. Several genuinely qualified buyers can improve options over price, certainty, fit and transition instead of relying on one counterparty. It is a negotiation illustration, not proof that exactly three buyers guarantee a better exit. Respect agreed exclusivity and never fabricate offers or urgency. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
+      "publishedAt": "2026-11-05"
+    },
+    {
+      "id": "andrew-x-2065402114302763271",
+      "title": "Andrew: A realistic asking price starts buyer conversations",
+      "url": "https://x.com/agazdecki/status/2065402114302763271",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "asking",
+        "price",
+        "valuation",
+        "buyer",
+        "interest",
+        "listing"
+      ],
+      "summary": "Andrew argues that an inflated asking price prevents buyers from engaging even with a good business. Price against defensible economics, seek qualified interest and negotiate using real competing options. His 30-second screening and three-offer language are heuristics rather than audited conversion rates or reasons to deliberately underprice every business. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
+      "publishedAt": "2026-06-12"
+    },
+    {
+      "id": "andrew-x-2114670832220017029",
+      "title": "Andrew: A growing business can still face a lower market multiple",
+      "url": "https://x.com/agazdecki/status/2114670832220017029",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "market",
+        "sentiment",
+        "valuation",
+        "risk",
+        "timing",
+        "multiples"
+      ],
+      "summary": "Andrew illustrates how rates, sector sentiment and competition can change an unchanged company’s valuation from $5M to $2M. Keep the comparison hypothetical. Revisit dated valuations and present a range tied to current comparable deals rather than promising that more effort or revenue growth always raises exit value. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
+      "publishedAt": "2026-10-26"
+    },
+    {
+      "id": "andrew-x-2114325073150738848",
+      "title": "Andrew: Exit readiness exposes concentration and founder dependence",
+      "url": "https://x.com/agazdecki/status/2114325073150738848",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "exit",
+        "readiness",
+        "margins",
+        "customer",
+        "concentration",
+        "founder",
+        "dependence"
+      ],
+      "summary": "Andrew uses an illustrative $1.5M ARR/$500K-profit SaaS receiving a $3M offer to explain why founders should understand value before they intend to sell. Review margins, dependence on a single customer and what fails when the owner is absent. Improve these weaknesses for operating resilience as well as sale readiness; the illustrative offer is not a current market comp. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
+      "publishedAt": "2026-10-25"
+    }
+  ]
+}

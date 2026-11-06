@@ -13,6 +13,7 @@ export const RECOGNITION_ORDER = [
   "dharmesh-shah",
   "rahul-vohra",
   "tyler-denk",
+  "andrew-gazdecki",
   "jon-yongfook",
   "tibo-maker",
   "roy-lee",

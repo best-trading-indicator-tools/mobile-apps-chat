@@ -362,7 +362,7 @@
     "slug": "david-attias",
     "name": "David Attias",
     "handle": "david_attisaas",
-    "headline": "STOPPR maker · Find your viral app feature",
+    "headline": "App acquisitions & viral features · whatsthe.app co-builder",
     "accent": "#fb923c"
   },
   {
@@ -522,5 +522,12 @@
     "handle": "lifemaximised",
     "headline": "Kraken Digital founder · Google Ads & profitable acquisition",
     "accent": "#4c8dff"
+  },
+  {
+    "slug": "andrew-gazdecki",
+    "name": "Andrew Gazdecki",
+    "handle": "agazdecki",
+    "headline": "Acquire.com founder · App & SaaS acquisitions",
+    "accent": "#60a5fa"
   }
 ]

@@ -9,6 +9,18 @@ import { POST } from '../src/app/api/advice-route/route';
 import { ChatHistory } from '../src/lib/chat-history';
 import { conversationMentors } from '../src/lib/mentor-mentions';
 
+test('business acquisition questions reach Andrew and David without replacing user-acquisition advice', () => {
+  for (const problem of ['I want to buy a SaaS', 'How do I value my mobile app?', 'What due diligence comes before selling my app?', 'How do I compare an earnout with cash?']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic.id, 'acquisitions', problem);
+    const matches = recommendMentors({ problem, topicId: topic.id, product: 'mobile', team: true, stage: '', outcome: '', constraints: '' }, PERSONA_ROSTER);
+    assert.deepEqual(matches.map(m => m.slug), ['andrew-gazdecki', 'david-attias']);
+  }
+  assert.equal(detectProblemTopics('How can I find my first users?')[0].id, 'acquisition');
+  assert.equal(detectProblemTopics('Improve paid acquisition ROAS')[0].id, 'ads');
+  assert.equal(detectProblemTopics('Find a viral feature')[0].id, 'viral-feature');
+});
+
 test('the chosen team survives draft edits, follow-ups and reloads, without re-adding deselected mentors', () => {
   const data = new Map<string, string>();
   const storage = { get length() { return data.size; }, key: (i: number) => [...data.keys()][i] || null, getItem: (k: string) => data.get(k) || null, setItem: (k: string, v: string) => { data.set(k, v); }, removeItem: (k: string) => { data.delete(k); } };

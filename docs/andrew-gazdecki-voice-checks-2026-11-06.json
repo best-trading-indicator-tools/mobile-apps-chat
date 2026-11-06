@@ -1,0 +1,397 @@
+{
+  "checkedOn": "2026-11-06",
+  "mentor": "andrew-gazdecki",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=g3lPoOBLyog",
+    "publisher": "SaaS Club",
+    "episodeDate": "2025-03-20",
+    "track": "Original English, not dubbed",
+    "interval": "1:12.20–1:37.10",
+    "sourceContext": "Nearby original captions, local longer-context transcription and a selected speaker frame checked. No full-video review."
+  },
+  "publishedReference": {
+    "audioSha256": "27a87caeed80ad47b291c8ce12c72a4bb4e7dd710da73b96fe86a32c21d8f3c5",
+    "transcript": "And then when I went to go sell it, it was a huge headache. I spent years trying to find the buyer. I didn't know what the legal terms were. I didn't know what due diligence was. Got through that, luckily. But when I sold the business, I remember a bunch of my, you know, founder friends texting me. They're like, how'd you sell the business? How'd you find the buyer? All the things I just mentioned. So I thought, oh wow, this is interesting. No one knows about exits. Maybe there's an opportunity here.",
+    "processing": {
+      "method": "htdemucs vocals stem, 16 kHz mono PCM",
+      "sourceSha256": "fbc3b873628d602a9c05a24d0b4a66c591e4b689764dc7051287008051455fa8",
+      "outputSha256": "27a87caeed80ad47b291c8ce12c72a4bb4e7dd710da73b96fe86a32c21d8f3c5",
+      "duration": 24.8990625,
+      "speechDenoiser": null,
+      "review": "Candidate only. Check identity, complete words, transcript, residual music/other voices and separation artifacts. Then test generated speech. Do not publish an unsuitable reference."
+    },
+    "automatedReview": {
+      "file": "andrew-gazdecki.wav",
+      "duration": 24.8990625,
+      "peak": 0.60516357421875,
+      "clippedSamples": 0,
+      "musicMax": 0.016048623248934746,
+      "text": "And then when I went to go sell it, it was a huge headache. I spent years trying to find the buyer I didn't know what the legal terms were. I didn't know what due diligence was Got through that luckily, but when I sold the business, I remember a bunch of my you know founder friends Texting me that I had yourself business. How'd you find the buyer all the things I just mentioned? So I thought oh wow, this is interesting. No one knows about exits. Maybe there's an opportunity here",
+      "language": "en",
+      "windows": [
+        {
+          "start": 0.0,
+          "music": 0.008003020659089088,
+          "top": [
+            [
+              "Speech",
+              0.863741934299469
+            ],
+            [
+              "Speech synthesizer",
+              0.1844564974308014
+            ],
+            [
+              "Narration, monologue",
+              0.17563718557357788
+            ],
+            [
+              "Male speech, man speaking",
+              0.12360439449548721
+            ]
+          ]
+        },
+        {
+          "start": 5.0,
+          "music": 0.016048623248934746,
+          "top": [
+            [
+              "Speech",
+              0.8486795425415039
+            ],
+            [
+              "Narration, monologue",
+              0.18643537163734436
+            ],
+            [
+              "Male speech, man speaking",
+              0.1122753843665123
+            ],
+            [
+              "Speech synthesizer",
+              0.0949724093079567
+            ]
+          ]
+        },
+        {
+          "start": 10.0,
+          "music": 0.0033759144134819508,
+          "top": [
+            [
+              "Speech",
+              0.8454607129096985
+            ],
+            [
+              "Speech synthesizer",
+              0.3391582667827606
+            ],
+            [
+              "Narration, monologue",
+              0.2399766594171524
+            ],
+            [
+              "Male speech, man speaking",
+              0.16508373618125916
+            ]
+          ]
+        },
+        {
+          "start": 15.0,
+          "music": 0.0009234471945092082,
+          "top": [
+            [
+              "Speech",
+              0.8111975789070129
+            ],
+            [
+              "Speech synthesizer",
+              0.41313788294792175
+            ],
+            [
+              "Narration, monologue",
+              0.24940377473831177
+            ],
+            [
+              "Male speech, man speaking",
+              0.15506196022033691
+            ]
+          ]
+        }
+      ],
+      "reviewLimits": "Automated transcription, clipping and music screening only; no human listening or voice-similarity approval."
+    },
+    "pitch": {
+      "medianHz": 112.19438257757245,
+      "lastVoicingSeconds": 24.73453125,
+      "endingMedianSemitones": -2.0082629961379626,
+      "endingSlopeSemitones": -1.1901486610247223,
+      "method": "Praat autocorrelation; last 400ms voiced, 65–350Hz range; automated, not a listening verdict"
+    },
+    "transcriptLimits": "Local ASR misheard the quoted buyer questions around 1:28–1:31. Stored wording follows nearby original YouTube captions and context; punctuation is editorial. Raw ASR is retained here."
+  },
+  "discardedReference": {
+    "interval": "0:45.74–1:00.24",
+    "sha256": "54bca031dbbd0ad3cea66f60bdeb6a5605de8e4ce7af808a52ccc085e61eeecb",
+    "reason": "Ended on an elevated, continuing clause. Replaced with a longer complete thought and measured falling ending.",
+    "generatedRequests": 2
+  },
+  "generated": [
+    {
+      "file": "andrew-gazdecki-en.wav",
+      "duration": 9.192166666666667,
+      "peak": 0.687530517578125,
+      "clippedSamples": 0,
+      "musicMax": 0.002847981872037053,
+      "text": "Before choosing an offer, compare the cash at closing, the conditions on future payments, and how long you must stay involved. The highest headline price is only one part of the deal.",
+      "language": "en",
+      "windows": [
+        {
+          "start": 0.0,
+          "music": 0.002847981872037053,
+          "top": [
+            [
+              "Speech",
+              0.8656068444252014
+            ],
+            [
+              "Speech synthesizer",
+              0.22243137657642365
+            ],
+            [
+              "Narration, monologue",
+              0.10616972297430038
+            ],
+            [
+              "Tick",
+              0.0638885498046875
+            ]
+          ]
+        }
+      ],
+      "reviewLimits": "Automated transcription, clipping and music screening only; no human listening or voice-similarity approval.",
+      "normalizedTranscriptSimilarity": 1.0,
+      "selected": false,
+      "attempt": "generated"
+    },
+    {
+      "file": "andrew-gazdecki-fr.wav",
+      "duration": 10.167375,
+      "peak": 0.619354248046875,
+      "clippedSamples": 0,
+      "musicMax": 0.0035346196964383125,
+      "text": "Avant de choisir une offre, compare le montant versé à la vente, les conditions des paiements futurs et le temps de travail demandé. Le prix affiché ne suffit pas.",
+      "language": "fr",
+      "windows": [
+        {
+          "start": 0.0,
+          "music": 0.0011855576885864139,
+          "top": [
+            [
+              "Speech",
+              0.892688512802124
+            ],
+            [
+              "Speech synthesizer",
+              0.20712383091449738
+            ],
+            [
+              "Narration, monologue",
+              0.15054622292518616
+            ],
+            [
+              "Male speech, man speaking",
+              0.11862293630838394
+            ]
+          ]
+        },
+        {
+          "start": 5.0,
+          "music": 0.0035346196964383125,
+          "top": [
+            [
+              "Speech",
+              0.8358435034751892
+            ],
+            [
+              "Male speech, man speaking",
+              0.14818884432315826
+            ],
+            [
+              "Narration, monologue",
+              0.11736634373664856
+            ],
+            [
+              "Speech synthesizer",
+              0.061149030923843384
+            ]
+          ]
+        }
+      ],
+      "reviewLimits": "Automated transcription, clipping and music screening only; no human listening or voice-similarity approval.",
+      "normalizedTranscriptSimilarity": 1.0,
+      "selected": false,
+      "attempt": "generated"
+    },
+    {
+      "file": "andrew-gazdecki-en.wav",
+      "duration": 9.563666666666666,
+      "peak": 0.586395263671875,
+      "clippedSamples": 0,
+      "musicMax": 0.0019162629032507539,
+      "text": "Before choosing an offer, compare the cash at closing, the conditions on future payments, and how long you must stay involved. The highest headline price is only one part of the deal.",
+      "language": "en",
+      "windows": [
+        {
+          "start": 0.0,
+          "music": 0.0019162629032507539,
+          "top": [
+            [
+              "Speech",
+              0.8534969091415405
+            ],
+            [
+              "Speech synthesizer",
+              0.2454025149345398
+            ],
+            [
+              "Narration, monologue",
+              0.09176244586706161
+            ],
+            [
+              "Male speech, man speaking",
+              0.07964149862527847
+            ]
+          ]
+        }
+      ],
+      "reviewLimits": "Automated transcription, clipping and music screening only; no human listening or voice-similarity approval.",
+      "normalizedTranscriptSimilarity": 1.0,
+      "selected": true,
+      "attempt": "generated-v2"
+    },
+    {
+      "file": "andrew-gazdecki-fr.wav",
+      "duration": 9.470791666666667,
+      "peak": 0.584259033203125,
+      "clippedSamples": 0,
+      "musicMax": 0.002168959006667137,
+      "text": "Avant de choisir une offre, compare le montant versé à la vente, les conditions de paiement futurs et le temps de travail demandé. Le prix affiché ne suffit pas.",
+      "language": "fr",
+      "windows": [
+        {
+          "start": 0.0,
+          "music": 0.002168959006667137,
+          "top": [
+            [
+              "Speech",
+              0.8993310332298279
+            ],
+            [
+              "Speech synthesizer",
+              0.1702834665775299
+            ],
+            [
+              "Narration, monologue",
+              0.12924934923648834
+            ],
+            [
+              "Male speech, man speaking",
+              0.08093120902776718
+            ]
+          ]
+        }
+      ],
+      "reviewLimits": "Automated transcription, clipping and music screening only; no human listening or voice-similarity approval.",
+      "normalizedTranscriptSimilarity": 0.9310344827586207,
+      "selected": true,
+      "attempt": "generated-v2"
+    }
+  ],
+  "requests": [
+    {
+      "name": "andrew-gazdecki-en",
+      "text": "Before choosing an offer, compare the cash at closing, the conditions on future payments, and how long you must stay involved. The highest headline price is only one part of the deal.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 183,
+      "referenceSha256": "54bca031dbbd0ad3cea66f60bdeb6a5605de8e4ce7af808a52ccc085e61eeecb",
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official free model pricing and offer checked 2026-11-06, through 2026-11-30. No paid fallback. No request-level invoice available.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "httpStatus": 200,
+      "requestId": null,
+      "audioSeconds": 9.192166666666667,
+      "elapsedSeconds": 6.49,
+      "selected": false,
+      "attempt": "generated",
+      "audioSha256": "aa37ee9c779c648f9d380bc9c5d95e7d547be7becd312fa42f340b9d91dfbc1d"
+    },
+    {
+      "name": "andrew-gazdecki-fr",
+      "text": "Avant de choisir une offre, compare le montant versé à la vente, les conditions des paiements futurs et le temps de travail demandé. Le prix affiché ne suffit pas.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 167,
+      "referenceSha256": "54bca031dbbd0ad3cea66f60bdeb6a5605de8e4ce7af808a52ccc085e61eeecb",
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official free model pricing and offer checked 2026-11-06, through 2026-11-30. No paid fallback. No request-level invoice available.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "httpStatus": 200,
+      "requestId": null,
+      "audioSeconds": 10.167375,
+      "elapsedSeconds": 6.72,
+      "selected": false,
+      "attempt": "generated",
+      "audioSha256": "b9472f21b583d94a7ef8704392c5aebc619299d2d139691b9037518c1aeb4086"
+    },
+    {
+      "name": "andrew-gazdecki-en",
+      "text": "Before choosing an offer, compare the cash at closing, the conditions on future payments, and how long you must stay involved. The highest headline price is only one part of the deal.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 183,
+      "referenceSha256": "27a87caeed80ad47b291c8ce12c72a4bb4e7dd710da73b96fe86a32c21d8f3c5",
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official free model pricing and offer checked 2026-11-06, through 2026-11-30. No paid fallback. No request-level invoice available.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "httpStatus": 200,
+      "requestId": null,
+      "audioSeconds": 9.563666666666666,
+      "elapsedSeconds": 9.21,
+      "selected": true,
+      "attempt": "generated-v2",
+      "audioSha256": "b4b1ca5e038fe8d5c11cb3466d2e248b898450f68299a1f1bea2f45b3c3c267e"
+    },
+    {
+      "name": "andrew-gazdecki-fr",
+      "text": "Avant de choisir une offre, compare le montant versé à la vente, les conditions des paiements futurs et le temps de travail demandé. Le prix affiché ne suffit pas.",
+      "model": "s2.1-pro-free",
+      "submittedUtf8Bytes": 167,
+      "referenceSha256": "27a87caeed80ad47b291c8ce12c72a4bb4e7dd710da73b96fe86a32c21d8f3c5",
+      "status": "success",
+      "estimatedUsd": 0,
+      "costBasis": "Official free model pricing and offer checked 2026-11-06, through 2026-11-30. No paid fallback. No request-level invoice available.",
+      "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+      "httpStatus": 200,
+      "requestId": null,
+      "audioSeconds": 9.470791666666667,
+      "elapsedSeconds": 7.47,
+      "selected": true,
+      "attempt": "generated-v2",
+      "audioSha256": "4e7b1b2878497b29cb101734f7d2cab870d6ee90dfa915015b26cf943cef870c"
+    }
+  ],
+  "cost": {
+    "requestCount": 4,
+    "submittedUtf8Bytes": 700,
+    "estimatedUsd": 0,
+    "model": "s2.1-pro-free",
+    "pricingSource": "https://fish.audio/blog/s2-1-pro-free-api/",
+    "pricingCheckedOn": "2026-11-06",
+    "invoiceAvailable": false,
+    "paidFallback": false,
+    "falAiUsed": false,
+    "scope": "Incremental to this Andrew task; includes both discarded first-reference previews. Local preparation and checking used no paid APIs."
+  },
+  "limits": "Automated transcription, audio-event screening, clipping and pitch checks are not human listening approval or proof of likeness, natural accent, complete removal of music or separation artifacts. English final preview matches exactly; French ASR differs at des paiements/de paiement. No live microphone round-trip or generated-answer evaluation was performed."
+}

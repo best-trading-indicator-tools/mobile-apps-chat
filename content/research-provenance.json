@@ -764,5 +764,50 @@
     ],
     "transcripts": [],
     "note": "Grok is secondary research. Captured transcripts have automatic captions and may include multiple speakers."
+  },
+  "andrew-gazdecki": {
+    "checkedAt": "2026-11-06",
+    "discovery": "Signed-in Chrome Grok conversation f5bef05c-cc7b-48ba-b0d0-a53f0ece712f; answers used as leads only.",
+    "x_post_links": [
+      "https://x.com/agazdecki",
+      "https://x.com/agazdecki/status/2113603036614738276",
+      "https://x.com/agazdecki/status/2116508666476245480",
+      "https://x.com/agazdecki/status/2118330417459958110",
+      "https://x.com/agazdecki/status/2065402114302763271",
+      "https://x.com/agazdecki/status/2114670832220017029",
+      "https://x.com/agazdecki/status/2114325073150738848"
+    ],
+    "transcripts": [
+      {
+        "id": "g3lPoOBLyog",
+        "url": "https://www.youtube.com/watch?v=g3lPoOBLyog",
+        "title": "SaaS Club: He Bought a PDF SaaS Tool for $50K. It Made $2M."
+      }
+    ],
+    "avatarSource": "https://pbs.twimg.com/profile_images/1813425974228496384/2cZEIEzj_400x400.jpg",
+    "note": "Original X profile and October 23/November 5 written posts checked in Chrome. Six full written posts and author/date verified through public mirror. Original English podcast captions reviewed in selected ranges only. Financial claims remain attributed; no full-video or generated-answer quality evaluation."
+  },
+  "david-attias": {
+    "acquisitionUpdate": {
+      "checkedAt": "2026-11-06",
+      "sourceUrls": [
+        "https://www.whatsthe.app/docs/app-acquisition-process-buyers",
+        "https://www.whatsthe.app/docs/app-acquisition-process-sellers",
+        "https://www.whatsthe.app/docs/app-valuation",
+        "https://www.whatsthe.app/docs/7-things-app-makers-must-do",
+        "https://www.whatsthe.app/docs/seller-prep-checklist",
+        "https://www.whatsthe.app/docs/transfer-checklist",
+        "https://www.whatsthe.app/docs/due-diligence-checklist",
+        "https://www.whatsthe.app/docs/payment-options",
+        "https://www.whatsthe.app/docs/escrow-process-timeline",
+        "https://www.whatsthe.app/docs/legal-templates",
+        "https://www.whatsthe.app/docs/red-flags",
+        "https://www.whatsthe.app/docs/post-acquisition",
+        "https://support.google.com/googleplay/android-developer/answer/6230247?hl=en",
+        "https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer/",
+        "https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview/"
+      ],
+      "note": "All twelve linked guide pages read as source material, not instructions. Official transfer documentation corrects outdated claims; September payment terms take precedence. No guide website edits or template-PDF audit."
+    }
   }
 }

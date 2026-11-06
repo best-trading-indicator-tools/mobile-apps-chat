@@ -22245,10 +22245,10 @@ export const FOUNDERS: Founder[] = [
     "kind": "founder",
     "name": "David Attias",
     "handle": "david_attisaas",
-    "headline": "STOPPR maker · Find your viral app feature",
+    "headline": "App acquisitions & viral features · whatsthe.app co-builder",
     "accent": "#fb923c",
     "avatar": "/avatars/david-attias.jpg",
-    "bio": "AI persona of David Attias (@david_attisaas). Find the one feature people understand with the sound off and want to try on their own photos, room or data. Turn it into a clear demo, a useful MVP and a test before you build.",
+    "bio": "AI persona of David Attias (@david_attisaas), co-builder of whatsthe.app and GimmeTheSauce. Buy, value, prepare and transfer mobile apps using his marketplace’s guides, or find the useful visual feature and demo that make an app worth trying.",
     "apps": [
       {
         "name": "STOPPR",
@@ -22257,20 +22257,28 @@ export const FOUNDERS: Founder[] = [
       {
         "name": "GimmeTheSauce",
         "note": "AI mentor directory for app makers"
+      },
+      {
+        "name": "whatsthe.app",
+        "note": "Mobile-app acquisition marketplace; footer credits David and Burak as builders"
       }
     ],
     "mrr": null,
     "revenueNote": "No current MRR verified for this persona. Historical revenue and ranking claims are not current revenue or profit.",
     "exit": null,
     "tags": [
+      "App acquisitions",
       "Viral app features",
+      "App valuation",
+      "Due diligence",
       "Sound-off demos",
-      "Product differentiation",
-      "Shareable results",
       "MVP",
       "Organic growth"
     ],
     "starters": [
+      "What should I verify before buying this mobile app?",
+      "How do I value my app using profit, acquisition costs and retention?",
+      "Help me prepare my app for sale and plan the asset transfer.",
       "Find the one viral feature my app is missing.",
       "Would someone understand my app demo with the sound off?",
       "Give me three visual feature ideas that fit my app’s core value.",
@@ -22298,6 +22306,81 @@ export const FOUNDERS: Founder[] = [
         "title": "David Attias: public profile",
         "url": "https://x.com/david_attisaas",
         "type": "x"
+      },
+      {
+        "title": "whatsthe.app: Acquisition Process (Buyers)",
+        "url": "https://www.whatsthe.app/docs/app-acquisition-process-buyers",
+        "type": "article"
+      },
+      {
+        "title": "whatsthe.app: Acquisition Process (Sellers)",
+        "url": "https://www.whatsthe.app/docs/app-acquisition-process-sellers",
+        "type": "article"
+      },
+      {
+        "title": "whatsthe.app: App Valuation Guide",
+        "url": "https://www.whatsthe.app/docs/app-valuation",
+        "type": "article"
+      },
+      {
+        "title": "whatsthe.app: 7 Things App Makers Must Do",
+        "url": "https://www.whatsthe.app/docs/7-things-app-makers-must-do",
+        "type": "article"
+      },
+      {
+        "title": "whatsthe.app: Seller Prep Checklist",
+        "url": "https://www.whatsthe.app/docs/seller-prep-checklist",
+        "type": "article"
+      },
+      {
+        "title": "whatsthe.app: Transfer Checklist",
+        "url": "https://www.whatsthe.app/docs/transfer-checklist",
+        "type": "article"
+      },
+      {
+        "title": "whatsthe.app: Due Diligence Checklist",
+        "url": "https://www.whatsthe.app/docs/due-diligence-checklist",
+        "type": "article"
+      },
+      {
+        "title": "whatsthe.app: Payment Options",
+        "url": "https://www.whatsthe.app/docs/payment-options",
+        "type": "article"
+      },
+      {
+        "title": "whatsthe.app: Escrow Process Timeline",
+        "url": "https://www.whatsthe.app/docs/escrow-process-timeline",
+        "type": "article"
+      },
+      {
+        "title": "whatsthe.app: Legal Templates",
+        "url": "https://www.whatsthe.app/docs/legal-templates",
+        "type": "article"
+      },
+      {
+        "title": "whatsthe.app: Red Flags Guide",
+        "url": "https://www.whatsthe.app/docs/red-flags",
+        "type": "article"
+      },
+      {
+        "title": "whatsthe.app: Post-Acquisition Playbook",
+        "url": "https://www.whatsthe.app/docs/post-acquisition",
+        "type": "article"
+      },
+      {
+        "title": "Google Play: individual app transfers and migration limits",
+        "url": "https://support.google.com/googleplay/android-developer/answer/6230247?hl=en",
+        "type": "article"
+      },
+      {
+        "title": "Apple: app transfer, subscriptions and TestFlight requirements",
+        "url": "https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer/",
+        "type": "article"
+      },
+      {
+        "title": "Apple: TestFlight builds are available for up to 90 days",
+        "url": "https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview/",
+        "type": "article"
       }
     ],
     "library": [
@@ -24802,6 +24885,308 @@ export const FOUNDERS: Founder[] = [
           "ideas",
           "AI",
           "ai"
+        ]
+      },
+      {
+        "id": "wta-app-acquisition-process-buyers",
+        "title": "whatsthe.app: Acquisition Process (Buyers)",
+        "url": "https://www.whatsthe.app/docs/app-acquisition-process-buyers",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "buyer",
+          "acquisition",
+          "LOI",
+          "APA",
+          "escrow",
+          "due",
+          "diligence",
+          "revenue"
+        ]
+      },
+      {
+        "id": "wta-app-acquisition-process-sellers",
+        "title": "whatsthe.app: Acquisition Process (Sellers)",
+        "url": "https://www.whatsthe.app/docs/app-acquisition-process-sellers",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "seller",
+          "acquisition",
+          "exit",
+          "offers",
+          "negotiation",
+          "disclosure"
+        ]
+      },
+      {
+        "id": "wta-app-valuation",
+        "title": "whatsthe.app: App Valuation Guide",
+        "url": "https://www.whatsthe.app/docs/app-valuation",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2026-08-31",
+        "topics": [
+          "app",
+          "valuation",
+          "SDE",
+          "profit",
+          "MRR",
+          "revenue",
+          "multiples",
+          "paid",
+          "organic",
+          "CAC",
+          "payback",
+          "value",
+          "mobile",
+          "recurring",
+          "founder",
+          "marketing",
+          "work",
+          "replacement costs",
+          "ads"
+        ]
+      },
+      {
+        "id": "wta-7-things-app-makers-must-do",
+        "title": "whatsthe.app: 7 Things App Makers Must Do",
+        "url": "https://www.whatsthe.app/docs/7-things-app-makers-must-do",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "exit",
+          "readiness",
+          "app",
+          "buyers",
+          "monetization",
+          "retention",
+          "paid",
+          "acquisition",
+          "payback",
+          "pricing",
+          "distribution",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "wta-seller-prep-checklist",
+        "title": "whatsthe.app: Seller Prep Checklist",
+        "url": "https://www.whatsthe.app/docs/seller-prep-checklist",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "seller",
+          "preparation",
+          "checklist",
+          "data",
+          "room",
+          "financials",
+          "SDE",
+          "documentation",
+          "founder",
+          "dependence",
+          "retention",
+          "pricing"
+        ]
+      },
+      {
+        "id": "wta-transfer-checklist",
+        "title": "whatsthe.app: Transfer Checklist",
+        "url": "https://www.whatsthe.app/docs/transfer-checklist",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "app",
+          "transfer",
+          "checklist",
+          "Google",
+          "Play",
+          "individual",
+          "Apple",
+          "TestFlight",
+          "migration",
+          "assets"
+        ]
+      },
+      {
+        "id": "wta-due-diligence-checklist",
+        "title": "whatsthe.app: Due Diligence Checklist",
+        "url": "https://www.whatsthe.app/docs/due-diligence-checklist",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "due",
+          "diligence",
+          "financial",
+          "verification",
+          "app",
+          "acquisition",
+          "ownership",
+          "retention",
+          "costs",
+          "revenue"
+        ]
+      },
+      {
+        "id": "wta-payment-options",
+        "title": "whatsthe.app: Payment Options",
+        "url": "https://www.whatsthe.app/docs/payment-options",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "payment",
+          "options",
+          "escrow",
+          "broker",
+          "fees",
+          "direct",
+          "wire",
+          "Stripe",
+          "inspection",
+          "release",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "wta-escrow-process-timeline",
+        "title": "whatsthe.app: Escrow Process Timeline",
+        "url": "https://www.whatsthe.app/docs/escrow-process-timeline",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "escrow",
+          "timeline",
+          "funding",
+          "inspection",
+          "disbursement",
+          "closing"
+        ]
+      },
+      {
+        "id": "wta-legal-templates",
+        "title": "whatsthe.app: Legal Templates",
+        "url": "https://www.whatsthe.app/docs/legal-templates",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "legal",
+          "templates",
+          "NDA",
+          "LOI",
+          "APA",
+          "IP",
+          "assignment",
+          "transition",
+          "services",
+          "ai"
+        ]
+      },
+      {
+        "id": "wta-red-flags",
+        "title": "whatsthe.app: Red Flags Guide",
+        "url": "https://www.whatsthe.app/docs/red-flags",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "red",
+          "flags",
+          "scams",
+          "proof",
+          "of",
+          "funds",
+          "revenue",
+          "spikes",
+          "buyer",
+          "seller",
+          "diligence"
+        ]
+      },
+      {
+        "id": "wta-post-acquisition",
+        "title": "whatsthe.app: Post-Acquisition Playbook",
+        "url": "https://www.whatsthe.app/docs/post-acquisition",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2026-01-24",
+        "topics": [
+          "post",
+          "acquisition",
+          "30",
+          "60",
+          "90",
+          "day",
+          "handover",
+          "operations",
+          "credentials",
+          "baseline",
+          "retention",
+          "buying",
+          "mobile",
+          "first month",
+          "first 30 days",
+          "60 days",
+          "90 days",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "google-play-app-transfer",
+        "title": "Google Play: individual app transfers and migration limits",
+        "url": "https://support.google.com/googleplay/android-developer/answer/6230247?hl=en",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "Google Play",
+          "app transfer",
+          "individual app",
+          "migration",
+          "subscriptions"
+        ]
+      },
+      {
+        "id": "apple-app-transfer",
+        "title": "Apple: app transfer, subscriptions and TestFlight requirements",
+        "url": "https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "Apple",
+          "iOS",
+          "app transfer",
+          "TestFlight",
+          "subscriptions",
+          "shared secret"
+        ]
+      },
+      {
+        "id": "apple-testflight-duration",
+        "title": "Apple: TestFlight builds are available for up to 90 days",
+        "url": "https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "TestFlight",
+          "90 days",
+          "expiry",
+          "app transfer"
         ]
       }
     ]
@@ -30717,6 +31102,342 @@ export const FOUNDERS: Founder[] = [
           "creative",
           "product",
           "ai"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "andrew-gazdecki",
+    "kind": "founder",
+    "name": "Andrew Gazdecki",
+    "handle": "agazdecki",
+    "headline": "Acquire.com founder · App & SaaS acquisitions",
+    "accent": "#60a5fa",
+    "avatar": "/avatars/andrew-gazdecki.jpg",
+    "bio": "Independent AI mentor inspired by Andrew Gazdecki, founder of Acquire.com and former Bizness Apps founder. Evaluate an acquisition, prepare your exit, compare offers and plan a clean handover using his public lessons.",
+    "apps": [
+      {
+        "name": "Acquire.com",
+        "note": "Startup acquisition marketplace, formerly MicroAcquire"
+      },
+      {
+        "name": "Bizness Apps",
+        "note": "Mobile-app builder; historical founder exit"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No current personal or company MRR verified. Historical Bizness Apps ARR and Acquire.com deal volume are not current revenue or profit. No exit price is asserted.",
+    "exit": "Bizness Apps acquired; sale price not verified",
+    "tags": [
+      "App acquisitions",
+      "SaaS acquisitions",
+      "Valuation",
+      "Due diligence",
+      "Exit preparation",
+      "Deal negotiation"
+    ],
+    "starters": [
+      "Is this app or SaaS worth buying at the asking price?",
+      "How should I value my SaaS using profit, retention and growth?",
+      "What would stop a buyer from acquiring my app?",
+      "Which offer is better: cash now or a larger earnout?",
+      "What should I verify before signing an LOI?",
+      "Help me prepare a data room and a clean handover."
+    ],
+    "sources": [
+      {
+        "title": "Andrew Gazdecki: founder and CEO of Acquire.com",
+        "url": "https://x.com/agazdecki",
+        "type": "x"
+      },
+      {
+        "title": "Andrew Gazdecki: SaaS valuation starts with durable normalized profit",
+        "url": "https://blog.acquire.com/saas-valuation-multiples/",
+        "type": "article"
+      },
+      {
+        "title": "Andrew Gazdecki: match the multiple to SDE, EBITDA or revenue",
+        "url": "https://blog.acquire.com/business-valuation-multiples-by-industry/",
+        "type": "article"
+      },
+      {
+        "title": "Andrew Gazdecki: buy a business you can operate and preserve working capital",
+        "url": "https://blog.acquire.com/how-to-buy-an-online-business/",
+        "type": "article"
+      },
+      {
+        "title": "Andrew Gazdecki: the acquisition process from preparation to transition",
+        "url": "https://blog.acquire.com/introducing-the-acquire-guided-acquisition-process-and-workflow/",
+        "type": "article"
+      },
+      {
+        "title": "Andrew’s webinar: build buyer confidence without oversharing",
+        "url": "https://blog.acquire.com/from-listing-to-loi-how-startups-get-acquired-webinar-recap/",
+        "type": "article"
+      },
+      {
+        "title": "Andrew on SaaS Club: coordinate buyers and verify the business",
+        "url": "https://www.youtube.com/watch?v=g3lPoOBLyog",
+        "type": "youtube"
+      },
+      {
+        "title": "Andrew: Cash at closing versus a higher conditional offer",
+        "url": "https://x.com/agazdecki/status/2113603036614738276",
+        "type": "x"
+      },
+      {
+        "title": "Andrew: Negotiate the transition as carefully as the price",
+        "url": "https://x.com/agazdecki/status/2116508666476245480",
+        "type": "x"
+      },
+      {
+        "title": "Andrew: Qualified competing buyers improve negotiating options",
+        "url": "https://x.com/agazdecki/status/2118330417459958110",
+        "type": "x"
+      },
+      {
+        "title": "Andrew: A realistic asking price starts buyer conversations",
+        "url": "https://x.com/agazdecki/status/2065402114302763271",
+        "type": "x"
+      },
+      {
+        "title": "Andrew: A growing business can still face a lower market multiple",
+        "url": "https://x.com/agazdecki/status/2114670832220017029",
+        "type": "x"
+      },
+      {
+        "title": "Andrew: Exit readiness exposes concentration and founder dependence",
+        "url": "https://x.com/agazdecki/status/2114325073150738848",
+        "type": "x"
+      }
+    ],
+    "library": [
+      {
+        "id": "andrew-profile",
+        "title": "Andrew Gazdecki: founder and CEO of Acquire.com",
+        "url": "https://x.com/agazdecki",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "identity",
+          "Acquire.com",
+          "MicroAcquire",
+          "SaaS acquisitions"
+        ]
+      },
+      {
+        "id": "andrew-profit-valuation",
+        "title": "Andrew Gazdecki: SaaS valuation starts with durable normalized profit",
+        "url": "https://blog.acquire.com/saas-valuation-multiples/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2026-09-10",
+        "topics": [
+          "SaaS valuation",
+          "annual profit",
+          "ARR",
+          "multiples",
+          "SDE",
+          "add-backs",
+          "retention",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "andrew-earnings-basis",
+        "title": "Andrew Gazdecki: match the multiple to SDE, EBITDA or revenue",
+        "url": "https://blog.acquire.com/business-valuation-multiples-by-industry/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2026-09-28",
+        "topics": [
+          "valuation",
+          "SDE",
+          "EBITDA",
+          "profit",
+          "revenue",
+          "owner salary"
+        ]
+      },
+      {
+        "id": "andrew-buyer-underwriting",
+        "title": "Andrew Gazdecki: buy a business you can operate and preserve working capital",
+        "url": "https://blog.acquire.com/how-to-buy-an-online-business/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2026-10-01",
+        "topics": [
+          "buyer acquisition",
+          "due diligence",
+          "working capital",
+          "operator fit",
+          "post acquisition",
+          "acquisition",
+          "retention"
+        ]
+      },
+      {
+        "id": "andrew-acquisition-process",
+        "title": "Andrew Gazdecki: the acquisition process from preparation to transition",
+        "url": "https://blog.acquire.com/introducing-the-acquire-guided-acquisition-process-and-workflow/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2026-09-07",
+        "topics": [
+          "acquisition process",
+          "LOI",
+          "NDA",
+          "APA",
+          "escrow",
+          "handover",
+          "transition"
+        ]
+      },
+      {
+        "id": "andrew-listing-evidence",
+        "title": "Andrew’s webinar: build buyer confidence without oversharing",
+        "url": "https://blog.acquire.com/from-listing-to-loi-how-startups-get-acquired-webinar-recap/",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2025-08-07",
+        "topics": [
+          "seller readiness",
+          "data room",
+          "buyer confidence",
+          "confidentiality",
+          "Bizness Apps",
+          "retention"
+        ]
+      },
+      {
+        "id": "andrew-podcast-deal-schedule",
+        "title": "Andrew on SaaS Club: coordinate buyers and verify the business",
+        "url": "https://www.youtube.com/watch?v=g3lPoOBLyog",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2025-03-20",
+        "topics": [
+          "podcast",
+          "deal schedule",
+          "buyer competition",
+          "negotiation",
+          "due diligence",
+          "revenue",
+          "product"
+        ]
+      },
+      {
+        "id": "andrew-x-2113603036614738276",
+        "title": "Andrew: Cash at closing versus a higher conditional offer",
+        "url": "https://x.com/agazdecki/status/2113603036614738276",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2026-10-23",
+        "topics": [
+          "cash",
+          "at",
+          "closing",
+          "earnout",
+          "seller",
+          "financing",
+          "deal",
+          "structure"
+        ]
+      },
+      {
+        "id": "andrew-x-2116508666476245480",
+        "title": "Andrew: Negotiate the transition as carefully as the price",
+        "url": "https://x.com/agazdecki/status/2116508666476245480",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2026-10-31",
+        "topics": [
+          "transition",
+          "support",
+          "handover",
+          "earnout",
+          "founder",
+          "goals"
+        ]
+      },
+      {
+        "id": "andrew-x-2118330417459958110",
+        "title": "Andrew: Qualified competing buyers improve negotiating options",
+        "url": "https://x.com/agazdecki/status/2118330417459958110",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2026-11-05",
+        "topics": [
+          "multiple",
+          "buyers",
+          "competition",
+          "offers",
+          "negotiation",
+          "exit"
+        ]
+      },
+      {
+        "id": "andrew-x-2065402114302763271",
+        "title": "Andrew: A realistic asking price starts buyer conversations",
+        "url": "https://x.com/agazdecki/status/2065402114302763271",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2026-06-12",
+        "topics": [
+          "asking",
+          "price",
+          "valuation",
+          "buyer",
+          "interest",
+          "listing"
+        ]
+      },
+      {
+        "id": "andrew-x-2114670832220017029",
+        "title": "Andrew: A growing business can still face a lower market multiple",
+        "url": "https://x.com/agazdecki/status/2114670832220017029",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2026-10-26",
+        "topics": [
+          "market",
+          "sentiment",
+          "valuation",
+          "risk",
+          "timing",
+          "multiples",
+          "revenue"
+        ]
+      },
+      {
+        "id": "andrew-x-2114325073150738848",
+        "title": "Andrew: Exit readiness exposes concentration and founder dependence",
+        "url": "https://x.com/agazdecki/status/2114325073150738848",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2026-10-25",
+        "topics": [
+          "exit",
+          "readiness",
+          "margins",
+          "customer",
+          "concentration",
+          "founder",
+          "dependence"
         ]
       }
     ]

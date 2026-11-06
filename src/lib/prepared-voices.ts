@@ -10,6 +10,18 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "andrew-gazdecki": {
+    "audio": "/voices/andrew-gazdecki.wav",
+    "source": "https://www.youtube.com/watch?v=g3lPoOBLyog&t=72",
+    "title": "SaaS Club: Andrew Gazdecki on building Acquire.com",
+    "interval": "1:12.20–1:37.10",
+    "transcript": "And then when I went to go sell it, it was a huge headache. I spent years trying to find the buyer. I didn't know what the legal terms were. I didn't know what due diligence was. Got through that, luckily. But when I sold the business, I remember a bunch of my, you know, founder friends texting me. They're like, how'd you sell the business? How'd you find the buyer? All the things I just mentioned. So I thought, oh wow, this is interesting. No one knows about exits. Maybe there's an opportunity here.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-06",
+      "audioSha256": "27a87caeed80ad47b291c8ce12c72a4bb4e7dd710da73b96fe86a32c21d8f3c5"
+    }
+  },
   "max-crakanthorp": {
     "audio": "/voices/max-crakanthorp.wav",
     "source": "https://www.youtube.com/watch?v=UM2Q-OBwGCQ&t=884",

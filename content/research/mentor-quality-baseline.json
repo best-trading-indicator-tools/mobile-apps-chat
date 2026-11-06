@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-11-04",
+  "reviewedAt": "2026-11-06",
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "sharedMarketing": {
     "reviewedAt": "2026-11-05",
@@ -2506,7 +2506,8 @@
         "Automatic transcripts can mishear names and accents; speaker context is required and only the listed passage ranges were editorially reviewed.",
         "Roast judgments, suggested prices, timing targets and acquisition claims are not controlled causal evidence; validate against the user’s own funnel.",
         "Grok/X search is not an exhaustive account export; deleted, unindexed, media-only or low-engagement material may be missing. Farming myths 1–3 were not located.",
-        "Written-post verification establishes what the account published, not every claim’s truth; self-reported results, AI-assisted text, quoted authors and planned tests retain their separate status."
+        "Written-post verification establishes what the account published, not every claim’s truth; self-reported results, AI-assisted text, quoted authors and planned tests retain their separate status.",
+        "WTA guides mix dates and contain outdated transfer/payment statements. The knowledge notes explicitly retain corrections and source precedence; no actual acquisition, legal-template audit or generated-answer evaluation was performed."
       ],
       "decisions": [
         {
@@ -2652,10 +2653,58 @@
           "answerBoundary": "Favor this October 2026 value-upfront framing over older shame-based outreach rhetoric. It is personal advice without a measured response-rate guarantee.",
           "sourceUrl": "https://x.com/david_attisaas/status/2116224544838926409",
           "sourceTitle": "Give value before sending a partnership pitch"
+        },
+        {
+          "sourceId": "wta-app-valuation",
+          "sourceUrl": "https://www.whatsthe.app/docs/app-valuation",
+          "sourceTitle": "whatsthe.app: App Valuation Guide",
+          "question": "How should I value my mobile app with recurring paid ads and founder marketing work?",
+          "guidance": "Normalize maintainable earnings after necessary acquisition costs and replacement work, then assess durability and transferability.",
+          "answerBoundary": "Do not automatically discount paid traffic or reward organic traffic, add back recurring spend, or mix annual SDE and monthly MRR multiples."
+        },
+        {
+          "sourceId": "wta-seller-prep-checklist",
+          "sourceUrl": "https://www.whatsthe.app/docs/seller-prep-checklist",
+          "sourceTitle": "whatsthe.app: Seller Prep Checklist",
+          "question": "What should my mobile app seller preparation data room contain?",
+          "guidance": "Prepare reconciled financials, cohort and channel metrics, IP records, service inventory and runbooks another operator can use.",
+          "answerBoundary": "The guide’s preparation premium and fixed traffic mix are not audited guarantees; preserve useful tests and development history."
+        },
+        {
+          "sourceId": "wta-payment-options",
+          "sourceUrl": "https://www.whatsthe.app/docs/payment-options",
+          "sourceTitle": "whatsthe.app: Payment Options",
+          "question": "What WTA escrow broker fee do buyer and seller pay on a $10,000 sale?",
+          "guidance": "Use the September payment page: standard WTA escrow fees split 3% equally; on a $10,000 sale, the buyer subtotal is $10,150 and seller subtotal $9,850 before additional fees.",
+          "answerBoundary": "Escrow.com and bank fees are extra. Direct wire uses a different seller-paid schedule; recheck the actual transaction terms."
+        },
+        {
+          "sourceId": "google-play-app-transfer",
+          "sourceUrl": "https://support.google.com/googleplay/android-developer/answer/6230247?hl=en",
+          "sourceTitle": "Google Play: individual app transfers and migration limits",
+          "question": "Can I transfer one Android app without selling my whole Google Play developer account?",
+          "guidance": "Use Google’s supported individual-app transfer process and separately plan reports, test groups and connected-service migration.",
+          "answerBoundary": "This corrects the older WTA checklist. Account eligibility, payment profiles and service requirements must be checked for the actual app."
+        },
+        {
+          "sourceId": "wta-post-acquisition",
+          "sourceUrl": "https://www.whatsthe.app/docs/post-acquisition",
+          "sourceTitle": "whatsthe.app: Post-Acquisition Playbook",
+          "question": "What should I do in the first 30, 60 and 90 days after buying a mobile app?",
+          "guidance": "Secure and verify the transferred assets, test critical flows, establish a baseline, then stabilize operations before measured improvements.",
+          "answerBoundary": "The schedule is adaptable. Coordinate credential rotation and support access so the handover does not break a working app."
+        },
+        {
+          "sourceId": "wta-legal-templates",
+          "sourceUrl": "https://www.whatsthe.app/docs/legal-templates",
+          "sourceTitle": "whatsthe.app: Legal Templates",
+          "question": "Can a whatsthe.app APA or LOI template replace legal review for my acquisition?",
+          "guidance": "Use the templates to organize the proposed terms and have appropriate counsel check assets, obligations, liability and binding provisions.",
+          "answerBoundary": "Neither a template nor an AI review establishes enforceability or replaces jurisdiction-specific professional judgment."
         }
       ],
-      "reviewedAt": "2026-11-04",
-      "reviewBasis": "Original public X recordings previously transcribed locally with selected passages reviewed. Added 128 written-post/thread records checked directly in Chrome after Grok discovery; 121 selected as substantive or contextual source notes. Current author refinements and newer relevant evidence take precedence. No complete account export, attached-media review for written posts, campaign analytics audit or generated-answer evaluation."
+      "reviewedAt": "2026-11-06",
+      "reviewBasis": "Original public X recordings previously transcribed locally with selected passages reviewed. Added 128 written-post/thread records checked directly in Chrome after Grok discovery; 121 selected as substantive or contextual source notes. Current author refinements and newer relevant evidence take precedence. No complete account export, attached-media review for written posts, campaign analytics audit or generated-answer evaluation. November 6: read all twelve whatsthe.app footer acquisition guide pages. Preserved third-party attribution and numerical limits; newer payment terms and official Google/Apple documentation qualify outdated statements. Downloadable legal templates and actual deal records were not audited."
     },
     {
       "slug": "david-park",
@@ -3503,6 +3552,82 @@
           "sourceId": "max-youtube-funnel-mechanisms",
           "sourceUrl": "https://x.com/lifemaximised/status/2111131613027606863",
           "sourceTitle": "Max: three YouTube creative mechanisms for different buyer objections"
+        }
+      ]
+    },
+    {
+      "slug": "andrew-gazdecki",
+      "reviewedAt": "2026-11-06",
+      "reviewBasis": "Chrome Grok discovery, original X profile and selected post text, six author/date/full-text mirror checks, Acquire.com primary publisher articles and selected original English podcast captions. Voice excerpt reviewed separately. No full-video review, audited financial results or generated-answer evaluation.",
+      "gaps": [
+        "Public posts and marketplace statistics are author/company statements, not independently audited transaction records.",
+        "Recent post discovery is not an exhaustive archive; attached media and full podcast motion were not reviewed.",
+        "App-store transfer specifics require current platform documentation; lender eligibility and legal terms depend on the actual deal."
+      ],
+      "decisions": [
+        {
+          "sourceId": "andrew-profit-valuation",
+          "sourceUrl": "https://blog.acquire.com/saas-valuation-multiples/",
+          "sourceTitle": "Andrew Gazdecki: SaaS valuation starts with durable normalized profit",
+          "question": "My SaaS has $300K annual normalized profit. Should I value it on profit or ARR?",
+          "guidance": "Start with normalized annual profit and comparable businesses, then adjust for retention, growth, concentration and transferability.",
+          "answerBoundary": "Marketplace ranges are dated orientation points, not a firm valuation or a guaranteed sale price."
+        },
+        {
+          "sourceId": "andrew-earnings-basis",
+          "sourceUrl": "https://blog.acquire.com/business-valuation-multiples-by-industry/",
+          "sourceTitle": "Andrew Gazdecki: match the multiple to SDE, EBITDA or revenue",
+          "question": "Can I use the same acquisition multiple for owner-operator SDE and EBITDA?",
+          "guidance": "Match the earnings definition to the buyer and operating model before comparing multiples; account for management replacement costs.",
+          "answerBoundary": "SDE, EBITDA and revenue are different denominators. Public-company multiples are not direct small-business comparables."
+        },
+        {
+          "sourceId": "andrew-x-2113603036614738276",
+          "sourceUrl": "https://x.com/agazdecki/status/2113603036614738276",
+          "sourceTitle": "Andrew: Cash at closing versus a higher conditional offer",
+          "question": "Should I take $4M cash at closing or a $5M offer with financing and an earnout?",
+          "guidance": "Compare cash received at close, deferred repayment risk, contingent payments and required work before choosing the larger headline.",
+          "answerBoundary": "Andrew’s numbers are hypothetical. Financing can be useful; future contingent proceeds are not guaranteed cash."
+        },
+        {
+          "sourceId": "andrew-x-2116508666476245480",
+          "sourceUrl": "https://x.com/agazdecki/status/2116508666476245480",
+          "sourceTitle": "Andrew: Negotiate the transition as carefully as the price",
+          "question": "Should I accept a higher sale price if the buyer requires me to stay for three years?",
+          "guidance": "Price the transition commitment against your own goals and negotiate its role, duration, support scope and payment dependencies.",
+          "answerBoundary": "Andrew prefers freedom in his illustration, but other sellers may value staying. Do not treat thirty days as a universal limit."
+        },
+        {
+          "sourceId": "andrew-x-2118330417459958110",
+          "sourceUrl": "https://x.com/agazdecki/status/2118330417459958110",
+          "sourceTitle": "Andrew: Qualified competing buyers improve negotiating options",
+          "question": "How do multiple qualified buyers improve an acquisition negotiation?",
+          "guidance": "Compare genuinely competing offers on price, payment certainty, buyer fit and handover obligations.",
+          "answerBoundary": "Do not fabricate buyers or ignore signed exclusivity. Three offers do not guarantee a particular exit result."
+        },
+        {
+          "sourceId": "andrew-buyer-underwriting",
+          "sourceUrl": "https://blog.acquire.com/how-to-buy-an-online-business/",
+          "sourceTitle": "Andrew Gazdecki: buy a business you can operate and preserve working capital",
+          "question": "How much working capital should I keep after buying a SaaS I will operate?",
+          "guidance": "Match the purchase to your skills and time, verify the operating economics and reserve cash for diligence, transition and ongoing expenses.",
+          "answerBoundary": "There is no universal buffer or passive-income promise. The buyer must verify actual costs and financing terms."
+        },
+        {
+          "sourceId": "andrew-listing-evidence",
+          "sourceUrl": "https://blog.acquire.com/from-listing-to-loi-how-startups-get-acquired-webinar-recap/",
+          "sourceTitle": "Andrew’s webinar: build buyer confidence without oversharing",
+          "question": "What should I put in a seller data room without sharing customer lists or code too early?",
+          "guidance": "Prepare clear financials, cohort evidence and buyer Q&A while staging access to sensitive customer, code and supplier information.",
+          "answerBoundary": "The webinar recap is guidance, not proof of a valuation premium. An NDA or LOI does not justify unrestricted access."
+        },
+        {
+          "sourceId": "andrew-acquisition-process",
+          "sourceUrl": "https://blog.acquire.com/introducing-the-acquire-guided-acquisition-process-and-workflow/",
+          "sourceTitle": "Andrew Gazdecki: the acquisition process from preparation to transition",
+          "question": "Does signing an LOI mean my startup acquisition is complete?",
+          "guidance": "Separate the offer from diligence, the definitive agreement, funded escrow, verified asset transfer and the transition plan.",
+          "answerBoundary": "An LOI is not a closed sale; binding terms, release conditions and timing require deal-specific review."
         }
       ]
     }

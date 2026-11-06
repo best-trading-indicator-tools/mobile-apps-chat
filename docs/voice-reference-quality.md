@@ -109,3 +109,12 @@ Added Max’s original English reference from his Google Ads tutorial, 14:44.52�
 The reference and selected English/French previews passed automated clipping and music screening below 0.05. English transcription matches exactly; final French transcription differs at the homophone construit/construis. Two earlier French comparisons had other word disagreements and were discarded. These measurements are not direct listening, proof of likeness or human approval. No live browser microphone round-trip was performed.
 
 The credential-free audit includes all four Fish S2.1 Pro Free requests, including both discarded comparisons, totaling 610 UTF-8 bytes. Estimated incremental speech API cost: $0 under official free-model terms checked November 4. Request-level invoice unavailable; no paid fallback or fal.ai processing used. This total is separate from the earlier eight-founder expansion.
+
+
+## Andrew Gazdecki, 6 November 2026
+
+Added Andrew’s original English reference from his SaaS Club interview, 1:12.20–1:37.10. The 24.90-second single-speaker excerpt uses local HTDemucs cleanup and ends on a measured falling sentence. Original captions, nearby local transcription and a selected speaker frame support the attribution. The stored transcript corrects ASR disagreements in the quoted questions using the source captions; the raw transcription remains in the [voice check record](andrew-gazdecki-voice-checks-2026-11-06.json).
+
+English and French generated previews passed automated transcription matching, clipping and music-event checks. English matched exactly; the French ASR differed at “des paiements” / “de paiement”. These are screening checks, not direct listening, human approval or proof of perceived likeness. Both call languages use this English reference; custom voice choices still take precedence. No live microphone round-trip was performed. MCP and the portable skill use the same persona and research, with calls remaining website-only.
+
+Four Fish S2.1 Pro Free requests, including two discarded previews from the first reference, totaled 700 UTF-8 bytes. Estimated incremental speech API cost: $0 under the official free-model terms checked November 6; request-level billing was unavailable. No paid fallback or fal.ai processing was used.

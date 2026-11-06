@@ -1,6 +1,7 @@
 import type { Founder } from "./founders";
 
 export const PERSONA_TOPICS = [
+  { id: "acquisitions", label: "App & SaaS acquisitions", keywords: "buy sell buying selling acquisition acquisitions exit valuation SDE EBITDA LOI diligence escrow handover" },
   { id: "account-warming", label: "Account warm-up & mass posting", keywords: "warming social accounts TikTok Instagram Reels niche warmup bulk organic posting at scale account health" },
   { id: "clipping", label: "Clipper agencies for apps", keywords: "clipping clipper clippers mobile apps original slideshows short videos creator teams Content Rewards" },
   { id: "campus", label: "Campus & community launches", keywords: "campus sorority college ambassador activation experiential" },
@@ -26,6 +27,7 @@ type Discovery = { topics: TopicId[]; products: ProductFocus[]; bestFor: string;
 // Editorial matches to the existing research packs, not inferred from revenue or fame.
 // Multiple product focuses mean the persona has relevant material for either.
 export const PERSONA_DISCOVERY: Record<string, Discovery> = {
+  "andrew-gazdecki": { topics: ["acquisitions", "operations"], products: ["mobile", "saas"], bestFor: "App/SaaS valuation, diligence, deal terms and exits.", aliases: ["agazdecki", "Acquire.com", "MicroAcquire", "Bizness Apps", "SaaS acquisitions", "app acquisitions", "exit", "M&A"] },
   "max-crakanthorp": { topics: ["google-ads", "ads"], products: ["mobile", "saas"], bestFor: "Google Ads tracking, keywords and ROAS.", aliases: ["lifemaximised", "Max Google Ads", "Kraken Digital", "PPC", "AdWords", "Performance Max", "PMax", "YouTube Ads"] },
   "tyler-denk": {"topics": ["organic", "x-growth", "launch", "operations"], "products": ["mobile", "saas"], "bestFor": "Grow a newsletter with useful founder content, audience-matched referral rewards and measurable distribution.", "aliases": ["beehiiv", "denk_tweets"]},
   "luis-von-ahn": {"topics": ["retention", "build", "organic", "paywalls"], "products": ["mobile", "saas"], "bestFor": "Build repeat use around a useful daily action, test engagement and balance monetization with long-term retention.", "aliases": ["Duolingo", "luisvonahn"]},
@@ -65,7 +67,7 @@ export const PERSONA_DISCOVERY: Record<string, Discovery> = {
   "adam-lyttle": { topics: ["build", "organic", "paywalls", "operations"], products: ["mobile"], bestFor: "Choose indie app ideas, improve App Store discovery, and monetize a small portfolio." },
   "joseph-choi": { topics: ["organic", "creators", "build", "ads", "retention", "operations"], products: ["mobile"], bestFor: "Validate consumer app ideas, find content that converts, and build an organic creator system before scaling paid ads.", aliases: ["JosephKChoi", "Consumer Club", "Superwall host", "content market fit", "referential concepting"] },
   "jacob-rodri": { topics: ["build", "organic", "creators"], products: ["mobile"], bestFor: "Find viral app ideas through existing demand, weak competitor experiences and social trends, then test the concept and its distribution.", aliases: ["jacobrodri_", "AppKittie", "viral app ideas", "idea discovery", "market research", "demand validation", "TikTok trends", "competitor reviews"] },
-  "david-attias": { topics: ["build", "organic", "creators"], products: ["mobile"], bestFor: "Find a viral app feature: a useful visual aha moment, a sound-off demo and a small validation test. Focus on the interaction and shareable result within an app, then scope the MVP.", aliases: ["david_attisaas", "David Attias", "viral feature", "magic feature", "aha moment", "sound off", "fonctionnalité virale", "STOPPR", "Cash App", "Skool"] },
+  "david-attias": { topics: ["acquisitions", "build", "organic", "creators"], products: ["mobile"], bestFor: "Find a viral app feature and sound-off demo; buy, value and transfer apps with whatsthe.app’s guides.", aliases: ["david_attisaas", "David Attias", "whatsthe.app", "app acquisitions", "app valuation", "due diligence", "viral feature", "magic feature", "aha moment", "sound off", "fonctionnalité virale", "STOPPR", "Cash App", "Skool"] },
   "robby-frank": { topics: ["ads", "operations", "build", "copywriting"], products: ["saas"], bestFor: "Diagnose paid acquisition, reconcile purchase attribution, test AI ad creative and sharpen B2B offers.", aliases: ["RobbyFrank", "1Lookup", "VoiceDrop", "EmailChaser", "Momentum Labs", "Prymatica", "AI ads", "paid growth"] },
   "nevo-david": { topics: ["organic", "operations", "build", "retention", "x-growth", "creators", "search"], products: ["saas", "mobile"], bestFor: "Find an underserved audience, grow through open source and social content, and build useful AI publishing workflows.", aliases: ["wickedguro", "Postiz", "Gitroom", "open source", "AI agents", "n8n"] },
   "jack-friks": { topics: ["build", "organic"], products: ["mobile", "saas"], bestFor: "Build in public and use your own content to find early customers." },

@@ -20053,6 +20053,311 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "AI"
       ],
       "summary": "Original X post read in Chrome. David reports an AI brainstorm produced mobile escape rooms, VR travel agencies, AR educational tours and AI health monitoring. This is an ideation example, not validation or a launched business."
+    },
+    {
+      "id": "wta-app-acquisition-process-buyers",
+      "title": "whatsthe.app: Acquisition Process (Buyers)",
+      "url": "https://www.whatsthe.app/docs/app-acquisition-process-buyers",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "buyer",
+        "acquisition",
+        "LOI",
+        "APA",
+        "escrow",
+        "due",
+        "diligence"
+      ],
+      "summary": "The buyer workflow moves from screening and an offer through LOI, diligence, APA, funded escrow and verified asset handover. Specify price, included assets, diligence scope and closing conditions early; independently reconcile revenue, operating costs, ownership and dependencies. January 2026 timing ranges are planning examples, not guarantees. The September Payment Options page supersedes older payment statements. An LLM can help spot questions but cannot replace qualified legal review."
+    },
+    {
+      "id": "wta-app-acquisition-process-sellers",
+      "title": "whatsthe.app: Acquisition Process (Sellers)",
+      "url": "https://www.whatsthe.app/docs/app-acquisition-process-sellers",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "seller",
+        "acquisition",
+        "exit",
+        "offers",
+        "negotiation",
+        "disclosure"
+      ],
+      "summary": "Prepare a truthful listing, explain the reason for selling and compare buyer credibility, payment structure, timing and support obligations alongside price. Organize diligence records and disclose issues before signing warranties. Define the handover and transition support in the agreement. The January page is process guidance: its fee description is outdated for WTA escrow, so use the September Payment Options page. An LOI is not a completed sale and its binding provisions need legal review."
+    },
+    {
+      "id": "wta-app-valuation",
+      "title": "whatsthe.app: App Valuation Guide",
+      "url": "https://www.whatsthe.app/docs/app-valuation",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "app",
+        "valuation",
+        "SDE",
+        "profit",
+        "MRR",
+        "revenue",
+        "multiples",
+        "paid",
+        "organic",
+        "CAC",
+        "payback",
+        "value",
+        "mobile",
+        "recurring",
+        "founder",
+        "marketing",
+        "work",
+        "replacement costs"
+      ],
+      "summary": "To value a mobile app, include recurring paid ads and founder marketing work in maintainable earnings. Normalize annual SDE from net store proceeds after commissions, refunds and necessary operating expenses. Document legitimate add-backs; recurring ads, creative and replacement operating work remain costs when needed to sustain earnings. There is no automatic organic premium or paid-traffic discount: assess durability, concentration, cohort economics and transferability. Avoid charging the same risk twice in earnings and the multiple. The page’s category ranges, MRR floors and additive multiple adjustments are heuristics, not verified comparable sales or universal rules; its heading “Revenue Multiples by Category” actually describes SDE multiples. Distinguish annual profit, annual revenue and monthly MRR, then use relevant closed-sale comparisons.",
+      "publishedAt": "2026-08-31"
+    },
+    {
+      "id": "wta-7-things-app-makers-must-do",
+      "title": "whatsthe.app: 7 Things App Makers Must Do",
+      "url": "https://www.whatsthe.app/docs/7-things-app-makers-must-do",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "exit",
+        "readiness",
+        "app",
+        "buyers",
+        "monetization",
+        "retention",
+        "paid",
+        "acquisition",
+        "payback"
+      ],
+      "summary": "This WTA editorial playbook attributes acquisition lessons to an app buyer named Josh and commentary to Pat Walls. It favors a credible paid proposition, tested pricing, understandable operations, documented financials, repeatable distribution, early buyer relationships and honest disclosure of weaknesses. Its seven-day acquisition-payback case, sub-60-day target, seven-figure framing and solo-founder revenue examples are attributed anecdotes or targets, not David’s personal results, independently audited benchmarks or guarantees. Translate the ideas into a specific app’s retention and margin evidence. Do not treat the copy-and-twist language as permission to copy protected assets or override David’s later original-product guidance."
+    },
+    {
+      "id": "wta-seller-prep-checklist",
+      "title": "whatsthe.app: Seller Prep Checklist",
+      "url": "https://www.whatsthe.app/docs/seller-prep-checklist",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "seller",
+        "preparation",
+        "checklist",
+        "data",
+        "room",
+        "financials",
+        "SDE",
+        "documentation",
+        "founder",
+        "dependence"
+      ],
+      "summary": "Build a diligence package with reconciled monthly accounts, documented SDE adjustments, channel spend, retention cohorts, churn explanations, pricing history, contractor IP assignments, service inventory and operating runbooks. Reduce dependence on the owner and show that another operator can build, deploy and support the app. Include unsuccessful experiments as well as growth opportunities. Prioritize critical financial, ownership and transferability gaps. The page’s preparation timeline, 20–40% premium and suggested traffic mix are unaudited heuristics. Keep useful tests and release history; do not blindly follow its advice to remove test files or squash history. Newer valuation guidance rejects an automatic organic premium."
+    },
+    {
+      "id": "wta-transfer-checklist",
+      "title": "whatsthe.app: Transfer Checklist",
+      "url": "https://www.whatsthe.app/docs/transfer-checklist",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "app",
+        "transfer",
+        "checklist",
+        "Google",
+        "Play",
+        "individual",
+        "app",
+        "Apple",
+        "TestFlight",
+        "migration",
+        "assets"
+      ],
+      "summary": "Inventory the app listing, repositories, backend, domains, design assets, subscriptions, analytics, support and marketing services; agree who transfers or recreates each asset and verify working access. Plan backups, credential rotation and a controlled removal of seller access. Correction checked November 6: this January guide wrongly says Google Play cannot transfer individual apps; Google’s official transfer documentation permits app transfers between eligible accounts. Its 30-day TestFlight expiry statement is also wrong: Apple says builds can be tested for up to 90 days. Follow the official platform-specific criteria and integration migration steps, not a blanket developer-account sale or credential handoff."
+    },
+    {
+      "id": "wta-due-diligence-checklist",
+      "title": "whatsthe.app: Due Diligence Checklist",
+      "url": "https://www.whatsthe.app/docs/due-diligence-checklist",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "due",
+        "diligence",
+        "financial",
+        "verification",
+        "app",
+        "acquisition",
+        "ownership",
+        "retention",
+        "costs"
+      ],
+      "summary": "Verify financial claims using authorized read-only store and processor records, reconcile proceeds after fees/refunds/chargebacks and account for recurring costs and liabilities. Inspect cohorts, churn, acquisition channels, support load, source code, dependencies, infrastructure and app behavior. Confirm IP ownership, contractor assignments and transferable licenses. Agree the included assets and transition support in writing. WTA’s revenue verification does not establish profit, clean title or transferability. Treat historical review periods as a starting scope; deeper financial, technical and legal work depends on the deal."
+    },
+    {
+      "id": "wta-payment-options",
+      "title": "whatsthe.app: Payment Options",
+      "url": "https://www.whatsthe.app/docs/payment-options",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "payment",
+        "options",
+        "escrow",
+        "broker",
+        "fees",
+        "direct",
+        "wire",
+        "Stripe",
+        "inspection",
+        "release"
+      ],
+      "summary": "September 6, 2026 terms distinguish WTA escrow from direct wire. The stated standard WTA escrow broker fee is 3% split equally, 1.5% per party; Escrow.com and bank fees are additional. For $10,000 the buyer subtotal is $10,150 and seller subtotal $9,850 before those additional fees. Direct wire instead has a seller-paid WTA fee of 4% below $10,000 or 3% at/above it, due within three business days, without a WTA inspection hold. Stripe is unavailable for new acquisition payments; legacy transactions retain support. Inspection is agreed at 1–30 days; acceptance or expiry can trigger release under Escrow.com terms. Recheck the actual transaction before funding."
+    },
+    {
+      "id": "wta-escrow-process-timeline",
+      "title": "whatsthe.app: Escrow Process Timeline",
+      "url": "https://www.whatsthe.app/docs/escrow-process-timeline",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "escrow",
+        "timeline",
+        "funding",
+        "inspection",
+        "disbursement",
+        "closing"
+      ],
+      "summary": "Separate identity verification, buyer funding, asset delivery, inspection and disbursement. The January 29 guide gives example windows: wire funding 1–5 business days, agreed inspection 1–30 days, and different domestic/international payout times. Transfer complexity, verification and banking can change these. Do not promise one total closing duration or confuse escrow funding with seller receipt of funds. Confirm the actual transaction’s inspection start, acceptance, expiry and release conditions with Escrow.com."
+    },
+    {
+      "id": "wta-legal-templates",
+      "title": "whatsthe.app: Legal Templates",
+      "url": "https://www.whatsthe.app/docs/legal-templates",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "legal",
+        "templates",
+        "NDA",
+        "LOI",
+        "APA",
+        "IP",
+        "assignment",
+        "transition",
+        "services"
+      ],
+      "summary": "The page provides starting templates for LOI, mutual/one-way NDA, APA and bill of sale, plus discussion of IP assignment, transition services and escrow agreements. An LOI frames price, structure, diligence and exclusivity; confidentiality and exclusivity can be binding even when other terms are not. The APA defines assets, obligations, warranties, indemnification and closing conditions. The page explicitly calls for jurisdiction-appropriate independent legal review. Templates and AI drafts cannot establish enforceability, clean title or tax treatment. Only the explanatory page was reviewed; downloadable template contents were not audited."
+    },
+    {
+      "id": "wta-red-flags",
+      "title": "whatsthe.app: Red Flags Guide",
+      "url": "https://www.whatsthe.app/docs/red-flags",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "red",
+        "flags",
+        "scams",
+        "proof",
+        "of",
+        "funds",
+        "revenue",
+        "spikes",
+        "buyer",
+        "seller",
+        "diligence"
+      ],
+      "summary": "Investigate refusal to allow reasonable verification, unexplained revenue spikes, unverifiable ownership or funds, rushed closing, changing terms and unclear transfer obligations. Reconcile source records and require evidence proportionate to each concern. Protect sensitive code and customer information through appropriate agreements and staged access. These signals call for questions and verification, not automatic accusations of fraud. Low offers, a nontechnical buyer or a growth spike alone do not prove misconduct. Use cohort economics and the buyer’s operating plan rather than treating fixed churn cutoffs or the guide’s blunt walk-away labels as universal rules."
+    },
+    {
+      "id": "wta-post-acquisition",
+      "title": "whatsthe.app: Post-Acquisition Playbook",
+      "url": "https://www.whatsthe.app/docs/post-acquisition",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "post",
+        "acquisition",
+        "30",
+        "60",
+        "90",
+        "day",
+        "handover",
+        "operations",
+        "credentials",
+        "baseline",
+        "retention",
+        "buying",
+        "mobile",
+        "first month",
+        "first 30 days",
+        "60 days",
+        "90 days"
+      ],
+      "summary": "After buying a mobile app, prioritize security and continuity in the first 30 days, optimization in days 31–60 and systems in days 61–90. Use the 30/60/90-day sequence as an adaptable operating plan. First secure ownership, rotate credentials safely, remove obsolete access, back up assets and monitor critical flows. In week one test login, purchases, subscriptions, notifications, billing and support. Establish revenue, retention, churn, margin and channel baselines before changing the product. Stabilize faults, learn from users and the seller, then run a small number of measured improvements. Later document runbooks, roadmap and delegated operations. Preserve working growth and monetization flows during handover; the schedule is a framework, not a promise of results.",
+      "publishedAt": "2026-01-24"
+    },
+    {
+      "id": "google-play-app-transfer",
+      "title": "Google Play: individual app transfers and migration limits",
+      "url": "https://support.google.com/googleplay/android-developer/answer/6230247?hl=en",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Google Play",
+        "app transfer",
+        "individual app",
+        "migration",
+        "subscriptions"
+      ],
+      "summary": "Google permits individual app transfers between eligible registered, active developer accounts. Users, ratings, reviews and subscriptions transfer, while historical payout/earnings reports, prior orders, test groups and integrated-service permissions have separate rules. Prepare reports and migrate Firebase, Analytics, Cloud and ad integrations explicitly. Paid apps and IAP require an active target payments profile. This corrects WTA’s January claim that the entire developer account must transfer. Recheck current requirements before an actual migration."
+    },
+    {
+      "id": "apple-app-transfer",
+      "title": "Apple: app transfer, subscriptions and TestFlight requirements",
+      "url": "https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Apple",
+        "iOS",
+        "app transfer",
+        "TestFlight",
+        "subscriptions",
+        "shared secret"
+      ],
+      "summary": "Apple’s Account Holders initiate and accept an eligible app transfer. Back up records and inspect service-specific requirements. For auto-renewing subscriptions, coordinate the app-specific shared secret and rotate it after transfer. Apple says to turn off TestFlight testing by removing builds and testers and clearing Test Information in every localization; Xcode Cloud and other capabilities also need preparation. An app transfer is distinct from selling an entire developer account. Recheck criteria and keep working authentication, subscriptions and push delivery through the transition."
+    },
+    {
+      "id": "apple-testflight-duration",
+      "title": "Apple: TestFlight builds are available for up to 90 days",
+      "url": "https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "TestFlight",
+        "90 days",
+        "expiry",
+        "app transfer"
+      ],
+      "summary": "Apple documents testing a TestFlight build for up to 90 days. This corrects the 30-day statement in WTA’s January transfer checklist. Build expiry does not replace Apple’s explicit transfer preparation requirements; check the transfer overview before moving an app."
     }
   ],
   "david-park": [
@@ -24303,6 +24608,240 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "type": "article",
       "evidence": "verified",
       "checkedAt": "2026-11-04"
+    }
+  ],
+  "andrew-gazdecki": [
+    {
+      "id": "andrew-profile",
+      "title": "Andrew Gazdecki: founder and CEO of Acquire.com",
+      "url": "https://x.com/agazdecki",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "identity",
+        "Acquire.com",
+        "MicroAcquire",
+        "SaaS acquisitions"
+      ],
+      "summary": "Original X profile checked through signed-in Chrome. Andrew identifies himself as founder and CEO of Acquire.com. The profile’s $500M-plus closed-deal figure is company-reported transaction volume, not his income, Acquire.com MRR or a current verified exit price. The pinned August 2025 platform statistics remain dated self-reports."
+    },
+    {
+      "id": "andrew-profit-valuation",
+      "title": "Andrew Gazdecki: SaaS valuation starts with durable normalized profit",
+      "url": "https://blog.acquire.com/saas-valuation-multiples/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "SaaS valuation",
+        "annual profit",
+        "ARR",
+        "multiples",
+        "SDE",
+        "add-backs"
+      ],
+      "summary": "Andrew’s September 2026 guide starts with normalized annual profit, then growth, retention, concentration, margins, founder dependence and product risk. Its reported 3.9x median describes confirmed Acquire.com SaaS profit multiples in 2024 and 2025; 3–5x profit and 1–3x annual revenue are directional marketplace ranges, not a valuation for every app. Use comparable size, economics and buyer type. Verify add-backs against financial records; recurring costs are not one-off expenses. ARR does not reveal the cost of maintaining revenue. Revenue multiples require an appropriate growth/reinvestment context.",
+      "publishedAt": "2026-09-10"
+    },
+    {
+      "id": "andrew-earnings-basis",
+      "title": "Andrew Gazdecki: match the multiple to SDE, EBITDA or revenue",
+      "url": "https://blog.acquire.com/business-valuation-multiples-by-industry/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "valuation",
+        "SDE",
+        "EBITDA",
+        "profit",
+        "revenue",
+        "owner salary"
+      ],
+      "summary": "The September 28 guide, updated October 9, separates owner-operator SDE from EBITDA after market-rate management expense and from annual revenue. These denominators and their multiples are not interchangeable. Normalize documented earnings and compare businesses of similar scale; public-company multiples are poor direct comparables for a small app or SaaS. Concentration, declining revenue, weak records and dependence on the seller can reduce value. Compare payment certainty and deferred consideration alongside the nominal multiple.",
+      "publishedAt": "2026-09-28"
+    },
+    {
+      "id": "andrew-buyer-underwriting",
+      "title": "Andrew Gazdecki: buy a business you can operate and preserve working capital",
+      "url": "https://blog.acquire.com/how-to-buy-an-online-business/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "buyer acquisition",
+        "due diligence",
+        "working capital",
+        "operator fit",
+        "post acquisition"
+      ],
+      "summary": "The October 2026 guide matches acquisition criteria to the buyer’s skills, time and operator/portfolio/strategic goals. Budget for legal, accounting, escrow, working capital and transition surprises. Reconcile financial records and test ownership, concentration, retention, dependencies and founder workload. A listing is a claim to verify. After handover, understand the working system before major changes, track the economics that justified the purchase and choose a few focused improvements. Timelines and financing availability are deal-specific; current lender eligibility requires separate verification.",
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "id": "andrew-acquisition-process",
+      "title": "Andrew Gazdecki: the acquisition process from preparation to transition",
+      "url": "https://blog.acquire.com/introducing-the-acquire-guided-acquisition-process-and-workflow/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "acquisition process",
+        "LOI",
+        "NDA",
+        "APA",
+        "escrow",
+        "handover",
+        "transition"
+      ],
+      "summary": "Updated October 29, 2026: prepare records and criteria, find a match, use an NDA for controlled disclosure, negotiate an LOI, verify during diligence, finalize the purchase agreement, fund escrow, transfer and validate assets, then deliver the agreed transition. Define cash, seller financing, earnouts, holdbacks, conditions and included assets early. An LOI is not a completed exit. The guide describes 60–90 days for many prepared deals and often 30–90 days of transition; these are contingent examples, not promised deadlines. Legal, financial, technical and operational reviews have distinct scopes.",
+      "publishedAt": "2026-09-07"
+    },
+    {
+      "id": "andrew-listing-evidence",
+      "title": "Andrew’s webinar: build buyer confidence without oversharing",
+      "url": "https://blog.acquire.com/from-listing-to-loi-how-startups-get-acquired-webinar-recap/",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "seller readiness",
+        "data room",
+        "buyer confidence",
+        "confidentiality",
+        "Bizness Apps"
+      ],
+      "summary": "Acquire.com’s August 2025 recap by Veronica Buratini attributes the session to Andrew. Use a clear Q&A document, a concise walkthrough, cohort retention, CAC/payback and understandable financial records to reduce buyer uncertainty. Prepare the data room while staging sensitive access: avoid exposing customer lists, credentials, code or supplier relationships in a public listing or too early in an unqualified conversation. This is a publisher recap, not a full-video review or proof that preparation guarantees a premium. The biography reports Bizness Apps reaching $10M ARR historically before a private-equity sale; it does not establish current MRR or sale consideration.",
+      "publishedAt": "2025-08-07"
+    },
+    {
+      "id": "andrew-podcast-deal-schedule",
+      "title": "Andrew on SaaS Club: coordinate buyers and verify the business",
+      "url": "https://www.youtube.com/watch?v=g3lPoOBLyog",
+      "type": "youtube",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "podcast",
+        "deal schedule",
+        "buyer competition",
+        "negotiation",
+        "due diligence"
+      ],
+      "summary": "Original English YouTube captions checked for selected passages. Around 16:48–20:10, Andrew recommends an explicit next step after buyer calls and a common deal schedule; his Revenue Accelerator story describes competing offers, not a guaranteed doubling of value. Around 23:47–25:28, inspect product use, public reviews, connected financials, churn and concentration; a missing review is a question, not proof of fraud. Later technical discussion distinguishes a working business from code aesthetics, without excusing security or maintainability failures. The publisher transcript uses different timestamps from this video. Only selected passage text and the voice excerpt were reviewed, not the full video in motion.",
+      "publishedAt": "2025-03-20"
+    },
+    {
+      "id": "andrew-x-2113603036614738276",
+      "title": "Andrew: Cash at closing versus a higher conditional offer",
+      "url": "https://x.com/agazdecki/status/2113603036614738276",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "cash",
+        "at",
+        "closing",
+        "earnout",
+        "seller",
+        "financing",
+        "deal",
+        "structure"
+      ],
+      "summary": "Andrew contrasts a hypothetical $4M cash closing with a $5M headline comprising $3M upfront, $1M deferred and $1M contingent, plus three years of work. His point is to compare collectable proceeds, conditions and time obligations. He explicitly allows that financing and earnouts can fit some deals. These numbers illustrate a preference, not an observed completed sale. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
+      "publishedAt": "2026-10-23"
+    },
+    {
+      "id": "andrew-x-2116508666476245480",
+      "title": "Andrew: Negotiate the transition as carefully as the price",
+      "url": "https://x.com/agazdecki/status/2116508666476245480",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "transition",
+        "support",
+        "handover",
+        "earnout",
+        "founder",
+        "goals"
+      ],
+      "summary": "Andrew would consider $2M with a 30-day transition over $3M requiring three years with the buyer. The example values freedom and the ability to build again, while acknowledging other founders may prefer staying. Specify the role, support hours, duration, compensation and payment dependencies; do not universalize his personal preference or call the example a real offer. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
+      "publishedAt": "2026-10-31"
+    },
+    {
+      "id": "andrew-x-2118330417459958110",
+      "title": "Andrew: Qualified competing buyers improve negotiating options",
+      "url": "https://x.com/agazdecki/status/2118330417459958110",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "multiple",
+        "buyers",
+        "competition",
+        "offers",
+        "negotiation",
+        "exit"
+      ],
+      "summary": "Andrew compares hypothetical $3M and $3.5M offers with a $3.2M all-cash offer requiring a shorter transition. Several genuinely qualified buyers can improve options over price, certainty, fit and transition instead of relying on one counterparty. It is a negotiation illustration, not proof that exactly three buyers guarantee a better exit. Respect agreed exclusivity and never fabricate offers or urgency. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
+      "publishedAt": "2026-11-05"
+    },
+    {
+      "id": "andrew-x-2065402114302763271",
+      "title": "Andrew: A realistic asking price starts buyer conversations",
+      "url": "https://x.com/agazdecki/status/2065402114302763271",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "asking",
+        "price",
+        "valuation",
+        "buyer",
+        "interest",
+        "listing"
+      ],
+      "summary": "Andrew argues that an inflated asking price prevents buyers from engaging even with a good business. Price against defensible economics, seek qualified interest and negotiate using real competing options. His 30-second screening and three-offer language are heuristics rather than audited conversion rates or reasons to deliberately underprice every business. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
+      "publishedAt": "2026-06-12"
+    },
+    {
+      "id": "andrew-x-2114670832220017029",
+      "title": "Andrew: A growing business can still face a lower market multiple",
+      "url": "https://x.com/agazdecki/status/2114670832220017029",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "market",
+        "sentiment",
+        "valuation",
+        "risk",
+        "timing",
+        "multiples"
+      ],
+      "summary": "Andrew illustrates how rates, sector sentiment and competition can change an unchanged company’s valuation from $5M to $2M. Keep the comparison hypothetical. Revisit dated valuations and present a range tied to current comparable deals rather than promising that more effort or revenue growth always raises exit value. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
+      "publishedAt": "2026-10-26"
+    },
+    {
+      "id": "andrew-x-2114325073150738848",
+      "title": "Andrew: Exit readiness exposes concentration and founder dependence",
+      "url": "https://x.com/agazdecki/status/2114325073150738848",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "exit",
+        "readiness",
+        "margins",
+        "customer",
+        "concentration",
+        "founder",
+        "dependence"
+      ],
+      "summary": "Andrew uses an illustrative $1.5M ARR/$500K-profit SaaS receiving a $3M offer to explain why founders should understand value before they intend to sell. Review margins, dependence on a single customer and what fails when the owner is absent. Improve these weaknesses for operating resilience as well as sale readiness; the illustrative offer is not a current market comp. Discovered with Chrome Grok; author, date and full written text cross-checked through the public FxTwitter mirror. Attached media not reviewed.",
+      "publishedAt": "2026-10-25"
     }
   ]
 };
