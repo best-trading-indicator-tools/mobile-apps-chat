@@ -46,13 +46,14 @@ The November 3 maker-question batch is a private editorial lead list. The origin
 
 | Reader decision (paraphrased) | Useful angle and potential AI mentor | Lead to check |
 | --- | --- | --- |
-| Would someone pay for my vibe-coded app? | Design a small paid pilot that tests delivered value, reliability and support. Josh Mohrer. | [Maker discussion](https://x.com/samongaro_/status/2117319245075771434) |
 | How do I get enough people in one place for a new social app to work? | Test local density and useful interactions before expanding the network. Nikita Bier. | [Maker discussion](https://x.com/solopribuilds/status/2116759801157824708) |
 | My first customer came from Bing. What should I do next? | Trace the query, landing page and conversion; investigate whether the signal repeats. Ilias Ism or Tibo Maker. | [Maker discussion](https://x.com/Nick_333ch/status/2116990643310641184) |
 
 The seven-trials-with-zero-revenue lead is already scheduled as `free-trials-no-paid-subscribers`. The guide uses illustrative outcomes and official billing documentation. A future writer should update it when there is new evidence instead of producing a second version.
 
 The first-ten-users lead is scheduled for November 8 as `first-ten-users-no-marketing-budget`, with Jay Raavi's AI mentor. The original discussion could not be opened on November 4, so the article does not quote or attribute it. Its recruitment example and time budget are original, hypothetical work, informed by Paul Graham's essay and YC's published interview guidance. Check this guide before adding another first-user acquisition article.
+
+The paid-trust lead is covered by `vibe-coded-saas-paid-pilot`, scheduled November 10 with Josh Mohrer's AI mentor. The public discussion returned an access error on November 6; no quote, attribution or diagnosis was taken from the drafted reply. This SaaS guide starts after recruitment and tests a one-time paid promise, failure recovery and founder workload. The first-ten-users guide supplies the contextual next step at its paid-offer paragraph. Its date is still in the future, so no `updated` date was added. GitHub's current agent application card and Stripe's payment-link/refund documentation were opened and checked. The original five-pilot ledger separates purchases, usable output and repeat eligibility; its time and cash arithmetic were independently checked. No Views to MRR link was forced into this small delivery experiment. Acquisition's existing topic introduction already fits; no new thin guide is needed.
 
 ## November 4 linking review
 
