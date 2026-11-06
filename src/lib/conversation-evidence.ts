@@ -50,8 +50,13 @@ export function conversationEvidenceContext(messages: ChatTurn[], question: stri
     + JSON.stringify(conversationEvidence(messages, question)).replace(/</g, '\\u003c') + '\n</conversation_evidence>\n';
 }
 
+/** Remove the supplemental packet before quoting source material in a new task. */
+export function withoutConversationEvidence(context: string | undefined) {
+  const existing = /(?:\nCONVERSATION SOURCE RECORDS\n[^\n]*\n)?<conversation_evidence>\n[\s\S]*?\n<\/conversation_evidence>\n?/;
+  return (context || '').replace(existing, '');
+}
+
 /** Replace an existing packet rather than duplicating it in the review input. */
 export function withConversationEvidence(context: string | undefined, messages: ChatTurn[], question: string) {
-  const existing = /(?:\nCONVERSATION SOURCE RECORDS\n[^\n]*\n)?<conversation_evidence>\n[\s\S]*?\n<\/conversation_evidence>\n?/;
-  return (context || '').replace(existing, '') + conversationEvidenceContext(messages, question);
+  return withoutConversationEvidence(context) + conversationEvidenceContext(messages, question);
 }

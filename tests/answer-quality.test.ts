@@ -104,7 +104,7 @@ test('holds the bad draft, reviews on the same model, and only releases correcte
   assert.match(calls[1].persona, /evidence editor/);
   assert.notEqual(calls[1].persona, calls[0].persona);
   assert.ok(calls[1].context!.includes('<mentor_reference>'));
-  assert.deepEqual(JSON.parse(calls[1].context!.match(/<mentor_reference>\n([\s\S]*?)\n<\/mentor_reference>/)![1]), { persona: request.persona, mode: request.mode });
+  assert.deepEqual(JSON.parse(calls[1].context!.match(/<mentor_reference>\n([\s\S]*?)\n<\/mentor_reference>/)![1]), { persona: request.persona, mode: request.mode, context: request.context || '' });
   assert.match(calls[1].messages.at(-1)!.content, /deterministicFindings/);
   assert.ok(!JSON.stringify(calls[1].messages).includes(request.apiKey));
 });
