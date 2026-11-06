@@ -57,6 +57,7 @@ import { WebLookupStatus, WebLookupSources } from './WebLookup';
 import { fetchTestAssets } from './TestAssets';
 import { recommendationDraft } from '@/lib/workspace/experiments';
 import { ExperimentHint, dismissExperimentHint } from "./ExperimentHint";
+import { SuggestedMessageInput } from "./SuggestedMessageInput";
 import { experimentHintReply } from "@/lib/workspace/experiment-onboarding";
 import { openAppMemory } from './AppMemoryDialog';
 import { useAccount } from './AccountState';
@@ -312,14 +313,6 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
     return () => { prepareAbort.current?.abort(); for (const url of urls) URL.revokeObjectURL(url); urls.clear(); };
   }, []);
 
-  // Keep the composer sized to its content, including text that arrives from dictation.
-  useEffect(() => {
-    const el = inputRef.current;
-    if (!el) return;
-    el.style.height = "auto";
-    el.style.height = `${Math.min(el.scrollHeight, 200)}px`;
-  }, [input]);
-
   function toggleVoice() {
     if (recognitionRef.current) {
       recognitionRef.current?.stop();
@@ -539,6 +532,11 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
   const suggestionPersona = roster.find(persona => persona.slug === lastAnswer?.personaSlug) || founder;
   const suggestions = streaming || error ? [] : followupSuggestions(messages.filter(message => !["error", "stopped"].includes(message.replyStatus || "")), suggestionPersona.tags);
 
+  const composerSuggestions = video ? ["Review this video. What should I keep, change, or test first?"]
+    : images.length ? ["Review these images. What should I keep, change, or test first?"]
+    : messages.length ? suggestions.map(question => suggestionPersona.slug === founder.slug ? question : `@${suggestionPersona.slug} ${question}`)
+    : appProfile ? [`What should I test next for ${appProfile.name}?`, ...founder.starters] : founder.starters;
+
   return (
     <>
       {referral && <MentorInviteDialog mentor={referral} alreadyJoined={referralJoined} full={referralFull}
@@ -731,9 +729,12 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
               className={`surface-panel flex items-end gap-1 sm:gap-2 rounded-3xl p-2 focus-within:ring-2 focus-within:ring-sauce/30 ${dragging ? "ring-2 ring-sauce" : ""}`}
             >
               <button type="button" onClick={() => fileRef.current?.click()} disabled={streaming || preparing || transcribing} aria-label="Upload pictures or video" title="Upload pictures or a video, or drop files here" className="grid h-10 w-9 shrink-0 place-items-center rounded-full text-muted hover:bg-panel-strong disabled:opacity-30"><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" strokeWidth="1.6"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><path d="m4 17 5-5 4 4 3-3 5 5" stroke="currentColor" strokeWidth="1.6"/></svg></button>
-              <textarea
-                ref={inputRef}
+              <SuggestedMessageInput
+                inputRef={inputRef}
                 value={input}
+                suggestions={composerSuggestions}
+                blocked={streaming || listening || preparing || transcribing || !!mention || !!error || callOpen}
+                onAccept={message => updateInput(message, message.length)}
                 onChange={(e) => updateInput(e.target.value, e.target.selectionStart)}
                 onSelect={e => setCaret(e.currentTarget.selectionStart)}
                 aria-autocomplete="list"
@@ -755,7 +756,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
                         document.getElementById(`mentor-option-${mentorOptions[next].slug}`)?.scrollIntoView({ block: "nearest" });
                         return;
                       }
-                      if ((e.key === "Enter" && !e.shiftKey) || e.key === "Tab") { e.preventDefault(); pickMentor(mentorOptions[activeMentionIndex]); return; }
+                      if ((e.key === "Enter" && !e.shiftKey) || (e.key === "Tab" && !e.shiftKey && !e.ctrlKey && !e.altKey && !e.metaKey)) { e.preventDefault(); pickMentor(mentorOptions[activeMentionIndex]); return; }
                     }
                   }
                   if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {
@@ -783,7 +784,6 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
                     ? "Ask Rob about growing on X…"
                     : `Ask ${founder.name.split(" ")[0]} about your product…`
                 }
-                className="min-w-0 max-h-[200px] flex-1 resize-none bg-panel py-2.5 text-[15px] outline-none placeholder:text-dim"
               />
               {!streaming && (
                 <button

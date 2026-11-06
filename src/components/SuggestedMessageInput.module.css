@@ -1,0 +1,101 @@
+.composerInput {
+  flex: 1;
+  min-width: 0;
+}
+.surface {
+  position: relative;
+  overflow: hidden;
+  background: var(--panel);
+}
+.input,
+.ghost {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  padding: 10px 0;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: normal;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  tab-size: 8;
+}
+.input {
+  display: block;
+  min-height: 42.5px;
+  max-height: 200px;
+  resize: none;
+  background: var(--panel);
+  color: var(--text);
+  outline: none;
+}
+.input::placeholder {
+  color: var(--dim);
+}
+.ghost {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  color: #979aa5;
+}
+.typed {
+  visibility: hidden;
+}
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  padding-bottom: 2px;
+}
+.controls button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 32px;
+  color: #a6a9b4;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.controls button:hover {
+  color: #f0f1f4;
+}
+.controls button:focus-visible {
+  outline: 2px solid #f5a578;
+  outline-offset: 2px;
+}
+.controls kbd {
+  border: 1px solid #454750;
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-family: inherit;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #c1c4ce;
+  background: #23252a;
+}
+.controls .dismiss {
+  justify-content: center;
+  width: 32px;
+  flex: none;
+}
+@media (pointer: coarse) {
+  .controls button {
+    min-height: 40px;
+  }
+  .controls kbd {
+    display: none;
+  }
+}
+@media (max-width: 639px) {
+  .controls button {
+    min-height: 40px;
+  }
+  .controls kbd {
+    display: none;
+  }
+}

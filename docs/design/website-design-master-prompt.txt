@@ -65,6 +65,9 @@ Dave rejected the account/workspace page as ugly and dated, despite working Goog
 SAVED ONBOARDING DIRECTION FROM 6 NOVEMBER 2026
 Dave explicitly requested a premium, sleek onboarding that explains the experiment loop and a visible Workspace link in homepage navigation. Prioritize using Sauce on the website: get advice, save one test, find it in Workspace, add results, review with mentors. Keep provider setup, voice and MCP/skill connections secondary and optional. Use the actual control labels and real destinations. A contextual, dismissible guide after the first completed mentor reply should connect the advice to the existing Track this test action; never auto-save a test. Preserve first-use mobile access and existing tour dismissals. This is the requested product direction; the new onboarding visuals are not yet a user-approved benchmark.
 
+SAVED COMPOSER DIRECTION FROM 6 NOVEMBER 2026
+Dave likes faint inline message suggestions that are inserted with Tab, like the Codex input. For Sauce, use the existing follow-up and starter questions as suggested drafts, with tap-to-accept on mobile. Accepting should only fill the message, never send it. Keep the treatment quiet and readable inside the composer, preserve typed text and normal editing, and make dismissal easy. Do not interfere with @mentions, selection, dictation or input-method composition. The new implementation still needs user visual approval.
+
 MANDATORY SECOND DESIGN PASS
 After implementation, revisit the original complaint and inspect the rendered result separately from coding it.
 - Does it now feel deliberately designed and materially better, rather than lightly recolored?
