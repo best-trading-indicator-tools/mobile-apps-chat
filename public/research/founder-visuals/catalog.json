@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-06",
-  "count": 127,
+  "count": 132,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -5259,7 +5259,7 @@
     },
     {
       "id": "adapty-meta-q3-baseline",
-      "title": "Adapty Meta Ads: Overall Meta ads benchmarks",
+      "title": "Adapty State of Meta Ads 2026: Overall Meta ads benchmarks",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=5",
       "type": "article",
       "evidence": "verified",
@@ -5284,7 +5284,7 @@
       "visuals": [
         {
           "id": "adapty-meta-q3-baseline",
-          "title": "Adapty Meta Ads: Overall Meta ads benchmarks",
+          "title": "Adapty State of Meta Ads 2026: Overall Meta ads benchmarks",
           "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/baseline.webp",
           "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=5",
           "basis": "observed",
@@ -5301,7 +5301,7 @@
             "payer",
             "ROAS"
           ],
-          "caption": "Adapty, Q3 2026 subscription apps, page 5. All-app medians for Q3 2026. These are separate metric distributions, not one synthetic funnel. An above-median cost does not by itself establish an unprofitable account.",
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 5. All-app medians for Q3 2026. These are separate metric distributions, not one synthetic funnel. An above-median cost does not by itself establish an unprofitable account.",
           "publisher": "Adapty",
           "stage": "acquisition",
           "kind": "chart",
@@ -5314,13 +5314,14 @@
             "ROAS"
           ],
           "decision": "Compare overall Meta campaign metrics with Q3 2026 app medians and interquartile ranges.",
-          "speaker": "Adapty"
+          "speaker": "Adapty",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 5"
         }
       ]
     },
     {
       "id": "adapty-meta-q3-placements",
-      "title": "Adapty Meta Ads: Instagram and Facebook placements",
+      "title": "Adapty State of Meta Ads 2026: Instagram and Facebook placements",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=8",
       "type": "article",
       "evidence": "verified",
@@ -5345,7 +5346,7 @@
       "visuals": [
         {
           "id": "adapty-meta-q3-placements",
-          "title": "Adapty Meta Ads: Instagram and Facebook placements",
+          "title": "Adapty State of Meta Ads 2026: Instagram and Facebook placements",
           "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/placements.webp",
           "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=8",
           "basis": "observed",
@@ -5362,7 +5363,7 @@
             "CTR",
             "CPI"
           ],
-          "caption": "Adapty, Q3 2026 subscription apps, page 8. Q3 medians across apps. Instagram Reels has the lowest displayed CTR and CPI; low click rate alone is not a reason to remove it. No payer or ROAS breakdown by placement is supplied. The prose calls Reels half every other placement's click rate, but the table includes Instagram Feed at 1.12%; prefer the exact table values.",
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 8. Q3 medians across apps. Instagram Reels has the lowest displayed CTR and CPI; low click rate alone is not a reason to remove it. No payer or ROAS breakdown by placement is supplied. The prose calls Reels half every other placement's click rate, but the table includes Instagram Feed at 1.12%; prefer the exact table values.",
           "publisher": "Adapty",
           "stage": "acquisition",
           "kind": "chart",
@@ -5371,13 +5372,14 @@
             "CPI"
           ],
           "decision": "Compare Instagram and Facebook placement costs without treating CTR as the business outcome.",
-          "speaker": "Adapty"
+          "speaker": "Adapty",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 8"
         }
       ]
     },
     {
       "id": "adapty-meta-q3-concentration",
-      "title": "Adapty Meta Ads: Creative winners and spend concentration",
+      "title": "Adapty State of Meta Ads 2026: Creative winners and spend concentration",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=11",
       "type": "article",
       "evidence": "verified",
@@ -5399,7 +5401,7 @@
       "visuals": [
         {
           "id": "adapty-meta-q3-concentration",
-          "title": "Adapty Meta Ads: Creative winners and spend concentration",
+          "title": "Adapty State of Meta Ads 2026: Creative winners and spend concentration",
           "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/concentration.webp",
           "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=11",
           "basis": "observed",
@@ -5413,19 +5415,20 @@
             "testing",
             "budget"
           ],
-          "caption": "Adapty, Q3 2026 subscription apps, page 11. Winner means an ad with at least $500 spend and 10 times its own account's median ad spend. The population is ads with spend in Q3 2026. This is a delivery/spend definition, not audited profitability, a causal success rate or a prescription to allocate 81% of budget manually.",
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 11. Winner means an ad with at least $500 spend and 10 times its own account's median ad spend. The population is ads with spend in Q3 2026. This is a delivery/spend definition, not audited profitability, a causal success rate or a prescription to allocate 81% of budget manually.",
           "publisher": "Adapty",
           "stage": "acquisition",
           "kind": "chart",
           "metrics": [],
           "decision": "Understand spend concentration without mistaking delivery winners for profitable ads.",
-          "speaker": "Adapty"
+          "speaker": "Adapty",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 11"
         }
       ]
     },
     {
       "id": "adapty-meta-q3-formats",
-      "title": "Adapty Meta Ads: Video versus image creative",
+      "title": "Adapty State of Meta Ads 2026: Video versus image creative",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=12",
       "type": "article",
       "evidence": "verified",
@@ -5449,7 +5452,7 @@
       "visuals": [
         {
           "id": "adapty-meta-q3-formats",
-          "title": "Adapty Meta Ads: Video versus image creative",
+          "title": "Adapty State of Meta Ads 2026: Video versus image creative",
           "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/formats.webp",
           "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=12",
           "basis": "observed",
@@ -5465,7 +5468,7 @@
             "hold",
             "ROAS"
           ],
-          "caption": "Adapty, Q3 2026 subscription apps, page 12. Medians by each ad's own format. D7 payers/revenue use Adapty install cohorts. Video hook rate is 27.9% (P25-P75 19.5-36.0%); hold rate is 21.8%. Images have cheaper payers in this comparison while video has higher gross D7 ROAS. Format associations do not prove changing format causes either outcome.",
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 12. Medians by each ad's own format. D7 payers/revenue use Adapty install cohorts. Video hook rate is 27.9% (P25-P75 19.5-36.0%); hold rate is 21.8%. Images have cheaper payers in this comparison while video has higher gross D7 ROAS. Format associations do not prove changing format causes either outcome.",
           "publisher": "Adapty",
           "stage": "acquisition",
           "kind": "chart",
@@ -5474,13 +5477,14 @@
             "ROAS"
           ],
           "decision": "Compare video and image ads on both payer cost and seven-day gross ROAS.",
-          "speaker": "Adapty"
+          "speaker": "Adapty",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 12"
         }
       ]
     },
     {
       "id": "adapty-meta-q3-hooks",
-      "title": "Adapty Meta Ads: Hook rate, CPM and payer cost",
+      "title": "Adapty State of Meta Ads 2026: Hook rate, CPM and payer cost",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=13",
       "type": "article",
       "evidence": "verified",
@@ -5502,7 +5506,7 @@
       "visuals": [
         {
           "id": "adapty-meta-q3-hooks",
-          "title": "Adapty Meta Ads: Hook rate, CPM and payer cost",
+          "title": "Adapty State of Meta Ads 2026: Hook rate, CPM and payer cost",
           "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/hooks.webp",
           "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=13",
           "basis": "observed",
@@ -5516,7 +5520,7 @@
             "creative",
             "thirds"
           ],
-          "caption": "Adapty, Q3 2026 subscription apps, page 13. Apps are divided into thirds for each grouping, not a joint cohort cross-tab. Payer cost is not monotonic with hook rate. Its association with CPM does not establish that reducing CPM will causally improve customers or profit. Use hooks diagnostically alongside downstream outcomes.",
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 13. Apps are divided into thirds for each grouping, not a joint cohort cross-tab. Payer cost is not monotonic with hook rate. Its association with CPM does not establish that reducing CPM will causally improve customers or profit. Use hooks diagnostically alongside downstream outcomes.",
           "publisher": "Adapty",
           "stage": "acquisition",
           "kind": "chart",
@@ -5526,13 +5530,14 @@
             "CPM"
           ],
           "decision": "Investigate expensive payers even when video hook rate improves.",
-          "speaker": "Adapty"
+          "speaker": "Adapty",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 13"
         }
       ]
     },
     {
       "id": "adapty-meta-q3-frequency",
-      "title": "Adapty Meta Ads: Quarterly ad-set frequency and CTR",
+      "title": "Adapty State of Meta Ads 2026: Quarterly ad-set frequency and CTR",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=14",
       "type": "article",
       "evidence": "verified",
@@ -5553,7 +5558,7 @@
       "visuals": [
         {
           "id": "adapty-meta-q3-frequency",
-          "title": "Adapty Meta Ads: Quarterly ad-set frequency and CTR",
+          "title": "Adapty State of Meta Ads 2026: Quarterly ad-set frequency and CTR",
           "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/frequency.webp",
           "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=14",
           "basis": "observed",
@@ -5566,7 +5571,7 @@
             "CTR",
             "quarterly"
           ],
-          "caption": "Adapty, Q3 2026 subscription apps, page 14. Frequency is impressions per person reached across Q3, not per day or week. Median 1.72, P25-P75 1.57-2.18. The final band is approximately 21% below the 1.44% peak. Observational bands are not a universal fatigue cutoff or an instruction to stop all ads at frequency three.",
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 14. Frequency is impressions per person reached across Q3, not per day or week. Median 1.72, P25-P75 1.57-2.18. The final band is approximately 21% below the 1.44% peak. Observational bands are not a universal fatigue cutoff or an instruction to stop all ads at frequency three.",
           "publisher": "Adapty",
           "stage": "acquisition",
           "kind": "chart",
@@ -5575,13 +5580,14 @@
             "CTR"
           ],
           "decision": "Match the quarterly frequency window before diagnosing creative fatigue.",
-          "speaker": "Adapty"
+          "speaker": "Adapty",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 14"
         }
       ]
     },
     {
       "id": "adapty-meta-q3-payers",
-      "title": "Adapty Meta Ads: D7 subscribers and gross payback",
+      "title": "Adapty State of Meta Ads 2026: D7 subscribers and gross payback",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=19",
       "type": "article",
       "evidence": "verified",
@@ -5605,7 +5611,7 @@
       "visuals": [
         {
           "id": "adapty-meta-q3-payers",
-          "title": "Adapty Meta Ads: D7 subscribers and gross payback",
+          "title": "Adapty State of Meta Ads 2026: D7 subscribers and gross payback",
           "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/payers.webp",
           "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=19",
           "basis": "observed",
@@ -5621,7 +5627,7 @@
             "ROAS",
             "profit"
           ],
-          "caption": "Adapty, Q3 2026 subscription apps, page 19. Adapty D7 install cohorts from Meta campaigns. The PDF's displayed payer cost and payers-per-$1,000 figures are not exact reciprocals, including in several subgroup tables. Preserve the reported values and their labels; do not invent a reconciliation. A seven-day gross return excludes the information needed to conclude lifetime profitability.",
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 19. Adapty D7 install cohorts from Meta campaigns. The PDF's displayed payer cost and payers-per-$1,000 figures are not exact reciprocals, including in several subgroup tables. Preserve the reported values and their labels; do not invent a reconciliation. A seven-day gross return excludes the information needed to conclude lifetime profitability.",
           "publisher": "Adapty",
           "stage": "acquisition",
           "kind": "chart",
@@ -5631,13 +5637,14 @@
             "ROAS"
           ],
           "decision": "Compare the cost of trials and new payers with mature seven-day cohorts.",
-          "speaker": "Adapty"
+          "speaker": "Adapty",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 19"
         }
       ]
     },
     {
       "id": "adapty-meta-q3-events",
-      "title": "Adapty Meta Ads: Subscribe, Start Trial and Purchase optimization",
+      "title": "Adapty State of Meta Ads 2026: Subscribe, Start Trial and Purchase optimization",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=21",
       "type": "article",
       "evidence": "verified",
@@ -5661,7 +5668,7 @@
       "visuals": [
         {
           "id": "adapty-meta-q3-events",
-          "title": "Adapty Meta Ads: Subscribe, Start Trial and Purchase optimization",
+          "title": "Adapty State of Meta Ads 2026: Subscribe, Start Trial and Purchase optimization",
           "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/events.webp",
           "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=21",
           "basis": "observed",
@@ -5677,7 +5684,7 @@
             "manual",
             "ROAS"
           ],
-          "caption": "Adapty, Q3 2026 subscription apps, page 21. The cheapest trial cohort is not the cheapest payer cohort. Observed cross-app results do not establish a causal lift from switching events; event mapping, volume and comparable cohort maturity matter. Advantage+ 31% versus manual 40% D7 ROAS is explicitly inconclusive in the report because evidence is insufficient. No guaranteed minimum event volume, budget or current Meta eligibility rule is established here.",
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 21. The cheapest trial cohort is not the cheapest payer cohort. Observed cross-app results do not establish a causal lift from switching events; event mapping, volume and comparable cohort maturity matter. Advantage+ 31% versus manual 40% D7 ROAS is explicitly inconclusive in the report because evidence is insufficient. No guaranteed minimum event volume, budget or current Meta eligibility rule is established here.",
           "publisher": "Adapty",
           "stage": "acquisition",
           "kind": "chart",
@@ -5685,13 +5692,14 @@
             "ROAS"
           ],
           "decision": "Choose an optimization-event test using payer cost and revenue, not cheap trials alone.",
-          "speaker": "Adapty"
+          "speaker": "Adapty",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 21"
         }
       ]
     },
     {
       "id": "adapty-meta-q3-categories",
-      "title": "Adapty Meta Ads: App-category payer costs and ROAS",
+      "title": "Adapty State of Meta Ads 2026: App-category payer costs and ROAS",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=22",
       "type": "article",
       "evidence": "verified",
@@ -5717,7 +5725,7 @@
       "visuals": [
         {
           "id": "adapty-meta-q3-categories",
-          "title": "Adapty Meta Ads: App-category payer costs and ROAS",
+          "title": "Adapty State of Meta Ads 2026: App-category payer costs and ROAS",
           "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/categories.webp",
           "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=22",
           "basis": "observed",
@@ -5735,7 +5743,7 @@
             "Reference",
             "ROAS"
           ],
-          "caption": "Adapty, Q3 2026 subscription apps, page 22. App Store primary genre, medians across apps; downstream columns use Adapty D7 install cohorts. Health & Fitness has the cheapest displayed payers, Education the highest displayed D7 ROAS. No category-by-country-by-format cross-tab is provided, and missing categories are not zero.",
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 22. App Store primary genre, medians across apps; downstream columns use Adapty D7 install cohorts. Health & Fitness has the cheapest displayed payers, Education the highest displayed D7 ROAS. No category-by-country-by-format cross-tab is provided, and missing categories are not zero.",
           "publisher": "Adapty",
           "stage": "acquisition",
           "kind": "chart",
@@ -5743,13 +5751,14 @@
             "ROAS"
           ],
           "decision": "Select the matching app category before comparing payer economics.",
-          "speaker": "Adapty"
+          "speaker": "Adapty",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 22"
         }
       ]
     },
     {
       "id": "adapty-meta-q3-country-cpm",
-      "title": "Adapty Meta Ads: Country reach costs",
+      "title": "Adapty State of Meta Ads 2026: Country reach costs",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=25",
       "type": "article",
       "evidence": "verified",
@@ -5772,7 +5781,7 @@
       "visuals": [
         {
           "id": "adapty-meta-q3-country-cpm",
-          "title": "Adapty Meta Ads: Country reach costs",
+          "title": "Adapty State of Meta Ads 2026: Country reach costs",
           "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/country-cpm.webp",
           "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=25",
           "basis": "observed",
@@ -5787,7 +5796,7 @@
             "cheap reach",
             "expansion"
           ],
-          "caption": "Adapty, Q3 2026 subscription apps, page 25. The page shows the eight most expensive and eight cheapest countries, not all 45 countries. Cheap impressions alone do not establish audience fit, payer cost or net return.",
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 25. The page shows the eight most expensive and eight cheapest countries, not all 45 countries. Cheap impressions alone do not establish audience fit, payer cost or net return.",
           "publisher": "Adapty",
           "stage": "acquisition",
           "kind": "chart",
@@ -5795,13 +5804,14 @@
             "CPM"
           ],
           "decision": "Compare country reach costs without inferring payer economics from CPM alone.",
-          "speaker": "Adapty"
+          "speaker": "Adapty",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 25"
         }
       ]
     },
     {
       "id": "adapty-meta-q3-country-roas",
-      "title": "Adapty Meta Ads: Country D7 gross ROAS",
+      "title": "Adapty State of Meta Ads 2026: Country D7 gross ROAS",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=26",
       "type": "article",
       "evidence": "verified",
@@ -5827,7 +5837,7 @@
       "visuals": [
         {
           "id": "adapty-meta-q3-country-roas",
-          "title": "Adapty Meta Ads: Country D7 gross ROAS",
+          "title": "Adapty State of Meta Ads 2026: Country D7 gross ROAS",
           "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/country-roas.webp",
           "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=26",
           "basis": "observed",
@@ -5845,7 +5855,7 @@
             "Australia",
             "international"
           ],
-          "caption": "Adapty, Q3 2026 subscription apps, page 26. Only 27 countries qualify; this page prints the top 10 and bottom 8, not every qualified country. The US ranks 26th and Australia 27th. Exceeding 100% means seven-day gross revenue exceeds media spend; fees, refunds, taxes and operating costs still matter. These are observational country medians, not a promise for a localized test.",
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 26. Only 27 countries qualify; this page prints the top 10 and bottom 8, not every qualified country. The US ranks 26th and Australia 27th. Exceeding 100% means seven-day gross revenue exceeds media spend; fees, refunds, taxes and operating costs still matter. These are observational country medians, not a promise for a localized test.",
           "publisher": "Adapty",
           "stage": "acquisition",
           "kind": "chart",
@@ -5853,13 +5863,14 @@
             "ROAS"
           ],
           "decision": "Prioritize localized country tests without treating gross return as net profit.",
-          "speaker": "Adapty"
+          "speaker": "Adapty",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 26"
         }
       ]
     },
     {
       "id": "adapty-meta-q3-quadrants",
-      "title": "Adapty Meta Ads: Country CPM and ROAS quadrants",
+      "title": "Adapty State of Meta Ads 2026: Country CPM and ROAS quadrants",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=27",
       "type": "article",
       "evidence": "verified",
@@ -5886,7 +5897,7 @@
       "visuals": [
         {
           "id": "adapty-meta-q3-quadrants",
-          "title": "Adapty Meta Ads: Country CPM and ROAS quadrants",
+          "title": "Adapty State of Meta Ads 2026: Country CPM and ROAS quadrants",
           "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/quadrants.webp",
           "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=27",
           "basis": "observed",
@@ -5905,7 +5916,7 @@
             "Spain",
             "Turkey"
           ],
-          "caption": "Adapty, Q3 2026 subscription apps, page 27. The $7.10 and 83% cuts are medians across 27 eligible countries, not the overall app medians of $8.87 and 39%. Above 83% is not necessarily above 100% or profitable. Quadrants are candidates for localized tests, not instructions to move all budget. The page does not give exact CPM/ROAS values for every listed country.",
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 27. The $7.10 and 83% cuts are medians across 27 eligible countries, not the overall app medians of $8.87 and 39%. Above 83% is not necessarily above 100% or profitable. Quadrants are candidates for localized tests, not instructions to move all budget. The page does not give exact CPM/ROAS values for every listed country.",
           "publisher": "Adapty",
           "stage": "acquisition",
           "kind": "chart",
@@ -5914,7 +5925,277 @@
             "ROAS"
           ],
           "decision": "Use country quadrants as test candidates while preserving their different median cutoffs.",
-          "speaker": "Adapty"
+          "speaker": "Adapty",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 27"
+        }
+      ]
+    },
+    {
+      "id": "adapty-meta-q3-monthly",
+      "title": "Adapty State of Meta Ads 2026: Monthly auction CPM and link CTR",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=7",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "monthly",
+        "auction",
+        "seasonality",
+        "CPM",
+        "CTR"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 7. April-June is included only for this trend. The observed variation does not establish a continuing rise, a forecast or an explanation for a particular account.\n\n| Month (2026) | CPM | CTR (link) |\n|---|---|---|\n| April | $7.38 | 1.35% |\n| May | $9.53 | 1.37% |\n| June | $6.17 | 1.15% |\n| July | $8.83 | 1.26% |\n| August | $6.05 | 1.25% |\n| September | $9.22 | 1.65% |",
+      "author": "Adapty",
+      "activationScope": "meta-ads",
+      "coverage": "Original PDF text and complete rendered page 7 reviewed on November 6, 2026. Saved the full page at 1920 × 1080 with headings, values, methodology and Adapty credit. No presenter panel was present. Lossless PNG-to-WebP conversion verified pixel-identical; no crop, redrawing or AI cleanup.",
+      "application": "Sauce synthesis: Compare monthly Meta auction costs and click rates from April through September without extrapolating a continuing trend.",
+      "limits": "Q3 2026 observational app medians from Adapty-connected subscription apps; not independently audited or causal. D7 ROAS is gross revenue, not profit. April-June is included only for this trend. The observed variation does not establish a continuing rise, a forecast or an explanation for a particular account.",
+      "visuals": [
+        {
+          "id": "adapty-meta-q3-monthly",
+          "title": "Adapty State of Meta Ads 2026: Monthly auction CPM and link CTR",
+          "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/monthly.webp",
+          "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=7",
+          "basis": "observed",
+          "topics": [
+            "Adapty",
+            "Q3 2026",
+            "meta ads",
+            "monthly",
+            "auction",
+            "seasonality",
+            "CPM",
+            "CTR"
+          ],
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 7. April-June is included only for this trend. The observed variation does not establish a continuing rise, a forecast or an explanation for a particular account.",
+          "publisher": "Adapty",
+          "speaker": "Adapty",
+          "stage": "acquisition",
+          "kind": "chart",
+          "metrics": [
+            "CPM",
+            "CTR"
+          ],
+          "decision": "Compare monthly Meta auction costs and click rates from April through September without extrapolating a continuing trend.",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 7"
+        }
+      ]
+    },
+    {
+      "id": "adapty-meta-q3-audiences",
+      "title": "Adapty State of Meta Ads 2026: Audience age and gender",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=9",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "age",
+        "gender",
+        "audience",
+        "demographics",
+        "CPC"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 9. Age and gender are Meta estimates. CPC spans $0.44-$0.67 across age bands; exact per-age CPC is not supplied. Women versus men: CPM $8.70/$7.15, CTR 1.43%/1.19%, CPI $3.05/$1.58. Higher click propensity is not evidence of stronger payer economics or audience fit.\n\n| Age | CPM | CTR (link) |\n|---|---|---|\n| 18-24 | $3.83 | 0.73% |\n| 25-34 | $5.56 | 1.01% |\n| 35-44 | $7.93 | 1.22% |\n| 45-54 | $12.90 | 1.72% |\n| 55-64 | $15.91 | 2.29% |\n| 65+ | $15.63 | 2.98% |",
+      "author": "Adapty",
+      "activationScope": "meta-ads",
+      "coverage": "Original PDF text and complete rendered page 9 reviewed on November 6, 2026. Saved the full page at 1920 × 1080 with headings, values, methodology and Adapty credit. No presenter panel was present. Lossless PNG-to-WebP conversion verified pixel-identical; no crop, redrawing or AI cleanup.",
+      "application": "Sauce synthesis: Compare age and gender audience splits while distinguishing click propensity from payer economics and product fit.",
+      "limits": "Q3 2026 observational app medians from Adapty-connected subscription apps; not independently audited or causal. D7 ROAS is gross revenue, not profit. Age and gender are Meta estimates. CPC spans $0.44-$0.67 across age bands; exact per-age CPC is not supplied. Women versus men: CPM $8.70/$7.15, CTR 1.43%/1.19%, CPI $3.05/$1.58. Higher click propensity is not evidence of stronger payer economics or audience fit.",
+      "visuals": [
+        {
+          "id": "adapty-meta-q3-audiences",
+          "title": "Adapty State of Meta Ads 2026: Audience age and gender",
+          "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/audiences.webp",
+          "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=9",
+          "basis": "observed",
+          "topics": [
+            "Adapty",
+            "Q3 2026",
+            "meta ads",
+            "age",
+            "gender",
+            "audience",
+            "demographics",
+            "CPC"
+          ],
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 9. Age and gender are Meta estimates. CPC spans $0.44-$0.67 across age bands; exact per-age CPC is not supplied. Women versus men: CPM $8.70/$7.15, CTR 1.43%/1.19%, CPI $3.05/$1.58. Higher click propensity is not evidence of stronger payer economics or audience fit.",
+          "publisher": "Adapty",
+          "speaker": "Adapty",
+          "stage": "acquisition",
+          "kind": "chart",
+          "metrics": [
+            "CPM",
+            "CTR",
+            "CPI",
+            "CPC"
+          ],
+          "decision": "Compare age and gender audience splits while distinguishing click propensity from payer economics and product fit.",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 9"
+        }
+      ]
+    },
+    {
+      "id": "adapty-meta-q3-platforms",
+      "title": "Adapty State of Meta Ads 2026: Platform installs: iOS versus Android",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=17",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "iOS",
+        "Android",
+        "platform",
+        "installs",
+        "IPM",
+        "CPI"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 17. Meta-reported installs include partly modelled iOS values. Keep this platform view separate from the iOS-app comparison on page 20, which reports $12.58 CPM. The PDF does not reconcile these two iOS CPM figures. Do not silently substitute one for the other or explain the difference as established fact.\n\n| Metric | iOS | Android |\n|---|---|---|\n| CPI | $2.73 | $0.85 |\n| CPI P25-P75 | $1.18-$4.28 | $0.38-$1.42 |\n| IPM (installs per 1,000 impressions) | 2.4 | 5.6 |\n| Platform CPM (page 17) | $5.98 | $4.02 |",
+      "author": "Adapty",
+      "activationScope": "meta-ads",
+      "coverage": "Original PDF text and complete rendered page 17 reviewed on November 6, 2026. Saved the full page at 1920 × 1080 with headings, values, methodology and Adapty credit. No presenter panel was present. Lossless PNG-to-WebP conversion verified pixel-identical; no crop, redrawing or AI cleanup.",
+      "application": "Sauce synthesis: Compare iOS and Android install costs and installs per thousand impressions while retaining modelled iOS measurement limits.",
+      "limits": "Q3 2026 observational app medians from Adapty-connected subscription apps; not independently audited or causal. D7 ROAS is gross revenue, not profit. Meta-reported installs include partly modelled iOS values. Keep this platform view separate from the iOS-app comparison on page 20, which reports $12.58 CPM. The PDF does not reconcile these two iOS CPM figures. Do not silently substitute one for the other or explain the difference as established fact.",
+      "visuals": [
+        {
+          "id": "adapty-meta-q3-platforms",
+          "title": "Adapty State of Meta Ads 2026: Platform installs: iOS versus Android",
+          "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/platforms.webp",
+          "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=17",
+          "basis": "observed",
+          "topics": [
+            "Adapty",
+            "Q3 2026",
+            "meta ads",
+            "iOS",
+            "Android",
+            "platform",
+            "installs",
+            "IPM",
+            "CPI"
+          ],
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 17. Meta-reported installs include partly modelled iOS values. Keep this platform view separate from the iOS-app comparison on page 20, which reports $12.58 CPM. The PDF does not reconcile these two iOS CPM figures. Do not silently substitute one for the other or explain the difference as established fact.",
+          "publisher": "Adapty",
+          "speaker": "Adapty",
+          "stage": "acquisition",
+          "kind": "chart",
+          "metrics": [
+            "CPI",
+            "IPM",
+            "CPM"
+          ],
+          "decision": "Compare iOS and Android install costs and installs per thousand impressions while retaining modelled iOS measurement limits.",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 17"
+        }
+      ]
+    },
+    {
+      "id": "adapty-meta-q3-attribution",
+      "title": "Adapty State of Meta Ads 2026: View-through share of attributed installs",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=18",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "attribution",
+        "view through",
+        "click",
+        "installs",
+        "incrementality"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 18. The overall app median is 1.7% (P25-P75 0.5-4.7%). Attribution includes 7-day click plus 1-day view Meta-reported installs. Attributed views are not measured incremental installs; these values cannot predict the effect of changing an attribution setting.\n\n| Placement | 1-day view-through share |\n|---|---|\n| Instagram Feed | 3.2% |\n| Instagram Reels | 3.1% |\n| Instagram Stories | 2.2% |\n| Facebook Feed | 2.0% |\n| Facebook Stories | 1.9% |\n| Facebook Reels | 1.8% |",
+      "author": "Adapty",
+      "activationScope": "meta-ads",
+      "coverage": "Original PDF text and complete rendered page 18 reviewed on November 6, 2026. Saved the full page at 1920 × 1080 with headings, values, methodology and Adapty credit. No presenter panel was present. Lossless PNG-to-WebP conversion verified pixel-identical; no crop, redrawing or AI cleanup.",
+      "application": "Sauce synthesis: Compare one-day view-through attribution by placement without confusing attributed installs with incremental lift.",
+      "limits": "Q3 2026 observational app medians from Adapty-connected subscription apps; not independently audited or causal. D7 ROAS is gross revenue, not profit. The overall app median is 1.7% (P25-P75 0.5-4.7%). Attribution includes 7-day click plus 1-day view Meta-reported installs. Attributed views are not measured incremental installs; these values cannot predict the effect of changing an attribution setting.",
+      "visuals": [
+        {
+          "id": "adapty-meta-q3-attribution",
+          "title": "Adapty State of Meta Ads 2026: View-through share of attributed installs",
+          "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/attribution.webp",
+          "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=18",
+          "basis": "observed",
+          "topics": [
+            "Adapty",
+            "Q3 2026",
+            "meta ads",
+            "attribution",
+            "view through",
+            "click",
+            "installs",
+            "incrementality"
+          ],
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 18. The overall app median is 1.7% (P25-P75 0.5-4.7%). Attribution includes 7-day click plus 1-day view Meta-reported installs. Attributed views are not measured incremental installs; these values cannot predict the effect of changing an attribution setting.",
+          "publisher": "Adapty",
+          "speaker": "Adapty",
+          "stage": "acquisition",
+          "kind": "chart",
+          "metrics": [
+            "view-through share",
+            "installs"
+          ],
+          "decision": "Compare one-day view-through attribution by placement without confusing attributed installs with incremental lift.",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 18"
+        }
+      ]
+    },
+    {
+      "id": "adapty-meta-q3-ios-apps",
+      "title": "Adapty State of Meta Ads 2026: iOS apps compared with all apps",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=20",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "iOS apps",
+        "payer",
+        "trial",
+        "platform",
+        "ROAS"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 20. This page compares iOS apps with the overall app median. Its CPM differs from page 17's platform CPM; the report does not reconcile the populations. This table does not supply Android payer cost or Android D7 ROAS.\n\n| Metric | iOS apps | All-app median |\n|---|---|---|\n| CPM (page 20) | $12.58 | $8.87 |\n| CPC (link) | $0.80 | $0.48 |\n| Cost per trial | $25.59 | $25.42 |\n| Cost per paying user | $60.10 | $64.93 |\n| Payers per $1,000 | 15.2 | 14.8 |\n| D7 ROAS | 42% | 39% |",
+      "author": "Adapty",
+      "activationScope": "meta-ads",
+      "coverage": "Original PDF text and complete rendered page 20 reviewed on November 6, 2026. Saved the full page at 1920 × 1080 with headings, values, methodology and Adapty credit. No presenter panel was present. Lossless PNG-to-WebP conversion verified pixel-identical; no crop, redrawing or AI cleanup.",
+      "application": "Sauce synthesis: Compare iOS app acquisition and payer economics with all-app medians, keeping the platform CPM discrepancy explicit.",
+      "limits": "Q3 2026 observational app medians from Adapty-connected subscription apps; not independently audited or causal. D7 ROAS is gross revenue, not profit. This page compares iOS apps with the overall app median. Its CPM differs from page 17's platform CPM; the report does not reconcile the populations. This table does not supply Android payer cost or Android D7 ROAS.",
+      "visuals": [
+        {
+          "id": "adapty-meta-q3-ios-apps",
+          "title": "Adapty State of Meta Ads 2026: iOS apps compared with all apps",
+          "url": "https://gimmethesauce.com/research/adapty-meta-q3-2026/ios-apps.webp",
+          "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=20",
+          "basis": "observed",
+          "topics": [
+            "Adapty",
+            "Q3 2026",
+            "meta ads",
+            "iOS apps",
+            "payer",
+            "trial",
+            "platform",
+            "ROAS"
+          ],
+          "caption": "Adapty State of Meta Ads 2026, Q3 2026 subscription apps, page 20. This page compares iOS apps with the overall app median. Its CPM differs from page 17's platform CPM; the report does not reconcile the populations. This table does not supply Android payer cost or Android D7 ROAS.",
+          "publisher": "Adapty",
+          "speaker": "Adapty",
+          "stage": "acquisition",
+          "kind": "chart",
+          "metrics": [
+            "CPM",
+            "CPC",
+            "trial cost",
+            "payer cost",
+            "payers per $1,000",
+            "D7 ROAS"
+          ],
+          "decision": "Compare iOS app acquisition and payer economics with all-app medians, keeping the platform CPM discrepancy explicit.",
+          "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 20"
         }
       ]
     }

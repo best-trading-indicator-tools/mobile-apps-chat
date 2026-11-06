@@ -46,6 +46,19 @@
       "review": "Complete final saved WebP visually inspected, including chart headings, values, labels, page number and Adapty credit. Decoded output verified identical to the pdftocairo PNG. No clipped or overlapping content."
     },
     {
+      "visualId": "adapty-meta-q3-monthly",
+      "sourceId": "adapty-meta-q3-monthly",
+      "sourcePage": 7,
+      "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=7",
+      "path": "public/research/adapty-meta-q3-2026/monthly.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "4ab3f83aebd9e6d1ada24fd143c191a2e86d00a4695c45aa0f506b6c59a0d5e7",
+      "decodedPixelsSha256": "16df516735c1cba4128825130c2638a0c8d4b8a8792b5ef0d69b2ab5d48b634f",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 144 DPI (1920 × 1080), losslessly encoded to WebP. No crop, content edits or AI cleanup.",
+      "review": "Complete final saved WebP visually inspected, including chart headings, values, labels, page number and Adapty credit. Decoded output verified identical to the pdftocairo PNG. No clipped or overlapping content."
+    },
+    {
       "visualId": "adapty-meta-q3-placements",
       "sourceId": "adapty-meta-q3-placements",
       "sourcePage": 8,
@@ -55,6 +68,19 @@
       "height": 1080,
       "savedSha256": "a05177b35272a31b5752fe1c34257fafbec34d9a2bba050f59d545b17e74e2d0",
       "decodedPixelsSha256": "1e22c2d09f26f36f86d3c1e25041e95aeeac4a35a4023e0a620c0084a3eae881",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 144 DPI (1920 × 1080), losslessly encoded to WebP. No crop, content edits or AI cleanup.",
+      "review": "Complete final saved WebP visually inspected, including chart headings, values, labels, page number and Adapty credit. Decoded output verified identical to the pdftocairo PNG. No clipped or overlapping content."
+    },
+    {
+      "visualId": "adapty-meta-q3-audiences",
+      "sourceId": "adapty-meta-q3-audiences",
+      "sourcePage": 9,
+      "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=9",
+      "path": "public/research/adapty-meta-q3-2026/audiences.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "0f9bd8a75b88855e998d36a942fec3ea2caeb2e4249329f94db4261b6bfd2bf0",
+      "decodedPixelsSha256": "e7187abc5ade7cd63295498aa28b3781ba461806db6117574d2546426a34dcad",
       "transformation": "Complete PDF page rasterized with pdftocairo at 144 DPI (1920 × 1080), losslessly encoded to WebP. No crop, content edits or AI cleanup.",
       "review": "Complete final saved WebP visually inspected, including chart headings, values, labels, page number and Adapty credit. Decoded output verified identical to the pdftocairo PNG. No clipped or overlapping content."
     },
@@ -111,6 +137,32 @@
       "review": "Complete final saved WebP visually inspected, including chart headings, values, labels, page number and Adapty credit. Decoded output verified identical to the pdftocairo PNG. No clipped or overlapping content."
     },
     {
+      "visualId": "adapty-meta-q3-platforms",
+      "sourceId": "adapty-meta-q3-platforms",
+      "sourcePage": 17,
+      "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=17",
+      "path": "public/research/adapty-meta-q3-2026/platforms.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "1835f3b1009ad89ebed81c86df35268c28b8ed86117d57afb05c302cf5c96b68",
+      "decodedPixelsSha256": "701dcc8bc3d9ffa80b7e7974002a0094f8736242d2c587216d574855a4780c4d",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 144 DPI (1920 × 1080), losslessly encoded to WebP. No crop, content edits or AI cleanup.",
+      "review": "Complete final saved WebP visually inspected, including chart headings, values, labels, page number and Adapty credit. Decoded output verified identical to the pdftocairo PNG. No clipped or overlapping content."
+    },
+    {
+      "visualId": "adapty-meta-q3-attribution",
+      "sourceId": "adapty-meta-q3-attribution",
+      "sourcePage": 18,
+      "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=18",
+      "path": "public/research/adapty-meta-q3-2026/attribution.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "5bc794e05c8b2e9f6df83b446a1d17978b91e73a3dc7f48ed667680726a9b3e1",
+      "decodedPixelsSha256": "3a6241080049bf42ef3128b698f6bf3cf8ed306dd9bb16c7cfbe1bad86b14cd8",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 144 DPI (1920 × 1080), losslessly encoded to WebP. No crop, content edits or AI cleanup.",
+      "review": "Complete final saved WebP visually inspected, including chart headings, values, labels, page number and Adapty credit. Decoded output verified identical to the pdftocairo PNG. No clipped or overlapping content."
+    },
+    {
       "visualId": "adapty-meta-q3-payers",
       "sourceId": "adapty-meta-q3-payers",
       "sourcePage": 19,
@@ -120,6 +172,19 @@
       "height": 1080,
       "savedSha256": "06ae2c012a49112f5f767ea3af3fc1313d3bfd38a5d6912ec0db5806666348f3",
       "decodedPixelsSha256": "ca36b85bfc24b7b9dbf9cbd2f1e9158bd2b72b6e039786c10ded02adacd32e40",
+      "transformation": "Complete PDF page rasterized with pdftocairo at 144 DPI (1920 × 1080), losslessly encoded to WebP. No crop, content edits or AI cleanup.",
+      "review": "Complete final saved WebP visually inspected, including chart headings, values, labels, page number and Adapty credit. Decoded output verified identical to the pdftocairo PNG. No clipped or overlapping content."
+    },
+    {
+      "visualId": "adapty-meta-q3-ios-apps",
+      "sourceId": "adapty-meta-q3-ios-apps",
+      "sourcePage": 20,
+      "sourceUrl": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=20",
+      "path": "public/research/adapty-meta-q3-2026/ios-apps.webp",
+      "width": 1920,
+      "height": 1080,
+      "savedSha256": "95fd0690cdc28b19ca99cc438291ea2421f2acf6c9bb68e11aba1f46113a326a",
+      "decodedPixelsSha256": "925e2bdc8411ef064ee25e04e81fbf47d35cffbb62fb5594bcb938f3963b5a88",
       "transformation": "Complete PDF page rasterized with pdftocairo at 144 DPI (1920 × 1080), losslessly encoded to WebP. No crop, content edits or AI cleanup.",
       "review": "Complete final saved WebP visually inspected, including chart headings, values, labels, page number and Adapty credit. Decoded output verified identical to the pdftocairo PNG. No clipped or overlapping content."
     },
@@ -189,5 +254,42 @@
       "review": "Complete final saved WebP visually inspected, including chart headings, values, labels, page number and Adapty credit. Decoded output verified identical to the pdftocairo PNG. No clipped or overlapping content."
     }
   ],
-  "savedVisualCount": 12
+  "savedVisualCount": 12,
+  "displayAttribution": "Adapty State of Meta Ads 2026",
+  "visualSelection": {
+    "savedPages": [
+      5,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      25,
+      26,
+      27
+    ],
+    "omittedPages": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      10,
+      15,
+      16,
+      23,
+      24,
+      28,
+      29
+    ],
+    "basis": "All 17 quantitative benchmark chart pages saved. Covers, contents, methodology text, section dividers and promotional pages omitted from the visual gallery; methodology remains in the sourced persona notes."
+  }
 }

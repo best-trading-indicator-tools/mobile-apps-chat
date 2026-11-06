@@ -24967,7 +24967,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
   "adapty-meta-ads": [
     {
       "id": "adapty-meta-baseline",
-      "title": "Adapty Meta Ads: Overall Meta ads benchmarks",
+      "title": "Adapty State of Meta Ads 2026: Overall Meta ads benchmarks",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=5",
       "type": "article",
       "evidence": "verified",
@@ -24987,7 +24987,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-monthly",
-      "title": "Adapty Meta Ads: Monthly auction CPM and link CTR",
+      "title": "Adapty State of Meta Ads 2026: Monthly auction CPM and link CTR",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=7",
       "type": "article",
       "evidence": "verified",
@@ -25004,7 +25004,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-placements",
-      "title": "Adapty Meta Ads: Instagram and Facebook placements",
+      "title": "Adapty State of Meta Ads 2026: Instagram and Facebook placements",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=8",
       "type": "article",
       "evidence": "verified",
@@ -25024,7 +25024,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-audiences",
-      "title": "Adapty Meta Ads: Audience age and gender",
+      "title": "Adapty State of Meta Ads 2026: Audience age and gender",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=9",
       "type": "article",
       "evidence": "verified",
@@ -25041,7 +25041,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-concentration",
-      "title": "Adapty Meta Ads: Creative winners and spend concentration",
+      "title": "Adapty State of Meta Ads 2026: Creative winners and spend concentration",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=11",
       "type": "article",
       "evidence": "verified",
@@ -25058,7 +25058,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-formats",
-      "title": "Adapty Meta Ads: Video versus image creative",
+      "title": "Adapty State of Meta Ads 2026: Video versus image creative",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=12",
       "type": "article",
       "evidence": "verified",
@@ -25077,7 +25077,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-hooks",
-      "title": "Adapty Meta Ads: Hook rate, CPM and payer cost",
+      "title": "Adapty State of Meta Ads 2026: Hook rate, CPM and payer cost",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=13",
       "type": "article",
       "evidence": "verified",
@@ -25094,7 +25094,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-frequency",
-      "title": "Adapty Meta Ads: Quarterly ad-set frequency and CTR",
+      "title": "Adapty State of Meta Ads 2026: Quarterly ad-set frequency and CTR",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=14",
       "type": "article",
       "evidence": "verified",
@@ -25110,7 +25110,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-platforms",
-      "title": "Adapty Meta Ads: Platform installs: iOS versus Android",
+      "title": "Adapty State of Meta Ads 2026: Platform installs: iOS versus Android",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=17",
       "type": "article",
       "evidence": "verified",
@@ -25128,7 +25128,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-attribution",
-      "title": "Adapty Meta Ads: View-through share of attributed installs",
+      "title": "Adapty State of Meta Ads 2026: View-through share of attributed installs",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=18",
       "type": "article",
       "evidence": "verified",
@@ -25145,7 +25145,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-payers",
-      "title": "Adapty Meta Ads: D7 subscribers and gross payback",
+      "title": "Adapty State of Meta Ads 2026: D7 subscribers and gross payback",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=19",
       "type": "article",
       "evidence": "verified",
@@ -25164,7 +25164,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-ios-apps",
-      "title": "Adapty Meta Ads: iOS apps compared with all apps",
+      "title": "Adapty State of Meta Ads 2026: iOS apps compared with all apps",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=20",
       "type": "article",
       "evidence": "verified",
@@ -25181,7 +25181,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-events",
-      "title": "Adapty Meta Ads: Subscribe, Start Trial and Purchase optimization",
+      "title": "Adapty State of Meta Ads 2026: Subscribe, Start Trial and Purchase optimization",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=21",
       "type": "article",
       "evidence": "verified",
@@ -25200,7 +25200,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-categories",
-      "title": "Adapty Meta Ads: App-category payer costs and ROAS",
+      "title": "Adapty State of Meta Ads 2026: App-category payer costs and ROAS",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=22",
       "type": "article",
       "evidence": "verified",
@@ -25221,7 +25221,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-country-cpm",
-      "title": "Adapty Meta Ads: Country reach costs",
+      "title": "Adapty State of Meta Ads 2026: Country reach costs",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=25",
       "type": "article",
       "evidence": "verified",
@@ -25239,7 +25239,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-country-roas",
-      "title": "Adapty Meta Ads: Country D7 gross ROAS",
+      "title": "Adapty State of Meta Ads 2026: Country D7 gross ROAS",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=26",
       "type": "article",
       "evidence": "verified",
@@ -25260,7 +25260,7 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "adapty-meta-quadrants",
-      "title": "Adapty Meta Ads: Country CPM and ROAS quadrants",
+      "title": "Adapty State of Meta Ads 2026: Country CPM and ROAS quadrants",
       "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=27",
       "type": "article",
       "evidence": "verified",

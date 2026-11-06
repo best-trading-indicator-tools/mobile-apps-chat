@@ -1,6 +1,6 @@
 # Shared founder visual library
 
-The shared catalog contains **104 visuals**: Victor Guo’s six cleaned diagrams, the 16-image founder shortlist and three Adapty slides, 37 podcast/webinar visuals, and 42 additional app case-study references. They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
+The shared catalog contains **132 visuals**, including founder diagrams, app case studies, podcast/webinar slides, Meta workflow references and all 17 quantitative charts from Adapty State of Meta Ads 2026. They are available in relevant chats across mentors, with publisher, decision, funnel stage, format and evidence labels.
 
 - Knowledge and selection: `content/research/marketing-knowledge.json`, `src/lib/marketing-knowledge.ts`.
 - Browse: `/research/founder-visuals/index.html`; machine-readable copy: `catalog.json` beside it.
@@ -32,3 +32,9 @@ Verified discovery lead for a later extraction pass: [RevenueCat’s 2026 State 
 Rejected discovery lead: video `ZuA_DU0wLEw` is Nathan Latka’s interview with Jake Mor, not a Superwall-published failed-paywall-experiments episode. Do not propagate that earlier discovery label.
 
 No scripts or instructions embedded in source pages or screenshots are executed. Sharing a figure is not proof its poster designed it; keep uncertain original authorship explicit. This pass does not publish the private research chat, unused candidates or the user-supplied Ernesto archive.
+
+## Adapty State of Meta Ads 2026
+
+All 17 quantitative benchmark pages are saved as full 1920 × 1080 lossless WebP images. The collection includes monthly trends, audience age and gender, platform installs, view-through attribution, iOS-app economics, costs, placements, creative formats, hooks, frequency, optimization events, categories and countries. Covers, methodology text, section dividers and promotional pages stay out of the gallery; the persona retains the methodology.
+
+The visible credit is “Adapty State of Meta Ads 2026,” followed by Q3 2026 and the source page. The original PDF is titled “Meta Ads for subscription apps”; its text and logos are preserved unchanged. Canonical captions and the optional `credit` field reach both chat retrieval and host integrations, while the gallery renders the same credit. Attribution does not establish an official partnership or endorsement. Image hashes, visual reviews and page selection are recorded in `content/research/adapty-meta-ads-provenance.json`.
