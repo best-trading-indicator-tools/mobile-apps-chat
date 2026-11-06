@@ -1402,6 +1402,22 @@
         "question": "What context should an AI agent use to propose cancellation win-back flows and new paywalls?",
         "guidance": "Combine reasons, design constraints and measured experiment history; review proposals and do not invent win-back performance.",
         "answerBoundary": "This is a tooling suggestion, not a reported win-back uplift or proof of agent effectiveness. The parent list and ARR framing are Neil’s, not Gabriel’s. Previous designs can contain losing choices; include evidence and dates rather than treating every shipped choice as correct. This research grants no permission to contact users or execute changes. Reported results need their actual source and must not become a mentor’s own experience."
+      },
+      {
+        "sourceId": "aws-safe-idempotent-retries",
+        "sourceUrl": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+        "sourceTitle": "AWS: Safe retries require atomic idempotency and business changes",
+        "question": "Our import worker retries after a timeout and creates duplicate records. Should a duplicate job key be acknowledged as completed?",
+        "guidance": "Distinguish pending claims from completed operations; do not discard unfinished work after a duplicate-key conflict.",
+        "answerBoundary": "Architecture guidance requires implementation-specific validation; the user’s database and queue have not been inspected."
+      },
+      {
+        "sourceId": "stripe-idempotent-request-contracts",
+        "sourceUrl": "https://docs.stripe.com/api/idempotent_requests",
+        "sourceTitle": "Stripe: Idempotency distinguishes execution, concurrent requests and replay",
+        "question": "When retrying a Stripe request after a timeout, does a concurrent idempotency-key conflict mean the operation already completed?",
+        "guidance": "Check the API version and execution state; retries and cached results follow the provider’s specific contract.",
+        "answerBoundary": "Do not apply Stripe’s response-caching or key-retention behavior to an arbitrary background worker."
       }
     ]
   },

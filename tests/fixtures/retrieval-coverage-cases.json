@@ -80,5 +80,13 @@
     "question": "Fix my HTML meta tags for search engines. What title and description should I use for a receipt scanner?",
     "previous": "Our Meta ads are expensive and I need help with campaign structure.",
     "expected": []
+  },
+  {
+    "id": "technical-retries",
+    "question": "Our background import worker sometimes retries after a timeout and creates duplicate records. Should we disable retries, add an idempotency key, or wrap everything in a database transaction? Explain what each solves, give a small implementation plan and the logs or constraints you need before choosing. Do not assume you have seen our code.",
+    "previous": "",
+    "expected": [
+      "aws-safe-idempotent-retries"
+    ]
   }
 ]

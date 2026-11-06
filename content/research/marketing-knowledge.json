@@ -9885,5 +9885,57 @@
     "application": "Sauce synthesis: Supply an agent with permissioned cancellation categories, the design system, prior variants and their measured outcomes. Keep suggested treatments reviewable and judge them by recovered net revenue and later retention, not generated-copy volume.",
     "limits": "This is a tooling suggestion, not a reported win-back uplift or proof of agent effectiveness. The parent list and ARR framing are Neil’s, not Gabriel’s. Previous designs can contain losing choices; include evidence and dates rather than treating every shipped choice as correct. This research grants no permission to contact users or execute changes. Public practitioner reporting, not an independent analytics audit or a universal benchmark. Shared research, not the selected mentor’s experience or endorsement.",
     "visuals": []
+  },
+  {
+    "id": "aws-safe-idempotent-retries",
+    "title": "AWS: Safe retries require atomic idempotency and business changes",
+    "author": "Malcolm Featonby, Amazon Builders’ Library",
+    "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+    "type": "article",
+    "evidence": "verified",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "engineering",
+      "idempotency",
+      "retries",
+      "timeout",
+      "duplicate records",
+      "background worker",
+      "import",
+      "database transaction",
+      "concurrency",
+      "unique constraint"
+    ],
+    "attribution": "background",
+    "coverage": "Original article read on 2026-11-06; no user implementation inspected.",
+    "summary": "AWS explains that a timeout leaves completion uncertain. Stable caller-provided request identifiers distinguish retries from intentionally identical operations. Recording the identifier and related mutations must be atomic: neither a saved token without completed work nor completed work without its token is safe. Equivalent retry responses, token retention and mismatched parameters require explicit contracts.",
+    "application": "Sauce synthesis: retain bounded retries; atomically commit deduplication state and database writes. A duplicate key alone is not proof of completion. If claims are persisted separately, distinguish in-progress, completed and recoverable failures; recover abandoned work rather than acknowledging it as done. Test concurrent retries, crashes and lost responses.",
+    "limits": "Architecture guidance, not tested code for a particular database or queue. External effects need their own idempotency/reconciliation; a local transaction cannot cover them. No universal exactly-once guarantee.",
+    "visuals": []
+  },
+  {
+    "id": "stripe-idempotent-request-contracts",
+    "title": "Stripe: Idempotency distinguishes execution, concurrent requests and replay",
+    "author": "Stripe API documentation",
+    "url": "https://docs.stripe.com/api/idempotent_requests",
+    "type": "article",
+    "evidence": "verified",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "engineering",
+      "idempotency",
+      "retry",
+      "timeout",
+      "concurrency",
+      "payment",
+      "duplicate request",
+      "API integration"
+    ],
+    "attribution": "background",
+    "coverage": "Official API reference read on 2026-11-06; API v1 and v2 distinguished.",
+    "summary": "Stripe API v1 saves the first response after endpoint execution begins, including 500 responses. Validation failures and conflicts with concurrently executing requests do not save a result. Parameters must match when reusing a key. Pruned keys can represent new requests. API v2 instead retries failed or partial work when possible and can return an updated response.",
+    "application": "Sauce synthesis: reuse a stable key for the same intended operation, inspect execution state and provider retry semantics, and do not confuse an existing key with completed business work.",
+    "limits": "Stripe-specific contracts, not a general worker implementation. Its retention rules and v1 response caching must not be transferred to another provider or API version without checking documentation.",
+    "visuals": []
   }
 ]
