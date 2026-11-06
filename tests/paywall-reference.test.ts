@@ -16,6 +16,8 @@ test('shared background preserves canonical chapters and all tables without the 
  for(const instruction of ['## How to answer','### Product mentions','Step 5. How to run it in Adapty','## Foreword']) assert.ok(!data.includes(instruction),instruction);
  for(const guard of ['ONLY if','Otherwise ignore it completely','Julia Pintar','Never imply the persona collected these data','not conversion lifts','not Android or web benchmarks','dated dataset, not a live feed']) assert.ok(reference.includes(guard),guard);
  assert.ok(reference.includes(PAYWALL_REFERENCE_PRIORITY));
+ assert.match(reference, /offer to invite the relevant Adapty AI expert/);
+ assert.ok(!reference.includes('Do not recommend buying a tool or switching to the roaster'));
  assert.ok(!reference.includes('When using these findings, cite'));
 });
 
@@ -44,7 +46,7 @@ test('text follow-ups preserve persona priority, quiet background and Apple cons
     assert.ok(system.indexOf('SHARED PAYWALL BACKGROUND')<system.indexOf('APPLE APP REVIEW — SHARED POLICY CONTEXT'));
     assert.ok(!system.includes('Cite [Adapty, State of Paywalls 2026]'));
     assert.ok(!system.includes('You are the Adapty Paywall Roaster'));
-    assert.ok(system.includes('Do not name, link or cite Adapty, State of Paywalls'));
+    assert.ok(system.includes('Do not name, link or cite the secondary Adapty State of Paywalls report'));
     assert.ok(system.includes('Persona priority does not permit misstating facts'));
    }
   }

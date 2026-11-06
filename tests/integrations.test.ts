@@ -19,6 +19,7 @@ import { MODES } from '../src/lib/modes';
 import { APPLE_POLICY_PRIORITY } from '../src/lib/apple-guidelines';
 import { REPLY_STYLE } from '../src/lib/reply-style';
 import { REVIEW_JUDGMENT } from '../src/lib/review-judgment';
+import { adaptyReferralGuidance } from '../src/lib/mentor-referrals';
 
 const url = 'http://localhost/mcp';
 const mcpFetch: typeof fetch = async (input, init) => {
@@ -163,6 +164,23 @@ test('every public mentor and mode returns only directory descriptions and publi
     }
   }
   assert.equal((await apiPost(apiRequest('get_persona_context', { slug: 'marc-louvion', question, full: true }))).status, 400);
+});
+
+test('MCP and HTTP hosts receive optional Adapty invitations with their own team boundary', async () => {
+  const capabilities = await executeIntegrationTool('get_capabilities', {}) as { instructions: string };
+  assert.ok(capabilities.instructions.includes(adaptyReferralGuidance([], 'host')));
+  for (const slug of ['marc-louvion', 'adapty', 'adapty-subscriptions']) {
+    const response = await apiPost(apiRequest('get_persona_context', { slug, question: 'Paywall and subscription best practices' }));
+    assert.equal(response.status, 200);
+    const body = await response.json();
+    assert.ok(body.hostAdapter.includes(adaptyReferralGuidance([slug], 'host')));
+    assert.match(body.hostAdapter, /Wait for the user to accept, then retrieve get_persona_context/);
+    assert.match(body.hostAdapter, /do not change a website team from this host/);
+    assert.ok(!body.hostAdapter.includes(`](https://gimmethesauce.com/chat/${slug})`));
+  }
+  const skill = await readFile(new URL('../skills/sauce-mentors/SKILL.md', import.meta.url), 'utf8');
+  assert.match(skill, /briefly offer the relevant Adapty AI expert/);
+  assert.match(skill, /Do not repeat the offer on routine follow-ups or after a decline/);
 });
 
 test('public report excerpts preserve canonical rows and never return the mixed source pack', async () => {

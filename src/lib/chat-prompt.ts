@@ -25,6 +25,7 @@ import { DECISION_GUIDANCE } from './answer-guidance';
 import { decisionContext } from './decision-context';
 import { discoveryPersona } from './persona-discovery';
 import { measureKnowledge } from './knowledge-health/runtime';
+import { adaptyReferralGuidance } from './mentor-referrals';
 
 // Use the same specialties as discovery. Keep the directory in the cacheable prefix
 // so a follow-up such as “who here knows about that?” can use the full conversation.
@@ -65,6 +66,7 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
       + marketingKnowledgeContext(query)
       + (hasVisuals ? visualReviewPrompt(founder) : '')
       + paywallReference(founder, query, hasVisuals)
+      + adaptyReferralGuidance([founder.slug, ...participants], voice ? 'voice' : 'website')
       + (apple ? appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals }) + marketingClaimsCheck(founder, messages) : '')
       + '\n' + (voice ? CALL_DELIVERY : modeDeliveryReminder(m)) + (apple ? "\n" + APPLE_POLICY_PRIORITY : '');
     return {

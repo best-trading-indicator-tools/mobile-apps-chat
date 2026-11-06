@@ -9,6 +9,8 @@ import { getFounder, PERSONA_ROSTER } from '../src/lib/founders';
 import { cleanMessages } from '../src/lib/chat-validation';
 import { ChatHistory, type HistoryMessage } from '../src/lib/chat-history';
 import { POST } from '../src/app/api/chat/route';
+import { buildChatPrompt } from '../src/lib/chat-prompt';
+import { adaptyReferralGuidance } from '../src/lib/mentor-referrals';
 import type { VideoAttachment } from '../src/lib/video-types';
 
 const host = 'nevo-david';
@@ -22,6 +24,40 @@ const history: HistoryMessage[] = [
  { role: 'user', content: '@marc-louvion @julia-pintar What would you each try?', images: [image], video },
 ];
 const replyResponse = (text = 'A useful opinion.') => new Response(JSON.stringify({ type: 'delta', text }) + '\n' + JSON.stringify({ type: 'done' }), { headers: { 'content-type': 'application/x-ndjson' } });
+
+test('Adapty best-practice referrals use working invite links and exclude the current team', () => {
+ const links = (text: string) => [...text.matchAll(/\]\(([^)]+)\)/g)].map(match => referredMentor(match[1], PERSONA_ROSTER)?.slug);
+ assert.deepEqual(links(adaptyReferralGuidance([host])), ['adapty', 'adapty-subscriptions']);
+ assert.deepEqual(links(adaptyReferralGuidance([host, 'adapty'])), ['adapty-subscriptions']);
+ assert.deepEqual(links(adaptyReferralGuidance(['adapty-subscriptions'])), ['adapty']);
+ assert.equal(adaptyReferralGuidance([host, 'adapty', 'adapty-subscriptions']), '');
+});
+
+test('text-only paywall and subscription questions receive referral guidance without replacing the mentor', () => {
+ const founder = getFounder(host)!;
+ for (const question of ['What are the best practices for a paywall?', 'How should I think about subscription trials and churn?']) {
+  const prompt = buildChatPrompt(founder, [{ role: 'user', content: question }], 'normal', [host], null);
+  assert.ok(prompt.context.includes(adaptyReferralGuidance([host])));
+  assert.match(prompt.context, /Answer the actual question first/);
+  assert.match(prompt.context, /repeat an earlier offer on routine follow-ups/);
+  assert.ok(prompt.persona.includes(founder.name));
+ }
+ const teamPrompt = buildChatPrompt(founder, [{ role: 'user', content: 'Paywall best practices?' }], 'normal', [host, 'adapty', 'adapty-subscriptions'], null);
+ assert.ok(!teamPrompt.context.includes('ADAPTY EXPERT INVITATIONS'));
+ const expert = getFounder('adapty')!;
+ const expertPrompt = buildChatPrompt(expert, [{ role: 'user', content: 'How do I lower churn?' }], 'normal', [], null);
+ assert.ok(expertPrompt.context.includes(adaptyReferralGuidance(['adapty'])));
+ assert.ok(!expertPrompt.context.includes('](/chat/adapty)'));
+});
+
+test('voice referrals name the specialist without a written link or pretending to invite them', () => {
+ const guide = adaptyReferralGuidance([host], 'voice');
+ assert.ok(guide.includes(getFounder('adapty')!.name));
+ assert.match(guide, /Invite mentors in the call/);
+ assert.ok(!guide.includes('/chat/'));
+ const prompt = buildChatPrompt(getFounder(host)!, [{ role: 'user', content: 'Subscription best practices?' }], 'normal', [host], null, false, undefined, 'voice');
+ assert.ok(prompt.context.includes(guide));
+});
 
 function controlledResponses() {
  const streams = new Map<string, ReadableStreamDefaultController<Uint8Array>>();

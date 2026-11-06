@@ -72,7 +72,7 @@ test('Vahe visual reviews keep his own expertise, mode and shared policy priorit
     const events = (await response.text()).trim().split('\n').map(line => JSON.parse(line));
     assert.equal(events.at(-1).type, 'done');
     const system = payload!.messages.filter(m => m.role === 'system').map(m => m.content).join('\n');
-    for (const term of ['KNOWLEDGE PACK: Vahe Baghdasaryan', 'Current conversation mode: Roast', 'subscription economics', 'Give feedback only', 'Apple guideline constraints take precedence', 'Do not name, link or cite Adapty, State of Paywalls', 'trial-toggle rejections', '<followups>']) assert.ok(system.includes(term), term);
+    for (const term of ['KNOWLEDGE PACK: Vahe Baghdasaryan', 'Current conversation mode: Roast', 'subscription economics', 'Give feedback only', 'Apple guideline constraints take precedence', 'Do not name, link or cite the secondary Adapty State of Paywalls report', 'trial-toggle rejections', '<followups>']) assert.ok(system.includes(term), term);
     assert.ok(!system.includes('You are the Adapty Paywall Roaster'));
   } finally { globalThis.fetch = original; }
 });

@@ -16,6 +16,7 @@ import { DECISION_GUIDANCE } from '../answer-guidance';
 import { measureKnowledge } from '../knowledge-health/runtime';
 import { readPublishedArticles } from '../blog-catalog';
 import { mentorFieldNotes } from '../blog-navigation';
+import { adaptyReferralGuidance } from '../mentor-referrals';
 
 const slug = z.string().min(1).max(80).regex(/^[a-z0-9-]+$/);
 const query = z.string().trim().min(1).max(1000);
@@ -46,6 +47,7 @@ The mentor brief describes a public perspective. Use its sources and the tools a
 Use relevant diagrams, charts, image references and YouTube links when they clarify an answer. Render with the host's supported formats (for example Mermaid when supported); video previews depend on the host. Do not emit website-only sauce-visual blocks. Never invent media URLs or data, and do not claim a preview proves you watched a video.
 The host integration has no hidden follow-up buttons. Do not emit <followups> tags or other Sauce UI metadata, in an external assistant. Respect the user's requested answer format. Write readable paragraphs, use the public mentor perspective and the requested mode. Keep-as-is is a valid recommendation. Never manufacture criticism to fill a quota.
 ${HOST_REPLY_GUIDE}
+${adaptyReferralGuidance([], 'host')}
 ${DECISION_GUIDANCE}
 For a shared team decision, give each mentor a distinct short contribution, then one synthesis and practical plan. Honor a total word budget across the whole answer. Keep separate explicitly assigned deliverables. Check calculations, constraints, claim support and visual identity using the host's tools before displaying the answer; Sauce research tools do not execute the website's answer-review pass.`;
 
@@ -109,7 +111,7 @@ export function personaContext(input: z.infer<typeof personaSchema>) {
         paywalls: `For iOS paywalls/subscriptions, call get_review_guidance(topic="paywalls", persona="${founder.slug}", question=<short topic>).`,
       },
       // Last field deliberately clarifies host-specific output and capability differences.
-      hostAdapter: HOST_REPLY_GUIDE,
+      hostAdapter: HOST_REPLY_GUIDE + adaptyReferralGuidance([founder.slug], 'host'),
     };
   });
 }
