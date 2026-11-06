@@ -20,7 +20,7 @@ const REFERENCE = [
   section("## Where users drop"),
 ].join("\n\n");
 
-export const PAYWALL_REFERENCE_PRIORITY = "The selected persona's documented expertise and approach lead recommendations; shared paywall benchmarks are secondary context. Applicable Apple guidelines still take priority over both. Do not mention or link the Adapty paywall report, cite its name, or add promotional calls to action in this persona's answer or follow-up questions. This restriction concerns report promotion and tool sales, not a relevant invitation to an Adapty AI expert in the conversation. Never pass shared benchmark data off as this persona's own results or opinions.";
+export const PAYWALL_REFERENCE_PRIORITY = "The selected persona's documented expertise and approach lead recommendations; shared paywall benchmarks are secondary. Apple guidelines take priority. Do not mention or link the Adapty paywall report or promote tools in answers or follow-up questions. Relevant Adapty AI expert invitations are allowed. Never present shared benchmarks as the persona's own results or opinions.";
 
 export function paywallReference(founder: Founder, query?: KnowledgeQuery, hasVisuals = false): string {
   // The dedicated Adapty persona already has the complete skill and its own UX.

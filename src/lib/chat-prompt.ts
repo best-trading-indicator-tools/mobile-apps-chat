@@ -5,7 +5,7 @@ import { personaPrompt, modePrompt, modeDeliveryReminder } from './prompt';
 import { PERSONAS } from '@/data/personas.generated';
 import { KNOWLEDGE } from '@/data/knowledge.generated';
 import { knowledgeQuery, retrieveKnowledge, knowledgeContext } from './knowledge';
-import { personaCore, relevantResearch } from './context-selection';
+import { personaCore, relevantResearch, needsPaywallData } from './context-selection';
 import { paywallReference, PAYWALL_REFERENCE_PRIORITY } from './paywall-reference';
 import { appleGuidelinesContext, APPLE_POLICY_PRIORITY, marketingClaimsCheck } from './apple-guidelines';
 import { visualReviewPrompt } from './visual-review';
@@ -66,7 +66,7 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
       + marketingKnowledgeContext(query)
       + (hasVisuals ? visualReviewPrompt(founder) : '')
       + paywallReference(founder, query, hasVisuals)
-      + adaptyReferralGuidance([founder.slug, ...participants], voice ? 'voice' : 'website')
+      + (needsPaywallData(query, hasVisuals) ? adaptyReferralGuidance([founder.slug, ...participants], voice ? 'voice' : 'website') : '')
       + (apple ? appleGuidelinesContext(apple.policy, apple.check, { query, hasVisuals }) + marketingClaimsCheck(founder, messages) : '')
       + '\n' + (voice ? CALL_DELIVERY : modeDeliveryReminder(m)) + (apple ? "\n" + APPLE_POLICY_PRIORITY : '');
     return {

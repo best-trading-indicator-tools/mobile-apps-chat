@@ -44,6 +44,10 @@ test('text-only paywall and subscription questions receive referral guidance wit
  }
  const teamPrompt = buildChatPrompt(founder, [{ role: 'user', content: 'Paywall best practices?' }], 'normal', [host, 'adapty', 'adapty-subscriptions'], null);
  assert.ok(!teamPrompt.context.includes('ADAPTY EXPERT INVITATIONS'));
+ const unrelated = buildChatPrompt(founder, [{ role: 'user', content: 'How do I find my first SaaS customers?' }], 'normal', [host], null);
+ assert.ok(!unrelated.context.includes('ADAPTY EXPERT INVITATIONS'));
+ const topicChange = buildChatPrompt(founder, [{ role: 'user', content: 'Subscription pricing?' }, { role: 'assistant', content: 'Compare plan prices.' }, { role: 'user', content: 'Now help me with SEO.' }], 'normal', [host], null);
+ assert.ok(!topicChange.context.includes('ADAPTY EXPERT INVITATIONS'));
  const expert = getFounder('adapty')!;
  const expertPrompt = buildChatPrompt(expert, [{ role: 'user', content: 'How do I lower churn?' }], 'normal', [], null);
  assert.ok(expertPrompt.context.includes(adaptyReferralGuidance(['adapty'])));
