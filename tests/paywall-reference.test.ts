@@ -33,7 +33,11 @@ test('text follow-ups preserve persona priority, quiet background and Apple cons
   for(const slug of ['jake-mor','julia-pintar','apple-reviewer','adapty']) for(const mode of MODES) {
    const response=await POST(new Request('http://localhost/api/chat',{method:'POST',headers:{'content-type':'application/json','x-sauce-key':'fake-test-key'},body:JSON.stringify({provider:'deepseek',model:'deepseek-v4-pro',slug,mode:mode.id,messages:[{role:'user',content:'Should my iOS app start with a monthly or annual offer?'},{role:'assistant',content:'Keep the offer simple and measure the outcome.'},{role:'user',content:'What if a benchmark favors a different plan than your approach?'}]})}));
    assert.equal(response.status,200);await response.text();
-   const system=body!.messages.filter(message=>message.role==='system').map(message=>message.content).join('\n');
+   const rawSystem=body!.messages.filter(message=>message.role==='system').map(message=>message.content).join('\n');
+   // Review keeps this material quoted; inspect the preserved reference, not JSON escaping.
+   const quoted=rawSystem.match(/<mentor_reference>\n([\s\S]*?)\n<\/mentor_reference>/)?.[1];
+   const reference=quoted ? JSON.parse(quoted) : null;
+   const system=reference ? [reference.persona,reference.mode,reference.context].join('\n') : rawSystem;
    assert.ok(system.includes(getFounder(slug)!.name));
    assert.ok(system.includes(`Current conversation mode: ${mode.label}`));
    assert.ok(system.includes('Apple guideline constraints take precedence'));
