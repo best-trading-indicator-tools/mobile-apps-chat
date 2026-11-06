@@ -16516,6 +16516,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Julia Pintar: choosing opening angles for app UGC",
         "url": "https://x.com/juliapintar/status/2117849144102621289",
         "type": "x"
+      },
+      {
+        "title": "Julia Pintar: UGC 101, creator operations and organic app growth",
+        "url": "https://x.com/juliapintar/status/2118746247960084835",
+        "type": "x"
       }
     ],
     "library": [
@@ -16692,6 +16697,30 @@ export const FOUNDERS: Founder[] = [
           "creator",
           "product",
           "acquisition"
+        ]
+      },
+      {
+        "id": "julia-pintar-superwall-ugc-101",
+        "title": "Julia Pintar: UGC 101, creator operations and organic app growth",
+        "url": "https://x.com/juliapintar/status/2118746247960084835",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2026-11-06",
+        "topics": [
+          "UGC",
+          "creator operations",
+          "briefs",
+          "creative testing",
+          "compensation",
+          "validation",
+          "acquisition",
+          "troubleshooting",
+          "creator",
+          "product",
+          "ugc",
+          "onboarding",
+          "revenue"
         ]
       }
     ]

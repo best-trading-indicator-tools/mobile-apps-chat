@@ -2682,7 +2682,8 @@
     {
       "slug": "julia-pintar",
       "gaps": [
-        "Agency engagement observations do not establish incremental paid conversion; image-only scorecards were not extracted."
+        "Agency observations do not establish incremental paid conversion. The October 21 article’s image-only scorecards remain unextracted; the separate October 20 talk slides were inspected.",
+        "The talk’s aggregate results, rate example, view thresholds, timeline, shadowban explanations and informal comparison numbers are not independent benchmarks."
       ],
       "decisions": [
         {
@@ -2708,16 +2709,46 @@
           "answerBoundary": "The video does not prove conversion lift. Comparing truthful variants on the product’s own acquisition data is an editorial application, not a procedure Julia explicitly describes.",
           "sourceUrl": "https://x.com/juliapintar/status/2117849144102621289",
           "sourceTitle": "Julia Pintar: choosing opening angles for app UGC"
+        },
+        {
+          "sourceId": "julia-pintar-superwall-ugc-101",
+          "question": "How should I validate a UGC channel with one or two creators before paying an agency?",
+          "guidance": "Validate with one or two closely supported creators before scaling a roster or hiring an agency. Use the pilot to learn which product-connected formats repeatedly attract useful customers.",
+          "answerBoundary": "Julia’s roughly 90-day plan and three-to-five-format target are heuristics, not a promise of profitable acquisition or a reason to ignore an unaffordable pilot.",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "sourceTitle": "Julia Pintar: UGC 101, creator operations and organic app growth"
+        },
+        {
+          "sourceId": "julia-pintar-superwall-ugc-101",
+          "question": "How should we test a product screenshot overlay without choosing only the highest-view video?",
+          "guidance": "Compare product intent and attributable downloads as well as views. Test three variations with one major change per version, such as the hook, wording or product overlay, and keep a record of the learning.",
+          "answerBoundary": "Organic variants are not randomized A/B tests; her rounded million-view versus 10k-view example is illustrative, and 5k views is not statistical significance.",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "sourceTitle": "Julia Pintar: UGC 101, creator operations and organic app growth"
+        },
+        {
+          "sourceId": "julia-pintar-superwall-ugc-101",
+          "question": "Our UGC gets product interest but few downloads; what should we troubleshoot before making more videos?",
+          "guidance": "Locate the failing funnel step: inspect audience fit and product clarity, then app discoverability and store conversion, then downstream activation and full acquisition costs. Match the next change to the observed failure.",
+          "answerBoundary": "Views, interest, installs, activation and paid revenue are distinct. Low views alone do not establish a shadowban, and the talk supplies no independently audited causal lift.",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "sourceTitle": "Julia Pintar: UGC 101, creator operations and organic app growth"
         }
       ],
-      "reviewedAt": "2026-11-04",
-      "reviewBasis": "Prior sourced decisions retained. Added a video-hook scenario after automatic full-audio transcription, sampled-frame inspection and separate evidence verification, followed by editorial paraphrasing. This is not a human or complete visual review, and older sources were not all re-read.",
+      "reviewedAt": "2026-11-06",
+      "reviewBasis": "Prior source decisions retained. Added the November 6 X talk after full automatic transcript review, 77-frame storyboard screening and inspection of twelve native slide crops. No continuous-video, human-listening or generated-answer review.",
       "supplementalEvidence": [
         {
           "sourceId": "4c378670bb0e644b",
           "sourceUrl": "https://x.com/juliapintar/status/2117849144102621289",
           "checkedAt": "2026-11-04",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review. Follow-up editorial paraphrase checked against original sampled frames and the verified extraction; the complete video was not visually reviewed."
+        },
+        {
+          "sourceId": "julia-pintar-superwall-ugc-101",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "checkedAt": "2026-11-06",
+          "verification": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit."
         }
       ]
     },

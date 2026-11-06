@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-06",
-  "count": 132,
+  "count": 144,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -6197,6 +6197,696 @@
           "decision": "Compare iOS app acquisition and payer economics with all-app medians, keeping the platform CPM discrepancy explicit.",
           "credit": "Adapty State of Meta Ads 2026 · Q3 2026 · page 20"
         }
+      ]
+    },
+    {
+      "id": "julia-ugc-101-state-of-ugc-source",
+      "title": "Julia Pintar: the shift toward clearer, higher-quality app UGC",
+      "author": "Julia Pintar / Playkit",
+      "url": "https://x.com/juliapintar/status/2118746247960084835",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-06",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC 101",
+        "UGC",
+        "creative quality",
+        "posting frequency",
+        "talking videos",
+        "product clarity"
+      ],
+      "coverage": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit.",
+      "summary": "At 00:35–01:59, Julia describes Playkit moving from very high posting volume, long text and ambiguous product reveals toward stronger creators, tighter briefs, lightly edited talking videos and a clear next action. She says more content competes for attention and that lower reach can still produce better conversion.",
+      "application": "Sauce synthesis: Compare the cost and qualified response of clear product-led creative with the existing format before increasing output.",
+      "limits": "This is an October 2026 operator observation, not a controlled comparison or a rule that a particular format no longer works for every app.",
+      "visuals": [
+        {
+          "id": "julia-ugc-101-state-of-ugc",
+          "title": "Julia Pintar: the shift toward clearer, higher-quality app UGC",
+          "url": "https://gimmethesauce.com/research/julia-pintar-ugc-101/state-of-ugc.webp",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "timestampSeconds": 70,
+          "basis": "conceptual",
+          "topics": [
+            "UGC",
+            "creative quality",
+            "posting frequency",
+            "talking videos",
+            "product clarity"
+          ],
+          "caption": "Julia Pintar / Playkit · 01:10. Playkit’s dated comparison of UGC approaches. Lower reach and higher conversion are operator observations, not a quantified causal result.",
+          "credit": "Julia Pintar / Playkit · Superwall, Deadly Good Growth · NY App Week, October 20, 2026",
+          "publisher": "Superwall",
+          "speaker": "Julia Pintar",
+          "stage": "acquisition",
+          "kind": "comparison",
+          "metrics": [],
+          "decision": "How does Julia compare high-volume UGC with clearer talking videos and product demonstrations?"
+        }
+      ],
+      "activationTopics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC",
+        "creator"
+      ]
+    },
+    {
+      "id": "julia-ugc-101-ugc-fit-source",
+      "title": "Julia Pintar: three gates for deciding whether UGC fits an app",
+      "author": "Julia Pintar / Playkit",
+      "url": "https://x.com/juliapintar/status/2118746247960084835",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-06",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC 101",
+        "UGC",
+        "creator customer fit",
+        "recognizable problem",
+        "visible product value",
+        "validation"
+      ],
+      "coverage": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit.",
+      "summary": "At 01:59–03:19, Julia checks whether a creator can credibly resemble the target customer, whether the customer immediately recognizes the problem and whether the product can demonstrate its value quickly. The slide routes a failed check to improving creator fit, sharpening the message or finding a visible product moment before testing.",
+      "application": "Sauce synthesis: Write a target-customer situation and one short product demonstration; fix the weakest gate before recruiting a large creator roster.",
+      "limits": "This is a qualitative readiness framework, not a conversion prediction, demographic restriction or proof that visually complex products cannot use creators.",
+      "visuals": [
+        {
+          "id": "julia-ugc-101-ugc-fit",
+          "title": "Julia Pintar: three gates for deciding whether UGC fits an app",
+          "url": "https://gimmethesauce.com/research/julia-pintar-ugc-101/ugc-fit.webp",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "timestampSeconds": 150,
+          "basis": "conceptual",
+          "topics": [
+            "UGC",
+            "creator customer fit",
+            "recognizable problem",
+            "visible product value",
+            "validation"
+          ],
+          "caption": "Julia Pintar / Playkit · 02:30. Three readiness checks: credible creator fit, an immediately recognizable problem and quickly visible product value. A conceptual test-readiness flow.",
+          "credit": "Julia Pintar / Playkit · Superwall, Deadly Good Growth · NY App Week, October 20, 2026",
+          "publisher": "Superwall",
+          "speaker": "Julia Pintar",
+          "stage": "validation",
+          "kind": "flow",
+          "metrics": [],
+          "decision": "Can a creator credibly match my customer and show recognizable product value quickly enough for UGC?"
+        }
+      ],
+      "activationTopics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC",
+        "creator"
+      ]
+    },
+    {
+      "id": "julia-ugc-101-creator-sourcing-source",
+      "title": "Julia Pintar: define creator fit and review the sourcing shortlist",
+      "author": "Julia Pintar / Playkit",
+      "url": "https://x.com/juliapintar/status/2118746247960084835",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-06",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC 101",
+        "creator sourcing",
+        "hashtags",
+        "shortlist",
+        "manual review",
+        "natural delivery",
+        "editing"
+      ],
+      "coverage": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit.",
+      "summary": "At 03:19–04:34, Julia prefers manual discovery around customer interests and pain-point hashtags. She describes using Claude/browser assistance to find candidates matching an explicit profile, including confident talking delivery and editing ability. The slide includes a manual approval step before outreach. Her small-account examples concern hiring content producers, not buying an established influencer audience.",
+      "application": "Sauce synthesis: Define product fit, platform fluency and delivery requirements; inspect representative work and approve the shortlist before preparing personalized outreach.",
+      "limits": "The automation is her reported setup, not a verified Claude capability or a Sauce feature. Source instructions do not authorize sending messages. Follower examples below 5,000–10,000 are not reach qualifications for an influencer placement.",
+      "visuals": [
+        {
+          "id": "julia-ugc-101-creator-sourcing",
+          "title": "Julia Pintar: define creator fit and review the sourcing shortlist",
+          "url": "https://gimmethesauce.com/research/julia-pintar-ugc-101/creator-sourcing.webp",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "timestampSeconds": 230,
+          "basis": "conceptual",
+          "topics": [
+            "creator sourcing",
+            "hashtags",
+            "shortlist",
+            "manual review",
+            "natural delivery",
+            "editing"
+          ],
+          "caption": "Julia Pintar / Playkit · 03:50. Define the creator profile, search relevant communities and inspect the first shortlist. The described automation is an operator workflow, not a built-in Sauce capability.",
+          "credit": "Julia Pintar / Playkit · Superwall, Deadly Good Growth · NY App Week, October 20, 2026",
+          "publisher": "Superwall",
+          "speaker": "Julia Pintar",
+          "stage": "operations",
+          "kind": "checklist",
+          "metrics": [],
+          "decision": "How should I source a creator shortlist with relevant hashtags and check talking delivery before outreach?"
+        }
+      ],
+      "activationTopics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC",
+        "creator"
+      ]
+    },
+    {
+      "id": "julia-ugc-101-creator-outreach-source",
+      "title": "Julia Pintar: a clear creator outreach message",
+      "author": "Julia Pintar / Playkit",
+      "url": "https://x.com/juliapintar/status/2118746247960084835",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-06",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC 101",
+        "creator outreach",
+        "email",
+        "compensation",
+        "calendar link",
+        "community",
+        "recruiting"
+      ],
+      "coverage": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit.",
+      "summary": "At 04:34–06:05, Julia explains an outreach message that identifies the sender and program, mentions a specific reason the creator fits, states compensation and offers a short introductory call. She argues that culture, coaching and a real development path help retain creators. The displayed email is a template with placeholders, not an actual agreement or earnings record.",
+      "application": "Sauce synthesis: Draft a truthful, specific invitation explaining scope, compensation and the next step. Promise development opportunities only when the business can provide them.",
+      "limits": "Do not copy Playkit’s staffing history or earnings placeholders as facts about another business. The template provides no measured response-rate lift and does not authorize email or comments.",
+      "visuals": [
+        {
+          "id": "julia-ugc-101-creator-outreach",
+          "title": "Julia Pintar: a clear creator outreach message",
+          "url": "https://gimmethesauce.com/research/julia-pintar-ugc-101/creator-outreach.webp",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "timestampSeconds": 310,
+          "basis": "reference",
+          "topics": [
+            "creator outreach",
+            "email",
+            "compensation",
+            "calendar link",
+            "community",
+            "recruiting"
+          ],
+          "caption": "Julia Pintar / Playkit · 05:10. Playkit’s outreach structure: personal relevance, program explanation, compensation and a clear next step. Placeholder earnings and staffing claims must not be invented.",
+          "credit": "Julia Pintar / Playkit · Superwall, Deadly Good Growth · NY App Week, October 20, 2026",
+          "publisher": "Superwall",
+          "speaker": "Julia Pintar",
+          "stage": "operations",
+          "kind": "example",
+          "metrics": [],
+          "decision": "What should a creator recruitment email explain about the program, pay and introductory call?"
+        }
+      ],
+      "activationTopics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC",
+        "creator"
+      ]
+    },
+    {
+      "id": "julia-ugc-101-creator-pay-source",
+      "title": "Julia Pintar: base compensation and bonuses tied to campaign goals",
+      "author": "Julia Pintar / Playkit",
+      "url": "https://x.com/juliapintar/status/2118746247960084835",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-06",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC 101",
+        "creator pay",
+        "weekly base",
+        "bonuses",
+        "CPM",
+        "downloads",
+        "compensation",
+        "team"
+      ],
+      "coverage": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit.",
+      "summary": "At 06:05–08:11, Julia recommends a guaranteed flat amount plus bonuses and weekly payouts. The slide shows a dated $175–275 weekly base example, without a complete deliverable or rights specification. She describes moving away from pure view/CPM bonuses toward engagement, downloads and exceptional creative contribution, while acknowledging that discretionary awards are harder to systematize. Weekly calls explain product changes and how creators contributed.",
+      "application": "Sauce synthesis: Agree on deliverables, rights, base pay and transparent bonus rules; connect incentives to a measurable business goal and explain attribution limitations.",
+      "limits": "The displayed range is a Playkit example, not a universal or current market rate. The automatic transcript’s discretionary bonus amount is unreliable and is deliberately omitted. No standardized rate card, attribution audit or retention experiment is supplied.",
+      "visuals": [
+        {
+          "id": "julia-ugc-101-creator-pay",
+          "title": "Julia Pintar: base compensation and bonuses tied to campaign goals",
+          "url": "https://gimmethesauce.com/research/julia-pintar-ugc-101/creator-pay.webp",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "timestampSeconds": 390,
+          "basis": "conceptual",
+          "topics": [
+            "creator pay",
+            "weekly base",
+            "bonuses",
+            "CPM",
+            "downloads",
+            "compensation",
+            "team"
+          ],
+          "caption": "Julia Pintar / Playkit · 06:30. Flat compensation plus goal-aligned bonuses. The $175–275/week slide example is dated and lacks full scope/rights terms; it is not a market-rate recommendation.",
+          "credit": "Julia Pintar / Playkit · Superwall, Deadly Good Growth · NY App Week, October 20, 2026",
+          "publisher": "Superwall",
+          "speaker": "Julia Pintar",
+          "stage": "operations",
+          "kind": "framework",
+          "metrics": [],
+          "decision": "How can weekly creator base pay and bonuses reward downloads instead of just CPM views?"
+        }
+      ],
+      "activationTopics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC",
+        "creator"
+      ]
+    },
+    {
+      "id": "julia-ugc-101-weekly-operations-source",
+      "title": "Julia Pintar: weekly creator operations and ongoing feedback",
+      "author": "Julia Pintar / Playkit",
+      "url": "https://x.com/juliapintar/status/2118746247960084835",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-06",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC 101",
+        "creator operations",
+        "quality review",
+        "feedback",
+        "coaching",
+        "roster audit",
+        "Growth Lab",
+        "iteration"
+      ],
+      "coverage": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit.",
+      "summary": "At 08:12–11:40, Julia recommends reviewing every asset before publication, celebrating useful work, giving specific feedback with the reason for each edit, iterating the strategy and auditing the creator roster. She describes individual coaching in Playkit Growth Lab, daily review of results and comment sentiment, and deciding whether to coach, move or offboard a creator.",
+      "application": "Sauce synthesis: Give one person ownership of the feedback loop. Review the hook, text, demo and product claims before posting; use the next batch to test what the results and genuine comments suggest.",
+      "limits": "The dashboard is a promotional UGC Trackr product example; its small UI text is not reliable for detailed feature analysis. The process can use other tools. No exact Growth Lab threshold or causal performance lift is established.",
+      "visuals": [
+        {
+          "id": "julia-ugc-101-weekly-operations",
+          "title": "Julia Pintar: weekly creator operations and ongoing feedback",
+          "url": "https://gimmethesauce.com/research/julia-pintar-ugc-101/weekly-operations.webp",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "timestampSeconds": 550,
+          "basis": "conceptual",
+          "topics": [
+            "creator operations",
+            "quality review",
+            "feedback",
+            "coaching",
+            "roster audit",
+            "Growth Lab",
+            "iteration"
+          ],
+          "caption": "Julia Pintar / Playkit · 09:10. A recurring operations checklist: review assets, recognize useful contributions, coach, update strategy and reassess the roster. The embedded dashboard is a product illustration.",
+          "credit": "Julia Pintar / Playkit · Superwall, Deadly Good Growth · NY App Week, October 20, 2026",
+          "publisher": "Superwall",
+          "speaker": "Julia Pintar",
+          "stage": "operations",
+          "kind": "checklist",
+          "metrics": [],
+          "decision": "What should our weekly creator operations checklist cover besides approving videos?"
+        }
+      ],
+      "activationTopics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC",
+        "creator"
+      ]
+    },
+    {
+      "id": "julia-ugc-101-content-research-source",
+      "title": "Julia Pintar: research customer pain points and read comment intent",
+      "author": "Julia Pintar / Playkit",
+      "url": "https://x.com/juliapintar/status/2118746247960084835",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-06",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC 101",
+        "content research",
+        "customer pain points",
+        "niche research",
+        "comments",
+        "product demo",
+        "talking head"
+      ],
+      "coverage": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit.",
+      "summary": "At 11:40–14:07, Julia recommends searching the customer’s desired outcome instead of the software category: for a note-taking product, better grades or understanding a manager’s meeting. Study content in the audience’s niche, then build a natural product connection with confident talking delivery, light edits, screenshots or demo overlays. She explicitly completes the slide’s unfinished final sentence in speech: focus on who comments and what they say, not views alone.",
+      "application": "Sauce synthesis: Derive original concepts from recurring customer situations. Review genuine comments for audience fit, confusion and product interest before the next brief.",
+      "limits": "The saved slide itself ends mid-sentence; the comments guidance comes from 13:43–14:06 narration. Its colloquial volume wording is not a recommendation to spam. Adapt the mechanism with original/permitted material; audience comments are intent signals, not purchases.",
+      "visuals": [
+        {
+          "id": "julia-ugc-101-content-research",
+          "title": "Julia Pintar: research customer pain points and read comment intent",
+          "url": "https://gimmethesauce.com/research/julia-pintar-ugc-101/content-research.webp",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "timestampSeconds": 750,
+          "basis": "conceptual",
+          "topics": [
+            "content research",
+            "customer pain points",
+            "niche research",
+            "comments",
+            "product demo",
+            "talking head"
+          ],
+          "caption": "Julia Pintar / Playkit · 12:30. Research the customer’s problem and connect the product naturally. The slide’s unfinished final tip is completed in narration: inspect comment intent rather than views alone.",
+          "credit": "Julia Pintar / Playkit · Superwall, Deadly Good Growth · NY App Week, October 20, 2026",
+          "publisher": "Superwall",
+          "speaker": "Julia Pintar",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": [],
+          "decision": "How do I research a note-taking audience through customer pain points and comment intent instead of app keywords?"
+        }
+      ],
+      "activationTopics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC",
+        "creator",
+        "comment intent",
+        "niche research"
+      ]
+    },
+    {
+      "id": "julia-ugc-101-creative-iteration-source",
+      "title": "Julia Pintar: creative variations and product-context tradeoffs",
+      "author": "Julia Pintar / Playkit",
+      "url": "https://x.com/juliapintar/status/2118746247960084835",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-06",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC 101",
+        "creative iteration",
+        "one variable",
+        "product overlay",
+        "hook variations",
+        "conversion intent",
+        "downloads"
+      ],
+      "coverage": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit.",
+      "summary": "At 14:07–15:57, Julia asks which pain point resonated, whether the right people saw the content, whether adding product context changed reach and whether a high-reach concept can borrow a stronger conversion mechanism. Her slide proposes three variations, changing one major element per variation. She contrasts a product screenshot variant with one without it, and uses rounded hypothetical views/downloads to explain why the lower-reach version may be more useful.",
+      "application": "Sauce synthesis: Keep a record of the changed hook, wording or visual and compare product intent and attributable downloads alongside reach. Continue the stronger business result while investigating repeatability.",
+      "limits": "The 5k-view threshold is her operating heuristic, not statistical significance. Organic posts are not randomized A/B experiments. The million-view/30-download versus 10k-view/300-download comparison is illustrative, not a verified case.",
+      "visuals": [
+        {
+          "id": "julia-ugc-101-creative-iteration",
+          "title": "Julia Pintar: creative variations and product-context tradeoffs",
+          "url": "https://gimmethesauce.com/research/julia-pintar-ugc-101/creative-iteration.webp",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "timestampSeconds": 890,
+          "basis": "conceptual",
+          "topics": [
+            "creative iteration",
+            "one variable",
+            "product overlay",
+            "hook variations",
+            "conversion intent",
+            "downloads"
+          ],
+          "caption": "Julia Pintar / Playkit · 14:50. Create three variants and change one major element in each. Compare audience fit and product response with reach; organic variation testing does not establish causality.",
+          "credit": "Julia Pintar / Playkit · Superwall, Deadly Good Growth · NY App Week, October 20, 2026",
+          "publisher": "Superwall",
+          "speaker": "Julia Pintar",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": [],
+          "decision": "How should I test a product screenshot overlay while changing one major creative variable at a time?"
+        }
+      ],
+      "activationTopics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC",
+        "creator",
+        "overlay",
+        "creative variants"
+      ]
+    },
+    {
+      "id": "julia-ugc-101-creator-brief-source",
+      "title": "Julia Pintar: the five-part creator brief",
+      "author": "Julia Pintar / Playkit",
+      "url": "https://x.com/juliapintar/status/2118746247960084835",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-06",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC 101",
+        "creator brief",
+        "on-screen text",
+        "verbal hook",
+        "talking points",
+        "constraints",
+        "visual references"
+      ],
+      "coverage": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit.",
+      "summary": "At 15:57–17:36, Julia packages learnings into an easy-to-execute brief: on-screen text, verbal hook, talking points, required/forbidden elements and visual references. A reference can be outside the product niche when its visual style is relevant. If submissions miss the mark, check the brief’s clarity as well as creator execution; a person without product context should understand what to produce.",
+      "application": "Sauce synthesis: Provide copy-ready screen text, the opening line, truthful points, product constraints and annotated references. Explain the purpose while allowing natural delivery.",
+      "limits": "The embedded example is a production brief, not a real customer testimonial or evidence of its claims. Small text is only a structural reference. Do not copy another creator’s footage/script or fabricate personal product experience.",
+      "visuals": [
+        {
+          "id": "julia-ugc-101-creator-brief",
+          "title": "Julia Pintar: the five-part creator brief",
+          "url": "https://gimmethesauce.com/research/julia-pintar-ugc-101/creator-brief.webp",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "timestampSeconds": 990,
+          "basis": "conceptual",
+          "topics": [
+            "creator brief",
+            "on-screen text",
+            "verbal hook",
+            "talking points",
+            "constraints",
+            "visual references"
+          ],
+          "caption": "Julia Pintar / Playkit · 16:30. A five-part brief: screen text, spoken hook, talking points, constraints and visual references. The example illustrates structure, not verified testimonial outcomes.",
+          "credit": "Julia Pintar / Playkit · Superwall, Deadly Good Growth · NY App Week, October 20, 2026",
+          "publisher": "Superwall",
+          "speaker": "Julia Pintar",
+          "stage": "operations",
+          "kind": "checklist",
+          "metrics": [],
+          "decision": "What belongs in a creator brief so someone without product context can execute the video?"
+        }
+      ],
+      "activationTopics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC",
+        "creator"
+      ]
+    },
+    {
+      "id": "julia-ugc-101-ninety-day-plan-source",
+      "title": "Julia Pintar: validate with one or two creators before scaling",
+      "author": "Julia Pintar / Playkit",
+      "url": "https://x.com/juliapintar/status/2118746247960084835",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-06",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC 101",
+        "90 day plan",
+        "one or two creators",
+        "validation",
+        "repeatability",
+        "scaling",
+        "three to five formats"
+      ],
+      "coverage": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit.",
+      "summary": "At 18:23–20:22, Julia suggests testing the channel for roughly three months and validating with one or two closely supported creators before hiring an agency. Prepare creators and formats, test and inspect results in week one, identify useful outliers in week two, improve the product connection in weeks three and four, validate repeatability in month two, and scale after several formats repeatedly work. Her target is three to five repeatable, converting formats.",
+      "application": "Sauce synthesis: Set a bounded pilot with affordable spend and explicit review/stop criteria. Scale staffing only after repeatable business results and sufficient management capacity.",
+      "limits": "The timeline and format count are operator heuristics, not a promise of profitability by month three. The original slide also mentions account warmups and comment bounties: neither is adopted here as a platform rule or permission for undisclosed incentivized testimonials.",
+      "visuals": [
+        {
+          "id": "julia-ugc-101-ninety-day-plan",
+          "title": "Julia Pintar: validate with one or two creators before scaling",
+          "url": "https://gimmethesauce.com/research/julia-pintar-ugc-101/ninety-day-plan.webp",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "timestampSeconds": 1150,
+          "basis": "conceptual",
+          "topics": [
+            "90 day plan",
+            "one or two creators",
+            "validation",
+            "repeatability",
+            "scaling",
+            "three to five formats"
+          ],
+          "caption": "Julia Pintar / Playkit · 19:10. Validate the channel with a small supported pilot before scaling repeatable formats. The 90-day timeline is a planning example; comment-bounty wording is not an endorsement.",
+          "credit": "Julia Pintar / Playkit · Superwall, Deadly Good Growth · NY App Week, October 20, 2026",
+          "publisher": "Superwall",
+          "speaker": "Julia Pintar",
+          "stage": "strategy",
+          "kind": "framework",
+          "metrics": [],
+          "decision": "Should I validate UGC with one or two creators before paying an agency and scaling formats over 90 days?"
+        }
+      ],
+      "activationTopics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC",
+        "creator"
+      ]
+    },
+    {
+      "id": "julia-ugc-101-test-allocation-source",
+      "title": "Julia Pintar: split creative exploration into thirds",
+      "author": "Julia Pintar / Playkit",
+      "url": "https://x.com/juliapintar/status/2118746247960084835",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-06",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC 101",
+        "creative allocation",
+        "thirds",
+        "winning concepts",
+        "newly viral UGC",
+        "competitor formats",
+        "creative fatigue"
+      ],
+      "coverage": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit.",
+      "summary": "At 23:03–23:46, Julia describes continuing proven work while exploring new approaches as formats lose effectiveness. The slide allocates one third to variations of the strongest concepts, one third to adaptations of newly viral UGC and one third to successful competitor formats.",
+      "application": "Sauce synthesis: Keep a visible mix of proven variations and fresh concepts, adapting ideas to the product with original execution. Adjust the mix to current results and production capacity.",
+      "limits": "The equal-thirds split is a workflow suggestion, not an experimentally optimal budget allocation or a license to reuse protected footage. The table concerns what to produce, not randomized statistical test design.",
+      "visuals": [
+        {
+          "id": "julia-ugc-101-test-allocation",
+          "title": "Julia Pintar: split creative exploration into thirds",
+          "url": "https://gimmethesauce.com/research/julia-pintar-ugc-101/test-allocation.webp",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "timestampSeconds": 1390,
+          "basis": "conceptual",
+          "topics": [
+            "creative allocation",
+            "thirds",
+            "winning concepts",
+            "newly viral UGC",
+            "competitor formats",
+            "creative fatigue"
+          ],
+          "caption": "Julia Pintar / Playkit · 23:10. A suggested creative mix: variations of winners, newly viral UGC ideas and competitor format adaptations, one third each. A planning heuristic, not an optimal-spend benchmark.",
+          "credit": "Julia Pintar / Playkit · Superwall, Deadly Good Growth · NY App Week, October 20, 2026",
+          "publisher": "Superwall",
+          "speaker": "Julia Pintar",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": [],
+          "decision": "How does Julia split creative production between winning concepts, newly viral UGC and competitor formats?"
+        }
+      ],
+      "activationTopics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC",
+        "creator"
+      ]
+    },
+    {
+      "id": "julia-ugc-101-funnel-troubleshooting-source",
+      "title": "Julia Pintar: diagnose views, product interest, downloads and acquisition cost",
+      "author": "Julia Pintar / Playkit",
+      "url": "https://x.com/juliapintar/status/2118746247960084835",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-06",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC 101",
+        "UGC troubleshooting",
+        "low views",
+        "product interest",
+        "few downloads",
+        "expensive acquisition",
+        "App Store",
+        "onboarding"
+      ],
+      "coverage": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit.",
+      "summary": "At 23:46–25:33, Julia distinguishes four failure points. Low views suggest inspecting hooks, format and audience fit; views without product interest suggest customer targeting and product clarity; genuine interest without downloads suggests checking whether the app is easy to find and the store experience; downloads with poor economics call for a review of creator costs, production volume, operating work and efficient formats. The slide also names onboarding/product conversion, which occur after the install and should be measured separately.",
+      "application": "Sauce synthesis: Map the observed drop-off before changing the creative. Compare search/store visits, installs, activation and payment where available, and calculate acquisition costs with full program spend.",
+      "limits": "The diagnosis is a checklist, not a confirmed cause. Low views alone do not prove a shadowban. Organic traffic may include links; the narration’s no-link shorthand is not a universal platform rule. Paid conversion, retained revenue and causal lift were not audited.",
+      "visuals": [
+        {
+          "id": "julia-ugc-101-funnel-troubleshooting",
+          "title": "Julia Pintar: diagnose views, product interest, downloads and acquisition cost",
+          "url": "https://gimmethesauce.com/research/julia-pintar-ugc-101/funnel-troubleshooting.webp",
+          "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
+          "timestampSeconds": 1450,
+          "basis": "conceptual",
+          "topics": [
+            "UGC troubleshooting",
+            "low views",
+            "product interest",
+            "few downloads",
+            "expensive acquisition",
+            "App Store",
+            "onboarding"
+          ],
+          "caption": "Julia Pintar / Playkit · 24:10. A diagnostic map from weak reach to costly acquisition. Identify the failing funnel step; low views do not prove suppression and downloads do not establish profit.",
+          "credit": "Julia Pintar / Playkit · Superwall, Deadly Good Growth · NY App Week, October 20, 2026",
+          "publisher": "Superwall",
+          "speaker": "Julia Pintar",
+          "stage": "acquisition",
+          "kind": "flow",
+          "metrics": [],
+          "decision": "Our UGC has product interest but few downloads, or downloads with expensive acquisition. What should we troubleshoot?"
+        }
+      ],
+      "activationTopics": [
+        "Julia Pintar",
+        "Playkit",
+        "UGC",
+        "creator"
       ]
     }
   ]

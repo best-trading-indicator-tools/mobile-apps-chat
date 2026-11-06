@@ -9,9 +9,11 @@ import qualityBaseline from '../content/research/mentor-quality-baseline.json';
 import shortFormArchive from '../content/research/shortformsavage-archive.json';
 import visualScenarios from '../content/research/founder-visual-scenarios.json';
 import visualProvenance from '../content/research/founder-visual-provenance.json';
+import juliaScenarios from '../content/research/julia-pintar-ugc-101-scenarios.json';
+import juliaProvenance from '../content/research/julia-pintar-ugc-101-provenance.json';
 import marcusProvenance from '../content/research/marcus-meta-workflows-provenance.json';
 import gessicaVisualProvenance from '../content/research/gessica-meta-visual-provenance.json';
-import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals } from '../src/lib/marketing-knowledge';
+import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
 import { getFounder } from '../src/lib/founders';
@@ -528,7 +530,7 @@ test('ordinary questions retrieve useful visuals without requiring a founder nam
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 132);
+  assert.equal(allVisuals.length, 144);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {
@@ -554,4 +556,51 @@ test('saved visual assets match reviewed provenance and keep data distinct from 
   const context = marketingKnowledgeContext(query('Does higher paywall exposure cause higher ARPU?'));
   assert.match(context, /observed data retains its sample, date window and denominator/);
   assert.match(context, /conceptual and illustrative diagrams are not measurements/);
+});
+
+
+test('Julia UGC 101 decisions retrieve the inspected slide across chat and integrations', async () => {
+  const founder = getFounder('julia-pintar')!;
+  for (const scenario of juliaScenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    const expected = notes.find(note => note.id === scenario.sourceId);
+    assert.ok(expected?.visuals.some(visual => visual.id === scenario.visualId), scenario.visualId);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+    for (const delivery of [undefined, 'voice'] as const) {
+      const { context } = buildChatPrompt(founder, [{ role: 'user', content: scenario.question }], 'normal', [founder.slug], null, false, undefined, delivery);
+      assert.ok(context.includes(JSON.stringify(expected)), scenario.visualId);
+    }
+    const result = await executeIntegrationTool('search_marketing_knowledge', { query: scenario.question }) as { sources: typeof notes };
+    assert.deepEqual(result.sources, notes);
+    const visualResult = await executeIntegrationTool('search_visual_knowledge', { query: scenario.question, publisher: 'Superwall' }) as { visuals: { id: string }[] };
+    assert.ok(visualResult.visuals.some(v => v.id === scenario.visualId), scenario.visualId);
+  }
+});
+
+test('Julia native slide crops retain complete figures, timestamps and evidence boundaries', async () => {
+  const notes = sources.filter(n => n.id.startsWith('julia-ugc-101-'));
+  assert.equal(notes.length, 12);
+  assert.equal(juliaProvenance.assets.length, juliaScenarios.length);
+  for (const asset of juliaProvenance.assets) {
+    const note = notes.find(n => n.id === asset.sourceId)!;
+    const visual = note.visuals.find(v => v.id === asset.visualId)! as MarketingVisual;
+    assert.equal(visual.timestampSeconds, asset.timestampSeconds);
+    assert.equal(visual.sourceUrl, juliaProvenance.sourceUrl);
+    assert.equal(visual.speaker, 'Julia Pintar');
+    assert.equal(visual.publisher, 'Superwall');
+    const bytes = await readFile(asset.path);
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.equal(metadata.width, asset.width); assert.equal(metadata.height, asset.height);
+    assert.equal(metadata.format, 'webp');
+    assert.match(asset.presenterReview, /No presenter panel remains/);
+    assert.equal(asset.reviewed, true);
+  }
+  const byId = (id: string) => notes.find(n => n.id === `julia-ugc-101-${id}-source`)!;
+  assert.match(byId('creative-iteration').limits, /illustrative, not a verified case/);
+  assert.match(byId('ninety-day-plan').limits, /undisclosed incentivized testimonials/);
+  assert.match(byId('content-research').limits, /ends mid-sentence/);
+  assert.match(byId('creator-pay').limits, /not a universal or current market rate/);
+  assert.equal(juliaProvenance.eventDate, '2026-10-20');
+  assert.equal(juliaProvenance.publishedAt, '2026-11-06');
 });
