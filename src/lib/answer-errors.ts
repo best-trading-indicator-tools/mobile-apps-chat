@@ -38,12 +38,13 @@ export function answerGenerationMessage(error: AnswerGenerationError) {
   }[error.kind];
 }
 
-export type AnswerNotice = 'length' | 'visual';
+export type AnswerNotice = 'length' | 'visual' | 'review';
 export const ANSWER_NOTICES: Record<AnswerNotice, string> = {
+  review: 'This concise reply has not had the extra review.',
   length: 'This answer exceeds the requested word limit.',
   visual: 'An unsupported visual was omitted; the written answer is still available.',
 };
 
 export function cleanAnswerNotices(value: unknown): AnswerNotice[] {
-  return Array.isArray(value) ? [...new Set(value.filter((v): v is AnswerNotice => v === 'length' || v === 'visual'))] : [];
+  return Array.isArray(value) ? [...new Set(value.filter((v): v is AnswerNotice => v === 'length' || v === 'visual' || v === 'review'))] : [];
 }

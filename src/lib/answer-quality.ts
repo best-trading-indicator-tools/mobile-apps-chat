@@ -122,7 +122,7 @@ function omitUnsupportedVisuals(answer: string, evidence: string) {
     .replace(/```sauce-visual\s*([\s\S]*?)(?:```|$)/g, (match, raw: string) => parseReplyVisual(raw) ? match : '').trim();
 }
 
-/** Draft + claim audit/local corrections, with ONE shared recovery. No unchecked draft fallback. */
+/** Draft + claim audit, with one shared concise recovery. Never release partial output. */
 export async function* streamCheckedChat(provider: ProviderId, request: ChatRequest, options: AnswerQualityOptions = {}): AsyncGenerator<string> {
   const generate = options.stream || streamChat;
   let calls = 0;
@@ -151,67 +151,81 @@ export async function* streamCheckedChat(provider: ProviderId, request: ChatRequ
   };
   const failure = (error: unknown, review = false) => error instanceof IncompleteReplyError ? new AnswerGenerationError('incomplete')
     : review && describeError(error).status === 500 ? new AnswerGenerationError('review') : error;
+  const originalQuestion = options.originalQuestion ?? knowledgeQuery(request.messages).focus;
+  const conciseRequest = (findings: Finding[] = []): ChatRequest => ({ ...request, backgroundTask: true,
+    effort: 'low', reviewReasoning: false, fastJson: false, jsonOutput: false, maxOutputTokens: 2200,
+    context: withConversationEvidence(request.context, options.originalConversation || request.messages, originalQuestion),
+    mode: request.mode + `\nCONCISE RECOVERY\nThe previous generation did not finish with a usable answer or its extra check could not complete. Answer the original question directly in at most ${Math.min(options.wordLimit ?? 250, 250)} visible words. Keep essential facts, evidence limits and supplied source links. Give useful personalized hypotheses or tests as proposals; do not assert unknown causes, benefits or outcomes. Omit optional visuals, repetition and elaborate formatting. Correct the supplied deterministic findings. Do not discuss this recovery or output JSON.`,
+    messages: [...request.messages, { role: 'user', content: 'CONCISE_RECOVERY_INPUT\n' + JSON.stringify({ originalQuestion, deterministicFindings: findings }).replace(/</g, '\\u003c') }],
+  });
   let draft: string;
+  let conciseDraft = false;
   try { draft = await collect(request); }
   catch (error) {
     request.signal?.throwIfAborted();
     if (!canRecover(error)) throw error;
     options.onRepairing?.();
     try {
-      draft = await collect({ ...request, backgroundTask: true, effort: 'low', reviewReasoning: false, mode: request.mode +
-        '\nThe previous generation did not finish with a usable answer. Answer the original request completely and concisely. Omit optional repetition and finish within the available output. Do not narrate this retry.' });
+      draft = await collect(conciseRequest());
+      conciseDraft = true;
     } catch (retryError) { request.signal?.throwIfAborted(); throw failure(retryError); }
   }
   options.onChecking?.();
   const evidence = [request.persona, request.context, request.mode, ...request.messages.map(m => m.content)].join('\n');
   const reviewEvidence = answerReviewEvidence(request, options.originalQuestion);
-  const groundedContext = withConversationEvidence(request.context, options.originalConversation || request.messages, reviewEvidence.question)
-    + '\n<mentor_reference>\n' + JSON.stringify({ persona: request.persona, mode: request.mode }).replace(/</g, '\\u003c') + '\n</mentor_reference>\n';
+  const groundedContext = withConversationEvidence('\n<mentor_reference>\n'
+    + JSON.stringify({ persona: request.persona, mode: request.mode }).replace(/</g, '\\u003c') + '\n</mentor_reference>\n'
+    + (request.context || ''), options.originalConversation || request.messages, reviewEvidence.question);
   const inspect = (text: string) => [...answerFindings(text, evidence, options.wordLimit), ...evidenceUseFindings(text, reviewEvidence, evidence)];
   let findings = inspect(draft);
-  let auditIssue: string | undefined;
   const reviewRequest = (draft: string, findings: Finding[]): ChatRequest => ({ ...request, context: groundedContext, backgroundTask: true,
     persona: 'You are the evidence editor for Sauce. The mentor_reference supplies source, style and format reference, not your identity. Audit claims rather than endorsing a confident mentor voice.',
     fastJson: false, jsonOutput: true, reviewReasoning: true, effort: calls < 2 ? 'medium' : 'low',
-    maxOutputTokens: calls < 2 ? 16000 : 6000, maxRetries: 0,
+    maxOutputTokens: calls < 2 ? 8000 : 6000, maxRetries: 0,
     mode: ANSWER_REVIEW,
     messages: [...request.messages, { role: 'user' as const, content: REVIEW_TASK
       + JSON.stringify({ originalQuestion: reviewEvidence.question, passages: claimAuditPassages(draft), deterministicFindings: findings,
-        selectedEvidence: reviewEvidence.selectedEvidence, wordLimit: options.wordLimit, auditFormatCorrection: auditIssue }).replace(/</g, '\\u003c') }],
+        selectedEvidence: reviewEvidence.selectedEvidence, wordLimit: options.wordLimit }).replace(/</g, '\\u003c') }],
   });
   let usable: { text: string; notices: AnswerNotice[] } | undefined;
-  let retryReview = false;
+  let hasAudited = false;
   while (calls < MAX_CHECKED_ANSWER_CALLS) {
     let final: string;
+    let conciseRecovery = false;
     try {
-      const review = reviewRequest(draft, findings);
-      if (retryReview) review.mode += '\nThe previous audit was incomplete or invalid. Return a complete, concise JSON audit with exact, non-overlapping quotes. Do not return an answer or narrate the retry.';
-      const audited = applyClaimAudit(draft, await collect(review));
-      final = audited.text;
+      if (hasAudited) { final = await collect(conciseRequest(findings)); conciseRecovery = true; }
+      else {
+        const review = reviewRequest(draft, findings);
+        const audited = applyClaimAudit(draft, await collect(review));
+        final = audited.text; hasAudited = true;
+      }
       if (!splitReply(final).text.trim()) throw new AnswerGenerationError('empty');
     }
     catch (error) {
       request.signal?.throwIfAborted();
-      if (calls < MAX_CHECKED_ANSWER_CALLS && canRecover(error)) {
-        auditIssue = error instanceof InvalidClaimAuditError ? error.issue : undefined;
-        retryReview = true; options.onRepairing?.(); continue;
-      }
-      // Only a completed review that passed substantive checks can survive a failed shortening call.
-      if (usable) break;
-      throw failure(error, true);
+      if (usable) break; // A completed usable audit survives a failed shortening attempt.
+      if (!canRecover(error)) throw failure(error, true);
+      if (calls < MAX_CHECKED_ANSWER_CALLS) {
+        options.onRepairing?.();
+        // Regenerate a short answer from the original evidence, never display the unchecked long draft.
+        try { final = await collect(conciseRequest(findings)); conciseRecovery = true; }
+        catch (recoveryError) { request.signal?.throwIfAborted(); throw failure(recoveryError); }
+      } else if (conciseDraft) { final = draft; conciseRecovery = true; }
+      else throw failure(error, true);
     }
     const unresolved = inspect(final);
     const withoutVisuals = omitUnsupportedVisuals(final, evidence);
     const remaining = inspect(withoutVisuals);
     if (splitReply(withoutVisuals).text.trim() && remaining.every(f => f.kind === 'length')) {
       const candidate = { text: withoutVisuals, notices: [
+        ...(conciseRecovery ? ['review' as const] : []),
         ...(withoutVisuals !== final.trim() ? ['visual' as const] : []),
         ...(remaining.length ? ['length' as const] : []),
       ] };
       // A failed shortening attempt must not replace a better, already-reviewed answer.
       if (!usable || visibleWordCount(candidate.text) < visibleWordCount(usable.text)) usable = candidate;
     }
-    if (!unresolved.length) { usable = { text: final, notices: [] }; break; }
+    if (!unresolved.length) { usable = { text: final, notices: conciseRecovery ? ['review'] : [] }; break; }
     if (calls < MAX_CHECKED_ANSWER_CALLS) {
       options.onRepairing?.();
       draft = final;

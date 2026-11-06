@@ -52,8 +52,6 @@ export function conversationEvidenceContext(messages: ChatTurn[], question: stri
 
 /** Replace an existing packet rather than duplicating it in the review input. */
 export function withConversationEvidence(context: string | undefined, messages: ChatTurn[], question: string) {
-  const packet = JSON.stringify(conversationEvidence(messages, question)).replace(/</g, '\\u003c');
-  const tag = /<conversation_evidence>\n[\s\S]*?\n<\/conversation_evidence>/;
-  return tag.test(context || '') ? context!.replace(tag, () => `<conversation_evidence>\n${packet}\n</conversation_evidence>`)
-    : (context || '') + conversationEvidenceContext(messages, question);
+  const existing = /(?:\nCONVERSATION SOURCE RECORDS\n[^\n]*\n)?<conversation_evidence>\n[\s\S]*?\n<\/conversation_evidence>\n?/;
+  return (context || '').replace(existing, '') + conversationEvidenceContext(messages, question);
 }

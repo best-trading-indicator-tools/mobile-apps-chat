@@ -35,7 +35,7 @@ for (const provider of ['deepseek', 'openai', 'grok', 'anthropic', 'gemini'] as 
     };
     for await (const text of streamCheckedChat(provider, req, { stream })) output.push(text);
     assert.deepEqual(output, ['Usage rose, but benefit is not yet established. Check retention next.']);
-    assert.equal(calls.length, 2); assert.equal(calls[1].fastJson, false); assert.equal(calls[1].jsonOutput, true); assert.equal(calls[1].reviewReasoning, true); assert.equal(calls[1].maxOutputTokens, 16000);
+    assert.equal(calls.length, 2); assert.equal(calls[1].fastJson, false); assert.equal(calls[1].jsonOutput, true); assert.equal(calls[1].reviewReasoning, true); assert.equal(calls[1].maxOutputTokens, 8000);
     assert.doesNotMatch(output[0], /issues|replacement|observation does not/);
   });
 }
@@ -53,12 +53,13 @@ test('invalid audit gets one same-model correction, never a prose fallback or un
     const calls: ChatRequest[] = [], output: string[] = [];
     const stream: typeof streamChat = async function* (provider, input) {
       assert.equal(provider, 'deepseek'); assert.equal(input.model, req.model); calls.push(input);
-      yield calls.length === 1 ? 'Unsupported claim.' : calls.length === 3 && recovered ? audit(issue('Unsupported claim.', 'A possibility to check.')) : audit(issue('Not in draft.', 'Changed.'));
+      yield calls.length === 1 ? 'Unsupported claim.' : calls.length === 3 && recovered ? 'A possibility to check.' : calls.length === 3 ? '' : audit(issue('Not in draft.', 'Changed.'));
     };
     const run = async () => { for await (const text of streamCheckedChat('deepseek', req, { stream })) output.push(text); };
     if (recovered) { await run(); assert.deepEqual(output, ['A possibility to check.']); }
-    else { await assert.rejects(run, e => e instanceof AnswerGenerationError && e.kind === 'review'); assert.deepEqual(output, []); }
-    assert.equal(calls.length, 3); assert.match(calls[2].messages.at(-1)!.content, /auditFormatCorrection.*absent or ambiguous/);
+    else { await assert.rejects(run, e => e instanceof AnswerGenerationError && e.kind === 'empty'); assert.deepEqual(output, []); }
+    assert.equal(calls.length, 3); assert.match(calls[2].messages.at(-1)!.content, /^CONCISE_RECOVERY_INPUT/);
+    assert.equal(calls[2].model, req.model); assert.equal(calls[2].maxOutputTokens, 2200);
   }
 });
 

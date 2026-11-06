@@ -59,6 +59,7 @@ test('all reviewed providers retain original guest provenance on a question with
       messages: mentorContext(original, 'marc-louvion', 'marc-louvion') };
     for await (const _ of streamCheckedChat(provider, req, { originalConversation: original, stream: mockAuditStream(fake) })) { /* no provider network */ }
     assert.equal(calls.length, 2);
+    assert.ok(calls[1].context!.trimEnd().endsWith('</conversation_evidence>'));
     const packet = JSON.parse(calls[1].context!.match(/<conversation_evidence>\n([\s\S]*?)\n<\/conversation_evidence>/)![1]);
     assert.equal(packet.turns[1].role, 'assistant');
     assert.equal(packet.turns[1].speaker, 'pieter-levels');
@@ -69,7 +70,10 @@ test('all reviewed providers retain original guest provenance on a question with
 test('common uncertainty behavior reaches ordinary website, voice and host context', async () => {
   for (const delivery of [undefined, 'voice'] as const) {
     const prompt = buildChatPrompt(getFounder('marc-louvion')!, [{ role: 'user', content: 'Write a welcome sentence.' }], 'normal', ['marc-louvion'], null, false, undefined, delivery);
-    assert.ok(prompt.mode.includes(UNCERTAINTY_GUIDANCE));
+    assert.ok(prompt.context.includes(UNCERTAINTY_GUIDANCE));
+    assert.ok(!prompt.mode.includes(UNCERTAINTY_GUIDANCE));
+    assert.ok(prompt.context.indexOf(UNCERTAINTY_GUIDANCE) > prompt.context.indexOf('CURRENT REPLY DELIVERY'));
+    assert.ok(prompt.context.trimEnd().endsWith('</conversation_evidence>'));
     assert.ok(prompt.context.includes('<conversation_evidence>'));
   }
   const host = await executeIntegrationTool('get_persona_context', { slug: 'marc-louvion', question: 'Write a welcome sentence.' }) as { decisionGuidance: string };

@@ -45,7 +45,7 @@ test('review judgment reaches founders and independent experts after their templ
         assert.ok(system.indexOf(REPLY_STYLE) < system.lastIndexOf('Current conversation mode:'), 'Writing rules stay in the stable cache prefix');
         assert.ok(system.indexOf(REPLY_STYLE) < system.indexOf(REVIEW_JUDGMENT));
         assert.ok(system.indexOf('Mode changes delivery and depth, not the evidence or verdict.') > system.lastIndexOf('Current conversation mode:'), 'Dynamic mode preserves evidence and verdict while allowing explanatory depth');
-        assert.ok(system.includes('APPLE APP REVIEW') ? system.endsWith(APPLE_POLICY_PRIORITY) : !system.includes('MARKETING CLAIMS CHECK'), `${slug}: Apple priority closes the prompt whenever Apple rules apply`);
+        assert.ok(system.includes('APPLE APP REVIEW') ? system.includes(APPLE_POLICY_PRIORITY) && system.lastIndexOf(APPLE_POLICY_PRIORITY) > deliveryCue : !system.includes('MARKETING CLAIMS CHECK'), `${slug}: Apple priority follows source and delivery templates when rules apply`);
         if (index % 2) assert.ok(deliveryCue > system.indexOf('VISUAL REVIEW GUIDANCE') && system.includes('VISUAL REVIEW GUIDANCE'), 'Current mode survives the appended visual context');
         if (slug === 'adapty') assert.ok(system.indexOf(REVIEW_JUDGMENT) > system.indexOf('=== END SKILL ==='));
         if (slug === 'adapty-subscriptions') assert.ok(system.indexOf(REVIEW_JUDGMENT) > system.indexOf('=== END SOURCE SKILL ==='));

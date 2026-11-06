@@ -38,7 +38,7 @@ test('shortening repairs a length miss without exposing either private attempt',
   const s = scenario(['Unreviewed private draft.', long, 'Use all five payers.'], { wordLimit: 5 });
   assert.equal(await s.run(), 'Use all five payers.');
   assert.equal(s.calls.length, 3); assert.equal(s.repairs(), 1);
-  assert.deepEqual(s.notices, []);
+  assert.deepEqual(s.notices, ['review']);
   assert.match(s.calls[2].messages.at(-1)!.content, /"kind":"length"/);
 });
 
@@ -100,7 +100,7 @@ test('broken visuals are corrected or omitted without removing supported images 
   const s = scenario(['Draft.', bad, bad]);
   assert.equal(await s.run(), prose); assert.deepEqual(s.notices, ['visual']);
   const repaired = scenario(['Draft.', bad, prose]);
-  assert.equal(await repaired.run(), prose); assert.deepEqual(repaired.notices, []);
+  assert.equal(await repaired.run(), prose); assert.deepEqual(repaired.notices, ['review']);
   const supported = prose + '\n![Supported](https://evidence.test/image.png)';
   const kept = scenario(['Draft.', supported], {}, { ...request, context: 'https://evidence.test/image.png' });
   assert.equal(await kept.run(), supported);
@@ -269,7 +269,7 @@ test('a stage timeout preserves a same-model recovery and never releases the par
     for await (const text of streamCheckedChat('deepseek', req, { stream: mockAuditStream(stream), callTimeoutMs: 10 })) output.push(text);
     assert.deepEqual(output, ['Complete reviewed answer.']);
     assert.equal(calls.length, 3);
-    assert.equal(calls[2].reviewReasoning, true); assert.equal(calls[2].effort, 'low');
+    assert.equal(calls[2].reviewReasoning, stalledCall === 1); assert.equal(calls[2].effort, 'low');
     assert.ok(calls[stalledCall - 1].signal!.aborted);
     assert.ok(!calls[2].signal!.aborted);
   }
@@ -299,4 +299,22 @@ test('repeated stage timeouts exhaust the shared budget without exposing private
     for await (const text of streamCheckedChat('deepseek', request, { stream: mockAuditStream(stream), callTimeoutMs: 10 })) output.push(text);
   }, { name: 'TimeoutError' });
   assert.equal(calls, 3); assert.deepEqual(output, []);
+});
+
+
+test('a slow extra audit produces a fresh concise answer on the same provider instead of a timeout dead end', async () => {
+  const s = scenario(['A complete but unchecked long draft.', new DOMException('Stage deadline', 'TimeoutError'), 'A concise conditional recommendation.']);
+  assert.equal(await s.run(), 'A concise conditional recommendation.');
+  assert.deepEqual(s.notices, ['review']); assert.equal(s.calls.length, 3);
+  assert.equal(s.calls[2].maxOutputTokens, 2200); assert.equal(s.calls[2].reviewReasoning, false);
+  assert.equal(s.calls[2].jsonOutput, false); assert.match(s.calls[2].messages.at(-1)!.content, /CONCISE_RECOVERY_INPUT/);
+  assert.ok(s.calls[2].context!.includes(request.messages[0].content));
+  assert.doesNotMatch(s.output.join(''), /unchecked long draft|Stage deadline/);
+});
+
+test('a completed concise recovery survives a later audit timeout, but known calculation failures remain blocked', async () => {
+  const s = scenario([new DOMException('Draft deadline', 'TimeoutError'), 'A completed concise answer.', new DOMException('Audit deadline', 'TimeoutError')]);
+  assert.equal(await s.run(), 'A completed concise answer.'); assert.deepEqual(s.notices, ['review']); assert.equal(s.calls.length, 3);
+  const unsafe = scenario(['Draft.', new DOMException('Audit deadline', 'TimeoutError'), '2 * 5 = 99.']);
+  await assert.rejects(unsafe.run, e => e instanceof AnswerCheckError); assert.deepEqual(unsafe.output, []);
 });
