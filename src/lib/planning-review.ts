@@ -53,7 +53,11 @@ export function readPlanningReview(raw: string, sources: PlanningEvidence[], que
   let data: unknown;
   try { data = JSON.parse(raw.trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '')); } catch { /* Return a fixed finding, never the unchecked envelope. */ }
   const parsed = schema.safeParse(data);
-  if (!parsed.success) return { answer: '', findings: [{ kind: 'planning', detail: 'Return the complete planning JSON record with every required array and the finished answer string. The previous record was missing or malformed.' }] };
+  if (!parsed.success) {
+    // Only schema paths/codes, never raw output, are echoed into the private repair request.
+    const fields = parsed.error.issues.slice(0, 10).map(i => `${i.path.join('.') || 'root'}: ${i.code}`).join('; ');
+    return { answer: '', findings: [{ kind: 'planning', detail: `Return the complete planning JSON record with every required array and the finished answer string. The previous record was missing or malformed. Invalid fields: ${fields}. Omit inapplicable optional keys instead of setting them to null.` }] };
+  }
   const r = parsed.data;
   const findings: PlanningFinding[] = [];
   const fail = (detail: string) => findings.push({ kind: 'planning', detail });

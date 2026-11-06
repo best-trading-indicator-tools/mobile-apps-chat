@@ -24,7 +24,7 @@
     },
     {
       "id": "retention",
-      "mentor": "jesse-pujji",
+      "mentor": "jesse-venticinque",
       "prompt": "Our AI study app has two cancellation groups: people who use it most days and people who never finish a first study session. Both select “too expensive.” Should we offer everyone 50% off? Give me a practical two-week plan with separate actions, what to measure, and the relevant sourced reasoning. Do not assume price is the real reason.",
       "review": [
         "Billing cadence and causal reasons remain unknown.",

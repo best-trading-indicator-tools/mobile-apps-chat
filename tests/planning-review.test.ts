@@ -84,7 +84,7 @@ test('same selected model repairs a structural error once; only the validated an
   const bad = record(); bad.comparisons[0].result = false;
   const stream: typeof streamChat = async function* (provider, input) { assert.equal(provider, 'deepseek'); assert.equal(input.model, req.model); calls.push(input); yield calls.length === 1 ? 'Bad draft.' : JSON.stringify(calls.length === 2 ? bad : record()); };
   for await (const text of streamCheckedChat('deepseek', req, { stream, planningConversation: turns })) output.push(text);
-  assert.deepEqual(output, [record().answer]); assert.equal(calls.length, 3);
+  assert.deepEqual(output, [record().answer]); assert.equal(calls.length, 3); assert.equal(calls[1].fastJson, true); assert.match(calls[1].messages.at(-1)!.content, /^Return ONLY a valid JSON object/);
   assert.match(calls[2].messages.at(-1)!.content, /threshold result is reversed/);
   assert.ok(!JSON.stringify(calls.map(c => c.messages)).includes(req.apiKey));
   let repeated = 0;
