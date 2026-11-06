@@ -51,7 +51,7 @@ test('the actual chat route supplies relevant new notes only for the chosen pers
  let payload = '';
  globalThis.fetch = async (_url, init) => {
   payload = String(init?.body);
-  return new Response('data: {"choices":[{"delta":{"content":"Test answer"}}]}\n\ndata: [DONE]\n\n', {headers:{'content-type':'text/event-stream'}});
+  return new Response('data: {"choices":[{"delta":{"content":"Test answer"},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', {headers:{'content-type':'text/event-stream'}});
  };
  try {
   const response = await POST(new Request('http://localhost/api/chat', {method:'POST',headers:{'content-type':'application/json','x-sauce-key':'test-only-key'},body:JSON.stringify({provider:'deepseek',model:'deepseek-v4-pro',slug:'julia-pintar',mode:'normal',messages:[{role:'user',content:'How should I define a scorecard for my first creator UGC test?'}]})}));

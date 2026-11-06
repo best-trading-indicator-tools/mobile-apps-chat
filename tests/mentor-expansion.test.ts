@@ -109,7 +109,7 @@ test('each new persona keeps its own identity, research and selected mode throug
   globalThis.fetch = async (url, init) => {
     if (String(url).startsWith('https://developer.apple.com/')) throw new Error('Use dated fallback in isolated test');
     payload = String(init?.body);
-    return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed next step."}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+    return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed next step."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
   };
   try {
     for (const [slug, name, , question] of additions) for (const mode of MODES) {

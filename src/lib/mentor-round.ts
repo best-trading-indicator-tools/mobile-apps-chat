@@ -1,3 +1,4 @@
+import { cleanAnswerNotices } from './answer-errors';
 import type { CallReplyCost } from './voice-cost';
 import type { HistoryMessage } from './chat-history';
 import type { ModeId } from './modes';
@@ -38,6 +39,8 @@ export function mentorRequestHistory(history: HistoryMessage[]) {
     };
   });
 }
+
+class ReplyRequestError extends Error {}
 
 type RoundOptions = {
   history: HistoryMessage[];
@@ -81,14 +84,14 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
     try {
       const messages = mentorRequestHistory(history);
       const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch, ...(!delivery ? { round: { respondents, index } } : {}), ...(delivery ? { delivery } : {}), ...(connection.free ? { free: true } : {}) });
-      if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new Error('This chat is too large. Start a new chat or use fewer pictures/videos.');
+      if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new ReplyRequestError('This chat is too large. Start a new chat or use fewer pictures/videos.');
       const res = await request('/api/chat', {
         method: 'POST', signal, headers: { 'Content-Type': 'application/json', ...(connection.free ? {} : { Authorization: `Bearer ${connection.apiKey}` }),
           ...(searchAccess ? { 'x-sauce-search-access': searchAccess } : {}) }, body,
       });
       if (!res.ok || !res.body) {
         const data = await res.json().catch(() => ({}));
-        throw new Error(data.error || `Request failed (${res.status})`);
+        throw new ReplyRequestError(typeof data.error === 'string' ? data.error.slice(0, 600) : `The request could not be completed (${res.status}). Please try again.`);
       }
       const reader = res.body.getReader();
       const cancelReader = () => { void reader.cancel().catch(() => {}); };
@@ -97,13 +100,17 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
       let buffer = '', completed = false;
       const consume = (line: string) => {
         if (!line.trim()) return;
-        const event = JSON.parse(line);
+        let event;
+        try { event = JSON.parse(line); } catch { throw new ReplyRequestError('The reply could not be read because the connection was interrupted. Please try again.'); }
+        if (!event || typeof event !== 'object') throw new ReplyRequestError('The reply could not be read. Please try again.');
         if (event.type === 'call-cost' && event.cost && ['estimated', 'usage'].includes(event.cost.basis) && [event.cost.low, event.cost.high].every(n => n === null || (typeof n === 'number' && Number.isFinite(n) && n >= 0))) onCost?.(event.cost);
-        if (event.type === 'error') throw new Error(event.message);
+        if (event.type === 'error') throw new ReplyRequestError(typeof event.message === 'string' ? event.message.slice(0, 600) : 'This reply could not finish. Please try again.');
         if (event.type === 'done') completed = true;
         if (event.type === 'delta' && typeof event.text === 'string') reply = { ...reply, content: reply.content + event.text };
         if (event.type === 'thinking') reply = { ...reply, thinkingSince: reply.thinkingSince || Date.now() };
-        if (event.type === 'checking') reply = { ...reply, checking: true };
+        if (event.type === 'checking') reply = { ...reply, checking: true, repairing: false };
+        if (event.type === 'repairing') reply = { ...reply, checking: false, repairing: true };
+        if (event.type === 'notice') reply = { ...reply, replyNotices: cleanAnswerNotices([...(reply.replyNotices || []), event.notice]) };
         if (event.type === 'apple-policy') reply = { ...reply, applePolicy: cleanApplePolicyCheck(event.check) };
         if (event.type === 'retrieval-context' && typeof event.token === 'string' && event.token.length <= 24000) retrievalToken = event.token;
       };
@@ -120,19 +127,19 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
         }
         consume(buffer + decoder.decode());
         signal.throwIfAborted();
-        if (!completed) throw new Error('The connection ended before this reply finished.');
-        if (!reply.content.trim()) throw new Error('The model returned an empty reply.');
+        if (!completed) throw new ReplyRequestError('The connection ended before this reply finished. Please try again.');
+        if (!reply.content.trim()) throw new ReplyRequestError('The model returned no answer. Please try again or choose another model in Settings.');
       } finally {
         signal.removeEventListener('abort', cancelReader);
         await reader.cancel().catch(() => {});
       }
-      const completedReply: HistoryMessage = { ...reply, checking: false, replyStatus: 'complete' };
+      const completedReply: HistoryMessage = { ...reply, checking: false, repairing: false, thinkingSince: undefined, replyStatus: 'complete' };
       onReply(slug, completedReply);
       // Calls retain their conversational delivery; written teams get the completed work to synthesize.
       if (!delivery) history.push(completedReply);
     } catch (error) {
-      onReply(slug, { ...reply, replyStatus: signal.aborted ? 'stopped' : 'error',
-        ...(!signal.aborted ? { replyError: error instanceof Error ? error.message : 'This reply could not finish.' } : {}),
+      onReply(slug, { ...reply, checking: false, repairing: false, thinkingSince: undefined, replyStatus: signal.aborted ? 'stopped' : 'error',
+        ...(!signal.aborted ? { replyError: error instanceof ReplyRequestError ? error.message : 'The connection was interrupted. Check your connection and try again.' } : {}),
       });
     }
   }

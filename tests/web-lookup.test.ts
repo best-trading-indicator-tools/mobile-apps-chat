@@ -175,7 +175,7 @@ test('real lookup and chat endpoints carry validated findings through to the pro
  globalThis.fetch = async (url, init) => {
   requests.push({ url: String(url), body: String(init?.body || '') });
   if (String(url).endsWith('/responses')) return Response.json(providerResponse);
-  return new Response('data: {"choices":[{"delta":{"content":"Sourced opinion."}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+  return new Response('data: {"choices":[{"delta":{"content":"Sourced opinion."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
  };
  try {
   const result = await lookupRoute(new Request('http://localhost/api/web-lookup', { method: 'POST', headers: { 'x-sauce-key': key }, body: JSON.stringify({ ...question, provider: 'openai', model: connection.model, mode: 'auto' }) }));

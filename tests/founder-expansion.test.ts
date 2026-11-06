@@ -58,7 +58,7 @@ test('each new persona chat sends its own pack through the existing streaming ro
  let payload='';
  globalThis.fetch=async (_url,init)=>{
   payload=String(init?.body);
-  return new Response('data: {"choices":[{"delta":{"content":"A proposed product experiment."}}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
+  return new Response('data: {"choices":[{"delta":{"content":"A proposed product experiment."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
  };
  try {
   for(const slug of slugs) {

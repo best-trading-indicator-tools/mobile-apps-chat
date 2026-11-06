@@ -169,7 +169,7 @@ test('actual chat endpoint includes validated profile text and pixels in provide
  const original = globalThis.fetch; const payloads: string[] = [];
  globalThis.fetch = async (_url, init) => {
   if (init?.body) payloads.push(String(init.body));
-  return new Response('data: {"choices":[{"delta":{"content":"Keep the clear value proposition."}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+  return new Response('data: {"choices":[{"delta":{"content":"Keep the clear value proposition."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
  };
  try {
   const appContext = cleanAppContext({ ...profile, attachedScreenshots: [screen], screenshotNote: 'One ASO image attached.' });

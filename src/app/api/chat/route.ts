@@ -10,6 +10,7 @@ import { appleRulesApply, currentAppleGuidelines } from "@/lib/apple-guidelines"
 import { FREE_MAX_OUTPUT_TOKENS, FREE_MODEL, FREE_PROVIDER, freeRoastKey, reserveFreeRoast } from "@/lib/free-roast";
 import { mentorParticipants, mentorContext, cleanTeamRound, teamDeliveryContext, roundWordLimit } from "@/lib/mentor-context";
 import { streamCheckedChat } from '@/lib/answer-quality';
+import type { AnswerNotice } from '@/lib/answer-errors';
 import { retrieveHybrid } from '@/lib/search/retrieval';
 import { authorizeSearch } from '@/lib/search/access';
 import { knowledgeQuery } from '@/lib/knowledge';
@@ -78,17 +79,24 @@ export async function POST(request: Request) {
     return error("Grok accepts PNG or JPEG screenshots. Reattach this image so Sauce can prepare a JPEG copy.", 400);
   }
   const abort = new AbortController();
-  const onAbort = () => abort.abort();
+  const onAbort = () => abort.abort(request.signal.reason);
+  // Return a readable error before the hosting platform cuts off the response.
+  const deadline = setTimeout(() => abort.abort(new DOMException('Reply deadline reached', 'TimeoutError')), 270000);
+  deadline.unref?.();
   request.signal.addEventListener("abort", onAbort, { once: true });
-  if (request.signal.aborted) abort.abort();
-  const cleanup = () => request.signal.removeEventListener("abort", onAbort);
+  if (request.signal.aborted) onAbort();
+  const cleanup = () => { clearTimeout(deadline); request.signal.removeEventListener("abort", onAbort); };
   // Only App Store topics pay for the live Apple check, its prompt context and the reply footer.
   let apple = null;
   try { if (appleRulesApply(founder, messages)) apple = await currentAppleGuidelines(abort.signal); }
-  catch { cleanup(); return error("Request cancelled.", 499); }
+  catch (err) { cleanup(); const detail = describeError(abort.signal.reason || err); return error(detail.message, detail.status); }
   const conversation = mentorContext(messages, slug, body.hostSlug || slug);
-  const actors = free || body.hybridSearch === false || process.env.SAUCE_HYBRID_SEARCH !== 'enabled' ? null : await authorizeSearch(request, provider, apiKey);
-  const retrieval = actors ? await retrieveHybrid(slug, messages, participants, apiKey, body.retrievalToken, abort.signal, actors) : {};
+  let retrieval: Awaited<ReturnType<typeof retrieveHybrid>> = {};
+  try {
+    abort.signal.throwIfAborted();
+    const actors = free || body.hybridSearch === false || process.env.SAUCE_HYBRID_SEARCH !== 'enabled' ? null : await authorizeSearch(request, provider, apiKey);
+    retrieval = actors ? await retrieveHybrid(slug, messages, participants, apiKey, body.retrievalToken, abort.signal, actors) : {};
+  } catch (err) { cleanup(); const detail = describeError(abort.signal.reason || err); return error(detail.message, detail.status); }
   let markThinking = () => {};
   const thinking = new Promise<"thinking">(resolve => { markThinking = () => resolve("thinking"); });
   const prompt = buildChatPrompt(founder, messages, typeof mode === "string" ? mode : undefined, participants, apple, false, retrieval.selection, body.delivery === 'voice' ? 'voice' : undefined);
@@ -105,28 +113,29 @@ export async function POST(request: Request) {
     }
   }
   let usageCost: CallReplyCost | undefined;
-  let checking = false;
+  let progress: 'thinking' | 'checking' | 'repairing' = 'thinking';
+  const notices: AnswerNotice[] = [];
   const chatRequest = {
     apiKey, model, ...prompt, messages: conversation, signal: abort.signal,
     ...(free ? { maxOutputTokens: FREE_MAX_OUTPUT_TOKENS } : body.delivery === 'voice' ? { maxOutputTokens: VOICE_MAX_OUTPUT, onUsage: (usage: import('@/lib/voice-cost').TokenUsage) => { usageCost = priceVoiceUsage(provider, usage); } } : {}),
     onThinking: () => markThinking(),
   };
   const deltas = free || body.delivery === 'voice' ? streamChat(provider, chatRequest)
-    : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), originalQuestion: knowledgeQuery(messages).focus, onChecking: () => { checking = true; } });
+    : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), originalQuestion: knowledgeQuery(messages).focus, onChecking: () => { progress = 'checking'; markThinking(); }, onRepairing: () => { progress = 'repairing'; markThinking(); }, onNotice: notice => notices.push(notice) });
   // Reasoning can take minutes. Once it starts the provider has accepted the request, so stream progress now.
   const first = deltas.next();
   let started: IteratorResult<string> | "thinking";
   try { started = await Promise.race([first, thinking]); }
-  catch (err) { cleanup(); const detail = describeError(err); return error(detail.message, detail.status); }
+  catch (err) { cleanup(); const detail = describeError(abort.signal.reason || err); return error(detail.message, detail.status); }
   const encoder = new TextEncoder();
   const encode = (event: object) => encoder.encode(JSON.stringify(event) + "\n");
-  let firstPending = true;
+  let firstPending = true, cancelled = false;
   const stream = new ReadableStream<Uint8Array>({
     start(controller) {
       if (body.delivery === 'voice') controller.enqueue(encode({ type: 'call-cost', cost: { ...estimateVoiceReply(provider, model, prompt.persona, prompt.mode + prompt.context + JSON.stringify(conversation.map(({ images, video, ...m }) => ({ ...m, media: !!images?.length || !!video }))), conversation.some(m => !!m.images?.length || !!m.video)), model, basis: 'estimated' } }));
       if (apple) controller.enqueue(encode({ type: "apple-policy", check: apple.check }));
       if (retrieval.token) controller.enqueue(encode({ type: 'retrieval-context', token: retrieval.token }));
-      if (started === "thinking") controller.enqueue(encode({ type: "thinking" }));
+      if (started === "thinking") controller.enqueue(encode({ type: progress }));
     },
     async pull(controller) {
       try {
@@ -134,24 +143,26 @@ export async function POST(request: Request) {
         // Keep the connection live and show progress while drafts are held for review.
         let timer: ReturnType<typeof setInterval> | undefined;
         if (!free && body.delivery !== 'voice') timer = setInterval(() => {
-          if (!abort.signal.aborted) controller.enqueue(encode({ type: checking ? 'checking' : 'thinking' }));
+          if (!abort.signal.aborted && !cancelled) controller.enqueue(encode({ type: progress }));
         }, 4000);
         let chunk;
         try { chunk = await next; } finally { if (timer) clearInterval(timer); }
         firstPending = false;
+        if (cancelled) return;
+        for (const notice of notices.splice(0)) controller.enqueue(encode({ type: 'notice', notice }));
         if (chunk.done) {
           if (usageCost) controller.enqueue(encode({ type: 'call-cost', cost: usageCost }));
           controller.enqueue(encode({ type: "done" })); controller.close(); cleanup();
         } else controller.enqueue(encode({ type: "delta", text: chunk.value }));
       } catch (err) {
-        if (!abort.signal.aborted) {
+        if (!cancelled) {
           if (usageCost) controller.enqueue(encode({ type: 'call-cost', cost: usageCost }));
-          controller.enqueue(encode({ type: "error", message: describeError(err).message })); controller.close();
+          controller.enqueue(encode({ type: "error", message: describeError(abort.signal.reason || err).message })); controller.close();
         }
         cleanup();
       }
     },
-    async cancel() { abort.abort(); cleanup(); await deltas.return(undefined).catch(() => {}); },
+    async cancel() { cancelled = true; abort.abort(); cleanup(); await deltas.return(undefined).catch(() => {}); },
   });
   return new Response(stream, { headers: { "Content-Type": "application/x-ndjson; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" } });
 }

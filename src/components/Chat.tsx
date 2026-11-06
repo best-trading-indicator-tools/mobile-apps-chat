@@ -1,4 +1,6 @@
 "use client";
+
+import { ANSWER_NOTICES } from '@/lib/answer-errors';
 import type { FieldNote } from '@/lib/blog-navigation';
 import { MentorFieldNotes } from './MentorFieldNotes';
 
@@ -791,7 +793,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
             <p className="mt-2 text-center text-[11px] text-dim">
               {conn ? (
                 <>
-                  {PROVIDER_INFO[conn.provider].label}<span className="hidden sm:inline"> · {conn.model} · key saved in this browser</span> · <span title="Each written reply uses one draft call and one review call on your selected model. Both are billed by your provider; checks do not guarantee accuracy.">Draft + review · 2 AI calls per reply</span> ·{" "}
+                  {PROVIDER_INFO[conn.provider].label}<span className="hidden sm:inline"> · {conn.model} · key saved in this browser</span> · <span title="Each written reply uses a draft and review on your selected model, plus at most one recovery attempt if needed. Your provider bills these calls; checks do not guarantee accuracy.">Draft + review · 2–3 AI calls per reply</span> ·{" "}
                 </>
               ) : (
                 <>
@@ -925,14 +927,15 @@ function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetr
               <span className="h-1.5 w-1.5 rounded-full bg-muted" />
               <span className="h-1.5 w-1.5 rounded-full bg-muted" />
             </div>
-            {msg.checking ? <span className="text-xs text-muted" role="status">Checking the answer…</span> : msg.thinkingSince && <ThinkingTime since={msg.thinkingSince} />}
+            {msg.repairing ? <span className="text-xs text-muted" role="status">Adjusting the answer…</span> : msg.checking ? <span className="text-xs text-muted" role="status">Checking the answer…</span> : msg.thinkingSince && <ThinkingTime since={msg.thinkingSince} />}
           </div>
         ) : null}
+        {text && !pending && msg.replyStatus === "complete" && msg.replyNotices?.map(notice => <p key={notice} className="mt-2 text-xs text-muted" role="status">{ANSWER_NOTICES[notice]}</p>)}
         {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <ShareReplyButton founder={founder} text={text} mode={msg.mode} app={app} />}
         {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">{waiting ? "Waiting for their turn…" : "Preparing context…"}</p>}
         {(msg.replyStatus === "error" || msg.replyStatus === "stopped") && <div className="mt-2 text-xs text-muted" role="status">
           <p>{msg.replyStatus === "stopped" ? "Reply stopped." : msg.replyError || "This reply could not finish."}</p>
-          <button type="button" disabled={retryDisabled} onClick={onRetry} className="mt-2 text-sauce underline underline-offset-4 disabled:opacity-40">{text ? "Retry this opinion" : "Get this opinion"}</button>
+          <button type="button" disabled={retryDisabled} onClick={onRetry} className="mt-2 text-sauce underline underline-offset-4 disabled:opacity-40">{msg.replyStatus === "error" ? "Try again" : text ? "Retry this opinion" : "Get this opinion"}</button>
           {/key|Settings/i.test(msg.replyError || "") && <button type="button" onClick={() => openSettings()} className="ml-3 underline underline-offset-4">Open settings</button>}
         </div>}
         {msg.applePolicy && <p className={`mt-3 text-[11px] leading-relaxed ${msg.applePolicy.status === "fallback" ? "text-amber-300" : "text-dim"}`}>

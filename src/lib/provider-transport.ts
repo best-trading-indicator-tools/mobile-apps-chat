@@ -28,7 +28,7 @@ export function openaiClient(provider: Exclude<ProviderId, 'anthropic'>, apiKey:
     organization: null, project: null, adminAPIKey: null, logLevel: 'off' });
 }
 
-export function anthropicClient(apiKey: string) {
+export function anthropicClient(apiKey: string, maxRetries = 1) {
   return new Anthropic({ apiKey, authToken: null, baseURL: ENDPOINTS.anthropic,
-    fetch: providerFetch('anthropic'), maxRetries: 1, logLevel: 'off' });
+    fetch: providerFetch('anthropic'), maxRetries, logLevel: 'off' });
 }

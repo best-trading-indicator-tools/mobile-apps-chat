@@ -22,7 +22,7 @@ test('actual chat request carries account workflow and evidence-based purchase-j
   globalThis.fetch = async (url, init) => {
     if (String(url).startsWith('https://developer.apple.com/')) throw new Error('isolated test: policy fallback');
     payload = String(init?.body);
-    return new Response('data: {"choices":[{"delta":{"content":"Review the notice and the actual purchase journey."}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+    return new Response('data: {"choices":[{"delta":{"content":"Review the notice and the actual purchase journey."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
   };
   const image = { id: 'test-screen', name: 'paywall.png', mediaType: 'image/png', dataUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=' };
   const video = { id: 'test-video', name: 'onboarding.mp4', duration: 8, width: 360, height: 640, times: [0, 4, 7.95], frames: [image, image, image], transcript: '', transcriptSource: 'none', reviewType: 'onboarding' };

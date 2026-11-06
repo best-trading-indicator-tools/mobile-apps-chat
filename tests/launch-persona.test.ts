@@ -26,7 +26,7 @@ test('launch chat streams Matt research and preserves its specialty across all e
   let payload: { messages: { role: string; content: string }[] };
   globalThis.fetch = async (_url, init) => {
     payload = JSON.parse(String(init?.body));
-    return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed launch concept."}}]}\n\ndata: [DONE]\n\n', {
+    return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed launch concept."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', {
       headers: { 'content-type': 'text/event-stream' },
     });
   };

@@ -35,7 +35,7 @@ for(const provider of ['gemini','grok'] as const){
    target=String(url);auth=new Headers(init?.headers).get('authorization')??'';sent=JSON.parse(String(init?.body));
    const events=provider==='gemini'?[
     {choices:[{delta:{reasoning_content:'private reasoning'}}]},
-    {choices:[{delta:{content:'The CTA is visible.'}}]},
+    {choices:[{delta:{content:'The CTA is visible.'},finish_reason:'stop'}]},
    ]:[
     {type:'response.reasoning_summary_text.delta',delta:'private reasoning'},
     {type:'response.output_text.delta',delta:'The CTA is visible.'},

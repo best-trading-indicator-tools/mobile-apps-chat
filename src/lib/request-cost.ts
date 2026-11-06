@@ -3,6 +3,7 @@
 export const PRICE_CHECKED_AT = '2026-10-29';
 export const PRICE_SOURCE = 'https://developers.openai.com/api/docs/pricing';
 export const MAX_MENTOR_OUTPUT_TOKENS = 16000;
+export const MAX_CHECKED_ANSWER_CALLS = 3;
 const RATES: Record<string, { input: number; output: number; write: number }> = {
   'gpt-6-astra': { input: 10, output: 50, write: 12.5 },
   'gpt-6.1-sol': { input: 2, output: 10, write: 2.5 },
@@ -20,15 +21,15 @@ export function estimateTextReply(provider: string, model: string, stable: strin
   const inputTokens = Math.ceil((stableBytes + dynamicBytes) / 3) * (reviewed ? 2 : 1) + (reviewed ? 2500 : 0);
   const rate = provider === 'openai' && now - Date.parse(PRICE_CHECKED_AT) < 30 * 86400000 ? RATES[model] : undefined;
   if (!rate) return { inputTokens, low: null, high: null };
-  const price = (divisor: number, output: number) => {
+  const price = (divisor: number, output: number, calls: number) => {
     const cachedPrefix = Math.ceil(stableBytes / divisor), rest = Math.ceil(dynamicBytes / divisor);
     const long = cachedPrefix + rest > 272000;
     // Assume a fresh cache write, never promise a cache hit. Dynamic text is not written.
     const generation = ((cachedPrefix * rate.write + rest * rate.input) * (long ? 2 : 1) + output * rate.output * (long ? 1.5 : 1)) / 1e6;
-    // Two calls, plus the review instructions and draft read back as input. No cache hit promised.
-    return reviewed ? generation * 2 + (output + 1200) * rate.input * (long ? 2 : 1) / 1e6 : generation;
+    // Normal draft + review at the low end; include the single recovery call at the high end.
+    return reviewed ? generation * calls + (calls - 1) * (output + 2500) * rate.input * (long ? 2 : 1) / 1e6 : generation;
   };
-  return { inputTokens, low: price(4, 512), high: price(2, MAX_MENTOR_OUTPUT_TOKENS) };
+  return { inputTokens, low: price(4, 512, 2), high: price(2, MAX_MENTOR_OUTPUT_TOKENS, MAX_CHECKED_ANSWER_CALLS) };
 }
 export function totalCost(rows: CostRow[]) {
   return { low: rows.every(r => r.low !== null) ? rows.reduce((n,r) => n + r.low!, 0) : null,

@@ -26,7 +26,7 @@ test('text follow-ups preserve persona priority, quiet background and Apple cons
  globalThis.fetch=async(url,init)=>{
   if(String(url).startsWith('https://developer.apple.com/')) throw new Error('use the checked fallback in this isolated test');
   body=JSON.parse(String(init?.body));
-  return new Response('data: {"choices":[{"delta":{"content":"Test one change and measure revenue."}}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
+  return new Response('data: {"choices":[{"delta":{"content":"Test one change and measure revenue."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
  };
  try {
   for(const slug of ['jake-mor','julia-pintar','apple-reviewer','adapty']) for(const mode of MODES) {

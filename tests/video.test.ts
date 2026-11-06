@@ -86,7 +86,7 @@ for(const provider of ['anthropic','openai','deepseek','gemini','grok'] as const
     {type:'content_block_delta',index:0,delta:{type:'text_delta',text:'Keep the readable product screen.'}},
     {type:'content_block_stop',index:0},{type:'message_delta',delta:{stop_reason:'end_turn',stop_sequence:null},usage:{output_tokens:3}},{type:'message_stop'}
    ] : provider==='openai'||provider==='grok' ? [{type:'response.output_text.delta',delta:'Keep the readable product screen.'},{type:'response.completed',response:{status:'completed'}}]
-   : [{choices:[{delta:{content:'Keep the readable product screen.'}}]}];
+   : [{choices:[{delta:{content:'Keep the readable product screen.'},finish_reason:'stop'}]}];
    const sse=events.map(e=>(provider==='anthropic'&&'type' in e?'event: '+e.type+'\n':'')+'data: '+JSON.stringify(e)+'\n\n').join('')+(['deepseek','gemini'].includes(provider)?'data: [DONE]\n\n':'');
    return new Response(sse,{headers:{'content-type':'text/event-stream'}});
   };
@@ -117,7 +117,7 @@ test('paywall screenshots and text-only pricing questions receive secondary cont
  const original=globalThis.fetch;let payload='';
  globalThis.fetch=async(_url,init)=>{
   payload=String(init?.body);
-  return new Response('data: {"choices":[{"delta":{"content":"Review ready."}}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
+  return new Response('data: {"choices":[{"delta":{"content":"Review ready."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
  };
  try {
   for(const images of [[image],undefined]) {

@@ -38,7 +38,7 @@ test('both chat routes stream their own research and Julia retains UGC instructi
  let payload='';
  globalThis.fetch=async (_url,init)=>{
   payload=String(init?.body);
-  return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed test."}}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
+  return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed test."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
  };
  try {
   for(const slug of ['lino-leighton','julia-pintar']) {

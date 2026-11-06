@@ -85,7 +85,7 @@ test('fast JSON is limited to matching; DeepSeek thinks only for medium-effort c
   let sent: Record<string, unknown> = {};
   globalThis.fetch = async (_url, init) => {
     sent = JSON.parse(String(init?.body));
-    return new Response('data: {"choices":[{"delta":{"reasoning_content":"hmm"}}]}\n\ndata: {"choices":[{"delta":{"content":"hello"}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+    return new Response('data: {"choices":[{"delta":{"reasoning_content":"hmm"}}]}\n\ndata: {"choices":[{"delta":{"content":"hello"},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
   };
   try {
     for await (const text of streamChat('deepseek', { apiKey: 'test-key', model: 'deepseek-v4-pro', persona: 'Test', mode: 'Normal', effort: 'low', messages: [{ role: 'user', content: 'Hello' }] })) assert.equal(text, 'hello');

@@ -44,7 +44,7 @@ test('both founder packs stream through the chat API in every mode without exper
   let payload: { messages: { role: string; content: string }[] };
   globalThis.fetch = async (_url, init) => {
     payload = JSON.parse(String(init?.body));
-    return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed experiment."}}]}\n\ndata: [DONE]\n\n', {
+    return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed experiment."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', {
       headers: { 'content-type': 'text/event-stream' },
     });
   };

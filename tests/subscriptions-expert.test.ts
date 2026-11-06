@@ -52,7 +52,7 @@ test('chat sends the subscriptions skill, selected voice, visual feedback and Ap
   globalThis.fetch = async (url, init) => {
     if (String(url).startsWith('https://developer.apple.com/')) throw new Error('isolated test: use checked fallback');
     payload = JSON.parse(String(init?.body));
-    return new Response('data: {"choices":[{"delta":{"content":"Keep the clear terms; test the plan mix against cohort revenue."}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+    return new Response('data: {"choices":[{"delta":{"content":"Keep the clear terms; test the plan mix against cohort revenue."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
   };
   const image = { id: 'screen', name: 'subscription.png', mediaType: 'image/png', dataUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=' };
   try {

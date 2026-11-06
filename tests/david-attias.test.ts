@@ -42,7 +42,7 @@ test('David chat loads his feature method and primary notes through the real rou
   let payload = '';
   globalThis.fetch = async (_url, init) => {
     payload = String(init?.body);
-    return new Response('data: {"choices":[{"delta":{"content":"Test the transformation demo."}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+    return new Response('data: {"choices":[{"delta":{"content":"Test the transformation demo."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
   };
   try {
     const response = await POST(new Request('http://localhost/api/chat', {

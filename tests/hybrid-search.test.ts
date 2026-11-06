@@ -159,7 +159,7 @@ test('chat route uses the owner key only for embeddings, reuses one vector, and 
       assert.equal(new Headers(init?.headers).get('Authorization'), 'Bearer user-answer-only');
       assert.ok(String(init?.body).includes('source_notes'));
       assert.ok(!String(init?.body).includes('owner-embedding-only'));
-      return new Response('data: {"choices":[{"delta":{"content":"Test answer"}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+      return new Response('data: {"choices":[{"delta":{"content":"Test answer"},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
     }
     return new Response('', { status: 503 }); // Apple fallback, no real network.
   });
