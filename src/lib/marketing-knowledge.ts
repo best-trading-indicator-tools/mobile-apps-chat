@@ -2,7 +2,8 @@ import 'server-only';
 import sources from '../../content/research/marketing-knowledge.json';
 import epKnowledge from '../../content/research/ep-marketing-knowledge.json';
 import shortFormArchive from '../../content/research/shortformsavage-archive.json';
-import { knowledgeTokens, retrieveKnowledge, type KnowledgeDocument, type KnowledgeQuery } from './knowledge';
+import { knowledgeTokens, rankKnowledge, recencyWeight, retrieveKnowledge, type KnowledgeDocument, type KnowledgeQuery } from './knowledge';
+import { knowledgeDecisionFacets, resolvedKnowledgeQuery, sharedKnowledgeQuestion } from './knowledge-intent';
 
 export type MarketingVisual = { id: string; title: string; url: string; timestampSeconds?: number; sourceUrl?: string; sourceSlide?: number;
   basis: 'conceptual' | 'illustrative' | 'observed' | 'self-reported' | 'product-example' | 'reference'; topics: string[]; caption: string; publisher?: string; speaker?: string; stage?: string; kind?: string; metrics?: string[]; decision?: string };
@@ -33,6 +34,8 @@ const archivedDocuments: MarketingKnowledgeDocument[] = shortFormArchive.posts.f
   limits: 'Partial public archive; no claim of all tweets. A short reply may lack context. Claims and metrics are unaudited; the post’s X engagement is not the referenced creator’s reach. Do not infer account handles, platform rules or video content from an excerpt.', visuals: [],
 }));
 const documents = [...sources as MarketingKnowledgeDocument[], ...epKnowledge.documents as MarketingKnowledgeDocument[], ...archivedDocuments];
+/** Reviewed shared research is indexed separately, never impersonating a mentor. */
+export const sharedMarketingDocuments = () => documents.filter(note => note.evidence === 'verified' || note.evidence === 'curated');
 // A broad background library must not fill the prompt on one incidental word.
 const broadBackgroundTerms = new Set(['customer', 'content', 'marketing', 'audience', 'product', 'software', 'tool', 'social', 'growth', 'sale', 'writing', 'research', 'platform', 'traffic', 'offer', 'brand', 'workflow', 'context', 'learning']);
 
@@ -112,10 +115,9 @@ function answerVisualScore(visual: MarketingVisual, question: string) {
   return score >= 4 ? score : 0;
 }
 
-/** Search the whole visual library independently of the three-document prose budget. */
+/** Search the whole visual library independently of the prose budget. */
 export function selectAnswerVisuals(query: KnowledgeQuery, usedUrls: string[] = []) {
-  const continuation = /^(?:and\s+)?(?:what next|tell me more|go on|continue|give me (?:an )?example)[?.!\s]*$/i.test(query.focus.trim());
-  const question = continuation ? query.previous : query.focus;
+  const question = resolvedKnowledgeQuery(query).focus;
   const metaAds = isMetaAdsQuestion(question);
   return visualRows.filter(row => !hasMetaScope(row.document) || metaAds)
     .map(row => ({ ...row, score: answerVisualScore(row.visual, question) }))
@@ -153,26 +155,46 @@ export function searchVisualKnowledge(input: { query?: string; publisher?: strin
 }
 
 /** Free, bounded lookup shared by website, calls, MCP and HTTP; separate from founder evidence. */
-export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxChars = 8000): MarketingKnowledgeDocument[] {
-  const input = typeof query === 'string' ? { focus: query, previous: '', app: '' } : query;
-  // Saved marketing goals cannot pull video advice into an unrelated new question.
-  const continuation = /^(?:and\s+)?(?:what next|what about (?:that|this)|tell me more|go on|continue|how (?:so|would (?:i|we) do (?:that|this))|give me (?:an )?example)[?.!\s]*$/i.test(input.focus.trim());
-  const question = continuation ? input.previous : input.focus;
-  // Follow-ups keep the actual topic as the primary ranking signal. Expanded
-  // history alone can otherwise let a newly illustrated topic displace it.
-  const rankingQuery = continuation ? { ...input, focus: question, previous: '' } : input;
-  const active = new Set(knowledgeTokens(question).filter(term => !['mobile', 'saas', 'business'].includes(term)));
+export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxChars?: number, semanticScores: ReadonlyMap<string, number> = new Map()): MarketingKnowledgeDocument[] {
+  const resolved = resolvedKnowledgeQuery(typeof query === 'string' ? { focus: query, previous: '', app: '' } : query);
+  const question = resolved.focus;
   const metaAds = isMetaAdsQuestion(question);
+  const facets = knowledgeDecisionFacets(question, metaAds);
+  // Several explicit decisions need complementary evidence, not three variations
+  // on the highest-scoring theme. Never truncate source claims or their limits.
+  const budget = maxChars ?? (facets.length >= 3 ? 16000 : 8000);
+  const input = { ...resolved, focus: sharedKnowledgeQuestion(question) };
+  // Saved marketing goals cannot pull video advice into an unrelated new question.
+  const active = new Set(knowledgeTokens(input.focus).filter(term => !['mobile', 'saas', 'business', 'use', 'need', 'good', 'best'].includes(term)));
+  const searchMetadata = /\b(?:html|meta tags?|search engines?|seo)\b/i.test(question) && !/\b(?:ads?|campaign|acquisition)\b/i.test(question);
   // A video's retention or script score should not activate for app churn or code.
   // Narrow activation terms gate the source; full topic tags still rank it once relevant.
   const eligible = documents.filter(document => hasMetaScope(document)
-    ? metaAds : matchesActiveTopic(document, active))
+    ? metaAds : matchesActiveTopic(document, active) || (semanticScores.get(document.id) ?? 0) >= 0.38)
+    .filter(document => !searchMetadata || /\bseo\b|search engine|organic search|metadata/i.test(`${document.title} ${document.topics?.join(' ')}`))
+    // Buying advertising is a different mechanism from serving ads in an app.
+    .filter(document => !metaAds || facets.some(facet => facet.id === 'in-app-ads') || !/interstitial|hybrid monetization|ad revenue|rewarded ad/i.test(`${document.title} ${document.topics?.join(' ')}`))
     .map(document => ({ ...document, topics: [...new Set([...(document.topics || []), ...document.visuals.flatMap(visual => visual.topics)])], visuals: document.visuals.map(visual => ({ visual,
-      score: answerVisualScore(visual, continuation ? input.previous : input.focus),
+      score: answerVisualScore(visual, question),
     })).filter(row => row.score > 0).sort((a, b) => b.score - a.score).slice(0, 2).map(row => row.visual) }));
+  const retrieve = (candidates: MarketingKnowledgeDocument[], remaining: number) => {
+    if (!semanticScores.size) return retrieveKnowledge(candidates, input, remaining);
+    const lexical = rankKnowledge(candidates, input).sort((a, b) => b.score * recencyWeight(b.document.publishedAt) - a.score * recencyWeight(a.document.publishedAt));
+    const semantic = candidates.filter(note => (semanticScores.get(note.id) ?? 0) >= 0.38)
+      .sort((a, b) => semanticScores.get(b.id)! - semanticScores.get(a.id)!);
+    const scores = new Map<string, number>();
+    for (const list of [lexical.map(row => row.document), semantic]) list.slice(0, 24).forEach((note, i) => scores.set(note.id, (scores.get(note.id) || 0) + 1 / (61 + i)));
+    const selected: MarketingKnowledgeDocument[] = [], urls = new Set<string>();
+    for (const note of [...candidates].filter(n => scores.has(n.id)).sort((a, b) => scores.get(b.id)! - scores.get(a.id)! || a.id.localeCompare(b.id))) {
+      if (urls.has(note.url) || JSON.stringify([...selected, note]).length > remaining) continue;
+      selected.push(note); urls.add(note.url);
+      if (selected.length >= 8) break;
+    }
+    return selected;
+  };
   // A long general framework must leave room for examples from the user's own niche.
   // Current marketing intent gates this branch; saved app goals cannot activate it alone.
-  const formatQuestion = /\b(?:ugc|creators?|content|videos?|slideshows?|reels?|formats?|hooks?|marketing|demos?)\b|screen recording/i.test(continuation ? input.previous : input.focus);
+  const formatQuestion = /\b(?:ugc|creators?|content|videos?|slideshows?|reels?|formats?|hooks?|marketing|demos?)\b|screen recording/i.test(question);
   const appTerms = new Set(knowledgeTokens(`${input.focus} ${input.app}`));
   const fitted = formatQuestion ? eligible.filter(document => document.appFit?.some(category => {
     const terms = knowledgeTokens(category);
@@ -180,17 +202,26 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   })) : [];
   // Reserve the first slot for the best matching user-prioritized source within
   // its channel. Keep other perspectives, URL deduplication and the same budget.
-  const preferred = retrieveKnowledge(eligible.filter(note => note.recommendationPriority?.level === 'high'), rankingQuery, Math.max(0, maxChars - 2)).slice(0, 1);
-  const exampleBudget = Math.max(0, maxChars - JSON.stringify(preferred).length - 1);
-  const examples = retrieveKnowledge(fitted.filter(note => !preferred.some(p => p.url === note.url)), rankingQuery, exampleBudget).slice(0, 2 - preferred.length);
+  const preferred = retrieve(eligible.filter(note => note.recommendationPriority?.level === 'high'), Math.max(0, budget - 2)).slice(0, 1);
+  const exampleBudget = Math.max(0, budget - JSON.stringify(preferred).length - 1);
+  const examples = retrieve(fitted.filter(note => !preferred.some(p => p.url === note.url)), exampleBudget).slice(0, 2 - preferred.length);
   const leading = [...preferred, ...examples];
-  const remaining = Math.max(0, maxChars - JSON.stringify(leading).length - 1);
-  const selected = [...leading, ...retrieveKnowledge(eligible.filter(note => !leading.some(example => example.url === note.url)), rankingQuery, remaining)].slice(0, 3);
+  for (const facet of facets) {
+    if (leading.some(note => (!facet.metaAds || hasMetaScope(note as MarketingKnowledgeDocument)) && facet.source.test(`${note.title} ${note.topics?.join(' ')}`))) continue;
+    const remaining = Math.max(0, budget - JSON.stringify(leading).length - 1);
+    // A deck or article can contain several distinct decisions. URL deduplication
+    // must not discard a complementary passage from the same original source.
+    const candidates = eligible.filter(note => (!facet.metaAds || hasMetaScope(note)) && !leading.some(example => example.id === note.id) && facet.source.test(`${note.title} ${note.topics?.join(' ')}`));
+    const best = retrieve(candidates, remaining)[0];
+    if (best) leading.push(best);
+  }
+  const remaining = Math.max(0, budget - JSON.stringify(leading).length - 1);
+  const selected = [...leading, ...retrieve(eligible.filter(note => !leading.some(example => example.url === note.url)), remaining)].slice(0, Math.max(3, facets.length + 1));
   return selected.map(note => eligible.find(document => document.id === note.id)!);
 }
 
-export function marketingKnowledgeContext(query: KnowledgeQuery): string {
-  const notes = retrieveMarketingKnowledge(query);
+export function marketingKnowledgeContext(query: KnowledgeQuery, selected?: MarketingKnowledgeDocument[]): string {
+  const notes = selected ?? retrieveMarketingKnowledge(query);
   if (!notes.length) return '';
   return '\nSHARED MARKETING KNOWLEDGE\n' + MARKETING_EVIDENCE_RULES +
     '\n<marketing_knowledge>\n' + JSON.stringify(notes).replace(/</g, '\\u003c') + '\n</marketing_knowledge>';

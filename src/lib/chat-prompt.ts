@@ -53,7 +53,7 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
     const voice = delivery === 'voice';
     const stable = personaPrompt(founder, personaCore(raw)) + '\n' + (voice ? CALL_DELIVERY : replyStyle(founder.slug) + '\n' + VISUAL_REPLY_GUIDANCE + '\n' + WEBSITE_VISUAL_FORMAT) + '\n' + REVIEW_JUDGMENT
       + '\n' + APPLE_POLICY_PRIORITY + (isPaywallExpert(founder) ? '' : '\n' + PAYWALL_REFERENCE_PRIORITY) + WEB_EVIDENCE_RULES
-      + '\nResearch is retrieved from the full source library for this question. Only selected passages follow. Missing evidence is unknown: do not invent examples, numbers or rules. Ask a specific follow-up if the supplied passages do not support an answer.' + mentorReferral(voice);
+      + '\nResearch is retrieved from the full source library for this question. Only selected passages follow, not an exhaustive search. Cover each distinct decision with relevant evidence and limits. Missing selected evidence does not prove the library lacks it. Never invent examples, numbers or rules; state the specific gap.' + mentorReferral(voice);
     const decision = decisionContext(messages);
     const visuals = voice ? '' : visualEvidenceContext(query, messages.filter(m => m.role === 'assistant').flatMap(m => [...m.content.matchAll(/!\[[^\]]*\]\((https:\/\/[^\s)]+)\)/g)].map(match => match[1])));
     // Preserve the existing whole-source budget; the separately bounded evidence
@@ -63,7 +63,7 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
       + (research ? '\nRELEVANT PERSONA SOURCE SECTIONS\n' + research : '')
       + knowledgeContext(selected?.notes ?? retrieveKnowledge(KNOWLEDGE[founder.slug] || [], query, 8000))
       + productCaseContext(query)
-      + marketingKnowledgeContext(query)
+      + marketingKnowledgeContext(query, selected?.sharedMarketing)
       + (hasVisuals ? visualReviewPrompt(founder) : '')
       + paywallReference(founder, query, hasVisuals)
       + (needsPaywallData(query, hasVisuals) ? adaptyReferralGuidance([founder.slug, ...participants], voice ? 'voice' : 'website') : '')

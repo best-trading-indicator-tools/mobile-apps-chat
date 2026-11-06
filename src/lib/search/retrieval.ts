@@ -11,6 +11,9 @@ import { reserveEmbeddingTokens, blobBudgetStore, type SearchActors } from './bu
 import { queryEmbeddingCache } from './query-cache';
 import { searchIndex } from './index-store';
 import { measureKnowledge, startKnowledgeTiming } from '../knowledge-health/runtime';
+import { sharedKnowledgePassages, sharedSemanticScores } from './shared';
+import { retrieveMarketingKnowledge } from '../marketing-knowledge';
+import { resolvedKnowledgeQuery } from '../knowledge-intent';
 
 const passages = new Map<string, Passage[]>();
 function corpus(slug: string) {
@@ -41,8 +44,8 @@ export async function retrieveHybrid(slug: string, messages: ChatTurn[], partici
     const index = searchIndex();
     if (!index || index.model !== EMBEDDING_MODEL || index.dimensions !== EMBEDDING_DIMENSIONS || !index.vectors) return {};
     const candidates = corpus(slug);
-    if (!candidates.some(p => index.vectors[p.id])) return {};
-    const query = knowledgeQuery(messages);
+    if (![...candidates, ...sharedKnowledgePassages()].some(p => index.vectors[p.id])) return {};
+    const query = resolvedKnowledgeQuery(knowledgeQuery(messages));
     for (const participant of participants) query.focus = query.focus.replaceAll(`@${participant}`, '');
     const tokens = queryTokens(query.focus, query.previous);
     if (!tokens.length) return {};
@@ -55,6 +58,7 @@ export async function retrieveHybrid(slug: string, messages: ChatTurn[], partici
     } finally { vectorTimer(vector ? 'ok' : 'fallback'); }
     if (!vector) return {};
     const selection = measureKnowledge('hybrid_rank', () => hybridSelect(candidates, slug, query, vector!, index.vectors), { passages: candidates.length });
+    selection.sharedMarketing = retrieveMarketingKnowledge(query, undefined, sharedSemanticScores(vector, index.vectors));
     const searchToken = mintSearchToken(vector, hash, secret);
     outcome = 'ok';
     return { selection, token: searchToken };

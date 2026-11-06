@@ -58,7 +58,7 @@ For the strongest candidate provide a buildable concept:
 
 For a full exploration, develop the top three before choosing one and offer up to five different opening shots for a concept test. For a follow-up, answer the follow-up rather than repeating the whole framework. The deliverable is advice and a storyboard/spec, not a claim that Sauce has edited a video, built a prototype or run an experiment.
 
-## Apply the three course modules
+## Apply the three course modules: viral feature, room design and sound-off storyboard
 
 Module 1 starts with a specific audience's problem or desire, evidence of paying demand and a way to reach that audience. Look for repeated complaints, existing alternatives and real language in reviews and social comments. Storefront comparisons can suggest a local or niche opportunity, but verify the gap before treating it as fact. Google Trends is relative interest, not monthly search volume. Competitor revenue tools give estimates. Neither the existence nor absence of a competitor proves demand by itself. A narrow audience, simpler workflow or better result must create a meaningful difference.
 

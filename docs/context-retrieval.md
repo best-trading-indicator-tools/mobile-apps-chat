@@ -1,6 +1,6 @@
 # Knowledge retrieval and API costs
 
-Sauce uses local lexical retrieval (a form of RAG), not a vector database or an extra LLM call. The full canonical personas and source library remain on disk. New research is ingested by the existing build script.
+Sauce combines local keyword retrieval with optional semantic retrieval from a file-based index. It does not need an extra answer-model call to choose passages. The full canonical personas and source library remain on disk. New research is ingested by the existing build script.
 
 For each reply:
 
@@ -11,6 +11,10 @@ For each reply:
 5. Fetch Apple's current guidelines as before, then select applicable complete rule families with parents and exceptions. A comprehensive review can still need the full rules. Keep the failed-live-check warning and checked date outside the cached prefix.
 
 Missing evidence is unknown, not permission to invent an answer. Keyword search remains the fallback. When enabled, hybrid search combines keyword ranking with embedding similarity, filtered to the requested persona before ranking. Reciprocal rank fusion selects whole passages under the same 12,000/8,000-character budgets. Source URLs, dates and evidence labels stay attached. Unverified leads are not embedded as source notes. Ranking can still miss relevant evidence; it is not proof that the library contains every answer.
+
+Reviewed shared knowledge, including EP, creator research, app experiments and source diagrams, has its own index scope. The website reuses the same query vector for both mentor and shared evidence: no second query-embedding call or budget increase. Shared sources retain their real authors; they never become the mentor's own experience. Partial archived excerpts stay keyword-only. Missing/stale shared vectors fall back to keyword ranking. MCP, HTTP and the portable skill use the same canonical sources and local selector, without anonymously charging the embedding budget; hosts can reformulate public topic queries with their own tools.
+
+Shared selection reserves evidence for distinct requested mechanisms (for example onboarding, offer, placement and in-app ads) before filling remaining space. It retains complete source claims, coverage and limits. The ordinary shared budget is 8,000 characters; questions with at least three recognized decision facets get at most 16,000. An explicitly supplied budget remains binding. Editorial channel priorities, creator/app fit and duplicate filtering still apply. Distinct passages from one deck/article can coexist when they answer different requested decisions. Conservative follow-up resolution carries the prior topic into referential questions; concrete new topics do not inherit old campaign intent. Paid acquisition, in-app advertising and HTML search metadata remain distinct. These rules supplement semantic matching; they do not constitute coverage of every possible question.
 
 ## Hybrid search and the owner budget
 

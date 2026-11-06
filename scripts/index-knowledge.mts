@@ -3,6 +3,7 @@ import { readFile, writeFile, rename, mkdir } from 'node:fs/promises';
 import { PERSONAS } from '../src/data/personas.generated';
 import { KNOWLEDGE } from '../src/data/knowledge.generated';
 import { personaPassages, type SearchIndex } from '../src/lib/search/corpus';
+import { sharedKnowledgePassages } from '../src/lib/search/shared';
 import { embed } from '../src/lib/search/embeddings';
 import { planIndex, updateIndex } from '../src/lib/search/indexing';
 import { ledgerPath, blobBudgetStore, MONTHLY_CAP, PRICE_VALID_UNTIL, NANODOLLARS_PER_TOKEN } from '../src/lib/search/budget';
@@ -21,10 +22,10 @@ if (process.argv.includes('--status')) {
     capUSD: MONTHLY_CAP / 1e9, calls: value?.calls || 0, rateValidUntil: new Date(PRICE_VALID_UNTIL).toISOString() }, null, 2));
 } else {
   const old = JSON.parse(await readFile(path, 'utf8')) as SearchIndex;
-  const entries = Object.keys(PERSONAS).flatMap(slug => personaPassages(slug, PERSONAS[slug], KNOWLEDGE[slug] || []));
+  const entries = [...Object.keys(PERSONAS).flatMap(slug => personaPassages(slug, PERSONAS[slug], KNOWLEDGE[slug] || [])), ...sharedKnowledgePassages()];
   if (process.argv.includes('--check')) {
     const plan = planIndex(entries, old);
-    console.log(JSON.stringify({ passages: entries.length, indexed: plan.reused, missing: plan.missing.length, removed: plan.removed, oversizedUsingKeywordFallback: plan.skipped }, null, 2));
+    console.log(JSON.stringify({ passages: entries.length, sharedPassages: sharedKnowledgePassages().length, indexed: plan.reused, missing: plan.missing.length, removed: plan.removed, oversizedUsingKeywordFallback: plan.skipped }, null, 2));
   } else {
     let checkpoint: SearchIndex | undefined;
     try { checkpoint = JSON.parse(await readFile(checkpointPath, 'utf8')); } catch { /* Missing or corrupt cache is optional. */ }

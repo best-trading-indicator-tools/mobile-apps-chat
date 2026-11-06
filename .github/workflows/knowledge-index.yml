@@ -14,6 +14,8 @@ on:
       - 'content/research/shortformsavage-archive.json'
       - 'public/research/**'
       - 'src/lib/marketing-knowledge.ts'
+      - 'src/lib/knowledge-intent.ts'
+      - 'src/lib/search/shared.ts'
       - 'tests/marketing-knowledge.test.ts'
       - 'tests/podcast-visuals.test.ts'
       - 'tests/app-case-visuals.test.ts'

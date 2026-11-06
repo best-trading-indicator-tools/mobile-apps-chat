@@ -1417,6 +1417,17 @@
         }
       ],
       "note": "Reviewed 2026-11-04: 15 original post texts plus one X article read in signed-in Chrome. Sentence-case explanations, short paragraphs, direct questions and emphatic headings are common in this non-random, long-form-heavy discovery sample. Preserve conversational sentence case without copying promotional claims or engagement bait."
+    },
+    {
+      "slug": "andrew-gazdecki",
+      "name": "Andrew Gazdecki",
+      "handle": "agazdecki",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "primaryPostObservations": 0,
+      "sources": [],
+      "note": "Recorded 2026-11-06. No representative recent personal X casing audit was performed. Use conversational sentence case; do not infer a personal casing habit from acquisition guidance."
     }
   ]
 }

@@ -1,8 +1,9 @@
 import { type KnowledgeQuery, type KnowledgeDocument, recencyWeight, rankKnowledge } from '../knowledge';
 import { researchTerms } from '../context-selection';
 import type { Passage } from './corpus';
+import type { MarketingKnowledgeDocument } from '../marketing-knowledge';
 
-export type SelectedResearch = { research: string; notes: KnowledgeDocument[] };
+export type SelectedResearch = { research: string; notes: KnowledgeDocument[]; sharedMarketing?: MarketingKnowledgeDocument[] };
 const STOP = new Set('the and for with from this that what how should would could about your have app apps please does can you are our not was has but who will been their them just more'.split(' '));
 const words = (s: string) => [...new Set((s.toLowerCase().match(/[\p{L}\p{N}]{3,}/gu) || []).filter(w => !STOP.has(w)))];
 function topCandidates(rows: { p: Passage; score: number }[]) {

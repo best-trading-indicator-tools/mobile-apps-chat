@@ -90,7 +90,7 @@ test('Marcus workflows remain shared and available across website, voice, MCP an
     assert.match(note.application, /Sauce synthesis/);
     assert.ok(expected[0].id.startsWith('gessica-meta-2026-'), 'Retain the user’s earlier editorial priority');
     assert.ok(JSON.stringify(expected).length <= 8000);
-    assert.equal(new Set(expected.map(n => n.url)).size, expected.length);
+    assert.equal(new Set(expected.map(n => n.id)).size, expected.length);
     const search = await executeIntegrationTool('search_marketing_knowledge', { query: scenario.question }) as { sources: typeof expected };
     assert.deepEqual(search.sources, expected);
     for (const slug of ['marc-louvion', 'julia-pintar']) {
@@ -175,7 +175,7 @@ test('Gessica Meta guidance leads relevant decisions across chat, voice and inte
     assert.match(expected[0].coverage, /All 27 slides visually reviewed/);
     assert.match(expected[0].limits, /not independently audited/);
     assert.ok(JSON.stringify(expected).length <= 8000);
-    assert.equal(new Set(expected.map(note => note.url)).size, expected.length);
+    assert.equal(new Set(expected.map(note => note.id)).size, expected.length);
     const search = await executeIntegrationTool('search_marketing_knowledge', { query: scenario.question }) as { sources: typeof expected };
     assert.deepEqual(search.sources, expected);
     for (const slug of ['marc-louvion', 'julia-pintar', 'karol-zdebel']) {
