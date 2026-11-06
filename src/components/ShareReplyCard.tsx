@@ -16,7 +16,7 @@ export function ShareReplyButton(props: Props) {
   const roast = props.mode === 'roast';
   return <>
     <button type="button" onClick={() => { setOpen(true); countUsage({ name: 'Share Opened', props: { persona: props.founder.slug, mode: props.mode ?? 'normal' } }); }}
-      className="mt-3 inline-flex min-h-9 items-center gap-2 rounded-full border border-line-strong bg-panel px-3.5 py-1.5 text-xs font-medium text-text transition hover:border-sauce hover:text-sauce">
+      className="inline-flex min-h-9 items-center gap-2 rounded-full border border-line-strong bg-panel px-3.5 py-1.5 text-xs font-medium text-text transition hover:border-sauce hover:text-sauce">
       <span aria-hidden="true">{roast ? '🌶️' : '↗'}</span>{roast ? 'Share this roast' : 'Share this answer'}
     </button>
     {open && <ShareDialog {...props} onClose={() => setOpen(false)} />}

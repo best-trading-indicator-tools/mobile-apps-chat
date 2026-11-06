@@ -7,9 +7,10 @@ import { referredMentor } from '@/lib/mentor-mentions';
 import type { Founder } from '@/lib/founders';
 import { remarkChatLayout } from '@/lib/chat-markdown';
 import { remarkReplyMedia, type ReplyMedia } from '@/lib/remark-reply-media';
-import { parseReplyVisual, publicMediaUrl, youtubeReference, xPostReference, type ReplyVisualSpec } from '@/lib/reply-visuals';
+import { parseReplyVisual, publicMediaUrl, xPostReference, type ReplyVisualSpec } from '@/lib/reply-visuals';
 import { prettyReplyJson } from '@/lib/reply-json';
 import { XPostCard } from './XPostCard';
+import { YoutubeCard } from './YoutubeCard';
 
 function StepIcon({ name }: { name?: string }) {
   const paths: Record<string, React.ReactNode> = {
@@ -53,30 +54,6 @@ function VisualBlock({ raw, pending, limited }: { raw: string; pending: boolean;
   const spec = parseReplyVisual(raw);
   if (spec && !limited) return <NativeVisual spec={spec} />;
   return <details className="reply-visual text-xs text-muted"><summary className="cursor-pointer">{limited ? 'Additional visual details' : 'Visual unavailable · view details'}</summary><pre className="reply-json">{prettyReplyJson(raw) ?? raw.slice(0, 6000)}</pre></details>;
-}
-
-function YoutubeCard({ url, label }: { url: string; label: string }) {
-  const [playing, setPlaying] = useState(false);
-  const [imageFailed, setImageFailed] = useState(false);
-  const video = youtubeReference(url);
-  if (!video) return null;
-  return <figure className="reply-media" aria-label={label}>
-    <div className="reply-video-frame">
-      {playing ? <iframe title={label} src={`https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1&playsinline=1&rel=0${video.start ? `&start=${video.start}` : ''}`}
-        referrerPolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen />
-        : <button type="button" onClick={() => setPlaying(true)} className="reply-video-play" aria-label={`Play ${label}`}>
-          {/* Fixed YouTube thumbnail host; no model-supplied query or referrer. */}
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          {!imageFailed && <img src={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`} alt="" loading="lazy" referrerPolicy="no-referrer" onError={() => setImageFailed(true)} />}
-          <span className="reply-play-icon" aria-hidden="true">▶</span>
-          {imageFailed && <span className="reply-thumbnail-fallback">YouTube video</span>}
-        </button>}
-    </div>
-    <figcaption className="reply-media-caption"><span className="reply-media-kind">YouTube{video.start ? ` · starts at ${Math.floor(video.start / 60)}:${String(video.start % 60).padStart(2, '0')}` : ''}</span>
-      <a href={video.url} target="_blank" rel="noreferrer">{label} ↗</a>
-      <span className="reply-media-help">{playing ? 'If playback is unavailable, open on YouTube.' : 'Play here or open on YouTube.'}</span>
-    </figcaption>
-  </figure>;
 }
 
 function ImageCard({ url, label }: { url: string; label: string }) {
