@@ -21,7 +21,7 @@ During a website call, the attachment button beside the message box lets users p
 
 ## Get the relevant context
 
-Use the connected Sauce MCP tools when available. Otherwise use the bundled HTTP helper; see [references/api.md](references/api.md) for inputs. Public research needs no Sauce account or API key. The optional workspace saving workflow below requires Sauce sign-in.
+Use the connected Sauce MCP tools when available. Otherwise use the bundled HTTP helper; see [references/api.md](references/api.md) for inputs. Public research needs no Sauce account or API key. The optional workspace saving workflow below requires Sauce sign-in (Google or email).
 
 1. At the start of a new Sauce session, call `get_capabilities` for the current tools, modes, scope and skill revision, then `list_personas` to find relevant expertise. If a filtered search returns nothing, browse the complete roster. Honor named mentors. For an unspecified team, suggest up to three complementary relevant mentors; do not fill a quota or choose by fame or revenue. Add more when requested; three is a starting point, not a hard limit. Account for the host's context and usage limits. If an older server lacks `get_capabilities`, use its advertised tools and `list_personas`.
 2. Call `get_persona_context` once per selected slug per conversation, with a short research topic and the requested mode (default `normal`). Reuse it for follow-ups; call again only when the topic changes substantially or the mode changes. Retrieve multiple mentors independently when the host supports parallel tool calls. Keep the same user evidence available to each perspective without mixing their histories.

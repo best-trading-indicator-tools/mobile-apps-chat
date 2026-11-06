@@ -50,6 +50,28 @@ export async function POST(
       return Response.json({ ok: true }, { headers: workspaceHeaders });
     }
     const body = await smallJson(request, 4096);
+    if (action === "google") {
+      const { data, error } = await client.auth.signInWithOAuth({
+        provider: "google",
+        options: {
+          redirectTo: `${new URL(request.url).origin}/auth/callback`,
+          skipBrowserRedirect: true,
+          queryParams: { access_type: "online", prompt: "select_account" },
+        },
+      });
+      if (error || !data.url)
+        throw new Error(
+          "Google sign-in is unavailable. Try again or continue with email.",
+        );
+      (await cookies()).set("sauce-account-next", safeNext(body.next), {
+        httpOnly: true,
+        secure: process.env.NODE_ENV === "production",
+        sameSite: "lax",
+        path: "/",
+        maxAge: 600,
+      });
+      return Response.json({ url: data.url }, { headers: workspaceHeaders });
+    }
     const email = z.email().max(254).parse(body.email).toLowerCase();
     if (action === "login") {
       if (process.env.NODE_ENV === "production") {

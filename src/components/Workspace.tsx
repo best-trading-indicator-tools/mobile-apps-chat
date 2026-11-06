@@ -149,12 +149,6 @@ export function Workspace({
         <p role="status">Loading your workspace…</p>
       ) : (
         <>
-          {!account.user && params.get("signin") === "expired" && (
-            <p role="alert" className="ws-error">
-              That sign-in link expired or was opened in another browser. Enter
-              the email code, or request a new link.
-            </p>
-          )}
           {!account.user && (
             <div className="ws-guest">
               <AccountSignIn />

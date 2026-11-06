@@ -640,3 +640,63 @@
     scroll-behavior: auto !important;
   }
 }
+
+@font-face {
+  font-family: "Sauce Google Sans";
+  src: url("/auth/google-sans-medium.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+.ws-google {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px;
+  border: 1px solid #747775;
+  border-radius: 9px;
+  background: #fff;
+  color: #1f1f1f;
+  font-family: "Sauce Google Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  transition: background 150ms;
+}
+.ws-google:hover {
+  background: #f2f2f2;
+}
+.ws-google img {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+.ws-signin-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 16px 0;
+  color: #8a8a98;
+  font-size: 12px;
+}
+.ws-signin-divider::before,
+.ws-signin-divider::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: #303039;
+}
+.ws-email-choice {
+  width: 100%;
+  min-height: 46px;
+}
+.ws-signin-back {
+  display: block;
+  margin-top: 16px;
+  font-size: 13px;
+  color: #b5b5c1;
+  text-decoration: underline;
+}
