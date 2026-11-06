@@ -246,7 +246,11 @@ test('filler-only turns from silence or noise never reach the mentor', async () 
   assert.ok(['Mm-hmm.', 'Hmm…', 'Uh, um.', 'Euh', 'mhm', 'Oh.'].every(isNonQuestion));
   assert.ok(!['Hmm, what about pricing?', 'Yes', 'OK', 'Non'].some(isNonQuestion));
   const env = environment(), original = globalThis.fetch; let requests = 0;
-  globalThis.fetch = async () => { requests++; return new Response(JSON.stringify({ type: 'delta', text: 'Start small.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n'); };
+  globalThis.fetch = async url => {
+    if (url === '/api/models') return Response.json({ searchAccess: Buffer.from(JSON.stringify({ expires: Date.now() + 86400000 })).toString('base64url') + '.test-signature' });
+    assert.equal(url, '/api/chat'); requests++;
+    return new Response(JSON.stringify({ type: 'delta', text: 'Start small.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n');
+  };
   const session = new MentorCall({ founder: getFounder('marc-louvion')!, mode: 'normal', history: [], settings: {
     provider: 'openai', keys: { openai: 'synthetic-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', callTranscription: 'fish',
     mentorVoices: { 'marc-louvion': { id: 'voice-id', title: 'Marc' } },

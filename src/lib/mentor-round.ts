@@ -8,6 +8,7 @@ import { splitReply } from './chat-followups';
 import { videoForRequest } from './video-types';
 import { prepareWebLookup } from './web-lookup-client';
 import type { WebConnection, WebLookup, WebMode } from './web-lookup';
+import { refreshSearchAccess } from './search-access-client';
 
 export function mentorRequestHistory(history: HistoryMessage[]) {
   const lastUser = history.findLastIndex(m => m.role === 'user');
@@ -61,6 +62,8 @@ type RoundOptions = {
 /** Share the brief and completed earlier opinions; the final text turn synthesizes the decision. */
 export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, hybridSearch = true, delivery, onCost, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
   const history = originalHistory.slice();
+  const searchAccess = typeof window !== 'undefined' && hybridSearch && !connection.free
+    ? await refreshSearchAccess(connection, signal, request) : connection.searchAccess;
   if (lookup) {
     onLookupStatus?.(lookup.mode !== 'off' && lookup.connection ? 'Checking the web for this question…' : '');
     try {
@@ -81,7 +84,7 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
       if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new Error('This chat is too large. Start a new chat or use fewer pictures/videos.');
       const res = await request('/api/chat', {
         method: 'POST', signal, headers: { 'Content-Type': 'application/json', ...(connection.free ? {} : { Authorization: `Bearer ${connection.apiKey}` }),
-          ...(connection.searchAccess ? { 'x-sauce-search-access': connection.searchAccess } : {}) }, body,
+          ...(searchAccess ? { 'x-sauce-search-access': searchAccess } : {}) }, body,
       });
       if (!res.ok || !res.body) {
         const data = await res.json().catch(() => ({}));

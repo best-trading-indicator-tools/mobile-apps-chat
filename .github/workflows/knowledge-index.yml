@@ -16,6 +16,7 @@ on:
       - 'src/lib/marketing-knowledge.ts'
       - 'src/lib/knowledge-intent.ts'
       - 'src/lib/search/shared.ts'
+      - 'src/lib/search-access-client.ts'
       - 'tests/marketing-knowledge.test.ts'
       - 'tests/podcast-visuals.test.ts'
       - 'tests/app-case-visuals.test.ts'
