@@ -1,3 +1,4 @@
+import { freeConversationAllowed } from '@/lib/free-allowance';
 import { estimateVoiceReply, priceVoiceUsage, VOICE_MAX_OUTPUT, type CallReplyCost } from '@/lib/voice-cost';
 import { requestKey, rejectCrossOrigin } from '@/lib/key-request';
 import { buildChatPrompt } from "@/lib/chat-prompt";
@@ -69,8 +70,8 @@ export async function POST(request: Request) {
     messages = cleanMessages(body.messages, body.delivery === 'voice' ? [] : round?.respondents.slice(0, round.index));
   }
   catch (e) { return error((e as Error).message, 400); }
-  if (free && (participants.length > 1 || messages.length !== 1 || messages[0].role !== "user" || messages[0].video)) {
-    return error("The free roast covers one first message with text or screenshots. Add your API key in Settings to keep chatting.", 402);
+  if (free && (!freeConversationAllowed(messages, participants))) {
+    return error("Free chat includes an initial answer and two follow-ups with one mentor, using text or screenshots. More replies, groups and video reviews need your own API key.", 402);
   }
   if (messages.some(m => m.images?.length || m.video) && !free && !supportsImages(provider, model)) {
     return error("This model cannot read images or video frames. Choose a vision-capable model in Settings.", 400);
@@ -104,12 +105,12 @@ export async function POST(request: Request) {
   if (free) {
     // Worst-case cost: bytes / 2 per token, plus 1,500 tokens per screenshot.
     const inputTokens = Math.ceil(new TextEncoder().encode(prompt.persona + prompt.mode + (prompt.context || "") + JSON.stringify(conversation.map(m => m.content))).length / 2)
-      + 1500 * (messages[0].images?.length || 0);
+      + 1500 * messages.reduce((sum, m) => sum + (m.images?.length || 0), 0);
     const result = await reserveFreeRoast(request, inputTokens);
     if (result !== "ok") {
       cleanup();
-      return error(result === "used" ? "You've used today's free roast. Add your API key in Settings to keep chatting. Sauce is free; you only pay your AI provider."
-        : "Free roasts are unavailable right now. Add your API key in Settings to chat. Sauce is free; you only pay your AI provider.", 402);
+      return error(result === "used" ? "You’ve used today’s three free replies. Come back tomorrow, or connect your own API key in advanced settings."
+        : "Today’s free chat budget is unavailable. Try again later, or connect your own API key in advanced settings.", 402);
     }
   }
   let usageCost: CallReplyCost | undefined;

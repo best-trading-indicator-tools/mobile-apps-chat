@@ -132,7 +132,7 @@ export function SettingsDialog() {
       onMouseDown={(e) => e.target === e.currentTarget && close()}
       onCancel={(e) => { e.preventDefault(); close(); }}
       onKeyDown={trapDialogFocus}
-      aria-label="API key settings"
+      aria-label="Advanced model settings"
     >
       <div className="rise w-full sm:max-w-xl max-h-[calc(100dvh-24px)] overflow-y-auto rounded-t-3xl sm:rounded-3xl bg-[#0e0e12] hairline p-6 sm:p-7 shadow-2xl">
         <div className="flex items-start justify-between gap-4">
@@ -323,7 +323,7 @@ export function SettingsButton({ compact = false }: { compact?: boolean }) {
   return (
     <button
       onClick={() => window.dispatchEvent(new Event("sauce:open-settings"))}
-      aria-label="API key settings"
+      aria-label="Advanced model settings"
       className="group inline-flex items-center gap-2 rounded-full bg-panel hairline px-3.5 py-2 text-sm text-muted transition hover:bg-panel-strong hover:text-text"
     >
       <span className={`h-1.5 w-1.5 rounded-full ${connected ? "bg-good" : "bg-sauce animate-pulse"}`} />

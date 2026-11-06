@@ -55,6 +55,15 @@ export default function ConnectPage() {
         </section>
       </div>
 
+      <section className="mt-8 rounded-3xl border border-line-strong bg-panel p-6 sm:p-7" aria-labelledby="save-heading">
+        <p className="font-mono text-xs text-sauce">OPTIONAL / SAVE YOUR NEXT TEST</p>
+        <h2 id="save-heading" className="mt-4 text-2xl font-semibold">Turn the advice into a test you can follow.</h2>
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">Add the workspace connector, sign in with your Sauce email, and approve access. Ask your assistant to save a selected experiment. It returns a link to your test, where you can add results and compare before/after pictures.</p>
+        <code className="mt-5 block break-all text-sm">https://gimmethesauce.com/mcp/workspace</code>
+        <div className="mt-4 flex flex-wrap items-center gap-5"><CopyConnection text="https://gimmethesauce.com/mcp/workspace" label="Copy workspace URL" /><Link href="/workspace" className="text-sm underline underline-offset-4">Open my workspace ↗</Link></div>
+        <p className="mt-4 text-xs leading-relaxed text-muted">This connection can list product names and save selected planned tests. Private notes, pictures, website chats and provider keys stay unavailable to it. Public research above works without an account.</p>
+      </section>
+
       <section id="prompts" className="mt-16 scroll-mt-8" aria-labelledby="try-heading">
         <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.18em] text-sauce">03 / Ask</p>
         <h2 id="try-heading" className="text-3xl font-semibold tracking-tight">Start with something <span className="font-serif font-normal italic sauce-text">real.</span></h2>
@@ -89,7 +98,7 @@ export default function ConnectPage() {
 
       <section className="mt-12 grid gap-8 border-t border-line pt-8 sm:grid-cols-2">
         <div><h2 className="text-sm font-semibold">What comes with you</h2><p className="mt-3 text-sm leading-relaxed text-muted">The mentor directory, each mentor’s public approach, sourced examples and eight conversation modes. Apple guidelines are checked on request. Relevant paywall benchmarks support the selected mentor’s perspective.</p></div>
-        <div><h2 className="text-sm font-semibold">What stays in your browser</h2><p className="mt-3 text-sm leading-relaxed text-muted">Your Sauce chats, API keys and saved product profiles. They aren’t synced to the connection. Add the context you want to share in your AI app; its own media tools, usage limits and data policies apply.</p></div>
+        <div><h2 className="text-sm font-semibold">What stays in your browser</h2><p className="mt-3 text-sm leading-relaxed text-muted">Your Sauce chats and API keys stay on this device. Signed-in products and tests can sync to your account, but the assistant connection cannot read their private contents. Add the context you want to share in your AI app; its own media tools, usage limits and data policies apply.</p></div>
       </section>
       <p className="mt-8 text-xs leading-relaxed text-dim">Sauce’s connection is free and makes no paid model calls. Your AI provider’s charges still apply. The MCP and skill return public research, not messages from the actual founders. Hosting providers may retain request metadata.</p>
       <p className="mt-3 text-xs leading-relaxed text-dim">Your assistant may show one small, clearly labeled sponsored footer per conversation, separate from mentor advice. The host controls display and frequency. Sponsor messages never imply a founder endorsement. <Link href="/advertise" className="underline underline-offset-4 hover:text-muted">About sponsorships ↗</Link></p>

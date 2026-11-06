@@ -9,7 +9,7 @@ type StorageLike = Pick<Storage, 'length' | 'key' | 'getItem' | 'setItem' | 'rem
 export class AppProfileLibrary {
   private snapshot: AppLibrarySnapshot = { ...EMPTY_APPS, ready: true };
   private listeners = new Set<() => void>();
-  constructor(private storage: StorageLike | null) {
+  constructor(private storage: StorageLike | null, private onMutation?: (id: string, profile: AppProfile | null) => void) {
     const profiles: AppProfile[] = [];
     try {
       if (!storage) throw new Error('Storage unavailable');
@@ -33,8 +33,11 @@ export class AppProfileLibrary {
     catch { const message = 'Could not save your product profile. Free some browser storage and try again. Your draft is still open.'; this.publish({ error: message }); throw new Error(message); }
   }
   save(raw: AppProfile) {
+    const current = this.snapshot.profiles.find(p => p.id === raw.id);
+    if (this.onMutation && current && current.updatedAt !== raw.updatedAt) throw new Error('This product changed while you were editing. Reopen it to review the latest version before saving.');
     const profile = cleanAppProfile({ ...raw, updatedAt: new Date().toISOString() });
-    if (!this.snapshot.profiles.some(p => p.id === profile.id) && this.snapshot.profiles.length >= 10) throw new Error('You can save up to 10 products in this browser. Remove an unused profile first.');
+    if (!this.snapshot.profiles.some(p => p.id === profile.id) && this.snapshot.profiles.length >= 10) throw new Error('You can save up to 10 products. Remove an unused profile first.');
+    this.onMutation?.(profile.id, profile);
     this.persist(() => this.storage!.setItem(APP_PROFILE_PREFIX + profile.id, JSON.stringify(profile)));
     this.publish({ profiles: [...this.snapshot.profiles.filter(p => p.id !== profile.id), profile], error: null });
     return profile;
@@ -45,11 +48,20 @@ export class AppProfileLibrary {
     this.publish({ defaultId: id, error: null });
   }
   remove(id: string) {
+    this.onMutation?.(id, null);
     this.persist(() => {
       if (this.snapshot.defaultId === id) this.storage!.removeItem(APP_DEFAULT_KEY);
       this.storage!.removeItem(APP_PROFILE_PREFIX + id);
     });
     this.publish({ profiles: this.snapshot.profiles.filter(p => p.id !== id), defaultId: this.snapshot.defaultId === id ? null : this.snapshot.defaultId, error: null });
+  }
+  replaceFromCloud(profiles: AppProfile[]) {
+    const cleaned = profiles.map(cleanAppProfile);
+    this.persist(() => {
+      for (const old of this.snapshot.profiles) if (!cleaned.some(p => p.id === old.id)) this.storage!.removeItem(APP_PROFILE_PREFIX + old.id);
+      for (const profile of cleaned) this.storage!.setItem(APP_PROFILE_PREFIX + profile.id, JSON.stringify(profile));
+    });
+    this.publish({ profiles: cleaned, defaultId: cleaned.some(p => p.id === this.snapshot.defaultId) ? this.snapshot.defaultId : null });
   }
   receive(key: string | null, raw: string | null) {
     if (key === null) { this.publish({ profiles: [], defaultId: null }); return; }

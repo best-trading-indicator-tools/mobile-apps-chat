@@ -14,12 +14,14 @@ function memoryStore(): FreeStore {
 }
 const request = () => new Request('http://localhost/api/chat', { method: 'POST' });
 
-test('free roast: one per visitor per day, bots and a spent cap fail closed', async () => {
+test('free roast: three replies per visitor per day, bots and a spent cap fail closed', async () => {
   const env = { ...process.env };
   process.env.SAUCE_FREE_ROAST_API_KEY = 'house-key'; process.env.SAUCE_RETRIEVAL_SECRET = 'secret';
   try {
     const store = memoryStore(), now = Date.parse('2026-10-29T10:00:00Z');
     assert.equal(await reserveFreeRoast(request(), 20000, store, now, bot), 'unavailable');
+    assert.equal(await reserveFreeRoast(request(), 20000, store, now, human), 'ok');
+    assert.equal(await reserveFreeRoast(request(), 20000, store, now, human), 'ok');
     assert.equal(await reserveFreeRoast(request(), 20000, store, now, human), 'ok');
     assert.equal(await reserveFreeRoast(request(), 20000, store, now, human), 'used');
     assert.equal(await reserveFreeRoast(request(), 20000, store, now + 86400000, human), 'ok', 'a new day gives a new free roast');
@@ -30,10 +32,20 @@ test('free roast: one per visitor per day, bots and a spent cap fail closed', as
   } finally { process.env = env; }
 });
 
-test('keyless chat requests need the free flag, and the free roast refuses video and follow-ups', async () => {
-  const send = (body: object) => POST(new Request('http://localhost/api/chat', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }));
-  assert.equal((await send({ provider: 'openai', model: 'gpt-6.1-sol', slug: 'tibo-maker', mode: 'roast', messages: [{ role: 'user', content: 'Roast my app' }] })).status, 401);
-  const followUp = await send({ free: true, slug: 'tibo-maker', mode: 'roast', messages: [{ role: 'user', content: 'Roast my app' }, { role: 'assistant', content: 'Sure', personaSlug: 'tibo-maker' }, { role: 'user', content: 'More' }] });
-  assert.equal(followUp.status, 402);
-  assert.match((await followUp.json()).error, /API key/);
+test('free history permits two follow-ups but rejects videos, mixed personas and extra turns', async () => {
+  const denied = await POST(new Request('http://localhost/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({provider:'openai',model:'gpt-6.1-sol',slug:'tibo-maker',mode:'roast',messages:[{role:'user',content:'Roast my app'}]})}));
+  assert.equal(denied.status,401);
+  const { freeConversationAllowed, readFreeAllowance, freeAllowanceDay } = await import('../src/lib/free-allowance');
+  const history = [{role:'user'}, {role:'assistant',personaSlug:'tibo-maker'}, {role:'user'}];
+  assert.equal(freeConversationAllowed(history,['tibo-maker']),true);
+  assert.equal(freeConversationAllowed([...history,{role:'assistant'},{role:'user'}],['tibo-maker']),true);
+  assert.equal(freeConversationAllowed([...history,...history,{role:'user'}],['tibo-maker']),false);
+  assert.equal(freeConversationAllowed([{role:'user',video:{}}],['tibo-maker']),false);
+  assert.equal(freeConversationAllowed(history,['tibo-maker','adapty']),false);
+  assert.equal(freeConversationAllowed([{role:'user'},{role:'assistant',personaSlug:'adapty'},{role:'user'}],['tibo-maker']),false);
+  const now=Date.parse('2026-11-06T08:00:00Z');
+  const raw=JSON.stringify({day:freeAllowanceDay(now),count:3});
+  assert.equal(readFreeAllowance(raw,now),3);assert.equal(readFreeAllowance(raw,now+86400000),0);assert.equal(readFreeAllowance('1',now),0);
+  const response=await POST(new Request('http://localhost/api/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({free:true,slug:'tibo-maker',mode:'roast',messages:[{role:'user',content:'x'},{role:'assistant',content:'x'},{role:'user',content:'x'},{role:'assistant',content:'x'},{role:'user',content:'x'},{role:'assistant',content:'x'},{role:'user',content:'x'}]})}));
+  assert.equal(response.status,402);
 });

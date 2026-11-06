@@ -29,7 +29,7 @@ async function config(method = 'GET', body) {
 
 const before = await config();
 if (before.mailer_otp_exp !== 600) throw new Error('The live OTP expiry does not match the 10 minutes stated in the email. Reconcile the copy before applying.');
-if (before.site_url !== 'https://gimmethesauce.com/advertise/dashboard') throw new Error('Unexpected project sign-in destination. Review it before applying.');
+if (!['https://gimmethesauce.com', 'https://gimmethesauce.com/advertise/dashboard'].includes(before.site_url)) throw new Error('Unexpected project sign-in destination. Review it before applying.');
 const changed = Object.keys(desired).filter(key => before[key] !== desired[key]);
 if (!changed.length) {
   console.log('Signup and sign-in email templates match the source.');
@@ -37,7 +37,7 @@ if (!changed.length) {
   await config('PATCH', desired);
   const after = await config();
   if (Object.keys(desired).some(key => after[key] !== desired[key])) throw new Error('The saved templates do not match the source.');
-  console.log('Applied and verified both advertiser email templates and subjects.');
+  console.log('Applied and verified both Sauce email templates and subjects.');
 } else {
   console.error(`Hosted email templates differ: ${changed.join(', ')}. Use --apply to publish.`);
   process.exitCode = 1;

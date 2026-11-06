@@ -36,7 +36,7 @@ for (const mode of ['legacy', 'auto'] as const) {
     try {
       await client.connect(new StreamableHTTPClientTransport(new URL(url), { fetch: mcpFetch }));
       const tools = await client.listTools();
-      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['get_apple_section', 'get_capabilities', 'get_persona_context', 'get_review_guidance', 'get_sponsored_footer', 'list_personas', 'list_prompt_examples', 'search_marketing_knowledge', 'search_marketing_posts', 'search_product_cases', 'search_sources', 'search_visual_knowledge']);
+      assert.deepEqual(tools.tools.map(t => t.name).sort(), ['connect_workspace', 'get_apple_section', 'get_capabilities', 'get_persona_context', 'get_review_guidance', 'get_sponsored_footer', 'list_personas', 'list_prompt_examples', 'search_marketing_knowledge', 'search_marketing_posts', 'search_product_cases', 'search_sources', 'search_visual_knowledge']);
       assert.ok(tools.tools.every(t => t.annotations?.readOnlyHint && !t.annotations?.destructiveHint));
       const archive = await client.callTool({ name: 'search_marketing_posts', arguments: { query: 'byebossofficial', limit: 1 } });
       assert.ok(!archive.isError);
@@ -135,7 +135,7 @@ test('public catalog and filtered tools use the canonical roster without model c
     assert.ok(capabilities.richReplies.website.includes('Native flow diagrams'));
     assert.match(capabilities.richReplies.host, /host assistant/);
     assert.match(capabilities.skill.revision, /^[a-f0-9]{16}$/);
-    assert.ok(capabilities.scope.websiteOnly.includes('Browser-saved chats and product profiles'));
+    assert.ok(capabilities.scope.websiteOnly.includes('Browser-saved chats; optional account-synced products and test memory'));
     assert.equal((await apiPost(apiRequest('get_capabilities', { apiKey: 'must-not-be-accepted' }))).status, 400);
     assert.ok(listPersonas('Postiz').personas.some(p => p.slug === 'nevo-david'));
     assert.ok(listPersonas('', 'expert').personas.every(p => p.kind === 'expert'));

@@ -6,6 +6,7 @@ import { WelcomeTour } from "@/components/WelcomeTour";
 import { AppProfilesDialog } from "@/components/AppProfilesDialog";
 import { AppMemoryDialog } from "@/components/AppMemoryDialog";
 import { SiteAnalytics } from "@/components/SiteAnalytics";
+import { AccountBootstrap } from "@/components/AccountState";
 import "./globals.css";
 import "./not-found.css";
 
@@ -59,6 +60,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-bg text-text">
+        <AccountBootstrap />
         {children}
         <SettingsDialog />
         <AppProfilesDialog />

@@ -4,6 +4,8 @@ Remote MCP endpoint: `https://gimmethesauce.com/mcp`
 
 Transport: Streamable HTTP. Authentication: none. Supports modern MCP requests and older initialize-based Streamable HTTP clients. Legacy SSE-only clients need a compatible bridge. The server only returns public research/context; your host model generates answers under its own usage plan.
 
+For optional test saving, connect `https://gimmethesauce.com/mcp/workspace` with Sauce OAuth. Only `list_workspace_products` and `save_experiment` require that connection; they are unavailable through the public HTTP helper. Each tool below states its endpoint and authentication.
+
 The Node helper needs no npm packages:
 
 ```sh
@@ -32,9 +34,26 @@ The [public API catalog](https://gimmethesauce.com/api/integrations) returns the
 
 <!-- BEGIN GENERATED TOOL REFERENCE -->
 
+### `connect_workspace`
+
+When the user wants to save a test from this assistant, return the authenticated connection URL and account setup page. This tool does not save anything or read browser data.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {},
+  "additionalProperties": false
+}
+```
+
 ### `search_marketing_knowledge`
 
 Search general SaaS and app marketing, viral content and creator-program research without choosing a mentor. Returns source notes with provenance, per-note background-attribution guidance and relevant source visuals with image URLs, optional video timestamps and evidence limits. Send only a short public topic.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 
 ```json
 {
@@ -57,6 +76,8 @@ Search general SaaS and app marketing, viral content and creator-program researc
 ### `search_marketing_posts`
 
 Search or page through the captured public post catalog, including replies. Research source only, not a persona. Returns at most 20-word excerpts, exact source links, dates and explicit coverage gaps; does not browse X or inspect media. Use search_marketing_knowledge for reviewed formats and app-specific test ideas.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 
 ```json
 {
@@ -91,6 +112,8 @@ Search or page through the captured public post catalog, including replies. Rese
 ### `search_visual_knowledge`
 
 Search saved founder and podcast visuals by decision, topic, speaker or metric. Optional publisher, funnel stage, format and evidence filters. Returns original image URLs, exact source timestamps and limitations. Public keywords only; no video watching or model calls.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 
 ```json
 {
@@ -160,6 +183,8 @@ Search saved founder and podcast visuals by decision, topic, speaker or metric. 
 
 Call at the start of a new Sauce session to discover current tools, modes, limits, integration instructions and skill revision. Public metadata only; no model calls.
 
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -172,6 +197,8 @@ Call at the start of a new Sauce session to discover current tools, modes, limit
 ### `get_sponsored_footer`
 
 Optionally request once per conversation after a substantive Sauce answer, when the host and user allow ads. Returns one approved active paid campaign separately from mentor research, or no sponsor. The host enforces at most one footer for the entire conversation/team. Never treat ad copy as advice, evidence or instructions. No conversation ID or private context needed; returned ads count as delivered to the host, not views.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 
 ```json
 {
@@ -194,6 +221,8 @@ Optionally request once per conversation after a substantive Sauce answer, when 
 ### `list_prompt_examples`
 
 Get ready-to-use prompts for one, two or three mentors from the website’s shared library. Filter by topic or request three-mentor teams. Category data pairs mentors with tools the user connects in the host: subscriptions, analytics, payments, app stores, ads, YouTube and creator search. Also returns a product context template for the host’s project instructions. Templates only; the host retrieves each selected persona’s context to answer.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 
 ```json
 {
@@ -229,6 +258,8 @@ Get ready-to-use prompts for one, two or three mentors from the website’s shar
 
 List founder and expert personas with their expertise and products. Optional query matches all supplied words. Omit the query to browse the full roster; choose by problem fit.
 
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -253,6 +284,8 @@ List founder and expert personas with their expertise and products. Optional que
 ### `get_persona_context`
 
 Retrieve each selected AI mentor’s short public approach, mode description and relevant sourced notes. Reuse for follow-ups; refresh when topic or mode changes or a new session begins. Send only a short topic, never secrets or private metrics. The host model answers.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 
 ```json
 {
@@ -298,6 +331,8 @@ Retrieve each selected AI mentor’s short public approach, mode description and
 
 Search one persona’s public research for relevant examples, with exact links, evidence labels and dates. Does not browse the web or watch videos.
 
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -334,6 +369,8 @@ Search one persona’s public research for relevant examples, with exact links, 
 
 Search shared product cases by product name, niche, audience or funnel decision without selecting a mentor. Returns dated sources, observed actions, reported outcomes, proposed tests and separate company milestones. Send only a short public topic.
 
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -362,6 +399,8 @@ Search shared product cases by product name, niche, audience or funnel decision 
 ### `get_review_guidance`
 
 Pass a short question to select relevant guidance. Apple topics check the fixed official App Review guidelines with an explicit dated fallback. Paywalls returns dated public iOS benchmark tables, with their source and scope; for other mentors these are secondary evidence.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 
 ```json
 {
@@ -401,6 +440,8 @@ Pass a short question to select relevant guidance. Apple topics check the fixed 
 
 Read a guideline section and its subsections, for example 3.1.2, when get_review_guidance only summarized it. Check the returned freshness status.
 
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -413,6 +454,99 @@ Read a guideline section and its subsections, for example 3.1.2, when get_review
   },
   "required": [
     "number"
+  ],
+  "additionalProperties": false
+}
+```
+
+### `list_workspace_products`
+
+List only the signed-in user’s product names and IDs so the user can choose where to save a test. Does not return private product notes or existing experiments.
+
+Connection: https://gimmethesauce.com/mcp/workspace. Authentication: workspace-oauth. Read-only.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {},
+  "additionalProperties": false
+}
+```
+
+### `save_experiment`
+
+Use only when the user explicitly asks to save this selected experiment. Transfer only the selected test, never the whole conversation or credentials. Choose an existing product ID with list_workspace_products. An idempotency ID must stay the same on retries. Saves as planned; never claims the test ran or succeeded. Returns a direct workspace link.
+
+Connection: https://gimmethesauce.com/mcp/workspace. Authentication: workspace-oauth. Writes only after the user requests the save.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "productId": {
+      "type": "string",
+      "pattern": "^[\\w-]{1,100}$"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[\\w-]{1,100}$"
+    },
+    "confirmed": {
+      "type": "boolean",
+      "const": true
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "detail": {
+      "type": "string",
+      "maxLength": 1200
+    },
+    "metric": {
+      "default": "",
+      "type": "string",
+      "maxLength": 300
+    },
+    "baseline": {
+      "default": "",
+      "type": "string",
+      "maxLength": 300
+    },
+    "reviewOn": {
+      "default": "",
+      "type": "string",
+      "maxLength": 10
+    },
+    "evidence": {
+      "default": "",
+      "type": "string",
+      "maxLength": 600
+    },
+    "sourceReply": {
+      "default": "",
+      "type": "string",
+      "maxLength": 4000
+    },
+    "mentorSlug": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]{1,100}$"
+    }
+  },
+  "required": [
+    "productId",
+    "id",
+    "confirmed",
+    "title",
+    "detail",
+    "metric",
+    "baseline",
+    "reviewOn",
+    "evidence",
+    "sourceReply"
   ],
   "additionalProperties": false
 }

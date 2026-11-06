@@ -2,13 +2,16 @@
 import { useEffect, useRef, useState } from 'react';
 import { cleanAppMemories, MAX_APP_MEMORIES, type AppMemory } from '@/lib/app-memory';
 import { getAppProfiles, useAppProfiles } from './app-profile-store';
+import Link from 'next/link';
+import { useAccount } from './AccountState';
 import { trapDialogFocus } from './dialog-focus';
 
-export function openAppMemory(id: string) { window.dispatchEvent(new CustomEvent('sauce:open-memory', { detail: id })); }
+export function openAppMemory(id: string, draft?: Partial<AppMemory>, recordId?: string) { window.dispatchEvent(new CustomEvent('sauce:open-memory', { detail: { id, draft, recordId } })); }
 const field = 'mt-2 w-full rounded-xl border border-line-strong bg-bg px-3 py-2.5 text-sm outline-none focus:border-sauce';
 const button = 'rounded-xl border border-line px-3 py-2 text-sm text-muted hover:bg-panel-strong hover:text-text disabled:opacity-40';
 export function AppMemoryDialog() {
   const apps = useAppProfiles();
+  const account = useAccount();
   const [appId, setAppId] = useState<string | null>(null);
   const profile = apps.profiles.find(p => p.id === appId);
   const [draft, setDraft] = useState<AppMemory | null>(null);
@@ -18,7 +21,12 @@ export function AppMemoryDialog() {
   const [removed, setRemoved] = useState<AppMemory | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
-    const show = (event: Event) => { setAppId((event as CustomEvent<string>).detail); setDraft(null); setError(''); setNotice(''); setRemoved(null); };
+    const show = (event: Event) => {
+      const data = (event as CustomEvent<{id:string;draft?:Partial<AppMemory>;recordId?:string}>).detail; setAppId(data.id);
+      const existing = getAppProfiles().getSnapshot().profiles.find(p=>p.id===data.id)?.memories?.find(m=>m.id===data.recordId);
+      setDraft(existing || (data.draft ? { id: crypto.randomUUID(), kind: 'experiment', title: '', detail: '', status: 'planned', outcome: '', evidence: '', observedOn: '', confirmedAt: '', ...data.draft } : null));
+      setEditingVersion(existing?.confirmedAt || null); setError(''); setNotice(''); setRemoved(null);
+    };
     window.addEventListener('sauce:open-memory', show);
     return () => window.removeEventListener('sauce:open-memory', show);
   }, []);
@@ -64,6 +72,8 @@ export function AppMemoryDialog() {
       {(draft.kind === 'result' || (draft.kind === 'experiment' && ['completed', 'stopped'].includes(draft.status))) && <label className="block text-sm">Observed outcome<textarea required={draft.kind === 'result'} className={field} rows={3} value={draft.outcome} maxLength={1200} onChange={e => update({ outcome: e.target.value })} placeholder="What happened? Include the metric, sample and uncertainty. No clear result is valid." /></label>}
       <label className="block text-sm">Date of decision or observation <span className="text-dim">(optional)</span><input type="date" className={field} value={draft.observedOn} onChange={e => update({ observedOn: e.target.value })} /></label>
       <label className="block text-sm">Evidence and limits <span className="text-dim">(optional)</span><textarea className={field} rows={2} value={draft.evidence} maxLength={600} onChange={e => update({ evidence: e.target.value })} placeholder="e.g. Dashboard, Oct 1–14, 620 installs; traffic mix also changed." /></label>
+      {draft.kind === 'experiment' && <div className="grid gap-4 sm:grid-cols-2"><label className="block text-sm">Metric to watch<input className={field} value={draft.metric || ''} maxLength={300} onChange={e => update({metric:e.target.value})} placeholder="e.g. Paid conversion, same traffic cohort" /></label><label className="block text-sm">Current baseline (if known)<input className={field} value={draft.baseline || ''} maxLength={300} onChange={e => update({baseline:e.target.value})} placeholder="Include the period and sample" /></label><label className="block text-sm">Review date (optional)<input type="date" className={field} value={draft.reviewOn || ''} onChange={e => update({reviewOn:e.target.value})} /><span className="mt-1 block text-xs text-dim">A check-in, not a guaranteed result date.</span></label></div>}
+      {draft.sourceReply && <details className="rounded-xl border border-line p-3 text-sm"><summary>Original mentor suggestion</summary><p className="mt-3 whitespace-pre-wrap text-muted">{draft.sourceReply}</p></details>}
       <p className="text-xs leading-relaxed text-dim">Save only what you confirm. AI recommendations do not become actions or results automatically.</p>
       <div className="flex gap-3"><button type="submit" className="rounded-full bg-text px-5 py-2.5 text-sm font-medium text-bg">Confirm & save</button><button type="button" className={button} onClick={() => { setDraft(null); setError(''); }}>Cancel</button></div>
     </form> : <>
@@ -78,6 +88,7 @@ export function AppMemoryDialog() {
       <p className="mt-3 text-xs text-dim">{profile.memories?.length || 0} / {MAX_APP_MEMORIES} records</p>
     </>}
     {removed && <p role="status" className="mt-4 text-sm text-muted">Record removed. <button className="text-sauce underline" onClick={() => { try { persist(records => records.some(m => m.id === removed.id) ? records : [...records, removed]); setRemoved(null); } catch (e) { setError((e as Error).message); } }}>Undo</button></p>}
-    <p className="mt-6 text-xs leading-relaxed text-dim">Saved in this browser and shared with all mentors when this product is selected. Existing messages keep their original context. These are your reports, not independently verified results.</p>
+    <p className="mt-5 text-sm text-muted">{account.user ? account.sync : 'Saved on this device.'} <Link className="text-sauce underline" href="/workspace" onClick={() => setAppId(null)}>{account.user ? 'Open my workspace' : 'Sign in to save across devices'}</Link></p>
+    <p className="mt-6 text-xs leading-relaxed text-dim">Available on this device and shared with all mentors when this product is selected. Existing messages keep their original context. These are your reports, not independently verified results.</p>
   </dialog>;
 }

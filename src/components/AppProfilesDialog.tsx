@@ -1,6 +1,7 @@
 'use client';
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef, useState } from 'react';
+import { useAccount } from './AccountState';
 import { PRODUCT_TYPES, cleanListing, emptyAppProfile, parseStoreUrl, storeCountryFromUrl, withStoreListing, type AppProfile } from '@/lib/app-profile';
 import { getAppProfiles, useAppProfiles, type OpenAppsOptions } from './app-profile-store';
 import { trapDialogFocus } from './dialog-focus';
@@ -24,6 +25,7 @@ function DisclosureChevron() {
 
 export function AppProfilesDialog() {
   const library = useAppProfiles();
+  const account = useAccount();
   const dialog = useRef<HTMLDialogElement>(null);
   const callback = useRef<OpenAppsOptions['onSelect']>(undefined);
   const importAbort = useRef<AbortController | null>(null);
@@ -225,10 +227,10 @@ export function AppProfilesDialog() {
       </>}
     </div>}
     {removed && <p role="status" className="mt-4 text-sm text-muted">Removed {removed.name}. <button className="text-sauce underline" onClick={() => { try { getAppProfiles().save(removed); setRemoved(null); } catch (e) { setError((e as Error).message); } }}>Undo</button></p>}
-    <details className="product-profile-privacy"><summary>How your context is used <DisclosureChevron /></summary><p>Saved in this browser, with no Sauce account or cross-device sync. The selected profile is sent to your AI provider with your messages, including invited mentors. Earlier chats keep the context used at the time. Only add information you want to share with that provider.</p></details>
+    <details className="product-profile-privacy"><summary>How your context is used <DisclosureChevron /></summary><p>Guest profiles stay in this browser. Signed-in profiles sync to your private Sauce account; existing guest profiles are imported only when you choose. The selected profile is sent to your AI provider with your messages, including invited mentors. Earlier chats keep the context used at the time. Only add information you want to share with that provider.</p></details>
     </div>
     {draft && !quickSelect && <footer className="product-profile-footer">
-      <p>Saved on this device<span>Ready for every mentor.</span></p>
+      <p>{account.user ? account.sync : 'Saved on this device'}<span>Ready for every mentor.</span></p>
       <div className="product-profile-actions"><button disabled={busy} onClick={close} className="product-profile-cancel">Cancel</button><button disabled={busy || !draft.name.trim()} onClick={save} className="product-profile-save">Save & use product <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></button></div>
     </footer>}
   </dialog>;

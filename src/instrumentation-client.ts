@@ -1,3 +1,3 @@
 import { initBotId } from 'botid/client/core';
 
-initBotId({ protect: [{ path: '/api/chat', method: 'POST', advancedOptions: { checkLevel: 'basic' } }] });
+initBotId({ protect: ['/api/chat', '/api/account/login'].map(path => ({ path, method: 'POST' as const, advancedOptions: { checkLevel: 'basic' as const } })) });

@@ -195,4 +195,10 @@ Focused coverage: `node --conditions=react-server --import tsx --test tests/app-
 
 ## Use Sauce in another AI
 
-Connect the public MCP server at `https://gimmethesauce.com/mcp`, or download the portable Sauce Mentors skill from [the setup page](https://gimmethesauce.com/connect). The host model uses Sauce’s persona research, voice guidance and source links to answer. No Sauce API key is needed; browser-saved chats and app profiles are not synced. See [integration setup, scope and HTTP fallback](docs/integrations.md).
+Connect the public MCP server at `https://gimmethesauce.com/mcp`, or download the portable Sauce Mentors skill from [the setup page](https://gimmethesauce.com/connect). The host model uses Sauce’s persona research, voice guidance and source links to answer. Public research needs no Sauce API key. The optional `/mcp/workspace` OAuth connection saves selected planned tests to account products; it cannot read private notes, chats or pictures. Chats remain device-local. See [integration setup, scope and HTTP fallback](docs/integrations.md).
+
+### Included replies and product workspace
+
+The website includes an initial mentor reply and two follow-ups per visitor per day, subject to the unchanged $5 shared daily free-usage budget and abuse checks. Provider keys stay optional in advanced model settings; video, voice and additional/team usage still need an appropriate connection. No paid Sauce consumer plan is introduced by this change.
+
+`/workspace` offers optional passwordless email accounts, explicit import of guest products, synced products/memory, and tracked tests with metric, baseline, review date, results and private before/after pictures. “Track this test” opens an editable draft from an answer. “Review with mentors” prepares an unsent conversation and selected pictures. Accounts sync product records, not chat history or provider keys. Revision conflicts preserve local changes for a user decision. See the authenticated workspace section in `docs/integrations.md` for setup and limits.

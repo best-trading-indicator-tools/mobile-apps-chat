@@ -1,10 +1,10 @@
 import 'server-only';
 import { createHmac } from 'node:crypto';
 import { get, put, BlobPreconditionFailedError } from '@vercel/blob';
-import { budgetDay } from './search/budget';
+import { freeAllowanceDay as budgetDay, FREE_REPLIES_PER_DAY } from './free-allowance';
 import { browserCheck, networkIdentity } from './search/access';
 
-// One owner-funded reply per visitor per day, so newcomers can try Sauce before adding a key.
+// Initial answer plus two follow-ups, within the existing shared daily budget.
 export const FREE_PROVIDER = 'openai';
 export const FREE_MODEL = 'gpt-6.1-sol';
 export const FREE_MAX_OUTPUT_TOKENS = 2500;
@@ -52,7 +52,8 @@ function visitorId(headers: Headers, day: string, secret = process.env.SAUCE_RET
 function validLedger(value: unknown, day: string): value is FreeLedger {
   const x = value as FreeLedger | null;
   return !!x && x.version === 1 && x.day === day && Number.isSafeInteger(x.spent) && x.spent >= 0 && Number.isSafeInteger(x.roasts)
-    && !!x.visitors && typeof x.visitors === 'object' && Object.keys(x.visitors).length <= MAX_VISITORS;
+    && x.roasts >= 0 && !!x.visitors && typeof x.visitors === 'object' && !Array.isArray(x.visitors) && Object.keys(x.visitors).length <= MAX_VISITORS
+    && Object.values(x.visitors).every(count => Number.isSafeInteger(count) && count >= 0 && count <= FREE_REPLIES_PER_DAY);
 }
 
 /** Reserves the worst-case cost of one free reply. Bots, repeat visitors, storage errors and a spent cap all fail closed. */
@@ -69,9 +70,9 @@ export async function reserveFreeRoast(request: Request, inputTokens: number, st
       const current = await store.read(path, signal);
       if (current && !validLedger(current.value, day)) return 'unavailable';
       const ledger: FreeLedger = current ? current.value as FreeLedger : { version: 1, day, spent: 0, roasts: 0, visitors: {} };
-      if (ledger.visitors[visitor]) return 'used';
+      if ((ledger.visitors[visitor] || 0) >= FREE_REPLIES_PER_DAY) return 'used';
       if (ledger.spent + cost > FREE_DAILY_CAP || Object.keys(ledger.visitors).length >= MAX_VISITORS) return 'unavailable';
-      const next = { ...ledger, spent: ledger.spent + cost, roasts: ledger.roasts + 1, visitors: { ...ledger.visitors, [visitor]: 1 } };
+      const next = { ...ledger, spent: ledger.spent + cost, roasts: ledger.roasts + 1, visitors: { ...ledger.visitors, [visitor]: (ledger.visitors[visitor] || 0) + 1 } };
       if (await store.write(path, next, current?.etag, signal)) return 'ok';
     }
   } catch { /* fail closed */ }

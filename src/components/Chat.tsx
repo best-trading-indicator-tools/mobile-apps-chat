@@ -1,4 +1,5 @@
 "use client";
+import { FREE_REPLIES_PER_DAY, freeAllowanceDay, readFreeAllowance } from '@/lib/free-allowance';
 
 import { ANSWER_NOTICES } from '@/lib/answer-errors';
 import type { FieldNote } from '@/lib/blog-navigation';
@@ -53,7 +54,11 @@ import type { AppContext } from "@/lib/app-profile";
 import { ShareReplyButton } from "@/components/ShareReplyCard";
 import { searchConnection, webMode } from '@/lib/web-lookup';
 import { WebLookupStatus, WebLookupSources } from './WebLookup';
+import { fetchTestAssets } from './TestAssets';
+import { recommendationDraft } from '@/lib/workspace/experiments';
 import { openAppMemory } from './AppMemoryDialog';
+import { useAccount } from './AccountState';
+import { currentWorkspaceId } from '@/lib/workspace/local-storage';
 import dynamic from 'next/dynamic';
 import { CallIcon } from './CallIcon';
 const VoiceCallDialog = dynamic(() => import('./VoiceCallDialog').then(module => module.VoiceCallDialog), { ssr: false });
@@ -83,6 +88,8 @@ export function Chat({ founder, roster, guides = [], attributionArticles = [], t
   const searchParams = useSearchParams();
   const slugs = useMemo(() => roster.map(persona => persona.slug), [roster]);
   const snapshot = useChatHistory(slugs);
+  const account = useAccount();
+  const accountId = account.user?.id || null;
   const apps = useAppProfiles();
   const [mobileOpen, setMobileOpen] = useState(false);
   const closeSidebar = useCallback(() => setMobileOpen(false), []);
@@ -95,7 +102,7 @@ export function Chat({ founder, roster, guides = [], attributionArticles = [], t
   const active = chats.find(chat => chat.id === requestedId);
 
   useEffect(() => {
-    if (!snapshot.ready || !apps.ready || active) return;
+    if (!account.ready || !snapshot.ready || !apps.ready || active) return;
     const repository = getChatHistory(slugs);
     if (teamStarter) {
       const chat = openTeamStarter(repository, teamStarter, apps.defaultId);
@@ -112,7 +119,7 @@ export function Chat({ founder, roster, guides = [], attributionArticles = [], t
     const chat = existing ?? repository.create(founder.slug, defaultMode, apps.defaultId);
     if (urlMode && existing) repository.update(chat.slug, chat.id, { messages: chat.messages, draft: chat.draft, mode: defaultMode });
     router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
-  }, [snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, roastStarter, teamStarter, slugs, router]);
+  }, [account.ready, snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, roastStarter, teamStarter, slugs, router]);
 
   const selectChat = useCallback((chat: Conversation) => {
     router.push(`/chat/${chat.slug}?chat=${chat.id}`, { scroll: false });
@@ -124,14 +131,14 @@ export function Chat({ founder, roster, guides = [], attributionArticles = [], t
     selectChat(chat);
   }, [roster, slugs, selectChat]);
   const saveChat = useCallback((changes: ConversationChanges) => {
-    if (requestedId) getChatHistory(slugs).update(founder.slug, requestedId, changes);
-  }, [founder.slug, requestedId, slugs]);
+    if (requestedId && currentWorkspaceId() === accountId) getChatHistory(slugs).update(founder.slug, requestedId, changes);
+  }, [accountId, founder.slug, requestedId, slugs]);
   const titleChat = useCallback((changes: ConversationChanges, connection: TitleConnection) => {
-    if (!requestedId) return;
+    if (!requestedId || currentWorkspaceId() !== accountId) return;
     const repository = getChatHistory(slugs);
     repository.update(founder.slug, requestedId, changes);
     void generateChatTitle(repository, founder.slug, requestedId, connection);
-  }, [founder.slug, requestedId, slugs]);
+  }, [accountId, founder.slug, requestedId, slugs]);
 
   return <div className="flex h-dvh overflow-hidden">
     <PersonaSidebar founder={founder} roster={roster} snapshot={snapshot} activeId={active?.id}
@@ -139,7 +146,7 @@ export function Chat({ founder, roster, guides = [], attributionArticles = [], t
       onRename={(chat, title) => getChatHistory(slugs).rename(chat.slug, chat.id, title)}
       onDelete={chat => getChatHistory(slugs).trash(chat.slug, chat.id)}
       onRestore={chat => getChatHistory(slugs).restore(chat.slug, chat.id)} />
-    {active ? <ConversationView key={`${founder.slug}/${active.id}`} founder={founder} roster={roster} guides={guides} attributionArticles={attributionArticles} thread={active}
+    {active ? <ConversationView key={`${accountId || 'guest'}/${founder.slug}/${active.id}`} founder={founder} roster={roster} guides={guides} attributionArticles={attributionArticles} thread={active}
       onSave={saveChat} onTitle={titleChat} onNew={() => newChat(founder.slug)} onOpenHistory={() => setMobileOpen(true)} historyWarning={snapshot.error} />
       : <main className="min-w-0 flex-1 overflow-y-auto p-6 sm:p-10"><div className="mx-auto max-w-xl">
           <p className="text-sm text-muted">AI mentor</p>
@@ -210,6 +217,29 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
     window.addEventListener('sauce:use-app', select);
     return () => window.removeEventListener('sauce:use-app', select);
   }, []);
+
+  useEffect(() => {
+    let raw: string | null = null;
+    try { raw = sessionStorage.getItem(`sauce.review.assets.${thread.id}`); } catch { return; }
+    if (!raw) return;
+    preparingRef.current = true; setPreparing(true); setPrepareStatus('Loading saved pictures…');
+    const controller = new AbortController();
+    void (async () => {
+      try {
+        const target = JSON.parse(raw!);
+        if (target.product !== thread.appProfileId || !target.memory) return;
+        const assets = await fetchTestAssets(target.product, target.memory, controller.signal);
+        const files = await Promise.all(assets.map(async asset => {
+          const response = await fetch(asset.url, { signal: controller.signal }); if (!response.ok) throw new Error('Picture unavailable.');
+          return new File([await response.blob()], `${asset.stage}: ${asset.name}`, { type: 'image/jpeg' });
+        }));
+        const prepared = await prepareChatImages(files, { history: [], signal: controller.signal });
+        if (!controller.signal.aborted) { setImages(prepared); sessionStorage.removeItem(`sauce.review.assets.${thread.id}`); }
+      } catch { if (!controller.signal.aborted) setError('Your review draft is ready, but saved pictures could not be attached. Reattach them before asking for a visual comparison.'); }
+      finally { if (!controller.signal.aborted) { preparingRef.current = false; setPreparing(false); setPrepareStatus(''); } }
+    })();
+    return () => controller.abort();
+  }, [thread.id, thread.appProfileId]);
 
   function updateInput(value: string, position: number) {
     setInput(value); setCaret(position); setMentionDismissed(false); setMentionIndex(0);
@@ -364,7 +394,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
       if (appProfileId && !appProfile) { setError("This product profile was removed. Choose another product or No product context before sending."); return; }
       // A keyless visitor's first message in a new chat is the free roast.
       const invited = conversationMentors(text, roster, founder.slug, mentorSlugs);
-      const freeRoast = !conn && !invited.length && !messages.length && !video && !freeRoastUsed();
+      const freeRoast = !conn && !invited.length && messages.filter(m => m.role === "user").length < FREE_REPLIES_PER_DAY && !video && !freeRoastUsed();
       let freeAnswered = false;
       const connection = conn ?? (freeRoast ? FREE_CONNECTION : null);
       if (!connection) {
@@ -587,8 +617,8 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
 
             {freeRoastDone && !conn && (
               <div role="status" className="mt-6 rounded-2xl border border-sauce bg-sauce-soft px-4 py-3 text-sm text-text">
-                That was your free roast 🌶️ Sauce is free to use: add your own API key to keep chatting. You only pay your AI provider.{" "}
-                <button onClick={() => openSettings()} className="font-semibold underline underline-offset-4">Add your API key</button>
+                {Math.max(0, FREE_REPLIES_PER_DAY - freeRepliesUsed()) > 0 ? `${FREE_REPLIES_PER_DAY - freeRepliesUsed()} free replies left today. Ask a follow-up below.` : "You’ve used today’s free replies. Come back tomorrow, or use your own API key."}{" "}
+                <button onClick={() => openSettings()} className="font-semibold underline underline-offset-4">Advanced model settings</button>
               </div>
             )}
 
@@ -797,7 +827,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
                 </>
               ) : (
                 <>
-                  <span className="sm:hidden">{messages.length === 0 && 'First roast free · '}<button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">Connect AI</button> · <a href="/connect" className="text-muted underline underline-offset-4 hover:text-text">MCP &amp; skill</a> · </span>
+                  <span className="sm:hidden">{messages.length === 0 && '3 replies/day included · '}<button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">Advanced settings</button> · <a href="/connect" className="text-muted underline underline-offset-4 hover:text-text">MCP &amp; skill</a> · </span>
                   <span className="hidden sm:inline">
                   {messages.length === 0 && <span className="text-muted">Your first roast is free, no key needed · </span>}
                   <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">
@@ -865,11 +895,12 @@ function EmptyState({ founder, guides, onPick, onUpload }: { founder: Founder; g
   );
 }
 
-const FREE_ROAST_FLAG = "sauce-free-roast-used";
+const FREE_ROAST_FLAG = "sauce-free-replies-v2";
 // The server picks and pays for the free model; this one only drives client-side capability checks.
 const FREE_CONNECTION = { provider: "openai" as const, model: "gpt-6.1-sol", apiKey: "", free: true };
-function freeRoastUsed() { try { return localStorage.getItem(FREE_ROAST_FLAG) === "1"; } catch { return false; } }
-function markFreeRoastUsed() { try { localStorage.setItem(FREE_ROAST_FLAG, "1"); } catch { /* still limited server-side */ } }
+function freeRepliesUsed() { try { return readFreeAllowance(localStorage.getItem(FREE_ROAST_FLAG)); } catch { return 0; } }
+function freeRoastUsed() { return freeRepliesUsed() >= FREE_REPLIES_PER_DAY; }
+function markFreeRoastUsed() { try { localStorage.setItem(FREE_ROAST_FLAG, JSON.stringify({ day: freeAllowanceDay(), count: freeRepliesUsed() + 1 })); } catch { /* still limited server-side */ } }
 
 function ThinkingTime({ since }: { since: number }) {
   const [now, setNow] = useState(since);
@@ -931,7 +962,7 @@ function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetr
           </div>
         ) : null}
         {text && !pending && msg.replyStatus === "complete" && msg.replyNotices?.map(notice => <p key={notice} className="mt-2 text-xs text-muted" role="status">{ANSWER_NOTICES[notice]}</p>)}
-        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <ShareReplyButton founder={founder} text={text} mode={msg.mode} app={app} />}
+        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <div className="mt-4 flex flex-wrap items-center gap-4"><ShareReplyButton founder={founder} text={text} mode={msg.mode} app={app} /><button className="rounded-xl border border-line px-3 py-2 text-xs text-muted hover:border-sauce hover:text-text" onClick={() => { const open = (id: string | null) => { if (id) openAppMemory(id, recommendationDraft(text, founder.slug)); }; if (app && getAppProfiles().getSnapshot().profiles.some(p => p.id === app.id)) open(app.id); else openAppProfiles({ quickSelect: true, onSelect: open }); }}>Track this test ↗</button></div>}
         {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">{waiting ? "Waiting for their turn…" : "Preparing context…"}</p>}
         {(msg.replyStatus === "error" || msg.replyStatus === "stopped") && <div className="mt-2 text-xs text-muted" role="status">
           <p>{msg.replyStatus === "stopped" ? "Reply stopped." : msg.replyError || "This reply could not finish."}</p>
