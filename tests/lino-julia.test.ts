@@ -1,3 +1,4 @@
+import { mockAuditFetch } from './helpers/claim-audit';
 import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -36,10 +37,10 @@ test('Lino is a sourced founder and Julia is a distinct UGC specialist', () => {
 test('both chat routes stream their own research and Julia retains UGC instructions in Hype mode', async () => {
  const original=globalThis.fetch;
  let payload='';
- globalThis.fetch=async (_url,init)=>{
+ globalThis.fetch=mockAuditFetch(async (_url,init)=>{
   payload=String(init?.body);
   return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed test."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
- };
+ });
  try {
   for(const slug of ['lino-leighton','julia-pintar']) {
    const response=await POST(new Request('http://localhost/api/chat',{method:'POST',headers:{'content-type':'application/json','x-sauce-key':'test-only-key'},body:JSON.stringify({provider:'deepseek',model:'deepseek-flash',slug,mode:'hype',messages:[{role:'user',content:'Help me plan a creator test.'}]})}));

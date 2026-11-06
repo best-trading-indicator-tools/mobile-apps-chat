@@ -1,3 +1,4 @@
+import { mockAuditFetch } from './helpers/claim-audit';
 import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -106,11 +107,11 @@ test('research provenance follows canonical sources without counting mirrors or 
 test('each new persona keeps its own identity, research and selected mode through MCP and the chat API', async () => {
   const original = globalThis.fetch;
   let payload = '';
-  globalThis.fetch = async (url, init) => {
+  globalThis.fetch = mockAuditFetch(async (url, init) => {
     if (String(url).startsWith('https://developer.apple.com/')) throw new Error('Use dated fallback in isolated test');
     payload = String(init?.body);
     return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed next step."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
-  };
+  });
   try {
     for (const [slug, name, , question] of additions) for (const mode of MODES) {
       const pack = await executeIntegrationTool('get_persona_context', { slug, question, mode: mode.id }) as { personaContext: string; voice: string; sourceNotes: { id: string }[] };

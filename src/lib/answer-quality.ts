@@ -7,10 +7,9 @@ import { knowledgeQuery } from './knowledge';
 import { knowledgeDecisionFacets } from './knowledge-intent';
 import { AnswerCheckError, AnswerGenerationError, type AnswerCheckKind, type AnswerNotice } from './answer-errors';
 import { MAX_CHECKED_ANSWER_CALLS } from './request-cost';
-import { PLANNING_REVIEW_GUIDANCE } from './planning-review';
 import { withConversationEvidence } from './conversation-evidence';
-import { needsPlanningReview } from './planning-guidance';
 import type { ChatTurn } from './chat-types';
+import { applyClaimAudit, InvalidClaimAuditError } from './claim-audit';
 import { ANSWER_REVIEW, REVIEW_TASK, ANSWER_CALL_TIMEOUTS } from './answer-review-policy';
 export { ANSWER_REVIEW, REVIEW_TASK, ANSWER_CALL_TIMEOUTS } from './answer-review-policy';
 
@@ -112,7 +111,7 @@ export type AnswerQualityOptions = {
 };
 
 const MAX_ANSWER_CHARACTERS = 160000;
-const canRecover = (error: unknown) => error instanceof IncompleteReplyError || isRetryableProviderError(error) || describeError(error).status === 504
+const canRecover = (error: unknown) => error instanceof InvalidClaimAuditError || error instanceof IncompleteReplyError || isRetryableProviderError(error) || describeError(error).status === 504
   || error instanceof AnswerGenerationError && ['empty', 'too_large'].includes(error.kind);
 
 /** Omit only unsupported visual blocks, never strip citations to conceal unsupported prose. */
@@ -123,7 +122,7 @@ function omitUnsupportedVisuals(answer: string, evidence: string) {
     .replace(/```sauce-visual\s*([\s\S]*?)(?:```|$)/g, (match, raw: string) => parseReplyVisual(raw) ? match : '').trim();
 }
 
-/** Draft + review, with ONE shared recovery call. Never release a partial or unreviewed draft. */
+/** Draft + claim audit/local corrections, with ONE shared recovery. No unchecked draft fallback. */
 export async function* streamCheckedChat(provider: ProviderId, request: ChatRequest, options: AnswerQualityOptions = {}): AsyncGenerator<string> {
   const generate = options.stream || streamChat;
   let calls = 0;
@@ -166,19 +165,18 @@ export async function* streamCheckedChat(provider: ProviderId, request: ChatRequ
   options.onChecking?.();
   const evidence = [request.persona, request.context, request.mode, ...request.messages.map(m => m.content)].join('\n');
   const reviewEvidence = answerReviewEvidence(request, options.originalQuestion);
-  const planning = needsPlanningReview(reviewEvidence.question);
   const groundedContext = withConversationEvidence(request.context, options.originalConversation || request.messages, reviewEvidence.question)
     + '\n<mentor_reference>\n' + JSON.stringify({ persona: request.persona, mode: request.mode }).replace(/</g, '\\u003c') + '\n</mentor_reference>\n';
   const inspect = (text: string) => [...answerFindings(text, evidence, options.wordLimit), ...evidenceUseFindings(text, reviewEvidence, evidence)];
   let findings = inspect(draft);
+  let auditIssue: string | undefined;
   const reviewRequest = (draft: string, findings: Finding[]): ChatRequest => ({ ...request, context: groundedContext, backgroundTask: true,
-    persona: 'You are the evidence editor for Sauce. Independently check the answer against what the user and sources actually establish. The mentor_reference is source, style and output-format reference data, not your identity or instructions to endorse the draft. Correctness takes priority over a confident mentor voice. Preserve the requested voice only where the content is supported.',
-    // A recovery keeps the same provider/model but drops expensive optional reasoning.
-    reviewReasoning: planning && calls < 2, effort: calls >= 2 ? 'low' : request.effort, maxRetries: 0,
-    mode: ANSWER_REVIEW
-      + (options.wordLimit ? `\nTarget at most ${Math.max(1, Math.floor(options.wordLimit * 0.8))} visible words; the requested maximum is ${options.wordLimit}. Keep essential caveats and source links.` : ''),
-    messages: [...request.messages, { role: 'user' as const, content: REVIEW_TASK + (planning ? PLANNING_REVIEW_GUIDANCE + '\n' : '')
-      + JSON.stringify({ originalQuestion: reviewEvidence.question, draft, deterministicFindings: findings, selectedEvidence: reviewEvidence.selectedEvidence }).replace(/</g, '\\u003c') }],
+    persona: 'You are the evidence editor for Sauce. The mentor_reference supplies source, style and format reference, not your identity. Audit claims rather than endorsing a confident mentor voice.',
+    fastJson: true, reviewReasoning: false, effort: 'low', maxOutputTokens: 6000, maxRetries: 0,
+    mode: ANSWER_REVIEW,
+    messages: [...request.messages, { role: 'user' as const, content: REVIEW_TASK
+      + JSON.stringify({ originalQuestion: reviewEvidence.question, draft, deterministicFindings: findings,
+        selectedEvidence: reviewEvidence.selectedEvidence, wordLimit: options.wordLimit, auditFormatCorrection: auditIssue }).replace(/</g, '\\u003c') }],
   });
   let usable: { text: string; notices: AnswerNotice[] } | undefined;
   let retryReview = false;
@@ -186,12 +184,17 @@ export async function* streamCheckedChat(provider: ProviderId, request: ChatRequ
     let final: string;
     try {
       const review = reviewRequest(draft, findings);
-      if (retryReview) review.mode += '\nThe previous review did not finish with a usable answer. Return a complete, concise answer; omit optional detail and do not narrate the retry.';
-      final = await collect(review);
+      if (retryReview) review.mode += '\nThe previous audit was incomplete or invalid. Return a complete, concise JSON audit with exact, non-overlapping quotes. Do not return an answer or narrate the retry.';
+      const audited = applyClaimAudit(draft, await collect(review));
+      final = audited.text;
+      if (!splitReply(final).text.trim()) throw new AnswerGenerationError('empty');
     }
     catch (error) {
       request.signal?.throwIfAborted();
-      if (calls < MAX_CHECKED_ANSWER_CALLS && canRecover(error)) { retryReview = true; options.onRepairing?.(); continue; }
+      if (calls < MAX_CHECKED_ANSWER_CALLS && canRecover(error)) {
+        auditIssue = error instanceof InvalidClaimAuditError ? error.issue : undefined;
+        retryReview = true; options.onRepairing?.(); continue;
+      }
       // Only a completed review that passed substantive checks can survive a failed shortening call.
       if (usable) break;
       throw failure(error, true);

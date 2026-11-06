@@ -1,3 +1,4 @@
+import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseStoreUrl, storeCountryFromUrl, cleanAppProfile, cleanAppContext, appContextText, type AppProfile } from '../src/lib/app-profile';
@@ -167,10 +168,10 @@ test('all mentors receive app context and current screenshots; repeated turns do
 test('actual chat endpoint includes validated profile text and pixels in provider messages for host and guest', async () => {
  const { POST } = await import('../src/app/api/chat/route');
  const original = globalThis.fetch; const payloads: string[] = [];
- globalThis.fetch = async (_url, init) => {
+ globalThis.fetch = mockAuditFetch(async (_url, init) => {
   if (init?.body) payloads.push(String(init.body));
   return new Response('data: {"choices":[{"delta":{"content":"Keep the clear value proposition."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
- };
+ });
  try {
   const appContext = cleanAppContext({ ...profile, attachedScreenshots: [screen], screenshotNote: 'One ASO image attached.' });
   for (const slug of ['marc-louvion', 'julia-pintar']) {

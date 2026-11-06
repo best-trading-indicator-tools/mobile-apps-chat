@@ -1,7 +1,4 @@
-import { needsPlanningReview } from '@/lib/planning-guidance';
-import { PLANNING_REVIEW_GUIDANCE } from '@/lib/planning-review';
 import { ANSWER_REVIEW, REVIEW_TASK } from '@/lib/answer-review-policy';
-import { knowledgeQuery } from '@/lib/knowledge';
 import { estimateVoiceReply, VOICE_PRICE_DATE, VOICE_PRICE_SOURCES } from '@/lib/voice-cost';
 import { smallJson } from '@/lib/small-json';
 import { isProvider, PROVIDERS } from '@/lib/provider-catalog';
@@ -26,9 +23,8 @@ export async function POST(request: Request) {
     if (!Array.isArray(body.messages) || body.messages.some(m => !m || m.images || m.video)) throw new Error();
     const messages = cleanMessages(body.messages);
     const apple = { policy: snapshot, check: { status: 'fallback' as const, checkedAt: snapshot.fetchedAt, fetchedAt: snapshot.fetchedAt, sourceDate: snapshot.sourceDate } };
-    const question = knowledgeQuery(messages).focus;
     // The provenance packet is already included in prompt.context for both calls.
-    const reviewBytes = new TextEncoder().encode(ANSWER_REVIEW + REVIEW_TASK + (needsPlanningReview(question) ? PLANNING_REVIEW_GUIDANCE : '')).length;
+    const reviewBytes = new TextEncoder().encode(ANSWER_REVIEW + REVIEW_TASK).length;
     const rows = participants.map(slug => {
       const founder = getFounder(slug)!;
       const prompt = buildChatPrompt(founder, messages, body.mode as string, participants, appleRulesApply(founder, messages) ? apple : null, (body.mediaCount as number) > 0, undefined, body.delivery === 'voice' ? 'voice' : undefined);

@@ -1,3 +1,4 @@
+import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { POST } from '../src/app/api/chat/route';
@@ -10,7 +11,7 @@ import { followupSuggestions } from '../src/lib/chat-followups';
 test('review judgment reaches founders and independent experts after their templates in every mode, with or without uploads', async () => {
   const original = globalThis.fetch;
   let payload: { messages: { role: string; content: string }[] };
-  globalThis.fetch = async (url, init) => {
+  globalThis.fetch = mockAuditFetch(async (url, init) => {
     if (String(url).startsWith('https://developer.apple.com/')) throw new Error('isolated test: checked policy fallback');
     const incoming = JSON.parse(String(init?.body));
     const incomingSystem = incoming.messages.find((m: { role: string }) => m.role === 'system').content as string;
@@ -21,7 +22,7 @@ test('review judgment reaches founders and independent experts after their templ
       assert.ok(draftSystem.includes(reference.mode), 'Review retains the complete original mode as reference');
     } else payload = incoming; // Delivery-order assertions below apply to the original author prompt.
     return new Response('data: {"choices":[{"delta":{"content":"Based on what you shared, I would keep it."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
-  };
+  });
   const image = { id: 'screen', name: 'paywall.png', mediaType: 'image/png', dataUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=' };
   try {
     for (const slug of ['marc-louvion', 'alex-slater', 'julia-pintar', 'ilias-ism', 'adapty', 'adapty-subscriptions', 'apple-reviewer']) {

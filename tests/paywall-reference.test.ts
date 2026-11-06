@@ -1,3 +1,4 @@
+import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { paywallReference, PAYWALL_REFERENCE_PRIORITY } from '../src/lib/paywall-reference';
@@ -23,11 +24,11 @@ test('shared background preserves canonical chapters and all tables without the 
 
 test('text follow-ups preserve persona priority, quiet background and Apple constraints in every mode',async()=>{
  const original=globalThis.fetch;let body: {messages:Array<{role:string;content:string}>};
- globalThis.fetch=async(url,init)=>{
+ globalThis.fetch=mockAuditFetch(async(url,init)=>{
   if(String(url).startsWith('https://developer.apple.com/')) throw new Error('use the checked fallback in this isolated test');
   body=JSON.parse(String(init?.body));
   return new Response('data: {"choices":[{"delta":{"content":"Test one change and measure revenue."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
- };
+ });
  try {
   for(const slug of ['jake-mor','julia-pintar','apple-reviewer','adapty']) for(const mode of MODES) {
    const response=await POST(new Request('http://localhost/api/chat',{method:'POST',headers:{'content-type':'application/json','x-sauce-key':'fake-test-key'},body:JSON.stringify({provider:'deepseek',model:'deepseek-v4-pro',slug,mode:mode.id,messages:[{role:'user',content:'Should my iOS app start with a monthly or annual offer?'},{role:'assistant',content:'Keep the offer simple and measure the outcome.'},{role:'user',content:'What if a benchmark favors a different plan than your approach?'}]})}));

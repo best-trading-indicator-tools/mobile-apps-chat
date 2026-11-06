@@ -1,3 +1,4 @@
+import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { PERSONA_ROSTER, getFounder, isAdaptyExpert } from '../src/lib/founders';
@@ -40,11 +41,11 @@ test('relevant own-product source notes are available without unverified leads b
 test('chat requests preserve the selected founder, their examples, selected tone and previous stories for follow-ups', async () => {
   const original = globalThis.fetch;
   let payload: { messages: { role: string; content: string }[] };
-  globalThis.fetch = async (url, init) => {
+  globalThis.fetch = mockAuditFetch(async (url, init) => {
     if (String(url).startsWith('https://developer.apple.com/')) throw new Error('isolated test: checked policy fallback');
     payload = JSON.parse(String(init?.body));
     return new Response('data: {"choices":[{"delta":{"content":"Apply the principle to your first useful result."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
-  };
+  });
   try {
     for (const slug of ['marc-louvion', 'alex-slater']) {
       for (const mode of ['normal', 'roast', 'deep']) {

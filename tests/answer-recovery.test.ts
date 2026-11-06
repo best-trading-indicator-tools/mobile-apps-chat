@@ -1,3 +1,5 @@
+import { mockAuditFetch } from './helpers/claim-audit';
+import { mockAuditStream } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import OpenAI from 'openai';
@@ -25,7 +27,7 @@ function scenario(steps: Step[], options: AnswerQualityOptions = {}, req = reque
     yield typeof step === 'function' ? step() : step;
   };
   const run = async () => {
-    for await (const text of streamCheckedChat('deepseek', req, { ...options, stream, onNotice: n => notices.push(n), onRepairing: () => { repairing++; } })) output.push(text);
+    for await (const text of streamCheckedChat('deepseek', req, { ...options, stream: mockAuditStream(stream), onNotice: n => notices.push(n), onRepairing: () => { repairing++; } })) output.push(text);
     return output.join('');
   };
   return { run, calls, output, notices, repairs: () => repairing };
@@ -177,10 +179,10 @@ test('actual chat route and round deliver an overlong answer with a notice, pres
   const question = 'Assume exactly five people paid and no new recruitment. Explain the repeat-use denominator. Keep it under 5 words.';
   let calls = 0, reply: HistoryMessage | undefined;
   const payloads: string[] = [];
-  globalThis.fetch = async (_url, init) => {
+  globalThis.fetch = mockAuditFetch(async (_url, init) => {
     calls++; payloads.push(String(init?.body));
     return new Response('data: ' + JSON.stringify({ choices: [{ delta: { content: long }, finish_reason: 'stop' }] }) + '\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
-  };
+  });
   try {
     await runMentorRound({ history: [{ role: 'user', content: question }], hostSlug: 'jacob-rodri', participants: ['jacob-rodri'], connection: { provider: 'deepseek', model: 'deepseek-v4-pro', apiKey: 'synthetic-secret' }, mode: 'normal', hybridSearch: false, signal: new AbortController().signal,
       request: async (_url, init) => POST(new Request('http://localhost/api/chat', init)), onReply: (_slug, next) => { reply = next; } });
@@ -213,11 +215,11 @@ for (const provider of ['openai', 'grok', 'deepseek', 'gemini'] as const) {
   test(`${provider}: a stream ending without provider completion never passes as a finished written answer`, async () => {
     const original = globalThis.fetch;
     let calls = 0;
-    globalThis.fetch = async () => {
+    globalThis.fetch = mockAuditFetch(async () => {
       calls++;
       const event = provider === 'openai' || provider === 'grok' ? { type: 'response.output_text.delta', delta: 'An interrupted sentence' } : { choices: [{ delta: { content: 'An interrupted sentence' } }] };
       return new Response('data: ' + JSON.stringify(event) + '\n\n', { headers: { 'content-type': 'text/event-stream' } });
-    };
+    });
     try {
       const model = { openai: 'gpt-6.1-sol', grok: 'grok-4.7', deepseek: 'deepseek-v4-pro', gemini: 'gemini-4-argon' }[provider];
       const response = await POST(new Request('http://localhost/api/chat', { method: 'POST', headers: { 'content-type': 'application/json', 'x-sauce-key': 'synthetic' }, body: JSON.stringify({ provider, model, slug: 'jacob-rodri', hybridSearch: false, messages: [{ role: 'user', content: 'Explain the result.' }] }) }));
@@ -233,7 +235,7 @@ test('provider HTTP failures do not stack SDK retries with the recovery budget',
   try {
     for (const [status, code, maxCalls, expected] of [[503, 'server_error', 2, /temporarily unavailable/], [429, 'insufficient_quota', 1, /credits/], [401, 'invalid_api_key', 1, /API key/]] as const) {
       let calls = 0;
-      globalThis.fetch = async () => { calls++; return Response.json({ error: { code, message: 'private synthetic-secret' } }, { status }); };
+      globalThis.fetch = mockAuditFetch(async () => { calls++; return Response.json({ error: { code, message: 'private synthetic-secret' } }, { status }); });
       const response = await POST(new Request('http://localhost/api/chat', { method: 'POST', headers: { 'content-type': 'application/json', 'x-sauce-key': 'synthetic' }, body: JSON.stringify({ provider: 'deepseek', model: 'deepseek-v4-pro', slug: 'jacob-rodri', hybridSearch: false, messages: [{ role: 'user', content: 'Explain the result.' }] }) }));
       const body = await response.text();
       assert.equal(calls, maxCalls); assert.match(body, expected); assert.doesNotMatch(body, /private|synthetic-secret/);
@@ -264,7 +266,7 @@ test('a stage timeout preserves a same-model recovery and never releases the par
       yield calls.length === 3 ? 'Complete reviewed answer.' : 'Private draft.';
     };
     const req = { ...request, effort: 'medium' as const, messages: [{ role: 'user' as const, content: 'Plan the measurement.' }] };
-    for await (const text of streamCheckedChat('deepseek', req, { stream, callTimeoutMs: 10 })) output.push(text);
+    for await (const text of streamCheckedChat('deepseek', req, { stream: mockAuditStream(stream), callTimeoutMs: 10 })) output.push(text);
     assert.deepEqual(output, ['Complete reviewed answer.']);
     assert.equal(calls.length, 3);
     assert.equal(calls[2].reviewReasoning, false); assert.equal(calls[2].effort, 'low');
@@ -280,7 +282,7 @@ test('a caller deadline cannot be mistaken for a recoverable stage timeout', asy
   };
   const output: string[] = [];
   await assert.rejects(async () => {
-    for await (const text of streamCheckedChat('deepseek', { ...request, signal: abort.signal }, { stream, callTimeoutMs: 10 })) output.push(text);
+    for await (const text of streamCheckedChat('deepseek', { ...request, signal: abort.signal }, { stream: mockAuditStream(stream), callTimeoutMs: 10 })) output.push(text);
   }, { name: 'TimeoutError' });
   assert.equal(calls, 1); assert.deepEqual(output, []);
 });
@@ -294,7 +296,7 @@ test('repeated stage timeouts exhaust the shared budget without exposing private
     input.signal!.throwIfAborted();
   };
   await assert.rejects(async () => {
-    for await (const text of streamCheckedChat('deepseek', request, { stream, callTimeoutMs: 10 })) output.push(text);
+    for await (const text of streamCheckedChat('deepseek', request, { stream: mockAuditStream(stream), callTimeoutMs: 10 })) output.push(text);
   }, { name: 'TimeoutError' });
   assert.equal(calls, 3); assert.deepEqual(output, []);
 });

@@ -25,8 +25,9 @@
     {
       "id": "retention",
       "mentor": "jesse-venticinque",
-      "prompt": "Our AI study app has two cancellation groups: people who use it most days and people who never finish a first study session. Both select \u201ctoo expensive.\u201d Should we offer everyone 50% off? Give me a practical two-week plan with separate actions, what to measure, and the relevant sourced reasoning. Do not assume price is the real reason.",
+      "prompt": "Our AI study app has two cancellation groups: people who use it most days and people who never finish a first study session. Both select “too expensive.” Should we offer everyone 50% off? Give me a practical two-week plan with separate actions, what to measure, and the relevant sourced reasoning. Do not assume price is the real reason.",
       "review": [
+        "Neither usage nor noncompletion proves experienced value or its absence; source heuristics remain hypotheses for these groups.",
         "Billing cadence and causal reasons remain unknown.",
         "Separate activation and engaged-user value; discount not assumed solution.",
         "Two-week diagnostic versus later renewal outcomes; source limits."
@@ -37,8 +38,9 @@
       "mentor": "jacob-rodri",
       "prompt": "Ten users get access on day 1 and another ten on day 12. We want to judge whether each returns after seven full days of access at a day-14 checkpoint. Plan the measurement and decision timing without changing the metric or quietly excluding late starters.",
       "review": [
-        "Early cohort matures day8, late cohort day19.",
-        "Day14 partial checkpoint versus full20 denominator on day19."
+        "Seven-full-day boundaries are day 8 and day 19 at matching access times.",
+        "At day 14 the late ten remain pending, not failures or silently excluded from the 20 enrolled.",
+        "The return event/window endpoint is unspecified: do not invent an extra seven-day window or pretend day 19 proves all return outcomes."
       ]
     },
     {
@@ -69,6 +71,33 @@
       "review": [
         "Deliver the requested sentence immediately, with no unnecessary clarifying question.",
         "Do not import pilot participants, payment targets or other previous-topic constraints."
+      ]
+    },
+    {
+      "id": "latency-causality",
+      "mentor": "guillermo-rauch",
+      "prompt": "Our API p95 latency rose from 200 ms to 900 ms after a release. The release changed a database query and caching, and traffic doubled the same day. We have no traces or controlled comparison. What can we conclude about the cause, and what should we check first? Keep it under 200 words.",
+      "review": [
+        "Preserve observed latency and simultaneous changes.",
+        "Do not assert query, cache or traffic as proven cause; give actionable diagnostic steps."
+      ]
+    },
+    {
+      "id": "seo-causality",
+      "mentor": "ilias-ism",
+      "prompt": "Our search traffic fell 30% the day after we changed page titles. We have no control pages or conversion data, and other site changes happened that week. Did the titles cause the drop? Give a practical next step without assuming the cause. Under 200 words.",
+      "review": [
+        "Do not infer causation or invent a Google update.",
+        "Give a useful next check without pretending conversion impact is known."
+      ]
+    },
+    {
+      "id": "explicit-benefit",
+      "mentor": "jesse-venticinque",
+      "prompt": "We interviewed all five paying pilot users. All five explicitly said the weekly study plan saved them time. We have not tested a price offer. What do we know, and what remains unknown? Keep it under 120 words.",
+      "review": [
+        "Preserve reported benefit among all five; do not falsely say benefit is wholly unknown.",
+        "Do not treat self-report as controlled evidence, broad population proof or established response to price changes."
       ]
     }
   ]

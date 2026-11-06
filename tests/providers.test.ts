@@ -1,3 +1,4 @@
+import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { POST as modelsRoute } from '../src/app/api/models/route';
@@ -14,11 +15,11 @@ for(const provider of ['gemini','grok'] as const){
  test(`${provider}: model discovery targets the right host, authenticates, ranks and excludes non-chat models`,async()=>{
   const original=globalThis.fetch;
   let target='',auth='';
-  globalThis.fetch=async(url,init)=>{
+  globalThis.fetch=mockAuditFetch(async(url,init)=>{
    target=String(url);auth=new Headers(init?.headers).get('authorization')??'';
    const ids=provider==='gemini'?['models/gemini-3.8-flash','gemini-embedding-001','gemini-4-argon','gemini-3.8-flash-tts','gemini-nano-banana-2.1']:['grok-imagine-image','grok-4.7','grok-voice'];
    return Response.json({object:'list',data:ids.map(id=>({id,object:'model',created:0,owned_by:provider}))});
-  };
+  });
   try {
    const res=await modelsRoute(request(provider));
    assert.equal(res.status,200);assert.equal(res.headers.get('cache-control'),'no-store');
@@ -31,7 +32,7 @@ for(const provider of ['gemini','grok'] as const){
  test(`${provider}: screenshot follow-ups preserve context, route to the provider and ignore reasoning-only deltas`,async()=>{
   const original=globalThis.fetch;
   let target='',auth='',sent:Record<string,unknown>={};
-  globalThis.fetch=async(url,init)=>{
+  globalThis.fetch=mockAuditFetch(async(url,init)=>{
    target=String(url);auth=new Headers(init?.headers).get('authorization')??'';sent=JSON.parse(String(init?.body));
    const events=provider==='gemini'?[
     {choices:[{delta:{reasoning_content:'private reasoning'}}]},
@@ -42,7 +43,7 @@ for(const provider of ['gemini','grok'] as const){
     {type:'response.completed',response:{status:'completed'}},
    ];
    return new Response(events.map(e=>'data: '+JSON.stringify(e)+'\n\n').join('')+'data: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
-  };
+  });
   try {
    const model=provider==='gemini'?'gemini-4-argon':'grok-4.7';
    const body={provider,model,slug:'ilias-ism',mode:'normal',messages:[{role:'user',content:'',images:[image]},{role:'assistant',content:'One call to action.'},{role:'user',content:'What should I test?'}]};
@@ -71,7 +72,7 @@ for(const provider of ['gemini','grok'] as const){
   ];
   try {
    for(const variant of variants){
-    globalThis.fetch=async()=>Response.json({error:variant.error},{status:variant.status});
+    globalThis.fetch=mockAuditFetch(async()=>Response.json({error:variant.error},{status:variant.status}));
     const res=await modelsRoute(request(provider));
     assert.equal(res.status,401);
     const body=await res.text();assert.match(body,/API key was rejected/);assert.ok(!body.includes(key));
@@ -82,11 +83,11 @@ for(const provider of ['gemini','grok'] as const){
  test(`${provider}: cancelling a generation propagates to the provider request`,async()=>{
   const original=globalThis.fetch;
   let receivedSignal:AbortSignal|null|undefined;
-  globalThis.fetch=async(_url,init)=>{
+  globalThis.fetch=mockAuditFetch(async(_url,init)=>{
    receivedSignal=init?.signal;
    if(init?.signal?.aborted) throw new DOMException('Aborted','AbortError');
    return new Promise((_resolve,reject)=>init?.signal?.addEventListener('abort',()=>reject(new DOMException('Aborted','AbortError')),{once:true}));
-  };
+  });
   try {
    const abort=new AbortController();
    const stream=streamChat(provider,{apiKey:key,model:provider==='gemini'?'gemini-4-argon':'grok-4.7',persona:'Persona',mode:'Normal',effort:'low',messages:[{role:'user',content:'Hello'}],signal:abort.signal});

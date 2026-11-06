@@ -1,4 +1,0 @@
-/** Focused checks in addition to the shared evidence policy; no separate generated ledger. */
-export const PLANNING_REVIEW_GUIDANCE = `PLANNING CHECK
-Keep each population, denominator, event and elapsed interval tied to its original definition. Recalculate from actual starts; a minimum waiting period does not specify an additional observation window. If an endpoint or event is undefined, leave that part unresolved and ask, while giving the timing already supported.
-Carry people, budget and time through dependencies without inventing more. Compare actuals with existing targets before proposing new targets. State any shortfall and the constraint that must change. Label proposed decision gates, preserve subgroup versus whole-cohort rates, and include change/inconclusive for mixed or insufficient outcomes. Apply these checks to the complete final answer, including visuals and follow-ups.`;

@@ -1,3 +1,4 @@
+import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { videoSampleTimes, videoForRequest, videoEvidence, MAX_VIDEO_FRAME_BYTES, VIDEO_REVIEW_TYPES, type VideoAttachment } from '../src/lib/video-types';
@@ -78,7 +79,7 @@ test('text-only model rejects video without reaching provider',async()=>{
 for(const provider of ['anthropic','openai','deepseek','gemini','grok'] as const) {
  test(`${provider}: video review routes preserve persona, mode, evidence and feedback-only scope`,async()=>{
   const original=globalThis.fetch;let payload='';
-  globalThis.fetch=async(_url,init)=>{
+  globalThis.fetch=mockAuditFetch(async(_url,init)=>{
    payload=String(init?.body);
    const events=provider==='anthropic' ? [
     {type:'message_start',message:{id:'test',type:'message',role:'assistant',model:'claude-opus-5-5',content:[],stop_reason:null,stop_sequence:null,usage:{input_tokens:1,output_tokens:0}}},
@@ -89,7 +90,7 @@ for(const provider of ['anthropic','openai','deepseek','gemini','grok'] as const
    : [{choices:[{delta:{content:'Keep the readable product screen.'},finish_reason:'stop'}]}];
    const sse=events.map(e=>(provider==='anthropic'&&'type' in e?'event: '+e.type+'\n':'')+'data: '+JSON.stringify(e)+'\n\n').join('')+(['deepseek','gemini'].includes(provider)?'data: [DONE]\n\n':'');
    return new Response(sse,{headers:{'content-type':'text/event-stream'}});
-  };
+  });
   try{
    const model={anthropic:'claude-opus-5-5',openai:'gpt-6-astra',deepseek:'deepseek-flash',gemini:'gemini-4-argon',grok:'grok-4.7'}[provider];
    for(const slug of ['julia-pintar','adapty','matt-epstein']) for(const [index,mode] of MODES.entries()) {
@@ -115,10 +116,10 @@ for(const provider of ['anthropic','openai','deepseek','gemini','grok'] as const
 
 test('paywall screenshots and text-only pricing questions receive secondary context without changing persona',async()=>{
  const original=globalThis.fetch;let payload='';
- globalThis.fetch=async(_url,init)=>{
+ globalThis.fetch=mockAuditFetch(async(_url,init)=>{
   payload=String(init?.body);
   return new Response('data: {"choices":[{"delta":{"content":"Review ready."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
- };
+ });
  try {
   for(const images of [[image],undefined]) {
    const response=await POST(request({provider:'deepseek',model:'deepseek-flash',slug:'marc-louvion',mode:'roast',messages:[{role:'user',content:'What should I change about my subscription pricing?',images}]}));

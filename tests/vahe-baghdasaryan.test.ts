@@ -1,3 +1,4 @@
+import { mockAuditFetch } from './helpers/claim-audit';
 import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -56,7 +57,7 @@ test('Vahe source retrieval preserves dated evidence and separates funding from 
 test('Vahe visual reviews keep his own expertise, mode and shared policy priorities', async () => {
   const original = globalThis.fetch;
   let payload: { messages: { role: string; content: unknown }[] };
-  globalThis.fetch = async (url, init) => {
+  globalThis.fetch = mockAuditFetch(async (url, init) => {
     if (String(url).startsWith('https://developer.apple.com/')) throw new Error('isolated test: use checked fallback');
     const incoming = JSON.parse(String(init?.body));
     const incomingSystem = incoming.messages.find((m: { role: string }) => m.role === 'system').content as string;
@@ -67,7 +68,7 @@ test('Vahe visual reviews keep his own expertise, mode and shared policy priorit
       assert.ok(draftSystem.includes(reference.mode), 'Review retains the complete original mode as reference');
     } else payload = incoming; // Delivery-order assertions below apply to the original author prompt.
     return new Response('data: {"choices":[{"delta":{"content":"Keep the clear benefit. Test the offer against cohort revenue."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
-  };
+  });
   const image = { id: 'screen', name: 'paywall.png', mediaType: 'image/png', dataUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=' };
   try {
     const response = await POST(new Request('http://localhost/api/chat', {

@@ -1,3 +1,4 @@
+import { mockAuditStream } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { conversationEvidence, conversationEvidenceContext, withConversationEvidence, UNCERTAINTY_GUIDANCE } from '../src/lib/conversation-evidence';
@@ -56,7 +57,7 @@ test('all reviewed providers retain original guest provenance on a question with
     };
     const req: ChatRequest = { apiKey: 'synthetic-only', model: 'synthetic-model', persona: 'Mentor', mode: 'Normal', effort: 'low',
       messages: mentorContext(original, 'marc-louvion', 'marc-louvion') };
-    for await (const _ of streamCheckedChat(provider, req, { originalConversation: original, stream: fake })) { /* no provider network */ }
+    for await (const _ of streamCheckedChat(provider, req, { originalConversation: original, stream: mockAuditStream(fake) })) { /* no provider network */ }
     assert.equal(calls.length, 2);
     const packet = JSON.parse(calls[1].context!.match(/<conversation_evidence>\n([\s\S]*?)\n<\/conversation_evidence>/)![1]);
     assert.equal(packet.turns[1].role, 'assistant');

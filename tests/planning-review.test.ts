@@ -1,6 +1,7 @@
+import { mockAuditStream } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { PLANNING_REVIEW_GUIDANCE } from '../src/lib/planning-review';
+import { ANSWER_REVIEW } from '../src/lib/answer-review-policy';
 import { conversationEvidence, UNCERTAINTY_GUIDANCE } from '../src/lib/conversation-evidence';
 import { PLANNING_GUIDANCE } from '../src/lib/planning-guidance';
 import { streamCheckedChat, REVIEW_TASK } from '../src/lib/answer-quality';
@@ -32,14 +33,14 @@ test('planning returns a reviewed ordinary answer on the selected model without 
     yield calls.length === 1 ? 'A draft to check.' : answer;
   };
   const output: string[] = [];
-  for await (const text of streamCheckedChat('deepseek', req, { stream, originalConversation: turns })) output.push(text);
-  assert.deepEqual(output, [answer]); assert.equal(calls.length, 2); assert.notEqual(calls[1].fastJson, true); assert.equal(calls[1].reviewReasoning, true);
+  for await (const text of streamCheckedChat('deepseek', req, { stream: mockAuditStream(stream), originalConversation: turns })) output.push(text);
+  assert.deepEqual(output, [answer]); assert.equal(calls.length, 2); assert.equal(calls[1].fastJson, true); assert.equal(calls[1].reviewReasoning, false);
   const content = calls[1].messages.at(-1)!.content;
   const review = JSON.parse(content.slice(content.indexOf('{')));
   assert.equal(review.originalQuestion, question);
   assert.deepEqual(JSON.parse(calls[1].context!.match(/<conversation_evidence>\n([\s\S]*?)\n<\/conversation_evidence>/)![1]), conversationEvidence(turns, question));
   assert.ok(content.startsWith(REVIEW_TASK));
-  assert.ok(content.includes(PLANNING_REVIEW_GUIDANCE));
+  assert.equal(calls[1].mode, ANSWER_REVIEW);
   assert.ok(!content.includes(req.apiKey));
 });
 
@@ -50,7 +51,7 @@ test('an infeasible request can be explained while direct arithmetic is still co
   const answer = '12 - 8 = 4 project hours per week. 4 × 2 = 8 available hours; 6 + 3 = 9 required hours. Both tasks cannot fit: there is a one-hour shortfall. Commit to migration and two hours of rollout, or explicitly change scope or deadline. No overtime is assumed.';
   const stream: typeof streamChat = async function* (_provider, input) { calls.push(input); yield calls.length === 1 ? '12 - 8 = 5 available hours per week.' : answer; };
   let output = '';
-  for await (const text of streamCheckedChat('deepseek', req, { stream })) output += text;
+  for await (const text of streamCheckedChat('deepseek', req, { stream: mockAuditStream(stream) })) output += text;
   assert.equal(output, answer); assert.equal(calls.length, 2);
   assert.match(calls[1].messages.at(-1)!.content, /arithmetic result is 4/);
 });
@@ -72,7 +73,7 @@ test('cost preview includes added review context and leaves unavailable DeepSeek
 });
 
 
-test('DeepSeek planning review uses bounded thinking while utility JSON stays fast and reasoning stays private', async () => {
+test('DeepSeek adapter supports bounded thinking and fast JSON while reasoning stays private', async () => {
   const original = globalThis.fetch;
   const bodies: Record<string, unknown>[] = [];
   globalThis.fetch = async (url, init) => {
