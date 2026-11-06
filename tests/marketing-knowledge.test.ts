@@ -51,7 +51,9 @@ test('Marcus workflows remain shared and available across website, voice, MCP an
   }
   for (const question of ['Fix my HTML meta tags', 'Organic Instagram audience research', 'Google Ads workflow automation', 'Apple Search Ads value rules', 'Why do users cancel after the trial?']) {
     assert.ok(!retrieveMarketingKnowledge(query(question, scenarios[0].question, 'An app running Meta ads')).some(n => n.id.startsWith('marcus-meta-')), question);
+    assert.ok(!selectAnswerVisuals(query(question, scenarios[0].question, 'An app running Meta ads')).some(v => v.id.startsWith('marcus-')), question);
   }
+  assert.ok(!selectAnswerVisuals(query('How do I find my first SaaS customers?')).some(v => v.id.startsWith('marcus-')));
   assert.ok(retrieveMarketingKnowledge(query('Tell me more', scenarios[1].question)).some(n => n.id === scenarios[1].sourceId));
   const response = await apiPost(new Request('http://localhost/api/integrations', {
     method: 'POST', headers: { 'Content-Type': 'application/json' },
