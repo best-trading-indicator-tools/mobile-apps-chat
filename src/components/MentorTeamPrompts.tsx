@@ -8,6 +8,10 @@ import styles from './MentorTeamPrompts.module.css';
 
 type Team = ReturnType<typeof websiteTeamPrompts>[number];
 
+function TeamArrow({ diagonal = false }: { diagonal?: boolean }) {
+  return <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round"><path d={diagonal ? 'M4 12 12 4M4 4h8v8' : 'M3 8h10M8 3l5 5-5 5'} /></svg>;
+}
+
 export function MentorTeamPrompts({ teams }: { teams: Team[] }) {
   const [selected, setSelected] = useState(teams[0].id);
   const panelId = useId();
@@ -29,7 +33,7 @@ export function MentorTeamPrompts({ teams }: { teams: Team[] }) {
           {teams.map((item, index) => <button key={item.id} type="button" aria-pressed={selected === item.id} aria-controls={panelId} onClick={() => setSelected(item.id)} className={styles.choice}>
             <span className={styles.choiceIndex} aria-hidden="true">0{index + 1}</span>
             <span className={styles.choiceCopy}><span>{item.label}</span><span className={styles.choiceDetail}>{item.people.map(person => person.name.split(' ')[0]).join(' + ')}</span></span>
-            <span className={styles.choiceArrow} aria-hidden="true">↗</span>
+            <span className={styles.choiceArrow}><TeamArrow /></span>
           </button>)}
         </div>
       </div>
@@ -40,19 +44,18 @@ export function MentorTeamPrompts({ teams }: { teams: Team[] }) {
           <h3>{team.question}</h3>
           <ul className={styles.people} aria-label="Mentors and their roles">
             {team.people.map((person, index) => <li key={person.slug} style={{ '--seat': index } as CSSProperties}>
-              <Avatar src={person.avatar} name={person.name} size={42} />
+              <Avatar src={person.avatar} name={person.name} size={42} className={styles.portrait} />
               <div><Link href={`/chat/${person.slug}`} prefetch={false}>{person.name}</Link><p>{team.roles[index]}</p></div>
-              <span className={styles.seatNumber} aria-hidden="true">0{index + 1}</span>
             </li>)}
           </ul>
-          <div className={styles.outcome}><span aria-hidden="true">↳</span><p>{team.outcome}</p></div>
+          <div className={styles.outcome}><span><TeamArrow /></span><p>{team.outcome}</p></div>
           <details className={styles.prompt}>
-            <summary>Read the chat prompt <span aria-hidden="true">+</span></summary>
+            <summary>Read the chat prompt <span aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round"><path d="M3 7h8M7 3v8" /></svg></span></summary>
             <p>{team.draft}</p>
           </details>
         </div>
         <div className={styles.action}>
-          <Link href={team.href} prefetch={false} className={styles.start}>Open this team <span aria-hidden="true">↗</span></Link>
+          <Link href={team.href} prefetch={false} className={styles.start}>Open this team <TeamArrow diagonal /></Link>
           <p>Add your context in chat.<br /> Review the draft before sending.</p>
         </div>
       </div>

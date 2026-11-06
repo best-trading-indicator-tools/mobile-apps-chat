@@ -56,6 +56,9 @@ Dave tried the first upload redesign and explicitly liked its layout and interac
 
 References inspected during the revision: https://www.revolut.com/business/ and https://robinhood.com/us/en/legend/. Use their clarity and product-led presentation as craft references, not prescribed aesthetics or assets. The user subsequently clarified: “maybe not finances, just do not slop ai design.”
 
+SAVED MENTOR-TEAM FEEDBACK FROM 6 NOVEMBER 2026
+Dave explicitly approved the mentor-team section's layout and six-goal selector, but called its colors and overall finish cheap rather than premium or sleek. Preserve that layout when refining it. The requested correction concerns surface colors, typography, borders, controls and overall craft, not a different information structure. Implementation direction for this revision: keep brand orange deliberate and limited; avoid brown-tinted selected cards, large peach/orange pill buttons and heavy outlined panels in this section. The graphite/neutral-white refinement is an implementation direction, not yet a user-approved visual benchmark.
+
 MANDATORY SECOND DESIGN PASS
 After implementation, revisit the original complaint and inspect the rendered result separately from coding it.
 - Does it now feel deliberately designed and materially better, rather than lightly recolored?
