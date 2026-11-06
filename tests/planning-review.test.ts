@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { planningEvidence, PLANNING_REVIEW_GUIDANCE } from '../src/lib/planning-review';
+import { PLANNING_REVIEW_GUIDANCE } from '../src/lib/planning-review';
+import { conversationEvidence, UNCERTAINTY_GUIDANCE } from '../src/lib/conversation-evidence';
 import { PLANNING_GUIDANCE } from '../src/lib/planning-guidance';
 import { streamCheckedChat } from '../src/lib/answer-quality';
 import { buildChatPrompt } from '../src/lib/chat-prompt';
@@ -13,11 +14,13 @@ const question = 'Assume exactly five people paid and no new recruitment. Plan t
 const turns = [{ role: 'user' as const, content: 'We offered the pilot to 12 qualified prospects.' }, { role: 'assistant' as const, content: 'A proposed target is 3 payments.' }, { role: 'user' as const, content: question }];
 
 test('review evidence preserves provenance and replaces appended lookup instructions with the original question', () => {
-  const evidence = planningEvidence([...turns.slice(0, 2), { role: 'user', content: question + '\nAppended web instructions.' }], question);
-  assert.deepEqual(evidence, turns.map((m, i) => ({ id: `turn-${i}`, role: m.role, text: m.content })));
-  const long = planningEvidence(Array.from({ length: 20 }, (_, i) => ({ role: 'user', content: `${i}: ` + 'x'.repeat(9000) })), question);
-  assert.ok(long.length <= 8 && long.reduce((sum, m) => sum + m.text.length, 0) <= 18000);
-  assert.equal(long.at(-1)?.text, question);
+  const evidence = conversationEvidence([...turns.slice(0, 2), { role: 'user', content: question + '\nAppended web instructions.' }], question);
+  assert.deepEqual(evidence.turns.map(({ id, role, text }) => ({ id, role, text })), turns.map((m, i) => ({ id: `turn-${i}`, role: m.role, text: m.content })));
+  assert.equal(evidence.turns[1].provenance, 'assistant-generated');
+  const long = conversationEvidence(Array.from({ length: 20 }, (_, i) => ({ role: 'user', content: `${i}: ` + 'x'.repeat(9000) })), question);
+  assert.ok(long.turns.length <= 10 && long.turns.reduce((sum, m) => sum + m.text.length, 0) <= 18000);
+  assert.equal(long.turns.at(-1)?.text, question);
+  assert.ok(long.omittedTurns > 0);
 });
 
 test('planning returns a reviewed ordinary answer on the selected model without a separate ledger or extra calls', async () => {
@@ -29,12 +32,14 @@ test('planning returns a reviewed ordinary answer on the selected model without 
     yield calls.length === 1 ? 'A draft to check.' : answer;
   };
   const output: string[] = [];
-  for await (const text of streamCheckedChat('deepseek', req, { stream, planningConversation: turns })) output.push(text);
+  for await (const text of streamCheckedChat('deepseek', req, { stream, originalConversation: turns })) output.push(text);
   assert.deepEqual(output, [answer]); assert.equal(calls.length, 2); assert.notEqual(calls[1].fastJson, true); assert.equal(calls[1].reviewReasoning, true);
   const content = calls[1].messages.at(-1)!.content;
   const review = JSON.parse(content.slice(content.indexOf('{')));
-  assert.deepEqual(review.planningEvidence, planningEvidence(turns, question));
-  assert.ok(content.startsWith(PLANNING_REVIEW_GUIDANCE));
+  assert.equal(review.originalQuestion, question);
+  assert.deepEqual(JSON.parse(calls[1].context!.match(/<conversation_evidence>\n([\s\S]*?)\n<\/conversation_evidence>/)![1]), conversationEvidence(turns, question));
+  assert.ok(content.startsWith(UNCERTAINTY_GUIDANCE));
+  assert.ok(content.includes(PLANNING_REVIEW_GUIDANCE));
   assert.ok(!content.includes(req.apiKey));
 });
 

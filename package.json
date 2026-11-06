@@ -21,7 +21,7 @@
     "pretest": "node scripts/build-blog.mjs",
     "security:check": "node --conditions=react-server --import tsx --test tests/key-security.test.ts tests/providers.test.ts tests/search-abuse.test.ts tests/web-lookup.test.ts tests/search-access-client.test.ts",
     "replies:check": "node --conditions=react-server --import tsx --test tests/reply-visuals.test.ts tests/chat-markdown.test.ts tests/source-post.test.ts",
-    "answers:check": "node --conditions=react-server --import tsx --test tests/answer-quality.test.ts tests/answer-recovery.test.ts tests/mentors.test.ts tests/app-profiles.test.ts tests/marketing-knowledge.test.ts tests/product-cases.test.ts tests/context-cost.test.ts tests/retrieval-coverage.test.ts tests/planning-review.test.ts",
+    "answers:check": "node --conditions=react-server --import tsx --test tests/answer-quality.test.ts tests/answer-recovery.test.ts tests/mentors.test.ts tests/app-profiles.test.ts tests/marketing-knowledge.test.ts tests/product-cases.test.ts tests/context-cost.test.ts tests/retrieval-coverage.test.ts tests/planning-review.test.ts tests/conversation-evidence.test.ts",
     "answers:evaluate": "node --conditions=react-server --import tsx scripts/evaluate-answer-quality.mts",
     "integrations:sync": "node scripts/build-blog.mjs && node --conditions=react-server --import tsx scripts/sync-integration-reference.mts",
     "integrations:check": "npm run integrations:sync -- --check && node --conditions=react-server --import tsx --test tests/integrations.test.ts tests/integration-sponsors.test.ts tests/team-starters.test.ts",

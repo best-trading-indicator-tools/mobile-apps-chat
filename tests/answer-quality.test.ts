@@ -57,8 +57,8 @@ test('an old relevant failed experiment outranks recent unrelated history and do
   assert.equal(relevantAppMemories(memories, 'Should I test annual pricing discounts?')[0].id, 'pricing');
   const profile = { ...emptyAppProfile(), name: 'Selected SaaS', memories, attachedScreenshots: [], screenshotNote: '' };
   const earlier: ChatTurn = { role: 'user', content: 'pricing', appContext: profile };
-  assert.equal(decisionContext([earlier, { role: 'user', content: 'What is next?' }]), '');
-  assert.equal(decisionContext([{ ...earlier, content: 'Use only this hypothetical business context, not my personal projects.' }]), '');
+  assert.ok(!decisionContext([earlier, { role: 'user', content: 'What is next?' }]).includes('<decision_context>'));
+  assert.ok(!decisionContext([{ ...earlier, content: 'Use only this hypothetical business context, not my personal projects.' }]).includes('<decision_context>'));
   const result = decisionContext([{ ...earlier, content: 'Should I test annual pricing discounts?' }]);
   assert.match(result, /No improvement/); assert.ok(!result.includes('TikTok'));
 });
