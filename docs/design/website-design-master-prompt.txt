@@ -59,6 +59,9 @@ References inspected during the revision: https://www.revolut.com/business/ and 
 SAVED MENTOR-TEAM FEEDBACK FROM 6 NOVEMBER 2026
 Dave explicitly approved the mentor-team section's layout and six-goal selector, but called its colors and overall finish cheap rather than premium or sleek. Preserve that layout when refining it. The requested correction concerns surface colors, typography, borders, controls and overall craft, not a different information structure. Implementation direction for this revision: keep brand orange deliberate and limited; avoid brown-tinted selected cards, large peach/orange pill buttons and heavy outlined panels in this section. The graphite/neutral-white refinement is an implementation direction, not yet a user-approved visual benchmark.
 
+SAVED WORKSPACE FEEDBACK FROM 6 NOVEMBER 2026
+Dave rejected the account/workspace page as ugly and dated, despite working Google sign-in. The large slogan, excessive space, stacked heavy panels and repeated explanatory copy did not meet his premium/sleek direction. Treat this as a product workspace: prioritize real products, tests and results; keep navigation compact and account access easy to find. The new sidebar, activity filters and smaller sign-in panel are an implementation response, not yet an approved visual benchmark. Preserve account, guest-storage and explicit-import behavior while refining presentation.
+
 MANDATORY SECOND DESIGN PASS
 After implementation, revisit the original complaint and inspect the rendered result separately from coding it.
 - Does it now feel deliberately designed and materially better, rather than lightly recolored?

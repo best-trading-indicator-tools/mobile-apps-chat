@@ -81,11 +81,11 @@ export function AccountSignIn({ next = "/workspace" }: { next?: string }) {
         void submit(sent);
       }}
     >
-      <h2>{sent ? "Check your inbox" : "Keep your next move."}</h2>
+      <h2>{sent ? "Check your inbox" : "Your work, everywhere."}</h2>
       <p>
         {sent
           ? "Open the sign-in link on this browser, or enter the code from your email. Your existing work stays on this device until you choose to import it."
-          : "Save your products and tests across devices. You can keep trying Sauce without an account."}
+          : "Sign in to keep your products and experiments in sync."}
       </p>
       {!sent && (
         <>
@@ -106,9 +106,11 @@ export function AccountSignIn({ next = "/workspace" }: { next?: string }) {
               {busy === "google" ? "Opening Google…" : "Continue with Google"}
             </span>
           </button>
-          <div className="ws-signin-divider">
-            <span>or</span>
-          </div>
+          {emailOpen && (
+            <div className="ws-signin-divider">
+              <span>or use your email</span>
+            </div>
+          )}
           {!emailOpen && (
             <button
               type="button"
@@ -207,7 +209,7 @@ export function AccountSignIn({ next = "/workspace" }: { next?: string }) {
         </p>
       )}
       <small>
-        No password needed. <a href="/trust">How Sauce handles your data</a>.
+        No password needed. <a href="/trust">Your data stays private.</a>
       </small>
     </form>
   );
