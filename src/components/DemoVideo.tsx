@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 
-const DEMO_SRC = "/demo/gimme-the-sauce-demo-v9.mp4";
+const DEMO_SRC = "/demo/gimme-the-sauce-demo-v10.mp4";
 
 export function DemoVideo() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -47,12 +47,12 @@ export function DemoVideo() {
             <button
               type="button"
               onClick={playDemo}
-              aria-label="Play the 65-second demo with music"
+              aria-label="Play the 48-second demo with music"
               className="pointer-events-auto inline-flex items-center justify-center gap-3 rounded-full border border-[#ff985d] bg-sauce text-sm font-semibold text-black transition hover:bg-[#ff8b54] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white max-sm:absolute max-sm:bottom-3 max-sm:right-3 max-sm:h-11 max-sm:w-11 sm:px-7 sm:py-4 sm:text-base"
             >
               <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5.5a1 1 0 0 1 1.5-.87l10 6.5a1 1 0 0 1 0 1.74l-10 6.5A1 1 0 0 1 8 18.5z" /></svg>
               <span className="hidden sm:inline">Play demo</span>
-              <span className="hidden border-l border-[#a03d12] pl-3 text-sm font-medium sm:inline">65 sec</span>
+              <span className="hidden border-l border-[#a03d12] pl-3 text-sm font-medium sm:inline">48 sec</span>
             </button>
           </div>
         )}

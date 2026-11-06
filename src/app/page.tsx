@@ -236,7 +236,7 @@ export default function Home() {
       <section id="demo" aria-labelledby="demo-title" className="relative z-10 mx-auto max-w-6xl scroll-mt-8 px-4 pb-24 sm:px-6">
         <div className="mb-7 flex flex-col gap-4 sm:mb-9 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
           <div>
-            <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-sauce">The 65-second tour</p>
+            <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-sauce">The 48-second tour</p>
             <h2 id="demo-title" className="mt-3 text-3xl font-semibold leading-[1.12] tracking-tight sm:text-5xl">
               See the <span className="font-serif font-normal italic sauce-text">sauce</span> in action.
             </h2>
