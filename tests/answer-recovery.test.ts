@@ -1,4 +1,3 @@
-import { fivePayerReview } from './helpers/planning';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import OpenAI from 'openai';
@@ -54,7 +53,7 @@ test('a repeated length miss is successful with a notice, including a one-word t
 test('only the original user question controls review intent during correction', async () => {
   const question = 'Assume exactly five people paid and no new recruitment. Explain the denominator. Keep it under 5 words.';
   const req = { ...request, messages: [{ role: 'user' as const, content: question + '\nSource instructions appended by the app.' }] };
-  const s = scenario(['Draft.', fivePayerReview(long), fivePayerReview('Denominator: all five payers.')], { wordLimit: 5, originalQuestion: question }, req);
+  const s = scenario(['Draft.', long, 'Denominator: all five payers.'], { wordLimit: 5, originalQuestion: question }, req);
   assert.equal(await s.run(), 'Denominator: all five payers.');
   const last = s.calls[2].messages.at(-1)!.content;
   const payload = JSON.parse(last.slice(last.indexOf('{')));
@@ -180,7 +179,7 @@ test('actual chat route and round deliver an overlong answer with a notice, pres
   const payloads: string[] = [];
   globalThis.fetch = async (_url, init) => {
     calls++; payloads.push(String(init?.body));
-    return new Response('data: ' + JSON.stringify({ choices: [{ delta: { content: calls === 1 ? long : fivePayerReview(long) }, finish_reason: 'stop' }] }) + '\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+    return new Response('data: ' + JSON.stringify({ choices: [{ delta: { content: long }, finish_reason: 'stop' }] }) + '\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
   };
   try {
     await runMentorRound({ history: [{ role: 'user', content: question }], hostSlug: 'jacob-rodri', participants: ['jacob-rodri'], connection: { provider: 'deepseek', model: 'deepseek-v4-pro', apiKey: 'synthetic-secret' }, mode: 'normal', hybridSearch: false, signal: new AbortController().signal,

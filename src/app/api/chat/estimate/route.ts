@@ -1,5 +1,5 @@
 import { needsPlanningReview } from '@/lib/planning-guidance';
-import { planningEvidence, PLANNING_REVIEW_PROTOCOL } from '@/lib/planning-review';
+import { planningEvidence, PLANNING_REVIEW_GUIDANCE } from '@/lib/planning-review';
 import { knowledgeQuery } from '@/lib/knowledge';
 import { estimateVoiceReply, VOICE_PRICE_DATE, VOICE_PRICE_SOURCES } from '@/lib/voice-cost';
 import { smallJson } from '@/lib/small-json';
@@ -26,7 +26,7 @@ export async function POST(request: Request) {
     const messages = cleanMessages(body.messages);
     const apple = { policy: snapshot, check: { status: 'fallback' as const, checkedAt: snapshot.fetchedAt, fetchedAt: snapshot.fetchedAt, sourceDate: snapshot.sourceDate } };
     const question = knowledgeQuery(messages).focus;
-    const planningBytes = needsPlanningReview(question) ? new TextEncoder().encode(PLANNING_REVIEW_PROTOCOL + JSON.stringify(planningEvidence(messages, question))).length : 0;
+    const planningBytes = needsPlanningReview(question) ? new TextEncoder().encode(PLANNING_REVIEW_GUIDANCE + JSON.stringify(planningEvidence(messages, question))).length : 0;
     const rows = participants.map(slug => {
       const founder = getFounder(slug)!;
       const prompt = buildChatPrompt(founder, messages, body.mode as string, participants, appleRulesApply(founder, messages) ? apple : null, (body.mediaCount as number) > 0, undefined, body.delivery === 'voice' ? 'voice' : undefined);

@@ -121,7 +121,7 @@ export async function POST(request: Request) {
     onThinking: () => markThinking(),
   };
   const deltas = free || body.delivery === 'voice' ? streamChat(provider, chatRequest)
-    : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), originalQuestion: knowledgeQuery(messages).focus, planningConversation: messages, onPlanningDiagnostics: counts => console.info(JSON.stringify({ marker: 'sauce_planning_health', version: 1, ...counts })), onChecking: () => { progress = 'checking'; markThinking(); }, onRepairing: () => { progress = 'repairing'; markThinking(); }, onNotice: notice => notices.push(notice) });
+    : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), originalQuestion: knowledgeQuery(messages).focus, planningConversation: messages, onChecking: () => { progress = 'checking'; markThinking(); }, onRepairing: () => { progress = 'repairing'; markThinking(); }, onNotice: notice => notices.push(notice) });
   // Reasoning can take minutes. Once it starts the provider has accepted the request, so stream progress now.
   const first = deltas.next();
   let started: IteratorResult<string> | "thinking";

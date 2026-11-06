@@ -1,4 +1,3 @@
-import { emptyPlanningReview } from './helpers/planning';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { answerFindings, answerReviewEvidence, streamCheckedChat } from '../src/lib/answer-quality';
@@ -147,7 +146,7 @@ test('requested library examples cannot be left anonymous by avoiding attributio
   const note = { title: 'Prototype validation', url: 'https://example.com/validation', author: 'Author', summary: 'Attention alone is not retention.', limits: 'Anecdotal.' };
   for (const question of ['Use library examples to design a validation plan.', 'Give me a practical retention plan with relevant sourced reasoning.', 'Explain the decision with citations.', 'Include references for the examples.']) {
     const req = { ...request, context: '<marketing_knowledge>\n' + JSON.stringify([note]) + '\n</marketing_knowledge>', messages: [{ role: 'user' as const, content: question }] };
-    const stream: typeof streamChat = async function* (_provider, input) { const answer = 'The prototype example had millions of views, which only proves attention. Interview people next.'; yield input.mode.includes('PLANNING OUTPUT CONTRACT') ? JSON.stringify(emptyPlanningReview(answer)) : answer; };
+    const stream: typeof streamChat = async function* () { yield 'The prototype example had millions of views, which only proves attention. Interview people next.'; };
     await assert.rejects(async () => { for await (const _ of streamCheckedChat('deepseek', req, { stream })) void _; }, (e: unknown) => e instanceof AnswerCheckError && e.kinds.includes('source'));
   }
 });
