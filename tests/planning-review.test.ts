@@ -67,7 +67,7 @@ test('cost preview includes added review context and leaves unavailable DeepSeek
 });
 
 
-test('DeepSeek planning review uses low thinking while utility JSON stays fast and reasoning stays private', async () => {
+test('DeepSeek planning review uses bounded thinking while utility JSON stays fast and reasoning stays private', async () => {
   const original = globalThis.fetch;
   const bodies: Record<string, unknown>[] = [];
   globalThis.fetch = async (url, init) => {
@@ -83,7 +83,7 @@ test('DeepSeek planning review uses low thinking while utility JSON stays fast a
       assert.equal(answer, 'Finished answer.');
     }
     assert.deepEqual(bodies[0].thinking, { type: 'enabled' });
-    assert.equal(bodies[0].reasoning_effort, 'low');
+    assert.equal(bodies[0].reasoning_effort, 'high');
     assert.equal(bodies[0].max_tokens, 16000);
     assert.deepEqual(bodies[1].thinking, { type: 'disabled' });
     assert.equal(bodies[1].reasoning_effort, undefined);
