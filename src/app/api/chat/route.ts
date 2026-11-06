@@ -13,7 +13,6 @@ import { streamCheckedChat } from '@/lib/answer-quality';
 import { retrieveHybrid } from '@/lib/search/retrieval';
 import { authorizeSearch } from '@/lib/search/access';
 import { knowledgeQuery } from '@/lib/knowledge';
-import { resolvedKnowledgeQuery } from '@/lib/knowledge-intent';
 
 export const maxDuration = 300;
 function error(message: string, status: number) {
@@ -113,7 +112,7 @@ export async function POST(request: Request) {
     onThinking: () => markThinking(),
   };
   const deltas = free || body.delivery === 'voice' ? streamChat(provider, chatRequest)
-    : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), originalQuestion: resolvedKnowledgeQuery(knowledgeQuery(messages)).focus, onChecking: () => { checking = true; } });
+    : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), originalQuestion: knowledgeQuery(messages).focus, onChecking: () => { checking = true; } });
   // Reasoning can take minutes. Once it starts the provider has accepted the request, so stream progress now.
   const first = deltas.next();
   let started: IteratorResult<string> | "thinking";

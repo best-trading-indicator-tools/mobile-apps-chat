@@ -4,7 +4,8 @@ import { parseReplyVisual } from './reply-visuals';
 import { splitReply } from './chat-followups';
 import { visibleWordCount } from './answer-guidance';
 import { knowledgeQuery } from './knowledge';
-import { knowledgeDecisionFacets, resolvedKnowledgeQuery } from './knowledge-intent';
+import { knowledgeDecisionFacets } from './knowledge-intent';
+import { AnswerCheckError } from './answer-errors';
 
 type Finding = { kind: 'length' | 'media' | 'source' | 'diagram' | 'arithmetic' | 'planning'; detail: string };
 const urls = (text: string) => [...text.matchAll(/https:\/\/[^\s<>"'\\)\]]+/g)].map(m => m[0].replace(/[.,;:]+$/, ''));
@@ -13,7 +14,7 @@ const normalized = (url: string) => { try { return new URL(url).href.replace(/\/
 /** Keep the original question and its selected evidence beside the draft, rather
  * than asking the reviewer to reconstruct them from a long persona prompt. */
 export function answerReviewEvidence(request: ChatRequest, originalQuestion?: string) {
-  const question = originalQuestion ?? resolvedKnowledgeQuery(knowledgeQuery(request.messages)).focus;
+  const question = originalQuestion ?? knowledgeQuery(request.messages).focus;
   let notes: { title: string; url: string; author: string; summary: string; limits: string; topics?: string[] }[] = [];
   try {
     const raw = request.context?.match(/<marketing_knowledge>\n([\s\S]*?)\n<\/marketing_knowledge>/)?.[1];
@@ -135,6 +136,6 @@ export async function* streamCheckedChat(provider: ProviderId, request: ChatRequ
   request.signal?.throwIfAborted();
   if (!final.trim()) throw new Error('The answer review returned no answer. Try again.');
   const unresolved = [...answerFindings(final, evidence, options.wordLimit), ...evidenceUseFindings(final, reviewEvidence, evidence)];
-  if (unresolved.length) throw new Error('The answer did not pass its length, calculation or source checks. Please retry; no unchecked draft was displayed.');
+  if (unresolved.length) throw new AnswerCheckError();
   yield final;
 }

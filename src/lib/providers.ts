@@ -1,4 +1,5 @@
 import { voiceTokenUsage, type TokenUsage } from './voice-cost';
+import { AnswerCheckError } from './answer-errors';
 import { MAX_MENTOR_OUTPUT_TOKENS } from "./request-cost";
 import "server-only";
 import Anthropic from "@anthropic-ai/sdk";
@@ -157,6 +158,7 @@ async function* streamCompletions(provider: "deepseek" | "gemini", req: ChatRequ
 
 // Turns SDK errors into a short message that's safe to show the user (never echoes the key).
 export function describeError(err: unknown): { status: number; message: string } {
+  if (err instanceof AnswerCheckError) return { status: 502, message: new AnswerCheckError().message };
   if (err instanceof IncompleteReplyError) return { status: 502, message: err.message };
   // Google and xAI can report invalid keys as HTTP 400, with different error shapes.
   const providerError = err instanceof OpenAI.APIError ? err.error : undefined;

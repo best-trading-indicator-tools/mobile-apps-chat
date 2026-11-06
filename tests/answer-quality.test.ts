@@ -10,6 +10,8 @@ import { getFounder } from '../src/lib/founders';
 import { cleanTeamRound, roundWordLimit, teamDeliveryContext } from '../src/lib/mentor-context';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import type { ChatRequest, streamChat } from '../src/lib/providers';
+import { describeError } from '../src/lib/providers';
+import { AnswerCheckError } from '../src/lib/answer-errors';
 import type { ChatTurn } from '../src/lib/chat-types';
 import { cleanMessages } from '../src/lib/chat-validation';
 import { executeIntegrationTool } from '../src/lib/integrations/tools';
@@ -157,6 +159,19 @@ test('review intent comes from the actual question, not appended profile or web-
   const payload = JSON.parse(calls[1].messages.at(-1)!.content.slice(calls[1].messages.at(-1)!.content.indexOf('{')));
   assert.equal(payload.originalQuestion, originalQuestion);
   assert.equal(payload.deterministicFindings.length, 0);
+});
+test('follow-up answer requirements do not inherit a prior source request from retrieval expansion', () => {
+  const req = { ...request, messages: [{ role: 'user' as const, content: 'Compare the evidence from the library for paid trials and onboarding.' }, { role: 'assistant' as const, content: 'Here are the cases.' }, { role: 'user' as const, content: 'What would change your mind? Keep it under 100 words.' }] };
+  const review = answerReviewEvidence(req);
+  assert.equal(review.question, req.messages.at(-1)!.content);
+  assert.equal(review.asksEvidence, false);
+  assert.deepEqual(review.required, []);
+});
+test('failed answer checks have a fixed explanation without exposing arbitrary error details', () => {
+  const err = new AnswerCheckError();
+  err.message += ' sensitive synthetic payload';
+  assert.deepEqual(describeError(err), { status: 502, message: new AnswerCheckError().message });
+  assert.ok(!describeError(new Error('sensitive synthetic payload')).message.includes('sensitive'));
 });
 test('a decision from randomized conversion rates must address uncertainty, unlike arithmetic alone', async () => {
   const question = 'Our randomized cohorts converted at 8% for $20 and 6% for $25. Should we keep the new price?';
