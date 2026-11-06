@@ -5,6 +5,7 @@ import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import sharp from 'sharp';
 import sources from '../content/research/marketing-knowledge.json';
+import qualityBaseline from '../content/research/mentor-quality-baseline.json';
 import shortFormArchive from '../content/research/shortformsavage-archive.json';
 import visualScenarios from '../content/research/founder-visual-scenarios.json';
 import visualProvenance from '../content/research/founder-visual-provenance.json';
@@ -19,6 +20,62 @@ import { KNOWLEDGE } from '../src/data/knowledge.generated';
 
 const query = (focus: string, previous = '', app = '') => ({ focus, previous, app });
 const video = 'https://x.com/victorgu0/status/2117693795076854052';
+
+test('Gessica Meta guidance leads relevant decisions across chat, voice and integrations', async () => {
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => d.sourceId.startsWith('gessica-meta-2026-'));
+  assert.equal(scenarios.length, 11);
+  assert.equal(getFounder('gessica-bicego'), undefined);
+  for (const scenario of scenarios) {
+    const expected = retrieveMarketingKnowledge(scenario.question);
+    assert.equal(expected[0]?.id, scenario.sourceId, scenario.question);
+    assert.equal(expected[0].recommendationPriority?.level, 'high');
+    assert.ok(expected[0].sourceSlides?.length);
+    assert.equal(expected[0].publishedAt, '2026-10-21');
+    assert.match(expected[0].coverage, /All 27 slides visually reviewed/);
+    assert.match(expected[0].limits, /not independently audited/);
+    assert.ok(JSON.stringify(expected).length <= 8000);
+    assert.equal(new Set(expected.map(note => note.url)).size, expected.length);
+    const search = await executeIntegrationTool('search_marketing_knowledge', { query: scenario.question }) as { sources: typeof expected };
+    assert.deepEqual(search.sources, expected);
+    for (const slug of ['marc-louvion', 'julia-pintar', 'karol-zdebel']) {
+      const host = await executeIntegrationTool('get_persona_context', { slug, question: scenario.question }) as { sourceNotes: { id: string }[]; sharedMarketing: { sources: typeof expected } };
+      assert.deepEqual(host.sharedMarketing.sources, expected);
+      assert.ok(!host.sourceNotes.some(note => note.id.startsWith('gessica-meta-2026-')));
+      for (const delivery of [undefined, 'voice'] as const) {
+        const web = buildChatPrompt(getFounder(slug)!, [{ role: 'user', content: scenario.question }], 'normal', [slug], null, false, undefined, delivery);
+        assert.ok(web.context.includes(JSON.stringify(expected[0])));
+        assert.match(web.context, /editorial preference does not upgrade evidence quality/);
+      }
+    }
+  }
+  const response = await apiPost(new Request('http://localhost/api/integrations', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ tool: 'search_marketing_knowledge', arguments: { query: scenarios[0].question } }),
+  }));
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).sources[0].id, scenarios[0].sourceId);
+});
+
+test('Meta editorial priority respects channel, current intent, source limits and context budget', () => {
+  for (const question of ['How should I run Facebook ads?', 'How should I run Instagram ads?', 'What does Gessica Bicego recommend?', 'ABO or CBO?']) {
+    assert.ok(retrieveMarketingKnowledge(question)[0]?.id.startsWith('gessica-meta-2026-'), question);
+  }
+  for (const question of ['Fix my HTML meta tags', 'Help me grow organically on Instagram', 'How do I scale Google Search ads?', 'How should I run Apple Search Ads?', 'Why are users cancelling after the trial?', 'My aborted build needs debugging', 'How do I hire a SaaS sales team?']) {
+    assert.ok(!retrieveMarketingKnowledge(query(question, 'How do I run Meta ads?', 'Fitness app scaling Meta ads')).some(note => note.id.startsWith('gessica-meta-2026-')), question);
+  }
+  const followup = retrieveMarketingKnowledge(query('Tell me more', 'Should I choose ABO or CBO for Meta ads?'));
+  assert.equal(followup[0]?.id, 'gessica-meta-2026-budget-control');
+  for (const budget of [0, 200, 1900, 3000, 5000, 8000]) {
+    const notes = retrieveMarketingKnowledge('Meta ads creative testing concepts and iterations', budget);
+    assert.ok(!notes.length || JSON.stringify(notes).length <= budget, `${budget}`);
+  }
+  const testing = sources.find(note => note.id === 'gessica-meta-2026-creative-testing')!;
+  assert.match(testing.summary, /different per-test cost without explaining/);
+  assert.match(testing.limits, /not significance thresholds/);
+  const measurement = sources.find(note => note.id === 'gessica-meta-2026-measurement')!;
+  assert.match(measurement.summary, /not an industry benchmark/);
+  assert.match(measurement.limits, /View-through does not prove causality/);
+});
 
 test('removed Jake Castillo remains a shared source without restoring his persona or voice', async () => {
   const { PERSONAS } = await import('../src/data/personas.generated');

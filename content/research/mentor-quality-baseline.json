@@ -4,7 +4,7 @@
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "sharedMarketing": {
     "reviewedAt": "2026-11-06",
-    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim. Added 42 app-case visuals from original publisher stills: articles and images inspected, native resolution and decoded pixels preserved, historical measurements distinguished from UX observations and model scenarios. No generated-answer evaluation. Added Ayo O’s November 3 TikTok breakdown: complete narration transcribed locally and read, sampled video panels inspected; underlying reverse-engineering claims not independently reproduced. Original-source review is distinct from technical validation. Added Short Form Savages as a shared source, not a persona: Grok discovery through Chrome, timeline and date-bounded X searches yielded 635 of 647 displayed posts. All IDs, authors and full texts resolved through the public FxTwitter mirror; the catalog retains bounded excerpts and 34 notes were reviewed from full text. Attached media, creator profiles, reach and revenue claims were not independently reviewed. Twelve displayed posts remain uncollected; no exhaustive archive or generated-answer evaluation is claimed. Restored ten previously reviewed Jake Castillo source notes from repository history as shared influencer/app-marketing research. Original check dates, source summaries and text-only or partial-excerpt limits are preserved. No fresh source review, full-media review or generated-answer evaluation is claimed; his persona and likeness/voice assets remain removed. November 5: EP public knowledge-base section syntheses checked against the site and download; all eight chapters represented, original X posts unavailable. Six new retrieval scenarios; no generated-answer review claimed. Added 44 App Mafia background notes: 41 substantive videos and three assignments, discovered through the authenticated Chrome extension. Platform captions were captured for 42 videos including the intro; most lessons received systematic caption sampling with expanded relevant passages, not exhaustive video or visual review. Selected lessons were read across their captions, and the incomplete attribution lesson was transcribed locally in full and read. Development and the old tech-stack lesson were excluded. Corrupt captions and unsupported mechanics are not adopted. No generated-answer evaluation.",
+    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim. Added 42 app-case visuals from original publisher stills: articles and images inspected, native resolution and decoded pixels preserved, historical measurements distinguished from UX observations and model scenarios. No generated-answer evaluation. Added Ayo O’s November 3 TikTok breakdown: complete narration transcribed locally and read, sampled video panels inspected; underlying reverse-engineering claims not independently reproduced. Original-source review is distinct from technical validation. Added Short Form Savages as a shared source, not a persona: Grok discovery through Chrome, timeline and date-bounded X searches yielded 635 of 647 displayed posts. All IDs, authors and full texts resolved through the public FxTwitter mirror; the catalog retains bounded excerpts and 34 notes were reviewed from full text. Attached media, creator profiles, reach and revenue claims were not independently reviewed. Twelve displayed posts remain uncollected; no exhaustive archive or generated-answer evaluation is claimed. Restored ten previously reviewed Jake Castillo source notes from repository history as shared influencer/app-marketing research. Original check dates, source summaries and text-only or partial-excerpt limits are preserved. No fresh source review, full-media review or generated-answer evaluation is claimed; his persona and likeness/voice assets remain removed. November 5: EP public knowledge-base section syntheses checked against the site and download; all eight chapters represented, original X posts unavailable. Six new retrieval scenarios; no generated-answer review claimed. Added 44 App Mafia background notes: 41 substantive videos and three assignments, discovered through the authenticated Chrome extension. Platform captions were captured for 42 videos including the intro; most lessons received systematic caption sampling with expanded relevant passages, not exhaustive video or visual review. Selected lessons were read across their captions, and the incomplete attribution lesson was transcribed locally in full and read. Development and the old tech-stack lesson were excluded. Corrupt captions and unsupported mechanics are not adopted. No generated-answer evaluation. Added Gessica Bicego’s Meta UA in 2026 deck: all 27 slides visually read in Figma Slides, including visible relevant presenter notes, on November 6. Eleven shared topic notes preserve spend conditions, illustrative figures and inconsistent creative-testing assumptions. High editorial priority is scoped to Meta ads. No recording, underlying analytics or generated-answer evaluation.",
     "decisions": [
       {
         "sourceId": "victor-guo-viral-formats-2026-11-03",
@@ -1093,6 +1093,105 @@
         "question": "How can I use Reddit marketing for community validation and early customers?",
         "guidance": "Learn the community’s problems and participate transparently under its rules, disclosing the app relationship.",
         "answerBoundary": "The source’s disguised promotions, invented recommenders and ban evasion are cautions, not recommended tactics. Shared background knowledge must not become invented mentor experience."
+      },
+      {
+        "sourceId": "gessica-meta-2026-spend-ladder",
+        "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+        "sourceTitle": "Gessica Bicego: Meta ads strategy: choose the playbook by monthly spend",
+        "sourceSection": "Slides 2, 26",
+        "question": "What Meta ads strategy fits each monthly spend stage?",
+        "guidance": "Sauce synthesis: Identify monthly spend, CPA, business model and measurement maturity before choosing a Meta playbook. Use the matching tier as a starting point and adjust to the account’s observed economics.",
+        "answerBoundary": "Budget bands are the speaker’s operating heuristics, not Meta eligibility requirements or proven breakpoints. Do not impose the large-account structure or creative quota on a small advertiser. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience."
+      },
+      {
+        "sourceId": "gessica-meta-2026-campaign-types",
+        "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+        "sourceTitle": "Gessica Bicego: Meta campaign types: redirect, AEM, SKAN and web quiz",
+        "sourceSection": "Slides 7, 26",
+        "question": "For Meta ads should I use redirect, AEM, SKAN or a web quiz?",
+        "guidance": "Sauce synthesis: Compare available campaign paths on measured paid-user economics; concentrate a small budget in the strongest validated direction. Treat redirect as a strong candidate, then test diversification when spend supports it.",
+        "answerBoundary": "The 80% allocation is self-reported, not a recommended mandatory split. SKAN and quiz comments are not platform-wide verdicts. Verify current implementation and account availability separately. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience."
+      },
+      {
+        "sourceId": "gessica-meta-2026-account-structure",
+        "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+        "sourceTitle": "Gessica Bicego: Meta account structure: consolidation, segmentation and partnership ads",
+        "sourceSection": "Slides 8, 9, 26",
+        "question": "How should I structure Meta campaigns and ad sets as spend grows, including partnership ads?",
+        "guidance": "Sauce synthesis: Consolidate until each proposed split can receive a useful testing budget. Add segmentation only for a concrete learning or delivery need; test authorized partnership ads separately when appropriate.",
+        "answerBoundary": "No comparative experiment establishes one best structure. Partnership-ad permissions and commercial terms are not supplied, and the source does not authorize using another party’s account or content. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience."
+      },
+      {
+        "sourceId": "gessica-meta-2026-budget-control",
+        "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+        "sourceTitle": "Gessica Bicego: Meta ABO versus CBO: control allocation or let Meta distribute budget",
+        "sourceSection": "Slides 10, 26",
+        "question": "Should I choose ABO or CBO for Meta ads budget allocation?",
+        "guidance": "Sauce synthesis: Choose ABO when the decision requires explicit budget control; compare CBO when a constrained budget covers several directions. Make the control-versus-allocation tradeoff explicit.",
+        "answerBoundary": "This is a practitioner preference, not a controlled proof that ABO beats CBO. Do not convert the audience warm-up statements into endorsed conclusions. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience."
+      },
+      {
+        "sourceId": "gessica-meta-2026-optimization",
+        "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+        "sourceTitle": "Gessica Bicego: Meta max conversions, ROAS, predicted LTV and bid caps",
+        "sourceSection": "Slides 11, 12",
+        "question": "Meta max conversions buys cheap trials in our mixed trial and purchase event. Should we test ROAS value optimization?",
+        "guidance": "Sauce synthesis: Check whether the event rewards volume or economic value. For mixed trial/purchase flows, test a calibrated expected-proceeds signal against downstream net revenue and paid conversion; distinguish forecasts from realized proceeds.",
+        "answerBoundary": "The spend shares and gaming revenue concentration are illustrations from her practice, not benchmarks. Estimated trial values require calibration. Bid-cap warnings are not a prohibition or a guaranteed delivery outcome. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience."
+      },
+      {
+        "sourceId": "gessica-meta-2026-signal-engineering",
+        "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+        "sourceTitle": "Gessica Bicego: Meta signal engineering: product-market fit before custom events",
+        "sourceSection": "Slides 13",
+        "question": "When should I use Meta custom signal engineering instead of a qualified trial event?",
+        "guidance": "Sauce synthesis: Validate the event against later paid subscriptions before using it as an optimization proxy. Start with the simplest economically meaningful event and add custom signals only for a measured limitation.",
+        "answerBoundary": "Correlation must be demonstrated on the app’s data. Do not infer a monthly period for the unqualified $1M figure or confuse an earlier event with proven customer value. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience."
+      },
+      {
+        "sourceId": "gessica-meta-2026-campaign-management",
+        "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+        "sourceTitle": "Gessica Bicego: Meta campaign management: budget changes, cadence and value rules",
+        "sourceSection": "Slides 14, 15, 26",
+        "question": "How often should I change Meta campaign budgets and use placement value rules?",
+        "guidance": "Sauce synthesis: Set a review cadence and spending guardrails proportionate to risk. Diagnose changes with comparable windows before intervening. Use value-rule segmentation only when the account has credible performance differences.",
+        "answerBoundary": "Twice weekly and 20% are operating preferences, not platform limits, safe-change guarantees or authorization to edit campaigns. Avoid reacting to small-sample noise. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience."
+      },
+      {
+        "sourceId": "gessica-meta-2026-measurement",
+        "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+        "sourceTitle": "Gessica Bicego: Meta attribution and incrementality: MMP, blended results and measurement by scale",
+        "sourceSection": "Slides 17, 18, 26",
+        "question": "Meta attribution disagrees with our MMP and blended results. How should we measure incrementality?",
+        "guidance": "Sauce synthesis: Compare attribution windows and denominators, then reconcile channel reports with paid cohorts and business totals. Design a geo test with a credible comparison and predeclared metric; use modeled asset ROAS only after validation.",
+        "answerBoundary": "The 20–40% gap is self-reported account experience. View-through does not prove causality. A country launch alone is not a controlled incrementality study; the comparison design is Sauce synthesis. The $5K/day boundary is a heuristic. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience."
+      },
+      {
+        "sourceId": "gessica-meta-2026-creative-testing",
+        "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+        "sourceTitle": "Gessica Bicego: Meta creative testing budget: concept costs, iterations and small-budget alternatives",
+        "sourceSection": "Slides 21, 22, 23, 26",
+        "question": "How many Meta creative concepts and iterations can my small testing budget afford?",
+        "guidance": "Sauce synthesis: Calculate testing budget divided by an explicitly chosen cost per concept, distinguish concepts from variants, and round down for a hard budget. Preserve the production/test capacity constraint and adapt the structure to a small budget.",
+        "answerBoundary": "These are illustrative planning assumptions, not significance thresholds or guaranteed success rates. The source’s rounded counts, changing test cost and closing-ladder mismatch must not become a universal formula. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience."
+      },
+      {
+        "sourceId": "gessica-meta-2026-creative-capacity",
+        "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+        "sourceTitle": "Gessica Bicego: Meta creative pipeline, fatigue and observed success rates",
+        "sourceSection": "Slides 20, 22",
+        "question": "How should I plan a Meta creative pipeline when winners fatigue and success rates vary?",
+        "guidance": "Sauce synthesis: Budget for production as well as delivery. Track concept-level successes, total tests, CPA and downstream value by period; investigate fatigue, creative quality and the test design before merely increasing output.",
+        "answerBoundary": "The success definition, account identity, spend by month and causal controls are absent. Do not treat the example as a benchmark or promise that more creative production will scale profit. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience."
+      },
+      {
+        "sourceId": "gessica-meta-2026-team",
+        "sourceUrl": "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026",
+        "sourceTitle": "Gessica Bicego: Meta acquisition team: creative and media-buying quality before headcount",
+        "sourceSection": "Slides 25, 26",
+        "question": "Should increasing Meta user acquisition spend mean hiring a bigger team?",
+        "guidance": "Sauce synthesis: Identify the bottleneck in creative strategy, production, buying or measurement before adding people. Improve capability and ownership where evidence shows a constraint.",
+        "answerBoundary": "This is an operating principle, not a demonstrated headcount-to-performance relationship or a fixed staffing prescription. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience."
       }
     ]
   },
