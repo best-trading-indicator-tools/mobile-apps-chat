@@ -34,7 +34,7 @@ test('X post references accept only exact public status paths and remove trackin
   }
 });
 
-test('X cards preserve citations, deduplicate aliases, respect streaming and bound mixed media', () => {
+test('every cited X post gets an inline card without consuming other media slots', () => {
   const id = '2083151437337333914';
   const text = `[Workflow](https://x.com/shortformsavage/status/${id})\n\n[Again][post]\n\n[post]: https://twitter.com/shortformsavage/status/${id}?s=20`;
   assert.deepEqual(cards(parse(text)), [{ type: 'x-post', url: `https://x.com/shortformsavage/status/${id}`, label: 'Workflow' }]);
@@ -43,9 +43,10 @@ test('X cards preserve citations, deduplicate aliases, respect streaming and bou
   assert.deepEqual(cards(parse(text, true)), []);
   assert.deepEqual(cards(parse('`https://x.com/a/status/20`\n\n```js\nhttps://x.com/a/status/20\n```\n\n<iframe src="https://x.com/a/status/20"></iframe>')), []);
   const many = Array.from({ length: 5 }, (_, i) => `[Post ${i}](https://x.com/a/status/${20 + i})`).join('\n\n');
-  assert.equal(cards(parse(many)).length, 2);
+  assert.equal(cards(parse(many)).length, 5);
   const mixed = `${many}\n\n![Image](https://images.example/a.png)\n\n[Video](https://youtu.be/${video})\n\n![Extra](https://images.example/b.png)`;
-  assert.equal(cards(parse(mixed)).length, 4);
+  assert.equal(cards(parse(mixed)).length, 8);
+  assert.equal(cards(parse(mixed)).filter(c => c.type === 'x-post').length, 5);
 });
 
 test('YouTube URLs accept watch, short, mobile, Shorts, live and embed forms, preserving valid timestamps only', () => {

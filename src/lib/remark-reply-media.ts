@@ -5,12 +5,12 @@ import { prettyReplyJson } from './reply-json';
 export type ReplyMedia = { type: 'youtube' | 'image' | 'x-post'; url: string; label: string };
 const plainText = (node: Nodes): string => 'value' in node ? node.value : 'children' in node ? node.children.map(plainText).join('') : '';
 
-/** Keep source links intact, adding bounded cards beside the paragraphs that cite them. */
+/** Add cards beside citations; X posts load near the viewport and stay inside chat. */
 export function remarkReplyMedia({ pending = false }: { pending?: boolean } = {}) {
   return (tree: Root) => {
     const definitions = new Map(tree.children.filter(n => n.type === 'definition').map(n => [n.identifier.toLowerCase(), n.url]));
     const seen = new Set<string>();
-    let videos = 0, images = 0, posts = 0, visuals = 0;
+    let videos = 0, images = 0, visuals = 0;
     function visit(node: Nodes, cards: ReplyMedia[]): void {
       if (node.type === 'code') {
         const language = node.lang?.toLowerCase();
@@ -36,21 +36,21 @@ export function remarkReplyMedia({ pending = false }: { pending?: boolean } = {}
         const label = (node.alt || 'Image reference').slice(0, 200);
         // Validate and bound image references before the renderer loads them automatically.
         Object.assign(node, { type: 'link', url: safe || '', children: [{ type: 'text', value: label }], data: undefined });
-        if (!pending && safe && images < 2 && seen.size < 4 && !seen.has(safe)) {
+        if (!pending && safe && images < 2 && images + videos < 4 && !seen.has(safe)) {
           seen.add(safe); images++; cards.push({ type: 'image', url: safe, label });
         }
         return;
       }
       if (node.type === 'link' || node.type === 'linkReference') {
         const video = youtubeReference(url);
-        if (!pending && video && videos < 2 && seen.size < 4 && !seen.has(video.id)) {
+        if (!pending && video && videos < 2 && images + videos < 4 && !seen.has(video.id)) {
           seen.add(video.id); videos++;
           const label = plainText(node).slice(0, 200);
           cards.push({ type: 'youtube', url: video.url, label: label && label !== url ? label : 'Referenced YouTube video' });
         }
         const post = xPostReference(url);
-        if (!pending && post && posts < 2 && seen.size < 4 && !seen.has(`x:${post.id}`)) {
-          seen.add(`x:${post.id}`); posts++;
+        if (!pending && post && !seen.has(`x:${post.id}`)) {
+          seen.add(`x:${post.id}`);
           const label = plainText(node).slice(0, 200);
           cards.push({ type: 'x-post', url: post.url, label: label && label !== url ? label : 'Referenced X post' });
         }
@@ -66,7 +66,7 @@ export function remarkReplyMedia({ pending = false }: { pending?: boolean } = {}
         && (node.children[0].type === 'link' || node.children[0].type === 'linkReference');
       const cards: ReplyMedia[] = [];
       visit(node, cards);
-      // These cards already include their source link; keep the inline viewing action first.
+      // Standalone citations are represented by their inline source card.
       const cardReplacesLink = (standaloneImage && cards.some(card => card.type === 'image')) || (standalonePost && cards.some(card => card.type === 'x-post'));
       return [...(cardReplacesLink ? [] : [node]), ...cards.map(media => ({ type: 'paragraph', children: [], data: {
         hName: 'div', hProperties: { 'data-reply-media': JSON.stringify(media) },

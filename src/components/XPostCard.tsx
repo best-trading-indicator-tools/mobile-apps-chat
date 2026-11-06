@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useId, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { xPostReference } from '@/lib/reply-visuals';
 import type { SourcePost, SourcePostMedia } from '@/lib/source-post';
 
@@ -10,7 +10,7 @@ function PostMedia({ media }: { media: SourcePostMedia[] }) {
   const item = media[index];
   if (!item) return null;
   return <div className="reply-post-media">
-    {failed ? <p className="reply-post-status" role="status">This attachment couldn’t load. The original post is linked below.</p>
+    {failed ? <p className="reply-post-status" role="status">This attachment couldn’t load.</p>
       : item.type === 'video' ? <video key={item.url} src={item.url} controls playsInline preload="none" poster={item.poster}
         width={item.width} height={item.height} aria-label={item.alt} onError={() => setFailed(true)}>
         Your browser couldn’t play this video.
@@ -27,15 +27,25 @@ function PostMedia({ media }: { media: SourcePostMedia[] }) {
   </div>;
 }
 
-export function XPostCard({ url, label }: { url: string; label: string }) {
+export function XPostCard({ url, label, anchorId }: { url: string; label: string; anchorId?: string }) {
   const reference = xPostReference(url);
   const id = reference?.id;
-  const panelId = useId();
-  const [expanded, setExpanded] = useState(false);
+  const cardRef = useRef<HTMLElement>(null);
+  const [visible, setVisible] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [result, setResult] = useState<{ id: string; post?: SourcePost; failed?: boolean }>();
   useEffect(() => {
-    if (!expanded || !id) return;
+    const card = cardRef.current;
+    if (!card) return;
+    if (typeof IntersectionObserver === 'undefined') { setVisible(true); return; }
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) { setVisible(true); observer.disconnect(); }
+    }, { rootMargin: '300px' });
+    observer.observe(card);
+    return () => observer.disconnect();
+  }, []);
+  useEffect(() => {
+    if (!visible || !id) return;
     const controller = new AbortController();
     fetch(`/api/source-post/${id}`, { credentials: 'omit', referrerPolicy: 'no-referrer', signal: controller.signal })
       .then(async response => {
@@ -45,22 +55,16 @@ export function XPostCard({ url, label }: { url: string; label: string }) {
         if (!controller.signal.aborted) setResult({ id, post });
       }).catch(() => { if (!controller.signal.aborted) setResult({ id, failed: true }); });
     return () => controller.abort();
-  }, [expanded, id, attempt]);
+  }, [visible, id, attempt]);
   if (!reference) return null;
   const current = result?.id === id ? result : undefined;
   const post = current?.post;
-  return <figure className="reply-media reply-post" aria-label={label}>
+  return <figure ref={cardRef} id={anchorId} className="reply-media reply-post" aria-label={label}>
     <figcaption className="reply-media-caption">
       <span className="reply-media-kind">X · Source post</span>
       <span className="reply-post-title">{label}</span>
-      <div className="reply-post-actions">
-        <button type="button" className="reply-post-toggle" aria-expanded={expanded} aria-controls={panelId} onClick={() => setExpanded(!expanded)}>
-          {expanded ? 'Hide post' : 'View post here'}
-        </button>
-        <a href={post?.url || reference.url} target="_blank" rel="noreferrer">Open original ↗</a>
-      </div>
     </figcaption>
-    {expanded && <div id={panelId} className="reply-post-body">
+    <div className="reply-post-body">
       {!current && <p className="reply-post-status" role="status">Loading source post…</p>}
       {current?.failed && <div className="reply-post-status" role="status">
         <p>This post couldn’t load here. It may be unavailable or temporarily blocked.</p>
@@ -74,9 +78,9 @@ export function XPostCard({ url, label }: { url: string; label: string }) {
           <time dateTime={post.publishedAt}>{new Date(post.publishedAt).toLocaleDateString('en', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}</time>
         </header>
         <p className="reply-post-text">{post.text}</p>
-        {post.truncated && <p className="reply-post-status">Long-post preview. The full text is available in the original.</p>}
+        {post.truncated && <p className="reply-post-status">X returned only a preview of this long post.</p>}
         <PostMedia media={post.media} />
       </>}
-    </div>}
+    </div>
   </figure>;
 }

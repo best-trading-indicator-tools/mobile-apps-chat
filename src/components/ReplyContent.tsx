@@ -1,13 +1,13 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useId, useMemo, useState } from 'react';
 import ReactMarkdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { referredMentor } from '@/lib/mentor-mentions';
 import type { Founder } from '@/lib/founders';
 import { remarkChatLayout } from '@/lib/chat-markdown';
 import { remarkReplyMedia, type ReplyMedia } from '@/lib/remark-reply-media';
-import { parseReplyVisual, publicMediaUrl, youtubeReference, type ReplyVisualSpec } from '@/lib/reply-visuals';
+import { parseReplyVisual, publicMediaUrl, youtubeReference, xPostReference, type ReplyVisualSpec } from '@/lib/reply-visuals';
 import { prettyReplyJson } from '@/lib/reply-json';
 import { XPostCard } from './XPostCard';
 
@@ -91,19 +91,22 @@ function ImageCard({ url, label }: { url: string; label: string }) {
   </figure>;
 }
 
-function MediaCard({ raw }: { raw: string }) {
+function MediaCard({ raw, replyId }: { raw: string; replyId: string }) {
   let media: ReplyMedia;
   try { media = JSON.parse(raw) as ReplyMedia; } catch { return null; }
   if (!media || typeof media.label !== 'string' || typeof media.url !== 'string') return null;
-  return media.type === 'youtube' ? <YoutubeCard key={media.url} {...media} /> : media.type === 'image' ? <ImageCard key={media.url} {...media} /> : media.type === 'x-post' ? <XPostCard key={media.url} {...media} /> : null;
+  return media.type === 'youtube' ? <YoutubeCard key={media.url} {...media} /> : media.type === 'image' ? <ImageCard key={media.url} {...media} /> : media.type === 'x-post' ? <XPostCard key={media.url} {...media} anchorId={`${replyId}-post-${xPostReference(media.url)?.id}`} /> : null;
 }
 
 export function ReplyContent({ text, pending = false, roster, onMentorClick }: {
   text: string; pending?: boolean; roster: Founder[]; onMentorClick: (mentor: Founder) => void;
 }) {
+  const replyId = useId();
   // Stable component identities preserve player/image state when the chat scrolls or rerenders.
   const components = useMemo<Components>(() => ({
         a: ({ href, children }) => {
+          const post = xPostReference(href);
+          if (post) return pending ? <span>{children}</span> : <a href={`#${replyId}-post-${post.id}`}>{children}</a>;
           const mentor = referredMentor(href, roster);
           if (!mentor) return <a href={href} target="_blank" rel="noreferrer">{children}</a>;
           return <button type="button" className="mentor-referral" aria-haspopup="dialog" title={`Invite ${mentor.name} to this chat`}
@@ -112,7 +115,7 @@ export function ReplyContent({ text, pending = false, roster, onMentorClick }: {
         // Defense in depth: media only comes from our validated cards, never raw Markdown image tags.
         img: ({ alt }) => <span>{alt}</span>,
         div: ({ node, children }) => typeof node?.properties['data-reply-media'] === 'string'
-          ? <MediaCard raw={node.properties['data-reply-media']} /> : <div>{children}</div>,
+          ? <MediaCard raw={node.properties['data-reply-media']} replyId={replyId} /> : <div>{children}</div>,
         pre: ({ node, children }) => {
           const code = node?.children.find(child => child.type === 'element' && child.tagName === 'code');
           if (code?.type === 'element' && Array.isArray(code.properties.className) && code.properties.className.includes('language-sauce-visual')) {
@@ -121,7 +124,7 @@ export function ReplyContent({ text, pending = false, roster, onMentorClick }: {
           }
           return <pre className={code?.type === 'element' && code.properties['data-reply-json'] ? 'reply-json' : undefined}>{children}</pre>;
         },
-      }), [pending, roster, onMentorClick]);
+      }), [pending, roster, onMentorClick, replyId]);
   return <div className="prose-chat reply-content">
     <ReactMarkdown skipHtml remarkPlugins={[remarkGfm, [remarkChatLayout, { splitLongParagraphs: !pending }], [remarkReplyMedia, { pending }]]}
       components={components}>{text}</ReactMarkdown>

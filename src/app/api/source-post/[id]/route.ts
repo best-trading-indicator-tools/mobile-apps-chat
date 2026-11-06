@@ -4,7 +4,7 @@ import { parseSourcePost, SOURCE_POST_ID } from '@/lib/source-post';
 /** Public post ID only. Incoming cookies, chat context and provider keys are never forwarded. */
 export async function GET(_request: Request, { params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const unavailable = (status: number) => Response.json({ error: 'This post is unavailable here. You can still open the original.' },
+  const unavailable = (status: number) => Response.json({ error: 'This post is unavailable here. Please try again later.' },
     { status, headers: { 'Cache-Control': 'no-store' } });
   if (!SOURCE_POST_ID.test(id)) return unavailable(400);
   try {
