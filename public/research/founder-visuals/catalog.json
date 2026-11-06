@@ -3946,7 +3946,18 @@
           "caption": "Photoroom lets visitors remove a background and download a result before deeper commitment."
         }
       ],
-      "publishedAt": "2026-01-12"
+      "publishedAt": "2026-01-12",
+      "activationTopics": [
+        "Photoroom",
+        "value before signup",
+        "free tool",
+        "background removal",
+        "aha moment",
+        "no login",
+        "account",
+        "registration",
+        "first useful result"
+      ]
     },
     {
       "id": "app-case-visual-photoroom-use-case-segments",

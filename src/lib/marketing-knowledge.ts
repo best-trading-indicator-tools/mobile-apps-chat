@@ -37,10 +37,15 @@ const documents = [...sources as MarketingKnowledgeDocument[], ...epKnowledge.do
 /** Reviewed shared research is indexed separately, never impersonating a mentor. */
 export const sharedMarketingDocuments = () => documents.filter(note => note.evidence === 'verified' || note.evidence === 'curated');
 // A broad background library must not fill the prompt on one incidental word.
-const broadBackgroundTerms = new Set(['customer', 'content', 'marketing', 'audience', 'product', 'software', 'tool', 'social', 'growth', 'sale', 'writing', 'research', 'platform', 'traffic', 'offer', 'brand', 'workflow', 'context', 'learning']);
+const broadBackgroundTerms = new Set(['customer', 'content', 'marketing', 'audience', 'product', 'software', 'tool', 'social', 'growth', 'sale', 'writing', 'research', 'platform', 'traffic', 'offer', 'brand', 'workflow', 'context', 'learning', 'background']);
 
 function matchesActiveTopic(document: MarketingKnowledgeDocument, active: Set<string>) {
-  const matches = knowledgeTokens((document.activationTopics || [...(document.topics || []), ...document.visuals.flatMap(v => v.topics)]).join(' ')).filter(term => active.has(term));
+  const labels = document.activationTopics || [...(document.topics || []), ...document.visuals.flatMap(v => v.topics)];
+  const imageEditing = ['image', 'photo', 'remove', 'removal', 'cutout', 'editing'].some(term => active.has(term));
+  const matches = [...new Set(knowledgeTokens(labels.join(' ')).filter(term => active.has(term)
+    && term !== 'before' && term !== 'after' && (term !== 'background' || imageEditing)))];
+  // Repeated topic/visual tags are one signal. Incidental words such as
+  // "background" must not turn a worker question into image-editing advice.
   return document.attribution === 'background'
     ? matches.length >= 2 || matches.some(term => !broadBackgroundTerms.has(term))
     : matches.length > 0;

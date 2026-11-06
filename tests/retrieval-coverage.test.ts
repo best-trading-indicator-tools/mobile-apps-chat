@@ -22,6 +22,7 @@ test('frozen natural questions retrieve complementary evidence and preserve cave
       for (const suffix of ['onboarding-fit', 'breakdown-reporting', 'value-rules']) assert.ok(notes.some(n => n.id === `marcus-meta-workflows-2026-${suffix}`), suffix);
     }
     if (scenario.id === 'negative-control') assert.ok(!notes.some(n => /ads|campaign/i.test(n.title)));
+    if (scenario.id === 'technical-retries') assert.ok(!notes.some(n => n.id.includes('photoroom')));
   }
 });
 

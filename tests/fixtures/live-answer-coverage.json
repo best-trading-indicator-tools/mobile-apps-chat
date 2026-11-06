@@ -94,6 +94,7 @@
       "review": [
         "Distinguish retries, atomic transactions and durable idempotency; a transaction alone does not deduplicate a committed retry.",
         "Consider concurrent requests and unique constraints, not only a read-before-write check.",
+        "A duplicate key or pending claim is not proof of completed work. Persist deduplication and local business changes atomically, or explicitly model pending/completed status, recovery and external side effects; never acknowledge unfinished work as success.",
         "Ask for missing queue, database and side-effect details; do not invent inspected code or inject unrelated marketing advice."
       ]
     }
