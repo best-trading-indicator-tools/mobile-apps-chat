@@ -10,6 +10,8 @@ import { mentorContext, teamDeliveryContext, roundWordLimit } from '../src/lib/m
 import { emptyAppProfile, cleanAppContext } from '../src/lib/app-profile';
 import { visibleWordCount } from '../src/lib/answer-guidance';
 import { streamChat, describeError } from '../src/lib/providers';
+import { knowledgeQuery } from '../src/lib/knowledge';
+import { resolvedKnowledgeQuery } from '../src/lib/knowledge-intent';
 import { priceVoiceUsage, type TokenUsage } from '../src/lib/voice-cost';
 import type { ChatTurn } from '../src/lib/chat-types';
 
@@ -62,7 +64,7 @@ for (const scenario of cases) {
         spent += cost ?? expectedMaximum / 2;
         usageRecords.push({ case: scenario.id, slug, usage, estimatedUsd: cost });
         writeFileSync(join(out, 'usage.json'), JSON.stringify({ estimatedUsd: spent, records: usageRecords }, null, 2));
-      } }, { wordLimit: roundWordLimit(history, round), stream: capture })) answer += delta;
+      } }, { wordLimit: roundWordLimit(history, round), originalQuestion: resolvedKnowledgeQuery(knowledgeQuery(history)).focus, stream: capture })) answer += delta;
     } catch (error) { const detail = describeError(error); failure = detail.message; failureStatus = detail.status; }
     const record = { slug, answer, wordCount: visibleWordCount(answer), elapsedMs: Date.now() - started, error: failure };
     replies.push(record);
