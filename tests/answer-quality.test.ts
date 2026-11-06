@@ -100,6 +100,10 @@ test('holds the bad draft, reviews on the same model, and only releases correcte
   for await (const delta of streamCheckedChat('openai', request, { stream, onChecking: () => { checking = true; assert.deepEqual(output, []); } })) output.push(delta);
   assert.deepEqual(output, ['20 × 0.08 = 1.60']); assert.equal(checking, true);
   assert.equal(calls.length, 2); assert.ok(calls.every(c => c.model === request.model));
+  assert.match(calls[1].persona, /evidence editor/);
+  assert.notEqual(calls[1].persona, calls[0].persona);
+  assert.ok(calls[1].context!.includes('<mentor_reference>'));
+  assert.deepEqual(JSON.parse(calls[1].context!.match(/<mentor_reference>\n([\s\S]*?)\n<\/mentor_reference>/)![1]), { persona: request.persona, mode: request.mode });
   assert.match(calls[1].messages.at(-1)!.content, /deterministicFindings/);
   assert.ok(!JSON.stringify(calls[1].messages).includes(request.apiKey));
 });
