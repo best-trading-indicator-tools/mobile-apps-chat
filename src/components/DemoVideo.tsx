@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 
-const DEMO_SRC = "/demo/gimme-the-sauce-demo-v8.mp4";
+const DEMO_SRC = "/demo/gimme-the-sauce-demo-v9.mp4";
 
 export function DemoVideo() {
   const videoRef = useRef<HTMLVideoElement>(null);
