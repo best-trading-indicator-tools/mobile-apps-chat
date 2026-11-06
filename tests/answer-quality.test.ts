@@ -140,6 +140,12 @@ test('a pricing citation does not excuse a separate uncited platform-policy clai
   for await (const text of streamCheckedChat('deepseek', req, { stream: repaired })) assert.match(text, /does not require/);
   assert.match(calls[1].messages.at(-1)!.content, /citation elsewhere/);
 });
+test('requested library examples cannot be left anonymous by avoiding attribution verbs', async () => {
+  const note = { title: 'Prototype validation', url: 'https://example.com/validation', author: 'Author', summary: 'Attention alone is not retention.', limits: 'Anecdotal.' };
+  const req = { ...request, context: '<marketing_knowledge>\n' + JSON.stringify([note]) + '\n</marketing_knowledge>', messages: [{ role: 'user' as const, content: 'Use library examples to design a validation plan.' }] };
+  const stream: typeof streamChat = async function* () { yield 'The prototype example had millions of views, which only proves attention. Interview people next.'; };
+  await assert.rejects(async () => { for await (const _ of streamCheckedChat('deepseek', req, { stream })) void _; }, /source checks/);
+});
 test('a decision from randomized conversion rates must address uncertainty, unlike arithmetic alone', async () => {
   const question = 'Our randomized cohorts converted at 8% for $20 and 6% for $25. Should we keep the new price?';
   const req = { ...request, messages: [{ role: 'user' as const, content: question }] };
