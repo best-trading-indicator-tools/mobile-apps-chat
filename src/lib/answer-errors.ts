@@ -1,7 +1,8 @@
 // Only fixed labels reach the UI. Findings, drafts and provider details stay private.
-export type AnswerCheckKind = 'arithmetic' | 'source' | 'media' | 'diagram' | 'uncertainty';
+export type AnswerCheckKind = 'arithmetic' | 'source' | 'media' | 'diagram' | 'uncertainty' | 'planning';
 const CHECK_LABELS: Record<AnswerCheckKind, string> = {
   arithmetic: 'inconsistent calculations',
+  planning: 'inconsistent planning counts, timing or assumptions',
   source: 'claims or links without supporting sources',
   media: 'images without a supplied source',
   diagram: 'a diagram that could not be displayed',

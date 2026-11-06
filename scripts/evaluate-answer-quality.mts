@@ -63,7 +63,7 @@ for (const scenario of cases) {
         spent += cost ?? expectedMaximum / 2;
         usageRecords.push({ case: scenario.id, slug, usage, estimatedUsd: cost });
         writeFileSync(join(out, 'usage.json'), JSON.stringify({ estimatedUsd: spent, records: usageRecords }, null, 2));
-      } }, { wordLimit: roundWordLimit(history, round), originalQuestion: knowledgeQuery(history).focus, stream: capture })) answer += delta;
+      } }, { wordLimit: roundWordLimit(history, round), originalQuestion: knowledgeQuery(history).focus, planningConversation: history, stream: capture })) answer += delta;
     } catch (error) { const detail = describeError(error); failure = detail.message; failureStatus = detail.status; }
     const record = { slug, answer, wordCount: visibleWordCount(answer), elapsedMs: Date.now() - started, error: failure };
     replies.push(record);

@@ -21,6 +21,7 @@ import type { SelectedResearch } from './search/hybrid';
 import { CALL_DELIVERY } from './voice';
 import { productCaseContext } from './product-cases';
 import { marketingKnowledgeContext, visualEvidenceContext } from './marketing-knowledge';
+import { PLANNING_GUIDANCE, needsPlanningReview } from './planning-guidance';
 import { DECISION_GUIDANCE } from './answer-guidance';
 import { decisionContext } from './decision-context';
 import { discoveryPersona } from './persona-discovery';
@@ -74,6 +75,7 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
       context,
       mode: (voice ? `Selected tone: ${m.label}. ${m.instructions}\n${CALL_DELIVERY}` : modePrompt(m, isAdaptyExpert(founder))) + "\nMode changes delivery and depth, not the evidence or verdict. The writing-style rules, evidence standards and REVIEW JUDGMENT override any mode or source template that demands criticism, invented fixes or a fixed number of tests." + mentorRoundPrompt(founder.slug, participants)
         + '\n' + DECISION_GUIDANCE
+        + (needsPlanningReview(knowledgeQuery(messages).focus) ? '\n' + PLANNING_GUIDANCE : '')
         + (hasVisuals ? ' For this visual review, preserve that tone but give feedback only: what to keep, what to change if warranted, and why. Do not generate scripts, hook variants or a production plan unless explicitly requested.' : ''),
       effort: voice ? 'low' as const : m.effort,
     };

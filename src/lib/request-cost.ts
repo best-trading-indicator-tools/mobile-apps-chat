@@ -14,11 +14,12 @@ const RATES: Record<string, { input: number; output: number; write: number }> = 
 export type CostRow = { slug: string; name: string; inputTokens: number; low: number | null; high: number | null };
 export type RequestCost = { rows: CostRow[]; low: number | null; high: number | null; model: string; mediaCount: number; checkedAt: string; source: string };
 
-export function estimateTextReply(provider: string, model: string, stable: string, dynamic: string, now = Date.now(), reviewed = false): Omit<CostRow, 'slug' | 'name'> {
+export function estimateTextReply(provider: string, model: string, stable: string, dynamic: string, now = Date.now(), reviewed = false, reviewExtraBytes = 0): Omit<CostRow, 'slug' | 'name'> {
   // A range, not a tokenizer: UTF-8 bytes / 4 to / 2 allows for code and non-English text.
   const bytes = (s: string) => new TextEncoder().encode(s).length;
   const stableBytes = bytes(stable), dynamicBytes = bytes(dynamic) + 400;
-  const inputTokens = Math.ceil((stableBytes + dynamicBytes) / 3) * (reviewed ? 2 : 1) + (reviewed ? 2500 : 0);
+  const extraBytes = Math.max(0, Math.min(50000, reviewExtraBytes));
+  const inputTokens = Math.ceil((stableBytes + dynamicBytes) / 3) * (reviewed ? 2 : 1) + (reviewed ? 2500 + Math.ceil(extraBytes / 3) : 0);
   const rate = provider === 'openai' && now - Date.parse(PRICE_CHECKED_AT) < 30 * 86400000 ? RATES[model] : undefined;
   if (!rate) return { inputTokens, low: null, high: null };
   const price = (divisor: number, output: number, calls: number) => {
@@ -27,7 +28,7 @@ export function estimateTextReply(provider: string, model: string, stable: strin
     // Assume a fresh cache write, never promise a cache hit. Dynamic text is not written.
     const generation = ((cachedPrefix * rate.write + rest * rate.input) * (long ? 2 : 1) + output * rate.output * (long ? 1.5 : 1)) / 1e6;
     // Normal draft + review at the low end; include the single recovery call at the high end.
-    return reviewed ? generation * calls + (calls - 1) * (output + 2500) * rate.input * (long ? 2 : 1) / 1e6 : generation;
+    return reviewed ? generation * calls + (calls - 1) * (output + 2500 + Math.ceil(extraBytes / divisor)) * rate.input * (long ? 2 : 1) / 1e6 : generation;
   };
   return { inputTokens, low: price(4, 512, 2), high: price(2, MAX_MENTOR_OUTPUT_TOKENS, MAX_CHECKED_ANSWER_CALLS) };
 }
