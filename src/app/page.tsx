@@ -151,6 +151,25 @@ export default function Home() {
           <div className="flex-1"><p className="text-[11px] uppercase tracking-[0.18em] text-pink-300">Julia Pintar · UGC & creator growth</p><h2 className="mt-2 text-2xl font-semibold">Better hooks. Better briefs. Better UGC.</h2><p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">Ask anything about UGC, from finding creators and writing scripts to measuring installs and scaling campaigns. Upload your UGC video or pictures to review the hook, script, lighting, camera framing and product moment. Bring results to discuss performance.</p></div>
           <span className="shrink-0 rounded-full bg-[#352333] px-5 py-3 text-sm font-medium text-pink-200">Talk UGC with Julia ↗</span>
         </Link>
+        <a
+          id="roast-my-app"
+          href="https://discord.gg/BhUs6K4kju"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-labelledby="roast-my-app-title roast-my-app-cta"
+          aria-describedby="roast-my-app-description"
+          className="group mt-6 mb-6 flex scroll-mt-8 flex-col gap-5 rounded-[28px] border border-sauce bg-panel p-6 transition-colors duration-200 hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none sm:p-8 lg:flex-row lg:items-center"
+        >
+          <Avatar src="/avatars/david-attias.jpg" name="David Attias" size={64} accent="#ff6a2b" ring />
+          <div className="min-w-0 flex-1">
+            <p className="text-xs font-medium uppercase tracking-[0.16em] text-orange-300">Community sessions</p>
+            <h2 id="roast-my-app-title" className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">Roast My App <span className="whitespace-nowrap font-normal text-muted">by Adapty</span></h2>
+            <p id="roast-my-app-description" className="mt-3 max-w-2xl text-sm leading-relaxed text-muted"><span className="font-medium text-text">Hosted by David Attias.</span> Join the Discord for app roasts and practical feedback on what to improve next.</p>
+          </div>
+          <span id="roast-my-app-cta" className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-full bg-sauce px-5 py-3 text-sm font-semibold text-black transition-colors group-hover:bg-orange-300 motion-reduce:transition-none lg:self-center">
+            Join on Discord <span aria-hidden="true">↗</span><span className="sr-only"> (opens in a new tab)</span>
+          </span>
+        </a>
         <Link id="dawson-gibbs" href="/chat/dawson-gibbs" className="group surface-panel mt-4 flex flex-col gap-5 rounded-[28px] border border-[#31584a] p-6 transition hover:border-[#53866e] sm:flex-row sm:items-center sm:p-8">
           <Avatar src="/avatars/dawson-gibbs.jpg" name="Dawson Gibbs" size={60} accent="#22c55e" ring />
           <div className="flex-1">
