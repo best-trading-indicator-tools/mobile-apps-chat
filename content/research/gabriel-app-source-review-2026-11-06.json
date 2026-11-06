@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-06",
+  "author": "Gabriel A. (@dimtri_G)",
+  "profileUrl": "https://x.com/dimtri_G",
+  "purpose": "Shared app knowledge across existing mentors; no persona, voice or profile created.",
+  "discovery": {
+    "method": "User-authorized Grok Expert through the connected Chrome extension",
+    "conversationUrl": "https://grok.com/c/2525a6ea-1c8b-4bb8-adc4-71b2f882ca8f",
+    "scope": "Original posts and older threads on app experiments, paywalls, pricing, onboarding, retention, validation and acquisition. Grok returned 20 candidate insights; overlapping guidance was consolidated into 15 notes."
+  },
+  "verification": "Original X profile, post bodies, complete relevant test threads and selected replies read directly in Chrome. French posts were read in French except the ARPU and app-acquisition posts, whose displayed X translations were read. No exhaustive account archive, full media review or underlying analytics inspection.",
+  "correctionsToDiscovery": [
+    "The Android offer changes both price and trial/access length; no isolated payment-commitment effect is established.",
+    "Original replies include a qualitative response about refunds and confirmation of the same premium access; no refund rate is available.",
+    "The onboarding reach difference is 10 percentage points, not 10 percent relative. The source does not identify the incremental users or prove they never subscribe.",
+    "Four variants and six triggers do not establish a factorial 24-cell test.",
+    "The September retention thread explicitly points to RevenueCat; do not portray the framework or untraced cancellation statistics as Gabriel’s original controlled study.",
+    "Lifetime-plan metrics in the quoted Marco post and launch results in Anouar’s post belong to those authors, not Gabriel.",
+    "The ARPU-per-payer wording is ambiguous; notes distinguish all-user and payer-only denominators.",
+    "Planned D30 reads, a core-action home-screen test and localized pricing were not published wins in the reviewed material."
+  ],
+  "exclusions": [
+    "No sufficiently documented ASO test was found in this bounded search; no ASO result was invented.",
+    "No untraced cancellation percentages, unnamed discount-study result, creator reach claim or claim of exhaustive account coverage was imported.",
+    "Generic repeated taste/data advice was consolidated into experiment decision notes."
+  ],
+  "records": [
+    {
+      "noteId": "gabriel-app-paid-intro",
+      "url": "https://x.com/dimtri_G/status/2114749897178239093",
+      "publishedAt": "2026-10-26",
+      "claimKind": "self-reported-test",
+      "supportingUrls": [
+        "https://x.com/dimtri_G/status/2114749897429934190",
+        "https://x.com/dimtri_G/status/2114749897627058333",
+        "https://x.com/dimtri_G/status/2114749898361094539",
+        "https://x.com/dimtri_G/status/2115402325515006087",
+        "https://x.com/dimtri_G/status/2114850345545515107"
+      ],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-hybrid-ads",
+      "url": "https://x.com/dimtri_G/status/2117635411052732799",
+      "publishedAt": "2026-11-03",
+      "claimKind": "self-reported-test",
+      "supportingUrls": [
+        "https://x.com/dimtri_G/status/2117635411254083947",
+        "https://x.com/dimtri_G/status/2117635411472265584",
+        "https://x.com/dimtri_G/status/2117635411736424898",
+        "https://x.com/dimtri_G/status/2117635412021662138",
+        "https://x.com/dimtri_G/status/2117635412290109472",
+        "https://x.com/dimtri_G/status/2117635412613034339"
+      ],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-onboarding-length",
+      "url": "https://x.com/dimtri_G/status/2112217459872993404",
+      "publishedAt": "2026-10-19",
+      "claimKind": "self-reported-test",
+      "supportingUrls": [
+        "https://x.com/dimtri_G/status/2112217460120432775",
+        "https://x.com/dimtri_G/status/2112217460573438421",
+        "https://x.com/dimtri_G/status/2112217460862849507",
+        "https://x.com/dimtri_G/status/2112217461152256473",
+        "https://x.com/dimtri_G/status/2112217461508772347"
+      ],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-friction-tests",
+      "url": "https://x.com/dimtri_G/status/2118345841572278303",
+      "publishedAt": "2026-11-05",
+      "claimKind": "self-reported-tests",
+      "supportingUrls": [
+        "https://x.com/dimtri_G/status/2118345842042048733",
+        "https://x.com/dimtri_G/status/2118345842297872865",
+        "https://x.com/dimtri_G/status/2118345842704711739",
+        "https://x.com/dimtri_G/status/2118345842926981264",
+        "https://x.com/dimtri_G/status/2118345843233161505"
+      ],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-paywall-triggers",
+      "url": "https://x.com/dimtri_G/status/2118623621732319688",
+      "publishedAt": "2026-11-06",
+      "claimKind": "self-reported-practice",
+      "supportingUrls": [
+        "https://x.com/dimtri_G/status/2118088707324383724"
+      ],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-free-cohort",
+      "url": "https://x.com/dimtri_G/status/2118611213005255153",
+      "publishedAt": "2026-11-06",
+      "claimKind": "practitioner-guidance",
+      "supportingUrls": [
+        "https://x.com/dimtri_G/status/2118623459286598040"
+      ],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-trial-cohorts",
+      "url": "https://x.com/dimtri_G/status/2086549203270979876",
+      "publishedAt": "2026-08-09",
+      "claimKind": "test-commentary-and-method",
+      "supportingUrls": [
+        "https://x.com/dimtri_G/status/2118088576655114723"
+      ],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-revenue-denominator",
+      "url": "https://x.com/dimtri_G/status/2089597662408659118",
+      "publishedAt": "2026-08-18",
+      "claimKind": "illustrative-commentary",
+      "supportingUrls": [],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-retention-loop",
+      "url": "https://x.com/dimtri_G/status/2102429968806674912",
+      "publishedAt": "2026-09-22",
+      "claimKind": "secondary-framework-commentary",
+      "supportingUrls": [
+        "https://x.com/dimtri_G/status/2102429969238626476",
+        "https://x.com/dimtri_G/status/2102429970593444206"
+      ],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-churn-segments",
+      "url": "https://x.com/dimtri_G/status/2102429969809035560",
+      "publishedAt": "2026-09-22",
+      "claimKind": "secondary-framework-commentary",
+      "supportingUrls": [
+        "https://x.com/dimtri_G/status/2102429970593444206"
+      ],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-acquisition-gap",
+      "url": "https://x.com/dimtri_G/status/2089750670823845946",
+      "publishedAt": "2026-08-18",
+      "claimKind": "acquisition-thesis",
+      "supportingUrls": [],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-tiktok-validation",
+      "url": "https://x.com/dimtri_G/status/2112221726272532572",
+      "publishedAt": "2026-10-19",
+      "claimKind": "validation-commentary",
+      "supportingUrls": [],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-negative-tests",
+      "url": "https://x.com/dimtri_G/status/2090323696451747969",
+      "publishedAt": "2026-08-20",
+      "claimKind": "self-reported-process",
+      "supportingUrls": [],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-pricing-challenger",
+      "url": "https://x.com/dimtri_G/status/2118276470384509376",
+      "publishedAt": "2026-11-05",
+      "claimKind": "commentary-plus-self-reported-test",
+      "supportingUrls": [
+        "https://x.com/dimtri_G/status/2116200455072067790"
+      ],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    },
+    {
+      "noteId": "gabriel-app-winback-context",
+      "url": "https://x.com/dimtri_G/status/2118275871010140495",
+      "publishedAt": "2026-11-05",
+      "claimKind": "tooling-commentary",
+      "supportingUrls": [],
+      "review": "Discovered through the user’s Grok in Chrome; original X post and relevant thread/reply text read directly on 2026-11-06. Text-only source review; no underlying experiment data or attached-media analysis."
+    }
+  ]
+}
