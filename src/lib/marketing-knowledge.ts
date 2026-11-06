@@ -47,6 +47,7 @@ function matchesActiveTopic(document: MarketingKnowledgeDocument, active: Set<st
 }
 
 function isMetaAdsQuestion(question: string) {
+  if (/\badapty\b/i.test(question) && /\bmeta\b/i.test(question)) return true;
   return /\b(?:gessica|bicego|abo|cbo)\b|\bmarcus\s+burke\b|\baccount\s+(?:patrol|x[ -]?ray)\b|\badvantage\s*\+|\b(?:meta|facebook|instagram)\b[\s\S]{0,100}\b(?:ads?|advertising|campaigns?|paid|acquisition|ua|roas|cpa|bidding)\b|\b(?:ads?|advertising|campaigns?|paid|acquisition|ua|roas|cpa|bidding)\b[\s\S]{0,100}\b(?:meta|facebook|instagram)\b/i.test(question)
     || (/\bmeta\b/i.test(question) && /\b(?:creatives?|concepts?|attribution|mmp|incrementality|signal|aem|skan|budget|strategy|cac|cpt|trials?|workflows?|monitoring|breakdowns?|value rules|rulebook|audience research)\b/i.test(question));
 }

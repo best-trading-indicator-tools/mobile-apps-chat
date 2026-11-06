@@ -529,5 +529,18 @@
     "handle": "agazdecki",
     "headline": "Acquire.com founder · App & SaaS acquisitions",
     "accent": "#60a5fa"
+  },
+  {
+    "slug": "adapty-meta-ads",
+    "name": "Adapty Meta Ads",
+    "kind": "expert",
+    "specialty": "meta-ads",
+    "profile": {
+      "label": "Read the Meta Ads Q3 2026 report",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf"
+    },
+    "headline": "Know what your ads cost. Find what pays.",
+    "accent": "#a78bfa",
+    "avatar": "/avatars/adapty.svg"
   }
 ]

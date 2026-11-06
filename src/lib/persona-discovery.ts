@@ -27,6 +27,7 @@ type Discovery = { topics: TopicId[]; products: ProductFocus[]; bestFor: string;
 // Editorial matches to the existing research packs, not inferred from revenue or fame.
 // Multiple product focuses mean the persona has relevant material for either.
 export const PERSONA_DISCOVERY: Record<string, Discovery> = {
+  "adapty-meta-ads": { topics: ["ads"], products: ["mobile"], bestFor: "Meta campaign costs, creative and D7 ROAS.", aliases: ["Adapty Meta Ads", "Facebook Ads", "Instagram Ads", "Q3 2026", "CPM", "CTR", "CPC", "CPI", "Subscribe", "Start Trial", "paid acquisition benchmarks"] },
   "andrew-gazdecki": { topics: ["acquisitions", "operations"], products: ["mobile", "saas"], bestFor: "App/SaaS valuation, diligence, deal terms and exits.", aliases: ["agazdecki", "Acquire.com", "MicroAcquire", "Bizness Apps", "SaaS acquisitions", "app acquisitions", "exit", "M&A"] },
   "max-crakanthorp": { topics: ["google-ads", "ads"], products: ["mobile", "saas"], bestFor: "Google Ads tracking, keywords and ROAS.", aliases: ["lifemaximised", "Max Google Ads", "Kraken Digital", "PPC", "AdWords", "Performance Max", "PMax", "YouTube Ads"] },
   "tyler-denk": {"topics": ["organic", "x-growth", "launch", "operations"], "products": ["mobile", "saas"], "bestFor": "Grow a newsletter with useful founder content, audience-matched referral rewards and measurable distribution.", "aliases": ["beehiiv", "denk_tweets"]},

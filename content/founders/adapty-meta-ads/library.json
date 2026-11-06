@@ -1,0 +1,320 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "adapty-meta-baseline",
+      "title": "Adapty Meta Ads: Overall Meta ads benchmarks",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=5",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "benchmarks",
+        "CPM",
+        "CTR",
+        "CPC",
+        "CPI",
+        "trial",
+        "payer",
+        "ROAS"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 5. All-app medians for Q3 2026. These are separate metric distributions, not one synthetic funnel. An above-median cost does not by itself establish an unprofitable account.\n\n| Metric | Median | P25-P75 |\n|---|---|---|\n| CPM | $8.87 | $3.66-$19.25 |\n| CTR (link) | 1.51% | 1.08-2.32% |\n| CPC (link) | $0.48 | $0.28-$0.87 |\n| Video hook rate | 27.9% | 19.5-36.0% |\n| CPI | $1.84 | $0.82-$4.33 |\n| Cost per trial (D7) | $25.42 | $16.58-$39.17 |\n| Cost per paying user (D7) | $64.93 | $27.21-$94.60 |\n| D7 gross ROAS | 39% | 12-83% |"
+    },
+    {
+      "id": "adapty-meta-monthly",
+      "title": "Adapty Meta Ads: Monthly auction CPM and link CTR",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=7",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "monthly",
+        "auction",
+        "seasonality",
+        "CPM",
+        "CTR"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 7. April-June is included only for this trend. The observed variation does not establish a continuing rise, a forecast or an explanation for a particular account.\n\n| Month (2026) | CPM | CTR (link) |\n|---|---|---|\n| April | $7.38 | 1.35% |\n| May | $9.53 | 1.37% |\n| June | $6.17 | 1.15% |\n| July | $8.83 | 1.26% |\n| August | $6.05 | 1.25% |\n| September | $9.22 | 1.65% |"
+    },
+    {
+      "id": "adapty-meta-placements",
+      "title": "Adapty Meta Ads: Instagram and Facebook placements",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=8",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "placements",
+        "Instagram",
+        "Facebook",
+        "Reels",
+        "Stories",
+        "Feed",
+        "CTR",
+        "CPI"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 8. Q3 medians across apps. Instagram Reels has the lowest displayed CTR and CPI; low click rate alone is not a reason to remove it. No payer or ROAS breakdown by placement is supplied. The prose calls Reels half every other placement's click rate, but the table includes Instagram Feed at 1.12%; prefer the exact table values.\n\n| Placement | CPM | CTR (link) | CPI |\n|---|---|---|---|\n| Instagram Reels | $6.40 | 0.76% | $1.32 |\n| Instagram Stories | $7.77 | 1.43% | $2.39 |\n| Instagram Feed | $8.61 | 1.12% | $1.83 |\n| Facebook Reels | $8.89 | 1.46% | $2.28 |\n| Facebook Feed | $10.86 | 1.51% | $3.12 |\n| Facebook Stories | $16.72 | 2.61% | $4.43 |"
+    },
+    {
+      "id": "adapty-meta-audiences",
+      "title": "Adapty Meta Ads: Audience age and gender",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=9",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "age",
+        "gender",
+        "audience",
+        "demographics",
+        "CPC"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 9. Age and gender are Meta estimates. CPC spans $0.44-$0.67 across age bands; exact per-age CPC is not supplied. Women versus men: CPM $8.70/$7.15, CTR 1.43%/1.19%, CPI $3.05/$1.58. Higher click propensity is not evidence of stronger payer economics or audience fit.\n\n| Age | CPM | CTR (link) |\n|---|---|---|\n| 18-24 | $3.83 | 0.73% |\n| 25-34 | $5.56 | 1.01% |\n| 35-44 | $7.93 | 1.22% |\n| 45-54 | $12.90 | 1.72% |\n| 55-64 | $15.91 | 2.29% |\n| 65+ | $15.63 | 2.98% |"
+    },
+    {
+      "id": "adapty-meta-concentration",
+      "title": "Adapty Meta Ads: Creative winners and spend concentration",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=11",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "creative",
+        "winners",
+        "spend concentration",
+        "testing",
+        "budget"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 11. Winner means an ad with at least $500 spend and 10 times its own account's median ad spend. The population is ads with spend in Q3 2026. This is a delivery/spend definition, not audited profitability, a causal success rate or a prescription to allocate 81% of budget manually.\n\n| Measure | Value |\n|---|---|\n| Share of ads meeting the spend-based winner definition | 5.5% |\n| Share of Q3 spend going to those ads | 81% |\n| Median account: spend held by top 10% of ads | 68% |"
+    },
+    {
+      "id": "adapty-meta-formats",
+      "title": "Adapty Meta Ads: Video versus image creative",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=12",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "video",
+        "image",
+        "format",
+        "creative",
+        "hook",
+        "hold",
+        "ROAS"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 12. Medians by each ad's own format. D7 payers/revenue use Adapty install cohorts. Video hook rate is 27.9% (P25-P75 19.5-36.0%); hold rate is 21.8%. Images have cheaper payers in this comparison while video has higher gross D7 ROAS. Format associations do not prove changing format causes either outcome.\n\n| Format | CPM | CTR (link) | D7 cost per payer | D7 ROAS |\n|---|---|---|---|---|\n| Video | $11.74 | 1.37% | $61.15 | 43% |\n| Image | $6.96 | 1.66% | $45.02 | 31% |"
+    },
+    {
+      "id": "adapty-meta-hooks",
+      "title": "Adapty Meta Ads: Hook rate, CPM and payer cost",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=13",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "hook rate",
+        "payer cost",
+        "CPM",
+        "creative",
+        "thirds"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 13. Apps are divided into thirds for each grouping, not a joint cohort cross-tab. Payer cost is not monotonic with hook rate. Its association with CPM does not establish that reducing CPM will causally improve customers or profit. Use hooks diagnostically alongside downstream outcomes.\n\n| Grouping | Low third | Middle third | High third |\n|---|---|---|---|\n| Approximate hook rate | 18% | 28% | 34% |\n| D7 payer cost by hook-rate third | $67 | $45 | $58 |\n| Approximate CPM | $2.40 | $9 | $26 |\n| D7 payer cost by CPM third | $37 | $60 | $99 |"
+    },
+    {
+      "id": "adapty-meta-frequency",
+      "title": "Adapty Meta Ads: Quarterly ad-set frequency and CTR",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=14",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "frequency",
+        "fatigue",
+        "CTR",
+        "quarterly"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 14. Frequency is impressions per person reached across Q3, not per day or week. Median 1.72, P25-P75 1.57-2.18. The final band is approximately 21% below the 1.44% peak. Observational bands are not a universal fatigue cutoff or an instruction to stop all ads at frequency three.\n\n| Q3 frequency band | CTR (link) |\n|---|---|\n| Under 1.5 | 1.37% |\n| 1.5-2 | 1.44% |\n| 2-3 | 1.33% |\n| 3-5 | 1.14% |"
+    },
+    {
+      "id": "adapty-meta-platforms",
+      "title": "Adapty Meta Ads: Platform installs: iOS versus Android",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=17",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "iOS",
+        "Android",
+        "platform",
+        "installs",
+        "IPM",
+        "CPI"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 17. Meta-reported installs include partly modelled iOS values. Keep this platform view separate from the iOS-app comparison on page 20, which reports $12.58 CPM. The PDF does not reconcile these two iOS CPM figures. Do not silently substitute one for the other or explain the difference as established fact.\n\n| Metric | iOS | Android |\n|---|---|---|\n| CPI | $2.73 | $0.85 |\n| CPI P25-P75 | $1.18-$4.28 | $0.38-$1.42 |\n| IPM (installs per 1,000 impressions) | 2.4 | 5.6 |\n| Platform CPM (page 17) | $5.98 | $4.02 |"
+    },
+    {
+      "id": "adapty-meta-attribution",
+      "title": "Adapty Meta Ads: View-through share of attributed installs",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=18",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "attribution",
+        "view through",
+        "click",
+        "installs",
+        "incrementality"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 18. The overall app median is 1.7% (P25-P75 0.5-4.7%). Attribution includes 7-day click plus 1-day view Meta-reported installs. Attributed views are not measured incremental installs; these values cannot predict the effect of changing an attribution setting.\n\n| Placement | 1-day view-through share |\n|---|---|\n| Instagram Feed | 3.2% |\n| Instagram Reels | 3.1% |\n| Instagram Stories | 2.2% |\n| Facebook Feed | 2.0% |\n| Facebook Stories | 1.9% |\n| Facebook Reels | 1.8% |"
+    },
+    {
+      "id": "adapty-meta-payers",
+      "title": "Adapty Meta Ads: D7 subscribers and gross payback",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=19",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "D7",
+        "payback",
+        "payers",
+        "trial",
+        "cost",
+        "ROAS",
+        "profit"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 19. Adapty D7 install cohorts from Meta campaigns. The PDF's displayed payer cost and payers-per-$1,000 figures are not exact reciprocals, including in several subgroup tables. Preserve the reported values and their labels; do not invent a reconciliation. A seven-day gross return excludes the information needed to conclude lifetime profitability.\n\n| Metric | Median | P25-P75 |\n|---|---|---|\n| Cost per trial | $25.42 | $16.58-$39.17 |\n| Cost per paying user | $64.93 | $27.21-$94.60 |\n| Payers per $1,000 | 14.8 | 5.3-25.2 |\n| D7 gross ROAS | 39% | 12-83% |"
+    },
+    {
+      "id": "adapty-meta-ios-apps",
+      "title": "Adapty Meta Ads: iOS apps compared with all apps",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=20",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "iOS apps",
+        "payer",
+        "trial",
+        "platform",
+        "ROAS"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 20. This page compares iOS apps with the overall app median. Its CPM differs from page 17's platform CPM; the report does not reconcile the populations. This table does not supply Android payer cost or Android D7 ROAS.\n\n| Metric | iOS apps | All-app median |\n|---|---|---|\n| CPM (page 20) | $12.58 | $8.87 |\n| CPC (link) | $0.80 | $0.48 |\n| Cost per trial | $25.59 | $25.42 |\n| Cost per paying user | $60.10 | $64.93 |\n| Payers per $1,000 | 15.2 | 14.8 |\n| D7 ROAS | 42% | 39% |"
+    },
+    {
+      "id": "adapty-meta-events",
+      "title": "Adapty Meta Ads: Subscribe, Start Trial and Purchase optimization",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=21",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "Subscribe",
+        "Start Trial",
+        "Purchase",
+        "optimization event",
+        "Advantage+",
+        "manual",
+        "ROAS"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 21. The cheapest trial cohort is not the cheapest payer cohort. Observed cross-app results do not establish a causal lift from switching events; event mapping, volume and comparable cohort maturity matter. Advantage+ 31% versus manual 40% D7 ROAS is explicitly inconclusive in the report because evidence is insufficient. No guaranteed minimum event volume, budget or current Meta eligibility rule is established here.\n\n| Optimization event | Cost per trial | Cost per paying user | Payers per $1,000 | D7 ROAS |\n|---|---|---|---|---|\n| Subscribe | $29.75 | $42.77 | 22.1 | 75% |\n| Start Trial | $20.28 | $57.32 | 16.0 | 45% |\n| Purchase | $44.18 | $82.23 | 7.5 | 34% |"
+    },
+    {
+      "id": "adapty-meta-categories",
+      "title": "Adapty Meta Ads: App-category payer costs and ROAS",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=22",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "category",
+        "Education",
+        "Productivity",
+        "Lifestyle",
+        "Health Fitness",
+        "Photo Video",
+        "Utilities",
+        "Reference",
+        "ROAS"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 22. App Store primary genre, medians across apps; downstream columns use Adapty D7 install cohorts. Health & Fitness has the cheapest displayed payers, Education the highest displayed D7 ROAS. No category-by-country-by-format cross-tab is provided, and missing categories are not zero.\n\n| App Store primary genre | CPM | D7 ROAS | Cost per paying user | Payers per $1,000 |\n|---|---|---|---|---|\n| Education | $4.70 | 87% | $40.32 | 24.8 |\n| Productivity | $13.19 | 69% | $41.53 | 11.9 |\n| Lifestyle | $7.89 | 62% | $39.56 | 45.6 |\n| Health & Fitness | $5.07 | 54% | $24.33 | 36.7 |\n| Photo & Video | $12.16 | 19% | $79.68 | 6.7 |\n| Utilities | $19.44 | 17% | $67.13 | 10.7 |\n| Reference | $13.43 | 16% | $46.24 | 5.7 |"
+    },
+    {
+      "id": "adapty-meta-country-cpm",
+      "title": "Adapty Meta Ads: Country reach costs",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=25",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "country",
+        "CPM",
+        "US",
+        "Argentina",
+        "cheap reach",
+        "expansion"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 25. The page shows the eight most expensive and eight cheapest countries, not all 45 countries. Cheap impressions alone do not establish audience fit, payer cost or net return.\n\n| Country | Median CPM |\n|---|---|\n| United States | $22.23 |\n| Norway | $13.36 |\n| Switzerland | $12.56 |\n| Germany | $11.91 |\n| United Kingdom | $11.78 |\n| Australia | $11.27 |\n| Netherlands | $11.10 |\n| Sweden | $10.53 |\n| Argentina | $1.55 |\n| Indonesia | $1.71 |\n| Philippines | $1.78 |\n| Turkey | $2.03 |\n| Chile | $2.13 |\n| Vietnam | $2.14 |\n| Colombia | $2.52 |\n| Mexico | $3.00 |"
+    },
+    {
+      "id": "adapty-meta-country-roas",
+      "title": "Adapty Meta Ads: Country D7 gross ROAS",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=26",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "country",
+        "D7",
+        "ROAS",
+        "Netherlands",
+        "Norway",
+        "Portugal",
+        "US",
+        "Australia",
+        "international"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 26. Only 27 countries qualify; this page prints the top 10 and bottom 8, not every qualified country. The US ranks 26th and Australia 27th. Exceeding 100% means seven-day gross revenue exceeds media spend; fees, refunds, taxes and operating costs still matter. These are observational country medians, not a promise for a localized test.\n\n| Country | Median D7 ROAS |\n|---|---|\n| Netherlands | 133% |\n| Norway | 130% |\n| Portugal | 122% |\n| Ireland | 116% |\n| Belgium | 112% |\n| Thailand | 111% |\n| Israel | 108% |\n| Switzerland | 106% |\n| France | 105% |\n| Italy | 99% |\n| Indonesia | 57% |\n| Ukraine | 52% |\n| South Africa | 51% |\n| Brazil | 50% |\n| Poland | 48% |\n| Philippines | 34% |\n| United States | 33% |\n| Australia | 29% |"
+    },
+    {
+      "id": "adapty-meta-quadrants",
+      "title": "Adapty Meta Ads: Country CPM and ROAS quadrants",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=27",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-06",
+      "topics": [
+        "meta ads",
+        "country",
+        "quadrants",
+        "market selection",
+        "CPM",
+        "ROAS",
+        "Portugal",
+        "Ireland",
+        "Thailand",
+        "Spain",
+        "Turkey"
+      ],
+      "summary": "Q3 2026 subscription apps; source page 27. The $7.10 and 83% cuts are medians across 27 eligible countries, not the overall app medians of $8.87 and 39%. Above 83% is not necessarily above 100% or profitable. Quadrants are candidates for localized tests, not instructions to move all budget. The page does not give exact CPM/ROAS values for every listed country.\n\n| Group | CPM / D7 ROAS cut | Countries |\n|---|---|---|\n| Efficient | Below $7.10 / above 83% | Portugal, Ireland, Thailand, Spain, Turkey |\n| Premium | Above $7.10 / above 83% | Netherlands, Norway, Belgium, Israel, Switzerland, France, Italy, Sweden, Canada |\n| Cheap but slow | Below $7.10 / below 83% | Saudi Arabia, Mexico, Indonesia, Ukraine, South Africa, Brazil, Poland, Philippines |\n| Expensive and slow | Above $7.10 / below 83% | Germany, UAE, United Kingdom, United States, Australia |"
+    }
+  ]
+}

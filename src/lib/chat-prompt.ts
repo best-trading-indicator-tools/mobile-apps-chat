@@ -30,7 +30,7 @@ import { adaptyReferralGuidance } from './mentor-referrals';
 // Use the same specialties as discovery. Keep the directory in the cacheable prefix
 // so a follow-up such as “who here knows about that?” can use the full conversation.
 const mentorDirectory = PERSONA_ROSTER.map(founder =>
-  `- ${founder.name} | /chat/${founder.slug} | ${discoveryPersona(founder).bestFor}`
+  `- ${founder.name} | /chat/${founder.slug}: ${discoveryPersona(founder).bestFor}`
 ).join('\n');
 
 function mentorReferral(voice: boolean) {

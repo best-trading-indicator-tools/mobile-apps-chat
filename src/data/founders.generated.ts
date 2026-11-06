@@ -31567,5 +31567,354 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "adapty-meta-ads",
+    "kind": "expert",
+    "specialty": "meta-ads",
+    "name": "Adapty Meta Ads",
+    "profile": {
+      "label": "Read the Meta Ads Q3 2026 report",
+      "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf"
+    },
+    "headline": "Know what your ads cost. Find what pays.",
+    "accent": "#a78bfa",
+    "avatar": "/avatars/adapty.svg",
+    "bio": "Compare your Meta campaigns with Adapty’s Q3 2026 subscription-app benchmarks. Diagnose creative, placements, optimization events and markets using payer costs and seven-day ROAS.",
+    "apps": [
+      {
+        "name": "Meta Ads for subscription apps",
+        "note": "Q3 2026 · 5,000 apps · 45 countries"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "",
+    "exit": null,
+    "tags": [
+      "Meta Ads",
+      "Paid acquisition",
+      "Creative testing",
+      "Benchmarks",
+      "ROAS"
+    ],
+    "starters": [
+      "How do my Meta campaign costs and ROAS compare with similar apps?",
+      "Should I optimize for Subscribe, Start Trial or Purchase?",
+      "Which countries should I test beyond the US?",
+      "My ads get clicks but few paying users. What should I check?",
+      "Should I test video ads or static images?",
+      "Is my creative fatigued, or is the auction getting more expensive?"
+    ],
+    "sources": [
+      {
+        "title": "Meta Ads for subscription apps · Q3 2026 report",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf",
+        "type": "article"
+      }
+    ],
+    "library": [
+      {
+        "id": "adapty-meta-baseline",
+        "title": "Adapty Meta Ads: Overall Meta ads benchmarks",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=5",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "benchmarks",
+          "CPM",
+          "CTR",
+          "CPC",
+          "CPI",
+          "trial",
+          "payer",
+          "ROAS"
+        ]
+      },
+      {
+        "id": "adapty-meta-monthly",
+        "title": "Adapty Meta Ads: Monthly auction CPM and link CTR",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=7",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "monthly",
+          "auction",
+          "seasonality",
+          "CPM",
+          "CTR"
+        ]
+      },
+      {
+        "id": "adapty-meta-placements",
+        "title": "Adapty Meta Ads: Instagram and Facebook placements",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=8",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "placements",
+          "Instagram",
+          "Facebook",
+          "Reels",
+          "Stories",
+          "Feed",
+          "CTR",
+          "CPI"
+        ]
+      },
+      {
+        "id": "adapty-meta-audiences",
+        "title": "Adapty Meta Ads: Audience age and gender",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=9",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "age",
+          "gender",
+          "audience",
+          "demographics",
+          "CPC"
+        ]
+      },
+      {
+        "id": "adapty-meta-concentration",
+        "title": "Adapty Meta Ads: Creative winners and spend concentration",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=11",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "creative",
+          "winners",
+          "spend concentration",
+          "testing",
+          "budget",
+          "ads"
+        ]
+      },
+      {
+        "id": "adapty-meta-formats",
+        "title": "Adapty Meta Ads: Video versus image creative",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=12",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "video",
+          "image",
+          "format",
+          "creative",
+          "hook",
+          "hold",
+          "ROAS",
+          "revenue"
+        ]
+      },
+      {
+        "id": "adapty-meta-hooks",
+        "title": "Adapty Meta Ads: Hook rate, CPM and payer cost",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=13",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "hook rate",
+          "payer cost",
+          "CPM",
+          "creative",
+          "thirds"
+        ]
+      },
+      {
+        "id": "adapty-meta-frequency",
+        "title": "Adapty Meta Ads: Quarterly ad-set frequency and CTR",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=14",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "frequency",
+          "fatigue",
+          "CTR",
+          "quarterly",
+          "ads"
+        ]
+      },
+      {
+        "id": "adapty-meta-platforms",
+        "title": "Adapty Meta Ads: Platform installs: iOS versus Android",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=17",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "iOS",
+          "Android",
+          "platform",
+          "installs",
+          "IPM",
+          "CPI"
+        ]
+      },
+      {
+        "id": "adapty-meta-attribution",
+        "title": "Adapty Meta Ads: View-through share of attributed installs",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=18",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "attribution",
+          "view through",
+          "click",
+          "installs",
+          "incrementality"
+        ]
+      },
+      {
+        "id": "adapty-meta-payers",
+        "title": "Adapty Meta Ads: D7 subscribers and gross payback",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=19",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "D7",
+          "payback",
+          "payers",
+          "trial",
+          "cost",
+          "ROAS",
+          "profit"
+        ]
+      },
+      {
+        "id": "adapty-meta-ios-apps",
+        "title": "Adapty Meta Ads: iOS apps compared with all apps",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=20",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "iOS apps",
+          "payer",
+          "trial",
+          "platform",
+          "ROAS"
+        ]
+      },
+      {
+        "id": "adapty-meta-events",
+        "title": "Adapty Meta Ads: Subscribe, Start Trial and Purchase optimization",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=21",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "Subscribe",
+          "Start Trial",
+          "Purchase",
+          "optimization event",
+          "Advantage+",
+          "manual",
+          "ROAS"
+        ]
+      },
+      {
+        "id": "adapty-meta-categories",
+        "title": "Adapty Meta Ads: App-category payer costs and ROAS",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=22",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "category",
+          "Education",
+          "Productivity",
+          "Lifestyle",
+          "Health Fitness",
+          "Photo Video",
+          "Utilities",
+          "Reference",
+          "ROAS"
+        ]
+      },
+      {
+        "id": "adapty-meta-country-cpm",
+        "title": "Adapty Meta Ads: Country reach costs",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=25",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "country",
+          "CPM",
+          "US",
+          "Argentina",
+          "cheap reach",
+          "expansion"
+        ]
+      },
+      {
+        "id": "adapty-meta-country-roas",
+        "title": "Adapty Meta Ads: Country D7 gross ROAS",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=26",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "country",
+          "D7",
+          "ROAS",
+          "Netherlands",
+          "Norway",
+          "Portugal",
+          "US",
+          "Australia",
+          "international",
+          "revenue"
+        ]
+      },
+      {
+        "id": "adapty-meta-quadrants",
+        "title": "Adapty Meta Ads: Country CPM and ROAS quadrants",
+        "url": "https://adapty.io/meta-ads-benchmarks/assets/meta-ads-subscription-apps-q3-2026.pdf#page=27",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-11-06",
+        "topics": [
+          "meta ads",
+          "country",
+          "quadrants",
+          "market selection",
+          "CPM",
+          "ROAS",
+          "Portugal",
+          "Ireland",
+          "Thailand",
+          "Spain",
+          "Turkey"
+        ]
+      }
+    ]
   }
 ];

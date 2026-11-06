@@ -99,7 +99,7 @@ export function personaContext(input: z.infer<typeof personaSchema>) {
       mode: input.mode,
       personaContext: `${founder.name}. ${discoveryPersona(founder).bestFor}`,
       voice: `${mode.label}: ${mode.blurb}`,
-      ...((founder.slug === 'adapty' || founder.slug === 'adapty-subscriptions')
+      ...((founder.slug === 'adapty' || founder.slug === 'adapty-subscriptions' || founder.slug === 'adapty-meta-ads')
         ? { reportEvidence: reportEvidence(founder.slug, input.question) } : {}),
       sourceNotes: notes,
       decisionGuidance: DECISION_GUIDANCE,

@@ -5,7 +5,7 @@ import { compareRecognition } from "@/lib/persona-order";
 export type Founder = {
   slug: string;
   kind?: "founder" | "expert";
-  specialty?: "paywalls" | "subscriptions" | "search" | "ugc" | "launch" | "app-review" | "x-growth";
+  specialty?: "paywalls" | "subscriptions" | "meta-ads" | "search" | "ugc" | "launch" | "app-review" | "x-growth";
   name: string;
   handle?: string;
   profile?: { label: string; url: string };
@@ -36,9 +36,9 @@ export const RANKED: Founder[] = FOUNDERS.filter(f => f.kind !== "expert").sort(
 // Adapty experts come last so Sauce does not read as an Adapty ad. Revenue rankings are separate.
 export const PERSONA_ROSTER: Founder[] = [
   ...FOUNDERS.filter(f => f.specialty === "app-review"),
-  ...FOUNDERS.filter(f => !["paywalls", "subscriptions", "app-review", "search"].includes(f.specialty || "")).sort(compareRecognition),
+  ...FOUNDERS.filter(f => !["paywalls", "subscriptions", "meta-ads", "app-review", "search"].includes(f.specialty || "")).sort(compareRecognition),
   ...FOUNDERS.filter(f => f.specialty === "search"),
-  ...FOUNDERS.filter(f => f.specialty === "paywalls" || f.specialty === "subscriptions"),
+  ...FOUNDERS.filter(f => isAdaptyExpert(f)),
 ];
 
 export function personaExpertise(founder: Founder): string {
@@ -46,6 +46,7 @@ export function personaExpertise(founder: Founder): string {
   if (founder.specialty === "search") return "SEO expert · GEO / AEO";
   if (founder.specialty === "paywalls") return "Paywalls · Pricing & A/B tests";
   if (founder.specialty === "subscriptions") return "Subscriptions · LTV & retention";
+  if (founder.specialty === "meta-ads") return "Meta Ads · Creative, costs & ROAS";
   if (founder.specialty === "ugc") return "UGC · Creator growth";
   if (founder.specialty === "launch") return "Launch videos · Storytelling";
   if (founder.specialty === "x-growth") return "X growth · Attention & virality";
@@ -61,13 +62,14 @@ export function isPaywallExpert(founder: Founder): boolean {
 }
 
 export function isAdaptyExpert(founder: Founder): boolean {
-  return isPaywallExpert(founder) || founder.specialty === "subscriptions";
+  return isPaywallExpert(founder) || founder.specialty === "subscriptions" || founder.specialty === "meta-ads";
 }
 
 export function personaSubtitle(founder: Founder): string {
   if (founder.specialty === "app-review") return "Independent AI reviewer · not affiliated with Apple";
   if (isPaywallExpert(founder)) return "AI analyst · State of Paywalls 2026";
   if (founder.specialty === "subscriptions") return "AI analyst · State of In-App Subscriptions 2026";
+  if (founder.specialty === "meta-ads") return "AI analyst · Meta Ads benchmarks Q3 2026";
   if (founder.specialty === "search") return "AI persona · SEO / GEO / AEO";
   if (founder.specialty === "ugc") return "AI persona · UGC & creator growth";
   if (founder.specialty === "launch") return "AI persona · Launch videos & strategy";

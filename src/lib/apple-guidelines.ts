@@ -89,7 +89,7 @@ export function appleRulesApply(founder: Founder, messages: ChatTurn[]): boolean
   const onApple = platforms.includes("apple");
   // An Android-only listing or a web product is outside Apple's rules unless iOS comes up.
   if (!onApple && (productType === 'saas' || platforms.length || NOT_AN_APP.test(said))) return false;
-  if (founder.specialty === "app-review" || isAdaptyExpert(founder)) return true;
+  if (founder.specialty === "app-review" || (isAdaptyExpert(founder) && founder.specialty !== "meta-ads")) return true;
   if (appVideo) return true;
   // UGC is assumed to promote an app; launch videos and ads need a sign that the product is one.
   if (marketing) return onApple || hasApp || ugc;
