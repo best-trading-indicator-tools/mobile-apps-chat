@@ -6905,5 +6905,1327 @@
     "application": "Sauce synthesis: Estimate weak-reach exposure from the ten lowest-viewed videos among the last hundred and compare the resulting proposed fee per thousand views with revenue per thousand views from a pilot.",
     "limits": "This is Castillo’s reported downside heuristic, not a guaranteed revenue floor. Include margins, fees, refunds, attribution and sample uncertainty; RPM above CPM does not by itself prove profitability. Shared third-party research; not the selected mentor’s experience or endorsement. Jake Castillo is a source author, not an available persona.",
     "visuals": []
+  },
+  {
+    "id": "appmafia-1-0-0-case-studies",
+    "title": "App Mafia: 1.0.0 - Case Studies",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_13nQVvbwh1DWP4aLppSyrh/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "app ideas",
+      "validation",
+      "consumer apps",
+      "case studies",
+      "AI opportunity"
+    ],
+    "activationTopics": [
+      "app ideas",
+      "validation",
+      "consumer apps",
+      "case studies",
+      "AI opportunity"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions read across the 20:43 lesson; corrupt or repetitive spans are excluded. No full-motion video, slide or independent results review.",
+    "summary": "Study recent apps built by small, bootstrapped teams when those constraints resemble yours. Compare the underlying customer problem, usable product interaction and distribution method instead of assuming a decade-old, heavily funded incumbent is a suitable launch template. The lesson contrasts dating assistance, calorie tracking, habit change, spirituality, productivity and social-companion apps. New AI capabilities can enable a simpler interaction, but timing, distribution and the customer problem still matter. Social companion products can use an existing network rather than rebuilding a social network from zero.",
+    "application": "Sauce synthesis: Choose three comparable apps and record their user problem, core action, acquisition channel and what your product would improve.",
+    "limits": "Case selection is success-biased and revenue figures are historical, self-reported or estimated. A substantial caption repetition corrupts part of the Cal AI/UMAX discussion; no claims from that interval are imported. Product examples do not validate medical effectiveness. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-1-0-1-idea-vs-execution",
+    "title": "App Mafia: 1.0.1 - Idea vs Execution",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3HTSgX6ZwnaRntU4qAQeSi/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "app ideas",
+      "runway",
+      "validation",
+      "marketplace",
+      "cold start",
+      "founder fit"
+    ],
+    "activationTopics": [
+      "app ideas",
+      "runway",
+      "validation",
+      "marketplace",
+      "cold start",
+      "founder fit"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions read across the 19:01 lesson; corrupt or repetitive spans are excluded. No full-motion video, slide or independent results review.",
+    "summary": "The idea determines the shape of possible returns from effort; execution determines progress within those constraints. Choose against your actual runway, time horizon, budget and capabilities. A quick-to-monetize utility and a social product with network effects have different feedback cycles and failure risks. The instructor describes a campus clothing marketplace that needed to solve local adoption again at each university, unlike a single-user utility. Slow progress is not by itself evidence that exponential growth is coming. Reassess the idea when the required adoption mechanism does not appear.",
+    "application": "Sauce synthesis: Write the required first-user value, distribution mechanism, runway and a dated evidence checkpoint before committing to an idea.",
+    "limits": "The outcome curves are a conceptual framework, not forecasts. Historical product results do not establish a predictable income trajectory. Hiring or coding prerequisites are not adopted from this course. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-1-0-2-human-psychology",
+    "title": "App Mafia: 1.0.2 - Human Psychology",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_6OuPvkCpyJfU9MRLe93a2r/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "app ideas",
+      "customer pain",
+      "positioning",
+      "value proposition",
+      "problem selection"
+    ],
+    "activationTopics": [
+      "app ideas",
+      "customer pain",
+      "positioning",
+      "value proposition",
+      "problem selection"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions read across the 14:21 lesson; corrupt or repetitive spans are excluded. No full-motion video, slide or independent results review.",
+    "summary": "Choose a problem whose benefit the intended customer can understand quickly. The lesson argues that a modest improvement to an important goal can be easier to sell than a complete fix for a minor inconvenience. Dating, health, achievement and social belonging are offered as example motivations. Test whether people can recognize the value in a short explanation; polite encouragement from friends is a weak validation signal. Avoid overcomplicated explanations that require a chain of speculative benefits.",
+    "application": "Sauce synthesis: State the audience, concrete problem and immediate improvement in one sentence, then test comprehension and willingness to act with actual target users.",
+    "limits": "The instructor's biological-imperative and Maslow explanations are opinions and simplified psychological models, not universal scientific laws. Do not infer health outcomes or exploit insecurity from these examples. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-1-1-0-solve-your-problems",
+    "title": "App Mafia: 1.1.0 - Solve Your Problems",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_4cVbw2vGvf84JywUtuwUcN/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "app ideas",
+      "founder fit",
+      "customer research",
+      "problem discovery"
+    ],
+    "activationTopics": [
+      "app ideas",
+      "founder fit",
+      "customer research",
+      "problem discovery"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions read across the 18:28 lesson; corrupt or repetitive spans are excluded. No full-motion video, slide or independent results review.",
+    "summary": "Personal experience with a problem can reveal workflow details, language and distribution channels that secondhand descriptions miss. If the problem is outside your experience, start with people you can observe and understand closely. Treat requested features as evidence to interpret rather than an automatic roadmap. The lesson pairs periods of observation and information gathering with time away from feeds to think. Interest in the problem can help sustain the work through difficult periods.",
+    "application": "Sauce synthesis: Keep a problem diary with the trigger, current workaround, frequency and cost, and compare your own experience with several intended customers.",
+    "limits": "Personal familiarity is a useful starting point, not proof of market demand or a reason to dismiss contradictory user evidence. Hypothetical fitness and health products are not validated interventions. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-1-1-1-instagram-and-tiktok-part-1",
+    "title": "App Mafia: 1.1.1 - Instagram and TikTok - Part 1",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_1NsMzXlj6e0KiKtxBPDJ6N/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "app ideas",
+      "niche research",
+      "TikTok research",
+      "Instagram research",
+      "comments"
+    ],
+    "activationTopics": [
+      "app ideas",
+      "niche research",
+      "TikTok research",
+      "Instagram research",
+      "comments"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 6:55 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Use short-form feeds as a research surface: identify the interest that connects a niche, follow related creators and examine what viewers ask for in comments. Search the intended customer's language and notice problems people are already solving manually. A separate research account can reduce the bias of a founder's existing feed and expose another audience's interests.",
+    "application": "Sauce synthesis: For each promising niche, record repeated problems, existing workarounds, representative posts and a proposed small useful interaction.",
+    "limits": "Feed visibility and comments are discovery signals rather than representative demand estimates. Use research accounts honestly; this is not permission to impersonate a demographic or automate engagement. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-1-1-1-instagram-and-tiktok-part-2",
+    "title": "App Mafia: 1.1.1 - Instagram and TikTok - Part 2",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_5g7DOLTE9UD8BvksDxgTqt/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "app ideas",
+      "niche research",
+      "formats",
+      "product demonstration",
+      "audience fit"
+    ],
+    "activationTopics": [
+      "app ideas",
+      "niche research",
+      "formats",
+      "product demonstration",
+      "audience fit"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 26:46 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Work backward from recurring content themes to the audience's problem and a possible app interaction. The live browsing exercise considers whether a product could fit naturally into an existing video format, such as an explanation, a comparison or a list. Repeated strong reach from a smaller creator is a reason to investigate a niche, not a reason to assume the audience will buy. Once an idea is selected, study that niche deeply enough to learn its language and recurring formats.",
+    "application": "Sauce synthesis: Write an original demonstration concept beside each proposed app idea and test both demand and the ability to explain the benefit clearly.",
+    "limits": "This is an exploratory brainstorming lesson, not validated product research. Speculative hormone, skin, financial and political product claims are excluded; no creator is currently qualified or endorsed by the historical examples. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-1-1-2-reddit-and-x",
+    "title": "App Mafia: 1.1.2 - Reddit and X",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_4AUs1porzdesNtKdS7CFlp/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "app ideas",
+      "customer research",
+      "Reddit",
+      "X research",
+      "forums",
+      "problem discovery"
+    ],
+    "activationTopics": [
+      "app ideas",
+      "customer research",
+      "Reddit",
+      "X research",
+      "forums",
+      "problem discovery"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 15:29 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Longer forum posts can reveal the context behind a short-form trend: what people struggle with, what they have tried and which solutions they request directly or indirectly. Find the discussion communities associated with an audience, then read their problems in their own words. The instructor uses niche forums and current discussions as idea prompts rather than presenting a fixed discovery formula.",
+    "application": "Sauce synthesis: Collect repeated problem statements and failed workarounds from relevant communities, then validate the pattern with intended users.",
+    "limits": "A vocal community is not a representative market sample. Historical trend examples are not current opportunities; respect community rules and do not treat research as authorization to promote or scrape private data. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-1-2-0-competitive-analysis",
+    "title": "App Mafia: 1.2.0 - Competitive Analysis",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3IKajcgsR8zdhTQaAIAwau/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "competitive analysis",
+      "app ideas",
+      "App Store research",
+      "market research",
+      "ad library"
+    ],
+    "activationTopics": [
+      "competitive analysis",
+      "app ideas",
+      "App Store research",
+      "market research",
+      "ad library"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 15:48 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Start with a problem, then use existing products to sharpen the idea. Inspect category charts, product positioning, version history, the developer's other products, actual onboarding and acquisition creatives. Third-party revenue estimates can help decide which examples deserve investigation, but should not replace hands-on product analysis. Review social posts and the ad library to understand how a product's benefit is explained. The lesson explicitly distinguishes learning from comparables from making an unchanged copy.",
+    "application": "Sauce synthesis: Build a comparison sheet covering audience, core action, onboarding, pricing, acquisition promise, product age and a specific differentiation hypothesis.",
+    "limits": "Store rankings and estimated revenue are time-specific and unaudited. No historical category-ranking claim or tool-accuracy claim is treated as a current rule. Study mechanisms without copying protected assets. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-1-2-1-finalizing-your-idea",
+    "title": "App Mafia: 1.2.1 - Finalizing Your Idea",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_4ViLMRQQF7jR1lL7NQfcVm/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "app ideas",
+      "prioritization",
+      "runway",
+      "founder fit",
+      "validation",
+      "stopping criteria"
+    ],
+    "activationTopics": [
+      "app ideas",
+      "prioritization",
+      "runway",
+      "founder fit",
+      "validation",
+      "stopping criteria"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 15:10 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Selecting an idea is a reversible commitment to the next learning step. Recheck the expected resources, time, day-to-day work and your interest in the problem before proceeding. A rough design makes the proposed product more concrete for collaborators and can reveal reasons to change direction. Stopping one unsuitable project is different from abandoning the process of building; sunk effort alone is not a reason to finish it.",
+    "application": "Sauce synthesis: Choose one idea, define a small demonstrable version and an evidence checkpoint, and name the conditions under which you would continue, revise or stop.",
+    "limits": "A founder's retrospective motivation and results do not predict another team's outcome. Historical staffing assumptions and development requirements are not adopted. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-2-0-0-figma-inspiration",
+    "title": "App Mafia: 2.0.0 - Figma Inspiration",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_lH7PBZdxL4yTMVZac01ja/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "app design",
+      "wireframe",
+      "design references",
+      "core action",
+      "Figma"
+    ],
+    "activationTopics": [
+      "app design",
+      "wireframe",
+      "design references",
+      "core action",
+      "Figma"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 13:46 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Collect screenshots of relevant app interactions in one working design file. Compare how they make the main action available and use those observations to sketch your own flow. The lesson uses a persistent capture action as an example of adapting an interaction pattern from a different product category. Annotate the intent so collaborators understand what each screen should accomplish before visual polish.",
+    "application": "Sauce synthesis: Create a small reference board and a rough screen map, with one sentence describing the purpose and next action of each screen.",
+    "limits": "Caption-based review supports the design principles, not exact pixel measurements or Figma click instructions. The course's speculative health-app demonstration is not a validated product specification. Figma or a hired designer is not a prerequisite for AI-assisted building. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-2-0-1-wireframing",
+    "title": "App Mafia: 2.0.1 - Wireframing",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3YT85MbLlM5fypbvBtLKxz/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "wireframe",
+      "app design",
+      "UX",
+      "core action",
+      "prototype",
+      "scope"
+    ],
+    "activationTopics": [
+      "wireframe",
+      "app design",
+      "UX",
+      "core action",
+      "prototype",
+      "scope"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 22:22 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Wireframing defines the interaction skeleton before visual styling. List the user inputs, resulting outputs and main actions, then draw only the screens needed to connect them. Keep the first version simple enough that the intended user can understand it without a manual. Early sketches expose unresolved product decisions and create a concrete basis for feedback. Separate the value-producing interaction from supporting history, progress and settings.",
+    "application": "Sauce synthesis: Prototype the shortest coherent path from the user's starting problem to the first useful result, and observe where someone hesitates.",
+    "limits": "The lesson is an informal design demonstration, not a usability study. Its illustrative biometric predictions are excluded. Simplifying the interface does not justify omitting essential consent, security or accessibility. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-2-0-2-hiring-a-designer",
+    "title": "App Mafia: 2.0.2 - Hiring a Designer",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_4oM2DTo1pVf5fCvVgb9zqc/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "designer selection",
+      "app design",
+      "design brief",
+      "design trial",
+      "collaboration"
+    ],
+    "activationTopics": [
+      "designer selection",
+      "app design",
+      "design brief",
+      "design trial",
+      "collaboration"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 9:46 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "If outside design help is useful, give candidates a clear audience, rough wireframes, reference products and a bounded screen task. Compare actual work on the same brief instead of relying only on a portfolio. Keep product and user-experience intent explicit while evaluating how a designer improves visual hierarchy and consistency. The instructor describes iterating with a designer once a suitable direction is found.",
+    "application": "Sauce synthesis: Use a small paid trial with the same scope and evaluation criteria for each candidate; protect the original file and grant only the access needed.",
+    "limits": "Hiring remains optional. The course's nationality stereotypes, broad edit-sharing advice and potentially unpaid trial assumptions are not adopted. Historical marketplace rates and platform procedures are not current benchmarks. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-2-1-0-primary-secondary-actions",
+    "title": "App Mafia: 2.1.0 - Primary & Secondary Actions",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_6IDO7cEm84yUAFdNUzb5FS/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "core action",
+      "visual hierarchy",
+      "app design",
+      "UX",
+      "feature scope",
+      "activation"
+    ],
+    "activationTopics": [
+      "core action",
+      "visual hierarchy",
+      "app design",
+      "UX",
+      "feature scope",
+      "activation"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 23:16 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Give each screen a clear primary action and subordinate supporting actions visually. Choose button size, placement, contrast and wording so the main path is easy to recognize. Empty states can direct a new user toward the first useful interaction. Zach describes Cal AI beginning with a simple food-capture action, with supporting actions added around the same job. An adjacent feature can still weaken the product if it makes the central interaction harder to understand.",
+    "application": "Sauce synthesis: Ask a new user what they would tap next on each screen; simplify competing calls to action before adding more features.",
+    "limits": "These are design heuristics and founder examples, not measured causal proof. Do not interpret a simple first version as permission to ship broken core functionality. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-2-1-1-onboarding-and-paywalls",
+    "title": "App Mafia: 2.1.1 - Onboarding and Paywalls",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_kH6lvtlkIKTRlPjhnp1y9/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "onboarding",
+      "paywall",
+      "personalization",
+      "conversion",
+      "trial reminder",
+      "pricing"
+    ],
+    "activationTopics": [
+      "onboarding",
+      "paywall",
+      "personalization",
+      "conversion",
+      "trial reminder",
+      "pricing"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 20:45 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "The QUITTR walkthrough connects relevant questions, explanation of the product's value, a personalized result and a clear purchase decision. The useful design principle is to make each step understandable and connect collected information to actual value. The paywall summarizes the offer and makes the available plans easy to compare. A trial-reminder promise must correspond to a notification that is actually implemented. The lesson also contains staged proof and unsupported health assertions; those are recorded as evidence limitations, not templates to reuse.",
+    "application": "Sauce synthesis: Test an honest flow with relevant questions, real personalization, substantiated proof, explicit billing terms and working reminders. Measure completion, payment and retained value together.",
+    "limits": "Reject fabricated testimonials, invented comparison graphs, diagnostic claims and fear-based manipulation. Historical conversion figures lack a verified denominator. Longer onboarding is not universally better; contrast with the course's short-onboarding examples. This is not legal or medical guidance. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-2-2-0-brand-aeshetics",
+    "title": "App Mafia: 2.2.0 - Brand Aeshetics",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_2CuQxkFAacnsD6VRxeFxUe/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "branding",
+      "brand aesthetics",
+      "positioning",
+      "app design",
+      "audience fit",
+      "visual consistency"
+    ],
+    "activationTopics": [
+      "branding",
+      "brand aesthetics",
+      "positioning",
+      "app design",
+      "audience fit",
+      "visual consistency"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 21:42 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Visual identity, naming, wording and imagery should feel appropriate to the intended audience and product promise. The lesson contrasts a playful, gamified presentation with a more restrained presentation to illustrate different positioning choices. Use a coherent palette, typography and tone across product and marketing so people can recognize the same brand over time. Change identity for a clear reason rather than continually replacing it.",
+    "application": "Sauce synthesis: Define the intended audience and three desired brand qualities, then check the store listing, onboarding, product and creative against the same direction.",
+    "limits": "Age and gender examples are the speaker's generalizations, not universal preferences. Audience demographics and business results are self-reported. Do not infer health benefits or adopt the example's medical claims. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-2-2-1-viral-design",
+    "title": "App Mafia: 2.2.1 - Viral Design",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_41qLwvkZ3vJaQEHJ4XFdU6/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "product demonstration",
+      "creator brief",
+      "app branding",
+      "aha moment",
+      "video conversion"
+    ],
+    "activationTopics": [
+      "product demonstration",
+      "creator brief",
+      "app branding",
+      "aha moment",
+      "video conversion"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 6:10 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Design the product's recognizable value moment so it remains understandable during a short video appearance. The lesson describes showing the capture interaction, processing and useful result, with the app name visible where viewers can identify it. Zach reports using a more visibly branded creator version while keeping the consumer experience cleaner. A crowded screen or unidentifiable product makes an otherwise engaging demonstration harder to convert.",
+    "application": "Sauce synthesis: Record a real core interaction at normal playback speed and check whether an unfamiliar viewer can identify the app and benefit without extra explanation.",
+    "limits": "Creator-mode branding must not misrepresent the actual product, features or results. This lesson does not prove a conversion lift and does not authorize fabricated demos or excess branding that conflicts with the user's brief. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-2-x-viral-app-design",
+    "title": "App Mafia: 2.X - Viral App Design",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_6bBiEDcobz7UiCOCWiLEaF/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "viral loop",
+      "K-factor",
+      "sharing",
+      "social capital",
+      "onboarding",
+      "core action",
+      "first session",
+      "activation"
+    ],
+    "activationTopics": [
+      "viral loop",
+      "K-factor",
+      "sharing",
+      "social capital",
+      "onboarding",
+      "core action",
+      "first session",
+      "activation"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 1:03:06 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Hunter ties sharing to the user's motivation and the social context of the destination platform. Explicit loops ask someone to follow a link or invite; implicit loops make an exported artifact recognizable through branding. He describes NGL's loop from a friend's shared link to sending a message, getting one's own link and sharing replies. Track the steps and referral sources rather than treating raw downloads as proof of a loop. Match onboarding to the core action: a simple social interaction may need very little setup, while a personalized utility may require more information. Curate the first session around the first meaningful result and choose a metric that reflects that experience.",
+    "application": "Sauce synthesis: Map invitation or sharing, recipient action, activation and repeat sharing. Measure conversion at each step and compare a short and a richer onboarding only when both can deliver the promised value.",
+    "limits": "This note is based on systematically sampled caption passages throughout the 63-minute lesson, not a complete video or slide review. Historical NGL and Cal AI claims are unaudited. K-factor is a model, not a guarantee; safeguard privacy and do not import missing-authentication or coercive-sharing patterns. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-0-0-distribution-channels-and-their-trade-offs",
+    "title": "App Mafia: 4.0.0 - Distribution channels and their trade-offs",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_1GEaah6M1s2MbDKvED3382/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "distribution channels",
+      "acquisition strategy",
+      "organic growth",
+      "influencer marketing",
+      "paid ads",
+      "ASO"
+    ],
+    "activationTopics": [
+      "distribution channels",
+      "acquisition strategy",
+      "organic growth",
+      "influencer marketing",
+      "paid ads",
+      "ASO"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 8:40 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Compare acquisition channels on setup effort, ongoing work, scalability, consistency and measurement, not only cost per view. The lesson contrasts organic content, creator partnerships, paid advertising and app-store discovery. Organic content can be accessible but variable; creator operations require sourcing and management; paid ads require measurement and enough budget to learn; store discovery depends on relevant search demand. Start with a channel that matches the product, resources and ability to produce suitable creative.",
+    "application": "Sauce synthesis: Select one initial channel, define its learning budget and success measure, then add another only when there is evidence or a clear capacity reason.",
+    "limits": "The course's profitability and scalability rankings are broad opinions, not universal facts. ASO is not permanently finished after launch. Historical attribution and platform behavior require current verification. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-0-1-understanding-social-media-virality",
+    "title": "App Mafia: 4.0.1 - Understanding social media virality",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_IjVZiQFcwafLuVMpDusNG/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "video hooks",
+      "watch time",
+      "sharing",
+      "creative testing",
+      "short-form video"
+    ],
+    "activationTopics": [
+      "video hooks",
+      "watch time",
+      "sharing",
+      "creative testing",
+      "short-form video"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 9:33 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "The opening must give the intended viewer a reason to stop scrolling, and the rest of the video must deliver on that reason. The lesson examines surprise, curiosity, recognizable people and an urgent situation as attention mechanisms. Watch time, sharing and engagement can help diagnose the creative, while a disconnected hook can lose the audience when the video changes topic.",
+    "application": "Sauce synthesis: Test truthful opening variations around the same product benefit and compare qualified attention and downstream action, not only total views.",
+    "limits": "The instructor's claims about algorithm weights and the percentage of work belonging in the hook are heuristics. Do not fabricate emergencies, misuse a celebrity's likeness or introduce sexual shock content merely because the course shows it. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-1-0-influencer-marketing-case-studies",
+    "title": "App Mafia: 4.1.0 - Influencer Marketing Case Studies",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_6tfAeXTa1DawcOZ72Nm9xT/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "influencer marketing",
+      "creator brief",
+      "product demonstration",
+      "native content",
+      "Cal AI",
+      "QUITTR"
+    ],
+    "activationTopics": [
+      "influencer marketing",
+      "creator brief",
+      "product demonstration",
+      "native content",
+      "Cal AI",
+      "QUITTR"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 10:36 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "The examples place an app inside content the creator already makes: preparing food, a routine, a relatable problem or a short entertaining story. The product appears as part of the solution, with an identifiable interaction and result. A useful case study asks how the audience need, creator format and app moment fit together rather than copying a viral clip unchanged.",
+    "application": "Sauce synthesis: Choose a relevant creator format, write an original situation and show the real app solving the specific problem; agree what must be visible before production.",
+    "limits": "Historical view and revenue figures are self-reported and do not establish incremental sales. Captions around played example clips are imperfect; no claim of complete visual or audio review. Do not reproduce another creator's footage or invented personal experience. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-1-1-what-is-influencer-marketing",
+    "title": "App Mafia: 4.1.1 - What is Influencer Marketing?",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3rcxialsMs0Ccqy904dBjr/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "influencer marketing",
+      "audience trust",
+      "creator fit",
+      "partnerships"
+    ],
+    "activationTopics": [
+      "influencer marketing",
+      "audience trust",
+      "creator fit",
+      "partnerships"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 2:36 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "A creator partnership can transfer some of the audience's existing trust to a product when the recommendation fits the creator and their audience. Follower totals alone do not establish that trust. A creator with a loyal, relevant audience and a natural way to demonstrate the product can be more useful than a large account with little connection to viewers.",
+    "application": "Sauce synthesis: Verify audience relevance, substantive engagement, recent reach and the creator's ability to use the product before agreeing a test.",
+    "limits": "Trust and conversion are hypotheses to verify, not guaranteed properties of an account. Sponsored content should be honestly represented and based on actual product experience. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-1-2-how-to-source-influencers",
+    "title": "App Mafia: 4.1.2 - How to Source Influencers",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_FalepqckBKY0Gdg9NiezZ/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "creator sourcing",
+      "influencer research",
+      "audience fit",
+      "TikTok",
+      "Instagram",
+      "related accounts"
+    ],
+    "activationTopics": [
+      "creator sourcing",
+      "influencer research",
+      "audience fit",
+      "TikTok",
+      "Instagram",
+      "related accounts"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 8:37 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Define the core customer first, then look for the creators that customer watches. The relevant creator category may be adjacent to the app's literal topic. The lesson uses niche searches, research feeds and Instagram's related-account suggestions to expand a candidate list. Broadening to adjacent audiences is an experiment and still requires evidence of fit.",
+    "application": "Sauce synthesis: Build a candidate list with direct profile links, relevant formats, platform-specific recent reach and a reason the app belongs in the creator's content.",
+    "limits": "Feed recommendations are leads, not qualifications. Historical creator examples do not establish current audience, reach, availability or suitability. No follower count or old viral post substitutes for a current sample. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-1-3-outreach-messaging",
+    "title": "App Mafia: 4.1.3 - Outreach & Messaging",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_ZtgrzHW4ww2RHvmiogLay/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "creator outreach",
+      "influencer outreach",
+      "DM",
+      "email",
+      "creator qualification",
+      "partnerships"
+    ],
+    "activationTopics": [
+      "creator outreach",
+      "influencer outreach",
+      "DM",
+      "email",
+      "creator qualification",
+      "partnerships"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 10:58 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Make the opening of an outreach message clear about the paid opportunity, what the app does, why the creator fits and the next step. Use real references only when they exist. The lesson compares direct messages with email, including the possibility that email routes through a manager. Qualification checks include a consistent posting history, repeated reach and substantive conversations in comments, rather than followers or a single breakout.",
+    "application": "Sauce synthesis: Send a concise, personalized proposal supported by verified creator research, then track responses and respectful follow-ups.",
+    "limits": "The lesson includes unsupported blanket advice about verification and response rates, and suggestions to imply references before they exist; these are not adopted. Historical 50K-average guidance is a source heuristic, not a universal or user-specific eligibility rule. This note does not authorize outreach. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-1-4-negotiations",
+    "title": "App Mafia: 4.1.4 - Negotiations",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_2MRaEbC1Aa578NCwXb0yiu/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "influencer retainer",
+      "view guarantee",
+      "CPM",
+      "creator negotiation",
+      "cross-posting",
+      "upfront payment",
+      "make-good",
+      "creator contract"
+    ],
+    "activationTopics": [
+      "influencer retainer",
+      "view guarantee",
+      "CPM",
+      "creator negotiation",
+      "cross-posting",
+      "upfront payment",
+      "make-good",
+      "creator contract"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions read across the 16:34 lesson; corrupt or repetitive spans are excluded. No full-motion video, slide or independent results review.",
+    "summary": "Connor describes a monthly agreement built around four original videos, often cross-posted to Instagram and TikTok, and a view commitment estimated from each platform's recent performance. His historical internal pricing range is roughly $2–$3 CPM, expressed to the creator as a total retainer and deliverables. The course describes paying about 20–40% upfront, with the balance linked to the agreed delivery and view terms. If reach falls short, he discusses additional posts or a pre-agreed proportional payment. Confirm fit on a call, summarize the agreement, document payments and keep the relationship respectful if the deal does not fit. Bonuses are negotiable, not an automatic part of every offer.",
+    "application": "Sauce synthesis: Define original-video count separately from cross-posted placements, the measurement window, payment dates, any make-good or pro-rating formula, and separately negotiated usage rights. Price from the app's economics and creator capacity.",
+    "limits": "Historical course terms are not market rates, guaranteed margins, a legal contract or an instruction to underpay. Some numeric captions are garbled and are excluded. No established sales revenue-share percentage is supplied. Source thresholds and cadence do not override the user's chosen campaign terms. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-1-5-management-tracking-influencers",
+    "title": "App Mafia: 4.1.5 - Management + Tracking Influencers",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_6vZupEgyy3lW97VwNoxW6I/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "creator management",
+      "creator tracking",
+      "influencer operations",
+      "content brief",
+      "view guarantee",
+      "payments"
+    ],
+    "activationTopics": [
+      "creator management",
+      "creator tracking",
+      "influencer operations",
+      "content brief",
+      "view guarantee",
+      "payments"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 4:37 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "After agreement, maintain one record of the creator, accounts, deliverables, fee, payment status, posting schedule and performance. A simple spreadsheet can be sufficient for a small program; software becomes useful when manual coordination is costly. Give clear requirements while keeping the content native to the creator's audience, and identify the product's meaningful demonstration moment. The lesson suggests allowing views time to accrue after the last scheduled post before evaluating the monthly commitment and discussing renewal.",
+    "application": "Sauce synthesis: Use a shared posting calendar and a review checklist; reconcile delivered originals, placements, measured views and conversion evidence before paying or renewing under the agreed terms.",
+    "limits": "The suggested one-week observation period and creator-count thresholds are operating examples, not universal rules. Growi is a historical tool mention, not a current recommendation or verified feature list. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-1-6-theme-pages",
+    "title": "App Mafia: 4.1.6 - Theme Pages",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_1hJ6qbY5xLKTwuJ8sbkAmc/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "theme pages",
+      "paid placements",
+      "meme pages",
+      "awareness",
+      "distribution",
+      "creative formats"
+    ],
+    "activationTopics": [
+      "theme pages",
+      "paid placements",
+      "meme pages",
+      "awareness",
+      "distribution",
+      "creative formats"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 3:39 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Niche pages can provide paid distribution even when they are not centered on a single personality. The lesson distinguishes motivational, meme, news and college-oriented pages, and suggests testing whether the page's audience and format suit the app. Repeated exposure can support other acquisition efforts, but awareness should be measured separately from directly attributed conversion. Expand a successful structure through relevant pages rather than assuming every large page will work.",
+    "application": "Sauce synthesis: Run a bounded placement test with truthful creative, clear sponsorship, permitted assets and a way to compare qualified visits or installs with cost.",
+    "limits": "Page reach and repeated exposure do not prove profit or a predictable number of touches to conversion. Do not adopt fabricated news, false authority or claims that paid coverage is independent editorial endorsement. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-2-0-organic-case-studies",
+    "title": "App Mafia: 4.2.0 Organic Case Studies",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_1YK9Btpm0cY6oyhkltV5Ra/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "organic content",
+      "UGC",
+      "faceless content",
+      "creator formats",
+      "creative testing"
+    ],
+    "activationTopics": [
+      "organic content",
+      "UGC",
+      "faceless content",
+      "creator formats",
+      "creative testing"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 9:46 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "The lesson contrasts faceless formats with creator-led demonstrations and stories. A repeatable structure can be tested with different situations and hooks, but multiple attempts may still produce a highly uneven distribution of views. Study how the app is introduced and whether the audience sees a concrete benefit. One viral example does not establish a reliable creator program.",
+    "application": "Sauce synthesis: Test a small portfolio of original formats, record which audience and product moment each serves, and track useful actions alongside reach.",
+    "limits": "Examples include staged conversations, borrowed clips and provocative claims that are not endorsed. Caption-only review does not establish the provenance, rights or truthfulness of the displayed media. Historical views and sales are unaudited. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-2-1-types-of-organic",
+    "title": "App Mafia: 4.2.1 - Types of Organic",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3sDvpunmmg1BDwcUALYvFo/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "organic content",
+      "UGC",
+      "faceless video",
+      "creative formats",
+      "product demonstration",
+      "conversion"
+    ],
+    "activationTopics": [
+      "organic content",
+      "UGC",
+      "faceless video",
+      "creative formats",
+      "product demonstration",
+      "conversion"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 17:15 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Give the viewer a clear emotional or practical reason to watch and connect the product to the payoff. The lesson distinguishes skits, relatable stories, demonstrations, text-led formats and faceless content. It also acknowledges that large view counts can produce weak conversions. Repeating a structure with variations can help identify what works for a particular app and audience.",
+    "application": "Sauce synthesis: Write a truthful hook, a coherent scene sequence and a real product payoff for each test, then compare qualified installs and activation as well as views.",
+    "limits": "Do not adopt the course's claims that editing footage automatically grants reuse rights, disguised Reddit testimonials, purchased accounts or invented announcements. Staged scenes should be represented honestly. Format inspiration does not transfer rights to scripts or footage. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-2-2-account-creation",
+    "title": "App Mafia: 4.2.2 - Account Creation",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_n9FcELeAKiAOfe4qOz586/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "social profile",
+      "brand account",
+      "Instagram profile",
+      "TikTok profile",
+      "value proposition"
+    ],
+    "activationTopics": [
+      "social profile",
+      "brand account",
+      "Instagram profile",
+      "TikTok profile",
+      "value proposition"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 1:17 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "A branded social profile should make the app identifiable and explain its benefit quickly. The lesson emphasizes a clear logo, a direct description of the product and a concise reason to try it. Profile clarity helps people who arrive from a creator video recognize that they found the correct app.",
+    "application": "Sauce synthesis: Align the handle, profile image, short description and destination link with the app-store identity and actual product promise.",
+    "limits": "The lesson's claim that delaying collaborative posts improves engagement is unverified and is not a current platform rule. Do not fabricate followers, endorsements or proof. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-2-3-warming-up-accounts",
+    "title": "App Mafia: 4.2.3 - Warming up Accounts",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_2oaFGeST0BE8pZv2c6B3R5/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "research feed",
+      "organic account",
+      "TikTok research",
+      "niche discovery",
+      "account warming"
+    ],
+    "activationTopics": [
+      "research feed",
+      "organic account",
+      "TikTok research",
+      "niche discovery",
+      "account warming"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 5:33 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "The defensible takeaway is to learn the niche before producing content: study relevant videos, creators, comments and recurring audience problems, and keep the profile's topic coherent. The instructor additionally describes a multi-day account-warming routine and attributes low views to platform trust. Those causal claims are not independently supported by the lesson.",
+    "application": "Sauce synthesis: Use a legitimate research account and manual observation to learn the audience. Diagnose low reach through creative, audience fit and actual platform notices rather than assuming a hidden penalty.",
+    "limits": "No fixed warming schedule, guaranteed reach, shadowban threshold, fake identity, multi-account evasion or automated engagement tactic is imported as advice. Platform mechanics and permitted behavior must be checked against current official guidance. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-3-0-case-studies",
+    "title": "App Mafia: 4.3.0 - Case Studies",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_I7V0YSXayiiXUelboZgor/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "ad library",
+      "paid acquisition",
+      "creative research",
+      "competitor ads",
+      "paid ads"
+    ],
+    "activationTopics": [
+      "ad library",
+      "paid acquisition",
+      "creative research",
+      "competitor ads",
+      "paid ads"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 6:18 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Use public ad libraries to inspect the range of creative angles a comparable app is testing: demonstrations, stories, text-led creatives and different audience promises. The instructor explicitly notes that an active ad is not proof of profitability. Product and revenue research can identify examples worth studying, but cannot reveal the economics of an individual ad from its presence alone.",
+    "application": "Sauce synthesis: Build an original test matrix from observed audience problems and creative structures, keeping source examples and your proposed adaptations separate.",
+    "limits": "Estimated competitor revenue and active-ad counts do not establish spend, profit, incremental growth or the performance of a particular creative. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-3-1-different-channels",
+    "title": "App Mafia: 4.3.1 - Different Channels",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_2gNmGezE6wrzHTRfdIcUQj/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "paid acquisition",
+      "channel selection",
+      "Meta ads",
+      "TikTok ads",
+      "Apple Search Ads",
+      "Google ads",
+      "Spark Ads"
+    ],
+    "activationTopics": [
+      "paid acquisition",
+      "channel selection",
+      "Meta ads",
+      "TikTok ads",
+      "Apple Search Ads",
+      "Google ads",
+      "Spark Ads"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 7:07 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Different paid channels reach people in different contexts: social feeds, search intent or placements inside other apps. The lesson describes using authorized creator content in paid distribution and learning enough about campaign economics to evaluate outside help. Pick a channel that suits the product and creative resources before adding operational complexity.",
+    "application": "Sauce synthesis: Compare audience intent, creative needs, measurement quality and a capped learning budget; verify the current setup with the selected platform's documentation.",
+    "limits": "Platform features, prices, access thresholds and agency opinions are historical or anecdotal. The instructor explicitly disclaims being an expert in every channel. Paid usage of creator content requires separately agreed rights. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-3-2-high-level-heuristics",
+    "title": "App Mafia: 4.3.2 - High Level Heuristics",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_1zfbBWpHHnEYlK8zldeWwy/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "paid ads",
+      "optimization event",
+      "trial conversion",
+      "purchase event",
+      "broad targeting",
+      "creative testing"
+    ],
+    "activationTopics": [
+      "paid ads",
+      "optimization event",
+      "trial conversion",
+      "purchase event",
+      "broad targeting",
+      "creative testing"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 9:08 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Optimize toward an event connected to business value rather than assuming the cheapest install is best. The instructor favors broad targeting and strong creative while acknowledging that different products can need different approaches. Treat campaigns as interacting systems: changing an audience, creative or setting may change delivery elsewhere. Fast, accurate event feedback helps learning, but the chosen event must be sufficiently frequent and connected to the actual goal.",
+    "application": "Sauce synthesis: Define the business outcome, validate the event pipeline and compare cost per retained payer or another defensible value measure alongside leading indicators.",
+    "limits": "Broad targeting and rapid event feedback are hypotheses to test, not universal rules. Historical claims about attribution windows or algorithms require current official verification; cheap trials and installs are not profit. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-3-3-campaign-structure",
+    "title": "App Mafia: 4.3.3 - Campaign structure",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3N07IgiLQPYESwUiHNJUdj/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "campaign structure",
+      "creative testing",
+      "test budget",
+      "scaling ads",
+      "Meta ads",
+      "paid acquisition"
+    ],
+    "activationTopics": [
+      "campaign structure",
+      "creative testing",
+      "test budget",
+      "scaling ads",
+      "Meta ads",
+      "paid acquisition"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 38:33 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Separate exploratory creative testing from scaling ads that have demonstrated acceptable economics. The lesson illustrates a smaller testing allocation and a larger allocation for established winners, with one clearly defined optimization event. Delivery is uneven: a creative receiving almost no spend has not necessarily been fairly tested. Evaluate enough evidence before promoting or stopping an ad, and account for delayed conversion reporting. The walkthrough's dollar amounts illustrate its setup rather than a budget every app should copy.",
+    "application": "Sauce synthesis: Set an explicit learning budget, naming convention, evaluation window, minimum evidence requirement and promotion or stopping criterion based on your app's margins.",
+    "limits": "This is a sampled review of a historical Meta interface. Exact clicks, conversion thresholds, country defaults, attribution windows and campaign limits are not current instructions. Do not copy the suggestion to omit spending limits or assume unreported conversions improve results by a fixed percentage. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-3-4-creative-fatigue",
+    "title": "App Mafia: 4.3.4 - Creative Fatigue",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_1gkVISr6qCWrak6JmxLZMh/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "creative fatigue",
+      "ad performance",
+      "scaling ads",
+      "creative refresh",
+      "paid acquisition"
+    ],
+    "activationTopics": [
+      "creative fatigue",
+      "ad performance",
+      "scaling ads",
+      "creative refresh",
+      "paid acquisition"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 2:29 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "A successful creative may weaken as its audience becomes familiar with it. Continue producing and testing new concepts while existing ads run. A short performance fluctuation does not establish fatigue; compare a meaningful window and account for other changes before pausing or replacing a creative.",
+    "application": "Sauce synthesis: Track a rolling performance trend and creative age alongside audience saturation and spend, and keep a pipeline of new angles ready for controlled tests.",
+    "limits": "The course's exact pause timing and ad-set capacity numbers are historical heuristics. A decline can reflect measurement, seasonality, product changes or auction conditions rather than creative fatigue alone. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-3-5-creatives",
+    "title": "App Mafia: 4.3.5 - Creatives",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_6AFkTmVMp0z7SROc3QdQRt/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "ad creative",
+      "hook rate",
+      "CTR",
+      "cost per result",
+      "product demonstration",
+      "creative testing"
+    ],
+    "activationTopics": [
+      "ad creative",
+      "hook rate",
+      "CTR",
+      "cost per result",
+      "product demonstration",
+      "creative testing"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 25:04 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Diagnose different parts of an ad separately: the opening earns attention, click-through indicates interest and the cost of the intended result connects delivery to the business. The lesson defines its hook-rate calculation as three-second video plays divided by impressions. Show the useful interaction quickly; Cal AI's example moves through capture, processing and result rather than every signup step. Test multiple angles and production styles. Expensive or polished production is not evidence that an ad will be profitable.",
+    "application": "Sauce synthesis: Compare original demonstrations, creator-led stories and static concepts with consistent outcome measurement; use attention metrics to explain problems, not replace revenue or retention evidence.",
+    "limits": "Historical CTR targets and self-reported winner examples are not universal benchmarks. Secure creator and media rights, keep demonstrations truthful and avoid unsupported transformations or selective before-and-after claims. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-3-7-apple-search-ads",
+    "title": "App Mafia: 4.3.7 - Apple Search Ads",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3VkyR2ao48WCtyYskjs2MP/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "Apple Search Ads",
+      "brand protection",
+      "keyword groups",
+      "cost per tap",
+      "search intent",
+      "paid acquisition"
+    ],
+    "activationTopics": [
+      "Apple Search Ads",
+      "brand protection",
+      "keyword groups",
+      "cost per tap",
+      "search intent",
+      "paid acquisition"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 6:49 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Search ads reach people already looking for an app or category. The lesson separates own-brand protection from generic category terms and illustrates grouping keywords so their economics can be evaluated separately. Bid per tap and daily budget control different parts of delivery. A branded campaign may defend visibility while a generic campaign reaches new searchers, but neither should be assumed profitable from downloads alone.",
+    "application": "Sauce synthesis: Keep brand and category traffic distinguishable, evaluate conversion and payer value by group, and use capped tests with verified current Apple Ads setup.",
+    "limits": "Historical bids, impression share, tool recommendations and interface details are not current instructions. Paying for branded searches does not by itself prove incremental acquisition; competitor trademark and platform requirements need current review. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-4-0-aso",
+    "title": "App Mafia: 4.4.0 - ASO",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_4fUQAuH2OC7fviLJQ7YW3Y/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "ASO",
+      "app store optimization",
+      "keywords",
+      "subtitle",
+      "screenshots",
+      "app icon",
+      "store conversion"
+    ],
+    "activationTopics": [
+      "ASO",
+      "app store optimization",
+      "keywords",
+      "subtitle",
+      "screenshots",
+      "app icon",
+      "store conversion"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 16:44 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Separate being found in search from persuading someone to open or install the listing. The lesson researches relevant user language for the title, subtitle and keyword metadata, then treats the icon and screenshots as a conversion problem. The first visible screenshots should communicate the core benefit coherently. Test the listing with attention to traffic mix: users arriving after a creator recommendation can behave differently from cold search or ad visitors.",
+    "application": "Sauce synthesis: Create a relevant keyword map and a clear screenshot story, then measure listing conversion by source where available and test one meaningful change at a time.",
+    "limits": "The transcript sometimes expands ASO incorrectly; here it means app store optimization. Ranking weights, metadata limits, indexing behavior and historical keyword revenue are not verified current facts. Check current official store requirements before editing metadata. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-4-1-x-com-marketing",
+    "title": "App Mafia: 4.4.1 - x.com marketing",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_28bqH1KqUWQeuziWXuvFz/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "X marketing",
+      "threads",
+      "theme pages",
+      "paid placements",
+      "creative testing",
+      "distribution"
+    ],
+    "activationTopics": [
+      "X marketing",
+      "threads",
+      "theme pages",
+      "paid placements",
+      "creative testing",
+      "distribution"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 9:56 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Alex describes using niche pages and short threads to move from a recognizable problem to an app explanation. He tests different formats, then adapts a successful structure to another platform. The transferable lesson is to understand the audience's existing conversation and make the product's role clear. Awareness and directly attributable purchases should remain separate measures.",
+    "application": "Sauce synthesis: Test an original, truthful thread or demonstration with a relevant audience, clearly disclose paid placements and compare qualified traffic with cost.",
+    "limits": "The lesson includes fabricated acquisition-style news and unsupported health rhetoric; neither is adopted as advice. Revenue and reach claims are historical, self-reported and not causal proof. Do not present paid or fictional coverage as independent news. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-4-2-reddit-marketing",
+    "title": "App Mafia: 4.4.2 - Reddit Marketing",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_12zFdK1AZ5UDI5zDqVuLiE/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "Reddit marketing",
+      "community validation",
+      "customer research",
+      "community rules",
+      "early customers"
+    ],
+    "activationTopics": [
+      "Reddit marketing",
+      "community validation",
+      "customer research",
+      "community rules",
+      "early customers"
+    ],
+    "attribution": "background",
+    "coverage": "English platform captions captured for the 11:06 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review.",
+    "summary": "Relevant communities can reveal specific problems, current workarounds and the language people use when seeking help. Alex's examples show that high-intent niche discussions can lead to early app discovery, but he also reports account bans and describes disguised promotion. Those examples are cautionary evidence about trust and platform risk, not a reusable posting method.",
+    "application": "Sauce synthesis: Participate transparently, disclose your relationship to the app, provide genuinely useful context and promote only where community rules permit. Use moderator-approved research or feedback requests to validate demand.",
+    "limits": "Reject copied posts, invented testimonials, fictional recommenders, undisclosed founder promotion and evasion after bans. Historical revenue anecdotes are unaudited. This research does not authorize posting, messaging or account creation. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-4-3-6-attribution",
+    "title": "App Mafia: 4.3.6 - Attribution",
+    "author": "App Mafia course; individual speaker attribution only where identified in the reviewed text",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_2wLuVmEFqazubVb49SpY3w/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "attribution",
+      "conversion reporting",
+      "SKAN",
+      "AEM",
+      "custom product pages",
+      "paid ads measurement"
+    ],
+    "activationTopics": [
+      "attribution",
+      "conversion reporting",
+      "SKAN",
+      "AEM",
+      "custom product pages",
+      "paid ads measurement"
+    ],
+    "attribution": "background",
+    "coverage": "Full 15:34 audio transcribed locally with faster-whisper small.en and the resulting text read. The platform subtitle track ends around 02:03; it was insufficient for the full lesson. No full-motion video, slide or independent technical review.",
+    "summary": "Separate the signals used to optimize ad delivery from the records used to reconcile spending and revenue. Delayed and aggregated conversion reporting can make recent results provisional. The lesson discusses checking event setup and using separately identifiable destination pages to compare acquisition groups. These can improve operational visibility, but a reported revenue total alone does not establish profit, incremental acquisition or the contribution of another simultaneous channel.",
+    "application": "Sauce synthesis: Validate the events, reporting windows and destination groups; reconcile spend, net proceeds, refunds and retained payer value before scaling. Verify current Apple and ad-platform documentation before configuring attribution.",
+    "limits": "The speaker explicitly expresses uncertainty about protocol details. Fine/coarse conversion explanations, privacy thresholds, AEM mechanics, a suggested 50% reporting adjustment and the historical custom-page limit are not imported as current facts. Destination-page revenue does not guarantee profitability. Automatic transcription is not independent technical validation. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-1-0-assignment",
+    "title": "App Mafia: 1.0 Assignment",
+    "author": "App Mafia course",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_29ihN61JjNqyZ4sxHQY4vj/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "app ideas",
+      "case comparison",
+      "customer motivation"
+    ],
+    "activationTopics": [
+      "app ideas",
+      "case comparison",
+      "customer motivation"
+    ],
+    "attribution": "background",
+    "coverage": "Assignment text read in the authenticated Whop lesson through the Chrome extension. This is an exercise, not a completed study or validated result.",
+    "summary": "Compare three apps: identify the underlying customer motivation, why their content might spread, and repeated patterns in their marketing or onboarding. Use the comparison to explain a mechanism rather than reproduce an app unchanged.",
+    "application": "Sauce synthesis: Record the source and date for each observation, separate observed behavior from assumed performance, and describe an original improvement.",
+    "limits": "The exercise does not establish demand, revenue or product effectiveness. Reference products are for analysis, not permission to copy assets. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-1-1-assignment",
+    "title": "App Mafia: 1.1 Assignment",
+    "author": "App Mafia course",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_4XRASCYhkvoWYnFfiDIzFQ/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "app ideas",
+      "comment research",
+      "idea shortlist"
+    ],
+    "activationTopics": [
+      "app ideas",
+      "comment research",
+      "idea shortlist"
+    ],
+    "attribution": "background",
+    "coverage": "Assignment text read in the authenticated Whop lesson through the Chrome extension. This is an exercise, not a completed study or validated result.",
+    "summary": "Use audience comments to propose up to ten app ideas, then select three. For each candidate, state the problem, basic functionality and intended audience. Treat the exercise as a hypothesis shortlist rather than validation.",
+    "application": "Sauce synthesis: Attach representative problem evidence to each idea and test the strongest assumptions with intended users.",
+    "limits": "The exercise does not establish demand, revenue or product effectiveness. Reference products are for analysis, not permission to copy assets. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
+  },
+  {
+    "id": "appmafia-1-2-assignment",
+    "title": "App Mafia: 1.2 Assignment",
+    "author": "App Mafia course",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_7qDLDVvBW2ctd4Jnpe2CAf/",
+    "type": "article",
+    "evidence": "curated",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "app ideas",
+      "market research",
+      "competitive analysis",
+      "idea selection"
+    ],
+    "activationTopics": [
+      "app ideas",
+      "market research",
+      "competitive analysis",
+      "idea selection"
+    ],
+    "attribution": "background",
+    "coverage": "Assignment text read in the authenticated Whop lesson through the Chrome extension. This is an exercise, not a completed study or validated result.",
+    "summary": "Research comparable apps, choose one idea and write a short description of its problem, functionality and target audience. Collect three to five reference apps to make the proposed direction concrete.",
+    "application": "Sauce synthesis: Explain what each reference teaches and where the proposed product differs; use the shortlist to plan a small demand test.",
+    "limits": "The exercise does not establish demand, revenue or product effectiveness. Reference products are for analysis, not permission to copy assets. Shared course knowledge is not the selected mentor’s personal experience or endorsement.",
+    "visuals": []
   }
 ]

@@ -1,0 +1,553 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-06",
+  "course": {
+    "title": "App Mafia",
+    "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/",
+    "access": "Authenticated user-authorized Chrome extension session",
+    "listedItems": 63,
+    "capturedVideoSubtitleTracks": 42,
+    "substantiveVideoNotes": 41,
+    "assignmentNotes": 3,
+    "excludedItems": [
+      "Our Tech StackMultimedia • 4:53",
+      "FULL CAL AI CLONE SOURCE CODEPDF",
+      "3.0.0 - Intro to DevelopmentMultimedia • 1:16",
+      "3.0.1 - Should you learn to code? Multimedia • 2:16",
+      "3.0.2 Hiring a developerMultimedia • 7:05",
+      "3.1.1 - Languages and FrameworksMultimedia • 2:08",
+      "3.2.0 - Setting up Apple DeveloperMultimedia • 1:00",
+      "3.2.1 - Setting up XcodeMultimedia • 3:13",
+      "3.2.2 - Core Tech Stack and SetupMultimedia • 1:56",
+      "3.3.0 - App architectureMultimedia • 1:00",
+      "3.3.1 - Prompting AIMultimedia • 3:19",
+      "3.3.2 - Core FeaturesMultimedia • 5:38",
+      "3.3.3 - Rebuilding Cal AIMultimedia • 19:17",
+      "3.3.4 - Onboarding and QuestionsMultimedia • 8:12",
+      "3.3.5 - Paywall and AccessMultimedia • 19:28",
+      "3.3.6 - Optimizations + Revenue LeversMultimedia • 22:16",
+      "3.4.0 - Mastering SuperwallMultimedia • 23:16",
+      "3.4.1 - Mastering AdjustMultimedia • 8:17"
+    ],
+    "excludedCount": 18,
+    "scope": "Ideation, design and distribution as shared general app knowledge. Module 3 development and the adjacent old tech-stack lesson excluded at the user’s request. No requirement to hire a developer is imported.",
+    "publicationDate": "Not established; UI tutorials, prices and historical results are not treated as current.",
+    "reviewLimits": "Captions and selected text passages reviewed, not all videos watched or slides inspected. Systematic sampling normally used the first 22 seconds of each minute plus expanded relevant spans. Local ASR can be imperfect. No independent outcome, protocol or platform-policy validation.",
+    "linkedCourseDocument": "The course’s linked Google Doc displayed a deleted-file notice; it supplied no evidence.",
+    "records": [
+      {
+        "title": "1.0.0 - Case Studies",
+        "duration": "20:43",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_13nQVvbwh1DWP4aLppSyrh/",
+        "cueCount": 382,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:21:00.000",
+        "sha256": "ffb9bdd28532e495db2c98541da3367e87e8418cab8397cc78473e7473ac3f3f",
+        "noteId": "appmafia-1-0-0-case-studies",
+        "review": "English platform captions read across the 20:43 lesson; corrupt or repetitive spans are excluded. No full-motion video, slide or independent results review."
+      },
+      {
+        "title": "1.0.1 - Idea vs Execution",
+        "duration": "19:01",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3HTSgX6ZwnaRntU4qAQeSi/",
+        "cueCount": 347,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:19:07.720",
+        "sha256": "6248043188e443cfe2a69fed78650d160f9a99664243d908565c7c9551cb1465",
+        "noteId": "appmafia-1-0-1-idea-vs-execution",
+        "review": "English platform captions read across the 19:01 lesson; corrupt or repetitive spans are excluded. No full-motion video, slide or independent results review."
+      },
+      {
+        "title": "1.0.2 - Human Psychology",
+        "duration": "14:21",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_6OuPvkCpyJfU9MRLe93a2r/",
+        "cueCount": 290,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:14:20.440",
+        "sha256": "8d0970f8be74c21f1bd467819c75fd19da761709b013200c152c3d83c0885698",
+        "noteId": "appmafia-1-0-2-human-psychology",
+        "review": "English platform captions read across the 14:21 lesson; corrupt or repetitive spans are excluded. No full-motion video, slide or independent results review."
+      },
+      {
+        "title": "1.1.0 - Solve Your Problems",
+        "duration": "18:28",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_4cVbw2vGvf84JywUtuwUcN/",
+        "cueCount": 353,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:18:36.600",
+        "sha256": "9e9f589ec58e5b9c52fc69314553d4d0adc7b2595da5eb6df90e9867fdb3cab4",
+        "noteId": "appmafia-1-1-0-solve-your-problems",
+        "review": "English platform captions read across the 18:28 lesson; corrupt or repetitive spans are excluded. No full-motion video, slide or independent results review."
+      },
+      {
+        "title": "1.1.1 - Instagram and TikTok - Part 1",
+        "duration": "6:55",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_1NsMzXlj6e0KiKtxBPDJ6N/",
+        "cueCount": 98,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:06:57.000",
+        "sha256": "39a34c77f5ac1f89fa0931cdb8386c3cab85765cf10598f73eeda4b903d18c4d",
+        "noteId": "appmafia-1-1-1-instagram-and-tiktok-part-1",
+        "review": "English platform captions captured for the 6:55 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "1.1.1 - Instagram and TikTok - Part 2",
+        "duration": "26:46",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_5g7DOLTE9UD8BvksDxgTqt/",
+        "cueCount": 464,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:26:46.360",
+        "sha256": "062b4c30dccb8cb73e457e963d422ef66f5b3b850a009bd99b25fc813251b0b6",
+        "noteId": "appmafia-1-1-1-instagram-and-tiktok-part-2",
+        "review": "English platform captions captured for the 26:46 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "1.1.2 - Reddit and X",
+        "duration": "15:29",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_4AUs1porzdesNtKdS7CFlp/",
+        "cueCount": 239,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:15:38.280",
+        "sha256": "0b7c063374fd8baa7b74fcfdecc8b43147cd6540e15bfb0891663901206dbcf5",
+        "noteId": "appmafia-1-1-2-reddit-and-x",
+        "review": "English platform captions captured for the 15:29 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "1.2.0 - Competitive Analysis",
+        "duration": "15:48",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3IKajcgsR8zdhTQaAIAwau/",
+        "cueCount": 188,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:15:48.000",
+        "sha256": "75e915624b704232a56cb01926f21ea9c7ed93eba59d3e1d23f30ce186d46c9e",
+        "noteId": "appmafia-1-2-0-competitive-analysis",
+        "review": "English platform captions captured for the 15:48 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "1.2.1 - Finalizing Your Idea",
+        "duration": "15:10",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_4ViLMRQQF7jR1lL7NQfcVm/",
+        "cueCount": 276,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:15:18.440",
+        "sha256": "5b18a0833b0c2d119d742b5c37b47c39f389b4d780ee98ae11783bbe3acc54da",
+        "noteId": "appmafia-1-2-1-finalizing-your-idea",
+        "review": "English platform captions captured for the 15:10 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "2.0.0 - Figma Inspiration",
+        "duration": "13:46",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_lH7PBZdxL4yTMVZac01ja/",
+        "cueCount": 233,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:13:46.040",
+        "sha256": "c216cc42bddb2f193384c73b92c64465a418af3d64c671ec1a627a40e4587922",
+        "noteId": "appmafia-2-0-0-figma-inspiration",
+        "review": "English platform captions captured for the 13:46 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "2.0.1 - Wireframing",
+        "duration": "22:22",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3YT85MbLlM5fypbvBtLKxz/",
+        "cueCount": 359,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:22:22.120",
+        "sha256": "94a54a749414d469ea71f80b47ce7184b6458f7d46e1ac85b99f783c43dc9490",
+        "noteId": "appmafia-2-0-1-wireframing",
+        "review": "English platform captions captured for the 22:22 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "2.0.2 - Hiring a Designer",
+        "duration": "9:46",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_4oM2DTo1pVf5fCvVgb9zqc/",
+        "cueCount": 166,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:09:45.700",
+        "sha256": "7f98bf52f2d2e6c19a93cd35e74a8c2c36c08c228e31bb80ef65fb375b87abb6",
+        "noteId": "appmafia-2-0-2-hiring-a-designer",
+        "review": "English platform captions captured for the 9:46 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "2.1.0 - Primary & Secondary Actions",
+        "duration": "23:16",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_6IDO7cEm84yUAFdNUzb5FS/",
+        "cueCount": 486,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:23:16.000",
+        "sha256": "d982d47a2a1aac7ab201142016b07bd5795907cbd4adff10c2cbc22e0449918d",
+        "noteId": "appmafia-2-1-0-primary-secondary-actions",
+        "review": "English platform captions captured for the 23:16 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "2.1.1 - Onboarding and Paywalls",
+        "duration": "20:45",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_kH6lvtlkIKTRlPjhnp1y9/",
+        "cueCount": 412,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:20:45.560",
+        "sha256": "9c6ba085ec9d792b9a54656497e6e3f2b3f086c277f3744da03e959dab04f646",
+        "noteId": "appmafia-2-1-1-onboarding-and-paywalls",
+        "review": "English platform captions captured for the 20:45 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "2.2.0 - Brand Aeshetics",
+        "duration": "21:42",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_2CuQxkFAacnsD6VRxeFxUe/",
+        "cueCount": 312,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:21:42.480",
+        "sha256": "7eb31e71260bdd245c5d6325e1fd4fd45a162996908d286821603cc2b5a9baa0",
+        "noteId": "appmafia-2-2-0-brand-aeshetics",
+        "review": "English platform captions captured for the 21:42 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "2.2.1 - Viral Design",
+        "duration": "6:10",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_41qLwvkZ3vJaQEHJ4XFdU6/",
+        "cueCount": 130,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:06:29.240",
+        "sha256": "9d0bf1a1f4c071ffb2e9c9ef7c31e2dbd6bdfd4723884a8f18317615cea22507",
+        "noteId": "appmafia-2-2-1-viral-design",
+        "review": "English platform captions captured for the 6:10 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "2.X - Viral App Design",
+        "duration": "1:03:06",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_6bBiEDcobz7UiCOCWiLEaF/",
+        "cueCount": 1072,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "01:03:10.980",
+        "sha256": "572906fb05208840627fefc2b952b65d2b077d83f3145329736f062ed1b3022a",
+        "noteId": "appmafia-2-x-viral-app-design",
+        "review": "English platform captions captured for the 1:03:06 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.0.0 - Distribution channels and their trade-offs",
+        "duration": "8:40",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_1GEaah6M1s2MbDKvED3382/",
+        "cueCount": 136,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:08:39.680",
+        "sha256": "5a673693abff05263243524203fc07a0fc671dee14e4625a79bdc1133db88356",
+        "noteId": "appmafia-4-0-0-distribution-channels-and-their-trade-offs",
+        "review": "English platform captions captured for the 8:40 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.0.1 - Understanding social media virality",
+        "duration": "9:33",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_IjVZiQFcwafLuVMpDusNG/",
+        "cueCount": 193,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:09:32.880",
+        "sha256": "6235c38c5130189c226ba54b9950db1d8c0d3d4629d86370000ec21beec629dd",
+        "noteId": "appmafia-4-0-1-understanding-social-media-virality",
+        "review": "English platform captions captured for the 9:33 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.1.0 - Influencer Marketing Case Studies",
+        "duration": "10:36",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_6tfAeXTa1DawcOZ72Nm9xT/",
+        "cueCount": 226,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:11:00.160",
+        "sha256": "194cfa8e933cde2d579310cb34369fe536c90da933df88137d63da688e825ec6",
+        "noteId": "appmafia-4-1-0-influencer-marketing-case-studies",
+        "review": "English platform captions captured for the 10:36 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.1.1 - What is Influencer Marketing?",
+        "duration": "2:36",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3rcxialsMs0Ccqy904dBjr/",
+        "cueCount": 58,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:02:35.720",
+        "sha256": "8b19665f5e35aafa615f68acccfda78d89cda0f491bb280e472875c2b3f90d09",
+        "noteId": "appmafia-4-1-1-what-is-influencer-marketing",
+        "review": "English platform captions captured for the 2:36 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.1.2 - How to Source Influencers",
+        "duration": "8:37",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_FalepqckBKY0Gdg9NiezZ/",
+        "cueCount": 179,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:08:34.600",
+        "sha256": "af963b83d56f333e5c6a33f56b67019a9761af334faf0e1ba27dfb2c11acf4a4",
+        "noteId": "appmafia-4-1-2-how-to-source-influencers",
+        "review": "English platform captions captured for the 8:37 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.1.3 - Outreach & Messaging",
+        "duration": "10:58",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_ZtgrzHW4ww2RHvmiogLay/",
+        "cueCount": 204,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:11:06.000",
+        "sha256": "a172820f36ce7095f2f931a0086b6743260f77522ec57657d0d7d82543725a84",
+        "noteId": "appmafia-4-1-3-outreach-messaging",
+        "review": "English platform captions captured for the 10:58 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.1.4 - Negotiations",
+        "duration": "16:34",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_2MRaEbC1Aa578NCwXb0yiu/",
+        "cueCount": 292,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:16:34.000",
+        "sha256": "1fde9f842ad820ff6be336b6407511b0f8bb123056c761d40b3ee931be05314c",
+        "noteId": "appmafia-4-1-4-negotiations",
+        "review": "English platform captions read across the 16:34 lesson; corrupt or repetitive spans are excluded. No full-motion video, slide or independent results review."
+      },
+      {
+        "title": "4.1.5 - Management + Tracking Influencers",
+        "duration": "4:37",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_6vZupEgyy3lW97VwNoxW6I/",
+        "cueCount": 131,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:04:44.160",
+        "sha256": "4cc3ff7084a3ef1df8c538129bfdd502791bffde2e64d8f97a822283fe77eea9",
+        "noteId": "appmafia-4-1-5-management-tracking-influencers",
+        "review": "English platform captions captured for the 4:37 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.1.6 - Theme Pages",
+        "duration": "3:39",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_1hJ6qbY5xLKTwuJ8sbkAmc/",
+        "cueCount": 89,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:03:38.160",
+        "sha256": "285baa276a8901ac03ac58c5ed10f640c532345faeeb6dc2212ece1a6cfd90f0",
+        "noteId": "appmafia-4-1-6-theme-pages",
+        "review": "English platform captions captured for the 3:39 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.2.0 Organic Case Studies",
+        "duration": "9:46",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_1YK9Btpm0cY6oyhkltV5Ra/",
+        "cueCount": 193,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:09:45.700",
+        "sha256": "32d617f03ad63fd893c6c40ea24991fbe2c0d9476caef434813650eb6afccac0",
+        "noteId": "appmafia-4-2-0-organic-case-studies",
+        "review": "English platform captions captured for the 9:46 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.2.1 - Types of Organic",
+        "duration": "17:15",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3sDvpunmmg1BDwcUALYvFo/",
+        "cueCount": 442,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:17:14.460",
+        "sha256": "3b3ed0825c8838f866b34808c026340dc85d3040e461162711c257a62ee69083",
+        "noteId": "appmafia-4-2-1-types-of-organic",
+        "review": "English platform captions captured for the 17:15 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.2.2 - Account Creation",
+        "duration": "1:17",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_n9FcELeAKiAOfe4qOz586/",
+        "cueCount": 35,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:01:17.280",
+        "sha256": "374ed040d1bb2ec391d3b6fe507cbcea64035b50f7332a3e5191b25d4fb15594",
+        "noteId": "appmafia-4-2-2-account-creation",
+        "review": "English platform captions captured for the 1:17 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.2.3 - Warming up Accounts",
+        "duration": "5:33",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_2oaFGeST0BE8pZv2c6B3R5/",
+        "cueCount": 126,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:05:32.640",
+        "sha256": "2d49bc704719da9f9383cf92213d11039f9ea50dfdb674f2d9b67bd9a83cda9d",
+        "noteId": "appmafia-4-2-3-warming-up-accounts",
+        "review": "English platform captions captured for the 5:33 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.3.0 - Case Studies",
+        "duration": "6:18",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_I7V0YSXayiiXUelboZgor/",
+        "cueCount": 114,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:06:18.160",
+        "sha256": "a4bc00aae1d6d108bcf656e8cd05dff8ec7061df9aa29aec6174d9178b7260f4",
+        "noteId": "appmafia-4-3-0-case-studies",
+        "review": "English platform captions captured for the 6:18 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.3.1 - Different Channels",
+        "duration": "7:07",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_2gNmGezE6wrzHTRfdIcUQj/",
+        "cueCount": 151,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:07:13.560",
+        "sha256": "f11189517d523cf766a272c6cec872bb535a10c8183bbf1dc00381dac2760dc4",
+        "noteId": "appmafia-4-3-1-different-channels",
+        "review": "English platform captions captured for the 7:07 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.3.2 - High Level Heuristics",
+        "duration": "9:08",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_1zfbBWpHHnEYlK8zldeWwy/",
+        "cueCount": 216,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:09:29.000",
+        "sha256": "7969bf2143a385ac7de24a6c6826c41bfd3a7e5de928cc48818c22e111ad2a8a",
+        "noteId": "appmafia-4-3-2-high-level-heuristics",
+        "review": "English platform captions captured for the 9:08 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.3.3 - Campaign structure",
+        "duration": "38:33",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3N07IgiLQPYESwUiHNJUdj/",
+        "cueCount": 795,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:38:59.640",
+        "sha256": "0fcad0a030a1162e1771a814bd613e2461f946e3084a475be8ad1bcc6e3e59ea",
+        "noteId": "appmafia-4-3-3-campaign-structure",
+        "review": "English platform captions captured for the 38:33 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.3.4 - Creative Fatigue",
+        "duration": "2:29",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_1gkVISr6qCWrak6JmxLZMh/",
+        "cueCount": 51,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:02:37.520",
+        "sha256": "ea5528983f144f8600b18f4b2929b1a16e08c323857ab1c7fdf665014cbc3c9f",
+        "noteId": "appmafia-4-3-4-creative-fatigue",
+        "review": "English platform captions captured for the 2:29 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.3.5 - Creatives",
+        "duration": "25:04",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_6AFkTmVMp0z7SROc3QdQRt/",
+        "cueCount": 429,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:25:04.040",
+        "sha256": "a5c81db3c9093313a6b1a1f8d8dc85604745f3815504106c424dbf2faa4be967",
+        "noteId": "appmafia-4-3-5-creatives",
+        "review": "English platform captions captured for the 25:04 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.3.6 - Attribution",
+        "duration": "15:34",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_2wLuVmEFqazubVb49SpY3w/",
+        "cueCount": 24,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:02:03.000",
+        "sha256": "e4b21af4347440037835bc30fa606d55d6b99e7cf8491b26900ecd189cbbe8ec",
+        "noteId": "appmafia-4-3-6-attribution",
+        "review": "Full 15:34 audio transcribed locally with faster-whisper small.en and the resulting text read. The platform subtitle track ends around 02:03; it was insufficient for the full lesson. No full-motion video, slide or independent technical review."
+      },
+      {
+        "title": "4.3.7 - Apple Search Ads",
+        "duration": "6:49",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3VkyR2ao48WCtyYskjs2MP/",
+        "cueCount": 142,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:06:48.220",
+        "sha256": "af6c6538019fb8318247fbc19f562d180480351b9f7f7b02fe879ca25f390906",
+        "noteId": "appmafia-4-3-7-apple-search-ads",
+        "review": "English platform captions captured for the 6:49 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.4.0 - ASO",
+        "duration": "16:44",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_4fUQAuH2OC7fviLJQ7YW3Y/",
+        "cueCount": 313,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:16:51.300",
+        "sha256": "923c78e0d7dcb6499ddb123373ad77a98c9ea42a11f94a2a3b3cb34015792e30",
+        "noteId": "appmafia-4-4-0-aso",
+        "review": "English platform captions captured for the 16:44 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.4.1 - x.com marketing",
+        "duration": "9:56",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_28bqH1KqUWQeuziWXuvFz/",
+        "cueCount": 229,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:09:56.600",
+        "sha256": "9501b6410d112096283e49cce6aa51ee44ada8f74ab03bd75c9de5a3fa9efd5c",
+        "noteId": "appmafia-4-4-1-x-com-marketing",
+        "review": "English platform captions captured for the 9:56 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "4.4.2 - Reddit Marketing",
+        "duration": "11:06",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_12zFdK1AZ5UDI5zDqVuLiE/",
+        "cueCount": 240,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:11:05.360",
+        "sha256": "9b691e6a618b2e98692401aeb4136b3b2009c210c9e67261ae6c7ea25261617c",
+        "noteId": "appmafia-4-4-2-reddit-marketing",
+        "review": "English platform captions captured for the 11:06 lesson. Review sampled the first 22 seconds of each minute, with relevant passages expanded; not an exhaustive transcript, full-motion video or slide review."
+      },
+      {
+        "title": "Intro",
+        "duration": "5:33",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_1wJkWdHiRKYWtk3dBH0Vdr/",
+        "cueCount": 77,
+        "firstCue": "00:00:00.000",
+        "lastCueEnd": "00:05:40.560",
+        "sha256": "698a3ba7ac6ac08f0cfafb469dc957aed876d78c8e1e13addb43cab60c548178",
+        "noteId": null,
+        "review": "Intro captions read for course context; no substantive knowledge note."
+      }
+    ],
+    "assignments": [
+      {
+        "title": "1.0 Assignment",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_29ihN61JjNqyZ4sxHQY4vj/",
+        "noteId": "appmafia-1-0-assignment",
+        "review": "Assignment text read in Whop."
+      },
+      {
+        "title": "1.1 Assignment",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_4XRASCYhkvoWYnFfiDIzFQ/",
+        "noteId": "appmafia-1-1-assignment",
+        "review": "Assignment text read in Whop."
+      },
+      {
+        "title": "1.2 Assignment",
+        "url": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_7qDLDVvBW2ctd4Jnpe2CAf/",
+        "noteId": "appmafia-1-2-assignment",
+        "review": "Assignment text read in Whop."
+      }
+    ],
+    "attributionRecovery": {
+      "lesson": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_2wLuVmEFqazubVb49SpY3w/",
+      "audioDurationSeconds": 934.9515,
+      "originalCaptionEnd": "00:02:03.000",
+      "method": "Local faster-whisper small.en automatic transcription; complete resulting text read; no full video review.",
+      "transcriptSha256": "f838c005aaf37279432f6edbb7fd98908e477cf87959a4e7388286deb94328f9"
+    }
+  },
+  "interview": {
+    "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM",
+    "title": "The 19-year-old Making Millions with His Ai Mobile App",
+    "publisher": "Brett Malinowski",
+    "publishedAt": "2025-02-10",
+    "personas": [
+      "alex-slater",
+      "connor-mclaren"
+    ],
+    "priorUse": "Present as a voice reference, absent from both knowledge libraries before this update.",
+    "reviewedTranscriptIntervals": [
+      "00:00–01:48",
+      "25:49–36:19",
+      "40:43–43:57"
+    ],
+    "reviewBasis": "English YouTube transcript exported through Chrome; source title and guest description inspected. No complete video viewing. Guest roles are Alex (product), Connor (marketing), Chris Slater (design); unlabeled joint dialogue is not assigned to a single speaker.",
+    "transcriptSha256": "b64cef2dcca9e78a4e928de6ded749663bf681b520ddeb9da3dab2a381997ca9",
+    "noteIds": [
+      "quittr-ay4-influencer-retainer",
+      "quittr-ay4-payment-delivery",
+      "quittr-ay4-attribution-usage-rights"
+    ]
+  },
+  "storage": "Only authored summaries, canonical lesson links, bounded review descriptions and hashes are published. Raw transcripts, account snapshots and signed media access URLs remain local and are not part of the repository."
+}

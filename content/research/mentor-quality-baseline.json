@@ -3,8 +3,8 @@
   "reviewedAt": "2026-11-06",
   "scope": "At least two sourced decision scenarios per mentor in the current roster. Checks cover retrieval on the website and in host integrations.",
   "sharedMarketing": {
-    "reviewedAt": "2026-11-05",
-    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim. Added 42 app-case visuals from original publisher stills: articles and images inspected, native resolution and decoded pixels preserved, historical measurements distinguished from UX observations and model scenarios. No generated-answer evaluation. Added Ayo O’s November 3 TikTok breakdown: complete narration transcribed locally and read, sampled video panels inspected; underlying reverse-engineering claims not independently reproduced. Original-source review is distinct from technical validation. Added Short Form Savages as a shared source, not a persona: Grok discovery through Chrome, timeline and date-bounded X searches yielded 635 of 647 displayed posts. All IDs, authors and full texts resolved through the public FxTwitter mirror; the catalog retains bounded excerpts and 34 notes were reviewed from full text. Attached media, creator profiles, reach and revenue claims were not independently reviewed. Twelve displayed posts remain uncollected; no exhaustive archive or generated-answer evaluation is claimed. Restored ten previously reviewed Jake Castillo source notes from repository history as shared influencer/app-marketing research. Original check dates, source summaries and text-only or partial-excerpt limits are preserved. No fresh source review, full-media review or generated-answer evaluation is claimed; his persona and likeness/voice assets remain removed. November 5: EP public knowledge-base section syntheses checked against the site and download; all eight chapters represented, original X posts unavailable. Six new retrieval scenarios; no generated-answer review claimed.",
+    "reviewedAt": "2026-11-06",
+    "reviewBasis": "Victor Guo narration and six slides retain their prior review. Added seven notes from the user-supplied viral-video-skills.zip: writing docs and scorer read as text, editor docs and animation catalog inspected, user attribution and explicit Riccardo/Martes AI credits preserved. No pack code executed or source-video claims independently validated. Added Tuan Le’s complete eight-point November 4 X post, checked directly in Chrome and matched to the text mirror. Quoted Victor material remains separately attributed; reach claims are self-reported and unaudited. Added the 16 previously inspected founder visuals with original sources and metric limits, plus three clean Google AdMob slides from Adapty’s webinar recap, matched to sampled frames at 05:05, 06:25 and 07:20. No full webinar viewing or independent analytics audit. Podcast expansion: selected frames and nearby captions checked; no full-video or generated-answer quality claim. Added 42 app-case visuals from original publisher stills: articles and images inspected, native resolution and decoded pixels preserved, historical measurements distinguished from UX observations and model scenarios. No generated-answer evaluation. Added Ayo O’s November 3 TikTok breakdown: complete narration transcribed locally and read, sampled video panels inspected; underlying reverse-engineering claims not independently reproduced. Original-source review is distinct from technical validation. Added Short Form Savages as a shared source, not a persona: Grok discovery through Chrome, timeline and date-bounded X searches yielded 635 of 647 displayed posts. All IDs, authors and full texts resolved through the public FxTwitter mirror; the catalog retains bounded excerpts and 34 notes were reviewed from full text. Attached media, creator profiles, reach and revenue claims were not independently reviewed. Twelve displayed posts remain uncollected; no exhaustive archive or generated-answer evaluation is claimed. Restored ten previously reviewed Jake Castillo source notes from repository history as shared influencer/app-marketing research. Original check dates, source summaries and text-only or partial-excerpt limits are preserved. No fresh source review, full-media review or generated-answer evaluation is claimed; his persona and likeness/voice assets remain removed. November 5: EP public knowledge-base section syntheses checked against the site and download; all eight chapters represented, original X posts unavailable. Six new retrieval scenarios; no generated-answer review claimed. Added 44 App Mafia background notes: 41 substantive videos and three assignments, discovered through the authenticated Chrome extension. Platform captions were captured for 42 videos including the intro; most lessons received systematic caption sampling with expanded relevant passages, not exhaustive video or visual review. Selected lessons were read across their captions, and the incomplete attribution lesson was transcribed locally in full and read. Development and the old tech-stack lesson were excluded. Corrupt captions and unsupported mechanics are not adopted. No generated-answer evaluation.",
     "decisions": [
       {
         "sourceId": "victor-guo-viral-formats-2026-11-03",
@@ -1037,6 +1037,62 @@
         "answerBoundary": "Shared background principles need no unsolicited EP attribution. Do not claim the selected mentor personally used the tactic; source claims and platform mechanics are dated and unaudited.",
         "sourceUrl": "https://www.eptwts.com/tools-i-use/social-media",
         "sourceTitle": "Social Media Tools"
+      },
+      {
+        "sourceId": "appmafia-1-0-1-idea-vs-execution",
+        "sourceUrl": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3HTSgX6ZwnaRntU4qAQeSi/",
+        "sourceTitle": "App Mafia: 1.0.1 - Idea vs Execution",
+        "question": "How should runway and a marketplace cold start affect which app idea I choose?",
+        "guidance": "Compare time to first-user value, local adoption requirements and available runway before committing.",
+        "answerBoundary": "Conceptual growth curves and founder retrospectives do not predict returns; a developer is not a prerequisite. Shared background knowledge must not become invented mentor experience."
+      },
+      {
+        "sourceId": "appmafia-2-0-1-wireframing",
+        "sourceUrl": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_3YT85MbLlM5fypbvBtLKxz/",
+        "sourceTitle": "App Mafia: 2.0.1 - Wireframing",
+        "question": "How should I wireframe the shortest path to the core action in my app prototype?",
+        "guidance": "Map inputs, the useful output and the shortest coherent interaction before adding screens or visual polish.",
+        "answerBoundary": "These are design heuristics, not a usability study or validated biometric product specification. Shared background knowledge must not become invented mentor experience."
+      },
+      {
+        "sourceId": "appmafia-2-1-1-onboarding-and-paywalls",
+        "sourceUrl": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_kH6lvtlkIKTRlPjhnp1y9/",
+        "sourceTitle": "App Mafia: 2.1.1 - Onboarding and Paywalls",
+        "question": "Should my onboarding paywall use personalization, testimonials and a trial reminder?",
+        "guidance": "Connect relevant questions to real value, use substantiated proof and implement any promised trial reminder.",
+        "answerBoundary": "Reject the lesson’s fabricated testimonials and health claims; historical conversion claims do not prove longer onboarding is better. Shared background knowledge must not become invented mentor experience."
+      },
+      {
+        "sourceId": "appmafia-4-1-4-negotiations",
+        "sourceUrl": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_2MRaEbC1Aa578NCwXb0yiu/",
+        "sourceTitle": "App Mafia: 4.1.4 - Negotiations",
+        "question": "How do I negotiate an influencer retainer, cross-posting and a make-good for a view guarantee?",
+        "guidance": "Agree originals, placements, measurement, payments, make-goods and rights separately before production.",
+        "answerBoundary": "The course’s historical CPM and 20–40% upfront range do not override a user’s chosen deal terms or establish a revenue-share percentage. Shared background knowledge must not become invented mentor experience."
+      },
+      {
+        "sourceId": "appmafia-4-3-6-attribution",
+        "sourceUrl": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_2wLuVmEFqazubVb49SpY3w/",
+        "sourceTitle": "App Mafia: 4.3.6 - Attribution",
+        "question": "How should I reconcile delayed attribution and custom product page revenue before scaling ads?",
+        "guidance": "Validate event setup and reconcile comparable spend and net revenue after allowing for reporting delays.",
+        "answerBoundary": "Course protocol details are not current technical instructions, and destination-page revenue cannot establish profit or incrementality. Shared background knowledge must not become invented mentor experience."
+      },
+      {
+        "sourceId": "appmafia-4-4-0-aso",
+        "sourceUrl": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_4fUQAuH2OC7fviLJQ7YW3Y/",
+        "sourceTitle": "App Mafia: 4.4.0 - ASO",
+        "question": "How do ASO keywords, subtitles, icons and screenshots affect store conversion?",
+        "guidance": "Separate search relevance from listing persuasion and compare conversion with traffic source in view.",
+        "answerBoundary": "Historical ranking weights and metadata limits need current verification; do not claim estimated keyword revenue is audited. Shared background knowledge must not become invented mentor experience."
+      },
+      {
+        "sourceId": "appmafia-4-4-2-reddit-marketing",
+        "sourceUrl": "https://whop.com/appmafia/exp_EvnQidFnfcQ9K7/app/courses/cors_HU0XWmy7QlYiv/lessons/lesn_12zFdK1AZ5UDI5zDqVuLiE/",
+        "sourceTitle": "App Mafia: 4.4.2 - Reddit Marketing",
+        "question": "How can I use Reddit marketing for community validation and early customers?",
+        "guidance": "Learn the community’s problems and participate transparently under its rules, disclosing the app relationship.",
+        "answerBoundary": "The source’s disguised promotions, invented recommenders and ban evasion are cautions, not recommended tactics. Shared background knowledge must not become invented mentor experience."
       }
     ]
   },
@@ -1258,10 +1314,34 @@
           "answerBoundary": "A missing listing leaves the reason, decision-maker and permanence undetermined. Historical revenue cannot establish current availability.",
           "sourceUrl": "https://quittrapp.com/",
           "sourceTitle": "What happened to QUITTR? Both original U.S. download links were unavailable"
+        },
+        {
+          "sourceId": "quittr-ay4-influencer-retainer",
+          "sourceUrl": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=1701s",
+          "sourceTitle": "QUITTR influencer deal: monthly retainer, view commitment and four originals",
+          "question": "How did QUITTR price an influencer retainer with four videos and a monthly view guarantee?",
+          "guidance": "Price a fixed retainer against relevant expected reach and explicit deliverables. Count four original videos separately from their cross-posted placements; keep any bonus formula explicit.",
+          "answerBoundary": "The interview’s $2–$3 CPM is a historical internal pricing example, not a current rate or an automatic per-view payment."
+        },
+        {
+          "sourceId": "quittr-ay4-payment-delivery",
+          "sourceUrl": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=2490s",
+          "sourceTitle": "QUITTR influencer deal: upfront payment, draft review and shortfall terms",
+          "question": "For a creator contract, how do upfront payment, draft review and a view shortfall fit together?",
+          "guidance": "Agree payment dates, original-video count, draft review and the reach measurement window before production. Specify any extra posts or proportional payment for shortfalls in advance.",
+          "answerBoundary": "The reported 20% upfront is a negotiated historical example; it does not justify unagreed deductions or replace suitable contract terms."
+        },
+        {
+          "sourceId": "quittr-ay4-attribution-usage-rights",
+          "sourceUrl": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=1944s",
+          "sourceTitle": "QUITTR influencer deal: attribution limits, revenue sharing and paid-ad rights",
+          "question": "Did QUITTR give influencers revenue sharing, and what paid-ad usage rights did it get?",
+          "guidance": "Separate sales attribution, organic posting and paid-ad usage rights. The interview says affiliate attribution was still being developed and discusses paid usage during the contract.",
+          "answerBoundary": "No established revenue-share percentage, perpetual license or influencer-only revenue attribution is supported by this interview."
         }
       ],
-      "reviewedAt": "2026-11-03",
-      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario."
+      "reviewedAt": "2026-11-06",
+      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario. Added the February 10, 2025 Brett Malinowski joint interview: YouTube English transcript inspected at 00:00–01:48, 25:49–36:19 and 40:43–43:57, including the retainer, delivery, attribution and usage-rights discussion. Transcript review, not complete video viewing or independent results verification."
     },
     {
       "slug": "connor-mclaren",
@@ -1292,10 +1372,34 @@
           "answerBoundary": "A missing listing leaves the reason, decision-maker and permanence undetermined. Historical revenue cannot establish current availability.",
           "sourceUrl": "https://quittrapp.com/",
           "sourceTitle": "What happened to QUITTR? Both original U.S. download links were unavailable"
+        },
+        {
+          "sourceId": "quittr-ay4-influencer-retainer",
+          "sourceUrl": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=1701s",
+          "sourceTitle": "QUITTR influencer deal: monthly retainer, view commitment and four originals",
+          "question": "How did QUITTR price an influencer retainer with four videos and a monthly view guarantee?",
+          "guidance": "Price a fixed retainer against relevant expected reach and explicit deliverables. Count four original videos separately from their cross-posted placements; keep any bonus formula explicit.",
+          "answerBoundary": "The interview’s $2–$3 CPM is a historical internal pricing example, not a current rate or an automatic per-view payment."
+        },
+        {
+          "sourceId": "quittr-ay4-payment-delivery",
+          "sourceUrl": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=2490s",
+          "sourceTitle": "QUITTR influencer deal: upfront payment, draft review and shortfall terms",
+          "question": "For a creator contract, how do upfront payment, draft review and a view shortfall fit together?",
+          "guidance": "Agree payment dates, original-video count, draft review and the reach measurement window before production. Specify any extra posts or proportional payment for shortfalls in advance.",
+          "answerBoundary": "The reported 20% upfront is a negotiated historical example; it does not justify unagreed deductions or replace suitable contract terms."
+        },
+        {
+          "sourceId": "quittr-ay4-attribution-usage-rights",
+          "sourceUrl": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=1944s",
+          "sourceTitle": "QUITTR influencer deal: attribution limits, revenue sharing and paid-ad rights",
+          "question": "Did QUITTR give influencers revenue sharing, and what paid-ad usage rights did it get?",
+          "guidance": "Separate sales attribution, organic posting and paid-ad usage rights. The interview says affiliate attribution was still being developed and discusses paid usage during the contract.",
+          "answerBoundary": "No established revenue-share percentage, perpetual license or influencer-only revenue attribution is supported by this interview."
         }
       ],
-      "reviewedAt": "2026-11-03",
-      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario."
+      "reviewedAt": "2026-11-06",
+      "reviewBasis": "Existing decision sources retain their previous review. The November 3 update checked the linked public evidence for the added scenario. Added the February 10, 2025 Brett Malinowski joint interview: YouTube English transcript inspected at 00:00–01:48, 25:49–36:19 and 40:43–43:57, including the retainer, delivery, attribution and usage-rights discussion. Transcript review, not complete video viewing or independent results verification."
     },
     {
       "slug": "sarah-perl",

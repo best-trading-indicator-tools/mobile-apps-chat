@@ -3849,6 +3849,66 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "status",
         "availability"
       ]
+    },
+    {
+      "id": "quittr-ay4-influencer-retainer",
+      "title": "QUITTR influencer deal: monthly retainer, view commitment and four originals",
+      "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=1701s",
+      "topics": [
+        "influencer",
+        "creator",
+        "retainer",
+        "CPM",
+        "view guarantee",
+        "four videos",
+        "cross-posting",
+        "bonuses"
+      ],
+      "summary": "28:21–31:45: The joint interview describes a fixed monthly retainer valued internally around a historical $2–$3 CPM, depending on creator quality and uncertainty. It is not a small base fee plus an automatic payment for every thousand views. Examples include one million committed views priced at $3 CPM and 500,000 views for $1,500. The team estimates each platform separately before agreeing the combined monthly commitment. Four original videos cross-posted to Instagram and TikTok mean eight placements, not eight originals. Tiered view bonuses and discretionary rewards for exceptional performance are discussed. These are historical negotiated examples, not current market rates or guaranteed margins. Unlabelled joint dialogue cannot all be assigned to Alex or Connor.",
+      "type": "youtube",
+      "evidence": "curated",
+      "checkedAt": "2026-11-06",
+      "publishedAt": "2025-02-10"
+    },
+    {
+      "id": "quittr-ay4-payment-delivery",
+      "title": "QUITTR influencer deal: upfront payment, draft review and shortfall terms",
+      "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=2490s",
+      "topics": [
+        "influencer",
+        "creator",
+        "upfront payment",
+        "deliverables",
+        "view guarantee",
+        "make-good",
+        "pro-rata",
+        "draft approval"
+      ],
+      "summary": "29:44–30:45 and 41:30–43:36: Connor describes starting with a $3,000 budget and negotiating 20% upfront, with the balance paid after the agreed delivery and view commitment. Later discussion specifies both at least four original videos and a monthly view floor: a viral first post does not remove the other three. Draft review, showing the app and caption requirements are part of the arrangement. Shortfalls lead to agreed additional posts or proportional payment; occasional higher-fee creators are exceptions without a view guarantee. The team owns app conversion while the creator delivers the agreed content and reach. These are retrospective examples, not ready-to-sign terms, universal payment rules or evidence that withholding payment is automatically justified.",
+      "type": "youtube",
+      "evidence": "curated",
+      "checkedAt": "2026-11-06",
+      "publishedAt": "2025-02-10"
+    },
+    {
+      "id": "quittr-ay4-attribution-usage-rights",
+      "title": "QUITTR influencer deal: attribution limits, revenue sharing and paid-ad rights",
+      "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=1944s",
+      "topics": [
+        "influencer",
+        "creator",
+        "revenue share",
+        "affiliate",
+        "attribution",
+        "paid ads",
+        "usage rights",
+        "contract"
+      ],
+      "summary": "32:24–32:47: The team says an affiliate or revenue-attribution model is still being worked on; viewers searching directly in the App Store complicate tracking. No established sales revenue-share percentage is supplied. 34:05–35:48: Creator paid-ad usage rights are included during the contract in their examples, with some creators charging a premium. Do not infer perpetual rights, exclusivity or ownership. A reported $250,000 month combines creator content, advertising and virality, not a measured influencer-only causal result. Distinguish organic delivery, paid usage rights and attribution before adapting the arrangement. Revenue claims are historical and unaudited; the multi-guest transcript does not identify every speaker.",
+      "type": "youtube",
+      "evidence": "curated",
+      "checkedAt": "2026-11-06",
+      "publishedAt": "2025-02-10"
     }
   ],
   "connor-mclaren": [
@@ -4328,6 +4388,66 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "status",
         "availability"
       ]
+    },
+    {
+      "id": "quittr-ay4-influencer-retainer",
+      "title": "QUITTR influencer deal: monthly retainer, view commitment and four originals",
+      "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=1701s",
+      "topics": [
+        "influencer",
+        "creator",
+        "retainer",
+        "CPM",
+        "view guarantee",
+        "four videos",
+        "cross-posting",
+        "bonuses"
+      ],
+      "summary": "28:21–31:45: The joint interview describes a fixed monthly retainer valued internally around a historical $2–$3 CPM, depending on creator quality and uncertainty. It is not a small base fee plus an automatic payment for every thousand views. Examples include one million committed views priced at $3 CPM and 500,000 views for $1,500. The team estimates each platform separately before agreeing the combined monthly commitment. Four original videos cross-posted to Instagram and TikTok mean eight placements, not eight originals. Tiered view bonuses and discretionary rewards for exceptional performance are discussed. These are historical negotiated examples, not current market rates or guaranteed margins. Unlabelled joint dialogue cannot all be assigned to Alex or Connor.",
+      "type": "youtube",
+      "evidence": "curated",
+      "checkedAt": "2026-11-06",
+      "publishedAt": "2025-02-10"
+    },
+    {
+      "id": "quittr-ay4-payment-delivery",
+      "title": "QUITTR influencer deal: upfront payment, draft review and shortfall terms",
+      "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=2490s",
+      "topics": [
+        "influencer",
+        "creator",
+        "upfront payment",
+        "deliverables",
+        "view guarantee",
+        "make-good",
+        "pro-rata",
+        "draft approval"
+      ],
+      "summary": "29:44–30:45 and 41:30–43:36: Connor describes starting with a $3,000 budget and negotiating 20% upfront, with the balance paid after the agreed delivery and view commitment. Later discussion specifies both at least four original videos and a monthly view floor: a viral first post does not remove the other three. Draft review, showing the app and caption requirements are part of the arrangement. Shortfalls lead to agreed additional posts or proportional payment; occasional higher-fee creators are exceptions without a view guarantee. The team owns app conversion while the creator delivers the agreed content and reach. These are retrospective examples, not ready-to-sign terms, universal payment rules or evidence that withholding payment is automatically justified.",
+      "type": "youtube",
+      "evidence": "curated",
+      "checkedAt": "2026-11-06",
+      "publishedAt": "2025-02-10"
+    },
+    {
+      "id": "quittr-ay4-attribution-usage-rights",
+      "title": "QUITTR influencer deal: attribution limits, revenue sharing and paid-ad rights",
+      "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=1944s",
+      "topics": [
+        "influencer",
+        "creator",
+        "revenue share",
+        "affiliate",
+        "attribution",
+        "paid ads",
+        "usage rights",
+        "contract"
+      ],
+      "summary": "32:24–32:47: The team says an affiliate or revenue-attribution model is still being worked on; viewers searching directly in the App Store complicate tracking. No established sales revenue-share percentage is supplied. 34:05–35:48: Creator paid-ad usage rights are included during the contract in their examples, with some creators charging a premium. Do not infer perpetual rights, exclusivity or ownership. A reported $250,000 month combines creator content, advertising and virality, not a measured influencer-only causal result. Distinguish organic delivery, paid usage rights and attribution before adapting the arrangement. Revenue claims are historical and unaudited; the multi-guest transcript does not identify every speaker.",
+      "type": "youtube",
+      "evidence": "curated",
+      "checkedAt": "2026-11-06",
+      "publishedAt": "2025-02-10"
     }
   ],
   "sarah-perl": [

@@ -3746,6 +3746,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Alex Slater — public X post 6",
         "url": "https://x.com/aslater/status/2103659810486898754",
         "type": "x"
+      },
+      {
+        "title": "Brett Malinowski: The 19-year-old Making Millions with His Ai Mobile App (joint interview)",
+        "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -4518,6 +4523,64 @@ export const FOUNDERS: Founder[] = [
           "status",
           "availability"
         ]
+      },
+      {
+        "id": "quittr-ay4-influencer-retainer",
+        "title": "QUITTR influencer deal: monthly retainer, view commitment and four originals",
+        "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=1701s",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "influencer",
+          "creator",
+          "retainer",
+          "CPM",
+          "view guarantee",
+          "four videos",
+          "cross-posting",
+          "bonuses"
+        ]
+      },
+      {
+        "id": "quittr-ay4-payment-delivery",
+        "title": "QUITTR influencer deal: upfront payment, draft review and shortfall terms",
+        "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=2490s",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "influencer",
+          "creator",
+          "upfront payment",
+          "deliverables",
+          "view guarantee",
+          "make-good",
+          "pro-rata",
+          "draft approval"
+        ]
+      },
+      {
+        "id": "quittr-ay4-attribution-usage-rights",
+        "title": "QUITTR influencer deal: attribution limits, revenue sharing and paid-ad rights",
+        "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=1944s",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "influencer",
+          "creator",
+          "revenue share",
+          "affiliate",
+          "attribution",
+          "paid ads",
+          "usage rights",
+          "contract",
+          "revenue"
+        ]
       }
     ]
   },
@@ -4599,6 +4662,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Automating creator operations",
         "url": "https://x.com/connormclarenn/status/1889036317364777038",
         "type": "x"
+      },
+      {
+        "title": "Brett Malinowski: The 19-year-old Making Millions with His Ai Mobile App (joint interview)",
+        "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -5104,6 +5172,64 @@ export const FOUNDERS: Founder[] = [
           "Google Play",
           "status",
           "availability"
+        ]
+      },
+      {
+        "id": "quittr-ay4-influencer-retainer",
+        "title": "QUITTR influencer deal: monthly retainer, view commitment and four originals",
+        "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=1701s",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "influencer",
+          "creator",
+          "retainer",
+          "CPM",
+          "view guarantee",
+          "four videos",
+          "cross-posting",
+          "bonuses"
+        ]
+      },
+      {
+        "id": "quittr-ay4-payment-delivery",
+        "title": "QUITTR influencer deal: upfront payment, draft review and shortfall terms",
+        "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=2490s",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "influencer",
+          "creator",
+          "upfront payment",
+          "deliverables",
+          "view guarantee",
+          "make-good",
+          "pro-rata",
+          "draft approval"
+        ]
+      },
+      {
+        "id": "quittr-ay4-attribution-usage-rights",
+        "title": "QUITTR influencer deal: attribution limits, revenue sharing and paid-ad rights",
+        "url": "https://www.youtube.com/watch?v=AY4R2p2i8nM&t=1944s",
+        "type": "youtube",
+        "evidence": "curated",
+        "checkedAt": "2026-11-06",
+        "publishedAt": "2025-02-10",
+        "topics": [
+          "influencer",
+          "creator",
+          "revenue share",
+          "affiliate",
+          "attribution",
+          "paid ads",
+          "usage rights",
+          "contract",
+          "revenue"
         ]
       }
     ]
