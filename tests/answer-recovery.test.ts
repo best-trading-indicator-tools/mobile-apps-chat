@@ -248,3 +248,53 @@ test('an aborted or timed-out HTTP request terminates cleanly before starting a 
     assert.equal(response.status, name === 'AbortError' ? 499 : 504); assert.doesNotMatch(await response.text(), /private/);
   }
 });
+
+
+test('a stage timeout preserves a same-model recovery and never releases the partial draft', async () => {
+  for (const stalledCall of [1, 2]) {
+    const calls: ChatRequest[] = [], output: string[] = [];
+    const stream: typeof streamChat = async function* (provider, input) {
+      assert.equal(provider, 'deepseek'); assert.equal(input.model, request.model);
+      calls.push(input);
+      if (calls.length === stalledCall) {
+        yield 'Private partial output.';
+        await new Promise<void>((resolve) => input.signal!.addEventListener('abort', () => resolve(), { once: true }));
+        input.signal!.throwIfAborted();
+      }
+      yield calls.length === 3 ? 'Complete reviewed answer.' : 'Private draft.';
+    };
+    const req = { ...request, effort: 'medium' as const, messages: [{ role: 'user' as const, content: 'Plan the measurement.' }] };
+    for await (const text of streamCheckedChat('deepseek', req, { stream, callTimeoutMs: 10 })) output.push(text);
+    assert.deepEqual(output, ['Complete reviewed answer.']);
+    assert.equal(calls.length, 3);
+    assert.equal(calls[2].reviewReasoning, false); assert.equal(calls[2].effort, 'low');
+    assert.ok(calls[stalledCall - 1].signal!.aborted);
+    assert.ok(!calls[2].signal!.aborted);
+  }
+});
+
+test('a caller deadline cannot be mistaken for a recoverable stage timeout', async () => {
+  const abort = new AbortController(); let calls = 0;
+  const stream: typeof streamChat = async function* () {
+    calls++; abort.abort(new DOMException('Overall deadline', 'TimeoutError')); yield 'Private.';
+  };
+  const output: string[] = [];
+  await assert.rejects(async () => {
+    for await (const text of streamCheckedChat('deepseek', { ...request, signal: abort.signal }, { stream, callTimeoutMs: 10 })) output.push(text);
+  }, { name: 'TimeoutError' });
+  assert.equal(calls, 1); assert.deepEqual(output, []);
+});
+
+test('repeated stage timeouts exhaust the shared budget without exposing private output', async () => {
+  let calls = 0; const output: string[] = [];
+  const stream: typeof streamChat = async function* (_provider, input) {
+    calls++; if (calls === 1) { yield 'Draft.'; return; }
+    yield 'Private review.';
+    await new Promise<void>((resolve) => input.signal!.addEventListener('abort', () => resolve(), { once: true }));
+    input.signal!.throwIfAborted();
+  };
+  await assert.rejects(async () => {
+    for await (const text of streamCheckedChat('deepseek', request, { stream, callTimeoutMs: 10 })) output.push(text);
+  }, { name: 'TimeoutError' });
+  assert.equal(calls, 3); assert.deepEqual(output, []);
+});

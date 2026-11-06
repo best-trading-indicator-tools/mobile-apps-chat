@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { PLANNING_REVIEW_GUIDANCE } from '../src/lib/planning-review';
 import { conversationEvidence, UNCERTAINTY_GUIDANCE } from '../src/lib/conversation-evidence';
 import { PLANNING_GUIDANCE } from '../src/lib/planning-guidance';
-import { streamCheckedChat } from '../src/lib/answer-quality';
+import { streamCheckedChat, REVIEW_TASK } from '../src/lib/answer-quality';
 import { buildChatPrompt } from '../src/lib/chat-prompt';
 import { getFounder } from '../src/lib/founders';
 import { executeIntegrationTool } from '../src/lib/integrations/tools';
@@ -38,7 +38,7 @@ test('planning returns a reviewed ordinary answer on the selected model without 
   const review = JSON.parse(content.slice(content.indexOf('{')));
   assert.equal(review.originalQuestion, question);
   assert.deepEqual(JSON.parse(calls[1].context!.match(/<conversation_evidence>\n([\s\S]*?)\n<\/conversation_evidence>/)![1]), conversationEvidence(turns, question));
-  assert.ok(content.startsWith(UNCERTAINTY_GUIDANCE));
+  assert.ok(content.startsWith(REVIEW_TASK));
   assert.ok(content.includes(PLANNING_REVIEW_GUIDANCE));
   assert.ok(!content.includes(req.apiKey));
 });

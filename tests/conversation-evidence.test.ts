@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { conversationEvidence, conversationEvidenceContext, withConversationEvidence, UNCERTAINTY_GUIDANCE } from '../src/lib/conversation-evidence';
 import { buildChatPrompt } from '../src/lib/chat-prompt';
 import { getFounder } from '../src/lib/founders';
-import { streamCheckedChat } from '../src/lib/answer-quality';
+import { streamCheckedChat, REVIEW_TASK } from '../src/lib/answer-quality';
 import { mentorContext } from '../src/lib/mentor-context';
 import { executeIntegrationTool } from '../src/lib/integrations/tools';
 import type { ChatTurn } from '../src/lib/chat-types';
@@ -61,7 +61,7 @@ test('all reviewed providers retain original guest provenance on a question with
     const packet = JSON.parse(calls[1].context!.match(/<conversation_evidence>\n([\s\S]*?)\n<\/conversation_evidence>/)![1]);
     assert.equal(packet.turns[1].role, 'assistant');
     assert.equal(packet.turns[1].speaker, 'pieter-levels');
-    assert.ok(calls[1].messages.at(-1)!.content.startsWith(UNCERTAINTY_GUIDANCE));
+    assert.ok(calls[1].messages.at(-1)!.content.startsWith(REVIEW_TASK));
   }
 });
 
