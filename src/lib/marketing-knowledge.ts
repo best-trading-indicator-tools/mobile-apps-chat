@@ -4,11 +4,13 @@ import epKnowledge from '../../content/research/ep-marketing-knowledge.json';
 import shortFormArchive from '../../content/research/shortformsavage-archive.json';
 import { knowledgeTokens, retrieveKnowledge, type KnowledgeDocument, type KnowledgeQuery } from './knowledge';
 
-export type MarketingVisual = { id: string; title: string; url: string; timestampSeconds?: number; sourceUrl?: string;
+export type MarketingVisual = { id: string; title: string; url: string; timestampSeconds?: number; sourceUrl?: string; sourceSlide?: number;
   basis: 'conceptual' | 'illustrative' | 'observed' | 'self-reported' | 'product-example' | 'reference'; topics: string[]; caption: string; publisher?: string; speaker?: string; stage?: string; kind?: string; metrics?: string[]; decision?: string };
 export type MarketingKnowledgeDocument = KnowledgeDocument & {
   author: string; coverage: string; application: string; limits: string; visuals: MarketingVisual[];
   activationTopics?: string[];
+  /** Restrict channel-specific research without assigning editorial priority. */
+  activationScope?: 'meta-ads';
   sourceSlides?: number[];
   /** Editorial preference within a channel, never a claim of stronger evidence. */
   recommendationPriority?: { scope: 'meta-ads'; level: 'high'; basis: string };
@@ -146,11 +148,11 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   const continuation = /^(?:and\s+)?(?:what next|what about (?:that|this)|tell me more|go on|continue|how (?:so|would (?:i|we) do (?:that|this))|give me (?:an )?example)[?.!\s]*$/i.test(input.focus.trim());
   const question = continuation ? input.previous : input.focus;
   const active = new Set(knowledgeTokens(question).filter(term => !['mobile', 'saas', 'business'].includes(term)));
-  const metaAds = /\b(?:gessica|bicego|abo|cbo)\b|\badvantage\s*\+|\b(?:meta|facebook|instagram)\b[\s\S]{0,100}\b(?:ads?|advertising|campaigns?|paid|acquisition|ua|roas|cpa|bidding)\b|\b(?:ads?|advertising|campaigns?|paid|acquisition|ua|roas|cpa|bidding)\b[\s\S]{0,100}\b(?:meta|facebook|instagram)\b/i.test(question)
-    || (/\bmeta\b/i.test(question) && /\b(?:creatives?|concepts?|attribution|mmp|incrementality|signal|aem|skan|budget|strategy)\b/i.test(question));
+  const metaAds = /\b(?:gessica|bicego|abo|cbo)\b|\bmarcus\s+burke\b|\baccount\s+(?:patrol|x[ -]?ray)\b|\badvantage\s*\+|\b(?:meta|facebook|instagram)\b[\s\S]{0,100}\b(?:ads?|advertising|campaigns?|paid|acquisition|ua|roas|cpa|bidding)\b|\b(?:ads?|advertising|campaigns?|paid|acquisition|ua|roas|cpa|bidding)\b[\s\S]{0,100}\b(?:meta|facebook|instagram)\b/i.test(question)
+    || (/\bmeta\b/i.test(question) && /\b(?:creatives?|concepts?|attribution|mmp|incrementality|signal|aem|skan|budget|strategy|workflows?|monitoring|breakdowns?|value rules|rulebook|audience research)\b/i.test(question));
   // A video's retention or script score should not activate for app churn or code.
   // Narrow activation terms gate the source; full topic tags still rank it once relevant.
-  const eligible = documents.filter(document => document.recommendationPriority?.scope === 'meta-ads'
+  const eligible = documents.filter(document => (document.activationScope || document.recommendationPriority?.scope) === 'meta-ads'
     ? metaAds : matchesActiveTopic(document, active))
     .map(document => ({ ...document, topics: [...new Set([...(document.topics || []), ...document.visuals.flatMap(visual => visual.topics)])], visuals: document.visuals.map(visual => ({ visual,
       score: answerVisualScore(visual, continuation ? input.previous : input.focus),

@@ -21,7 +21,8 @@ const initial=new URLSearchParams(location.search);for(const name of names)if(in
 function filter(){const values=Object.fromEntries(names.map(name=>[name,document.getElementById(name).value]));const terms=normalize(values.query).split(/\\s+/).filter(Boolean);let count=0;for(const row of index){const show=terms.every(term=>row.text.includes(term))&&names.slice(1).every(name=>!values[name]||row.card.dataset[name]===values[name]);row.card.hidden=!show;if(show)count++;}document.getElementById('count').textContent=count+' of ${visuals.length} visuals';document.getElementById('empty').hidden=count>0;const params=new URLSearchParams(Object.entries(values).filter(([,value])=>value));history.replaceState(null,'',location.pathname+(params.size?'?'+params:'')+location.hash);}
 form.addEventListener('input',filter);form.addEventListener('change',filter);form.addEventListener('submit',event=>event.preventDefault());document.getElementById('reset').addEventListener('click',()=>{form.reset();filter();});filter();
 </script></body></html>\n`;
-const outputs = { 'public/research/founder-visuals/catalog.json': JSON.stringify({ reviewedAt: '2026-11-04', count: visuals.length, notes }, null, 2) + '\n', 'public/research/founder-visuals/index.html': html };
+const reviewedAt = notes.map(note => note.checkedAt).sort().at(-1);
+const outputs = { 'public/research/founder-visuals/catalog.json': JSON.stringify({ reviewedAt, count: visuals.length, notes }, null, 2) + '\n', 'public/research/founder-visuals/index.html': html };
 for (const [path, content] of Object.entries(outputs)) {
   if (process.argv.includes('--check')) { if (readFileSync(path, 'utf8') !== content) throw new Error(`Stale visual library: ${path}. Run npm run visuals:build.`); }
   else writeFileSync(path, content);

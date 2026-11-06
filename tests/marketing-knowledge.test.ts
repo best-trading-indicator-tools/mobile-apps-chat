@@ -9,7 +9,8 @@ import qualityBaseline from '../content/research/mentor-quality-baseline.json';
 import shortFormArchive from '../content/research/shortformsavage-archive.json';
 import visualScenarios from '../content/research/founder-visual-scenarios.json';
 import visualProvenance from '../content/research/founder-visual-provenance.json';
-import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts } from '../src/lib/marketing-knowledge';
+import marcusProvenance from '../content/research/marcus-meta-workflows-provenance.json';
+import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
 import { getFounder } from '../src/lib/founders';
@@ -20,6 +21,90 @@ import { KNOWLEDGE } from '../src/data/knowledge.generated';
 
 const query = (focus: string, previous = '', app = '') => ({ focus, previous, app });
 const video = 'https://x.com/victorgu0/status/2117693795076854052';
+
+test('Marcus workflows remain shared and available across website, voice, MCP and HTTP', async () => {
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => d.sourceId.startsWith('marcus-meta-workflows-2026-'));
+  assert.equal(scenarios.length, 10);
+  assert.equal(getFounder('marcus-burke'), undefined);
+  assert.ok(!Object.values(KNOWLEDGE).flat().some(note => note.id.startsWith('marcus-meta-')));
+  for (const scenario of scenarios) {
+    const expected = retrieveMarketingKnowledge(scenario.question);
+    const note = expected.find(n => n.id === scenario.sourceId);
+    assert.ok(note, scenario.question);
+    assert.equal(note.activationScope, 'meta-ads');
+    assert.match(note.coverage, /All 41 slide images visually reviewed/);
+    assert.match(note.application, /Sauce synthesis/);
+    assert.ok(expected[0].id.startsWith('gessica-meta-2026-'), 'Retain the user’s earlier editorial priority');
+    assert.ok(JSON.stringify(expected).length <= 8000);
+    assert.equal(new Set(expected.map(n => n.url)).size, expected.length);
+    const search = await executeIntegrationTool('search_marketing_knowledge', { query: scenario.question }) as { sources: typeof expected };
+    assert.deepEqual(search.sources, expected);
+    for (const slug of ['marc-louvion', 'julia-pintar']) {
+      const host = await executeIntegrationTool('get_persona_context', { slug, question: scenario.question }) as { sourceNotes: { id: string }[]; sharedMarketing: { sources: typeof expected } };
+      assert.deepEqual(host.sharedMarketing.sources, expected);
+      assert.ok(!host.sourceNotes.some(n => n.id.startsWith('marcus-meta-')));
+      for (const delivery of [undefined, 'voice'] as const) {
+        const web = buildChatPrompt(getFounder(slug)!, [{ role: 'user', content: scenario.question }], 'normal', [slug], null, false, undefined, delivery);
+        assert.ok(web.context.includes(JSON.stringify(note)));
+      }
+    }
+  }
+  for (const question of ['Fix my HTML meta tags', 'Organic Instagram audience research', 'Google Ads workflow automation', 'Apple Search Ads value rules', 'Why do users cancel after the trial?']) {
+    assert.ok(!retrieveMarketingKnowledge(query(question, scenarios[0].question, 'An app running Meta ads')).some(n => n.id.startsWith('marcus-meta-')), question);
+  }
+  assert.ok(retrieveMarketingKnowledge(query('Tell me more', scenarios[1].question)).some(n => n.id === scenarios[1].sourceId));
+  const response = await apiPost(new Request('http://localhost/api/integrations', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ tool: 'search_marketing_knowledge', arguments: { query: scenarios[0].question } }),
+  }));
+  assert.equal(response.status, 200);
+  assert.deepEqual((await response.json()).sources, retrieveMarketingKnowledge(scenarios[0].question));
+});
+
+test('Marcus slide coverage, source limits and saved original visuals remain traceable', async () => {
+  const notes = sources.filter(n => n.id.startsWith('marcus-meta-workflows-2026-'));
+  assert.equal(notes.length, marcusProvenance.noteCount);
+  assert.deepEqual(marcusProvenance.slides.map(s => s.slide), Array.from({ length: 41 }, (_, i) => i + 1));
+  for (const slide of marcusProvenance.slides) {
+    assert.match(slide.sha256, /^[a-f0-9]{64}$/);
+    assert.deepEqual(slide.noteIds, notes.filter(n => n.sourceSlides?.includes(slide.slide)).map(n => n.id));
+    if (!slide.noteIds.length) assert.ok([1, 2, 41].includes(slide.slide));
+  }
+  const byId = (key: string) => notes.find(n => n.id === `marcus-meta-workflows-2026-${key}`)!;
+  assert.match(byId('decision-memory').limits, /Acceptance is not correctness/);
+  assert.match(byId('breakdown-reporting').summary, /rounded inputs gives about \$103 and \$89/);
+  assert.match(byId('value-rules').summary, /proposed next step, not an observed outcome/);
+  assert.match(byId('onboarding-fit').summary, /not ads placed inside ChatGPT/);
+  assert.match(byId('production').limits, /do not override the user’s references/);
+  assert.match(byId('account-xray').limits, /not downloaded, audited or executed/);
+  assert.equal(marcusProvenance.savedVisuals.length, 5);
+  for (const asset of marcusProvenance.savedVisuals) {
+    const file = await readFile(join(process.cwd(), asset.path));
+    assert.equal(createHash('sha256').update(file).digest('hex'), asset.sha256);
+    assert.equal(asset.sha256, marcusProvenance.slides.find(s => s.slide === asset.sourceSlide)?.sha256);
+    const metadata = await sharp(file).metadata();
+    assert.equal(metadata.width, 1280);
+    assert.equal(metadata.height, 720);
+    const visual = notes.flatMap(n => n.visuals).find(v => v.id === asset.id)!;
+    assert.ok(visual);
+    assert.ok('sourceSlide' in visual && 'sourceUrl' in visual);
+    assert.equal(visual.sourceSlide, asset.sourceSlide);
+    assert.equal(visual.sourceUrl, marcusProvenance.sourceUrl);
+    assert.match(visual.caption, /Marcus Burke, slide/);
+  }
+  const cases = [
+    ['Marcus Burke Meta workflow architecture live data SOP memory', 'marcus-workflow-architecture'],
+    ['Compare Meta cost per trial and paying-customer CAC', 'marcus-trial-cost-vs-paid-cac'],
+    ['Show Marcus Burke Meta age value rules', 'marcus-age-value-rules'],
+    ['Meta ad promise and onboarding coherence diagram', 'marcus-ad-onboarding-coherence'],
+    ['Marcus Burke iterative AI production recipe per ad style', 'marcus-iterative-ad-production'],
+  ];
+  for (const [question, id] of cases) {
+    assert.equal(selectAnswerVisuals(query(question))[0]?.id, id);
+    const host = await executeIntegrationTool('get_persona_context', { slug: 'marc-louvion', question }) as { sharedMarketing: { visuals: { id: string }[] } };
+    assert.ok(host.sharedMarketing.visuals.some(v => v.id === id));
+  }
+});
 
 test('Gessica Meta guidance leads relevant decisions across chat, voice and integrations', async () => {
   const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => d.sourceId.startsWith('gessica-meta-2026-'));
@@ -387,7 +472,7 @@ test('ordinary questions retrieve useful visuals without requiring a founder nam
 
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 104);
+  assert.equal(allVisuals.length, 109);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {

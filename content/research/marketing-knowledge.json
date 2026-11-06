@@ -8626,5 +8626,494 @@
     "application": "Sauce synthesis: Identify the bottleneck in creative strategy, production, buying or measurement before adding people. Improve capability and ownership where evidence shows a constraint.",
     "limits": "This is an operating principle, not a demonstrated headcount-to-performance relationship or a fixed staffing prescription. Practitioner guidance, not independently audited results, official Meta policy or a selected mentor’s own experience.",
     "visuals": []
+  },
+  {
+    "id": "marcus-meta-workflows-2026-architecture",
+    "title": "Marcus Burke: Meta AI workflows: live data, operating judgment and persistent context",
+    "author": "Marcus Burke, Meta ads and app growth advisor",
+    "url": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-06",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "meta ads",
+      "facebook ads",
+      "instagram ads",
+      "workflows",
+      "automation",
+      "MCP",
+      "SOP",
+      "live data",
+      "Notion",
+      "context",
+      "measurement",
+      "operations"
+    ],
+    "activationScope": "meta-ads",
+    "sourceSlides": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "coverage": "All 41 slide images visually reviewed at their original 1280 × 720 resolution, alongside LinkedIn slide descriptions and the full post, through the Chrome extension on 2026-11-06. Small embedded screenshots were not fully transcribed. No talk recording, embedded example videos or underlying account analytics reviewed.",
+    "summary": "Burke replaces repeated dashboard switching and generic prompts with a repeatable process: retrieve current account and downstream conversion data, apply a written operating procedure, and retain decisions and learnings. His diagrams put shared Notion context around research, creative production, measurement and operations. Skills refer to maintained procedures instead of relying on remembered chat history. The sample process checks five lenses, proposes actions with reasons and goals, and records notes while leaving the ad account unchanged. The phone brief is an example interface; it does not establish that the integrations or scheduled jobs already exist in Sauce.",
+    "application": "Sauce synthesis: Start with one recurring Meta decision, identify its necessary data and owner, document the decision rules and output, and give the assistant only the authorized access. Keep recommendations separate from campaign execution. Record timestamps, metric definitions, uncertainty and approved outcomes.",
+    "limits": "A diagram of connected tools is not a verified integration capability or authorization to install connectors, transmit account data or change campaigns. Practitioner source, not independently audited results, official Meta policy or the selected mentor’s experience. Named tools describe his setup; availability and permissions require separate verification.",
+    "visuals": [
+      {
+        "id": "marcus-workflow-architecture",
+        "title": "Marcus Burke: live data, judgment and memory",
+        "url": "https://gimmethesauce.com/research/marcus-meta-workflows/workflow-architecture.jpg",
+        "sourceUrl": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+        "sourceSlide": 7,
+        "basis": "conceptual",
+        "topics": [
+          "meta ads",
+          "workflow",
+          "MCP",
+          "SOP",
+          "memory"
+        ],
+        "caption": "Marcus Burke, slide 7: a conceptual operating framework, not evidence that the depicted integrations are available or that automation improves ad performance.",
+        "publisher": "Marcus Burke",
+        "speaker": "Marcus Burke",
+        "stage": "operations",
+        "kind": "framework",
+        "metrics": [],
+        "decision": "Design a repeatable Meta account review with explicit data, rules and retained decisions."
+      }
+    ]
+  },
+  {
+    "id": "marcus-meta-workflows-2026-account-patrol",
+    "title": "Marcus Burke: Meta Account Patrol: a ranked monitoring brief with five diagnostic lenses",
+    "author": "Marcus Burke, Meta ads and app growth advisor",
+    "url": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-06",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "meta ads",
+      "facebook ads",
+      "instagram ads",
+      "account patrol",
+      "monitoring",
+      "daily",
+      "weekly",
+      "funnel",
+      "fatigue",
+      "frequency",
+      "CTR",
+      "estimated CAC",
+      "ranked brief"
+    ],
+    "activationScope": "meta-ads",
+    "sourceSlides": [
+      10,
+      11,
+      12
+    ],
+    "coverage": "All 41 slide images visually reviewed at their original 1280 × 720 resolution, alongside LinkedIn slide descriptions and the full post, through the Chrome extension on 2026-11-06. Small embedded screenshots were not fully transcribed. No talk recording, embedded example videos or underlying account analytics reviewed.",
+    "summary": "Account Patrol produces a ranked account brief rather than a raw data dump. Burke proposes reviewing KPI movement against daily and seven-day trends; the click-to-install-to-trial-to-paid funnel; age composition; estimated acquisition cost using downstream conversion data; and fatigue or new-reach signals including frequency and CTR. A twice-weekly brief describes account status, priorities, rule flags and proposed interventions. Its $5,000/day and $41/trial figures and named tests are an illustration, not account targets. The review can join Meta reporting with AppsFlyer or PostHog and retain the reasoning in a log.",
+    "application": "Sauce synthesis: Use comparable windows and mature conversion cohorts, identify the largest economically important change, then rank proposed investigations by likely impact and confidence. State the evidence and goal behind each proposed pause, promotion or further test; the brief itself must not execute them.",
+    "limits": "A cadence and five lenses do not establish universal intervention thresholds. Estimated CAC is not realized lifetime value; missing attribution, small samples and trial maturity can change the diagnosis. Practitioner source, not independently audited results, official Meta policy or the selected mentor’s experience. Named tools describe his setup; availability and permissions require separate verification.",
+    "visuals": []
+  },
+  {
+    "id": "marcus-meta-workflows-2026-decision-memory",
+    "title": "Marcus Burke: Meta decision memory: train a versioned rulebook through review and corrections",
+    "author": "Marcus Burke, Meta ads and app growth advisor",
+    "url": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-06",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "meta ads",
+      "facebook ads",
+      "instagram ads",
+      "rulebook",
+      "memory",
+      "judgment",
+      "corrections",
+      "version",
+      "acceptance",
+      "time savings",
+      "feedback"
+    ],
+    "activationScope": "meta-ads",
+    "sourceSlides": [
+      13,
+      14
+    ],
+    "coverage": "All 41 slide images visually reviewed at their original 1280 × 720 resolution, alongside LinkedIn slide descriptions and the full post, through the Chrome extension on 2026-11-06. Small embedded screenshots were not fully transcribed. No talk recording, embedded example videos or underlying account analytics reviewed.",
+    "summary": "Burke describes teaching the assistant through observation, written rules, recommendations, corrections and repeated runs. Corrections update a durable rulebook so the next review can use what was learned. He reports that his own rulebook reached version 19, reducing review time from two hours per account per week to ten minutes, with 84% of recommendations accepted unchanged. These are personal operating claims; the slides do not establish the sample, timing study, recommendation accuracy or resulting advertising profit.",
+    "application": "Sauce synthesis: Log the proposal, evidence, human decision, reason for any correction, rulebook version and later outcome. Retain cases where the rule failed and evaluate future suggestions on separate periods; measure time saved separately from economic performance.",
+    "limits": "Acceptance is not correctness or causal performance improvement. A persistent log is stored context, not proof of model training or automatic learning, and past decisions can become stale. Practitioner source, not independently audited results, official Meta policy or the selected mentor’s experience. Named tools describe his setup; availability and permissions require separate verification.",
+    "visuals": []
+  },
+  {
+    "id": "marcus-meta-workflows-2026-breakdown-reporting",
+    "title": "Marcus Burke: Meta breakdown reporting: trial cost versus paying-customer cost and delivery mix",
+    "author": "Marcus Burke, Meta ads and app growth advisor",
+    "url": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-06",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "meta ads",
+      "facebook ads",
+      "instagram ads",
+      "breakdown",
+      "reporting",
+      "trial cost",
+      "CPT",
+      "paying customer",
+      "paid CAC",
+      "trial-to-paid",
+      "age",
+      "placement",
+      "net new reach",
+      "change log"
+    ],
+    "activationScope": "meta-ads",
+    "sourceSlides": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "coverage": "All 41 slide images visually reviewed at their original 1280 × 720 resolution, alongside LinkedIn slide descriptions and the full post, through the Chrome extension on 2026-11-06. Small embedded screenshots were not fully transcribed. No talk recording, embedded example videos or underlying account analytics reviewed.",
+    "summary": "Burke shows why a lower trial cost can hide worse paying-customer economics. One slide displays Ad A at $37 per trial, 36% trial-to-paid and $102 per payer, versus Ad B at $54, 61% and $88. The displayed costs are approximate: dividing the rounded inputs gives about $103 and $89. The example also changes age and platform mix. Weekly age and placement charts, ad-level breakdowns and a dated change log help investigate whether composition explains a movement. He defines net-new reach as people reached that week who were not reached in the previous four weeks. A separate example shows Facebook Feed share rising from 12% to 33% after logged interventions: +21 percentage points, or 2.75 times, not exactly three times.",
+    "application": "Sauce synthesis: Compare cost per paying customer using aligned spend, attribution and mature cohorts; also inspect retention and net revenue before scaling. Separate mix shifts from within-segment conversion changes. Use deduplicated reach with an overlapping lookback and annotate interventions without treating timing as causal proof.",
+    "limits": "Anonymous examples omit sample sizes, cohort maturity and causal controls. The change log cannot isolate the effect of simultaneous changes. Net-new reach cannot be recovered by adding daily reach totals. Practitioner source, not independently audited results, official Meta policy or the selected mentor’s experience. Named tools describe his setup; availability and permissions require separate verification.",
+    "visuals": [
+      {
+        "id": "marcus-trial-cost-vs-paid-cac",
+        "title": "Marcus Burke: cheap trials can cost more per paying customer",
+        "url": "https://gimmethesauce.com/research/marcus-meta-workflows/trial-cost-vs-paid-cac.jpg",
+        "sourceUrl": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+        "sourceSlide": 16,
+        "basis": "illustrative",
+        "topics": [
+          "meta ads",
+          "trial cost",
+          "CPT",
+          "paid CAC",
+          "trial-to-paid",
+          "age",
+          "platform"
+        ],
+        "caption": "Marcus Burke, slide 16: illustrative ad economics, with no sample or cohort window. Displayed payer costs ($102/$88) are approximate; the rounded inputs calculate to roughly $103/$89.",
+        "publisher": "Marcus Burke",
+        "speaker": "Marcus Burke",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "cost per trial",
+          "trial-to-paid",
+          "cost per payer"
+        ],
+        "decision": "Compare paying-customer economics before scaling the lowest trial cost."
+      }
+    ]
+  },
+  {
+    "id": "marcus-meta-workflows-2026-value-rules",
+    "title": "Marcus Burke: Meta age value rules: compare trial value and test incremental delivery changes",
+    "author": "Marcus Burke, Meta ads and app growth advisor",
+    "url": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-06",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "meta ads",
+      "facebook ads",
+      "instagram ads",
+      "value rules",
+      "age",
+      "trial-to-paid",
+      "value index",
+      "bid modifiers",
+      "segment",
+      "spend share",
+      "55-64"
+    ],
+    "activationScope": "meta-ads",
+    "sourceSlides": [
+      20,
+      21,
+      22,
+      23
+    ],
+    "coverage": "All 41 slide images visually reviewed at their original 1280 × 720 resolution, alongside LinkedIn slide descriptions and the full post, through the Chrome extension on 2026-11-06. Small embedded screenshots were not fully transcribed. No talk recording, embedded example videos or underlying account analytics reviewed.",
+    "summary": "Burke’s example compares trial-to-paid rates by age with a 47% account average; the 55–64 segment converts around 61% but initially receives 9% of spend. The next slide indexes average trial value at 100: under 25 is 76, ages 25–34 are 83, 35–44 are 103, 45–54 are 117, 55–64 are 131 and 65+ are 125. Proposed initial modifiers are −10%, −10%, 0%, +10%, +15% and +10%, respectively. A later illustration reports 55–64 spend share at 13% after fourteen days with a +15% rule and approximately 60% conversion holding; another +10% is a proposed next step, not an observed outcome. Age rules on new ad sets are Burke’s operating preference, not a universal default.",
+    "application": "Sauce synthesis: Confirm a credible downstream value gap with mature, sufficiently sized cohorts and consistent attribution. If the account supports a useful test, start conservatively, log the change, monitor cost per paid customer and segment mix, and compare with a credible baseline. Reconcile this tactic with account scale and Gessica’s budget-sensitive guidance.",
+    "limits": "The figures are an example, not recommended modifiers for every app. Sample sizes and control groups are absent; a subsequent share change does not prove incremental profit. Trial conversion alone omits retention and proceeds. Verify applicable platform rules and account eligibility before use. Practitioner source, not independently audited results, official Meta policy or the selected mentor’s experience. Named tools describe his setup; availability and permissions require separate verification.",
+    "visuals": [
+      {
+        "id": "marcus-age-value-rules",
+        "title": "Marcus Burke: example age value indices and initial modifiers",
+        "url": "https://gimmethesauce.com/research/marcus-meta-workflows/age-value-rules.jpg",
+        "sourceUrl": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+        "sourceSlide": 22,
+        "basis": "illustrative",
+        "topics": [
+          "meta ads",
+          "value rules",
+          "age",
+          "bid modifier",
+          "trial value"
+        ],
+        "caption": "Marcus Burke, slide 22: average trial value = 100. The age indices and proposed modifiers illustrate his preference, not universal defaults or a controlled result.",
+        "publisher": "Marcus Burke",
+        "speaker": "Marcus Burke",
+        "stage": "acquisition",
+        "kind": "chart",
+        "metrics": [
+          "trial value index",
+          "bid modifier"
+        ],
+        "decision": "Evaluate a measured segment-value gap before testing a modest delivery modifier."
+      }
+    ]
+  },
+  {
+    "id": "marcus-meta-workflows-2026-format-research",
+    "title": "Marcus Burke: Meta creative format research: combine paid and organic patterns into briefs",
+    "author": "Marcus Burke, Meta ads and app growth advisor",
+    "url": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-06",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "meta ads",
+      "facebook ads",
+      "instagram ads",
+      "creative",
+      "format research",
+      "competitors",
+      "organic patterns",
+      "ad longevity",
+      "briefs",
+      "clusters",
+      "text messages",
+      "therapist stitch"
+    ],
+    "activationScope": "meta-ads",
+    "sourceSlides": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "coverage": "All 41 slide images visually reviewed at their original 1280 × 720 resolution, alongside LinkedIn slide descriptions and the full post, through the Chrome extension on 2026-11-06. Small embedded screenshots were not fully transcribed. No talk recording, embedded example videos or underlying account analytics reviewed.",
+    "summary": "The format-research workflow collects paid and organic references, groups recurring narrative or visual structures, compares them with the live creative portfolio and turns missing patterns into briefs. Illustrated clusters include unsent messages, reactions to texts and expert-style stitches. Example cards show ad longevity or video views under placeholder competitor and creator names. Those cards suggest a research process; they do not identify verified creators or establish that long-running ads are profitable. The deck describes AI video review, but the underlying example videos were not reviewed for this knowledge addition.",
+    "application": "Sauce synthesis: Inspect the full recent references and their audience payoff, record direct usable source links, identify repeatable structures, then write original app-specific briefs that address a portfolio gap. Test a clear hypothesis and measure qualified installs, paid conversion and production cost alongside attention.",
+    "limits": "Views and days active are discovery signals, not ROAS or permission to copy footage. Truncated links and placeholder names are not actionable creator endorsements. Preserve source rights and distinguish staged demonstrations from real testimony. Practitioner source, not independently audited results, official Meta policy or the selected mentor’s experience. Named tools describe his setup; availability and permissions require separate verification.",
+    "visuals": []
+  },
+  {
+    "id": "marcus-meta-workflows-2026-audience-research",
+    "title": "Marcus Burke: Meta audience research: turn recurring customer language into testable creative hypotheses",
+    "author": "Marcus Burke, Meta ads and app growth advisor",
+    "url": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-06",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "meta ads",
+      "facebook ads",
+      "instagram ads",
+      "audience research",
+      "customer language",
+      "Reddit",
+      "reviews",
+      "comments",
+      "support",
+      "pains",
+      "desires",
+      "objections",
+      "triggers"
+    ],
+    "activationScope": "meta-ads",
+    "sourceSlides": [
+      28,
+      29,
+      30,
+      31
+    ],
+    "coverage": "All 41 slide images visually reviewed at their original 1280 × 720 resolution, alongside LinkedIn slide descriptions and the full post, through the Chrome extension on 2026-11-06. Small embedded screenshots were not fully transcribed. No talk recording, embedded example videos or underlying account analytics reviewed.",
+    "summary": "Burke combines six research pools: Reddit, app-store reviews, social comments, competitor reviews, support tickets and reviews of relevant books. He groups observations into triggers, pains, desired outcomes, objections, failed alternatives and emotional language, then uses recurring combinations to inform creative briefs. This is a continuous discovery process rather than a one-time persona exercise. The shown persona labels are synthesized hypotheses; screenshots and selected comments do not establish how common a need is across the entire customer base.",
+    "application": "Sauce synthesis: Collect relevant evidence with dates and context, keep quotations distinguishable from interpretation, and check recurring needs against actual user research and funnel data. Use aggregated themes and avoid exposing identifiable support or sensitive personal details. Translate a supported trigger and objection into an original promise and an explicit ad test.",
+    "limits": "Self-selected comments and reviews are not a representative audience sample. AI clustering can invent or exaggerate patterns. A customer phrase or competitor claim does not validate a health claim or the app’s capabilities. Practitioner source, not independently audited results, official Meta policy or the selected mentor’s experience. Named tools describe his setup; availability and permissions require separate verification.",
+    "visuals": []
+  },
+  {
+    "id": "marcus-meta-workflows-2026-onboarding-fit",
+    "title": "Marcus Burke: Meta ad-to-onboarding fit: keep the acquisition promise coherent through the paywall",
+    "author": "Marcus Burke, Meta ads and app growth advisor",
+    "url": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-06",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "meta ads",
+      "facebook ads",
+      "instagram ads",
+      "onboarding",
+      "ad promise",
+      "message match",
+      "coherence",
+      "paywall",
+      "trial",
+      "ChatGPT comparison",
+      "funnel"
+    ],
+    "activationScope": "meta-ads",
+    "sourceSlides": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "coverage": "All 41 slide images visually reviewed at their original 1280 × 720 resolution, alongside LinkedIn slide descriptions and the full post, through the Chrome extension on 2026-11-06. Small embedded screenshots were not fully transcribed. No talk recording, embedded example videos or underlying account analytics reviewed.",
+    "summary": "Burke compares changing ad-message composition with an unchanged onboarding flow. In the example, a creative angle comparing the app with ChatGPT grows to 53% of trials, but onboarding does not explain the relevant difference. He proposes addressing that objection before the paywall and checking winning promises against the actual onboarding screens. Here “ChatGPT ads” means a Meta creative angle about ChatGPT, not ads placed inside ChatGPT. The 53% denominator is trials, not spend, impressions or all users. The proposed comparison screen is a hypothesis; no conversion lift from adding it is reported.",
+    "application": "Sauce synthesis: Track the promises behind acquired cohorts, locate where the product should fulfill or explain each promise, and test truthful copy or flow changes against paid conversion and retention. Fix an existing screen where sufficient; an additional screen adds friction and should earn its place. Save results by audience and angle.",
+    "limits": "Source comparison claims about memory, privacy or therapist involvement are not verified product facts and must not be copied into another app’s flow. The deck does not prove that more onboarding screens improve conversion. Practitioner source, not independently audited results, official Meta policy or the selected mentor’s experience. Named tools describe his setup; availability and permissions require separate verification.",
+    "visuals": [
+      {
+        "id": "marcus-ad-onboarding-coherence",
+        "title": "Marcus Burke: match onboarding to the winning ad promise",
+        "url": "https://gimmethesauce.com/research/marcus-meta-workflows/ad-onboarding-coherence.jpg",
+        "sourceUrl": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+        "sourceSlide": 34,
+        "basis": "illustrative",
+        "topics": [
+          "meta ads",
+          "onboarding",
+          "message match",
+          "ad promise",
+          "paywall",
+          "ChatGPT comparison"
+        ],
+        "caption": "Marcus Burke, slide 34: 53% refers to trials from a Meta creative angle comparing the app with ChatGPT, not advertising inside ChatGPT. The extra screen is proposed; no lift is measured.",
+        "publisher": "Marcus Burke",
+        "speaker": "Marcus Burke",
+        "stage": "activation",
+        "kind": "flow",
+        "metrics": [
+          "share of trials"
+        ],
+        "decision": "Test whether onboarding addresses the objection raised by the acquisition promise."
+      }
+    ]
+  },
+  {
+    "id": "marcus-meta-workflows-2026-production",
+    "title": "Marcus Burke: Meta AI creative production: maintain an iterative recipe for each ad style",
+    "author": "Marcus Burke, Meta ads and app growth advisor",
+    "url": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-06",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "meta ads",
+      "facebook ads",
+      "instagram ads",
+      "AI production",
+      "ad style",
+      "reference",
+      "frame sheet",
+      "beat list",
+      "iteration",
+      "generation",
+      "models",
+      "settings",
+      "cost",
+      "production recipe"
+    ],
+    "activationScope": "meta-ads",
+    "sourceSlides": [
+      36,
+      37,
+      38,
+      39
+    ],
+    "coverage": "All 41 slide images visually reviewed at their original 1280 × 720 resolution, alongside LinkedIn slide descriptions and the full post, through the Chrome extension on 2026-11-06. Small embedded screenshots were not fully transcribed. No talk recording, embedded example videos or underlying account analytics reviewed.",
+    "summary": "The production workflow expands the set of testable formats beyond talking-head UGC, static ads and screen recordings. Burke suggests maintaining a separate evolving recipe for each ad style: analyze a reference into frames and timed beats, keep the closest iterations, record model settings and costs, add fixes, feed in audience language and update the recipe with test outcomes. The example is a portrait reaction with an app overlay, timed music and compact captions. Its displayed models, credit estimates, frame-rate details and exact timing are source-specific examples, not tested settings or a current price list. The finished example is a still; its motion and performance were not reviewed.",
+    "application": "Sauce synthesis: Create original reference-informed storyboards, preserve the approved brief, record real generation parameters and cost, and review the complete export for fidelity, timing and visible defects. Use measured creative outcomes to improve the appropriate recipe, keeping production capacity within the test budget.",
+    "limits": "No production model or source skill was installed or run. Source recipes do not override the user’s references, editing preferences, exact audio or permissions, and do not authorize paid generation. More formats and faster drafts do not guarantee profitable acquisition. Practitioner source, not independently audited results, official Meta policy or the selected mentor’s experience. Named tools describe his setup; availability and permissions require separate verification.",
+    "visuals": [
+      {
+        "id": "marcus-iterative-ad-production",
+        "title": "Marcus Burke: an evolving production recipe for each ad style",
+        "url": "https://gimmethesauce.com/research/marcus-meta-workflows/iterative-ad-production.jpg",
+        "sourceUrl": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+        "sourceSlide": 38,
+        "basis": "reference",
+        "topics": [
+          "meta ads",
+          "AI production",
+          "ad style",
+          "reference",
+          "beat list",
+          "iteration",
+          "cost"
+        ],
+        "caption": "Marcus Burke, slide 38: an illustrative production recipe. Models, credit costs, frame rate and timings are unverified source examples, not current defaults or permission to execute.",
+        "publisher": "Marcus Burke",
+        "speaker": "Marcus Burke",
+        "stage": "operations",
+        "kind": "framework",
+        "metrics": [],
+        "decision": "Preserve useful production iterations, costs, fixes and creative-test learnings by style."
+      }
+    ]
+  },
+  {
+    "id": "marcus-meta-workflows-2026-account-xray",
+    "title": "Marcus Burke: Meta Account X-Ray: a read-only starting dashboard for account diagnosis",
+    "author": "Marcus Burke, Meta ads and app growth advisor",
+    "url": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-11-06",
+    "checkedAt": "2026-11-06",
+    "topics": [
+      "meta ads",
+      "facebook ads",
+      "instagram ads",
+      "account x-ray",
+      "account xray",
+      "audit",
+      "read-only",
+      "dashboard",
+      "trends",
+      "funnel",
+      "placements"
+    ],
+    "activationScope": "meta-ads",
+    "sourceSlides": [
+      40
+    ],
+    "coverage": "All 41 slide images visually reviewed at their original 1280 × 720 resolution, alongside LinkedIn slide descriptions and the full post, through the Chrome extension on 2026-11-06. Small embedded screenshots were not fully transcribed. No talk recording, embedded example videos or underlying account analytics reviewed.",
+    "summary": "Slide 40 links an Account X-Ray intended as a read-only account overview. Its QR code resolves to https://www.notion.so/3fe9167646b9810ba6bfe2111816be52. The linked page, read in Chrome, describes an HTML template populated through a connected Meta Ads assistant. It lists weekly conversion, cost, conversion-rate and new-reach trends, funnel changes, placement/age/gender/country spend and top-ad delivery. This provides a starting measurement inventory for the other workflows. The page was visibly labeled “Edited Oct 20”; no year was established from that label.",
+    "application": "Sauce synthesis: Use these categories to scope a diagnostic brief and identify missing data, attribution definitions and next investigations. Keep account diagnosis read-only and distinguish requested recommendations from any later approved action.",
+    "limits": "The landing page and slide were reviewed, but the downloadable HTML and its embedded instructions were not downloaded, audited or executed. No Meta account was connected. Read-only is the publisher’s stated design, not a verified security guarantee or an integration currently provided by Sauce. Practitioner source, not independently audited results, official Meta policy or the selected mentor’s experience. Named tools describe his setup; availability and permissions require separate verification.",
+    "visuals": []
   }
 ]

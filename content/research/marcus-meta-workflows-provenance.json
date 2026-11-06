@@ -1,0 +1,477 @@
+{
+  "version": 1,
+  "author": "Marcus Burke",
+  "sourceTitle": "6+1 AI Workflows to Scale Meta from your Phone",
+  "sourceUrl": "https://www.linkedin.com/posts/marcusburke_61-ai-workflows-to-scale-meta-from-your-ugcPost-7524404014097285120-1j00/",
+  "checkedAt": "2026-11-06",
+  "publishedAt": "2026-11-06",
+  "publicationDateBasis": "LinkedIn displayed “1h” on November 6, 2026 (Europe/Paris). This dates the post, not the talk. The event date was not established from this deck.",
+  "slideCount": 41,
+  "noteCount": 10,
+  "savedVisualCount": 5,
+  "review": "All 41 slide images visually reviewed at their original 1280 × 720 resolution, alongside LinkedIn slide descriptions and the full post, through the Chrome extension on 2026-11-06. Small embedded screenshots were not fully transcribed. No talk recording, embedded example videos or underlying account analytics reviewed.",
+  "reviewLimits": "Review covers still slides and post text, not the original talk, embedded example videos, full tiny screenshots, original cited social posts or independent analytics. Reported results and illustrative numbers remain labeled. No generated-answer evaluation.",
+  "linkedResource": {
+    "sourceSlide": 40,
+    "url": "https://www.notion.so/3fe9167646b9810ba6bfe2111816be52",
+    "review": "Read the public Account X-Ray landing page in Chrome. The HTML template, Meta setup guide and account connections were not executed or audited."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "sha256": "f82653774982b264acd67a35f7572ff28a1e7bee29aad040014c4663c3a1adfe",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [],
+      "role": "Title and event introduction"
+    },
+    {
+      "slide": 2,
+      "sha256": "5c2f43da09dbe4c8031789e89a69b9ff45256023e61025b33e6b4c1979c636d6",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [],
+      "role": "Speaker profile and newsletter examples; no new performance evidence"
+    },
+    {
+      "slide": 3,
+      "sha256": "675c198672f3adc9553c14bc444a8024accb3de42dffd13e9d4b45e388183b6d",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-architecture"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 4,
+      "sha256": "e20bd700f1c928718fda10e230a7aa9d811cfcf9f91a48bf23aecf938c39f9fb",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-architecture"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 5,
+      "sha256": "f582b651f7df45aff372ee36f2e95ba55775bbcc66b39a56a411c1478f11137b",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-architecture"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 6,
+      "sha256": "af65995e4ccbfb5c4d190a2a40c02f5ef494f3c536a2e8eaacf5f3deb42424c5",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-architecture"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 7,
+      "sha256": "884f476bdbc4c1457608f155f84b48bcc3131297c57b090b830702b0399d5014",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-architecture"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 8,
+      "sha256": "0bd0d90a77d230599059486fdc42b7eb0d43d544e2b7eaafe3a706af9c1871ae",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-architecture"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 9,
+      "sha256": "a18773934c7c2a08c17d2c51f828a847246a3497bf6e4aedaadfb7619e618725",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-architecture"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 10,
+      "sha256": "5bfa14869a08e456c07be0aee81f1246c1cd3caf4097352c60b2db618b57cef0",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-account-patrol"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 11,
+      "sha256": "5c8ae955d6ac2e577c63057fe302101932bb3330dd8fa7bc1d69e536de0a1b1c",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-account-patrol"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 12,
+      "sha256": "23d3ccde37a14c4217be77b074bd0e3af0aaa84c3307e971766d72035cfd642b",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-account-patrol"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 13,
+      "sha256": "92b6a30dc389b44b29fbac5d02127f94a18c4ebde9a047a3814ce593e9546732",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-decision-memory"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 14,
+      "sha256": "9abf4ae78d431d4e63df1bc93f6a368f5cb2110c3a75bf7d1cd3fe0ea85e1fd9",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-decision-memory"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 15,
+      "sha256": "112af326161caa216d6c91672982b43742b2291d72e50d3ce02b8150b8c02dfe",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-breakdown-reporting"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 16,
+      "sha256": "59e7d123dc3343c991048400beac09ce34f83eb0ac5c963d91d16c9b09cd578c",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-breakdown-reporting"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 17,
+      "sha256": "203097bc3f21c6f1c270c374cfaf9732a2fad953bdbc61ca36c77d5dbf7c415f",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-breakdown-reporting"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 18,
+      "sha256": "c183a37dcc1effda7a54c74a1826c00eb7bb2cd89fe9e1244d83f37cf1582e68",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-breakdown-reporting"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 19,
+      "sha256": "c0087aa9b3b3e779a5c0f8bdd0976702b7b6a1885dc57590291445d586b14e3b",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-breakdown-reporting"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 20,
+      "sha256": "9d35bb4854cb8242d4f8491feb268381e9d3c081f419c3b0d76f06227e23ce3c",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-value-rules"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 21,
+      "sha256": "82821b85d4e414adad4eb1fe7f5297d424a8b3001ebf4b312fd38e7ec714a836",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-value-rules"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 22,
+      "sha256": "2690e9b00bae0d098a54066aa6e1429e44500668a4f622e3812dd92941d22b31",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-value-rules"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 23,
+      "sha256": "c089cafe97fd63eaf7ea39d4c09d56b8ef136294b75c44920b33ac7ff9180946",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-value-rules"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 24,
+      "sha256": "44c152f28bb21619dcf84f6080d00490cd86224843cf6645b9040fdb23d5ea62",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-format-research"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 25,
+      "sha256": "beb44238c17c36785af55d71bb0b0970df43ecb5d5e38b1aa82ed12d68409d82",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-format-research"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 26,
+      "sha256": "19ddca39d8cdc3fd3ad2a6c31d1a04dcfcffd058392d86d9cb7bc9561d2378e2",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-format-research"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 27,
+      "sha256": "250c143b1bf991ee39c874d27ad5d1657e1d4b98b6cea2c4953d9c1d7472accf",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-format-research"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 28,
+      "sha256": "27d5bb78fcb2535577720033ab1f4173ed16eac9a4e7c659273e0c52f39a5f7c",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-audience-research"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 29,
+      "sha256": "b341fa8bcbfdd0fae833d5e49c18d76b167b905646115beed42d2ba5146a20ab",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-audience-research"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 30,
+      "sha256": "15e91cd59bb800e7b8c8ff2b634acdb5bc0aa6cc4acbc9388a9d7a441d2bbbd9",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-audience-research"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 31,
+      "sha256": "5c385f3a7ddf343df25bcd45643b05edeeb6e31870f8540673d938f048f8789e",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-audience-research"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 32,
+      "sha256": "5fc17a295bbf8ba1abdd3f24fa0aa273db047085c5411ab2622d49b34c30b15c",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-onboarding-fit"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 33,
+      "sha256": "f7a12c681383741238d1afca2fa509ebe3359053a60fda6ac10b84d13ed17813",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-onboarding-fit"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 34,
+      "sha256": "a411c23fbbe620303eb7aff6869dfb0a21fe6ee7c89a69ab4bf755b2943fbd4a",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-onboarding-fit"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 35,
+      "sha256": "f729d4e3f725dd1609abc5c8e7da531e06914f7a66a128bd99f721dda5eb6914",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-onboarding-fit"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 36,
+      "sha256": "706a79110f3bdfa0b1ed279f8ba6d033492af8000ed16c57831b1be6dfb1e3f2",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-production"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 37,
+      "sha256": "e8f866a5d0607db0a41f8632f22b18b47ef28139382e0509eab9dc16c6acab04",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-production"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 38,
+      "sha256": "9d34b6bf0085caa6192b6ece4c292432d564da9e6a57f319524da48d3688fb20",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-production"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 39,
+      "sha256": "97ac053a1a67137ea07ec9fde5c2deffe7d74a7c7f3e86f61a2333a410a1c368",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-production"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 40,
+      "sha256": "fcd16198d57ce038303418841d36218945214b1fe4e672d04a87884e5af51f7f",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [
+        "marcus-meta-workflows-2026-account-xray"
+      ],
+      "role": "topic evidence or section context"
+    },
+    {
+      "slide": 41,
+      "sha256": "65df43b37cb6bc0231fa85bee2d06d0fe35bf33adea52da39aa8d5426f5b95e8",
+      "width": 1280,
+      "height": 720,
+      "noteIds": [],
+      "role": "Closing Q&A and profile link"
+    }
+  ],
+  "savedVisuals": [
+    {
+      "id": "marcus-workflow-architecture",
+      "sourceSlide": 7,
+      "path": "public/research/marcus-meta-workflows/workflow-architecture.jpg",
+      "sha256": "884f476bdbc4c1457608f155f84b48bcc3131297c57b090b830702b0399d5014",
+      "width": 1280,
+      "height": 720,
+      "transform": "None: original downloaded JPEG bytes preserved, including source credit. No presenter panel present; no AI cleanup.",
+      "review": "Full saved slide visually inspected for complete labels, values, attribution and readability."
+    },
+    {
+      "id": "marcus-trial-cost-vs-paid-cac",
+      "sourceSlide": 16,
+      "path": "public/research/marcus-meta-workflows/trial-cost-vs-paid-cac.jpg",
+      "sha256": "59e7d123dc3343c991048400beac09ce34f83eb0ac5c963d91d16c9b09cd578c",
+      "width": 1280,
+      "height": 720,
+      "transform": "None: original downloaded JPEG bytes preserved, including source credit. No presenter panel present; no AI cleanup.",
+      "review": "Full saved slide visually inspected for complete labels, values, attribution and readability."
+    },
+    {
+      "id": "marcus-age-value-rules",
+      "sourceSlide": 22,
+      "path": "public/research/marcus-meta-workflows/age-value-rules.jpg",
+      "sha256": "2690e9b00bae0d098a54066aa6e1429e44500668a4f622e3812dd92941d22b31",
+      "width": 1280,
+      "height": 720,
+      "transform": "None: original downloaded JPEG bytes preserved, including source credit. No presenter panel present; no AI cleanup.",
+      "review": "Full saved slide visually inspected for complete labels, values, attribution and readability."
+    },
+    {
+      "id": "marcus-ad-onboarding-coherence",
+      "sourceSlide": 34,
+      "path": "public/research/marcus-meta-workflows/ad-onboarding-coherence.jpg",
+      "sha256": "a411c23fbbe620303eb7aff6869dfb0a21fe6ee7c89a69ab4bf755b2943fbd4a",
+      "width": 1280,
+      "height": 720,
+      "transform": "None: original downloaded JPEG bytes preserved, including source credit. No presenter panel present; no AI cleanup.",
+      "review": "Full saved slide visually inspected for complete labels, values, attribution and readability."
+    },
+    {
+      "id": "marcus-iterative-ad-production",
+      "sourceSlide": 38,
+      "path": "public/research/marcus-meta-workflows/iterative-ad-production.jpg",
+      "sha256": "9d34b6bf0085caa6192b6ece4c292432d564da9e6a57f319524da48d3688fb20",
+      "width": 1280,
+      "height": 720,
+      "transform": "None: original downloaded JPEG bytes preserved, including source credit. No presenter panel present; no AI cleanup.",
+      "review": "Full saved slide visually inspected for complete labels, values, attribution and readability."
+    }
+  ]
+}
