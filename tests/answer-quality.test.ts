@@ -146,6 +146,18 @@ test('requested library examples cannot be left anonymous by avoiding attributio
   const stream: typeof streamChat = async function* () { yield 'The prototype example had millions of views, which only proves attention. Interview people next.'; };
   await assert.rejects(async () => { for await (const _ of streamCheckedChat('deepseek', req, { stream })) void _; }, /source checks/);
 });
+test('review intent comes from the actual question, not appended profile or web-source instructions', async () => {
+  const note = { title: 'Background', url: 'https://example.com/background', author: 'Author', summary: 'Background context.', limits: 'Not a user request.' };
+  const originalQuestion = 'What is my target audience?';
+  const req = { ...request, context: '<marketing_knowledge>\n' + JSON.stringify([note]) + '\n</marketing_knowledge>', messages: [{ role: 'user' as const, content: originalQuestion + '\nAttached profile and source evidence: cite exact sources when using them.' }] };
+  assert.equal(answerReviewEvidence(req, originalQuestion).asksEvidence, false);
+  const calls: ChatRequest[] = [];
+  const stream: typeof streamChat = async function* (_provider, data) { calls.push(data); yield 'Your selected audience is new lifters.'; };
+  for await (const text of streamCheckedChat('deepseek', req, { originalQuestion, stream })) assert.match(text, /new lifters/);
+  const payload = JSON.parse(calls[1].messages.at(-1)!.content.slice(calls[1].messages.at(-1)!.content.indexOf('{')));
+  assert.equal(payload.originalQuestion, originalQuestion);
+  assert.equal(payload.deterministicFindings.length, 0);
+});
 test('a decision from randomized conversion rates must address uncertainty, unlike arithmetic alone', async () => {
   const question = 'Our randomized cohorts converted at 8% for $20 and 6% for $25. Should we keep the new price?';
   const req = { ...request, messages: [{ role: 'user' as const, content: question }] };

@@ -12,8 +12,8 @@ const normalized = (url: string) => { try { return new URL(url).href.replace(/\/
 
 /** Keep the original question and its selected evidence beside the draft, rather
  * than asking the reviewer to reconstruct them from a long persona prompt. */
-export function answerReviewEvidence(request: ChatRequest) {
-  const question = resolvedKnowledgeQuery(knowledgeQuery(request.messages)).focus;
+export function answerReviewEvidence(request: ChatRequest, originalQuestion?: string) {
+  const question = originalQuestion ?? resolvedKnowledgeQuery(knowledgeQuery(request.messages)).focus;
   let notes: { title: string; url: string; author: string; summary: string; limits: string; topics?: string[] }[] = [];
   try {
     const raw = request.context?.match(/<marketing_knowledge>\n([\s\S]*?)\n<\/marketing_knowledge>/)?.[1];
@@ -100,7 +100,7 @@ Apply the shared conflict policy: the same mentor's newer attributed advice repr
 Recalculate arithmetic, direction of comparisons, units and denominators. Distinguish contribution, profit, cash and revenue, and correlation from causation. Preserve all current user constraints and relevant confirmed product history. Check that advice yields the requested usable deliverable, rather than an offer to do it later. Do not add production deliverables to a feedback-only review. Preserve genuinely different team assignments; for a shared decision, the last turn supplies one concise synthesis without repeating earlier essays or claiming unavailable opinions. Enforce the visible word allocation, including diagram labels. A short requested format takes priority over extra examples.
 This is a model review using supplied evidence, not browsing or an independent factual audit. Never claim otherwise.`;
 
-export type AnswerQualityOptions = { wordLimit?: number; onChecking?: () => void; stream?: typeof streamChat };
+export type AnswerQualityOptions = { wordLimit?: number; originalQuestion?: string; onChecking?: () => void; stream?: typeof streamChat };
 /** Two bounded calls on the selected provider/model; neither draft is exposed before the checks. */
 export async function* streamCheckedChat(provider: ProviderId, request: ChatRequest, options: AnswerQualityOptions = {}): AsyncGenerator<string> {
   const generate = options.stream || streamChat;
@@ -115,7 +115,7 @@ export async function* streamCheckedChat(provider: ProviderId, request: ChatRequ
   if (!draft.trim()) throw new Error('The model returned an empty draft. Try again.');
   options.onChecking?.();
   const evidence = [request.persona, request.context, request.mode, ...request.messages.map(m => m.content)].join('\n');
-  const reviewEvidence = answerReviewEvidence(request);
+  const reviewEvidence = answerReviewEvidence(request, options.originalQuestion);
   const findings = [...answerFindings(draft, evidence, options.wordLimit), ...evidenceUseFindings(draft, reviewEvidence, evidence)];
   if (/\b(?:plan|sequence|protocol|roadmap)\b/i.test(reviewEvidence.question) && /\b(?:participants|interviews?|prospects|cohorts?|people)\b/i.test(draft)) findings.push({ kind: 'planning', detail: 'Trace participants through every stage. A later eligible or paying cohort cannot exceed what recruitment and earlier stages supply. If more people are needed, explicitly recruit them; if usage includes non-payers, distinguish that cohort from paying-user retention. Use actual denominators and cover continue/change/stop boundary outcomes. Make time horizons feasible rather than claiming mature renewals within a short diagnostic plan.' });
   const review = { ...request, backgroundTask: true, mode: request.mode + '\n' + ANSWER_REVIEW
