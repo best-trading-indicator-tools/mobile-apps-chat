@@ -56,6 +56,8 @@ import { searchConnection, webMode } from '@/lib/web-lookup';
 import { WebLookupStatus, WebLookupSources } from './WebLookup';
 import { fetchTestAssets } from './TestAssets';
 import { recommendationDraft } from '@/lib/workspace/experiments';
+import { ExperimentHint, dismissExperimentHint } from "./ExperimentHint";
+import { experimentHintReply } from "@/lib/workspace/experiment-onboarding";
 import { openAppMemory } from './AppMemoryDialog';
 import { useAccount } from './AccountState';
 import { currentWorkspaceId } from '@/lib/workspace/local-storage';
@@ -201,6 +203,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
   const sendingRef = useRef(false);
   const preparingRef = useRef(false);
   const [streaming, setStreaming] = useState(false);
+  const experimentHintIndex = experimentHintReply(messages, streaming, apps.profiles.some(profile => profile.memories?.some(memory => memory.kind === "experiment" || memory.kind === "result")));
   const [callOpen, setCallOpen] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const abortRef = useRef<AbortController | null>(null);
@@ -222,6 +225,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
     let raw: string | null = null;
     try { raw = sessionStorage.getItem(`sauce.review.assets.${thread.id}`); } catch { return; }
     if (!raw) return;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- hydrate saved review assets from external session storage
     preparingRef.current = true; setPreparing(true); setPrepareStatus('Loading saved pictures…');
     const controller = new AbortController();
     void (async () => {
@@ -591,7 +595,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
                 <p className="text-xs font-medium text-sauce">Your first roast with Marc</p>
                 <h1 className="mt-2 text-2xl font-semibold tracking-tight">What are you building?</h1>
                 <p className="mt-3 text-sm leading-relaxed text-muted">Make the draft below yours: add your idea and who it helps. Marc’s AI mentor will challenge the assumptions and suggest a first test.</p>
-                <p className="mt-3 text-xs leading-relaxed text-muted">Screenshots are optional. Your first reply needs no API key; continuing uses your own AI connection. Free replies are subject to daily availability.</p>
+                <p className="mt-3 text-xs leading-relaxed text-muted">Screenshots are optional. Your review and two follow-ups need no API key, while the daily allowance is available. Save a useful next step as a test in Workspace.</p>
                 <button type="button" onClick={() => inputRef.current?.focus()} className="mt-4 rounded-full border border-line bg-panel-strong px-4 py-2.5 text-sm font-medium hover:border-line-strong">Edit my idea ↓</button>
               </div>
             ) : messages.length === 0 ? (
@@ -601,6 +605,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
                 {messages.map((m, i) => (
                   <div key={i} data-chat-message={i}>
                     <Message
+                      showExperimentHint={i === experimentHintIndex}
                       msg={m} roster={roster} onMentorClick={setReferral}
                       founder={roster.find(persona => persona.slug === m.personaSlug) || founder}
                       pending={streaming && m.replyStatus === "pending"}
@@ -827,15 +832,9 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
                 </>
               ) : (
                 <>
-                  <span className="sm:hidden">{messages.length === 0 && '3 replies/day included · '}<button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">Advanced settings</button> · <a href="/connect" className="text-muted underline underline-offset-4 hover:text-text">MCP &amp; skill</a> · </span>
-                  <span className="hidden sm:inline">
-                  {messages.length === 0 && <span className="text-muted">Your first roast is free, no key needed · </span>}
-                  <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">
-                    Connect your AI provider
-                  </button>{" "}
-                  {messages.length === 0 ? "for more" : "to keep chatting"} ·{" "}
-                  <a href="/connect" className="text-muted underline underline-offset-4 hover:text-text">Use your own assistant without sharing a key</a> ·{" "}
-                  </span>
+                  <span title="Included replies are for a single mentor, while Sauce’s shared daily allowance is available.">Up to {FREE_REPLIES_PER_DAY} replies/day included</span> ·{" "}
+                  <a href="/workspace" className="text-muted underline underline-offset-4 hover:text-text">Workspace</a> ·{" "}
+                  <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">Advanced settings</button> ·{" "}
                 </>
               )}
               {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : isAdaptyExpert(founder) ? "Independent AI analyst · not affiliated with Adapty" : `AI persona, not the real ${founder.name.split(" ")[0]}`}
@@ -911,7 +910,7 @@ function ThinkingTime({ since }: { since: number }) {
   return <span className="text-xs text-dim" role="status">Thinking… {Math.max(0, Math.round((now - since) / 1000))}s</span>;
 }
 
-function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetry, retryDisabled, app }: { msg: Msg; founder: Founder; roster: Founder[]; onMentorClick: (mentor: Founder) => void; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean; app?: AppContext }) {
+function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetry, retryDisabled, app, showExperimentHint }: { showExperimentHint: boolean; msg: Msg; founder: Founder; roster: Founder[]; onMentorClick: (mentor: Founder) => void; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean; app?: AppContext }) {
   if (msg.role === "user") {
     return (
       <div className="rise">
@@ -962,7 +961,8 @@ function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetr
           </div>
         ) : null}
         {text && !pending && msg.replyStatus === "complete" && msg.replyNotices?.map(notice => <p key={notice} className="mt-2 text-xs text-muted" role="status">{ANSWER_NOTICES[notice]}</p>)}
-        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <div className="mt-4 flex flex-wrap items-center gap-4"><ShareReplyButton founder={founder} text={text} mode={msg.mode} app={app} /><button type="button" className="inline-flex min-h-9 items-center rounded-full border border-line-strong bg-panel px-3.5 py-1.5 text-xs font-medium text-muted transition hover:border-sauce hover:text-text" onClick={() => { const open = (id: string | null) => { if (id) openAppMemory(id, recommendationDraft(text, founder.slug)); }; if (app && getAppProfiles().getSnapshot().profiles.some(p => p.id === app.id)) open(app.id); else openAppProfiles({ quickSelect: true, onSelect: open }); }}>Track this test ↗</button></div>}
+        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <div className="mt-4 flex flex-wrap items-center gap-4"><ShareReplyButton founder={founder} text={text} mode={msg.mode} app={app} /><button type="button" className="inline-flex min-h-9 items-center rounded-full border border-line-strong bg-panel px-3.5 py-1.5 text-xs font-medium text-muted transition hover:border-sauce hover:text-text" onClick={() => { dismissExperimentHint(); const open = (id: string | null) => { if (id) openAppMemory(id, recommendationDraft(text, founder.slug)); }; if (app && getAppProfiles().getSnapshot().profiles.some(p => p.id === app.id)) open(app.id); else openAppProfiles({ quickSelect: true, onSelect: open }); }}>Track this test ↗</button></div>}
+        {showExperimentHint && text && !pending && <ExperimentHint productId={app?.id} />}
         {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">{waiting ? "Waiting for their turn…" : "Preparing context…"}</p>}
         {(msg.replyStatus === "error" || msg.replyStatus === "stopped") && <div className="mt-2 text-xs text-muted" role="status">
           <p>{msg.replyStatus === "stopped" ? "Reply stopped." : msg.replyError || "This reply could not finish."}</p>

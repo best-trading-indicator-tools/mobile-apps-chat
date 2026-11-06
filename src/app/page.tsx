@@ -12,6 +12,7 @@ import { VoiceModeSection } from '@/components/VoiceModeSection';
 import { ROAST_ENTRY_URL } from '@/lib/roast-entry';
 import { ToolsMenu } from '@/components/ToolsMenu';
 import { MentorTeamPrompts } from '@/components/MentorTeamPrompts';
+import { FREE_REPLIES_PER_DAY } from "@/lib/free-allowance";
 import { websiteTeamPrompts } from '@/lib/team-prompt-catalog';
 
 const MODE_SAMPLES: Record<ModeId, string> = {
@@ -32,11 +33,12 @@ export default function Home() {
   const founderRows = [featuredFounders.slice(0, 12), featuredFounders.slice(12)];
   return (
     <div className="relative overflow-x-clip">
-      <header className="relative z-30 mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-y-3 px-4 sm:px-6 py-5">
+      <header className="relative z-30 mx-auto max-w-6xl px-4 sm:px-6 py-5">
+        <nav aria-label="Main navigation" className="flex w-full flex-wrap items-center justify-between gap-y-3">
         <Link href="/" aria-label="Sauce home" className="shrink-0">
-          <SauceLogo />
+          <SauceLogo compact />
         </Link>
-        <nav aria-label="Main navigation" className="flex w-full flex-wrap items-center justify-between gap-1 sm:w-auto sm:justify-start sm:gap-2 text-sm text-muted">
+        <div className="order-2 flex w-full flex-wrap items-center justify-between gap-1 sm:gap-2 xl:order-1 xl:w-auto xl:justify-start text-sm text-muted">
           <a href="#mentor-teams" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">Teams</a>
           <a href="#founders" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
             Founders
@@ -45,14 +47,16 @@ export default function Home() {
             Modes
           </a>
           <a href="#byok" className="hidden sm:inline rounded-full px-3 py-2 hover:text-text">
-            Ways to use
+            How it works
           </a>
           <ToolsMenu />
           <Link href="/stats" className="rounded-full px-2 py-2 hover:text-text sm:px-3">Stats</Link>
           <WelcomeButton />
-          <Link href="/connect" className="rounded-full border border-line bg-panel px-3 py-2 text-text hover:bg-panel-strong">MCP & skill</Link>
-          <Link href="/advertise" className="hidden lg:inline rounded-full px-3 py-2 hover:text-text">Advertise</Link>
-          <SettingsButton />
+        </div>
+        <Link href="/workspace" className="order-1 inline-flex min-h-11 shrink-0 items-center gap-2 rounded-lg border border-[#41434b] bg-[#202226] px-3.5 py-2.5 text-sm font-medium text-text transition-colors hover:border-[#656973] hover:bg-[#2a2d32] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none xl:order-2">
+          <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /></svg>
+          Workspace
+        </Link>
         </nav>
       </header>
 
@@ -98,7 +102,7 @@ export default function Home() {
           </Link>
         </div>
         <p className="rise mt-4 text-sm text-text">Try a free first roast, no API key needed.</p>
-        <p className="rise mt-2 text-xs leading-relaxed text-muted"><Link href="/connect" className="underline underline-offset-4 hover:text-text">Use your own assistant with MCP or the skill</Link> · <Link href="/trust" className="underline underline-offset-4 hover:text-text">How keys and data are handled</Link></p>
+        <p className="rise mt-2 text-xs leading-relaxed text-muted"><Link href="/workspace" className="underline underline-offset-4 hover:text-text">Save your next experiment in Workspace</Link> · <Link href="/trust" className="underline underline-offset-4 hover:text-text">Your data, explained</Link></p>
         <nav aria-label="Featured founder chats" className="rise mt-9 flex flex-col items-center justify-center gap-y-3 lg:flex-row lg:-space-x-3">
           {founderRows.map((row, index) => <div key={index} className="flex justify-center -space-x-5 sm:-space-x-3">
             {row.map((f) => <Link key={f.slug} href={`/chat/${f.slug}`} aria-label={`Chat with ${f.name}`} title={f.name} className="relative rounded-full transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:z-10 hover:-translate-y-1 hover:scale-115 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce motion-reduce:transition-none">
@@ -313,40 +317,34 @@ export default function Home() {
         </div>
       </section>
 
-      {/* BYOK */}
+      {/* The website is the default; external connections stay optional. */}
       <section id="byok" className="relative z-10 mx-auto max-w-6xl scroll-mt-10 px-4 sm:px-6 pb-24">
-        <div className="surface-panel grid gap-8 rounded-[32px] p-7 sm:p-10 md:grid-cols-[1.2fr_1fr]">
+        <div className="grid gap-8 rounded-2xl border border-[#34363d] bg-[#141518] p-6 sm:p-9 md:grid-cols-[1.2fr_1fr] md:gap-12">
           <div>
-            <p className="text-[11px] uppercase tracking-[0.18em] text-dim">Three ways to use Sauce</p>
-            <h2 className="mt-2 text-3xl font-semibold tracking-tight">
-              Try it first. <span className="font-serif italic font-normal sauce-text">Connect on your terms.</span>
-            </h2>
-            <p className="mt-4 text-[15px] leading-relaxed text-muted">
-              Start with a free first roast. Keep using the mentors in your own AI assistant through MCP or the skill, without sharing a provider key with Sauce.
-            </p>
-            <p className="mt-3 text-sm leading-relaxed text-muted">For ongoing website chats, connect a dedicated provider key. It stays out of saved browser settings, but passes through Sauce’s server over HTTPS to your provider. The application does not save raw keys on the server. Your provider bills the requests; Sauce adds no subscription or markup.</p>
-            <Link href="/connect" className="mt-4 inline-block text-sm text-sauce underline underline-offset-4">Use MCP or the skill →</Link><br />
-            <a href="/trust" className="mt-4 inline-block text-sm text-text underline underline-offset-4">See the key flow and security checks →</a>
-            <div className="mt-6">
-              <SettingsButton />
-            </div>
-            <p className="mt-4 text-sm leading-relaxed text-muted">Need current information? Auto web lookup finds sources once and shares them with every mentor. Use an OpenAI, Claude or Grok key for search, alongside any chat provider. Search charges apply; turn it off anytime.</p>
+            <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted">YOUR PRODUCT, MOVING FORWARD</p>
+            <h2 className="mt-3 text-3xl font-medium tracking-tight sm:text-4xl">From advice to progress.</h2>
+            <p className="mt-4 text-[15px] leading-relaxed text-muted">Get a mentor review here on Sauce. Turn one recommendation into a test, keep it in Workspace, and come back with what you learned.</p>
+            <p className="mt-3 text-sm leading-relaxed text-muted">A review and two follow-ups are included: {FREE_REPLIES_PER_DAY} replies per day with one mentor, while the shared daily allowance is available. No account or API key needed to start.</p>
+            <Link href="/start" className="mt-6 inline-flex min-h-11 items-center gap-4 rounded-lg bg-[#eff0f2] px-5 py-3 text-sm font-semibold text-[#17191c] hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce">Find my mentors <span aria-hidden="true">↗</span></Link>
+            <Link href="/workspace" className="ml-5 inline-flex min-h-11 items-center gap-2 py-3 text-sm text-text hover:underline">Open workspace <span aria-hidden="true">↗</span></Link>
           </div>
-          <ul className="space-y-3 text-sm">
-            {[
-              ["Claude", "Fable 5.1 → Opus 5.5 → Sonnet 5.5"],
-              ["OpenAI", "GPT-6 Astra and the GPT flagship line"],
-              ["DeepSeek", "V4 Pro → V4.1 Flash"],
-              ["Gemini · Google", "Gemini 4 Argon → 3.8 Flash"],
-              ["Grok · xAI", "Grok 4.7"],
-            ].map(([p, m]) => (
-              <li key={p} className="flex items-center justify-between rounded-2xl bg-panel hairline px-4 py-3.5">
-                <span className="font-medium">{p}</span>
-                <span className="text-xs text-dim">{m}</span>
-              </li>
-            ))}
-            <li className="px-1 pt-1 text-xs text-dim">Recommended available model picked automatically. Switch anytime.</li>
-          </ul>
+          <div>
+            <ol className="divide-y divide-[#33363e]">
+              {[
+                ["01", "Save the idea", "Choose Track this test beneath a mentor’s answer. Review and confirm what you want to try."],
+                ["02", "Run the experiment", "Find it in Workspace. Keep the change, metric, and review date together."],
+                ["03", "Keep the learning", "Add your results, then open a review with your mentors to decide what comes next."],
+              ].map(([number, title, description]) => <li key={number} className="flex gap-4 py-5 first:pt-0"><span className="pt-1 font-mono text-xs text-[#f5a578]">{number}</span><div><h3 className="text-base font-medium">{title}</h3><p className="mt-2 text-sm leading-relaxed text-muted">{description}</p></div></li>)}
+            </ol>
+            <p className="text-xs leading-relaxed text-muted">Sign in with Google or email to sync products and tests. Your chats stay in this browser.</p>
+          </div>
+          <details className="border-t border-[#33363e] pt-4 md:col-span-2">
+            <summary className="cursor-pointer py-2 text-sm text-muted">Optional: your own provider, voice, or another assistant</summary>
+            <div className="mt-4 grid gap-6 text-sm leading-relaxed text-muted sm:grid-cols-2">
+              <div><p>For more website replies, video reviews, or teams, connect your own provider in Advanced settings. Your provider’s API billing applies. Voice calls also need Fish Audio setup.</p><div className="mt-3 flex flex-wrap items-center gap-4"><SettingsButton /><Link href="/voice" className="text-text underline underline-offset-4">Voice setup ↗</Link></div></div>
+              <div><p>Prefer an external assistant? MCP and the portable skill bring Sauce’s public research into your existing tools. They remain available as optional connections.</p><Link href="/connect" className="mt-3 inline-flex min-h-10 items-center text-text underline underline-offset-4">MCP & skill setup ↗</Link></div>
+            </div>
+          </details>
         </div>
       </section>
 
