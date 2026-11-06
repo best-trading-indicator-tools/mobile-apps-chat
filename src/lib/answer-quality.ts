@@ -21,7 +21,7 @@ export function answerReviewEvidence(request: ChatRequest, originalQuestion?: st
     const parsed: unknown = raw ? JSON.parse(raw) : [];
     if (Array.isArray(parsed)) notes = parsed.filter(n => n && ['title', 'url', 'author', 'summary', 'limits'].every(k => typeof n[k] === 'string')).slice(0, 8);
   } catch { /* No supplemental evidence; ordinary source checks still apply. */ }
-  const asksEvidence = /\b(?:evidence|library|sources?|cite|documented|reported cases)\b|retour d['’]exp[eé]rience/i.test(question);
+  const asksEvidence = /\b(?:evidence|library|sources?|sourced|cit(?:e[sd]?|ing|ations?)|references|documented|reported cases)\b|retour d['’]exp[eé]rience/i.test(question);
   const facets = knowledgeDecisionFacets(question);
   const required = asksEvidence && facets.length >= 3 ? facets.flatMap(facet => {
     const note = notes.find(n => facet.source.test(`${n.title} ${(n.topics || []).join(' ')}`));

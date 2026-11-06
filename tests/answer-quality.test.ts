@@ -144,9 +144,11 @@ test('a pricing citation does not excuse a separate uncited platform-policy clai
 });
 test('requested library examples cannot be left anonymous by avoiding attribution verbs', async () => {
   const note = { title: 'Prototype validation', url: 'https://example.com/validation', author: 'Author', summary: 'Attention alone is not retention.', limits: 'Anecdotal.' };
-  const req = { ...request, context: '<marketing_knowledge>\n' + JSON.stringify([note]) + '\n</marketing_knowledge>', messages: [{ role: 'user' as const, content: 'Use library examples to design a validation plan.' }] };
-  const stream: typeof streamChat = async function* () { yield 'The prototype example had millions of views, which only proves attention. Interview people next.'; };
-  await assert.rejects(async () => { for await (const _ of streamCheckedChat('deepseek', req, { stream })) void _; }, /source checks/);
+  for (const question of ['Use library examples to design a validation plan.', 'Give me a practical retention plan with relevant sourced reasoning.', 'Explain the decision with citations.', 'Include references for the examples.']) {
+    const req = { ...request, context: '<marketing_knowledge>\n' + JSON.stringify([note]) + '\n</marketing_knowledge>', messages: [{ role: 'user' as const, content: question }] };
+    const stream: typeof streamChat = async function* () { yield 'The prototype example had millions of views, which only proves attention. Interview people next.'; };
+    await assert.rejects(async () => { for await (const _ of streamCheckedChat('deepseek', req, { stream })) void _; }, /source checks/);
+  }
 });
 test('review intent comes from the actual question, not appended profile or web-source instructions', async () => {
   const note = { title: 'Background', url: 'https://example.com/background', author: 'Author', summary: 'Background context.', limits: 'Not a user request.' };
