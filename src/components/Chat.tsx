@@ -9,6 +9,7 @@ import Link from 'next/link';
 import { ChatSponsorPlacement } from './ChatSponsorPlacement';
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { MentorInviteDialog } from './MentorInviteDialog';
+import { CallVisualCard, CallVisualSource } from './CallVisualCard';
 import { ReplyContent } from './ReplyContent';
 import { withoutEmDashes } from "@/lib/chat-markdown";
 import { SourceLibrary } from "@/components/SourceLibrary";
@@ -934,6 +935,7 @@ function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetr
       <div className="min-w-0 flex-1 pt-1">
         <p className="mb-1.5 text-xs text-dim">
           <span className="text-muted">{founder.name}</span>
+          {msg.callVisual && <CallVisualSource visual={msg.callVisual} />}
           {mode && mode.id !== "normal" && (
             <span>
               {" "}
@@ -953,6 +955,7 @@ function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetr
             {msg.checking ? <span className="text-xs text-muted" role="status">Checking the answer…</span> : msg.thinkingSince && <ThinkingTime since={msg.thinkingSince} />}
           </div>
         ) : null}
+        {msg.callVisual && <CallVisualCard visual={msg.callVisual} />}
         {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <div className="mt-4 flex flex-wrap items-center gap-4"><ShareReplyButton founder={founder} text={text} mode={msg.mode} app={app} /><button type="button" className="inline-flex min-h-9 items-center rounded-full border border-line-strong bg-panel px-3.5 py-1.5 text-xs font-medium text-muted transition hover:border-sauce hover:text-text" onClick={() => { dismissExperimentHint(); const open = (id: string | null) => { if (id) openAppMemory(id, recommendationDraft(text, founder.slug)); }; if (app && getAppProfiles().getSnapshot().profiles.some(p => p.id === app.id)) open(app.id); else openAppProfiles({ quickSelect: true, onSelect: open }); }}>Track this test ↗</button></div>}
         {showExperimentHint && text && !pending && <ExperimentHint productId={app?.id} />}
         {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">{waiting ? "Waiting for their turn…" : "Preparing context…"}</p>}

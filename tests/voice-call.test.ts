@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { captionChars, isNonQuestion, MentorCall, type CallState, type SpokenReply } from '../src/lib/voice-call';
 import { getFounder } from '../src/lib/founders';
-import type { HistoryMessage } from '../src/lib/chat-history';
+import { savedMessages, type HistoryMessage } from '../src/lib/chat-history';
 import { decode, encode } from '@msgpack/msgpack';
 import { cleanListing, emptyAppProfile } from '../src/lib/app-profile';
 import { POST as chatPost } from '../src/app/api/chat/route';
@@ -813,4 +813,46 @@ test('an unavailable spoken acknowledgement does not drop the attachment or bloc
   const session = call();
   try { await session.start(); await session.sendWithAttachments('', { images: [callImage], video: null }, () => { accepted = true; }); assert.equal(accepted, true); assert.equal(requests, 1); }
   finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+test('a mentor selects a library example during speech, keeps its source in history, and can answer the next turn without an image', async () => {
+  const env = environment(), original = globalThis.fetch;
+  const speech: string[] = [], errors: string[] = [], requests: { messages: HistoryMessage[] }[] = [];
+  let history: HistoryMessage[] = [];
+  const session = groupCall({ participants: [], onMessages: next => { history = next; }, onError: error => errors.push(error) });
+  const explanation = 'Look at the reminder Quizlet sends when a streak is at risk.';
+  globalThis.fetch = async (input, init) => {
+    if (String(input) === '/api/chat') {
+      requests.push(JSON.parse(String(init?.body)));
+      return chatPost(new Request('http://localhost/api/chat', init));
+    }
+    if (String(input) === '/api/voice/speak') {
+      speech.push(JSON.parse(String(init?.body)).text);
+      return new Response(new Uint8Array(480));
+    }
+    assert.equal(new URL(String(input)).hostname, 'api.openai.com');
+    const first = requests.length === 1;
+    if (first) assert.match(String(init?.body), /Quizlet: streak celebration and at-risk reminders/);
+    const deltas = first ? ['[', '[show:9]]', '[[sh', 'ow:1]', '] ', explanation, ' [[show:2]]'] : ['Give them one simple next action.'];
+    return new Response([...deltas.map(delta => ({ type: 'response.output_text.delta', delta })),
+      { type: 'response.completed', response: { status: 'completed' } }].map(e => 'data: ' + JSON.stringify(e) + '\n\n').join(''),
+      { headers: { 'content-type': 'text/event-stream' } });
+  };
+  try {
+    await session.start();
+    await session.send('What should Quizlet show a learner about to miss their daily streak?');
+    const reply = history[1];
+    assert.equal(reply?.personaSlug, 'marc-louvion');
+    assert.equal(reply?.replyStatus, 'complete');
+    assert.equal(reply.content.trim(), explanation);
+    assert.equal(reply.callVisual?.title, 'Quizlet: streak celebration and at-risk reminders');
+    assert.match(reply.callVisual.sourceUrl, /^https:/);
+    assert.deepEqual(savedMessages(history)[1].callVisual, reply.callVisual);
+    assert.deepEqual(speech, [explanation]);
+    await session.send('What should I say in the reminder?');
+    assert.ok(requests[1].messages.some(m => m.role === 'assistant' && m.content.includes(reply.callVisual!.url)));
+    assert.equal(history[3]?.callVisual, undefined);
+    assert.equal(history[3]?.replyStatus, 'complete');
+    assert.deepEqual(errors, []);
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
 });

@@ -1,6 +1,7 @@
 import { freeConversationAllowed } from '@/lib/free-allowance';
 import { estimateVoiceReply, priceVoiceUsage, VOICE_MAX_OUTPUT, type CallReplyCost } from '@/lib/voice-cost';
 import { requestKey, rejectCrossOrigin } from '@/lib/key-request';
+import { chatReplyEvents } from '@/lib/call-visual-stream';
 import { buildChatPrompt } from "@/lib/chat-prompt";
 import { getFounder } from "@/lib/founders";
 import { describeError, isProvider, streamChat, PROVIDERS } from "@/lib/providers";
@@ -114,8 +115,9 @@ export async function POST(request: Request) {
   const deltas = free || body.delivery === 'voice' ? streamChat(provider, chatRequest)
     : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), onChecking: () => { checking = true; } });
   // Reasoning can take minutes. Once it starts the provider has accepted the request, so stream progress now.
-  const first = deltas.next();
-  let started: IteratorResult<string> | "thinking";
+  const events = chatReplyEvents(deltas, body.delivery === 'voice' ? prompt.callVisuals : undefined);
+  const first = events.next();
+  let started: Awaited<typeof first> | "thinking";
   try { started = await Promise.race([first, thinking]); }
   catch (err) { cleanup(); const detail = describeError(err); return error(detail.message, detail.status); }
   const encoder = new TextEncoder();
@@ -130,7 +132,7 @@ export async function POST(request: Request) {
     },
     async pull(controller) {
       try {
-        const next = firstPending ? first : deltas.next();
+        const next = firstPending ? first : events.next();
         // Keep the connection live and show progress while drafts are held for review.
         let timer: ReturnType<typeof setInterval> | undefined;
         if (!free && body.delivery !== 'voice') timer = setInterval(() => {
@@ -142,7 +144,7 @@ export async function POST(request: Request) {
         if (chunk.done) {
           if (usageCost) controller.enqueue(encode({ type: 'call-cost', cost: usageCost }));
           controller.enqueue(encode({ type: "done" })); controller.close(); cleanup();
-        } else controller.enqueue(encode({ type: "delta", text: chunk.value }));
+        } else controller.enqueue(encode(chunk.value));
       } catch (err) {
         if (!abort.signal.aborted) {
           if (usageCost) controller.enqueue(encode({ type: 'call-cost', cost: usageCost }));
@@ -151,7 +153,7 @@ export async function POST(request: Request) {
         cleanup();
       }
     },
-    async cancel() { abort.abort(); cleanup(); await deltas.return(undefined).catch(() => {}); },
+    async cancel() { abort.abort(); cleanup(); await events.return(undefined).catch(() => {}); },
   });
   return new Response(stream, { headers: { "Content-Type": "application/x-ndjson; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" } });
 }

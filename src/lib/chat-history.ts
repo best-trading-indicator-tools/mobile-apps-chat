@@ -1,3 +1,4 @@
+import { cleanCallVisual, type CallVisual } from './call-visual';
 import { cleanContentAttribution, type ContentAttribution } from './content-attribution';
 import { storeVideoUrl, youtubePreviewUrl } from './store-preview-types';
 import { cleanAppContext, type AppContext } from "./app-profile";
@@ -24,6 +25,7 @@ export type HistoryMessage = {
   videoName?: string;
   videoSourceUrl?: string;
   applePolicy?: ApplePolicyCheck;
+  callVisual?: CallVisual;
   // Live only, never saved: when a reasoning model started thinking on this pending reply.
   thinkingSince?: number;
   // Live only. No quality badge is persisted or presented as independent verification.
@@ -84,6 +86,7 @@ export function savedMessages(value: unknown): HistoryMessage[] {
         ? { replyStatus: (["queued", "pending"].includes(message.replyStatus) ? "stopped" : message.replyStatus) as HistoryMessage["replyStatus"] } : {}),
       ...(message.role === "assistant" && typeof message.replyError === "string" ? { replyError: message.replyError.slice(0, 400) } : {}),
       ...(validMode(message.mode) ? { mode: message.mode } : {}),
+      ...(message.role === "assistant" && message.callVisual ? { callVisual: cleanCallVisual(message.callVisual) } : {}),
       ...(message.role === "assistant" && cleanApplePolicyCheck(message.applePolicy) ? { applePolicy: cleanApplePolicyCheck(message.applePolicy) } : {}),
       ...(typeof message.video?.name === "string" ? { videoName: message.video.name.slice(0,160) } : typeof message.videoName === "string" ? { videoName: message.videoName.slice(0,160) } : {}),
       ...(storeVideoUrl(message.video?.storePreviewUrl || message.videoSourceUrl) || youtubePreviewUrl(message.video?.storePreviewUrl || message.videoSourceUrl) ? { videoSourceUrl: storeVideoUrl(message.video?.storePreviewUrl || message.videoSourceUrl) || youtubePreviewUrl(message.video?.storePreviewUrl || message.videoSourceUrl) } : {}),

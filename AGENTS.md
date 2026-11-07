@@ -45,6 +45,7 @@
 
 ## Interface styling
 
+- Never add a footer, title strip, credit band, branding bar or similar caption panel to or directly beneath images, videos or other media assets. Keep source attribution in the surrounding conversation or metadata. Preserve text and credits that are part of an original source.
 - Before designing or materially changing any website page or landing-page section, read `docs/design/website-design-master-prompt.txt`. It records Dave’s standing “sleek 2026” direction: distinctive product-specific design, disciplined color, concise copy, varied product demonstrations and meaningful animation. Preserve explicitly approved layouts; the prompt records the rejected pastel backgrounds and repeated mockups. Apply a separate rendered desktop/mobile design review before delivery. The reusable local copy is `/Users/dave/.codex/prompts/website-design-master-prompt.txt`; keep it aligned when updating this direction.
 
 - Use opaque, solid backgrounds for cards, buttons, inputs, menus, side panels and modal backdrops. Do not introduce glass effects, translucent fills, backdrop blur or decorative grain.

@@ -1,3 +1,4 @@
+import { cleanCallVisual } from './call-visual';
 import type { CallReplyCost } from './voice-cost';
 import type { HistoryMessage } from './chat-history';
 import type { TeamRound } from './mentor-context';
@@ -25,7 +26,9 @@ export function mentorRequestHistory(history: HistoryMessage[]) {
       role: m.role,
       ...(m.role === 'user' && context ? { contextAppId: context.id } : {}),
       ...(m.role === 'assistant' && m.personaSlug ? { personaSlug: m.personaSlug } : {}),
-      content: m.role === 'assistant' ? splitReply(m.content).text + (m.replyStatus === 'stopped' || m.replyStatus === 'error' ? '\n[This earlier reply was interrupted and may be incomplete.]' : '') : m.content
+      content: m.role === 'assistant' ? splitReply(m.content).text
+        + (m.callVisual ? `\n![${m.callVisual.title}](${m.callVisual.url})\n${m.callVisual.caption} [${m.callVisual.credit}](${m.callVisual.sourceUrl})` : '')
+        + (m.replyStatus === 'stopped' || m.replyStatus === 'error' ? '\n[This earlier reply was interrupted and may be incomplete.]' : '') : m.content
         + (context ? `\n[App discussed in this turn: ${context.name}]` : current && history.some(h => h.appContext) ? '\n[No saved app profile is selected for this message. Use the question and conversation to determine which app, if any, is being discussed.]' : '')
         + (m.videoName && !m.video ? `\n[Earlier video is no longer attached: ${m.videoName}. Its frames and transcript are unavailable. Ask for reattachment if needed.]` : '')
         + (m.imageNames?.length && !m.images?.length ? `\n[Earlier screenshots are no longer attached: ${m.imageNames.join(', ')}. Do not pretend to see them.]` : ''),
@@ -128,6 +131,10 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
         if (event.type === 'error') throw new ReplyRequestError(typeof event.message === 'string' ? event.message.slice(0, 600) : 'This reply could not finish. Please try again.');
         if (event.type === 'done') completed = true;
         if (event.type === 'delta' && typeof event.text === 'string') reply = { ...reply, content: reply.content + event.text };
+        if (delivery === 'voice' && event.type === 'call-visual') {
+          const visual = cleanCallVisual(event.visual);
+          if (visual) reply = { ...reply, callVisual: visual };
+        }
         if (event.type === 'thinking') reply = { ...reply, thinkingSince: reply.thinkingSince || Date.now() };
         if (event.type === 'checking') reply = { ...reply, checking: true };
         if (event.type === 'apple-policy') reply = { ...reply, applePolicy: cleanApplePolicyCheck(event.check) };

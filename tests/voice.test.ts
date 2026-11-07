@@ -195,3 +195,20 @@ test('generic voice uses a stable synthetic reference without a false founder id
   try { assert.equal((await speak(request({ model: 's2.1-pro-free', text: 'Hello there.', voice: { id: 'generic', kind: 'generic' } }))).status, 200); }
   finally { globalThis.fetch = original; }
 });
+
+test('generic spoken image requests use the previous topic in English and French and do not repeat shown examples', () => {
+  const founder = getFounder('marc-louvion')!;
+  const prior = [{ role: 'user' as const, content: 'What should Quizlet show a learner about to miss their daily streak?' },
+    { role: 'assistant' as const, content: 'Give them a timely reminder.' }];
+  for (const followup of ['Can you show me an example?', 'Montre-moi un exemple.']) {
+    const messages = [...prior, { role: 'user' as const, content: followup }];
+    const prompt = buildChatPrompt(founder, messages, 'normal', [], null, false, undefined, 'voice');
+    assert.match(prompt.callVisuals[0]?.title, /Quizlet/);
+    const shown = prompt.callVisuals[0];
+    messages[1] = { role: 'assistant', content: `Here it is. ![${shown.title}](${shown.url})` };
+    const next = buildChatPrompt(founder, messages, 'normal', [], null, false, undefined, 'voice');
+    assert.ok(next.callVisuals.every(v => v.url !== shown.url));
+  }
+  const unrelated = buildChatPrompt(founder, [...prior, { role: 'user', content: 'Comment réparer une fermeture éclair ?' }], 'normal', [], null, false, undefined, 'voice');
+  assert.deepEqual(unrelated.callVisuals, []);
+});
