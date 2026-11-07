@@ -9,6 +9,7 @@ import { activeConnection, useSettings, writeSettings } from './settings-store';
 import { FishVoiceSetup } from './FishVoiceSetup';
 import { captionChars, MentorCall, type CallState, type CallTiming, type SpokenReply } from '@/lib/voice-call';
 import { trapDialogFocus } from './dialog-focus';
+import { ReplyContent } from './ReplyContent';
 import { ImageZoom } from './ChatImageViewer';
 import { CallVisualCard, CallVisualSource } from './CallVisualCard';
 import { CallIcon } from './CallIcon';
@@ -247,7 +248,9 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
             </ImageZoom>)}</div> : message.imageNames?.length ? <p className="mb-2 text-xs text-zinc-400">Earlier pictures need reattaching to review again.</p> : null}
             {message.video && <div className="mb-2 rounded-xl border border-[#35353c] bg-[#151517] p-3"><p className="break-words text-xs text-zinc-200">{message.video.name} · {videoTime(message.video.duration)}</p><p className="mt-1 text-xs leading-relaxed text-zinc-400">{message.video.times.length} sampled frames{message.video.transcript ? ' · transcript included' : ' · no transcript'}</p></div>}
             {message.videoName && !message.video && <p className="mb-2 break-words text-xs text-zinc-400">Earlier video: {message.videoName}. Reattach to review again.</p>}
-            <p className={`whitespace-pre-wrap text-[13px] leading-[1.8] ${message.role === 'user' ? 'rounded-xl bg-[#202023] px-3.5 py-2.5 text-[#e4e4e7]' : 'text-[#c4c4cc]'}`}>{message.role === 'assistant' ? <LinkedText text={splitReply(message.content).text || '…'} /> : message.content || '…'}</p>
+            {message.role === 'assistant' && i < callHistoryStart
+              ? <ReplyContent text={splitReply(message.content).text || '…'} roster={roster} />
+              : <p className={`whitespace-pre-wrap text-[13px] leading-[1.8] ${message.role === 'user' ? 'rounded-xl bg-[#202023] px-3.5 py-2.5 text-[#e4e4e7]' : 'text-[#c4c4cc]'}`}>{message.role === 'assistant' ? <LinkedText text={splitReply(message.content).text || '…'} /> : message.content || '…'}</p>}
             {message.role === 'assistant' && message.callVisual && <CallVisualCard visual={message.callVisual} />}
             {message.replyStatus === 'error' && message.replyError && <p className="mt-2 text-xs leading-relaxed text-rose-300">{message.replyError}</p>}
           </div>) : <p className="text-[13px] leading-relaxed text-[#85858f]">Start with what’s on your mind. Your conversation will appear here.</p>}</div>

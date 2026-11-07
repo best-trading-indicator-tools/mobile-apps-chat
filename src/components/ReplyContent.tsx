@@ -77,7 +77,7 @@ function MediaCard({ raw, replyId }: { raw: string; replyId: string }) {
 }
 
 export function ReplyContent({ text, pending = false, roster, onMentorClick }: {
-  text: string; pending?: boolean; roster: Founder[]; onMentorClick: (mentor: Founder) => void;
+  text: string; pending?: boolean; roster: Founder[]; onMentorClick?: (mentor: Founder) => void;
 }) {
   const replyId = useId();
   // Stable component identities preserve player/image state when the chat scrolls or rerenders.
@@ -86,7 +86,7 @@ export function ReplyContent({ text, pending = false, roster, onMentorClick }: {
           const post = xPostReference(href);
           if (post) return pending ? <span>{children}</span> : <a href={`#${replyId}-post-${post.id}`}>{children}</a>;
           const mentor = referredMentor(href, roster);
-          if (!mentor) return <a href={href} target="_blank" rel="noreferrer">{children}</a>;
+          if (!mentor || !onMentorClick) return <a href={href} target="_blank" rel="noreferrer">{children}</a>;
           return <button type="button" className="mentor-referral" aria-haspopup="dialog" title={`Invite ${mentor.name} to this chat`}
             onClick={() => onMentorClick(mentor)}>{children}</button>;
         },
