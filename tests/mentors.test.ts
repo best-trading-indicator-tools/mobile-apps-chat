@@ -186,6 +186,26 @@ test('history preserves guest identities and keeps other mentors out of the targ
  assert.equal(JSON.stringify(context).includes('personaSlug'), false);
 });
 
+test('later speakers receive the original brief last, once, with both peer opinions in speaking order', () => {
+ const brief = 'Which teams sent a second invite?';
+ const context = mentorContext([
+  { role: 'user', content: 'Previous question.' },
+  { role: 'assistant', personaSlug: 'julia-pintar', content: 'My earlier reply.' },
+  { role: 'user', content: brief, images: [image] },
+  { role: 'assistant', personaSlug: host, content: 'Start with the first invite.' },
+  { role: 'assistant', personaSlug: 'marc-louvion', content: 'Look at signup instead.' },
+ ], 'julia-pintar', host);
+ assert.deepEqual(context.slice(0, 2), [
+  { role: 'user', content: 'Previous question.' },
+  { role: 'assistant', content: 'My earlier reply.' },
+ ]);
+ const last = context.at(-1)!;
+ assert.match(last.content, /Nevo David[\s\S]*first invite[\s\S]*Marc Louvion[\s\S]*signup instead/);
+ assert.ok(last.content.endsWith(brief));
+ assert.equal(last.content.split(brief).length, 2);
+ assert.deepEqual(last.images, [image]);
+});
+
 test('two earlier uploads survive role merging with their distinct transcripts and frames', () => {
  const context = mentorContext([
   { role: 'user', content: 'First video', video },
