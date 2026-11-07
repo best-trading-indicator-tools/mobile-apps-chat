@@ -68,6 +68,37 @@
       "savedSha256": "d405a8f04c35df07aa3b5d6ab88b87efb0b42715ad4fc9cd7fa7de69b1bfb113",
       "width": 1280,
       "height": 1178
+    },
+    {
+      "visualId": "strava-recorded-run-map",
+      "sourcePage": "https://support.strava.com/en-us/articles/15401883-run-activity-pages",
+      "originalAssets": [
+        {
+          "url": "https://strava-d0837c24a91c.intercom-attachments-7.com/i/o/bn0sro5o/2458639720/d1bf369754a2faa1db839448b72e/4441331952909",
+          "sha256": "f4e884f5e1c0dfa5516e8f7fbe6a7afed0d814ce7f1f56353f3272ee6fce130f",
+          "filename": "Morning_Run___Run___Strava__1_.png"
+        }
+      ],
+      "preparation": "Full original publisher screenshot of the recorded run and splits, saved losslessly in WebP. The Help Center attachment URL is recorded without its expiring query string; locate the named image on the source page.",
+      "path": "public/research/viral-feature-examples/strava-recorded-run-map.webp",
+      "savedSha256": "35451ef973c75fb02a9af9b7b98eb03550221fc3218aa117cf01e6c6f35f70a8",
+      "width": 1990,
+      "height": 866
+    },
+    {
+      "visualId": "rizzgpt-chat-to-replies",
+      "sourcePage": "https://apps.apple.com/us/app/plug-ai-texting-assistant/id6449750416",
+      "originalAssets": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/50/42/46/504246a4-8270-1e19-2229-8524af020809/5f8705ad-8514-4f26-8707-fba48746a530_iPhone_14_-_20.jpg/460x996bb.webp",
+          "sha256": "e4ade756dbbc39dc7d4b61ff327585df611ca2df46ddc3f66adc93fb5c950fb6"
+        }
+      ],
+      "preparation": "Full Vert Media Partners screenshot from the US Apple App Store listing, saved losslessly in WebP. The original blue suggestions are part of the publisher’s image.",
+      "path": "public/research/viral-feature-examples/rizzgpt-chat-to-replies.webp",
+      "savedSha256": "85c7008eab40b1acfc52d4c2e52214a5d203e954108889d44fe7208507012451",
+      "width": 460,
+      "height": 996
     }
   ]
 }

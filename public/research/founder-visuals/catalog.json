@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-11-07",
-  "count": 148,
+  "count": 150,
   "notes": [
     {
       "id": "victor-guo-viral-formats-2026-11-03",
@@ -2839,7 +2839,7 @@
       "url": "https://superwall.com/case-studies/cal-ai",
       "type": "article",
       "evidence": "verified",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-07",
       "topics": [
         "Cal AI",
         "product promise",
@@ -2849,7 +2849,7 @@
       ],
       "coverage": "Original publisher article and selected image inspected. Original-resolution still saved without presenter panels; no video timestamp. Reported performance was not independently audited.",
       "summary": "Cal AI’s sequence shows photograph → calorie estimate → progress tracking as a concrete product promise.",
-      "application": "Sauce synthesis: Use this example to address: How can my App Store screenshots communicate the core result quickly? Test against the current product’s audience and meaningful activation or retention outcomes.",
+      "application": "Sauce synthesis: Use this example to address: How can my App Store screenshots communicate the core result quickly? Test against the current product’s audience and meaningful activation or retention outcomes. For David’s short-form feature example, focus on the middle two screenshots: a photo of a salad becomes a calorie estimate for that plate.",
       "limits": "A historical product-marketing example. The case study’s overall revenue growth cannot be attributed to these screenshots, and this is not a nutrition-accuracy claim.",
       "visuals": [
         {
@@ -2867,11 +2867,16 @@
             "product promise",
             "app store screenshots",
             "calorie photo",
-            "benefit sequence"
+            "benefit sequence",
+            "visuels aha",
+            "trio de David",
+            "feature virale",
+            "viral feature example"
           ],
           "metrics": [],
           "decision": "How can my App Store screenshots communicate the core result quickly?",
-          "caption": "Cal AI’s sequence shows photograph → calorie estimate → progress tracking as a concrete product promise."
+          "caption": "Cal AI’s middle panels show the photographed salad and a 330-calorie estimate. The surrounding panels show daily tracking and longer-term progress.",
+          "credit": "Cal AI screens, published by Superwall · April 2026"
         }
       ],
       "publishedAt": "2026-04-15"
@@ -7135,6 +7140,136 @@
           "decision": "Can I remove the person from my own photo?",
           "caption": "In ADVA Soft’s labeled comparison, the green selection marks the adult removed from the beach scene. The child stays in the frame.",
           "credit": "ADVA Soft"
+        }
+      ]
+    },
+    {
+      "id": "visual-example-strava-recorded-run-map",
+      "title": "Strava draws a completed run on a map",
+      "author": "Strava",
+      "url": "https://support.strava.com/en-us/articles/15401883-run-activity-pages",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-07",
+      "topics": [
+        "Strava",
+        "GPS run",
+        "run map",
+        "running route",
+        "parcours de course",
+        "carte du jogging",
+        "tracé GPS",
+        "visuels aha",
+        "trio de David",
+        "feature virale",
+        "viral feature example"
+      ],
+      "activationTopics": [
+        "Strava",
+        "GPS run",
+        "run map",
+        "running route",
+        "parcours de course",
+        "carte du jogging",
+        "tracé GPS",
+        "feature virale",
+        "viral feature"
+      ],
+      "coverage": "Publisher page and pictured screenshot inspected. Full original publisher screenshot of the recorded run and splits, saved losslessly in WebP. The Help Center attachment URL is recorded without its expiring query string; locate the named image on the source page.",
+      "summary": "Strava’s help article shows a recorded San Francisco run with its red route following the waterfront. The adjacent splits table breaks down the completed run by kilometre and pace.",
+      "application": "Sauce synthesis: Show the completed course on the map. The personal question is what route your own run would draw.",
+      "limits": "The screenshot is a published desktop activity analysis. It does not show the mobile recording sequence or establish a live animation, GPS accuracy, historical priority or download lift.",
+      "visuals": [
+        {
+          "id": "strava-recorded-run-map",
+          "title": "Strava draws a completed run on a map",
+          "url": "https://gimmethesauce.com/research/viral-feature-examples/strava-recorded-run-map.webp",
+          "sourceUrl": "https://support.strava.com/en-us/articles/15401883-run-activity-pages",
+          "publisher": "Strava",
+          "stage": "acquisition",
+          "kind": "example",
+          "basis": "product-example",
+          "topics": [
+            "Strava",
+            "GPS run",
+            "run map",
+            "running route",
+            "parcours de course",
+            "carte du jogging",
+            "tracé GPS",
+            "visuels aha",
+            "trio de David",
+            "feature virale",
+            "viral feature example"
+          ],
+          "decision": "Show the completed course on the map. The personal question is what route your own run would draw.",
+          "caption": "Strava’s recorded run follows the San Francisco waterfront in red. Splits on the left correspond to kilometres of the activity.",
+          "credit": "Strava · Run Activity Pages"
+        }
+      ]
+    },
+    {
+      "id": "visual-example-rizzgpt-chat-to-replies",
+      "title": "RizzGPT (Plug AI) turns a chat into two suggested replies",
+      "author": "Vert Media Partners LLC",
+      "url": "https://apps.apple.com/us/app/plug-ai-texting-assistant/id6449750416",
+      "type": "article",
+      "evidence": "verified",
+      "checkedAt": "2026-11-07",
+      "topics": [
+        "RizzGPT",
+        "Plug AI",
+        "Tinder conversation",
+        "dating reply",
+        "chat screenshot",
+        "réponse de relance",
+        "conversation Tinder",
+        "visuels aha",
+        "trio de David",
+        "feature virale",
+        "viral feature example"
+      ],
+      "activationTopics": [
+        "RizzGPT",
+        "Plug AI",
+        "Tinder conversation",
+        "dating reply",
+        "chat screenshot",
+        "réponse de relance",
+        "conversation Tinder",
+        "feature virale",
+        "viral feature"
+      ],
+      "coverage": "Publisher page and pictured screenshot inspected. Full Vert Media Partners screenshot from the US Apple App Store listing, saved losslessly in WebP. The original blue suggestions are part of the publisher’s image.",
+      "summary": "The publisher’s Plug AI screenshot shows an uploaded exchange about chess above two blue follow-up suggestions. The Apple listing is published by Vert Media Partners LLC and its app bundle is com.vert.rizzgpt. This identifies the app used for David’s RizzGPT example.",
+      "application": "Sauce synthesis: Hold on the chat long enough to see the chess reference, then show how the suggested reply carries that detail forward. A viewer can imagine trying it with their own conversation.",
+      "limits": "The publisher screenshot illustrates a dating conversation. It has no visible Tinder label and gives no reply success rate or install lift.",
+      "visuals": [
+        {
+          "id": "rizzgpt-chat-to-replies",
+          "title": "RizzGPT (Plug AI) turns a chat into two suggested replies",
+          "url": "https://gimmethesauce.com/research/viral-feature-examples/rizzgpt-chat-to-replies.webp",
+          "sourceUrl": "https://apps.apple.com/us/app/plug-ai-texting-assistant/id6449750416",
+          "publisher": "Vert Media Partners LLC",
+          "stage": "acquisition",
+          "kind": "example",
+          "basis": "product-example",
+          "topics": [
+            "RizzGPT",
+            "Plug AI",
+            "Tinder conversation",
+            "dating reply",
+            "chat screenshot",
+            "réponse de relance",
+            "conversation Tinder",
+            "visuels aha",
+            "trio de David",
+            "feature virale",
+            "viral feature example"
+          ],
+          "decision": "Hold on the chat long enough to see the chess reference, then show how the suggested reply carries that detail forward. A viewer can imagine trying it with their own conversation.",
+          "caption": "A conversation about chess appears above two possible replies in RizzGPT, listed on the App Store as Plug AI: Texting Assistant.",
+          "credit": "Vert Media Partners LLC · Plug AI App Store listing"
         }
       ]
     }
