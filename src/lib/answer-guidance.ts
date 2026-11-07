@@ -1,5 +1,3 @@
-import { UNCERTAINTY_GUIDANCE } from './conversation-evidence';
-
 /** Applies only when the different approaches would change the user's decision. */
 export const MENTOR_DISAGREEMENT_GUIDANCE = `When approaches differ materially, name the choice. For each, cite its author, original goal, relevant conditions and reported outcome, if known. Keep each figure with its source. Label inferred causes and untested proposals. If the goals or stages differ, explain how the approaches fit together.
 Recommend one next step tied to a specific user constraint. Say when the alternative would fit better. If one unknown could reverse the choice, give a conditional answer or ask for that fact. Never manufacture disagreement.`;
@@ -14,7 +12,6 @@ If evidence is tied, say so. Offer a feasible test when useful. Preserve uncerta
 /** Shared behavior, not a compulsory template. The user's requested format wins. */
 export const DECISION_GUIDANCE = `DECISION AND DELIVERY
 Apply sourced mechanisms to this product, stage, audience and resources. Preserve dates, confounders and unknown outcomes.
-${UNCERTAINTY_GUIDANCE}
 Use relevant confirmed product decisions/results; explain what changed before repeating an unsuccessful test. Unknown samples or immature cohorts cannot establish that an observed loss is negligible or will recover. Distinguish continuing a controlled test from rolling out its losing variant; preserve the justified control and the evidence needed to change it.
 ${KNOWLEDGE_CONFLICT_GUIDANCE}
 Deliver the requested usable first version: actual copy, an executable test or a calculation with units. Tests need a metric, guardrail and decision rule where useful. Keep missing inputs explicit. Reviews stay reviews; good designs need no invented test.

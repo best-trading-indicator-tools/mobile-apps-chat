@@ -1,4 +1,3 @@
-import { cleanAnswerNotices } from './answer-errors';
 import type { CallReplyCost } from './voice-cost';
 import type { HistoryMessage } from './chat-history';
 import type { TeamRound } from './mentor-context';
@@ -110,9 +109,7 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
         if (event.type === 'done') completed = true;
         if (event.type === 'delta' && typeof event.text === 'string') reply = { ...reply, content: reply.content + event.text };
         if (event.type === 'thinking') reply = { ...reply, thinkingSince: reply.thinkingSince || Date.now() };
-        if (event.type === 'checking') reply = { ...reply, checking: true, repairing: false };
-        if (event.type === 'repairing') reply = { ...reply, checking: false, repairing: true };
-        if (event.type === 'notice') reply = { ...reply, replyNotices: cleanAnswerNotices([...(reply.replyNotices || []), event.notice]) };
+        if (event.type === 'checking') reply = { ...reply, checking: true };
         if (event.type === 'apple-policy') reply = { ...reply, applePolicy: cleanApplePolicyCheck(event.check) };
         if (event.type === 'retrieval-context' && typeof event.token === 'string' && event.token.length <= 24000) retrievalToken = event.token;
       };
@@ -135,12 +132,12 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
         signal.removeEventListener('abort', cancelReader);
         await reader.cancel().catch(() => {});
       }
-      const completedReply: HistoryMessage = { ...reply, checking: false, repairing: false, thinkingSince: undefined, replyStatus: 'complete' };
+      const completedReply: HistoryMessage = { ...reply, checking: false, thinkingSince: undefined, replyStatus: 'complete' };
       onReply(slug, completedReply);
       // A call schedules audio one speaker at a time and supplies earlier completed replies to its final speaker.
       if (!delivery) history.push(completedReply);
     } catch (error) {
-      onReply(slug, { ...reply, checking: false, repairing: false, thinkingSince: undefined, replyStatus: signal.aborted ? 'stopped' : 'error',
+      onReply(slug, { ...reply, checking: false, thinkingSince: undefined, replyStatus: signal.aborted ? 'stopped' : 'error',
         ...(!signal.aborted ? { replyError: error instanceof ReplyRequestError ? error.message : 'The connection was interrupted. Check your connection and try again.' } : {}),
       });
     }

@@ -1,4 +1,3 @@
-import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { setImmediate as nextTurn } from 'node:timers/promises';
@@ -333,16 +332,15 @@ test('cohort replies survive browser history reload; pending becomes stopped wit
 
 test('actual chat route loads each mentor’s own pack and mode, with attributed prior replies', async () => {
  const original = globalThis.fetch; const payloads: string[] = [];
- globalThis.fetch = mockAuditFetch(async (_url, init) => {
+ globalThis.fetch = async (_url, init) => {
   if (init?.body) payloads.push(String(init.body));
-  return new Response('data: {"choices":[{"delta":{"content":"My own opinion."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
- });
+  return new Response('data: {"choices":[{"delta":{"content":"My own opinion."}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+ };
  try {
   for (const slug of participants) {
-   const firstRequest = payloads.length;
    const response = await POST(new Request('http://localhost/api/chat', { method: 'POST', headers: { 'content-type': 'application/json', 'x-sauce-key': connection.apiKey }, body: JSON.stringify({ ...connection, apiKey: undefined, slug, hostSlug: host, participants, mode: 'roast', messages: mentorRequestHistory(history) }) }));
    assert.equal(response.status, 200); assert.match(await response.text(), /"type":"done"/);
-   const payload = payloads[firstRequest];
+   const payload = payloads.at(-1)!;
    assert.ok(payload.includes(`KNOWLEDGE PACK: ${getFounder(slug)!.name}`));
    assert.ok(payload.includes(`You are answering only as ${getFounder(slug)!.name}`));
    assert.ok(payload.includes('Current conversation mode: Roast'));

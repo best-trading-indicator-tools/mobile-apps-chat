@@ -1,5 +1,3 @@
-import { isClaimAuditRequest } from './helpers/claim-audit';
-import { mockAuditFetch } from './helpers/claim-audit';
 import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -42,10 +40,10 @@ test('David chat loads his feature method and primary notes through the real rou
   assert.equal(docs[0].id, 'sound-off-feature');
   const original = globalThis.fetch;
   let payload = '';
-  globalThis.fetch = mockAuditFetch(async (_url, init) => {
-    if (!isClaimAuditRequest(init?.body)) payload = String(init?.body);
-    return new Response('data: {"choices":[{"delta":{"content":"Test the transformation demo."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
-  });
+  globalThis.fetch = async (_url, init) => {
+    payload = String(init?.body);
+    return new Response('data: {"choices":[{"delta":{"content":"Test the transformation demo."}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+  };
   try {
     const response = await POST(new Request('http://localhost/api/chat', {
       method: 'POST', headers: { 'content-type': 'application/json', 'x-sauce-key': 'test-only-key' },

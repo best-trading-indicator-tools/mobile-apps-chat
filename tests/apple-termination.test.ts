@@ -1,5 +1,3 @@
-import { isClaimAuditRequest } from './helpers/claim-audit';
-import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { POST } from '../src/app/api/chat/route';
@@ -21,11 +19,11 @@ test('termination starter surfaces immediately and retrieves official process, p
 test('actual chat request carries account workflow and evidence-based purchase-journey checks for text, images and video', async () => {
   const original = globalThis.fetch;
   let payload = '';
-  globalThis.fetch = mockAuditFetch(async (url, init) => {
+  globalThis.fetch = async (url, init) => {
     if (String(url).startsWith('https://developer.apple.com/')) throw new Error('isolated test: policy fallback');
-    if (!isClaimAuditRequest(init?.body)) payload = String(init?.body);
-    return new Response('data: {"choices":[{"delta":{"content":"Review the notice and the actual purchase journey."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
-  });
+    payload = String(init?.body);
+    return new Response('data: {"choices":[{"delta":{"content":"Review the notice and the actual purchase journey."}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+  };
   const image = { id: 'test-screen', name: 'paywall.png', mediaType: 'image/png', dataUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=' };
   const video = { id: 'test-video', name: 'onboarding.mp4', duration: 8, width: 360, height: 640, times: [0, 4, 7.95], frames: [image, image, image], transcript: '', transcriptSource: 'none', reviewType: 'onboarding' };
   try {

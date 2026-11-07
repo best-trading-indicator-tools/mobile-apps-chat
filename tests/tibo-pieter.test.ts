@@ -1,4 +1,3 @@
-import { mockAuditFetch } from './helpers/claim-audit';
 import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -43,18 +42,12 @@ test('Tibo and Pieter have complete founder profiles with distinct revenue evide
 test('both founder packs stream through the chat API in every mode without expert cross-wiring', async () => {
   const original = globalThis.fetch;
   let payload: { messages: { role: string; content: string }[] };
-  globalThis.fetch = mockAuditFetch(async (_url, init) => {
-    const incoming = JSON.parse(String(init?.body));
-    const incomingSystem = incoming.messages.find((m: { role: string }) => m.role === 'system').content as string;
-    if (incomingSystem.startsWith('You are the evidence editor')) {
-      assert.ok(incomingSystem.includes('<conversation_evidence>'));
-      assert.ok(!incomingSystem.includes('<mentor_reference>'));
-      assert.ok(!incomingSystem.includes('CURRENT REPLY DELIVERY'));
-    } else payload = incoming; // Delivery-order assertions below apply to the original author prompt.
-    return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed experiment."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', {
+  globalThis.fetch = async (_url, init) => {
+    payload = JSON.parse(String(init?.body));
+    return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed experiment."}}]}\n\ndata: [DONE]\n\n', {
       headers: { 'content-type': 'text/event-stream' },
     });
-  });
+  };
   try {
     for (const slug of slugs) {
       for (const mode of MODES) {

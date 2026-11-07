@@ -1,4 +1,3 @@
-import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { POST } from '../src/app/api/chat/route';
@@ -11,17 +10,11 @@ import { followupSuggestions } from '../src/lib/chat-followups';
 test('review judgment reaches founders and independent experts after their templates in every mode, with or without uploads', async () => {
   const original = globalThis.fetch;
   let payload: { messages: { role: string; content: string }[] };
-  globalThis.fetch = mockAuditFetch(async (url, init) => {
+  globalThis.fetch = async (url, init) => {
     if (String(url).startsWith('https://developer.apple.com/')) throw new Error('isolated test: checked policy fallback');
-    const incoming = JSON.parse(String(init?.body));
-    const incomingSystem = incoming.messages.find((m: { role: string }) => m.role === 'system').content as string;
-    if (incomingSystem.startsWith('You are the evidence editor')) {
-      assert.ok(incomingSystem.includes('<conversation_evidence>'));
-      assert.ok(!incomingSystem.includes('<mentor_reference>'));
-      assert.ok(!incomingSystem.includes('CURRENT REPLY DELIVERY'));
-    } else payload = incoming; // Delivery-order assertions below apply to the original author prompt.
-    return new Response('data: {"choices":[{"delta":{"content":"Based on what you shared, I would keep it."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
-  });
+    payload = JSON.parse(String(init?.body));
+    return new Response('data: {"choices":[{"delta":{"content":"Based on what you shared, I would keep it."}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+  };
   const image = { id: 'screen', name: 'paywall.png', mediaType: 'image/png', dataUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=' };
   try {
     for (const slug of ['marc-louvion', 'alex-slater', 'julia-pintar', 'ilias-ism', 'adapty', 'adapty-subscriptions', 'apple-reviewer']) {
@@ -44,7 +37,7 @@ test('review judgment reaches founders and independent experts after their templ
         assert.ok(system.indexOf(REPLY_STYLE) < system.lastIndexOf('Current conversation mode:'), 'Writing rules stay in the stable cache prefix');
         assert.ok(system.indexOf(REPLY_STYLE) < system.indexOf(REVIEW_JUDGMENT));
         assert.ok(system.indexOf('Mode changes delivery and depth, not the evidence or verdict.') > system.lastIndexOf('Current conversation mode:'), 'Dynamic mode preserves evidence and verdict while allowing explanatory depth');
-        assert.ok(system.includes('APPLE APP REVIEW') ? system.includes(APPLE_POLICY_PRIORITY) && system.lastIndexOf(APPLE_POLICY_PRIORITY) > deliveryCue : !system.includes('MARKETING CLAIMS CHECK'), `${slug}: Apple priority follows source and delivery templates when rules apply`);
+        assert.ok(system.includes('APPLE APP REVIEW') ? system.endsWith(APPLE_POLICY_PRIORITY) : !system.includes('MARKETING CLAIMS CHECK'), `${slug}: Apple priority closes the prompt whenever Apple rules apply`);
         if (index % 2) assert.ok(deliveryCue > system.indexOf('VISUAL REVIEW GUIDANCE') && system.includes('VISUAL REVIEW GUIDANCE'), 'Current mode survives the appended visual context');
         if (slug === 'adapty') assert.ok(system.indexOf(REVIEW_JUDGMENT) > system.indexOf('=== END SKILL ==='));
         if (slug === 'adapty-subscriptions') assert.ok(system.indexOf(REVIEW_JUDGMENT) > system.indexOf('=== END SOURCE SKILL ==='));

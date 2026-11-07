@@ -1,30 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import cases from './fixtures/retrieval-coverage-cases.json';
 import { retrieveMarketingKnowledge, sharedMarketingDocuments } from '../src/lib/marketing-knowledge';
 import { resolvedKnowledgeQuery } from '../src/lib/knowledge-intent';
 import { sharedKnowledgePassages, sharedSemanticScores, SHARED_KNOWLEDGE_SCOPE } from '../src/lib/search/shared';
 import { buildChatPrompt } from '../src/lib/chat-prompt';
 import { getFounder } from '../src/lib/founders';
-
-test('frozen natural questions retrieve complementary evidence and preserve caveats', () => {
-  for (const scenario of cases) {
-    const notes = retrieveMarketingKnowledge({ focus: scenario.question, previous: scenario.previous || '', app: '' });
-    for (const id of scenario.expected) assert.ok(notes.some(note => note.id === id), `${scenario.id}: ${id}`);
-    assert.ok(JSON.stringify(notes).length <= (scenario.id === 'launch-sequence' || scenario.id === 'meta-acquisition' ? 16000 : 8000));
-    for (const note of notes) {
-      const original = sharedMarketingDocuments().find(n => n.id === note.id);
-      if (original) for (const field of ['summary', 'coverage', 'limits', 'author', 'url', 'evidence', 'publishedAt'] as const) assert.equal(note[field], original[field]);
-    }
-    assert.equal(new Set(notes.map(n => n.id)).size, notes.length);
-    if (scenario.id === 'meta-acquisition') {
-      assert.ok(!notes.some(n => n.id === 'gabriel-app-hybrid-ads'));
-      for (const suffix of ['onboarding-fit', 'breakdown-reporting', 'value-rules']) assert.ok(notes.some(n => n.id === `marcus-meta-workflows-2026-${suffix}`), suffix);
-    }
-    if (scenario.id === 'negative-control') assert.ok(!notes.some(n => /ads|campaign/i.test(n.title)));
-    if (scenario.id === 'technical-retries') assert.ok(!notes.some(n => n.id.includes('photoroom')));
-  }
-});
 
 test('follow-up resolution is topic-independent and does not leak into new questions', () => {
   for (const previous of ['How can testimonials help buyers trust our landing page?', 'How should we price the annual plan?', 'How do we hire our first engineer?', 'Why do subscribers stop using the app?']) {

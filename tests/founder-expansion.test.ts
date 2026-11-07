@@ -1,5 +1,3 @@
-import { isClaimAuditRequest } from './helpers/claim-audit';
-import { mockAuditFetch } from './helpers/claim-audit';
 import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -58,10 +56,10 @@ test('range, annualized, historical and unknown revenue retain their meaning', (
 test('each new persona chat sends its own pack through the existing streaming route', async () => {
  const original=globalThis.fetch;
  let payload='';
- globalThis.fetch=mockAuditFetch(async (_url,init)=>{
-  if (!isClaimAuditRequest(init?.body)) payload=String(init?.body);
-  return new Response('data: {"choices":[{"delta":{"content":"A proposed product experiment."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
- });
+ globalThis.fetch=async (_url,init)=>{
+  payload=String(init?.body);
+  return new Response('data: {"choices":[{"delta":{"content":"A proposed product experiment."}}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
+ };
  try {
   for(const slug of slugs) {
    const response=await POST(new Request('http://localhost/api/chat',{method:'POST',headers:{'content-type':'application/json','x-sauce-key':'test-only-key'},body:JSON.stringify({provider:'deepseek',model:'deepseek-flash',slug,mode:'hype',messages:[{role:'user',content:'What should I test first?'}]})}));

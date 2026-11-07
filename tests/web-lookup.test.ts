@@ -1,5 +1,3 @@
-import { isClaimAuditRequest } from './helpers/claim-audit';
-import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { searchConnection, cleanWebLookup, sourceUrl, WEB_EVIDENCE_RULES, type WebLookup, type SearchProvider } from '../src/lib/web-lookup';
@@ -174,11 +172,11 @@ test('lookup network boundaries enforce fixed destination, no cache, response ca
 
 test('real lookup and chat endpoints carry validated findings through to the provider', async () => {
  const original = globalThis.fetch; const requests: { url: string; body: string }[] = [];
- globalThis.fetch = mockAuditFetch(async (url, init) => {
+ globalThis.fetch = async (url, init) => {
   requests.push({ url: String(url), body: String(init?.body || '') });
   if (String(url).endsWith('/responses')) return Response.json(providerResponse);
-  return new Response('data: {"choices":[{"delta":{"content":"Sourced opinion."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
- });
+  return new Response('data: {"choices":[{"delta":{"content":"Sourced opinion."}}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
+ };
  try {
   const result = await lookupRoute(new Request('http://localhost/api/web-lookup', { method: 'POST', headers: { 'x-sauce-key': key }, body: JSON.stringify({ ...question, provider: 'openai', model: connection.model, mode: 'auto' }) }));
   assert.equal(result.headers.get('cache-control'), 'no-store');
@@ -186,7 +184,7 @@ test('real lookup and chat endpoints carry validated findings through to the pro
   for (const slug of participants) {
    const response = await chatRoute(new Request('http://localhost/api/chat', { method: 'POST', headers: { 'x-sauce-key': key }, body: JSON.stringify({ provider: 'deepseek', model: 'deepseek-chat', slug, hostSlug: participants[0], participants, mode: 'roast', messages: [{ ...history[0], webLookup: found }] }) }));
    assert.equal(response.status, 200); await response.text();
-   const payload = requests.findLast(r => !isClaimAuditRequest(r.body))!.body;
+   const payload = requests.at(-1)!.body;
    assert.ok(payload.includes('SHARED WEB EVIDENCE')); assert.ok(payload.includes(source.url));
    assert.ok(payload.includes('Current conversation mode: Roast'));
   }

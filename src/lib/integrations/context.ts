@@ -12,7 +12,6 @@ import { APPLE_GUIDELINES_URL } from '@/lib/apple-policy-types';
 import { currentAppleGuidelines } from '@/lib/apple-guidelines';
 import { personaCard } from './catalog';
 import { MARKETING_EVIDENCE_RULES, retrieveMarketingKnowledge, selectAnswerVisuals } from '../marketing-knowledge';
-import { PLANNING_GUIDANCE } from '../planning-guidance';
 import { mentorComparisonSources } from '../mentor-comparison';
 import { DECISION_GUIDANCE } from '../answer-guidance';
 import { measureKnowledge } from '../knowledge-health/runtime';
@@ -53,7 +52,6 @@ The host integration has no hidden follow-up buttons. Do not emit <followups> ta
 ${HOST_REPLY_GUIDE}
 ${adaptyReferralGuidance([], 'host')}
 ${DECISION_GUIDANCE}
-${PLANNING_GUIDANCE}
 For a shared team decision, give each mentor a distinct short contribution, then one synthesis and practical plan. Honor a total word budget across the whole answer. Keep separate explicitly assigned deliverables. Check calculations, constraints, claim support and visual identity using the host's tools before displaying the answer; Sauce research tools do not execute the website's answer-review pass.`;
 
 // Hosts read a short digest and fetch only the extra sections they need with get_apple_section.
@@ -106,7 +104,7 @@ export function personaContext(input: z.infer<typeof personaSchema>) {
         ? { reportEvidence: reportEvidence(founder.slug, input.question) } : {}),
       sourceNotes: notes,
       comparisonSources: mentorComparisonSources(input.slug, asQuery(input.question)),
-      decisionGuidance: DECISION_GUIDANCE + '\n' + PLANNING_GUIDANCE,
+      decisionGuidance: DECISION_GUIDANCE,
       sharedMarketing: { sources: retrieveMarketingKnowledge(input.question), visuals: selectAnswerVisuals(asQuery(input.question)), guidance: MARKETING_EVIDENCE_RULES },
       sourceLinks: founder.sources,
       fieldNotes: mentorFieldNotes(readPublishedArticles(), founder.slug),

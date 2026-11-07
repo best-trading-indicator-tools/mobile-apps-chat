@@ -3,7 +3,7 @@ import sources from '../../content/research/marketing-knowledge.json';
 import epKnowledge from '../../content/research/ep-marketing-knowledge.json';
 import shortFormArchive from '../../content/research/shortformsavage-archive.json';
 import { knowledgeTokens, rankKnowledge, recencyWeight, retrieveKnowledge, type KnowledgeDocument, type KnowledgeQuery } from './knowledge';
-import { knowledgeDecisionFacets, resolvedKnowledgeQuery, sharedKnowledgeQuestion } from './knowledge-intent';
+import { resolvedKnowledgeQuery } from './knowledge-intent';
 
 export type MarketingVisual = { id: string; title: string; url: string; timestampSeconds?: number; sourceUrl?: string; sourceSlide?: number;
   basis: 'conceptual' | 'illustrative' | 'observed' | 'self-reported' | 'product-example' | 'reference'; topics: string[]; caption: string; credit?: string; publisher?: string; speaker?: string; stage?: string; kind?: string; metrics?: string[]; decision?: string };
@@ -165,11 +165,8 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   const resolved = resolvedKnowledgeQuery(typeof query === 'string' ? { focus: query, previous: '', app: '' } : query);
   const question = resolved.focus;
   const metaAds = isMetaAdsQuestion(question);
-  const facets = knowledgeDecisionFacets(question, metaAds);
-  // Several explicit decisions need complementary evidence, not three variations
-  // on the highest-scoring theme. Never truncate source claims or their limits.
-  const budget = maxChars ?? (facets.length >= 3 ? 16000 : 8000);
-  const input = { ...resolved, focus: sharedKnowledgeQuestion(question) };
+  const budget = maxChars ?? 8000;
+  const input = resolved;
   // Saved marketing goals cannot pull video advice into an unrelated new question.
   const active = new Set(knowledgeTokens(input.focus).filter(term => !['mobile', 'saas', 'business', 'use', 'need', 'good', 'best'].includes(term)));
   const searchMetadata = /\b(?:html|meta tags?|search engines?|seo)\b/i.test(question) && !/\b(?:ads?|campaign|acquisition)\b/i.test(question);
@@ -179,7 +176,7 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
     ? metaAds : matchesActiveTopic(document, active) || (semanticScores.get(document.id) ?? 0) >= 0.38)
     .filter(document => !searchMetadata || /\bseo\b|search engine|organic search|metadata/i.test(`${document.title} ${document.topics?.join(' ')}`))
     // Buying advertising is a different mechanism from serving ads in an app.
-    .filter(document => !metaAds || facets.some(facet => facet.id === 'in-app-ads') || !/interstitial|hybrid monetization|ad revenue|rewarded ad/i.test(`${document.title} ${document.topics?.join(' ')}`))
+    .filter(document => !metaAds || /in[ -]app ads?|interstitial|rewarded ads?/i.test(question) || !/interstitial|hybrid monetization|ad revenue|rewarded ad/i.test(`${document.title} ${document.topics?.join(' ')}`))
     .map(document => ({ ...document, topics: [...new Set([...(document.topics || []), ...document.visuals.flatMap(visual => visual.topics)])], visuals: document.visuals.map(visual => ({ visual,
       score: answerVisualScore(visual, question),
     })).filter(row => row.score > 0).sort((a, b) => b.score - a.score).slice(0, 2).map(row => row.visual) }));
@@ -214,17 +211,8 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   const exampleBudget = Math.max(0, budget - JSON.stringify(preferred).length - 1);
   const examples = retrieve(fitted.filter(note => !preferred.some(p => p.url === note.url)), exampleBudget).slice(0, 2 - preferred.length);
   const leading = [...preferred, ...examples];
-  for (const facet of facets) {
-    if (leading.some(note => (!facet.metaAds || hasMetaScope(note as MarketingKnowledgeDocument)) && facet.source.test(`${note.title} ${note.topics?.join(' ')}`))) continue;
-    const remaining = Math.max(0, budget - JSON.stringify(leading).length - 1);
-    // A deck or article can contain several distinct decisions. URL deduplication
-    // must not discard a complementary passage from the same original source.
-    const candidates = eligible.filter(note => (!facet.metaAds || hasMetaScope(note)) && !leading.some(example => example.id === note.id) && facet.source.test(`${note.title} ${note.topics?.join(' ')}`));
-    const best = retrieve(candidates, remaining)[0];
-    if (best) leading.push(best);
-  }
   const remaining = Math.max(0, budget - JSON.stringify(leading).length - 1);
-  const selected = [...leading, ...retrieve(eligible.filter(note => !leading.some(example => example.url === note.url)), remaining)].slice(0, Math.max(3, facets.length + 1));
+  const selected = [...leading, ...retrieve(eligible.filter(note => !leading.some(example => example.url === note.url)), remaining)].slice(0, 3);
   return selected.map(note => eligible.find(document => document.id === note.id)!);
 }
 

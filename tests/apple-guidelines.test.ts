@@ -1,5 +1,3 @@
-import { isClaimAuditRequest } from './helpers/claim-audit';
-import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import snapshot from '../content/policies/apple-review.json';
@@ -87,11 +85,11 @@ test('App Review is pinned under Adapty and discoverable without polluting unrel
 
 test('all personas receive shared rules and provenance; Apple reviewer remains independent',async()=>{
  const original=globalThis.fetch;let providerPayload='';let appleCalls=0;
- globalThis.fetch=mockAuditFetch(async(url,init)=>{
+ globalThis.fetch=async(url,init)=>{
   if(String(url)===APPLE_GUIDELINES_URL){appleCalls++;return htmlResponse();}
-  if (!isClaimAuditRequest(init?.body)) providerPayload=String(init?.body);
-  return new Response('data: {"choices":[{"delta":{"content":"Check the relevant rule."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
- });
+  providerPayload=String(init?.body);
+  return new Response('data: {"choices":[{"delta":{"content":"Check the relevant rule."}}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
+ };
  try {
   for(const persona of PERSONA_ROSTER) {
    const response=await POST(new Request('http://localhost/api/chat',{method:'POST',headers:{'content-type':'application/json','x-sauce-key':'fake-test-key'},body:JSON.stringify({provider:'deepseek',model:'deepseek-v4-pro',slug:persona.slug,mode:'roast',messages:[{role:'user',content:'Can I hide paid features from App Review?'}]})}));
@@ -110,10 +108,10 @@ test('all personas receive shared rules and provenance; Apple reviewer remains i
    }
   }
   assert.equal(appleCalls,PERSONA_ROSTER.length);
-  globalThis.fetch=mockAuditFetch(async(url,init)=>{
+  globalThis.fetch=async(url,init)=>{
    if(String(url)===APPLE_GUIDELINES_URL)throw new Error('offline');
-   if (!isClaimAuditRequest(init?.body)) providerPayload=String(init?.body);return new Response('data: {"choices":[{"delta":{"content":"This is provisional."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
-  });
+   providerPayload=String(init?.body);return new Response('data: {"choices":[{"delta":{"content":"This is provisional."}}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
+  };
   const response=await POST(new Request('http://localhost/api/chat',{method:'POST',headers:{'content-type':'application/json','x-sauce-key':'fake-test-key'},body:JSON.stringify({provider:'deepseek',model:'deepseek-v4-pro',slug:'apple-reviewer',mode:'normal',messages:[{role:'user',content:'Review this idea.'}]})}));
   assert.equal(response.status,200);assert.match(await response.text(),/"status":"fallback"/);assert.match(providerPayload,/LIVE CHECK FAILED/);
  } finally {globalThis.fetch=original;}

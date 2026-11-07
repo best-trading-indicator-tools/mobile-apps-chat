@@ -1,5 +1,3 @@
-import { isClaimAuditRequest } from './helpers/claim-audit';
-import { mockAuditFetch } from './helpers/claim-audit';
 import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -70,11 +68,11 @@ for (const provider of ['openai','anthropic','deepseek','gemini','grok'] as cons
  test(`${provider}: route sends screenshots and streams an answer with the Adapty knowledge pack`,async()=>{
   const original=globalThis.fetch;
   let sent: Record<string,unknown>={};
-  globalThis.fetch=mockAuditFetch(async (_url,init)=>{
-   if (!isClaimAuditRequest(init?.body)) sent=JSON.parse(String(init?.body));
+  globalThis.fetch=async (_url,init)=>{
+   sent=JSON.parse(String(init?.body));
    const events=provider==='openai' || provider==='grok' ? [
     {type:'response.output_text.delta',delta:'Visible annual plan.'}, {type:'response.completed',response:{status:'completed'}}
-   ] : provider==='deepseek' || provider==='gemini' ? [{id:'test',choices:[{delta:{content:'Visible annual plan.'},finish_reason:'stop'}]}] : [
+   ] : provider==='deepseek' || provider==='gemini' ? [{id:'test',choices:[{delta:{content:'Visible annual plan.'}}]}] : [
     {type:'message_start',message:{id:'test',type:'message',role:'assistant',model:'claude-opus-5-5',content:[],stop_reason:null,stop_sequence:null,usage:{input_tokens:1,output_tokens:0}}},
     {type:'content_block_start',index:0,content_block:{type:'text',text:''}},
     {type:'content_block_delta',index:0,delta:{type:'text_delta',text:'Visible annual plan.'}},
@@ -84,7 +82,7 @@ for (const provider of ['openai','anthropic','deepseek','gemini','grok'] as cons
    ];
    const sse=events.map(event=>(provider==='anthropic' && 'type' in event?'event: '+event.type+'\n':'')+'data: '+JSON.stringify(event)+'\n\n').join('')+(provider==='deepseek' || provider==='gemini'?'data: [DONE]\n\n':'');
    return new Response(sse,{headers:{'content-type':'text/event-stream'}});
-  });
+  };
   try {
    const model={anthropic:'claude-opus-5-5',deepseek:'deepseek-flash',openai:'gpt-6-astra',gemini:'gemini-4-argon',grok:'grok-4.7'}[provider];
    const response=await POST(request({...base,provider,model,messages:[{role:'user',content:'Review the full flow.',images:Array.from({length:12},(_,i)=>({...image,id:String(i),name:'screen-'+i+'.png'}))}]}));
@@ -125,10 +123,10 @@ test('new personas retain separate roles, primary sources and honest revenue lab
 test('SEO chat route sends Ilias research without the Adapty role or audit mode', async () => {
  const original=globalThis.fetch;
  let payload='';
- globalThis.fetch=mockAuditFetch(async (_url,init)=>{
-  if (!isClaimAuditRequest(init?.body)) payload=String(init?.body);
-  return new Response('data: {"choices":[{"delta":{"content":"Start with search intent."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
- });
+ globalThis.fetch=async (_url,init)=>{
+  payload=String(init?.body);
+  return new Response('data: {"choices":[{"delta":{"content":"Start with search intent."}}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
+ };
  try {
   const response=await POST(request({provider:'deepseek',model:'deepseek-flash',slug:'ilias-ism',mode:'normal',messages:[{role:'user',content:'Where do I start with GEO?'}]}));
   assert.equal(response.status,200);

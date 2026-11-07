@@ -1,5 +1,4 @@
 import { conflictingAttributions } from '../src/lib/source-attribution';
-import { mockAuditStream } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { answerFindings, answerReviewEvidence, streamCheckedChat } from '../src/lib/answer-quality';
@@ -12,8 +11,6 @@ import { getFounder } from '../src/lib/founders';
 import { cleanTeamRound, roundWordLimit, teamDeliveryContext } from '../src/lib/mentor-context';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import type { ChatRequest, streamChat } from '../src/lib/providers';
-import { describeError } from '../src/lib/providers';
-import { AnswerCheckError } from '../src/lib/answer-errors';
 import type { ChatTurn } from '../src/lib/chat-types';
 import { cleanMessages } from '../src/lib/chat-validation';
 import { executeIntegrationTool } from '../src/lib/integrations/tools';
@@ -73,9 +70,9 @@ test('a correct link cannot transfer one operator’s rate to another operator',
   const req = { ...prompt, apiKey: 'test', model: 'test', messages };
   const evidence = answerReviewEvidence(req);
   const aaron = evidence.comparisonSources.find(n => n.mentor === 'Aaron Paul')!;
-  const nick = evidence.selectedEvidence.find(n => n.author.startsWith('Nick Lawton'))!;
+  const nick = evidence.sources.find(n => n.name === 'Nick Lawton')!;
   assert.ok(aaron && nick);
-  const sources = [{ name: 'Aaron Paul', url: aaron.url, text: aaron.summary }, { name: 'Nick Lawton', url: nick.url, text: nick.summary }];
+  const sources = [{ name: 'Aaron Paul', url: aaron.url, text: aaron.summary }, { name: 'Nick Lawton', url: nick.url, text: nick.text }];
   const wrong = `Aaron Paul suggests $30–$50 per approved post. [Sprout](${aaron.url})`;
   const correct = `Aaron Paul reports $30–$40 per approved post. [Sprout](${aaron.url})`;
   assert.match(conflictingAttributions(wrong, sources, question)[0], /appears in the selected record for Nick Lawton/);
@@ -88,20 +85,20 @@ test('a correct link cannot transfer one operator’s rate to another operator',
   const calls: ChatRequest[] = [];
   const stream: typeof streamChat = async function* (_provider, call) {
     calls.push(call);
-    if (!call.jsonOutput) { yield calls.length === 1 ? wrong : correct; return; }
+    if (calls.length === 1) { yield wrong; return; }
     const input = JSON.parse(call.messages.at(-1)!.content.split('\n').slice(1).join('\n'));
-    const edits = input.deterministicFindings.some((issue: { detail: string }) => issue.detail.includes('attribution of $30–$50'));
-    yield JSON.stringify({ passages: input.passages.map((p: { id: number; text: string }) => ({ id: p.id, basis: 'Compared original source notes', issues: edits ? [{ quote: p.text, reason: 'Rate belongs to a different author', replacement: correct }] : [] })) });
+    assert.ok(input.deterministicFindings.some((issue: { detail: string }) => issue.detail.includes('attribution of $30–$50')));
+    yield correct;
   };
   let result = '';
   for await (const chunk of streamCheckedChat('deepseek', req, { stream })) result += chunk;
   assert.equal(result, correct);
   assert.equal(calls.length, 2);
 
-  const stubborn = mockAuditStream(async function* () { yield wrong; });
+  const stubborn: typeof streamChat = async function* () { yield wrong; };
   await assert.rejects(async () => {
     for await (const reply of streamCheckedChat('deepseek', req, { stream: stubborn })) assert.fail('Released an unresolved attribution: ' + reply);
-  }, (error: unknown) => error instanceof AnswerCheckError && error.kinds.includes('source'));
+  }, /source checks/);
 });
 
 test('a team follow-up uses a peer’s cited library record and leaves a missing speaker unattributed', () => {
@@ -139,8 +136,8 @@ test('an old relevant failed experiment outranks recent unrelated history and do
   assert.equal(relevantAppMemories(memories, 'Should I test annual pricing discounts?')[0].id, 'pricing');
   const profile = { ...emptyAppProfile(), name: 'Selected SaaS', memories, attachedScreenshots: [], screenshotNote: '' };
   const earlier: ChatTurn = { role: 'user', content: 'pricing', appContext: profile };
-  assert.ok(!decisionContext([earlier, { role: 'user', content: 'What is next?' }]).includes('<decision_context>'));
-  assert.ok(!decisionContext([{ ...earlier, content: 'Use only this hypothetical business context, not my personal projects.' }]).includes('<decision_context>'));
+  assert.equal(decisionContext([earlier, { role: 'user', content: 'What is next?' }]), '');
+  assert.equal(decisionContext([{ ...earlier, content: 'Use only this hypothetical business context, not my personal projects.' }]), '');
   const result = decisionContext([{ ...earlier, content: 'Should I test annual pricing discounts?' }]);
   assert.match(result, /No improvement/); assert.ok(!result.includes('TikTok'));
 });
@@ -181,101 +178,11 @@ test('holds the bad draft, reviews on the same model, and only releases correcte
   const calls: ChatRequest[] = [];
   const stream: typeof streamChat = async function* (_provider, req) { calls.push(req); yield calls.length === 1 ? '20 × 0.08 = 2.60' : '20 × 0.08 = 1.60'; };
   const output: string[] = []; let checking = false;
-  for await (const delta of streamCheckedChat('openai', request, { stream: mockAuditStream(stream), onChecking: () => { checking = true; assert.deepEqual(output, []); } })) output.push(delta);
+  for await (const delta of streamCheckedChat('openai', request, { stream, onChecking: () => { checking = true; assert.deepEqual(output, []); } })) output.push(delta);
   assert.deepEqual(output, ['20 × 0.08 = 1.60']); assert.equal(checking, true);
   assert.equal(calls.length, 2); assert.ok(calls.every(c => c.model === request.model));
-  assert.match(calls[1].persona, /evidence editor/);
-  assert.notEqual(calls[1].persona, calls[0].persona);
-  assert.ok(calls[1].context!.includes('<conversation_evidence>'));
-  assert.ok(calls[1].context!.includes(request.messages[0].content));
-  assert.ok(!calls[1].context!.includes('<mentor_reference>'));
-  assert.equal(calls[0].persona, request.persona);
   assert.match(calls[1].messages.at(-1)!.content, /deterministicFindings/);
   assert.ok(!JSON.stringify(calls[1].messages).includes(request.apiKey));
-});
-
-test('a multi-decision evidence request carries the actual omitted cases into review', async () => {
-  const question = 'Should we shorten onboarding, replace the 3-day free trial with a paid introduction, add ads for non-payers, or move where the paywall appears? Compare the evidence from the library.';
-  const prompt = buildChatPrompt(getFounder('marc-louvion')!, [{ role: 'user', content: question }], 'normal', ['marc-louvion'], null);
-  const req = { ...request, ...prompt, messages: [{ role: 'user' as const, content: question }] };
-  const evidence = answerReviewEvidence(req);
-  assert.equal(evidence.required.length, 4);
-  assert.ok(evidence.selectedEvidence.every(n => n.summary && n.limits && n.author && n.url));
-  const calls: ChatRequest[] = [];
-  const stream: typeof streamChat = async function* (_provider, data) {
-    calls.push(data);
-    if (calls.length === 1) yield 'One practitioner reported a revenue gain. Try the paid introduction.';
-    else yield evidence.required.map(n => `[Relevant ${n.decision} case](${n.source}) has limited transferability.`).join('\n');
-  };
-  for await (const delta of streamCheckedChat('deepseek', req, { stream: mockAuditStream(stream) })) assert.ok(delta.includes('case'));
-  const reviewData = calls[1].messages.at(-1)!.content;
-  for (const item of evidence.required) assert.ok(reviewData.includes(item.source));
-  assert.match(reviewData, /originalQuestion/);
-  assert.match(reviewData, /Do not omit/);
-});
-
-test('an evidence review cannot silently return the same uncited historical assertion', async () => {
-  const req = { ...request, messages: [{ role: 'user' as const, content: 'Cite your public pricing experience and explain its limits.' }], context: 'Verified pricing source https://example.com/pricing' };
-  const stream: typeof streamChat = async function* () { yield 'I raised prices and reported higher revenue, so keep the price.'; };
-  await assert.rejects(async () => { for await (const _ of streamCheckedChat('deepseek', req, { stream: mockAuditStream(stream) })) void _; }, (e: unknown) => e instanceof AnswerCheckError && e.kinds.includes('source'));
-});
-test('a pricing citation does not excuse a separate uncited platform-policy claim', async () => {
-  const req = { ...request, messages: [{ role: 'user' as const, content: 'What does the library support about pricing and Google policy? Cite sources.' }], context: 'Pricing https://example.com/pricing\nPolicy https://example.com/policy' };
-  const bad = 'I raised prices while changing the product. [Pricing](https://example.com/pricing)\n\nGoogle says this file is mandatory.';
-  const unresolved: typeof streamChat = async function* () { yield bad; };
-  await assert.rejects(async () => { for await (const _ of streamCheckedChat('deepseek', req, { stream: mockAuditStream(unresolved) })) void _; }, (e: unknown) => e instanceof AnswerCheckError && e.kinds.includes('source'));
-  const calls: ChatRequest[] = [];
-  const repaired: typeof streamChat = async function* (_provider, data) {
-    calls.push(data);
-    yield calls.length === 1 ? bad : 'I raised prices while changing the product. [Pricing](https://example.com/pricing)\n\nGoogle guidance does not require this file.\n\n[Policy](https://example.com/policy)';
-  };
-  for await (const text of streamCheckedChat('deepseek', req, { stream: mockAuditStream(repaired) })) assert.match(text, /does not require/);
-  assert.match(calls[1].messages.at(-1)!.content, /citation elsewhere/);
-});
-test('requested library examples cannot be left anonymous by avoiding attribution verbs', async () => {
-  const note = { title: 'Prototype validation', url: 'https://example.com/validation', author: 'Author', summary: 'Attention alone is not retention.', limits: 'Anecdotal.' };
-  for (const question of ['Use library examples to design a validation plan.', 'Give me a practical retention plan with relevant sourced reasoning.', 'Explain the decision with citations.', 'Include references for the examples.']) {
-    const req = { ...request, context: '<marketing_knowledge>\n' + JSON.stringify([note]) + '\n</marketing_knowledge>', messages: [{ role: 'user' as const, content: question }] };
-    const stream: typeof streamChat = async function* () { yield 'The prototype example had millions of views, which only proves attention. Interview people next.'; };
-    await assert.rejects(async () => { for await (const _ of streamCheckedChat('deepseek', req, { stream: mockAuditStream(stream) })) void _; }, (e: unknown) => e instanceof AnswerCheckError && e.kinds.includes('source'));
-  }
-});
-test('review intent comes from the actual question, not appended profile or web-source instructions', async () => {
-  const note = { title: 'Background', url: 'https://example.com/background', author: 'Author', summary: 'Background context.', limits: 'Not a user request.' };
-  const originalQuestion = 'What is my target audience?';
-  const req = { ...request, context: '<marketing_knowledge>\n' + JSON.stringify([note]) + '\n</marketing_knowledge>', messages: [{ role: 'user' as const, content: originalQuestion + '\nAttached profile and source evidence: cite exact sources when using them.' }] };
-  assert.equal(answerReviewEvidence(req, originalQuestion).asksEvidence, false);
-  const calls: ChatRequest[] = [];
-  const stream: typeof streamChat = async function* (_provider, data) { calls.push(data); yield 'Your selected audience is new lifters.'; };
-  for await (const text of streamCheckedChat('deepseek', req, { originalQuestion, stream: mockAuditStream(stream) })) assert.match(text, /new lifters/);
-  const payload = JSON.parse(calls[1].messages.at(-1)!.content.slice(calls[1].messages.at(-1)!.content.indexOf('{')));
-  assert.equal(payload.originalQuestion, originalQuestion);
-  assert.equal(payload.deterministicFindings.length, 0);
-});
-test('follow-up answer requirements do not inherit a prior source request from retrieval expansion', () => {
-  const req = { ...request, messages: [{ role: 'user' as const, content: 'Compare the evidence from the library for paid trials and onboarding.' }, { role: 'assistant' as const, content: 'Here are the cases.' }, { role: 'user' as const, content: 'What would change your mind? Keep it under 100 words.' }] };
-  const review = answerReviewEvidence(req);
-  assert.equal(review.question, req.messages.at(-1)!.content);
-  assert.equal(review.asksEvidence, false);
-  assert.deepEqual(review.required, []);
-});
-test('failed answer checks have a fixed explanation without exposing arbitrary error details', () => {
-  const err = new AnswerCheckError(['source']);
-  err.message += ' sensitive synthetic payload';
-  assert.deepEqual(describeError(err), { status: 502, message: 'The answer still contains claims or links without supporting sources after an automatic correction attempt. Please try again.' });
-  assert.ok(!describeError(new Error('sensitive synthetic payload')).message.includes('sensitive'));
-});
-test('a decision from randomized conversion rates must address uncertainty, unlike arithmetic alone', async () => {
-  const question = 'Our randomized cohorts converted at 8% for $20 and 6% for $25. Should we keep the new price?';
-  const req = { ...request, messages: [{ role: 'user' as const, content: question }] };
-  let calls = 0;
-  const stream: typeof streamChat = async function* () { yield ++calls === 1 ? 'The control wins: 20 × 8% = 1.60 versus 25 × 6% = 1.50.' : 'The control is directionally ahead: 20 × 8% = 1.60 versus 25 × 6% = 1.50. Sample sizes and uncertainty are missing, so preserve the control while the randomized comparison matures.'; };
-  for await (const text of streamCheckedChat('deepseek', req, { stream: mockAuditStream(stream) })) assert.match(text, /uncertainty/);
-  const unresolved: typeof streamChat = async function* () { yield 'The control wins. Keep it.'; };
-  await assert.rejects(async () => { for await (const _ of streamCheckedChat('deepseek', req, { stream: mockAuditStream(unresolved) })) void _; }, (e: unknown) => e instanceof AnswerCheckError && e.kinds.includes('uncertainty'));
-  const calculateOnly = { ...req, messages: [{ role: 'user' as const, content: 'Calculate initial revenue at $20 and 8%, versus $25 and 6%, for these cohorts.' }] };
-  const arithmetic: typeof streamChat = async function* () { yield '20 × 8% = 1.60; 25 × 6% = 1.50.'; };
-  for await (const text of streamCheckedChat('deepseek', calculateOnly, { stream: mockAuditStream(arithmetic) })) assert.match(text, /1.60/);
 });
 test('a failed review, unresolved error or cancellation never displays the unchecked draft', async () => {
   for (const failure of ['provider', 'unresolved', 'empty', 'abort']) {
@@ -286,7 +193,16 @@ test('a failed review, unresolved error or cancellation never displays the unche
       if (failure === 'provider') throw new Error('Test provider failed');
       yield failure === 'empty' ? '' : '20 × 0.08 = 2.60';
     };
-    await assert.rejects(async () => { for await (const delta of streamCheckedChat('openai', { ...request, signal: abort.signal }, { stream: mockAuditStream(stream) })) output.push(delta); });
-    assert.deepEqual(output, [], failure); assert.equal(calls, failure === 'abort' ? 1 : failure === 'provider' ? 2 : 3);
+    await assert.rejects(async () => { for await (const delta of streamCheckedChat('openai', { ...request, signal: abort.signal }, { stream })) output.push(delta); });
+    assert.deepEqual(output, [], failure); assert.equal(calls, failure === 'abort' ? 1 : 2);
   }
+});
+
+test('a length miss on a complete reviewed reply does not block it or start another generation', async () => {
+  let calls = 0;
+  const stream: typeof streamChat = async function* () { calls++; yield 'Keep the same five payers.'; };
+  const output: string[] = [];
+  for await (const text of streamCheckedChat('deepseek', request, { stream, wordLimit: 2 })) output.push(text);
+  assert.deepEqual(output, ['Keep the same five payers.']);
+  assert.equal(calls, 2);
 });

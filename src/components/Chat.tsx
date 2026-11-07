@@ -1,7 +1,6 @@
 "use client";
 import { FREE_REPLIES_PER_DAY, freeAllowanceDay, readFreeAllowance } from '@/lib/free-allowance';
 
-import { ANSWER_NOTICES } from '@/lib/answer-errors';
 import type { FieldNote } from '@/lib/blog-navigation';
 import { MentorFieldNotes } from './MentorFieldNotes';
 
@@ -828,7 +827,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
             <p className="mt-2 text-center text-[11px] text-dim">
               {conn ? (
                 <>
-                  {PROVIDER_INFO[conn.provider].label}<span className="hidden sm:inline"> · {conn.model} · key saved in this browser</span> · <span title="Each written reply uses a draft and review on your selected model, plus at most one recovery attempt if needed. Your provider bills these calls; checks do not guarantee accuracy.">Draft + review · 2–3 AI calls per reply</span> ·{" "}
+                  {PROVIDER_INFO[conn.provider].label}<span className="hidden sm:inline"> · {conn.model} · key saved in this browser</span> · <span title="Each written reply uses one draft call and one review call on your selected model. Both are billed by your provider; checks do not guarantee accuracy.">Draft + review · 2 AI calls per reply</span> ·{" "}
                 </>
               ) : (
                 <>
@@ -957,10 +956,9 @@ function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetr
               <span className="h-1.5 w-1.5 rounded-full bg-muted" />
               <span className="h-1.5 w-1.5 rounded-full bg-muted" />
             </div>
-            {msg.repairing ? <span className="text-xs text-muted" role="status">Adjusting the answer…</span> : msg.checking ? <span className="text-xs text-muted" role="status">Checking the answer…</span> : msg.thinkingSince && <ThinkingTime since={msg.thinkingSince} />}
+            {msg.checking ? <span className="text-xs text-muted" role="status">Checking the answer…</span> : msg.thinkingSince && <ThinkingTime since={msg.thinkingSince} />}
           </div>
         ) : null}
-        {text && !pending && msg.replyStatus === "complete" && msg.replyNotices?.map(notice => <p key={notice} className="mt-2 text-xs text-muted" role="status">{ANSWER_NOTICES[notice]}</p>)}
         {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <div className="mt-4 flex flex-wrap items-center gap-4"><ShareReplyButton founder={founder} text={text} mode={msg.mode} app={app} /><button type="button" className="inline-flex min-h-9 items-center rounded-full border border-line-strong bg-panel px-3.5 py-1.5 text-xs font-medium text-muted transition hover:border-sauce hover:text-text" onClick={() => { dismissExperimentHint(); const open = (id: string | null) => { if (id) openAppMemory(id, recommendationDraft(text, founder.slug)); }; if (app && getAppProfiles().getSnapshot().profiles.some(p => p.id === app.id)) open(app.id); else openAppProfiles({ quickSelect: true, onSelect: open }); }}>Track this test ↗</button></div>}
         {showExperimentHint && text && !pending && <ExperimentHint productId={app?.id} />}
         {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">{waiting ? "Waiting for their turn…" : "Preparing context…"}</p>}

@@ -1,4 +1,3 @@
-import { cleanAnswerNotices, type AnswerNotice } from './answer-errors';
 import { cleanContentAttribution, type ContentAttribution } from './content-attribution';
 import { storeVideoUrl, youtubePreviewUrl } from './store-preview-types';
 import { cleanAppContext, type AppContext } from "./app-profile";
@@ -29,8 +28,6 @@ export type HistoryMessage = {
   thinkingSince?: number;
   // Live only. No quality badge is persisted or presented as independent verification.
   checking?: boolean;
-  repairing?: boolean;
-  replyNotices?: AnswerNotice[];
 };
 
 export type Conversation = {
@@ -86,7 +83,6 @@ export function savedMessages(value: unknown): HistoryMessage[] {
       ...(message.role === "assistant" && ["queued", "pending", "complete", "error", "stopped"].includes(message.replyStatus)
         ? { replyStatus: (["queued", "pending"].includes(message.replyStatus) ? "stopped" : message.replyStatus) as HistoryMessage["replyStatus"] } : {}),
       ...(message.role === "assistant" && typeof message.replyError === "string" ? { replyError: message.replyError.slice(0, 400) } : {}),
-      ...(message.role === 'assistant' && cleanAnswerNotices(message.replyNotices).length ? { replyNotices: cleanAnswerNotices(message.replyNotices) } : {}),
       ...(validMode(message.mode) ? { mode: message.mode } : {}),
       ...(message.role === "assistant" && cleanApplePolicyCheck(message.applePolicy) ? { applePolicy: cleanApplePolicyCheck(message.applePolicy) } : {}),
       ...(typeof message.video?.name === "string" ? { videoName: message.video.name.slice(0,160) } : typeof message.videoName === "string" ? { videoName: message.videoName.slice(0,160) } : {}),
