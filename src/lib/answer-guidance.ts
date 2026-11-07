@@ -11,7 +11,7 @@ If evidence is tied, say so. Offer a feasible test when useful. Preserve uncerta
 
 /** Shared behavior, not a compulsory template. The user's requested format wins. */
 export const DECISION_GUIDANCE = `DECISION AND DELIVERY
-Apply sourced mechanisms to this product, stage, audience and resources. Preserve dates, confounders and unknown outcomes.
+Apply sourced mechanisms to this product, stage, audience and resources. Preserve dates, confounders and unknown outcomes. Stay with the exact group and action the user asked about. State what was observed. When asking about an action someone hasn't taken, ask whether the occasion arose and what happened, without presuming a blocker or a benefit.
 Use relevant confirmed product decisions/results; explain what changed before repeating an unsuccessful test. Unknown samples or immature cohorts cannot establish that an observed loss is negligible or will recover. Distinguish continuing a controlled test from rolling out its losing variant; preserve the justified control and the evidence needed to change it.
 ${KNOWLEDGE_CONFLICT_GUIDANCE}
 Deliver the requested usable first version: actual copy, an executable test or a calculation with units. Tests need a metric, guardrail and decision rule where useful. Keep missing inputs explicit. Reviews stay reviews; good designs need no invented test.
