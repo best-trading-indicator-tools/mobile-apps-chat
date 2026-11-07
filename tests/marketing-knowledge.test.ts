@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import sharp from 'sharp';
-import sources from '../content/research/marketing-knowledge.json';
+import sourceRecords from '../content/research/marketing-knowledge.json';
 import qualityBaseline from '../content/research/mentor-quality-baseline.json';
 import shortFormArchive from '../content/research/shortformsavage-archive.json';
 import visualScenarios from '../content/research/founder-visual-scenarios.json';
@@ -14,7 +14,7 @@ import juliaScenarios from '../content/research/julia-pintar-ugc-101-scenarios.j
 import juliaProvenance from '../content/research/julia-pintar-ugc-101-provenance.json';
 import marcusProvenance from '../content/research/marcus-meta-workflows-provenance.json';
 import gessicaVisualProvenance from '../content/research/gessica-meta-visual-provenance.json';
-import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual } from '../src/lib/marketing-knowledge';
+import { retrieveMarketingKnowledge, marketingKnowledgeContext, searchMarketingPosts, selectAnswerVisuals, type MarketingVisual, type MarketingKnowledgeDocument } from '../src/lib/marketing-knowledge';
 import { emptyAppProfile } from '../src/lib/app-profile';
 import { publicMediaUrl } from '../src/lib/reply-visuals';
 import { getFounder } from '../src/lib/founders';
@@ -22,6 +22,8 @@ import { buildChatPrompt } from '../src/lib/chat-prompt';
 import { executeIntegrationTool } from '../src/lib/integrations/tools';
 import { POST as apiPost } from '../src/app/api/integrations/route';
 import { KNOWLEDGE } from '../src/data/knowledge.generated';
+
+const sources = sourceRecords as MarketingKnowledgeDocument[];
 
 const query = (focus: string, previous = '', app = '') => ({ focus, previous, app });
 const video = 'https://x.com/victorgu0/status/2117693795076854052';
@@ -385,8 +387,7 @@ test('topic selection exposes the relevant original diagram and preserves its ev
       assert.equal(publicMediaUrl(visual.url), visual.url);
       assert.ok(['conceptual', 'illustrative'].includes(visual.basis));
       assert.match(visual.caption, /Victor Guo/);
-      assert.ok('timestampSeconds' in visual);
-      assert.ok(visual.timestampSeconds > 0 && visual.timestampSeconds < 533.248);
+      assert.ok(typeof visual.timestampSeconds === 'number' && visual.timestampSeconds > 0 && visual.timestampSeconds < 533.248);
       const path = join(process.cwd(), 'public', new URL(visual.url).pathname);
       const metadata = await sharp(await readFile(path)).metadata();
       assert.equal(metadata.width, 1920);

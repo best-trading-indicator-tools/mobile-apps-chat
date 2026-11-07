@@ -6,12 +6,14 @@ import { join } from 'node:path';
 import sharp from 'sharp';
 import scenarios from '../content/research/podcast-visual-scenarios.json';
 import provenance from '../content/research/podcast-visual-provenance.json';
-import sources from '../content/research/marketing-knowledge.json';
-import { retrieveMarketingKnowledge, searchVisualKnowledge, type MarketingVisual } from '../src/lib/marketing-knowledge';
+import sourceRecords from '../content/research/marketing-knowledge.json';
+import { retrieveMarketingKnowledge, searchVisualKnowledge, type MarketingVisual, type MarketingKnowledgeDocument } from '../src/lib/marketing-knowledge';
 import { executeIntegrationTool } from '../src/lib/integrations/tools';
 import { POST } from '../src/app/api/integrations/route';
 import { getFounder } from '../src/lib/founders';
 import { buildChatPrompt } from '../src/lib/chat-prompt';
+
+const sources = sourceRecords as MarketingKnowledgeDocument[];
 
 test('every reviewed podcast visual is reachable by its decision in text, voice, MCP and HTTP', async () => {
   const founder = getFounder('karol-zdebel')!;
