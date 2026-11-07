@@ -9,6 +9,7 @@ import qualityBaseline from '../content/research/mentor-quality-baseline.json';
 import shortFormArchive from '../content/research/shortformsavage-archive.json';
 import visualScenarios from '../content/research/founder-visual-scenarios.json';
 import visualProvenance from '../content/research/founder-visual-provenance.json';
+import viralFeatureVisuals from '../content/research/viral-feature-visual-provenance.json';
 import juliaScenarios from '../content/research/julia-pintar-ugc-101-scenarios.json';
 import juliaProvenance from '../content/research/julia-pintar-ugc-101-provenance.json';
 import marcusProvenance from '../content/research/marcus-meta-workflows-provenance.json';
@@ -528,9 +529,23 @@ test('ordinary questions retrieve useful visuals without requiring a founder nam
   assert.ok(retrieveMarketingKnowledge('How should I price my subscription?').some(n => n.visuals.some(v => v.stage === 'monetization')));
 });
 
+test('viral-feature examples keep their publisher images and provenance in shared research', async () => {
+  for (const asset of viralFeatureVisuals.assets) {
+    const source = sources.find(note => note.visuals.some(visual => visual.id === asset.visualId));
+    assert.ok(source, asset.visualId);
+    const response = await executeIntegrationTool('search_visual_knowledge', { query: source.title, limit: 4 });
+    assert.ok((response as { visuals: MarketingVisual[] }).visuals.some(visual =>
+      visual.id === asset.visualId && visual.sourceUrl === asset.sourcePage && visual.basis === 'product-example'));
+    const bytes = await readFile(join(process.cwd(), asset.path));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const metadata = await sharp(bytes).metadata();
+    assert.deepEqual([metadata.width, metadata.height], [asset.width, asset.height]);
+  }
+});
+
 test('saved visual assets match reviewed provenance and keep data distinct from concepts', async () => {
   const allVisuals = sources.flatMap(n => n.visuals);
-  assert.equal(allVisuals.length, 144);
+  assert.equal(allVisuals.length, 144 + viralFeatureVisuals.assets.length);
   assert.equal(new Set(allVisuals.map(v => v.id)).size, allVisuals.length);
   assert.equal(visualProvenance.assets.length, 19);
   for (const asset of visualProvenance.assets) {

@@ -11660,5 +11660,254 @@
     "application": "Sauce synthesis: Trace one user task and put the action where the user has the information to take it. In a save-and-retrieve flow, compare the current placement with a second entry point for users who need both steps. Keep it if more people finish the full task and the extra control leaves the main browsing task as easy to complete. Before promoting a filter, compare how often people use it among those who saw it and whether they finish the task. During a beta, watch where returning users switch back and ask what they were trying to finish. For a coded prototype, agree with engineering on what is ready to merge, with data on what to measure, and with marketing on how to explain the change.",
     "limits": "First-person experience at one SaaS company. The author describes a product used by 100,000+ people without defining the period or activity level. The post gives no before-and-after adoption, retention or conversion figures. The audience figure cannot establish the effect of any design decision. The anniversary animation supplies no product walkthrough or usage data. Related Sauce evidence: David Attias cautions that extra features can clutter a subscription app when users have yet to adopt its core workflow (https://x.com/david_attisaas/status/2034683889416097900). His warning concerns adding complexity. Trendtrack describes finding useful placements for an existing task. Neither source measures the effect of a second entry point.",
     "visuals": []
+  },
+  {
+    "id": "visual-example-brickit-bricks-to-build",
+    "title": "Brickit turns a pile of loose bricks into things you can build",
+    "author": "Brickit",
+    "url": "https://brickit.app/",
+    "type": "article",
+    "evidence": "verified",
+    "checkedAt": "2026-11-07",
+    "topics": [
+      "Brickit",
+      "loose bricks",
+      "brick scan",
+      "building ideas",
+      "briques",
+      "modèle à construire",
+      "viral feature example",
+      "feature virale",
+      "visuels aha",
+      "short-form demo"
+    ],
+    "activationTopics": [
+      "Brickit",
+      "loose bricks",
+      "brick scan",
+      "building ideas",
+      "briques",
+      "modèle à construire",
+      "feature virale",
+      "viral feature"
+    ],
+    "coverage": "Product page and three publisher screenshots from its Google Play listing inspected. Complete screenshots arranged side by side.",
+    "summary": "Brickit describes photographing loose LEGO bricks, suggesting models that fit the pieces found and showing where to find a needed piece. Its store screenshots show a scan, an ideas grid and highlighted pieces.",
+    "application": "Sauce synthesis: Open on a loose pile, then show a model the app proposes from those bricks. Hold on the highlighted piece to answer the practical question of how to find it. The personal reason to install is to see what your own pile could make.",
+    "limits": "Publisher demonstration of product behavior. Its application to David Attias’s under-two-second brief is a Sauce editorial example. Comprehension time, historical priority and acquisition impact were not measured.",
+    "visuals": [
+      {
+        "id": "brickit-bricks-to-build",
+        "title": "Brickit turns a pile of loose bricks into things you can build",
+        "url": "https://gimmethesauce.com/research/viral-feature-examples/brickit-bricks-to-build.webp",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.brickit.brickit",
+        "publisher": "Brickit",
+        "stage": "acquisition",
+        "kind": "example",
+        "basis": "product-example",
+        "topics": [
+          "Brickit",
+          "loose bricks",
+          "brick scan",
+          "building ideas",
+          "briques",
+          "modèle à construire",
+          "viral feature example",
+          "feature virale",
+          "visuels aha",
+          "short-form demo"
+        ],
+        "decision": "What could I build from my pile of bricks?",
+        "caption": "Three publisher screenshots show the pile being scanned, suggested builds and the location of a needed brick.",
+        "credit": "Brickit"
+      }
+    ]
+  },
+  {
+    "id": "visual-example-peakfinder-mountain-names",
+    "title": "PeakFinder puts names on the peaks in front of you",
+    "author": "PeakFinder",
+    "url": "https://www.peakfinder.com/mobile/",
+    "type": "article",
+    "evidence": "verified",
+    "checkedAt": "2026-11-07",
+    "topics": [
+      "PeakFinder",
+      "mountain skyline",
+      "peak identification",
+      "mountains",
+      "sommets",
+      "montagne",
+      "viral feature example",
+      "feature virale",
+      "visuels aha",
+      "short-form demo"
+    ],
+    "activationTopics": [
+      "PeakFinder",
+      "mountain skyline",
+      "peak identification",
+      "mountains",
+      "sommets",
+      "montagne",
+      "feature virale",
+      "viral feature"
+    ],
+    "coverage": "Publisher instructions and the 13-second camera-mode video inspected. Saved the full frame at 9 seconds.",
+    "summary": "PeakFinder’s camera mode aligns a labeled mountain panorama with the view through the phone. The publisher’s camera demonstration shows the peak names above the real skyline, including the Schreckhorn.",
+    "application": "Sauce synthesis: Show the ridge first, then lift the phone so the names line up with the same summits. The viewer can immediately picture asking which peak they see from their own trail.",
+    "limits": "Publisher demonstration of product behavior. Its application to David Attias’s under-two-second brief is a Sauce editorial example. Comprehension time, historical priority and acquisition impact were not measured.",
+    "visuals": [
+      {
+        "id": "peakfinder-mountain-names",
+        "title": "PeakFinder puts names on the peaks in front of you",
+        "url": "https://gimmethesauce.com/research/viral-feature-examples/peakfinder-mountain-names.webp",
+        "sourceUrl": "https://www.peakfinder.com/mobile/",
+        "publisher": "PeakFinder",
+        "stage": "acquisition",
+        "kind": "example",
+        "basis": "product-example",
+        "topics": [
+          "PeakFinder",
+          "mountain skyline",
+          "peak identification",
+          "mountains",
+          "sommets",
+          "montagne",
+          "viral feature example",
+          "feature virale",
+          "visuels aha",
+          "short-form demo"
+        ],
+        "decision": "What is the name of that mountain in front of me?",
+        "caption": "The camera view labels the mountain skyline, including the Schreckhorn, with each name positioned over its peak.",
+        "credit": "PeakFinder"
+      }
+    ]
+  },
+  {
+    "id": "visual-example-google-translate-camera-sign",
+    "title": "Google Translate replaces the words on the sign in the camera view",
+    "author": "Google",
+    "url": "https://blog.google/products-and-platforms/products/translate/google-translates-instant-camera-translation-gets-upgrade/",
+    "type": "article",
+    "evidence": "verified",
+    "checkedAt": "2026-11-07",
+    "topics": [
+      "Google Translate",
+      "camera translation",
+      "Word Lens",
+      "translated sign",
+      "panneau",
+      "traduction caméra",
+      "viral feature example",
+      "feature virale",
+      "visuels aha",
+      "short-form demo"
+    ],
+    "activationTopics": [
+      "Google Translate",
+      "camera translation",
+      "Word Lens",
+      "translated sign",
+      "panneau",
+      "traduction caméra",
+      "feature virale",
+      "viral feature"
+    ],
+    "coverage": "Google product article and original GIF inspected. Complete frames at 0 and 3 seconds arranged left to right.",
+    "summary": "Google’s July 2019 demonstration keeps a roadside sign in the camera view as its English wording changes to Spanish. The two frames show the same yellow sign headed first DANGER and then PELIGRO.",
+    "application": "Sauce synthesis: Hold the camera on one sign so the viewer sees only the words change. A traveler has a concrete reason to install it: read the sign standing in front of them.",
+    "limits": "Publisher demonstration of product behavior. Its application to David Attias’s under-two-second brief is a Sauce editorial example. Comprehension time, historical priority and acquisition impact were not measured.",
+    "visuals": [
+      {
+        "id": "google-translate-camera-sign",
+        "title": "Google Translate replaces the words on the sign in the camera view",
+        "url": "https://gimmethesauce.com/research/viral-feature-examples/google-translate-camera-sign.webp",
+        "sourceUrl": "https://blog.google/products-and-platforms/products/translate/google-translates-instant-camera-translation-gets-upgrade/",
+        "publisher": "Google",
+        "stage": "acquisition",
+        "kind": "example",
+        "basis": "product-example",
+        "topics": [
+          "Google Translate",
+          "camera translation",
+          "Word Lens",
+          "translated sign",
+          "panneau",
+          "traduction caméra",
+          "viral feature example",
+          "feature virale",
+          "visuels aha",
+          "short-form demo"
+        ],
+        "decision": "What does that sign say in my language?",
+        "caption": "The same sign appears in English and Spanish in two frames from Google’s 2019 camera-translation animation.",
+        "credit": "Google · July 2019"
+      }
+    ],
+    "publishedAt": "2019-07-10"
+  },
+  {
+    "id": "visual-example-touchretouch-photo-removal",
+    "title": "TouchRetouch removes a person from a beach photo",
+    "author": "ADVA Soft",
+    "url": "https://adva-soft.com/touch-retouch/",
+    "type": "article",
+    "evidence": "verified",
+    "checkedAt": "2026-11-07",
+    "topics": [
+      "TouchRetouch",
+      "photo object removal",
+      "photobomber",
+      "person removal",
+      "effacer un passant",
+      "retouche photo",
+      "viral feature example",
+      "feature virale",
+      "visuels aha",
+      "short-form demo"
+    ],
+    "activationTopics": [
+      "TouchRetouch",
+      "photo object removal",
+      "photobomber",
+      "person removal",
+      "effacer un passant",
+      "retouche photo",
+      "feature virale",
+      "viral feature"
+    ],
+    "coverage": "Publisher product page and official Google Play comparison inspected. Cropped to the full Before/After scene and labels.",
+    "summary": "ADVA Soft shows an unwanted person marked in green beside a child on a beach. In the after image the person has disappeared and sand fills the same spot, while the child remains in the picture.",
+    "application": "Sauce synthesis: Keep the photo fixed while the marked person disappears. A viewer can imagine trying the same edit on a holiday photo they would otherwise discard.",
+    "limits": "Publisher demonstration of product behavior. Its application to David Attias’s under-two-second brief is a Sauce editorial example. Comprehension time, historical priority and acquisition impact were not measured.",
+    "visuals": [
+      {
+        "id": "touchretouch-photo-removal",
+        "title": "TouchRetouch removes a person from a beach photo",
+        "url": "https://gimmethesauce.com/research/viral-feature-examples/touchretouch-photo-removal.webp",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.advasoft.touchretouch.plus",
+        "publisher": "ADVA Soft",
+        "stage": "acquisition",
+        "kind": "example",
+        "basis": "product-example",
+        "topics": [
+          "TouchRetouch",
+          "photo object removal",
+          "photobomber",
+          "person removal",
+          "effacer un passant",
+          "retouche photo",
+          "viral feature example",
+          "feature virale",
+          "visuels aha",
+          "short-form demo"
+        ],
+        "decision": "Can I remove the person from my own photo?",
+        "caption": "In ADVA Soft’s labeled comparison, the green selection marks the adult removed from the beach scene. The child stays in the frame.",
+        "credit": "ADVA Soft"
+      }
+    ]
   }
 ]

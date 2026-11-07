@@ -1,0 +1,73 @@
+{
+  "reviewedAt": "2026-11-07",
+  "assets": [
+    {
+      "visualId": "brickit-bricks-to-build",
+      "sourcePage": "https://play.google.com/store/apps/details?id=com.brickit.brickit",
+      "originalAssets": [
+        {
+          "url": "https://play-lh.googleusercontent.com/aYZU2TsrqsTpX5bGXvYZ1NNbJrd2LCQFAEzv_9a8OLDowDgGTUHra_mkIR1iAIZB5osneTV0g9ppRASrpLUn=w1280",
+          "sha256": "33d531cb6796d310631a94b9b30f2828173da76129bcedcb987c843c8f758dd6"
+        },
+        {
+          "url": "https://play-lh.googleusercontent.com/QWgI9ZL6C5vQpod7CTLmzbBYpt9jvLZgCbyz8EBYFcw4hBeIIF5NCnl-ypX9X2XMsW-3qktkg0pCOO34Z-O9AQ=w1280",
+          "sha256": "100d82681754fdc72a6f52d46bc32f56fac8c5f35eb948f9224cf6f1dcbaccda"
+        },
+        {
+          "url": "https://play-lh.googleusercontent.com/zx9oCQrS5KCRU6Olm4QHV4qJeKhbaZgyZ2ZNMPCJMkkcW3pM_a9BN-c3ft0RfinkBT6NwYs532CPsMDvdOPi=w1280",
+          "sha256": "6ad5e53ef7724e3605997e3f1edaa33baa9daa3802bcb0843dcaedab5a1c065e"
+        }
+      ],
+      "preparation": "Three complete publisher store screenshots, in scan, model ideas and piece-finder order. Resized and placed side by side.",
+      "path": "public/research/viral-feature-examples/brickit-bricks-to-build.webp",
+      "savedSha256": "0710e8d3d7db4d3b5c7bb14d73b339368a9d4e5965fe9a196b98e16b5fc6b27c",
+      "width": 1575,
+      "height": 933
+    },
+    {
+      "visualId": "peakfinder-mountain-names",
+      "sourcePage": "https://www.peakfinder.com/mobile/",
+      "originalAssets": [
+        {
+          "url": "https://web2.peakfinder.com/videos/mobile/manual/v6/light/en/manual_camera.mp4",
+          "sha256": "281bd5064df2a2edb1099768b7480dd0811c4739f81ef41ee0fe210e13dff355"
+        }
+      ],
+      "preparation": "Single full frame at 9 seconds from the publisher’s camera-mode demo; no overlay added.",
+      "path": "public/research/viral-feature-examples/peakfinder-mountain-names.webp",
+      "savedSha256": "70c37af829a9510664014c978f361add62ea5cc9552cedc0782b8a7ae615f9cf",
+      "width": 2028,
+      "height": 954
+    },
+    {
+      "visualId": "google-translate-camera-sign",
+      "sourcePage": "https://blog.google/products-and-platforms/products/translate/google-translates-instant-camera-translation-gets-upgrade/",
+      "originalAssets": [
+        {
+          "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/optics.gif",
+          "sha256": "a1cc467fb1ad0b28f6cd998887dbbaf25e026534a610fd7c15a8e80f7add27ec"
+        }
+      ],
+      "preparation": "Full frames at 0 and 3 seconds from the July 2019 publisher animation, placed side by side.",
+      "path": "public/research/viral-feature-examples/google-translate-camera-sign.webp",
+      "savedSha256": "f0a995a0af4140c962c3a47b4170023a682e2044f369f23cf61e9142a8f313bd",
+      "width": 1026,
+      "height": 1056
+    },
+    {
+      "visualId": "touchretouch-photo-removal",
+      "sourcePage": "https://play.google.com/store/apps/details?id=com.advasoft.touchretouch.plus",
+      "originalAssets": [
+        {
+          "url": "https://play-lh.googleusercontent.com/JI9Cj2Ed8mSEag-5wJBt6cciBRX9vurex8oKl_FTuOr5UAXdIsCZq5X5534DI9tdE7Q8jnC32rqTdXDmJBvc=w1280",
+          "sha256": "a4ca0abf1fe3dc8faff3e07240abfd21a0077dd1eb5bf7644375edf2d9e9883c"
+        }
+      ],
+      "preparation": "Cropped the publisher screenshot to its complete labeled before-and-after comparison; excluded the surrounding promotional text. Original pixels preserved for both scenes.",
+      "path": "public/research/viral-feature-examples/touchretouch-photo-removal.webp",
+      "savedSha256": "d405a8f04c35df07aa3b5d6ab88b87efb0b42715ad4fc9cd7fa7de69b1bfb113",
+      "width": 1280,
+      "height": 1178
+    }
+  ]
+}
