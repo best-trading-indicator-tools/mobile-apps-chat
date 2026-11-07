@@ -19,6 +19,6 @@ export async function GET(request: Request) {
       const csv = [header,...days.map(d => [d.day,d.impressions,d.clicks,d.deliveries,d.assistant_clicks,(Number(d.spend_cents)/100).toFixed(2)].join(','))].join('\r\n');
       return new Response(csv,{ headers: { ...privateHeaders,'Content-Type':'text/csv; charset=utf-8','Content-Disposition':`attachment; filename="sauce-ad-report-${start}-${end}.csv"` } });
     }
-    return Response.json({ email: session.user.email, admin: session.admin, accounts, account, start, end, days, totals: reportTotals(days), campaigns, billingFresh, portalUrl: billingConfig()?.portalUrl || null },{ headers: privateHeaders });
+    return Response.json({ userId: session.user.id, email: session.user.email, admin: session.admin, accounts, account, start, end, days, totals: reportTotals(days), campaigns, billingFresh, portalUrl: billingConfig()?.portalUrl || null },{ headers: privateHeaders });
   } catch { return Response.json({ error: 'Could not load this report. Check the dates and try again.' },{ status: 400, headers: privateHeaders }); }
 }

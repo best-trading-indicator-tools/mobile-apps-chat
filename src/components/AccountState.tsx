@@ -7,10 +7,11 @@ import {
 import { getProductSync, resetAppProfiles } from "./app-profile-store";
 type State = {
   ready: boolean;
+  sessionKnown: boolean;
   user: { id: string; email: string } | null;
   sync: string;
 };
-const empty: State = { ready: false, user: null, sync: "" };
+const empty: State = { ready: false, sessionKnown: false, user: null, sync: "" };
 let state = empty;
 const listeners = new Set<() => void>();
 let refreshing: Promise<void> | null = null;
@@ -47,12 +48,13 @@ export async function refreshAccount(force = false) {
         update({
           user,
           ready: true,
+          sessionKnown: true,
           sync: user ? "Loading your products…" : "",
         });
         resetAppProfiles((message) => update({ sync: message }));
         window.dispatchEvent(new Event("sauce:account-changed"));
       } else {
-        update({ user, ready: true });
+        update({ user, ready: true, sessionKnown: true });
         if (user) void getProductSync()?.refresh();
       }
     } catch {

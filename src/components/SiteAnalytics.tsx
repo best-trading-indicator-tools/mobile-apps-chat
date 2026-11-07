@@ -3,11 +3,21 @@
 import { Analytics } from '@vercel/analytics/next';
 import { usePathname } from 'next/navigation';
 import { useEffect } from 'react';
+import { useAccount } from './AccountState';
+import { syncEluUser } from '@/lib/elu-identity';
 import { getBrowserDataFast } from '@/lib/datafast-browser';
 import { analyticsUrl } from '@/lib/usage';
 
 export function SiteAnalytics() {
   const pathname = usePathname();
+  const { user, sessionKnown } = useAccount();
+  const workspaceId = user?.id ?? null;
+  const advertiserDashboard = pathname === '/advertise/dashboard';
+
+  useEffect(() => {
+    // The advertiser dashboard uses its own authenticated Supabase session.
+    if (!advertiserDashboard && sessionKnown) return syncEluUser(workspaceId);
+  }, [advertiserDashboard, sessionKnown, workspaceId]);
 
   useEffect(() => {
     const client = getBrowserDataFast();

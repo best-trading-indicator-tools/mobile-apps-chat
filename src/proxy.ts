@@ -25,7 +25,7 @@ export function proxy(request: NextRequest, event: NextFetchEvent) {
     const dates: Record<string, string> = calendar;
     if (!Object.hasOwn(dates, article[1]) || dates[article[1]] > publicationDay()) {
       // Rewriting to the prerendered site 404 would inherit its year-long CDN cache.
-      const body = pathname.startsWith('/blog-art/') ? null : '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Field note unavailable · GimmeTheSauce</title><main style="max-width:42rem;margin:12vh auto;padding:1.5rem;font:1.15rem/1.6 system-ui"><h1>Field note unavailable</h1><a href="/blog" style="color:#ff964a">Browse published field notes →</a></main></html>';
+      const body = pathname.startsWith('/blog-art/') ? null : '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><script async src="https://elu.dev/v1/elu_pk_live_WDcAp22groVpgPDXRnGuMTBnAG.js"></script><title>Field note unavailable · GimmeTheSauce</title></head><main style="max-width:42rem;margin:12vh auto;padding:1.5rem;font:1.15rem/1.6 system-ui"><h1>Field note unavailable</h1><a href="/blog" style="color:#ff964a">Browse published field notes →</a></main></html>';
       return new NextResponse(body, {
         status: 404, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'private, no-store', 'X-Robots-Tag': 'noindex' },
       });

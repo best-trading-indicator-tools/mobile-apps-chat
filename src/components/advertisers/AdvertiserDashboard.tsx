@@ -1,10 +1,15 @@
 'use client';
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import Link from 'next/link';
+import { syncEluUser } from '@/lib/elu-identity';
 import { SauceLogo } from '../SauceLogo';
 
 type Daily = { day: string; impressions: number; clicks: number; deliveries: number; assistant_clicks: number; spend_cents: number };
-type Report = { email: string; admin: boolean; accounts: { id: string; name: string; domain: string }[]; account?: string; start: string; end: string; days: Daily[]; totals: { impressions: number; clicks: number; deliveries: number; assistantClicks: number; spend: number; ctr: number | null; cpc: number | null }; campaigns: { id: string; brand: string; headline: string; description: string; destination_url: string; status: string; updated_at: string }[]; billingFresh: boolean; portalUrl: string | null };
+declare global {
+  interface Window { sauceAdvertiserVerification?: Promise<boolean> }
+}
+
+type Report = { userId: string; email: string; admin: boolean; accounts: { id: string; name: string; domain: string }[]; account?: string; start: string; end: string; days: Daily[]; totals: { impressions: number; clicks: number; deliveries: number; assistantClicks: number; spend: number; ctr: number | null; cpc: number | null }; campaigns: { id: string; brand: string; headline: string; description: string; destination_url: string; status: string; updated_at: string }[]; billingFresh: boolean; portalUrl: string | null };
 const usd = (n: number) => new Intl.NumberFormat('en-US',{ style: 'currency', currency: 'USD' }).format(n);
 const num = (n: number) => new Intl.NumberFormat('en-US').format(n);
 async function post(path: string, body: unknown) {
@@ -38,9 +43,15 @@ export function AdvertiserDashboard() {
   }
   useEffect(() => {
     const hash = new URLSearchParams(window.location.hash.slice(1));
-    if (hash.has('access_token')) {
-      window.history.replaceState(null, '', window.location.pathname);
-      void post('verify', { access_token: hash.get('access_token'), refresh_token: hash.get('refresh_token') }).then(() => load()).catch(e => { setError(e.message); setSignedOut(true); setLoading(false); });
+    if (window.sauceAdvertiserVerification) {
+      const verification = window.sauceAdvertiserVerification;
+      void verification.then(ok => {
+        if (window.sauceAdvertiserVerification === verification) delete window.sauceAdvertiserVerification;
+        if (ok) return load();
+        setError('Could not verify this sign-in link. Request a fresh email.');
+        setSignedOut(true);
+        setLoading(false);
+      });
     } else if (hash.has('error')) {
       window.history.replaceState(null, '', window.location.pathname);
       queueMicrotask(() => { setError('This sign-in link has expired. Request a fresh email.'); setSignedOut(true); setLoading(false); });
@@ -51,6 +62,10 @@ export function AdvertiserDashboard() {
     const timer = window.setTimeout(() => setMessage(''), 6000);
     return () => window.clearTimeout(timer);
   }, [message, signedOut]);
+  const advertiserId = report?.userId;
+  useEffect(() => {
+    if (advertiserId || signedOut) return syncEluUser(advertiserId ?? null);
+  }, [advertiserId, signedOut]);
   function navigate(next: string) {
     setSection(next);
     window.scrollTo({ top:0, behavior:'instant' });
@@ -92,7 +107,7 @@ export function AdvertiserDashboard() {
       </nav>
       <div className="adp-sidebar-bottom">
         <div className="adp-support-links"><Link href="/advertise"><Icon name="campaign" />Book a sponsorship<Icon name="external" /></Link><a href="mailto:daveatt.attias@gmail.com"><Icon name="help" />Help & support<Icon name="external" /></a></div>
-        <div className="adp-profile"><span className="adp-avatar">{report.email.slice(0,1).toUpperCase()}</span><div><strong>{report.admin ? 'Owner account' : 'Advertiser account'}</strong><span title={report.email}>{report.email}</span></div><button className="adp-icon-button" aria-label="Sign out" onClick={async () => { await post('logout',{}); setSignedOut(true); setReport(null); setSent(false); setMessage(''); setSection('overview'); }}><Icon name="logout" /></button></div>
+        <div className="adp-profile"><span className="adp-avatar">{report.email.slice(0,1).toUpperCase()}</span><div><strong>{report.admin ? 'Owner account' : 'Advertiser account'}</strong><span title={report.email}>{report.email}</span></div><button className="adp-icon-button" aria-label="Sign out" onClick={async () => { await post('logout',{}); ++loadId.current; syncEluUser(null, true); setSignedOut(true); setReport(null); setSent(false); setMessage(''); setSection('overview'); }}><Icon name="logout" /></button></div>
       </div>
     </aside> : <header className="adp-public-header"><Link href="/" aria-label="Sauce home"><SauceLogo /></Link><Link href="/advertise">Explore sponsorships <Icon name="external" /></Link></header>}
     <main className="adp-main">

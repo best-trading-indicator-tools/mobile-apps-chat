@@ -6,6 +6,7 @@ import { WelcomeTour } from "@/components/WelcomeTour";
 import { AppProfilesDialog } from "@/components/AppProfilesDialog";
 import { AppMemoryDialog } from "@/components/AppMemoryDialog";
 import { SiteAnalytics } from "@/components/SiteAnalytics";
+import { advertiserSignInHandoff } from "@/lib/analytics-head";
 import { AccountBootstrap } from "@/components/AccountState";
 import "./globals.css";
 import "./not-found.css";
@@ -59,6 +60,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} h-full antialiased`}
     >
+      <head suppressHydrationWarning dangerouslySetInnerHTML={{ __html: advertiserSignInHandoff +
+        '<script async src="https://elu.dev/v1/elu_pk_live_WDcAp22groVpgPDXRnGuMTBnAG.js"></script>' }} />
       <body className="min-h-full flex flex-col bg-bg text-text">
         <AccountBootstrap />
         {children}

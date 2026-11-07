@@ -5,6 +5,7 @@ import Image from "next/image";
 import { workspaceFetch } from "@/lib/workspace/client";
 import { useRouter, useSearchParams } from "next/navigation";
 import type { OAuthGrant } from "@supabase/supabase-js";
+import { syncEluUser } from "@/lib/elu-identity";
 import { useAccount, refreshAccount } from "./AccountState";
 import { AccountSignIn } from "./AccountSignIn";
 import {
@@ -112,6 +113,7 @@ export function Workspace({
     try {
       const r = await fetch("/api/account/logout", { method: "POST" });
       if (r.ok) {
+        syncEluUser(null, true);
         await refreshAccount(true);
         setProductId("");
         setRecordId("");

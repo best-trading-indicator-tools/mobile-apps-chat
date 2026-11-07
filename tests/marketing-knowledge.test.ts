@@ -477,7 +477,9 @@ test('source-note citations preserve archive provenance, component credits and u
   assert.deepEqual(publicNotes.notes, pack);
   assert.equal(publicNotes.publicationDate, null);
   assert.match(publicNotes.archiveSha256, /^[a-f0-9]{64}$/);
-  assert.doesNotMatch(page, /<script\b|href="[^\"]+\.zip"/i);
+  const eluTag = '<script async src="https://elu.dev/v1/elu_pk_live_WDcAp22groVpgPDXRnGuMTBnAG.js"></script>';
+  assert.ok(page.includes(eluTag));
+  assert.doesNotMatch(page.replace(eluTag, ''), /<script\b|href="[^\"]+\.zip"/i);
   for (const note of pack) {
     assert.equal(note.publishedAt, undefined);
     assert.deepEqual(note.visuals, []);

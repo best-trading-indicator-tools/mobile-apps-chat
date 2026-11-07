@@ -21,7 +21,7 @@ jobs:
           ONNXRUNTIME_NODE_INSTALL: skip
       - run: npm run founders
       - run: npm run blog:links
-      - run: node --conditions=react-server --import tsx --test tests/blog-navigation.test.ts tests/datafast-crawlers.test.ts
+      - run: node --conditions=react-server --import tsx --test tests/blog-navigation.test.ts tests/datafast-crawlers.test.ts tests/elu-analytics.test.ts
       - name: Check publishing supersession and failure handling
         run: node --import tsx --test tests/publishing.test.ts
       - run: npm run integrations:check
