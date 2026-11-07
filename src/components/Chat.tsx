@@ -724,7 +724,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
               }}
               className={`surface-panel flex items-end gap-1 sm:gap-2 rounded-3xl p-2 focus-within:ring-2 focus-within:ring-sauce/30 ${dragging ? "ring-2 ring-sauce" : ""}`}
             >
-              <button type="button" onClick={() => fileRef.current?.click()} disabled={streaming || preparing || transcribing} aria-label="Upload pictures or video" title="Upload pictures or a video, or drop files here" className="grid h-10 w-9 shrink-0 place-items-center rounded-full text-muted hover:bg-panel-strong disabled:opacity-30"><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" strokeWidth="1.6"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><path d="m4 17 5-5 4 4 3-3 5 5" stroke="currentColor" strokeWidth="1.6"/></svg></button>
+              <button type="button" onClick={() => fileRef.current?.click()} disabled={streaming || preparing || transcribing} aria-label="Upload pictures or video" title="Upload pictures or a video, or drop files here" className="grid h-10 w-9 shrink-0 enabled:cursor-pointer place-items-center rounded-full text-muted hover:bg-panel-strong disabled:opacity-30"><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" strokeWidth="1.6"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><path d="m4 17 5-5 4 4 3-3 5 5" stroke="currentColor" strokeWidth="1.6"/></svg></button>
               <SuggestedMessageInput
                 inputRef={inputRef}
                 value={input}
@@ -876,7 +876,7 @@ function EmptyState({ founder, guides, onPick, onUpload }: { founder: Founder; g
       </div>
       <div className="mt-5 flex items-center gap-3 text-sm">
         <span className="text-dim">or</span>
-        <button type="button" onClick={onUpload} className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-muted transition hover:border-line-strong hover:text-text focus-visible:outline-2 focus-visible:outline-sauce bg-panel">
+        <button type="button" onClick={onUpload} className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-line px-4 py-2 text-muted transition hover:border-line-strong hover:text-text focus-visible:outline-2 focus-visible:outline-sauce bg-panel">
           <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="3" width="18" height="18" rx="4" /><circle cx="8" cy="8" r="1.5" /><path d="m4 17 5-5 4 4 3-3 5 5" /></svg>
           Upload images or a video
         </button>
