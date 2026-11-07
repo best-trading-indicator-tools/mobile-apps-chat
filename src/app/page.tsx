@@ -95,7 +95,7 @@ export default function Home() {
             Watch the demo
           </a>
           <Link
-            href={`/chat/${RANKED[0]?.slug ?? ""}?mode=roast`}
+            href={ROAST_ENTRY_URL}
             className="rounded-full border border-sauce bg-sauce-soft px-6 py-3 text-sm font-semibold text-text transition hover:bg-[#4a2c1d]"
           >
             🌶️ Get my app roasted
