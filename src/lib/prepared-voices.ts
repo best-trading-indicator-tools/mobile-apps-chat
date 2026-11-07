@@ -10,6 +10,18 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "sean-cannell": {
+    "audio": "/voices/sean-cannell.wav",
+    "source": "https://www.youtube.com/watch?v=pKT5p7RnMbY&t=540",
+    "title": "Sean Cannell · Think Media on building a YouTube community",
+    "interval": "9:00.93–9:23.82",
+    "transcript": "Your creed isn't just your mission statement, it's what you believe to be true. For example, at Think Media, we believe YouTube isn't just about getting views. It's a platform to spread messages that matter. We believe you should start before you're ready. And we believe it's possible to pursue success without losing your soul in the process.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-07",
+      "audioSha256": "c3cb9cfb7ab743e4279c85f5dd784dc5b91e46ffeea4ac7e40b58c2462e465ea"
+    }
+  },
   "andrew-gazdecki": {
     "audio": "/voices/andrew-gazdecki.wav",
     "source": "https://www.youtube.com/watch?v=g3lPoOBLyog&t=72",

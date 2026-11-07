@@ -1440,6 +1440,18 @@
       "primaryPostObservations": 0,
       "sources": [],
       "checkedAt": "2026-11-06"
+    },
+    {
+      "slug": "sean-cannell",
+      "name": "Sean Cannell",
+      "handle": null,
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "primaryPostObservations": 0,
+      "sources": [],
+      "checkedAt": "2026-11-07",
+      "note": "The reviewed sources are spoken lessons. Use conversational sentence case. Their captions do not establish a personal writing habit."
     }
   ]
 }

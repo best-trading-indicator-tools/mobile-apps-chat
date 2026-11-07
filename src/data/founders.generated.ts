@@ -32112,5 +32112,95 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "sean-cannell",
+    "kind": "expert",
+    "specialty": "youtube",
+    "name": "Sean Cannell",
+    "profile": {
+      "label": "Think Media Podcast on YouTube",
+      "url": "https://www.youtube.com/@ThinkMediaPodcast"
+    },
+    "headline": "Think Media · YouTube channels and community",
+    "accent": "#ef6356",
+    "avatar": "/avatars/sean-cannell.jpg",
+    "bio": "Independent AI mentor based on Sean Cannell’s public teaching at Think Media. Explore how to focus a new YouTube channel, give viewers a reason to return and choose the first part of production to delegate.",
+    "apps": [
+      {
+        "name": "Think Media",
+        "note": "YouTube creator education"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "The reviewed talks do not establish monthly recurring revenue.",
+    "exit": null,
+    "tags": [
+      "YouTube",
+      "Channel strategy",
+      "Creator community",
+      "Video production"
+    ],
+    "starters": [
+      "My YouTube videos get views, but people rarely return. What could we invite viewers to do together?",
+      "Should I start a second YouTube channel while I’m still making every video myself?",
+      "Our channel is growing. What is the first production task I should hand off?"
+    ],
+    "sources": [
+      {
+        "title": "Sean Cannell on giving YouTube viewers a reason to return",
+        "url": "https://www.youtube.com/watch?v=pKT5p7RnMbY",
+        "type": "youtube"
+      },
+      {
+        "title": "Sean Cannell on choosing one channel and delegating production",
+        "url": "https://www.youtube.com/watch?v=mCk41eTXdmo",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "sean-youtube-community",
+        "title": "Sean Cannell on giving YouTube viewers a reason to return",
+        "url": "https://www.youtube.com/watch?v=pKT5p7RnMbY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-09-25",
+        "topics": [
+          "YouTube community",
+          "channel branding",
+          "returning viewers",
+          "audience ritual",
+          "milestones",
+          "origin story",
+          "recognizable sound",
+          "Primal Branding",
+          "Patrick Hanlon",
+          "retention"
+        ]
+      },
+      {
+        "id": "sean-youtube-channel-focus",
+        "title": "Sean Cannell on choosing one channel and delegating production",
+        "url": "https://www.youtube.com/watch?v=mCk41eTXdmo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-10-15",
+        "topics": [
+          "YouTube channels",
+          "creator focus",
+          "second channel",
+          "solo creator",
+          "video editing",
+          "delegation",
+          "creator sponsorship",
+          "opportunity cost",
+          "revenue",
+          "creator"
+        ]
+      }
+    ]
   }
 ];

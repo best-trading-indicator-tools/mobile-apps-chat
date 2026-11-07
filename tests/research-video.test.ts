@@ -105,3 +105,19 @@ test('extraction and independent verifier both inspect the same original frames'
   assert.equal(seen.length, 2); assert.deepEqual(seen[0], page.images); assert.deepEqual(seen[1], page.images);
   assert.match(result.document!.summary, /Full audio automatically transcribed/);
 });
+
+test('a guest interview cannot enter a solo-only mentor library even when the host is identified correctly', async () => {
+  const person = { slug: 'sean-cannell', name: 'Sean Cannell' };
+  const meta = { apps: [], sources: [], revenueNote: '', mrr: null, sourcePolicy: 'Only Sean’s solo teaching belongs in his mentor library.' };
+  const page = { url: 'https://www.youtube.com/watch?v=iYPcnhNNjW0', title: 'Interview', coverage: 'Original transcript', hash: '', links: [], text: 'The guest describes testing an opening with one viewer at a time.' };
+  const call = (async (step: string, prompt: string) => {
+    assert.ok(prompt.includes(meta.sourcePolicy));
+    return { data: step.includes(':extract:') ? { relevant: true, original: true, speaker: person.name } : {
+      correctPerson: true, faithful: true, originalSource: true, withinEditorialScope: false,
+      reason: 'The guest taught the lesson in an interview.',
+    }, sources: [] };
+  }) as ReturnType<typeof createResearchClient>;
+  const result = await inspectSource(person, meta, page, '2026-11-07', call);
+  assert.equal(result.document, null);
+  assert.equal(result.revenue, null);
+});

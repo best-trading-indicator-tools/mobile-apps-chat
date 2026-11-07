@@ -5,7 +5,7 @@ import { compareRecognition } from "@/lib/persona-order";
 export type Founder = {
   slug: string;
   kind?: "founder" | "expert";
-  specialty?: "paywalls" | "subscriptions" | "meta-ads" | "search" | "ugc" | "launch" | "app-review" | "x-growth";
+  specialty?: "paywalls" | "subscriptions" | "meta-ads" | "search" | "ugc" | "launch" | "youtube" | "app-review" | "x-growth";
   name: string;
   handle?: string;
   profile?: { label: string; url: string };
@@ -48,6 +48,7 @@ export function personaExpertise(founder: Founder): string {
   if (founder.specialty === "subscriptions") return "Subscriptions · LTV & retention";
   if (founder.specialty === "meta-ads") return "Meta Ads · Creative, costs & ROAS";
   if (founder.specialty === "ugc") return "UGC · Creator growth";
+  if (founder.specialty === "youtube") return "YouTube · Channel strategy & community";
   if (founder.specialty === "launch") return "Launch videos · Storytelling";
   if (founder.specialty === "x-growth") return "X growth · Attention & virality";
   return founder.tags.slice(0, 2).join(" · ") || founder.headline;
@@ -72,6 +73,7 @@ export function personaSubtitle(founder: Founder): string {
   if (founder.specialty === "meta-ads") return "AI analyst · Meta Ads benchmarks Q3 2026";
   if (founder.specialty === "search") return "AI persona · SEO / GEO / AEO";
   if (founder.specialty === "ugc") return "AI persona · UGC & creator growth";
+  if (founder.specialty === "youtube") return "AI persona · YouTube channel strategy";
   if (founder.specialty === "launch") return "AI persona · Launch videos & strategy";
   if (founder.specialty === "x-growth") return "AI persona · X growth & virality";
   return founder.handle ? `AI persona · @${founder.handle}` : "AI founder persona";

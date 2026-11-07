@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "sean-youtube-community",
+      "title": "Sean Cannell on giving YouTube viewers a reason to return",
+      "url": "https://www.youtube.com/watch?v=pKT5p7RnMbY",
+      "type": "youtube",
+      "evidence": "verified",
+      "publishedAt": "2026-09-25",
+      "checkedAt": "2026-11-07",
+      "topics": [
+        "YouTube community",
+        "channel branding",
+        "returning viewers",
+        "audience ritual",
+        "milestones",
+        "origin story",
+        "recognizable sound",
+        "Primal Branding",
+        "Patrick Hanlon"
+      ],
+      "summary": "In his solo lesson (05:00–23:55), Sean applies Patrick Hanlon’s Primal Branding to a YouTube channel. Hanlon supplies the seven elements: a creation story, beliefs, recognizable symbols, rituals, an opposing belief, shared language and a leader. Sean describes repeating the story of starting Think Media and using a roughly two-second camera sound as an identifier. His strongest example of a ritual is a member posting a milestone and others celebrating it. A recognizable intro is something viewers see. A ritual gives them something to do and a reason to come back. At 24:00–29:00 he describes members organizing local meetups and suggests starting with the few people already showing up. These are reported practices, with no controlled retention or sales result. Coverage: selected passages from the original 32-minute English captions, plus speaker and publisher attribution. The framework is Hanlon’s; the Think Media examples are Sean’s."
+    },
+    {
+      "id": "sean-youtube-channel-focus",
+      "title": "Sean Cannell on choosing one channel and delegating production",
+      "url": "https://www.youtube.com/watch?v=mCk41eTXdmo",
+      "type": "youtube",
+      "evidence": "verified",
+      "publishedAt": "2026-10-15",
+      "checkedAt": "2026-11-07",
+      "topics": [
+        "YouTube channels",
+        "creator focus",
+        "second channel",
+        "solo creator",
+        "video editing",
+        "delegation",
+        "creator sponsorship",
+        "opportunity cost"
+      ],
+      "summary": "In his keynote (05:00–12:35), Sean recalls running four channels without a team or revenue, compared with two channels later with a team. His advice to an early creator is to give one channel enough attention to learn. Once output has traction, list the jobs a single upload requires and try handing off one bounded task, such as editing, before making a full-time hire. At 15:30–21:15 he explains how he evaluates opportunities: money, time, energy and disruption on one side, and future relationships, learning and fit with his life on the other. He describes declining a trip because travel would delay his own work. Coverage: selected English captions from Sean’s keynote, excluding the inserted workshop ad. His experience and stage labels are heuristics. No independently measured return on delegation or sponsorship."
+    }
+  ]
+}

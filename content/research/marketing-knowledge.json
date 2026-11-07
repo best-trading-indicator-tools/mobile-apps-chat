@@ -12107,5 +12107,107 @@
       "dark patterns",
       "dark pattern"
     ]
+  },
+  {
+    "id": "think-media-dr-plants-story",
+    "title": "Dr Plants on testing the first ten seconds of a YouTube story and choosing an upload cadence",
+    "url": "https://www.youtube.com/watch?v=iYPcnhNNjW0",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-11-04",
+    "checkedAt": "2026-11-07",
+    "topics": [
+      "YouTube",
+      "long-form video",
+      "posting frequency",
+      "upload cadence",
+      "views per video",
+      "original idea",
+      "outlier format",
+      "stranger test",
+      "first ten seconds",
+      "hook",
+      "viewer retention",
+      "sound design",
+      "voiceover",
+      "reach video"
+    ],
+    "summary": "Dr Plants says he published roughly three nature stories a year when his goal was reach per video. At 08:00–10:30 he describes choosing an original, evergreen premise he can explain in one sentence and wants to spend months filming. A spectacle modeled on an outlier was his weakest upload, by his account. At 10:30–13:30 he asks one stranger at a time to watch ten seconds. Someone who asks to keep watching gives him more information than a compliment. He revises moments where several viewers paused and checks a new group. At 32:00–34:30 he distinguishes occasional broad-reach stories from regular videos that maintain trust with an existing audience. At 37:45–38:30 he describes muting the narration to check whether visuals, sound effects and music carry the story. He expressly leaves spoken-word podcasts outside that test.",
+    "author": "Dr Plants (Jaron Brower), guest on Think Media Podcast",
+    "attribution": "background",
+    "activationTopics": [
+      "YouTube",
+      "Dr Plants",
+      "stranger test",
+      "voiceover",
+      "sound design",
+      "upload cadence"
+    ],
+    "coverage": "Original English YouTube captions checked at 02:00–06:15, 08:00–15:30 and 31:00–38:30 of the 41:44 interview. Speaker roles follow the questions and answers. No channel analytics audit.",
+    "application": "Sauce proposal: with a fixed production budget, compare an original story with an adaptation of a repeatable format for the same intended audience. Record voluntary continuation past the preview, published watch time per production hour and qualified visits. Keep a regular slot if returning viewers or leads decline. A pattern across multiple comparable releases is more informative than a single breakout.",
+    "limits": "The headline’s six million subscribers is rounded. The introduction says nearly six million. The twelve videos were his reported YouTube output at the interview date. Cross-platform clip views are a different figure. The informal preview and one unsuccessful outlier do not establish causation or a universal schedule.",
+    "visuals": []
+  },
+  {
+    "id": "think-media-youtube-client-path",
+    "title": "Nathan Eswine on turning a YouTube tutorial into client inquiries",
+    "url": "https://www.youtube.com/watch?v=FRdgtvHjxOY",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-10-29",
+    "checkedAt": "2026-11-07",
+    "topics": [
+      "YouTube",
+      "paying clients",
+      "buyer language",
+      "title and thumbnail",
+      "call to action",
+      "landing page",
+      "qualified leads",
+      "link in description"
+    ],
+    "summary": "Eswine asks whether a potential buyer would recognize their own problem in the title and thumbnail. His physical-therapy example switches from clinical terminology to the golfer’s complaint. After delivering something useful, explain the payoff of one next action. His suggested placement before the midpoint is a starting point. Check that the first visible description link works and takes the viewer to a page that delivers the promised next step.",
+    "author": "Nathan Eswine, Think Media",
+    "attribution": "background",
+    "activationTopics": [
+      "YouTube",
+      "Nathan Eswine",
+      "paying clients"
+    ],
+    "coverage": "Original English captions checked at 01:00–05:35 and 06:45–17:14, including the presenter’s sign-off. The channel description names Sean Cannell, but Eswine teaches the lesson.",
+    "application": "Sauce proposal: publish a tutorial in the words prospective customers use and follow its link on mobile. Track qualified inquiries against comparable tutorials and watch for a drop where the invitation appears.",
+    "limits": "Coaching advice with illustrative examples. The episode supplies no controlled conversion lift or universal timestamp for a call to action.",
+    "visuals": []
+  },
+  {
+    "id": "think-media-youtube-channel-audit",
+    "title": "Nathan Eswine on auditing a YouTube channel before increasing output",
+    "url": "https://www.youtube.com/watch?v=i68QR3MN7Ms",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-09-22",
+    "checkedAt": "2026-11-07",
+    "topics": [
+      "YouTube Studio",
+      "channel audit",
+      "watch time",
+      "lead sources",
+      "channel plateau",
+      "sequels",
+      "upload frequency"
+    ],
+    "summary": "Eswine makes separate shortlists of videos by views, watch time and the outcome the channel exists to produce, such as leads. He looks across those lists for recurring promises, packaging and formats. Make a sequel to an identified winner, allow a bounded experiment and review customer questions before planning the next cycle.",
+    "author": "Nathan Eswine, Think Media",
+    "attribution": "background",
+    "activationTopics": [
+      "YouTube Studio",
+      "Nathan Eswine",
+      "channel audit",
+      "sequels"
+    ],
+    "coverage": "Original English captions checked at 00:00–07:30 and 15:00–20:11, including Eswine’s sign-off.",
+    "application": "Sauce proposal: for a channel that serves a software business, compare the top videos by watch time with the ones that bring qualified signups. If the lists differ, pick a sequel from the list that matches the channel’s goal.",
+    "limits": "The time blocks are his planning heuristics. You need working attribution to rank videos by leads. Neither ranking alone shows why a video performed well.",
+    "visuals": []
   }
 ]

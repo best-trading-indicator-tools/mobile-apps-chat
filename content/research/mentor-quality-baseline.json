@@ -1642,6 +1642,30 @@
         "question": "What does the RizzGPT or Plug AI screenshot show after you upload a dating conversation?",
         "guidance": "Hold on the chat long enough to see the chess reference, then show how the suggested reply carries that detail forward. A viewer can imagine trying it with their own conversation.",
         "answerBoundary": "The publisher screenshot illustrates a dating conversation. It has no visible Tinder label and gives no reply success rate or install lift."
+      },
+      {
+        "sourceId": "think-media-dr-plants-story",
+        "sourceUrl": "https://www.youtube.com/watch?v=iYPcnhNNjW0",
+        "sourceTitle": "Dr Plants on testing the first ten seconds of a YouTube story and choosing an upload cadence",
+        "question": "How should I test the first ten seconds of a long-form YouTube story before publishing?",
+        "guidance": "Ask one unfamiliar viewer at a time for ten seconds, watch for voluntary continuation and revisit moments where several people stop.",
+        "answerBoundary": "The stranger test is Dr Plants’ informal practice. It does not predict a view count."
+      },
+      {
+        "sourceId": "think-media-youtube-client-path",
+        "sourceUrl": "https://www.youtube.com/watch?v=FRdgtvHjxOY",
+        "sourceTitle": "Nathan Eswine on turning a YouTube tutorial into client inquiries",
+        "question": "My YouTube tutorials get views but no paying clients. Where should I put the next step?",
+        "guidance": "Use buyer language in the title, offer one relevant next action after delivering value, then test its link and landing page.",
+        "answerBoundary": "Nathan Eswine gives a coaching heuristic for timing. He supplies no controlled conversion result."
+      },
+      {
+        "sourceId": "think-media-youtube-channel-audit",
+        "sourceUrl": "https://www.youtube.com/watch?v=i68QR3MN7Ms",
+        "sourceTitle": "Nathan Eswine on auditing a YouTube channel before increasing output",
+        "question": "My YouTube channel has plateaued. Which YouTube Studio videos deserve a sequel?",
+        "guidance": "Compare the leaders by views, watch time and the business outcome before choosing a sequel.",
+        "answerBoundary": "The advice belongs to Nathan Eswine. A ranking by leads requires actual attribution."
       }
     ]
   },
@@ -4411,6 +4435,32 @@
           "question": "If 5.5% of ads win, should I put 81% of our budget into them?",
           "guidance": "Treat concentrated delivery as a reason to evaluate a portfolio of distinct creative hypotheses while measuring actual payer economics.",
           "answerBoundary": "The report defines a winner by spend, not profit; its 81% spend share is an observation, not a budget-allocation rule."
+        }
+      ]
+    },
+    {
+      "slug": "sean-cannell",
+      "reviewedAt": "2026-11-07",
+      "reviewBasis": "Selected timestamped original English YouTube captions from Sean’s solo book lesson and keynote. The uploaded videos, channel identity and cited author were matched separately.",
+      "gaps": [
+        "These two talks describe Sean’s reported decisions. The wider channel has multiple speakers, and neither talk supplies controlled growth or revenue evidence."
+      ],
+      "decisions": [
+        {
+          "sourceId": "sean-youtube-community",
+          "sourceUrl": "https://www.youtube.com/watch?v=pKT5p7RnMbY",
+          "sourceTitle": "Sean Cannell on giving YouTube viewers a reason to return",
+          "question": "My YouTube videos get views but few viewers return. What community ritual could I try?",
+          "guidance": "Give viewers a small action they can repeat with one another. Invite them to share a milestone, then follow up on those milestones in the next episode.",
+          "answerBoundary": "Credit Patrick Hanlon for the branding framework and Sean for the Think Media example. There is no measured retention lift in the lesson."
+        },
+        {
+          "sourceId": "sean-youtube-channel-focus",
+          "sourceUrl": "https://www.youtube.com/watch?v=mCk41eTXdmo",
+          "sourceTitle": "Sean Cannell on choosing one channel and delegating production",
+          "question": "Should I launch a second YouTube channel while I still edit every video myself?",
+          "guidance": "Keep one channel focused while you learn which videos earn a return visit. Once production limits a format with traction, delegate one repeatable task with a clear brief.",
+          "answerBoundary": "Sean’s four early channels describe his experience. His later team size gives no hiring threshold or guarantee for another creator."
         }
       ]
     }

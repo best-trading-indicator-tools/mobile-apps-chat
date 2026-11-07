@@ -12,6 +12,7 @@ export const PERSONA_TOPICS = [
   { id: "paywalls", label: "Paywalls & pricing", keywords: "monetization subscriptions conversion ab tests pricing paywall onboarding" },
   { id: "creators", label: "Creators & UGC", keywords: "ugc influencer creators tiktok hooks briefs scripts" },
   { id: "organic", label: "Organic growth", keywords: "organic viral distribution audience aso app store word of mouth" },
+  { id: "youtube", label: "YouTube channel strategy", keywords: "youtube organic videos viewers channel audience community" },
   { id: "x-growth", label: "X growth & virality", keywords: "twitter x posts tweets threads replies hooks audience attention virality" },
   { id: "ads", label: "Paid acquisition", keywords: "ads paid acquisition creative testing spark meta" },
   { id: "google-ads", label: "Google Ads", keywords: "google ads adwords paid search ppc performance max pmax youtube demand gen conversion tracking landing pages publicite" },
@@ -29,6 +30,7 @@ type Discovery = { topics: TopicId[]; products: ProductFocus[]; bestFor: string;
 export const PERSONA_DISCOVERY: Record<string, Discovery> = {
   "adapty-meta-ads": { topics: ["ads"], products: ["mobile"], bestFor: "Meta campaign costs, creative and D7 ROAS.", aliases: ["Adapty Meta Ads", "Facebook Ads", "Instagram Ads", "Q3 2026", "CPM", "CTR", "CPC", "CPI", "Subscribe", "Start Trial", "paid acquisition benchmarks"] },
   "andrew-gazdecki": { topics: ["acquisitions", "operations"], products: ["mobile", "saas"], bestFor: "App/SaaS valuation, diligence, deal terms and exits.", aliases: ["agazdecki", "Acquire.com", "MicroAcquire", "Bizness Apps", "SaaS acquisitions", "app acquisitions", "exit", "M&A"] },
+  "sean-cannell": { topics: ["youtube", "organic", "creators"], products: ["mobile", "saas"], bestFor: "Build a YouTube community.", aliases: ["Sean Cannel", "Think Media Podcast", "Primal Branding", "YouTube community"] },
   "max-crakanthorp": { topics: ["google-ads", "ads"], products: ["mobile", "saas"], bestFor: "Google Ads tracking, keywords and ROAS.", aliases: ["lifemaximised", "Max Google Ads", "Kraken Digital", "PPC", "AdWords", "Performance Max", "PMax", "YouTube Ads"] },
   "tyler-denk": {"topics": ["organic", "x-growth", "launch", "operations"], "products": ["mobile", "saas"], "bestFor": "Grow a newsletter with useful founder content, audience-matched referral rewards and measurable distribution.", "aliases": ["beehiiv", "denk_tweets"]},
   "luis-von-ahn": {"topics": ["retention", "build", "organic", "paywalls"], "products": ["mobile", "saas"], "bestFor": "Build repeat use around a useful daily action, test engagement and balance monetization with long-term retention.", "aliases": ["Duolingo", "luisvonahn"]},

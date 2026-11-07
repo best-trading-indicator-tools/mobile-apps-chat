@@ -542,5 +542,17 @@
     "headline": "Know what your ads cost. Find what pays.",
     "accent": "#a78bfa",
     "avatar": "/avatars/adapty.svg"
+  },
+  {
+    "slug": "sean-cannell",
+    "name": "Sean Cannell",
+    "kind": "expert",
+    "specialty": "youtube",
+    "profile": {
+      "label": "Think Media Podcast on YouTube",
+      "url": "https://www.youtube.com/@ThinkMediaPodcast"
+    },
+    "headline": "Think Media · YouTube channels and community",
+    "accent": "#ef6356"
   }
 ]
