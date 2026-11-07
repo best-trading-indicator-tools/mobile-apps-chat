@@ -11,14 +11,15 @@ function ranges(text: string) {
   return result;
 }
 
-/** A narrow mismatch: a named source is credited with a range found only in someone else's selected material. */
+/** Detect an explicit historical attribution that points exclusively to another selected source. */
 export function conflictingAttributions(answer: string, sources: Source[], question: string): string[] {
-  if (!ranges(answer).size) return [];
+  if (!ranges(answer).size && !answer.includes('](')) return [];
   const checked = sources.filter(s => s.name).map(s => ({ ...s, amounts: ranges(s.text) }));
   const names = [...new Set(checked.flatMap(s => s.name ? [s.name] : []))];
   const defects = new Set<string>();
   const questionRanges = ranges(question);
-  for (const passage of answer.split(/\n|(?<=[.!?])\s+/)) {
+  // Keep a trailing source link with the sentence it documents.
+  for (const passage of answer.replace(/([.!?])\s+(?=\[[^\]]+\]\(https?:)/g, '$1').split(/\n|(?<=[.!?])\s+/)) {
     const links = [...passage.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(m => m[1]);
     if (links.some(url => !checked.some(s => s.url === url))) continue;
     const line = passage.replace(/\]\(https?:\/\/[^)]+\)/g, ']').replace(/[*_]/g, '');
@@ -26,8 +27,12 @@ export function conflictingAttributions(answer: string, sources: Source[], quest
     if (named.length !== 1) continue;
     const name = named[0];
     const afterName = line.slice(line.toLowerCase().indexOf(name.toLowerCase()) + name.length);
-    if (!/^\s+(?:reportedly\s+)?(?:says?|said|suggests?|recommends?|reported|reports?|pays?|paid|charges?|charged|used|uses?|offers?|sets?)\b/i.test(afterName)) continue;
+    if (!/^(?:[’']s\s+(?:playbook|guide|example|post|study))?\s+(?:reportedly\s+)?(?:says?|said|suggests?|recommends?|reported|reports?|pays?|paid|charges?|charged|used|uses?|offers?|sets?)\b/i.test(afterName)) continue;
     const own = checked.filter(s => s.name === name);
+    const cited = checked.filter(s => links.includes(s.url));
+    if (cited.length && !cited.some(s => s.name === name || s.text.toLowerCase().includes(name.toLowerCase()))) {
+      defects.add(`The claim about ${name} links to ${cited.map(s => s.name).join(', ')}. The cited material does not mention ${name}. Check the actual source and correct the attribution or remove the unsupported claim.`);
+    }
     for (const [key, amount] of ranges(line)) {
       if (own.some(s => s.amounts.has(key))) continue;
       // Let the reviewer handle independent user evidence and unfamiliar citations.

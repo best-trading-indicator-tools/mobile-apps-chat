@@ -80,6 +80,9 @@ test('a correct link cannot transfer one operator’s rate to another operator',
   const correct = `Aaron Paul reports $30–$40 per approved post. [Sprout](${aaron.url})`;
   assert.match(conflictingAttributions(wrong, sources, question)[0], /appears in the selected record for Nick Lawton/);
   assert.deepEqual(conflictingAttributions(correct, sources, question), []);
+  const mixed = `Aaron Paul’s guide recommends a bonus on paid ads. [SideShift](${nick.url})`;
+  assert.match(conflictingAttributions(mixed, sources, question)[0], /claim about Aaron Paul links to Nick Lawton/);
+  assert.deepEqual(conflictingAttributions(mixed, [...sources, { name: 'Nick Lawton', url: nick.url, text: 'Nick quotes Aaron Paul on this topic.' }], question), []);
   assert.deepEqual(conflictingAttributions('For Aaron Paul, I would offer $30–$50 as a new test.', sources, question), []);
   assert.deepEqual(conflictingAttributions('Nick Lawton suggests $30 to $50 per approved video.', sources, question), []);
   const calls: ChatRequest[] = [];
