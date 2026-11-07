@@ -359,5 +359,44 @@
         "outcome": "Ekaterina reported around 60% improvement in trial opt-in and lower cancellations. She did not report a 60 percentage-point change or the same uplift in paid conversion."
       }
     ]
+  },
+  {
+    "name": "STOPPR",
+    "niche": "Sugar-reduction habit app",
+    "audience": "People looking for help with sugar cravings",
+    "platform": "iOS mobile app",
+    "businessModel": "Subscription",
+    "stage": "Historical launch and subsequent App Store removal",
+    "mentorSlugs": [
+      "david-attias"
+    ],
+    "milestone": {
+      "asOf": "2025-12-08",
+      "signal": "David reported STOPPR’s removal, pending account termination and a denied appeal. His public account does not identify a verified enforcement trigger.",
+      "source": "https://x.com/david_attisaas/status/1998081954856513893"
+    },
+    "cases": [
+      {
+        "id": "stoppr-quittr-niche-adaptation",
+        "funnel": "Product differentiation",
+        "topics": [
+          "STOPPR",
+          "QUITTR",
+          "copycat",
+          "copying an app",
+          "cloning",
+          "reskin",
+          "copier une application",
+          "new niche",
+          "onboarding",
+          "original design"
+        ],
+        "date": "2026-07-22",
+        "source": "https://x.com/david_attisaas/status/2079989602832499042",
+        "attribution": "David Attias, STOPPR founder, in a retrospective on his design decision",
+        "action": "David investigated demand for help reducing sugar consumption and initially reproduced QUITTR’s onboarding in this new niche. He later described the one-to-one UI decision as a mistake and recommended using several design references to create an original experience.",
+        "outcome": null
+      }
+    ]
   }
 ]

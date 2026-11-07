@@ -3292,9 +3292,9 @@
         },
         {
           "sourceId": "x-archive-2079989602832499042",
-          "question": "Does David still recommend copying a successful app’s UI one-to-one or just changing its mascot?",
-          "guidance": "Use David’s July 2026 correction: research the audience before coding, study several strong designs and flows, and create a meaningfully original product. He explicitly called his earlier one-to-one UI copy a mistake and rejected superficial mascot swaps.",
-          "answerBoundary": "This newer explicit correction supersedes literal-copy rhetoric from 2025. Competitor revenue estimates and social interest are research signals, not proof of paid demand or permission to reuse assets.",
+          "question": "I want to clone a successful app, change its name and build in public. Would David launch it?",
+          "guidance": "David’s November 7 clarification builds on his July correction. Use the reference app’s reported revenue as a demand signal. Validate the new niche, create original copy, colors, imagery and flows, and give the audience a distinctive useful feature. David advises against building a close copy in public while implementing it.",
+          "answerBoundary": "His earlier one-to-one STOPPR onboarding was a mistake by his own account. The $100,000/month example concerns the reference app. A later redesign cannot erase the earlier launch. Publicity does not establish Apple’s enforcement reason, and a private launch does not make deceptive billing acceptable.",
           "sourceUrl": "https://x.com/david_attisaas/status/2079989602832499042",
           "sourceTitle": "David’s correction: copying UI one-to-one and swapping mascots is not enough"
         },

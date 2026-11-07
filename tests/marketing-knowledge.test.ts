@@ -620,3 +620,16 @@ test('Julia native slide crops retain complete figures, timestamps and evidence 
   assert.equal(juliaProvenance.eventDate, '2026-10-20');
   assert.equal(juliaProvenance.publishedAt, '2026-11-06');
 });
+
+test('mentors find the attributed STOPPR case for copying an app, without treating copywriting as cloning', () => {
+  const id = 'david-attias-stoppr-adapting-a-proven-app';
+  for (const question of [
+    'Can I copy a successful app in another niche and just change its name?',
+    'Je veux copier une application rentable et changer le nom. Tu lancerais ça ?',
+  ]) {
+    assert.equal(retrieveMarketingKnowledge(question)[0]?.id, id, question);
+  }
+  for (const question of ['Write copy for my app.', 'How do I copy my files to a backup?']) {
+    assert.ok(!retrieveMarketingKnowledge(question).some(note => note.id === id), question);
+  }
+});

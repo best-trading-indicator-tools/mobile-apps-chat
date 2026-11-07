@@ -1112,13 +1112,16 @@
       "url": "https://x.com/david_attisaas/status/2081656838399922354",
       "type": "x",
       "evidence": "verified",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-07",
       "publishedAt": "2026-07-27",
       "topics": [
         "build in public",
-        "originality"
+        "originality",
+        "copycat launch",
+        "dark patterns",
+        "STOPPR"
       ],
-      "summary": "Original X post read in Chrome. David uses a hypothetical Bob story to warn against chasing attention by bragging about copying, gray-area monetization and revenue. It is a cautionary scenario, not a verified Apple enforcement case. Read alongside his newer explicit admission that a 1:1 UI copy was a mistake."
+      "summary": "Original X post read in Chrome. David uses a hypothetical Bob story to warn against chasing attention by bragging about copying, gray-area monetization and revenue. It is a cautionary scenario, not a verified Apple enforcement case. Read alongside his newer explicit admission that a 1:1 UI copy was a mistake. In his November 7 clarification to Sauce, David advises against building in public in parallel with a close-copy launch. He warns that growing visibility can draw attention to the early version and to manipulative purchase flows, and that a later redesign cannot undo what earlier users experienced. Remove deceptive practices and differentiate the product before launch regardless of publicity. He reports STOPPR was removed; he does not establish Apple's internal reason or that posting publicly automatically leads to a ban. See his dated reassessment: https://x.com/david_attisaas/status/2115287438964994131"
     },
     {
       "id": "x-archive-2079989602832499042",
@@ -1126,7 +1129,7 @@
       "url": "https://x.com/david_attisaas/status/2079989602832499042",
       "type": "x",
       "evidence": "verified",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-07",
       "publishedAt": "2026-07-22",
       "topics": [
         "ideas",
@@ -1137,9 +1140,15 @@
         "one-to-one",
         "mascot",
         "original design",
-        "correction"
+        "correction",
+        "copycat",
+        "clone app",
+        "STOPPR",
+        "QUITTR",
+        "new niche",
+        "unique feature"
       ],
-      "summary": "Original X post read in Chrome. David recounts validating the sugar-reduction audience through Trends/TikTok/Instagram after noticing QUITTR, then explicitly calls his own 1:1 UI copy a mistake. He now recommends studying several admired designs/flows and constructing an original product, not a dog-to-cat reskin. This later self-correction supersedes literal-copy rhetoric from 2025. Competitor revenue is his reported estimate, not independently audited validation."
+      "summary": "Original X post read in Chrome. David recounts validating the sugar-reduction audience through Trends/TikTok/Instagram after noticing QUITTR, then explicitly calls his own 1:1 UI copy a mistake. He now recommends studying several admired designs/flows and constructing an original product, not a dog-to-cat reskin. This later self-correction supersedes literal-copy rhetoric from 2025. Competitor revenue is his reported estimate, not independently audited validation. In a first-person clarification supplied to Sauce on November 7, 2026, David Attias recommends studying a viral app with reported monthly revenue above $100,000 as a signal to investigate. This figure describes the reference app, not STOPPR revenue or a verified minimum for success. For a different niche, validate the need, develop original language, colors, imagery and flows, and design one distinctive feature that solves a problem specific to those users. A renamed clone with cosmetic changes gives them little reason to choose it."
     },
     {
       "id": "x-archive-2071270148271464567",

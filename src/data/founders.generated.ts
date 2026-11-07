@@ -23696,12 +23696,17 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/david_attisaas/status/2081656838399922354",
         "type": "x",
         "evidence": "verified",
-        "checkedAt": "2026-11-04",
+        "checkedAt": "2026-11-07",
         "publishedAt": "2026-07-27",
         "topics": [
           "build in public",
           "originality",
-          "revenue"
+          "copycat launch",
+          "dark patterns",
+          "STOPPR",
+          "revenue",
+          "launch",
+          "product"
         ]
       },
       {
@@ -23710,7 +23715,7 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/david_attisaas/status/2079989602832499042",
         "type": "x",
         "evidence": "verified",
-        "checkedAt": "2026-11-04",
+        "checkedAt": "2026-11-07",
         "publishedAt": "2026-07-22",
         "topics": [
           "ideas",
@@ -23722,6 +23727,12 @@ export const FOUNDERS: Founder[] = [
           "mascot",
           "original design",
           "correction",
+          "copycat",
+          "clone app",
+          "STOPPR",
+          "QUITTR",
+          "new niche",
+          "unique feature",
           "product",
           "revenue"
         ]

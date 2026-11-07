@@ -12044,5 +12044,68 @@
         "credit": "Vert Media Partners LLC · Plug AI App Store listing"
       }
     ]
+  },
+  {
+    "id": "david-attias-stoppr-adapting-a-proven-app",
+    "title": "David Attias on copying a successful app into another niche: STOPPR and QUITTR",
+    "author": "David Attias (@david_attisaas), maker of STOPPR",
+    "url": "https://x.com/david_attisaas/status/2079989602832499042",
+    "type": "x",
+    "evidence": "curated",
+    "publishedAt": "2026-07-22",
+    "checkedAt": "2026-11-07",
+    "topics": [
+      "copy an app",
+      "copy an existing app",
+      "copy a popular app",
+      "clone a competitor",
+      "app copycat",
+      "copier une application",
+      "faire une copie",
+      "cloner une appli",
+      "copiar una app",
+      "new niche",
+      "autre niche",
+      "reskin",
+      "same screens",
+      "changer le nom",
+      "original design",
+      "unique feature",
+      "build in public",
+      "dark patterns",
+      "STOPPR",
+      "QUITTR"
+    ],
+    "activationTopics": [
+      "STOPPR",
+      "QUITTR",
+      "copycat",
+      "reskin",
+      "cloning",
+      "cloner",
+      "copier",
+      "copie"
+    ],
+    "coverage": "Curated synthesis. The linked July 22 post is the correction about copying UI. The November 7 additions on competitor revenue, distinctive features and publicity were supplied directly by David to Sauce. The public STOPPR interview and Apple guidelines were checked November 7. The July and October X posts use previously reviewed source records. No Apple case file or competitor revenue audit.",
+    "summary": "In a first-person clarification supplied to Sauce on November 7, 2026, David Attias recommends studying a viral app with reported monthly revenue above $100,000 as a signal to investigate. This figure describes the reference app, not STOPPR revenue or a verified minimum for success. For a different niche, validate the need, develop original language, colors, imagery and flows, and design one distinctive feature that solves a problem specific to those users. A renamed clone with cosmetic changes gives them little reason to choose it. In his November 7 clarification to Sauce, David advises against building in public in parallel with a close-copy launch. He warns that growing visibility can draw attention to the early version and to manipulative purchase flows, and that a later redesign cannot undo what earlier users experienced. Remove deceptive practices and differentiate the product before launch regardless of publicity. He reports STOPPR was removed; he does not establish Apple's internal reason or that posting publicly automatically leads to a ban.",
+    "application": "When a maker asks to copy an app, mentors can cite David Attias by name. Ask which audience is underserved and what task the new feature makes meaningfully better. Show the proposed flow to people in that niche and ask them to use it and explain why they would choose it over the incumbent. If only the name and assets changed, recommend revising the concept before public promotion. Check each price, trial, renewal and purchase choice against the actual flow.",
+    "limits": "His 2025 account describes what he built (https://www.starterstory.com/stories/i-found-a-successful-app-made-it-1-different-and-now-make-12k-month-stoppr). His later public warning (https://x.com/david_attisaas/status/2081656838399922354) uses a hypothetical story, and his October reassessment (https://x.com/david_attisaas/status/2115287438964994131) is his account of STOPPR. Privacy, changing colors or adding one feature does not guarantee approval. Apple 4.1 covers minor name/UI changes and impersonation. Sections 3.1.2 and 5.6 cover misleading purchases and repeated manipulative conduct (https://developer.apple.com/app-store/review/guidelines/). No evidence establishes a visibility threshold or the cause of STOPPR’s removal.",
+    "visuals": [],
+    "activationPhrases": [
+      "copy an app",
+      "copy a successful app",
+      "copy a viral app",
+      "copy a competitor",
+      "copy the app",
+      "copy their app",
+      "copy its onboarding",
+      "copy the onboarding",
+      "copy the screens",
+      "clone an app",
+      "clone a competitor",
+      "clone the onboarding",
+      "dark patterns",
+      "dark pattern"
+    ]
   }
 ]

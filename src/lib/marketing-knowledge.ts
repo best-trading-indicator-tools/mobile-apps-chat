@@ -10,6 +10,7 @@ export type MarketingVisual = { id: string; title: string; url: string; timestam
 export type MarketingKnowledgeDocument = KnowledgeDocument & {
   author: string; coverage: string; application: string; limits: string; visuals: MarketingVisual[];
   activationTopics?: string[];
+  activationPhrases?: string[];
   /** Restrict channel-specific research without assigning editorial priority. */
   activationScope?: 'meta-ads';
   sourceSlides?: number[];
@@ -39,7 +40,8 @@ export const sharedMarketingDocuments = () => documents.filter(note => note.evid
 // A broad background library must not fill the prompt on one incidental word.
 const broadBackgroundTerms = new Set(['customer', 'content', 'marketing', 'audience', 'product', 'software', 'tool', 'social', 'growth', 'sale', 'writing', 'research', 'platform', 'traffic', 'offer', 'brand', 'workflow', 'context', 'learning', 'background']);
 
-function matchesActiveTopic(document: MarketingKnowledgeDocument, active: Set<string>) {
+function matchesActiveTopic(document: MarketingKnowledgeDocument, active: Set<string>, phraseText: string) {
+  if (document.activationPhrases?.some(phrase => phraseText.includes(' ' + phrase.toLowerCase() + ' '))) return true;
   const labels = document.activationTopics || [...(document.topics || []), ...document.visuals.flatMap(v => v.topics)];
   const imageEditing = ['image', 'photo', 'remove', 'removal', 'cutout', 'editing'].some(term => active.has(term));
   const matches = [...new Set(knowledgeTokens(labels.join(' ')).filter(term => active.has(term)
@@ -172,8 +174,9 @@ export function retrieveMarketingKnowledge(query: string | KnowledgeQuery, maxCh
   const searchMetadata = /\b(?:html|meta tags?|search engines?|seo)\b/i.test(question) && !/\b(?:ads?|campaign|acquisition)\b/i.test(question);
   // A video's retention or script score should not activate for app churn or code.
   // Narrow activation terms gate the source; full topic tags still rank it once relevant.
+  const phraseText = ' ' + question.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim() + ' ';
   const eligible = documents.filter(document => hasMetaScope(document)
-    ? metaAds : matchesActiveTopic(document, active) || (semanticScores.get(document.id) ?? 0) >= 0.38)
+    ? metaAds : matchesActiveTopic(document, active, phraseText) || (semanticScores.get(document.id) ?? 0) >= 0.38)
     .filter(document => !searchMetadata || /\bseo\b|search engine|organic search|metadata/i.test(`${document.title} ${document.topics?.join(' ')}`))
     // Buying advertising is a different mechanism from serving ads in an app.
     .filter(document => !metaAds || /in[ -]app ads?|interstitial|rewarded ads?/i.test(question) || !/interstitial|hybrid monetization|ad revenue|rewarded ad/i.test(`${document.title} ${document.topics?.join(' ')}`))
