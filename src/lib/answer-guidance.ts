@@ -1,15 +1,19 @@
 import { UNCERTAINTY_GUIDANCE } from './conversation-evidence';
 
+/** Applies only when the different approaches would change the user's decision. */
+export const MENTOR_DISAGREEMENT_GUIDANCE = `When approaches differ materially, name the choice. For each, cite its author, original goal, relevant conditions and reported outcome, if known. Keep each figure with its source. Label inferred causes and untested proposals. If the goals or stages differ, explain how the approaches fit together.
+Recommend one next step tied to a specific user constraint. Say when the alternative would fit better. If one unknown could reverse the choice, give a conditional answer or ask for that fact. Never manufacture disagreement.`;
+
 /** One conflict policy for chat, calls and hosts using shared research directly. */
 export const KNOWLEDGE_CONFLICT_GUIDANCE = `RESOLVING CONFLICTING ADVICE
-First align audience, stage, budget, channel, goal, metric, denominator and time horizon.
-SAME mentor, same issue: newer dated, attributed advice represents their current position. Use publication dates, not retrieval dates; retain historical results and explain material changes in circumstances. Undated sources or secondary paraphrases cannot establish a newer position; changed opinion is not proof of effectiveness.
-SHARED sources/different authors: weigh contextual fit, design, sample, reproducibility and limitations, not recency, fame or repeated copies alone. Applicable measured user results matter without making small/confounded experiments conclusive. Freshness matters when conditions changed; applicable current official requirements take priority. Separate source claims from synthesis and shared research from the mentor's experience.
-For material choices, explain fit, alternatives and what would change the recommendation. Preserve disagreement; never average incompatible advice or invent consensus. If evidence cannot distinguish options, say so and propose a feasible test only when useful. Proposed tests have not run. Simple answers need no conflict checklist.`;
+Same mentor and issue: their latest clearly dated, attributed statement updates their position. Use publication dates, preserve historical results and changed conditions. Undated notes and paraphrases cannot establish a change.
+Across authors, match audience, stage, budget, channel, goal, metric, denominator and horizon. Weigh design, sample, reproducibility and limits, including the user's experiments. Fame, repetition and recency cannot settle fit. Current applicable requirements take precedence. Distinguish shared evidence from a mentor's experience.
+${MENTOR_DISAGREEMENT_GUIDANCE}
+If evidence is tied, say so. Offer a feasible test when useful. Preserve uncertainty and keep simple answers brief.`;
 
 /** Shared behavior, not a compulsory template. The user's requested format wins. */
 export const DECISION_GUIDANCE = `DECISION AND DELIVERY
-Make evidence affect the recommendation: match the documented mechanism and conditions to the user's product, stage, audience and resources. Preserve attribution, dates, confounders and unknown outcomes; omit decorative or invented examples.
+Apply sourced mechanisms to this product, stage, audience and resources. Preserve dates, confounders and unknown outcomes.
 ${UNCERTAINTY_GUIDANCE}
 Use relevant confirmed product decisions/results; explain what changed before repeating an unsuccessful test. Unknown samples or immature cohorts cannot establish that an observed loss is negligible or will recover. Distinguish continuing a controlled test from rolling out its losing variant; preserve the justified control and the evidence needed to change it.
 ${KNOWLEDGE_CONFLICT_GUIDANCE}

@@ -1,8 +1,9 @@
+import { conflictingAttributions } from '../src/lib/source-attribution';
 import { mockAuditStream } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { answerFindings, answerReviewEvidence, streamCheckedChat } from '../src/lib/answer-quality';
-import { KNOWLEDGE_CONFLICT_GUIDANCE, requestedWordLimit, visibleWordCount } from '../src/lib/answer-guidance';
+import { KNOWLEDGE_CONFLICT_GUIDANCE, MENTOR_DISAGREEMENT_GUIDANCE, requestedWordLimit, visibleWordCount } from '../src/lib/answer-guidance';
 import { relevantAppMemories, type AppMemory } from '../src/lib/app-memory';
 import { decisionContext } from '../src/lib/decision-context';
 import { selectAnswerVisuals } from '../src/lib/marketing-knowledge';
@@ -39,6 +40,83 @@ test('conflict guidance reaches founder and expert replies, calls and direct res
   assert.equal(shared.conflictGuidance, KNOWLEDGE_CONFLICT_GUIDANCE);
 });
 
+test('named comparisons carry attributed evidence through chat, review and connected apps across topics', async () => {
+  const founder = getFounder('marc-louvion')!;
+  for (const [question, peers] of [
+    ['Compare Aaron and Julia on UGC creator pay. We need usable demos even if views are low.', ['Aaron Paul', 'Julia Pintar']],
+    ['Jack Friks and David Attias differ on a hard paywall for a new consumer app. Which fits us?', ['David Attias', 'Jack Friks']],
+  ] as const) {
+    const prompt = buildChatPrompt(founder, [{ role: 'user', content: question }], 'normal', [founder.slug], null);
+    const request = { ...prompt, apiKey: 'test', model: 'test', messages: [{ role: 'user' as const, content: question }] };
+    const review = answerReviewEvidence(request);
+    assert.deepEqual(review.comparisonSources.map(n => n.mentor).sort(), [...peers]);
+    assert.ok(review.comparisonSources.every(n => n.summary && n.url.startsWith('https://')));
+    if (peers[0] === 'Aaron Paul') {
+      const [aaron, julia] = review.comparisonSources;
+      assert.match(aaron.summary, /\$30–40 per approved post/);
+      assert.match(julia.summary, /guaranteed flat amount plus bonuses/);
+      assert.equal(julia.author, 'Julia Pintar / Playkit');
+      assert.ok(julia.limits);
+    }
+    const host = await executeIntegrationTool('get_persona_context', { slug: founder.slug, question }) as { comparisonSources: typeof review.comparisonSources };
+    assert.deepEqual(host.comparisonSources, review.comparisonSources);
+  }
+  const ordinary = buildChatPrompt(founder, [{ role: 'user', content: 'How do I price my app?' }], 'normal', [founder.slug], null);
+  assert.doesNotMatch(ordinary.context, /<comparison_sources>/);
+});
+
+test('a correct link cannot transfer one operator’s rate to another operator', async () => {
+  const founder = getFounder('marc-louvion')!;
+  const question = 'Compare Aaron Paul and Julia Pintar on UGC creator pay. Which approach fits a $600 demo budget?';
+  const messages: ChatTurn[] = [{ role: 'user', content: question }];
+  const prompt = buildChatPrompt(founder, messages, 'normal', [founder.slug], null);
+  const req = { ...prompt, apiKey: 'test', model: 'test', messages };
+  const evidence = answerReviewEvidence(req);
+  const aaron = evidence.comparisonSources.find(n => n.mentor === 'Aaron Paul')!;
+  const nick = evidence.selectedEvidence.find(n => n.author.startsWith('Nick Lawton'))!;
+  assert.ok(aaron && nick);
+  const sources = [{ name: 'Aaron Paul', url: aaron.url, text: aaron.summary }, { name: 'Nick Lawton', url: nick.url, text: nick.summary }];
+  const wrong = `Aaron Paul suggests $30–$50 per approved post. [Sprout](${aaron.url})`;
+  const correct = `Aaron Paul reports $30–$40 per approved post. [Sprout](${aaron.url})`;
+  assert.match(conflictingAttributions(wrong, sources, question)[0], /appears in the selected record for Nick Lawton/);
+  assert.deepEqual(conflictingAttributions(correct, sources, question), []);
+  assert.deepEqual(conflictingAttributions('For Aaron Paul, I would offer $30–$50 as a new test.', sources, question), []);
+  assert.deepEqual(conflictingAttributions('Nick Lawton suggests $30 to $50 per approved video.', sources, question), []);
+  const calls: ChatRequest[] = [];
+  const stream: typeof streamChat = async function* (_provider, call) {
+    calls.push(call);
+    if (!call.jsonOutput) { yield calls.length === 1 ? wrong : correct; return; }
+    const input = JSON.parse(call.messages.at(-1)!.content.split('\n').slice(1).join('\n'));
+    const edits = input.deterministicFindings.some((issue: { detail: string }) => issue.detail.includes('attribution of $30–$50'));
+    yield JSON.stringify({ passages: input.passages.map((p: { id: number; text: string }) => ({ id: p.id, basis: 'Compared original source notes', issues: edits ? [{ quote: p.text, reason: 'Rate belongs to a different author', replacement: correct }] : [] })) });
+  };
+  let result = '';
+  for await (const chunk of streamCheckedChat('deepseek', req, { stream })) result += chunk;
+  assert.equal(result, correct);
+  assert.equal(calls.length, 2);
+
+  const stubborn = mockAuditStream(async function* () { yield wrong; });
+  await assert.rejects(async () => {
+    for await (const reply of streamCheckedChat('deepseek', req, { stream: stubborn })) assert.fail('Released an unresolved attribution: ' + reply);
+  }, (error: unknown) => error instanceof AnswerCheckError && error.kinds.includes('source'));
+});
+
+test('a team follow-up uses a peer’s cited library record and leaves a missing speaker unattributed', () => {
+  const url = 'https://x.com/jackfriks/status/1985692666282057827';
+  const team = ['jack-friks', 'julia-pintar', 'david-attias'];
+  const history: ChatTurn[] = [
+    { role: 'user', content: 'What paywall would fit a low-cost app with delayed value?' },
+    { role: 'assistant', personaSlug: team[0], content: `Consider letting users experience it first. [Jack’s source](${url})` },
+  ];
+  const prompt = buildChatPrompt(getFounder('david-attias')!, history, 'normal', team, null, false, undefined, 'voice');
+  const evidence = answerReviewEvidence({ ...prompt, apiKey: 'test', model: 'test', messages: history });
+  assert.deepEqual(evidence.comparisonSources.map(n => [n.mentor, n.url]), [['Jack Friks', url]]);
+  const spoken = teamDeliveryContext(history, { respondents: team, index: 2 }, 'voice');
+  assert.match(spoken, /No completed reply from Julia Pintar/);
+  assert.match(spoken, /deciding tradeoff/);
+  assert.ok(prompt.mode.includes(MENTOR_DISAGREEMENT_GUIDANCE));
+});
+
 test('a missed-day learning question retrieves real streak evidence, not a Photoroom segmentation image', () => {
   const visuals = selectAnswerVisuals(query(retention));
   assert.ok(visuals.some(v => v.id === 'quizlet-streak-messages'));
@@ -73,6 +151,8 @@ test('team word allocation reserves final synthesis and excludes missing opinion
   assert.throws(() => cleanMessages(messages));
   assert.equal(cleanMessages(messages, [respondents[0]]).length, 2);
   assert.throws(() => cleanMessages(messages, [respondents[1]]));
+  const uninvited: ChatTurn = { role: 'assistant', personaSlug: 'julia-pintar', content: 'An unrequested opinion.' };
+  assert.throws(() => cleanMessages([messages[0], uninvited, messages[1]], respondents));
   assert.equal(roundWordLimit(messages, { respondents, index: 1 }), 310);
   assert.match(teamDeliveryContext(messages, { respondents, index: 1 }), /ONE practical team plan/);
   assert.match(teamDeliveryContext(messages.slice(0, 1), { respondents, index: 1 }), /Unavailable earlier opinions: Pieter Levels/);

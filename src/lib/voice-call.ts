@@ -4,6 +4,7 @@ import type { HistoryMessage } from './chat-history';
 import type { ModeId } from './modes';
 import type { Settings } from '@/components/settings-store';
 import { activeConnection } from '@/components/settings-store';
+import type { TeamRound } from './mentor-context';
 import { runMentorRound } from './mentor-round';
 import { LocalCallTranscriber, VoicePlayer } from './voice-audio';
 import { StreamingTranscriber, StreamingSpeaker, type FishStreamEvent } from './voice-stream';
@@ -367,13 +368,16 @@ export class MentorCall {
       if (this.ended || epoch !== this.epoch || controller.signal.aborted) return;
       if (profile && appContext) this.preparedApp = { profile, context: appContext };
       this.history.push({ ...user, ...(appContext || {}) }); this.publish(); submission?.onSent();
-      // Every mentor answers the same submitted question, as in a text round.
-      // Keep replies in saved history without appending them to this round's requests.
+      // Preserve the submitted brief. The last speaker can compare completed replies from this round.
       const roundHistory = this.history.slice();
+      const completed: HistoryMessage[] = [];
       if (respondents.length === 1) { this.focused = respondents[0]; this.options.onFocus?.(this.focused); }
-      for (const slug of respondents) {
+      for (const [index, slug] of respondents.entries()) {
         if (this.ended || epoch !== this.epoch || controller.signal.aborted) break;
-        await this.reply(slug, roundHistory, participants, connection, controller, epoch, recognitionMs, turnStarted);
+        const finalRound = index > 0 && index === respondents.length - 1 ? { respondents, index } : undefined;
+        const history = finalRound ? [...roundHistory, ...completed] : roundHistory;
+        const reply = await this.reply(slug, history, participants, connection, controller, epoch, recognitionMs, turnStarted, finalRound);
+        if (reply?.replyStatus === 'complete') completed.push(reply);
       }
     } catch (error) {
       if (!this.ended && epoch === this.epoch && !controller.signal.aborted) this.options.onError(error instanceof Error ? error.message : 'Product context could not be prepared. Try again.');
@@ -419,7 +423,7 @@ export class MentorCall {
       }
     }
   }
-  private async reply(slug: string, history: HistoryMessage[], participants: string[], connection: NonNullable<ReturnType<typeof activeConnection>>, controller: AbortController, epoch: number, recognitionMs: number, turnStarted: number) {
+  private async reply(slug: string, history: HistoryMessage[], participants: string[], connection: NonNullable<ReturnType<typeof activeConnection>>, controller: AbortController, epoch: number, recognitionMs: number, turnStarted: number, voiceRound?: TeamRound) {
     // Match the reference to the language the mentor is about to answer in.
     const lastUser = history.findLast(message => message.role === 'user')?.content || '';
     const voice = callVoiceFor(slug, this.options.settings.mentorVoices, lastUser), voiceKey = voice.language ? `${voice.id}:${voice.language}` : voice.id;
@@ -500,7 +504,7 @@ export class MentorCall {
     };
     try {
       await runMentorRound({ history, hostSlug: this.options.founder.slug, participants, respondents: [slug], connection,
-        mode: this.options.mode, delivery: 'voice', onCost: cost => this.options.onCost?.(costId, cost), hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
+        mode: this.options.mode, delivery: 'voice', voiceRound, onCost: cost => this.options.onCost?.(costId, cost), hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
         onReply: (_slug, reply) => {
           if (this.ended || epoch !== this.epoch) return;
           this.history[index] = reply; this.publish();
@@ -534,6 +538,7 @@ export class MentorCall {
         this.history[index] = { ...this.history[index], replyStatus: 'error', replyError: (error as Error).message }; this.publish();
       }
     } finally { liveSpeaker?.close(); if (epoch === this.epoch) this.streaming?.speaking(false); }
+    return this.history[index];
   }
   stop() {
     if (this.ended) return;

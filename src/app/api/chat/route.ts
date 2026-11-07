@@ -67,7 +67,7 @@ export async function POST(request: Request) {
   try {
     participants = mentorParticipants(body.participants, slug, body.hostSlug);
     round = cleanTeamRound(body.round, participants, slug);
-    messages = cleanMessages(body.messages, body.delivery === 'voice' ? [] : round?.respondents.slice(0, round.index));
+    messages = cleanMessages(body.messages, round?.respondents.slice(0, round.index));
   }
   catch (e) { return error((e as Error).message, 400); }
   if (free && (!freeConversationAllowed(messages, participants))) {
@@ -101,7 +101,7 @@ export async function POST(request: Request) {
   let markThinking = () => {};
   const thinking = new Promise<"thinking">(resolve => { markThinking = () => resolve("thinking"); });
   const prompt = buildChatPrompt(founder, messages, typeof mode === "string" ? mode : undefined, participants, apple, false, retrieval.selection, body.delivery === 'voice' ? 'voice' : undefined);
-  if (body.delivery !== 'voice') prompt.mode += teamDeliveryContext(messages, round);
+  prompt.mode += teamDeliveryContext(messages, round, body.delivery === 'voice' ? 'voice' : undefined);
   if (free) {
     // Worst-case cost: bytes / 2 per token, plus 1,500 tokens per screenshot.
     const inputTokens = Math.ceil(new TextEncoder().encode(prompt.persona + prompt.mode + (prompt.context || "") + JSON.stringify(conversation.map(m => m.content))).length / 2)

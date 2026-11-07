@@ -1,3 +1,4 @@
+import { MENTOR_DISAGREEMENT_GUIDANCE } from '../src/lib/answer-guidance';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { applyClaimAudit, claimAuditPassages, InvalidClaimAuditError } from '../src/lib/claim-audit';
@@ -111,9 +112,11 @@ test('the independent audit sees both sides of conflicting evidence without repl
     calls.push(input);
     yield calls.length === 1 ? 'Offer a setup test.' : calls.length === 2 ? '{}' : 'Test guided and self-serve setup with comparable teams.';
   };
-  for await (const _ of streamCheckedChat('deepseek', { ...req, context }, { stream })) {}
+  for await (const reply of streamCheckedChat('deepseek', { ...req, context }, { stream })) assert.equal(reply, 'Test guided and self-serve setup with comparable teams.');
   const read = (call: ChatRequest) => JSON.parse(call.messages.at(-1)!.content.split('\n').slice(1).join('\n'));
   const review = read(calls[1]);
+  assert.ok(calls[1].mode.includes(MENTOR_DISAGREEMENT_GUIDANCE));
+  assert.ok(calls[2].mode.includes(MENTOR_DISAGREEMENT_GUIDANCE));
   assert.deepEqual(review.mentorLibrarySources, [mentor]);
   assert.deepEqual(review.selectedEvidence, [shared]);
   assert.doesNotMatch(calls[1].context! + calls[1].messages.at(-1)!.content, /emphatic mentor voice/);

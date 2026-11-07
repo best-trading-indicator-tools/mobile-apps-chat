@@ -407,18 +407,23 @@ for (const fast of [false, true]) {
       assert.deepEqual(errors, []);
       assert.deepEqual(requests.map(r => r.slug), team);
       assert.deepEqual(history.filter(m => m.role === 'assistant').map(m => m.replyStatus), team.map(() => 'complete'));
-      for (const request of requests) assert.deepEqual(request.messages, [{ role: 'user', content: 'How should I find my first customers?' }]);
+      const brief = [{ role: 'user', content: 'How should I find my first customers?' }];
+      for (const request of requests.slice(0, -1)) assert.deepEqual(request.messages, brief);
+      assert.deepEqual(requests[4].messages.slice(0, 1), brief);
+      assert.deepEqual(requests[4].messages.slice(1).map(m => m.personaSlug), team.slice(0, -1));
 
       await session.send('And what should I try next?');
       assert.deepEqual(statuses, Array(10).fill(200));
       assert.equal(providerCalls, 10);
       assert.deepEqual(errors, []);
       assert.deepEqual(requests.slice(5).map(r => r.slug), team);
-      for (const request of requests.slice(5)) {
+      for (const request of requests.slice(5, -1)) {
         assert.deepEqual(request.messages, requests[5].messages);
         assert.deepEqual(request.messages.filter(m => m.role === 'assistant').map(m => m.personaSlug), team);
         assert.equal(request.messages.at(-1)?.content, 'And what should I try next?');
       }
+      assert.deepEqual(requests[9].messages.slice(0, -4), requests[5].messages);
+      assert.deepEqual(requests[9].messages.slice(-4).map(m => m.personaSlug), team.slice(0, -1));
       assert.equal(history.length, 12);
       assert.ok(history.filter(m => m.role === 'assistant').every(m => m.replyStatus === 'complete'));
       const voices = fast ? env.sockets.filter(s => s.mode === 'tts').map(s => (s.sent[0].voice as { id: string }).id) : httpVoices;
@@ -510,7 +515,7 @@ test('interruption during changed app preparation sends no stale context or ment
 
 test('group calls route one reply by default, switch by name and serialize team voices with shared history', async () => {
   const env = environment(), original = globalThis.fetch;
-  const requests: { slug: string; participants: string[]; messages: HistoryMessage[] }[] = [], voices: string[] = [], costs: string[] = [], speakers: (string | null)[] = [];
+  const requests: { slug: string; participants: string[]; messages: HistoryMessage[]; round?: { respondents: string[]; index: number } }[] = [], voices: string[] = [], costs: string[] = [], speakers: (string | null)[] = [];
   let history: HistoryMessage[] = [];
   globalThis.fetch = async (input, init) => {
     const body = JSON.parse(String(init?.body));
@@ -533,8 +538,12 @@ test('group calls route one reply by default, switch by name and serialize team 
     await session.send('Give me a launch review.');
     assert.deepEqual(requests.slice(3).map(r => r.slug), ['marc-louvion', 'julia-pintar', 'david-park']);
     assert.deepEqual(voices.slice(3), ['voice-marc-louvion', 'voice-julia-pintar', 'voice-david-park']);
-    assert.deepEqual(requests[5].messages, requests[3].messages);
-    assert.equal(requests[5].messages.at(-1)?.role, 'user');
+    assert.deepEqual(requests[4].messages, requests[3].messages);
+    assert.deepEqual(requests[5].messages.slice(0, -2), requests[3].messages);
+    assert.deepEqual(requests[5].messages.slice(-2).map(m => [m.role, m.personaSlug]), [
+      ['assistant', 'marc-louvion'], ['assistant', 'julia-pintar'],
+    ]);
+    assert.deepEqual(requests[5].round, { respondents: ['marc-louvion', 'julia-pintar', 'david-park'], index: 2 });
     assert.ok(requests.every(r => r.participants.length === 3));
     assert.equal(history.filter(m => m.role === 'user').length, 4);
     assert.equal(new Set(costs).size, 6);
@@ -589,8 +598,8 @@ for (const fast of [false, true]) {
       assert.deepEqual(requests.map(r => r.slug), ['marc-louvion']);
       await session.send('Hey Marc and Alex, what do you think of this?');
       assert.deepEqual(requests.slice(1).map(r => r.slug), ['marc-louvion', 'alex-slater']);
-      assert.deepEqual(requests[2].messages, requests[1].messages);
-      assert.equal(requests[2].messages.at(-1)?.role, 'user');
+      assert.deepEqual(requests[2].messages.slice(0, -1), requests[1].messages);
+      assert.equal(requests[2].messages.at(-1)?.personaSlug, 'marc-louvion');
       const voices = fast ? env.sockets.filter(s => s.mode === 'tts').map(s => (s.sent[0].voice as { id: string }).id) : httpVoices;
       assert.deepEqual(voices, ['marc-louvion', 'marc-louvion', 'alex-slater']);
       await session.send('And what should I do next?');

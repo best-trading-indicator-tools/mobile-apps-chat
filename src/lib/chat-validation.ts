@@ -66,8 +66,14 @@ export function cleanMessages(raw: unknown, allowedFinalMentors: string[] = []):
       if(video) previous.video=video;
     } else turns.push({role:m.role,content,...(contextAppId?{contextAppId}:{}),...(appContext?{appContext}:{}),...(webLookup?{webLookup}:{}),...(m.personaSlug ? {personaSlug:m.personaSlug} : {}),...(images.length?{images}:{}),...(video?{video}:{})});
   }
-  const last = turns.at(-1);
-  const completedTeamTurn = last?.role === 'assistant' && !!last.personaSlug && allowedFinalMentors.includes(last.personaSlug);
-  if(!turns.length || turns[0].role!=='user' || (last?.role!=='user' && !completedTeamTurn)) throw new Error('The conversation must start and end with a user message.');
+  if (turns[0]?.role !== 'user') throw new Error('The conversation must start and end with a user message.');
+  // Within the current round, only completed earlier speakers in their requested order can be quoted.
+  const replies = turns.slice(turns.findLastIndex(turn => turn.role === 'user') + 1);
+  let previousSpeaker = -1;
+  for (const reply of replies) {
+    const index = allowedFinalMentors.indexOf(reply.personaSlug || '');
+    if (index <= previousSpeaker) throw new Error('The conversation must start and end with a user message.');
+    previousSpeaker = index;
+  }
   return turns;
 }

@@ -1,6 +1,7 @@
 import { cleanAnswerNotices } from './answer-errors';
 import type { CallReplyCost } from './voice-cost';
 import type { HistoryMessage } from './chat-history';
+import type { TeamRound } from './mentor-context';
 import type { ModeId } from './modes';
 import type { ProviderId } from './provider-catalog';
 import { cleanApplePolicyCheck } from './apple-policy-types';
@@ -53,6 +54,7 @@ type RoundOptions = {
   mode: ModeId;
   hybridSearch?: boolean;
   delivery?: 'voice';
+  voiceRound?: TeamRound;
   onCost?: (cost: CallReplyCost) => void;
   signal: AbortSignal;
   onReply: (slug: string, message: HistoryMessage) => void;
@@ -63,7 +65,7 @@ type RoundOptions = {
 };
 
 /** Share the brief and completed earlier opinions; the final text turn synthesizes the decision. */
-export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, hybridSearch = true, delivery, onCost, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
+export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, hybridSearch = true, delivery, voiceRound, onCost, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
   const history = originalHistory.slice();
   const searchAccess = typeof window !== 'undefined' && hybridSearch && !connection.free
     ? await refreshSearchAccess(connection, signal, request) : connection.searchAccess;
@@ -83,7 +85,7 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
     onReply(slug, reply);
     try {
       const messages = mentorRequestHistory(history);
-      const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch, ...(!delivery ? { round: { respondents, index } } : {}), ...(delivery ? { delivery } : {}), ...(connection.free ? { free: true } : {}) });
+      const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch, round: delivery ? voiceRound : { respondents, index }, ...(delivery ? { delivery } : {}), ...(connection.free ? { free: true } : {}) });
       if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new ReplyRequestError('This chat is too large. Start a new chat or use fewer pictures/videos.');
       const res = await request('/api/chat', {
         method: 'POST', signal, headers: { 'Content-Type': 'application/json', ...(connection.free ? {} : { Authorization: `Bearer ${connection.apiKey}` }),
@@ -135,7 +137,7 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
       }
       const completedReply: HistoryMessage = { ...reply, checking: false, repairing: false, thinkingSince: undefined, replyStatus: 'complete' };
       onReply(slug, completedReply);
-      // Calls retain their conversational delivery; written teams get the completed work to synthesize.
+      // A call schedules audio one speaker at a time and supplies earlier completed replies to its final speaker.
       if (!delivery) history.push(completedReply);
     } catch (error) {
       onReply(slug, { ...reply, checking: false, repairing: false, thinkingSince: undefined, replyStatus: signal.aborted ? 'stopped' : 'error',

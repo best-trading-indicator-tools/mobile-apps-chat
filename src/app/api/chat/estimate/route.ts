@@ -3,7 +3,7 @@ import { estimateVoiceReply, VOICE_PRICE_DATE, VOICE_PRICE_SOURCES } from '@/lib
 import { smallJson } from '@/lib/small-json';
 import { isProvider, PROVIDERS } from '@/lib/provider-catalog';
 import { cleanMessages } from '@/lib/chat-validation';
-import { mentorParticipants, mentorContext } from '@/lib/mentor-context';
+import { mentorParticipants, mentorContext, teamDeliveryContext } from '@/lib/mentor-context';
 import { buildChatPrompt } from '@/lib/chat-prompt';
 import { appleRulesApply } from '@/lib/apple-guidelines';
 import { getFounder } from '@/lib/founders';
@@ -25,12 +25,19 @@ export async function POST(request: Request) {
     const apple = { policy: snapshot, check: { status: 'fallback' as const, checkedAt: snapshot.fetchedAt, fetchedAt: snapshot.fetchedAt, sourceDate: snapshot.sourceDate } };
     // The provenance packet is already included in prompt.context for both calls.
     const reviewBytes = new TextEncoder().encode(ANSWER_REVIEW + REVIEW_TASK).length;
-    const rows = participants.map(slug => {
+    const rows = participants.map((slug, index) => {
       const founder = getFounder(slug)!;
       const prompt = buildChatPrompt(founder, messages, body.mode as string, participants, appleRulesApply(founder, messages) ? apple : null, (body.mediaCount as number) > 0, undefined, body.delivery === 'voice' ? 'voice' : undefined);
       const history = mentorContext(messages, slug, body.hostSlug as string);
-      const teamContextAllowance = body.delivery === 'voice' ? '' : ' '.repeat(Math.min(100000, participants.indexOf(slug) * 12000));
-      return { slug, name: founder.name, ...(body.delivery === 'voice' ? estimateVoiceReply(body.provider as string, body.model as string, prompt.persona, prompt.mode + prompt.context + JSON.stringify(history), (body.mediaCount as number) > 0) : estimateTextReply(body.provider as string, body.model as string, prompt.persona, prompt.mode + prompt.context + JSON.stringify(history) + teamContextAllowance, Date.now(), true, reviewBytes)) };
+      const input = prompt.mode + prompt.context + JSON.stringify(history);
+      if (body.delivery === 'voice') {
+        // The last speaker receives the earlier short replies. Their actual lengths are unknown at preview time.
+        const finalTurn = index > 0 && index === participants.length - 1
+          ? teamDeliveryContext(messages, { respondents: participants, index }, 'voice') + ' '.repeat(index * 600) : '';
+        return { slug, name: founder.name, ...estimateVoiceReply(body.provider as string, body.model as string, prompt.persona, input + finalTurn, (body.mediaCount as number) > 0) };
+      }
+      const teamContextAllowance = ' '.repeat(Math.min(100000, index * 12000));
+      return { slug, name: founder.name, ...estimateTextReply(body.provider as string, body.model as string, prompt.persona, input + teamContextAllowance, Date.now(), true, reviewBytes) };
     });
     return Response.json({ rows, ...totalCost(rows), model: body.model, mediaCount: body.mediaCount, checkedAt: body.delivery === 'voice' ? VOICE_PRICE_DATE : PRICE_CHECKED_AT, source: body.delivery === 'voice' ? VOICE_PRICE_SOURCES[body.provider] : PRICE_SOURCE }, { headers });
   } catch { return Response.json({ error: 'Could not estimate this request. Nothing has been sent to an AI provider.' }, { status: 400, headers }); }
