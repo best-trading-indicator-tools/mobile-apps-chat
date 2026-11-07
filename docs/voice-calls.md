@@ -14,7 +14,7 @@ Mute disables microphone tracks. Barge-in cancels the current reply and schedule
 
 ## Library images during calls
 
-When a visual example would help, the speaking mentor can choose one of the library images retrieved for that turn. The central transcript shows the original image alongside the live captions. Select the image for the full-size original, or use Source beside the mentor’s name to visit its publisher. The image stays with the mentor’s reply in the chat history. Selecting an image uses the existing reply request, and only the explanation goes to speech synthesis.
+When a visual example would help, the speaking mentor can choose one of the library images retrieved for that turn. The central transcript shows the original image alongside the live captions. Select an image to enlarge it within the call. Select it again to zoom, then scroll to inspect the details. Close or Escape returns to the call. On phones, History also opens images from earlier turns. Source beside the mentor’s name opens the publisher. The image stays with the mentor’s reply in the chat history. Selecting an image uses the existing reply request, and only the explanation goes to speech synthesis.
 
 ## Attachments during calls
 

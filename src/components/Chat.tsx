@@ -9,6 +9,7 @@ import Link from 'next/link';
 import { ChatSponsorPlacement } from './ChatSponsorPlacement';
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { MentorInviteDialog } from './MentorInviteDialog';
+import { ChatImageViewer, ImageZoom } from './ChatImageViewer';
 import { CallVisualCard, CallVisualSource } from './CallVisualCard';
 import { ReplyContent } from './ReplyContent';
 import { withoutEmDashes } from "@/lib/chat-markdown";
@@ -532,7 +533,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
     : appProfile ? [`What should I test next for ${appProfile.name}?`, ...founder.starters] : founder.starters;
 
   return (
-    <>
+    <ChatImageViewer>
       {referral && <MentorInviteDialog mentor={referral} alreadyJoined={referralJoined} full={referralFull}
         onClose={() => setReferral(null)} onInvite={() => {
           if (referralJoined || referralFull) return;
@@ -701,8 +702,10 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
             <input ref={fileRef} type="file" accept="image/png,image/jpeg,image/webp,video/mp4,video/quicktime,video/webm,.mov,.m4v" multiple className="hidden" aria-label="Choose pictures or video" onChange={e => { void addMedia(Array.from(e.target.files || [])); e.target.value = ""; }} />
             <div className="max-h-[40dvh] overflow-y-auto">
             {images.length > 0 && <><p className="mb-1 text-xs text-muted">{images.length} picture{images.length === 1 ? '' : 's'} attached · sent in this order</p><div className="mb-2 flex gap-2 overflow-x-auto px-1 py-2">{images.map((image, index) => <div key={image.id} className="relative shrink-0 rounded-xl border border-line bg-panel p-1">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={image.dataUrl} alt={image.name} className="h-20 w-20 rounded-lg object-contain" />
+              <ImageZoom src={image.dataUrl} label={image.name} className="block">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={image.dataUrl} alt={image.name} className="h-20 w-20 rounded-lg object-contain" />
+              </ImageZoom>
               <span className="absolute bottom-1 left-1 rounded bg-panel px-1.5 text-[10px] text-muted">{index + 1}</span>
               <button type="button" disabled={preparing || streaming} aria-label={`Remove ${image.name}`} onClick={() => setImages(current => current.filter(i => i.id !== image.id))} className="absolute -right-1 -top-1 grid h-6 w-6 place-items-center rounded-full bg-white text-black disabled:opacity-40">×</button>
             </div>)}</div></>}
@@ -841,7 +844,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
       <aside id="persona-dossier" aria-label="Persona details" className={dossierExpanded ? "hidden xl:block w-[300px] shrink-0 overflow-y-auto scrollbar-none border-l border-line bg-bg-2 p-6" : "hidden"}>
         <Dossier founder={founder} onClose={() => { dossierToggleRef.current?.focus(); setDossierExpanded(false); }} />
       </aside>
-    </>
+    </ChatImageViewer>
   );
 }
 
@@ -910,10 +913,10 @@ function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetr
       <div className="rise">
         <div className="flex justify-end">
         <div className="max-w-[85%] whitespace-pre-wrap rounded-2xl border border-line bg-bg-2 px-4 py-3 text-[15px] leading-relaxed">
-          {msg.images?.length ? <div className="mb-2 flex flex-wrap gap-2">{msg.images.map(image => <a key={image.id} href={image.dataUrl} download={image.name} aria-label={`Download ${image.name}`}>
+          {msg.images?.length ? <div className="mb-2 flex flex-wrap gap-2">{msg.images.map(image => <ImageZoom key={image.id} src={image.dataUrl} download={image.name} label={image.name}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={image.dataUrl} alt={image.name} className="max-h-64 max-w-full w-36 rounded-xl object-contain bg-bg" />
-          </a>)}</div> : msg.imageNames?.length ? <p className="mb-2 text-xs text-muted">{msg.imageNames.length} earlier screenshot(s). Reattach to include them in this conversation.</p> : null}
+          </ImageZoom>)}</div> : msg.imageNames?.length ? <p className="mb-2 text-xs text-muted">{msg.imageNames.length} earlier screenshot(s). Reattach to include them in this conversation.</p> : null}
           {msg.video ? <div className="mb-3">
             {msg.video.previewUrl && <VideoPlayer src={msg.video.previewUrl} audioSrc={msg.video.audioPreviewUrl} label={`Attached video ${msg.video.name}`} className="mb-2 max-h-64 max-w-full rounded-xl" />}
             <p className="text-xs text-muted">{msg.video.name} · {msg.video.times.length} sampled frames · {msg.video.transcript ? "speech transcript included" : msg.video.audio?.speech === 'not-detected' ? "no speech detected" : "no transcript"}{msg.video.audio?.listening ? " · listening notes included" : msg.video.audio?.metrics ? " · audio level checks included" : ""}</p>

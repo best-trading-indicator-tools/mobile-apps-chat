@@ -1,5 +1,6 @@
 'use client';
 
+import { ImageZoom } from './ChatImageViewer';
 import { useEffect, useRef, useState } from 'react';
 import { formatMonthlyRevenue, type Founder } from '@/lib/founders';
 import type { ModeId } from '@/lib/modes';
@@ -75,7 +76,7 @@ function ShareDialog({ founder, text, mode, app, onClose }: Props & { onClose: (
     shared('x');
   }
 
-  return <dialog ref={dialog} onClose={onClose} onClick={event => { if (event.target === dialog.current) onClose(); }} aria-labelledby="share-card-title"
+  return <dialog ref={dialog} onClose={event => { if (!event.currentTarget.open) onClose(); }} onClick={event => { if (event.target === dialog.current) onClose(); }} aria-labelledby="share-card-title"
     className="m-auto w-[min(560px,calc(100vw-32px))] rounded-3xl border border-line-strong bg-panel p-0 text-text backdrop:bg-black">
     <div className="flex max-h-[calc(100dvh-32px)] flex-col gap-4 overflow-y-auto p-5 sm:p-6">
       <div className="flex items-center justify-between gap-3">
@@ -87,8 +88,11 @@ function ShareDialog({ founder, text, mode, app, onClose }: Props & { onClose: (
           className={`rounded-full border px-3.5 py-1.5 text-xs font-medium ${format === option ? 'border-sauce bg-sauce-soft text-text' : 'border-line bg-bg text-muted hover:text-text'}`}>{SHARE_SIZES[option].label}</button>)}
       </div>
       <div className="grid place-items-center rounded-2xl border border-line bg-bg p-3">
-        {image ? /* eslint-disable-next-line @next/next/no-img-element */
-          <img src={image.url} alt={`Share card: ${founder.name}'s AI says “${quote}”`} className={`h-auto rounded-xl ${format === 'story' ? 'max-h-[52dvh] w-auto' : 'max-h-[52dvh] w-auto'}`} />
+        {image ?
+          <ImageZoom src={image.url} label={`Share card for ${founder.name}`} className="block max-w-full">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={image.url} alt={`Share card: ${founder.name}'s AI says “${quote}”`} className="h-auto max-h-[52dvh] w-auto rounded-xl" />
+          </ImageZoom>
           : <p className="py-24 text-sm text-muted" role="status">Making your card…</p>}
       </div>
       {app?.name && <label className="flex items-center gap-2 text-xs text-muted"><input type="checkbox" checked={withApp} onChange={event => setWithApp(event.target.checked)} className="h-4 w-4 accent-orange-500" />Show “{app.name}” on the card</label>}
@@ -104,7 +108,7 @@ function ShareDialog({ founder, text, mode, app, onClose }: Props & { onClose: (
   </dialog>;
 }
 
-const COLORS = { bg: '#07070a', text: '#f5f5f4', muted: '#a8a29e', dim: '#78716c', sauce: '#ff6a2b', line: '#32323a' };
+const COLORS = { bg: '#07070a', text: '#f5f5f4', muted: '#a8a29e', sauce: '#ff6a2b' };
 
 function cssFont(variable: string, fallback: string) {
   const value = getComputedStyle(document.documentElement).getPropertyValue(variable).trim();
@@ -198,13 +202,13 @@ async function drawCard({ founder, quote, mode, app, format }: { founder: Founde
   nameLines.forEach((line, index) => ctx.fillText(line, textX, avatarY + 8 + index * 58));
   ctx.fillStyle = COLORS.muted;
   ctx.font = `400 30px ${sans}`;
-  const detail = founder.mrr ? `${founder.headline} · ${formatMonthlyRevenue(founder.mrr)}/mo claimed` : founder.headline;
-  wrap(ctx, detail, textWidth).slice(0, 2).forEach((line, index) => ctx.fillText(line, textX, avatarY + 18 + nameLines.length * 58 + index * 38));
+  const headline = founder.mrr ? `${founder.headline} · ${formatMonthlyRevenue(founder.mrr)}/mo claimed` : founder.headline;
+  wrap(ctx, `AI simulation · ${headline}`, textWidth).slice(0, 2).forEach((line, index) => ctx.fillText(line, textX, avatarY + 18 + nameLines.length * 58 + index * 38));
 
   // The quote takes the largest size that fits its area.
-  const footerTop = height - (format === 'story' ? 360 : 250);
   const appBlock = app?.name ? 120 : 0;
-  const quoteTop = avatarY + avatarSize + (format === 'story' ? 150 : 90), quoteBottom = footerTop - 60 - appBlock;
+  const appY = avatarY + avatarSize + (format === 'story' ? 150 : 90);
+  const quoteTop = appY + appBlock, quoteBottom = height - (format === 'story' ? 200 : pad);
   let size = format === 'story' ? 96 : 84, lines: string[] = [];
   for (; size >= 44; size -= 4) {
     ctx.font = `italic 400 ${size}px ${serif}`;
@@ -221,24 +225,11 @@ async function drawCard({ founder, quote, mode, app, format }: { founder: Founde
   lines.forEach((line, index) => ctx.fillText(line, pad, quoteY + size * 0.6 + index * lineHeight));
 
   if (app?.name) {
-    const appY = quoteBottom + 30;
     if (icon) roundedImage(ctx, icon, pad, appY, 72, 18);
     ctx.fillStyle = COLORS.muted;
     ctx.font = `500 32px ${sans}`;
     ctx.fillText(`on ${app.name}`, pad + (icon ? 96 : 0), appY + 18);
   }
-
-  ctx.fillStyle = COLORS.line;
-  ctx.fillRect(pad, footerTop, inner, 2);
-  ctx.fillStyle = COLORS.text;
-  ctx.font = `700 46px ${sans}`;
-  ctx.fillText('gimmethesauce.com', pad, footerTop + 44);
-  ctx.fillStyle = COLORS.sauce;
-  ctx.font = `500 32px ${sans}`;
-  ctx.fillText(mode === 'roast' ? 'Get your product roasted free 🌶️' : 'Ask the founders who print', pad, footerTop + 108);
-  ctx.fillStyle = COLORS.dim;
-  ctx.font = `400 22px ${sans}`;
-  ctx.fillText(`AI persona built from public posts and interviews. Not the real ${founder.name}.`, pad, height - (format === 'story' ? 150 : 72));
 
   return new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
 }

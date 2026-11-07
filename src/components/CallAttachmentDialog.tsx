@@ -1,5 +1,6 @@
 'use client';
 
+import { ImageZoom } from './ChatImageViewer';
 import { useEffect, useRef, useState } from 'react';
 import type { HistoryMessage } from '@/lib/chat-history';
 import type { AppProfile } from '@/lib/app-profile';
@@ -92,8 +93,10 @@ export function CallAttachmentDialog({ history, appProfile, connection, initialT
     </button>
     <p className="mt-2 text-xs leading-relaxed text-zinc-400">PNG, JPEG, WebP · 15 MB each<br />One MP4, MOV or WebM · up to 5 min / 250 MB</p>
     {images.length > 0 && <div className="mt-5"><p className="text-xs text-zinc-400">{images.length} picture{images.length === 1 ? '' : 's'} · sent in this order</p><div className="flex gap-3 overflow-x-auto py-3 pr-2">{images.map((image, index) => <div key={image.id} className="relative shrink-0 rounded-xl border border-[#35353c] bg-[#151517] p-1">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={image.dataUrl} alt={image.name} className="h-24 w-24 rounded-lg object-contain" />
+      <ImageZoom src={image.dataUrl} label={image.name} className="block">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={image.dataUrl} alt={image.name} className="h-24 w-24 rounded-lg object-contain" />
+      </ImageZoom>
       <span className="absolute bottom-1 left-1 rounded bg-[#111113] px-1.5 text-xs">{index + 1}</span>
       <button type="button" disabled={busy} aria-label={`Remove ${image.name}`} onClick={() => setImages(current => current.filter(item => item.id !== image.id))} className="absolute -right-2 -top-2 grid h-8 w-8 place-items-center rounded-full border border-[#424249] bg-[#222225] text-white disabled:opacity-40"><CallIcon name="close" size={14} /></button>
     </div>)}</div></div>}

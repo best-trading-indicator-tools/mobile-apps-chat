@@ -1,5 +1,6 @@
 'use client';
 
+import { ImageZoom } from './ChatImageViewer';
 import { useEffect, useRef, useState } from 'react';
 import { xPostReference } from '@/lib/reply-visuals';
 import type { SourcePost, SourcePostMedia } from '@/lib/source-post';
@@ -14,11 +15,11 @@ function PostMedia({ media }: { media: SourcePostMedia[] }) {
       : item.type === 'video' ? <video key={item.url} src={item.url} controls playsInline preload="none" poster={item.poster}
         width={item.width} height={item.height} aria-label={item.alt} onError={() => setFailed(true)}>
         Your browser couldn’t play this video.
-      </video> : <>
+      </video> : <ImageZoom src={item.url} label={item.alt} className="block w-full">
         {/* Public source-host images, not downloaded or rehosted. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img key={item.url} src={item.url} alt={item.alt} width={item.width} height={item.height} loading="lazy" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
-      </>}
+      </ImageZoom>}
     {media.length > 1 && <div className="reply-post-gallery" aria-label="Post attachments">
       <button type="button" disabled={index === 0} onClick={() => { setIndex(index - 1); setFailed(false); }} aria-label="Previous attachment">←</button>
       <span aria-live="polite">{index + 1} of {media.length}</span>
@@ -37,7 +38,7 @@ export function XPostCard({ url, label, anchorId }: { url: string; label: string
   useEffect(() => {
     const card = cardRef.current;
     if (!card) return;
-    if (typeof IntersectionObserver === 'undefined') { setVisible(true); return; }
+    if (typeof IntersectionObserver === 'undefined') return;
     const observer = new IntersectionObserver(entries => {
       if (entries.some(entry => entry.isIntersecting)) { setVisible(true); observer.disconnect(); }
     }, { rootMargin: '300px' });
@@ -45,7 +46,7 @@ export function XPostCard({ url, label, anchorId }: { url: string; label: string
     return () => observer.disconnect();
   }, []);
   useEffect(() => {
-    if (!visible || !id) return;
+    if (!id || (!visible && typeof IntersectionObserver !== 'undefined')) return;
     const controller = new AbortController();
     fetch(`/api/source-post/${id}`, { credentials: 'omit', referrerPolicy: 'no-referrer', signal: controller.signal })
       .then(async response => {

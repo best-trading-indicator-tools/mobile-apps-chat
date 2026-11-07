@@ -1,4 +1,5 @@
 "use client";
+import { ImageZoom } from './ChatImageViewer';
 import { useState } from 'react';
 import type { CallVisual } from '@/lib/call-visual';
 
@@ -6,14 +7,14 @@ export function CallVisualCard({ visual, featured = false }: { visual: CallVisua
   const [failedUrl, setFailedUrl] = useState('');
   const path = new URL(visual.url).pathname;
   return <figure aria-label={visual.title} className={`mx-auto w-full text-left ${featured ? 'flex min-h-0 max-h-[22rem] max-w-[480px] flex-1 flex-col' : 'mt-3 max-w-lg'}`}>
-    <a href={path} target="_blank" rel="noreferrer" aria-label={`Open full-size image: ${visual.title}`}
+    <ImageZoom src={path} label={visual.title}
       className={`block overflow-hidden rounded-lg text-center focus-visible:outline-offset-[-2px] ${featured ? 'min-h-0 flex-1' : ''}`}>
-      {failedUrl === visual.url ? <span className="block p-3 text-sm text-muted">Image unavailable · Open original ↗</span> : (
+      {failedUrl === visual.url ? <span className="block p-3 text-sm text-muted">Image unavailable</span> : (
         // eslint-disable-next-line @next/next/no-img-element
         <img src={path} alt={visual.caption || visual.title} onError={() => setFailedUrl(visual.url)}
           className={`mx-auto w-full object-contain ${featured ? 'h-full' : 'max-h-56'}`} />
       )}
-    </a>
+    </ImageZoom>
   </figure>;
 }
 

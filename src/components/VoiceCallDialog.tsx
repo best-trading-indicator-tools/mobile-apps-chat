@@ -9,6 +9,7 @@ import { activeConnection, useSettings, writeSettings } from './settings-store';
 import { FishVoiceSetup } from './FishVoiceSetup';
 import { captionChars, MentorCall, type CallState, type CallTiming, type SpokenReply } from '@/lib/voice-call';
 import { trapDialogFocus } from './dialog-focus';
+import { ImageZoom } from './ChatImageViewer';
 import { CallVisualCard, CallVisualSource } from './CallVisualCard';
 import { CallIcon } from './CallIcon';
 import { spokenText, VOICE_SPEEDS } from '@/lib/voice';
@@ -34,6 +35,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   const [recipient, setRecipient] = useState<CallRecipient>('auto');
   const [state, setState] = useState<CallState | 'idle'>('idle'), [detail, setDetail] = useState('');
   const [setup, setSetup] = useState(true), [captions, setCaptions] = useState(true), [muted, setMuted] = useState(false), [paused, setPaused] = useState(false);
+  const [mobileHistory, setMobileHistory] = useState(false);
   const [draft, setDraft] = useState('');
   const [replyCosts, setReplyCosts] = useState<Record<string, CallReplyCost>>({});
   const [asrSeconds, setAsrSeconds] = useState(0);
@@ -153,7 +155,9 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
         <div><p className="text-[13px] font-medium">Voice call</p><p className="mt-0.5 text-[11px] text-[#85858f]">{people.length > 1 ? `${people.length} AI mentors · group call` : `${founder.name} · AI mentor`}</p></div>
       </div>
       <div className="flex items-center gap-1 sm:gap-2">
-        <button onClick={() => setCaptions(!captions)} aria-label="Toggle call transcript" aria-pressed={captions} title="Transcript" className={`flex h-9 items-center gap-2 rounded-lg px-2.5 text-xs transition-colors hover:bg-[#222225] ${captions ? 'bg-[#202023] text-[#e4e4e7]' : 'bg-[#0c0c0e] text-[#a1a1aa]'}`}><CallIcon name="captions" size={17} /><span className="hidden sm:inline">Transcript</span></button>
+        {!setup && messages.length > 0 && <button type="button" aria-label="Call transcript history" aria-pressed={mobileHistory} onClick={() => { setMobileHistory(!mobileHistory); setCaptions(true); }}
+          className="h-9 rounded-lg px-2 text-xs text-zinc-300 hover:bg-[#222225] lg:hidden">{mobileHistory ? 'Back to call' : 'History'}</button>}
+        <button onClick={() => { setCaptions(!captions); setMobileHistory(false); }} aria-label="Toggle call transcript" aria-pressed={captions} title="Transcript" className={`flex h-9 items-center gap-2 rounded-lg px-2.5 text-xs transition-colors hover:bg-[#222225] ${captions ? 'bg-[#202023] text-[#e4e4e7]' : 'bg-[#0c0c0e] text-[#a1a1aa]'}`}><CallIcon name="captions" size={17} /><span className="hidden sm:inline">Transcript</span></button>
         {!active && <button onClick={() => setSetup(!setup)} aria-label="Call settings" aria-pressed={setup} title="Call settings" className="grid h-9 w-9 place-items-center rounded-lg bg-[#0c0c0e] text-[#a1a1aa] transition-colors hover:bg-[#222225] hover:text-white"><CallIcon name="settings" size={17} /></button>}
         <button onClick={close} aria-label={active ? 'End call and close' : 'Close call'} className="ml-1 grid h-9 w-9 place-items-center rounded-lg bg-[#0c0c0e] text-[#a1a1aa] transition-colors hover:bg-[#222225] hover:text-white"><CallIcon name="close" size={18} /></button>
       </div>
@@ -170,7 +174,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
       {nextReplyNote && <p role="status" className="w-full text-[11px] text-zinc-500">Changes apply from the next reply.</p>}
     </div>
     <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
-      <main className={`${setup ? 'hidden' : 'flex'} min-h-0 min-w-0 flex-1 flex-col`}>
+      <main className={`${setup ? 'hidden' : mobileHistory ? 'hidden lg:flex' : 'flex'} min-h-0 min-w-0 flex-1 flex-col`}>
         <div className={`flex min-h-0 flex-1 flex-col items-center justify-center-safe overflow-y-auto px-6 ${activeVisual ? 'gap-3 py-3' : 'py-5 sm:py-8'}`}>
           <div className={`flex min-h-8 max-w-full shrink-0 items-center gap-2.5 rounded-full border border-[#29292e] bg-[#151517] px-3.5 py-1.5 ${activeVisual ? '' : 'mb-4 sm:mb-9'}`}>
             {activeVisual && <><Avatar src={featured.avatar} name={featured.name} size={22} /><span className="truncate text-xs font-medium">{featured.name}</span><CallVisualSource visual={activeVisual} /></>}
@@ -233,14 +237,14 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
       {setup ? <aside aria-label="Voice call setup" className="mx-auto mb-5 min-h-0 w-[calc(100%-24px)] max-w-[560px] overflow-y-auto rounded-2xl border border-[#29292e] bg-[#111113] p-5 text-text sm:mb-8 sm:p-8">
         <FishVoiceSetup founder={founder} participants={people} history={messages} mode={mode} appProfile={appProfile} onStart={start} onCancel={close} />
       </aside>
-        : captions && <aside className="mb-5 mr-5 hidden w-[320px] shrink-0 flex-col rounded-2xl border border-[#29292e] bg-[#111113] lg:flex" aria-label="Call transcript">
+        : captions && <aside className={`mb-5 min-h-0 flex-col rounded-2xl border border-[#29292e] bg-[#111113] lg:mr-5 lg:flex lg:w-[320px] lg:flex-none ${mobileHistory ? 'mx-4 flex flex-1 lg:ml-0' : 'hidden'}`} aria-label="Call transcript">
           <div className="flex items-center justify-between border-b border-[#242428] px-5 py-5"><div><h3 className="text-[13px] font-medium">Transcript</h3><p className="mt-1 text-[11px] text-[#85858f]">Saved to this chat</p></div><span className="text-[#85858f]"><CallIcon name="captions" size={17} /></span></div>
           <div ref={scroll} className="min-h-0 flex-1 space-y-7 overflow-y-auto p-5">{messages.length ? messages.map((message, i) => <div key={i}>
             <p className="mb-2 text-[11px] font-medium text-[#85858f]">{speaker(message)}{message.replyStatus === 'stopped' ? ' · interrupted' : message.replyStatus === 'error' ? ' · incomplete' : ''}{message.role === 'assistant' && message.callVisual && <CallVisualSource visual={message.callVisual} />}</p>
-            {message.images?.length ? <div className="mb-2 flex gap-2 overflow-x-auto">{message.images.map(image => <a key={image.id} href={image.dataUrl} download={image.name} aria-label={`Download ${image.name}`} className="shrink-0">
+            {message.images?.length ? <div className="mb-2 flex gap-2 overflow-x-auto">{message.images.map(image => <ImageZoom key={image.id} src={image.dataUrl} download={image.name} label={image.name} className="shrink-0">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={image.dataUrl} alt={image.name} className="h-20 w-20 rounded-lg border border-[#35353c] bg-[#151517] object-contain" />
-            </a>)}</div> : message.imageNames?.length ? <p className="mb-2 text-xs text-zinc-400">Earlier pictures need reattaching to review again.</p> : null}
+            </ImageZoom>)}</div> : message.imageNames?.length ? <p className="mb-2 text-xs text-zinc-400">Earlier pictures need reattaching to review again.</p> : null}
             {message.video && <div className="mb-2 rounded-xl border border-[#35353c] bg-[#151517] p-3"><p className="break-words text-xs text-zinc-200">{message.video.name} · {videoTime(message.video.duration)}</p><p className="mt-1 text-xs leading-relaxed text-zinc-400">{message.video.times.length} sampled frames{message.video.transcript ? ' · transcript included' : ' · no transcript'}</p></div>}
             {message.videoName && !message.video && <p className="mb-2 break-words text-xs text-zinc-400">Earlier video: {message.videoName}. Reattach to review again.</p>}
             <p className={`whitespace-pre-wrap text-[13px] leading-[1.8] ${message.role === 'user' ? 'rounded-xl bg-[#202023] px-3.5 py-2.5 text-[#e4e4e7]' : 'text-[#c4c4cc]'}`}>{message.role === 'assistant' ? <LinkedText text={splitReply(message.content).text || '…'} /> : message.content || '…'}</p>

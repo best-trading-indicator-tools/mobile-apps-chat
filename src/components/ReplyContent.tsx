@@ -1,5 +1,6 @@
 'use client';
 
+import { ImageZoom } from './ChatImageViewer';
 import { useId, useMemo, useState } from 'react';
 import ReactMarkdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
@@ -61,10 +62,10 @@ function ImageCard({ url, label }: { url: string; label: string }) {
   const safe = publicMediaUrl(url);
   if (!safe) return null;
   return <figure className="reply-media" aria-label={label}>
-    {!failed ? <a href={safe} target="_blank" rel="noreferrer" className="reply-image-link">
+    {!failed ? <ImageZoom src={safe} label={label} className="reply-image-link w-full">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img className="reply-reference-image" src={safe} alt={label} loading="lazy" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
-    </a> : <p className="reply-image-error" role="status">The source couldn’t deliver this image. <a href={safe} target="_blank" rel="noreferrer">Open original ↗</a></p>}
+    </ImageZoom> : <p className="reply-image-error" role="status">The source couldn’t deliver this image. <a href={safe} target="_blank" rel="noreferrer">Open original ↗</a></p>}
   </figure>;
 }
 
