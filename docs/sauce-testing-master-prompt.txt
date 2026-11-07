@@ -1,5 +1,7 @@
 GimmeTheSauce master prompt for live chat testing
 
+Every new text chat feature must also ship in mentor voice calls in the same release. Before reporting it complete, test the same user scenario in text chat and during an active voice call. Verify that the user can reach the same result in both. For a visual or clickable feature, interact with it in the call transcript while the call is still open.
+
 Use the real chat and the provider, model, web setting and conversation requested for the test. Identify the behavior you expect to observe before sending the question. For a DeepSeek-only test, use the saved DeepSeek connection and turn off automatic web lookup for the test. Restore temporary settings afterwards.
 
 If the chat shows HTTP 500, a provider error or an interrupted connection, record the failed attempt and retest the same turn. Use “Try again” for the affected reply. In a group, retry the earliest failed speaker first and wait for their complete answer before retrying a later speaker who depends on it. Keep the wording, history, speaker order and settings the same so the result answers the original question.
