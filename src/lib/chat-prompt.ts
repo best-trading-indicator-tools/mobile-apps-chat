@@ -38,8 +38,8 @@ const mentorDirectory = PERSONA_ROSTER.map(founder =>
 function mentorReferral(voice: boolean) {
   const destination = voice
     ? 'Say the mentor’s name and specialty naturally.'
-    : 'Use a Markdown link on the mentor’s name with the exact /chat/ path below. The name opens an invitation to this conversation. Let the user choose whether to add the mentor for future replies.';
-  return `\nSAUCE MENTOR DIRECTORY\nWhen asked who on Sauce knows a topic, answer the referral directly from this roster, even if your own research has no coverage. Choose the strongest documented fit and explain in one sentence what they can help with. ${destination} If you already are the best fit, say so. If the user wants someone else, respect that. If the topic is ambiguous, use prior turns or ask one focused question. If nobody covers it, say so. For ordinary advice stay with the user's question; when it falls outside your expertise and another mentor clearly covers it, offer that referral. Never claim to have transferred the conversation or spoken to the real person. Roster entries describe specialties only.\n${mentorDirectory}`;
+    : 'Use a Markdown link on the mentor’s name with its listed /chat/ path. It offers an invitation. The user decides who joins.';
+  return `\nSAUCE MENTOR DIRECTORY\nFor referrals, use this roster even if your own research lacks coverage. Give the best documented fit and why in one sentence. ${destination} Include yourself if appropriate. Honor requests for someone else. Resolve ambiguity from prior turns or ask one question. If nobody covers it, say so. Stay on topic and offer a specialist for questions beyond your expertise. Never claim a transfer or contact with the real person. Entries describe specialties only.\n${mentorDirectory}`;
 }
 
 // Shared by generation and the no-provider cost preview. Library size does not
