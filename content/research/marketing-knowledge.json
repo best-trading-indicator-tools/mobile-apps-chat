@@ -12209,5 +12209,45 @@
     "application": "Sauce proposal: for a channel that serves a software business, compare the top videos by watch time with the ones that bring qualified signups. If the lists differ, pick a sequel from the list that matches the channel’s goal.",
     "limits": "The time blocks are his planning heuristics. You need working attribution to rank videos by leads. Neither ranking alone shows why a video performed well.",
     "visuals": []
+  },
+  {
+    "id": "think-media-ruslan-repair-upload",
+    "title": "Ruslan KD on whether to revisit a low-ranked YouTube upload",
+    "url": "https://www.youtube.com/watch?v=wvCEyy3odI8",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-11-05",
+    "checkedAt": "2026-11-07",
+    "topics": [
+      "YouTube",
+      "10 out of 10",
+      "underperforming video",
+      "low-ranked upload",
+      "retention dip",
+      "change thumbnail",
+      "slow podcast",
+      "passion project"
+    ],
+    "summary": "Ruslan describes two reasons an upload can rank near the bottom of a channel’s recent videos. He interviewed a friend who works on electrical lines because he wanted viewers to see a career path they might never have considered. He expected a smaller audience and still valued the interview. When his team expects an episode to reach its usual viewers, he checks the title and thumbnail, then inspects the retention curve for a section that took too long to reach the point. He also describes a podcast that started slowly and gained viewers later. He considers the strength of the underlying video and the team’s available time before spending another day on it.",
+    "author": "Ruslan KD, guest on Think Media Podcast",
+    "attribution": "background",
+    "activationTopics": [
+      "Ruslan"
+    ],
+    "activationPhrases": [
+      "10 out of 10",
+      "change the thumbnail",
+      "worst of my last ten",
+      "underperforming youtube video",
+      "underperforming upload",
+      "retention dip",
+      "low-ranked upload",
+      "low performing youtube video",
+      "repackage a youtube video"
+    ],
+    "coverage": "Original English captions checked at 00:22–02:30 for the speakers and 22:10–26:10 for the decision. Publisher show notes link to guest Ruslan KD. The full interview runs 35:27.",
+    "application": "Sauce proposal: write down what this upload was supposed to accomplish. For a reach video, use impression click-through rate to investigate packaging and retention to locate a specific section. Change one thing and compare comparable traffic sources and time windows. For a mission-led interview, check whether intended viewers found it useful.",
+    "limits": "Ruslan reports movement in his channel’s relative ranking. No raw analytics or controlled test establishes that a thumbnail caused the improvement. His team capacity and faith-oriented audience limit the transferability of the example.",
+    "visuals": []
   }
 ]

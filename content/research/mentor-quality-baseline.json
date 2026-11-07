@@ -1666,6 +1666,14 @@
         "question": "My YouTube channel has plateaued. Which YouTube Studio videos deserve a sequel?",
         "guidance": "Compare the leaders by views, watch time and the business outcome before choosing a sequel.",
         "answerBoundary": "The advice belongs to Nathan Eswine. A ranking by leads requires actual attribution."
+      },
+      {
+        "sourceId": "think-media-ruslan-repair-upload",
+        "sourceUrl": "https://www.youtube.com/watch?v=wvCEyy3odI8",
+        "sourceTitle": "Ruslan KD on whether to revisit a low-ranked YouTube upload",
+        "question": "My latest YouTube upload ranks 10 out of 10. Should I change the thumbnail or move on?",
+        "guidance": "Check the upload’s original purpose first. If broad reach mattered, inspect packaging and the actual retention dip, then decide if a revision warrants the team’s time.",
+        "answerBoundary": "Ruslan KD reports his channel’s experience. A slow start or relative rank alone cannot identify a bad thumbnail or predict lifetime performance."
       }
     ]
   },
@@ -4441,9 +4449,9 @@
     {
       "slug": "sean-cannell",
       "reviewedAt": "2026-11-07",
-      "reviewBasis": "Selected timestamped original English YouTube captions from Sean’s solo book lesson and keynote. The uploaded videos, channel identity and cited author were matched separately.",
+      "reviewBasis": "Four solo YouTube sources. Selected original English captions from the community lesson, keynote and buyer-question lesson, plus the full goal-setting Short, its publisher attribution and sampled presenter frames.",
       "gaps": [
-        "These two talks describe Sean’s reported decisions. The wider channel has multiple speakers, and neither talk supplies controlled growth or revenue evidence."
+        "The four sources describe public teaching and Sean’s examples. They supply no controlled growth or revenue result. Other Think Media presenters and guests have their own attribution in shared YouTube knowledge."
       ],
       "decisions": [
         {
@@ -4461,6 +4469,22 @@
           "question": "Should I launch a second YouTube channel while I still edit every video myself?",
           "guidance": "Keep one channel focused while you learn which videos earn a return visit. Once production limits a format with traction, delegate one repeatable task with a clear brief.",
           "answerBoundary": "Sean’s four early channels describe his experience. His later team size gives no hiring threshold or guarantee for another creator."
+        },
+        {
+          "sourceId": "sean-youtube-stretch-sprint-step",
+          "sourceUrl": "https://www.youtube.com/watch?v=w7CZ8HyRNBo",
+          "sourceTitle": "Sean Cannell on turning a subscriber goal into a two-week sprint",
+          "question": "My goal is 100,000 YouTube subscribers. What should I actually work on in the next two weeks?",
+          "guidance": "Turn a subscriber target into a two-week deliverable and one daily action the creator controls. Ask what could be finished this sprint even if the subscriber count stays flat.",
+          "answerBoundary": "Credit Todd Henry for the goal framework and Sean for the YouTube application. The subscriber example is an ambition, with no predicted timeline."
+        },
+        {
+          "sourceId": "sean-youtube-buyer-question-search",
+          "sourceUrl": "https://www.youtube.com/watch?v=nnjVrqd0t4I",
+          "sourceTitle": "Sean Cannell on turning buyer questions into searchable YouTube comparisons",
+          "question": "How do I make a YouTube comparison video that answers the questions buyers ask AI search?",
+          "guidance": "Pick one buying decision, demonstrate the tradeoff with first-hand evidence, then give the buyer’s follow-up questions their own named chapters.",
+          "answerBoundary": "Sean proposes a discoverability experiment. Model mentions and linked citations can change between runs, and neither is a qualified lead."
         }
       ]
     }

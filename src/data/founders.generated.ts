@@ -32156,6 +32156,16 @@ export const FOUNDERS: Founder[] = [
         "title": "Sean Cannell on choosing one channel and delegating production",
         "url": "https://www.youtube.com/watch?v=mCk41eTXdmo",
         "type": "youtube"
+      },
+      {
+        "title": "Sean Cannell on turning a subscriber goal into a two-week sprint",
+        "url": "https://www.youtube.com/watch?v=w7CZ8HyRNBo",
+        "type": "youtube"
+      },
+      {
+        "title": "Sean Cannell on turning buyer questions into searchable YouTube comparisons",
+        "url": "https://www.youtube.com/watch?v=nnjVrqd0t4I",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -32199,6 +32209,45 @@ export const FOUNDERS: Founder[] = [
           "opportunity cost",
           "revenue",
           "creator"
+        ]
+      },
+      {
+        "id": "sean-youtube-stretch-sprint-step",
+        "title": "Sean Cannell on turning a subscriber goal into a two-week sprint",
+        "url": "https://www.youtube.com/watch?v=w7CZ8HyRNBo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-11-02",
+        "topics": [
+          "YouTube channel",
+          "subscriber goal",
+          "stretch goal",
+          "two-week sprint",
+          "daily habit",
+          "step goals",
+          "Todd Henry",
+          "creator"
+        ]
+      },
+      {
+        "id": "sean-youtube-buyer-question-search",
+        "title": "Sean Cannell on turning buyer questions into searchable YouTube comparisons",
+        "url": "https://www.youtube.com/watch?v=nnjVrqd0t4I",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-10-30",
+        "topics": [
+          "YouTube",
+          "AI search",
+          "buyer questions",
+          "comparison video",
+          "FAQ chapters",
+          "video descriptions",
+          "AI citations",
+          "case study",
+          "ai"
         ]
       }
     ]
