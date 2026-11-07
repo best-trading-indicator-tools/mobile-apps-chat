@@ -35,7 +35,7 @@ for (const provider of ['deepseek', 'openai', 'grok', 'anthropic', 'gemini'] as 
     };
     for await (const text of streamCheckedChat(provider, req, { stream })) output.push(text);
     assert.deepEqual(output, ['Usage rose, but benefit is not yet established. Check retention next.']);
-    assert.equal(calls.length, 2); assert.equal(calls[1].fastJson, false); assert.equal(calls[1].jsonOutput, true); assert.equal(calls[1].reviewReasoning, true); assert.equal(calls[1].maxOutputTokens, 8000);
+    assert.equal(calls.length, 2); assert.equal(calls[1].fastJson, false); assert.equal(calls[1].jsonOutput, true); assert.equal(calls[1].boundedReasoning, true); assert.equal(calls[1].maxOutputTokens, 8000);
     assert.doesNotMatch(output[0], /issues|replacement|observation does not/);
   });
 }
@@ -59,7 +59,7 @@ test('invalid audit gets one same-model concise regeneration, never the unchecke
     if (recovered) { await run(); assert.deepEqual(output, ['A possibility to check.']); }
     else { await assert.rejects(run, e => e instanceof AnswerGenerationError && e.kind === 'empty'); assert.deepEqual(output, []); }
     assert.equal(calls.length, 3); assert.match(calls[2].messages.at(-1)!.content, /^CONCISE_RECOVERY_INPUT/);
-    assert.equal(calls[2].model, req.model); assert.equal(calls[2].maxOutputTokens, 2200);
+    assert.equal(calls[2].model, req.model); assert.equal(calls[2].maxOutputTokens, 6000);
   }
 });
 

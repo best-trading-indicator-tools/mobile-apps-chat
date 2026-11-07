@@ -269,7 +269,7 @@ test('a stage timeout preserves a same-model recovery and never releases the par
     for await (const text of streamCheckedChat('deepseek', req, { stream: mockAuditStream(stream), callTimeoutMs: 10 })) output.push(text);
     assert.deepEqual(output, ['Complete reviewed answer.']);
     assert.equal(calls.length, 3);
-    assert.equal(calls[2].reviewReasoning, stalledCall === 1); assert.equal(calls[2].effort, 'low');
+    assert.equal(calls[2].boundedReasoning, true); assert.equal(calls[2].effort, 'low');
     assert.ok(calls[stalledCall - 1].signal!.aborted);
     assert.ok(!calls[2].signal!.aborted);
   }
@@ -306,7 +306,7 @@ test('a slow extra audit produces a fresh concise answer on the same provider in
   const s = scenario(['A complete but unchecked long draft.', new DOMException('Stage deadline', 'TimeoutError'), 'A concise conditional recommendation.']);
   assert.equal(await s.run(), 'A concise conditional recommendation.');
   assert.deepEqual(s.notices, ['review']); assert.equal(s.calls.length, 3);
-  assert.equal(s.calls[2].maxOutputTokens, 2200); assert.equal(s.calls[2].reviewReasoning, false);
+  assert.equal(s.calls[2].maxOutputTokens, 6000); assert.equal(s.calls[2].boundedReasoning, true);
   assert.equal(s.calls[2].jsonOutput, false); assert.match(s.calls[2].messages.at(-1)!.content, /CONCISE_RECOVERY_INPUT/);
   assert.ok(s.calls[2].context!.includes(request.messages[0].content));
   assert.doesNotMatch(s.output.join(''), /unchecked long draft|Stage deadline/);

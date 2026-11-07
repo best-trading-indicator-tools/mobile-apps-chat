@@ -32,8 +32,8 @@ export type ChatRequest = {
   // Output format is independent of reasoning; audits need both.
   jsonOutput?: boolean;
   backgroundTask?: boolean;
-  // Claim audits can use bounded thinking while utility calls stay fast.
-  reviewReasoning?: boolean;
+  // Checked written answers can reason at low effort while voice and utility calls stay fast.
+  boundedReasoning?: boolean;
   // Checked replies own a bounded retry budget instead of stacking SDK retries.
   maxRetries?: number;
   requireComplete?: boolean;
@@ -149,8 +149,8 @@ async function* streamCompletions(provider: "deepseek" | "gemini", req: ChatRequ
     ],
     max_tokens: req.maxOutputTokens ?? MAX_MENTOR_OUTPUT_TOKENS,
     ...(provider === "gemini" ? { reasoning_effort: req.effort } : {}),
-    // DeepSeek supports bounded reasoning effort. Review is not a routing/title utility task.
-    ...(provider === 'deepseek' && req.reviewReasoning && !req.fastJson
+    // Low effort is not disabled thinking. Checked text opts in explicitly; utilities stay fast.
+    ...(provider === 'deepseek' && req.boundedReasoning && !req.fastJson
       ? { thinking: { type: 'enabled' }, reasoning_effort: 'low' }
       : (req.fastJson || req.backgroundTask || req.effort === 'low') && provider === 'deepseek'
         ? { thinking: { type: 'disabled' } } : {}),
