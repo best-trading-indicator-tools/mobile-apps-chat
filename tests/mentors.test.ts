@@ -4,7 +4,7 @@ import { setImmediate as nextTurn } from 'node:timers/promises';
 import { chatRespondents } from '../src/lib/call-routing';
 import { conversationMentors, referredMentor, mentionedMentors, mentionAtCaret, mentorMatches, removeMention, MAX_GUEST_MENTORS } from '../src/lib/mentor-mentions';
 import { mentorContext, mentorParticipants } from '../src/lib/mentor-context';
-import { runMentorRound, mentorRequestHistory } from '../src/lib/mentor-round';
+import { runMentorRound, mentorRequestHistory, mentorRetryContext } from '../src/lib/mentor-round';
 import { getFounder, PERSONA_ROSTER } from '../src/lib/founders';
 import { cleanMessages } from '../src/lib/chat-validation';
 import { ChatHistory, type HistoryMessage } from '../src/lib/chat-history';
@@ -317,6 +317,21 @@ test('a round stopped before sending makes no provider requests', async () => {
  });
  assert.equal(controlled.streams.size, 0);
  for (const slug of participants) assert.equal(replies.get(slug)?.replyStatus, 'stopped');
+});
+
+test('retrying a speaker keeps the earlier completed opinions and their original place in the round', () => {
+ const turns: HistoryMessage[] = [
+  ...history,
+  { role: 'assistant', personaSlug: host, content: 'Earlier completed opinion.' },
+  { role: 'assistant', personaSlug: 'marc-louvion', content: 'Partial opinion.', replyStatus: 'stopped' },
+  { role: 'assistant', personaSlug: 'julia-pintar', content: '', replyStatus: 'error' },
+  { role: 'user', content: 'A later unrelated request.' },
+ ];
+ const retry = mentorRetryContext(turns, 5, host)!;
+ assert.deepEqual(retry.history, [...history, turns[3]]);
+ assert.deepEqual(retry.round, { respondents: participants, index: 2 });
+ assert.equal(retry.history[retry.userIndex], history.at(-1));
+ assert.deepEqual(mentorRetryContext(turns, 3, host)?.history, history);
 });
 
 test('retry requests only the selected mentor and a missing stream completion is recoverable', async () => {

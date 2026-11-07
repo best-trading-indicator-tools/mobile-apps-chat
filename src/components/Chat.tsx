@@ -40,7 +40,7 @@ import { APPLE_GUIDELINES_URL } from "@/lib/apple-policy-types";
 import { MentorPicker } from "@/components/MentorPicker";
 import { mentionAtCaret, conversationMentors, mentorMatches, removeMention, MAX_GUEST_MENTORS, DEFAULT_MENTOR_TEAM_SIZE } from "@/lib/mentor-mentions";
 import { chatRespondents } from "@/lib/call-routing";
-import { runMentorRound } from "@/lib/mentor-round";
+import { mentorRetryContext, runMentorRound } from "@/lib/mentor-round";
 import { recordConversationUsage } from "@/lib/conversation-usage";
 import { releasedContentAttribution } from '@/lib/content-attribution';
 import { recordChatEngagement } from '@/lib/chat-engagement';
@@ -492,27 +492,21 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
   async function retryReply(index: number) {
     if (sendingRef.current || preparingRef.current || transcribing) return;
     if (!conn) { openSettings(); return; }
-    const original = messages[index];
-    const slug = original.personaSlug || founder.slug;
-    let userIndex = index - 1;
-    while (userIndex >= 0 && messages[userIndex].role !== "user") userIndex--;
-    if (userIndex < 0) return;
-    const history = messages.slice(0, userIndex + 1);
-    const roundEnd = messages.findIndex((message, i) => i > userIndex && message.role === "user");
-    const replies = messages.slice(userIndex + 1, roundEnd < 0 ? messages.length : roundEnd);
-    const participants = [...new Set([founder.slug, ...replies.map(message => message.personaSlug || founder.slug)])];
+    const retry = mentorRetryContext(messages, index, founder.slug);
+    if (!retry) return;
+    const { history, userIndex, slug, participants, round } = retry;
     const ctrl = new AbortController(); abortRef.current = ctrl;
     sendingRef.current = true; setStreaming(true); setError(null);
     try {
-      const context = history.at(-1)?.appContext;
+      const context = history[userIndex].appContext;
       if (context) {
         setAudioStatus("Preparing saved product context…");
-        const prepared = await prepareAppContext(context, history, conn, ctrl.signal);
-        history[history.length - 1] = { ...history[history.length - 1], ...prepared };
+        const prepared = await prepareAppContext(context, history.slice(0, userIndex + 1), conn, ctrl.signal);
+        history[userIndex] = { ...history[userIndex], ...prepared };
         setMessages(previous => previous.map((message, i) => i === userIndex ? history[userIndex] : message));
         setAudioStatus("");
       }
-      await runMentorRound({ history, hostSlug: founder.slug, participants, respondents: [slug], connection: conn, mode: original.mode || mode, signal: ctrl.signal,
+      await runMentorRound({ history, hostSlug: founder.slug, participants, respondents: [slug], round, connection: conn, mode: messages[index].mode || mode, signal: ctrl.signal,
         hybridSearch: settings.hybridSearch !== false,
         onReply: (_, reply) => {
           if (reply.replyStatus === 'complete' && splitReply(reply.content).text.trim()) recordChatEngagement(thread.id, founder.slug, 'reply_complete', thread.entry || 'standard', 'connected', contentSource);

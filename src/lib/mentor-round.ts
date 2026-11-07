@@ -40,6 +40,26 @@ export function mentorRequestHistory(history: HistoryMessage[]) {
   });
 }
 
+/** Rebuild the selected speaker's original turn, even if newer messages now follow it. */
+export function mentorRetryContext(messages: HistoryMessage[], index: number, hostSlug: string) {
+  const original = messages[index];
+  if (original?.role !== 'assistant') return;
+  const before = messages.slice(0, index);
+  const userIndex = before.findLastIndex(m => m.role === 'user');
+  if (userIndex < 0) return;
+  const end = messages.findIndex((m, i) => i > index && m.role === 'user');
+  const replies = messages.slice(userIndex + 1, end < 0 ? undefined : end);
+  const respondents = [...new Set(replies.map(m => m.personaSlug || hostSlug))];
+  const slug = original.personaSlug || hostSlug;
+  const peers = before.slice(userIndex + 1).filter(m =>
+    m.content.trim() && (!m.replyStatus || m.replyStatus === 'complete'));
+  return {
+    history: [...before.slice(0, userIndex + 1), ...peers], userIndex, slug,
+    participants: [...new Set([hostSlug, ...respondents])],
+    round: { respondents, index: respondents.indexOf(slug) },
+  };
+}
+
 class ReplyRequestError extends Error {}
 
 type RoundOptions = {
@@ -53,7 +73,7 @@ type RoundOptions = {
   mode: ModeId;
   hybridSearch?: boolean;
   delivery?: 'voice';
-  voiceRound?: TeamRound;
+  round?: TeamRound;
   onCost?: (cost: CallReplyCost) => void;
   signal: AbortSignal;
   onReply: (slug: string, message: HistoryMessage) => void;
@@ -64,7 +84,7 @@ type RoundOptions = {
 };
 
 /** Share the brief and completed earlier opinions; the final text turn synthesizes the decision. */
-export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, hybridSearch = true, delivery, voiceRound, onCost, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
+export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, hybridSearch = true, delivery, round, onCost, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
   const history = originalHistory.slice();
   const searchAccess = typeof window !== 'undefined' && hybridSearch && !connection.free
     ? await refreshSearchAccess(connection, signal, request) : connection.searchAccess;
@@ -84,7 +104,7 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
     onReply(slug, reply);
     try {
       const messages = mentorRequestHistory(history);
-      const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch, round: delivery ? voiceRound : { respondents, index }, ...(delivery ? { delivery } : {}), ...(connection.free ? { free: true } : {}) });
+      const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch, round: round ?? (delivery ? undefined : { respondents, index }), ...(delivery ? { delivery } : {}), ...(connection.free ? { free: true } : {}) });
       if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new ReplyRequestError('This chat is too large. Start a new chat or use fewer pictures/videos.');
       const res = await request('/api/chat', {
         method: 'POST', signal, headers: { 'Content-Type': 'application/json', ...(connection.free ? {} : { Authorization: `Bearer ${connection.apiKey}` }),

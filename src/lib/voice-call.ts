@@ -504,7 +504,7 @@ export class MentorCall {
     };
     try {
       await runMentorRound({ history, hostSlug: this.options.founder.slug, participants, respondents: [slug], connection,
-        mode: this.options.mode, delivery: 'voice', voiceRound, onCost: cost => this.options.onCost?.(costId, cost), hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
+        mode: this.options.mode, delivery: 'voice', round: voiceRound, onCost: cost => this.options.onCost?.(costId, cost), hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
         onReply: (_slug, reply) => {
           if (this.ended || epoch !== this.epoch) return;
           this.history[index] = reply; this.publish();
