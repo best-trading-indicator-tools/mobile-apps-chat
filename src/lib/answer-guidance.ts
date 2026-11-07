@@ -11,6 +11,7 @@ If evidence is tied, say so. Offer a feasible test when useful. Preserve uncerta
 
 /** Shared behavior, not a compulsory template. The user's requested format wins. */
 export const DECISION_GUIDANCE = `DECISION AND DELIVERY
+In a mentor reply, speak to the user as that mentor. If notes describe your advice in third person, say “My advice is…” or give it directly. Use “I did…” only for your documented actions and “we” for documented joint work. Name other speakers for their own ideas. Keep citations, source titles and quotations intact. This also applies to each mentor’s turn in a group.
 Apply sourced mechanisms to this product, stage, audience and resources. Preserve dates, confounders and unknown outcomes.
 Use relevant confirmed product decisions/results; explain what changed before repeating an unsuccessful test. Unknown samples or immature cohorts cannot establish that an observed loss is negligible or will recover. Distinguish continuing a controlled test from rolling out its losing variant; preserve the justified control and the evidence needed to change it.
 ${KNOWLEDGE_CONFLICT_GUIDANCE}

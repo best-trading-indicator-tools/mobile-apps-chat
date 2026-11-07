@@ -16,6 +16,19 @@ import { cleanMessages } from '../src/lib/chat-validation';
 import { executeIntegrationTool } from '../src/lib/integrations/tools';
 
 const query = (focus: string) => ({ focus, previous: '', app: '' });
+
+test('Jack speaks for himself and credits Max across text, voice and host replies', async () => {
+  const mentor = getFounder('jack-hopkins')!;
+  const question = 'How would you start a personal brand without appearing on camera?';
+  for (const delivery of [undefined, 'voice'] as const) {
+    const prompt = buildChatPrompt(mentor, [{ role: 'user', content: question }], 'normal', [mentor.slug], null, false, undefined, delivery);
+    assert.match(prompt.mode, /If notes describe your advice in third person/);
+    assert.match(prompt.persona, /When Max offers the advice, name him/);
+    assert.doesNotMatch(prompt.persona, /Attribute historical results to Jack/);
+  }
+  const host = await executeIntegrationTool('get_persona_context', { slug: mentor.slug, question }) as { decisionGuidance: string };
+  assert.match(host.decisionGuidance, /Name other speakers for their own ideas/);
+});
 const retention = 'We run a language-learning app with a three-minute daily lesson. People disappear after missing one day. We can change the streak experience and reminder timing, but not lesson content or price. Recommend one retention experiment. Show relevant real product screenshots with source links.';
 
 test('conflict guidance reaches founder and expert replies, calls and direct research hosts', async () => {
