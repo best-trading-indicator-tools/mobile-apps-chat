@@ -7,7 +7,7 @@
       "url": "https://x.com/david_attisaas/status/2111479347425296476",
       "type": "x",
       "evidence": "verified",
-      "checkedAt": "2026-10-29",
+      "checkedAt": "2026-11-07",
       "publishedAt": "2026-10-17",
       "topics": [
         "viral feature",
@@ -18,7 +18,7 @@
         "MVP",
         "monetization"
       ],
-      "summary": "Original X post read in Chrome. David publishes a feature-discovery prompt built around a short silent vertical demo. Its seven filters cover immediate comprehension, visible input-to-output transformation, a personal reason to try it, little effort, a result worth sharing, connection to the core paid value, and practical implementation. It proposes ten varied candidates scored for visual impact, sound-off clarity, personal appeal, monetization fit and feasibility, then develops three and chooses one. The detailed output includes the opening shot, an 8–15-second storyboard, implementation questions, a small MVP and five prototype hooks to test before coding. The time targets and scores are design heuristics, not measured performance or guaranteed virality. Requests for an app name indicate curiosity, not proof of installs, payment or retention. The post's example products illustrate mechanisms; they are not David's products. This public version uses ten candidates; the earlier owner-supplied French workshop prompt used twenty."
+      "summary": "Original X post read in Chrome. David publishes a feature-discovery prompt built around a short silent vertical demo. Its seven filters cover immediate comprehension, visible input-to-output transformation, a personal reason to try it, little effort, a result worth sharing, connection to the core paid value, and practical implementation. It proposes ten varied candidates scored for visual impact, sound-off clarity, personal appeal, monetization fit and feasibility, then develops three and chooses one. The detailed output includes the opening shot, an 8–15-second storyboard, implementation questions, a small MVP and five prototype hooks to test before coding. The time targets and scores are design heuristics, not measured performance or guaranteed virality. Requests for an app name indicate curiosity, not proof of installs, payment or retention. The post's example products illustrate mechanisms; they are not David's products. This public version uses ten candidates; the earlier owner-supplied French workshop prompt used twenty. In the published prompt, a candidate below 7/10 for silent clarity is cut. The opening should register a change in about two seconds, the payoff should be visible early, and the user action should yield a result in under ten seconds. These time different things. A blurred preview or one free try are two ways to test the connection to paid value."
     },
     {
       "id": "product-demonstrates-value",
@@ -26,7 +26,7 @@
       "url": "https://x.com/david_attisaas/status/2107497106751607267",
       "type": "x",
       "evidence": "verified",
-      "checkedAt": "2026-10-29",
+      "checkedAt": "2026-11-07",
       "publishedAt": "2026-10-06",
       "topics": [
         "product",
@@ -35,7 +35,7 @@
         "marketing",
         "conversion"
       ],
-      "summary": "Original post and David's author reply read in Chrome. David explicitly frames this as his opinion: a distinctive, compelling feature can carry much of a short video's persuasion, so a simple reaction hook followed by a real demonstration may be enough. The quoted post's downloads, audience percentage and conversion rate belong to another founder and must not be attributed to David. In his reply David describes Umax's face-improvement promise as the distinctive attraction at the time. This is not evidence that a reaction hook always works, that Umax's underlying assessments are accurate, or that appearance ratings are advisable. Apply the useful principle by showing the actual outcome and the reason the target audience wants it; do not substitute a gimmick or an unsupported efficacy claim for useful product value."
+      "summary": "Original post and David's author reply read in Chrome. David explicitly frames this as his opinion: a distinctive, compelling feature can carry much of a short video's persuasion, so a simple reaction hook followed by a real demonstration may be enough. The quoted post's downloads, audience percentage and conversion rate belong to another founder and must not be attributed to David. In his reply David describes Umax's face-improvement promise as the distinctive attraction at the time. This is not evidence that a reaction hook always works, that Umax's underlying assessments are accurate, or that appearance ratings are advisable. Apply the useful principle by showing the actual outcome and the reason the target audience wants it; do not substitute a gimmick or an unsupported efficacy claim for useful product value. David’s Umax reply is at https://x.com/david_attisaas/status/2107538200247853236. His September reminder to give the product demonstration more of the persuasive work is at https://x.com/david_attisaas/status/2100179891454943575."
     },
     {
       "id": "local-market-angle",
@@ -706,13 +706,13 @@
       "url": "https://x.com/david_attisaas/status/2116039698921709889",
       "type": "x",
       "evidence": "verified",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-11-07",
       "publishedAt": "2026-10-30",
       "topics": [
         "AI workflow",
         "execution"
       ],
-      "summary": "Original X post read in Chrome. David proposes separate threads within one project for onboarding, paywall, the aha feature, and Xcode/App Store Connect. His four-hour masterclass target is a contextual aspiration, not a guarantee for any app or evidence of a completed production build. Shared product context and integration checks still matter."
+      "summary": "Original X post read in Chrome. David proposes separate threads within one project for onboarding, paywall, the aha feature, and Xcode/App Store Connect. His four-hour masterclass target is a contextual aspiration, not a guarantee for any app or evidence of a completed production build. Shared product context and integration checks still matter. A November 3 post repeats the four workstreams and attributes the target to a class of 13 French makers (https://x.com/david_attisaas/status/2117557408075543037). Both posts describe the same teaching."
     },
     {
       "id": "x-archive-2115877829430972745",
@@ -2773,6 +2773,163 @@
         "app transfer"
       ],
       "summary": "Apple documents testing a TestFlight build for up to 90 days. This corrects the 30-day statement in WTA’s January transfer checklist. Build expiry does not replace Apple’s explicit transfer preparation requirements; check the transfer overview before moving an app."
+    },
+    {
+      "id": "x-2116883958969651638",
+      "title": "Find a viral aha feature a viewer understands in under two seconds",
+      "url": "https://x.com/david_attisaas/status/2116883958969651638",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-07",
+      "publishedAt": "2026-11-01",
+      "topics": [
+        "viral feature",
+        "aha moment",
+        "codebase",
+        "source code",
+        "one second",
+        "cross-niche",
+        "Strava",
+        "Cal AI",
+        "visual differentiation",
+        "short-form video",
+        "feature virale",
+        "fonctionnalité virale",
+        "waouh",
+        "deux secondes",
+        "vidéo courte",
+        "télécharger",
+        "RizzGPT",
+        "Tinder"
+      ],
+      "summary": "In the November 1 post, David asks Claude to scan the existing codebase and propose three visual, unique features with a one-second comprehension target. His examples include a Cal AI meal scan, a Strava route map, an AI room redesign and chat insights. He suggests adapting mechanics across niches, such as a walking map for dogs. A generic streak, community or panic-button screen is a weak opener for a cold audience. In his separate November 7 author clarification, the definition is a real feature whose distinctive payoff is visible in short-form video and understood in under two seconds. The intended reaction is surprise followed by a desire to download the app and see whether it really works on your own input. His three historical illustrations are Cal AI turning a meal photo into a calorie estimate, Strava drawing a recorded run on a map, and RizzGPT reading a Tinder conversation to suggest a follow-up. The RizzGPT example and this wording come from the clarification. The one-second prompt is a stricter creative target. No install lift, category-first claim or present-day novelty was established."
+    },
+    {
+      "id": "x-1912196983671971961",
+      "title": "STOPPR’s shareable streak gives friends a personal achievement to recognize",
+      "url": "https://x.com/david_attisaas/status/1912196983671971961",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-07",
+      "publishedAt": "2025-04-15",
+      "topics": [
+        "streak",
+        "earned achievement",
+        "sharing motive",
+        "bragging",
+        "STOPPR",
+        "viral loop"
+      ],
+      "summary": "In an April 2025 thread David says STOPPR built a sugar-free streak counter that users could share with friends. The reason to send it was pride in hours or days of progress. On April 30 he contrasts this with a decorative growing tree (https://x.com/david_attisaas/status/1917661651714658354). These posts describe a motive and a feature, without share, invite or install counts. His November 2026 note on what to show a cold viewer takes a different position on a streak as the lead visual."
+    },
+    {
+      "id": "x-1925620652888740221",
+      "title": "How STOPPR’s shared home widget takes an accountability partner from an invite to a streak",
+      "url": "https://x.com/david_attisaas/status/1925620652888740221",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-07",
+      "publishedAt": "2025-05-22",
+      "topics": [
+        "friend widget",
+        "accountability partner",
+        "streak sharing",
+        "referral",
+        "deferred deep link",
+        "recipient",
+        "STOPPR"
+      ],
+      "summary": "David reports building a Locket-inspired widget for sharing a no-processed-sugar streak with one or more accountability partners. A friend who already has STOPPR follows a link into the widget flow. A new recipient goes to the appropriate store, then a deferred link restores the invitation after install. His May 8 idea cites Locket and Couple JOY (https://x.com/david_attisaas/status/1920467725450719535). On May 29 he reports that the widget and progress card were built (https://x.com/david_attisaas/status/1928117676221812874); in October he describes pairing with a friend or a random partner (https://x.com/david_attisaas/status/1982902118345490829) and frames the social features as a retention bet (https://x.com/david_attisaas/status/1983153525598089547). These are author reports. No invite acceptance, incremental installs, paid conversions or retention lift were reported in these posts."
+    },
+    {
+      "id": "x-1921965111591264310",
+      "title": "STOPPR’s self-reflection demo was a creator experiment",
+      "url": "https://x.com/david_attisaas/status/1921965111591264310",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-07",
+      "publishedAt": "2025-05-12",
+      "topics": [
+        "STOPPR",
+        "affirmations",
+        "self-reflection",
+        "creator test",
+        "panic button",
+        "format"
+      ],
+      "summary": "David says he asked two creators on retainers to post the STOPPR self-reflection and affirmation format three times a day. Sampled frames from the 11-second recording show the streak dashboard, panic-button screen and a craving timer. This checks what was shown. The post announces the test and gives no results. Creator distribution and users spontaneously sharing an outcome are different mechanisms."
+    },
+    {
+      "id": "x-1954550051033825440",
+      "title": "A panic button that looks good can still miss the user’s goal",
+      "url": "https://x.com/david_attisaas/status/1954550051033825440",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-07",
+      "publishedAt": "2025-08-10",
+      "topics": [
+        "STOPPR",
+        "panic button",
+        "UX",
+        "repeat value",
+        "activation",
+        "user task"
+      ],
+      "summary": "David reports that STOPPR’s early, QUITTR-inspired button looked good but rarely helped users accomplish the intended task. He changed the flow to suggest different actions. On August 13 he reported adding and randomizing 15 exercises, and discussed a minigame as one possible distraction (https://x.com/david_attisaas/status/1955732592931823684). The new version’s impact was a hypothesis. Neither post gives retention measurements or establishes an effect on relapse."
+    },
+    {
+      "id": "x-1963694432290558121",
+      "title": "Brotein roast: what would make a user choose this scanner over Cal AI?",
+      "url": "https://x.com/david_attisaas/status/1963694432290558121",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-07",
+      "publishedAt": "2025-09-04",
+      "topics": [
+        "Brotein",
+        "food scanner",
+        "differentiation",
+        "novelty",
+        "competitor",
+        "viral feature"
+      ],
+      "summary": "David reviews a protein scanner that was ready enough to ship. His question for the next iteration is what would make someone choose this over the established calorie scanner. He suggests one distinctive capability because food scanning alone had been reproduced many times. In a separate reply (https://x.com/david_attisaas/status/1963694415249031496) he liked the supplement selection screen but questioned whether people would discover horizontal scrolling or understand the all-natural option. The screenshot was inspected. A visually striking screen can still make the task harder. This was design feedback, without a measured conversion result."
+    },
+    {
+      "id": "x-1966202536332775791",
+      "title": "One repeatable visual demonstration, then diagnose views, downloads and sales separately",
+      "url": "https://x.com/david_attisaas/status/1966202536332775791",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-07",
+      "publishedAt": "2025-09-11",
+      "topics": [
+        "repeatable visual feature",
+        "distribution",
+        "traffic",
+        "downloads",
+        "sales",
+        "feature creep",
+        "MVP"
+      ],
+      "summary": "David asks whether the MVP has one visual feature creators can show repeatedly. He separates generating attention, turning views into downloads, and converting downloads into sales. The next intervention might be the demo, store listing or offer. He reserves broader feature expansion for a later stage and warns against building out of boredom. His traffic targets and sequence are prompts for diagnosing a bottleneck, not observed thresholds. In October 2026 he condensed the distribution idea to an app, feature, influential creator and video (https://x.com/david_attisaas/status/2115720291070718402), without claiming a repeatable measured outcome."
+    },
+    {
+      "id": "x-2111762210435506627",
+      "title": "Qualified views can matter more than raw reach for an app demo",
+      "url": "https://x.com/david_attisaas/status/2111762210435506627",
+      "type": "x",
+      "evidence": "verified",
+      "checkedAt": "2026-11-07",
+      "publishedAt": "2026-10-18",
+      "topics": [
+        "visual feature",
+        "qualified views",
+        "conversion",
+        "demo",
+        "paid users"
+      ],
+      "summary": "David describes a progression from drawing no views to drawing many that fail to convert, then attracting views that do convert. He credits an easy-to-understand, distinctive visual feature in demos for apps he advised. The post gives no apps, sample sizes, attribution windows or conversion figures. Diagnose reach and downstream actions separately before changing the feature."
     }
   ]
 }

@@ -3337,10 +3337,34 @@
           "question": "Can a whatsthe.app APA or LOI template replace legal review for my acquisition?",
           "guidance": "Use the templates to organize the proposed terms and have appropriate counsel check assets, obligations, liability and binding provisions.",
           "answerBoundary": "Neither a template nor an AI review establishes enforceability or replaces jurisdiction-specific professional judgment."
+        },
+        {
+          "sourceId": "x-2116883958969651638",
+          "sourceUrl": "https://x.com/david_attisaas/status/2116883958969651638",
+          "sourceTitle": "Find a viral aha feature a viewer understands in under two seconds",
+          "question": "What makes a feature worth showing in a short-form video so a stranger will download the app?",
+          "guidance": "Show one real interaction whose payoff a stranger understands in under two seconds. Explain what makes it distinctive for the category and what the viewer wants to try on their own input.",
+          "answerBoundary": "David’s one-second public exercise is a stricter version of his under-two-second definition. A desire to try the feature is a hypothesis until qualified installs and first uses are observed."
+        },
+        {
+          "sourceId": "x-1963694432290558121",
+          "sourceUrl": "https://x.com/david_attisaas/status/1963694432290558121",
+          "sourceTitle": "Brotein roast: what would make a user choose this scanner over Cal AI?",
+          "question": "My protein scanner looks just like Cal AI. What would give a viewer a reason to install mine?",
+          "guidance": "Identify a visible result the category leader does not already deliver for this audience. Sketch the first shot and ask what the viewer would download this app to verify.",
+          "answerBoundary": "David’s Brotein roast was a product critique. It documents neither a tested replacement feature nor a conversion lift."
+        },
+        {
+          "sourceId": "x-1925620652888740221",
+          "sourceUrl": "https://x.com/david_attisaas/status/1925620652888740221",
+          "sourceTitle": "How STOPPR’s shared home widget takes an accountability partner from an invite to a streak",
+          "question": "Should our streak widget be the star of the acquisition video if it already gives friends a reason to share?",
+          "guidance": "A shared achievement can bring a friend back for a concrete reason. For strangers, compare the streak demo with a visually distinctive core result. Measure qualified installs and first use for each demo, and invite acceptance separately.",
+          "answerBoundary": "STOPPR’s widget flow was reported as built. The posts give no referral or retention lift. A useful social loop does not establish that the same screen makes a strong acquisition video."
         }
       ],
-      "reviewedAt": "2026-11-06",
-      "reviewBasis": "Original public X recordings previously transcribed locally with selected passages reviewed. Added 128 written-post/thread records checked directly in Chrome after Grok discovery; 121 selected as substantive or contextual source notes. Current author refinements and newer relevant evidence take precedence. No complete account export, attached-media review for written posts, campaign analytics audit or generated-answer evaluation. November 6: read all twelve whatsthe.app footer acquisition guide pages. Preserved third-party attribution and numerical limits; newer payment terms and official Google/Apple documentation qualify outdated statements. Downloadable legal templates and actual deal records were not audited."
+      "reviewedAt": "2026-11-07",
+      "reviewBasis": "Original public X recordings previously transcribed locally with selected passages reviewed. Added 128 written-post/thread records checked directly in Chrome after Grok discovery; 121 selected as substantive or contextual source notes. Current author refinements and newer relevant evidence take precedence. No complete account export, attached-media review for written posts, campaign analytics audit or generated-answer evaluation. November 6: read all twelve whatsthe.app footer acquisition guide pages. Preserved third-party attribution and numerical limits; newer payment terms and official Google/Apple documentation qualify outdated statements. Downloadable legal templates and actual deal records were not audited. November 7: three Grok discovery passes in the signed-in Chrome extension and an author-filtered X search, followed by original post or article checks. Sampled the 11-second STOPPR affirmation demo and inspected the Brotein selection screenshot. David directly clarified the short-form viewer definition and supplied the Cal AI, Strava and RizzGPT examples. The RizzGPT example is owner-supplied separately from his November 1 public post. No measured install effect or complete account export."
     },
     {
       "slug": "david-park",
