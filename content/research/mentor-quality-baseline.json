@@ -1584,8 +1584,8 @@
         "sourceUrl": "https://x.com/NahessProd/status/2118760123766079518",
         "sourceTitle": "Product design at Trendtrack: feature placement, filter usage and redesign rollouts",
         "question": "Should saving an item live on the discovery screen, on the saved board, or in both places?",
-        "guidance": "Distinguish the moment someone discovers an item from the later task of organizing or retrieving it. Test an entry point in each place only if it serves a real task there.",
-        "answerBoundary": "The saved-item example is an adaptation. The post lists candidate surfaces without documenting a particular save flow or a measured result."
+        "guidance": "Compare one versus two entry points for people who save and retrieve items. Keep the second if full-task completion improves and the main browsing task remains easy to finish.",
+        "answerBoundary": "The saved-item flow is a proposed test. Trendtrack describes useful placements for an existing task. David Attias cautions about feature clutter when core workflows have low adoption. Neither source reports an outcome for this test."
       },
       {
         "sourceId": "nahessprod-trendtrack-product-design",

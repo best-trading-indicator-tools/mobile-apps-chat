@@ -1,5 +1,7 @@
 # Persona source libraries
 
+For every “add sauce” request, use the [knowledge master prompt](../docs/sauce-knowledge-master-prompt.txt) to label the material, compare it with existing evidence and report any conflicts and next steps.
+
 ## Shared marketing knowledge
 
 General SaaS and app marketing research lives in `content/research/marketing-knowledge.json`, separately from founder libraries. It is available to every website and voice mentor for relevant questions, to MCP/HTTP through `search_marketing_knowledge`, and as `sharedMarketing` in `get_persona_context`. Notes retain their original author; they are never assigned to a mentor as personal experience. Local keyword lookup selects up to three complete notes within 8,000 characters, including at most two topic-matched visual references per source. This shared library does not add embedding calls or change founder indexing.

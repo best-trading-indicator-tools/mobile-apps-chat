@@ -1,0 +1,25 @@
+GimmeTheSauce master prompt for adding knowledge
+
+Use this whenever Dave asks to “add sauce,” shares a source for Sauce, or asks to add or update GimmeTheSauce knowledge. A short instruction such as “product design general knowledge sauce” gives both the topic and the intended scope. Carry those through to the stored record and the completion report.
+
+1. Label the material before filing it
+
+Identify the decision it helps a maker make. Use the existing library names, evidence labels and fields described in content/RESEARCH_LIBRARY.md and the relevant collection. Shared guidance belongs in shared knowledge. A mentor’s own sourced decisions belong in that mentor’s library. A documented product decision with a product, action and outcome belongs in product cases, with the outcome left unknown when the source gives none. Match labels to both the subject and the decision, such as “shared general knowledge / product design / redesign rollout.” Use specific searchable topics and realistic question wording. Respect any channel, audience, product stage or period that limits applicability.
+
+Keep the original author, source link, publication date when known, check date and actual review coverage. Apply the collection’s evidence status. In the text, distinguish what was observed, what someone reported, what was measured and what Sauce proposes. A checked source can still contain an unaudited number. Use background attribution for generally applicable advice when appropriate and keep named cases, numbers and quotations traceable. Keep a third party’s experience attributed to that party.
+
+2. Compare the advice with the current library before adding or updating it
+
+Work from current main. Check the original URL, post or source ID, author and any earlier version for duplicates. Then search shared knowledge, relevant mentor sources and decision principles, and product cases by the underlying decision, synonyms and the opposite recommendation. Read the closest actual passages and their source links, including their dates, audience, product stage, goal, metric, timeframe and evidence limits. Matching titles or a missing exact URL is insufficient. If a library or source is inaccessible, say what was checked and what remains uncertain.
+
+Classify the result for each material claim. A duplicate repeats the same evidence. Complementary sources can support the same decision for different reasons. A context-dependent difference favors different actions under identifiable conditions. A direct conflict gives incompatible facts or recommendations for comparable conditions. Use “no conflict found in the material checked” when appropriate. Name the closest sources and explain why. A failed search or an unreviewed source leaves the comparison unresolved.
+
+3. Preserve disagreements and propose the next decision
+
+For a duplicate, reuse or update the existing record if the new material adds evidence. For a context-dependent difference, state when each recommendation applies. For a direct or unresolved conflict, give both positions with their original links, explain exactly what differs, and identify the evidence that could resolve it. Preserve both attributions and their limits in the affected note or decision guidance. A newer source does not automatically displace an older one.
+
+Suggest a concrete next step whenever the comparison finds a material difference or conflict. For a disputed fact, specify which original record, date, definition or denominator to verify. For competing tactics, propose a test with an applicable user group, a comparison, a decision metric and a guardrail. Explain what result would change the recommendation. If decisive evidence is missing, say what remains open. Present the test as a proposal.
+
+4. Check and report
+
+Follow the repository’s knowledge validation and publication procedure. Check that a realistic question retrieves the correctly labeled source under the intended scope. In the completion report, give the label, the source and what it adds, the comparison verdict with the closest existing citations, and any next step. If the material was already present, say what was reused. Report commit and push status separately and verify publication for knowledge changes.

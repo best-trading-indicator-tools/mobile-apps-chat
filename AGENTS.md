@@ -7,6 +7,10 @@
 - Keep API keys, environment files, deployment credentials and local build artifacts out of commits.
 - Jake Castillo requested removal on November 4, 2026. Do not restore his persona, profile, avatar or voice reference in future roster or research updates. The user explicitly approved retaining his attributed public influencer/app-marketing research in the shared marketing knowledge library; preserve its citations and evidence limits without recreating a persona.
 
+## Adding Sauce knowledge
+
+- Whenever Dave asks to add or update Sauce knowledge, follow `docs/sauce-knowledge-master-prompt.txt`. Label the source and its scope, compare its claims with existing shared, mentor and product-case evidence, and report the verdict with links. For any conflict, preserve both positions and suggest a specific next step. Keep the reusable local prompt at `~/.codex/prompts/sauce-knowledge-master-prompt.txt` aligned with the repository copy.
+
 ## Knowledge publication
 
 - Saved research visuals must exclude presenter webcam or stage panels. Preserve complete chart labels, values, axes and source credits; crop a self-contained figure or clean the presenter area, then inspect the saved result. Keep source links, timestamps, evidence limits and any AI-assisted cleanup in provenance.
