@@ -22545,7 +22545,7 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/david_attisaas/status/2111479347425296476",
         "type": "x",
         "evidence": "verified",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2026-11-07",
         "publishedAt": "2026-10-17",
         "topics": [
           "viral feature",
@@ -22565,7 +22565,7 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/david_attisaas/status/2107497106751607267",
         "type": "x",
         "evidence": "verified",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2026-11-07",
         "publishedAt": "2026-10-06",
         "topics": [
           "product",
@@ -23287,7 +23287,7 @@ export const FOUNDERS: Founder[] = [
         "url": "https://x.com/david_attisaas/status/2116039698921709889",
         "type": "x",
         "evidence": "verified",
-        "checkedAt": "2026-11-04",
+        "checkedAt": "2026-11-07",
         "publishedAt": "2026-10-30",
         "topics": [
           "AI workflow",
@@ -25342,6 +25342,162 @@ export const FOUNDERS: Founder[] = [
           "90 days",
           "expiry",
           "app transfer"
+        ]
+      },
+      {
+        "id": "x-2116883958969651638",
+        "title": "Find a viral aha feature a viewer understands in under two seconds",
+        "url": "https://x.com/david_attisaas/status/2116883958969651638",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-11-01",
+        "topics": [
+          "viral feature",
+          "aha moment",
+          "codebase",
+          "source code",
+          "one second",
+          "cross-niche",
+          "Strava",
+          "Cal AI",
+          "visual differentiation",
+          "short-form video",
+          "feature virale",
+          "fonctionnalité virale",
+          "waouh",
+          "deux secondes",
+          "vidéo courte",
+          "télécharger",
+          "RizzGPT",
+          "Tinder",
+          "ai"
+        ]
+      },
+      {
+        "id": "x-1912196983671971961",
+        "title": "STOPPR’s shareable streak gives friends a personal achievement to recognize",
+        "url": "https://x.com/david_attisaas/status/1912196983671971961",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2025-04-15",
+        "topics": [
+          "streak",
+          "earned achievement",
+          "sharing motive",
+          "bragging",
+          "STOPPR",
+          "viral loop"
+        ]
+      },
+      {
+        "id": "x-1925620652888740221",
+        "title": "How STOPPR’s shared home widget takes an accountability partner from an invite to a streak",
+        "url": "https://x.com/david_attisaas/status/1925620652888740221",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2025-05-22",
+        "topics": [
+          "friend widget",
+          "accountability partner",
+          "streak sharing",
+          "referral",
+          "deferred deep link",
+          "recipient",
+          "STOPPR",
+          "retention"
+        ]
+      },
+      {
+        "id": "x-1921965111591264310",
+        "title": "STOPPR’s self-reflection demo was a creator experiment",
+        "url": "https://x.com/david_attisaas/status/1921965111591264310",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2025-05-12",
+        "topics": [
+          "STOPPR",
+          "affirmations",
+          "self-reflection",
+          "creator test",
+          "panic button",
+          "format",
+          "creator",
+          "distribution"
+        ]
+      },
+      {
+        "id": "x-1954550051033825440",
+        "title": "A panic button that looks good can still miss the user’s goal",
+        "url": "https://x.com/david_attisaas/status/1954550051033825440",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2025-08-10",
+        "topics": [
+          "STOPPR",
+          "panic button",
+          "UX",
+          "repeat value",
+          "activation",
+          "user task",
+          "retention"
+        ]
+      },
+      {
+        "id": "x-1963694432290558121",
+        "title": "Brotein roast: what would make a user choose this scanner over Cal AI?",
+        "url": "https://x.com/david_attisaas/status/1963694432290558121",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2025-09-04",
+        "topics": [
+          "Brotein",
+          "food scanner",
+          "differentiation",
+          "novelty",
+          "competitor",
+          "viral feature"
+        ]
+      },
+      {
+        "id": "x-1966202536332775791",
+        "title": "One repeatable visual demonstration, then diagnose views, downloads and sales separately",
+        "url": "https://x.com/david_attisaas/status/1966202536332775791",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2025-09-11",
+        "topics": [
+          "repeatable visual feature",
+          "distribution",
+          "traffic",
+          "downloads",
+          "sales",
+          "feature creep",
+          "MVP",
+          "mvp",
+          "creator"
+        ]
+      },
+      {
+        "id": "x-2111762210435506627",
+        "title": "Qualified views can matter more than raw reach for an app demo",
+        "url": "https://x.com/david_attisaas/status/2111762210435506627",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-10-18",
+        "topics": [
+          "visual feature",
+          "qualified views",
+          "conversion",
+          "demo",
+          "paid users"
         ]
       }
     ]
