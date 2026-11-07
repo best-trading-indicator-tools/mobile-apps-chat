@@ -33,7 +33,7 @@ for(const provider of ['gemini','grok'] as const){
   const original=globalThis.fetch;
   let target='',auth='',sent:Record<string,unknown>={};
   globalThis.fetch=mockAuditFetch(async(url,init)=>{
-   target=String(url);auth=new Headers(init?.headers).get('authorization')??'';sent=JSON.parse(String(init?.body));
+   target=String(url);auth=new Headers(init?.headers).get('authorization')??'';if(!sent.model) sent=JSON.parse(String(init?.body));
    const events=provider==='gemini'?[
     {choices:[{delta:{reasoning_content:'private reasoning'}}]},
     {choices:[{delta:{content:'The CTA is visible.'},finish_reason:'stop'}]},

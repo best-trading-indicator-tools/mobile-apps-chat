@@ -63,6 +63,8 @@ test('all reviewed providers retain original guest provenance on a question with
     const packet = JSON.parse(calls[1].context!.match(/<conversation_evidence>\n([\s\S]*?)\n<\/conversation_evidence>/)![1]);
     assert.equal(packet.turns[1].role, 'assistant');
     assert.equal(packet.turns[1].speaker, 'pieter-levels');
+    assert.deepEqual(calls[1].messages.slice(0, -1).map(m => m.role), original.map(m => m.role));
+    assert.equal(calls[1].messages[1].content, original[1].content);
     assert.ok(calls[1].messages.at(-1)!.content.startsWith(REVIEW_TASK));
   }
 });

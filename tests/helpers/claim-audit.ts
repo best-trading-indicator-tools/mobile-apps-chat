@@ -52,3 +52,14 @@ export function mockAuditFetch(fetcher: typeof fetch): typeof fetch {
     return new Response(updated, response);
   };
 }
+
+
+/** Capture author prompts separately from the independent audit in transport tests. */
+export function isClaimAuditRequest(input: unknown): boolean {
+  if (typeof input === 'string') {
+    if (input.startsWith(REVIEW_TASK)) return true;
+    try { return isClaimAuditRequest(JSON.parse(input)); } catch { return false; }
+  }
+  if (Array.isArray(input)) return input.some(isClaimAuditRequest);
+  return !!input && typeof input === 'object' && Object.values(input).some(isClaimAuditRequest);
+}

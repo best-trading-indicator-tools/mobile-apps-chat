@@ -1,3 +1,4 @@
+import { isClaimAuditRequest } from './helpers/claim-audit';
 import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -22,7 +23,7 @@ test('actual chat request carries account workflow and evidence-based purchase-j
   let payload = '';
   globalThis.fetch = mockAuditFetch(async (url, init) => {
     if (String(url).startsWith('https://developer.apple.com/')) throw new Error('isolated test: policy fallback');
-    payload = String(init?.body);
+    if (!isClaimAuditRequest(init?.body)) payload = String(init?.body);
     return new Response('data: {"choices":[{"delta":{"content":"Review the notice and the actual purchase journey."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
   });
   const image = { id: 'test-screen', name: 'paywall.png', mediaType: 'image/png', dataUrl: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j5XcAAAAASUVORK5CYII=' };

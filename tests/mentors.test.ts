@@ -339,9 +339,10 @@ test('actual chat route loads each mentor’s own pack and mode, with attributed
  });
  try {
   for (const slug of participants) {
+   const firstRequest = payloads.length;
    const response = await POST(new Request('http://localhost/api/chat', { method: 'POST', headers: { 'content-type': 'application/json', 'x-sauce-key': connection.apiKey }, body: JSON.stringify({ ...connection, apiKey: undefined, slug, hostSlug: host, participants, mode: 'roast', messages: mentorRequestHistory(history) }) }));
    assert.equal(response.status, 200); assert.match(await response.text(), /"type":"done"/);
-   const payload = payloads.at(-1)!;
+   const payload = payloads[firstRequest];
    assert.ok(payload.includes(`KNOWLEDGE PACK: ${getFounder(slug)!.name}`));
    assert.ok(payload.includes(`You are answering only as ${getFounder(slug)!.name}`));
    assert.ok(payload.includes('Current conversation mode: Roast'));

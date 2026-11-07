@@ -1,3 +1,4 @@
+import { isClaimAuditRequest } from './helpers/claim-audit';
 import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -51,7 +52,7 @@ test('the actual chat route supplies relevant new notes only for the chosen pers
  const original = globalThis.fetch;
  let payload = '';
  globalThis.fetch = mockAuditFetch(async (_url, init) => {
-  payload = String(init?.body);
+  if (!isClaimAuditRequest(init?.body)) payload = String(init?.body);
   return new Response('data: {"choices":[{"delta":{"content":"Test answer"},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', {headers:{'content-type':'text/event-stream'}});
  });
  try {

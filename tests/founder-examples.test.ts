@@ -1,3 +1,4 @@
+import { isClaimAuditRequest } from './helpers/claim-audit';
 import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -43,7 +44,7 @@ test('chat requests preserve the selected founder, their examples, selected tone
   let payload: { messages: { role: string; content: string }[] };
   globalThis.fetch = mockAuditFetch(async (url, init) => {
     if (String(url).startsWith('https://developer.apple.com/')) throw new Error('isolated test: checked policy fallback');
-    payload = JSON.parse(String(init?.body));
+    if (!isClaimAuditRequest(init?.body)) payload = JSON.parse(String(init?.body));
     return new Response('data: {"choices":[{"delta":{"content":"Apply the principle to your first useful result."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
   });
   try {

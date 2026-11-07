@@ -1,3 +1,4 @@
+import { isClaimAuditRequest } from './helpers/claim-audit';
 import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -80,7 +81,7 @@ for(const provider of ['anthropic','openai','deepseek','gemini','grok'] as const
  test(`${provider}: video review routes preserve persona, mode, evidence and feedback-only scope`,async()=>{
   const original=globalThis.fetch;let payload='';
   globalThis.fetch=mockAuditFetch(async(_url,init)=>{
-   payload=String(init?.body);
+   if (!isClaimAuditRequest(init?.body)) payload=String(init?.body);
    const events=provider==='anthropic' ? [
     {type:'message_start',message:{id:'test',type:'message',role:'assistant',model:'claude-opus-5-5',content:[],stop_reason:null,stop_sequence:null,usage:{input_tokens:1,output_tokens:0}}},
     {type:'content_block_start',index:0,content_block:{type:'text',text:''}},
@@ -117,7 +118,7 @@ for(const provider of ['anthropic','openai','deepseek','gemini','grok'] as const
 test('paywall screenshots and text-only pricing questions receive secondary context without changing persona',async()=>{
  const original=globalThis.fetch;let payload='';
  globalThis.fetch=mockAuditFetch(async(_url,init)=>{
-  payload=String(init?.body);
+  if (!isClaimAuditRequest(init?.body)) payload=String(init?.body);
   return new Response('data: {"choices":[{"delta":{"content":"Review ready."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
  });
  try {

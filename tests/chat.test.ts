@@ -1,3 +1,4 @@
+import { isClaimAuditRequest } from './helpers/claim-audit';
 import { mockAuditFetch } from './helpers/claim-audit';
 import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
@@ -70,7 +71,7 @@ for (const provider of ['openai','anthropic','deepseek','gemini','grok'] as cons
   const original=globalThis.fetch;
   let sent: Record<string,unknown>={};
   globalThis.fetch=mockAuditFetch(async (_url,init)=>{
-   sent=JSON.parse(String(init?.body));
+   if (!isClaimAuditRequest(init?.body)) sent=JSON.parse(String(init?.body));
    const events=provider==='openai' || provider==='grok' ? [
     {type:'response.output_text.delta',delta:'Visible annual plan.'}, {type:'response.completed',response:{status:'completed'}}
    ] : provider==='deepseek' || provider==='gemini' ? [{id:'test',choices:[{delta:{content:'Visible annual plan.'},finish_reason:'stop'}]}] : [
@@ -125,7 +126,7 @@ test('SEO chat route sends Ilias research without the Adapty role or audit mode'
  const original=globalThis.fetch;
  let payload='';
  globalThis.fetch=mockAuditFetch(async (_url,init)=>{
-  payload=String(init?.body);
+  if (!isClaimAuditRequest(init?.body)) payload=String(init?.body);
   return new Response('data: {"choices":[{"delta":{"content":"Start with search intent."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
  });
  try {

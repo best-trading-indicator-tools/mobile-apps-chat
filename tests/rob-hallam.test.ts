@@ -61,10 +61,9 @@ test('Rob text, image and video chats preserve X expertise, all modes and shared
     const incoming = JSON.parse(String(init?.body));
     const incomingSystem = incoming.messages.find((m: { role: string }) => m.role === 'system').content as string;
     if (incomingSystem.startsWith('You are the evidence editor')) {
-      const reference = JSON.parse(incomingSystem.match(/<mentor_reference>\n([\s\S]*?)\n<\/mentor_reference>/)![1]);
-      const draftSystem = payload!.messages.filter(m => m.role === 'system').map(m => m.content).join('\n');
-      assert.ok(draftSystem.includes(reference.persona), 'Review retains the complete original persona as reference');
-      assert.ok(draftSystem.includes(reference.mode), 'Review retains the complete original mode as reference');
+      assert.ok(incomingSystem.includes('<conversation_evidence>'));
+      assert.ok(!incomingSystem.includes('<mentor_reference>'));
+      assert.ok(!incomingSystem.includes('CURRENT REPLY DELIVERY'));
     } else payload = incoming; // Delivery-order assertions below apply to the original author prompt.
     return new Response('data: {"choices":[{"delta":{"content":"Keep the concrete promise. Make the proof clearer."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
   });

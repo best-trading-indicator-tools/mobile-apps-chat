@@ -1,3 +1,4 @@
+import { isClaimAuditRequest } from './helpers/claim-audit';
 import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -185,7 +186,7 @@ test('real lookup and chat endpoints carry validated findings through to the pro
   for (const slug of participants) {
    const response = await chatRoute(new Request('http://localhost/api/chat', { method: 'POST', headers: { 'x-sauce-key': key }, body: JSON.stringify({ provider: 'deepseek', model: 'deepseek-chat', slug, hostSlug: participants[0], participants, mode: 'roast', messages: [{ ...history[0], webLookup: found }] }) }));
    assert.equal(response.status, 200); await response.text();
-   const payload = requests.at(-1)!.body;
+   const payload = requests.findLast(r => !isClaimAuditRequest(r.body))!.body;
    assert.ok(payload.includes('SHARED WEB EVIDENCE')); assert.ok(payload.includes(source.url));
    assert.ok(payload.includes('Current conversation mode: Roast'));
   }

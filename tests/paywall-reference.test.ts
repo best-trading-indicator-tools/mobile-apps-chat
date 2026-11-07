@@ -26,7 +26,8 @@ test('text follow-ups preserve persona priority, quiet background and Apple cons
  const original=globalThis.fetch;let body: {messages:Array<{role:string;content:string}>};
  globalThis.fetch=mockAuditFetch(async(url,init)=>{
   if(String(url).startsWith('https://developer.apple.com/')) throw new Error('use the checked fallback in this isolated test');
-  body=JSON.parse(String(init?.body));
+  const incoming=JSON.parse(String(init?.body));
+  if (!incoming.messages.some((m: {role:string;content:string}) => m.role==='system' && m.content.startsWith('You are the evidence editor'))) body=incoming;
   return new Response('data: {"choices":[{"delta":{"content":"Test one change and measure revenue."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
  });
  try {

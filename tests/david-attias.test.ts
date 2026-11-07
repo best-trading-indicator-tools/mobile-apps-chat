@@ -1,3 +1,4 @@
+import { isClaimAuditRequest } from './helpers/claim-audit';
 import { mockAuditFetch } from './helpers/claim-audit';
 import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
@@ -42,7 +43,7 @@ test('David chat loads his feature method and primary notes through the real rou
   const original = globalThis.fetch;
   let payload = '';
   globalThis.fetch = mockAuditFetch(async (_url, init) => {
-    payload = String(init?.body);
+    if (!isClaimAuditRequest(init?.body)) payload = String(init?.body);
     return new Response('data: {"choices":[{"delta":{"content":"Test the transformation demo."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
   });
   try {

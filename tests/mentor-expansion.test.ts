@@ -1,3 +1,4 @@
+import { isClaimAuditRequest } from './helpers/claim-audit';
 import { mockAuditFetch } from './helpers/claim-audit';
 import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
@@ -109,7 +110,7 @@ test('each new persona keeps its own identity, research and selected mode throug
   let payload = '';
   globalThis.fetch = mockAuditFetch(async (url, init) => {
     if (String(url).startsWith('https://developer.apple.com/')) throw new Error('Use dated fallback in isolated test');
-    payload = String(init?.body);
+    if (!isClaimAuditRequest(init?.body)) payload = String(init?.body);
     return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed next step."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
   });
   try {

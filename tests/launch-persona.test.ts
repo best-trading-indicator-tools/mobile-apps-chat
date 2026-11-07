@@ -1,3 +1,4 @@
+import { isClaimAuditRequest } from './helpers/claim-audit';
 import { mockAuditFetch } from './helpers/claim-audit';
 import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
@@ -26,7 +27,7 @@ test('launch chat streams Matt research and preserves its specialty across all e
   const original = globalThis.fetch;
   let payload: { messages: { role: string; content: string }[] };
   globalThis.fetch = mockAuditFetch(async (_url, init) => {
-    payload = JSON.parse(String(init?.body));
+    if (!isClaimAuditRequest(init?.body)) payload = JSON.parse(String(init?.body));
     return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed launch concept."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n', {
       headers: { 'content-type': 'text/event-stream' },
     });

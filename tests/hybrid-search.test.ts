@@ -1,4 +1,4 @@
-import { mockAuditOutput } from './helpers/claim-audit';
+import { mockAuditOutput, isClaimAuditRequest } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { MONTHLY_CAP, NANODOLLARS_PER_TOKEN, PRICE_VALID_UNTIL, reserveEmbeddingTokens, budgetMonth, ledgerPath, blobBudgetStore, type BudgetStore, type Ledger } from '../src/lib/search/budget';
@@ -158,7 +158,7 @@ test('chat route uses the owner key only for embeddings, reuses one vector, and 
     if (String(url).includes('api.deepseek.com')) {
       answers++;
       assert.equal(new Headers(init?.headers).get('Authorization'), 'Bearer user-answer-only');
-      assert.ok(String(init?.body).includes('source_notes'));
+      if (!isClaimAuditRequest(init?.body)) assert.ok(String(init?.body).includes('source_notes'));
       assert.ok(!String(init?.body).includes('owner-embedding-only'));
       return new Response('data: ' + JSON.stringify({ choices: [{ delta: { content: mockAuditOutput(JSON.parse(String(init?.body)), 'Test answer') }, finish_reason: 'stop' }] }) + '\n\ndata: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
     }

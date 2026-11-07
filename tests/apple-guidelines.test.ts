@@ -1,3 +1,4 @@
+import { isClaimAuditRequest } from './helpers/claim-audit';
 import { mockAuditFetch } from './helpers/claim-audit';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -88,7 +89,7 @@ test('all personas receive shared rules and provenance; Apple reviewer remains i
  const original=globalThis.fetch;let providerPayload='';let appleCalls=0;
  globalThis.fetch=mockAuditFetch(async(url,init)=>{
   if(String(url)===APPLE_GUIDELINES_URL){appleCalls++;return htmlResponse();}
-  providerPayload=String(init?.body);
+  if (!isClaimAuditRequest(init?.body)) providerPayload=String(init?.body);
   return new Response('data: {"choices":[{"delta":{"content":"Check the relevant rule."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
  });
  try {
@@ -111,7 +112,7 @@ test('all personas receive shared rules and provenance; Apple reviewer remains i
   assert.equal(appleCalls,PERSONA_ROSTER.length);
   globalThis.fetch=mockAuditFetch(async(url,init)=>{
    if(String(url)===APPLE_GUIDELINES_URL)throw new Error('offline');
-   providerPayload=String(init?.body);return new Response('data: {"choices":[{"delta":{"content":"This is provisional."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
+   if (!isClaimAuditRequest(init?.body)) providerPayload=String(init?.body);return new Response('data: {"choices":[{"delta":{"content":"This is provisional."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
   });
   const response=await POST(new Request('http://localhost/api/chat',{method:'POST',headers:{'content-type':'application/json','x-sauce-key':'fake-test-key'},body:JSON.stringify({provider:'deepseek',model:'deepseek-v4-pro',slug:'apple-reviewer',mode:'normal',messages:[{role:'user',content:'Review this idea.'}]})}));
   assert.equal(response.status,200);assert.match(await response.text(),/"status":"fallback"/);assert.match(providerPayload,/LIVE CHECK FAILED/);

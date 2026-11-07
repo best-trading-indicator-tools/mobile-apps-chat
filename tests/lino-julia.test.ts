@@ -1,3 +1,4 @@
+import { isClaimAuditRequest } from './helpers/claim-audit';
 import { mockAuditFetch } from './helpers/claim-audit';
 import { originalOrAuditedRevenue } from './revenue-refresh-assertion';
 import test from 'node:test';
@@ -38,7 +39,7 @@ test('both chat routes stream their own research and Julia retains UGC instructi
  const original=globalThis.fetch;
  let payload='';
  globalThis.fetch=mockAuditFetch(async (_url,init)=>{
-  payload=String(init?.body);
+  if (!isClaimAuditRequest(init?.body)) payload=String(init?.body);
   return new Response('data: {"choices":[{"delta":{"content":"Here is a proposed test."},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n',{headers:{'content-type':'text/event-stream'}});
  });
  try {

@@ -4,6 +4,9 @@ import { parseReplyVisual } from './reply-visuals';
 import { splitReply } from './chat-followups';
 import { visibleWordCount } from './answer-guidance';
 import { knowledgeQuery } from './knowledge';
+import { decisionContext } from './decision-context';
+import { appContextText } from './app-profile';
+import { webLookupText } from './web-lookup';
 import { knowledgeDecisionFacets } from './knowledge-intent';
 import { AnswerCheckError, AnswerGenerationError, type AnswerCheckKind, type AnswerNotice } from './answer-errors';
 import { MAX_CHECKED_ANSWER_CALLS } from './request-cost';
@@ -181,12 +184,17 @@ export async function* streamCheckedChat(provider: ProviderId, request: ChatRequ
   const reviewEvidence = answerReviewEvidence(request, options.originalQuestion);
   const inspect = (text: string) => [...answerFindings(text, evidence, options.wordLimit), ...evidenceUseFindings(text, reviewEvidence, evidence)];
   let findings = inspect(draft);
-  const reviewRequest = (draft: string, findings: Finding[]): ChatRequest => ({ ...request, context: groundedContext, backgroundTask: true,
-    persona: 'You are the evidence editor for Sauce. The mentor_reference supplies source, style and format reference, not your identity. Audit claims rather than endorsing a confident mentor voice.',
+  const originalConversation = options.originalConversation || request.messages;
+  const auditContext = withConversationEvidence(decisionContext(originalConversation), originalConversation, originalQuestion);
+  const auditMessages = originalConversation.map((m, i) => ({ ...m, content: m.content
+    + (m.appContext ? appContextText(m.appContext, i === originalConversation.findLastIndex(turn => turn.role === 'user')) : '')
+    + (m.webLookup ? webLookupText(m.webLookup) : '') }));
+  const reviewRequest = (draft: string, findings: Finding[]): ChatRequest => ({ ...request, context: auditContext, backgroundTask: true,
+    persona: 'You are the evidence editor for Sauce. Independently check the draft against the original user and product records. You are not the mentor. Public advice is not evidence of private user outcomes.',
     fastJson: false, jsonOutput: true, boundedReasoning: true, effort: calls < 2 ? 'medium' : 'low',
     maxOutputTokens: calls < 2 ? 8000 : 6000, maxRetries: 0,
     mode: ANSWER_REVIEW,
-    messages: [...request.messages, { role: 'user' as const, content: REVIEW_TASK
+    messages: [...auditMessages, { role: 'user' as const, content: REVIEW_TASK
       + JSON.stringify({ originalQuestion: reviewEvidence.question, passages: claimAuditPassages(draft), deterministicFindings: findings,
         selectedEvidence: reviewEvidence.selectedEvidence, wordLimit: options.wordLimit, task: 'Audit these passages under CLAIM AUDIT. Return only the JSON passage audit; do not answer the original question.' }).replace(/</g, '\\u003c') }],
   });
