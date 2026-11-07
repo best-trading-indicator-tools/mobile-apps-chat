@@ -11618,5 +11618,47 @@
     "application": "Sauce synthesis: Identify what the brand is buying. For organic posts, agree when views are counted, who bears the cost if a post misses the minimum, and how originals and cross-posts count. For a paid ad, specify usage rights, the spend attributable to that creative, the reporting window and payout cap. For example, $1,000 spent on one ad at an agreed 5% earns a $50 bonus even if it produces no sales. Compare total costs with attributed paying customers before expanding.",
     "limits": "These are examples from a platform founder promoting SideShift. The video supplies no comparative campaign data, market rate or evidence of profitable acquisition. A view-gated fee can pay zero for completed work. Other Sauce sources differ. Sprout separates approved-post pay from a higher-reach bonus. Julia Pintar favors guaranteed base pay, customer outcomes and time to make stronger videos. Dawson Gibbs questions CPM incentives. QUITTR’s monthly retainer buys a negotiated package of original posts and reach. A share of media spend and a share of attributed sales pay on different events. Paid use requires its own agreement.",
     "visuals": []
+  },
+  {
+    "id": "nahessprod-trendtrack-product-design",
+    "title": "Product design at Trendtrack: feature placement, filter usage and redesign rollouts",
+    "author": "@NahessProd, product designer at Trendtrack",
+    "url": "https://x.com/NahessProd/status/2118760123766079518",
+    "type": "x",
+    "evidence": "curated",
+    "attribution": "background",
+    "publishedAt": "2026-11-06",
+    "checkedAt": "2026-11-07",
+    "topics": [
+      "product design",
+      "feature placement",
+      "feature discovery",
+      "saved board",
+      "filter usage",
+      "redesign rollout",
+      "beta testing",
+      "old version",
+      "coded prototype",
+      "design handoff",
+      "cross-functional collaboration",
+      "Trendtrack",
+      "NahessProd"
+    ],
+    "activationTopics": [
+      "Trendtrack",
+      "NahessProd",
+      "product design",
+      "feature placement",
+      "saved board",
+      "filters",
+      "redesign",
+      "coded prototype",
+      "design handoff"
+    ],
+    "coverage": "Read the full November 6 post via FxTwitter and matched the post ID, author and date against X’s syndication record. The attached six-second silent anniversary animation was sampled at half-second intervals.",
+    "summary": "Looking back on a year at Trendtrack, @NahessProd describes choosing prominent filters from observed usage and considering several places where a feature might help, including the explorer, a shop page, saved boards and the browser extension. When the extension and shop analytics changed, the team offered betas, transition periods and an easy way back to the previous version. The designer also describes moving from Figma mockups to prototypes coded with Claude Code and Cowork that could be merged into the repository, and coordinating decisions across design, development, data and marketing.",
+    "application": "Sauce synthesis: Trace one user task and put the action where the user has the information to take it. For example, let someone save an item while browsing and retrieve it from their board later. Before promoting a filter, compare how often people use it among those who saw it and whether they finish the task. During a beta, watch where returning users switch back and ask what they were trying to finish. For a coded prototype, agree with engineering on what is ready to merge, with data on what to measure, and with marketing on how to explain the change.",
+    "limits": "First-person experience at one SaaS company. The author describes a product used by 100,000+ people without defining the period or activity level. The post gives no before-and-after adoption, retention or conversion figures. The audience figure cannot establish the effect of any design decision. The anniversary animation supplies no product walkthrough or usage data.",
+    "visuals": []
   }
 ]
