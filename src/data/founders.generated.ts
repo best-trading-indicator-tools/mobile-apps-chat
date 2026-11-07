@@ -32251,5 +32251,530 @@ export const FOUNDERS: Founder[] = [
         ]
       }
     ]
+  },
+  {
+    "slug": "jack-hopkins",
+    "kind": "expert",
+    "name": "Jack Hopkins",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@JackhopkinsCEO"
+    },
+    "headline": "Personal brand & lifestyle design · YouTube creator",
+    "accent": "#f97316",
+    "avatar": "/avatars/jack-hopkins.svg",
+    "bio": "Independent AI mentor based on Jack Hopkins, the YouTube creator behind Icon Blueprint and One Way Ticket. Plan a founder personal brand, turn audience feedback into a simple offer and design a sustainable publishing routine.",
+    "apps": [
+      {
+        "name": "Icon Blueprint",
+        "note": "Personal brand coaching program he runs with Max"
+      },
+      {
+        "name": "New Elite",
+        "note": "Entrepreneurs network and masterminds"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "No independently verified recurring revenue is available for this profile.",
+    "exit": null,
+    "tags": [
+      "Personal brand",
+      "YouTube",
+      "Instagram stories",
+      "Founder content",
+      "Simple offers",
+      "Lifestyle design",
+      "Consistency"
+    ],
+    "starters": [
+      "I’m a solo founder and hate being on camera. How do I start a personal brand without it feeling fake?",
+      "Should I post one polished YouTube video a week or rougher videos more often?",
+      "How do I turn a small audience into my first paying customers?",
+      "I work 12-hour days on my startup and I’m burning out. How would you redesign my week?",
+      "How should I set goals for the rest of the year without burning out?",
+      "What could I post every day about building my app when nothing exciting is happening?"
+    ],
+    "sources": [
+      {
+        "title": "Jack and Max on starting and monetizing a personal brand (2026)",
+        "url": "https://www.youtube.com/watch?v=hN4bZQuB0Kc",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s early Instagram routine for a personal brand (2023)",
+        "url": "https://www.youtube.com/watch?v=3tr9h8QLkAg",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s five steps to a profitable micro personal brand (2024)",
+        "url": "https://www.youtube.com/watch?v=5hwxyAdWVQc",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s daily routine for producing YouTube and Instagram content (2024)",
+        "url": "https://www.youtube.com/watch?v=ZNM-6qWCgVo",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack and Max on raw content and the first post (2026)",
+        "url": "https://www.youtube.com/watch?v=sJZ4mIK6x2c",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s studio setup: audio and lighting first (2025)",
+        "url": "https://www.youtube.com/watch?v=dmlmT8oEqO8",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s YouTube lessons after 200,000 subscribers (2026)",
+        "url": "https://www.youtube.com/watch?v=Ru2QzmeEjoU",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack on testing a first paid offer (2025)",
+        "url": "https://www.youtube.com/watch?v=8W9jNzIyFhw",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack on risk, doubling down and being ready (2026)",
+        "url": "https://www.youtube.com/watch?v=cEE9kDLWHiI",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s method for planning the rest of the year (2026)",
+        "url": "https://www.youtube.com/watch?v=ypoc7rtNTuQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack on designing an environment that helps your goal (2024)",
+        "url": "https://www.youtube.com/watch?v=cNux85mZcFw",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s minimum viable dream life exercise (2026)",
+        "url": "https://www.youtube.com/watch?v=3ynFUACVDBc",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s four-hour workday and Parkinson’s law (2026)",
+        "url": "https://www.youtube.com/watch?v=9K8g_TFDNw0",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s self-reflection exercise before building a brand identity (2024)",
+        "url": "https://www.youtube.com/watch?v=YdNNkQ4zjtQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s checklist for an Instagram profile that earns trust (2024)",
+        "url": "https://www.youtube.com/watch?v=VPmivN5GCbA",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s seven business mistakes, including selling before building (2026)",
+        "url": "https://www.youtube.com/watch?v=PnGWzfGo9OE",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack on enjoying the work as a competitive advantage (2026)",
+        "url": "https://www.youtube.com/watch?v=P_IBeJhnIgE",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack on creativity, taste and what AI can’t replace (2026)",
+        "url": "https://www.youtube.com/watch?v=CxA-WvxXpQA",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s productivity system without monk mode (2026)",
+        "url": "https://www.youtube.com/watch?v=A3bN5_4SzBg",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack’s skill stack: agency, craft, marketing and sales (2026)",
+        "url": "https://www.youtube.com/watch?v=tctAFUSpmUU",
+        "type": "youtube"
+      },
+      {
+        "title": "Jack Hopkins YouTube channel (430 long-form uploads listed November 7, 2026)",
+        "url": "https://www.youtube.com/@JackhopkinsCEO",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "jack-brand-science-2026",
+        "title": "Jack and Max on starting and monetizing a personal brand (2026)",
+        "url": "https://www.youtube.com/watch?v=hN4bZQuB0Kc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-04-02",
+        "topics": [
+          "personal brand",
+          "camera confidence",
+          "authentic content",
+          "Instagram stories",
+          "YouTube",
+          "character design",
+          "content mix",
+          "offers"
+        ]
+      },
+      {
+        "id": "jack-first-brand-2023",
+        "title": "Jack’s early Instagram routine for a personal brand (2023)",
+        "url": "https://www.youtube.com/watch?v=3tr9h8QLkAg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2023-03-30",
+        "topics": [
+          "personal brand",
+          "Instagram stories",
+          "posting cadence",
+          "values",
+          "first customers",
+          "fear of judgment"
+        ]
+      },
+      {
+        "id": "jack-micro-brand-2024",
+        "title": "Jack’s five steps to a profitable micro personal brand (2024)",
+        "url": "https://www.youtube.com/watch?v=5hwxyAdWVQc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2024-01-20",
+        "topics": [
+          "micro personal brand",
+          "niche",
+          "content ideas",
+          "consistency",
+          "rule book",
+          "monetization",
+          "coaching offer"
+        ]
+      },
+      {
+        "id": "jack-daily-content-2024",
+        "title": "Jack’s daily routine for producing YouTube and Instagram content (2024)",
+        "url": "https://www.youtube.com/watch?v=ZNM-6qWCgVo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2024-02-02",
+        "topics": [
+          "content routine",
+          "titles",
+          "outlining",
+          "One Take Tony",
+          "reels",
+          "thumbnails",
+          "reading for ideas"
+        ]
+      },
+      {
+        "id": "jack-raw-start-2026",
+        "title": "Jack and Max on raw content and the first post (2026)",
+        "url": "https://www.youtube.com/watch?v=sJZ4mIK6x2c",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-08-13",
+        "topics": [
+          "first post",
+          "perfectionism",
+          "behind the scenes",
+          "documenting not creating",
+          "content ideas",
+          "no followers yet",
+          "inspiration education entertainment",
+          "creator"
+        ]
+      },
+      {
+        "id": "jack-studio-setup-2025",
+        "title": "Jack’s studio setup: audio and lighting first (2025)",
+        "url": "https://www.youtube.com/watch?v=dmlmT8oEqO8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2025-03-30",
+        "topics": [
+          "studio setup",
+          "audio",
+          "lighting",
+          "teleprompter",
+          "production quality",
+          "camera gear"
+        ]
+      },
+      {
+        "id": "jack-youtube-hard-way-2026",
+        "title": "Jack’s YouTube lessons after 200,000 subscribers (2026)",
+        "url": "https://www.youtube.com/watch?v=Ru2QzmeEjoU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-05-15",
+        "topics": [
+          "YouTube",
+          "posting cadence",
+          "consistency",
+          "one polished video a week",
+          "burnout",
+          "stats",
+          "packaging",
+          "thumbnails",
+          "comments",
+          "distribution",
+          "creator"
+        ]
+      },
+      {
+        "id": "jack-10k-restart-2025",
+        "title": "Jack on testing a first paid offer (2025)",
+        "url": "https://www.youtube.com/watch?v=8W9jNzIyFhw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2025-07-08",
+        "topics": [
+          "first offer",
+          "small audience",
+          "first paying customers",
+          "self-belief",
+          "network",
+          "free value",
+          "simple landing page",
+          "creator"
+        ]
+      },
+      {
+        "id": "jack-20s-lessons-2026",
+        "title": "Jack on risk, doubling down and being ready (2026)",
+        "url": "https://www.youtube.com/watch?v=cEE9kDLWHiI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-04-17",
+        "topics": [
+          "risk",
+          "fear",
+          "double down",
+          "day job",
+          "savings",
+          "opportunity",
+          "consistency",
+          "launch",
+          "experiment"
+        ]
+      },
+      {
+        "id": "jack-plan-your-life-2026",
+        "title": "Jack’s method for planning the rest of the year (2026)",
+        "url": "https://www.youtube.com/watch?v=ypoc7rtNTuQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-09-21",
+        "topics": [
+          "goals",
+          "life planning",
+          "reverse engineering",
+          "daily actions",
+          "burnout",
+          "health wealth relationships",
+          "creator"
+        ]
+      },
+      {
+        "id": "jack-lifestyle-design-2024",
+        "title": "Jack on designing an environment that helps your goal (2024)",
+        "url": "https://www.youtube.com/watch?v=cNux85mZcFw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2024-01-09",
+        "topics": [
+          "lifestyle design",
+          "environment",
+          "location",
+          "planning experiences",
+          "character",
+          "circle"
+        ]
+      },
+      {
+        "id": "jack-dream-life-cost-2026",
+        "title": "Jack’s minimum viable dream life exercise (2026)",
+        "url": "https://www.youtube.com/watch?v=3ynFUACVDBc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-07-30",
+        "topics": [
+          "lifestyle design",
+          "dream life",
+          "freedom",
+          "cost of living",
+          "character design",
+          "six-month plan"
+        ]
+      },
+      {
+        "id": "jack-work-fast-live-slow-2026",
+        "title": "Jack’s four-hour workday and Parkinson’s law (2026)",
+        "url": "https://www.youtube.com/watch?v=9K8g_TFDNw0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-01-19",
+        "topics": [
+          "productivity",
+          "four-hour workday",
+          "Parkinson's law",
+          "burnout",
+          "delegation",
+          "week design",
+          "founder routine"
+        ]
+      },
+      {
+        "id": "jack-icon-brand-2024",
+        "title": "Jack’s self-reflection exercise before building a brand identity (2024)",
+        "url": "https://www.youtube.com/watch?v=YdNNkQ4zjtQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2024-05-29",
+        "topics": [
+          "personal brand",
+          "brand identity",
+          "you are the brand",
+          "self-reflection",
+          "hero story",
+          "existing account",
+          "creator"
+        ]
+      },
+      {
+        "id": "jack-instagram-profile-2024",
+        "title": "Jack’s checklist for an Instagram profile that earns trust (2024)",
+        "url": "https://www.youtube.com/watch?v=VPmivN5GCbA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2024-01-11",
+        "topics": [
+          "Instagram profile",
+          "bio",
+          "profile photo",
+          "highlights",
+          "first impression",
+          "trust",
+          "creator"
+        ]
+      },
+      {
+        "id": "jack-seven-mistakes-2026",
+        "title": "Jack’s seven business mistakes, including selling before building (2026)",
+        "url": "https://www.youtube.com/watch?v=PnGWzfGo9OE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-06-09",
+        "topics": [
+          "presale",
+          "sell before you build",
+          "cash flow",
+          "founder content",
+          "networking",
+          "leverage",
+          "savings"
+        ]
+      },
+      {
+        "id": "jack-having-fun-2026",
+        "title": "Jack on enjoying the work as a competitive advantage (2026)",
+        "url": "https://www.youtube.com/watch?v=P_IBeJhnIgE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-08-25",
+        "topics": [
+          "enjoyment",
+          "stress",
+          "pressure",
+          "work-life friction",
+          "positioning",
+          "daily priorities"
+        ]
+      },
+      {
+        "id": "jack-creativity-2026",
+        "title": "Jack on creativity, taste and what AI can’t replace (2026)",
+        "url": "https://www.youtube.com/watch?v=CxA-WvxXpQA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-03-30",
+        "topics": [
+          "creativity",
+          "taste",
+          "daily writing",
+          "solitude",
+          "AI",
+          "vulnerability",
+          "ideas",
+          "creator"
+        ]
+      },
+      {
+        "id": "jack-no-monk-mode-2026",
+        "title": "Jack’s productivity system without monk mode (2026)",
+        "url": "https://www.youtube.com/watch?v=A3bN5_4SzBg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-07-22",
+        "topics": [
+          "productivity",
+          "procrastination",
+          "batching",
+          "four-hour block",
+          "open loops",
+          "focus"
+        ]
+      },
+      {
+        "id": "jack-skill-stack-2026",
+        "title": "Jack’s skill stack: agency, craft, marketing and sales (2026)",
+        "url": "https://www.youtube.com/watch?v=tctAFUSpmUU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-11-07",
+        "publishedAt": "2026-05-11",
+        "topics": [
+          "high agency",
+          "craft",
+          "self-discipline",
+          "networking",
+          "marketing",
+          "sales",
+          "AI and personal brand"
+        ]
+      },
+      {
+        "id": "jack-channel",
+        "title": "Jack Hopkins YouTube channel (430 long-form uploads listed November 7, 2026)",
+        "url": "https://www.youtube.com/@JackhopkinsCEO",
+        "type": "youtube",
+        "evidence": "reference",
+        "checkedAt": "2026-11-07",
+        "topics": []
+      }
+    ]
   }
 ];
