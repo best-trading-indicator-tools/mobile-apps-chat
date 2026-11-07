@@ -52,6 +52,7 @@ import { countUsage } from "@/lib/usage";
 import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
 import { prepareAppContext } from "@/lib/app-profile-media";
 import type { AppContext } from "@/lib/app-profile";
+import "./ChatOptions.css";
 import { MentorReplyActions } from './MentorReplyActions';
 import { searchConnection, webMode } from '@/lib/web-lookup';
 import { WebLookupStatus, WebLookupSources } from './WebLookup';
@@ -177,7 +178,10 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
   const [freeRoastDone, setFreeRoastDone] = useState(false);
   const [mode, setMode] = useState<ModeId>(thread.mode);
   const [input, setInput] = useState(thread.draft);
-  const [composerExpanded, setComposerExpanded] = useState(false);
+  const [optionsPanel, setOptionsPanel] = useState<'product' | 'team' | 'search' | null>(null);
+  function toggleOptions(panel: 'product' | 'team' | 'search') {
+    setOptionsPanel(current => current === panel ? null : panel);
+  }
   const [caret, setCaret] = useState(thread.draft.length);
   const [mentionDismissed, setMentionDismissed] = useState(false);
   const [mentionIndex, setMentionIndex] = useState(0);
@@ -259,6 +263,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
   }
 
   function openMentors() {
+    setOptionsPanel(null);
     const position = inputRef.current?.selectionStart ?? input.length;
     const before = input.slice(0, position);
     const insertion = `${before && !/\s$/.test(before) ? ' ' : ''}@`;
@@ -651,12 +656,21 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
         <div className="relative z-10 border-t border-line bg-bg">
           {!following && messages.length > 0 && <button type="button" onClick={jumpToLatest} className="absolute bottom-full left-1/2 mb-3 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#45454d] bg-[#25252c] px-4 py-2 text-xs font-medium text-text shadow-lg hover:bg-[#33333c]">↓ Jump to latest</button>}
           <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pt-3 pb-4">
-            <button type="button" aria-expanded={composerExpanded} aria-controls="chat-composer-options" onClick={() => setComposerExpanded(value => !value)} className="mb-2 flex min-h-11 w-full items-center gap-2 rounded-xl border border-line bg-panel px-3 text-left text-xs text-muted hover:text-text focus-visible:outline-2 focus-visible:outline-sauce">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true" className={`shrink-0 ${composerExpanded ? 'rotate-90' : ''}`}><path d="m9 5 7 7-7 7" /></svg>
-              <span className="shrink-0 font-medium">Chat options</span>
-              <span className="min-w-0 truncate text-dim">{appProfile && `${appProfile.name} · `}{MODES.find(m => m.id === mode)?.label} · {guests.length + 1} mentor{guests.length ? `s · ${guests.map(person => person.name).join(', ')}` : ''}</span>
-            </button>
-            <div id="chat-composer-options" hidden={!composerExpanded} className="max-sm:max-h-[40dvh] max-sm:overflow-y-auto">
+            <div className="chat-controls" role="group" aria-label="Chat options">
+              <button type="button" aria-expanded={optionsPanel === 'product'} aria-controls="chat-product-options" onClick={() => toggleOptions('product')}>
+                <span className="chat-control-label">Product</span><span className="chat-control-value">{appProfile?.name || 'Add product'}</span>
+              </button>
+              <label className="chat-mode-control"><span className="chat-control-label">Mode</span>
+                <select aria-label="Chat mode" value={mode} onChange={event => setMode(event.target.value as ModeId)}>
+                  {MODES.map(item => <option key={item.id} value={item.id} title={item.blurb}>{item.label}</option>)}
+                </select>
+              </label>
+              <button type="button" aria-expanded={optionsPanel === 'team'} aria-controls="chat-team-options" onClick={() => toggleOptions('team')}>
+                <span className="chat-control-label">Team</span><span className="chat-control-value">{guests.length + 1} mentor{guests.length !== 0 && 's'}</span>
+              </button>
+              <button type="button" aria-expanded={optionsPanel === 'search'} aria-controls="chat-search-options" onClick={() => toggleOptions('search')}>Web search</button>
+            </div>
+            <div id="chat-product-options" className="chat-options-panel" hidden={optionsPanel !== 'product'}>
             <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
               <label htmlFor="chat-app-context" className="text-dim">Product context</label>
               <select id="chat-app-context" value={appProfileId || ''} disabled={streaming} onChange={e => {
@@ -672,22 +686,8 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
               {appProfile && <span className="text-dim">Shared with all mentors{appProfile.includeScreenshots && appProfile.selectedScreenshots.length > 0 ? ` · ${!conn ? `${appProfile.selectedScreenshots.length} ASO images with a vision model` : supportsImages(conn.provider, conn.model) ? `${appProfile.selectedScreenshots.length} ASO images included` : 'text only with this model'}` : ''}</span>}
             </div>
             {appProfile && <StorePreviewList profile={appProfile} messages={messages} preparedUrl={video?.storePreviewUrl} disabled={streaming || preparing || transcribing || !!video} onReview={addStorePreview} onUpload={() => fileRef.current?.click()} />}
-            <div role="group" aria-label="Chat mode" className="mb-2 flex flex-wrap items-center gap-1.5">
-              {MODES.map((m) => (
-                <button
-                  key={m.id}
-                  onClick={() => setMode(m.id)}
-                  aria-pressed={mode === m.id}
-                  title={m.blurb}
-                  className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-medium transition ${
-                    mode === m.id ? "bg-white text-black" : "bg-panel text-muted hairline hover:text-text"
-                  }`}
-                >
-                  <span className="mr-1">{m.emoji}</span>
-                  {m.label}
-                </button>
-              ))}
             </div>
+            <div id="chat-team-options" className="chat-options-panel" hidden={optionsPanel !== 'team'}>
             <div className="mb-2 flex max-h-28 flex-wrap items-center gap-2 overflow-y-auto" aria-label="Mentors for this message">
               <button type="button" onClick={openMentors} disabled={streaming || listening} className="rounded-lg px-1 py-1 text-xs text-muted hover:text-text disabled:opacity-40">@ Invite mentors</button>
               {guests.map(persona => <button key={persona.slug} type="button" disabled={streaming || listening} onClick={() => { setMentorSlugs(slugs => slugs.filter(slug => slug !== persona.slug)); setInput(removeMention(input, persona)); setMentionDismissed(true); }} aria-label={`Remove ${persona.name} from this ${mentorSlugs.includes(persona.slug) ? 'chat' : 'message'}`} className="flex items-center gap-1.5 rounded-full border border-line px-2 py-1 text-xs text-muted hover:text-text disabled:opacity-40 bg-panel">
@@ -695,8 +695,10 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
               </button>)}
               {guests.length > 0 && guests.length <= MAX_GUEST_MENTORS && guests.some(persona => !mentorSlugs.includes(persona.slug)) && <button type="button" disabled={streaming || listening} onClick={() => setMentorSlugs(guests.map(persona => persona.slug))} className="min-h-9 rounded-lg px-2 py-1 text-xs text-sauce hover:bg-panel-strong disabled:opacity-40">Keep this team for follow-ups</button>}
             </div>
-            {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">Address mentors by name or @mention to choose who replies. Otherwise, the whole team answers. Each reply uses your API key. {mentorSlugs.length ? 'Your chosen team stays for follow-ups. Extra @mentions join one message.' : 'Guests are invited for this message.'}</p>}
-            <WebLookupStatus settings={settings} disabled={streaming} />
+            {guests.length > 0 && <p className="mb-2 text-[11px] text-dim">Name or @mention one mentor for a single reply. Otherwise everyone answers using your key. {mentorSlugs.length ? 'Saved teammates stay for follow-ups.' : 'These guests join this message only.'}</p>}
+            </div>
+            <div id="chat-search-options" className="chat-options-panel" hidden={optionsPanel !== 'search'}>
+              <WebLookupStatus settings={settings} disabled={streaming} />
             </div>
             <input ref={fileRef} type="file" accept="image/png,image/jpeg,image/webp,video/mp4,video/quicktime,video/webm,.mov,.m4v" multiple className="hidden" aria-label="Choose pictures or video" onChange={e => { void addMedia(Array.from(e.target.files || [])); e.target.value = ""; }} />
             <div className="max-h-[40dvh] overflow-y-auto">
@@ -820,7 +822,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
               )}
             </form>
             </div>
-            <p className={`${composerExpanded || listening ? 'block' : 'hidden'} mt-2 text-center text-[10px] text-dim sm:block`}>Pictures (PNG/JPEG/WebP, 15 MB each) + 1 video (MP4/MOV/WebM, 5 min, 250 MB) · {listening ? "Listening — tap the mic to finish" : voiceSupported ? "Dictation uses your browser’s speech service; review before sending" : "Voice needs a browser with speech recognition, such as Chrome"}</p>
+            <p className={`${optionsPanel || listening ? 'block' : 'hidden'} mt-2 text-center text-[10px] text-dim sm:block`}>Pictures (PNG/JPEG/WebP, 15 MB each) + 1 video (MP4/MOV/WebM, 5 min, 250 MB) · {listening ? "Listening — tap the mic to finish" : voiceSupported ? "Dictation uses your browser’s speech service; review before sending" : "Voice needs a browser with speech recognition, such as Chrome"}</p>
             <p className="mt-2 text-center text-[11px] text-dim">
               {conn ? (
                 <>

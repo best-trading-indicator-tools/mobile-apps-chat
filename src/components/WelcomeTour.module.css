@@ -121,9 +121,9 @@
   gap: 16px;
   min-height: 44px;
   padding: 12px 17px;
-  border: 1px solid #eff0f2;
+  border: 1px solid var(--sauce);
   border-radius: 8px;
-  background: #eff0f2;
+  background: var(--sauce);
   color: #17191c;
   font-size: 13px;
   font-weight: 550;
@@ -133,8 +133,8 @@
     transform 160ms;
 }
 .primary:hover {
-  background: #fff;
-  border-color: #fff;
+  background: #ff824d;
+  border-color: #ff824d;
 }
 .primary:active {
   transform: translateY(1px);
@@ -177,7 +177,7 @@
   line-height: 1.22;
   font-weight: 500;
   letter-spacing: -0.7px;
-  margin: 16px 0 13px;
+  margin: 0 0 13px;
 }
 .startCard p {
   font-size: 14px;
@@ -536,6 +536,12 @@
 .back:hover {
   color: #fff;
 }
+.footer .primary {
+  background: var(--panel);
+  border-color: var(--line-strong);
+  color: var(--text);
+}
+.footer .primary:hover { background: var(--panel-strong); }
 @keyframes detailIn {
   from {
     opacity: 0.4;

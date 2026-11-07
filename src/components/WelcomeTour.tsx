@@ -14,18 +14,18 @@ import { ROAST_ENTRY, ROAST_ENTRY_URL } from "@/lib/roast-entry";
 import { FREE_REPLIES_PER_DAY } from "@/lib/free-allowance";
 import styles from "./WelcomeTour.module.css";
 
-const STEPS = ["Start here", "Bring context", "Run a test", "Your workspace"];
+const STEPS = ["Ask", "Add context", "Test", "Workspace"];
 const TITLES = [
-  "A useful next move.",
-  "Show what you’re building.",
-  "Make the advice actionable.",
-  "Pick up where you left off.",
+  "What would you like a second opinion on?",
+  "Bring your product into the chat.",
+  "Pick one recommendation to test.",
+  "Review your results in Workspace.",
 ];
 const DESCRIPTIONS = [
-  "Bring an idea, a product, or a question. Get a mentor’s perspective, then choose one thing worth trying.",
-  "A little context makes the advice more specific. Add your product, or share the screen you want to improve.",
-  "Save one recommendation as an experiment. Run it, record what happened, and bring the result back to your mentors.",
-  "Your products, experiments, and results live in Workspace. Open it from the homepage or any mentor chat.",
+  "Bring a question or a screenshot to an AI mentor modeled on a founder.",
+  "Add a product for your mentors to reference, or attach a screen when you send a message.",
+  "Use Track this test beneath a reply. You can review the draft before saving.",
+  "Return to a saved test, record the result, and ask your mentors what to try next.",
 ];
 const WELCOME_PATHS = new Set([
   "/",
@@ -260,7 +260,6 @@ export function WelcomeTour() {
                   className={styles.progressLine}
                   data-reached={index <= step}
                 />
-                <span className={styles.stepNumber}>0{index + 1}</span>
                 {label}
               </button>
             </li>
@@ -268,7 +267,6 @@ export function WelcomeTour() {
         </ol>
       </header>
       <div ref={content} className={styles.content}>
-        <p className={styles.eyebrow}>GETTING STARTED / 0{step + 1}</p>
         <h2 ref={heading} id="welcome-title" tabIndex={-1}>
           {TITLES[step]}
         </h2>
@@ -278,17 +276,9 @@ export function WelcomeTour() {
         {step === 0 && (
           <>
             <div className={styles.startCard}>
-              <div className={styles.included}>
-                <span /> INCLUDED ON SAUCE
-              </div>
-              <h3>
-                A review. Two follow-ups.
-                <br />A clearer next step.
-              </h3>
+              <h3>Start with an app roast</h3>
               <p>
-                {FREE_REPLIES_PER_DAY} replies per day with one mentor, while
-                the shared daily allowance is available. No account or API key
-                needed.
+                Free forever. No sign-up needed. {FREE_REPLIES_PER_DAY} replies per day with one mentor while the shared allowance is available.
               </p>
               <button
                 type="button"
@@ -302,16 +292,9 @@ export function WelcomeTour() {
                 className={styles.textLink}
                 onClick={() => go("/start")}
               >
-                Find the right mentor for my question{" "}
+                Find a mentor{" "}
                 <span aria-hidden="true">↗</span>
               </button>
-            </div>
-            <div className={styles.quietNote}>
-              <strong>You decide what to try.</strong>
-              <p>
-                Mentors are AI personas grounded in public founder research.
-                They can challenge an idea; you make the call.
-              </p>
             </div>
           </>
         )}
@@ -339,6 +322,9 @@ export function WelcomeTour() {
               </span>
               <span aria-hidden="true">↗</span>
             </button>
+            <details className={styles.disclosure}>
+              <summary>Example questions for screenshots and videos</summary>
+              <div>
             <div
               className={styles.uploadChoices}
               role="group"
@@ -359,6 +345,8 @@ export function WelcomeTour() {
               <span>A QUESTION TO START WITH</span>
               <p>“{upload.prompt}”</p>
             </div>
+              </div>
+            </details>
             <p className={styles.secondaryNote}>
               Share an image, or start with text. Video reviews and multi-mentor
               teams need your own provider connection in Advanced settings.
@@ -404,7 +392,7 @@ export function WelcomeTour() {
                 <span aria-hidden="true">/</span>
                 <strong>Workspace</strong>
               </div>
-              <h3>Your work, ready when you are.</h3>
+              <h3>Open your saved tests</h3>
               <p>
                 Start on this device. Sign in with Google or email when you want
                 your products and tests available across devices.
@@ -421,7 +409,6 @@ export function WelcomeTour() {
                 Chats stay in this browser.
               </small>
             </div>
-            <div className={styles.optionalLabel}>WHEN YOU NEED MORE</div>
             <details className={styles.disclosure}>
               <summary>Advanced website settings</summary>
               <div>
