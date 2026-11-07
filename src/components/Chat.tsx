@@ -559,7 +559,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
             <p className="truncate text-[15px] font-semibold leading-tight">{founder.name}</p>
             <p className="truncate text-xs text-dim" title={personaSubtitle(founder)}>{thread.title}</p>
           </div>
-          <button onClick={onNew} aria-label="Start a new conversation" title="New chat" className="rounded-lg p-2 text-dim hover:bg-panel-strong hover:text-text"><HistoryIcon name="edit" /></button>
+          <button onClick={onNew} aria-label="Start a new conversation" title="New chat" className="chat-primary-action rounded-lg p-2"><HistoryIcon name="plus" /></button>
           <button disabled={streaming || preparing || transcribing || listening} onClick={() => setCallOpen(true)} aria-label={`Call ${founder.name}`} title={`Voice call with ${founder.name}’s AI mentor`} className="flex items-center gap-2 rounded-full border border-[#3f3f46] bg-[#242428] px-3 py-2 text-sm text-[#f4f4f5] hover:bg-[#323238] disabled:opacity-40"><CallIcon size={17} /><span className="hidden sm:inline">Call</span></button>
           <SettingsButton compact />
           <button ref={dossierToggleRef} type="button" onClick={() => setDossierExpanded(!dossierExpanded)}
@@ -812,7 +812,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
                 <button
                   type="submit"
                   disabled={(!input.trim() && !images.length && !video) || preparing || transcribing}
-                  className="grid h-10 w-10 place-items-center rounded-full sauce-bg text-white transition disabled:opacity-30"
+                  className="chat-primary-action grid h-10 w-10 shrink-0 place-items-center rounded-xl"
                   aria-label="Send"
                 >
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 13V3M3.5 7.5L8 3l4.5 4.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
@@ -959,7 +959,7 @@ function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetr
         ) : null}
         {msg.callDisplay && <ReplyContent text={msg.callDisplay} roster={roster} onMentorClick={onMentorClick} />}
         {msg.callVisual && <CallVisualCard visual={msg.callVisual} />}
-        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <MentorReplyActions founder={founder} text={text} mode={msg.mode} app={app} />}
+        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <MentorReplyActions founder={founder} text={text} app={app} />}
         {showExperimentHint && text && !pending && <ExperimentHint productId={app?.id} />}
         {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">{waiting ? "Waiting for their turn…" : "Preparing context…"}</p>}
         {(msg.replyStatus === "error" || msg.replyStatus === "stopped") && <div className="mt-2 text-xs text-muted" role="status">

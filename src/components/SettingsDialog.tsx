@@ -155,7 +155,7 @@ export function SettingsDialog() {
 
         <div className="mt-4 rounded-2xl border border-line bg-panel p-4 text-xs leading-relaxed text-muted">
           <p className="font-medium text-text">You can use Sauce without sharing a provider key.</p>
-          <p className="mt-1.5">Try a free first roast, or use the mentors in your own assistant through MCP or the skill.</p>
+          <p className="mt-1.5">GimmeTheSauce is free forever. You can also use the mentors in your own assistant through MCP or the skill.</p>
           <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
             <button onClick={() => { close(); router.push('/chat/jesse-venticinque?mode=roast'); }} className="text-sauce underline underline-offset-4">Try the free roast</button>
             <button onClick={() => { close(); router.push('/connect'); }} className="text-text underline underline-offset-4">Use MCP or the skill →</button>

@@ -68,7 +68,7 @@ export default function Home() {
         </h1>
         <p className="rise mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
           Build your mobile app or SaaS with AI versions of the founders behind Cal AI, ShipFast, Photo AI and more.
-          Upload screenshots or videos for advice, feedback or a roast. Free to use, no sign-up.
+          Upload screenshots or videos for advice, feedback or a roast.
         </p>
         <div className="rise mx-auto mt-8 flex max-w-sm flex-col items-center gap-3 sm:hidden">
           <Link href={ROAST_ENTRY_URL} className="w-full rounded-full bg-white px-6 py-3.5 text-base font-semibold text-black transition hover:bg-[#e6e6e5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce">
@@ -101,7 +101,7 @@ export default function Home() {
             🌶️ Get my app roasted
           </Link>
         </div>
-        <p className="rise mt-4 text-sm text-text">Try a free first roast, no API key needed.</p>
+        <p className="rise mt-4 text-sm text-text">Free forever. No sign-up needed.</p>
         <p className="rise mt-2 text-xs leading-relaxed text-muted"><Link href="/workspace" className="underline underline-offset-4 hover:text-text">Save your next experiment in Workspace</Link> · <Link href="/trust" className="underline underline-offset-4 hover:text-text">Your data, explained</Link></p>
         <nav aria-label="Featured founder chats" className="rise mt-9 flex flex-col items-center justify-center gap-y-3 lg:flex-row lg:-space-x-3">
           {founderRows.map((row, index) => <div key={index} className="flex justify-center -space-x-5 sm:-space-x-3">

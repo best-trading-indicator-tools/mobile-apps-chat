@@ -243,7 +243,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
           {connected && <form className="mx-auto mt-5 flex max-w-[440px] items-center gap-2 rounded-2xl border border-[#29292e] bg-[#111113] p-1.5" onSubmit={event => { event.preventDefault(); if (text.trim()) { setError(''); void session.current?.send(text); setText(''); } }}>
             <button type="button" aria-label="Attach pictures or video to call" title="Attach pictures or video" onClick={() => openWorkspace('attachments')} className="grid h-11 w-11 shrink-0 cursor-pointer place-items-center rounded-xl text-zinc-300 hover:bg-[#222225]"><CallIcon name="attach" size={19} /></button>
             <input aria-label="Type during call" value={text} maxLength={12000} onChange={event => setText(event.target.value)} placeholder="Or type a message…" className="min-w-0 flex-1 bg-[#111113] py-2 text-[13px] text-[#e4e4e7] outline-none placeholder:text-[#85858f]" />
-            <button aria-label="Send" disabled={!text.trim()} className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-[#f4f4f5] text-[#18181b] transition-opacity disabled:bg-[#222225] disabled:text-[#85858f]"><CallIcon name="send" size={17} /></button>
+            <button aria-label="Send" disabled={!text.trim()} className="chat-primary-action grid h-8 w-8 shrink-0 place-items-center rounded-xl"><CallIcon name="send" size={17} /></button>
           </form>}
           <p className="mx-auto mt-4 max-w-lg text-center text-[10px] leading-relaxed text-[#85858f]">{active ? 'Pause for a reply · Headphones recommended · Closing this tab ends the call' : 'Your microphone stays off until you start.'}</p>
           {(active || state === 'ended') && <details className="mx-auto mt-3 max-w-lg text-center text-xs text-muted">
@@ -280,7 +280,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
             {message.role === 'assistant' && message.callVisual && <CallVisualCard visual={message.callVisual} />}
             {message.replyStatus === 'error' && message.replyError && <p className="mt-2 text-xs leading-relaxed text-rose-300">{message.replyError}</p>}
             {message.role === 'assistant' && message.content && (!message.replyStatus || message.replyStatus === 'complete') && <MentorReplyActions founder={roster.find(p => p.slug === (message.personaSlug || founder.slug)) || founder}
-              text={splitReply(message.content).text} mode={message.mode} app={messages.slice(0, i).findLast(m => m.role === 'user')?.appContext} />}
+              text={splitReply(message.content).text} app={messages.slice(0, i).findLast(m => m.role === 'user')?.appContext} />}
             {connected && (message.replyStatus === 'stopped' || message.replyStatus === 'error') && <button type="button" disabled={state !== 'listening'} onClick={() => { setError(''); void session.current?.retry(i); }}
               className="mt-2 text-xs text-muted underline disabled:opacity-40">Retry this mentor</button>}
             {i === messages.length - 1 && suggestions.length > 0 && <div aria-label="Follow-up questions" className="mt-3 grid gap-2">{suggestions.map(q =>

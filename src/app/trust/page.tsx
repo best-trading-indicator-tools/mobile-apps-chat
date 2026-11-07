@@ -49,7 +49,7 @@ export default function TrustPage() {
 
       <section aria-label="Ways to use Sauce" className="grid gap-4 sm:grid-cols-2">
         <Link href="/chat/jesse-venticinque?mode=roast" className="rounded-3xl border border-[#684632] bg-sauce-soft p-6 transition hover:border-sauce">
-          <p className="text-xs font-medium text-sauce">No provider key needed</p><h2 className="mt-2 text-xl font-semibold">Try a free first roast ↗</h2>
+          <p className="text-xs font-medium text-sauce">No provider key needed</p><h2 className="mt-2 text-xl font-semibold">Get my app roasted ↗</h2>
           <p className="mt-3 text-sm leading-relaxed text-muted">An initial reply and two follow-ups per visitor per day with one mentor, paid for by Sauce through OpenAI. A shared daily budget and abuse limits apply.</p>
         </Link>
         <Link href="/connect" className="rounded-3xl border border-line bg-panel p-6 transition hover:border-line-strong">
