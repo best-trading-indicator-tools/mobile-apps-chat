@@ -36,7 +36,7 @@ function providerResponse(provider: ProviderId, text: string, limited: boolean) 
 
 for (const provider of Object.keys(models) as ProviderId[]) {
   for (const limited of [true, false]) {
-    test(`${provider}: voice ${limited ? 'cutoff keeps partial text, reports failure and actual usage' : 'has reasoning headroom and completes normally'}`, async () => {
+    test(`${provider}: voice ${limited ? 'a draft cutoff reports failure and usage without exposing unchecked text' : 'has reasoning headroom and completes normally'}`, async () => {
       const original = globalThis.fetch;
       let sent: Record<string, unknown> = {}, requests = 0, wire = '';
       const text = limited ? partial : `${partial}tart with a small problem you understand. Who is it for?`;
@@ -53,8 +53,8 @@ for (const provider of Object.keys(models) as ProviderId[]) {
             return new Response(wire, { status: response.status, headers: response.headers });
           },
         });
-        assert.equal(requests, 1, 'A cutoff must not silently trigger another billable request');
-        assert.equal(reply?.content, text);
+        assert.equal(requests, limited ? 1 : 2, 'Only a completed draft starts its review');
+        assert.equal(reply?.content, limited ? '' : text);
         assert.equal(reply?.replyStatus, limited ? 'error' : 'complete');
         if (limited) {
           assert.match(reply?.replyError || '', /limit.*before finishing.*continue/i);

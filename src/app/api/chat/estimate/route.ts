@@ -1,4 +1,4 @@
-import { estimateVoiceReply, VOICE_PRICE_DATE, VOICE_PRICE_SOURCES } from '@/lib/voice-cost';
+import { estimateReviewedVoiceReply, VOICE_PRICE_DATE, VOICE_PRICE_SOURCES } from '@/lib/voice-cost';
 import { smallJson } from '@/lib/small-json';
 import { isProvider, PROVIDERS } from '@/lib/provider-catalog';
 import { cleanMessages } from '@/lib/chat-validation';
@@ -31,7 +31,7 @@ export async function POST(request: Request) {
         // The last speaker receives the earlier short replies. Their actual lengths are unknown at preview time.
         const finalTurn = index > 0 && index === participants.length - 1
           ? teamDeliveryContext(messages, { respondents: participants, index }, 'voice') + ' '.repeat(index * 600) : '';
-        return { slug, name: founder.name, ...estimateVoiceReply(body.provider as string, body.model as string, prompt.persona, input + finalTurn, (body.mediaCount as number) > 0) };
+        return { slug, name: founder.name, ...estimateReviewedVoiceReply(body.provider as string, body.model as string, prompt.persona, input + finalTurn, (body.mediaCount as number) > 0) };
       }
       const teamContextAllowance = ' '.repeat(Math.min(100000, index * 12000));
       return { slug, name: founder.name, ...estimateTextReply(body.provider as string, body.model as string, prompt.persona, input + teamContextAllowance, Date.now(), true) };

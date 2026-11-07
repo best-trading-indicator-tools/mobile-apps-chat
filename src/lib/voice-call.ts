@@ -5,10 +5,13 @@ import type { ModeId } from './modes';
 import type { Settings } from '@/components/settings-store';
 import { activeConnection } from '@/components/settings-store';
 import type { TeamRound } from './mentor-context';
-import { runMentorRound } from './mentor-round';
+import { prepareWebLookup } from './web-lookup-client';
+import { searchConnection, webMode } from './web-lookup';
+import { mentorRetryContext, runMentorRound } from './mentor-round';
 import { LocalCallTranscriber, VoicePlayer } from './voice-audio';
 import { StreamingTranscriber, StreamingSpeaker, type FishStreamEvent } from './voice-stream';
 import { unknownCost, type CallReplyCost } from './voice-cost';
+import { splitReply } from './chat-followups';
 import { speechChunks } from './voice';
 import { callVoiceFor, mentorVoiceFor } from './prepared-voices';
 import { callRespondents, type CallRecipient } from './call-routing';
@@ -184,6 +187,9 @@ export class MentorCall {
   setAppProfile(profile?: AppProfile) { this.options.appProfile = profile; }
   /** Mode and voice speed apply from the next reply. */
   setMode(mode: ModeId) { this.options.mode = mode; }
+  setSearchSettings(settings: Settings) {
+    this.options.settings = { ...this.options.settings, keys: settings.keys, model: settings.model, searchProvider: settings.searchProvider, webMode: settings.webMode };
+  }
   setSpeed(speed: number) { this.options.settings = { ...this.options.settings, voiceSpeed: speed }; }
   setParticipants(participants: Founder[]) {
     this.people = [this.options.founder, ...participants].filter((person, index, all) => all.findIndex(p => p.slug === person.slug) === index).slice(0, 8);
@@ -297,9 +303,10 @@ export class MentorCall {
     if (this.paused) { this.paused = false; this.options.onPaused?.(false); void this.output.resume().catch(() => {}); }
     this.streaming?.speaking(false);
     this.epoch++; this.controller?.abort(); this.player?.stop(); this.player = undefined;
-    const last = this.history.at(-1);
-    if (!this.acknowledging && last?.role === 'assistant' && (last.replyStatus === 'pending' || this.status === 'speaking')) {
-      this.history[this.history.length - 1] = { ...last, replyStatus: 'stopped' }; this.publish();
+    const index = this.spoken?.index ?? this.history.length - 1;
+    const last = this.history[index];
+    if (!this.acknowledging && last?.role === 'assistant' && (last.replyStatus === 'pending' || (last.replyStatus === 'complete' && (this.status === 'speaking' || this.status === 'synthesizing')))) {
+      this.history[index] = { ...last, replyStatus: 'stopped' }; this.publish();
     }
     this.acknowledging = false; this.options.onAttachmentNotice?.('');
     this.options.onSpeaker?.(null);
@@ -330,6 +337,7 @@ export class MentorCall {
     this.transcribing = false;
     const connection = activeConnection(this.options.settings);
     const profile = this.options.appProfile, participants = this.people.map(person => person.slug);
+    const searchMode = webMode(this.options.settings.webMode), search = searchConnection(this.options.settings);
     const respondents = callRespondents(text, this.people, this.focused, this.recipient);
     // Whole-team mode is a call preference, not a one-question override.
     if (this.recipient !== 'team') { this.recipient = 'auto'; this.options.onRecipientUsed?.(); }
@@ -368,6 +376,15 @@ export class MentorCall {
       if (this.ended || epoch !== this.epoch || controller.signal.aborted) return;
       if (profile && appContext) this.preparedApp = { profile, context: appContext };
       this.history.push({ ...user, ...(appContext || {}) }); this.publish(); submission?.onSent();
+      // Search once per question. Every addressed mentor and any single-speaker retry reuse this result.
+      const userIndex = this.history.length - 1;
+      if (searchMode !== 'off') {
+        if (search) this.state('thinking', 'Checking web sources…');
+        const webLookup = await prepareWebLookup(this.history, searchMode, search, controller.signal);
+        if (this.ended || epoch !== this.epoch || controller.signal.aborted) return;
+        this.history[userIndex] = { ...this.history[userIndex], webLookup };
+        this.publish();
+      }
       // Preserve the submitted brief. The last speaker can compare completed replies from this round.
       const roundHistory = this.history.slice();
       const completed: HistoryMessage[] = [];
@@ -386,6 +403,30 @@ export class MentorCall {
       // Also stops already scheduled acknowledgement audio if media preparation failed.
       if (epoch === this.epoch && this.acknowledging) this.player?.stop();
       if (!this.ended && epoch === this.epoch) { this.options.onAttachmentNotice?.(''); this.streaming?.speaking(false); this.controller = undefined; this.options.onSpeaker?.(null); this.state('listening'); }
+    }
+  }
+  async retry(index: number) {
+    const original = this.history[index];
+    if (this.ended || !['listening', 'hearing'].includes(this.status) || !original ||
+        (original.replyStatus !== 'error' && original.replyStatus !== 'stopped')) return;
+    const retry = mentorRetryContext(this.history, index, this.options.founder.slug);
+    const connection = activeConnection(this.options.settings);
+    if (!retry || !connection || !this.options.settings.fishKey) return;
+    if (!mentorVoiceFor(retry.slug, this.options.settings.mentorVoices)) {
+      this.options.onError('Set up a voice for this mentor before retrying.'); return;
+    }
+    this.eager = undefined; this.userTurn = undefined; this.options.onDraft?.('');
+    this.interrupt();
+    const epoch = this.epoch, controller = new AbortController();
+    this.controller = controller;
+    try {
+      // Reuse the question, its original sources and completed earlier opinions in this slot.
+      await this.reply(retry.slug, retry.history, retry.participants, connection, controller, epoch, 0, performance.now(), retry.round, index, original.mode);
+    } catch (error) {
+      if (!this.ended && epoch === this.epoch) this.options.onError(error instanceof Error ? error.message : 'Unable to retry this mentor.');
+    } finally {
+      controller.abort();
+      if (!this.ended && epoch === this.epoch) { this.controller = undefined; this.streaming?.speaking(false); this.options.onSpeaker?.(null); this.state('listening'); }
     }
   }
   private async acknowledgeAttachment(slug: string, controller: AbortController, epoch: number) {
@@ -423,15 +464,14 @@ export class MentorCall {
       }
     }
   }
-  private async reply(slug: string, history: HistoryMessage[], participants: string[], connection: NonNullable<ReturnType<typeof activeConnection>>, controller: AbortController, epoch: number, recognitionMs: number, turnStarted: number, voiceRound?: TeamRound) {
+  private async reply(slug: string, history: HistoryMessage[], participants: string[], connection: NonNullable<ReturnType<typeof activeConnection>>, controller: AbortController, epoch: number, recognitionMs: number, turnStarted: number, voiceRound?: TeamRound, index = this.history.length, mode = this.options.mode) {
     // Match the reference to the language the mentor is about to answer in.
     const lastUser = history.findLast(message => message.role === 'user')?.content || '';
     const voice = callVoiceFor(slug, this.options.settings.mentorVoices, lastUser), voiceKey = voice.language ? `${voice.id}:${voice.language}` : voice.id;
     // A reply keeps one pace; a new speed starts with the next reply. Captions learn each pace separately.
     const speed = this.options.settings.voiceSpeed ?? 1, rateKey = speed === 1 ? voiceKey : `${voiceKey}@${speed}`;
     this.player = new VoicePlayer(this.output); const player = this.player;
-    const index = this.history.length;
-    this.history.push({ role: 'assistant', personaSlug: slug, content: '', mode: this.options.mode, replyStatus: 'pending' });
+    this.history[index] = { role: 'assistant', personaSlug: slug, content: '', mode, replyStatus: 'pending' };
     this.options.onSpeaker?.(slug); this.publish(); this.state('thinking');
     const spoken: SpokenReply = { index, text: '', buffers: [], ends: [], pauses: [], complete: false, rate: this.speechRates.get(rateKey) ?? (this.speechRates.get(voiceKey) ?? DEFAULT_CHARS_PER_SECOND) * speed };
     this.spoken = spoken; this.options.onSpoken?.(spoken);
@@ -504,11 +544,13 @@ export class MentorCall {
     };
     try {
       await runMentorRound({ history, hostSlug: this.options.founder.slug, participants, respondents: [slug], connection,
-        mode: this.options.mode, delivery: 'voice', round: voiceRound, onCost: cost => this.options.onCost?.(costId, cost), hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
+        mode, delivery: 'voice', round: voiceRound, onCost: cost => this.options.onCost?.(costId, cost), hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
         onReply: (_slug, reply) => {
           if (this.ended || epoch !== this.epoch) return;
           this.history[index] = reply; this.publish();
-          pending += reply.content.slice(spokenOffset); spokenOffset = reply.content.length;
+          if (reply.checking && !firstSpeechRequest) this.state('thinking', 'Reviewing the answer…');
+          const speech = splitReply(reply.content).text;
+          pending += speech.slice(spokenOffset); spokenOffset = speech.length;
           if (reply.replyStatus === 'error') replyError = reply.replyError || 'The mentor could not finish this reply.';
           const split = speechChunks(pending, reply.replyStatus === 'complete'); pending = split.rest;
           split.chunks.forEach(enqueue);

@@ -1,5 +1,5 @@
 import { freeConversationAllowed } from '@/lib/free-allowance';
-import { estimateVoiceReply, priceVoiceUsage, VOICE_MAX_OUTPUT, type CallReplyCost } from '@/lib/voice-cost';
+import { estimateVoiceReply, sumCosts, priceVoiceUsage, VOICE_MAX_OUTPUT, type CallReplyCost } from '@/lib/voice-cost';
 import { requestKey, rejectCrossOrigin } from '@/lib/key-request';
 import { chatReplyEvents } from '@/lib/call-visual-stream';
 import { buildChatPrompt } from "@/lib/chat-prompt";
@@ -105,17 +105,27 @@ export async function POST(request: Request) {
         : "Today’s free chat budget is unavailable. Try again later, or connect your own API key in advanced settings.", 402);
     }
   }
-  let usageCost: CallReplyCost | undefined;
   let checking = false;
   const chatRequest = {
     apiKey, model, ...prompt, messages: conversation, signal: abort.signal,
-    ...(free ? { maxOutputTokens: FREE_MAX_OUTPUT_TOKENS } : body.delivery === 'voice' ? { maxOutputTokens: VOICE_MAX_OUTPUT, onUsage: (usage: import('@/lib/voice-cost').TokenUsage) => { usageCost = priceVoiceUsage(provider, usage); } } : {}),
+    ...(free ? { maxOutputTokens: FREE_MAX_OUTPUT_TOKENS } : body.delivery === 'voice' ? { maxOutputTokens: VOICE_MAX_OUTPUT } : {}),
     onThinking: () => markThinking(),
   };
-  const deltas = free || body.delivery === 'voice' ? streamChat(provider, chatRequest)
+  const reviewedCall = body.delivery === 'voice';
+  const callCosts: CallReplyCost[] = [];
+  const measuredStream: typeof streamChat = (providerId, req) => {
+    const index = callCosts.length;
+    const hasMedia = req.messages.some(m => !!m.images?.length || !!m.video);
+    const dynamic = req.mode + (req.context || '') + req.messages.map(m => m.content).join('\n');
+    callCosts.push({ ...estimateVoiceReply(providerId, req.model, req.persona, dynamic, hasMedia), model: req.model, basis: 'estimated' });
+    return streamChat(providerId, { ...req, onUsage: usage => { callCosts[index] = priceVoiceUsage(providerId, usage); } });
+  };
+  const finalCost = () => callCosts.length ? { ...sumCosts(callCosts), model, basis: callCosts.every(c => c.basis === 'usage') ? 'usage' : 'estimated' } : undefined;
+  const deltas = reviewedCall ? streamCheckedChat(provider, chatRequest, { voice: true, stream: measuredStream, onChecking: () => { checking = true; } })
+    : free ? streamChat(provider, chatRequest)
     : streamCheckedChat(provider, chatRequest, { wordLimit: roundWordLimit(messages, round), onChecking: () => { checking = true; } });
   // Reasoning can take minutes. Once it starts the provider has accepted the request, so stream progress now.
-  const events = chatReplyEvents(deltas, body.delivery === 'voice' ? prompt.callVisuals : undefined);
+  const events = chatReplyEvents(deltas, reviewedCall ? prompt.callVisuals : undefined);
   const first = events.next();
   let started: Awaited<typeof first> | "thinking";
   try { started = await Promise.race([first, thinking]); }
@@ -125,7 +135,8 @@ export async function POST(request: Request) {
   let firstPending = true;
   const stream = new ReadableStream<Uint8Array>({
     start(controller) {
-      if (body.delivery === 'voice') controller.enqueue(encode({ type: 'call-cost', cost: { ...estimateVoiceReply(provider, model, prompt.persona, prompt.mode + prompt.context + JSON.stringify(conversation.map(({ images, video, ...m }) => ({ ...m, media: !!images?.length || !!video }))), conversation.some(m => !!m.images?.length || !!m.video)), model, basis: 'estimated' } }));
+      const cost = finalCost();
+      if (cost) controller.enqueue(encode({ type: 'call-cost', cost }));
       if (apple) controller.enqueue(encode({ type: "apple-policy", check: apple.check }));
       if (retrieval.token) controller.enqueue(encode({ type: 'retrieval-context', token: retrieval.token }));
       if (started === "thinking") controller.enqueue(encode({ type: "thinking" }));
@@ -135,19 +146,24 @@ export async function POST(request: Request) {
         const next = firstPending ? first : events.next();
         // Keep the connection live and show progress while drafts are held for review.
         let timer: ReturnType<typeof setInterval> | undefined;
-        if (!free && body.delivery !== 'voice') timer = setInterval(() => {
-          if (!abort.signal.aborted) controller.enqueue(encode({ type: checking ? 'checking' : 'thinking' }));
+        if (!free) timer = setInterval(() => {
+          if (abort.signal.aborted) return;
+          controller.enqueue(encode({ type: checking ? 'checking' : 'thinking' }));
+          const cost = finalCost();
+          if (cost) controller.enqueue(encode({ type: 'call-cost', cost }));
         }, 4000);
         let chunk;
         try { chunk = await next; } finally { if (timer) clearInterval(timer); }
         firstPending = false;
         if (chunk.done) {
-          if (usageCost) controller.enqueue(encode({ type: 'call-cost', cost: usageCost }));
+          const cost = finalCost();
+          if (cost) controller.enqueue(encode({ type: 'call-cost', cost }));
           controller.enqueue(encode({ type: "done" })); controller.close(); cleanup();
         } else controller.enqueue(encode(chunk.value));
       } catch (err) {
         if (!abort.signal.aborted) {
-          if (usageCost) controller.enqueue(encode({ type: 'call-cost', cost: usageCost }));
+          const cost = finalCost();
+          if (cost) controller.enqueue(encode({ type: 'call-cost', cost }));
           controller.enqueue(encode({ type: "error", message: describeError(err).message })); controller.close();
         }
         cleanup();

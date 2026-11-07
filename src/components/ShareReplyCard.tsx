@@ -76,7 +76,7 @@ function ShareDialog({ founder, text, mode, app, onClose }: Props & { onClose: (
     shared('x');
   }
 
-  return <dialog ref={dialog} onClose={event => { if (!event.currentTarget.open) onClose(); }} onClick={event => { if (event.target === dialog.current) onClose(); }} aria-labelledby="share-card-title"
+  return <dialog ref={dialog} onCancel={event => event.stopPropagation()} onKeyDown={event => event.stopPropagation()} onClose={event => { if (!event.currentTarget.open) onClose(); }} onClick={event => { if (event.target === dialog.current) onClose(); }} aria-labelledby="share-card-title"
     className="m-auto w-[min(560px,calc(100vw-32px))] rounded-3xl border border-line-strong bg-panel p-0 text-text backdrop:bg-black">
     <div className="flex max-h-[calc(100dvh-32px)] flex-col gap-4 overflow-y-auto p-5 sm:p-6">
       <div className="flex items-center justify-between gap-3">

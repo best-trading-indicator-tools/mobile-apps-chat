@@ -67,6 +67,8 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
     const comparison = mentorComparisonSources(founder.slug, knowledgeQuery(messages), messages.slice(latestUser + 1)
       .filter(m => m.role === 'assistant' && m.personaSlug && participants.includes(m.personaSlug)));
     const context = decision + visuals
+      + (voice ? '\nTRANSCRIPT ONLY. Use the following formats solely inside an optional <display> block after the spoken sentences. Attribute media in your explanation. Use a library image through its supplied cue.\n' + WEBSITE_VISUAL_FORMAT
+        + '\nAfter the optional display, append <followups>three short next questions in the user’s language separated by ||</followups>. Keep all display markup and suggestions outside speech.\n' : '')
       + (research ? '\nRELEVANT PERSONA SOURCE SECTIONS\n' + research : '')
       + knowledgeContext(selected?.notes ?? retrieveKnowledge(KNOWLEDGE[founder.slug] || [], query, 8000), founder.name)
       + productCaseContext(query)

@@ -51,6 +51,12 @@ export function estimateVoiceReply(provider: string, model: string, stable: stri
   return { inputTokens, low: (bytes / 4 * rate.read + 60 * rate.output) * (rate.floor || 1) / 1e6,
     high: (bytes / 2 * Math.max(rate.input, rate.write) + VOICE_MAX_OUTPUT * rate.output) / 1e6 };
 }
+/** Two provider requests. The review also receives the draft, findings and review instructions. */
+export function estimateReviewedVoiceReply(provider: string, model: string, stable: string, dynamic: string, media = false) {
+  const draft = estimateVoiceReply(provider, model, stable, dynamic, media);
+  const review = estimateVoiceReply(provider, model, stable, dynamic + ' '.repeat(4 * VOICE_MAX_OUTPUT + 4000), media);
+  return { inputTokens: draft.inputTokens + review.inputTokens, ...sumCosts([draft, review]) };
+}
 export function priceVoiceUsage(provider: string, usage: TokenUsage, now = Date.now()): CallReplyCost {
   const rate = rateFor(provider, usage.model, now);
   const totalInput = usage.input + usage.read + usage.write;

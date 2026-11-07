@@ -52,12 +52,11 @@ import { countUsage } from "@/lib/usage";
 import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
 import { prepareAppContext } from "@/lib/app-profile-media";
 import type { AppContext } from "@/lib/app-profile";
-import { ShareReplyButton } from "@/components/ShareReplyCard";
+import { MentorReplyActions } from './MentorReplyActions';
 import { searchConnection, webMode } from '@/lib/web-lookup';
 import { WebLookupStatus, WebLookupSources } from './WebLookup';
 import { fetchTestAssets } from './TestAssets';
-import { recommendationDraft } from '@/lib/workspace/experiments';
-import { ExperimentHint, dismissExperimentHint } from "./ExperimentHint";
+import { ExperimentHint } from "./ExperimentHint";
 import { SuggestedMessageInput } from "./SuggestedMessageInput";
 import { experimentHintReply } from "@/lib/workspace/experiment-onboarding";
 import { openAppMemory } from './AppMemoryDialog';
@@ -958,8 +957,9 @@ function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetr
             {msg.checking ? <span className="text-xs text-muted" role="status">Checking the answer…</span> : msg.thinkingSince && <ThinkingTime since={msg.thinkingSince} />}
           </div>
         ) : null}
+        {msg.callDisplay && <ReplyContent text={msg.callDisplay} roster={roster} onMentorClick={onMentorClick} />}
         {msg.callVisual && <CallVisualCard visual={msg.callVisual} />}
-        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <div className="mt-4 flex flex-wrap items-center gap-4"><ShareReplyButton founder={founder} text={text} mode={msg.mode} app={app} /><button type="button" className="inline-flex min-h-9 items-center rounded-full border border-line-strong bg-panel px-3.5 py-1.5 text-xs font-medium text-muted transition hover:border-sauce hover:text-text" onClick={() => { dismissExperimentHint(); const open = (id: string | null) => { if (id) openAppMemory(id, recommendationDraft(text, founder.slug)); }; if (app && getAppProfiles().getSnapshot().profiles.some(p => p.id === app.id)) open(app.id); else openAppProfiles({ quickSelect: true, onSelect: open }); }}>Track this test ↗</button></div>}
+        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <MentorReplyActions founder={founder} text={text} mode={msg.mode} app={app} />}
         {showExperimentHint && text && !pending && <ExperimentHint productId={app?.id} />}
         {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">{waiting ? "Waiting for their turn…" : "Preparing context…"}</p>}
         {(msg.replyStatus === "error" || msg.replyStatus === "stopped") && <div className="mt-2 text-xs text-muted" role="status">

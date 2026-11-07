@@ -27,6 +27,7 @@ export function mentorRequestHistory(history: HistoryMessage[]) {
       ...(m.role === 'user' && context ? { contextAppId: context.id } : {}),
       ...(m.role === 'assistant' && m.personaSlug ? { personaSlug: m.personaSlug } : {}),
       content: m.role === 'assistant' ? splitReply(m.content).text
+        + (m.callDisplay ? '\n' + m.callDisplay : '')
         + (m.callVisual ? `\n![${m.callVisual.title}](${m.callVisual.url})\n${m.callVisual.caption} [${m.callVisual.credit}](${m.callVisual.sourceUrl})` : '')
         + (m.replyStatus === 'stopped' || m.replyStatus === 'error' ? '\n[This earlier reply was interrupted and may be incomplete.]' : '') : m.content
         + (context ? `\n[App discussed in this turn: ${context.name}]` : current && history.some(h => h.appContext) ? '\n[No saved app profile is selected for this message. Use the question and conversation to determine which app, if any, is being discussed.]' : '')
@@ -131,6 +132,7 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
         if (event.type === 'error') throw new ReplyRequestError(typeof event.message === 'string' ? event.message.slice(0, 600) : 'This reply could not finish. Please try again.');
         if (event.type === 'done') completed = true;
         if (event.type === 'delta' && typeof event.text === 'string') reply = { ...reply, content: reply.content + event.text };
+        if (delivery === 'voice' && event.type === 'call-display' && typeof event.markdown === 'string') reply = { ...reply, callDisplay: event.markdown.slice(0, 16000) };
         if (delivery === 'voice' && event.type === 'call-visual') {
           const visual = cleanCallVisual(event.visual);
           if (visual) reply = { ...reply, callVisual: visual };

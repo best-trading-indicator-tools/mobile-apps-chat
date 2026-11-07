@@ -5,10 +5,14 @@ import type { HistoryMessage } from '@/lib/chat-history';
 import { MODES, type ModeId } from '@/lib/mode-catalog';
 import type { AppProfile } from '@/lib/app-profile';
 import { Avatar } from './Avatar';
-import { activeConnection, useSettings, writeSettings } from './settings-store';
+import { activeConnection, openSettings, useSettings, writeSettings } from './settings-store';
 import { FishVoiceSetup } from './FishVoiceSetup';
 import { captionChars, MentorCall, type CallState, type CallTiming, type SpokenReply } from '@/lib/voice-call';
 import { trapDialogFocus } from './dialog-focus';
+import { MentorReplyActions } from './MentorReplyActions';
+import { VideoPlayer } from './VideoPlayer';
+import { WebLookupSources } from './WebLookup';
+import { searchConnection, webMode } from '@/lib/web-lookup';
 import { ReplyContent } from './ReplyContent';
 import { ImageZoom } from './ChatImageViewer';
 import { CallVisualCard, CallVisualSource } from './CallVisualCard';
@@ -18,7 +22,7 @@ import { FISH_VOICE_INFO } from '@/lib/voice-info';
 import { asrCost, fishSpeechCost, sumCosts, costLabel, type CallReplyCost } from '@/lib/voice-cost';
 import { mentorVoiceFor } from '@/lib/prepared-voices';
 import type { CallRecipient } from '@/lib/call-routing';
-import { splitReply } from '@/lib/chat-followups';
+import { followupSuggestions, splitReply } from '@/lib/chat-followups';
 import { CallWorkspaceDialog, type CallWorkspaceTab } from './CallWorkspaceDialog';
 import { CallAttachmentDialog } from './CallAttachmentDialog';
 import { videoTime } from '@/lib/video-types';
@@ -59,6 +63,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
   useEffect(() => { session.current?.setParticipants(people); }, [people]);
   useEffect(() => { session.current?.setMode(mode); }, [mode]);
   useEffect(() => { session.current?.setSpeed(speed); }, [speed]);
+  useEffect(() => { session.current?.setSearchSettings(settings); }, [settings]);
   const active = state !== 'idle' && state !== 'ended', connected = active && state !== 'connecting';
   useEffect(() => {
     const element = dialog.current, overflow = document.body.style.overflow;
@@ -132,19 +137,30 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
     });
   }
   function close() { session.current?.stop(); onClose(); }
-  const status = state === 'idle' ? ready ? 'Ready when you are' : 'Set up your first call' : paused && active ? 'Mentor paused' : muted && state === 'listening' ? 'Your microphone is muted' : labels[state];
+  const status = state === 'idle' ? ready ? 'Ready when you are' : 'Set up your first call' : paused && active ? 'Mentor paused' : muted && state === 'listening' ? 'Your microphone is muted' : state === 'thinking' && detail ? detail : labels[state];
   const replying = ['thinking', 'synthesizing', 'speaking'].includes(state);
-  const latest = messages.length > callHistoryStart ? messages.at(-1) : undefined;
+  const latestIndex = replying && speakingSlug && spoken && !attachmentNotice ? spoken.index : messages.length - 1;
+  const latest = latestIndex >= callHistoryStart || (replying && speakingSlug && spoken) ? messages[latestIndex] : undefined;
   // A reply whose voice failed shows its full text instead of a frozen partial caption.
   // The caption takes the space left under the portrait, so short screens still show what's being said.
   const showCaption = captions && !setup && !!(draft || latest || attachmentNotice) && connected;
+  const currentQuestion = messages.slice(0, latestIndex + 1).findLast(message => message.role === 'user');
   const activeVisual = showCaption && !draft && !attachmentNotice && latest?.role === 'assistant' ? latest.callVisual : undefined;
-  const following = spoken && latest?.role === 'assistant' && latest.replyStatus !== 'error' && spoken.index === messages.length - 1 ? spoken : null;
+  const activeDisplay = showCaption && !draft && !attachmentNotice && latest?.role === 'assistant' ? latest.callDisplay : undefined;
+  const presenting = !!(activeVisual || activeDisplay);
+  const following = spoken && latest?.role === 'assistant' && latest.replyStatus !== 'error' && spoken.index === latestIndex ? spoken : null;
   const captionText = attachmentNotice || draft || (following ? following.text.slice(0, revealed) : spokenText(latest?.content || ''));
   useEffect(() => { const element = caption.current; if (element && followCaption.current) element.scrollTop = element.scrollHeight; }, [captionText]);
   const featuredSlug = speakingSlug || (!draft && latest?.role === 'assistant' ? latest.personaSlug : focusedSlug);
   const featured = roster.find(person => person.slug === featuredSlug) || founder;
   const time = `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
+  const last = messages.at(-1);
+  const suggestions = connected && state === 'listening' && last?.role === 'assistant' && last.replyStatus === 'complete'
+    ? followupSuggestions(messages, (roster.find(p => p.slug === last.personaSlug) || founder).tags) : [];
+  const nextQuestion = (question: string) => {
+    setError(''); setMobileHistory(false);
+    void session.current?.send(question);
+  };
   const speaker = (message: HistoryMessage) => message.role === 'user' ? 'You' : roster.find(persona => persona.slug === (message.personaSlug || founder.slug))?.name || founder.name;
   const llmCost = sumCosts(Object.values(replyCosts)), speechCost = fishSpeechCost(settings.fishModel, bytes), recognitionCost = asrCost(asrSeconds);
   const total = sumCosts([llmCost, speechCost, recognitionCost]);
@@ -163,7 +179,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
         <button onClick={close} aria-label={active ? 'End call and close' : 'Close call'} className="ml-1 grid h-9 w-9 place-items-center rounded-lg bg-[#0c0c0e] text-[#a1a1aa] transition-colors hover:bg-[#222225] hover:text-white"><CallIcon name="close" size={18} /></button>
       </div>
     </header>
-    <div className={`flex shrink-0 items-center gap-2 px-5 pb-4 sm:px-8 ${activeVisual ? 'overflow-x-auto [&>*]:flex-none sm:flex-wrap' : 'flex-wrap'}`} aria-label="Call workspace">
+    <div className={`flex shrink-0 items-center gap-2 px-5 pb-4 sm:px-8 ${connected || presenting ? 'overflow-x-auto [&>*]:flex-none sm:flex-wrap' : 'flex-wrap'}`} aria-label="Call workspace">
       <button type="button" onClick={() => openWorkspace('app')} disabled={state === 'connecting'} className="flex min-h-10 min-w-0 max-w-full flex-1 items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-300 hover:bg-[#222225] disabled:opacity-40 sm:flex-none"><CallIcon name="app" size={16} /><span className="min-w-0 text-left"><span className="block">Product context</span><span className="block truncate text-[10px] text-zinc-500 sm:hidden">{appProfile?.name || 'None selected'}</span></span><span className="hidden max-w-40 truncate text-zinc-500 sm:inline">{appProfile?.name || 'None selected'}</span></button>
       <button type="button" onClick={() => openWorkspace('mentors')} disabled={state === 'connecting'} className="flex min-h-10 items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-300 hover:bg-[#222225] disabled:opacity-40"><CallIcon name="invite" size={16} />Invite mentors<span className="text-zinc-500">{people.length}/8</span></button>
       <label title={MODES.find(m => m.id === mode)?.blurb} className="flex min-h-10 cursor-pointer items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] pl-3 pr-2 text-xs text-zinc-500 focus-within:border-zinc-500 hover:bg-[#222225]">Mode
@@ -172,37 +188,45 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
       <label title="How fast the mentor speaks" className="flex min-h-10 cursor-pointer items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] pl-3 pr-2 text-xs text-zinc-500 focus-within:border-zinc-500 hover:bg-[#222225]">Voice speed
         <select aria-label="Voice speed" value={speed} onChange={event => chooseSpeed(Number(event.target.value))} className="cursor-pointer bg-[#151517] py-2 text-zinc-300 outline-none">{VOICE_SPEEDS.map(value => <option key={value} value={value}>{value === 1 ? '1× normal' : `${value}×`}</option>)}</select>
       </label>
+      <label className="flex min-h-10 items-center gap-2 rounded-xl border border-[#29292e] bg-[#151517] px-3 text-xs text-zinc-400">Web
+        <select aria-label="Call web search" value={webMode(settings.webMode)} onChange={e => writeSettings({ ...settings, webMode: webMode(e.target.value) })} className="bg-[#151517] text-zinc-200">
+          <option value="auto">Automatic</option><option value="always">Always</option><option value="off">Off</option>
+        </select>
+      </label>
+      {webMode(settings.webMode) !== 'off' && !searchConnection(settings) && <button type="button" className="text-xs text-muted underline" onClick={() => openSettings({ provider: 'openai', forSearch: true })}>Connect web search</button>}
       {nextReplyNote && <p role="status" className="w-full text-[11px] text-zinc-500">Changes apply from the next reply.</p>}
     </div>
     <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
       <main className={`${setup ? 'hidden' : mobileHistory ? 'hidden lg:flex' : 'flex'} min-h-0 min-w-0 flex-1 flex-col`}>
-        <div className={`flex min-h-0 flex-1 flex-col items-center justify-center-safe overflow-y-auto px-6 ${activeVisual ? 'gap-3 py-3' : 'py-5 sm:py-8'}`}>
-          <div className={`flex min-h-8 max-w-full shrink-0 items-center gap-2.5 rounded-full border border-[#29292e] bg-[#151517] px-3.5 py-1.5 ${activeVisual ? '' : 'mb-4 sm:mb-9'}`}>
-            {activeVisual && <><Avatar src={featured.avatar} name={featured.name} size={22} /><span className="truncate text-xs font-medium">{featured.name}</span><CallVisualSource visual={activeVisual} /></>}
-            {connected && <div className={`h-3.5 items-center gap-[3px] ${activeVisual ? 'hidden sm:flex' : 'flex'}`} aria-hidden="true">{[0.5, 0.9, 1, 0.65, 0.45].map((scale, index) => <span key={index} className="w-[2px] rounded-full bg-[#d4d4d8] transition-[height] duration-100" style={{ height: 3 + level * scale * 11 }} />)}</div>}
+        <div className={`flex min-h-0 flex-1 flex-col items-center justify-center-safe overflow-y-auto px-6 ${presenting ? 'gap-3 py-3' : 'py-5 sm:py-8'}`}>
+          <div className={`flex min-h-8 max-w-full shrink-0 items-center gap-2.5 rounded-full border border-[#29292e] bg-[#151517] px-3.5 py-1.5 ${presenting ? '' : 'mb-4 sm:mb-9'}`}>
+            {presenting && <><Avatar src={featured.avatar} name={featured.name} size={22} /><span className="truncate text-xs font-medium">{featured.name}</span>{activeVisual && <CallVisualSource visual={activeVisual} />}</>}
+            {connected && <div className={`h-3.5 items-center gap-[3px] ${presenting ? 'hidden sm:flex' : 'flex'}`} aria-hidden="true">{[0.5, 0.9, 1, 0.65, 0.45].map((scale, index) => <span key={index} className="w-[2px] rounded-full bg-[#d4d4d8] transition-[height] duration-100" style={{ height: 3 + level * scale * 11 }} />)}</div>}
             <p role="status" className="text-[11px] font-medium text-[#b8b8c0]">{status}</p>
             {connected && <span className="border-l border-[#35353a] pl-2.5 font-mono text-[11px] tabular-nums text-[#85858f]">{time}</span>}
           </div>
           {people.length > 1 && <div className="mb-4 flex w-full max-w-xl shrink-0 gap-2 overflow-x-auto pb-1 sm:mb-7 sm:flex-wrap sm:justify-center" role="group" aria-label="Who should answer next?">{people.map(person => <button key={person.slug} type="button" onClick={() => chooseRecipient(person.slug)} aria-pressed={recipient === person.slug} aria-label={`Ask ${person.name} next`} className={`flex shrink-0 items-center gap-2 rounded-xl border px-3 py-2 text-xs transition-colors ${speakingSlug === person.slug ? 'border-zinc-400 bg-[#252529] text-white' : recipient === person.slug ? 'border-zinc-500 bg-[#202023] text-white' : 'border-[#29292e] bg-[#151517] text-zinc-400 hover:border-zinc-500'}`}><Avatar src={person.avatar} name={person.name} size={28} /><span>{person.name}<span className="mt-0.5 block text-[10px]">{speakingSlug === person.slug ? state === 'speaking' ? 'Speaking' : 'Preparing reply' : recipient === person.slug ? 'Next question' : 'In the call'}</span></span></button>)}</div>}
-          {!activeVisual && <div className="flex shrink-0 items-center gap-4 sm:flex-col sm:gap-0">
+          {!presenting && <div className="flex shrink-0 items-center gap-4 sm:flex-col sm:gap-0">
             <Avatar src={featured.avatar} name={featured.name} size={people.length > 1 ? 104 : 152} className={`max-sm:size-20! ${showCaption ? '[@media(max-height:900px)]:size-24!' : ''}`} eager />
             <div><h2 className="text-[25px] font-medium tracking-[-0.035em] sm:mt-7 sm:text-center sm:text-[34px]">{featured.name}</h2>
               <p className="mt-2 text-[11px] text-[#85858f] sm:text-center sm:text-xs">AI simulation · {mentorVoiceFor(featured.slug, settings.mentorVoices)?.kind === 'prepared' || mentorVoiceFor(featured.slug, settings.mentorVoices)?.kind === 'sample' ? 'Cloned voice' : mentorVoiceFor(featured.slug, settings.mentorVoices)?.kind === 'generic' ? 'Generic AI voice' : 'Selected voice'}</p></div>
           </div>}
           {people.length > 1 && <div className="mt-3 text-center sm:mt-5">
             <div className="flex justify-center gap-2"><button type="button" onClick={() => chooseRecipient('auto')} aria-pressed={recipient === 'auto'} className={`rounded-full border px-3 py-2 text-xs ${recipient === 'auto' ? 'border-zinc-500 bg-[#252529] text-white' : 'border-[#29292e] bg-[#151517] text-zinc-400'}`}>One mentor</button><button type="button" onClick={() => chooseRecipient('team')} aria-pressed={recipient === 'team'} className={`rounded-full border px-3 py-2 text-xs ${recipient === 'team' ? 'border-zinc-500 bg-[#252529] text-white' : 'border-[#29292e] bg-[#151517] text-zinc-400'}`}>Whole team</button></div>
-            {!activeVisual && <p className="mt-3 max-w-sm text-[11px] leading-relaxed text-zinc-500">{recipient === 'team' ? `By default: ${people.length} replies, spoken in turn. Say names to ask only them, in that order. Team mode stays on. Each reply adds AI usage.` : `Say one or more names to choose who answers, in that order. Otherwise ${people.find(person => person.slug === focusedSlug)?.name || founder.name} answers. You can interrupt at any time.`}</p>}
+            {!presenting && <p className="mt-3 max-w-sm text-[11px] leading-relaxed text-zinc-500">{recipient === 'team' ? `By default: ${people.length} replies, spoken in turn. Say names to ask only them, in that order. Team mode stays on. Each reply adds AI usage.` : `Say one or more names to choose who answers, in that order. Otherwise ${people.find(person => person.slug === focusedSlug)?.name || founder.name} answers. You can interrupt at any time.`}</p>}
           </div>}
           {state === 'connecting' && <p className="mt-7 max-w-sm text-center text-xs leading-relaxed text-[#a1a1aa]">{detail}<br /><span className="text-[#85858f]">{settings.callTranscription === 'fish' ? 'Live transcription uses your Fish account.' : 'The first call downloads a speech model to your device.'}</span></p>}
-          {state === 'synthesizing' && !activeVisual && <p className="mt-5 max-w-sm text-center text-xs leading-relaxed text-muted">The reply is ready to speak. Fish’s free tier can have variable wait times.</p>}
-          {showCaption && <div className={`flex w-full max-w-[640px] flex-1 flex-col text-center ${activeVisual ? 'min-h-48 justify-center gap-2' : 'mt-5 min-h-[7rem] sm:mt-6'}`}>
-            {!activeVisual && <p className="mb-2 text-[10px] font-medium uppercase tracking-[0.16em] text-[#85858f]">{attachmentNotice ? featured.name : draft ? 'You · live' : speaker(latest!)}</p>}
+          {state === 'synthesizing' && !presenting && <p className="mt-5 max-w-sm text-center text-xs leading-relaxed text-muted">The reply is ready to speak. Fish’s free tier can have variable wait times.</p>}
+          {showCaption && <div className={`flex w-full max-w-[640px] flex-1 flex-col text-center ${presenting ? 'min-h-48 justify-center gap-2' : 'mt-5 min-h-[7rem] sm:mt-6'}`}>
+            {!presenting && <p className="mb-2 text-[10px] font-medium uppercase tracking-[0.16em] text-[#85858f]">{attachmentNotice ? featured.name : draft ? 'You · live' : speaker(latest!)}</p>}
             {activeVisual && <CallVisualCard visual={activeVisual} featured />}
-            <div ref={caption} onScroll={event => { const element = event.currentTarget; followCaption.current = element.scrollHeight - element.scrollTop - element.clientHeight < 24; }} className={`overflow-y-auto overscroll-contain px-1 ${activeVisual ? 'h-[3.5em] shrink-0' : 'min-h-0 flex-1'}`}>
+            {activeDisplay && <div className="min-h-24 max-h-[36dvh] overflow-auto rounded-xl bg-panel p-3 text-left"><ReplyContent text={activeDisplay} roster={roster} /></div>}
+            <div ref={caption} onScroll={event => { const element = event.currentTarget; followCaption.current = element.scrollHeight - element.scrollTop - element.clientHeight < 24; }} className={`overflow-y-auto overscroll-contain px-1 ${presenting ? 'h-[3.5em] shrink-0' : 'min-h-0 flex-1'}`}>
               <p className="text-base leading-[1.75] tracking-[-0.01em] text-[#e4e4e7] sm:text-lg">{captionText || '…'}</p>
             </div>
           </div>}
-          {connected && (!activeVisual || replying) && <div className={activeVisual ? 'h-9 shrink-0' : 'mt-5 h-9'}>{['speaking', 'thinking', 'synthesizing'].includes(state) && <button aria-label="Interrupt mentor" onClick={() => session.current?.interrupt()} className="h-9 rounded-full border border-[#35353c] bg-[#151517] px-4 text-xs text-[#b8b8c0] transition-colors hover:border-[#71717a] hover:text-white">Let me jump in</button>}</div>}
+          {showCaption && !draft && !attachmentNotice && currentQuestion?.webLookup && <div className="max-h-[23dvh] w-full max-w-[640px] shrink-0 overflow-auto"><WebLookupSources key={currentQuestion.webLookup.checkedAt} lookup={currentQuestion.webLookup} expanded /></div>}
+          {connected && (!presenting || replying) && <div className={presenting ? 'h-9 shrink-0' : 'mt-5 h-9'}>{['speaking', 'thinking', 'synthesizing'].includes(state) && <button aria-label="Interrupt mentor" onClick={() => session.current?.interrupt()} className="h-9 rounded-full border border-[#35353c] bg-[#151517] px-4 text-xs text-[#b8b8c0] transition-colors hover:border-[#71717a] hover:text-white">Let me jump in</button>}</div>}
           {!active && <p className="mt-6 max-w-sm text-center text-sm leading-relaxed text-[#a1a1aa]">{state === 'ended' ? 'Your conversation is saved in the chat.' : 'Talk through your next move.'}</p>}
           {error && <p role="alert" className="mt-6 max-w-xl rounded-xl border border-[#65333a] bg-[#26161b] px-4 py-3 text-sm text-[#fda4af]">{error}</p>}
         </div>
@@ -246,13 +270,21 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={image.dataUrl} alt={image.name} className="h-20 w-20 rounded-lg border border-[#35353c] bg-[#151517] object-contain" />
             </ImageZoom>)}</div> : message.imageNames?.length ? <p className="mb-2 text-xs text-zinc-400">Earlier pictures need reattaching to review again.</p> : null}
+            {message.video?.previewUrl && <VideoPlayer src={message.video.previewUrl} audioSrc={message.video.audioPreviewUrl} label={`Attached video ${message.video.name}`} className="mb-2 max-h-48 rounded-lg" />}
             {message.video && <div className="mb-2 rounded-xl border border-[#35353c] bg-[#151517] p-3"><p className="break-words text-xs text-zinc-200">{message.video.name} · {videoTime(message.video.duration)}</p><p className="mt-1 text-xs leading-relaxed text-zinc-400">{message.video.times.length} sampled frames{message.video.transcript ? ' · transcript included' : ' · no transcript'}</p></div>}
             {message.videoName && !message.video && <p className="mb-2 break-words text-xs text-zinc-400">Earlier video: {message.videoName}. Reattach to review again.</p>}
-            {message.role === 'assistant' && i < callHistoryStart
-              ? <ReplyContent text={splitReply(message.content).text || '…'} roster={roster} />
-              : <p className={`whitespace-pre-wrap text-[13px] leading-[1.8] ${message.role === 'user' ? 'rounded-xl bg-[#202023] px-3.5 py-2.5 text-[#e4e4e7]' : 'text-[#c4c4cc]'}`}>{message.role === 'assistant' ? <LinkedText text={splitReply(message.content).text || '…'} /> : message.content || '…'}</p>}
+            {message.role === 'assistant' ? <ReplyContent text={splitReply(message.content).text || '…'} roster={roster} pending={message.replyStatus === 'pending'} />
+              : <p className="whitespace-pre-wrap rounded-xl bg-[#202023] px-3.5 py-2.5 text-[13px] leading-[1.8] text-[#e4e4e7]">{message.content || '…'}</p>}
+            {message.callDisplay && <ReplyContent text={message.callDisplay} roster={roster} />}
+            {message.role === 'user' && <WebLookupSources lookup={message.webLookup} />}
             {message.role === 'assistant' && message.callVisual && <CallVisualCard visual={message.callVisual} />}
             {message.replyStatus === 'error' && message.replyError && <p className="mt-2 text-xs leading-relaxed text-rose-300">{message.replyError}</p>}
+            {message.role === 'assistant' && message.content && (!message.replyStatus || message.replyStatus === 'complete') && <MentorReplyActions founder={roster.find(p => p.slug === (message.personaSlug || founder.slug)) || founder}
+              text={splitReply(message.content).text} mode={message.mode} app={messages.slice(0, i).findLast(m => m.role === 'user')?.appContext} />}
+            {connected && (message.replyStatus === 'stopped' || message.replyStatus === 'error') && <button type="button" disabled={state !== 'listening'} onClick={() => { setError(''); void session.current?.retry(i); }}
+              className="mt-2 text-xs text-muted underline disabled:opacity-40">Retry this mentor</button>}
+            {i === messages.length - 1 && suggestions.length > 0 && <div aria-label="Follow-up questions" className="mt-3 grid gap-2">{suggestions.map(q =>
+              <button type="button" key={q} onClick={() => nextQuestion(q)} className="rounded-lg border border-line bg-panel px-3 py-2 text-left text-xs text-muted hover:text-text">{q}</button>)}</div>}
           </div>) : <p className="text-[13px] leading-relaxed text-[#85858f]">Start with what’s on your mind. Your conversation will appear here.</p>}</div>
         </aside>}
     </div>
@@ -261,13 +293,6 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
       onCancelSend={() => session.current?.interrupt()} onClose={sent => { if (sent) setText(''); closeWorkspace(); }} />
       : workspace && <CallWorkspaceDialog initialTab={workspace} founder={founder} people={people} roster={roster} appProfile={appProfile} connected={connected} fast={settings.callTranscription === 'fish'} onAppChange={onAppChange} onPeopleChange={onPeopleChange} onClose={closeWorkspace} />}
   </dialog>;
-}
-// Markdown source links read as short clickable labels instead of raw URLs.
-function LinkedText({ text }: { text: string }) {
-  return <>{text.split(/(\[[^\]]+\]\(https?:\/\/[^)\s]+\))/g).map((part, index) => {
-    const link = /^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/.exec(part);
-    return link ? <a key={index} href={link[2]} target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-white">{link[1]}</a> : part;
-  })}</>;
 }
 function Control({ label, ariaLabel, icon, onClick, disabled, pressed }: { label: string; ariaLabel: string; icon: 'mute' | 'mic' | 'pause' | 'play'; onClick: () => void; disabled?: boolean; pressed?: boolean }) {
   return <button aria-label={ariaLabel} aria-pressed={pressed} disabled={disabled} onClick={onClick} className="group flex w-14 flex-col items-center gap-2 bg-[#0c0c0e] text-[10px] text-[#a1a1aa] disabled:opacity-35">

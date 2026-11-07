@@ -40,7 +40,7 @@ const controls: { icon: ReactNode; title: string; description: string }[] = [
   { icon: <CallIcon name="pause" size={18} />, title: 'Pause and resume', description: 'Hold the mentor’s voice and resume from the same word.' },
   { icon: <CallIcon name="mic" size={18} />, title: 'Jump in', description: 'Speak again to interrupt, or choose “Let me jump in.”' },
   { icon: <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" /></svg>, title: 'Use your language', description: 'French input gets a French reply. Switch languages or ask for another one. Recognition and pronunciation can vary.' },
-  { icon: <CallIcon name="captions" size={18} />, title: 'Keep the transcript', description: 'Replies appear as they’re spoken and stay in your current chat. Toggle the transcript on or off while talking.' },
+  { icon: <CallIcon name="captions" size={18} />, title: 'Keep the transcript', description: 'Open web sources, share a reply or turn advice into a test. Replies stay in your chat. Toggle the transcript on or off while talking.' },
   { icon: <CallIcon name="mute" size={18} />, title: 'Mute', description: 'Turns your microphone off. Fast transcription still bills connected time while muted.' },
   { icon: <CallIcon name="hangup" size={18} />, title: 'Hang up', description: 'Hang up, close the call or close the tab to end it. Connections end after about 12 minutes; start another call to continue.' },
 ];

@@ -212,3 +212,18 @@ test('generic spoken image requests use the previous topic in English and French
   const unrelated = buildChatPrompt(founder, [...prior, { role: 'user', content: 'Comment réparer une fermeture éclair ?' }], 'normal', [], null, false, undefined, 'voice');
   assert.deepEqual(unrelated.callVisuals, []);
 });
+
+test('unwrapped charts and hidden next questions remain out of voice output', async () => {
+  const { chatReplyEvents } = await import('../src/lib/call-visual-stream');
+  async function* answer() {
+    yield 'Consider the two paths.\n';
+    yield '| Path | Users |\n| --- | --- |\n| A | 12 |';
+    yield '<followups>Which path is stronger?</followups>';
+  }
+  const events = await Array.fromAsync(chatReplyEvents(answer(), []));
+  assert.deepEqual(events, [
+    { type: 'call-display', markdown: '| Path | Users |\n| --- | --- |\n| A | 12 |' },
+    { type: 'delta', text: 'Consider the two paths.' },
+    { type: 'delta', text: '\n<followups>Which path is stronger?</followups>' },
+  ]);
+});

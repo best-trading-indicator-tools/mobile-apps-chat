@@ -308,7 +308,7 @@ test('live transcription ignores backchannels, deduplicates eager commits and ca
     return new Response(new ReadableStream({ start(controller) { pending.push({ controller, signal: init?.signal }); } }));
   };
   const session = new MentorCall({ founder: getFounder('marc-louvion')!, mode: 'normal', history: [], settings: {
-    provider: 'openai', keys: { openai: 'synthetic-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', callTranscription: 'fish',
+    provider: 'openai', webMode: 'off', keys: { openai: 'synthetic-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', callTranscription: 'fish',
     mentorVoices: { 'marc-louvion': { id: 'voice-id', title: 'Marc' } },
   }, onState: value => { state = value; }, onMessages: value => { history = value; }, onError: message => assert.fail(message), onLevel: () => {}, onUsage: () => {},
   onDraft: value => { draft = value; }, onAsrBilling: value => billing.push(value), onCost: (id, value) => charges.set(id, value) });
@@ -346,7 +346,7 @@ test('fast replies play before completion through one TTS socket and release it 
   const event = (data: object) => new TextEncoder().encode(JSON.stringify(data) + '\n');
   globalThis.fetch = async () => new Response(new ReadableStream({ start(controller) { output = controller; controller.enqueue(event({ type: 'delta', text: 'Commence par ton prix. ' })); } }));
   const session = new MentorCall({ founder: getFounder('marc-louvion')!, mode: 'normal', history: [], settings: {
-    provider: 'openai', keys: { openai: 'synthetic-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', callTranscription: 'fish',
+    provider: 'openai', webMode: 'off', keys: { openai: 'synthetic-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish-key', callTranscription: 'fish',
     mentorVoices: { 'marc-louvion': { id: 'voice-id', title: 'Marc' } },
   }, onState: value => { state = value; }, onMessages: () => {}, onError: message => assert.fail(message), onLevel: () => {}, onUsage: bytes => { usage += bytes; } });
   const until = async (condition: () => boolean) => { for (let i = 0; i < 100; i++) { if (condition()) return; await new Promise(resolve => setTimeout(resolve, 5)); } assert.fail('Stream did not progress'); };
@@ -375,10 +375,12 @@ for (const fast of [false, true]) {
     const env = environment(), original = globalThis.fetch;
     const team = ['marc-louvion', 'pieter-levels', 'jack-friks', 'julia-pintar', 'zach-yadegari'];
     const requests: { slug: string; messages: HistoryMessage[] }[] = [], statuses: number[] = [], httpVoices: string[] = [], errors: string[] = [];
-    let history: HistoryMessage[] = [], providerCalls = 0;
+    let history: HistoryMessage[] = [], providerCalls = 0, searches = 0;
+    const lookup = { status: 'searched', provider: 'openai', checkedAt: '2026-11-07T08:00:00.000Z', summary: 'Interview early customers.', sources: [{ title: 'Customer research', url: 'https://example.com/research' }] };
     // Exercise client orchestration, server validation and the provider adapter together.
     // Only the external model, microphone and speech services are simulated.
     globalThis.fetch = async (input, init) => {
+      if (String(input) === '/api/web-lookup') { searches++; return Response.json(lookup); }
       if (String(input) === '/api/chat') {
         requests.push(JSON.parse(String(init?.body)));
         const response = await chatPost(new Request('http://localhost/api/chat', init));
@@ -390,6 +392,7 @@ for (const fast of [false, true]) {
         return new Response(new Uint8Array(480));
       }
       assert.equal(new URL(String(input)).hostname, 'api.openai.com');
+      assert.ok(String(init?.body).includes(lookup.sources[0].url));
       providerCalls++;
       return new Response([
         { type: 'response.output_text.delta', delta: 'Try one small experiment.' },
@@ -407,14 +410,16 @@ for (const fast of [false, true]) {
       assert.deepEqual(errors, []);
       assert.deepEqual(requests.map(r => r.slug), team);
       assert.deepEqual(history.filter(m => m.role === 'assistant').map(m => m.replyStatus), team.map(() => 'complete'));
-      const brief = [{ role: 'user', content: 'How should I find my first customers?' }];
+      assert.equal(searches, 1);
+      const brief = [{ role: 'user', content: 'How should I find my first customers?', webLookup: lookup }];
       for (const request of requests.slice(0, -1)) assert.deepEqual(request.messages, brief);
       assert.deepEqual(requests[4].messages.slice(0, 1), brief);
       assert.deepEqual(requests[4].messages.slice(1).map(m => m.personaSlug), team.slice(0, -1));
 
       await session.send('And what should I try next?');
       assert.deepEqual(statuses, Array(10).fill(200));
-      assert.equal(providerCalls, 10);
+      assert.equal(providerCalls, 20);
+      assert.equal(searches, 2);
       assert.deepEqual(errors, []);
       assert.deepEqual(requests.slice(5).map(r => r.slug), team);
       for (const request of requests.slice(5, -1)) {
@@ -445,7 +450,7 @@ test('an ongoing call can change app context and invite/remove mentors without a
     return new Response(JSON.stringify({ type: 'delta', text: 'Start with one small test.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n');
   };
   const session = groupCall({ participants: [], appProfile: first, onMessages: next => { history = next; }, settings: {
-    provider: 'openai', keys: { openai: 'synthetic-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish', callTranscription: 'fish',
+    provider: 'openai', webMode: 'off', keys: { openai: 'synthetic-key' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'synthetic-fish', callTranscription: 'fish',
   } });
   try {
     await session.start(); await session.send('What should I try?');
@@ -621,7 +626,7 @@ test('Fast group calls share one ASR connection and open one correctly selected 
     slugs.push(JSON.parse(String(init?.body)).slug);
     return new Response(JSON.stringify({ type: 'delta', text: 'Talk to five potential customers before building more.' }) + '\n' + JSON.stringify({ type: 'done' }) + '\n');
   };
-  const session = groupCall({ settings: { provider: 'openai', keys: { openai: 'test' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'test', callTranscription: 'fish', hybridSearch: false, mentorVoices: { 'david-park': { id: 'generic', title: 'Generic AI voice', kind: 'generic' } } } });
+  const session = groupCall({ settings: { provider: 'openai', webMode: 'off', keys: { openai: 'test' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'test', callTranscription: 'fish', hybridSearch: false, mentorVoices: { 'david-park': { id: 'generic', title: 'Generic AI voice', kind: 'generic' } } } });
   try {
     await session.start(); await session.send('Everyone, what should I do next?');
     assert.deepEqual(slugs, ['marc-louvion', 'julia-pintar', 'david-park']);
@@ -688,7 +693,7 @@ test('an eager transcript resumed by the speaker keeps whole-team selection for 
     if (requested.length === 1) return new Promise((_resolve, reject) => init!.signal!.addEventListener('abort', () => reject(init!.signal!.reason), { once: true }));
     return new Response([{ type: 'delta', text: 'Test one idea.' }, { type: 'done' }].map(e => JSON.stringify(e) + '\n').join(''));
   };
-  const session = groupCall({ settings: { provider: 'openai', keys: { openai: 'test' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'test', callTranscription: 'fish', hybridSearch: false }, onMessages: next => { history = next; } });
+  const session = groupCall({ settings: { provider: 'openai', webMode: 'off', keys: { openai: 'test' }, models: {}, model: { openai: 'gpt-6.1-sol' }, fishKey: 'test', callTranscription: 'fish', hybridSearch: false }, onMessages: next => { history = next; } });
   try {
     await session.start(); session.setRecipient('team');
     const asr = env.sockets.find(s => s.mode === 'asr')!;
@@ -854,5 +859,73 @@ test('a mentor selects a library example during speech, keeps its source in hist
     assert.equal(history[3]?.callVisual, undefined);
     assert.equal(history[3]?.replyStatus, 'complete');
     assert.deepEqual(errors, []);
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+test('retrying an earlier failed mentor reuses the original sources and speaks only the reviewed explanation', async () => {
+  const env = environment(), original = globalThis.fetch;
+  let history: HistoryMessage[] = [], searches = 0, aiCalls = 0;
+  const spoken: string[] = [], requests: { slug: string; messages: HistoryMessage[] }[] = [];
+  const url = 'https://example.com/pricing';
+  const lookup = { provider: 'openai', status: 'searched', checkedAt: '2026-11-07T08:00:00.000Z', sources: [{ url, title: 'Publisher pricing' }], summary: 'The product offers a monthly plan.' };
+  const table = '| Plan | Billing |\n| --- | --- |\n| Starter | Monthly |';
+  globalThis.fetch = async (input, init) => {
+    if (String(input) === '/api/web-lookup') { searches++; return Response.json(lookup); }
+    if (String(input) === '/api/chat') {
+      requests.push(JSON.parse(String(init?.body)));
+      if (requests.length === 1) return Response.json({ error: 'Provider unavailable' }, { status: 500 });
+      return chatPost(new Request('http://localhost/api/chat', init));
+    }
+    if (String(input) === '/api/voice/speak') {
+      spoken.push(JSON.parse(String(init?.body)).text); return new Response(new Uint8Array(480));
+    }
+    assert.equal(new URL(String(input)).hostname, 'api.openai.com');
+    aiCalls++;
+    const final = `The publisher lists a monthly plan. <display>${table}\n\n[Pricing](${url})</display><followups>What should I compare next?||How often is this updated?</followups>`;
+    const text = String(init?.body).includes('FINAL ANSWER REVIEW') ? final : 'An unchecked draft.';
+    return new Response([{ type: 'response.output_text.delta', delta: text }, { type: 'response.completed', response: { status: 'completed' } }]
+      .map(e => 'data: ' + JSON.stringify(e) + '\n\n').join(''), { headers: { 'content-type': 'text/event-stream' } });
+  };
+  const session = groupCall({ participants: [], onMessages: next => { history = next; }, onError() {} });
+  try {
+    await session.start(); await session.send('Check the current plan.');
+    assert.equal(history[1].replyStatus, 'error');
+    await session.send('Is annual billing available?');
+    const later = history.slice(2);
+    await session.retry(1);
+    assert.equal(searches, 2);
+    assert.equal(aiCalls, 4);
+    assert.deepEqual(requests.at(-1)?.messages, requests[0].messages);
+    assert.equal(history.length, 4);
+    assert.deepEqual(history.slice(2), later);
+    assert.equal(history[1].replyStatus, 'complete');
+    assert.match(history[1].content, /<followups>/);
+    assert.equal(history[1].callDisplay, table + '\n\n[Pricing](' + url + ')');
+    assert.equal(savedMessages(history)[1].callDisplay, history[1].callDisplay);
+    assert.deepEqual(spoken, ['The publisher lists a monthly plan.', 'The publisher lists a monthly plan.']);
+  } finally { session.stop(); globalThis.fetch = original; env.restore(); }
+});
+
+test('interrupting a web lookup cannot attach stale sources or start a mentor reply', async () => {
+  const env = environment(), original = globalThis.fetch;
+  let history: HistoryMessage[] = [], replies = 0;
+  let release!: () => void, entered!: () => void;
+  const started = new Promise<void>(resolve => { entered = resolve; });
+  globalThis.fetch = async input => {
+    if (String(input) === '/api/web-lookup') {
+      entered();
+      await new Promise<void>(resolve => { release = resolve; });
+      return Response.json({ status: 'searched', provider: 'openai', checkedAt: new Date().toISOString(),
+        sources: [{ url: 'https://example.com/old', title: 'Earlier question' }], summary: 'Old result' });
+    }
+    replies++; throw new Error('Unexpected mentor or voice request');
+  };
+  const session = groupCall({ participants: [], onMessages: next => { history = next; } });
+  try {
+    await session.start();
+    const pending = session.send('Look up the current plan.');
+    await started; session.interrupt(); release(); await pending;
+    assert.equal(replies, 0);
+    assert.equal(history.length, 1); assert.equal(history[0].webLookup, undefined);
   } finally { session.stop(); globalThis.fetch = original; env.restore(); }
 });
