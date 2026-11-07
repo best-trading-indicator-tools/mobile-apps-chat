@@ -32262,7 +32262,7 @@ export const FOUNDERS: Founder[] = [
     },
     "headline": "Personal brand & lifestyle design · YouTube creator",
     "accent": "#f97316",
-    "avatar": "/avatars/jack-hopkins.svg",
+    "avatar": "/avatars/jack-hopkins.jpg",
     "bio": "Independent AI mentor based on Jack Hopkins, the YouTube creator behind Icon Blueprint and One Way Ticket. Plan a founder personal brand, turn audience feedback into a simple offer and design a sustainable publishing routine.",
     "apps": [
       {
