@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { applyClaimAudit, claimAuditPassages, InvalidClaimAuditError } from '../src/lib/claim-audit';
 import { streamCheckedChat } from '../src/lib/answer-quality';
 import { AnswerGenerationError } from '../src/lib/answer-errors';
+import { answerStageTimeout } from '../src/lib/answer-review-policy';
 import type { ChatRequest, streamChat } from '../src/lib/providers';
 
 const issue = (quote: string, replacement: string) => ({ quote, replacement, reason: 'The observation does not establish this claim.' });
@@ -99,4 +100,35 @@ test('audit isolates user facts while concise recovery preserves quoted source m
   }
   assert.match(calls[1].mode, /not unobserved facts about these users/);
   assert.match(calls[2].mode, /do not override this concise task/);
+});
+
+test('the independent audit sees both sides of conflicting evidence without replaying mentor instructions', async () => {
+  const mentor = { title: 'Pilot interviews', url: 'https://example.com/mentor', evidence: 'Original checked', publishedAt: '2025-08-01', summary: 'A small recruited cohort preferred hands-on setup.' };
+  const shared = { title: 'Self-serve onboarding', url: 'https://example.com/shared', author: 'Another practitioner', summary: 'Self-serve won in a larger cohort.', limits: 'Returning customers only; no data for first-time teams.' };
+  const context = 'Deliver in an emphatic mentor voice.\n<source_notes>\n' + JSON.stringify([mentor]) + '\n</source_notes>\n<marketing_knowledge>\n' + JSON.stringify([shared]) + '\n</marketing_knowledge>';
+  const calls: ChatRequest[] = [];
+  const stream: typeof streamChat = async function* (_p, input) {
+    calls.push(input);
+    yield calls.length === 1 ? 'Offer a setup test.' : calls.length === 2 ? '{}' : 'Test guided and self-serve setup with comparable teams.';
+  };
+  for await (const _ of streamCheckedChat('deepseek', { ...req, context }, { stream })) {}
+  const read = (call: ChatRequest) => JSON.parse(call.messages.at(-1)!.content.split('\n').slice(1).join('\n'));
+  const review = read(calls[1]);
+  assert.deepEqual(review.mentorLibrarySources, [mentor]);
+  assert.deepEqual(review.selectedEvidence, [shared]);
+  assert.doesNotMatch(calls[1].context! + calls[1].messages.at(-1)!.content, /emphatic mentor voice/);
+  assert.deepEqual(read(calls[2]).sharedSourceLimits, [{ author: shared.author, url: shared.url, limits: shared.limits }]);
+  assert.match(calls[2].context!, /hands-on setup/);
+});
+
+test('the audit can borrow unused draft time without extending the total stage budget or reducing recovery', () => {
+  assert.equal(answerStageTimeout(1, 0, false), 100_000);
+  for (const elapsed of [0, 50_000, 65_000, 99_000, 100_000]) {
+    const audit = answerStageTimeout(2, elapsed, true);
+    assert.ok(audit <= 90_000 && audit >= 40_000);
+    assert.ok(elapsed + audit <= 140_000);
+  }
+  assert.equal(answerStageTimeout(2, 65_000, true), 75_000);
+  assert.equal(answerStageTimeout(2, 65_000, false), 40_000);
+  assert.equal(answerStageTimeout(3, 82_000, true), 45_000);
 });

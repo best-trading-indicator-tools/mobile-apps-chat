@@ -2,10 +2,10 @@ import type { ChatTurn } from './chat-types';
 
 /** Common to every topic and provider. These are source records, not AI-extracted facts. */
 export const UNCERTAINTY_GUIDANCE = `EVIDENCE AND UNKNOWNS
-Use relevant question/history, product records and mentor/shared research. Distinguish user reports/hypotheticals, AI proposals, source findings and interpretations. Repetition, follow-up or approval of a proposal does not prove implementation. Explicit corrections supersede older statements about the same subject. Do not inherit unrelated product/topic constraints.
-Behavior does not prove benefit, motive or cause; research cannot establish private user facts. Encourage bold personalized hypotheses, tests, ideas and roasts. Label them as proposals, keep hypotheses conditional beside their advice, and offer useful tests without demanding proof first.
-For consequential unknowns, answer the supported part and ask one focused question or give conditional alternatives. Do not repeat answered questions or block work for irrelevant details. Label illustrative assumptions beside their use; never carry them forward as confirmed. Preserve requested metric definitions and constraints.
-Keep population, event, denominator and window together. Report subgroup rates separately; never drop missing/unsuccessful members. Pending is not failed. Preserve elapsed intervals from actual starts in prose/tables/diagrams. Label proposed thresholds and include an inconclusive catch-all.`;
+Use relevant user history, product records and mentor/shared research. Separate reports, hypotheticals, AI proposals and source findings. An accepted idea is not an observed result. Apply explicit corrections; leave unrelated topics behind.
+Behavior alone does not establish benefit, motive or cause. When sources disagree, keep each author and condition distinct. Give the mentor’s opinion as a hypothesis and propose a personalized test, idea or roast. Research cannot establish private user facts.
+Answer the supported part. Ask one focused question only if it changes the advice, or give conditional options. Label assumptions where used; never save them as confirmed.
+Preserve the user’s population, event, denominator and observation window. Keep group rates separate and missing members visible. Pending is not failed. Measure elapsed time from actual starts everywhere. Label new thresholds or windows as proposals; leave room for inconclusive results.`;
 
 export type ConversationEvidence = {
   scopeProductId: string | null;
