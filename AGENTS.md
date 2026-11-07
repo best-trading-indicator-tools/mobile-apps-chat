@@ -11,6 +11,10 @@
 
 - Whenever Dave asks to add or update Sauce knowledge, follow `docs/sauce-knowledge-master-prompt.txt`. Label the source and its scope, compare its claims with existing shared, mentor and product-case evidence, and report the verdict with links. For any conflict, preserve both positions and suggest a specific next step. Keep the reusable local prompt at `~/.codex/prompts/sauce-knowledge-master-prompt.txt` aligned with the repository copy.
 
+## Live chat testing
+
+- For live GimmeTheSauce chat tests, follow `docs/sauce-testing-master-prompt.txt`. Retry failed turns after a provider 500 or connection interruption before judging the replies. Keep the local copy at `~/.codex/prompts/sauce-testing-master-prompt.txt` aligned.
+
 ## Knowledge publication
 
 - Saved research visuals must exclude presenter webcam or stage panels. Preserve complete chart labels, values, axes and source credits; crop a self-contained figure or clean the presenter area, then inspect the saved result. Keep source links, timestamps, evidence limits and any AI-assisted cleanup in provenance.
