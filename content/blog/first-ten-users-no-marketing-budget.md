@@ -44,7 +44,7 @@ If the invitation still feels broad, [narrow the pilot with Jay Raavi’s AI men
 
 For this pilot, count a successful first use when a designer collects feedback on a real proof and produces an actionable revision list. Record whether you helped. A sample-file demo does not meet that definition. A second use requires a new proof on a later occasion.
 
-For an API product, [trace the first real result through a second job](/blog/api-demo-to-second-real-job). That example makes the difference between a working demo and repeat use explicit; the proof-feedback pilot needs its own outcome events.
+For an API product, [trace the first real result through a second job](/blog/api-demo-to-second-real-job). That example makes the difference between a working demo and repeat use explicit; the proof-feedback pilot needs its own outcome events. If a first use requires two people, [measure whether a request finds a willing partner in time](/blog/local-social-app-match-density). Ten signups in different places or time slots may never get a chance to help each other.
 
 Keep a small log with a participant ID, recruitment route, upcoming task date, first result, assistance required, next task date and follow-up permission. You do not need to copy private client designs or comments into the log. Ask the designer to confirm an outcome you cannot observe directly.
 
