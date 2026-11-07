@@ -11580,5 +11580,43 @@
       "UGC",
       "creator"
     ]
+  },
+  {
+    "id": "nick-lawton-sideshift-ugc-creator-pay",
+    "title": "Nick Lawton on UGC creator pay: approved videos, organic view bonuses and paid ad spend",
+    "author": "Nick Lawton / SideShift",
+    "url": "https://x.com/nicholasnlawton/status/2118760627002839346",
+    "type": "x",
+    "evidence": "curated",
+    "publishedAt": "2026-11-06",
+    "checkedAt": "2026-11-07",
+    "topics": [
+      "UGC creator compensation",
+      "pay per approved video",
+      "organic view bonus",
+      "view minimum",
+      "CPM bonus",
+      "paid creative",
+      "percentage of ad spend",
+      "sales commission",
+      "SideShift",
+      "Nick Lawton"
+    ],
+    "activationTopics": [
+      "SideShift",
+      "Nick Lawton",
+      "creator compensation",
+      "creator pay",
+      "approved video",
+      "view minimum",
+      "CPM bonus",
+      "spend share",
+      "sales commission"
+    ],
+    "coverage": "Post text checked via FxTwitter. The full 5:50 video was transcribed locally. Sampled frames and on-screen figures were checked against the narration.",
+    "summary": "At 0:47–1:04, Lawton recalls a $600 retainer for 30 cross-posted videos plus a capped view bonus. At 1:15–2:42 he describes SideShift campaigns paying $30–$50 per approved video, often requiring 1,000 views to earn the fee. Proven creators may post more without a fixed quota. At 2:49–3:30, one organic bonus pays $1 per 1,000 views starting at 10,000 views, with a cap chosen by the brand. At 4:24–5:13, he describes paying a fee per video plus a bonus on paid usage. For software he suggests 5–10% of ad spend, optionally capped. He also mentions a share of sales for tangible products.",
+    "application": "Sauce synthesis: Identify what the brand is buying. For organic posts, agree when views are counted, who bears the cost if a post misses the minimum, and how originals and cross-posts count. For a paid ad, specify usage rights, the spend attributable to that creative, the reporting window and payout cap. For example, $1,000 spent on one ad at an agreed 5% earns a $50 bonus even if it produces no sales. Compare total costs with attributed paying customers before expanding.",
+    "limits": "These are examples from a platform founder promoting SideShift. The video supplies no comparative campaign data, market rate or evidence of profitable acquisition. A view-gated fee can pay zero for completed work. Other Sauce sources differ. Sprout separates approved-post pay from a higher-reach bonus. Julia Pintar favors guaranteed base pay, customer outcomes and time to make stronger videos. Dawson Gibbs questions CPM incentives. QUITTR’s monthly retainer buys a negotiated package of original posts and reach. A share of media spend and a share of attributed sales pay on different events. Paid use requires its own agreement.",
+    "visuals": []
   }
 ]
