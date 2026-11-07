@@ -43,6 +43,7 @@ test('a French message switches Marc to his French recording, and nothing else c
 test('prepared voices are automatic, generic fallback is labeled and explicit choices win', async () => {
   const { mentorVoiceFor } = await import('../src/lib/prepared-voices');
   assert.equal(mentorVoiceFor('marc-louvion')?.kind, 'prepared');
+  assert.deepEqual(mentorVoiceFor('jack-hopkins'), { id: 'jack-hopkins', kind: 'prepared', title: PREPARED_VOICES['jack-hopkins'].title });
   assert.equal(mentorVoiceFor('apple-reviewer')?.kind, 'generic');
   assert.equal(mentorVoiceFor('jacob-rodri')?.kind, 'generic');
   const chosen = { id: 'custom', title: 'My chosen voice' };

@@ -10,6 +10,18 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "jack-hopkins": {
+    "audio": "/voices/jack-hopkins.wav",
+    "source": "https://www.youtube.com/watch?v=b2pam_VLZMw&t=17",
+    "title": "Jack Hopkins · become that chill guy.",
+    "interval": "0:17.42–0:32.89",
+    "transcript": "I'm going to break it down into simple steps for you. Because throughout my life, I've found the more I need something, the more I really, really want something and the harder I try to get it, the more stressed I become and the less able to get it I am.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-07",
+      "audioSha256": "86bd844a3331ae79751ce8b10ca3a078bfc89af027ab582aee31ab856c44bba1"
+    }
+  },
   "sean-cannell": {
     "audio": "/voices/sean-cannell.wav",
     "source": "https://www.youtube.com/watch?v=pKT5p7RnMbY&t=540",

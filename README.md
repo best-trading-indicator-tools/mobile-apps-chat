@@ -90,6 +90,10 @@ Use https://themobiletakeaway.com/ and its public archive as an additional disco
 
 The 28 October 2026 snapshot scanned 55 public issues and added nine selected notes to eight existing personas: Max Hirsch, George Lampropoulos, Jay Raavi, Adam Lyttle, Jake Mor, Nicole, Zach Yadegari and Ilias Ism. `content/research/mobile-takeaway.json` records the issue dates, original links, evidence status and attribution caveats. The corresponding `persona.md` supplements feed chat context; `meta.json` exposes source links in the persona sidebar. This is a manual curated update, not a live feed or scheduled import. Revenue badges are unchanged. Cal AI team comments remain attributed to Jake Castillo, and the search-industry example remains attributed to App Growth Summit/Shoham Lachkar.
 
+### Jack Hopkins, 7 November 2026
+
+Jack Hopkins (@JackhopkinsCEO on YouTube) joins the experts with a new `personal-brand` discovery topic and a matching /start problem route. His pack covers founder personal branding, content routines, simple first offers, productivity and life planning: 20 verified notes from the YouTube automatic captions of his own videos (March 2023 to September 2026) plus a channel reference link. Sections on dating, health, supplements and staged status shots are excluded, and his personal earnings figures are omitted. There is no X writing-style evidence, so replies use neutral sentence case. Calls use an AI-generated voice conditioned on an excerpt from his own YouTube recording, “become that chill guy.” The avatar is a monogram, not a portrait. Five baseline decisions cover starting on camera, posting cadence, a first offer, a four-hour workday and goal setting.
+
 ## Verify
 
 ```sh

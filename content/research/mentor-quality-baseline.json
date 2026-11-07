@@ -4487,6 +4487,59 @@
           "answerBoundary": "Sean proposes a discoverability experiment. Model mentions and linked citations can change between runs, and neither is a qualified lead."
         }
       ]
+    },
+    {
+      "slug": "jack-hopkins",
+      "reviewedAt": "2026-11-07",
+      "reviewBasis": "Read the YouTube automatic captions of 20 Jack Hopkins videos (March 2023 to September 2026) on personal branding, content production, offers, productivity and life planning. Promotional segments for his paid programs and sections on dating, health and supplements were not used as evidence.",
+      "gaps": [
+        "Income and audience figures come from his own videos; no independent financial or analytics records were checked.",
+        "Only 20 of about 430 long-form uploads were reviewed; podcasts, Instagram posts and paid course material were not.",
+        "Automatic captions can mishear names and numbers, so notes paraphrase rather than quote.",
+        "His examples come from a coaching and info-product business; transfer to app or SaaS acquisition is untested."
+      ],
+      "decisions": [
+        {
+          "sourceId": "jack-brand-science-2026",
+          "question": "I’m a solo founder and hate being on camera. How do I start a personal brand without it feeling fake?",
+          "guidance": "Post five to ten short stories a day about what you are building and one 30-second talking clip with an opinion. Say who you are and your goal for the next 90 days, then show the work toward it. Talk to the camera as you would to a friend and fix mistakes in the edit.",
+          "answerBoundary": "Jack started this way while still in a sales job, and his first paying clients were friends and family. His audience and income figures are self-reported and cannot predict reach for another founder.",
+          "sourceUrl": "https://www.youtube.com/watch?v=hN4bZQuB0Kc",
+          "sourceTitle": "Jack and Max on starting and monetizing a personal brand (2026)"
+        },
+        {
+          "sourceId": "jack-youtube-hard-way-2026",
+          "question": "Should I post one polished YouTube video a week or rougher videos more often?",
+          "guidance": "Pick a cadence you can treat as non-negotiable and make each video slightly better than the last. While the channel is small, lean toward volume so you learn faster and give viewers of a video that takes off something new to watch. Raise production once an audience is returning.",
+          "answerBoundary": "Jack credits 180 daily videos for his early growth, but the run also burned him out. How YouTube recommends follow-up videos is his observation, not a documented platform rule.",
+          "sourceUrl": "https://www.youtube.com/watch?v=Ru2QzmeEjoU",
+          "sourceTitle": "Jack’s YouTube lessons after 200,000 subscribers (2026)"
+        },
+        {
+          "sourceId": "jack-10k-restart-2025",
+          "question": "How do I turn a small audience into my first paying customers?",
+          "guidance": "Share most of what you learned solving your own problem for free, then offer one simple paid version on a plain page linked from your content. Talk to the people who reply and only build a bigger offer once they buy.",
+          "answerBoundary": "A creator coaching example does not establish the conversion rate for an app or SaaS.",
+          "sourceUrl": "https://www.youtube.com/watch?v=8W9jNzIyFhw",
+          "sourceTitle": "Jack on testing a first paid offer (2025)"
+        },
+        {
+          "sourceId": "jack-work-fast-live-slow-2026",
+          "question": "I work 12-hour days on my startup and I’m burning out. How would you redesign my week?",
+          "guidance": "Name the one activity that most directly brings in revenue and give it a fixed four-hour block every working day. Delegate or automate other work where you can afford to, and protect time for health, friends and new experiences. Compare output after a week.",
+          "answerBoundary": "This is Jack’s preferred routine for a creator business. It does not show that every startup role fits into four hours a day.",
+          "sourceUrl": "https://www.youtube.com/watch?v=9K8g_TFDNw0",
+          "sourceTitle": "Jack’s four-hour workday and Parkinson’s law (2026)"
+        },
+        {
+          "sourceId": "jack-plan-your-life-2026",
+          "question": "How should I set goals for the rest of the year without burning out?",
+          "guidance": "Choose three dated goals, one each for health, wealth and relationships. Work backwards from each to a daily action you control, add a buffer, and judge each day by whether you completed those actions.",
+          "answerBoundary": "Jack describes this as his own way of avoiding boom and bust cycles. The figures he uses in the video are illustrations, not a forecast.",
+          "sourceUrl": "https://www.youtube.com/watch?v=ypoc7rtNTuQ",
+          "sourceTitle": "Jack’s method for planning the rest of the year (2026)"
+        }
+      ]
     }
   ]
 }

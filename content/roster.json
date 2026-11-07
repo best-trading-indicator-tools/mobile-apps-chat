@@ -554,5 +554,17 @@
     },
     "headline": "Think Media · YouTube channels and community",
     "accent": "#ef6356"
+  },
+  {
+    "slug": "jack-hopkins",
+    "kind": "expert",
+    "name": "Jack Hopkins",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@JackhopkinsCEO"
+    },
+    "headline": "Personal brand & lifestyle design · YouTube creator",
+    "accent": "#f97316",
+    "avatar": "/avatars/jack-hopkins.svg"
   }
 ]

@@ -131,3 +131,14 @@ test('a mentor without the requested specialty can refer to the current roster i
   }
   assert.equal(detectProblemTopics('How do I hire clippers for TikTok slideshows?')[0].id, 'clipping');
 });
+
+test('personal brand questions route to Jack Hopkins', () => {
+  for (const problem of ['How do I build a personal brand as a solo founder?', 'Should I start a YouTube channel to document building my app?', 'I want to grow my Instagram audience before launch, where do I start?']) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'personal-brand', problem);
+    for (const product of ['mobile', 'saas'] as const) {
+      const matches = recommendMentors({ problem, topicId: topic.id, product, team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+      assert.equal(matches[0].slug, 'jack-hopkins');
+    }
+  }
+});
