@@ -22,7 +22,8 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
   const [selected, setSelected] = useState<ProviderId>(settings.device?.provider ?? settings.provider ?? 'openai');
   const [working, setWorking] = useState(false), [error, setError] = useState('');
   const [help, setHelp] = useState(false);
-  const [mac, setMac] = useState(false), [download, setDownload] = useState(false);
+  const [mac, setMac] = useState(false);
+  const [download, setDownload] = useState<'download' | 'preview' | null>(null);
   const action = useRef<AbortController | null>(null);
   const readyAction = useRef(onReady);
   useEffect(() => { readyAction.current = onReady; }, [onReady]);
@@ -44,7 +45,9 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
     const abort = new AbortController();
     const isMac = /Macintosh|Mac OS X/.test(navigator.userAgent) && navigator.maxTouchPoints < 2;
     if (isMac) void fetch('/api/connect/mac', { signal: abort.signal }).then(r => r.ok ? r.json() : null)
-      .then(info => { if (!abort.signal.aborted) setDownload(info?.available === true); }).catch(() => {});
+      .then(info => {
+        if (!abort.signal.aborted) setDownload(info?.available === true ? 'download' : info?.preview === true ? 'preview' : null);
+      }).catch(() => {});
     // The native app opens this origin after an explicit Connect click. Consume the
     // single-use proof once, before it can be saved in browser history or copied.
     const timer = window.setTimeout(() => {
@@ -76,10 +79,13 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
       <p className="mt-2 text-sm leading-relaxed text-muted">Use the assistant already signed in on your computer for mentor chats and calls.</p>
       <div className="mt-4"><p className="mb-1.5 text-xs text-muted">Assistant</p><ChoicePicker field value={selected} options={choices} label="Computer assistant" title="Choose an assistant" disabled={working} onChange={id => { setSelected(id); setError(''); }} /></div>
       {mac && <div className="mt-4 flex flex-wrap items-center gap-3">
-        {download && <a href="/api/connect/mac?file=download" className="rounded-xl sauce-bg px-4 py-2.5 text-sm font-semibold text-white">Download for Mac</a>}
+        {download && <a href={'/api/connect/mac?file=' + download} className="rounded-xl sauce-bg px-4 py-2.5 text-sm font-semibold text-white">{download === 'preview' ? 'Download Mac preview' : 'Download for Mac'}</a>}
         <a href={`sauce-connect://open?assistant=${selected}`} className="rounded-xl border border-line-strong px-4 py-2.5 text-sm font-medium text-text hover:bg-panel-strong">Open installed Mac app ↗</a>
       </div>}
-      {mac && <p className="mt-2 text-xs text-muted">{download ? 'Apple silicon · macOS 14 or later. Open the app, choose your assistant and approve the connection.' : 'For Macs with Sauce Connect installed. The public installer will appear here once available.'}</p>}
+      {mac && <p className="mt-2 text-xs text-muted">{download === 'preview'
+        ? 'Apple silicon · macOS 14 or later. Apple notarization is pending. macOS may block this preview from opening.'
+        : download ? 'Apple silicon · macOS 14 or later. Open the app, choose your assistant and approve the connection.'
+        : 'For Macs with Sauce Connect installed. The public installer will appear here once available.'}</p>}
       <details className="mt-4 text-sm text-muted" open={!mac || undefined}>
         <summary className="w-fit cursor-pointer font-medium text-text">{mac ? 'Terminal setup' : 'Set up Sauce Connect'}</summary>
         <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm leading-relaxed">
