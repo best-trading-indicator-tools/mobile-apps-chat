@@ -95,10 +95,17 @@ final class Bridge: ObservableObject {
             }
         case "assistants":
             agents = event.agents ?? []; scanned = true
-            if chosen?.model == nil, let first = agents.first(where: { $0.model != nil }) { selected = first.provider }
+            if UserDefaults.standard.string(forKey: "assistant") == nil,
+               chosen?.model == nil, let first = agents.first(where: { $0.model != nil }) {
+                selected = first.provider
+            }
         case "pairing":
             paired = event.provider; capabilities = event.capabilities; notice = nil
-            if let provider = paired { select(provider); completeIntro(); onPair?() }
+            if let provider = paired {
+                if UserDefaults.standard.string(forKey: "assistant") == nil { select(provider) }
+                completeIntro()
+                onPair?()
+            }
         case "approval":
             if let id = event.id, let message = event.message { approval = Approval(id: id, message: message); showPanel?() }
         case "dismiss": if approval?.id == event.id { approval = nil }
