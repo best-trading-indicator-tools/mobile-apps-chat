@@ -438,27 +438,25 @@ for (const spec of specs)
           spec.engine === webkit ? ['preferred', 'basic'] : ['preferred']);
         await call.getByRole('button', { name: 'Whole team', exact: true }).click();
         const input = call.getByRole('textbox', { name: 'Type during call' });
+        const history = call.getByRole('button', { name: 'Call transcript history' });
+        async function readReply(number, speaker) {
+          if (spec.viewport.width < 1024) await history.click();
+          await call.getByRole('complementary', { name: 'Call transcript' })
+            .getByText('Scenario reply ' + number + ' from ' + speaker + '.', { exact: true }).waitFor();
+          if (spec.viewport.width < 1024) await history.click();
+        }
         await input.fill('jesse thanks man');
         await input.press('Enter');
-        await call
-          .getByText('Scenario reply 1 from ' + host + '.', { exact: true })
-          .first()
-          .waitFor();
+        await readReply(1, host);
         await call.getByRole('button', { name: 'Attach pictures or video to call' }).click();
         const attachment = s.page.getByRole('dialog', { name: 'Show your mentor' });
         await attachment.getByRole('textbox').fill('Rahul, describe the opening frame.');
         await attachment.getByRole('button', { name: 'App preview', exact: true }).click();
         await attachment.getByRole('button', { name: 'Send to call' }).click();
-        await call
-          .getByText('Scenario reply 2 from ' + rahul + '.', { exact: true })
-          .first()
-          .waitFor();
+        await readReply(2, rahul);
         await input.fill('Jake, what next?');
         await input.press('Enter');
-        await call
-          .getByText('Scenario reply 3 from ' + jake + '.', { exact: true })
-          .first()
-          .waitFor();
+        await readReply(3, jake);
         assert.deepEqual(
           s.calls.map((c) => c.speaker),
           speakers,
