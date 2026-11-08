@@ -16,6 +16,29 @@ import { MentorTeamPrompts } from '@/components/MentorTeamPrompts';
 import { FREE_REPLIES_PER_DAY } from "@/lib/free-allowance";
 import { websiteTeamPrompts } from '@/lib/team-prompt-catalog';
 
+const HOME_FAQ = [
+  {
+    question: "Can I try Sauce for free?",
+    answer: `Yes. You can get up to ${FREE_REPLIES_PER_DAY} replies a day from one mentor without an account or API key, while the shared daily allowance lasts.`,
+  },
+  {
+    question: "Who’s answering my questions?",
+    answer: "You’re chatting with an AI persona built from a founder’s public posts, interviews and product examples. Open the mentor’s source library to see what informs the replies.",
+  },
+  {
+    question: "How do I get feedback on my app?",
+    answer: "Import your app’s store listing or write a short product brief. Select that product in a chat, then ask about a specific decision. For example, upload your paywall and ask what a customer might find confusing.",
+  },
+  {
+    question: "Can I ask several mentors the same question?",
+    answer: "Yes. Type @ in a chat to invite another mentor. Ask the group for different takes on your question, or address a follow-up to one mentor by name.",
+  },
+  {
+    question: "Do I need the Sauce Connect Mac app?",
+    answer: "No. You can chat with mentors in your browser. Sauce Connect is optional and lets you use an AI assistant that’s already set up on your Mac.",
+  },
+];
+
 const MODE_SAMPLES: Record<ModeId, string> = {
   normal: "Post 3 slideshows a day on 5 fresh accounts for 30 days before you touch paid. Most of you quit on day 9.",
   unhinged: "YOUR ONBOARDING IS 4 SCREENS TOO SHORT. people PAY for the feeling of being understood. ask them more questions 😭",
@@ -333,6 +356,23 @@ export default function Home() {
       </section>
 
       <VoiceModeSection />
+
+      <section id="faq" aria-labelledby="faq-title" className="relative z-10 mx-auto max-w-6xl scroll-mt-8 px-4 pb-16 sm:px-6">
+        <div className="grid gap-6 border-t border-line pt-10 sm:pt-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.45fr)] lg:gap-16">
+          <h2 id="faq-title" className="text-3xl font-semibold tracking-tight text-text sm:text-4xl">Frequently asked questions</h2>
+          <div className="divide-y divide-line border-y border-line">
+            {HOME_FAQ.map(({ question, answer }, index) => (
+              <details key={question} className="group" open={index === 0}>
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-4 text-base font-medium text-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sauce [&::-webkit-details-marker]:hidden">
+                  {question}
+                  <span aria-hidden="true" className="shrink-0 text-xl text-muted group-open:rotate-45">+</span>
+                </summary>
+                <p className="max-w-prose pb-5 pr-6 text-sm leading-relaxed text-muted">{answer}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <footer className="relative z-10 border-t border-line">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 sm:px-6 py-8 text-xs text-dim sm:flex-row sm:justify-between">
