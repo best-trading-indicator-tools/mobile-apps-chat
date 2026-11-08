@@ -26,7 +26,7 @@ jobs:
           import { get } from '@vercel/blob';
           import { createWriteStream } from 'node:fs';
           import { pipeline } from 'node:stream/promises';
-          const source = await get('SauceConnect-1.0.0-preview.dmg', {access:'private',useCache:false});
+          const source = await get('SauceConnect-1.0.1-preview.dmg', {access:'private',useCache:false});
           if (source?.statusCode !== 200) throw Error('Missing preview source');
           await pipeline(source.stream, createWriteStream(process.env.RUNNER_TEMP + '/source.dmg'));
           JS
@@ -34,24 +34,26 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          echo '8ff642ecd4a204ab3743d37ea099fb6f431738a9927cc96fb95f6e1aa33d4ac6  source.dmg' | shasum -a 256 --check
+          echo '0410478b53739d7797cd35da8ead638c8cd4d7a755ce4a518e00f9561764c721  source.dmg' | shasum -a 256 --check
           mkdir source
           hdiutil attach -readonly -nobrowse -mountpoint "$RUNNER_TEMP/source" source.dmg
           trap 'hdiutil detach "$RUNNER_TEMP/source"' EXIT
           cd "$RUNNER_TEMP/source/Sauce Connect.app/Contents"
           shasum -a 256 --check <<'HASHES'
-          081698f636c4b094543c9f5e0eac1c60ede6828654a2736e9bb5d1d28c13e271  MacOS/SauceConnect
-          0c0b1311c0df08872f761286ab35adf78b73dc33b0e104ea1137b79f87ea983d  Helpers/node
+          3c1dad755c6d97ef3272c36425a945ee82e25ae0a485effbe4ff0f812efedf8f  MacOS/SauceConnect
+          d2b09c8d5f03e5c854734cb990b3a4b50925f6aa977f814ed92cca77b44b2bb0  Helpers/node
           fc4fd54a9fbb88c47ac89f01ce00443dd6ad998d11981b2c892bbd444f324f5d  _CodeSignature/CodeResources
           HASHES
           cd "$RUNNER_TEMP"
           ditto -c -k --norsrc --noextattr --keepParent "source/Sauce Connect.app" preview.zip
           ditto -x -k preview.zip extracted
           app="extracted/Sauce Connect.app"
+          test "$(plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist")" = 1.0.1
+          test "$(plutil -extract CFBundleVersion raw "$app/Contents/Info.plist")" = 2
           codesign --verify --deep --strict -R '=anchor apple generic and certificate leaf[subject.OU] = "M7D53C4R5R"' "$app"
           codesign -dv --verbose=4 "$app" 2>identity
           grep -Fx 'Identifier=com.gimmethesauce.connect' identity
-          grep -Fx 'CDHash=3037accb28ac87c79313d04f186f2e4438f4111f' identity
+          grep -Fx 'CDHash=81a61fbbc9440b82b8d8653bc197779cc3b4d459' identity
       - name: Stage the checked archive under its SHA-256
         env:
           BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
