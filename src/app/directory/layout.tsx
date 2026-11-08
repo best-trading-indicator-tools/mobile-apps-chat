@@ -1,13 +1,24 @@
-import Link from 'next/link';
-import { SauceLogo } from '@/components/SauceLogo';
+import Link from "next/link";
+import { SauceLogo } from "@/components/SauceLogo";
+import styles from "./directory.module.css";
 
 export default function DirectoryLayout({ children }: { children: React.ReactNode }) {
-  return <main className="mx-auto w-full max-w-3xl px-6 py-10 text-muted">
-    <Link href="/" aria-label="GimmeTheSauce home"><SauceLogo /></Link>
-    <article className="my-12 space-y-5 leading-relaxed [&_h1]:text-4xl [&_h1]:font-semibold [&_h1]:text-text [&_h2]:pt-3 [&_h2]:text-xl [&_h2]:font-semibold [&_h2]:text-text [&_a]:text-sauce [&_a]:underline">{children}</article>
-    <nav aria-label="Connector information" className="flex flex-wrap gap-5 border-t border-line pt-6 text-sm">
-      <Link href="/directory">Connector guide</Link><Link href="/directory/privacy">Privacy</Link>
-      <Link href="/directory/terms">Terms of use</Link><Link href="/directory/support">Support</Link>
-    </nav>
-  </main>;
+  return <div className={styles.shell}>
+    <header className={styles.header}>
+      <Link href="/" aria-label="GimmeTheSauce home"><SauceLogo compact /></Link>
+      <nav aria-label="Directory navigation">
+        <Link href="/directory#mentors">Mentors</Link>
+        <Link href="/directory#connector">Research connector</Link>
+      </nav>
+    </header>
+    <main className={styles.main}>{children}</main>
+    <footer>
+      <nav aria-label="Connector information" className={styles.footer}>
+        <Link href="/directory#connector">Connector guide</Link>
+        <Link href="/directory/privacy">Privacy</Link>
+        <Link href="/directory/terms">Terms of use</Link>
+        <Link href="/directory/support">Support</Link>
+      </nav>
+    </footer>
+  </div>;
 }
