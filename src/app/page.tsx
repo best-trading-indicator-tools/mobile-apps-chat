@@ -73,22 +73,17 @@ export default function Home() {
         </p>
         <div className={`rise ${actions.row}`}>
           <Link href={ROAST_ENTRY_URL} className={actions.roast}>
-            Get my app roasted <span aria-hidden="true">↗</span>
+            <span>Get my app <em>roasted</em></span>
+            <svg className={actions.arrow} width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M5 15 15 5M6 5h9v9" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
           </Link>
-          <div className={actions.secondary}>
-            <Link href="/start" className={actions.action}>
-              <span className={actions.faces} aria-hidden="true">
-                {featuredFounders.slice(0, 2).map(mentor => <Avatar key={mentor.slug} src={mentor.avatar} name="" size={23} eager />)}
-              </span>
-              Find my mentors
-            </Link>
-            <a href="#demo" className={actions.action}>
-              <span className={actions.play} aria-hidden="true">
-                <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M3 2.3a.7.7 0 0 1 1.05-.6l6 3.7a.7.7 0 0 1 0 1.2l-6 3.7A.7.7 0 0 1 3 9.7Z" /></svg>
-              </span>
-              Watch demo <span className={actions.duration} aria-label="48 seconds">0:48</span>
-            </a>
-          </div>
+          <a href="#demo" className={actions.demo}>
+            <span className={actions.play} aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M3 2.3a.7.7 0 0 1 1.05-.6l6 3.7a.7.7 0 0 1 0 1.2l-6 3.7A.7.7 0 0 1 3 9.7Z" /></svg>
+            </span>
+            Watch demo <span className={actions.duration} aria-label="48 seconds">0:48</span>
+          </a>
         </div>
         <p className="rise mt-4 text-sm text-text">Free forever. No sign-up needed.</p>
         <p className="rise mt-2 text-xs leading-relaxed text-muted"><Link href="/workspace" className="underline underline-offset-4 hover:text-text">Save your next experiment in Workspace</Link> · <Link href="/trust" className="underline underline-offset-4 hover:text-text">Your data, explained</Link></p>
