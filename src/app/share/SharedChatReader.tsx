@@ -38,8 +38,7 @@ export function SharedChatReader() {
 
   const chat = state.status === 'ready' ? state.chat : null;
   const host = chat?.mentors.find(person => person.slug === chat.host);
-  const firstQuestion = chat?.turns.find(turn => turn.role === 'user' && turn.text !== '[Attachment omitted]')?.text.trim();
-  const title = firstQuestion ? firstQuestion.length > 95 ? firstQuestion.slice(0, 92).trimEnd() + '…' : firstQuestion : 'Mentor conversation';
+  const otherMentors = chat ? chat.mentors.filter(person => person.slug !== chat.host).length : 0;
   return <main className="min-h-dvh bg-bg">
     <header className="border-b border-line"><div className="mx-auto flex max-w-4xl items-center justify-between gap-4 px-5 py-3 sm:px-9">
       <Link href="/" aria-label="GimmeTheSauce home"><SauceLogo compact /></Link>
@@ -47,12 +46,13 @@ export function SharedChatReader() {
     </div></header>
     <div className="mx-auto max-w-3xl px-5 pb-16 pt-10 sm:px-8 sm:pt-16">
       {chat ? <>
-        <div className="flex items-center gap-2.5 text-sm text-muted">
-          {host?.avatar && <Avatar src={host.avatar} name={host.name} size={28} />}
-          <span>{host?.name || 'Sauce'} · AI mentor</span>
+        <div className="mb-8 flex items-center gap-3.5 border-b border-line pb-7">
+          {host?.avatar && <Avatar src={host.avatar} name={host.name} size={44} />}
+          <div className="min-w-0">
+            <h1 className="break-words text-2xl font-semibold leading-tight tracking-tight sm:text-3xl">Chat with {host?.name || 'Sauce'}{otherMentors > 0 && ` and ${otherMentors} more`}</h1>
+            <p className="mt-1.5 text-xs text-muted">Read-only · Shared {new Date(chat.sharedAt).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })}</p>
+          </div>
         </div>
-        <h1 className="mt-5 break-words text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">{title}</h1>
-        <p className="mb-8 mt-3 border-b border-line pb-7 text-xs text-muted">Read-only conversation · Shared {new Date(chat.sharedAt).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })}</p>
         <ChatImageViewer><ol aria-label="Shared messages" className="space-y-8">
           {chat.turns.map((turn, i) => {
             if (turn.role === 'user') return <li key={i} className="ml-auto w-fit max-w-[92%]">
