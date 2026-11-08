@@ -55,7 +55,9 @@ export function loadSettings(): Settings {
   let device: DeviceConnection | undefined;
   try {
     const paired = JSON.parse(sessionStorage.getItem('sauce.computer.v1') || 'null');
-    if (validDevice(paired)) device = paired;
+    const remembered = JSON.parse(localStorage.getItem('sauce.mac.v1') || 'null');
+    if (validDevice(paired) && paired.client !== 'mac') device = paired;
+    else if (validDevice(remembered) && remembered.client === 'mac') device = remembered;
   } catch { /* This tab can still pair with storage blocked. */ }
   return { ...loaded, ...readCredentials(), device };
 }
@@ -105,6 +107,8 @@ function preferences(settings: Settings): string {
 export function writeSettings(next: Settings) {
   cache = next;
   try {
+    if (next.device?.client === 'mac') localStorage.setItem('sauce.mac.v1', JSON.stringify(next.device));
+    else localStorage.removeItem('sauce.mac.v1');
     if (next.device) sessionStorage.setItem('sauce.computer.v1', JSON.stringify(next.device));
     else sessionStorage.removeItem('sauce.computer.v1');
   } catch { /* Pairing remains available in memory for this tab. */ }
@@ -125,6 +129,12 @@ function subscribe(listener: () => void) {
   listeners.add(listener);
   const onStorage = (e: StorageEvent) => {
     if (e.key === STORAGE_KEY) listener();
+    if (e.key === 'sauce.mac.v1') {
+      let device: DeviceConnection | undefined;
+      try { const item = JSON.parse(e.newValue || 'null'); if (validDevice(item) && item.client === 'mac') device = item; } catch { /* Ignore invalid grants. */ }
+      if (cache && (device || cache.device?.client === 'mac')) cache = { ...cache, device };
+      listener();
+    }
     if (e.key === CREDENTIALS_KEY) {
       // A key added or removed in another tab applies here too.
       if (cache) cache = { ...cache, ...readCredentials() };

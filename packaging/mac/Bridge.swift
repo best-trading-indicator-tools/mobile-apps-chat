@@ -1,0 +1,135 @@
+import AppKit
+import ServiceManagement
+import SwiftUI
+
+struct Capabilities: Codable {
+    let images: Bool
+    let web: Bool
+}
+struct Assistant: Codable, Identifiable {
+    let provider: String
+    let model: String?
+    let capabilities: Capabilities?
+    let issue: String?
+    var id: String { provider }
+    var name: String { Self.labels[provider] ?? provider }
+    static let labels = ["openai": "Codex", "anthropic": "Claude Code", "grok": "Grok Build", "gemini": "Antigravity", "deepseek": "DeepSeek · Ollama"]
+    static let setup = ["openai": "https://developers.openai.com/codex/cli/", "anthropic": "https://code.claude.com/docs/en/setup", "grok": "https://docs.x.ai/build/overview", "gemini": "https://antigravity.google/docs/install", "deepseek": "https://ollama.com/download"]
+}
+private struct Event: Decodable {
+    let type: String
+    let agents: [Assistant]?
+    let provider, model, id, message, nonce: String?
+    let capabilities: Capabilities?
+}
+struct Approval {
+    let id: String
+    let message: String
+}
+final class Bridge: ObservableObject {
+    @Published var onboarded = UserDefaults.standard.bool(forKey: "introSeen")
+    @Published var agents: [Assistant] = []
+    @Published var selected = UserDefaults.standard.string(forKey: "assistant") ?? "openai"
+    @Published var paired: String?
+    @Published var capabilities: Capabilities?
+    @Published var ready = false
+    @Published var scanned = false
+    @Published var failure: String?
+    @Published var notice: String?
+    @Published var approval: Approval?
+    @Published var loginStatus = SMAppService.mainApp.status
+    var showPanel: (() -> Void)?
+    var onPair: (() -> Void)?
+    private var process: Process?
+    private var input: FileHandle?
+    private var requestID = UUID()
+    var chosen: Assistant? { agents.first(where: { $0.provider == selected }) }
+    func start() {
+        stop()
+        failure = nil; notice = nil; ready = false; scanned = false; paired = nil; capabilities = nil; approval = nil
+        guard let resources = Bundle.main.resourceURL else { failure = "Missing app resources."; return }
+        let proc = Process(), commands = Pipe(), events = Pipe()
+        proc.executableURL = Bundle.main.bundleURL.appendingPathComponent("Contents/Helpers/node")
+        proc.arguments = [resources.appendingPathComponent("desktop.mjs").path]
+        var env = ProcessInfo.processInfo.environment
+        // No provider secrets or NODE_OPTIONS are needed to launch the bundled runtime.
+        for key in ["NODE_OPTIONS","NODE_PATH","ANTHROPIC_API_KEY","ANTHROPIC_AUTH_TOKEN","OPENAI_API_KEY","XAI_API_KEY","GEMINI_API_KEY","GOOGLE_API_KEY","GOOGLE_APPLICATION_CREDENTIALS","GOOGLE_GENAI_USE_VERTEXAI"] { env.removeValue(forKey: key) }
+        proc.environment = env
+        proc.standardInput = commands; proc.standardOutput = events; proc.standardError = FileHandle.nullDevice
+        let id = UUID(); requestID = id
+        proc.terminationHandler = { [weak self] _ in
+            DispatchQueue.main.async {
+                guard let self, self.requestID == id else { return }
+                self.ready = false; self.paired = nil; self.approval = nil
+                if self.failure == nil { self.failure = "The local connection stopped. Start it again to reconnect." }
+            }
+        }
+        do { try proc.run() }
+        catch { failure = "The connector could not launch. Reinstall Sauce Connect and try again."; return }
+        process = proc; input = commands.fileHandleForWriting
+        let output = events.fileHandleForReading
+        DispatchQueue.global(qos: .utility).async { [weak self] in
+            var buffer = Data()
+            while true {
+                let chunk = output.availableData
+                if chunk.isEmpty { break }
+                buffer.append(chunk)
+                while let newline = buffer.firstIndex(of: 10) {
+                    let line = Data(buffer[..<newline]); buffer.removeSubrange(...newline)
+                    if let event = try? JSONDecoder().decode(Event.self, from: line) {
+                        DispatchQueue.main.async { [weak self] in
+                            if self?.requestID == id { self?.receive(event) }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    private func receive(_ event: Event) {
+        switch event.type {
+        case "ready": ready = true; failure = nil
+        case "handoff":
+            if let provider = event.provider, Assistant.labels[provider] != nil, let nonce = event.nonce,
+               nonce.range(of:"^[a-f0-9]{64}$",options:.regularExpression) != nil {
+                NSWorkspace.shared.open(URL(string:"https://gimmethesauce.com/connect?assistant=" + provider + "#connect-mac=" + nonce)!)
+            }
+        case "assistants":
+            agents = event.agents ?? []; scanned = true
+            if chosen?.model == nil, let first = agents.first(where: { $0.model != nil }) { selected = first.provider }
+        case "pairing":
+            paired = event.provider; capabilities = event.capabilities; notice = nil
+            if let provider = paired { select(provider); completeIntro(); onPair?() }
+        case "approval":
+            if let id = event.id, let message = event.message { approval = Approval(id: id, message: message); showPanel?() }
+        case "dismiss": if approval?.id == event.id { approval = nil }
+        case "error": failure = event.message
+        default: break
+        }
+    }
+    func select(_ provider: String) { selected = provider; UserDefaults.standard.set(provider, forKey: "assistant") }
+    func completeIntro() { onboarded = true; UserDefaults.standard.set(true, forKey: "introSeen") }
+    func send(_ data: [String: Any]) {
+        guard let input, let json = try? JSONSerialization.data(withJSONObject: data) else { return }
+        do { try input.write(contentsOf: json + Data([10])) }
+        catch { failure = "The local connection stopped. Try again." }
+    }
+    func decide(_ allow: Bool) {
+        guard let approval else { return }
+        send(["type":"decision", "id":approval.id, "allow":allow]); self.approval = nil
+    }
+    func scan() { scanned = false; send(["type":"scan"]) }
+    func stop() {
+        requestID = UUID(); try? input?.close(); input = nil
+        if let proc = process, proc.isRunning { proc.terminate() }; process = nil
+    }
+    func openSauce(connect: Bool = false) {
+        if connect { send(["type":"connect","provider":selected]) }
+        else { NSWorkspace.shared.open(URL(string:"https://gimmethesauce.com/start")!) }
+    }
+    func toggleLogin(_ enabled: Bool) {
+        do { if enabled { try SMAppService.mainApp.register() } else { try SMAppService.mainApp.unregister() } }
+        catch { notice = "Move Sauce Connect to Applications, then check Login Items in System Settings." }
+        loginStatus = SMAppService.mainApp.status
+        if loginStatus == .requiresApproval { notice = "Allow Sauce Connect in System Settings → Login Items." }
+    }
+}

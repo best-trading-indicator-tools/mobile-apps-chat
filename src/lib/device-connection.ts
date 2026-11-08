@@ -2,35 +2,36 @@ import { isProvider, type ProviderId } from './provider-catalog';
 import { chatReplyEvents } from './call-visual-stream';
 import type { CallVisual } from './call-visual';
 
-const localOrigin = 'http://127.0.0.1:48765';
-export type DeviceConnection = { provider: ProviderId; model: string; token: string; capabilities?: { images: boolean; web: boolean } };
+const cliOrigin = 'http://127.0.0.1:48765', macOrigin = 'http://127.0.0.1:48766';
+export type DeviceConnection = { provider: ProviderId; model: string; token: string; client?: 'mac'; capabilities?: { images: boolean; web: boolean } };
 export function validDevice(value: unknown): value is DeviceConnection {
   if (!value || typeof value !== 'object') return false;
   const v = value as Partial<DeviceConnection>;
+  if (v.client !== undefined && v.client !== 'mac') return false;
   if (v.capabilities !== undefined && (!v.capabilities || typeof v.capabilities.images !== 'boolean' || typeof v.capabilities.web !== 'boolean')) return false;
   return isProvider(v.provider) && typeof v.model === 'string' && v.model.length > 0 && v.model.length <= 120 && typeof v.token === 'string' && /^[0-9a-f]{64}$/.test(v.token);
 }
 
-async function devicePost(path: string, body: unknown, signal: AbortSignal, token?: string, request = fetch) {
+async function devicePost(path: string, body: unknown, signal: AbortSignal, token?: string, request = fetch, client?: 'mac') {
   let response;
   try {
-    response = await request(localOrigin + path, { method: 'POST', signal, credentials: 'omit', redirect: 'error', referrerPolicy: 'no-referrer',
+    response = await request((client === 'mac' ? macOrigin : cliOrigin) + path, { method: 'POST', signal, credentials: 'omit', redirect: 'error', referrerPolicy: 'no-referrer',
       headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: 'Bearer ' + token } : {}) }, body: JSON.stringify(body) });
   } catch (e) {
     signal.throwIfAborted();
-    throw new Error('Sauce Connect didn’t answer. Check that its terminal says “Sauce Connect is ready” and that your browser allows local network access.', { cause: e });
+    throw new Error('Sauce Connect didn’t answer. Open Sauce Connect on this computer and allow local network access in your browser.', { cause: e });
   }
   const data = await response.json();
   if (!response.ok) throw new Error(typeof data.error === 'string' ? data.error : 'The computer connection failed.');
   return data;
 }
-export async function pairDevice(provider: ProviderId, signal: AbortSignal): Promise<DeviceConnection> {
-  const value = await devicePost('/pair', { provider }, signal);
-  if (!validDevice(value) || value.provider !== provider) throw new Error('The connector returned an invalid pairing. Download the current version and retry.');
+export async function pairDevice(provider: ProviderId, signal: AbortSignal, nonce?: string): Promise<DeviceConnection> {
+  const value = await devicePost('/pair', { provider, ...(nonce ? { nonce } : {}) }, signal, undefined, fetch, nonce ? 'mac' : undefined);
+  if (!validDevice(value) || value.provider !== provider || (nonce && value.client !== 'mac')) throw new Error('The connector returned an invalid pairing. Download the current version and retry.');
   return value;
 }
 export async function disconnectDevice(device: DeviceConnection) {
-  await devicePost('/disconnect', {}, AbortSignal.timeout(3000), device.token);
+  await devicePost('/disconnect', {}, AbortSignal.timeout(3000), device.token, fetch, device.client);
 }
 
 export async function deviceMentorReply(device: DeviceConnection, body: string, signal: AbortSignal, request = fetch) {
@@ -39,7 +40,7 @@ export async function deviceMentorReply(device: DeviceConnection, body: string, 
   const { prompt, question, visuals, apple, images = [] } = await prepared.json() as { prompt: string; question: string; images?: import('./chat-types').ImageAttachment[]; visuals?: CallVisual[]; apple?: unknown };
   if (images.length && !device.capabilities?.images) throw new Error(device.capabilities ? 'This paired model does not accept images.' : 'Update Sauce Connect in Settings and pair again to send pictures and video.');
   const { deviceWebMode } = JSON.parse(body);
-  const result = await devicePost('/reply', { provider: device.provider, prompt, question, ...(images.length ? { images } : {}), webMode: device.capabilities?.web ? deviceWebMode : 'off' }, signal, device.token, request);
+  const result = await devicePost('/reply', { provider: device.provider, prompt, question, ...(images.length ? { images } : {}), webMode: device.capabilities?.web ? deviceWebMode : 'off' }, signal, device.token, request, device.client);
   if (typeof result.text !== 'string' || !result.text.trim()) throw new Error('Your agent returned an empty reply.');
   const events: object[] = [];
   if (apple) events.push({ type: 'apple-policy', check: apple });

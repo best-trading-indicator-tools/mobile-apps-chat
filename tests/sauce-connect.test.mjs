@@ -232,3 +232,23 @@ console.log(JSON.stringify({type:'result',subtype:'success',result:JSON.stringif
     }
   } finally {process.env.PATH=originalPath;await rm(dir,{recursive:true,force:true});}
 });
+
+test('the native app restores only an approved browser, persists before issuing a grant, and revokes locally', async () => {
+  const agent = {provider:'openai', model:'Codex', capabilities:{images:true,web:true}};
+  let saved, approvalCount = 0;
+  const options = {desktop:true,inspect:async()=>agent,approve:async()=>false,
+    approvePair:async data => {approvalCount++;return data.nonce==='user-opened';},
+    onGrantChange:async grant => {saved=grant;},reply:async()=> 'review'};
+  const server=createCompanion(options), pair={provider:'openai'};
+  assert.equal((await post(server,'/pair',pair)).status,403);
+  const result=await post(server,'/pair',{...pair,nonce:'user-opened'});
+  assert.equal(result.client,'mac');assert.equal(saved.token,result.token);
+  const restarted=createCompanion({...options,restoredGrant:saved});
+  const headers={authorization:'Bearer '+result.token};
+  assert.equal((await post(restarted,'/reply',{...pair,prompt:'brief',question:'hello'},headers)).text,'review');
+  await restarted.revokePairing();assert.equal(saved,null);
+  assert.equal((await post(restarted,'/reply',{...pair,prompt:'brief',question:'hello'},headers)).status,401);
+  assert.equal(approvalCount,2);
+  const broken=createCompanion({...options,onGrantChange:async()=>{throw new Error('Could not save');}});
+  assert.equal((await post(broken,'/pair',{...pair,nonce:'user-opened'})).status,400);
+});

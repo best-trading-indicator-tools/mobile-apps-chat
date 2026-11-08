@@ -244,10 +244,12 @@ async function readJson(req) {
   return JSON.parse(Buffer.concat(chunks).toString());
 }
 
-export function createCompanion({ origin = SITE, port = PORT, approve, inspect = inspectAgent, reply = generate }) {
+export function createCompanion({ origin = SITE, port = PORT, approve, inspect = inspectAgent, reply = generate,
+  restoredGrant, onGrantChange, approvePair, desktop = false }) {
   const grants = new Map();
-  let busy = false;
-  return createServer(async (req, res) => {
+  if (restoredGrant) grants.set(restoredGrant.token, restoredGrant.agent);
+  let busy = false, activeRequest;
+  const server = createServer(async (req, res) => {
     const json = (code, data) => { if (!res.destroyed) { res.writeHead(code, { 'Content-Type':'application/json' }); res.end(JSON.stringify(data)); } };
     res.setHeader('Cache-Control','no-store'); res.setHeader('X-Content-Type-Options','nosniff');
     if (req.headers.host !== HOST + ':' + port || req.headers.origin !== origin) return json(403, { error: 'Open this connection from Sauce.' });
@@ -259,10 +261,14 @@ export function createCompanion({ origin = SITE, port = PORT, approve, inspect =
     const key = req.headers.authorization?.replace(/^Bearer /, '');
     const agent = grants.get(key);
     if (req.url !== '/pair' && !agent) return json(401, { error: 'Pair this browser again. The connector may have restarted.' });
-    if (req.url === '/disconnect') { grants.delete(key); agent.active?.abort(); return json(200, { disconnected: true }); }
+    if (req.url === '/disconnect') {
+      try { await onGrantChange?.(null); } catch { return json(500, { error: 'Could not remove this pairing. Retry disconnecting.' }); }
+      grants.delete(key); agent.active?.abort(); return json(200, { disconnected: true });
+    }
     if (busy) return json(409, { error: 'An agent request is already running. Finish or cancel it first.' });
     busy = true;
     const controller = new AbortController();
+    activeRequest = controller;
     const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(240000)]);
     res.on('close', () => controller.abort());
     try {
@@ -270,11 +276,14 @@ export function createCompanion({ origin = SITE, port = PORT, approve, inspect =
       if (req.url === '/pair') {
         if (!Object.hasOwn(programs, data.provider) && data.provider !== 'deepseek') fail('Choose a supported assistant.');
         const next = await inspect(data.provider, signal);
-        if (!await approve('Pair ' + origin + ' with ' + next.model + ' on this computer?', signal)) return json(403, { error: 'Pairing declined on this computer.' });
+        const allowed = approvePair ? await approvePair(data, next, signal) : await approve('Pair ' + origin + ' with ' + next.model + ' on this computer?', signal);
+        if (!allowed) return json(403, { error: 'Pairing declined on this computer.' });
         const token = randomBytes(32).toString('hex');
         // A new pairing replaces the old permission for this one-user process.
+        signal.throwIfAborted();
+        await onGrantChange?.({ token, agent: next });
         grants.clear(); grants.set(token, next);
-        return json(200, { token, provider: next.provider, model: next.model, capabilities: next.capabilities });
+        return json(200, { token, provider: next.provider, model: next.model, capabilities: next.capabilities, ...(desktop ? { client: 'mac' } : {}) });
       }
       if (typeof data.prompt !== 'string' || !data.prompt.trim() || data.provider !== agent.provider || typeof data.question !== 'string') fail('Invalid mentor request.');
       agent.active = controller;
@@ -298,8 +307,16 @@ export function createCompanion({ origin = SITE, port = PORT, approve, inspect =
       return json(200, { text });
     } catch (error) {
       return json(signal.aborted ? 408 : 400, { error: signal.aborted ? 'The request timed out or was cancelled.' : error instanceof SyntaxError ? 'The local agent returned invalid JSON. Update its CLI and retry.' : error instanceof Error ? error.message.slice(0,350) : 'The local agent failed.' });
-    } finally { busy = false; if (agent) delete agent.active; }
+    } finally { activeRequest = undefined; busy = false; if (agent) delete agent.active; }
   });
+  server.stopAgent = () => activeRequest?.abort();
+  server.revokePairing = async () => {
+    server.stopAgent();
+    await onGrantChange?.(null);
+    for (const agent of grants.values()) agent.active?.abort();
+    grants.clear();
+  };
+  return server;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

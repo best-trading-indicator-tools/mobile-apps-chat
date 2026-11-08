@@ -1,0 +1,37 @@
+name: Publish notarized Sauce Connect
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Private release tag containing the notarized Mac ZIP and its EdDSA signature
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: sauce-connect-mac-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Fetch the release archive
+        env:
+          TAG: ${{ inputs.tag }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$TAG" =~ ^mac-connect-[1-9][0-9]*$ ]]
+          gh release download "$TAG" --pattern SauceConnect-macOS.zip --pattern signature.txt --dir "$RUNNER_TEMP/sauce-release"
+      - name: Verify Apple notarization, developer identity and update signature; publish
+        env:
+          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+        run: |
+          node packaging/mac/publish.mjs "$RUNNER_TEMP/sauce-release/SauceConnect-macOS.zip" "$(tr -d '\r\n' < "$RUNNER_TEMP/sauce-release/signature.txt")"
