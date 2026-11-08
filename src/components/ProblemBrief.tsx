@@ -61,7 +61,7 @@ export function ProblemBrief({ roster }: { roster: Founder[] }) {
   async function analyze() {
     if (!problem.trim() || isMatching) return;
     setError(''); setSelection(null); setSlowKey(null);
-    if (!connection) { if (!quickMatch()) openSettings(); return; }
+    if (!connection?.apiKey) { if (!quickMatch()) openSettings(); return; }
     analysisAbort.current?.abort();
     const ctrl = new AbortController(); analysisAbort.current = ctrl;
     setBusy(inputKey);

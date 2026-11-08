@@ -1,5 +1,6 @@
 "use client";
 
+import { validDevice, type DeviceConnection } from '@/lib/device-connection';
 import { useSyncExternalStore } from "react";
 
 import { isProvider, type ProviderId } from "@/lib/provider-catalog";
@@ -8,6 +9,7 @@ import { isFishModel, isVoiceId, isVoiceSpeed, type FishModel, type MentorVoice 
 export { PROVIDERS as PROVIDER_INFO, type ProviderId } from "@/lib/provider-catalog";
 
 export type Settings = {
+  device?: DeviceConnection;
   provider: ProviderId | null;
   keys: Partial<Record<ProviderId, string>>;
   models: Partial<Record<ProviderId, string[]>>;
@@ -50,7 +52,12 @@ export function loadSettings(): Settings {
   } catch {
     loaded = EMPTY;
   }
-  return { ...loaded, ...readCredentials() };
+  let device: DeviceConnection | undefined;
+  try {
+    const paired = JSON.parse(sessionStorage.getItem('sauce.computer.v1') || 'null');
+    if (validDevice(paired)) device = paired;
+  } catch { /* This tab can still pair with storage blocked. */ }
+  return { ...loaded, ...readCredentials(), device };
 }
 
 function credentialMap(raw: unknown): Partial<Record<ProviderId, string>> {
@@ -98,6 +105,10 @@ function preferences(settings: Settings): string {
 export function writeSettings(next: Settings) {
   cache = next;
   try {
+    if (next.device) sessionStorage.setItem('sauce.computer.v1', JSON.stringify(next.device));
+    else sessionStorage.removeItem('sauce.computer.v1');
+  } catch { /* Pairing remains available in memory for this tab. */ }
+  try {
     localStorage.setItem(STORAGE_KEY, preferences(next));
   } catch {
     // Private mode or blocked storage: settings live for this tab only.
@@ -133,6 +144,7 @@ export function useSettings(): Settings {
 
 // The provider/key/model a chat request should use, or null if nothing is connected yet.
 export function activeConnection(s: Settings) {
+  if (s.device) return { provider: s.device.provider, apiKey: '', model: s.device.model, device: s.device, searchAccess: undefined };
   const provider = s.provider;
   if (!provider) return null;
   const apiKey = s.keys[provider];

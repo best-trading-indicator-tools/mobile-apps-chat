@@ -71,7 +71,7 @@ export async function POST(request: Request) {
   }
   catch (e) { return error((e as Error).message, 400); }
   if (free && (!freeConversationAllowed(messages, participants))) {
-    return error("Free chat includes an initial answer and two follow-ups with one mentor, using text or screenshots. More replies, groups and video reviews need your own API key.", 402);
+    return error("Free chat includes an initial answer and two follow-ups with one mentor, using text or screenshots. For more text replies and groups, pair your computer or use a provider key. Video reviews need a vision-capable API connection.", 402);
   }
   if (messages.some(m => m.images?.length || m.video) && !free && !supportsImages(provider, model)) {
     return error("This model cannot read images or video frames. Choose a vision-capable model in Settings.", 400);
@@ -103,8 +103,8 @@ export async function POST(request: Request) {
     const result = await reserveFreeRoast(request, inputTokens);
     if (result !== "ok") {
       cleanup();
-      return error(result === "used" ? "You’ve used today’s three free replies. Come back tomorrow, or connect your own API key in advanced settings."
-        : "Today’s free chat budget is unavailable. Try again later, or connect your own API key in advanced settings.", 402);
+      return error(result === "used" ? "You’ve used today’s three free replies. Come back tomorrow, or connect your AI in Settings."
+        : "Today’s free chat budget is unavailable. Try again later, or connect your AI in Settings.", 402);
     }
   }
   let checking = false;

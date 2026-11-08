@@ -12,6 +12,7 @@ import {
 } from "@/components/settings-store";
 
 import { PROVIDER_ORDER as ORDER } from "@/lib/provider-catalog";
+import { ComputerConnection } from './ComputerConnection';
 import { openWelcome } from "./onboarding-store";
 import { trapDialogFocus } from "./dialog-focus";
 import { isSearchProvider } from '@/lib/web-lookup';
@@ -30,6 +31,7 @@ export function SettingsDialog() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [startChat, setStartChat] = useState<string | null>(null);
+  const [apiExpanded, setApiExpanded] = useState(false);
   const [forSearch, setForSearch] = useState(false);
 
   useEffect(() => {
@@ -39,6 +41,7 @@ export function SettingsDialog() {
       setBusy(false);
       const options = (event as CustomEvent<OpenSettingsOptions | undefined>).detail;
       setOpen(true);
+      setApiExpanded(!!options?.forSearch || !!options?.provider || (!!getSettings().provider && !getSettings().device));
       setError(null);
       setDraft("");
       setReveal(false);
@@ -101,6 +104,7 @@ export function SettingsDialog() {
       writeSettings({
         ...current,
         provider: forSearch ? current.provider : tab,
+        device: forSearch ? current.device : undefined,
         ...(forSearch && isSearchProvider(tab) ? { searchProvider: tab } : {}),
         keys: { ...current.keys, [tab]: key },
         searchAccess: { ...current.searchAccess, [tab]: data.searchAccess },
@@ -153,15 +157,9 @@ export function SettingsDialog() {
 
         {forSearch && <p className="mt-3 text-sm text-muted">Web research uses a connected OpenAI, Claude or Grok key. Your chat provider stays the same.</p>}
 
-        <div className="mt-4 rounded-2xl border border-line bg-panel p-4 text-xs leading-relaxed text-muted">
-          <p className="font-medium text-text">You can use Sauce without sharing a provider key.</p>
-          <p className="mt-1.5">GimmeTheSauce is free forever. You can also use the mentors in your own assistant through MCP or the skill.</p>
-          <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
-            <button onClick={() => { close(); router.push('/chat/jesse-venticinque?mode=roast'); }} className="text-sauce underline underline-offset-4">Try the free roast</button>
-            <button onClick={() => { close(); router.push('/connect'); }} className="text-text underline underline-offset-4">Use MCP or the skill →</button>
-          </div>
-        </div>
-
+        {!forSearch && <div className="mt-5"><ComputerConnection onReady={() => { close(); if (startChat) router.push(`/chat/${startChat}`); }} /></div>}
+        {!forSearch && <button type="button" aria-expanded={apiExpanded} onClick={() => setApiExpanded(!apiExpanded)} className="mt-4 text-sm font-medium text-text underline underline-offset-4">Advanced · use an API key</button>}
+        {(forSearch || apiExpanded) && <>
         <div className="mt-5 grid grid-cols-3 sm:grid-cols-5 gap-1 rounded-2xl bg-panel p-1 hairline">
           {ORDER.filter(p => !forSearch || isSearchProvider(p)).map((p) => {
             const connected = !!settings.keys[p];
@@ -217,15 +215,15 @@ export function SettingsDialog() {
                 </select>
               </label>
               {forSearch && isSearchProvider(tab) && <button onClick={() => { writeSettings({ ...settings, searchProvider: tab }); close(); }} className="w-full rounded-2xl sauce-bg px-4 py-3 text-sm font-semibold text-white">Use {info.label} for web search</button>}
-              {!forSearch && settings.provider !== tab && (
+              {!forSearch && (settings.device || settings.provider !== tab) && (
                 <button
-                  onClick={() => writeSettings({ ...settings, provider: tab })}
+                  onClick={() => writeSettings({ ...settings, provider: tab, device: undefined })}
                   className="w-full rounded-2xl sauce-bg px-4 py-3 text-sm font-semibold text-white"
                 >
                   Use {info.label} for chats
                 </button>
               )}
-              {settings.provider === tab && (
+              {!settings.device && settings.provider === tab && (
                 <p className="text-xs text-good">Active: all chats use {info.label} · {model}</p>
               )}
             </>
@@ -303,10 +301,12 @@ export function SettingsDialog() {
           <p className="mt-2">Removing a key here does not revoke it at {info.label}. Already-sent requests may finish. Revoke the key in your provider dashboard if you want to disable it there.</p>
         </div>
         {savedKey && <button onClick={() => {
-          if (!forSearch && settings.provider !== tab) writeSettings({ ...settings, provider: tab });
+          if (!forSearch && (settings.device || settings.provider !== tab)) writeSettings({ ...settings, provider: tab, device: undefined });
           close();
           if (startChat) router.push(`/chat/${startChat}`);
         }} className="mt-5 w-full rounded-2xl sauce-bg px-4 py-3 text-sm font-semibold text-white">{startChat ? "Start chatting →" : "Done"}</button>}
+        </>}
+        {!forSearch && <a href="/connect" className="mt-4 inline-block text-xs text-muted underline underline-offset-4">Use Sauce inside your AI app ↗</a>}
         <div className="mt-4 flex items-center justify-between gap-3 text-[11px] text-muted">
           <p>Sauce is free. Provider API charges may apply.</p>
           <button onClick={() => { close(); openWelcome(); }} className="shrink-0 underline underline-offset-4 hover:text-text">Getting started</button>
@@ -318,8 +318,8 @@ export function SettingsDialog() {
 
 export function SettingsButton({ compact = false }: { compact?: boolean }) {
   const settings = useSettings();
-  const connected = settings.provider && settings.keys[settings.provider];
-  const label = connected ? PROVIDER_INFO[settings.provider!].label : "Connect AI";
+  const connected = settings.device || (settings.provider && settings.keys[settings.provider]);
+  const label = settings.device?.model ?? (connected ? PROVIDER_INFO[settings.provider!].label : "Connect AI");
   return (
     <button
       onClick={() => window.dispatchEvent(new Event("sauce:open-settings"))}

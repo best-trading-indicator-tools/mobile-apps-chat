@@ -19,7 +19,7 @@
     "predev": "node scripts/build-founders.mjs && node scripts/build-blog.mjs && node scripts/build-search-sitemap.mjs && node scripts/prepare-speech.mjs",
     "test": "node --conditions=react-server --import tsx --test tests/*.test.ts",
     "pretest": "node scripts/build-blog.mjs",
-    "security:check": "node --conditions=react-server --import tsx --test tests/key-security.test.ts tests/providers.test.ts tests/search-abuse.test.ts tests/web-lookup.test.ts tests/search-access-client.test.ts",
+    "security:check": "node --conditions=react-server --import tsx --test tests/key-security.test.ts tests/providers.test.ts tests/search-abuse.test.ts tests/web-lookup.test.ts tests/search-access-client.test.ts tests/device-chat.test.ts && node --test tests/sauce-connect.test.mjs",
     "replies:check": "node --conditions=react-server --import tsx --test tests/reply-visuals.test.ts tests/chat-markdown.test.ts tests/source-post.test.ts",
     "answers:check": "node --conditions=react-server --import tsx --test tests/answer-quality.test.ts tests/mentors.test.ts tests/app-profiles.test.ts tests/marketing-knowledge.test.ts tests/product-cases.test.ts tests/context-cost.test.ts",
     "answers:evaluate": "node --conditions=react-server --import tsx scripts/evaluate-answer-quality.mts",

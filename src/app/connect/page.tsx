@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { ComputerConnection } from '@/components/ComputerConnection';
 import { SauceLogo } from '@/components/SauceLogo';
 import { CopyConnection } from '@/components/CopyConnection';
 import { ConnectionPromptLibrary, DataPromptList } from '@/components/ConnectionPromptLibrary';
@@ -26,10 +27,11 @@ export default function ConnectPage() {
       <div className="max-w-2xl pb-10 pt-10 sm:pb-14 sm:pt-16">
         <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.18em] text-sauce">Bring your own assistant</p>
         <h1 className="text-[44px] font-semibold leading-[1.06] tracking-tight sm:text-6xl">Same mentors.<br />Your favorite <span className="font-serif font-normal italic sauce-text">AI.</span></h1>
-        <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">Take Sauce’s founder research, expert perspectives and honest feedback into the assistant you already use. Your model does the talking.</p>
+        <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">Pair the AI on your computer to chat here, or bring Sauce’s mentor research into your favorite assistant.</p>
         <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted"><span>↗ Shared research library</span><span>✓ No Sauce API key</span><span>◎ Your choice of model</span></div>
       </div>
 
+      <div id="computer" className="mb-6 max-w-2xl scroll-mt-8"><ComputerConnection /></div>
       <div className="grid gap-5 md:grid-cols-2">
         <section aria-labelledby="mcp-heading" className="rounded-3xl border border-[#684632] bg-panel p-6 sm:p-7">
           <div className="flex items-center justify-between"><span className="font-mono text-xs text-dim">01 / CONNECT</span><span className="rounded-full bg-sauce-soft px-3 py-1 text-[10px] uppercase tracking-wider text-sauce">MCP</span></div>

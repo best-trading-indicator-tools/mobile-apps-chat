@@ -154,7 +154,7 @@ export function FishVoiceSetup({ founder: host, participants, history, mode, app
         <CallCostPreview key={`${connection?.provider}:${connection?.model}`} settings={settings} history={history} slug={host.slug} participants={people.map(person => person.slug)} mode={mode} appProfile={appProfile} />
       </details>
       <div className="v-cost-summary"><span>10 min of {settings.callTranscription === 'fish' ? 'Fast' : 'Local'} transcription</span><strong>{costLabel(asrCost(settings.callTranscription === 'fish' ? 600 : 0))}</strong></div>
-      <p className="v-cost-note">{settings.callTranscription === 'fish' ? 'Fish bills connected time, including silence and mute. Hang up to stop billing.' : 'Local transcription has no transcription charge.'} AI replies{settings.fishModel === 's2.1-pro' ? ' and your selected speech model are' : ' are'} billed separately.</p>
+      <p className="v-cost-note">{settings.callTranscription === 'fish' ? 'Fish bills connected time, including silence and mute. Hang up to stop billing.' : 'Local transcription has no transcription charge.'} {settings.device ? 'Mentor replies use your paired agent.' : 'Mentor replies use your provider’s API billing.'}</p>
       <button onClick={onStart} disabled={!connection || !settings.fishKey || missing.length > 0} className="v-start">{settings.callTranscription === 'fish' ? 'Start Fast call · billed by Fish' : 'Start Local call'}</button>
       <p className="mt-3 text-xs leading-relaxed text-dim">Allow microphone access when prompted. Headphones recommended. AI simulation; closing this tab ends the call.</p>
     </section>}

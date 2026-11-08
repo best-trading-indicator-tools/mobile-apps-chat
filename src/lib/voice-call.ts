@@ -188,7 +188,7 @@ export class MentorCall {
   /** Mode and voice speed apply from the next reply. */
   setMode(mode: ModeId) { this.options.mode = mode; }
   setSearchSettings(settings: Settings) {
-    this.options.settings = { ...this.options.settings, keys: settings.keys, model: settings.model, searchProvider: settings.searchProvider, webMode: settings.webMode };
+    this.options.settings = { ...this.options.settings, device: settings.device, keys: settings.keys, model: settings.model, searchProvider: settings.searchProvider, webMode: settings.webMode };
   }
   setSpeed(speed: number) { this.options.settings = { ...this.options.settings, voiceSpeed: speed }; }
   setParticipants(participants: Founder[]) {

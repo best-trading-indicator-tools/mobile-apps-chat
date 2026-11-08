@@ -9,7 +9,7 @@ import { costLabel, unknownCost, VOICE_PRICE_SOURCES, type UsdEstimate } from '@
 import { FISH_VOICE_INFO } from '@/lib/voice-info';
 
 export function CallCostPreview({ settings, history, slug, participants, mode, appProfile }: { settings: Settings; history: HistoryMessage[]; slug: string; participants?: string[]; mode: string; appProfile?: AppProfile }) {
-  const connection = activeConnection(settings), provider = connection?.provider, model = connection?.model;
+  const connection = activeConnection(settings), provider = connection?.device ? undefined : connection?.provider, model = connection?.model;
   const teamKey = [...new Set([slug, ...(participants || [])])].join(',');
   const requestKey = useMemo(() => ({ provider, model, history, slug, mode, appProfile, teamKey }), [provider, model, history, slug, mode, appProfile, teamKey]);
   const [result, setResult] = useState<{ key: object; one: UsdEstimate; team?: UsdEstimate }>();
@@ -25,6 +25,7 @@ export function CallCostPreview({ settings, history, slug, participants, mode, a
       .catch(() => { if (!controller.signal.aborted) setResult({ key: requestKey, one: unknownCost, team: unknownCost }); });
     return () => controller.abort();
   }, [provider, model, history, slug, mode, appProfile, teamKey, requestKey]);
+  if (connection?.device) return <div className="mt-5 rounded-xl border border-line bg-bg p-4 text-sm"><strong>{model} on your computer</strong><p className="mt-2 text-xs text-muted">Each mentor uses two local agent turns. Fish speech and transcription follow the options you selected.</p></div>;
   return <div className="mt-5 rounded-xl border border-line bg-bg p-4">
     <p className="text-sm font-medium">Before you start · USD</p>
     <p className="mt-2 text-xs leading-relaxed text-muted">{FISH_VOICE_INFO.billingDisclosure} Your AI provider bills its replies separately.</p>

@@ -1,3 +1,4 @@
+import { deviceMentorReply, type DeviceConnection } from './device-connection';
 import { cleanCallVisual } from './call-visual';
 import type { CallReplyCost } from './voice-cost';
 import type { HistoryMessage } from './chat-history';
@@ -73,7 +74,7 @@ type RoundOptions = {
   // Addressed turns and retries can request a subset of the conversation’s participants.
   respondents?: string[];
   // free: the keyless first roast. The server picks the model and pays for it.
-  connection: { provider: ProviderId; model: string; apiKey: string; searchAccess?: string; free?: boolean };
+  connection: { provider: ProviderId; model: string; apiKey: string; searchAccess?: string; free?: boolean; device?: DeviceConnection };
   mode: ModeId;
   hybridSearch?: boolean;
   delivery?: 'voice';
@@ -90,7 +91,7 @@ type RoundOptions = {
 /** Share the brief and completed earlier opinions; the final text turn synthesizes the decision. */
 export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, hybridSearch = true, delivery, round, onCost, signal, onReply, lookup, onLookup, onLookupStatus, request = fetch }: RoundOptions) {
   const history = originalHistory.slice();
-  const searchAccess = typeof window !== 'undefined' && hybridSearch && !connection.free
+  const searchAccess = typeof window !== 'undefined' && hybridSearch && !connection.free && !connection.device
     ? await refreshSearchAccess(connection, signal, request) : connection.searchAccess;
   if (lookup) {
     onLookupStatus?.(lookup.mode !== 'off' && lookup.connection ? 'Checking the web for this question…' : '');
@@ -110,7 +111,7 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
       const messages = mentorRequestHistory(history);
       const body = JSON.stringify({ provider: connection.provider, model: connection.model, slug, hostSlug, participants, mode, messages, retrievalToken, hybridSearch, round: round ?? (delivery ? undefined : { respondents, index }), ...(delivery ? { delivery } : {}), ...(connection.free ? { free: true } : {}) });
       if (new Blob([body]).size > MAX_REQUEST_BYTES) throw new ReplyRequestError('This chat is too large. Start a new chat or use fewer pictures/videos.');
-      const res = await request('/api/chat', {
+      const res = connection.device ? await deviceMentorReply(connection.device, body, signal, request) : await request('/api/chat', {
         method: 'POST', signal, headers: { 'Content-Type': 'application/json', ...(connection.free ? {} : { Authorization: `Bearer ${connection.apiKey}` }),
           ...(searchAccess ? { 'x-sauce-search-access': searchAccess } : {}) }, body,
       });

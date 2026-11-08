@@ -1,5 +1,6 @@
 "use client";
 
+import { ComputerConnection } from './ComputerConnection';
 import { useEffect, useRef, useState } from 'react';
 import { activeConnection, getSettings, useSettings, writeSettings } from './settings-store';
 import { PROVIDERS, PROVIDER_ORDER, type ProviderId } from '@/lib/provider-catalog';
@@ -31,7 +32,10 @@ export function CallProviderStep({ onContinue }: { onContinue: () => void }) {
     } catch (error) { if (!controller.signal.aborted) setError((error as Error).message); }
     finally { if (!controller.signal.aborted) setBusy(false); }
   }
+  if (settings.device) return <div><ComputerConnection /><button type="button" onClick={onContinue} className="mt-4 w-full rounded-xl sauce-bg px-4 py-3 font-semibold text-white">Continue to Fish Audio →</button></div>;
   return <div>
+    <ComputerConnection onReady={onContinue} />
+    <details open={!!connection} className="mt-4"><summary className="cursor-pointer text-sm text-text">Advanced · use an API key</summary>
     <h3 className="text-2xl font-medium tracking-tight">First, the brain.</h3>
     <p className="mt-3 text-sm leading-relaxed text-muted">Your AI provider writes the mentor’s answers using the research and your chat. This is the LLM key. Fish Audio will handle the voice in the next step.</p>
     <label className="mt-6 block text-xs text-muted">AI provider<select aria-label="Call AI provider" value={provider} disabled={busy} className={field} onChange={event => {
@@ -52,5 +56,5 @@ export function CallProviderStep({ onContinue }: { onContinue: () => void }) {
     <p className="mt-4 text-xs leading-relaxed text-dim">Your provider bills its API usage separately. The key is saved in this browser until you remove it, and passes through Sauce to your provider.</p>
     {error && <p role="alert" className="mt-4 text-sm text-[#fda4af]">{error}</p>}
     {connected && <button onClick={onContinue} className="mt-6 w-full rounded-xl bg-zinc-100 px-4 py-3 text-sm font-medium text-zinc-900">Continue to Fish Audio →</button>}
-  </div>;
+  </details></div>;
 }

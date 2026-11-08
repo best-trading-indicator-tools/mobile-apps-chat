@@ -1,4 +1,5 @@
 "use client";
+import { AssistantHandoff } from './AssistantHandoff';
 import { FREE_REPLIES_PER_DAY, freeAllowanceDay, readFreeAllowance } from '@/lib/free-allowance';
 
 import type { FieldNote } from '@/lib/blog-navigation';
@@ -624,8 +625,8 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
 
             {freeRoastDone && !conn && (
               <div role="status" className="mt-6 rounded-2xl border border-sauce bg-sauce-soft px-4 py-3 text-sm text-text">
-                {Math.max(0, FREE_REPLIES_PER_DAY - freeRepliesUsed()) > 0 ? `${FREE_REPLIES_PER_DAY - freeRepliesUsed()} free replies left today. Ask a follow-up below.` : "You’ve used today’s free replies. Come back tomorrow, or use your own API key."}{" "}
-                <button onClick={() => openSettings()} className="font-semibold underline underline-offset-4">Advanced model settings</button>
+                {Math.max(0, FREE_REPLIES_PER_DAY - freeRepliesUsed()) > 0 ? `${FREE_REPLIES_PER_DAY - freeRepliesUsed()} free replies left today. Ask a follow-up below.` : "You’ve used today’s free replies. Continue with the AI on your computer, or come back tomorrow."}{" "}
+                <button onClick={() => openSettings()} className="font-semibold underline underline-offset-4">Connect your AI</button>
               </div>
             )}
 
@@ -827,17 +828,18 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
             <p className="mt-2 text-center text-[11px] text-dim">
               {conn ? (
                 <>
-                  {PROVIDER_INFO[conn.provider].label}<span className="hidden sm:inline"> · {conn.model} · key saved in this browser</span> · <span title="Each written reply uses one draft call and one review call on your selected model. Both are billed by your provider; checks do not guarantee accuracy.">Draft + review · 2 AI calls per reply</span> ·{" "}
+                  {conn.device ? conn.device.model + ' · paired computer' : <>{PROVIDER_INFO[conn.provider].label}<span className="hidden sm:inline"> · {conn.model} · key saved in this browser</span></>} · <span title="Each written reply uses one draft call and one review call on your selected model. Both are billed by your provider; checks do not guarantee accuracy.">Draft + review · 2 AI calls per reply</span> ·{" "}
                 </>
               ) : (
                 <>
                   <span title="Included replies are for a single mentor, while Sauce’s shared daily allowance is available.">Up to {FREE_REPLIES_PER_DAY} replies/day included</span> ·{" "}
                   <a href="/workspace" className="text-muted underline underline-offset-4 hover:text-text">Workspace</a> ·{" "}
-                  <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">Advanced settings</button> ·{" "}
+                  <button onClick={() => openSettings()} className="text-muted underline underline-offset-4 hover:text-text">Connect your AI</button> ·{" "}
                 </>
               )}
               {founder.specialty === "app-review" ? "Independent AI reviewer · not affiliated with Apple" : isAdaptyExpert(founder) ? "Independent AI analyst · not affiliated with Adapty" : `AI persona, not the real ${founder.name.split(" ")[0]}`}
             </p>
+            {!conn && <AssistantHandoff mentor={founder.slug} mode={mode} messages={messages} question={input} />}
           </div>
         </div>
       </main>

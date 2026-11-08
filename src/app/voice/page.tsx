@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 const steps: { title: string; description: string; link?: { href: string; label: string } }[] = [
-  { title: 'Connect your AI provider', description: 'Choose Call in a mentor’s chat. The first step connects the LLM key that writes the replies from the mentor’s research and your chat context. Existing connections are reused.' },
+  { title: 'Connect your AI provider', description: 'Choose Call in a mentor’s chat. Pair the AI on your computer or connect a provider API key for the mentor’s replies. Existing connections are reused.' },
   { title: 'Connect Fish Audio', description: `A separate Fish key turns those replies into speech. Choose ${fish.freeModel} for free speech generation under Fish’s current terms. Fast transcription also needs available Fish API credit.`, link: { href: fish.keyUrl, label: 'Get your Fish Audio API key ↗' } },
   { title: 'Meet your call team', description: 'The host and invited mentors each get a prepared founder voice where available, or a labeled generic AI voice. Change any voice, upload a clear 10–30 second excerpt, or connect a Fish voice ID.' },
   { title: 'Start the call', description: 'Choose Fast for live transcription or Local for free on-device transcription. Review the estimated costs, press Start call and allow microphone access. Your microphone stays off until you start.' },
@@ -26,12 +26,12 @@ const steps: { title: string; description: string; link?: { href: string; label:
 const routes = [
   {
     name: 'Free setup', summary: `Local transcription with ${fish.freeModel}`, total: '$0', unit: 'in Fish costs',
-    lines: [['Transcription', 'Local, on your device', '$0'], ['Speech', `Fish ${fish.freeModel}`, 'Currently $0'], ['Mentor replies', 'Your AI provider', 'Provider rate']],
+    lines: [['Transcription', 'Local, on your device', '$0'], ['Speech', `Fish ${fish.freeModel}`, 'Currently $0'], ['Mentor replies', 'Your AI provider', 'Agent plan, local model or API rate']],
     note: <>No Fish top-up needed. The first call downloads a transcription model, and replies wait for a slightly longer pause after you finish speaking.</>,
   },
   {
     name: 'Fast setup', summary: `Live transcription with ${fish.freeModel}`, total: '$0.36', unit: 'per hour connected',
-    lines: [['Transcription', 'Fish transcribe-stream-1, preview', '$0.36 / hour'], ['Speech', `Fish ${fish.freeModel}`, 'Currently $0'], ['Mentor replies', 'Your AI provider', 'Provider rate']],
+    lines: [['Transcription', 'Fish transcribe-stream-1, preview', '$0.36 / hour'], ['Speech', `Fish ${fish.freeModel}`, 'Currently $0'], ['Mentor replies', 'Your AI provider', 'Agent plan, local model or API rate']],
     note: <>About $0.06 for ten minutes connected, billed per second, silence and mute included. Requires available Fish API credit: the free speech model does not pay for transcription. Microphone audio goes through Sauce to Fish. <a href={fish.billingUrl} target="_blank" rel="noreferrer" className="text-zinc-200 underline underline-offset-4 hover:text-white">Add API credit on Fish ↗</a></>,
   },
 ];
@@ -46,14 +46,14 @@ const controls: { icon: ReactNode; title: string; description: string }[] = [
 ];
 
 const stays = [
-  'Both API keys, held in tab memory and cleared on reload',
+  'Provider and Fish API keys you save in this browser; optional computer pairing is scoped to this tab',
   'Uploaded voice clips, cleared on reload',
   'Your chat transcript and prepared-voice or Fish-ID selection, saved in this browser',
   'Local mode speech recognition, which runs on your device',
 ];
 const travels = [
   'Fast mode: microphone audio, through Sauce to Fish',
-  'Your transcript, through Sauce to your AI provider',
+  'Your transcript goes to Sauce for mentor research. Model requests use the paired agent on your computer or the connected provider API.',
   'Reply text and the selected voice reference, through Sauce to Fish Audio',
   'Generated call audio, streamed in memory and never saved as MP3 files by Sauce',
 ];
