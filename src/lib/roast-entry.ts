@@ -8,6 +8,15 @@ export function hasRoastPlaceholders(text: string) {
   return /\[your (?:app idea|audience)\]/i.test(text);
 }
 
+/** An untouched example can sit before or after the user's own question in a saved draft. */
+export function roastOpeningMessage(text: string, hasMedia: boolean): string | null {
+  let question = text.trim();
+  if (question.startsWith(ROAST_DRAFT)) question = question.slice(ROAST_DRAFT.length).trim();
+  else if (question.endsWith(ROAST_DRAFT)) question = question.slice(0, -ROAST_DRAFT.length).trim();
+  if (hasRoastPlaceholders(question) || (!question && !hasMedia)) return null;
+  return question;
+}
+
 /** Effect replays and return visits preserve an unfinished draft, never another chat. */
 export function openRoastStarter(history: ChatHistory) {
   const unfinished = history.getSnapshot().conversations

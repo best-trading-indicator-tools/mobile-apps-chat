@@ -49,7 +49,7 @@ import { mentorRetryContext, runMentorRound } from "@/lib/mentor-round";
 import { recordConversationUsage } from "@/lib/conversation-usage";
 import { releasedContentAttribution } from '@/lib/content-attribution';
 import { recordChatEngagement } from '@/lib/chat-engagement';
-import { hasRoastPlaceholders, openRoastStarter, ROAST_ENTRY } from '@/lib/roast-entry';
+import { openRoastStarter, roastOpeningMessage, ROAST_ENTRY } from '@/lib/roast-entry';
 import { openTeamStarter, type TeamStarter } from '@/lib/team-starters';
 import { countUsage } from "@/lib/usage";
 import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
@@ -68,6 +68,8 @@ import { useAccount } from './AccountState';
 import { currentWorkspaceId } from '@/lib/workspace/local-storage';
 import dynamic from 'next/dynamic';
 import { CallIcon } from './CallIcon';
+
+const ROAST_DRAFT_HINT = 'Fill in the brackets or replace the example with your own question.';
 const VoiceCallDialog = dynamic(() => import('./VoiceCallDialog').then(module => module.VoiceCallDialog), { ssr: false });
 
 // Minimal typing for the Web Speech API (Chrome/Edge/Safari; prefixed in WebKit).
@@ -254,6 +256,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
   }, [thread.id, thread.appProfileId]);
 
   function updateInput(value: string, position: number) {
+    if (error === ROAST_DRAFT_HINT) setError(null);
     setInput(value); setCaret(position); setMentionDismissed(false); setMentionIndex(0);
   }
 
@@ -389,16 +392,17 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
 
   const send = useCallback(
     async (text: string) => {
-      const content = text.trim();
-      if ((!content && !images.length && !video) || sendingRef.current || preparingRef.current || transcribing) return;
-      if (thread.entry === ROAST_ENTRY && !messages.length && hasRoastPlaceholders(content)) {
-        setError('Replace the bracketed text with your app idea and audience, or write your own question.');
+      const hasMedia = images.length > 0 || Boolean(video);
+      if ((!text.trim() && !hasMedia) || sendingRef.current || preparingRef.current || transcribing) return;
+      const content = thread.entry === ROAST_ENTRY && !messages.length ? roastOpeningMessage(text, hasMedia) : text.trim();
+      if (content === null) {
+        setError(ROAST_DRAFT_HINT);
         inputRef.current?.focus();
         return;
       }
       if (appProfileId && !appProfile) { setError("This product profile was removed. Choose another product or No product context before sending."); return; }
       // A keyless visitor's first message in a new chat is the free roast.
-      const invited = conversationMentors(text, roster, founder.slug, mentorSlugs);
+      const invited = conversationMentors(content, roster, founder.slug, mentorSlugs);
       const freeRoast = !conn && !invited.length && messages.filter(m => m.role === "user").length < FREE_REPLIES_PER_DAY && !video && !freeRoastUsed();
       let freeAnswered = false;
       const connection = conn ?? (freeRoast ? FREE_CONNECTION : null);
@@ -630,17 +634,6 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
               </div>
             )}
 
-            {error && (
-              <div role="alert" className="mt-6 rounded-2xl bg-[#361f24] px-4 py-3 text-sm text-red-200 hairline">
-                {error}{" "}
-                {/key|Settings/i.test(error) && (
-                  <button onClick={() => openSettings()} className="underline underline-offset-4">
-                    Open settings
-                  </button>
-                )}
-              </div>
-            )}
-
             {suggestions.length > 0 && (
               <div aria-label="Suggested follow-up questions" className="mt-5 flex flex-wrap gap-2 pl-11">
                 {suggestions.map((q) => (
@@ -717,6 +710,16 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
             {preparing && <div className="mb-2 flex items-center gap-3 text-xs text-muted"><p role="status">{prepareStatus}</p><button type="button" className="text-sauce" onClick={() => prepareAbort.current?.abort()}>Cancel</button></div>}
             </div>
             <div className="relative">
+            {error && (
+              <div id="chat-composer-error" role="alert" className="mb-2 rounded-xl bg-[#361f24] px-3 py-2 text-sm text-red-200 hairline">
+                {error}{" "}
+                {/key|Settings/i.test(error) && (
+                  <button onClick={() => openSettings()} className="underline underline-offset-4">
+                    Open settings
+                  </button>
+                )}
+              </div>
+            )}
             {mention && !streaming && !listening && <MentorPicker options={mentorOptions} active={activeMentionIndex} limitReached={guests.length >= pickerLimit} canExpand={!expandedTeam && guests.length < MAX_GUEST_MENTORS} onExpand={() => { setExpandedTeam(true); inputRef.current?.focus(); }} onPick={pickMentor} onClose={() => setMentionDismissed(true)} />}
             <form
               onDragOver={e => { if (e.dataTransfer.types.includes("Files")) { e.preventDefault(); setDragging(true); } }}
@@ -743,6 +746,8 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
                 readOnly={listening}
                 maxLength={12000}
                 aria-label="Your message"
+                aria-describedby={error ? 'chat-composer-error' : undefined}
+                aria-invalid={error === ROAST_DRAFT_HINT || undefined}
                 onPaste={e => { const files = Array.from(e.clipboardData.items).filter(i => i.type.startsWith("image/")).map(i => i.getAsFile()).filter((f): f is File => !!f); if (files.length) { e.preventDefault(); void addMedia(files); } }}
                 onKeyDown={(e) => {
                   if (e.nativeEvent.isComposing) return;

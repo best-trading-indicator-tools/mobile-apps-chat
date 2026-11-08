@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { ChatHistory, conversationKey, personaConversations, searchConversations, type HistoryStorage } from "../src/lib/chat-history";
-import { hasRoastPlaceholders, openRoastStarter, ROAST_DRAFT, ROAST_ENTRY } from '../src/lib/roast-entry';
+import { hasRoastPlaceholders, openRoastStarter, roastOpeningMessage, ROAST_DRAFT, ROAST_ENTRY } from '../src/lib/roast-entry';
 
 class MemoryStorage implements HistoryStorage {
   data = new Map<string, string>();
@@ -56,6 +56,18 @@ test('unfinished placeholder text is recognized before spending a free reply', (
   assert.equal(hasRoastPlaceholders("A plant app for [your audience]"), true);
   assert.equal(hasRoastPlaceholders('An offline plant diary for balcony gardeners'), false);
   assert.equal(hasRoastPlaceholders('Review these screenshots.'), false);
+});
+
+test('a first roast sends the user’s own question or attached media without the untouched example', () => {
+  const question = 'Which part of this video should I cut?';
+  assert.equal(roastOpeningMessage(ROAST_DRAFT + '\n' + question, true), question);
+  assert.equal(roastOpeningMessage(ROAST_DRAFT + ' ' + question, false), question);
+  assert.equal(roastOpeningMessage(question + '\n' + ROAST_DRAFT, false), question);
+  assert.equal(roastOpeningMessage(ROAST_DRAFT, true), '', 'use the standard media-only review');
+  assert.equal(roastOpeningMessage(ROAST_DRAFT, false), null, 'keep the unsent draft');
+  assert.equal(roastOpeningMessage('I’m building a dog journal for [your audience].', true), null);
+  const edited = ROAST_DRAFT.replace('[your app idea]', 'a dog journal').replace('[your audience]', 'dog owners');
+  assert.equal(roastOpeningMessage(edited, false), edited);
 });
 
 test("existing persona chats migrate once with full text, mode and screenshot names", () => {
