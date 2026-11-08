@@ -31,11 +31,7 @@
 }
 .roast em { font-style: italic; }
 .arrow { flex: none; }
-.roast:hover { background: #ed551b; }
-.roast:active { background: #df4d18; }
 .demo { background: #222224; color: #f4f2ed; }
-.demo:hover { background: #303033; }
-.demo:active { background: #36363a; }
 .play {
   display: grid;
   flex: none;
@@ -46,6 +42,17 @@
   background: #efece5;
   color: #222224;
 }
+@media (hover: hover) {
+  .roast:hover { background-color: #bc390e; }
+  .demo:hover { background-color: #45454b; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .arrow, .play { transition: transform 180ms ease-out; }
+  .roast:hover .arrow { transform: translate(2px, -2px); }
+  .demo:hover .play { transform: scale(1.14); }
+}
+.roast:active { background-color: #a7310b; }
+.demo:active { background-color: #38383d; }
 .duration { color: #b7b5b0; font-size: 12px; font-variant-numeric: tabular-nums; }
 .row a:focus-visible { outline: 2px solid var(--sauce); outline-offset: 3px; }
 @media (max-width: 639px) {
