@@ -36,14 +36,16 @@ export function StoreAppSearch({ country, onCountry, listings, disabled, onSelec
   }, [key, term, country, store, valid]);
 
   return <div>
-    <label htmlFor="app-name-search" className="sr-only">App name or store link</label>
+    <label htmlFor="app-name-search" className="product-store-label">Search for your app</label>
     <div className="product-store-query">
-      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5" /></svg>
-      <input id="app-name-search" type="text" autoComplete="off" maxLength={2000} value={query} disabled={disabled}
+      <div className="product-store-entry">
+        <svg className="product-store-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5" /></svg>
+        <input id="app-name-search" type="text" autoComplete="off" maxLength={2000} value={query} disabled={disabled}
         onChange={event => onQuery(event.target.value)}
         onKeyDown={event => { if (isLink && event.key === 'Enter' && !event.nativeEvent.isComposing) { event.preventDefault(); onSelect(term); } }}
-        placeholder="App name or store link"
+        placeholder="Type an app name or paste a store link"
         className="product-store-input" />
+      </div>
       {isLink && <button type="button" disabled={disabled} onClick={() => onSelect(term)} className="product-profile-save">
         {disabled ? 'Importing…' : quickSelect ? 'Use app' : 'Import'}
       </button>}

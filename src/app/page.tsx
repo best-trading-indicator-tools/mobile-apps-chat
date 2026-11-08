@@ -1,4 +1,5 @@
 import Link from "next/link";
+import actions from "./HeroActions.module.css";
 import { SauceLogo } from "@/components/SauceLogo";
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
@@ -25,8 +26,6 @@ const MODE_SAMPLES: Record<ModeId, string> = {
   conspiracy: "Get the red string. People tap the offer, then disappear. A pricing conspiracy? Or confusing renewal copy? Let’s test the ordinary explanation first.",
   hype: "You’ve got a clear problem and a working prototype. That’s something to build on. Now get it in front of five real users and make the next version sharper. LET’S GO.",
 };
-
-const roastButtonStyle = "inline-flex items-center justify-center gap-2 rounded-xl bg-sauce px-6 font-semibold text-black transition-colors hover:bg-[#ff824d] active:bg-[#ef6024] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce";
 
 export default function Home() {
   const podium = RANKED.slice(0, 3);
@@ -72,33 +71,24 @@ export default function Home() {
           Build your mobile app or SaaS with AI versions of the founders behind Cal AI, ShipFast, Photo AI and more.
           Upload screenshots or videos for advice, feedback or a roast.
         </p>
-        <div className="rise mx-auto mt-8 flex max-w-sm flex-col items-center gap-3 sm:hidden">
-          <Link href={ROAST_ENTRY_URL} className={`${roastButtonStyle} w-full py-3.5 text-base`}>
+        <div className={`rise ${actions.row}`}>
+          <Link href={ROAST_ENTRY_URL} className={actions.roast}>
             Get my app roasted <span aria-hidden="true">↗</span>
           </Link>
-          <p className="text-sm text-muted">One idea. Honest feedback. A clear next step.</p>
-          <div className="flex items-center gap-5 text-sm">
-            <Link href="/start" className="py-2 text-muted underline underline-offset-4 hover:text-text">Choose a mentor</Link>
-            <a href="#demo" className="py-2 text-muted underline underline-offset-4 hover:text-text">Watch the demo</a>
+          <div className={actions.secondary}>
+            <Link href="/start" className={actions.action}>
+              <span className={actions.faces} aria-hidden="true">
+                {featuredFounders.slice(0, 2).map(mentor => <Avatar key={mentor.slug} src={mentor.avatar} name="" size={23} eager />)}
+              </span>
+              Find my mentors
+            </Link>
+            <a href="#demo" className={actions.action}>
+              <span className={actions.play} aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M3 2.3a.7.7 0 0 1 1.05-.6l6 3.7a.7.7 0 0 1 0 1.2l-6 3.7A.7.7 0 0 1 3 9.7Z" /></svg>
+              </span>
+              Watch demo <span className={actions.duration} aria-label="48 seconds">0:48</span>
+            </a>
           </div>
-        </div>
-        <div className="rise mt-9 hidden items-center justify-center gap-3 sm:flex">
-          <Link href={ROAST_ENTRY_URL} className={`${roastButtonStyle} py-3 text-sm`}>
-            Get my app roasted <span aria-hidden="true">↗</span>
-          </Link>
-          <Link
-            href="/start"
-            className="rounded-xl border border-line-strong px-5 py-3 text-sm font-semibold text-text transition hover:bg-panel"
-          >
-            Find the right mentors
-          </Link>
-          <a
-            href="#demo"
-            className="inline-flex items-center gap-2 rounded-lg px-4 py-3 text-sm font-medium text-muted transition hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce"
-          >
-            <svg className="text-sauce" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5.5a1 1 0 0 1 1.5-.87l10 6.5a1 1 0 0 1 0 1.74l-10 6.5A1 1 0 0 1 8 18.5z" /></svg>
-            Watch the demo
-          </a>
         </div>
         <p className="rise mt-4 text-sm text-text">Free forever. No sign-up needed.</p>
         <p className="rise mt-2 text-xs leading-relaxed text-muted"><Link href="/workspace" className="underline underline-offset-4 hover:text-text">Save your next experiment in Workspace</Link> · <Link href="/trust" className="underline underline-offset-4 hover:text-text">Your data, explained</Link></p>

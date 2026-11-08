@@ -284,18 +284,25 @@
   white-space: nowrap;
 }
 .ws-private {
-  min-height: 40px;
-  display: flex;
+  min-height: 46px;
+  display: inline-flex;
   align-items: center;
-  gap: 7px;
+  justify-content: center;
+  gap: 9px;
   flex: none;
-  font-size: 11px;
-  color: #9799a1;
+  padding: 0 17px;
+  border: 1px solid #45464b;
+  border-radius: 10px;
+  background: #222326;
+  color: var(--ws-text);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
 }
-.ws-private .ws-icon {
-  width: 13px;
-  height: 13px;
-}
+.ws-private:hover { background: #2c2d31; border-color: #65666d; }
+.ws-private:active { background: #191a1c; }
+.ws-private .ws-icon { width: 18px; height: 18px; }
 .ws-content {
   padding: 36px 36px 24px;
 }
@@ -1389,12 +1396,8 @@
     display: none;
   }
   .ws-topbar {
-    height: 48px;
+    height: 60px;
     padding: 0 20px;
-  }
-  .ws-private {
-    min-height: 40px;
-    font-size: 10px;
   }
   .ws-breadcrumb {
     font-size: 11px;

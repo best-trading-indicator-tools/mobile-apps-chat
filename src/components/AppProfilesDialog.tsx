@@ -46,7 +46,11 @@ export function AppProfilesDialog() {
   }, []);
   useEffect(() => {
     if (!open) return;
-    const el = dialog.current; el?.showModal();
+    const el = dialog.current;
+    el?.showModal();
+    if (window.matchMedia('(pointer: fine)').matches) {
+      el?.querySelector<HTMLInputElement>('.product-profile-lookup #app-name-search')?.focus({ preventScroll: true });
+    }
     const previous = document.body.style.overflow; document.body.style.overflow = 'hidden';
     return () => { importAbort.current?.abort(); el?.close(); document.body.style.overflow = previous; };
   }, [open]);
