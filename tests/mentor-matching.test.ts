@@ -142,3 +142,12 @@ test('personal brand questions route to Jack Hopkins', () => {
     }
   }
 });
+
+test('creator equity questions reach Connor Burd, while his X handle invites only him', () => {
+  const problem = 'A creator wants 50% equity for three videos. Who should I ask?';
+  const topic = detectProblemTopics(problem)[0];
+  assert.equal(topic.id, 'creator-equity');
+  const matches = recommendMentors({ problem, topicId: topic.id, product: 'mobile', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+  assert.equal(matches[0].slug, 'connor-burd');
+  assert.deepEqual(conversationMentors('@BusDownBonnor weigh in?', PERSONA_ROSTER, 'connor-mclaren').map(person => person.slug), ['connor-burd']);
+});

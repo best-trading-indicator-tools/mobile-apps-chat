@@ -507,5 +507,40 @@
         "proposedTest": "Sauce proposal: For a product with an immediately understandable interaction, compare an original interface-led opening with a problem-and-solution opening for the same target audience and a bounded budget. Keep the offer and destination fixed; compare qualified visits, activation and attributable paid conversion with acquisition cost as a guardrail. Organic reach differences can confound the comparison."
       }
     ]
+  },
+  {
+    "name": "Payout",
+    "niche": "Class-action settlement discovery",
+    "audience": "Consumers looking for settlements they may qualify for",
+    "platform": "iOS and Android",
+    "businessModel": "Consumer subscription",
+    "stage": "Bootstrapped paid growth",
+    "mentorSlugs": [
+      "connor-burd"
+    ],
+    "milestone": {
+      "asOf": "2025-10-13",
+      "signal": "RevenueCat named Payout the Shipaton Build & Grow winner and reported 1,750 paying subscribers and $30,017 in revenue at that point.",
+      "source": "https://www.revenuecat.com/blog/company/shipaton-2025-winners"
+    },
+    "cases": [
+      {
+        "id": "payout-casper-concepts",
+        "funnel": "Acquisition",
+        "topics": [
+          "Casper Capital",
+          "creator partnership",
+          "Figma mockups",
+          "ManyChat",
+          "attribution",
+          "custom product pages"
+        ],
+        "date": "2025-12-17",
+        "source": "https://www.youtube.com/watch?v=zpTXi8WxeM0",
+        "attribution": "Connor Burd, Payout co-founder, on Superwall",
+        "action": "After an introduction and a call, Connor mocked up several ideas for Casper’s audience. Casper helped pick the concept and promoted Payout. The team used bio links, comment-triggered messages and custom store pages.",
+        "outcome": "Connor estimated roughly 35,000 website clicks from Casper. The episode provides no conversion rate from those clicks to paying users."
+      }
+    ]
   }
 ]

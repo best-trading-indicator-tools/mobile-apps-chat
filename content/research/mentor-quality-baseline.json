@@ -4638,6 +4638,66 @@
           "sourceTitle": "Viral Design Tricks from Spotify (Founder Playbook)"
         }
       ]
+    },
+    {
+      "slug": "connor-burd",
+      "reviewedAt": "2026-11-08",
+      "reviewBasis": "Reviewed the original text of 14 Connor X posts and replies discovered through two Grok searches in Chrome, Starter Story’s publisher transcript, selected passages in Superwall’s English automatic captions, and Sub Club’s published summary and chapter markers. Also checked Connor’s site, the Alex is Building host post and RevenueCat’s contest report. Original X dates use UTC. Portrait from Connor’s public X profile.",
+      "gaps": [
+        "Sub Club had no exportable transcript. Its chapter descriptions and the Alex is Building host post are labeled as publisher coverage.",
+        "Revenue and campaign performance are dated founder reports. No private dashboards, deal contracts or controlled creative experiments were reviewed.",
+        "Mog AI’s store artwork is documented on Connor’s own site. No verified first-person X campaign result for Mog AI was found."
+      ],
+      "decisions": [
+        {
+          "sourceId": "burd-superwall",
+          "sourceUrl": "https://www.youtube.com/watch?v=zpTXi8WxeM0",
+          "sourceTitle": "Superwall · How Connor and Casper chose Payout and traced creator traffic",
+          "question": "How did you pitch Casper Capital on Payout, and what would you put in a cold email to a creator?",
+          "guidance": "With Casper, a mutual contact opened the door. After the first call, bring a few Figma concepts the creator can picture explaining to their audience and let them choose. For cold outreach, email one concrete idea tied to a recurring question in their comments.",
+          "answerBoundary": "Casper’s introduction and the later cold email examples are separate. The roughly 35,000 website clicks Connor recalls were not paid installs."
+        },
+        {
+          "sourceId": "burd-failed-post",
+          "sourceUrl": "https://x.com/BusDownBonnor/status/1997393682107191533",
+          "sourceTitle": "The creator whose last video got 8.3M views and whose sponsored post got 10K",
+          "question": "An influencer’s last video hit 8.3 million views. Should I pay for one sponsored post?",
+          "guidance": "Look at the usual range of views on recent comparable sponsored videos. Ask what the audience did next and give the first test a trackable path to the store. A paid series can test repeatability if the budget allows.",
+          "answerBoundary": "Connor reports his sponsored post got 10,000 views after the creator’s 8.3M-view video. Neither the fee nor the sales outcome was disclosed."
+        },
+        {
+          "sourceId": "burd-paywall-reach",
+          "sourceUrl": "https://x.com/BusDownBonnor/status/2080025202205827540",
+          "sourceTitle": "Counting installs that actually reach the paywall",
+          "question": "Only 40% of installs see my hard paywall. Is my annual subscription too expensive?",
+          "guidance": "Count unique installs reaching each onboarding screen, then measure paywall viewers who purchase. Find the biggest pre-paywall loss and test one change there before interpreting price sensitivity.",
+          "answerBoundary": "Connor’s 75–80% target referred to install-to-paywall views in one reply. It says nothing about paid conversion or whether annual pricing is wrong."
+        },
+        {
+          "sourceId": "burd-meta-creative",
+          "sourceUrl": "https://x.com/BusDownBonnor/status/2073441959100711343",
+          "sourceTitle": "When Meta serves a cheap ad but people do not click",
+          "question": "My Meta ad gets cheap impressions and low link CTR. Which part of the creative should I change?",
+          "guidance": "Keep the hook that earns attention and test a clearer transition to the app and its call to action. Compare link CTR and cost per acquired payer, then check proceeds before scaling.",
+          "answerBoundary": "CPM and CTR are diagnostics. Connor’s heuristic does not establish profitability or describe Meta’s auction rules."
+        },
+        {
+          "sourceId": "burd-starter-story",
+          "sourceUrl": "https://www.youtube.com/watch?v=CwHD6Fg-Mjs",
+          "sourceTitle": "Starter Story · Choosing an idea and designing the paid first session",
+          "question": "People already ask about the problem on TikTok. Should I build a waitlist or prototype my app this week?",
+          "guidance": "Read the comments for repeated questions and find the creator who already reaches those people. If you can build the utility quickly, prototype the one thing that answers the question and put it in front of that audience.",
+          "answerBoundary": "Comments and competing apps are demand signals. They do not establish that someone will pay for this implementation."
+        },
+        {
+          "sourceId": "burd-deal-scope",
+          "sourceUrl": "https://x.com/BusDownBonnor/status/2103254908925604089",
+          "sourceTitle": "A performance-based partnership or a paid series of videos",
+          "question": "A creator wants 50% equity in my app for three videos. Would you take that deal?",
+          "guidance": "Decide whether the creator will own distribution over time or deliver a defined campaign. Agree on responsibilities, performance and what happens if posting stops. With a budget and three promised posts, start by pricing the series.",
+          "answerBoundary": "Connor has advocated both an equal split with a committed partner and performance-based partnerships. His public reply sets no vesting, legal terms or universal split."
+        }
+      ]
     }
   ]
 }

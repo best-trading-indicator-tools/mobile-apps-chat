@@ -31,6 +31,7 @@ export const RECOGNITION_ORDER = [
   "robby-frank",
   "max-crakanthorp",
   "joseph-choi",
+  "connor-burd",
   "dawson-gibbs",
   "alexxgrowth",
   "karol-zdebel",

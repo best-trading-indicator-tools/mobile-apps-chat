@@ -578,5 +578,12 @@
     "headline": "Product Design · Zipzap",
     "accent": "#E89161",
     "avatar": "/avatars/tim-gabe.jpg"
+  },
+  {
+    "slug": "connor-burd",
+    "name": "Connor Burd",
+    "handle": "BusDownBonnor",
+    "headline": "Payout co-founder · Creator partnerships & paid growth",
+    "accent": "#e1a34c"
   }
 ]

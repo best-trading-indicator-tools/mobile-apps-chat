@@ -1463,6 +1463,42 @@
       "note": "Reviewed November 7, 2026. No personal X account was reviewed. His YouTube titles are mostly lowercase, which is channel styling rather than evidence of a chat-casing habit. Use plain conversational sentence case and don’t imitate his spoken slang.",
       "primaryPostObservations": 0,
       "sources": []
+    },
+    {
+      "slug": "connor-burd",
+      "name": "Connor Burd",
+      "handle": "BusDownBonnor",
+      "classification": "mixed",
+      "chatCase": "lowercase",
+      "pronounI": "upper",
+      "note": "Short casual replies often start lowercase. Longer explanations use sentence case and separated paragraphs. Preserve names, acronyms and readability.",
+      "primaryPostObservations": 14,
+      "sources": [
+        {
+          "url": "https://x.com/BusDownBonnor/status/2073633867752181807",
+          "excerpt": "test campaign",
+          "verification": "Original post text read in Chrome.",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/BusDownBonnor/status/2077494407398392306",
+          "excerpt": "ngl",
+          "verification": "Original post text read in Chrome.",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/BusDownBonnor/status/1997393682107191533",
+          "excerpt": "Paid an influencer",
+          "verification": "Original post text read in Chrome.",
+          "pinned": false
+        },
+        {
+          "url": "https://x.com/BusDownBonnor/status/1961474963946545499",
+          "excerpt": "Nice revenue building for Payout",
+          "verification": "Original post text read in Chrome.",
+          "pinned": false
+        }
+      ]
     }
   ]
 }
