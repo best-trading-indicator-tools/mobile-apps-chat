@@ -44,9 +44,7 @@ On publication day verify the article, canonical, mentor chat destination and it
 
 The November 3 maker-question batch is a private editorial lead list. The original post and the drafted promotional reply are different sources. Open the original before quoting or attributing anything. Reply counts can help find a conversation; they do not measure search demand or establish the cause of a product problem. Paraphrase the reader’s decision and verify the answer independently. Remove a lead once a published or queued guide covers it.
 
-| Reader decision (paraphrased) | Useful angle and potential AI mentor | Lead to check |
-| --- | --- | --- |
-| My first customer came from Bing. What should I do next? | Trace the query, landing page and conversion; investigate whether the signal repeats. Ilias Ism or Tibo Maker. | [Maker discussion](https://x.com/Nick_333ch/status/2116990643310641184) |
+The Bing first-customer question is covered by `first-paying-customer-from-bing`, scheduled November 12 with Ilias Ism’s AI mentor. Bing’s Search Performance documentation and GA4’s traffic-source definitions support the distinction between aggregate query activity, first recorded discovery and a payment-session source. The discussion link could not be opened, so no quoted material or observed sale is attributed to the maker. The two buyer journeys and the twelve-account cohort are hypothetical. The November 4 query guide now explains how a later branded return can affect a page investment decision, with an incoming link that becomes clickable at release. Its original date is preserved and the revision is dated November 8. The acquisition topic introduction already covers this decision.
 
 The seven-trials-with-zero-revenue lead is already scheduled as `free-trials-no-paid-subscribers`. The guide uses illustrative outcomes and official billing documentation. A future writer should update it when there is new evidence instead of producing a second version.
 

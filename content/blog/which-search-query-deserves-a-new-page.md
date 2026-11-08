@@ -2,6 +2,7 @@
 title: Does that search query deserve its own landing page?
 summary: "Compare the task behind the query with what your current page actually delivers. Use that comparison to choose between editing the page, creating a new one and passing on the query."
 date: '2026-11-04'
+updated: '2026-11-08'
 audience: SaaS makers
 topic: Search intent
 section: acquisition
@@ -41,3 +42,5 @@ Before editing, save the page, query, dates and current downstream event. For th
 For a developer tool, [measure a retrieved real result and a second job](/blog/api-demo-to-second-real-job) to distinguish a successful sample from ongoing use. Choose the equivalent completed task for your own product.
 
 After Google recrawls the change and you have a comparable observation period, check which URL is showing, whether visitors complete the promised action, and what they do next. If downloads rise while first invoices stay flat, investigate whether the template attracts people who want a standalone file. That finding can justify keeping a genuinely useful free page while putting your next acquisition effort elsewhere.
+
+When a downloader eventually pays, check how they first found you and how they returned for checkout. Someone who heard about the product in a newsletter and searched for its name to pay has given you evidence about the return path. Before commissioning another page, [trace the search visit against the first payment](/blog/first-paying-customer-from-bing) and look for another buyer who independently needed the same deliverable.
