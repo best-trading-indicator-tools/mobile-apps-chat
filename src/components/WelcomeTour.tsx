@@ -406,7 +406,7 @@ export function WelcomeTour() {
               </button>
               <small>
                 You choose which existing products to import after signing in.
-                Chats stay in this browser.
+                Chats stay in this browser unless you share a link.
               </small>
             </div>
             <details className={styles.disclosure}>

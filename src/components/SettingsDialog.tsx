@@ -288,7 +288,7 @@ export function SettingsDialog() {
         <div className="mt-6 rounded-2xl bg-panel hairline p-4 text-xs leading-relaxed text-muted">
           <p className="font-medium text-text">Saved in this browser. Used through our server.</p>
           <p className="mt-1.5">
-            Your browser saves the key until you remove it here; remove it on a shared computer. Sauce receives it over HTTPS and uses it to contact {info.label}. The application does not save the key or chat contents on the server; provider SDK request logging is disabled. This still requires trusting Sauce and its hosting infrastructure.{" "}
+            Your browser saves the key until you remove it here. Sauce uses it over HTTPS to contact {info.label} without storing it on the server. Your chat history stays in this browser. Choosing Share saves a read-only copy of the message text for anyone with the link.{" "}
             <a href="/trust" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">See the key flow, checks and limits ↗</a>
           </p>
           <p className="mt-2">Removing a key here does not revoke it at {info.label}. Already-sent requests may finish. Revoke the key in your provider dashboard if you want to disable it there.</p>
