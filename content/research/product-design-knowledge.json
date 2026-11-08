@@ -235,5 +235,41 @@
     "application": "Sauce proposal: Give a newcomer the task of finding an offer on the map, opening it and returning to the same area. Observe unintended swipes or lost map position on a phone. Use those observations to revise the interaction and document the expected behavior for engineering.",
     "limits": "Complements Tim Gabe’s advice to walk the full task, including recovery (https://www.youtube.com/watch?v=8EAYZe6y3I8). Diner is Feaster’s client example. The walkthrough does not isolate an effect of prototyping on usability, onboarding or funding.",
     "visuals": []
+  },
+  {
+    "id": "wyatt-feaster-live-design-qa",
+    "title": "Wyatt Feaster on reporting a live UI mismatch against its design",
+    "author": "Wyatt Feaster",
+    "url": "https://www.youtube.com/watch?v=Hm28EHCwgJY",
+    "type": "youtube",
+    "evidence": "verified",
+    "attribution": "background",
+    "publishedAt": "2025-12-01",
+    "checkedAt": "2026-11-08",
+    "topics": [
+      "design QA",
+      "Figma comparison",
+      "responsive layout",
+      "visual bug report",
+      "developer handoff"
+    ],
+    "activationTopics": [
+      "design QA",
+      "visual bug report",
+      "Figma mismatch",
+      "implementation mismatch"
+    ],
+    "activationPhrases": [
+      "doesn't match Figma",
+      "does not match Figma",
+      "compare the live button",
+      "report a visual bug",
+      "live design mismatch"
+    ],
+    "coverage": "Original YouTube captions checked for the invite-button demonstration at 0:42–3:45. https://www.youtube.com/watch?v=Hm28EHCwgJY&t=42s",
+    "summary": "In his Ralee demo, Feaster selects an incorrectly sized invite button on the live dashboard. The issue pairs the element crop with the surrounding screen and a link to the intended Figma component. The reviewer can compare the two and recover the page, device and window dimensions.",
+    "application": "Capture the failing control in its actual state and viewport. Attach the intended component and one observable difference, such as the label wrapping onto a second line. Give the engineer the page and window width to reproduce it. Recheck the same state after the fix.",
+    "limits": "First-party tool demonstration. No measured improvement in review speed or defect rates. This extends Tim Gabe’s interaction walkthrough (https://www.youtube.com/watch?v=wmTkiF23GRQ) and the existing Diner prototype example to the shipped interface. The method works with ordinary screenshots and a design link.",
+    "visuals": []
   }
 ]

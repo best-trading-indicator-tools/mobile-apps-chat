@@ -20,6 +20,7 @@ test('Wyatt’s design references reach text, voice and host answers as shared r
     ['What should an empty state show before the first invoice?', 'wyatt-feaster-empty-states-and-motion'],
     ['My AI design looks generic. How should I brief it for one screen?', 'wyatt-feaster-ai-screen-revisions'],
     ['How can we test map gestures before design handoff?', 'wyatt-feaster-prototype-gestures'],
+    ['How do I report a visual bug when the live button does not match Figma?', 'wyatt-feaster-live-design-qa'],
   ];
   for (const [question, id] of cases) {
     const host = personaContext({ slug: mentor.slug, question, mode: 'normal' });

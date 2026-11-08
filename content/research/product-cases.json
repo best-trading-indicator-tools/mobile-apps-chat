@@ -435,5 +435,40 @@
         "proposedTest": "Compare the current onboarding and a revised visual treatment for the same incoming audience. Keep copy and steps fixed. Track completion per entrant and successful first symptom entry."
       }
     ]
+  },
+  {
+    "name": "Etsy",
+    "niche": "Online marketplace for discovering and buying goods",
+    "audience": "Shoppers arriving on a listing and sellers offering goods",
+    "platform": "Online marketplace",
+    "businessModel": "Marketplace fees",
+    "stage": "Established marketplace at the time of the retrospective",
+    "mentorSlugs": [],
+    "milestone": {
+      "asOf": "2026-02-16",
+      "signal": "Wyatt Feaster describes his past work on Etsy’s product design team. The publication dates the retrospective. The dates of the experiments are undisclosed.",
+      "source": "https://www.youtube.com/watch?v=gm5B2pwXzQs"
+    },
+    "cases": [
+      {
+        "id": "etsy-listing-recommendation-placement",
+        "funnel": "Purchase",
+        "topics": [
+          "Etsy",
+          "marketplace",
+          "product detail page",
+          "recommendation placement",
+          "usability feedback",
+          "purchase conversion",
+          "when to stop testing"
+        ],
+        "date": "2026-02-16",
+        "source": "https://www.youtube.com/watch?v=gm5B2pwXzQs&t=194s",
+        "attribution": "Wyatt Feaster, former Etsy product designer, describing the listing experiments at 3:14–5:07",
+        "action": "In user tests, shoppers described recommendations above the requested item as distracting. Feaster recalls that the team tried lower placements and a hidden panel, then stopped revisiting the position after roughly eight rounds.",
+        "outcome": "Feaster reports that the top placement produced more purchases than the alternatives. He gives no effect size, denominator, test window or long-term shopper outcome. The video title’s revenue figure is not an outcome of this experiment.",
+        "proposedTest": "Use the Etsy example when a placement decision has conflicting evidence. Compare two positions for the same audience. Measure purchases per listing entrant and whether shoppers can still find the item they came for. Agree on an acceptable task-completion threshold up front. Reopen the question when the audience, page or hypothesis changes."
+      }
+    ]
   }
 ]
