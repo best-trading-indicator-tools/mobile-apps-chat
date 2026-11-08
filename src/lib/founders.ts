@@ -2,6 +2,9 @@ import type { KnowledgeSource } from "@/lib/knowledge";
 import { FOUNDERS } from "@/data/founders.generated";
 import { compareRecognition } from "@/lib/persona-order";
 
+export type RevenueLast30Days = { amount: number; asOf: string; scope: string; source: string };
+export const REVENUE_PERIOD = "Revenue last 30 days";
+
 export type Founder = {
   slug: string;
   kind?: "founder" | "expert";
@@ -17,6 +20,7 @@ export type Founder = {
   // Latest publicly claimed revenue, normalized to monthly USD for ranking.
   mrr: { monthly: number; monthlyUpper?: number; label: string; asOf: string; source?: string } | null;
   revenueNote?: string;
+  revenueLast30Days?: RevenueLast30Days | null;
   exit: string | null;
   tags: string[];
   starters: string[];

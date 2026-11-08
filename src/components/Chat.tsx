@@ -19,7 +19,7 @@ import { useDossierPanel } from './use-dossier-panel';
 import { Avatar } from "@/components/Avatar";
 import { SettingsButton } from "@/components/SettingsDialog";
 import { activeConnection, openSettings, PROVIDER_INFO, useSettings } from "@/components/settings-store";
-import { isAdaptyExpert, isPaywallExpert, personaSubtitle, personaProfile, type Founder } from "@/lib/founders";
+import { REVENUE_PERIOD, isAdaptyExpert, isPaywallExpert, personaSubtitle, personaProfile, type Founder } from "@/lib/founders";
 import { MODES, type ModeId } from "@/lib/mode-catalog";
 import { VideoPlayer } from './VideoPlayer';
 import { VideoAttachmentEditor } from "@/components/VideoAttachmentEditor";
@@ -849,18 +849,29 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
   );
 }
 
+function MentorRevenue({ founder }: { founder: Founder }) {
+  if (founder.specialty === "app-review" || isAdaptyExpert(founder)) return null;
+  const revenue = founder.revenueLast30Days;
+  const pill = "mt-3 inline-flex max-w-full flex-wrap items-center justify-center gap-x-2 rounded-full bg-panel hairline px-3 py-1 text-xs text-muted";
+  if (!revenue) return <p className={pill}>{REVENUE_PERIOD} · Unavailable</p>;
+  const amount = "$" + revenue.amount.toLocaleString("en-US", { maximumFractionDigits: 2 });
+  return (
+    <a href={revenue.source} target="_blank" rel="noreferrer" className={pill + " hover:text-text focus-visible:outline-2 focus-visible:outline-sauce"}
+       title={`${revenue.scope} · As of ${revenue.asOf} · Open source`}>
+      <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-good" aria-hidden="true" />
+      <span>{REVENUE_PERIOD}</span><strong className="font-semibold text-text">{amount}</strong>
+      <span>· {revenue.scope}</span>
+    </a>
+  );
+}
+
 function EmptyState({ founder, guides, onPick, onUpload }: { founder: Founder; guides: FieldNote[]; onPick: (q: string) => void; onUpload: () => void }) {
   return (
     <div className="rise flex flex-col items-center pt-6 text-center">
       <Avatar src={founder.avatar} name={founder.name} size={88} accent={founder.accent} ring eager />
       <h1 className="mt-5 text-3xl font-semibold tracking-tight sm:text-4xl">{founder.name}</h1>
       <p className="mt-1.5 text-sm text-muted">{founder.headline}</p>
-      {founder.mrr && (
-        <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-panel hairline px-3 py-1 text-xs text-muted">
-          <span className="h-1.5 w-1.5 rounded-full bg-good" />
-          {founder.mrr.label} · claimed {founder.mrr.asOf}
-        </p>
-      )}
+      <MentorRevenue founder={founder} />
       {founder.bio && <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted">{founder.bio}</p>}
       <div className="mt-5 grid w-full gap-2.5 sm:grid-cols-2">
         {founder.starters.slice(0, 6).map((q) => (
@@ -1006,9 +1017,18 @@ function Dossier({ founder, onClose }: { founder: Founder; onClose?: () => void 
           <a href={`mailto:${founder.mentoring.email}`} className="mt-2 inline-block font-medium text-text underline underline-offset-4">{founder.mentoring.email}</a>
         </div>
       )}
+      {founder.revenueLast30Days && (
+        <div>
+          <p className="text-[11px] uppercase tracking-[0.16em] text-dim">{REVENUE_PERIOD}</p>
+          <p className="mt-2 text-lg font-semibold">${founder.revenueLast30Days.amount.toLocaleString("en-US")} · {founder.revenueLast30Days.scope}</p>
+          <a href={founder.revenueLast30Days.source} target="_blank" rel="noreferrer" className="text-xs text-dim underline underline-offset-4 hover:text-text">
+            Source · {founder.revenueLast30Days.asOf}
+          </a>
+        </div>
+      )}
       {founder.mrr && (
         <div>
-          <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Claimed revenue</p>
+          <p className="text-[11px] uppercase tracking-[0.16em] text-dim">Historical revenue disclosure</p>
           <p className="mt-2 text-2xl font-semibold tracking-tight">{founder.mrr.label}</p>
           <p className="mt-1 text-xs text-dim">
             Self-reported, {founder.mrr.asOf}

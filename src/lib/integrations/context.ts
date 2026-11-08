@@ -1,7 +1,7 @@
 import 'server-only';
 import { z } from 'zod';
 import { KNOWLEDGE } from '@/data/knowledge.generated';
-import { getFounder } from '@/lib/founders';
+import { getFounder, type RevenueLast30Days } from '@/lib/founders';
 import { publicMode } from '@/lib/mode-catalog';
 import { discoveryPersona } from '@/lib/persona-discovery';
 import { reportEvidence } from './report-evidence';
@@ -90,7 +90,7 @@ function founderOrThrow(slug: string) {
   return founder;
 }
 
-export function personaContext(input: z.infer<typeof personaSchema>) {
+export function personaContext(input: z.infer<typeof personaSchema>, revenueLast30Days: RevenueLast30Days | null = null) {
   const founder = founderOrThrow(input.slug);
   return measureKnowledge('integration_context', () => {
     const mode = publicMode(input.mode);
@@ -110,6 +110,7 @@ export function personaContext(input: z.infer<typeof personaSchema>) {
       sourceLinks: founder.sources,
       fieldNotes: mentorFieldNotes(readPublishedArticles(), founder.slug),
       researchDates: [...new Set(sources.map(source => source.checkedAt))].sort(),
+      revenueLast30Days,
       revenueClaim: founder.mrr ? { ...founder.mrr, caveat: founder.revenueNote || 'Dated public claim, not independently audited MRR.' } : null,
       requiredGuidance: {
         apple: 'For App Store app topics only, call get_review_guidance(topic="apple", question=<short topic>) before Apple-platform advice. Disclose a failed live check.',

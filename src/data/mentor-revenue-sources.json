@@ -1,0 +1,73 @@
+{
+  "marc-louvion": {
+    "source": "https://marclou.com/",
+    "scope": "Startups with published sales",
+    "snapshot": {
+      "amount": 88843,
+      "asOf": "2026-11-08"
+    }
+  },
+  "nevo-david": {
+    "source": "https://trustmrr.com/startup/postiz",
+    "scope": "Postiz",
+    "handle": "wickedguro",
+    "snapshot": {
+      "amount": 420247,
+      "asOf": "2026-11-08"
+    }
+  },
+  "robby-frank": {
+    "source": "https://trustmrr.com/startup/1lookup",
+    "scope": "1Lookup",
+    "handle": "robbyfrank",
+    "snapshot": {
+      "amount": 496850,
+      "asOf": "2026-11-08"
+    }
+  },
+  "jack-friks": {
+    "source": "https://trustmrr.com/startup/post-bridge",
+    "scope": "Post Bridge",
+    "handle": "jackfriks",
+    "snapshot": {
+      "amount": 45699,
+      "asOf": "2026-11-08"
+    }
+  },
+  "ilias-ism": {
+    "source": "https://trustmrr.com/startup/genppt",
+    "scope": "GenPPT",
+    "handle": "illyism",
+    "snapshot": {
+      "amount": 6014,
+      "asOf": "2026-11-08"
+    }
+  },
+  "rob-hallam": {
+    "source": "https://trustmrr.com/startup/superx",
+    "scope": "SuperX",
+    "handle": "robj3d3",
+    "snapshot": {
+      "amount": 17713,
+      "asOf": "2026-11-08"
+    }
+  },
+  "lino-leighton": {
+    "source": "https://trustmrr.com/startup/baller",
+    "scope": "Baller",
+    "handle": "linoleighton",
+    "snapshot": {
+      "amount": 3314,
+      "asOf": "2026-09-16"
+    }
+  },
+  "jake-mor": {
+    "source": "https://trustmrr.com/startup/naturalcamera",
+    "scope": "NaturalCamera",
+    "handle": "jakemor",
+    "snapshot": {
+      "amount": 137,
+      "asOf": "2026-11-08"
+    }
+  }
+}

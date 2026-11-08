@@ -1,3 +1,4 @@
+import { readMentorRevenue } from '../mentor-revenue';
 import 'server-only';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { cleanAppMemories } from '../app-memory';
@@ -46,7 +47,7 @@ export const INTEGRATION_TOOLS: Record<string, ReturnType<typeof tool>> = {
       note: 'Replace [add context] in the host assistant. These are prompt templates, not founder quotations, endorsements or completed advice. Keep private context in the host; retrieve each named persona separately. Data sources are third-party connections the user adds to the host; Sauce is not affiliated with them and never receives their data.' };
   }),
   list_personas: tool('Find Sauce personas', 'List founder and expert personas with their expertise and products. Optional query matches all supplied words. Omit the query to browse the full roster; choose by problem fit.', listSchema, input => listPersonas(input.query, input.kind)),
-  get_persona_context: tool('Get a mentor’s public approach and research', 'Retrieve each selected AI mentor’s short public approach, mode description and relevant sourced notes. Reuse for follow-ups; refresh when topic or mode changes or a new session begins. Send only a short topic, never secrets or private metrics. The host model answers.', personaSchema, input => personaContext(input)),
+  get_persona_context: tool('Get a mentor’s public approach and research', 'Retrieve each selected AI mentor’s short public approach, mode description and relevant sourced notes. Reuse for follow-ups; refresh when topic or mode changes or a new session begins. Send only a short topic, never secrets or private metrics. The host model answers.', personaSchema, async input => personaContext(input, await readMentorRevenue(input.slug)), true),
   search_sources: tool('Find sourced examples', 'Search one persona’s public research for relevant examples, with exact links, evidence labels and dates. Does not browse the web or watch videos.', sourcesSchema, input => searchSources(input)),
   search_product_cases: tool('Find comparable app and SaaS decisions', 'Search shared product cases by product name, niche, audience or funnel decision without selecting a mentor. Returns dated sources, observed actions, reported outcomes, proposed tests and separate company milestones. Send only a short public topic.', z.object({
     query: z.string().trim().min(1).max(1000),

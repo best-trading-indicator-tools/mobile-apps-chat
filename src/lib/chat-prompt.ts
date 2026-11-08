@@ -66,7 +66,11 @@ export function buildChatPrompt(founder: Founder, messages: ChatTurn[], mode: st
     const research = selected?.research ?? relevantResearch(raw, query, 12000, true);
     const comparison = mentorComparisonSources(founder.slug, knowledgeQuery(messages), messages.slice(latestUser + 1)
       .filter(m => m.role === 'assistant' && m.personaSlug && participants.includes(m.personaSlug)));
-    const context = decision + visuals
+    const revenue = founder.revenueLast30Days;
+    const revenueContext = revenue
+      ? `\nRevenue last 30 days: $${revenue.amount.toLocaleString('en-US')} for ${revenue.scope}, as of ${revenue.asOf}. Source: ${revenue.source}. Older disclosures refer to their own periods.`
+      : '\nNo current rolling 30-day sales figure is available for this mentor. Preserve the metric and date of any historical claim.';
+    const context = decision + visuals + revenueContext
       + (voice ? '\nTRANSCRIPT ONLY. Use the following formats solely inside an optional <display> block after the spoken sentences. Attribute media in your explanation. Use a library image through its supplied cue.\n' + WEBSITE_VISUAL_FORMAT
         + '\nAfter the optional display, append <followups>three short next questions in the user’s language separated by ||</followups>. Keep all display markup and suggestions outside speech.\n' : '')
       + (research ? '\nRELEVANT PERSONA SOURCE SECTIONS\n' + research : '')

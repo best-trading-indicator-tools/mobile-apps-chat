@@ -2,6 +2,7 @@ import { freeConversationAllowed } from '@/lib/free-allowance';
 import { estimateVoiceReply, sumCosts, priceVoiceUsage, VOICE_MAX_OUTPUT, type CallReplyCost } from '@/lib/voice-cost';
 import { requestKey, rejectCrossOrigin } from '@/lib/key-request';
 import { chatReplyEvents } from '@/lib/call-visual-stream';
+import { readMentorRevenue } from "@/lib/mentor-revenue";
 import { buildChatPrompt } from "@/lib/chat-prompt";
 import { getFounder } from "@/lib/founders";
 import { describeError, isProvider, streamChat, PROVIDERS } from "@/lib/providers";
@@ -92,7 +93,8 @@ export async function POST(request: Request) {
   const retrieval = actors ? await retrieveHybrid(slug, messages, participants, apiKey, body.retrievalToken, abort.signal, actors) : {};
   let markThinking = () => {};
   const thinking = new Promise<"thinking">(resolve => { markThinking = () => resolve("thinking"); });
-  const prompt = buildChatPrompt(founder, messages, typeof mode === "string" ? mode : undefined, participants, apple, false, retrieval.selection, body.delivery === 'voice' ? 'voice' : undefined);
+  const revenueLast30Days = await readMentorRevenue(slug);
+  const prompt = buildChatPrompt({ ...founder, revenueLast30Days }, messages, typeof mode === "string" ? mode : undefined, participants, apple, false, retrieval.selection, body.delivery === 'voice' ? 'voice' : undefined);
   prompt.mode += teamDeliveryContext(messages, round, body.delivery === 'voice' ? 'voice' : undefined);
   if (free) {
     // Worst-case cost: bytes / 2 per token, plus 1,500 tokens per screenshot.

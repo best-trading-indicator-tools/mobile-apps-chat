@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
+import { mentorRevenue } from "@/lib/cached-mentor-revenue";
 import { Chat } from "@/components/Chat";
 import { getFounder, PERSONA_ROSTER } from "@/lib/founders";
 import { publishedArticles } from '@/lib/blog';
@@ -50,7 +51,7 @@ async function FounderChat({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const founder = getFounder(slug);
   if (!founder) notFound();
-  const articles = await publishedArticles();
+  const [articles, revenueLast30Days] = await Promise.all([publishedArticles(), mentorRevenue(slug)]);
   const guides = mentorFieldNotes(articles, slug);
-  return <Chat key={slug} founder={founder} roster={PERSONA_ROSTER} guides={guides} attributionArticles={articles.map(article => article.slug)} teamStarters={teamStartersFor(slug)} />;
+  return <Chat key={slug} founder={{ ...founder, revenueLast30Days }} roster={PERSONA_ROSTER} guides={guides} attributionArticles={articles.map(article => article.slug)} teamStarters={teamStartersFor(slug)} />;
 }
