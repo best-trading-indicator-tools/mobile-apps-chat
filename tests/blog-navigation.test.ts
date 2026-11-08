@@ -24,7 +24,7 @@ test('Paris release boundaries keep queued articles, mentor guides and thin topi
   assert.equal(isReleasedBlogLink('/blog/topics/app-review', readPublishedArticles('2026-11-08')), true);
 });
 
-test('website and integrations expose the same released mentor guide URLs', () => {
+test('integration context returns canonical URLs for released mentor guides', () => {
   const expected = mentorFieldNotes(readPublishedArticles(), 'adapty-subscriptions');
   const context = personaContext({ slug: 'adapty-subscriptions', question: 'trial conversion', mode: 'normal' });
   assert.deepEqual(context.fieldNotes, expected);

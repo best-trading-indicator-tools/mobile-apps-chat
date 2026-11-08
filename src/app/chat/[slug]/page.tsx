@@ -5,7 +5,6 @@ import { mentorRevenue } from "@/lib/cached-mentor-revenue";
 import { Chat } from "@/components/Chat";
 import { getFounder, PERSONA_ROSTER } from "@/lib/founders";
 import { publishedArticles } from '@/lib/blog';
-import { mentorFieldNotes } from '@/lib/blog-navigation';
 import { teamStartersFor } from '@/lib/team-prompt-catalog';
 
 export function generateStaticParams() {
@@ -52,6 +51,5 @@ async function FounderChat({ params }: { params: Promise<{ slug: string }> }) {
   const founder = getFounder(slug);
   if (!founder) notFound();
   const [articles, revenueLast30Days] = await Promise.all([publishedArticles(), mentorRevenue(slug)]);
-  const guides = mentorFieldNotes(articles, slug);
-  return <Chat key={slug} founder={{ ...founder, revenueLast30Days }} roster={PERSONA_ROSTER} guides={guides} attributionArticles={articles.map(article => article.slug)} teamStarters={teamStartersFor(slug)} />;
+  return <Chat key={slug} founder={{ ...founder, revenueLast30Days }} roster={PERSONA_ROSTER} attributionArticles={articles.map(article => article.slug)} teamStarters={teamStartersFor(slug)} />;
 }
