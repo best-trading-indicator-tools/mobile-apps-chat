@@ -13,7 +13,7 @@ for file in "${files[@]}"; do
   mkdir "$target"
   curl -fsSL --retry 2 "$base?file=$file" -o "$target/public.zip"
   if [[ "$file" == preview ]]; then
-    echo "67c7b38adac8d5bcc612bef316e9233f7ef7af60666dc0542486c9dfd84a49db  $work/public.zip" | shasum -a 256 --check
+    echo "67c7b38adac8d5bcc612bef316e9233f7ef7af60666dc0542486c9dfd84a49db  $target/public.zip" | shasum -a 256 --check
   fi
   ditto -x -k "$target/public.zip" "$target/installed"
   app="$target/installed/Sauce Connect.app"
