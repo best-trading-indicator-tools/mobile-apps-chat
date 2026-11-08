@@ -298,7 +298,7 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
               className="mt-2 text-xs text-muted underline disabled:opacity-40">Retry this mentor</button>}
             {i === messages.length - 1 && designInvitation && <div className="mt-3">{designInvitation}</div>}
             {i === messages.length - 1 && suggestions.length > 0 && <div aria-label="Follow-up questions" className="mt-3 grid gap-2">{suggestions.map(({ label, question, draft }) =>
-              <button type="button" key={draft} onClick={() => draftQuestion(draft)} className="rounded-lg border border-line bg-panel px-3 py-2 text-left text-xs text-muted hover:text-text">{label && <span className="mr-1.5 text-sauce">@{label}</span>}{question}</button>)}</div>}
+              <button type="button" key={draft} onClick={() => draftQuestion(draft)} className="rounded-lg border border-line bg-panel px-3 py-2 text-left text-xs text-muted hover:text-text">{label && <span className="mr-1.5 text-sauce">@{label} </span>}{question}</button>)}</div>}
           </div>) : <p className="text-[13px] leading-relaxed text-[#85858f]">Start with what’s on your mind. Your conversation will appear here.</p>}</div>
         </aside>}
     </div>

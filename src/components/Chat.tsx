@@ -658,7 +658,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
                     }}
                     className="rise rounded-full border border-line px-3.5 py-2 text-left text-[13px] text-muted transition hover:border-line-strong hover:text-text hover:bg-panel-strong bg-panel"
                   >
-                    {label && <span className="mr-1.5 text-sauce">@{label}</span>}{withoutEmDashes(question)}
+                    {label && <span className="mr-1.5 text-sauce">@{label} </span>}{withoutEmDashes(question)}
                   </button>
                 ))}
               </div>
