@@ -13,7 +13,7 @@ export function ExperimentEditor({ productId, initial, workspace, productPicker,
 }) {
   const id = useId(), changeInput = useRef<HTMLTextAreaElement>(null);
   const [library] = useState(getAppProfiles);
-  const [change, setChange] = useState(initial?.title || ''), [metric, setMetric] = useState(initial?.metric || '');
+  const [change, setChange] = useState(initial?.detail || initial?.title || ''), [metric, setMetric] = useState(initial?.metric || '');
   const [baseline, setBaseline] = useState(''), [reviewOn, setReviewOn] = useState(''), [error, setError] = useState('');
   const [saving, setSaving] = useState(false);
   const recordId = useRef<string | null>(null);

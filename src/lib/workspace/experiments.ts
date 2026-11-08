@@ -21,17 +21,19 @@ export function recommendationDraft(
   text: string,
   mentorSlug: string,
 ): Partial<AppMemory> {
+  const lines = text.replace(/[#*_`]/g, "").split(/\r?\n/).map(line => line.trim());
+  const actionLabel = /^(?:next (?:step|move)|(?:suggested |recommended )?(?:test|experiment|action)|what to change)\s*:\s*/i;
+  const labeled = lines.findIndex(line => actionLabel.test(line));
+  const suggestion = labeled < 0 ? lines.join("\n") : [lines[labeled].replace(actionLabel, ""), ...lines.slice(labeled + 1)].join("\n");
+  const greeting = /^(?:(?:hi|hey|hello)(?: there)?|what['’]?s up|good question|sure|absolutely)[,.!?\s]*$/i;
+  const change = suggestion.split(/(?<=[.!?])\s+|\n+/)
+    .map(sentence => sentence.trim())
+    .find(sentence => sentence && !greeting.test(sentence)) || "";
   return {
     kind: "experiment",
     status: "planned",
-    title:
-      text
-        .replace(/[#*_`]/g, "")
-        .split(/[.!?\n]/)
-        .find((line) => line.trim())
-        ?.trim()
-        .slice(0, 100) || "My next test",
-    detail: text.slice(0, 1200),
+    title: change.slice(0, 120),
+    detail: change.slice(0, 1200),
     sourceReply: text.slice(0, 4000),
     mentorSlug,
   };
