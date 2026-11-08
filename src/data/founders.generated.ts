@@ -16521,6 +16521,11 @@ export const FOUNDERS: Founder[] = [
         "title": "Julia Pintar: UGC 101, creator operations and organic app growth",
         "url": "https://x.com/juliapintar/status/2118746247960084835",
         "type": "x"
+      },
+      {
+        "title": "Julia Pintar - i’ve generated 14M+ app downloads in 2 years  here’s how you can make...",
+        "url": "https://x.com/juliapintar/status/2119461365652083025",
+        "type": "x"
       }
     ],
     "library": [
@@ -16721,6 +16726,25 @@ export const FOUNDERS: Founder[] = [
           "ugc",
           "onboarding",
           "revenue"
+        ]
+      },
+      {
+        "id": "409f1c04420f0d50",
+        "title": "Julia Pintar - i’ve generated 14M+ app downloads in 2 years  here’s how you can make...",
+        "url": "https://x.com/juliapintar/status/2119461365652083025",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-11-08",
+        "publishedAt": "2026-11-08",
+        "topics": [
+          "UGC",
+          "app growth",
+          "consumer psychology",
+          "video conversion",
+          "social content",
+          "downloads",
+          "views vs conversions",
+          "product"
         ]
       }
     ]

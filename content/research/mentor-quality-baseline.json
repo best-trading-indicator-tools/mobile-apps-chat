@@ -2885,6 +2885,12 @@
           "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
           "checkedAt": "2026-11-06",
           "verification": "Original X post checked in Chrome; complete 25:38 audio automatically transcribed locally with Whisper large-v3-turbo and read; 77 frames sampled every 20 seconds and selected native slide crops inspected. Talk labeled October 20, 2026; X upload November 6, 2026. Not continuous video viewing or an independent campaign audit."
+        },
+        {
+          "sourceId": "409f1c04420f0d50",
+          "sourceUrl": "https://x.com/juliapintar/status/2119461365652083025",
+          "checkedAt": "2026-11-08",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },

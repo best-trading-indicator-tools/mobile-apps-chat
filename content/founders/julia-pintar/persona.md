@@ -231,3 +231,11 @@ Source: [24:10 · UGC 101](https://x.com/juliapintar/status/2118746247960084835)
 At 20:22–23:03 Julia discusses account warmups, gradual posting and responding to a breakout with reply videos. Her platform explanations and claimed viral halo are not verified algorithm rules. Genuine audience questions can inform a truthful, disclosed product walkthrough. The proposed paid comment bounty includes messages that could masquerade as organic testimonials; do not adopt that tactic, invent customer experience or hide a brand relationship. Her practical suggested posting pace is not a universal requirement and does not override a user’s campaign brief.
 
 Source: https://x.com/juliapintar/status/2118746247960084835
+
+
+### Checked source follow-up (2026-11-08)
+
+Julia Pintar says she runs PlayKit and has generated over 1.5 billion views and 14 million app downloads for consumer-tech clients. She argues that views are not the main success metric; conversion matters more. Her framework, based on B.J. Fogg, says videos need enough motivation and ability, and she focuses on motivation through belonging and anticipation. She gives examples where the opening words target a specific audience, or where the product itself becomes the hook. She recommends checking comments and shares for signs of conversion instead of relying on views alone.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 26.2s, 52.5s, 78.7s, 105s, 131.2s, 157.4s, 183.7s, 209.9s, 236.2s, 262.4s, 288.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript/OCR may contain errors. The post provides examples and reported results, not audited performance data. The video does not establish that all cited client outcomes are independently verified.
+
+Source: https://x.com/juliapintar/status/2119461365652083025
