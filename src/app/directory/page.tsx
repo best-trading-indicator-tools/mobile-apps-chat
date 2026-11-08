@@ -10,7 +10,7 @@ export const metadata = {
   description: "Find an AI mentor by founder, product, or specialty. Explore the public work behind their advice or connect the research library to your own assistant.",
 };
 
-const spotlight = ["pieter-levels", "jon-yongfook", "marc-louvion"];
+const spotlight = ["pieter-levels", "nevo-david", "marc-louvion"];
 const roster = PERSONA_ROSTER.map(discoveryPersona);
 
 export default function DirectoryGuide() {
