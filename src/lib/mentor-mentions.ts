@@ -1,3 +1,4 @@
+import { instructionText } from './conversation-instructions';
 import type { Founder } from './founders';
 
 export const DEFAULT_MENTOR_TEAM_SIZE = 3;
@@ -12,7 +13,8 @@ export function referredMentor(href: string | undefined, roster: Founder[]): Fou
 
 export function mentionedMentors(text: string, roster: Founder[], hostSlug: string): Founder[] {
   const found: Founder[] = [];
-  for (const match of text.matchAll(TOKEN)) {
+  const invitations = instructionText(text).replace(/\b(?:except|sauf|without|sans|(?:do not|don['’]t) (?:ask|invite|include))\s+@[\w-]+(?:(?:,\s*| (?:and|et) )@[\w-]+)*/gi, ' ');
+  for (const match of invitations.matchAll(TOKEN)) {
     const token = match[2].toLowerCase();
     const persona = roster.find(p => p.slug === token || p.handle?.toLowerCase() === token);
     if (persona && persona.slug !== hostSlug && !found.some(p => p.slug === persona.slug)) found.push(persona);

@@ -418,7 +418,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
   const send = useCallback(
     async (text: string) => {
       const wanted = turnStoreMedia(text, mediaChoices);
-      const hasMedia = images.length > 0 || Boolean(video) || !!(appProfile && (wanted.screenshots || wanted.preview));
+      const hasMedia = images.length > 0 || Boolean(video && (!video.storePreviewUrl || wanted.preview)) || !!(appProfile && (wanted.screenshots || wanted.preview));
       if ((!text.trim() && !hasMedia) || sendingRef.current || preparingRef.current || transcribing) return;
       const content = thread.entry === ROAST_ENTRY && !messages.length ? roastOpeningMessage(text, hasMedia) : text.trim();
       if (content === null) {
@@ -444,7 +444,9 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
       if (invited.length > MAX_GUEST_MENTORS) { setError(`Invite up to ${MAX_GUEST_MENTORS + 1} mentors including your host.`); return; }
       const team = [founder, ...invited];
       const participants = team.map(person => person.slug);
-      const respondents = chatRespondents(content, team);
+      const lastSpeaker = messages.findLast(m => m.role === 'assistant' && m.content.trim() && (!m.replyStatus || m.replyStatus === 'complete'))?.personaSlug;
+      const respondents = chatRespondents(content, team, lastSpeaker);
+      if (!respondents.length) { setError('Choose at least one mentor to answer.'); return; }
       if (messages.length + 1 + respondents.length > 40) { setError("This conversation is full. Start a new chat to keep going."); return; }
       if (recognitionRef.current) {
         recognitionRef.current.onresult = null;

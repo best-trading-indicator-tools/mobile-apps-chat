@@ -334,6 +334,7 @@ export class MentorCall {
     const profile = this.options.appProfile, participants = this.people.map(person => person.slug);
     const searchMode = webMode(this.options.settings.webMode), search = searchConnection(this.options.settings);
     const respondents = callRespondents(text, this.people, this.focused, this.recipient);
+    if (!respondents.length) { this.options.onError('Choose at least one mentor to answer.'); this.state('listening'); return; }
     // Whole-team mode is a call preference, not a one-question override.
     if (this.recipient !== 'team') { this.recipient = 'auto'; this.options.onRecipientUsed?.(); }
     if (!connection || !this.options.settings.fishKey) { this.options.onError('Reconnect your AI provider and Fish Audio.'); return; }

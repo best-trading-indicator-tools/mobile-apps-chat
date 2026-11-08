@@ -72,7 +72,11 @@ function validMode(value: unknown): value is ModeId {
 
 // Persist text, app context and attachment names. API keys and image pixels never enter history storage.
 function savedAppContext(raw: unknown) {
-  try { const context = cleanAppContext(raw); return { ...context, attachedScreenshots: [], screenshotNote: "Store screenshot pixels are not saved in chat history." }; } catch { return undefined; }
+  try {
+    const context = cleanAppContext(raw);
+    if (context.attachedScreenshots.length) context.screenshotNote = "Store screenshot selections are saved. Pixels are retrieved again for a retry.";
+    return context;
+  } catch { return undefined; }
 }
 
 export function savedMessages(value: unknown): HistoryMessage[] {

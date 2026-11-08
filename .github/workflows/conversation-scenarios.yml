@@ -1,0 +1,43 @@
+name: Sauce conversation scenarios
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Publish reviewed blog edition"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: conversation-scenarios-production
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci && npm ci --prefix scripts/qa
+        env:
+          ONNXRUNTIME_NODE_INSTALL: skip
+      - run: npm run founders
+      - name: Run the full offline suites
+        run: npm run scenarios:check
+      - name: Install Chromium and WebKit
+        run: scripts/qa/node_modules/.bin/playwright install --with-deps chromium webkit
+      - name: Exercise the production frontend in isolated browsers
+        run: |
+          mkdir -p output
+          node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=output/conversation-browser.xml scripts/qa/conversation-browser.test.mjs
+      - name: Save browser results
+        if: always() && hashFiles('output/conversation-browser.xml') != ''
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: conversation-browser-results
+          path: output/conversation-browser.xml

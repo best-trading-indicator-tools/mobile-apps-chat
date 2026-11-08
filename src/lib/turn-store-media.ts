@@ -1,3 +1,4 @@
+import { instructionText } from './conversation-instructions';
 import type { AppProfile } from './app-profile';
 import type { HistoryMessage } from './chat-history';
 
@@ -15,12 +16,16 @@ const video = new RegExp('\\b'+trailer+'\\b');
 
 /** Attach only on an explicit instruction. Talking about store assets alone is a text question. */
 export function turnStoreMedia(text: string, overrides: StoreChoices = {}) {
-  const input = text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[’]/g, "'").replace(/[-_]/g, ' ');
+  const input = instructionText(text).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[’]/g, "'").replace(/[-_\s]+/g, ' ');
   let screenshots = false, preview = false;
   for (const match of input.matchAll(action)) {
     // A question about whether to use an asset does not request its pixels.
     if (/(?:should (?:i|we|you)|(?:how |when |why )?do (?:i|you|we)|does it|why (?:do you|does it)|whether to|if (?:i|we|you))\s*$/.test(input.slice(0, match.index))) continue;
-    const include = !isNegative.test(match[1]);
+    const lead = input.slice(0, match.index).split(/[.!?;,]/).at(-1) || '';
+    if (/\b(?:should (?:i|we|you)|whether (?:i|we|you) should)\b[^,;.!?]{0,80}$/.test(lead)
+      || /\bused to\s*$/.test(lead)) continue;
+    const declined = /\b(?:do not|don't|did not|didn't|never) (?:want|ask|tell)(?: you| the mentor)? to\s*$/.test(lead);
+    const include = !declined && !isNegative.test(match[1]);
     if (screen.test(match[2])) screenshots = include;
     if (video.test(match[2])) preview = include;
   }

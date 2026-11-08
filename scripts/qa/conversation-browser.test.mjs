@@ -1,0 +1,430 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { after, before, describe, it } from 'node:test';
+import { chromium, webkit } from 'playwright';
+
+const origin = process.env.SAUCE_QA_ORIGIN || 'https://gimmethesauce.com';
+const speakers = ['jesse-venticinque', 'rahul-vohra', 'jake-mor'];
+const [host, rahul, jake] = speakers;
+const screens = [1, 2, 3].map((i) => 'https://is1-ssl.mzstatic.com/qa-' + i + '.png');
+const trailers = [1, 2].map((i) => 'https://apptrailers.itunes.apple.com/itunes-assets/qa-' + i + '.mp4');
+const image = await readFile(new URL('../../public/brand/gimmethesauce-icon.png', import.meta.url));
+const movie = await readFile(new URL('../../tests/fixtures/scenario-preview.mp4', import.meta.url));
+const id = 'qa-scenario-thread';
+const profile = {
+  id: 'qa-product',
+  name: 'Scenario product',
+  selectedScreenshots: screens,
+  includeScreenshots: true,
+  updatedAt: '2026-11-01T12:00:00.000Z',
+  listings: [
+    {
+      name: 'Scenario product',
+      platform: 'apple',
+      appId: '123456789',
+      url: 'https://apps.apple.com/us/app/example/id123456789',
+      country: 'us',
+      fetchedAt: '2026-11-01T12:00:00.000Z',
+      screenshots: screens,
+      previews: [{ label: 'Opening', url: trailers[0], mediaUrl: trailers[0] }],
+    },
+  ],
+};
+const specs = [
+  { name: 'desktop Chromium', engine: chromium, viewport: { width: 1280, height: 800 } },
+  { name: 'mobile WebKit', engine: webkit, viewport: { width: 390, height: 844 } },
+];
+
+async function session(browser, viewport, options = {}) {
+  const context = await browser.newContext({ viewport, serviceWorkers: 'block' });
+  const calls = [],
+    fetched = [];
+  let errorFor, held, unblock;
+  const page = await context.newPage();
+  page.setDefaultTimeout(12000);
+  const errors = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  await context.addInitScript(
+    ({ profile, id, speakers, model, multiple }) => {
+      if (!sessionStorage.getItem('qa-initialized')) {
+        const [host, ...guests] = speakers;
+        if (multiple)
+          profile.listings[0].previews.push({ label: 'Second', url: multiple, mediaUrl: multiple });
+        localStorage.setItem('sauce.app.v1.' + profile.id, JSON.stringify(profile));
+        localStorage.setItem('sauce.app-default.v1', profile.id);
+        localStorage.setItem(
+          'sauce.history.v1.' + host + '.' + id,
+          JSON.stringify({
+            id,
+            slug: host,
+            title: 'Scenario QA',
+            renamed: true,
+            createdAt: Date.now(),
+            updatedAt: Date.now(),
+            messages: [],
+            draft: '',
+            mode: 'normal',
+            appProfileId: profile.id,
+            mentorSlugs: guests,
+          }),
+        );
+        localStorage.setItem(
+          'sauce.settings.v1',
+          JSON.stringify({
+            provider: 'deepseek',
+            models: { deepseek: [model] },
+            model: { deepseek: model },
+            callTranscription: 'local',
+            hybridSearch: false,
+            webMode: 'off',
+          }),
+        );
+        localStorage.setItem(
+          'sauce.credentials.v1',
+          JSON.stringify({
+            keys: { deepseek: 'offline-scenario-fixture' },
+            fishKey: 'offline-scenario-fixture',
+          }),
+        );
+        localStorage.setItem('sauce.welcome.v1', 'done');
+        sessionStorage.setItem('qa-initialized', '1');
+      }
+      // Exercise the active call UI without using a real microphone or a speech service.
+      window.ort = {};
+      window.vad = {
+        MicVAD: {
+          new: async () => ({
+            start: async () => {},
+            pause: async () => {},
+            destroy: async () => {},
+            setOptions() {},
+          }),
+        },
+      };
+      navigator.mediaDevices.getUserMedia = async () =>
+        new AudioContext().createMediaStreamDestination().stream;
+      const Worker = window.Worker;
+      window.Worker = class extends Worker {
+        constructor(url, options) {
+          if (!String(url).includes('call-speech-worker')) return new Worker(url, options);
+          super(
+            URL.createObjectURL(
+              new Blob(['onmessage = e => postMessage({type:"ready",id:e.data.id});'], {
+                type: 'text/javascript',
+              }),
+            ),
+          );
+        }
+      };
+    },
+    {
+      profile,
+      id,
+      speakers,
+      model: options.model || 'deepseek-flash',
+      multiple: options.multiple ? trailers[1] : undefined,
+    },
+  );
+  await context.route('**/*', async (route) => {
+    const request = route.request(),
+      url = new URL(request.url());
+    if (url.origin !== origin) return route.abort();
+    const path = url.pathname;
+    if (path === '/api/chat') {
+      const body = request.postDataJSON(),
+        last = body.messages.findLast((m) => m.role === 'user');
+      calls.push({
+        speaker: body.slug,
+        delivery: body.delivery || 'text',
+        model: body.model,
+        prompt: last.content,
+        images: last.images?.length || 0,
+        frames: last.video?.frames?.length || 0,
+        preview: last.video?.storePreviewUrl,
+        product: last.appContext?.id,
+        olderPixels: body.messages
+          .slice(0, body.messages.indexOf(last))
+          .reduce((n, m) => n + (m.images?.length || 0) + (m.video?.frames?.length || 0), 0),
+      });
+      if (errorFor === body.slug) {
+        errorFor = undefined;
+        return route.fulfill({ status: 503, json: { error: 'QA provider temporarily unavailable' } });
+      }
+      if (held === body.slug) {
+        held = undefined;
+        await new Promise((resolve) => {
+          unblock = resolve;
+        });
+      }
+      return route
+        .fulfill({
+          contentType: 'application/x-ndjson',
+          body:
+            [
+              { type: 'delta', text: 'Scenario reply ' + calls.length + ' from ' + body.slug + '.' },
+              { type: 'done' },
+            ]
+              .map((x) => JSON.stringify(x))
+              .join('\n') + '\n',
+        })
+        .catch((err) => {
+          if (!request.failure() && !page.isClosed()) throw err;
+        });
+    }
+    if (path === '/api/app-profile/image') {
+      fetched.push(request.postDataJSON().url);
+      return route.fulfill({ contentType: 'image/png', body: image });
+    }
+    if (path === '/api/app-profile/preview')
+      return request.method() === 'POST'
+        ? route.fulfill({ json: { videoUrl: request.postDataJSON().url } })
+        : route.fulfill({ contentType: 'video/mp4', body: movie });
+    if (path === '/api/voice/speak')
+      return route.fulfill({ body: Buffer.alloc(2400), contentType: 'application/octet-stream' });
+    if (path === '/api/chat/title') return route.fulfill({ json: { title: 'Scenario QA' } });
+    if (path.startsWith('/api/') || !['GET', 'HEAD'].includes(request.method()))
+      return route.fulfill({ json: {} });
+    return route.continue();
+  });
+  await page.goto(origin + '/chat/' + host + '?chat=' + id, { waitUntil: 'domcontentloaded' });
+  await page.getByRole('button', { name: 'Team 3 mentors', exact: true }).waitFor();
+  const composer = page.getByRole('textbox', { name: 'Your message', exact: true });
+  const controls = page.getByRole('group', { name: 'Product media for this message' });
+  const send = async (prompt, expected) => {
+    const start = calls.length;
+    await composer.fill(prompt);
+    await page.getByRole('button', { name: 'Send', exact: true }).click();
+    await page.getByRole('button', { name: 'Stop', exact: true }).waitFor({ state: 'hidden' });
+    assert.deepEqual(
+      calls.slice(start).map((c) => c.speaker),
+      expected,
+      prompt,
+    );
+    return calls.slice(start);
+  };
+  return {
+    page,
+    composer,
+    controls,
+    calls,
+    fetched,
+    send,
+    fail: (slug) => {
+      errorFor = slug;
+    },
+    hold: (slug) => {
+      held = slug;
+    },
+    release: () => unblock?.(),
+    close: async () => {
+      unblock?.();
+      await context.close();
+      assert.deepEqual(errors, [], 'uncaught page errors');
+    },
+  };
+}
+
+for (const spec of specs)
+  describe(spec.name, { timeout: 180000 }, () => {
+    let browser;
+    before(async () => {
+      browser = await spec.engine.launch();
+    });
+    after(async () => {
+      await browser?.close();
+    });
+    function scenario(name, run, options) {
+      it(name, { timeout: 90000 }, async () => {
+        const s = await session(browser, spec.viewport, options);
+        try {
+          await run(s);
+        } finally {
+          await s.close();
+        }
+      });
+    }
+    scenario(
+      'default team, named thank-you, explicit pair, then an unaddressed acknowledgment',
+      async (s) => {
+        const first = await s.send('People try my app but few pay. What should I check?', speakers);
+        assert.ok(first.every((v) => v.images === 0 && v.frames === 0 && v.product === profile.id));
+        await s.send('jesse thanks man', [host]);
+        await s.send('Rahul and Jake, what would you test?', [rahul, jake]);
+        await s.send('Thanks man', [jake]);
+        await s.send('What would you test next?', speakers);
+      },
+    );
+    scenario(
+      'quoted tags, third-person mentions, French direct address and excluded teammates',
+      async (s) => {
+        await s.send('My cofounder liked Jesse’s idea.', speakers);
+        await s.send('Explain `@rahul-vohra` to a new user.', speakers);
+        await s.send('Merci Rahul', [rahul]);
+        await s.send('Everyone except Jake, what next?', [host, rahul]);
+        await s.send('Only Jake should answer. What should we test?', [jake]);
+      },
+    );
+    scenario(
+      'screenshots, preview, both, and a plain follow-up send exactly the current selection',
+      async (s) => {
+        const [photos] = await s.send('Jesse, review my ASO screenshots.', [host]);
+        assert.deepEqual(s.fetched, screens);
+        assert.deepEqual([photos.images, photos.frames], [3, 0]);
+        const [movie] = await s.send('Rahul, use my app preview without screenshots.', [rahul]);
+        assert.equal(movie.images, 0);
+        assert.ok(movie.frames > 0);
+        const [both] = await s.send('Jake, compare my screenshots and the app preview.', [jake]);
+        assert.equal(both.images, 3);
+        assert.ok(both.frames > 0);
+        const [plain] = await s.send('Jesse, what should I test next?', [host]);
+        assert.deepEqual([plain.images, plain.frames, plain.olderPixels], [0, 0, 0]);
+      },
+    );
+    scenario('button override, quoted media instruction, and following turn reset', async (s) => {
+      await s.composer.fill('Jesse, use my screenshots');
+      const btn = s.controls.getByRole('button', { name: /ASO screenshots/ });
+      assert.equal(await btn.getAttribute('aria-pressed'), 'true');
+      await btn.click();
+      const [off] = await s.send('Jesse, use my screenshots', [host]);
+      assert.equal(off.images, 0);
+      const [quoted] = await s.send('Jesse, translate “use my screenshots”.', [host]);
+      assert.equal(quoted.images, 0);
+      assert.equal(s.fetched.length, 0);
+      await btn.click();
+      const [on] = await s.send('Rahul, what is the promise?', [rahul]);
+      assert.equal(on.images, 3);
+      assert.equal(await btn.getAttribute('aria-pressed'), 'false');
+    });
+    scenario(
+      '503, different product question, refresh, retry original speaker and original assets',
+      async (s) => {
+        s.fail(rahul);
+        await s.send('Rahul, use my screenshots.', [rahul]);
+        await s.page.getByRole('button', { name: 'Try again', exact: true }).waitFor();
+        await s.send('Jesse, what should we do next?', [host]);
+        await s.page.reload();
+        await s.page.getByRole('button', { name: 'Try again', exact: true }).click();
+        await s.page.getByRole('button', { name: 'Try again', exact: true }).waitFor({ state: 'hidden' });
+        assert.deepEqual(
+          s.calls.map((c) => [c.speaker, c.images]),
+          [
+            [rahul, 3],
+            [host, 0],
+            [rahul, 3],
+          ],
+        );
+        assert.deepEqual(s.fetched, [...screens, ...screens]);
+      },
+    );
+    scenario(
+      'multiple previews require an explicit selection; a failed prepare preserves the draft',
+      async (s) => {
+        const prompt = 'Jesse, watch my app preview.';
+        await s.composer.fill(prompt);
+        await s.page.getByRole('button', { name: 'Send', exact: true }).click();
+        await s.page
+          .getByText('Choose which app preview to include in this message.', { exact: true })
+          .waitFor();
+        assert.equal(await s.composer.inputValue(), prompt);
+        assert.equal(s.calls.length, 0);
+        await s.controls.getByLabel('Choose app preview').selectOption(trailers[1]);
+        const [result] = await s.send(prompt, [host]);
+        assert.equal(result.preview, trailers[1]);
+      },
+      { multiple: true },
+    );
+    scenario(
+      'incompatible model preserves a visual draft; removing media sends text immediately',
+      async (s) => {
+        const prompt = 'Jesse, use the app preview.';
+        await s.composer.fill(prompt);
+        await s.page.getByRole('button', { name: 'Send', exact: true }).click();
+        await s.page.getByText(/This model cannot read pictures or video frames/).waitFor();
+        assert.equal(s.calls.length, 0);
+        assert.equal(await s.composer.inputValue(), prompt);
+        const [result] = await s.send('Jesse, what should I do?', [host]);
+        assert.deepEqual([result.images, result.frames], [0, 0]);
+      },
+      { model: 'deepseek-v4-pro' },
+    );
+    scenario(
+      'stop during the host reply suppresses queued mentors and the next address starts clean',
+      async (s) => {
+        s.hold(host);
+        await s.composer.fill('What should we test?');
+        const requested = s.page.waitForRequest((r) => new URL(r.url()).pathname === '/api/chat');
+        await s.page.getByRole('button', { name: 'Send', exact: true }).click();
+        await requested;
+        await s.page.getByText('Waiting for their turn…', { exact: true }).first().waitFor();
+        await s.page.getByRole('button', { name: 'Stop', exact: true }).click();
+        s.release();
+        await s.page.getByRole('button', { name: 'Stop', exact: true }).waitFor({ state: 'hidden' });
+        await s.send('Jesse thanks man', [host]);
+        assert.deepEqual(
+          s.calls.map((c) => c.speaker),
+          [host, host],
+        );
+      },
+    );
+    scenario(
+      'manual picture remains available on follow-up; saved store pixels are turn-scoped',
+      async (s) => {
+        await s.page
+          .locator('input[type=file]')
+          .first()
+          .setInputFiles({ name: 'user-upload.png', mimeType: 'image/png', buffer: image });
+        await s.page.getByRole('button', { name: 'Remove user-upload.png' }).waitFor();
+        const [first] = await s.send('Jesse, review my screenshots.', [host]);
+        assert.equal(first.images, 4);
+        const [next] = await s.send('Rahul, what next?', [rahul]);
+        assert.equal(next.images, 0);
+        assert.equal(next.olderPixels, 1);
+      },
+    );
+    scenario(
+      'active call with Whole team, named address, preview-only attachment and a fresh text follow-up',
+      async (s) => {
+        const call = s.page.getByRole('dialog', { name: /AI voice call/ });
+        await s.page.getByRole('button', { name: 'Call Jesse Venticinque', exact: true }).click();
+        const next = call.getByRole('button', { name: /Continue to microphone/ });
+        await Promise.race([
+          next.waitFor(),
+          call.getByRole('button', { name: 'Start Local call' }).waitFor(),
+        ]);
+        if (await next.isVisible()) await next.click();
+        await call.getByRole('button', { name: 'Start Local call' }).click();
+        await call.getByRole('button', { name: 'Mute microphone', exact: true }).click();
+        await call.getByRole('button', { name: 'Whole team', exact: true }).click();
+        const input = call.getByRole('textbox', { name: 'Type during call' });
+        await input.fill('jesse thanks man');
+        await input.press('Enter');
+        await call
+          .getByText('Scenario reply 1 from ' + host + '.', { exact: true })
+          .first()
+          .waitFor();
+        await call.getByRole('button', { name: 'Attach pictures or video to call' }).click();
+        const attachment = s.page.getByRole('dialog', { name: 'Show your mentor' });
+        await attachment.getByRole('textbox').fill('Rahul, describe the opening frame.');
+        await attachment.getByRole('button', { name: 'App preview', exact: true }).click();
+        await attachment.getByRole('button', { name: 'Send to call' }).click();
+        await call
+          .getByText('Scenario reply 2 from ' + rahul + '.', { exact: true })
+          .first()
+          .waitFor();
+        await input.fill('Jake, what next?');
+        await input.press('Enter');
+        await call
+          .getByText('Scenario reply 3 from ' + jake + '.', { exact: true })
+          .first()
+          .waitFor();
+        assert.deepEqual(
+          s.calls.map((c) => c.speaker),
+          speakers,
+        );
+        assert.ok(s.calls.every((c) => c.delivery === 'voice' && c.images === 0));
+        assert.ok(s.calls[1].frames > 0);
+        assert.equal(s.calls[2].olderPixels, 0);
+        await call.getByRole('button', { name: 'End call and close' }).click();
+      },
+    );
+  });

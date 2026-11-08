@@ -1,0 +1,8 @@
+{
+  "name": "sauce-conversation-browser-checks",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "playwright": "1.60.0"
+  }
+}

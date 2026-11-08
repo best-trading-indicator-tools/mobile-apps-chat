@@ -1,27 +1,27 @@
 # Sauce conversation scenarios
 
-Run `npm run scenarios:check` from the repository root. The batch uses local fixtures for provider and audio responses. It checks which mentor is called, which attachments are sent on the wire, and what survives interruptions. Each named case prints its own pass or failure. The new routing and product-media cases also run on every push to main.
+Ask **“run the Sauce scenarios”**. The runner executes the cases, investigates failures and reruns the affected checks after a fix. The GitHub Actions workflow **Sauce conversation scenarios** runs the batch on demand and after a successful site publication. Each run records individual results and a downloadable JUnit browser report.
 
-## Replay on the site
+## What the batch exercises
 
-Use a fresh Jesse chat with Rahul and Jake invited. Choose a saved product with ASO screenshots and an app preview. For this Mac regression use the paired Codex connection. For other runs follow `docs/sauce-testing-master-prompt.txt`. Repeat the relevant cases during an active voice call, including Whole team when checking explicit names.
-
-| Message or action | Expected result |
+| Area | Cases and observable result |
 | --- | --- |
-| “People try the product but few pay. What should we check?” | The text chat queues the team. The product name and written context travel with the request. Neither saved asset is attached. |
-| Stop a group round, then send “jesse thanks man” | One new reply from Jesse. No pending slots for Rahul or Jake. |
-| “merci Rahul” or “Jake thanks” | Only the named mentor replies, including on a call with Whole team selected. |
-| “Jesse and Rahul, what should we measure?” | Jesse and Rahul answer in that order. Jake stays out. |
-| “My cofounder liked Jesse’s idea. What would you do?” | A reference to Jesse inside a question leaves normal team routing in effect. |
-| “Jesse, use my ASO screenshots. What does the first one promise?” | The screenshot control turns on. The sent product-context disclosure shows the number attached. Jesse alone reviews them. |
-| “Rahul, use my app preview without screenshots” | Only the saved preview is prepared. The transcript contains the video with sampled frames. |
-| “Compare my ASO screenshots and the app preview” | Both controls turn on. Both assets reach the same turn. |
-| “What should I test next?” immediately after that | Both controls return to off. Prior written answers stay available. Prior store pixels and video frames stay out of this request. |
-| Select either control directly, then deselect it | The send uses the visible state for this message. Later turns start with both off. |
-| A product has several previews | Select one by label. An ambiguous or link-only selection explains how to choose or upload before any mentor is called. |
-| Switch to a text-only model and ask for a visual review | The draft survives and the composer asks for a vision-capable model. An ordinary text question still sends. |
-| Retry one failed speaker after another turn or after a reload | Retry uses that speaker, original question, selected screenshots and original preview. |
-| Ask the same media questions during a call | Spoken instructions and the attachment panel use the same per-turn choices. The next spoken follow-up carries zero saved media. |
-| Upload an ordinary picture, then ask a follow-up | The manual attachment still follows the existing chat-history behavior. |
+| Speaker selection | A direct first name, full name, exact handle, French address, mixed case, ordered list or exclusive request selects the intended speakers. Third-person references, quoted examples and pasted code stay out of routing. Excluded teammates receive no request. |
+| Follow-ups | A short thank-you goes to the last completed speaker still in the chat. A fresh substantive group question includes the team. A stopped speaker never acquires the next turn by accident. |
+| Store media | A plain question sends the written product profile. Screenshots only, preview only and both have distinct outgoing payloads. Quoted commands, hypothetical questions and refusals leave the media off. A composer choice applies to one turn. |
+| Preparation and recovery | A missing or ambiguous preview, text-only model, cancel or failed import preserves the draft. A selection change before retry resolves the original turn’s recorded assets. Manual uploads and prior store attachments are counted separately. |
+| Failure and retry | A synthetic 503, interrupted stream and Stop exercise queue behavior. Retry after a later message and a reload uses the original speaker, product snapshot and selected media. Saved history retains URLs but contains no image pixels or provider keys. |
+| Voice | An active call tests Whole team, a named question, a preview-only attachment and a subsequent plain turn. The offline call suite also exercises interruptions, mute, speech ordering, idle time, transcription, reconnect and closed calls. |
+| Account and provider boundaries | Other offline suites cover private sharing, cross-tab writes, offline storage, account switches, search failure, quota fallback, unsupported input and credential handling. |
+| Combinations | The generated speaker/media check varies host, two-speaker order, and four independent attachment choices. It asserts both text and voice routing for each combination. |
 
-Record the revision, provider, case, actual speakers, attached screenshot count, preview presence, and any provider error. For latency comparisons, measure submit to first visible words separately from submit to the last mentor finishing. Retry an interrupted turn under the same conditions. An error or typing indicator alone cannot establish answer quality.
+## How it runs
+
+- `npm run scenarios:check` runs the repository’s complete TypeScript test suite and the Sauce Connect agent suite. No model credentials are needed.
+- `npm ci --prefix scripts/qa` and `scripts/qa/node_modules/.bin/playwright install --with-deps chromium webkit` prepare the isolated browser runner. `npm run scenarios:browser` exercises real composer controls against production at desktop and mobile viewport sizes. `SAUCE_QA_ORIGIN` can point at a local server instead.
+- Browser runs use fresh guest storage and synthetic response, voice, and store-media fixtures. They inspect the actual speaker order, attachment payload and UI state. They do not use or modify a customer’s profile. The mobile run uses WebKit on Linux.
+- For real provider checks, use the saved DeepSeek connection and follow `docs/sauce-testing-master-prompt.txt`. Keep the original question for retries. Report which model delivered a completed answer, what it said, and any discrepancy. Keep live model quality and timing results separate from deterministic pass counts.
+
+## Add a regression
+
+Record the starting state, prompt or action, expected speaker(s), expected media, and expected result after interruption or reload. Reproduce the defect on the old behavior. Add the smallest assertion that catches it and check the adjacent inverse case. Run the complete batch. A skipped or failed case stays open in the report.

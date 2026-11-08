@@ -124,7 +124,7 @@ test('chat binding and context snapshots survive reload without pixels or creden
  chats.update(chat.slug, chat.id, { mode: 'normal', draft: '', messages: [{ role: 'user', content: 'Check this', appContext, appImages: [image] }] });
  const restored = new ChatHistory(storage, ['marc-louvion']).getSnapshot().conversations[0];
  assert.equal(restored.appProfileId, profile.id); assert.equal(restored.messages[0].appContext?.notes, profile.notes);
- assert.equal(restored.messages[0].appImages, undefined); assert.deepEqual(restored.messages[0].appContext?.attachedScreenshots, []);
+ assert.equal(restored.messages[0].appImages, undefined); assert.deepEqual(restored.messages[0].appContext?.attachedScreenshots, [screen]);
  assert.ok(!JSON.stringify([...storage.map.values()]).includes('data:image'));
  chats.update(chat.slug, chat.id, { messages: restored.messages, draft: '', mode: 'normal', appProfileId: null });
  assert.equal(chats.getSnapshot().conversations[0].appProfileId, null);
@@ -161,7 +161,7 @@ test('all mentors receive app context and current screenshots; repeated turns do
  assert.deepEqual(requests[0], (requests[1] as unknown[]).slice(0, (requests[0] as unknown[]).length));
  const afterReload = mentorRequestHistory(savedMessages(history));
  assert.equal(afterReload[2].images, undefined); assert.deepEqual(afterReload[2].appContext?.attachedScreenshots, []);
- assert.match(afterReload[2].appContext!.screenshotNote, /not saved/);
+ assert.match(afterReload[2].appContext!.screenshotNote, /not attached/);
 });
 
 test('actual chat endpoint includes validated profile text and pixels in provider messages for host and guest', async () => {

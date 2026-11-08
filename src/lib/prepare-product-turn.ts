@@ -18,14 +18,14 @@ export async function prepareProductTurn({ text, profile, choices, history, imag
   const screenshots = !!profile && media.screenshots;
   const preview = !!profile && media.preview;
   const user: HistoryMessage = { role: 'user', content: text };
-  if ((screenshots || preview || images.length || video || pastTurnMedia(history).some(m => m.images?.length || m.video)) && !connectionHasImages(connection)) throw new Error(imageConnectionError(connection));
+  let clip = video?.storePreviewUrl && !preview ? null : video;
+  if ((screenshots || preview || images.length || clip || pastTurnMedia(history).some(m => m.images?.length || m.video)) && !connectionHasImages(connection)) throw new Error(imageConnectionError(connection));
   if (screenshots && !profile!.selectedScreenshots.length) throw new Error('No saved ASO screenshots are selected. Select screenshots in Edit product or attach pictures.');
   if (preview && video && !video.storePreviewUrl) throw new Error('One video fits in a message. Remove the upload or turn off App preview.');
   let imported: PreparedVideo | undefined;
   try {
-    let clip = video?.storePreviewUrl && !preview ? null : video;
-    if (preview && (!clip || (choices?.previewUrl && clip.storePreviewUrl !== choices.previewUrl))) {
-      const asset = resolveStorePreview(profile!, choices?.previewUrl);
+    const asset = preview ? resolveStorePreview(profile!, choices?.previewUrl || clip?.storePreviewUrl) : undefined;
+    if (asset && clip?.storePreviewUrl !== asset.url) {
       imported = await prepareStorePreview(asset, profile!.name, signal, progress);
       clip = imported;
     }
@@ -49,10 +49,12 @@ export async function prepareProductTurn({ text, profile, choices, history, imag
 /** Stored chats retain the exact screenshot list and preview URL, but not their pixels. */
 export async function restoreProductMedia(user: HistoryMessage, history: HistoryMessage[], connection: Turn['connection'], signal: AbortSignal, progress: Turn['progress']) {
   const profile = user.appContext;
+  signal.throwIfAborted();
+  const visualRetry = user.images?.length || user.appImages?.length || user.video || user.videoSourceUrl || profile?.attachedScreenshots.length || pastTurnMedia(history).some(m => m.images?.length || m.video);
+  if (visualRetry && !connectionHasImages(connection)) throw new Error(imageConnectionError(connection));
   if (!profile) return user;
   const selected = profile.attachedScreenshots;
   const url = user.video?.storePreviewUrl || user.videoSourceUrl;
-  if (!user.appImages?.length && selected.length && !connectionHasImages(connection)) throw new Error(imageConnectionError(connection));
   let restored = user;
   if (url && !user.video) {
     const prepared = await prepareProductTurn({ text: user.content, profile, choices: { preview: true, previewUrl: url, screenshots: false }, history, connection, signal, progress });

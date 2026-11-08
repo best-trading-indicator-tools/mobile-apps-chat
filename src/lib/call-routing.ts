@@ -1,3 +1,4 @@
+import { instructionText } from './conversation-instructions';
 import type { Founder } from './founders';
 
 export type CallRecipient = 'auto' | 'team' | string;
@@ -8,10 +9,10 @@ const escape = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 /** Routing stays local: no extra paid model call, and only people in this call can answer. */
 export function callRespondents(text: string, people: Mentor[], focused: string, recipient: CallRecipient = 'auto'): string[] {
-  const slugs = people.map(person => person.slug);
+  const input = normalizeSpeech(instructionText(text)).replace(/\s+/g, ' ').trim();
+  const { named, excluded } = addressedMentors(input, people, 'voice');
+  const slugs = people.map(person => person.slug).filter(slug => !excluded.has(slug));
   if (!slugs.length) return [];
-  const input = normalizeSpeech(text).replace(/\s+/g, ' ').trim();
-  const named = addressedMentors(input, people, 'voice');
   // A spoken address chooses this question's speakers, even when Whole team stays selected.
   if (named.length) return named;
   // Require an address/request, not a casual mention of "my team" or "everyone".
@@ -21,22 +22,30 @@ export function callRespondents(text: string, people: Mentor[], focused: string,
     || /\b(?:what do|what would) (?:you all|all of you|each of you)\b/.test(input);
   const negatedTeam = /\b(?:don t|do not|not|no need to|pas|ne|sans)\b.{0,45}\b(?:team|everyone|everybody|all of you|equipe|tout le monde|tous)\b/.test(input);
   if (wholeTeam && !negatedTeam) return slugs;
-  if (recipient === 'team') return slugs;
+  if (/^(?:thanks|thank you|merci) (?:everyone|everybody|team|all|tout le monde)\b/.test(input)
+    || /\b(?:everyone|whole team|tout le monde|toute l equipe) (?:except|sauf)\b/.test(input)) return slugs;
+  if (recipient === 'team' && !negatedTeam && !briefThanks(input)) return slugs;
   if (recipient !== 'auto' && slugs.includes(recipient)) return [recipient];
   return [slugs.includes(focused) ? focused : slugs[0]];
 }
 
 /** A typed address applies to one message; an unaddressed message goes to the team. */
-export function chatRespondents(text: string, people: Mentor[]): string[] {
+function briefThanks(text: string) {
+  return /^(?:thanks|thank you|thx|merci)(?: (?:man|mate|bro|mec|beaucoup|a lot))?[.!\s🙏]*$/u.test(text);
+}
+
+export function chatRespondents(text: string, people: Mentor[], lastSpeaker?: string): string[] {
   const team = people.map(person => person.slug);
-  if (team.length < 2) return team;
-  const input = normalizeText(text).replace(/https?:\/\/\S+/g, ' ').trim();
-  const named = addressedMentors(input, people, 'text');
-  return named.length ? named : team;
+  const input = normalizeText(instructionText(text)).trim();
+  const { named, excluded } = addressedMentors(input, people, 'text');
+  if (named.length) return named;
+  const eligible = team.filter(slug => !excluded.has(slug));
+  if (eligible.length && briefThanks(input)) return [lastSpeaker && eligible.includes(lastSpeaker) ? lastSpeaker : eligible[0]];
+  return eligible;
 }
 
 /** Recognize address lists, not names mentioned in the subject of a question. */
-function addressedMentors(input: string, people: Mentor[], channel: 'text' | 'voice'): string[] {
+function addressedMentors(input: string, people: Mentor[], channel: 'text' | 'voice') {
   const normalize = channel === 'voice' ? normalizeSpeech : normalizeText;
   const owners = new Map<string, Set<string>>();
   for (const person of people) {
@@ -51,13 +60,22 @@ function addressedMentors(input: string, people: Mentor[], channel: 'text' | 'vo
     }
   }
   const aliases = new Map([...owners].filter(([, slugs]) => slugs.size === 1).map(([alias, slugs]) => [alias, [...slugs][0]]));
-  if (!aliases.size) return [];
+  const excluded = new Set<string>();
+  if (!aliases.size) return { named: [], excluded };
   // Longest first keeps "Marc Louvion" together instead of stopping at "Marc".
   const alias = `(?:${[...aliases.keys()].sort((a, b) => b.length - a.length).map(escape).join('|')})`;
   const name = `@?${alias}`;
   const separator = '(?:\\s*,\\s*(?:(?:and|et|then|puis)\\s+)?|\\s+(?:and|et|then|puis)\\s+|\\s*&\\s*)';
   const list = `(${name}(?:${separator}${name})*)`;
+  const namesIn = (value: string) => [...value.matchAll(new RegExp(name, 'g'))].map(m => aliases.get(m[0].replace(/^@/, ''))!);
+  const exclusion = new RegExp(`\\b(?:except|excluding|sauf|without|sans|(?:do not|don.t|don t|ne pas) (?:ask|invite|include|demander a))\\s+${list}(?![\\p{L}\\p{N}_-])`, 'gu');
+  input = input.replace(exclusion, (_clause, list: string) => {
+    for (const slug of namesIn(list)) excluded.add(slug);
+    return ' ';
+  }).trim();
   const patterns = [
+    new RegExp(`(?:^|[;.!?]\\s*)(?:only|just|seulement|uniquement)\\s+${list}(?![\\p{L}\\p{N}_-])`, 'gu'),
+    new RegExp(`(?:^|[;.!?]\\s*)${list}\\s+(?:only|seulement|uniquement)\\b`, 'g'),
     // Casual direct addresses often have no comma, especially in transcripts.
     new RegExp(`^${list}\\s+(?:(?:thanks|thank you|cheers|merci|thx|ty|good point|got it|appreciate it|bien vu)\\b)`, 'g'),
     new RegExp(`^(?:thanks|thank you|cheers|merci|thx|ty)\\s+${list}(?=\\s*[,!.?]|$)`, 'g'),
@@ -75,5 +93,5 @@ function addressedMentors(input: string, people: Mentor[], channel: 'text' | 'vo
   }
   const addresses = patterns.flatMap(pattern => [...input.matchAll(pattern)]).sort((a, b) => a.index - b.index);
   const ordered = addresses.flatMap(address => [...address[1].matchAll(new RegExp(name, 'g'))].map(match => aliases.get(match[0].replace(/^@/, ''))!));
-  return [...new Set(ordered)];
+  return { named: [...new Set(ordered)].filter(slug => !excluded.has(slug)), excluded };
 }
