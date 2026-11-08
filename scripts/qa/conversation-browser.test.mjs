@@ -43,6 +43,8 @@ function assertEditedProductTurn(calls, speaker, edited) {
   assert.equal(calls[0].prompt, edited + '\n[App discussed in this turn: ' + profile.name + ']');
 }
 
+const otherThread = { id: 'qa-other-thread', title: 'Other product QA', draft: 'Keep my second product draft.', product: 'qa-second' };
+
 async function session(browser, viewport, options = {}) {
   const context = await browser.newContext({ viewport, serviceWorkers: 'block' });
   const calls = [],
@@ -53,7 +55,7 @@ async function session(browser, viewport, options = {}) {
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
   await context.addInitScript(
-    ({ profile, id, speakers, model, multiple, rejectPreferredMic }) => {
+    ({ profile, id, speakers, model, multiple, rejectPreferredMic, otherThread }) => {
       if (!sessionStorage.getItem('qa-initialized')) {
         const [host, ...guests] = speakers;
         if (multiple)
@@ -86,6 +88,13 @@ async function session(browser, viewport, options = {}) {
             mentorSlugs: guests,
           }),
         );
+        if (otherThread) {
+          localStorage.setItem('sauce.history.v1.' + host + '.' + otherThread.id, JSON.stringify({
+            id: otherThread.id, slug: host, title: otherThread.title, renamed: true,
+            createdAt: Date.now(), updatedAt: Date.now(), mode: 'normal', messages: [],
+            draft: otherThread.draft, appProfileId: otherThread.product, mentorSlugs: [],
+          }));
+        }
         localStorage.setItem(
           'sauce.settings.v1',
           JSON.stringify({
@@ -148,9 +157,33 @@ async function session(browser, viewport, options = {}) {
       speakers,
       model: options.model || 'deepseek-flash',
       multiple: options.multiple ? trailers[1] : undefined,
+      otherThread: options.lateStream ? otherThread : undefined,
       rejectPreferredMic: options.rejectPreferredMic || false,
     },
   );
+  if (options.lateStream) {
+    // Playwright fulfills a route all at once. Split this fixture response inside the browser
+    // so the real reader renders a first chunk before navigation and receives the rest later.
+    await context.addInitScript(() => {
+      const original = window.fetch.bind(window);
+      window.fetch = async (...args) => {
+        const response = await original(...args);
+        if (!response.headers.has('x-qa-late-stream')) return response;
+        const tail = new Uint8Array(await response.arrayBuffer());
+        let cancelled = false;
+        const stream = new ReadableStream({
+          start(controller) {
+            controller.enqueue(new TextEncoder().encode(JSON.stringify({ type: 'delta', text: 'First product reply is streaming. ' }) + '\n'));
+            window.qaReleaseTail = () => {
+              if (!cancelled) { controller.enqueue(tail); controller.close(); }
+            };
+          },
+          cancel() { cancelled = true; },
+        });
+        return new Response(stream, { headers: response.headers });
+      };
+    });
+  }
   await context.route('**/*', async (route) => {
     const request = route.request(),
       url = new URL(request.url());
@@ -185,6 +218,7 @@ async function session(browser, viewport, options = {}) {
       }
       return route
         .fulfill({
+          headers: options.lateStream === body.slug ? { 'x-qa-late-stream': '1' } : {},
           contentType: 'application/x-ndjson',
           body:
             [
@@ -361,6 +395,33 @@ for (const spec of specs)
       await s.page.getByText('Scenario reply 1 from ' + rahul + '.', { exact: true }).waitFor();
       assertEditedProductTurn(s.calls, rahul, prompt);
     });
+    scenario('switching chats during a partial reply isolates transcripts, teams and product drafts', async (s) => {
+      const prompt = 'Jesse, what should users do first in product A?';
+      await s.composer.fill(prompt);
+      await s.composer.press('Enter');
+      await s.page.getByText('First product reply is streaming.', { exact: true }).waitFor();
+      async function openThread(title, threadId) {
+        if (spec.viewport.width < 1024) await s.page.getByRole('button', { name: 'Open chat history' }).click();
+        await s.page.getByRole('button', { name: new RegExp('^' + title) }).click();
+        await s.page.waitForURL(url => url.searchParams.get('chat') === threadId);
+      }
+      await openThread(otherThread.title, otherThread.id);
+      const secondProduct = s.page.getByRole('button', { name: 'Product Second product', exact: true });
+      await secondProduct.waitFor();
+      assert.equal(await s.composer.inputValue(), otherThread.draft);
+      await s.page.evaluate(() => window.qaReleaseTail());
+      await s.page.reload();
+      await secondProduct.waitFor();
+      await s.page.getByRole('button', { name: 'Team 1 mentor', exact: true }).waitFor();
+      assert.equal(await s.composer.inputValue(), otherThread.draft);
+      assert.equal(await s.page.locator('[data-chat-message]').count(), 0);
+      await openThread('Scenario QA', id);
+      await s.page.getByRole('button', { name: 'Product Scenario product', exact: true }).waitFor();
+      assert.equal(await s.page.locator('[data-chat-message]').filter({ hasText: prompt }).count(), 1);
+      assert.equal(await s.page.locator('[data-chat-message]').filter({ hasText: 'First product reply is streaming.' }).count(), 1);
+      assert.equal(await s.composer.inputValue(), '');
+      assertEditedProductTurn(s.calls, host, prompt);
+    }, { lateStream: host });
     scenario(
       'quoted tags, third-person mentions, French direct address and excluded teammates',
       async (s) => {
