@@ -311,11 +311,15 @@ export function Workspace({
                 {apps.error && <p className="ws-error" role="alert">{apps.error}</p>}
                 {!product && <div className="ws-first-product"><h2>Add your product.</h2><p>Keep your mentor advice, experiments and results together.</p><button className="ws-primary" onClick={addProduct}>Add a product</button></div>}
                 {drafting && product && <div className="ws-drafting">
-                  <p className="ws-eyebrow">Experiments</p>
-                  <h2>{records.length ? "Draft a new" : "Draft your first"} <em>test.</em></h2>
-                  <p>One change for {product.name}. One way to tell if it worked.</p>
-                  <ExperimentEditor key={product.id} productId={product.id} workspace onSaved={savedTest}/>
-                  {records.length>0 && <button className="ws-quiet" onClick={()=>setCreating(false)}>Cancel draft</button>}
+                  <div className="ws-draft-intro">
+                    <p className="ws-eyebrow">Experiments</p>
+                    <h2>{records.length ? "Draft a new" : "Draft your first"} <em>test.</em></h2>
+                    <p>Save the test here. Add the result when you have it.</p>
+                  </div>
+                  <div className="ws-draft-fields">
+                    <ExperimentEditor key={product.id} productId={product.id} workspace onSaved={savedTest}/>
+                    {records.length>0 && <button className="ws-quiet" onClick={()=>setCreating(false)}>Cancel draft</button>}
+                  </div>
                 </div>}
                 {product && !!records.length && <>
                   {!drafting && <div className="ws-review-heading"><div><p className="ws-eyebrow">Experiments</p><h2>{nextTest ? "Ready to review" : "Product activity"}</h2></div>

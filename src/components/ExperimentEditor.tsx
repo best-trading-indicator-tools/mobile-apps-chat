@@ -17,6 +17,15 @@ export function ExperimentEditor({ productId, initial, workspace, productPicker,
   const [baseline, setBaseline] = useState(''), [reviewOn, setReviewOn] = useState(''), [error, setError] = useState('');
   const [saving, setSaving] = useState(false);
   const recordId = useRef<string | null>(null);
+  const blankDraft = !change.trim() && !metric.trim();
+  const exampleApplied = change === example.change && metric === example.metric;
+
+  function useExample() {
+    setChange(example.change);
+    setMetric(example.metric);
+    changeInput.current?.focus();
+  }
+
   async function save() {
     if (saving || !productId || !change.trim()) return;
     setSaving(true); setError('');
@@ -40,10 +49,16 @@ export function ExperimentEditor({ productId, initial, workspace, productPicker,
   return <div className={workspace ? styles.workspace : styles.sheet}>
     <form className={styles.form} onSubmit={event => { event.preventDefault(); void save(); }}>
       {productPicker}
-      <label htmlFor={id+'-change'}>What will you change?</label>
-      <textarea id={id+'-change'} ref={changeInput} required maxLength={1200} rows={2} value={change} onChange={e=>setChange(e.target.value)} placeholder="e.g. Move the renewal price beside the trial button" />
+      {workspace ? <div className={styles.changeHeading}>
+        <label htmlFor={id+'-change'}>What will you change?</label>
+        {blankDraft && <button className={styles.useExample} type="button" onClick={useExample}>
+          Use paywall example <span aria-hidden="true">↙</span>
+        </button>}
+        <span className={styles.exampleStatus} role="status">{exampleApplied ? 'Example added' : ''}</span>
+      </div> : <label htmlFor={id+'-change'}>What will you change?</label>}
+      <textarea id={id+'-change'} ref={changeInput} required maxLength={1200} rows={2} value={change} onChange={e=>setChange(e.target.value)} placeholder={workspace ? "e.g. Let users try the app before signing up" : "e.g. Move the renewal price beside the trial button"} />
       <label htmlFor={id+'-metric'}>How will you measure it?</label>
-      <input id={id+'-metric'} maxLength={300} value={metric} onChange={e=>setMetric(e.target.value)} placeholder="e.g. Paid starts per paywall visitor" />
+      <input id={id+'-metric'} maxLength={300} value={metric} onChange={e=>setMetric(e.target.value)} placeholder={workspace ? "e.g. First sessions completed per new user" : "e.g. Paid starts per paywall visitor"} />
       <details className={styles.extra}><summary>Add a baseline or review date</summary>
         <label>Current baseline<input maxLength={300} value={baseline} onChange={e=>setBaseline(e.target.value)} /></label>
         <label>Review date<input type="date" value={reviewOn} onChange={e=>setReviewOn(e.target.value)} /></label>
@@ -54,11 +69,5 @@ export function ExperimentEditor({ productId, initial, workspace, productPicker,
         {workspace && <a href="/start">Ask a mentor ↗</a>}
       </div>
     </form>
-    {workspace && <aside className={styles.example} aria-label="Example test">
-      <small>EXAMPLE TEST</small><h3>Make the trial charge easier to see.</h3>
-      <div className={styles.sample} aria-hidden="true"><b>Start free trial</b><span>Then $59.99 per year</span></div>
-      <small>MEASURE</small><p>{example.metric}</p>
-      <button type="button" onClick={()=>{ setChange(example.change);setMetric(example.metric);changeInput.current?.focus(); }}>Use this example <span aria-hidden="true">→</span></button>
-    </aside>}
   </div>;
 }

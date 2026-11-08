@@ -1547,7 +1547,7 @@
 .ws-product-mast button svg{width:14px;height:14px}
 .ws-drafting,.ws-first-product{padding:30px 0 16px}.ws-drafting h2,.ws-review-heading h2,.ws-first-product h2{font-size:clamp(28px,3.6vw,44px);letter-spacing:-.05em;line-height:1.13;font-weight:650;margin:8px 0}
 .ws-drafting h2 em{color:#ff8756;font-family:var(--font-serif),Georgia,serif;font-weight:400;font-size:1.18em}
-.ws-drafting>p:not(.ws-eyebrow),.ws-first-product>p{color:var(--ws-muted);font-size:15px}.ws-first-product .ws-primary{margin-top:18px}
+.ws-draft-intro>p:not(.ws-eyebrow),.ws-first-product>p{color:var(--ws-muted);font-size:15px}.ws-first-product .ws-primary{margin-top:18px}
 .ws-saved-notice{padding:12px 0;color:#f8b393}.ws-review-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:25px 0 18px}
 .ws-next-test{background:#191a1d;border:1px solid #393a3e;border-left:3px solid #f07646;border-radius:12px;padding:clamp(16px,2.4vw,30px);overflow-wrap:anywhere}
 .ws-next-test>.ws-eyebrow{color:#ffa077}.ws-next-test h3{font-family:var(--font-serif),Georgia,serif;font-size:clamp(24px,3vw,39px);line-height:1.1;margin:13px 0 20px}
@@ -1556,3 +1556,18 @@
 .ws-activity-title{font-size:19px;margin:25px 0 14px}.ws-studio .ws-filters{padding:0}.ws-filter-empty{padding:16px 0;color:var(--ws-muted)}
 .ws-sync-panel{border-top:1px solid var(--ws-border);margin-top:26px;color:var(--ws-muted)}.ws-sync-panel summary{font-size:13px;cursor:pointer;min-height:55px}.ws-sync-panel summary svg{width:17px;height:17px}.ws-sync-panel>div{max-width:400px;padding:12px 0}.ws-sync-panel .ws-import-note{margin-top:10px}
 @media(max-width:720px){.ws-drafting{padding-top:18px}.ws-product-mast{gap:10px;padding-bottom:16px}.ws-product-mast button{font-size:12px}.ws-test-facts{grid-template-columns:1fr;gap:12px}.ws-next-test footer{flex-wrap:wrap}.ws-review-heading .ws-secondary{flex:none}.ws-studio .ws-record{padding-left:0;padding-right:0}}
+
+.ws-drafting {
+  display: grid;
+  gap: 16px;
+}
+.ws-draft-fields { min-width: 0; }
+@media (min-width: 1100px) {
+  .ws-drafting {
+    grid-template-columns: minmax(220px, 1fr) minmax(0, 1.6fr);
+    align-items: start;
+    gap: clamp(36px, 4vw, 72px);
+    padding-block: 36px 24px;
+  }
+  .ws-draft-intro { padding-top: 10px; }
+}
