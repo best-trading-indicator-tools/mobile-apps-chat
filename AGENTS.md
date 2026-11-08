@@ -15,6 +15,10 @@
 
 - Whenever Dave asks to add or update Sauce knowledge, follow `docs/sauce-knowledge-master-prompt.txt`. Label the source and its scope, compare its claims with existing shared, mentor and product-case evidence, and report the verdict with links. For any conflict, preserve both positions and suggest a specific next step. Keep the reusable local prompt at `~/.codex/prompts/sauce-knowledge-master-prompt.txt` aligned with the repository copy.
 
+## AI provider preference
+
+Use the saved DeepSeek connection by default for Sauce work whenever its model supports the task. Honor an explicitly requested provider or model. If a required capability is unavailable, use a configured model that supports it for that step, then switch back to DeepSeek.
+
 ## Live chat testing
 
 - For live GimmeTheSauce chat tests, follow `docs/sauce-testing-master-prompt.txt`. Retry failed turns after a provider 500 or connection interruption before judging the replies. Keep the local copy at `~/.codex/prompts/sauce-testing-master-prompt.txt` aligned.
