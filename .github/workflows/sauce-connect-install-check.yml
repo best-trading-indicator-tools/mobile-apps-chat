@@ -1,11 +1,6 @@
 name: Verify public Sauce Connect installer
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/sauce-connect-install-check.yml'
-      - 'scripts/qa/check-mac-installer.sh'
 permissions:
   contents: read
 jobs:

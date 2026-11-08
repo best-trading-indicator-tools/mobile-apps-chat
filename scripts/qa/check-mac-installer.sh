@@ -2,24 +2,22 @@
 set -euo pipefail
 base='https://gimmethesauce.com/api/connect/mac'
 work=$(mktemp -d)
-mount="$work/mount"
-trap 'if mount | grep -Fq " on $mount "; then hdiutil detach "$mount"; fi; rm -rf "$work"' EXIT
+trap 'rm -rf "$work"' EXIT
 meta=$(curl -fsSL --retry 2 "$base")
 if jq -e '.available == true' <<<"$meta" >/dev/null; then
-  curl -fsSL --retry 2 "$base?file=download" -o "$work/public.zip"
-  ditto -x -k "$work/public.zip" "$work/installed"
-  app="$work/installed/Sauce Connect.app"
+  file=download
   release=true
 else
   jq -e '.preview == true' <<<"$meta" >/dev/null
-  curl -fsSL --retry 2 "$base?file=preview" -o "$work/public.dmg"
-  shasum -a 256 "$work/public.dmg"
-  hdiutil attach -readonly -nobrowse -mountpoint "$mount" "$work/public.dmg"
-  app="$work/installed/Sauce Connect.app"
-  mkdir -p "$work/installed"
-  ditto "$mount/Sauce Connect.app" "$app"
+  file=preview
   release=false
 fi
+curl -fsSL --retry 2 "$base?file=$file" -o "$work/public.zip"
+if ! "$release"; then
+  echo "0475768b11b8837f68cb9c3fb9e4b678c4fa66173f1e73352459566f68a53ca0  $work/public.zip" | shasum -a 256 --check
+fi
+ditto -x -k "$work/public.zip" "$work/installed"
+app="$work/installed/Sauce Connect.app"
 codesign --verify --deep --strict --verbose=2 "$app"
 codesign -dv --verbose=4 "$app" 2>"$work/identity"
 grep -Fx 'TeamIdentifier=M7D53C4R5R' "$work/identity"

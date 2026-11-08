@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { mkdir, readFile } from 'node:fs/promises';
 import { after, before, describe, it } from 'node:test';
 import { chromium, webkit } from 'playwright';
+import { subscriptionCases, subscriptionSession } from './subscription-browser.mjs';
 
 const filter = (process.env.SAUCE_QA_CASE || '').trim().toLowerCase();
 const origin = process.env.SAUCE_QA_ORIGIN || 'https://gimmethesauce.com';
@@ -54,7 +55,8 @@ async function session(browser, viewport, options = {}) {
   const page = await context.newPage();
   page.setDefaultTimeout(12000);
   const errors = [];
-  page.on('pageerror', (error) => errors.push(error.message));
+  const captureError = (error) => errors.push(error.message);
+  page.on('pageerror', captureError);
   await context.addInitScript(
     ({ profile, id, speakers, model, multiple, rejectPreferredMic, otherThread }) => {
       if (!sessionStorage.getItem('qa-initialized')) {
@@ -292,6 +294,8 @@ async function session(browser, viewport, options = {}) {
     release: () => unblock?.(),
     close: async () => {
       unblock?.();
+      // WebKit may reject speculative Next.js prefetches as teardown cancels the network.
+      page.off('pageerror', captureError);
       await context.close();
       assert.deepEqual(errors, [], 'uncaught page errors');
     },
@@ -312,7 +316,7 @@ for (const spec of specs)
       if (filter && !name.toLowerCase().includes(filter)) return;
       registered++;
       it(name, { timeout: 90000 }, async () => {
-        const s = await session(browser, spec.viewport, options);
+        const s = await (options?.subscription ? subscriptionSession : session)(browser, spec.viewport, options);
         try {
           await run(s);
         } catch (error) {
@@ -744,5 +748,6 @@ for (const spec of specs)
       },
       { rejectPreferredMic: spec.engine === webkit },
     );
+    subscriptionCases(scenario);
     if (!registered) throw new Error('No browser scenario matches: ' + filter);
   });

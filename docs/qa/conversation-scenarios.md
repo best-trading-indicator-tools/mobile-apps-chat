@@ -35,3 +35,7 @@ Ask **“run the Sauce scenarios”**. The runner executes the cases, investigat
 ## Add a regression
 
 Record the starting state, prompt or action, expected speaker(s), expected media, and expected result after interruption or reload. Reproduce the defect on the old behavior. Add the smallest assertion that catches it and check the adjacent inverse case. Run the complete batch. A skipped or failed case stays open in the report.
+
+## ChatGPT subscription on a Mac
+
+See [cases 6–10 and their live test log](subscription-scenarios.md). The five cases run in numerical order on each browser. Use the workflow filter `subscription` to rerun all five or `subscription 8` to rerun just the interrupted Rahul reply.
