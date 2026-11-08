@@ -465,6 +465,43 @@ for (const spec of specs)
       assert.deepEqual(retry.screenshotUrls, screens);
       assert.deepEqual(s.fetched, [...screens, ...screens]);
     }, { lateStream: rahul, interruptStream: true });
+    scenario('a tracked experiment keeps one result and reopens the original mentor reply', async (s) => {
+      await s.send('What should I measure this week?', speakers);
+      const rows = s.page.locator('[data-chat-message]');
+      const answer = 'Scenario reply 2 from ' + rahul + '.';
+      await rows.nth(2).getByText(answer, { exact: true }).waitFor();
+      await s.page.getByRole('button', { name: 'Product Scenario product', exact: true }).click();
+      await s.page.getByRole('button', { name: 'Switch product: Scenario product' }).click();
+      await s.page.getByRole('button', { name: 'Second product', exact: true }).click();
+      await rows.nth(2).getByRole('button', { name: /Track this test/ }).click();
+      const dialog = s.page.getByRole('dialog', { name: 'Save this test' });
+      await dialog.getByRole('button', { name: /Scenario product/ }).waitFor();
+      const title = 'Interview ten returning users';
+      await dialog.getByLabel('What will you change?').fill(title);
+      await dialog.getByLabel('How will you measure it?').fill('Day 7 returners');
+      await dialog.getByRole('button', { name: 'Save test', exact: true }).click();
+      const saved = s.page.getByRole('dialog', { name: 'Test saved' });
+      await saved.getByRole('link', { name: /Open in Workspace/ }).click();
+      await s.page.waitForURL(url => url.pathname === '/workspace' && url.searchParams.get('product') === profile.id);
+      const activity = s.page.locator('#workspace-activity article');
+      await activity.getByRole('heading', { name: title, exact: true }).waitFor();
+      await s.page.getByRole('button', { name: 'Add result', exact: true }).click();
+      const result = s.page.getByRole('dialog', { name: 'Add a result' });
+      const outcome = 'Six of ten founders returned on day 7.';
+      await result.getByLabel('Observed outcome').fill(outcome);
+      await result.getByRole('button', { name: 'Confirm & save' }).click();
+      await s.page.getByRole('button', { name: 'Close product log' }).click();
+      await s.page.reload();
+      await activity.getByText(outcome, { exact: true }).waitFor();
+      assert.equal(await activity.count(), 1);
+      await activity.getByText('completed', { exact: true }).waitFor();
+      const source = activity.getByRole('link', { name: 'Open original reply' });
+      await source.click();
+      await s.page.waitForURL(url => url.pathname === '/chat/' + host && url.searchParams.get('chat') === id && url.searchParams.get('reply') === '2');
+      await rows.nth(2).getByText(answer, { exact: true }).waitFor();
+      await s.page.waitForFunction(() => document.activeElement?.getAttribute('data-chat-message') === '2');
+      assert.deepEqual(s.calls.map(c => c.speaker), speakers);
+    });
     scenario(
       'quoted tags, third-person mentions, French direct address and excluded teammates',
       async (s) => {
