@@ -1,0 +1,51 @@
+name: Verify and stage the signed Mac preview
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sauce-connect-preview.yml']
+permissions:
+  contents: read
+jobs:
+  signed-preview:
+    runs-on: macos-15
+    timeout-minutes: 12
+    env:
+      SHA256: afa78a16f5fbe0d93ad1bc263a5312e8c7af34ead74bfa5f1b92cdfce3916056
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+      - name: Verify the exact signed submission
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/724078194" > "$RUNNER_TEMP/preview.zip"
+          echo "$SHA256  $RUNNER_TEMP/preview.zip" | shasum -a 256 --check
+          ditto -x -k "$RUNNER_TEMP/preview.zip" "$RUNNER_TEMP/extracted"
+          app="$RUNNER_TEMP/extracted/Sauce Connect.app"
+          codesign --verify --deep --strict -R '=anchor apple generic and certificate leaf[subject.OU] = "M7D53C4R5R"' "$app"
+          codesign -dv --verbose=4 "$app" 2>&1 | grep -Fx 'Identifier=com.gimmethesauce.connect'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Stage the verified preview without changing the notarized release
+        env:
+          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+        run: |
+          node --input-type=module <<'JS'
+          import { readFile } from 'node:fs/promises';
+          import { createHash } from 'node:crypto';
+          import { get, put } from '@vercel/blob';
+          const path = 'sauce-connect/mac/preview/' + process.env.SHA256 + '.zip';
+          const options = {access:'private',useCache:false};
+          let blob = await get(path, options);
+          if (!blob) {
+            await put(path, await readFile(process.env.RUNNER_TEMP + '/preview.zip'), {access:'private', addRandomSuffix:false, allowOverwrite:false, contentType:'application/zip'});
+            blob = await get(path, options);
+          }
+          if (blob?.statusCode !== 200) throw Error('Preview object unavailable');
+          const hash = createHash('sha256');
+          for await (const chunk of blob.stream) hash.update(chunk);
+          if (hash.digest('hex') !== process.env.SHA256) throw Error('Stored preview digest mismatch');
+          JS
