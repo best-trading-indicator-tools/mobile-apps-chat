@@ -47,6 +47,21 @@ export async function subscriptionSession(browser, viewport, options) {
     await stopped; server = undefined;
   }
   await start();
+  // WebKit on Linux blocks mixed content before Playwright can route it.
+  // Use an HTTPS loopback URL in that browser only. The runner still calls the
+  // real HTTP server below, and no pairing data travels to the production site.
+  const secureLoopback = endpoint.replace('http:', 'https:');
+  if (browser.browserType().name() === 'webkit') {
+    await context.addInitScript(({ endpoint, secureLoopback }) => {
+      const browserFetch = window.fetch.bind(window);
+      window.fetch = (input, init) => {
+        if (typeof input === 'string' && input.startsWith(endpoint + '/')) {
+          return browserFetch(secureLoopback + input.slice(endpoint.length), init);
+        }
+        return browserFetch(input, init);
+      };
+    }, { endpoint, secureLoopback });
+  }
   if (options.product) {
     await context.addInitScript(({product,host,threadId}) => {
       const key = 'sauce.history.v1.' + host + '.' + threadId;
@@ -54,16 +69,16 @@ export async function subscriptionSession(browser, viewport, options) {
       localStorage.setItem('sauce.app.v1.' + product.id, JSON.stringify(product));
       localStorage.setItem(key, JSON.stringify({id:threadId,slug:host,title:'Subscription QA',renamed:true,
         createdAt:Date.now(),updatedAt:Date.now(),mode:'normal',messages:[],mentorSlugs:[],draft:'',appProfileId:product.id}));
-    }, {product,host,threadId});
+    }, {product,host:options.host || host,threadId});
   }
   await context.route('**/*',async route => {
     const req = route.request(), url = new URL(req.url()), path = url.pathname;
-    if (url.origin === endpoint) {
+    if (url.origin === endpoint || url.origin === secureLoopback) {
       // Relay the browser request to the real connector. This avoids CI-specific
       // private-network permission prompts while retaining HTTP, CORS and auth.
       try {
         const headers = await req.allHeaders();
-        const response = await fetch(url,{method:req.method(),headers:{origin,'content-type':'application/json',
+        const response = await fetch(endpoint + path,{method:req.method(),headers:{origin,'content-type':'application/json',
           ...(headers.authorization ? {authorization:headers.authorization}: {})},body:req.postData() ?? undefined});
         return await route.fulfill({status:response.status,headers:Object.fromEntries(response.headers),body:Buffer.from(await response.arrayBuffer())});
       } catch { return route.abort('connectionrefused').catch(()=>{}); }
@@ -93,6 +108,10 @@ export async function subscriptionSession(browser, viewport, options) {
   async function chat(slug=host) {
     await page.goto(origin+'/chat/'+slug+(options.product?'?chat='+threadId:''));
     await composer.waitFor();
+    if (!await page.evaluate(() => localStorage.getItem('sauce.welcome.v1') === 'done')) {
+      await button('Skip for now').click();
+    }
+    await page.waitForURL(url => !!url.searchParams.get('chat'));
   }
   async function pair() {
     await button('Pair this browser').click();
@@ -116,10 +135,12 @@ export async function subscriptionSession(browser, viewport, options) {
 export function subscriptionCases(scenario) {
   scenario('subscription 6 - clean Mac pairing, Jesse reply and reload with no key',async s=>{
     await s.page.goto(origin);
+    if (s.page.viewportSize().width >= 640) await s.button('Skip for now').click();
     const download=s.page.getByRole('link',{name:/Download Sauce Connect for Mac/});
     assert.equal(await download.getAttribute('href'),'/api/connect/mac?file=preview');
     assert.notEqual(await download.getAttribute('download'),null);
-    await s.openConnect(); await s.pair(); await s.chat();
+    await s.page.getByRole('link',{name:/Use Sauce in your AI/}).click();
+    await s.pair(); await s.chat();
     s.setAnswer('Ask what brought them back.');
     await s.send('Fourteen of forty returned. What should we ask?', 'Ask what brought them back.');
     const url=s.page.url(); await s.page.reload(); await s.composer.waitFor();
@@ -161,9 +182,14 @@ export function subscriptionCases(scenario) {
     await s.button('Try again').click();
     await s.page.getByText('Survey the users who repeated the workout.',{exact:true}).waitFor();
     assert.equal(s.prepared.length,2);
-    for (const body of s.prepared) { assert.equal(body.slug,rahul);assert.equal(body.messages.findLast(m=>m.role==='user').content,prompt); }
+    for (const body of s.prepared) {
+      assert.equal(body.slug,rahul);
+      const last = body.messages.findLast(m=>m.role==='user');
+      assert.equal(last.content,prompt + '\n[App discussed in this turn: ' + product.name + ']');
+      assert.equal(last.appContext.id,product.id);
+    }
     assert.equal(await s.page.locator('[data-chat-message]').count(),2);assert.equal(s.free.length,0);
-  },{subscription:true});
+  },{subscription:true,product:true,host:rahul});
 
   scenario('subscription 9 - closed app leaves revocation pending until the old grant is rejected',async s=>{
     await s.openConnect();await s.pair();const old=s.grant().token;
