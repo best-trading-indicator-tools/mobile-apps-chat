@@ -37,7 +37,7 @@ import { getChatHistory, useChatHistory } from "@/components/chat-history-store"
 import { HistoryIcon, PersonaSidebar } from "@/components/PersonaSidebar";
 import { personaConversations, type Conversation, type ConversationChanges, type HistoryMessage as Msg } from "@/lib/chat-history";
 import { generateChatTitle, type TitleConnection } from "@/components/generate-chat-title";
-import { splitReply, followupSuggestions } from "@/lib/chat-followups";
+import { splitReply, mentorFollowups } from "@/lib/chat-followups";
 import { APPLE_GUIDELINES_URL } from "@/lib/apple-policy-types";
 
 import { MentorPicker } from "@/components/MentorPicker";
@@ -543,15 +543,15 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
     abortRef.current?.abort();
   }
 
-  const lastAnswer = messages.findLast(message => message.role === "assistant" && message.content && !["error", "stopped"].includes(message.replyStatus || ""));
-  const suggestionPersona = roster.find(persona => persona.slug === lastAnswer?.personaSlug) || founder;
-  const suggestions = streaming || error ? [] : followupSuggestions(messages.filter(message => !["error", "stopped"].includes(message.replyStatus || "")), suggestionPersona.tags);
+  const lastQuestion = messages.findLast(message => message.role === "user")?.content || "";
+  const followupTeam = [founder, ...conversationMentors(lastQuestion, roster, founder.slug, mentorSlugs)];
+  const suggestions = streaming || error ? [] : mentorFollowups(messages, followupTeam);
 
   const designMentor = !streaming && !error && showProductDesignAction(messages, [founder.slug, ...guests.map(p => p.slug)])
     ? roster.find(p => p.slug === PRODUCT_DESIGN_MENTOR) : undefined;
   const composerSuggestions = video ? ["Review this video. What should I keep, change, or test first?"]
     : images.length ? ["Review these images. What should I keep, change, or test first?"]
-    : messages.length ? suggestions.map(question => suggestionPersona.slug === founder.slug ? question : `@${suggestionPersona.slug} ${question}`)
+    : messages.length ? suggestions.map(suggestion => suggestion.draft)
     : appProfile ? [`What should I test next for ${appProfile.name}?`, ...founder.starters] : founder.starters;
 
   return (
@@ -647,13 +647,18 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
 
             {suggestions.length > 0 && (
               <div aria-label="Suggested follow-up questions" className="mt-5 flex flex-wrap gap-2 pl-11">
-                {suggestions.map((q) => (
+                {suggestions.map(({ label, question, draft }) => (
                   <button
-                    key={q}
-                    onClick={() => send(suggestionPersona.slug === founder.slug ? q : `@${suggestionPersona.slug} ${q}`)}
+                    key={draft}
+                    type="button"
+                    disabled={listening || preparing || transcribing}
+                    onClick={() => {
+                      updateInput(draft, draft.length);
+                      inputRef.current?.focus();
+                    }}
                     className="rise rounded-full border border-line px-3.5 py-2 text-left text-[13px] text-muted transition hover:border-line-strong hover:text-text hover:bg-panel-strong bg-panel"
                   >
-                    {suggestionPersona.slug !== founder.slug && <span className="mr-1.5 text-sauce">@{suggestionPersona.name.split(" ")[0]}</span>}{withoutEmDashes(q)}
+                    {label && <span className="mr-1.5 text-sauce">@{label}</span>}{withoutEmDashes(question)}
                   </button>
                 ))}
               </div>

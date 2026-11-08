@@ -282,6 +282,30 @@ for (const spec of specs)
         await s.send('What would you test next?', speakers);
       },
     );
+    scenario('one editable follow-up per mentor, including after a targeted reply', async (s) => {
+      await s.send('What would help our onboarding?', speakers);
+      const choices = s.page.getByLabel('Suggested follow-up questions').getByRole('button');
+      assert.equal(await choices.count(), 3);
+      for (const [i, label] of ['Jesse', 'Rahul', 'Jake'].entries()) {
+        const chip = choices.nth(i);
+        assert.match(await chip.innerText(), new RegExp('^@' + label));
+        await chip.click();
+        assert.match(await s.composer.inputValue(), new RegExp('^@' + speakers[i] + ', '));
+        assert.ok(await s.composer.evaluate(el => el === document.activeElement));
+        assert.equal(s.calls.length, 3);
+      }
+      await choices.nth(1).click();
+      await s.composer.press('End');
+      await s.composer.pressSequentially(' Focus on day one.');
+      const edited = await s.composer.inputValue();
+      await mkdir('output/verified', { recursive: true });
+      await s.page.screenshot({ path: 'output/verified/' + spec.name.split(' ')[0] + '-followup-draft.png' });
+      assert.equal(s.calls.length, 3);
+      await s.composer.press('Enter');
+      await s.page.getByRole('button', { name: 'Stop', exact: true }).waitFor({ state: 'hidden' });
+      assert.deepEqual(s.calls.slice(3).map(c => [c.speaker, c.prompt]), [[rahul, edited]]);
+      assert.equal(await choices.count(), 3);
+    });
     scenario(
       'quoted tags, third-person mentions, French direct address and excluded teammates',
       async (s) => {
@@ -464,6 +488,21 @@ for (const spec of specs)
         assert.ok(s.calls.every((c) => c.delivery === 'voice' && c.images === 0));
         assert.ok(s.calls[1].frames > 0);
         assert.equal(s.calls[2].olderPixels, 0);
+        if (spec.viewport.width < 1024) await history.click();
+        const choices = call.getByLabel('Follow-up questions').getByRole('button');
+        await choices.first().waitFor();
+        assert.equal(await choices.count(), 3);
+        await choices.getByText('@Jesse', { exact: true }).click();
+        assert.ok(await input.isVisible());
+        assert.ok(await input.evaluate(el => el === document.activeElement));
+        assert.match(await input.inputValue(), /^@jesse-venticinque, /);
+        await input.press('End');
+        await input.pressSequentially(' Focus on day one.');
+        assert.equal(s.calls.length, 3);
+        const edited = await input.inputValue();
+        await input.press('Enter');
+        await readReply(4, host);
+        assert.deepEqual(s.calls.slice(3).map(c => [c.speaker, c.prompt]), [[host, edited]]);
         if (spec.engine === webkit) {
           await mkdir('output/verified', { recursive: true });
           await call.screenshot({ path: 'output/verified/mobile-call.png' });

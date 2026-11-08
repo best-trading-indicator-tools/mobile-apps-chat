@@ -1,4 +1,5 @@
 "use client";
+import { flushSync } from 'react-dom';
 import { ChatSyncControl } from './CloudChats';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Founder } from '@/lib/founders';
@@ -27,7 +28,7 @@ import { FISH_VOICE_INFO } from '@/lib/voice-info';
 import { asrCost, fishSpeechCost, sumCosts, costLabel, type CallReplyCost } from '@/lib/voice-cost';
 import { mentorVoiceFor } from '@/lib/prepared-voices';
 import type { CallRecipient } from '@/lib/call-routing';
-import { followupSuggestions, splitReply } from '@/lib/chat-followups';
+import { mentorFollowups, splitReply } from '@/lib/chat-followups';
 import { CallWorkspaceDialog, type CallWorkspaceTab } from './CallWorkspaceDialog';
 import { CallAttachmentDialog } from './CallAttachmentDialog';
 import { videoTime } from '@/lib/video-types';
@@ -52,6 +53,7 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
   const asrClock = useRef({ start: 0, elapsed: 0 });
   const [timing, setTiming] = useState<CallTiming>();
   const [error, setError] = useState(''), [level, setLevel] = useState(0), [seconds, setSeconds] = useState(0), [bytes, setBytes] = useState(0);
+  const inputRef = useRef<HTMLInputElement>(null);
   const [text, setText] = useState(''), [messages, setMessages] = useState(history);
   const [workspace, setWorkspace] = useState<CallWorkspaceTab | 'attachments' | null>(null);
   const [attachmentNotice, setAttachmentNotice] = useState('');
@@ -159,12 +161,12 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
   const featuredSlug = speakingSlug || (!draft && latest?.role === 'assistant' ? latest.personaSlug : focusedSlug);
   const featured = roster.find(person => person.slug === featuredSlug) || founder;
   const time = `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
-  const last = messages.at(-1);
-  const suggestions = connected && state === 'listening' && last?.role === 'assistant' && last.replyStatus === 'complete'
-    ? followupSuggestions(messages, (roster.find(p => p.slug === last.personaSlug) || founder).tags) : [];
-  const nextQuestion = (question: string) => {
-    setError(''); setMobileHistory(false);
-    void session.current?.send(question);
+  const suggestions = connected && state === 'listening' ? mentorFollowups(messages, people) : [];
+  const draftQuestion = (question: string) => {
+    // Reveal the mobile composer before focusing it, within the tap that opens the keyboard.
+    flushSync(() => { setMobileHistory(false); setText(question); });
+    inputRef.current?.focus();
+    inputRef.current?.setSelectionRange(question.length, question.length);
   };
   const designMentor = people.length <= MAX_GUEST_MENTORS && showProductDesignAction(messages, people.map(p => p.slug), true)
     ? roster.find(p => p.slug === PRODUCT_DESIGN_MENTOR) : undefined;
@@ -251,7 +253,7 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
           </div>
           {connected && <form className="mx-auto mt-5 flex max-w-[440px] items-center gap-2 rounded-2xl border border-[#29292e] bg-[#111113] p-1.5" onSubmit={event => { event.preventDefault(); if (text.trim()) { setError(''); void session.current?.send(text); setText(''); } }}>
             <button type="button" aria-label="Attach pictures or video to call" title="Attach pictures or video" onClick={() => openWorkspace('attachments')} className="grid h-11 w-11 shrink-0 cursor-pointer place-items-center rounded-xl text-zinc-300 hover:bg-[#222225]"><CallIcon name="attach" size={19} /></button>
-            <input aria-label="Type during call" value={text} maxLength={12000} onChange={event => setText(event.target.value)} placeholder="Or type a message…" className="min-w-0 flex-1 bg-[#111113] py-2 text-[13px] text-[#e4e4e7] outline-none placeholder:text-[#85858f]" />
+            <input ref={inputRef} aria-label="Type during call" value={text} maxLength={12000} onChange={event => setText(event.target.value)} placeholder="Or type a message…" className="min-w-0 flex-1 bg-[#111113] py-2 text-[13px] text-[#e4e4e7] outline-none placeholder:text-[#85858f]" />
             <button aria-label="Send" disabled={!text.trim()} className="chat-primary-action grid h-8 w-8 shrink-0 place-items-center rounded-xl"><CallIcon name="send" size={17} /></button>
           </form>}
           <p className="mx-auto mt-4 max-w-lg text-center text-[10px] leading-relaxed text-[#85858f]">{active ? 'Pause for a reply · Headphones recommended · Closing this tab ends the call' : 'Your microphone stays off until you start.'}</p>
@@ -295,8 +297,8 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
             {connected && (message.replyStatus === 'stopped' || message.replyStatus === 'error') && <button type="button" disabled={state !== 'listening'} onClick={() => { setError(''); void session.current?.retry(i); }}
               className="mt-2 text-xs text-muted underline disabled:opacity-40">Retry this mentor</button>}
             {i === messages.length - 1 && designInvitation && <div className="mt-3">{designInvitation}</div>}
-            {i === messages.length - 1 && suggestions.length > 0 && <div aria-label="Follow-up questions" className="mt-3 grid gap-2">{suggestions.map(q =>
-              <button type="button" key={q} onClick={() => nextQuestion(q)} className="rounded-lg border border-line bg-panel px-3 py-2 text-left text-xs text-muted hover:text-text">{q}</button>)}</div>}
+            {i === messages.length - 1 && suggestions.length > 0 && <div aria-label="Follow-up questions" className="mt-3 grid gap-2">{suggestions.map(({ label, question, draft }) =>
+              <button type="button" key={draft} onClick={() => draftQuestion(draft)} className="rounded-lg border border-line bg-panel px-3 py-2 text-left text-xs text-muted hover:text-text">{label && <span className="mr-1.5 text-sauce">@{label}</span>}{question}</button>)}</div>}
           </div>) : <p className="text-[13px] leading-relaxed text-[#85858f]">Start with what’s on your mind. Your conversation will appear here.</p>}</div>
         </aside>}
     </div>

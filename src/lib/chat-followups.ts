@@ -1,4 +1,8 @@
-type FollowupMessage = { role: "user" | "assistant"; content: string };
+import type { Founder } from "./founders";
+import type { HistoryMessage } from "./chat-history";
+
+type FollowupMessage = Pick<HistoryMessage, "role" | "content" | "personaSlug" | "replyStatus">;
+type FollowupMentor = Pick<Founder, "slug" | "name" | "tags">;
 const OPEN = "<followups>";
 
 function questionKey(text: string) {
@@ -87,20 +91,47 @@ export function followupSuggestions(messages: FollowupMessage[], expertise: stri
   if (last?.role !== "assistant") return [];
   const reply = splitReply(last.content);
   if (!reply.text.trim()) return [];
-  const users = messages.filter(m => m.role === "user");
-  const latestQuestion = users.at(-1)?.content || "";
-  const seen = new Set(users.map(m => questionKey(m.content)));
+  return questionsForReply(messages, reply, expertise, askedQuestions(messages), 3);
+}
+
+function askedQuestions(messages: FollowupMessage[]) {
+  return new Set(messages.filter(m => m.role === "user").map(m =>
+    questionKey(m.content.replace(/^@[\w-]+[, :]\s*/i, ""))));
+}
+
+function questionsForReply(messages: FollowupMessage[], reply: ReturnType<typeof splitReply>, expertise: string[], seen: Set<string>, limit: number) {
+  const latestQuestion = messages.findLast(m => m.role === "user")?.content || "";
   const topics = TOPICS.map(topic => ({ ...topic, score:
     (topic.match.test(latestQuestion) ? 4 : 0) + (topic.match.test(reply.text) ? 2 : 0) + (topic.match.test(expertise.join(" ")) ? 1 : 0),
   })).filter(topic => topic.score > 0 && (!topic.context || topic.context.test(`${latestQuestion} ${reply.text} ${expertise.join(" ")}`))).sort((a, b) => b.score - a.score);
   const suggestions: string[] = [];
-  for (const question of [...reply.followups, ...topics.flatMap(topic => topic.questions), ...GENERAL]) {
+  for (const question of [...reply.followups, ...topics.flatMap(topic => topic.questions), ...(reply.text ? GENERAL : GENERAL.slice(1))]) {
     const key = questionKey(question);
     if (seen.has(key)) continue;
     seen.add(key); suggestions.push(question);
-    if (suggestions.length === 3) break;
+    if (suggestions.length === limit) break;
   }
   return suggestions;
+}
+
+// The first participant is the host, including in older chats whose replies have no slug.
+export function mentorFollowups(messages: FollowupMessage[], people: FollowupMentor[]) {
+  const turn = messages.slice(messages.findLastIndex(m => m.role === "user") + 1);
+  const answers = turn.filter(m => m.role === "assistant" && (!m.replyStatus || m.replyStatus === "complete") && splitReply(m.content).text.trim());
+  if (!answers.length || !people.length) return [];
+  const group = people.length > 1;
+  const seen = askedQuestions(messages);
+  return people.flatMap(mentor => {
+    const answer = answers.findLast(m => (m.personaSlug || people[0].slug) === mentor.slug);
+    const reply = splitReply(answer?.content || "");
+    const first = mentor.name.split(" ")[0];
+    const label = people.some(p => p.slug !== mentor.slug && p.name.split(" ")[0] === first) ? mentor.name : first;
+    return questionsForReply(messages, reply, mentor.tags, seen, group ? 1 : 3).map(question => ({
+      label: group ? label : "",
+      question,
+      draft: group ? `@${mentor.slug}, ${question}` : question,
+    }));
+  });
 }
 
 export const FOLLOWUP_INSTRUCTIONS = `UI response format: After EVERY answer, including the second and all later turns, append exactly one hidden suggestion block: <followups>question one||question two||question three</followups>.

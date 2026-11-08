@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { splitReply, followupSuggestions, FOLLOWUP_INSTRUCTIONS } from '../src/lib/chat-followups';
+import { splitReply, followupSuggestions, mentorFollowups, FOLLOWUP_INSTRUCTIONS } from '../src/lib/chat-followups';
+import { callRespondents, chatRespondents } from '../src/lib/call-routing';
 import { modePrompt } from '../src/lib/prompt';
 import { MODES } from '../src/lib/modes';
 import { titleContext } from '../src/lib/chat-titles';
@@ -74,4 +75,54 @@ test('all personas and modes reinforce followups after the main knowledge instru
  for(const expert of [true,false]) for(const mode of MODES) assert.ok(modePrompt(mode,expert).endsWith(FOLLOWUP_INSTRUCTIONS));
  const context=titleContext([{role:'user',content:'Find good creators'},{role:'assistant',content:'Run a paid trial. <FOLLOWUPS >What should I test?</FOLLOWUPS>'}]);
  assert.equal(context[1].content,'Run a paid trial.');
+});
+
+const team = [
+  { slug: 'jesse-venticinque', name: 'Jesse Venticinque', tags: ['Creators'] },
+  { slug: 'rahul-vohra', name: 'Rahul Vohra', tags: ['Activation'] },
+  { slug: 'jake-mor', name: 'Jake Mor', tags: ['Pricing'] },
+];
+
+test('group follow-ups use each speaker’s own reply and address only that mentor in text and calls', () => {
+  const messages: HistoryMessage[] = [{ role: 'user', content: 'What should I change?' }];
+  const questions = ['Which creator should I approach?', 'How would I measure activation?', 'How could I test the price?'];
+  for (const i of [2, 0, 1]) {
+    messages.push({ role: 'assistant', personaSlug: i ? team[i].slug : undefined, content: `Answer. <followups>${questions[i]}||What else matters?</followups>` });
+  }
+  const suggestions = mentorFollowups(savedMessages(messages), team);
+  assert.deepEqual(suggestions.map(s => s.question), questions);
+  assert.deepEqual(suggestions.map(s => s.label), ['Jesse', 'Rahul', 'Jake']);
+  suggestions.forEach(({ draft }, i) => {
+    assert.deepEqual(chatRespondents(draft, team), [team[i].slug]);
+    assert.deepEqual(callRespondents(draft, team, team[0].slug, 'team'), [team[i].slug]);
+  });
+  const solo = mentorFollowups(messages, [team[1]]);
+  assert.equal(solo.length, 3);
+  assert.ok(solo.every(s => !s.label && s.draft === s.question));
+});
+
+test('targeted follow-ups keep the team available without reusing stale, asked or incomplete questions', () => {
+  const messages: HistoryMessage[] = [
+    { role: 'user', content: 'An earlier topic' },
+    { role: 'assistant', personaSlug: team[0].slug, content: 'Earlier. <followups>What about that earlier topic?</followups>' },
+    { role: 'user', content: '@rahul-vohra, What evidence would justify changing it?' },
+    { role: 'assistant', personaSlug: team[1].slug, content: 'Paywall. <followups>What evidence would justify changing it?||Which cohort is least activated?</followups>' },
+    { role: 'assistant', personaSlug: team[2].slug, replyStatus: 'stopped', content: 'Partial. <followups>Should I use this partial reply?</followups>' },
+  ];
+  const suggestions = mentorFollowups(messages, team);
+  assert.equal(suggestions.length, 3);
+  assert.equal(suggestions[1].question, 'Which cohort is least activated?');
+  assert.ok(suggestions.every(s => !/earlier topic|partial reply|would justify changing it/i.test(s.question)));
+  assert.equal(new Set(suggestions.map(s => s.question)).size, 3);
+  assert.deepEqual(mentorFollowups([...messages, { role: 'user', content: 'A new question' }], team), []);
+});
+
+test('expanded teams get a unique question for every participant even with identical legacy replies', () => {
+  const people = Array.from({length: 8}, (_, i) => ({slug: 'mentor-' + i, name: 'Alex ' + i, tags: ['activation']}));
+  const messages: HistoryMessage[] = [{role: 'user', content: 'Review our onboarding'}, ...people.map(person => ({
+    role: 'assistant' as const, personaSlug: person.slug, content: 'Look at the next step.',
+  }))];
+  const suggestions = mentorFollowups(messages, people);
+  assert.equal(new Set(suggestions.map(s => s.question)).size, 8);
+  assert.deepEqual(suggestions.map(s => s.label), people.map(p => p.name));
 });
