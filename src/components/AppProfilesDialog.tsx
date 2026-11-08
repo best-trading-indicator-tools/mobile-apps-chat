@@ -226,7 +226,10 @@ export function AppProfilesDialog() {
       {!!draft.listings.length && <label className="flex items-start gap-2 text-sm text-muted"><input type="checkbox" className="mt-1 accent-orange-500" checked={draft.includeScreenshots} onChange={e => update({ includeScreenshots: e.target.checked })} /><span>Include selected screenshots with vision-capable models<span className="mt-1 block text-xs text-dim">All selected screenshots are included in store order and compressed to fit. Store images are ASO assets, not a recording of the onboarding.</span></span></label>}
         </div>
       </details>}
-      {editing && <button disabled={busy} className="product-profile-remove" onClick={() => { try { getAppProfiles().remove(draft.id); setRemoved(draft); setDraft(null); } catch (e) { setError((e as Error).message); } }}>Remove this product</button>}
+      {editing && <button type="button" disabled={busy} className="product-profile-remove" onClick={() => { try { getAppProfiles().remove(draft.id); setRemoved(draft); setDraft(null); } catch (e) { setError((e as Error).message); } }}>
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M3 6h18m-13 0V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M5 6l1 14a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1l1-14M10 10v7m4-7v7" /></svg>
+        Remove this product
+      </button>}
       </>}
     </div>}
     {removed && <p role="status" className="mt-4 text-sm text-muted">Removed {removed.name}. <button className="text-sauce underline" onClick={() => { try { getAppProfiles().save(removed); setRemoved(null); } catch (e) { setError((e as Error).message); } }}>Undo</button></p>}

@@ -94,8 +94,24 @@
 .product-profile-privacy { margin-top: 6px; }
 .product-profile-privacy > summary { justify-content: flex-start; min-height: 32px; font-size: 11px; }
 .product-profile-privacy p { color: var(--brief-muted); font-size: 12px; line-height: 1.65; }
-.product-profile-remove { justify-self: start; color: var(--brief-muted); font-size: 12px; }
-.product-profile-remove:hover { color: #ffafa2; }
+.product-profile-remove {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid #a45d65;
+  border-radius: 9px;
+  background: #321c21;
+  color: #ffb9bd;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.product-profile-remove:hover:not(:disabled) { border-color: #dc858b; background: #44232a; }
+.product-profile-remove:active:not(:disabled) { background: #542a33; }
+.product-profile-remove:disabled { opacity: .5; cursor: not-allowed; }
 .product-profile-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-shrink: 0; padding: 15px 34px; border-top: 1px solid var(--brief-line); background: #191916; }
 .product-profile-footer > p { color: var(--brief-muted); font-size: 12px; }
 .product-profile-actions { display: flex; gap: 10px; align-items: center; }
