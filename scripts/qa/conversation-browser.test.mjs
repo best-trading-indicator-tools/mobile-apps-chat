@@ -112,9 +112,12 @@ async function session(browser, viewport, options = {}) {
         },
       };
       // A synthetic stream is sufficient for typed questions in the active call. No OS recording device is opened.
-      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+      window.qaMicrophoneRequests = [];
+      // WebKit may recreate a MediaDevices wrapper between initialization and the Start click.
+      Object.defineProperty(MediaDevices.prototype, 'getUserMedia', {
         configurable: true,
         value: async (constraints) => {
+          window.qaMicrophoneRequests.push(constraints.audio === true ? 'basic' : 'preferred');
           if (rejectPreferredMic && constraints.audio !== true)
             throw new DOMException('Invalid constraint', 'OverconstrainedError');
           return new MediaStream();
@@ -424,7 +427,15 @@ for (const spec of specs)
         ]);
         if (await next.isVisible()) await next.click();
         await call.getByRole('button', { name: 'Start Local call' }).click();
-        await call.getByRole('button', { name: 'Mute microphone', exact: true }).click();
+        const mute = call.getByRole('button', { name: 'Mute microphone', exact: true });
+        try {
+          await mute.click();
+        } catch (cause) {
+          const attempts = await s.page.evaluate(() => window.qaMicrophoneRequests);
+          throw new Error('Call startup failed after ' + JSON.stringify(attempts) + ': ' + await call.innerText(), { cause });
+        }
+        assert.deepEqual(await s.page.evaluate(() => window.qaMicrophoneRequests),
+          spec.engine === webkit ? ['preferred', 'basic'] : ['preferred']);
         await call.getByRole('button', { name: 'Whole team', exact: true }).click();
         const input = call.getByRole('textbox', { name: 'Type during call' });
         await input.fill('jesse thanks man');
