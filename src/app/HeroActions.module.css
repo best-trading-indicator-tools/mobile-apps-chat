@@ -55,8 +55,10 @@
   .roast { font-size: 24px; }
   .demo { font-size: 14px; }
 }
-@media (max-width: 374px) {
-  .duration { display: none; }
+@media (max-width: 430px) {
+  .row { flex-direction: column; align-items: center; gap: 8px; }
+  .roast { flex: none; align-self: stretch; }
+  .demo { padding-inline: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .roast, .demo { transition: none; }
