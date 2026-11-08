@@ -26,13 +26,13 @@ const TITLES = [
   "What should we roast?",
   "Bring your product into the chat.",
   "Pick one recommendation to test.",
-  "Review your results in Workspace.",
+  "Find your saved work.",
 ];
 const DESCRIPTIONS = [
   "Start with one question. You can add a screenshot in the chat.",
   "Add a product for your mentors to reference, or attach a screen when you send a message.",
-  "Use Track this test beneath a reply. You can review the draft before saving.",
-  "Return to a saved test, record the result, and ask your mentors what to try next.",
+  "Saving a test records one change you plan to try and how you’ll measure it. Add the result after you run the test.",
+  "Workspace is where you keep each product’s working drafts, tests, and results.",
 ];
 const WELCOME_PATHS = new Set([
   "/",
@@ -407,10 +407,14 @@ export function WelcomeTour() {
                 <span aria-hidden="true">/</span>
                 <strong>Workspace</strong>
               </div>
-              <h3>Open your saved tests</h3>
+              <h3>Save and reopen a mentor reply</h3>
               <p>
-                Start on this device. Sign in with Google or email when you want
-                your products and tests available across devices.
+                Under a mentor reply, choose <strong>Save as draft</strong>,
+                select your product, edit the text, and click <strong>Save draft</strong>.
+              </p>
+              <p>
+                In <strong>Workspace</strong>, select the same product, expand{" "}
+                <strong>Working drafts</strong>, and click the draft title to reopen it.
               </p>
               <button
                 type="button"
@@ -420,6 +424,8 @@ export function WelcomeTour() {
                 Open workspace <span aria-hidden="true">↗</span>
               </button>
               <small>
+                Sign in with Google or email to sync products and their saved work.
+                {" "}
                 You choose which existing products to import after signing in.
                 Chats stay on this device until you choose to sync or share them.
               </small>
