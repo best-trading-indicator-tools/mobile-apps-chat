@@ -35,6 +35,13 @@ const specs = [
   { name: 'mobile WebKit', engine: webkit, viewport: { width: 390, height: 844 } },
 ];
 
+function assertEditedProductTurn(calls, speaker, edited) {
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].speaker, speaker);
+  assert.equal(calls[0].product, profile.id);
+  assert.equal(calls[0].prompt, edited + '\n[App discussed in this turn: ' + profile.name + ']');
+}
+
 async function session(browser, viewport, options = {}) {
   const context = await browser.newContext({ viewport, serviceWorkers: 'block' });
   const calls = [],
@@ -303,7 +310,7 @@ for (const spec of specs)
       assert.equal(s.calls.length, 3);
       await s.composer.press('Enter');
       await s.page.getByRole('button', { name: 'Stop', exact: true }).waitFor({ state: 'hidden' });
-      assert.deepEqual(s.calls.slice(3).map(c => [c.speaker, c.prompt]), [[rahul, edited]]);
+      assertEditedProductTurn(s.calls.slice(3), rahul, edited);
       assert.equal(await choices.count(), 3);
     });
     scenario(
@@ -502,7 +509,7 @@ for (const spec of specs)
         const edited = await input.inputValue();
         await input.press('Enter');
         await readReply(4, host);
-        assert.deepEqual(s.calls.slice(3).map(c => [c.speaker, c.prompt]), [[host, edited]]);
+        assertEditedProductTurn(s.calls.slice(3), host, edited);
         if (spec.engine === webkit) {
           await mkdir('output/verified', { recursive: true });
           await call.screenshot({ path: 'output/verified/mobile-call.png' });
