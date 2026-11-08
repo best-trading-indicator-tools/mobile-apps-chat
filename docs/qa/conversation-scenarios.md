@@ -13,7 +13,7 @@ Ask **“run the Sauce scenarios”**. The runner executes the cases, investigat
 | Failure and retry | A synthetic 503, interrupted stream and Stop exercise queue behavior. Retry after a later message and a reload uses the original speaker, product snapshot and selected media. Saved history retains URLs but contains no image pixels or provider keys. |
 | Voice | An active call tests Whole team, a named question, a preview-only attachment and a subsequent plain turn. The offline call suite also exercises interruptions, mute, speech ordering, idle time, transcription, reconnect and closed calls. |
 | Account and provider boundaries | Other offline suites cover private sharing, cross-tab writes, offline storage, account switches, search failure, quota fallback, unsupported input and credential handling. |
-| Combinations | The generated speaker/media check varies host, two-speaker order, and four independent attachment choices. It asserts both text and voice routing for each combination. |
+| Combinations | The generated speaker/media check varies host, two-speaker order, and four independent attachment choices. It asserts both text and voice routing for each combination. A second suite runs 24 reproducible eight-turn histories with mixed product switches, failures, reloads and retries. Each failure reports its seed and turn. |
 
 ## How it runs
 

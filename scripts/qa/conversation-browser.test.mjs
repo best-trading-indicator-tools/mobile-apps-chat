@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { mkdir, readFile } from 'node:fs/promises';
 import { after, before, describe, it } from 'node:test';
 import { chromium, webkit } from 'playwright';
 
@@ -51,6 +51,16 @@ async function session(browser, viewport, options = {}) {
         if (multiple)
           profile.listings[0].previews.push({ label: 'Second', url: multiple, mediaUrl: multiple });
         localStorage.setItem('sauce.app.v1.' + profile.id, JSON.stringify(profile));
+        localStorage.setItem(
+          'sauce.app.v1.qa-second',
+          JSON.stringify({
+            ...profile,
+            id: 'qa-second',
+            name: 'Second product',
+            selectedScreenshots: [],
+            listings: [],
+          }),
+        );
         localStorage.setItem('sauce.app-default.v1', profile.id);
         localStorage.setItem(
           'sauce.history.v1.' + host + '.' + id,
@@ -238,6 +248,14 @@ for (const spec of specs)
         const s = await session(browser, spec.viewport, options);
         try {
           await run(s);
+        } catch (error) {
+          await mkdir('output/browser-failures', { recursive: true });
+          const file = (spec.name + '-' + name)
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, '-')
+            .slice(0, 140);
+          await s.page.screenshot({ path: 'output/browser-failures/' + file + '.png' }).catch(() => {});
+          throw error;
         } finally {
           await s.close();
         }
@@ -301,7 +319,12 @@ for (const spec of specs)
         s.fail(rahul);
         await s.send('Rahul, use my screenshots.', [rahul]);
         await s.page.getByRole('button', { name: 'Try again', exact: true }).waitFor();
-        await s.send('Jesse, what should we do next?', [host]);
+        await s.page.getByRole('button', { name: 'Product Scenario product', exact: true }).click();
+        await s.page.getByRole('button', { name: 'Switch product: Scenario product' }).click();
+        await s.page.getByRole('button', { name: 'Second product', exact: true }).click();
+        await s.page.getByRole('button', { name: 'Product Second product', exact: true }).click();
+        const [otherProduct] = await s.send('Jesse, what should we do next?', [host]);
+        assert.equal(otherProduct.product, 'qa-second');
         await s.page.reload();
         await s.page.getByRole('button', { name: 'Try again', exact: true }).click();
         await s.page.getByRole('button', { name: 'Try again', exact: true }).waitFor({ state: 'hidden' });
@@ -314,6 +337,7 @@ for (const spec of specs)
           ],
         );
         assert.deepEqual(s.fetched, [...screens, ...screens]);
+        assert.equal(s.calls.at(-1).product, profile.id);
       },
     );
     scenario(
