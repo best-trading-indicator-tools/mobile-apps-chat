@@ -929,3 +929,25 @@ test('interrupting a web lookup cannot attach stale sources or start a mentor re
     assert.equal(history.length, 1); assert.equal(history[0].webLookup, undefined);
   } finally { session.stop(); globalThis.fetch = original; env.restore(); }
 });
+
+test('a rejected microphone constraint falls back to basic audio, while denied permission stops immediately', async () => {
+  for (const name of ['OverconstrainedError', 'NotAllowedError']) {
+    const env = environment(), configs: MediaStreamConstraints[] = [], errors: string[] = [], states: CallState[] = [];
+    const standard = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+    navigator.mediaDevices.getUserMedia = async (config = {}) => {
+      configs.push(config);
+      if (config.audio !== true || name === 'NotAllowedError') throw new DOMException('Invalid constraint', name);
+      return standard(config);
+    };
+    const call = groupCall({ onError: value => errors.push(value), onState: state => states.push(state) });
+    try {
+      await call.start();
+      if (name === 'OverconstrainedError') {
+        assert.equal(configs.length,2); assert.deepEqual(configs[1],{audio:true});
+        assert.equal(states.at(-1),'listening'); assert.deepEqual(errors,[]);
+      } else {
+        assert.equal(configs.length,1); assert.equal(states.at(-1),'ended'); assert.match(errors[0],/denied/);
+      }
+    } finally {call.stop(); env.restore();}
+  }
+});

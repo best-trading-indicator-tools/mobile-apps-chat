@@ -11,25 +11,35 @@ concurrency:
   group: conversation-scenarios-production
   cancel-in-progress: false
 jobs:
-  verify:
+  offline:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-24.04
-    container: mcr.microsoft.com/playwright:v1.60.0-noble
-    timeout-minutes: 20
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with:
-          ref: main
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: '24'
           cache: npm
-      - run: npm ci && npm ci --prefix scripts/qa
+      - run: npm ci
         env:
           ONNXRUNTIME_NODE_INSTALL: skip
       - run: npm run founders
       - name: Run the full offline suites
         run: npm run scenarios:check
+  browsers:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-24.04
+    container: mcr.microsoft.com/playwright:v1.60.0-noble
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: scripts/qa/package-lock.json
+      - run: npm ci --prefix scripts/qa
       - name: Exercise the production frontend in isolated browsers
         run: |
           mkdir -p output
@@ -42,3 +52,4 @@ jobs:
           path: |
             output/conversation-browser.xml
             output/browser-failures/*.png
+            output/verified/*.png

@@ -45,7 +45,7 @@ async function session(browser, viewport, options = {}) {
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
   await context.addInitScript(
-    ({ profile, id, speakers, model, multiple }) => {
+    ({ profile, id, speakers, model, multiple, rejectPreferredMic }) => {
       if (!sessionStorage.getItem('qa-initialized')) {
         const [host, ...guests] = speakers;
         if (multiple)
@@ -111,20 +111,24 @@ async function session(browser, viewport, options = {}) {
           }),
         },
       };
-      navigator.mediaDevices.getUserMedia = async () =>
-        new AudioContext().createMediaStreamDestination().stream;
-      const Worker = window.Worker;
-      window.Worker = class extends Worker {
+      // A synthetic stream is sufficient for typed questions in the active call. No OS recording device is opened.
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        configurable: true,
+        value: async (constraints) => {
+          if (rejectPreferredMic && constraints.audio !== true)
+            throw new DOMException('Invalid constraint', 'OverconstrainedError');
+          return new MediaStream();
+        },
+      });
+      const NativeWorker = window.Worker;
+      window.Worker = class {
         constructor(url, options) {
-          if (!String(url).includes('call-speech-worker')) return new Worker(url, options);
-          super(
-            URL.createObjectURL(
-              new Blob(['onmessage = e => postMessage({type:"ready",id:e.data.id});'], {
-                type: 'text/javascript',
-              }),
-            ),
-          );
+          if (!String(url).includes('call-speech-worker')) return new NativeWorker(url, options);
         }
+        postMessage(message) {
+          queueMicrotask(() => this.onmessage?.({ data: { type: 'ready', id: message.id } }));
+        }
+        terminate() {}
       };
     },
     {
@@ -133,6 +137,7 @@ async function session(browser, viewport, options = {}) {
       speakers,
       model: options.model || 'deepseek-flash',
       multiple: options.multiple ? trailers[1] : undefined,
+      rejectPreferredMic: options.rejectPreferredMic || false,
     },
   );
   await context.route('**/*', async (route) => {
@@ -192,7 +197,7 @@ async function session(browser, viewport, options = {}) {
     if (path === '/api/voice/speak')
       return route.fulfill({ body: Buffer.alloc(2400), contentType: 'application/octet-stream' });
     // Exercise the unavailable-estimate path during call setup.
-    if (path === '/api/chat/estimate') return route.fulfill({json:{}});
+    if (path === '/api/chat/estimate') return route.fulfill({ json: {} });
     if (path === '/api/chat/title') return route.fulfill({ json: { title: 'Scenario QA' } });
     if (path.startsWith('/api/') || !['GET', 'HEAD'].includes(request.method()))
       return route.fulfill({ json: {} });
@@ -329,7 +334,7 @@ for (const spec of specs)
         assert.equal(otherProduct.product, 'qa-second');
         await s.page.reload();
         await s.page.getByRole('button', { name: 'Try again', exact: true }).click();
-        await s.page.getByText('Scenario reply 3 from '+rahul+'.', {exact:true}).waitFor();
+        await s.page.getByText('Scenario reply 3 from ' + rahul + '.', { exact: true }).waitFor();
         assert.deepEqual(
           s.calls.map((c) => [c.speaker, c.images]),
           [
@@ -450,7 +455,12 @@ for (const spec of specs)
         assert.ok(s.calls.every((c) => c.delivery === 'voice' && c.images === 0));
         assert.ok(s.calls[1].frames > 0);
         assert.equal(s.calls[2].olderPixels, 0);
+        if (spec.engine === webkit) {
+          await mkdir('output/verified', { recursive: true });
+          await call.screenshot({ path: 'output/verified/mobile-call.png' });
+        }
         await call.getByRole('button', { name: 'End call and close' }).click();
       },
+      { rejectPreferredMic: spec.engine === webkit },
     );
   });

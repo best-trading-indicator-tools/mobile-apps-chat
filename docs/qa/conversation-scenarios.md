@@ -1,6 +1,6 @@
 # Sauce conversation scenarios
 
-Ask **“run the Sauce scenarios”**. The runner executes the cases, investigates failures and reruns the affected checks after a fix. The GitHub Actions workflow **Sauce conversation scenarios** runs the batch on demand and after a successful site publication. Each run records individual results and a downloadable JUnit browser report.
+Ask **“run the Sauce scenarios”**. The runner executes the cases, investigates failures and reruns the affected checks after a fix. The GitHub Actions workflow **Sauce conversation scenarios** runs the batch on demand and after the standard **Publish reviewed blog edition** workflow successfully publishes the site. Each run records individual results and a downloadable JUnit browser report.
 
 ## What the batch exercises
 
@@ -11,7 +11,7 @@ Ask **“run the Sauce scenarios”**. The runner executes the cases, investigat
 | Store media | A plain question sends the written product profile. Screenshots only, preview only and both have distinct outgoing payloads. Quoted commands, hypothetical questions and refusals leave the media off. A composer choice applies to one turn. |
 | Preparation and recovery | A missing or ambiguous preview, text-only model, cancel or failed import preserves the draft. A selection change before retry resolves the original turn’s recorded assets. Manual uploads and prior store attachments are counted separately. |
 | Failure and retry | A synthetic 503, interrupted stream and Stop exercise queue behavior. Retry after a later message and a reload uses the original speaker, product snapshot and selected media. Saved history retains URLs but contains no image pixels or provider keys. |
-| Voice | An active call tests Whole team, a named question, a preview-only attachment and a subsequent plain turn. The offline call suite also exercises interruptions, mute, speech ordering, idle time, transcription, reconnect and closed calls. |
+| Voice | An active call tests Whole team, a named question, a preview-only attachment and a subsequent plain turn. The offline call suite also exercises interruptions, mute, speech ordering, idle time, transcription, reconnect and closed calls. Mobile WebKit also exercises a rejected preferred microphone constraint and a fallback to basic audio capture. A permission denial stops the call without a second request. |
 | Account and provider boundaries | Other offline suites cover private sharing, cross-tab writes, offline storage, account switches, search failure, quota fallback, unsupported input and credential handling. |
 | Combinations | The generated speaker/media check varies host, two-speaker order, and four independent attachment choices. It asserts both text and voice routing for each combination. A second suite runs 24 reproducible eight-turn histories with mixed product switches, failures, reloads and retries. Each failure reports its seed and turn. |
 

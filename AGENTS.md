@@ -22,6 +22,7 @@ Use the saved DeepSeek connection by default for Sauce work whenever its model s
 ## Live chat testing
 
 - For live GimmeTheSauce chat tests, follow `docs/sauce-testing-master-prompt.txt`. Retry failed turns after a provider 500 or connection interruption before judging the replies. Keep the local copy at `~/.codex/prompts/sauce-testing-master-prompt.txt` aligned.
+- When David asks to run the Sauce scenarios, run the saved **Sauce conversation scenarios** workflow on main and follow both jobs to completion. Reproduce failures, fix them, rerun the full batch, and report the run link and any remaining gaps. Use `docs/qa/conversation-scenarios.md` for the scope and real-provider checks.
 
 ## Knowledge publication
 

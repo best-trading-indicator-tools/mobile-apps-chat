@@ -208,7 +208,10 @@ export class MentorCall {
     try {
       if (!navigator.mediaDevices?.getUserMedia) throw new Error('Calls need microphone support and HTTPS. Try a current desktop browser.');
       if (!fast) this.transcriber = new LocalCallTranscriber(text => { if (this.status === 'connecting') this.state('connecting', text); });
-      const microphone = navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true } }).then(stream => {
+      const microphone = navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true } }).catch(error => {
+        if (this.ended || error?.name !== 'OverconstrainedError') throw error;
+        return navigator.mediaDevices.getUserMedia({ audio: true });
+      }).then(stream => {
         if (this.ended) { stream.getTracks().forEach(t => t.stop()); throw new Error('Call ended.'); }
         this.stream = stream;
         stream.getAudioTracks().forEach(track => track.addEventListener('ended', () => { if (!this.ended) { this.options.onError('The microphone disconnected. Start another call to reconnect.'); this.stop(); } }));
