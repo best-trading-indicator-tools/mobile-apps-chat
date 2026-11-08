@@ -10,6 +10,7 @@ import { activeConnection, openSettings, useSettings, writeSettings } from './se
 import { FishVoiceSetup } from './FishVoiceSetup';
 import { captionChars, MentorCall, type CallState, type CallTiming, type SpokenReply } from '@/lib/voice-call';
 import { trapDialogFocus } from './dialog-focus';
+import { ShareChat } from './ShareChat';
 import { MentorReplyActions } from './MentorReplyActions';
 import { VideoPlayer } from './VideoPlayer';
 import { WebLookupSources } from './WebLookup';
@@ -32,8 +33,8 @@ import { videoTime } from '@/lib/video-types';
 import './voice-call.css';
 
 const labels: Record<CallState, string> = { connecting: 'Preparing the call', listening: 'Listening to you', hearing: 'You’re speaking', transcribing: 'Transcribing on your device', thinking: 'Preparing a reply', synthesizing: 'Waiting for Fish Audio', speaking: 'Speaking', ended: 'Call ended' };
-export function VoiceCallDialog({ founder, roster, participants, mode, history, appProfile, onAppChange, onPeopleChange, onModeChange, onMessages, onClose }: {
-  founder: Founder; roster: Founder[]; participants?: Founder[]; mode: ModeId; history: HistoryMessage[]; appProfile?: AppProfile;
+export function VoiceCallDialog({ threadId, founder, roster, participants, mode, history, appProfile, onAppChange, onPeopleChange, onModeChange, onMessages, onClose }: {
+  threadId: string; founder: Founder; roster: Founder[]; participants?: Founder[]; mode: ModeId; history: HistoryMessage[]; appProfile?: AppProfile;
   onAppChange: (id: string | null) => void; onPeopleChange: (people: Founder[]) => void; onModeChange: (mode: ModeId) => void;
   onMessages: (messages: HistoryMessage[]) => void; onClose: () => void;
 }) {
@@ -270,7 +271,7 @@ export function VoiceCallDialog({ founder, roster, participants, mode, history, 
         <FishVoiceSetup founder={founder} participants={people} history={messages} mode={mode} appProfile={appProfile} onStart={start} onCancel={close} />
       </aside>
         : captions && <aside className={`mb-5 min-h-0 flex-col rounded-2xl border border-[#29292e] bg-[#111113] lg:mr-5 lg:flex lg:w-[320px] lg:flex-none ${mobileHistory ? 'mx-4 flex flex-1 lg:ml-0' : 'hidden'}`} aria-label="Call transcript">
-          <div className="flex items-center justify-between border-b border-[#242428] px-5 py-5"><div><h3 className="text-[13px] font-medium">Transcript</h3><p className="mt-1 text-[11px] text-[#85858f]">Saved to this chat</p></div><span className="text-[#85858f]"><CallIcon name="captions" size={17} /></span></div>
+          <div className="flex items-center justify-between border-b border-[#242428] px-5 py-5"><div><h3 className="text-[13px] font-medium">Transcript</h3><p className="mt-1 text-[11px] text-[#85858f]">Saved to this chat</p></div><ShareChat threadId={threadId} host={founder.slug} messages={messages} /></div>
           <div ref={scroll} className="min-h-0 flex-1 space-y-7 overflow-y-auto p-5">{messages.length ? messages.map((message, i) => <div key={i}>
             <p className="mb-2 text-[11px] font-medium text-[#85858f]">{speaker(message)}{message.replyStatus === 'stopped' ? ' · interrupted' : message.replyStatus === 'error' ? ' · incomplete' : ''}{message.role === 'assistant' && message.callVisual && <CallVisualSource visual={message.callVisual} />}</p>
             {message.images?.length ? <div className="mb-2 flex gap-2 overflow-x-auto">{message.images.map(image => <ImageZoom key={image.id} src={image.dataUrl} download={image.name} label={image.name} className="shrink-0">

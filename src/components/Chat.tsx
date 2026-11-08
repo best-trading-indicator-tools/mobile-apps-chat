@@ -56,6 +56,7 @@ import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-s
 import { prepareAppContext } from "@/lib/app-profile-media";
 import type { AppContext } from "@/lib/app-profile";
 import "./ChatOptions.css";
+import { ShareChat } from './ShareChat';
 import { MentorReplyActions } from './MentorReplyActions';
 import { searchConnection, webMode } from '@/lib/web-lookup';
 import { WebLookupStatus, WebLookupSources } from './WebLookup';
@@ -555,7 +556,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
           setReferral(null);
         }} />}
       {/* Conversation */}
-      {callOpen && <VoiceCallDialog founder={founder} roster={roster} participants={guests} mode={mode} history={messages} appProfile={appProfile} onAppChange={setAppProfileId} onModeChange={setMode} onPeopleChange={people => {
+      {callOpen && <VoiceCallDialog threadId={thread.id} founder={founder} roster={roster} participants={guests} mode={mode} history={messages} appProfile={appProfile} onAppChange={setAppProfileId} onModeChange={setMode} onPeopleChange={people => {
         setMentorSlugs(people.filter(person => person.slug !== founder.slug).map(person => person.slug));
         setInput(current => guests.filter(person => !people.some(p => p.slug === person.slug)).reduce((text, person) => removeMention(text, person), current));
         setMentionDismissed(true);
@@ -573,6 +574,7 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
             <p className="truncate text-[15px] font-semibold leading-tight">{founder.name}</p>
             <p className="truncate text-xs text-dim" title={personaSubtitle(founder)}>{thread.title}</p>
           </div>
+          <ShareChat key={thread.id} threadId={thread.id} host={founder.slug} messages={messages} />
           <button onClick={onNew} aria-label="Start a new conversation" title="New chat" className="chat-primary-action rounded-lg p-2"><HistoryIcon name="plus" /></button>
           <button disabled={streaming || preparing || transcribing || listening} onClick={() => setCallOpen(true)} aria-label={`Call ${founder.name}`} title={`Voice call with ${founder.name}’s AI mentor`} className="flex items-center gap-2 rounded-full border border-[#3f3f46] bg-[#242428] px-3 py-2 text-sm text-[#f4f4f5] hover:bg-[#323238] disabled:opacity-40"><CallIcon size={17} /><span className="hidden sm:inline">Call</span></button>
           <SettingsButton compact />
