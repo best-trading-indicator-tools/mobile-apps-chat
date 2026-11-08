@@ -10,7 +10,7 @@ export function WhySauce() {
     .filter(persona => persona !== undefined);
   return (
     <section id="why-sauce" aria-labelledby="why-sauce-title" className={`relative z-10 mx-auto max-w-6xl scroll-mt-8 px-4 pb-24 sm:px-6 ${styles.section}`}>
-      <div id="faq" className="scroll-mt-8 border-t border-line pt-12 sm:pt-16">
+      <div className="border-t border-line pt-12 sm:pt-16">
         <div className={styles.sectionHeading}>
           <div>
             <p className={styles.eyebrow}>The ingredients make the difference</p>
