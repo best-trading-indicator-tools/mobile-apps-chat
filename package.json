@@ -30,6 +30,7 @@
     "dev:voice": "vercel dev",
     "visuals:build": "node scripts/build-visual-library.mjs",
     "visuals:check": "node scripts/build-visual-library.mjs --check",
+    "blog:queue": "node scripts/build-blog.mjs && node scripts/check-blog-queue.mjs",
     "blog:links": "node scripts/build-blog.mjs && node scripts/build-search-sitemap.mjs && node scripts/audit-blog-links.mjs"
   },
   "dependencies": {

@@ -2,6 +2,7 @@
 title: "Should you offer $10 monthly or $60 annually?"
 summary: "The annual offer collects six times as much at the first payment, but it does not automatically earn more. In this worked example, monthly contributes $59.28 per starting payer versus $39 annually; changing monthly renewal loss reverses the result."
 date: '2026-11-07'
+updated: '2026-11-08'
 audience: App and SaaS makers
 topic: Subscription offer economics
 section: subscriptions
@@ -64,3 +65,5 @@ The calculator can split new customers between up to four offers, then let their
 Before changing a live offer, write down the decision: more first-purchase conversion, earlier cash or more contribution per eligible visitor over a stated horizon. Track which eligible users saw the offers, who paid, what they chose and what happened as their cohorts matured. Hold the measurement definition steady; price changes can also change the audience and behavior.
 
 Keep future obligations visible. Within-horizon cash contribution excludes service after the comparison ends, particularly when a weekly charge falls near the boundary. For ongoing retention, compare a longer horizon. For an acquisition-funding question, [inspect the campaign’s cash payback](/tools/ads-to-payback). The most attractive first receipt is only one part of a sustainable offer.
+
+If the chosen price applies only to new buyers, run two billing checks before launch. Verify the first checkout at the new amount and the next renewal for a subscriber you promised the old amount. [Rehearse both Stripe price paths](/blog/stripe-new-price-existing-subscribers) before relying on the projected mix.

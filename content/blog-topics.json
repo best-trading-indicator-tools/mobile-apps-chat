@@ -19,8 +19,8 @@
   },
   {
     "slug": "app-review",
-    "title": "Prepare for App Review",
-    "summary": "Check that reviewers can reach the advertised feature and that your store assets show what the submitted app actually does.",
-    "introduction": "Begin with the review message and the exact build and assets submitted. An inaccessible feature calls for a reproducible review path; a screenshot issue calls for an audit of the relevant device and language set. Choose the guide that matches the evidence before changing the app or its marketing."
+    "title": "Test and release mobile apps",
+    "summary": "Check store-specific testing requirements, rehearse the review path and decide whether an update is ready to reach more users.",
+    "introduction": "Start with the store, the build and the decision you need to make. For a first release, check the testing requirement and rehearse the task a reviewer must complete. For an update, trace failures to the installed version before widening distribution."
   }
 ]

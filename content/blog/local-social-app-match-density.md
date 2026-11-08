@@ -52,3 +52,5 @@ If nobody compatible was available, ask the club organizer to invite willing Sat
 With the two slot counts and an anonymized missed request in hand, [plan the next local launch test with Nikita Bier’s AI mentor](/chat/nikita-bier). Specify what the organizer did for each assisted match so the discussion can account for that labor.
 
 Repeat the test across comparable sessions. Track how many distinct people serve as partners and whether participants return when their next playing opportunity arrives. Six matches supplied by one volunteer carry a different expansion risk from six supplied by six regulars. Once your first club can keep its promise across sessions, try one comparable slot at a second club and keep its ledger separate. You will learn whether the second location can form matches of its own.
+
+For a club that sends invitations by email, [trace a delivery through to a joined account](/blog/saas-invitation-delivered-not-joined) before deciding that invited players lacked interest. The worked example uses SaaS workspaces; the same gap between a server accepting mail and a person taking action applies here.

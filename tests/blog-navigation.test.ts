@@ -20,7 +20,8 @@ test('Paris release boundaries keep queued articles, mentor guides and thin topi
   assert.equal(isReleasedBlogLink('/blog/unknown', after), false);
   assert.deepEqual(mentorFieldNotes(before, 'jesse-venticinque'), []);
   assert.equal(mentorFieldNotes(after, 'jesse-venticinque').length, 1);
-  assert.equal(articleTopics(readPublishedArticles('2026-11-08')).some(topic => topic.slug === 'app-review'), false);
+  assert.equal(isReleasedBlogLink('/blog/topics/app-review', readPublishedArticles('2026-11-07')), false);
+  assert.equal(isReleasedBlogLink('/blog/topics/app-review', readPublishedArticles('2026-11-08')), true);
 });
 
 test('website and integrations expose the same released mentor guide URLs', () => {

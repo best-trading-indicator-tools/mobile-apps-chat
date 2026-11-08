@@ -48,3 +48,5 @@ Also distinguish screenshots from **creative assets** for product-page headers a
 Before resubmitting, use App Store Connect's preview to inspect the relevant device, orientation and language. Check scaled variants too: Apple's asset-management guide notes that deleting an image also removes it from display sizes using that scaled version. Record the exact replacements so your review response can name what changed. [Manage App Store assets](https://developer.apple.com/help/app-store-connect/manage-app-information/manage-your-app-store-assets)
 
 After the review issue is resolved, test acquisition changes separately. If downloads move, [check the traffic mix before crediting the new screenshots](/blog/app-store-conversion-traffic-mix). Passing a screenshot check and improving conversion are different outcomes.
+
+After the set passes review, you can test which eligible screenshot should come first. [Interpret the lift and confidence reported for a screenshot treatment](/blog/app-store-screenshot-test-relative-lift) before replacing the original. Passing the asset check and improving download conversion are different outcomes.

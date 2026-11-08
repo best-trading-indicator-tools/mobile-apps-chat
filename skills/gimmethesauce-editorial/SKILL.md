@@ -9,6 +9,8 @@ Read the current repository's `AGENTS.md` and `docs/blog-editorial.md` before wo
 
 The private repository is `best-trading-indicator-tools/mobile-apps-chat`. An existing checkout is `/Users/dave/Documents/ChatGPT/character AI but for mobile app makers/work/integration-privacy-2026-11-01`. Inspect current `origin/main`, the publication calendar, git history, active workflows and deployment before writing. Use a clean checkout in a path without spaces for builds. Never expose private repository URLs, user examples, analytics, credentials or chat content in an article. Keep the separate founder research budget untouched.
 
+Publish exactly two original, reviewed articles every Paris calendar day, including weekends. Check today and the next four dates with `npm run blog:queue`; fill each incomplete date to two, earliest first. A revision does not fill a slot. Verify both live posts and report any missing slot. Preserve all source, visual, embargo and deployment checks for each article.
+
 Choose a specific buyer question and answer it early. Check published and queued subjects to avoid duplicates. Match the format to the decision and verify primary sources, examples, arithmetic and caveats. Use reply-target lists as leads only; a drafted promotional reply is not evidence of a funnel's cause. Follow the documented original cover and review requirements for new posts.
 
 For each new or revised article, perform all five internal-linking checks:
