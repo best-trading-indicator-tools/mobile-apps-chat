@@ -372,6 +372,11 @@ for (const spec of specs)
       const jakeChoice = choices.getByRole('button', { name: /^@Jake / });
       await jakeChoice.click();
       const confirm = s.page.getByRole('group', { name: 'Replace edited draft' });
+      if (spec.engine === webkit) {
+        await confirm.scrollIntoViewIfNeeded();
+        await mkdir('output/verified', { recursive: true });
+        await s.page.screenshot({ path: 'output/verified/mobile-edited-draft.png' });
+      }
       await confirm.getByRole('button', { name: 'Keep my draft' }).click();
       assert.equal(await s.composer.inputValue(), edited);
       await s.page.reload();
@@ -496,6 +501,11 @@ for (const spec of specs)
       assert.equal(await activity.count(), 1);
       await activity.getByText('completed', { exact: true }).waitFor();
       const source = activity.getByRole('link', { name: 'Open original reply' });
+      if (spec.engine === chromium) {
+        await source.waitFor();
+        await mkdir('output/verified', { recursive: true });
+        await activity.screenshot({ path: 'output/verified/tracked-result.png' });
+      }
       await source.click();
       await s.page.waitForURL(url => url.pathname === '/chat/' + host && url.searchParams.get('chat') === id && url.searchParams.get('reply') === '2');
       await rows.nth(2).getByText(answer, { exact: true }).waitFor();
@@ -708,7 +718,21 @@ for (const spec of specs)
           await mkdir('output/verified', { recursive: true });
           await call.screenshot({ path: 'output/verified/mobile-call.png' });
         }
+        if (spec.viewport.width < 1024) await history.click();
+        const tracks = call.getByRole('complementary', { name: 'Call transcript' }).getByRole('button', { name: /Track this test/ });
+        assert.equal(await tracks.count(), 4);
+        await tracks.nth(1).click();
+        const saveCallTest = s.page.getByRole('dialog', { name: 'Save this test' });
+        await saveCallTest.getByRole('button', { name: 'Save test', exact: true }).click();
+        const savedCallTest = s.page.getByRole('dialog', { name: 'Test saved' });
+        const workspaceUrl = await savedCallTest.getByRole('link', { name: /Open in Workspace/ }).getAttribute('href');
+        await savedCallTest.getByRole('button', { name: 'Close test' }).click();
         await call.getByRole('button', { name: 'End call and close' }).click();
+        await s.page.goto(new URL(workspaceUrl, origin).href);
+        await s.page.getByRole('link', { name: 'Open original reply' }).click();
+        await s.page.waitForURL(url => url.searchParams.get('chat') === id && url.searchParams.get('reply') === '3');
+        await s.page.locator('[data-chat-message="3"]').getByText('Scenario reply 2 from ' + rahul + '.', { exact: true }).waitFor();
+        await s.page.waitForFunction(() => document.activeElement?.getAttribute('data-chat-message') === '3');
       },
       { rejectPreferredMic: spec.engine === webkit },
     );

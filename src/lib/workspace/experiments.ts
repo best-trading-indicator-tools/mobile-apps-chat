@@ -1,4 +1,17 @@
-import { type AppMemory } from "../app-memory";
+import type { AppMemory, ReplyOrigin } from "../app-memory";
+import type { Conversation } from "../chat-history";
+import { splitReply } from "../chat-followups";
+
+export function originalReplyHref(record: AppMemory, chats: Conversation[]) {
+  const origin = record.replyOrigin;
+  if (!origin || !record.sourceReply) return;
+  const chat = chats.find(c => c.slug === origin.hostSlug && c.id === origin.chatId && !c.deletedAt);
+  const message = chat?.messages[origin.messageIndex];
+  if (message?.role !== 'assistant' || (message.personaSlug || origin.hostSlug) !== record.mentorSlug
+    || splitReply(message.content).text.slice(0, 4000).trim() !== record.sourceReply.trim()) return;
+  return `/chat/${origin.hostSlug}?chat=${encodeURIComponent(origin.chatId)}&reply=${origin.messageIndex}`;
+}
+
 export function experimentReviewDraft(name: string, record: AppMemory) {
   const fields = [
     `Test: ${record.title}`,
@@ -20,6 +33,7 @@ export function experimentReviewDraft(name: string, record: AppMemory) {
 export function recommendationDraft(
   text: string,
   mentorSlug: string,
+  replyOrigin?: ReplyOrigin,
 ): Partial<AppMemory> {
   const lines = text.replace(/[#*_`]/g, "").split(/\r?\n/).map(line => line.trim());
   const actionLabel = /^(?:next (?:step|move)|(?:suggested |recommended )?(?:test|experiment|action)|what to change)\s*:\s*/i;
@@ -36,5 +50,6 @@ export function recommendationDraft(
     detail: change.slice(0, 1200),
     sourceReply: text.slice(0, 4000),
     mentorSlug,
+    ...(replyOrigin ? { replyOrigin } : {}),
   };
 }

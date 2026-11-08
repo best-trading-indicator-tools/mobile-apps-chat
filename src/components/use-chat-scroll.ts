@@ -3,7 +3,7 @@
 import { useCallback, useLayoutEffect, useRef, useState, type KeyboardEvent, type UIEvent, type WheelEvent, type TouchEvent } from 'react';
 
 /** Hold new rounds at their first answer, until the reader chooses where to scroll. */
-export function useChatScroll(messages: readonly unknown[], error: string | null, streaming: boolean) {
+export function useChatScroll(messages: readonly unknown[], error: string | null, streaming: boolean, linkedReply: string | null = null) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
   const replySpaceRef = useRef<HTMLDivElement>(null);
@@ -62,6 +62,14 @@ export function useChatScroll(messages: readonly unknown[], error: string | null
   }, []);
 
   useLayoutEffect(position, [position, messages, error, streaming]);
+  useLayoutEffect(() => {
+    if (linkedReply === null || !/^(0|[1-9]\d*)$/.test(linkedReply)) return;
+    const target = contentRef.current?.querySelector<HTMLElement>(`[data-chat-message="${linkedReply}"][data-chat-role="assistant"]`);
+    if (!target) return;
+    beginReply(Number(linkedReply));
+    position();
+    target.focus({ preventScroll: true });
+  }, [linkedReply, beginReply, position]);
   useLayoutEffect(() => {
     const observer = new ResizeObserver(position);
     if (scrollRef.current) observer.observe(scrollRef.current);

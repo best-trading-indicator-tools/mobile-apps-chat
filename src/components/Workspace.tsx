@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { workspaceFetch } from "@/lib/workspace/client";
@@ -17,8 +17,8 @@ import { AppProfileLibrary } from "@/lib/app-profile-library";
 import type { AppProfile } from "@/lib/app-profile";
 import type { AppMemory } from "@/lib/app-memory";
 import { openAppMemory } from "./AppMemoryDialog";
-import { getChatHistory } from "./chat-history-store";
-import { experimentReviewDraft } from "@/lib/workspace/experiments";
+import { getChatHistory, useChatHistory } from "./chat-history-store";
+import { experimentReviewDraft, originalReplyHref } from "@/lib/workspace/experiments";
 import { WorkspaceConnections } from "./WorkspaceConnections";
 import { ExperimentEditor } from "./ExperimentEditor";
 import { SauceLogo } from "./SauceLogo";
@@ -35,6 +35,8 @@ export function Workspace({
     apps = useAppProfiles(),
     params = useSearchParams(),
     router = useRouter();
+  const slugs = useMemo(() => mentors.map(m => m.slug), [mentors]);
+  const chatHistory = useChatHistory(slugs);
   const [productId, setProductId] = useState(params.get("product") || ""),
     [recordId, setRecordId] = useState(params.get("test") || ""),
     [error, setError] = useState(""),
@@ -353,8 +355,9 @@ export function Workspace({
                       .sort((a, b) =>
                         b.confirmedAt.localeCompare(a.confirmedAt),
                       )
-                      .map((record) => (
-                        <article
+                      .map((record) => {
+                        const sourceHref = originalReplyHref(record, chatHistory.conversations);
+                        return <article
                           className={`ws-record ${selected?.id === record.id ? "is-selected" : ""}`}
                           key={record.id}
                         >
@@ -392,6 +395,7 @@ export function Workspace({
                             </div>
                           )}
                           <div className="ws-actions">
+                            {sourceHref && <Link className="ws-quiet" href={sourceHref}>Open original reply</Link>}
                             <button
                               className="ws-secondary"
                               onClick={() =>
@@ -424,6 +428,7 @@ export function Workspace({
                           </div>
                           {selected?.id === record.id && (
                             <div className="ws-record-details">
+                              {record.replyOrigin && chatHistory.ready && !sourceHref && <p className="ws-small">The original reply is unavailable in this workspace.</p>}
                               {record.sourceReply && (
                                 <details>
                                   <summary>Original AI suggestion</summary>
@@ -451,8 +456,8 @@ export function Workspace({
                               )}
                             </div>
                           )}
-                        </article>
-                      ))}
+                        </article>;
+                      })}
                   </div>
 
                 </>}

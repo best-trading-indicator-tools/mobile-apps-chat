@@ -37,6 +37,7 @@ import { getChatHistory, useChatHistory } from "@/components/chat-history-store"
 import { HistoryIcon, PersonaSidebar } from "@/components/PersonaSidebar";
 import { personaConversations, type Conversation, type ConversationChanges, type HistoryMessage as Msg } from "@/lib/chat-history";
 import { generateChatTitle, type TitleConnection } from "@/components/generate-chat-title";
+import type { ReplyOrigin } from "@/lib/app-memory";
 import { splitReply, mentorFollowups } from "@/lib/chat-followups";
 import { APPLE_GUIDELINES_URL } from "@/lib/apple-policy-types";
 
@@ -105,6 +106,7 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
   const [mobileOpen, setMobileOpen] = useState(false);
   const closeSidebar = useCallback(() => setMobileOpen(false), []);
   const requestedId = searchParams.get("chat");
+  const linkedReply = searchParams.get("reply");
   const urlMode = searchParams.get("mode");
   const roastStarter = searchParams.get('starter') === 'free-roast' && founder.slug === 'marc-louvion';
   const teamStarter = teamStarters.find(example => example.id === searchParams.get('team') && example.mentors[0] === founder.slug);
@@ -113,7 +115,7 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
   const active = chats.find(chat => chat.id === requestedId);
 
   useEffect(() => {
-    if (!account.ready || !snapshot.ready || !apps.ready || active) return;
+    if (!account.ready || !snapshot.ready || !apps.ready || active || (requestedId && linkedReply !== null)) return;
     const repository = getChatHistory(slugs);
     if (teamStarter) {
       const chat = openTeamStarter(repository, teamStarter, apps.defaultId);
@@ -130,7 +132,7 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
     const chat = existing ?? repository.create(founder.slug, defaultMode, apps.defaultId);
     if (urlMode && existing) repository.update(chat.slug, chat.id, { messages: chat.messages, draft: chat.draft, mode: defaultMode });
     router.replace(`/chat/${founder.slug}?chat=${chat.id}`, { scroll: false });
-  }, [account.ready, snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, roastStarter, teamStarter, slugs, router]);
+  }, [account.ready, snapshot.ready, apps.ready, apps.defaultId, active, founder.slug, defaultMode, urlMode, roastStarter, teamStarter, slugs, router, requestedId, linkedReply]);
 
   const selectChat = useCallback((chat: Conversation) => {
     router.push(`/chat/${chat.slug}?chat=${chat.id}`, { scroll: false });
@@ -157,19 +159,21 @@ export function Chat({ founder, roster, attributionArticles = [], teamStarters =
       onRename={(chat, title) => getChatHistory(slugs).rename(chat.slug, chat.id, title)}
       onDelete={chat => getChatHistory(slugs).trash(chat.slug, chat.id)}
       onRestore={chat => getChatHistory(slugs).restore(chat.slug, chat.id)} />
-    {active ? <ConversationView key={`${accountId || 'guest'}/${founder.slug}/${active.id}`} founder={founder} roster={roster} attributionArticles={attributionArticles} thread={active}
+    {active ? <ConversationView key={`${accountId || 'guest'}/${founder.slug}/${active.id}`} founder={founder} roster={roster} attributionArticles={attributionArticles} thread={active} linkedReply={linkedReply}
       onSave={saveChat} onTitle={titleChat} onNew={() => newChat(founder.slug)} onOpenHistory={() => setMobileOpen(true)} historyWarning={snapshot.error} />
       : <main className="min-w-0 flex-1 overflow-y-auto p-6 sm:p-10"><div className="mx-auto max-w-xl">
           <p className="text-sm text-muted">AI mentor</p>
           <h1 className="mt-2 text-3xl font-semibold">{founder.name}</h1>
           <p className="mt-4 leading-7 text-muted">{founder.bio}</p>
-          <p className="mt-5 text-sm text-dim" role="status">Opening your conversation…</p>
+          <p className="mt-5 text-sm text-dim" role="status">{requestedId && linkedReply !== null && account.ready && snapshot.ready && apps.ready
+            ? <>This original chat is unavailable here. <Link href="/workspace" className="underline">Back to Workspace</Link></>
+            : "Opening your conversation…"}</p>
         </div></main>}
   </div>;
 }
 
-function ConversationView({ founder, roster, attributionArticles, thread, onSave, onTitle, onNew, onOpenHistory, historyWarning }: {
-  founder: Founder; roster: Founder[]; attributionArticles: string[]; thread: Conversation; onSave: (changes: ConversationChanges) => void;
+function ConversationView({ founder, roster, attributionArticles, thread, linkedReply, onSave, onTitle, onNew, onOpenHistory, historyWarning }: {
+  founder: Founder; roster: Founder[]; attributionArticles: string[]; thread: Conversation; linkedReply: string | null; onSave: (changes: ConversationChanges) => void;
   onTitle: (changes: ConversationChanges, connection: TitleConnection) => void;
   onNew: () => void; onOpenHistory: () => void; historyWarning: string | null;
 }) {
@@ -241,7 +245,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
   const [error, setError] = useState<string | null>(null);
   const abortRef = useRef<AbortController | null>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
-  const { scrollRef, contentRef, replySpaceRef, following, beginReply, jumpToLatest, scrollEvents } = useChatScroll(messages, error, streaming);
+  const { scrollRef, contentRef, replySpaceRef, following, beginReply, jumpToLatest, scrollEvents } = useChatScroll(messages, error, streaming, linkedReply);
   const [listening, setListening] = useState(false);
   const voiceSupported = useSyncExternalStore(noopSubscribe, () => !!getRecognition(), () => false);
   const recognitionRef = useRef<Recognition | null>(null);
@@ -619,8 +623,8 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
             ) : (
               <div className="space-y-7">
                 {messages.map((m, i) => (
-                  <div key={i} data-chat-message={i}>
-                    <Message
+                  <div key={i} data-chat-message={i} data-chat-role={m.role} tabIndex={-1} className="rounded-lg focus-visible:outline-2 focus-visible:outline-sauce">
+                    <Message origin={{ hostSlug: founder.slug, chatId: thread.id, messageIndex: i }}
                       onPrepare={prompt=>{if(input.trim() || streaming || listening)return false;updateInput(prompt,prompt.length);requestAnimationFrame(()=>inputRef.current?.focus());return true;}}
                       showExperimentHint={i === experimentHintIndex}
                       msg={m} roster={roster} onMentorClick={setReferral}
@@ -919,7 +923,7 @@ function ThinkingTime({ since }: { since: number }) {
   return <span className="text-xs text-dim" role="status">Thinking… {Math.max(0, Math.round((now - since) / 1000))}s</span>;
 }
 
-function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetry, retryDisabled, app, showExperimentHint, onPrepare }: { onPrepare:(prompt:string)=>boolean; showExperimentHint: boolean; msg: Msg; founder: Founder; roster: Founder[]; onMentorClick: (mentor: Founder) => void; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean; app?: AppContext }) {
+function Message({ msg, origin, founder, roster, onMentorClick, pending, waiting, onRetry, retryDisabled, app, showExperimentHint, onPrepare }: { origin: ReplyOrigin; onPrepare:(prompt:string)=>boolean; showExperimentHint: boolean; msg: Msg; founder: Founder; roster: Founder[]; onMentorClick: (mentor: Founder) => void; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean; app?: AppContext }) {
   if (msg.role === "user") {
     return (
       <div className="rise">
@@ -973,7 +977,7 @@ function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetr
         {msg.backupModel && <p className="mt-2 text-xs text-muted">Using backup · {msg.backupModel}</p>}
         {msg.callDisplay && <ReplyContent text={msg.callDisplay} roster={roster} onMentorClick={onMentorClick} />}
         {msg.callVisual && <CallVisualCard visual={msg.callVisual} />}
-        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <MentorReplyActions founder={founder} text={text} app={app} onPrepare={onPrepare} />}
+        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <MentorReplyActions origin={origin} founder={founder} text={text} app={app} onPrepare={onPrepare} />}
         {showExperimentHint && text && !pending && <ExperimentHint productId={app?.id} />}
         {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">{waiting ? "Waiting for their turn…" : "Preparing context…"}</p>}
         {(msg.replyStatus === "error" || msg.replyStatus === "stopped") && <div className="mt-2 text-xs text-muted" role="status">

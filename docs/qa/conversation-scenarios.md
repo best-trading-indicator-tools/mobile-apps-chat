@@ -15,7 +15,15 @@ Ask **“run the Sauce scenarios”**. The runner executes the cases, investigat
 | Account and provider boundaries | Other offline suites cover private sharing, cross-tab writes, offline storage, account switches, search failure, quota fallback, unsupported input and credential handling. |
 | Combinations | The generated speaker/media check varies host, two-speaker order, and four independent attachment choices. It asserts both text and voice routing for each combination. A second suite runs 24 reproducible eight-turn histories with mixed product switches, failures, reloads and retries. Each failure reports its seed and turn. |
 
-A double submission while Rahul is pending must create one visible user message and one request to Rahul.
+## Additional browser scenarios
+
+| Workflow filter | What the test verifies |
+| --- | --- |
+| `edited group drafts` | Switching away from an edited follow-up preserves it across reload. Replacing it requires an explicit choice. The active call scenario also exercises keeping an edited draft. |
+| `double submission` | Enter and Send while Rahul is pending create one user message and one request to Rahul. |
+| `switching chats` | A late chunk cannot cross into another thread. Both products, transcripts, teams and drafts retain their own state after reload. |
+| `partially failed middle mentor` | An interrupted Rahul answer stays visible, Jake finishes, and retrying Rahul after a product switch uses the original screenshots without replaying his teammates. |
+| `a tracked experiment` | Saving Rahul’s reply creates one experiment under the product for that turn. A result survives reload and opens the original reply in its thread. The active call scenario also verifies a save from the transcript. |
 
 ## How it runs
 

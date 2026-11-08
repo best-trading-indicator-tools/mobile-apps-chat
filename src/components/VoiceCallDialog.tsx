@@ -293,7 +293,7 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
             {message.role === 'user' && <WebLookupSources lookup={message.webLookup} />}
             {message.role === 'assistant' && message.callVisual && <CallVisualCard visual={message.callVisual} />}
             {message.replyStatus === 'error' && message.replyError && <p className="mt-2 text-xs leading-relaxed text-rose-300">{message.replyError}</p>}
-            {message.role === 'assistant' && message.content && (!message.replyStatus || message.replyStatus === 'complete') && <MentorReplyActions founder={roster.find(p => p.slug === (message.personaSlug || founder.slug)) || founder}
+            {message.role === 'assistant' && message.content && (!message.replyStatus || message.replyStatus === 'complete') && <MentorReplyActions origin={{ hostSlug: founder.slug, chatId: threadId, messageIndex: i }} founder={roster.find(p => p.slug === (message.personaSlug || founder.slug)) || founder}
               onPrepare={connected ? prompt=>{if(text.trim())return false;setText(prompt);return true;} : undefined} text={splitReply(message.content).text} app={messages.slice(0, i).findLast(m => m.role === 'user')?.appContext} />}
             {connected && (message.replyStatus === 'stopped' || message.replyStatus === 'error') && <button type="button" disabled={state !== 'listening'} onClick={() => { setError(''); void session.current?.retry(i); }}
               className="mt-2 text-xs text-muted underline disabled:opacity-40">Retry this mentor</button>}

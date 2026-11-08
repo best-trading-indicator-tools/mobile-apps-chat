@@ -8,7 +8,9 @@ import {
   cleanAppProfile,
   emptyAppProfile,
 } from "../src/lib/app-profile";
-import type { HistoryMessage } from "../src/lib/chat-history";
+import type { Conversation, HistoryMessage } from "../src/lib/chat-history";
+import { recommendationDraft, originalReplyHref } from "../src/lib/workspace/experiments";
+import { cleanAppMemories } from "../src/lib/app-memory";
 
 test("credit failures are distinct from rate limits and invalid credentials", () => {
   assert.equal(outOfCredit({ status: 402 }), true);
@@ -174,4 +176,26 @@ test("sync identifies old local records and reordered database JSON as the same 
     await chatFingerprint(old),
     await chatFingerprint({ ...newer, draft: "Edited" }),
   );
+});
+
+test("an experiment links only to the saved reply in an available chat and keeps its origin out of model context", () => {
+  const origin = { hostSlug: "jesse-venticinque", chatId: "test-chat", messageIndex: 1 };
+  const suggestion = "Interview the returning founders.";
+  const [record] = cleanAppMemories([{
+    ...recommendationDraft(suggestion, "rahul-vohra", origin), id: "exp1", confirmedAt: new Date().toISOString(),
+  }]);
+  const chat: Conversation = {
+    id: origin.chatId, slug: origin.hostSlug, title: "Interview plan", renamed: true,
+    createdAt: 1, updatedAt: 1, draft: "", mode: "normal",
+    messages: [{role: "user", content: "What next?"}, {role: "assistant", personaSlug: "rahul-vohra", content: suggestion + "<followups>Who first?</followups>"}],
+  };
+  assert.equal(originalReplyHref(record, [chat]), "/chat/jesse-venticinque?chat=test-chat&reply=1");
+  assert.equal(originalReplyHref(record, [{...chat, deletedAt: 2}]), undefined);
+  assert.equal(originalReplyHref(record, [{...chat, messages: [chat.messages[0], {...chat.messages[1], content:"A revised answer."}]}]), undefined);
+  assert.equal(originalReplyHref({...record, replyOrigin: undefined}, [chat]), undefined);
+  assert.equal(cleanAppMemories([{...record, replyOrigin:{...origin, chatId:"../private"}}])[0].replyOrigin, undefined);
+  const profile = {...emptyAppProfile(), name:"Example", memories:[record]};
+  assert.deepEqual(cleanAppProfile(profile).memories?.[0].replyOrigin, origin);
+  assert.equal(cleanAppContext(profile).memories?.[0].replyOrigin, undefined);
+  assert.equal(cleanAppContext(profile).memories?.[0].sourceReply, suggestion);
 });

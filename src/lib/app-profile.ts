@@ -107,6 +107,7 @@ export function cleanAppProfile(raw: unknown): AppProfile {
 export function cleanAppContext(raw: unknown): AppContext {
   const profile = cleanAppProfile(raw);
   delete profile.documents;
+  for (const memory of profile.memories || []) delete memory.replyOrigin;
   const value = raw as Record<string, unknown>;
   return { ...profile, attachedScreenshots: Array.isArray(value.attachedScreenshots) ? [...new Set(value.attachedScreenshots.filter((s): s is string => typeof s === 'string' && profile.selectedScreenshots.includes(s)))] : [], screenshotNote: text(value.screenshotNote, 600) };
 }
