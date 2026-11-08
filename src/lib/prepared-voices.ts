@@ -10,6 +10,19 @@ type PreparedVoice = PreparedReference & { french?: PreparedReference };
 // Source intervals and dated voice audits are documented in docs/voice-reference-quality.md.
 // A classifier/transcription check does not establish perfect voice similarity.
 export const PREPARED_VOICES: Record<string, PreparedVoice> = {
+  "connor-burd": {
+    "audio": "/voices/connor-burd.wav",
+    "source": "https://www.youtube.com/watch?v=zpTXi8WxeM0&t=1702",
+    "title": "Connor Burd \u00b7 Superwall interview on creator partnerships",
+    "interval": "28:22.68\u201328:34.60",
+    "transcript": "Depends on the influencer. They might have somewhere between 500,000 to like one million followers, and we're paying somewhere around like $1,500 for that.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-11-08",
+      "audioSha256": "3439b8fb1be8b7be15f8acab6b5fa06809a41a667255067a08f2e3493bd239b2",
+      "speechDenoiser": "dns64"
+    }
+  },
   "jack-hopkins": {
     "audio": "/voices/jack-hopkins.wav",
     "source": "https://www.youtube.com/watch?v=b2pam_VLZMw&t=17",
