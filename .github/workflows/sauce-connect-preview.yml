@@ -10,26 +10,49 @@ jobs:
   signed-preview:
     runs-on: macos-15
     timeout-minutes: 12
-    env:
-      SHA256: afa78a16f5fbe0d93ad1bc263a5312e8c7af34ead74bfa5f1b92cdfce3916056
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: '24'
-      - name: Verify the exact signed submission
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Retrieve the pinned preview packaging input
         env:
-          GH_TOKEN: ${{ github.token }}
+          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+        run: |
+          node --input-type=module <<'JS'
+          import { get } from '@vercel/blob';
+          import { createWriteStream } from 'node:fs';
+          import { pipeline } from 'node:stream/promises';
+          const source = await get('SauceConnect-1.0.0-preview.dmg', {access:'private',useCache:false});
+          if (source?.statusCode !== 200) throw Error('Missing preview source');
+          await pipeline(source.stream, createWriteStream(process.env.RUNNER_TEMP + '/source.dmg'));
+          JS
+      - name: Package and verify the original signed files
         run: |
           set -euo pipefail
-          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/724078194" > "$RUNNER_TEMP/preview.zip"
-          echo "$SHA256  $RUNNER_TEMP/preview.zip" | shasum -a 256 --check
-          ditto -x -k "$RUNNER_TEMP/preview.zip" "$RUNNER_TEMP/extracted"
-          app="$RUNNER_TEMP/extracted/Sauce Connect.app"
+          cd "$RUNNER_TEMP"
+          echo '8ff642ecd4a204ab3743d37ea099fb6f431738a9927cc96fb95f6e1aa33d4ac6  source.dmg' | shasum -a 256 --check
+          mkdir source
+          hdiutil attach -readonly -nobrowse -mountpoint "$RUNNER_TEMP/source" source.dmg
+          trap 'hdiutil detach "$RUNNER_TEMP/source"' EXIT
+          cd "$RUNNER_TEMP/source/Sauce Connect.app/Contents"
+          shasum -a 256 --check <<'HASHES'
+          081698f636c4b094543c9f5e0eac1c60ede6828654a2736e9bb5d1d28c13e271  MacOS/SauceConnect
+          0c0b1311c0df08872f761286ab35adf78b73dc33b0e104ea1137b79f87ea983d  Helpers/node
+          fc4fd54a9fbb88c47ac89f01ce00443dd6ad998d11981b2c892bbd444f324f5d  _CodeSignature/CodeResources
+          HASHES
+          cd "$RUNNER_TEMP"
+          ditto -c -k --norsrc --noextattr --keepParent "source/Sauce Connect.app" preview.zip
+          ditto -x -k preview.zip extracted
+          app="extracted/Sauce Connect.app"
           codesign --verify --deep --strict -R '=anchor apple generic and certificate leaf[subject.OU] = "M7D53C4R5R"' "$app"
-          codesign -dv --verbose=4 "$app" 2>&1 | grep -Fx 'Identifier=com.gimmethesauce.connect'
-      - run: npm ci --ignore-scripts --no-audit --no-fund
-      - name: Stage the verified preview without changing the notarized release
+          codesign -dv --verbose=4 "$app" 2>identity
+          grep -Fx 'Identifier=com.gimmethesauce.connect' identity
+          grep -Fx 'CDHash=3037accb28ac87c79313d04f186f2e4438f4111f' identity
+      - name: Stage the checked archive under its SHA-256
         env:
           BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
         run: |
@@ -37,15 +60,18 @@ jobs:
           import { readFile } from 'node:fs/promises';
           import { createHash } from 'node:crypto';
           import { get, put } from '@vercel/blob';
-          const path = 'sauce-connect/mac/preview/' + process.env.SHA256 + '.zip';
+          const archive = await readFile(process.env.RUNNER_TEMP + '/preview.zip');
+          const digest = createHash('sha256').update(archive).digest('hex');
+          const path = 'sauce-connect/mac/preview/' + digest + '.zip';
           const options = {access:'private',useCache:false};
           let blob = await get(path, options);
           if (!blob) {
-            await put(path, await readFile(process.env.RUNNER_TEMP + '/preview.zip'), {access:'private', addRandomSuffix:false, allowOverwrite:false, contentType:'application/zip'});
+            await put(path, archive, {access:'private', addRandomSuffix:false, allowOverwrite:false, contentType:'application/zip'});
             blob = await get(path, options);
           }
           if (blob?.statusCode !== 200) throw Error('Preview object unavailable');
           const hash = createHash('sha256');
           for await (const chunk of blob.stream) hash.update(chunk);
-          if (hash.digest('hex') !== process.env.SHA256) throw Error('Stored preview digest mismatch');
+          if (hash.digest('hex') !== digest) throw Error('Stored preview digest mismatch');
+          console.log('Verified preview SHA256=' + digest + ' SIZE=' + archive.length);
           JS
