@@ -123,3 +123,12 @@ test('preview has no provider calls, credentials or media bytes; validates perso
     });
   } finally { globalThis.fetch = original; }
 });
+
+test('a malformed successful estimate cannot crash call setup or display a fabricated price', async () => {
+  const turn = {history: [{role:'user' as const,content:'QA'}],participants:['jesse-venticinque'],hostSlug:'jesse-venticinque',provider:'deepseek',model:'deepseek-flash',mode:'normal',savedImageCount:0,signal:new AbortController().signal};
+  for (const result of [{},null,{low:0},{low:'0.1',high:1},{low:-1,high:0},{low:2,high:1}]) {
+    await assert.rejects(estimateMentorCost(turn, async()=>Response.json(result)), /estimate/);
+  }
+  const unavailable = await estimateMentorCost(turn, async()=>Response.json({low:null,high:null}));
+  assert.equal(unavailable.high,null);
+});

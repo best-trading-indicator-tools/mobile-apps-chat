@@ -13,6 +13,11 @@ export async function estimateMentorCost({ history, participants, hostSlug, prov
   });
   const response = await request('/api/chat/estimate', { method: 'POST', signal, headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ provider, model, mode, hostSlug, participants, messages, mediaCount, delivery }) });
-  if (!response.ok) throw new Error('Could not estimate this request. Nothing has been sent to an AI provider.');
-  return response.json();
+  const estimate: RequestCost | null = response.ok ? await response.json() : null;
+  const validBound = (value: unknown) => value === null || (typeof value === 'number' && Number.isFinite(value) && value >= 0);
+  if (!estimate || !validBound(estimate.low) || !validBound(estimate.high)
+    || (estimate.low !== null && estimate.high !== null && estimate.low > estimate.high)) {
+    throw new Error('Could not estimate this request. Nothing has been sent to an AI provider.');
+  }
+  return estimate;
 }

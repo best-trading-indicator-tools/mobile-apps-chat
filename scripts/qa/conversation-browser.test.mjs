@@ -191,6 +191,8 @@ async function session(browser, viewport, options = {}) {
         : route.fulfill({ contentType: 'video/mp4', body: movie });
     if (path === '/api/voice/speak')
       return route.fulfill({ body: Buffer.alloc(2400), contentType: 'application/octet-stream' });
+    // Exercise the unavailable-estimate path during call setup.
+    if (path === '/api/chat/estimate') return route.fulfill({json:{}});
     if (path === '/api/chat/title') return route.fulfill({ json: { title: 'Scenario QA' } });
     if (path.startsWith('/api/') || !['GET', 'HEAD'].includes(request.method()))
       return route.fulfill({ json: {} });
@@ -327,7 +329,7 @@ for (const spec of specs)
         assert.equal(otherProduct.product, 'qa-second');
         await s.page.reload();
         await s.page.getByRole('button', { name: 'Try again', exact: true }).click();
-        await s.page.getByRole('button', { name: 'Try again', exact: true }).waitFor({ state: 'hidden' });
+        await s.page.getByText('Scenario reply 3 from '+rahul+'.', {exact:true}).waitFor();
         assert.deepEqual(
           s.calls.map((c) => [c.speaker, c.images]),
           [
