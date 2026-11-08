@@ -12,6 +12,10 @@ export function validDevice(value: unknown): value is DeviceConnection {
   return isProvider(v.provider) && typeof v.model === 'string' && v.model.length > 0 && v.model.length <= 120 && typeof v.token === 'string' && /^[0-9a-f]{64}$/.test(v.token);
 }
 
+class DeviceRequestError extends Error {
+  constructor(readonly status: number, message: string) { super(message); }
+}
+
 async function devicePost(path: string, body: unknown, signal: AbortSignal, token?: string, request = fetch, client?: 'mac') {
   let response;
   try {
@@ -22,16 +26,23 @@ async function devicePost(path: string, body: unknown, signal: AbortSignal, toke
     throw new Error('Sauce Connect didn’t answer. Open Sauce Connect on this computer and allow local network access in your browser.', { cause: e });
   }
   const data = await response.json();
-  if (!response.ok) throw new Error(typeof data.error === 'string' ? data.error : 'The computer connection failed.');
+  if (!response.ok) throw new DeviceRequestError(response.status, typeof data.error === 'string' ? data.error : 'The computer connection failed.');
   return data;
 }
-export async function pairDevice(provider: ProviderId, signal: AbortSignal, nonce?: string): Promise<DeviceConnection> {
-  const value = await devicePost('/pair', { provider, ...(nonce ? { nonce } : {}) }, signal, undefined, fetch, nonce ? 'mac' : undefined);
-  if (!validDevice(value) || value.provider !== provider || (nonce && value.client !== 'mac')) throw new Error('The connector returned an invalid pairing. Download the current version and retry.');
+export async function pairDevice(provider: ProviderId, signal: AbortSignal, nonce?: string, client?: 'mac'): Promise<DeviceConnection> {
+  const target = nonce ? 'mac' : client;
+  const value = await devicePost('/pair', { provider, ...(nonce ? { nonce } : {}) }, signal, undefined, fetch, target);
+  if (!validDevice(value) || value.provider !== provider || value.client !== target) throw new Error('The connector returned an invalid pairing. Download the current version and retry.');
   return value;
 }
 export async function disconnectDevice(device: DeviceConnection) {
-  await devicePost('/disconnect', {}, AbortSignal.timeout(3000), device.token, fetch, device.client);
+  try {
+    const result = await devicePost('/disconnect', {}, AbortSignal.timeout(5000), device.token, fetch, device.client);
+    if (result.disconnected !== true) throw new Error('Sauce Connect did not confirm disconnection.');
+  } catch (error) {
+    // A replaced or already revoked grant is also safe to forget.
+    if (!(error instanceof DeviceRequestError && error.status === 401)) throw error;
+  }
 }
 
 export async function deviceMentorReply(device: DeviceConnection, body: string, signal: AbortSignal, request = fetch) {

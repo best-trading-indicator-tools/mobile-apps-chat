@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { getSettings, openSettings, useSettings, writeSettings } from './settings-store';
+import { getSettings, openSettings, setPendingDisconnect, useSettings, writeSettings } from './settings-store';
 import { ChoicePicker } from './ChoicePicker';
 import { NoDownloadHelp } from './NoDownloadHelp';
 import { pairDevice, disconnectDevice } from '@/lib/device-connection';
@@ -21,6 +21,7 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
   const settings = useSettings();
   const [selected, setSelected] = useState<ProviderId>(settings.device?.provider ?? settings.provider ?? 'openai');
   const [working, setWorking] = useState(false), [error, setError] = useState('');
+  const [revoking, setRevoking] = useState(false);
   const [help, setHelp] = useState(false);
   const [mac, setMac] = useState(false);
   const [download, setDownload] = useState<'download' | 'preview' | null>(null);
@@ -29,13 +30,16 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
   useEffect(() => { readyAction.current = onReady; }, [onReady]);
   useEffect(() => () => action.current?.abort(), []);
   const info = ASSISTANTS[selected], device = settings.device;
-  async function connect(provider: ProviderId, nonce?: string) {
+  async function connect(provider: ProviderId, nonce?: string, client?: 'mac') {
     if (action.current) return;
     const controller = new AbortController();
     action.current = controller; setError(''); setWorking(true);
     try {
-      const paired = await pairDevice(provider, AbortSignal.any([controller.signal, AbortSignal.timeout(90000)]), nonce);
+      const paired = await pairDevice(provider, AbortSignal.any([controller.signal, AbortSignal.timeout(90000)]), nonce, client);
       controller.signal.throwIfAborted();
+      const prior = getSettings().pendingDisconnect;
+      // The same connector atomically replaces its old grant on successful pairing.
+      if (prior && prior.client === paired.client) setPendingDisconnect(prior, false);
       writeSettings({ ...getSettings(), device: paired });
       readyAction.current?.();
     } catch (e) { if (!controller.signal.aborted) { setError(e instanceof Error ? e.message : 'Unable to pair. Try again.'); setHelp(true); } }
@@ -62,26 +66,39 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
     }, 0);
     return () => { clearTimeout(timer); abort.abort(); };
   }, []);
-  function disconnect() {
-    const current = getSettings();
-    if (current.device) void disconnectDevice(current.device).catch(() => {});
-    writeSettings({ ...current, device: undefined }); setError('');
+  async function disconnect() {
+    const current = getSettings(), grant = current.pendingDisconnect ?? current.device;
+    if (!grant || revoking) return;
+    setPendingDisconnect(grant, true);
+    setRevoking(true); setError('');
+    try {
+      await disconnectDevice(grant);
+      setPendingDisconnect(grant, false);
+    } catch {
+      setError('Open Sauce Connect on this computer, then retry to finish revoking access.');
+    } finally { setRevoking(false); }
   }
   return <section className="rounded-2xl border border-line-strong bg-panel p-4 sm:p-5" aria-label="Computer connection">
     <h3 className="text-lg font-semibold text-text">Pair your computer</h3>
     {working && device && <p role="status" className="mt-2 text-xs text-muted">Connecting your Mac app…</p>}
+    {settings.pendingDisconnect && <div className="mt-3 text-sm">
+      <p role="status">Disconnect pending. This browser has stopped using that pairing.</p>
+      <button type="button" disabled={revoking} onClick={() => void disconnect()} className="mt-2 text-sauce underline">{revoking ? 'Disconnecting…' : 'Retry disconnect'}</button>
+    </div>}
     {device ? <>
       <p role="status" className="mt-2 text-sm text-text">{device.model} is paired with {device.client === 'mac' ? 'this browser' : 'this tab'}.</p>
       <p className="mt-1 text-xs leading-relaxed text-muted">Keep Sauce Connect running while you chat or call.</p>
       {device.capabilities ? <p className="mt-2 text-xs text-muted">{device.capabilities.images ? 'Images and sampled video frames enabled.' : 'Text input only.'} {device.capabilities.web ? 'Web search available.' : 'No built-in web search.'}</p> : <p className="mt-3 text-sm text-text">Your connector supports text only. <a href="/downloads/sauce-connect.mjs" download="sauce-connect-v2.mjs" className="underline">Download the update</a>, stop the old connector with Ctrl+C, run <code>node sauce-connect-v2.mjs</code> in Downloads, then disconnect and pair again.</p>}
       <button onClick={disconnect} className="mt-3 text-sm text-sauce underline underline-offset-4">Disconnect computer</button>
-    </> : <>
+    </> : !settings.pendingDisconnect && <>
       <p className="mt-2 text-sm leading-relaxed text-muted">Use the assistant already signed in on your computer for mentor chats and calls.</p>
       <div className="mt-4"><p className="mb-1.5 text-xs text-muted">Assistant</p><ChoicePicker field value={selected} options={choices} label="Computer assistant" title="Choose an assistant" disabled={working} onChange={id => { setSelected(id); setError(''); }} /></div>
       {mac && <div className="mt-4 flex flex-wrap items-center gap-3">
-        {download && <a href={'/api/connect/mac?file=' + download} className="rounded-xl sauce-bg px-4 py-2.5 text-sm font-semibold text-white">{download === 'preview' ? 'Download Mac preview' : 'Download for Mac'}</a>}
+        {download && <a download href={'/api/connect/mac?file=' + download} className="rounded-xl sauce-bg px-4 py-2.5 text-sm font-semibold text-white">{download === 'preview' ? 'Download Mac preview' : 'Download for Mac'}</a>}
         <a href={`sauce-connect://open?assistant=${selected}`} className="rounded-xl border border-line-strong px-4 py-2.5 text-sm font-medium text-text hover:bg-panel-strong">Open installed Mac app ↗</a>
+        <button type="button" disabled={working} onClick={() => void connect(selected, undefined, 'mac')} className="rounded-xl border border-line-strong px-4 py-2.5 text-sm font-medium text-text disabled:opacity-60">{working ? 'Connecting…' : 'Pair this browser'}</button>
       </div>}
+      {mac && working && <p role="status" className="mt-2 text-xs text-muted">Approve the pairing request in Sauce Connect on this Mac.</p>}
       {mac && <p className="mt-2 text-xs text-muted">{download === 'preview'
         ? 'Apple silicon · macOS 14 or later. Apple notarization is pending. macOS may block this preview from opening.'
         : download ? 'Apple silicon · macOS 14 or later. Open the app, choose your assistant and approve the connection.'

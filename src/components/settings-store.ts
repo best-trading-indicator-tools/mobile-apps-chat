@@ -10,6 +10,7 @@ export { PROVIDERS as PROVIDER_INFO, type ProviderId } from "@/lib/provider-cata
 
 export type Settings = {
   device?: DeviceConnection;
+  pendingDisconnect?: DeviceConnection;
   backupEnabled?: boolean;
   spareKeys?: Partial<Record<ProviderId, string>>;
   provider: ProviderId | null;
@@ -61,7 +62,13 @@ export function loadSettings(): Settings {
     if (validDevice(paired) && paired.client !== 'mac') device = paired;
     else if (validDevice(remembered) && remembered.client === 'mac') device = remembered;
   } catch { /* This tab can still pair with storage blocked. */ }
-  return { ...loaded, ...readCredentials(), device };
+  let pendingDisconnect: DeviceConnection | undefined;
+  try {
+    const pending = JSON.parse(localStorage.getItem('sauce.mac-disconnect.v1') || sessionStorage.getItem('sauce.cli-disconnect.v1') || 'null');
+    if (validDevice(pending)) pendingDisconnect = pending;
+  } catch { /* Storage may be unavailable. */ }
+  if (device?.token === pendingDisconnect?.token) device = undefined;
+  return { ...loaded, ...readCredentials(), device, pendingDisconnect };
 }
 
 function credentialMap(raw: unknown): Partial<Record<ProviderId, string>> {
@@ -127,10 +134,35 @@ export function writeSettings(next: Settings) {
   listeners.forEach((l) => l());
 }
 
+// Store the pending token independently of other preferences. An unrelated settings
+// write must never undo a disconnect that another tab has already requested.
+export function setPendingDisconnect(device: DeviceConnection, pending: boolean) {
+  const current = getSettings();
+  if (!pending && current.pendingDisconnect?.token !== device.token) return;
+  try {
+    const store = device.client === 'mac' ? localStorage : sessionStorage;
+    const key = device.client === 'mac' ? 'sauce.mac-disconnect.v1' : 'sauce.cli-disconnect.v1';
+    if (pending) store.setItem(key, JSON.stringify(device));
+    else if (JSON.parse(store.getItem(key) || 'null')?.token === device.token) store.removeItem(key);
+  } catch { /* Keep the pending state in this tab. */ }
+  if (pending && current.device?.token === device.token) {
+    writeSettings({ ...current, device: undefined, pendingDisconnect: device });
+  } else {
+    cache = { ...current, pendingDisconnect: pending ? device : undefined };
+    listeners.forEach(listener => listener());
+  }
+}
+
 function subscribe(listener: () => void) {
   listeners.add(listener);
   const onStorage = (e: StorageEvent) => {
     if (e.key === STORAGE_KEY) listener();
+    if (e.key === 'sauce.mac-disconnect.v1') {
+      let pending: DeviceConnection | undefined;
+      try { const item = JSON.parse(e.newValue || 'null'); if (validDevice(item) && item.client === 'mac') pending = item; } catch { /* Ignore invalid grants. */ }
+      if (cache) cache = { ...cache, pendingDisconnect: pending, device: pending && cache.device?.token === pending.token ? undefined : cache.device };
+      listener();
+    }
     if (e.key === 'sauce.mac.v1') {
       let device: DeviceConnection | undefined;
       try { const item = JSON.parse(e.newValue || 'null'); if (validDevice(item) && item.client === 'mac') device = item; } catch { /* Ignore invalid grants. */ }
