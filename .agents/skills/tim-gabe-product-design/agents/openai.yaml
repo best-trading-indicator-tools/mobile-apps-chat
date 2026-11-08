@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tim Gabe Product Design"
+  short_description: "Design and review the journey from first tap to payoff"
+  default_prompt: "Use $tim-gabe-product-design to review this flow and recommend the first change to test."
