@@ -26386,5 +26386,366 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "publishedAt": "2025-11-28",
       "checkedAt": "2026-11-07"
     }
+  ],
+  "connor-burd": [
+    {
+      "id": "burd-starter-story",
+      "title": "Starter Story · Choosing an idea and designing the paid first session",
+      "url": "https://www.youtube.com/watch?v=CwHD6Fg-Mjs",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "validation",
+        "vibe coding",
+        "Figma",
+        "onboarding",
+        "organic UGC",
+        "paid ads",
+        "annual plan",
+        "competitor research"
+      ],
+      "summary": "Publisher transcript reviewed. At 2:46 Connor describes lining up onboarding screens from around twenty niche or design-reference apps in Figma, defining the data model with example JSON, then building core functionality. At 7:02 he looks for people asking how to solve an unfamiliar problem in social comments. At 8:12 he describes repeating an organic creator format and testing it as an ad. At 9:57 Payout shows weekly and annual options. The $20K/month in the title is a historical founder report.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2025-10-26"
+    },
+    {
+      "id": "burd-superwall",
+      "title": "Superwall · How Connor and Casper chose Payout and traced creator traffic",
+      "url": "https://www.youtube.com/watch?v=zpTXi8WxeM0",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "Casper Capital",
+        "creator outreach",
+        "Figma mockups",
+        "ManyChat",
+        "custom product pages",
+        "website clicks",
+        "attribution"
+      ],
+      "summary": "English YouTube captions reviewed. At 4:46–5:55 Connor estimates roughly 35,000 website clicks from Casper and describes link-in-bio, keyword-triggered messages and custom product pages. Clicks are not installs or subscribers. At 11:45–12:20 he describes bringing roughly five concepts to Casper. At 14:32–15:27 he clarifies they had a mutual introduction and a call before he made the mockups. A publicly listed email was his preference for cold outreach to other creators.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2025-12-17"
+    },
+    {
+      "id": "burd-sub-club",
+      "title": "Sub Club Live · Partnership terms, organic-to-paid acquisition and hard paywalls",
+      "url": "https://www.youtube.com/watch?v=rD3MeYGqaec",
+      "type": "youtube",
+      "evidence": "curated",
+      "topics": [
+        "creator equity",
+        "partner responsibilities",
+        "exit clauses",
+        "failed influencer",
+        "hard paywall",
+        "Meta Ads",
+        "organic-to-paid"
+      ],
+      "summary": "Publisher description and chapter markers reviewed. Creator selection starts at 13:10, equal ownership at 16:33 and communication and exit terms at 21:00. At 44:38 the episode covers a failed creator experiment. Hard paywalls start at 55:14, Apple Search Ads brand defense at 1:01:14, the move to Meta at 1:04:11 and CPM versus CTR at 1:08:50. The publisher describes Payout reaching $80K MRR in four months. Chapter summaries do not establish contract wording, a controlled lift or a universal paywall rule.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2026-07-09"
+    },
+    {
+      "id": "burd-creator-equity",
+      "title": "Connor’s two routes to distribution: creator equity or UGC into paid ads",
+      "url": "https://x.com/BusDownBonnor/status/2009524726750957609",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creator equity",
+        "influencer partnership",
+        "audience fit",
+        "comments",
+        "Figma mockups",
+        "proven app idea"
+      ],
+      "summary": "Connor suggests looking for real conversations in a creator’s comments, taking ideas that fit the existing audience to a call, and checking early onboarding and conversion. He advocates an equal split in this post. The alternative he names is owning the app and building a library of organic creative for advertising. These are his suggested routes, with no claim that any individual deal will work.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2026-01-09"
+    },
+    {
+      "id": "burd-deal-scope",
+      "title": "A performance-based partnership or a paid series of videos",
+      "url": "https://x.com/BusDownBonnor/status/2103254908925604089",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "performance-based equity",
+        "multi-video deal",
+        "creator budget",
+        "partnership terms"
+      ],
+      "summary": "In a later reply Connor favors performance-based equity for a newcomer and a multi-video deal for someone with a budget. He does not specify the payout, ownership schedule or performance threshold. Read alongside the earlier equal-split post when deciding what ongoing work a partner will own.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2026-09-24"
+    },
+    {
+      "id": "burd-failed-post",
+      "title": "The creator whose last video got 8.3M views and whose sponsored post got 10K",
+      "url": "https://x.com/BusDownBonnor/status/1997393682107191533",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "creator pricing",
+        "sponsorship",
+        "viral outlier",
+        "influencer deal",
+        "failed campaign",
+        "views"
+      ],
+      "summary": "Connor reports paying a creator with about 900,000 followers on TikTok and Instagram. The previous video received 8.3 million views, his sponsored post about 10,000. Fee, installs and attributable revenue are undisclosed. This is evidence of reach variability in one booking, not evidence that it lost money.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2025-12-06"
+    },
+    {
+      "id": "burd-figma",
+      "title": "How Connor researches an unfamiliar onboarding flow in Figma",
+      "url": "https://x.com/BusDownBonnor/status/2103317280658792576",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "onboarding",
+        "Figma",
+        "competitor audit",
+        "screenshots",
+        "top ten apps"
+      ],
+      "summary": "In a reply about an unfamiliar niche, Connor suggests downloading its ten leading apps, capturing each step and putting the screens in a Figma file. Compare each question and where the user first sees a benefit. This is a research process, with no reported conversion lift.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2026-09-25"
+    },
+    {
+      "id": "burd-paywall-reach",
+      "title": "Counting installs that actually reach the paywall",
+      "url": "https://x.com/BusDownBonnor/status/2080025202205827540",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "install to paywall view",
+        "onboarding drop-off",
+        "conversion denominator",
+        "hard paywall"
+      ],
+      "summary": "Connor gives 75–80% as the install-to-paywall-view goal in this particular reply. This is a target from the conversation. It is neither purchase conversion nor a measured industry benchmark. Inspect the route from installation to paywall exposure before changing a price.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2026-07-22"
+    },
+    {
+      "id": "burd-meta-creative",
+      "title": "When Meta serves a cheap ad but people do not click",
+      "url": "https://x.com/BusDownBonnor/status/2073441959100711343",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Meta ads",
+        "CPM",
+        "link CTR",
+        "cost per result",
+        "ad hook",
+        "call to action"
+      ],
+      "summary": "Connor’s creative heuristic is to make the video engaging enough to earn attention and the action clear enough to earn clicks. He iterates on CPM or click-through while watching cost per result. This is his account of buying ads, not official auction documentation or proof that cheaper impressions produce a profitable subscription.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2026-07-04"
+    },
+    {
+      "id": "burd-creative-spend",
+      "title": "Connor’s $50-per-ad creative test",
+      "url": "https://x.com/BusDownBonnor/status/2073633867752181807",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Meta ads",
+        "creative testing",
+        "budget",
+        "ad set allocation",
+        "small spend"
+      ],
+      "summary": "When asked how to give new ads a chance to spend, Connor describes putting them in a test campaign and spending $50 per ad. The reply gives neither sample size nor a scaling threshold. Use an amount that can buy meaningful observations at the founder’s actual event cost.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2026-07-05"
+    },
+    {
+      "id": "burd-dashboard",
+      "title": "The metrics Connor puts next to his best creator videos",
+      "url": "https://x.com/BusDownBonnor/status/2078262029152919702",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "daily dashboard",
+        "UGC",
+        "RevenueCat",
+        "proceeds",
+        "initial conversion",
+        "Meta spend",
+        "link CTR",
+        "cost per result"
+      ],
+      "summary": "Connor puts recent UGC and comment management beside initial conversion, revenue and proceeds. He reads Meta spend, CPM, link CTR and cost per result alongside those subscription figures. The post describes the fields he follows. It does not demonstrate that building the dashboard causes growth.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2026-07-17"
+    },
+    {
+      "id": "burd-talking-head",
+      "title": "The first TikTok format Connor would film himself",
+      "url": "https://x.com/BusDownBonnor/status/2103212790823719085",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "TikTok",
+        "talking head",
+        "founder content",
+        "slideshows",
+        "AI UGC",
+        "organic creative"
+      ],
+      "summary": "For someone starting out, Connor advises filming talking-head TikToks personally until a format works. He would skip slideshows and AI UGC at this stage. The post supplies no comparison of formats, downstream conversions or niches.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2026-09-24"
+    },
+    {
+      "id": "burd-organic-launch",
+      "title": "Payout’s early organic traction and decision to try paid ads",
+      "url": "https://x.com/BusDownBonnor/status/1961474963946545499",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "Payout",
+        "organic launch",
+        "paid ads",
+        "creator distribution",
+        "acquisition"
+      ],
+      "summary": "In August 2025 Connor attributed Payout’s early revenue to organic posts and announced his intention to start buying ads. This records the sequence, not spend, paid return or the percentage of revenue later attributable to ads.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2025-08-29"
+    },
+    {
+      "id": "burd-aso",
+      "title": "How much attention Connor gave ASO",
+      "url": "https://x.com/BusDownBonnor/status/2077494407398392306",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "ASO",
+        "keyword ranking",
+        "app store search",
+        "search distribution"
+      ],
+      "summary": "Connor says he had given his own ASO little thought. This limits claims about keyword ranking as the source of his growth. His site discusses the store listing’s ability to convert visitors, which is a different question.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2026-07-15"
+    },
+    {
+      "id": "burd-store-preview",
+      "title": "Checking screenshot alignment in an App Store search preview",
+      "url": "https://x.com/BusDownBonnor/status/2107242500142272756",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "App Store screenshots",
+        "product page",
+        "search preview",
+        "ASO",
+        "store conversion"
+      ],
+      "summary": "Connor highlights checking how the screenshots line up in the store preview. This is a dated observation about his design workflow. He reports no rank movement or install lift.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2026-10-05"
+    },
+    {
+      "id": "burd-portfolio",
+      "title": "Connor’s dated portfolio ARR claim",
+      "url": "https://x.com/BusDownBonnor/status/2080174335432458311",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "portfolio revenue",
+        "ARR",
+        "historical milestone"
+      ],
+      "summary": "The post text describes Connor as a $4M ARR app founder while introducing a critique of another creator’s app. This is a self-description, not Payout’s ARR, net income or a current dashboard. No claims from the attached critique are inferred.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2026-07-23"
+    },
+    {
+      "id": "burd-december",
+      "title": "December 2025 mobile subscription revenue across Connor’s apps",
+      "url": "https://x.com/BusDownBonnor/status/2006429847355273525",
+      "type": "x",
+      "evidence": "verified",
+      "topics": [
+        "portfolio subscriptions",
+        "monthly sales",
+        "December revenue"
+      ],
+      "summary": "Connor reports $188,588 from mobile app subscriptions for December 2025. This is his portfolio’s reported revenue for a named month. It is not an MRR snapshot or a figure attributable solely to Payout.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2025-12-31"
+    },
+    {
+      "id": "burd-alex",
+      "title": "Alex is Building · Interview on launching with a creator audience",
+      "url": "https://x.com/AlexIsBuilding/status/2095588275641778559",
+      "type": "x",
+      "evidence": "curated",
+      "topics": [
+        "launch",
+        "influencer partnership",
+        "paid ads",
+        "audience fit"
+      ],
+      "summary": "The interviewer marks idea selection at 2:40, creator partnerships at 14:30 and advice for first paid ads at 25:35. Reviewed the host’s post and chapter list. The host’s portfolio earnings description is not an audited account or an exact transcript of Connor.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2026-09-03"
+    },
+    {
+      "id": "burd-site",
+      "title": "Connor’s store-page, monetization and acquisition teardown",
+      "url": "https://www.busdownbonnor.com/",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "Payout",
+        "Mog AI",
+        "store screenshots",
+        "onboarding",
+        "pricing",
+        "creator deals"
+      ],
+      "summary": "Connor groups his work into store conversion, monetization after install, and measured acquisition. He shows Mog AI’s Renaissance-inspired store artwork and Payout’s consumer-facing promise. He reports Payout reached $100K MRR in five months. The page provides no experiment isolating the artwork or a current revenue dashboard.",
+      "checkedAt": "2026-11-08"
+    },
+    {
+      "id": "burd-shipaton",
+      "title": "RevenueCat’s 2025 Shipaton result for Payout",
+      "url": "https://www.revenuecat.com/blog/company/shipaton-2025-winners",
+      "type": "article",
+      "evidence": "verified",
+      "topics": [
+        "Payout",
+        "Shipaton",
+        "paid subscribers",
+        "historical revenue",
+        "milestone"
+      ],
+      "summary": "The organizer lists Payout first in Build & Grow, with over 17,000 users, 1,750 paying subscribers and $30,017 in revenue at that snapshot. The last figure is revenue at the contest, not MRR. It is a dated event report, not a current subscriber count or an audit of Connor’s later claims.",
+      "checkedAt": "2026-11-08",
+      "publishedAt": "2025-10-13"
+    },
+    {
+      "id": "burd-free-value",
+      "title": "Connor’s index of free interviews and write-ups",
+      "url": "https://www.busdownbonnor.com/free-value",
+      "type": "article",
+      "evidence": "reference",
+      "topics": [
+        "interviews",
+        "resources"
+      ],
+      "summary": "Founder-maintained index pointing to Starter Story, Superwall, Sub Club, Alex is Building and the Shipaton result.",
+      "checkedAt": "2026-11-08"
+    }
   ]
 };
