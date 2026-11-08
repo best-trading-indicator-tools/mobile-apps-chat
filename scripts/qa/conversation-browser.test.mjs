@@ -374,6 +374,12 @@ for (const spec of specs)
       const confirm = s.page.getByRole('group', { name: 'Replace edited draft' });
       if (spec.engine === webkit) {
         await confirm.scrollIntoViewIfNeeded();
+        const jump = s.page.getByRole('button', { name: /Jump to latest/ });
+        if (await jump.isVisible()) {
+          const panel = await confirm.boundingBox(), shortcut = await jump.boundingBox();
+          assert.ok(shortcut.y >= panel.y + panel.height || shortcut.y + shortcut.height <= panel.y,
+            'The scroll shortcut must leave the draft decision unobstructed');
+        }
         await mkdir('output/verified', { recursive: true });
         await s.page.screenshot({ path: 'output/verified/mobile-edited-draft.png' });
       }
