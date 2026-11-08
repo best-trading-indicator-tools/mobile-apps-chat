@@ -50,6 +50,7 @@ async function session(browser, viewport, options = {}) {
   const calls = [],
     fetched = [];
   let errorFor, held, unblock, holdStarted, markHeld;
+  let lateSpeaker = options.lateStream;
   const page = await context.newPage();
   page.setDefaultTimeout(12000);
   const errors = [];
@@ -168,14 +169,19 @@ async function session(browser, viewport, options = {}) {
       const original = window.fetch.bind(window);
       window.fetch = async (...args) => {
         const response = await original(...args);
-        if (!response.headers.has('x-qa-late-stream')) return response;
+        const mode = response.headers.get('x-qa-late-stream');
+        if (!mode) return response;
         const tail = new Uint8Array(await response.arrayBuffer());
         let cancelled = false;
         const stream = new ReadableStream({
           start(controller) {
-            controller.enqueue(new TextEncoder().encode(JSON.stringify({ type: 'delta', text: 'First product reply is streaming. ' }) + '\n'));
+            const text = mode === 'interrupt' ? 'Only a partial Rahul answer. ' : 'First product reply is streaming. ';
+            controller.enqueue(new TextEncoder().encode(JSON.stringify({ type: 'delta', text }) + '\n'));
             window.qaReleaseTail = () => {
-              if (!cancelled) { controller.enqueue(tail); controller.close(); }
+              if (!cancelled) {
+                if (mode !== 'interrupt') controller.enqueue(tail);
+                controller.close();
+              }
             };
           },
           cancel() { cancelled = true; },
@@ -201,6 +207,7 @@ async function session(browser, viewport, options = {}) {
         frames: last.video?.frames?.length || 0,
         preview: last.video?.storePreviewUrl,
         product: last.appContext?.id,
+        screenshotUrls: last.appContext?.attachedScreenshots || [],
         olderPixels: body.messages
           .slice(0, body.messages.indexOf(last))
           .reduce((n, m) => n + (m.images?.length || 0) + (m.video?.frames?.length || 0), 0),
@@ -216,9 +223,11 @@ async function session(browser, viewport, options = {}) {
           markHeld?.();
         });
       }
+      const splitResponse = lateSpeaker === body.slug;
+      if (splitResponse) lateSpeaker = undefined;
       return route
         .fulfill({
-          headers: options.lateStream === body.slug ? { 'x-qa-late-stream': '1' } : {},
+          headers: splitResponse ? { 'x-qa-late-stream': options.interruptStream ? 'interrupt' : 'hold' } : {},
           contentType: 'application/x-ndjson',
           body:
             [
@@ -422,6 +431,40 @@ for (const spec of specs)
       assert.equal(await s.composer.inputValue(), '');
       assertEditedProductTurn(s.calls, host, prompt);
     }, { lateStream: host });
+    scenario('a partially failed middle mentor retries in place with the original media', async (s) => {
+      const prompt = 'Everyone, review my ASO screenshots.';
+      await s.composer.fill(prompt);
+      await s.composer.press('Enter');
+      const rows = s.page.locator('[data-chat-message]');
+      await rows.getByText('Only a partial Rahul answer.', { exact: true }).waitFor();
+      assert.deepEqual(s.calls.map(c => c.speaker), [host, rahul]);
+      await s.page.evaluate(() => window.qaReleaseTail());
+      await rows.getByText('Scenario reply 3 from ' + jake + '.', { exact: true }).waitFor();
+      const middle = rows.nth(2);
+      await middle.getByRole('button', { name: 'Try again' }).waitFor();
+      assert.match(await middle.innerText(), /Only a partial Rahul answer/);
+      assert.match(await middle.innerText(), /connection ended before this reply finished/i);
+      assert.equal(await rows.count(), 4);
+      await s.page.getByRole('button', { name: 'Product Scenario product', exact: true }).click();
+      await s.page.getByRole('button', { name: 'Switch product: Scenario product' }).click();
+      await s.page.getByRole('button', { name: 'Second product', exact: true }).click();
+      await s.page.reload();
+      await s.page.getByRole('button', { name: 'Product Second product', exact: true }).waitFor();
+      await middle.getByRole('button', { name: 'Try again' }).click();
+      await middle.getByText('Scenario reply 4 from ' + rahul + '.', { exact: true }).waitFor();
+      await s.page.getByRole('button', { name: 'Stop', exact: true }).waitFor({ state: 'hidden' });
+      assert.equal(await rows.count(), 4);
+      assert.match(await rows.nth(1).innerText(), /Scenario reply 1 from jesse-venticinque/);
+      assert.match(await rows.nth(3).innerText(), /Scenario reply 3 from jake-mor/);
+      assert.doesNotMatch(await middle.innerText(), /Only a partial Rahul answer|Try again/);
+      assert.deepEqual(s.calls.map(c => c.speaker), [host, rahul, jake, rahul]);
+      const original = s.calls[1], retry = s.calls[3];
+      assert.equal(retry.prompt, original.prompt);
+      assert.equal(retry.product, profile.id);
+      assert.equal(retry.images, 3);
+      assert.deepEqual(retry.screenshotUrls, screens);
+      assert.deepEqual(s.fetched, [...screens, ...screens]);
+    }, { lateStream: rahul, interruptStream: true });
     scenario(
       'quoted tags, third-person mentions, French direct address and excluded teammates',
       async (s) => {
