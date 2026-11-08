@@ -684,6 +684,9 @@ for (const spec of specs)
           await call.getByRole('complementary', { name: 'Call transcript' })
             .getByText('Scenario reply ' + number + ' from ' + speaker + '.', { exact: true }).waitFor();
           if (spec.viewport.width < 1024) await history.click();
+          // A new question interrupts audio that is still playing. This scenario
+          // tracks completed answers, so wait for the call to listen again.
+          await call.getByText('Your microphone is muted', { exact: true }).waitFor();
         }
         await input.fill('jesse thanks man');
         await input.press('Enter');
