@@ -52,6 +52,11 @@ Use the saved DeepSeek connection by default for Sauce work whenever its model s
 - Run `npm run voice:prepare` for accurate trimming and local vocal extraction. Review the cleaned excerpt and a generated reply for music, other speakers, clipped words and separation artifacts before publication. Do not publish a raw music-backed clip as a cloning reference.
 - If a usable real recording cannot be found or cleaned adequately, use a clearly labeled generic AI voice. Never present another person’s voice or a generic voice as that founder’s real voice.
 
+## Public launch announcements
+
+- Lead with the most important user workflow and show it from setup through the result. Keep calculator inputs and outputs large enough to read in the video.
+- Leave blog posts, articles and internal test results out of public launch copy and videos unless David specifically asks to include them.
+
 ## Interface styling
 
 - Always embed each user-facing image and screenshot directly in the final chat response with a short label so David can see every screen without a download.
