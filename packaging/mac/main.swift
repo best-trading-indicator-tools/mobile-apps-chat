@@ -1,16 +1,15 @@
 import AppKit
-import Combine
 import SwiftUI
 #if canImport(Sparkle)
 import Sparkle
 #endif
 
-final class App: NSObject, NSApplicationDelegate, NSPopoverDelegate {
+final class App: NSObject, NSApplicationDelegate, NSWindowDelegate {
     private let bridge = Bridge()
-    private let popover = NSPopover()
+    private let window = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 350, height: 360),
+                                  styleMask: [.titled, .closable, .miniaturizable],
+                                  backing: .buffered, defer: true)
     private var status: NSStatusItem!
-    private var hosting: NSHostingController<Panel>!
-    private var observation: AnyCancellable?
     #if canImport(Sparkle)
     private var updater: SPUStandardUpdaterController?
     #endif
@@ -38,29 +37,66 @@ final class App: NSObject, NSApplicationDelegate, NSPopoverDelegate {
             updater = controller; check = { controller.checkForUpdates(nil) }
         }
         #endif
-        hosting = NSHostingController(rootView:Panel(bridge:bridge,checkUpdates:check))
-        popover.contentViewController = hosting; popover.behavior = .transient; popover.delegate = self
+        let panel = Panel(bridge: bridge, checkUpdates: check, onResize: { [weak self] size in
+            DispatchQueue.main.async { self?.fitWindow(to: size) }
+        })
+        let hosting = NSHostingController(rootView: panel)
+        hosting.sizingOptions = []
+        window.title = "Sauce Connect"
+        window.titleVisibility = .hidden
+        window.appearance = NSAppearance(named: .darkAqua)
+        window.isReleasedWhenClosed = false
+        window.delegate = self
+        window.contentViewController = hosting
+        window.setContentSize(hosting.sizeThatFits(in: NSSize(width: 350, height: 1200)))
+        if !window.setFrameUsingName("SauceConnectWindow") { window.center() }
+        window.setFrameAutosaveName("SauceConnectWindow")
+        configureMenu()
         bridge.showPanel = { [weak self] in self?.show() }
         bridge.onPair = { [weak self] in self?.status.button?.toolTip = "Sauce Connect · Connected" }
-        observation = bridge.objectWillChange.sink { [weak self] _ in DispatchQueue.main.async { self?.resize() } }
         bridge.start()
         let launch = NSAppleEventManager.shared().currentAppleEvent
         let atLogin = launch?.paramDescriptor(forKeyword: AEKeyword(keyAEPropData))?.enumCodeValue == AEKeyword(keyAELaunchedAsLogInItem)
         if !atLogin || !bridge.onboarded { DispatchQueue.main.async { self.show() } }
     }
-    private func resize() {
-        guard hosting != nil else { return }
-        hosting.view.layoutSubtreeIfNeeded()
-        let size = hosting.view.fittingSize
-        if size.width > 0 && size.height > 0 { popover.contentSize = size }
+    private func configureMenu() {
+        let menu = NSMenu()
+        let appMenu = NSMenu()
+        appMenu.addItem(withTitle: "Quit Sauce Connect", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
+        let appItem = NSMenuItem()
+        appItem.submenu = appMenu
+        menu.addItem(appItem)
+        let windowMenu = NSMenu(title: "Window")
+        windowMenu.addItem(withTitle: "Minimize", action: #selector(NSWindow.performMiniaturize(_:)), keyEquivalent: "m")
+        windowMenu.addItem(withTitle: "Close", action: #selector(NSWindow.performClose(_:)), keyEquivalent: "w")
+        let windowItem = NSMenuItem()
+        windowItem.submenu = windowMenu
+        menu.addItem(windowItem)
+        NSApp.mainMenu = menu
+        NSApp.windowsMenu = windowMenu
     }
-    @objc func toggle() { if popover.isShown { popover.performClose(nil) } else { show() } }
+    private func fitWindow(to size: CGSize) {
+        guard size.width > 0, size.height > 0 else { return }
+        let frame = window.frame
+        var next = window.frameRect(forContentRect: NSRect(origin: .zero, size: size))
+        guard abs(next.height - frame.height) >= 0.5 || abs(next.width - frame.width) >= 0.5 else { return }
+        next.origin = NSPoint(x: frame.minX, y: frame.maxY - next.height)
+        window.setFrame(window.constrainFrameRect(next, to: window.screen), display: true)
+    }
+    @objc func toggle() {
+        if window.isKeyWindow && !window.isMiniaturized { window.performClose(nil) } else { show() }
+    }
     func show() {
-        guard let button = status?.button else { return }
-        resize(); NSApp.activate(ignoringOtherApps:true)
-        if !popover.isShown { popover.show(relativeTo:button.bounds,of:button,preferredEdge:.minY) }
-        popover.contentViewController?.view.window?.makeKey()
+        guard status != nil else { return }
+        if NSApp.activationPolicy() != .regular { NSApp.setActivationPolicy(.regular) }
+        if window.isMiniaturized { window.deminiaturize(nil) }
+        NSApp.activate(ignoringOtherApps: true)
+        window.makeKeyAndOrderFront(nil)
     }
+    func windowWillClose(_ notification: Notification) {
+        NSApp.setActivationPolicy(.accessory)
+    }
+    func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool { false }
     func applicationShouldHandleReopen(_ sender:NSApplication,hasVisibleWindows:Bool) -> Bool { show(); return true }
     func application(_ application:NSApplication,open urls:[URL]) {
         guard let url = urls.first, url.scheme == "sauce-connect", url.host == "open" else { return }

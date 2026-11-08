@@ -16,18 +16,37 @@ struct MainAction: ButtonStyle {
             .clipShape(RoundedRectangle(cornerRadius:8))
     }
 }
+private struct WindowDragArea: NSViewRepresentable {
+    final class DragView: NSView {
+        private var grabPoint: NSPoint?
+        override func acceptsFirstMouse(for event: NSEvent?) -> Bool { true }
+        override func mouseDown(with event: NSEvent) { grabPoint = event.locationInWindow }
+        override func mouseDragged(with event: NSEvent) {
+            guard let window, let grabPoint else { return }
+            let cursor = window.convertPoint(toScreen: event.locationInWindow)
+            window.setFrameOrigin(NSPoint(x: cursor.x - grabPoint.x, y: cursor.y - grabPoint.y))
+        }
+        override func mouseUp(with event: NSEvent) { grabPoint = nil }
+    }
+    func makeNSView(context: Context) -> DragView { DragView() }
+    func updateNSView(_ view: DragView, context: Context) {}
+}
 struct Panel: View {
     @ObservedObject var bridge: Bridge
     @State private var pickerOpen = false
     var checkUpdates: (() -> Void)?
+    var onResize: (CGSize) -> Void
     var body: some View {
         VStack(alignment:.leading,spacing:15) {
             HStack(spacing:10) {
-                if let path = Bundle.main.path(forResource:"brand",ofType:"png"), let icon = NSImage(contentsOfFile:path) {
-                    Image(nsImage:icon).resizable().frame(width:35,height:35).clipShape(RoundedRectangle(cornerRadius:8))
+                HStack(spacing: 10) {
+                    if let path = Bundle.main.path(forResource:"brand",ofType:"png"), let icon = NSImage(contentsOfFile:path) {
+                        Image(nsImage:icon).resizable().frame(width:35,height:35).clipShape(RoundedRectangle(cornerRadius:8))
+                    }
+                    Text("Sauce Connect").font(.system(size:21,weight:.semibold))
+                    Spacer()
                 }
-                Text("Sauce Connect").font(.system(size:21,weight:.semibold))
-                Spacer()
+                .overlay { WindowDragArea().accessibilityHidden(true) }
                 Menu {
                     if let checkUpdates { Button("Check for updates…",action:checkUpdates) }
                     Button("How Sauce Connect works") { bridge.onboarded = false }
@@ -53,6 +72,8 @@ struct Panel: View {
             }
         }
         .frame(width:310,alignment:.leading).padding(20)
+        .fixedSize(horizontal: true, vertical: true)
+        .onGeometryChange(for: CGSize.self, of: { $0.size }, action: onResize)
         .foregroundColor(Ink.text).background(Ink.bg).preferredColorScheme(.dark)
     }
     private var introduction: some View {

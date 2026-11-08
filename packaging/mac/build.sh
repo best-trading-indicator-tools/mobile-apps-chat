@@ -41,7 +41,7 @@ python3 - "$contents/Info.plist" <<'PY'
 import os,sys,plistlib
 info=dict(CFBundleInfoDictionaryVersion="6.0",CFBundlePackageType="APPL",CFBundleName="Sauce Connect",CFBundleDisplayName="Sauce Connect",
           CFBundleExecutable="SauceConnect",CFBundleIdentifier="com.gimmethesauce.connect",CFBundleIconFile="Sauce.icns",
-          CFBundleShortVersionString=os.getenv("SAUCE_VERSION","1.0.0"),CFBundleVersion=os.getenv("SAUCE_BUILD","1"),LSMinimumSystemVersion="14.0",
+          CFBundleShortVersionString=os.getenv("SAUCE_VERSION","1.0.1"),CFBundleVersion=os.getenv("SAUCE_BUILD","2"),LSMinimumSystemVersion="14.0",
           LSUIElement=True,NSHighResolutionCapable=True,CFBundleURLTypes=[dict(CFBundleURLName="Open Sauce Connect",CFBundleURLSchemes=["sauce-connect"])])
 key=os.getenv("SAUCE_SPARKLE_PUBLIC_KEY")
 if key:
@@ -59,8 +59,8 @@ if [[ -n "${SAUCE_SPARKLE_PUBLIC_KEY:-}" && -z "${SAUCE_SPARKLE_DIR:-}" ]]; then
   echo "A configured update feed requires the Sparkle framework." >&2; exit 1
 fi
 xcrun swiftc "${flags[@]}" "$root"/packaging/mac/{Bridge,Panel,main}.swift -o "$contents/MacOS/SauceConnect"
-sign=(--force --sign "$identity")
-if [[ "$identity" != "-" ]]; then sign+=(--options runtime --timestamp); fi
+sign=(--force --sign "$identity" --options runtime)
+if [[ "$identity" != "-" ]]; then sign+=(--timestamp); fi
 if [[ "$identity" != "-" && -d "$contents/Frameworks/Sparkle.framework" ]]; then
   framework="$contents/Frameworks/Sparkle.framework"
   for component in "$framework"/Versions/Current/XPCServices/*.xpc "$framework/Versions/Current/Autoupdate" "$framework/Versions/Current/Updater.app"; do
