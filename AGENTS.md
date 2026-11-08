@@ -53,6 +53,8 @@ Use the saved DeepSeek connection by default for Sauce work whenever its model s
 
 ## Interface styling
 
+- Always embed each user-facing image and screenshot directly in the final chat response with a short label so David can see every screen without a download.
+
 - For product design, screen critiques, onboarding, paywalls and user-facing interaction changes, apply `.agents/skills/tim-gabe-product-design/SKILL.md`. Use Tim Gabe’s criteria first and Wyatt Feaster’s compatible examples for implementation details.
 
 - Never add a footer, title strip, credit band, branding bar or similar caption panel to or directly beneath images, videos or other media assets. Keep source attribution in the surrounding conversation or metadata. Preserve text and credits that are part of an original source.

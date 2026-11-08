@@ -80,4 +80,5 @@ After implementation, revisit the original complaint and inspect the rendered re
 Fix weak spots before delivery. Never claim a visual or interactive check that was not performed.
 
 DELIVERY
+Show every image or screenshot meant for David as an inline image in the final chat response. Give each screen a short label, use a Markdown image embed for each actual image, and check that the preview shows the labeled screen. David must be able to see all images without opening links or downloading files.
 Show the finished page or a useful preview, and summarize the concrete changes and checks. Save reusable design decisions where future work will actually read them. Keep repository-specific publication rules: for Sauce, run the relevant checks, commit and push directly to main, never create or propose a pull request, and report commit and GitHub push status separately with the hash and remote branch. Verify deployment before claiming the live site has updated.
