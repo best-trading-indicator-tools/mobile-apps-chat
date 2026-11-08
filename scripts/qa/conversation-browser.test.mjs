@@ -726,6 +726,8 @@ for (const spec of specs)
         }
         if (spec.viewport.width < 1024) await history.click();
         const tracks = call.getByRole('complementary', { name: 'Call transcript' }).getByRole('button', { name: /Track this test/ });
+        // A streamed reply displays text before its Track action becomes available.
+        await tracks.nth(3).waitFor();
         assert.equal(await tracks.count(), 4);
         await tracks.nth(1).click();
         const saveCallTest = s.page.getByRole('dialog', { name: 'Save this test' });
