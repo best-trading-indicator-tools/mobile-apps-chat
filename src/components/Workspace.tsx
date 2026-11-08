@@ -22,6 +22,9 @@ import { experimentReviewDraft } from "@/lib/workspace/experiments";
 import { WorkspaceConnections } from "./WorkspaceConnections";
 import { ExperimentEditor } from "./ExperimentEditor";
 import { SauceLogo } from "./SauceLogo";
+import { WorkspaceResume,WorkspaceDrafts,ReviewCalendarControls,dueReview } from "./WorkspaceContinuity";
+import type { WorkDocument } from "@/lib/workspace/documents";
+import { SyncedChats } from "./CloudChats";
 import { TestAssets } from "./TestAssets";
 export function Workspace({
   mentors,
@@ -43,6 +46,14 @@ export function Workspace({
     records = product?.memories || [],
     selected = records.find((r) => r.id === recordId);
   const [creating, setCreating] = useState(false), [notice, setNotice] = useState("");
+  const [editing,setEditing] = useState<WorkDocument|null>(null);
+  const openedCheckIn=useRef('');
+  useEffect(()=>{
+    const key=product?.id+'/' + selected?.id;
+    if(params.get('review')==='1' && product?.id===params.get('product') && selected?.kind==='experiment' && selected.id===params.get('test') && openedCheckIn.current!==key){
+      openedCheckIn.current=key;openAppMemory(product!.id,undefined,selected.id,true);
+    }
+  },[params,product,selected]);
   const accountPanel = useRef<HTMLDetailsElement>(null);
   // Hydrate guest records from external browser storage only after the account is known.
   useEffect(() => {
@@ -310,6 +321,7 @@ export function Workspace({
                 {notice && <p className="ws-saved-notice" role="status">{notice}</p>}
                 {apps.error && <p className="ws-error" role="alert">{apps.error}</p>}
                 {!product && <div className="ws-first-product"><h2>Add your product.</h2><p>Keep your mentor advice, experiments and results together.</p><button className="ws-primary" onClick={addProduct}>Add a product</button></div>}
+                {(!product || !records.length) && <WorkspaceResume key={account.user?.id || "guest"} account={account.user?.id || null} product={product} onDraft={setEditing}/>}
                 {drafting && product && <div className="ws-drafting">
                   <div className="ws-draft-intro">
                     <p className="ws-eyebrow">Experiments</p>
@@ -324,7 +336,7 @@ export function Workspace({
                 {product && !!records.length && <>
                   {!drafting && <div className="ws-review-heading"><div><p className="ws-eyebrow">Experiments</p><h2>{nextTest ? "Ready to review" : "Product activity"}</h2></div>
                     <button className="ws-secondary" onClick={()=>setCreating(true)}><WorkspaceIcon name="plus"/> New test</button></div>}
-                  {nextTest && !drafting && <article className="ws-next-test">
+                  {nextTest && !drafting && !dueReview(records) && <article className="ws-next-test">
                     <p className="ws-eyebrow">{nextTest.status === 'running' ? 'In progress' : 'Planned'}{nextTest.reviewOn && ' · Review '+nextTest.reviewOn}</p>
                     <h3>{nextTest.title}</h3>
                     <div className="ws-test-facts"><div><small>What changed</small><p>{nextTest.detail || nextTest.title}</p></div>
@@ -332,6 +344,7 @@ export function Workspace({
                     <footer><span>{nextTest.mentorSlug ? 'From your conversation with '+(mentors.find(m=>m.slug===nextTest.mentorSlug)?.name || nextTest.mentorSlug) : 'Product experiment'}</span>
                       <button className="ws-primary" onClick={()=>openAppMemory(product.id,undefined,nextTest.id,true)}>Add result</button></footer>
                   </article>}
+                  <WorkspaceResume key={account.user?.id || "guest"} product={product} account={account.user?.id || null} onDraft={setEditing}/>
                   <h3 className="ws-activity-title">Activity</h3>
                   <div className="ws-filters" role="group" aria-label="Filter activity">{([["all","All activity",records.length],["active","In progress",pending.length],["completed","Completed",completed.length]] as const).map(([value,label,count])=><button key={value} aria-pressed={filter===value} aria-controls="workspace-activity" onClick={()=>{setFilter(value);setRecordId("");}}>{label}<span>{count}</span></button>)}</div>
                   {!visibleRecords.length && <p className="ws-filter-empty">{filter==="active" ? "No tests in progress." : "No completed records."} <button className="ws-quiet" onClick={()=>setFilter("all")}>Show all activity</button></p>}
@@ -444,9 +457,12 @@ export function Workspace({
 
                 </>}
               </section>
-              <details className="ws-sync-panel" id="workspace-account" ref={accountPanel} open={params.has("signin") || undefined}>
+              {product && <WorkspaceDrafts product={product} editing={product.documents?.some(d=>d.id===editing?.id)?editing:null} setEditing={setEditing}/>}
+              <ReviewCalendarControls key={"cal-"+(account.user?.id || "guest")} account={account.user?.id || null} product={product}/>
+              {account.user && <SyncedChats key={"chats-"+account.user.id} account={account.user.id} />}
+              <details className="ws-sync-panel" id="workspace-account" ref={accountPanel} open={params.has("signin") || (!account.user && params.has("review")) || undefined}>
                 <summary><WorkspaceIcon name={account.user ? "cloud" : "device"} />{account.user ? "Account & sync" : "Saved on this device · Sign in to sync"}</summary>
-                {account.user ? <div><p>{account.user.email}</p><p role="status">{account.sync}</p><button className="ws-quiet" onClick={()=>void getProductSync()?.refresh()}>Refresh sync</button></div> : <div><AccountSignIn />{apps.profiles.length>0 && <p className="ws-import-note">You choose which local products to import after signing in.</p>}</div>}
+                {account.user ? <div><p>{account.user.email}</p><p role="status">{account.sync}</p><button className="ws-quiet" onClick={()=>void getProductSync()?.refresh()}>Refresh sync</button></div> : <div><AccountSignIn next={params.size ? "/workspace?"+params.toString() : "/workspace"}/>{apps.profiles.length>0 && <p className="ws-import-note">You choose which local products to import after signing in.</p>}</div>}
               </details>
               <WorkspaceConnections />
               {account.user && grants.length > 0 && (

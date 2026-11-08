@@ -9,6 +9,7 @@ import { imageBytes } from './chat-images';
 export async function prepareAppContext(raw: AppProfile, history: HistoryMessage[], connection: import('@/lib/chat-types').VisualConnection, signal: AbortSignal,
   request: typeof fetch = fetch, resize: typeof prepareImage = prepareImage): Promise<{ appContext: AppContext; appImages: ImageAttachment[] }> {
   const profile = cleanAppProfile(raw);
+  delete profile.documents;
   const appContext: AppContext = { ...profile, attachedScreenshots: [], screenshotNote: 'No store screenshot pixels are attached.' };
   const appImages: ImageAttachment[] = [];
   if (!profile.includeScreenshots || !profile.selectedScreenshots.length) return { appContext, appImages };

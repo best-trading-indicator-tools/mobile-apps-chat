@@ -122,6 +122,8 @@ The [Creator Deal calculator](https://gimmethesauce.com/tools/creator-deal) comp
 
 Scheduled calculators appear in `get_capabilities.growthTools.tools` only after their Europe/Paris release date, alongside their public companion guides. Use that current list rather than assuming a queued route exists. Additional usage or pricing tools remain local browser scenarios; the host cannot run them or retrieve saved inputs. Keep contribution, company profit, normalized MRR and collected cash distinct. A cost-feasible offer does not establish willingness to pay.
 
+Website Workspace can resume a product conversation, edit saved working drafts, and open experiment check-ins. Calendar reminders and private chat sync are optional. Text chat and voice transcripts support working drafts and credit fallback through user-configured compatible API providers. These website controls do not grant a host assistant access to private chats, drafts, calendars or keys.
+
 ## Save a selected test to Sauce
 
 When the user explicitly asks to save an experiment, use the authenticated MCP connection at `https://gimmethesauce.com/mcp/workspace`. `connect_workspace` returns the setup link when only public research is connected. The user signs in and approves access; the portable HTTP helper does not support workspace writes.

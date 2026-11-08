@@ -1,4 +1,5 @@
 "use client";
+import { ChatSyncControl } from './CloudChats';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Founder } from '@/lib/founders';
 import type { HistoryMessage } from '@/lib/chat-history';
@@ -272,6 +273,7 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
       </aside>
         : captions && <aside className={`mb-5 min-h-0 flex-col rounded-2xl border border-[#29292e] bg-[#111113] lg:mr-5 lg:flex lg:w-[320px] lg:flex-none ${mobileHistory ? 'mx-4 flex flex-1 lg:ml-0' : 'hidden'}`} aria-label="Call transcript">
           <div className="flex items-center justify-between border-b border-[#242428] px-5 py-5"><div><h3 className="text-[13px] font-medium">Transcript</h3><p className="mt-1 text-[11px] text-[#85858f]">Saved to this chat</p></div><ShareChat threadId={threadId} host={founder.slug} messages={messages} /></div>
+          {threadId && <ChatSyncControl slug={founder.slug} id={threadId} />}
           <div ref={scroll} className="min-h-0 flex-1 space-y-7 overflow-y-auto p-5">{messages.length ? messages.map((message, i) => <div key={i}>
             <p className="mb-2 text-[11px] font-medium text-[#85858f]">{speaker(message)}{message.replyStatus === 'stopped' ? ' · interrupted' : message.replyStatus === 'error' ? ' · incomplete' : ''}{message.role === 'assistant' && message.callVisual && <CallVisualSource visual={message.callVisual} />}</p>
             {message.images?.length ? <div className="mb-2 flex gap-2 overflow-x-auto">{message.images.map(image => <ImageZoom key={image.id} src={image.dataUrl} download={image.name} label={image.name} className="shrink-0">
@@ -283,12 +285,13 @@ export function VoiceCallDialog({ threadId, founder, roster, participants, mode,
             {message.videoName && !message.video && <p className="mb-2 break-words text-xs text-zinc-400">Earlier video: {message.videoName}. Reattach to review again.</p>}
             {message.role === 'assistant' ? <ReplyContent text={splitReply(message.content).text || '…'} roster={roster} pending={message.replyStatus === 'pending'} />
               : <p className="whitespace-pre-wrap rounded-xl bg-[#202023] px-3.5 py-2.5 text-[13px] leading-[1.8] text-[#e4e4e7]">{message.content || '…'}</p>}
+            {message.backupModel && <p className="text-xs text-muted">Using backup · {message.backupModel}</p>}
             {message.callDisplay && <ReplyContent text={message.callDisplay} roster={roster} />}
             {message.role === 'user' && <WebLookupSources lookup={message.webLookup} />}
             {message.role === 'assistant' && message.callVisual && <CallVisualCard visual={message.callVisual} />}
             {message.replyStatus === 'error' && message.replyError && <p className="mt-2 text-xs leading-relaxed text-rose-300">{message.replyError}</p>}
             {message.role === 'assistant' && message.content && (!message.replyStatus || message.replyStatus === 'complete') && <MentorReplyActions founder={roster.find(p => p.slug === (message.personaSlug || founder.slug)) || founder}
-              text={splitReply(message.content).text} app={messages.slice(0, i).findLast(m => m.role === 'user')?.appContext} />}
+              onPrepare={connected ? prompt=>{if(text.trim())return false;setText(prompt);return true;} : undefined} text={splitReply(message.content).text} app={messages.slice(0, i).findLast(m => m.role === 'user')?.appContext} />}
             {connected && (message.replyStatus === 'stopped' || message.replyStatus === 'error') && <button type="button" disabled={state !== 'listening'} onClick={() => { setError(''); void session.current?.retry(i); }}
               className="mt-2 text-xs text-muted underline disabled:opacity-40">Retry this mentor</button>}
             {i === messages.length - 1 && designInvitation && <div className="mt-3">{designInvitation}</div>}

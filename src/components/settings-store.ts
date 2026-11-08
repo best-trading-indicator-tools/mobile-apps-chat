@@ -3,13 +3,15 @@
 import { validDevice, type DeviceConnection } from '@/lib/device-connection';
 import { useSyncExternalStore } from "react";
 
-import { isProvider, type ProviderId } from "@/lib/provider-catalog";
+import { PROVIDERS, type ProviderId, isProvider } from "@/lib/provider-catalog";
 import { isSearchProvider, webMode, type SearchProvider, type WebMode } from '@/lib/web-lookup';
 import { isFishModel, isVoiceId, isVoiceSpeed, type FishModel, type MentorVoice } from '@/lib/voice';
 export { PROVIDERS as PROVIDER_INFO, type ProviderId } from "@/lib/provider-catalog";
 
 export type Settings = {
   device?: DeviceConnection;
+  backupEnabled?: boolean;
+  spareKeys?: Partial<Record<ProviderId, string>>;
   provider: ProviderId | null;
   keys: Partial<Record<ProviderId, string>>;
   models: Partial<Record<ProviderId, string[]>>;
@@ -44,7 +46,7 @@ export function loadSettings(): Settings {
     const raw = localStorage.getItem(STORAGE_KEY);
     const stored = raw ? JSON.parse(raw) : {};
     // Upgrade old settings without retaining previously persisted credentials.
-    loaded = { ...EMPTY, provider: stored.provider ?? null, models: stored.models ?? {}, model: stored.model ?? {}, keys: {},
+    loaded = { ...EMPTY, provider: stored.provider ?? null, backupEnabled: stored.backupEnabled === true, models: stored.models ?? {}, model: stored.model ?? {}, keys: {},
       webMode: webMode(stored.webMode), searchProvider: isSearchProvider(stored.searchProvider) ? stored.searchProvider : 'auto', hybridSearch: stored.hybridSearch !== false,
       callTranscription: stored.callTranscription === 'local' ? 'local' : 'fish',
       fishModel: isFishModel(stored.fishModel) ? stored.fishModel : 's2.1-pro-free', voiceSpeed: isVoiceSpeed(stored.voiceSpeed) ? stored.voiceSpeed : 1, mentorVoices: cleanVoices(stored.mentorVoices) };
@@ -67,7 +69,7 @@ function credentialMap(raw: unknown): Partial<Record<ProviderId, string>> {
   return Object.fromEntries(Object.entries(raw).filter(([provider, value]) => isProvider(provider) && typeof value === 'string' && value.length > 0 && value.length <= 4096));
 }
 
-function readCredentials(): Pick<Settings, 'keys' | 'searchAccess' | 'fishKey'> {
+function readCredentials(): Pick<Settings, 'keys' | 'spareKeys' | 'searchAccess' | 'fishKey'> {
   try {
     let raw = localStorage.getItem(CREDENTIALS_KEY);
     if (raw === null) {
@@ -77,7 +79,7 @@ function readCredentials(): Pick<Settings, 'keys' | 'searchAccess' | 'fishKey'> 
     }
     const stored = JSON.parse(raw || '{}');
     const fishKey = typeof stored.fishKey === 'string' && stored.fishKey.length <= 4096 ? stored.fishKey : undefined;
-    return { keys: credentialMap(stored.keys), searchAccess: credentialMap(stored.searchAccess), fishKey };
+    return { spareKeys: credentialMap(stored.spareKeys), keys: credentialMap(stored.keys), searchAccess: credentialMap(stored.searchAccess), fishKey };
   } catch {
     return { keys: {}, searchAccess: {} };
   }
@@ -87,7 +89,7 @@ function writeCredentials(settings: Settings) {
   const keys = credentialMap(settings.keys), searchAccess = credentialMap(settings.searchAccess);
   const fishKey = typeof settings.fishKey === 'string' && settings.fishKey ? settings.fishKey : undefined;
   if (!Object.keys(keys).length && !fishKey) localStorage.removeItem(CREDENTIALS_KEY);
-  else localStorage.setItem(CREDENTIALS_KEY, JSON.stringify({ keys, searchAccess, ...(fishKey ? { fishKey } : {}) }));
+  else localStorage.setItem(CREDENTIALS_KEY, JSON.stringify({ keys, ...(Object.keys(settings.spareKeys || {}).length ? {spareKeys:credentialMap(settings.spareKeys)} : {}), searchAccess, ...(fishKey ? { fishKey } : {}) }));
   try { sessionStorage.removeItem(CREDENTIALS_KEY); } catch { /* Nothing to clean up. */ }
 }
 
@@ -99,7 +101,7 @@ function cleanVoices(raw: unknown): Record<string, MentorVoice> {
 
 function preferences(settings: Settings): string {
   // An allowlist keeps any future credential-bearing state out of persisted preferences.
-  return JSON.stringify({ provider: settings.provider, models: settings.models, model: settings.model,
+  return JSON.stringify({ provider: settings.provider, backupEnabled: settings.backupEnabled === true, models: settings.models, model: settings.model,
     webMode: settings.webMode, searchProvider: settings.searchProvider, hybridSearch: settings.hybridSearch,
     callTranscription: settings.callTranscription, fishModel: settings.fishModel, voiceSpeed: settings.voiceSpeed, mentorVoices: cleanVoices(settings.mentorVoices), keys: {}, searchAccess: {} });
 }
@@ -168,4 +170,18 @@ export type OpenSettingsOptions = { method?: 'computer' | 'api'; provider?: Prov
 
 export function openSettings(options?: OpenSettingsOptions) {
   window.dispatchEvent(new CustomEvent("sauce:open-settings", { detail: options }));
+}
+
+export function backupConnections(settings: Settings) {
+  if (!settings.backupEnabled || !settings.provider || settings.device) return [];
+  const primary = settings.provider;
+  const order: ProviderId[] = [...new Set<ProviderId>([primary, 'deepseek', 'openai', 'anthropic', 'gemini', 'grok'])];
+  return order.flatMap(provider => {
+    const model = settings.model[provider] || settings.models[provider]?.[0];
+    if (!model || !PROVIDERS[provider].preferred.includes(model) || !settings.keys[provider]) return [];
+    const verified = new Set(settings.models[provider] || []);
+    const models = [model, ...PROVIDERS[provider].preferred.filter(m => m !== model && verified.has(m))];
+    return [provider !== primary && settings.keys[provider], settings.spareKeys?.[provider]].flatMap(key =>
+      key && key !== settings.keys[primary] ? models.map(model => ({ provider, model, apiKey: key })) : []);
+  });
 }

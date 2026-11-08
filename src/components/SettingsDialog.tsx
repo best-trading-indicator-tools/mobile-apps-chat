@@ -29,6 +29,8 @@ export function SettingsDialog() {
   const [open, setOpen] = useState(false);
   const [tab, setTab] = useState<ProviderId>("anthropic");
   const [draft, setDraft] = useState("");
+  const [spare, setSpare] = useState("");
+
   const [reveal, setReveal] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -46,13 +48,13 @@ export function SettingsDialog() {
       const current = getSettings();
       setMethod(options?.method ?? (options?.forSearch || options?.provider || (!current.device && current.provider && current.keys[current.provider]) ? 'api' : 'computer'));
       setError(null);
-      setDraft("");
+      setDraft(""); setSpare("");
       setReveal(false);
       setStartChat(options?.startChat && /^[a-z0-9-]+$/.test(options.startChat) ? options.startChat : null);
       setForSearch(options?.forSearch === true);
       setTab(options?.provider ?? settings.provider ?? "anthropic");
     };
-    const hide = () => { connectionCheck.current?.abort(); connectionCheck.current = null; setBusy(false); dialog.current?.close(); setOpen(false); setDraft(""); };
+    const hide = () => { connectionCheck.current?.abort(); connectionCheck.current = null; setBusy(false); dialog.current?.close(); setOpen(false); setDraft(""); setSpare(""); };
     window.addEventListener("sauce:open-settings", show);
     window.addEventListener("sauce:open-welcome", hide);
     return () => { window.removeEventListener("sauce:open-settings", show); window.removeEventListener("sauce:open-welcome", hide); };
@@ -82,7 +84,7 @@ export function SettingsDialog() {
     setBusy(false);
     dialog.current?.close();
     setOpen(false);
-    setDraft("");
+    setDraft(""); setSpare("");
     setReveal(false);
   }
 
@@ -115,7 +117,7 @@ export function SettingsDialog() {
         model: { ...current.model, [tab]: data.models[0] },
       });
       countUsage({ name: 'Key Connected', props: { provider: tab, purpose: forSearch ? 'search' : 'chat' } });
-      setDraft("");
+      setDraft(""); setSpare("");
     } catch (e) {
       if (!check.signal.aborted && connectionCheck.current === check) setError(e instanceof Error ? e.message : "Couldn't verify that key.");
     } finally {
@@ -126,10 +128,11 @@ export function SettingsDialog() {
   function disconnect() {
     const keys = { ...settings.keys };
     const searchAccess = { ...settings.searchAccess };
+    const spareKeys = { ...settings.spareKeys }; delete spareKeys[tab];
     delete keys[tab];
     delete searchAccess[tab];
     const nextProvider = settings.provider === tab ? (ORDER.find((p) => p !== tab && keys[p]) ?? null) : settings.provider;
-    writeSettings({ ...settings, keys, searchAccess, provider: nextProvider });
+    writeSettings({ ...settings, keys, spareKeys, searchAccess, provider: nextProvider });
   }
 
   return (
@@ -176,7 +179,7 @@ export function SettingsDialog() {
                 onClick={() => {
                   setTab(p);
                   setError(null);
-                  setDraft("");
+                  setDraft(""); setSpare("");
                   setReveal(false);
                 }}
                 className={`relative rounded-xl px-2 py-2.5 text-sm font-medium transition disabled:opacity-50 ${
@@ -269,6 +272,12 @@ export function SettingsDialog() {
           {error && <p role="alert" className="rounded-xl bg-[#361f24] px-3 py-2 text-xs text-red-300">{error}</p>}
         </div>
 
+        <details className="mt-4 rounded-2xl border border-line bg-panel p-4">
+          <summary className="cursor-pointer text-sm">Backup providers</summary>
+          <label className="mt-3 flex items-center gap-3 text-sm"><input type="checkbox" checked={!!settings.backupEnabled} onChange={e=>writeSettings({...settings, backupEnabled:e.target.checked})}/> Switch when API credit runs out</label>
+          <p className="mt-2 text-xs text-muted">A backup receives the conversation and bills your account. Sauce tries a second key for the same provider first, then a connected provider that supports the message.</p>
+          {settings.keys[tab] && <label className="mt-4 block text-sm">Second {info.label} key<input type="password" autoComplete="off" maxLength={512} value={spare} placeholder={settings.spareKeys?.[tab] ? 'Saved on this device' : 'Optional backup key'} onChange={e=>setSpare(e.target.value)} className="my-2 block w-full rounded-lg border border-line bg-bg p-2"/><button type="button" disabled={!spare.trim() || spare.trim() === settings.keys[tab]} onClick={()=>{writeSettings({...settings,spareKeys:{...settings.spareKeys,[tab]:spare.trim()}});setSpare('');}}>Save backup key</button>{settings.spareKeys?.[tab] && <button type="button" className="ml-4" onClick={()=>{const keys={...settings.spareKeys};delete keys[tab];writeSettings({...settings,spareKeys:keys});}}>Remove backup</button>}</label>}
+        </details>
         <details open={forSearch} className="mt-5 rounded-2xl border border-line bg-[#141419] p-4">
           <summary className="cursor-pointer text-sm text-muted">Advanced web settings</summary>
           <div className="mt-4"><WebSearchSettings settings={settings} disabled={busy} /></div>
@@ -288,7 +297,7 @@ export function SettingsDialog() {
         <div className="mt-6 rounded-2xl bg-panel hairline p-4 text-xs leading-relaxed text-muted">
           <p className="font-medium text-text">Saved in this browser. Used through our server.</p>
           <p className="mt-1.5">
-            Your browser saves the key until you remove it here. Sauce uses it over HTTPS to contact {info.label} without storing it on the server. Your chat history stays in this browser. Choosing Share saves a read-only copy of the message text for anyone with the link.{" "}
+            Your browser saves the key until you remove it here. Sauce uses it over HTTPS to contact {info.label} without storing it on the server. Each chat stays on this device until you enable private chat sync. Choosing Share saves a read-only copy of the message text for anyone with the link.{" "}
             <a href="/trust" target="_blank" rel="noreferrer" className="text-text underline underline-offset-4">See the key flow, checks and limits ↗</a>
           </p>
           <p className="mt-2">Removing a key here does not revoke it at {info.label}. Already-sent requests may finish. Revoke the key in your provider dashboard if you want to disable it there.</p>

@@ -16,6 +16,7 @@ export type HistoryMessage = {
   personaSlug?: string;
   replyStatus?: "queued" | "pending" | "complete" | "error" | "stopped";
   replyError?: string;
+  backupModel?: string;
   appContext?: AppContext;
   webLookup?: WebLookup;
   appImages?: ImageAttachment[];
@@ -87,6 +88,7 @@ export function savedMessages(value: unknown): HistoryMessage[] {
         ? { replyStatus: (["queued", "pending"].includes(message.replyStatus) ? "stopped" : message.replyStatus) as HistoryMessage["replyStatus"] } : {}),
       ...(message.role === "assistant" && typeof message.replyError === "string" ? { replyError: message.replyError.slice(0, 400) } : {}),
       ...(validMode(message.mode) ? { mode: message.mode } : {}),
+      ...(message.role === "assistant" && typeof message.backupModel === "string" ? { backupModel: message.backupModel.slice(0,120) } : {}),
       ...(message.role === "assistant" && typeof message.callDisplay === "string" && message.callDisplay ? { callDisplay: message.callDisplay.slice(0, 16000) } : {}),
       ...(message.role === "assistant" && message.callVisual ? { callVisual: cleanCallVisual(message.callVisual) } : {}),
       ...(message.role === "assistant" && cleanApplePolicyCheck(message.applePolicy) ? { applePolicy: cleanApplePolicyCheck(message.applePolicy) } : {}),
@@ -103,7 +105,7 @@ function savedMentors(value: unknown, host: string, slugs: Set<string>): string[
   return Array.isArray(value) ? [...new Set(value.filter((slug): slug is string => typeof slug === 'string' && slug !== host && slugs.has(slug)))].slice(0, MAX_GUEST_MENTORS) : [];
 }
 
-function parseConversation(raw: string | null, slugs: Set<string>): Conversation | null {
+export function parseConversation(raw: string | null, slugs: Set<string>): Conversation | null {
   if (!raw) return null;
   const value = JSON.parse(raw);
   if (!value || typeof value.id !== "string" || !/^[\w-]+$/.test(value.id) || !slugs.has(value.slug)
@@ -198,6 +200,14 @@ export class ChatHistory {
       this.storage.setItem(conversationKey(chat.slug, chat.id), JSON.stringify(chat));
     } catch { error = STORAGE_WARNING; }
     this.publish([...this.snapshot.conversations.filter(item => !(item.slug === chat.slug && item.id === chat.id)), chat], error);
+  }
+
+  importConversation(value: Conversation) {
+    const chat = parseConversation(JSON.stringify(value), this.slugs);
+    if (!chat) throw new Error("This saved conversation could not be read.");
+    this.save(chat);
+    if (this.storage?.getItem(conversationKey(chat.slug, chat.id)) !== JSON.stringify(chat)) throw new Error("Could not save the conversation on this device.");
+    return chat;
   }
 
   create(slug: string, mode: ModeId, appProfileId?: string | null, starter?: { entry?: 'mobile_roast_v1'; draft: string; promptExampleId?: string; contentSource?: ContentAttribution }) {

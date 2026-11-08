@@ -1,4 +1,5 @@
 "use client";
+import { backupConnections } from "./settings-store";
 import { AssistantHandoff } from './AssistantHandoff';
 import { FREE_REPLIES_PER_DAY, freeAllowanceDay, readFreeAllowance } from '@/lib/free-allowance';
 
@@ -470,7 +471,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
         recordConversationUsage(thread.id, participants, !messages.length, 'text', thread.entry || 'standard', contentSource);
         recordChatEngagement(thread.id, founder.slug, messages.length ? 'submitted' : 'first_submitted', thread.entry || 'standard', freeRoast ? 'free' : 'connected', contentSource);
         if (conn && !messages.length) countUsage({ name: 'Connected Chat Started', props: { persona: founder.slug } });
-        await runMentorRound({ history, hostSlug: founder.slug, participants, respondents, connection, mode, signal: ctrl.signal,
+        await runMentorRound({ backups: backupConnections(settings), history, hostSlug: founder.slug, participants, respondents, connection, mode, signal: ctrl.signal,
           hybridSearch: settings.hybridSearch !== false,
           lookup: { mode: webMode(settings.webMode), connection: searchConnection(settings) },
           onLookupStatus: setAudioStatus,
@@ -525,7 +526,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
         setMessages(previous => previous.map((message, i) => i === userIndex ? history[userIndex] : message));
         setAudioStatus("");
       }
-      await runMentorRound({ history, hostSlug: founder.slug, participants, respondents: [slug], round, connection: conn, deviceWebMode: webMode(settings.webMode), mode: messages[index].mode || mode, signal: ctrl.signal,
+      await runMentorRound({ backups: backupConnections(settings), history, hostSlug: founder.slug, participants, respondents: [slug], round, connection: conn, deviceWebMode: webMode(settings.webMode), mode: messages[index].mode || mode, signal: ctrl.signal,
         hybridSearch: settings.hybridSearch !== false,
         onReply: (_, reply) => {
           if (reply.replyStatus === 'complete' && splitReply(reply.content).text.trim()) recordChatEngagement(thread.id, founder.slug, 'reply_complete', thread.entry || 'standard', 'connected', contentSource);
@@ -618,6 +619,7 @@ function ConversationView({ founder, roster, attributionArticles, thread, onSave
                 {messages.map((m, i) => (
                   <div key={i} data-chat-message={i}>
                     <Message
+                      onPrepare={prompt=>{if(input.trim() || streaming || listening)return false;updateInput(prompt,prompt.length);requestAnimationFrame(()=>inputRef.current?.focus());return true;}}
                       showExperimentHint={i === experimentHintIndex}
                       msg={m} roster={roster} onMentorClick={setReferral}
                       founder={roster.find(persona => persona.slug === m.personaSlug) || founder}
@@ -923,7 +925,7 @@ function ThinkingTime({ since }: { since: number }) {
   return <span className="text-xs text-dim" role="status">Thinking… {Math.max(0, Math.round((now - since) / 1000))}s</span>;
 }
 
-function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetry, retryDisabled, app, showExperimentHint }: { showExperimentHint: boolean; msg: Msg; founder: Founder; roster: Founder[]; onMentorClick: (mentor: Founder) => void; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean; app?: AppContext }) {
+function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetry, retryDisabled, app, showExperimentHint, onPrepare }: { onPrepare:(prompt:string)=>boolean; showExperimentHint: boolean; msg: Msg; founder: Founder; roster: Founder[]; onMentorClick: (mentor: Founder) => void; pending: boolean; waiting: boolean; onRetry: () => void; retryDisabled: boolean; app?: AppContext }) {
   if (msg.role === "user") {
     return (
       <div className="rise">
@@ -974,9 +976,10 @@ function Message({ msg, founder, roster, onMentorClick, pending, waiting, onRetr
             {msg.checking ? <span className="text-xs text-muted" role="status">Checking the answer…</span> : msg.thinkingSince && <ThinkingTime since={msg.thinkingSince} />}
           </div>
         ) : null}
+        {msg.backupModel && <p className="mt-2 text-xs text-muted">Using backup · {msg.backupModel}</p>}
         {msg.callDisplay && <ReplyContent text={msg.callDisplay} roster={roster} onMentorClick={onMentorClick} />}
         {msg.callVisual && <CallVisualCard visual={msg.callVisual} />}
-        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <MentorReplyActions founder={founder} text={text} app={app} />}
+        {text && !pending && (!msg.replyStatus || msg.replyStatus === "complete") && <MentorReplyActions founder={founder} text={text} app={app} onPrepare={onPrepare} />}
         {showExperimentHint && text && !pending && <ExperimentHint productId={app?.id} />}
         {msg.replyStatus === "queued" && <p className="text-xs text-dim" role="status">{waiting ? "Waiting for their turn…" : "Preparing context…"}</p>}
         {(msg.replyStatus === "error" || msg.replyStatus === "stopped") && <div className="mt-2 text-xs text-muted" role="status">

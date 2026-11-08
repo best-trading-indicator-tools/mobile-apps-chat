@@ -1,3 +1,4 @@
+import { outOfCredit } from './provider-credit';
 import { voiceTokenUsage, type TokenUsage } from './voice-cost';
 import { MAX_MENTOR_OUTPUT_TOKENS } from "./request-cost";
 import "server-only";
@@ -121,8 +122,8 @@ async function* streamResponses(provider: "openai" | "grok", req: ChatRequest): 
     else if (event.type === 'response.incomplete' && event.response.incomplete_details?.reason !== 'steered') {
       throw new IncompleteReplyError(event.response.incomplete_details?.reason === 'max_output_tokens');
     }
-    else if (event.type === "error") throw new Error(event.message);
-    else if (event.type === "response.failed") throw new Error("The provider could not complete this response.");
+    else if (event.type === "error") throw Object.assign(new Error(event.message), {code:event.code});
+    else if (event.type === "response.failed") throw Object.assign(new Error("The provider could not complete this response."), {code:event.response.error?.code});
   }
 }
 
@@ -157,6 +158,7 @@ async function* streamCompletions(provider: "deepseek" | "gemini", req: ChatRequ
 
 // Turns SDK errors into a short message that's safe to show the user (never echoes the key).
 export function describeError(err: unknown): { status: number; message: string } {
+  if (outOfCredit(err)) return { status: 402, message: 'This provider account has run out of API credit.' };
   if (err instanceof IncompleteReplyError) return { status: 502, message: err.message };
   // Google and xAI can report invalid keys as HTTP 400, with different error shapes.
   const providerError = err instanceof OpenAI.APIError ? err.error : undefined;

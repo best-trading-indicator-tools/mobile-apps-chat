@@ -421,7 +421,7 @@ export function WelcomeTour() {
               </button>
               <small>
                 You choose which existing products to import after signing in.
-                Chats stay in this browser unless you share a link.
+                Chats stay on this device until you choose to sync or share them.
               </small>
             </div>
             <details className={styles.disclosure}>
@@ -470,9 +470,7 @@ export function WelcomeTour() {
               <summary>Privacy and your data</summary>
               <div>
                 <p>
-                  Chats and drafts stay on this device, separated by signed-in
-                  account. Clearing browser data removes them. Optional sign-in
-                  syncs products, tests, and pictures you choose to save.
+                  Chats start on this device. Enable sync on an individual chat to keep its text, draft and call transcript in your account. Products, working drafts and saved tests sync when signed in.
                 </p>
                 <p>
                   Sending a question shares the conversation and selected

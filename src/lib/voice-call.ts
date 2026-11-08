@@ -1,3 +1,4 @@
+import { backupConnections } from '@/components/settings-store';
 import type { MicVAD as MicVADType } from '@ricky0123/vad-web';
 import type { Founder } from './founders';
 import type { HistoryMessage } from './chat-history';
@@ -185,7 +186,7 @@ export class MentorCall {
   /** Mode and voice speed apply from the next reply. */
   setMode(mode: ModeId) { this.options.mode = mode; }
   setSearchSettings(settings: Settings) {
-    this.options.settings = { ...this.options.settings, device: settings.device, keys: settings.keys, model: settings.model, searchProvider: settings.searchProvider, webMode: settings.webMode };
+    this.options.settings = { ...this.options.settings, device: settings.device, keys: settings.keys, spareKeys: settings.spareKeys, backupEnabled: settings.backupEnabled, provider: settings.provider, models: settings.models, model: settings.model, searchProvider: settings.searchProvider, webMode: settings.webMode };
   }
   setSpeed(speed: number) { this.options.settings = { ...this.options.settings, voiceSpeed: speed }; }
   setParticipants(participants: Founder[]) {
@@ -521,8 +522,8 @@ export class MentorCall {
       }).catch(error => { if (!controller.signal.aborted) { voiceError = error; player.stop(); } });
     };
     try {
-      await runMentorRound({ history, hostSlug: this.options.founder.slug, participants, respondents: [slug], connection, deviceWebMode: webMode(this.options.settings.webMode),
-        mode, delivery: 'voice', round: voiceRound, onCost: cost => this.options.onCost?.(costId, cost), hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
+      await runMentorRound({ backups: backupConnections(this.options.settings), history, hostSlug: this.options.founder.slug, participants, respondents: [slug], connection, deviceWebMode: webMode(this.options.settings.webMode),
+        mode, delivery: 'voice', round: voiceRound, onCost: (cost,attempt) => this.options.onCost?.(attempt>1 ? costId+"-"+attempt : costId, cost), hybridSearch: this.options.settings.hybridSearch !== false, signal: controller.signal,
         onReply: (_slug, reply) => {
           if (this.ended || epoch !== this.epoch) return;
           this.history[index] = reply; this.publish();

@@ -7,7 +7,7 @@ import type { TeamRound } from './mentor-context';
 import type { ModeId } from './modes';
 import type { ProviderId } from './provider-catalog';
 import { cleanApplePolicyCheck } from './apple-policy-types';
-import { MAX_REQUEST_BYTES } from './chat-types';
+import { supportsImages, MAX_REQUEST_BYTES } from './chat-types';
 import { splitReply } from './chat-followups';
 import { videoForRequest } from './video-types';
 import { prepareWebLookup } from './web-lookup-client';
@@ -37,7 +37,7 @@ export function mentorRequestHistory(history: HistoryMessage[]) {
         + (m.videoName && !m.video ? `\n[Earlier video is no longer attached: ${m.videoName}. Its frames and transcript are unavailable. Ask for reattachment if needed.]` : '')
         + (m.imageNames?.length && !m.images?.length ? `\n[Earlier screenshots are no longer attached: ${m.imageNames.join(', ')}. Do not pretend to see them.]` : ''),
       ...(images.length ? { images } : {}),
-      ...(context && latestVersion ? { appContext: { ...context,
+      ...(context && latestVersion ? { appContext: { ...context, documents:undefined,
         attachedScreenshots: current ? context.attachedScreenshots.slice(0, appImages.length) : [],
         screenshotNote: current && (appImages.length || !context.attachedScreenshots.length) ? context.screenshotNote : 'Store screenshot pixels from this profile are not attached to this request. Do not pretend to see them.',
       } } : {}),
@@ -68,6 +68,7 @@ export function mentorRetryContext(messages: HistoryMessage[], index: number, ho
 }
 
 class ReplyRequestError extends Error {}
+class CreditError extends ReplyRequestError {}
 
 type RoundOptions = {
   history: HistoryMessage[];
@@ -77,11 +78,12 @@ type RoundOptions = {
   respondents?: string[];
   // free: the keyless first roast. The server picks the model and pays for it.
   connection: { provider: ProviderId; model: string; apiKey: string; searchAccess?: string; free?: boolean; device?: DeviceConnection };
+  backups?: { provider: ProviderId; model: string; apiKey: string }[];
   mode: ModeId;
   hybridSearch?: boolean;
   delivery?: 'voice';
   round?: TeamRound;
-  onCost?: (cost: CallReplyCost) => void;
+  onCost?: (cost: CallReplyCost, attempt:number) => void;
   signal: AbortSignal;
   onReply: (slug: string, message: HistoryMessage) => void;
   deviceWebMode?: WebMode;
@@ -92,9 +94,10 @@ type RoundOptions = {
 };
 
 /** Share the brief and completed earlier opinions; the final text turn synthesizes the decision. */
-export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection, mode, hybridSearch = true, delivery, round, onCost, signal, onReply, lookup, deviceWebMode = lookup?.mode ?? 'auto', onLookup, onLookupStatus, request = fetch }: RoundOptions) {
+export async function runMentorRound({ history: originalHistory, hostSlug, participants, respondents = participants, connection: primary, backups = [], mode, hybridSearch = true, delivery, round, onCost, signal, onReply, lookup, deviceWebMode = lookup?.mode ?? 'auto', onLookup, onLookupStatus, request = fetch }: RoundOptions) {
   const history = originalHistory.slice();
-  const searchAccess = typeof window !== 'undefined' && hybridSearch && !connection.free && !connection.device
+  let connection = primary;
+  let searchAccess = typeof window !== 'undefined' && hybridSearch && !connection.free && !connection.device
     ? await refreshSearchAccess(connection, signal, request) : connection.searchAccess;
   if (lookup && (!connection.device || (!connection.device.capabilities?.web && lookup.connection))) {
     onLookupStatus?.(lookup.mode !== 'off' && lookup.connection ? 'Checking the web for this question…' : '');
@@ -105,10 +108,17 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
       onLookup?.(result);
     } finally { onLookupStatus?.(''); }
   }
+  const needsImages = history.some(m => m.images?.length || m.appImages?.length || m.video);
+  const hasWebp = history.some(m => [...(m.images || []), ...(m.appImages || [])].some(i => i.mediaType === 'image/webp'));
+  const tried = new Set([primary.apiKey]);
+  const available = primary.free || primary.device ? [] : backups.filter(candidate =>
+    (!needsImages || supportsImages(candidate.provider, candidate.model)) && !(hasWebp && candidate.provider === 'grok'));
   let retrievalToken: string | undefined;
   for (const [index, slug] of respondents.entries()) {
     let reply: HistoryMessage = { role: 'assistant', personaSlug: slug, content: '', mode, replyStatus: 'pending' };
     if (signal.aborted) { onReply(slug, { ...reply, replyStatus: 'stopped' }); continue; }
+    for (;;) {
+    if (connection !== primary) reply = { ...reply, backupModel: connection.provider + ' · ' + connection.model };
     onReply(slug, reply);
     try {
       const messages = mentorRequestHistory(history);
@@ -120,6 +130,7 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
       });
       if (!res.ok || !res.body) {
         const data = await res.json().catch(() => ({}));
+        if (data.code === 'provider_credit') throw new CreditError('This provider is out of API credit.');
         throw new ReplyRequestError(typeof data.error === 'string' ? data.error.slice(0, 600) : `The request could not be completed (${res.status}). Please try again.`);
       }
       const reader = res.body.getReader();
@@ -132,7 +143,8 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
         let event;
         try { event = JSON.parse(line); } catch { throw new ReplyRequestError('The reply could not be read because the connection was interrupted. Please try again.'); }
         if (!event || typeof event !== 'object') throw new ReplyRequestError('The reply could not be read. Please try again.');
-        if (event.type === 'call-cost' && event.cost && ['estimated', 'usage'].includes(event.cost.basis) && [event.cost.low, event.cost.high].every(n => n === null || (typeof n === 'number' && Number.isFinite(n) && n >= 0))) onCost?.(event.cost);
+        if (event.type === 'call-cost' && event.cost && ['estimated', 'usage'].includes(event.cost.basis) && [event.cost.low, event.cost.high].every(n => n === null || (typeof n === 'number' && Number.isFinite(n) && n >= 0))) onCost?.(event.cost,tried.size);
+        if (event.type === 'error' && event.code === 'provider_credit') throw new CreditError('This provider is out of API credit.');
         if (event.type === 'error') throw new ReplyRequestError(typeof event.message === 'string' ? event.message.slice(0, 600) : 'This reply could not finish. Please try again.');
         if (event.type === 'done') completed = true;
         if (event.type === 'delta' && typeof event.text === 'string') reply = { ...reply, content: reply.content + event.text };
@@ -170,9 +182,19 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
       // A call schedules audio one speaker at a time and supplies earlier completed replies to its final speaker.
       if (!delivery) history.push(completedReply);
     } catch (error) {
+      const backup = available.find(item => !tried.has(item.apiKey));
+      if (error instanceof CreditError && backup && !signal.aborted && !reply.content && !reply.callDisplay && !reply.callVisual) {
+        tried.add(backup.apiKey);
+        connection = backup;
+        retrievalToken = undefined;
+        searchAccess = typeof window !== 'undefined' && hybridSearch ? await refreshSearchAccess(backup, signal, request) : undefined;
+        continue;
+      }
       onReply(slug, { ...reply, checking: false, thinkingSince: undefined, replyStatus: signal.aborted ? 'stopped' : 'error',
         ...(!signal.aborted ? { replyError: error instanceof ReplyRequestError ? error.message : 'The connection was interrupted. Check your connection and try again.' } : {}),
       });
+    }
+    break;
     }
   }
 }

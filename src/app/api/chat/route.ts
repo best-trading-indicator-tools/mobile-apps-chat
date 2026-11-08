@@ -131,7 +131,7 @@ export async function POST(request: Request) {
   const first = events.next();
   let started: Awaited<typeof first> | "thinking";
   try { started = await Promise.race([first, thinking]); }
-  catch (err) { cleanup(); const detail = describeError(err); return error(detail.message, detail.status); }
+  catch (err) { cleanup(); const detail = describeError(err); return detail.status === 402 ? Response.json({ error: detail.message, code: "provider_credit" }, { status: 402 }) : error(detail.message, detail.status); }
   const encoder = new TextEncoder();
   const encode = (event: object) => encoder.encode(JSON.stringify(event) + "\n");
   let firstPending = true;
@@ -166,7 +166,8 @@ export async function POST(request: Request) {
         if (!abort.signal.aborted) {
           const cost = finalCost();
           if (cost) controller.enqueue(encode({ type: 'call-cost', cost }));
-          controller.enqueue(encode({ type: "error", message: describeError(err).message })); controller.close();
+          const detail = describeError(err);
+          controller.enqueue(encode({ type: "error", message: detail.message, ...(detail.status === 402 ? { code: "provider_credit" } : {}) })); controller.close();
         }
         cleanup();
       }

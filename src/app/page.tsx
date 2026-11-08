@@ -320,7 +320,7 @@ export default function Home() {
                 ["03", "Keep the learning", "Add your results, then open a review with your mentors to decide what comes next."],
               ].map(([number, title, description]) => <li key={number} className="flex gap-4 py-5 first:pt-0"><span className="pt-1 font-mono text-xs text-[#f5a578]">{number}</span><div><h3 className="text-base font-medium">{title}</h3><p className="mt-2 text-sm leading-relaxed text-muted">{description}</p></div></li>)}
             </ol>
-            <p className="text-xs leading-relaxed text-muted">Sign in with Google or email to sync products and tests. Your chats stay in this browser unless you share a link.</p>
+            <p className="text-xs leading-relaxed text-muted">Sign in with Google or email to sync products and tests. You can sync individual chats to your account.</p>
           </div>
           <details className="border-t border-[#33363e] pt-4 md:col-span-2">
             <summary className="cursor-pointer py-2 text-sm text-muted">Optional: your own provider, voice, or another assistant</summary>

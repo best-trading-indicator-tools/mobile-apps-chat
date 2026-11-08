@@ -1,3 +1,4 @@
+import {type WorkDocument} from './workspace/documents';
 import { cleanAppMemories, type AppMemory } from './app-memory';
 import { cleanAppProfile, type AppProfile } from './app-profile';
 export const APP_PROFILE_PREFIX = 'sauce.app.v1.';
@@ -52,6 +53,15 @@ export class AppProfileLibrary {
       this.receive(APP_PROFILE_PREFIX + id, stored);
     }
     return this.save({ ...latest, memories: cleanAppMemories(change(latest.memories || [])) });
+  }
+  updateDocuments(id: string, change: (docs: WorkDocument[]) => WorkDocument[]) {
+    const raw=this.storage?.getItem(APP_PROFILE_PREFIX+id);
+    if(!raw) throw new Error('Choose a saved product.');
+    const latest=cleanAppProfile(JSON.parse(raw));
+    this.receive(APP_PROFILE_PREFIX+id,raw);
+    const next={...latest,documents:change(latest.documents || [])};
+    if(new TextEncoder().encode(JSON.stringify(next)).length>205000)throw new Error('This product is full. Shorten or remove a working draft before saving.');
+    return this.save(next);
   }
   select(id: string | null) {
     if (id && !this.snapshot.profiles.some(p => p.id === id)) throw new Error('This product profile is no longer available.');

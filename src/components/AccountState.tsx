@@ -1,4 +1,5 @@
 "use client";
+import { CloudHistoryPump } from "./CloudChats";
 import { useEffect, useSyncExternalStore } from "react";
 import {
   currentWorkspaceId,
@@ -67,6 +68,7 @@ export async function refreshAccount(force = false) {
   return refreshing;
 }
 export function AccountBootstrap() {
+  const { user } = useAccount();
   useEffect(() => {
     void refreshAccount();
     const refresh = () => {
@@ -79,5 +81,5 @@ export function AccountBootstrap() {
       window.removeEventListener("online", refresh);
     };
   }, []);
-  return null;
+  return <CloudHistoryPump key={user?.id || "guest"} account={user?.id || null} />;
 }

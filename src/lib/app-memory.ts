@@ -16,7 +16,7 @@ export type AppMemory = {
   id: string; kind: 'decision' | 'experiment' | 'result'; title: string; detail: string;
   status: 'planned' | 'running' | 'completed' | 'stopped'; outcome: string; evidence: string;
   observedOn: string; confirmedAt: string;
-  metric?: string; baseline?: string; reviewOn?: string; sourceReply?: string; mentorSlug?: string;
+  remind?: boolean; metric?: string; baseline?: string; reviewOn?: string; sourceReply?: string; mentorSlug?: string;
 };
 const bounded = (value: unknown, max: number) => typeof value === 'string' ? value.trim().slice(0, max) : '';
 export function cleanAppMemories(raw: unknown): AppMemory[] {
@@ -42,6 +42,7 @@ export function cleanAppMemories(raw: unknown): AppMemory[] {
       outcome: m.kind === 'result' || (m.kind === 'experiment' && ['completed', 'stopped'].includes(status)) ? outcome : '',
       evidence: bounded(m.evidence, 600), observedOn, confirmedAt: m.confirmedAt,
       ...(m.metric !== undefined ? { metric: bounded(m.metric,300) } : {}), ...(m.baseline !== undefined ? { baseline: bounded(m.baseline,300) } : {}),
+      ...(m.kind === 'experiment' && reviewOn && m.remind === true ? {remind:true} : {}),
       ...(m.reviewOn !== undefined ? { reviewOn } : {}), ...(m.sourceReply !== undefined ? { sourceReply: bounded(m.sourceReply,4000) } : {}),
       ...(typeof m.mentorSlug === 'string' && /^[a-z0-9-]{1,100}$/.test(m.mentorSlug) ? { mentorSlug: m.mentorSlug } : {}) };
   });

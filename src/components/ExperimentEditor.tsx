@@ -15,6 +15,7 @@ export function ExperimentEditor({ productId, initial, workspace, productPicker,
   const [library] = useState(getAppProfiles);
   const [change, setChange] = useState(initial?.detail || initial?.title || ''), [metric, setMetric] = useState(initial?.metric || '');
   const [baseline, setBaseline] = useState(''), [reviewOn, setReviewOn] = useState(''), [error, setError] = useState('');
+  const [remind,setRemind] = useState(false);
   const [saving, setSaving] = useState(false);
   const recordId = useRef<string | null>(null);
   const blankDraft = !change.trim() && !metric.trim();
@@ -36,7 +37,7 @@ export function ExperimentEditor({ productId, initial, workspace, productPicker,
         const record: AppMemory = {
           kind: 'experiment', status: 'planned', outcome: '', evidence: '', observedOn: '', ...initial,
           id: recordId.current, confirmedAt: new Date().toISOString(), title: change.trim().slice(0,120), detail: change.trim(),
-          metric: metric.trim(), baseline: baseline.trim(), reviewOn,
+          metric: metric.trim(), baseline: baseline.trim(), reviewOn, remind: !!reviewOn && remind,
         };
         library.updateMemories(productId, records => [...records.filter(m => m.id !== record.id), record]);
         return record;
@@ -62,6 +63,8 @@ export function ExperimentEditor({ productId, initial, workspace, productPicker,
       <details className={styles.extra}><summary>Add a baseline or review date</summary>
         <label>Current baseline<input maxLength={300} value={baseline} onChange={e=>setBaseline(e.target.value)} /></label>
         <label>Review date<input type="date" value={reviewOn} onChange={e=>setReviewOn(e.target.value)} /></label>
+        <label><input type="checkbox" style={{width:'auto'}} disabled={!reviewOn} checked={remind && !!reviewOn} onChange={e=>setRemind(e.target.checked)}/> Remind me on the review date</label>
+        {remind && reviewOn && <p>See it in Workspace. Connect your calendar there for a reminder while you’re away.</p>}
       </details>
       {initial?.sourceReply && <details className={styles.extra}><summary>Original recommendation</summary><p>{initial.sourceReply}</p></details>}
       {error && <p role="alert" className={styles.error}>{error}</p>}

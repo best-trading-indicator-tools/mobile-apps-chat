@@ -1,3 +1,4 @@
+import {cleanDocuments,type WorkDocument} from './workspace/documents';
 import { cleanStorePreviews, type StorePreview } from './store-preview-types';
 import { APP_STAGES, BUSINESS_MODELS, cleanAppMemories, APP_MEMORY_RULES, type AppMemory } from './app-memory';
 export type StorePlatform = 'apple' | 'google';
@@ -10,6 +11,7 @@ export type StoreListing = {
 };
 export type AppProfile = {
   id: string; name: string; audience: string; goals: string; notes: string;
+  documents?: WorkDocument[];
   productType?: keyof typeof PRODUCT_TYPES; website?: string; description?: string;
   listings: StoreListing[]; selectedScreenshots: string[]; includeScreenshots: boolean; updatedAt: string;
   stage?: typeof APP_STAGES[number]; businessModel?: typeof BUSINESS_MODELS[number]; memories?: AppMemory[];
@@ -95,6 +97,7 @@ export function cleanAppProfile(raw: unknown): AppProfile {
     ...(p.description !== undefined ? { description: text(p.description, 5000) } : {}),
     ...(APP_STAGES.includes(p.stage as NonNullable<AppProfile['stage']>) ? { stage: p.stage as AppProfile['stage'] } : {}),
     ...(BUSINESS_MODELS.includes(p.businessModel as NonNullable<AppProfile['businessModel']>) ? { businessModel: p.businessModel as AppProfile['businessModel'] } : {}),
+    ...(p.documents !== undefined ? {documents:cleanDocuments(p.documents)} : {}),
     ...(p.memories !== undefined ? { memories: cleanAppMemories(p.memories) } : {}),
     selectedScreenshots: [...allowed].filter(s => selected.has(s)),
     includeScreenshots: p.includeScreenshots !== false, updatedAt: date(p.updatedAt),
@@ -103,6 +106,7 @@ export function cleanAppProfile(raw: unknown): AppProfile {
 
 export function cleanAppContext(raw: unknown): AppContext {
   const profile = cleanAppProfile(raw);
+  delete profile.documents;
   const value = raw as Record<string, unknown>;
   return { ...profile, attachedScreenshots: Array.isArray(value.attachedScreenshots) ? [...new Set(value.attachedScreenshots.filter((s): s is string => typeof s === 'string' && profile.selectedScreenshots.includes(s)))] : [], screenshotNote: text(value.screenshotNote, 600) };
 }
