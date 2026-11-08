@@ -52,7 +52,7 @@ import { recordChatEngagement } from '@/lib/chat-engagement';
 import { openRoastStarter, roastOpeningMessage, ROAST_ENTRY } from '@/lib/roast-entry';
 import { openTeamStarter, type TeamStarter } from '@/lib/team-starters';
 import { countUsage } from "@/lib/usage";
-import { getAppProfiles, useAppProfiles, openAppProfiles } from "./app-profile-store";
+import { getAppProfiles, useAppProfiles } from "./app-profile-store";
 import { prepareAppContext } from "@/lib/app-profile-media";
 import type { AppContext } from "@/lib/app-profile";
 import "./ChatOptions.css";
@@ -64,7 +64,7 @@ import { fetchTestAssets } from './TestAssets';
 import { ExperimentHint } from "./ExperimentHint";
 import { SuggestedMessageInput } from "./SuggestedMessageInput";
 import { experimentHintReply } from "@/lib/workspace/experiment-onboarding";
-import { openAppMemory } from './AppMemoryDialog';
+import { ProductContextMenu } from './ProductContextMenu';
 import { useAccount } from './AccountState';
 import { currentWorkspaceId } from '@/lib/workspace/local-storage';
 import dynamic from 'next/dynamic';
@@ -188,6 +188,22 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
   function toggleOptions(panel: 'product' | 'team' | 'search') {
     setOptionsPanel(current => current === panel ? null : panel);
   }
+  const productTrigger = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (optionsPanel !== 'product') return;
+    function outside(event: PointerEvent) {
+      const target = event.target;
+      if (target instanceof Element && !target.closest('#chat-product-options, [aria-controls="chat-product-options"], dialog')) setOptionsPanel(null);
+    }
+    function escape(event: KeyboardEvent) {
+      if (event.key === 'Escape' && !document.querySelector('dialog:modal')) {
+        setOptionsPanel(null); productTrigger.current?.focus();
+      }
+    }
+    document.addEventListener('pointerdown', outside);
+    document.addEventListener('keydown', escape);
+    return () => { document.removeEventListener('pointerdown', outside); document.removeEventListener('keydown', escape); };
+  }, [optionsPanel]);
   const [caret, setCaret] = useState(thread.draft.length);
   const [mentionDismissed, setMentionDismissed] = useState(false);
   const [mentionIndex, setMentionIndex] = useState(0);
@@ -656,9 +672,9 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
         {/* Composer */}
         <div className="relative z-10 border-t border-line bg-bg">
           {!following && messages.length > 0 && <button type="button" onClick={jumpToLatest} className="absolute bottom-full left-1/2 mb-3 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#45454d] bg-[#25252c] px-4 py-2 text-xs font-medium text-text shadow-lg hover:bg-[#33333c]">↓ Jump to latest</button>}
-          <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 pt-3 pb-4">
+          <div className="chat-composer-tools relative mx-auto w-full max-w-3xl px-4 sm:px-6 pt-3 pb-4">
             <div className="chat-controls" role="group" aria-label="Chat options">
-              <button type="button" aria-expanded={optionsPanel === 'product'} aria-controls="chat-product-options" onClick={() => toggleOptions('product')}>
+              <button ref={productTrigger} type="button" aria-expanded={optionsPanel === 'product'} aria-controls="chat-product-options" onClick={() => toggleOptions('product')}>
                 <span className="chat-control-label">Product</span><span className="chat-control-value">{appProfile?.name || 'Add product'}</span>
               </button>
               <ReplyModePicker mode={mode} onChange={setMode} label="Chat mode" />
@@ -667,21 +683,11 @@ function ConversationView({ founder, roster, guides, attributionArticles, thread
               </button>
               <button type="button" aria-expanded={optionsPanel === 'search'} aria-controls="chat-search-options" onClick={() => toggleOptions('search')}>Web search</button>
             </div>
-            <div id="chat-product-options" className="chat-options-panel" hidden={optionsPanel !== 'product'}>
-            <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
-              <label htmlFor="chat-app-context" className="text-dim">Product context</label>
-              <select id="chat-app-context" value={appProfileId || ''} disabled={streaming} onChange={e => {
-                const id = e.target.value || null;
+            <div id="chat-product-options" className="chat-options-panel chat-product-panel" hidden={optionsPanel !== 'product'}>
+              <ProductContextMenu profiles={apps.profiles} selectedId={appProfileId} disabled={streaming} onEdit={setAppProfileId} onSelect={id => {
                 try { getAppProfiles().select(id); setAppProfileId(id); setError(null); } catch (err) { setError((err as Error).message); }
-              }} className="max-w-56 rounded-lg border border-line bg-bg px-2 py-1.5 text-muted disabled:opacity-40">
-                <option value="">No product context</option>
-                {appProfileId && !appProfile && <option value={appProfileId}>Removed profile</option>}
-                {apps.profiles.map(profile => <option key={profile.id} value={profile.id}>{profile.name}</option>)}
-              </select>
-              <button disabled={streaming} onClick={() => openAppProfiles({ id: appProfile?.id, quickSelect: !appProfile, onSelect: setAppProfileId })} className="text-sauce disabled:opacity-40">{appProfile ? 'Edit product' : '+ Add product'}</button>
-              {appProfile && <button disabled={streaming} onClick={() => openAppMemory(appProfile.id)} className="text-sauce disabled:opacity-40">Product memory{appProfile.memories?.length ? ` (${appProfile.memories.length})` : ''}</button>}
-              {appProfile && <span className="text-dim">Shared with all mentors{appProfile.includeScreenshots && appProfile.selectedScreenshots.length > 0 ? ` · ${!conn ? `${appProfile.selectedScreenshots.length} ASO images with a vision model` : supportsImages(conn.provider, conn.model) ? `${appProfile.selectedScreenshots.length} ASO images included` : 'text only with this model'}` : ''}</span>}
-            </div>
+              }} />
+              {appProfile?.includeScreenshots && appProfile.selectedScreenshots.length > 0 && <p className="text-xs text-muted">{!conn || supportsImages(conn.provider, conn.model) ? appProfile.selectedScreenshots.length + ' ASO images with a vision model' : 'Text only with this model'}</p>}
             {appProfile && <StorePreviewList profile={appProfile} messages={messages} preparedUrl={video?.storePreviewUrl} disabled={streaming || preparing || transcribing || !!video} onReview={addStorePreview} onUpload={() => fileRef.current?.click()} />}
             </div>
             <div id="chat-team-options" className="chat-options-panel" hidden={optionsPanel !== 'team'}>

@@ -666,3 +666,34 @@
     transition: none !important;
   }
 }
+
+/* First visit: an actual question draft, within the same shell as the guide. */
+.tour{width:min(590px,calc(100% - 24px));border-radius:16px;background:#121314}
+.header{padding:20px 28px 0}
+.brandRow :global(svg){max-height:34px}
+.close{background:transparent;border-radius:7px}
+.progress{margin:15px 0 0;gap:14px;border-bottom:1px solid #333437}
+.progress li{flex:0 1 auto}
+.progress button{padding:0 1px;border-bottom:2px solid transparent;color:#aaa9ad;font-size:13px}
+.progress button[aria-current]{border-bottom-color:#f8915e;color:#f2f0ea}
+.content{padding:22px 28px 20px;scrollbar-gutter:auto}
+.content h2{font-size:clamp(27px,4vw,37px);letter-spacing:-.045em;line-height:1.1}
+.content h2 em{font:italic 1.11em/.9 var(--font-serif),Georgia,serif;color:#f5a077}
+.description{margin:8px 0 18px;font-size:14px;line-height:1.5}
+.reviewForm{padding:14px 16px 0;background:#1a1b1c;border:1px solid #3c3d40;border-radius:10px}
+.reviewForm>label{display:block;color:#b8b6b5;font-size:12px;font-weight:500}
+.reviewForm textarea{display:block;width:100%;background:transparent;border:0;resize:vertical;min-height:58px;max-height:19dvh;padding:6px 0;color:#f4f2ef;font-size:17px;line-height:1.4}
+.reviewForm textarea:focus-visible{outline:2px solid #bd7754;outline-offset:2px;border-radius:2px}
+.topics{display:flex;gap:5px;flex-wrap:wrap;margin:0 0 12px}
+.topics button{font-size:12px;border:1px solid #3c3d41;border-radius:5px;min-height:32px;padding:3px 10px;color:#c9c7c5}
+.topics button:hover,.topics button[aria-pressed=true]{background:#302622;color:#ffc3a1;border-color:#875b46}
+.mentorLine{display:flex;align-items:center;gap:10px;border-top:1px solid #353538;padding:12px 0}
+.mentorLine strong,.mentorLine small{display:block}.mentorLine strong{font-size:14px;font-weight:550}.mentorLine small{font-size:12px;color:#b4b2b4}
+.mentorLine .primary{margin-left:auto;min-height:42px;padding:8px 15px}
+.reviewFoot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px}
+.reviewFoot p{font-size:12px;color:#aca9ac}
+.reviewFoot button{font-size:13px;min-height:40px;color:#e4dfda;flex:none}
+.tour .footer{background:#121314;padding:8px 28px;border-top:1px solid #303134}
+.footer .primary{background:transparent;border-color:transparent;color:#d8d5d3;font-size:13px}
+.footer .primary:hover{background:#252628}
+@media(max-width:639px){.tour{width:calc(100% - 16px);max-width:calc(100% - 16px);max-height:calc(100dvh - 16px)}.header{padding:14px 18px 0}.progress{margin-top:8px}.content{padding:18px}.tour .footer{padding:6px 16px}.reviewForm{padding:12px 12px 0}.reviewFoot{align-items:start}.mentorLine{gap:6px}.mentorLine .primary{gap:5px;padding:8px 10px}}

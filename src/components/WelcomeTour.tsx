@@ -7,22 +7,29 @@ import { openSettings } from "./settings-store";
 import { dismissWelcome, needsWelcome, openWelcome } from "./onboarding-store";
 import { trapDialogFocus } from "./dialog-focus";
 import { UPLOAD_EXAMPLES } from "@/lib/upload-examples";
-import { openAppProfiles } from "./app-profile-store";
+import { getAppProfiles, openAppProfiles } from "./app-profile-store";
 import { SauceLogo } from "./SauceLogo";
+import { Avatar } from "./Avatar";
+import { useAccount } from "./AccountState";
 import { getChatHistory } from "./chat-history-store";
 import { ROAST_ENTRY, ROAST_ENTRY_URL } from "@/lib/roast-entry";
 import { FREE_REPLIES_PER_DAY } from "@/lib/free-allowance";
 import styles from "./WelcomeTour.module.css";
 
-const STEPS = ["Ask", "Add context", "Test", "Workspace"];
+const STEPS = ["Ask", "Context", "Test", "Workspace"];
+const QUESTIONS = [
+  { label: "App idea", question: "What is the weakest assumption in my app idea?" },
+  { label: "Paywall", question: "What would you change first on my paywall, and why?" },
+  { label: "Onboarding", question: "Where could a new user drop off before seeing the value?" },
+];
 const TITLES = [
-  "What would you like a second opinion on?",
+  "What should we roast?",
   "Bring your product into the chat.",
   "Pick one recommendation to test.",
   "Review your results in Workspace.",
 ];
 const DESCRIPTIONS = [
-  "Bring a question or a screenshot to an AI mentor modeled on a founder.",
+  "Start with one question. You can add a screenshot in the chat.",
   "Add a product for your mentors to reference, or attach a screen when you send a message.",
   "Use Track this test beneath a reply. You can review the draft before saving.",
   "Return to a saved test, record the result, and ask your mentors what to try next.",
@@ -38,7 +45,7 @@ const EXPERIMENT_STEPS = [
     text: (
       <>
         Under a mentor’s answer, choose <strong>Track this test</strong>. Select
-        your product, review the draft, and <strong>Confirm & save</strong>.
+        your product, review the draft, and choose <strong>Save test</strong>.
       </>
     ),
     status: "Planned",
@@ -67,7 +74,7 @@ const EXPERIMENT_STEPS = [
     title: "Bring back what happened.",
     text: (
       <>
-        Choose <strong>Add results</strong> on a running test. Record the
+        Choose <strong>Add result</strong> on a running test. Record the
         outcome, then choose <strong>Review with mentors</strong> to open a
         review draft you can send.
       </>
@@ -144,6 +151,9 @@ function ExperimentWalkthrough() {
 
 export function WelcomeTour() {
   const router = useRouter();
+  const account = useAccount();
+  const [question, setQuestion] = useState("");
+  const [starterError, setStarterError] = useState("");
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [step, setStep] = useState(0);
@@ -156,6 +166,7 @@ export function WelcomeTour() {
   useEffect(() => {
     const show = () => {
       setStep(0);
+      setStarterError("");
       setOpen(true);
     };
     const timer = window.setTimeout(() => {
@@ -214,6 +225,20 @@ export function WelcomeTour() {
     router.push(url);
   }
 
+  function startReview() {
+    if (!question.trim()) { go(ROAST_ENTRY_URL); return; }
+    try {
+      const history = getChatHistory(roster.map(mentor => mentor.slug));
+      const chat = history.create("marc-louvion", "roast", getAppProfiles().getSnapshot().defaultId, {
+        entry: ROAST_ENTRY, draft: question.trim(),
+      });
+      setQuestion("");
+      go("/chat/marc-louvion?chat=" + encodeURIComponent(chat.id));
+    } catch {
+      setStarterError("Couldn't open the draft. Your question is still here.");
+    }
+  }
+
   return (
     <dialog
       ref={dialog}
@@ -256,10 +281,6 @@ export function WelcomeTour() {
                 aria-current={step === index ? "step" : undefined}
                 onClick={() => setStep(index)}
               >
-                <span
-                  className={styles.progressLine}
-                  data-reached={index <= step}
-                />
                 {label}
               </button>
             </li>
@@ -268,33 +289,27 @@ export function WelcomeTour() {
       </header>
       <div ref={content} className={styles.content}>
         <h2 ref={heading} id="welcome-title" tabIndex={-1}>
-          {TITLES[step]}
+          {step === 0 ? <>What should we <em>roast?</em></> : TITLES[step]}
         </h2>
         <p id="welcome-description" className={styles.description}>
           {DESCRIPTIONS[step]}
         </p>
         {step === 0 && (
           <>
-            <div className={styles.startCard}>
-              <h3>Start with an app roast</h3>
-              <p>
-                Free forever. No sign-up needed. {FREE_REPLIES_PER_DAY} replies per day with one mentor while the shared allowance is available.
-              </p>
-              <button
-                type="button"
-                className={styles.primary}
-                onClick={() => go(ROAST_ENTRY_URL)}
-              >
-                Get my first review <span aria-hidden="true">↗</span>
-              </button>
-              <button
-                type="button"
-                className={styles.textLink}
-                onClick={() => go("/start")}
-              >
-                Find a mentor{" "}
-                <span aria-hidden="true">↗</span>
-              </button>
+            <form className={styles.reviewForm} onSubmit={event => { event.preventDefault(); startReview(); }}>
+              <label htmlFor="welcome-question">Your question</label>
+              <textarea id="welcome-question" rows={2} value={question} maxLength={12000} placeholder="What are you working on?" onChange={event => setQuestion(event.target.value)} />
+              <div className={styles.topics} role="group" aria-label="Example questions">
+                {QUESTIONS.map(item => <button key={item.label} type="button" aria-pressed={question === item.question} onClick={() => { setQuestion(item.question); document.getElementById("welcome-question")?.focus(); }}>{item.label}</button>)}
+              </div>
+              <div className={styles.mentorLine}><Avatar src="/avatars/marc-louvion.jpg" name="Marc Louvion" size={32} eager />
+                <div><strong>Marc Louvion</strong><small>AI mentor · App roast</small></div>
+                <button className={styles.primary} disabled={!account.ready} type="submit">Open in chat <span aria-hidden="true">→</span></button>
+              </div>
+              {starterError && <p role="alert">{starterError}</p>}
+            </form>
+            <div className={styles.reviewFoot}><p>{FREE_REPLIES_PER_DAY} free replies per day while available. No sign-in.</p>
+              <button type="button" onClick={() => go("/start")}>Find a mentor <span aria-hidden="true">↗</span></button>
             </div>
           </>
         )}
@@ -349,7 +364,7 @@ export function WelcomeTour() {
             </details>
             <p className={styles.secondaryNote}>
               Share an image, or start with text. Video reviews and multi-mentor
-              teams need your own provider connection in Advanced settings.
+              teams need a compatible connection in Settings.
             </p>
             <details className={styles.disclosure}>
               <summary>How uploads and mentor teams work</summary>
@@ -413,9 +428,7 @@ export function WelcomeTour() {
               <summary>Advanced website settings</summary>
               <div>
                 <p>
-                  Connect your own provider for more replies, video reviews, and
-                  mentor teams. Your provider’s API billing applies separately
-                  from a chat subscription.
+                  Use your AI on this computer or connect a provider by API key. Video reviews need a vision-capable API connection.
                 </p>
                 <p>
                   Keys stay in this browser and pass through Sauce to your
@@ -500,9 +513,9 @@ export function WelcomeTour() {
         >
           {
             [
-              "Bring your context",
-              "See the experiment flow",
-              "Keep your progress",
+              "Next: Context",
+              "Next: Test",
+              "Next: Workspace",
               "Find my mentors",
             ][step]
           }{" "}

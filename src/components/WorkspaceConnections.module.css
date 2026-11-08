@@ -1,0 +1,17 @@
+.section{border-block:1px solid var(--line);margin:16px 0 24px}
+.section>summary{list-style:none;display:flex;align-items:center;gap:12px;min-height:54px;cursor:pointer;font-size:15px;font-weight:550}
+.section summary::-webkit-details-marker{display:none}
+.section summary svg{width:21px;height:21px;fill:none;stroke:#bbb8b6;stroke-width:1.7;stroke-linecap:round}
+.section summary i{margin-left:auto;font-style:normal;color:#b7b5b4}.section[open]>summary i{transform:rotate(180deg)}
+.body{max-width:650px;padding:2px 0 20px 33px}
+.description{font-size:14px;color:var(--muted);line-height:1.5;margin:0 0 12px}
+.hosts,.more{display:flex;gap:18px;flex-wrap:wrap}.hosts{border-bottom:1px solid #363638}
+.hosts button,.more button{min-height:42px;font-size:13px;color:#b4b1b3;border-bottom:2px solid transparent}
+.hosts button[aria-pressed=true],.hosts button[data-active=true],.more button[aria-pressed=true]{color:#f3f0ec;border-color:#f29364}
+.more{column-gap:13px;row-gap:0;padding:4px 0}
+.instructions{padding:12px 0;font-size:14px;line-height:1.5}.instructions p+p{color:#b6b3b3;font-size:13px;margin-top:3px}
+.address{background:#191a1c;border:1px solid #3d3e42;border-radius:8px;display:flex;gap:8px;align-items:center;justify-content:space-between;padding:5px 6px 5px 12px}
+.command{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}.command button{min-height:40px}.command code,.address code{min-width:0;color:#d7d4d1;font:12px/1.6 var(--font-geist-mono),monospace;overflow-wrap:anywhere;user-select:all}.address button{border-radius:6px;min-height:42px;padding:5px 10px}
+.computer{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #343437;margin-top:18px;padding-top:12px}.computer strong{font-size:14px;font-weight:550}.computer p{font-size:12px;color:#b7b4b2;margin-top:2px}.computer a{font-size:13px;flex:none;min-height:42px;align-content:center}
+.section :is(summary,button,a):focus-visible{outline:2px solid var(--sauce);outline-offset:2px}
+@media(max-width:639px){.body{padding-left:0}.computer{align-items:start;flex-wrap:wrap}.hosts{gap:15px}}

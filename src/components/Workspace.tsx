@@ -19,6 +19,7 @@ import type { AppMemory } from "@/lib/app-memory";
 import { openAppMemory } from "./AppMemoryDialog";
 import { getChatHistory } from "./chat-history-store";
 import { experimentReviewDraft } from "@/lib/workspace/experiments";
+import { WorkspaceConnections } from "./WorkspaceConnections";
 import { ExperimentEditor } from "./ExperimentEditor";
 import { SauceLogo } from "./SauceLogo";
 import { TestAssets } from "./TestAssets";
@@ -36,7 +37,6 @@ export function Workspace({
     [error, setError] = useState(""),
     [guests, setGuests] = useState<AppProfile[]>([]),
     [grants, setGrants] = useState<OAuthGrant[]>([]),
-    [copied, setCopied] = useState(false),
     [filter, setFilter] = useState<"all" | "active" | "completed">("all");
   const product =
       apps.profiles.find((p) => p.id === productId) || apps.profiles[0],
@@ -444,56 +444,7 @@ export function Workspace({
                 <summary><WorkspaceIcon name={account.user ? "cloud" : "device"} />{account.user ? "Account & sync" : "Saved on this device · Sign in to sync"}</summary>
                 {account.user ? <div><p>{account.user.email}</p><p role="status">{account.sync}</p><button className="ws-quiet" onClick={()=>void getProductSync()?.refresh()}>Refresh sync</button></div> : <div><AccountSignIn />{apps.profiles.length>0 && <p className="ws-import-note">You choose which local products to import after signing in.</p>}</div>}
               </details>
-              <details className="ws-connector">
-                <summary>
-                  <span className="ws-connector-symbol">
-                    <WorkspaceIcon name="connect" />
-                  </span>
-                  <span>
-                    <strong>Connect an assistant</strong>
-                    <small>Bring a test over from Claude or ChatGPT.</small>
-                  </span>
-                  <WorkspaceIcon name="chevron" />
-                </summary>
-                <div className="ws-connector-body">
-                  <p>
-                    Connect your Sauce workspace, then ask your assistant to
-                    save a selected experiment. Run it and review the result
-                    here.
-                  </p>
-                  <label className="ws-small" htmlFor="workspace-mcp">
-                    Workspace MCP address
-                  </label>
-                  <div className="ws-copy">
-                    <input
-                      id="workspace-mcp"
-                      readOnly
-                      value="https://gimmethesauce.com/mcp/workspace"
-                    />
-                    <button
-                      onClick={async () => {
-                        try {
-                          await navigator.clipboard.writeText(
-                            "https://gimmethesauce.com/mcp/workspace",
-                          );
-                          setCopied(true);
-                        } catch {
-                          setError("Select and copy the connection address.");
-                        }
-                      }}
-                    >
-                      {copied ? "Copied" : "Copy"}
-                    </button>
-                  </div>
-                  <p className="ws-small">
-                    Add this connector in your assistant, sign in, and approve
-                    access. Your public Sauce connector keeps working.
-                  </p>
-                  <Link className="ws-quiet" href="/connect">
-                    Connection guide <WorkspaceIcon name="arrow" />
-                  </Link>
-                </div>
-              </details>
+              <WorkspaceConnections />
               {account.user && grants.length > 0 && (
                 <section className="ws-panel">
                   <h2>Connected assistants</h2>

@@ -6,8 +6,9 @@ import type { AppProfile } from '@/lib/app-profile';
 import { mentorMatches, MAX_GUEST_MENTORS } from '@/lib/mentor-mentions';
 import { mentorVoiceFor } from '@/lib/prepared-voices';
 import { Avatar } from './Avatar';
+import { ProductContextMenu } from './ProductContextMenu';
 import { CallIcon } from './CallIcon';
-import { getAppProfiles, openAppProfiles, useAppProfiles } from './app-profile-store';
+import { getAppProfiles, useAppProfiles } from './app-profile-store';
 import { useSettings } from './settings-store';
 import { trapDialogFocus } from './dialog-focus';
 
@@ -41,20 +42,12 @@ export function CallWorkspaceDialog({ initialTab, founder, people, roster, appPr
     </div>
     {error && <p role="alert" className="mt-4 text-sm text-rose-300">{error}</p>}
     {tab === 'app' ? <div className="mt-6 space-y-4">
-      <label className="block text-sm" htmlFor="call-app-context">Product for your next question</label>
-      <select id="call-app-context" value={appProfile?.id || ''} onChange={event => selectApp(event.target.value || null)} className="w-full rounded-xl border border-[#35353c] bg-[#19191c] px-3 py-3 text-sm">
-        <option value="">No saved product context</option>
-        {apps.profiles.map(profile => <option key={profile.id} value={profile.id}>{profile.name}</option>)}
-      </select>
-      <div className="flex flex-wrap gap-2">
-        {appProfile && <button type="button" className={button} onClick={() => openAppProfiles({ id: appProfile.id, onSelect: onAppChange })}>Edit product details</button>}
-        <button type="button" className={button} onClick={() => openAppProfiles({ quickSelect: true, onSelect: onAppChange })}>+ Add another product</button>
-      </div>
+      <ProductContextMenu profiles={apps.profiles} selectedId={appProfile?.id ?? null} onSelect={selectApp} onEdit={onAppChange} />
       {appProfile && <div className="space-y-3 rounded-xl border border-[#29292e] bg-[#19191c] p-4 text-sm">
         <p className="font-medium">{appProfile.name}</p>
         {appProfile.goals && <p className="whitespace-pre-wrap break-words text-xs leading-relaxed text-zinc-400">{appProfile.goals}</p>}
         {appProfile.notes && <p className="line-clamp-4 whitespace-pre-wrap break-words text-xs leading-relaxed text-zinc-400">{appProfile.notes}</p>}
-        {!appProfile.goals && !appProfile.notes && <p className="text-xs text-zinc-400">Add your goals, constraints and notes in Edit product details.</p>}
+        {!appProfile.goals && !appProfile.notes && <p className="text-xs text-zinc-400">Add goals, constraints or notes using Edit.</p>}
       </div>}
       <p className="text-xs leading-relaxed text-zinc-400">Saved changes apply to your next question and all mentors. Earlier messages keep their original product context and remain in the transcript.</p>
     </div> : <div className="mt-6">

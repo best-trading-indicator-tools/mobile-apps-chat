@@ -55,3 +55,6 @@
   .chat-controls > button:last-child { max-width: 56px; }
 
 }
+
+.chat-product-panel{position:absolute;bottom:calc(100% - 9px);left:24px;width:min(365px,calc(100% - 48px));max-height:min(54dvh,430px);margin:0;background:#191a1c;border:1px solid #424347;box-shadow:0 8px 26px #090909;z-index:2}
+@media(max-width:639px){.chat-product-panel{left:16px;width:calc(100% - 32px)}}
