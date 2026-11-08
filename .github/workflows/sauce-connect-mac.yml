@@ -3,9 +3,14 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: Private release tag containing the notarized Mac ZIP and its EdDSA signature
+        description: Private release tag containing the notarized Mac ZIP
         required: true
         type: string
+      direct:
+        description: Standalone download without Sparkle automatic updates
+        required: false
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -26,12 +31,18 @@ jobs:
       - name: Fetch the release archive
         env:
           TAG: ${{ inputs.tag }}
+          DIRECT: ${{ inputs.direct }}
           GH_TOKEN: ${{ github.token }}
         run: |
           [[ "$TAG" =~ ^mac-connect-[1-9][0-9]*$ ]]
-          gh release download "$TAG" --pattern SauceConnect-macOS.zip --pattern signature.txt --dir "$RUNNER_TEMP/sauce-release"
+          patterns=(--pattern SauceConnect-macOS.zip)
+          if [[ "$DIRECT" != "true" ]]; then patterns+=(--pattern signature.txt); fi
+          gh release download "$TAG" "${patterns[@]}" --dir "$RUNNER_TEMP/sauce-release"
       - name: Verify Apple notarization, developer identity and update signature; publish
         env:
           BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+          DIRECT: ${{ inputs.direct }}
         run: |
-          node packaging/mac/publish.mjs "$RUNNER_TEMP/sauce-release/SauceConnect-macOS.zip" "$(tr -d '\r\n' < "$RUNNER_TEMP/sauce-release/signature.txt")"
+          signature=--direct
+          if [[ "$DIRECT" != "true" ]]; then signature=$(tr -d '\r\n' < "$RUNNER_TEMP/sauce-release/signature.txt"); fi
+          node packaging/mac/publish.mjs "$RUNNER_TEMP/sauce-release/SauceConnect-macOS.zip" "$signature"

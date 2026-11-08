@@ -8,29 +8,41 @@ import { join, resolve } from 'node:path';
 import { get, put } from '@vercel/blob';
 
 const [archiveArg, signatureArg] = process.argv.slice(2);
-if (!archiveArg || !signatureArg) throw new Error('Pass the release ZIP and its Sparkle EdDSA archive signature.');
-if (!/^[A-Za-z0-9+/]{86}==$/.test(signatureArg)) throw new Error('Invalid EdDSA archive signature.');
+const direct = signatureArg === '--direct';
+if (!archiveArg || (!direct && !/^[A-Za-z0-9+/]{86}==$/.test(signatureArg ?? ''))) {
+  throw new Error('Pass the release ZIP and its Sparkle EdDSA signature, or --direct for a standalone download.');
+}
 const zip = resolve(archiveArg), scratch = await mkdtemp(join(tmpdir(),'sauce-release-'));
 const run = (bin,args)=>execFileSync(bin,args,{encoding:'utf8'}).trim();
 try {
+  if (direct) {
+    // A direct download must contain only the signed app. It never enters Sparkle's feed.
+    const entries = run('zipinfo', ['-1', zip]).split('\n');
+    if (entries.some(path => !path.startsWith('Sauce Connect.app/') || path.includes('\\') || path.split('/').includes('..')) ||
+        /^l/m.test(run('zipinfo', ['-l', zip]))) throw new Error('Unexpected entry in the standalone Mac archive.');
+  }
   run('ditto',['-x','-k',zip,scratch]);
   const app = join(scratch,'Sauce Connect.app');
   run('codesign',['--verify','--deep','--strict',app]);
   run('xcrun',['stapler','validate',app]); run('spctl',['-a','-t','exec',app]);
-  const plist = join(app,'Contents','Info.plist'), prop = key=>run('plutil',['-extract',key,'raw',plist]);
-  if(prop('CFBundleIdentifier')!=='com.gimmethesauce.connect' || prop('SUFeedURL')!=='https://gimmethesauce.com/api/connect/mac?file=updates') throw new Error('Unexpected app or feed.');
-  // The signed bundle supplies the trusted update key. Verify both the publisher
-  // and the archive signature before making it available to existing users.
-  run('codesign',['--verify','-R','=anchor apple generic and certificate leaf[subject.OU] = "M7D53C4R5R"',app]);
-  const pub=Buffer.from(prop('SUPublicEDKey'),'base64');
-  if(pub.length!==32)throw new Error('Invalid Sparkle public key.');
-  const publicKey=createPublicKey({key:Buffer.concat([Buffer.from('302a300506032b6570032100','hex'),pub]),type:'spki',format:'der'});
+  const info = JSON.parse(run('plutil',['-convert','json','-o','-',join(app,'Contents','Info.plist')]));
+  if (info.CFBundleIdentifier !== 'com.gimmethesauce.connect') throw new Error('Unexpected Mac app.');
+  run('codesign',['--verify','-R','=anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] exists and certificate leaf[field.1.2.840.113635.100.6.1.13] exists and certificate leaf[subject.OU] = "M7D53C4R5R"',app]);
   const archive=await readFile(zip);
-  if(!verify(null,archive,publicKey,Buffer.from(signatureArg,'base64')))throw new Error('Invalid Sparkle release signature.');
-  const version=prop('CFBundleShortVersionString'), build=prop('CFBundleVersion');
+  if (direct) {
+    if (info.SUFeedURL || info.SUPublicEDKey) throw new Error('A Sparkle build requires its archive signature.');
+  } else {
+    if (info.SUFeedURL !== 'https://gimmethesauce.com/api/connect/mac?file=updates') throw new Error('Unexpected update feed.');
+    const pub=Buffer.from(info.SUPublicEDKey ?? '', 'base64');
+    if(pub.length!==32)throw new Error('Invalid Sparkle public key.');
+    const publicKey=createPublicKey({key:Buffer.concat([Buffer.from('302a300506032b6570032100','hex'),pub]),type:'spki',format:'der'});
+    if(!verify(null,archive,publicKey,Buffer.from(signatureArg,'base64')))throw new Error('Invalid Sparkle release signature.');
+  }
+  const version=info.CFBundleShortVersionString, build=info.CFBundleVersion;
   if(!/^\d+\.\d+\.\d+$/.test(version)||!/^[1-9]\d{0,9}$/.test(build)) throw new Error('Invalid release version.');
   const prefix='sauce-connect/mac/', path=prefix+'current.json', current=await get(path,{access:'private',useCache:false});
   const old=current?.statusCode===200 ? await new Response(current.stream).json():null;
+  if (old && direct && old.updates !== false) throw new Error('An existing Sparkle channel requires signed updates.');
   const hash=createHash('sha256').update(archive).digest('hex');
   if(old && Number(old.build)>=Number(build)) {
     if(old.build===build && old.sha256===hash) { console.log('This build is already published.'); process.exitCode=0; }
@@ -51,8 +63,8 @@ try {
       await put(name,content,{...opts,contentType:type,multipart:type==='application/zip'});
     }
     await immutable(archivePath,createReadStream(zip),'application/zip',hash);
-    await immutable(feedPath,feed,'application/xml',createHash('sha256').update(feed).digest('hex'));
-    await put(path,JSON.stringify({version,build,sha256:hash}),{...opts,contentType:'application/json',...(current?{allowOverwrite:true,ifMatch:current.blob.etag}:{})});
+    if (!direct) await immutable(feedPath,feed,'application/xml',createHash('sha256').update(feed).digest('hex'));
+    await put(path,JSON.stringify({version,build,sha256:hash,updates:!direct}),{...opts,contentType:'application/json',...(current?{allowOverwrite:true,ifMatch:current.blob.etag}:{})});
     console.log('Published Sauce Connect '+version+' ('+build+')');
   }
 } finally {await rm(scratch,{recursive:true,force:true});}
