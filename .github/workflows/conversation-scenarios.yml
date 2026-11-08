@@ -1,6 +1,11 @@
 name: Sauce conversation scenarios
 on:
   workflow_dispatch:
+    inputs:
+      scenario:
+        description: Optional browser scenario name or substring (blank runs the full batch)
+        type: string
+        required: false
   workflow_run:
     workflows: ["Publish reviewed blog edition"]
     types: [completed]
@@ -12,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   offline:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    if: (github.event_name != 'workflow_dispatch' || inputs.scenario == '') && github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
@@ -41,6 +46,8 @@ jobs:
           cache-dependency-path: scripts/qa/package-lock.json
       - run: npm ci --prefix scripts/qa
       - name: Exercise the production frontend in isolated browsers
+        env:
+          SAUCE_QA_CASE: ${{ inputs.scenario }}
         run: |
           mkdir -p output
           node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=output/conversation-browser.xml scripts/qa/conversation-browser.test.mjs

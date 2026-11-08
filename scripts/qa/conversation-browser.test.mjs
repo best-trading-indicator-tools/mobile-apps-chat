@@ -3,6 +3,7 @@ import { mkdir, readFile } from 'node:fs/promises';
 import { after, before, describe, it } from 'node:test';
 import { chromium, webkit } from 'playwright';
 
+const filter = (process.env.SAUCE_QA_CASE || '').trim().toLowerCase();
 const origin = process.env.SAUCE_QA_ORIGIN || 'https://gimmethesauce.com';
 const speakers = ['jesse-venticinque', 'rahul-vohra', 'jake-mor'];
 const [host, rahul, jake] = speakers;
@@ -46,7 +47,7 @@ async function session(browser, viewport, options = {}) {
   const context = await browser.newContext({ viewport, serviceWorkers: 'block' });
   const calls = [],
     fetched = [];
-  let errorFor, held, unblock;
+  let errorFor, held, unblock, holdStarted, markHeld;
   const page = await context.newPage();
   page.setDefaultTimeout(12000);
   const errors = [];
@@ -179,6 +180,7 @@ async function session(browser, viewport, options = {}) {
         held = undefined;
         await new Promise((resolve) => {
           unblock = resolve;
+          markHeld?.();
         });
       }
       return route
@@ -241,7 +243,9 @@ async function session(browser, viewport, options = {}) {
     },
     hold: (slug) => {
       held = slug;
+      holdStarted = new Promise(resolve => { markHeld = resolve; });
     },
+    waitForHold: () => holdStarted,
     release: () => unblock?.(),
     close: async () => {
       unblock?.();
@@ -260,7 +264,10 @@ for (const spec of specs)
     after(async () => {
       await browser?.close();
     });
+    let registered = 0;
     function scenario(name, run, options) {
+      if (filter && !name.toLowerCase().includes(filter)) return;
+      registered++;
       it(name, { timeout: 90000 }, async () => {
         const s = await session(browser, spec.viewport, options);
         try {
@@ -330,6 +337,26 @@ for (const spec of specs)
       await confirm.getByRole('button', { name: 'Use question' }).click();
       assert.match(await s.composer.inputValue(), /^@jake-mor, /);
       assert.equal(s.calls.length, 3);
+    });
+    scenario('double submission while Rahul is pending creates one turn', async (s) => {
+      const prompt = '@rahul-vohra, Which returning users should I interview?';
+      s.hold(rahul);
+      await s.composer.fill(prompt);
+      // Deliver both entry points in one browser task, before React can hide Send.
+      await s.composer.evaluate(input => {
+        const send = input.form.querySelector('button[aria-label="Send"]');
+        input.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true, cancelable: true }));
+        if (send.isConnected && send.getAttribute('aria-label') === 'Send') send.click();
+        else input.form.requestSubmit();
+      });
+      await s.page.getByRole('button', { name: 'Stop', exact: true }).waitFor();
+      await s.waitForHold();
+      assert.equal(await s.page.getByText(prompt, { exact: true }).count(), 1);
+      assertEditedProductTurn(s.calls, rahul, prompt);
+      s.release();
+      await s.page.getByRole('button', { name: 'Stop', exact: true }).waitFor({ state: 'hidden' });
+      await s.page.getByText('Scenario reply 1 from ' + rahul + '.', { exact: true }).waitFor();
+      assertEditedProductTurn(s.calls, rahul, prompt);
     });
     scenario(
       'quoted tags, third-person mentions, French direct address and excluded teammates',
@@ -541,4 +568,5 @@ for (const spec of specs)
       },
       { rejectPreferredMic: spec.engine === webkit },
     );
+    if (!registered) throw new Error('No browser scenario matches: ' + filter);
   });

@@ -1,6 +1,6 @@
 # Sauce conversation scenarios
 
-Ask **“run the Sauce scenarios”**. The runner executes the cases, investigates failures and reruns the affected checks after a fix. The GitHub Actions workflow **Sauce conversation scenarios** runs the batch on demand and after the standard **Publish reviewed blog edition** workflow successfully publishes the site. Each run records individual results and a downloadable JUnit browser report.
+Ask **“run the Sauce scenarios”**. The runner executes the cases, investigates failures and reruns the affected checks after a fix. The GitHub Actions workflow **Sauce conversation scenarios** runs the batch on demand and after the standard **Publish reviewed blog edition** workflow successfully publishes the site. For one browser scenario, enter part of its name in the optional workflow input. This runs the matching cases in both browsers and skips the offline job. An unmatched name fails the run. Each run records individual results and a downloadable JUnit browser report.
 
 ## What the batch exercises
 
@@ -14,6 +14,8 @@ Ask **“run the Sauce scenarios”**. The runner executes the cases, investigat
 | Voice | An active call tests Whole team, a named question, a preview-only attachment and a subsequent plain turn. The offline call suite also exercises interruptions, mute, speech ordering, idle time, transcription, reconnect and closed calls. Mobile WebKit also exercises a rejected preferred microphone constraint and a fallback to basic audio capture. A permission denial stops the call without a second request. |
 | Account and provider boundaries | Other offline suites cover private sharing, cross-tab writes, offline storage, account switches, search failure, quota fallback, unsupported input and credential handling. |
 | Combinations | The generated speaker/media check varies host, two-speaker order, and four independent attachment choices. It asserts both text and voice routing for each combination. A second suite runs 24 reproducible eight-turn histories with mixed product switches, failures, reloads and retries. Each failure reports its seed and turn. |
+
+A double submission while Rahul is pending must create one visible user message and one request to Rahul.
 
 ## How it runs
 
