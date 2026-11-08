@@ -25,6 +25,7 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
   const [help, setHelp] = useState(false);
   const [mac, setMac] = useState(false);
   const [download, setDownload] = useState<'download' | 'preview' | null>(null);
+  const [olderRelease, setOlderRelease] = useState(false);
   const action = useRef<AbortController | null>(null);
   const readyAction = useRef(onReady);
   useEffect(() => { readyAction.current = onReady; }, [onReady]);
@@ -50,7 +51,9 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
     const isMac = /Macintosh|Mac OS X/.test(navigator.userAgent) && navigator.maxTouchPoints < 2;
     if (isMac) void fetch('/api/connect/mac', { signal: abort.signal }).then(r => r.ok ? r.json() : null)
       .then(info => {
-        if (!abort.signal.aborted) setDownload(info?.available === true ? 'download' : info?.preview === true ? 'preview' : null);
+        if (abort.signal.aborted) return;
+        setDownload(info?.preview === true ? 'preview' : info?.available === true ? 'download' : null);
+        setOlderRelease(info?.preview === true && info?.available === true);
       }).catch(() => {});
     // The native app opens this origin after an explicit Connect click. Consume the
     // single-use proof once, before it can be saved in browser history or copied.
@@ -95,6 +98,7 @@ export function ComputerConnection({ onReady, onUseKey = () => openSettings({ me
       <div className="mt-4"><p className="mb-1.5 text-xs text-muted">Assistant</p><ChoicePicker field value={selected} options={choices} label="Computer assistant" title="Choose an assistant" disabled={working} onChange={id => { setSelected(id); setError(''); }} /></div>
       {mac && <div className="mt-4 flex flex-wrap items-center gap-3">
         {download && <a download href={'/api/connect/mac?file=' + download} className="rounded-xl sauce-bg px-4 py-2.5 text-sm font-semibold text-white">{download === 'preview' ? 'Download Mac preview' : 'Download for Mac'}</a>}
+        {olderRelease && <a download href="/api/connect/mac?file=download" className="text-sm text-muted underline underline-offset-4">Get the notarized release</a>}
         <a href={`sauce-connect://open?assistant=${selected}`} className="rounded-xl border border-line-strong px-4 py-2.5 text-sm font-medium text-text hover:bg-panel-strong">Open installed Mac app ↗</a>
         <button type="button" disabled={working} onClick={() => void connect(selected, undefined, 'mac')} className="rounded-xl border border-line-strong px-4 py-2.5 text-sm font-medium text-text disabled:opacity-60">{working ? 'Connecting…' : 'Pair this browser'}</button>
       </div>}
