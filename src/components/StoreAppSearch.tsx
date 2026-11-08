@@ -36,25 +36,29 @@ export function StoreAppSearch({ country, onCountry, listings, disabled, onSelec
   }, [key, term, country, store, valid]);
 
   return <div>
-    <label htmlFor="app-name-search" className="mb-2 block text-sm font-medium">App name or store link</label>
-    <div className="flex flex-wrap items-center gap-2">
+    <label htmlFor="app-name-search" className="sr-only">App name or store link</label>
+    <div className="product-store-query">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5" /></svg>
       <input id="app-name-search" type="text" autoComplete="off" maxLength={2000} value={query} disabled={disabled}
         onChange={event => onQuery(event.target.value)}
         onKeyDown={event => { if (isLink && event.key === 'Enter' && !event.nativeEvent.isComposing) { event.preventDefault(); onSelect(term); } }}
-        placeholder="App name, App Store or Google Play link"
-        className="product-profile-control min-w-0 flex-1 basis-52" />
+        placeholder="App name or store link"
+        className="product-store-input" />
       {isLink && <button type="button" disabled={disabled} onClick={() => onSelect(term)} className="product-profile-save">
         {disabled ? 'Importing…' : quickSelect ? 'Use app' : 'Import'}
       </button>}
     </div>
     {!isLink && <>
-    <details className="mt-2 text-xs text-dim"><summary className="cursor-pointer">Search options · {store === 'all' ? 'Both stores' : stores[store]} · {country || 'US'}</summary>
+    <details className="product-store-filters"><summary>
+      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><path d="M2 6h7m4 0h5M2 14h3m4 0h9"/><circle cx="11" cy="6" r="2"/><circle cx="7" cy="14" r="2"/></svg>
+      {store === 'all' ? 'Both stores' : stores[store]} · {country || 'US'}<span className="sr-only"> · Change search filters</span>
+    </summary>
       <div className="mt-2 flex flex-wrap items-center gap-3">
         <label>Store <select aria-label="Search app store" value={store} disabled={disabled} onChange={event => setStore(event.target.value as StoreSearchFilter)} className="rounded-lg border border-line bg-bg p-2 text-muted"><option value="all">Both stores</option><option value="apple">App Store</option><option value="google">Google Play</option></select></label>
         <label>Country <input aria-label="App search country" title="Two-letter storefront country" maxLength={2} value={country} disabled={disabled} onChange={event => onCountry(event.target.value.replace(/[^a-z]/gi, '').toUpperCase())} onBlur={() => { if (!/^[a-z]{2}$/i.test(country)) onCountry('US'); }} className="w-14 rounded-lg border border-line bg-bg p-2 uppercase text-muted" /></label>
       </div>
     </details>
-    <div role="status" aria-live="polite" className="mt-3 text-xs text-dim">
+    <div role="status" aria-live="polite" className="product-store-status">
       {term.length === 1 ? 'Enter one more character to search.' : term.length > 80 ? 'Use a shorter app name.' : term && !valid ? 'Enter a two-letter store country.' : valid && !current ? 'Searching the stores…' : null}
       {current?.error && <p className="text-amber-200/80">{current.error} <button type="button" onClick={() => setRetry(value => value + 1)} className="text-sauce underline">Retry</button></p>}
       {!!current?.data?.unavailable.length && <p className="text-amber-200/80">{current.data.unavailable.map(s => stores[s]).join(' and ')} search is unavailable. {current.data.results.length ? 'Other store results are shown.' : 'Try again or paste a store link.'} <button type="button" onClick={() => setRetry(value => value + 1)} className="text-sauce underline">Retry</button></p>}

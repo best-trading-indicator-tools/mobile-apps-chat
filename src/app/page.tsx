@@ -26,6 +26,8 @@ const MODE_SAMPLES: Record<ModeId, string> = {
   hype: "You’ve got a clear problem and a working prototype. That’s something to build on. Now get it in front of five real users and make the next version sharper. LET’S GO.",
 };
 
+const roastButtonStyle = "inline-flex items-center justify-center gap-2 rounded-xl bg-sauce px-6 font-semibold text-black transition-colors hover:bg-[#ff824d] active:bg-[#ef6024] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce";
+
 export default function Home() {
   const podium = RANKED.slice(0, 3);
   const rest = RANKED.slice(3);
@@ -71,8 +73,8 @@ export default function Home() {
           Upload screenshots or videos for advice, feedback or a roast.
         </p>
         <div className="rise mx-auto mt-8 flex max-w-sm flex-col items-center gap-3 sm:hidden">
-          <Link href={ROAST_ENTRY_URL} className="w-full rounded-full bg-white px-6 py-3.5 text-base font-semibold text-black transition hover:bg-[#e6e6e5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce">
-            Get my free roast 🌶️
+          <Link href={ROAST_ENTRY_URL} className={`${roastButtonStyle} w-full py-3.5 text-base`}>
+            Get my app roasted <span aria-hidden="true">↗</span>
           </Link>
           <p className="text-sm text-muted">One idea. Honest feedback. A clear next step.</p>
           <div className="flex items-center gap-5 text-sm">
@@ -81,25 +83,22 @@ export default function Home() {
           </div>
         </div>
         <div className="rise mt-9 hidden items-center justify-center gap-3 sm:flex">
+          <Link href={ROAST_ENTRY_URL} className={`${roastButtonStyle} py-3 text-sm`}>
+            Get my app roasted <span aria-hidden="true">↗</span>
+          </Link>
           <Link
             href="/start"
-            className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-[#e6e6e5]"
+            className="rounded-xl border border-line-strong px-5 py-3 text-sm font-semibold text-text transition hover:bg-panel"
           >
             Find the right mentors
           </Link>
           <a
             href="#demo"
-            className="inline-flex items-center gap-2 rounded-full border border-text bg-bg px-6 py-3 text-sm font-semibold text-text transition hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce"
+            className="inline-flex items-center gap-2 rounded-lg px-4 py-3 text-sm font-medium text-muted transition hover:bg-panel-strong focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sauce"
           >
             <svg className="text-sauce" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5.5a1 1 0 0 1 1.5-.87l10 6.5a1 1 0 0 1 0 1.74l-10 6.5A1 1 0 0 1 8 18.5z" /></svg>
             Watch the demo
           </a>
-          <Link
-            href={ROAST_ENTRY_URL}
-            className="rounded-full border border-sauce bg-sauce-soft px-6 py-3 text-sm font-semibold text-text transition hover:bg-[#4a2c1d]"
-          >
-            🌶️ Get my app roasted
-          </Link>
         </div>
         <p className="rise mt-4 text-sm text-text">Free forever. No sign-up needed.</p>
         <p className="rise mt-2 text-xs leading-relaxed text-muted"><Link href="/workspace" className="underline underline-offset-4 hover:text-text">Save your next experiment in Workspace</Link> · <Link href="/trust" className="underline underline-offset-4 hover:text-text">Your data, explained</Link></p>

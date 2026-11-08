@@ -13,11 +13,6 @@ const field = 'product-profile-control';
 const button = 'bg-panel rounded-xl border border-line-strong px-3 py-2 text-sm text-muted hover:text-text hover:bg-panel-strong disabled:opacity-40';
 
 const stageLabels = { idea: 'Idea', building: 'Building', launched: 'Launched', scaling: 'Scaling' };
-function ProductTypeIcon({ type }: { type: keyof typeof PRODUCT_TYPES }) {
-  return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    {type === 'mobile' ? <><rect x="6" y="2" width="12" height="20" rx="3" /><path d="M10 18h4M10 5h4" /></> : type === 'saas' ? <><rect x="2" y="4" width="20" height="16" rx="3" /><path d="M2 9h20M6 6.5h.01M9 6.5h.01" /></> : <><rect x="2" y="4" width="14" height="12" rx="2" /><path d="M5 20h8M9 16v4" /><rect x="15" y="9" width="7" height="13" rx="2" /></>}
-  </svg>;
-}
 function DisclosureChevron() {
   return <svg className="product-profile-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>;
 }
@@ -44,7 +39,7 @@ export function AppProfilesDialog() {
       callback.current = options?.onSelect;
       setQuickSelect(!!options?.quickSelect && !options?.id);
       setDraft(options?.id ? apps.find(p => p.id === options.id) || null : options?.quickSelect ? emptyAppProfile() : apps.length ? null : emptyAppProfile());
-      setStoreInput(''); setCountry('US'); setError(''); setOpen(true);
+      setStoreInput(''); setCountry('US'); setRemoved(null); setError(''); setOpen(true);
     };
     window.addEventListener('sauce:open-apps', show);
     return () => window.removeEventListener('sauce:open-apps', show);
@@ -98,37 +93,11 @@ export function AppProfilesDialog() {
     const target = parseStoreUrl(storeInput, /^[a-z]{2}$/i.test(country) ? country : 'US');
     importRegion = { country: target.country.toUpperCase(), fromUrl: !!storeCountryFromUrl(new URL(storeInput.trim())) };
   } catch { /* Wait for a valid store link before showing region options. */ }
+  const editing = !!draft && library.profiles.some(profile => profile.id === draft.id);
   const ImportSection = quickSelect ? 'section' : 'details';
   if (!open) return null;
-  return <dialog ref={dialog} aria-labelledby="apps-title" onCancel={event => { event.preventDefault(); close(); }} onKeyDown={trapDialogFocus}
-    className="product-profile-dialog">
-    <header className="product-profile-header">
-      <div><h2 id="apps-title">{!draft ? 'Your saved products' : quickSelect ? 'What are you building?' : library.profiles.some(p => p.id === draft.id) ? 'Edit your product' : 'Add your product'}</h2>
-        <p className="product-profile-subtitle">{!draft ? 'Choose the product your mentors should use.' : quickSelect ? 'Your mentors will use this product in their replies.' : 'Only the product name is required.'}</p></div>
-      <button onClick={close} className="product-profile-close" aria-label="Close product profiles"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
-    </header>
-    {(error || library.error) && <p role="alert" className="product-profile-error">{error || library.error}</p>}
-    <div className="product-profile-body">
-    {!draft ? <>
-      <div className="space-y-2">{library.profiles.map(profile => <div key={profile.id} className="flex items-center gap-3 rounded-xl border border-line p-3 bg-panel">
-        {profile.listings[0]?.icon && <img src={profile.listings[0].icon} alt="" referrerPolicy="no-referrer" className="h-10 w-10 rounded-xl object-cover" />}
-        <div className="min-w-0 flex-1"><p className="flex items-center gap-1.5"><span className="truncate font-medium">{profile.name}</span>{profile.listings.map(listing => <StorePlatformIcon key={listing.platform} platform={listing.platform} />)}</p><p className="text-xs text-dim">{library.defaultId === profile.id ? 'Default for new chats' : profile.productType ? PRODUCT_TYPES[profile.productType] : 'Saved product'}</p></div>
-        <button className={button} onClick={() => { setDraft(profile); setQuickSelect(false); setError(''); }}>Edit</button>
-        <button className={button} onClick={() => chooseApp(profile.id)}>Use</button>
-      </div>)}</div>
-      <div className="mt-5 flex flex-wrap gap-3"><button className={button} onClick={() => { setDraft(emptyAppProfile()); setError(''); }}>+ Add product</button><button className={button} onClick={() => chooseApp(null)}>Use no product context</button></div>
-    </> : <div className="product-profile-editor">
-      <div role="group" aria-label="Product type" className="product-profile-type-grid">
-        {(Object.keys(PRODUCT_TYPES) as (keyof typeof PRODUCT_TYPES)[]).map(type => <button key={type} type="button" disabled={busy} aria-label={PRODUCT_TYPES[type]} aria-pressed={draft.productType === type}
-          onClick={() => { update({ productType: type }); if (type !== 'mobile') setQuickSelect(false); setError(''); }}
-          className={`product-profile-type-choice ${draft.productType === type ? 'product-profile-type-selected' : ''}`}>
-          <span className="product-profile-type-icon"><ProductTypeIcon type={type} /></span>
-          <span className="product-profile-type-label">{PRODUCT_TYPES[type]}</span>
-        </button>)}
-      </div>
-      {!draft.productType && quickSelect && <p className="text-sm text-muted">Choose where your product runs. An idea is enough.</p>}
-      {(draft.productType === 'mobile' || draft.productType === 'both' || draft.listings.length > 0) && <>
-      <ImportSection className={quickSelect ? 'product-profile-lookup' : 'product-profile-import-section'}>
+  const storeLookup = draft && (
+      <ImportSection className={quickSelect ? 'product-profile-lookup' : 'product-profile-disclosure'}>
         {!quickSelect && <summary><span>Import a store listing</span><DisclosureChevron /></summary>}
         <div className={quickSelect ? undefined : 'product-profile-import-content'}>
         <StoreAppSearch country={country} onCountry={setCountry} listings={draft.listings} disabled={busy}
@@ -146,26 +115,80 @@ export function AppProfilesDialog() {
         {!quickSelect && <p className="mt-2 text-xs text-dim">Review the imported details before saving.</p>}
         </div>
       </ImportSection>
-      </>}
-      {quickSelect ? <div className="flex flex-wrap gap-4 text-sm"><button disabled={busy} className="text-sauce disabled:opacity-40" onClick={() => setQuickSelect(false)}>Enter details manually</button>{library.profiles.length > 0 && <button disabled={busy} className="text-muted disabled:opacity-40" onClick={() => setDraft(null)}>Choose a saved product</button>}</div> : <>
+  );
+  const audienceFields = draft && <>
+      {draft.listings.some(listing => listing.description.trim()) ? <div className="rounded-xl border border-line bg-[#18181d] p-4">
+        <p className="text-sm font-medium">Audience from your store listing</p>
+        <p className="mt-1 text-xs leading-relaxed text-muted">Your mentors will use the app description to understand who it’s for. No need to fill this in again.</p>
+        <details className="mt-3" open={draft.audience.trim() ? true : undefined}>
+          <summary className="cursor-pointer text-xs text-sauce">Refine audience (optional)</summary>
+          <label className="mt-3 block text-sm">Your audience details<textarea className={`${field} mt-2`} rows={2} maxLength={2000} value={draft.audience} onChange={e => update({ audience: e.target.value })} placeholder="Only add what the listing doesn’t say, or correct its positioning…" /></label>
+          <p className="mt-2 text-xs text-dim">Your details take priority. Leave blank to use the store description.</p>
+        </details>
+      </div> : <label className="product-profile-label">Who is it for?<textarea className={field} rows={2} maxLength={2000} value={draft.audience} onChange={e => update({ audience: e.target.value })} placeholder="Your ideal users or customers." /></label>}
+        <label className="product-profile-label">Notes<textarea className={field} rows={3} maxLength={5000} value={draft.notes} onChange={e => update({ notes: e.target.value })} placeholder="Current pricing, dated metrics, constraints or past experiments." /></label>
+  </>;
+  return <dialog ref={dialog} aria-labelledby="apps-title" onCancel={event => { event.preventDefault(); close(); }} onKeyDown={trapDialogFocus}
+    className="product-profile-dialog">
+    <header className="product-profile-header">
+      <div>
+        <h2 id="apps-title">{!draft ? <>Saved <em>products.</em></> : quickSelect ? <>Find your <em>app.</em></> : editing ? <>Edit your <em>product.</em></> : <>Add a <em>product.</em></>}</h2>
+        <p className="product-profile-subtitle">{!draft ? 'Choose a product for this conversation.' : quickSelect ? 'Choose a store listing to bring into your chat.' : 'A name is enough to get started.'}</p>
+      </div>
+      <button onClick={close} className="product-profile-close" aria-label="Close product profiles"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+    </header>
+    {(error || library.error) && <p role="alert" className="product-profile-error">{error || library.error}</p>}
+    <div className="product-profile-body">
+    {!draft ? <>
+      <div className="space-y-2">{library.profiles.map(profile => <div key={profile.id} className="flex items-center gap-3 rounded-xl border border-line p-3 bg-panel">
+        {profile.listings[0]?.icon && <img src={profile.listings[0].icon} alt="" referrerPolicy="no-referrer" className="h-10 w-10 rounded-xl object-cover" />}
+        <div className="min-w-0 flex-1"><p className="flex items-center gap-1.5"><span className="truncate font-medium">{profile.name}</span>{profile.listings.map(listing => <StorePlatformIcon key={listing.platform} platform={listing.platform} />)}</p><p className="text-xs text-dim">{library.defaultId === profile.id ? 'Default for new chats' : profile.productType ? PRODUCT_TYPES[profile.productType] : 'Saved product'}</p></div>
+        <button className={button} onClick={() => { setDraft(profile); setQuickSelect(false); setError(''); }}>Edit</button>
+        <button className={button} onClick={() => chooseApp(profile.id)}>Use</button>
+      </div>)}</div>
+      <div className="mt-5 flex flex-wrap gap-3"><button className={button} onClick={() => { setDraft(emptyAppProfile()); setQuickSelect(true); setStoreInput(''); setError(''); }}>+ Add product</button><button className={button} onClick={() => chooseApp(null)}>Use no product context</button></div>
+    </> : <div className="product-profile-editor">
+      {quickSelect ? <>
+        {storeLookup}
+        <div className="product-profile-other-paths">
+          <button type="button" disabled={busy} onClick={() => setQuickSelect(false)}>
+            <span>Add a product manually</span><small>SaaS, web app, or an idea</small><span aria-hidden="true">→</span>
+          </button>
+          {library.profiles.length > 0 && <button type="button" disabled={busy} onClick={() => setDraft(null)}>
+            <span>Use a saved product</span><small>{library.profiles.length} available</small><span aria-hidden="true">→</span>
+          </button>}
+        </div>
+      </> : <>
       <section className="product-profile-section" aria-labelledby="product-basics-title">
         <h3 id="product-basics-title" className="sr-only">Product details</h3>
-        <div className="product-profile-two-columns">
-          <label className="product-profile-label">Product name<input className={field} value={draft.name} maxLength={160} onChange={e => update({ name: e.target.value })} placeholder="e.g. Schedule Studio" autoComplete="off" /></label>
-          <label className="product-profile-label">Website <span className="product-profile-optional">optional</span><input type="url" className={field} value={draft.website || ''} maxLength={2000} onChange={e => update({ website: e.target.value })} placeholder="https://yourproduct.com" autoComplete="url" aria-describedby="product-website-note" /></label>
-        </div>
-        <p id="product-website-note" className="product-profile-website-note">Website links are saved as a reference; pages aren’t imported.</p>
-        <label className="product-profile-label">What does your product do?<textarea className={field} rows={2} value={draft.description || ''} maxLength={5000} onChange={e => update({ description: e.target.value })} placeholder="The problem you solve, in a sentence or two." /></label>
+        <label className="product-profile-label">Product name
+          <input className={`${field} product-profile-name`} value={draft.name} maxLength={160} onChange={e => update({ name: e.target.value })} placeholder="Your product’s name" autoComplete="off" required />
+        </label>
+        <label className="product-profile-label">What does it do? <span className="product-profile-optional">Optional</span>
+          <textarea className={`${field} product-profile-description`} rows={2} value={draft.description || ''} maxLength={5000} onChange={e => update({ description: e.target.value })} placeholder="Describe it in a sentence." />
+        </label>
       </section>
-      <details className="product-profile-disclosure">
-        <summary><span>Stage and business model</span><DisclosureChevron /></summary>
-        <div className="product-profile-business-row mt-4">
+      <details className="product-profile-disclosure product-profile-extras">
+        <summary><span>More product details</span><DisclosureChevron /></summary>
+        <div className="product-profile-extra-fields">
+          <div className="product-profile-two-columns">
+            <label className="product-profile-label">Platform<select className={field} value={draft.productType || ''} onChange={e => update({ productType: e.target.value as AppProfile['productType'] || undefined })}>
+              <option value="">Choose a platform</option>
+              {(Object.keys(PRODUCT_TYPES) as (keyof typeof PRODUCT_TYPES)[]).map(type => <option key={type} value={type}>{PRODUCT_TYPES[type]}</option>)}
+            </select></label>
+            <label className="product-profile-label">Website<input type="url" className={field} value={draft.website || ''} maxLength={2000} onChange={e => update({ website: e.target.value })} placeholder="https://…" autoComplete="url" /></label>
+          </div>
+        <div className="product-profile-business-row">
           <div><p id="product-stage-label" className="product-profile-label">Stage</p><div role="group" aria-labelledby="product-stage-label" className="product-profile-stage-choices">
             {APP_STAGES.map(stage => <button type="button" key={stage} aria-pressed={draft.stage === stage} onClick={() => update({ stage: draft.stage === stage ? undefined : stage })} className={`product-profile-stage-choice ${draft.stage === stage ? 'product-profile-stage-selected' : ''}`}>{stageLabels[stage]}</button>)}
           </div></div>
           <label className="product-profile-label">Business model<select className={field} value={draft.businessModel || ''} onChange={e => update({ businessModel: e.target.value as AppProfile['businessModel'] || undefined })}><option value="">Choose a model</option>{BUSINESS_MODELS.map(model => <option key={model} value={model}>{model.charAt(0).toUpperCase() + model.slice(1)}</option>)}</select></label>
         </div>
+        <label className="product-profile-label">What would you like help with?<textarea className={field} rows={2} maxLength={2000} value={draft.goals} onChange={e => update({ goals: e.target.value })} placeholder="e.g. Improve trial conversion" /></label>
+          {audienceFields}
+        </div>
       </details>
+      {storeLookup}
       {!!draft.listings.length && <details className="product-profile-disclosure">
         <summary><span>Linked store listings<span className="product-profile-summary-hint">{draft.listings.length} {draft.listings.length === 1 ? 'store' : 'stores'} · Screenshots, pricing & public details</span></span><DisclosureChevron /></summary>
         <div className="mt-4 space-y-4">
@@ -199,23 +222,7 @@ export function AppProfilesDialog() {
       {!!draft.listings.length && <label className="flex items-start gap-2 text-sm text-muted"><input type="checkbox" className="mt-1 accent-orange-500" checked={draft.includeScreenshots} onChange={e => update({ includeScreenshots: e.target.checked })} /><span>Include selected screenshots with vision-capable models<span className="mt-1 block text-xs text-dim">All selected screenshots are included in store order and compressed to fit. Store images are ASO assets, not a recording of the onboarding.</span></span></label>}
         </div>
       </details>}
-      <label className="product-profile-label">What would you like help with?<textarea className={field} rows={2} maxLength={2000} value={draft.goals} onChange={e => update({ goals: e.target.value })} placeholder="e.g. Improve trial conversion" /></label>
-      <details className="product-profile-disclosure">
-        <summary><span>Audience and notes</span><DisclosureChevron /></summary>
-        <div className="mt-4 grid gap-4">
-      {draft.listings.some(listing => listing.description.trim()) ? <div className="rounded-xl border border-line bg-[#18181d] p-4">
-        <p className="text-sm font-medium">Audience from your store listing</p>
-        <p className="mt-1 text-xs leading-relaxed text-muted">Your mentors will use the app description to understand who it’s for. No need to fill this in again.</p>
-        <details className="mt-3" open={draft.audience.trim() ? true : undefined}>
-          <summary className="cursor-pointer text-xs text-sauce">Refine audience (optional)</summary>
-          <label className="mt-3 block text-sm">Your audience details<textarea className={`${field} mt-2`} rows={2} maxLength={2000} value={draft.audience} onChange={e => update({ audience: e.target.value })} placeholder="Only add what the listing doesn’t say, or correct its positioning…" /></label>
-          <p className="mt-2 text-xs text-dim">Your details take priority. Leave blank to use the store description.</p>
-        </details>
-      </div> : <label className="product-profile-label">Who is it for?<textarea className={field} rows={2} maxLength={2000} value={draft.audience} onChange={e => update({ audience: e.target.value })} placeholder="Your ideal users or customers." /></label>}
-        <label className={`product-profile-label mt-4`}>What else should your mentors know?<textarea className={field} rows={3} maxLength={5000} value={draft.notes} onChange={e => update({ notes: e.target.value })} placeholder="Current pricing, dated metrics, constraints or past experiments." /></label>
-        </div>
-      </details>
-      {library.profiles.some(p => p.id === draft.id) && <button disabled={busy} className="product-profile-remove" onClick={() => { try { getAppProfiles().remove(draft.id); setRemoved(draft); setDraft(null); } catch (e) { setError((e as Error).message); } }}>Remove this product</button>}
+      {editing && <button disabled={busy} className="product-profile-remove" onClick={() => { try { getAppProfiles().remove(draft.id); setRemoved(draft); setDraft(null); } catch (e) { setError((e as Error).message); } }}>Remove this product</button>}
       </>}
     </div>}
     {removed && <p role="status" className="mt-4 text-sm text-muted">Removed {removed.name}. <button className="text-sauce underline" onClick={() => { try { getAppProfiles().save(removed); setRemoved(null); } catch (e) { setError((e as Error).message); } }}>Undo</button></p>}
