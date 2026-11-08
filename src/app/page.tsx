@@ -342,6 +342,7 @@ export default function Home() {
             <a href="#faq" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">FAQ</a>
             <Link href="/blog" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Blog</Link>
             <Link href="/connect" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Use Sauce in your AI: MCP & skill ↗</Link>
+            <a href="/api/connect/mac?file=preview" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Download Sauce Connect for Mac ↓</a>
             <Link href="/voice" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Voice mode, Fish Audio & setup ↗</Link>
             <Link href="/advertise" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Advertise on GimmeTheSauce ↗</Link>
             <Link href="/stats" className="mt-3 block text-muted underline underline-offset-4 hover:text-text">Public usage dashboard ↗</Link>
