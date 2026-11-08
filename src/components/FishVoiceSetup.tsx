@@ -7,7 +7,7 @@ import { decodeVoiceFile, LocalCallTranscriber, voiceClip } from '@/lib/voice-au
 import { PREPARED_VOICES, mentorVoiceFor, GENERIC_VOICE } from '@/lib/prepared-voices';
 import type { FishModel, MentorVoice } from '@/lib/voice';
 import { FISH_VOICE_INFO as fish } from '@/lib/voice-info';
-import { CallProviderStep } from './CallProviderStep';
+import { ProviderConnectionSetup } from './ProviderConnectionSetup';
 import { CallCostPreview } from './CallCostPreview';
 import type { HistoryMessage } from '@/lib/chat-history';
 import type { AppProfile } from '@/lib/app-profile';
@@ -80,10 +80,10 @@ export function FishVoiceSetup({ founder: host, participants, history, mode, app
         <div className={`h-0.5 rounded-full ${index <= step ? 'bg-zinc-100' : 'bg-zinc-800'}`} /><span className={`mt-2 block text-[10px] ${index === step ? 'text-text' : 'text-dim'}`}>{label}</span>
       </li>)}</ol>
     </div>
-    {step === 0 && <CallProviderStep onContinue={() => setStep(1)} />}
+    {step === 0 && <ProviderConnectionSetup onContinue={() => setStep(1)} />}
     {step === 1 && <section>
       <h3 className="text-2xl font-medium tracking-tight">Now, the voice.</h3>
-      <p className="mt-3 text-sm leading-relaxed text-muted">Fish Audio turns the AI’s written answer into speech. It needs its own API key, separate from your {connection ? PROVIDERS[connection.provider].label : 'AI provider'} key.</p>
+      <p className="mt-3 text-sm leading-relaxed text-muted">Fish Audio turns the AI’s written answer into speech. This key is for call audio. Your mentor uses the AI connection you chose in the previous step.</p>
 
       <div className="mt-5 flex items-center justify-between gap-3"><h4 className="text-sm font-semibold">Fish Audio connection</h4>{settings.fishKey && <button disabled={!!busy} onClick={() => writeSettings({ ...getSettings(), fishKey: undefined })} className="text-xs text-muted underline underline-offset-4">Disconnect</button>}</div>
       {settings.fishKey ? <p className="mt-2 text-xs text-good">Your Fish key is connected in this browser.</p> : <>

@@ -12,4 +12,11 @@
 .options button[data-highlight=true]{background:#2b2b30}.options button[aria-selected=true]{background:#322824;border-color:#78503f}.options button[aria-selected=true] svg,.options i{color:var(--sauce)}
 .options b,.options small{display:block}.options b{color:var(--text);font-size:14px}.options small{color:#b7b6b4;font-size:12px}.options i{margin-left:auto;font-style:normal}
 .popover footer{border-top:1px solid var(--line);margin:3px 16px 0;padding:11px 1px 14px}.popover footer small{color:#ff956c;font-size:12px}.popover footer p{font-family:var(--font-serif),serif;font-size:19px;line-height:1.12;margin-top:5px}
-@media(max-width:639px){.popover{left:8px!important;right:8px;bottom:max(8px,env(safe-area-inset-bottom));top:auto!important;width:auto;max-height:min(610px,calc(100dvh - 20px));border-radius:18px}.trigger{min-height:44px}.popover header button{height:40px;width:40px}}
+@media(max-width:639px){.popover{left:8px!important;right:8px;bottom:max(8px,env(safe-area-inset-bottom));top:auto!important;width:auto!important;max-height:min(610px,calc(100dvh - 20px));border-radius:18px}.trigger{min-height:44px}.popover header button{height:40px;width:40px}}
+
+.field{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:10px 14px;text-align:left;border:1px solid var(--line-strong);border-radius:10px;background:var(--bg);color:var(--text);cursor:pointer;font-size:14px}
+.field:hover,.field[aria-expanded=true]{border-color:#866049;background:#1a191b}
+.field:focus-visible{outline:2px solid var(--sauce);outline-offset:2px}
+.field:disabled{opacity:.55;cursor:default}
+.field strong{font-weight:600;overflow-wrap:anywhere}.fieldDetail{color:var(--muted);font-size:13px}.field .chevron{flex-shrink:0}
+.popover .options button[aria-selected=true] i{color:#ff996e}

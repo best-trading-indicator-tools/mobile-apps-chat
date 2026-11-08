@@ -17,7 +17,7 @@ async function devicePost(path: string, body: unknown, signal: AbortSignal, toke
       headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: 'Bearer ' + token } : {}) }, body: JSON.stringify(body) });
   } catch (e) {
     signal.throwIfAborted();
-    throw new Error('Cannot reach Sauce Connect. Run the download on this computer and allow local network access in your browser.', { cause: e });
+    throw new Error('Sauce Connect didn’t answer. Check that its terminal says “Sauce Connect is ready” and that your browser allows local network access.', { cause: e });
   }
   const data = await response.json();
   if (!response.ok) throw new Error(typeof data.error === 'string' ? data.error : 'The computer connection failed.');

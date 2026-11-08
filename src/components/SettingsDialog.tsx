@@ -12,6 +12,8 @@ import {
 } from "@/components/settings-store";
 
 import { PROVIDER_ORDER as ORDER } from "@/lib/provider-catalog";
+import { ChoicePicker } from './ChoicePicker';
+import { ConnectionMethodChoice, type ConnectionMethod } from './ConnectionMethod';
 import { ComputerConnection } from './ComputerConnection';
 import { openWelcome } from "./onboarding-store";
 import { trapDialogFocus } from "./dialog-focus";
@@ -31,7 +33,7 @@ export function SettingsDialog() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [startChat, setStartChat] = useState<string | null>(null);
-  const [apiExpanded, setApiExpanded] = useState(false);
+  const [method, setMethod] = useState<ConnectionMethod>('computer');
   const [forSearch, setForSearch] = useState(false);
 
   useEffect(() => {
@@ -41,7 +43,8 @@ export function SettingsDialog() {
       setBusy(false);
       const options = (event as CustomEvent<OpenSettingsOptions | undefined>).detail;
       setOpen(true);
-      setApiExpanded(!!options?.forSearch || !!options?.provider || (!!getSettings().provider && !getSettings().device));
+      const current = getSettings();
+      setMethod(options?.method ?? (options?.forSearch || options?.provider || (!current.device && current.provider && current.keys[current.provider]) ? 'api' : 'computer'));
       setError(null);
       setDraft("");
       setReveal(false);
@@ -157,9 +160,11 @@ export function SettingsDialog() {
 
         {forSearch && <p className="mt-3 text-sm text-muted">Web research uses a connected OpenAI, Claude or Grok key. Your chat provider stays the same.</p>}
 
-        {!forSearch && <div className="mt-5"><ComputerConnection onReady={() => { close(); if (startChat) router.push(`/chat/${startChat}`); }} /></div>}
-        {!forSearch && <button type="button" aria-expanded={apiExpanded} onClick={() => setApiExpanded(!apiExpanded)} className="mt-4 text-sm font-medium text-text underline underline-offset-4">Advanced · use an API key</button>}
-        {(forSearch || apiExpanded) && <>
+        {!forSearch && <ConnectionMethodChoice value={method} onChange={next => {
+          connectionCheck.current?.abort(); connectionCheck.current = null; setBusy(false); setError(null); setReveal(false); setDraft(''); setMethod(next);
+        }} />}
+        {!forSearch && method === 'computer' && <div className="mt-4"><ComputerConnection mentor={startChat || undefined} onUseKey={() => setMethod('api')} onReady={() => { close(); if (startChat) router.push(`/chat/${startChat}`); }} /></div>}
+        {(forSearch || method === 'api') && <>
         <div className="mt-5 grid grid-cols-3 sm:grid-cols-5 gap-1 rounded-2xl bg-panel p-1 hairline">
           {ORDER.filter(p => !forSearch || isSearchProvider(p)).map((p) => {
             const connected = !!settings.keys[p];
@@ -190,7 +195,7 @@ export function SettingsDialog() {
             <>
               <div className="flex items-center justify-between rounded-2xl bg-panel hairline px-4 py-3">
                 <div className="min-w-0">
-                  <p className="text-sm font-medium">{info.label} connected</p>
+                  <p className="text-sm font-medium">{info.label} API key saved</p>
                   <p className="font-mono text-xs text-dim truncate">
                     {savedKey.slice(0, 7)}••••••••{savedKey.slice(-4)}
                   </p>
@@ -199,21 +204,9 @@ export function SettingsDialog() {
                   Remove from this browser
                 </button>
               </div>
-              <label className="block">
-                <span className="text-xs text-dim">Model</span>
-                <select
-                  value={model}
-                  onChange={(e) => writeSettings({ ...settings, model: { ...settings.model, [tab]: e.target.value } })}
-                  className="mt-1.5 w-full appearance-none rounded-2xl bg-panel hairline px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-sauce/40"
-                >
-                  {models.map((m, i) => (
-                    <option key={m} value={m} className="bg-[#0e0e12]">
-                      {m}
-                      {i === 0 ? "  (recommended)" : ""}
-                    </option>
-                  ))}
-                </select>
-              </label>
+              {model && <div className="mt-3"><p className="mb-1.5 text-xs text-muted">Model</p>
+                <ChoicePicker field label="API model" value={model} options={(models.length ? models : [model]).map((id, i) => ({ id, label: id, detail: i === 0 ? 'Recommended' : undefined }))}
+                  onChange={value => writeSettings({ ...getSettings(), model: { ...getSettings().model, [tab]: value } })} /></div>}
               {forSearch && isSearchProvider(tab) && <button onClick={() => { writeSettings({ ...settings, searchProvider: tab }); close(); }} className="w-full rounded-2xl sauce-bg px-4 py-3 text-sm font-semibold text-white">Use {info.label} for web search</button>}
               {!forSearch && (settings.device || settings.provider !== tab) && (
                 <button
@@ -301,12 +294,12 @@ export function SettingsDialog() {
           <p className="mt-2">Removing a key here does not revoke it at {info.label}. Already-sent requests may finish. Revoke the key in your provider dashboard if you want to disable it there.</p>
         </div>
         {savedKey && <button onClick={() => {
-          if (!forSearch && (settings.device || settings.provider !== tab)) writeSettings({ ...settings, provider: tab, device: undefined });
+          if (startChat && !forSearch && (settings.device || settings.provider !== tab)) writeSettings({ ...getSettings(), provider: tab, device: undefined });
           close();
           if (startChat) router.push(`/chat/${startChat}`);
         }} className="mt-5 w-full rounded-2xl sauce-bg px-4 py-3 text-sm font-semibold text-white">{startChat ? "Start chatting →" : "Done"}</button>}
         </>}
-        {!forSearch && <a href="/connect" className="mt-4 inline-block text-xs text-muted underline underline-offset-4">Use Sauce inside your AI app ↗</a>}
+        {!forSearch && <nav aria-label="Other ways to use Sauce" className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-4"><a href="/connect#ai-app" className="text-xs text-muted underline underline-offset-4">Use Sauce inside your AI app ↗</a></nav>}
         <div className="mt-4 flex items-center justify-between gap-3 text-[11px] text-muted">
           <p>Sauce is free. Provider API charges may apply.</p>
           <button onClick={() => { close(); openWelcome(); }} className="shrink-0 underline underline-offset-4 hover:text-text">Getting started</button>

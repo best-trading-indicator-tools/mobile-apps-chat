@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ComputerConnection } from '@/components/ComputerConnection';
+import { ProviderConnectionSetup } from '@/components/ProviderConnectionSetup';
 import { SauceLogo } from '@/components/SauceLogo';
 import { CopyConnection } from '@/components/CopyConnection';
 import { ConnectionPromptLibrary, DataPromptList } from '@/components/ConnectionPromptLibrary';
@@ -31,9 +31,9 @@ export default function ConnectPage() {
         <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted"><span>↗ Shared research library</span><span>✓ No Sauce API key</span><span>◎ Your choice of model</span></div>
       </div>
 
-      <div id="computer" className="mb-6 max-w-2xl scroll-mt-8"><ComputerConnection /></div>
+      <div id="computer" className="mb-6 max-w-2xl scroll-mt-8"><ProviderConnectionSetup /></div>
       <div className="grid gap-5 md:grid-cols-2">
-        <section aria-labelledby="mcp-heading" className="rounded-3xl border border-[#684632] bg-panel p-6 sm:p-7">
+        <section id="ai-app" aria-labelledby="mcp-heading" className="rounded-3xl border border-[#684632] bg-panel p-6 sm:p-7">
           <div className="flex items-center justify-between"><span className="font-mono text-xs text-dim">01 / CONNECT</span><span className="rounded-full bg-sauce-soft px-3 py-1 text-[10px] uppercase tracking-wider text-sauce">MCP</span></div>
           <h2 id="mcp-heading" className="mt-6 text-2xl font-semibold tracking-tight">One URL. All the sauce.</h2>
           <p className="mt-3 text-sm leading-relaxed text-muted">Add a remote MCP server in your assistant’s tools or connectors settings.</p>

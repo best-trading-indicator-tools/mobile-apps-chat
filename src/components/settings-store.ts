@@ -154,7 +154,7 @@ export function activeConnection(s: Settings) {
 }
 
 // Fires an app-wide request to open the settings dialog (e.g. when chatting without a key).
-export type OpenSettingsOptions = { provider?: ProviderId; startChat?: string; forSearch?: boolean };
+export type OpenSettingsOptions = { method?: 'computer' | 'api'; provider?: ProviderId; startChat?: string; forSearch?: boolean };
 
 export function openSettings(options?: OpenSettingsOptions) {
   window.dispatchEvent(new CustomEvent("sauce:open-settings", { detail: options }));
