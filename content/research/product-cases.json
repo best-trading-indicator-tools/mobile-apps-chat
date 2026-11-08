@@ -470,5 +470,42 @@
         "proposedTest": "Use the Etsy example when a placement decision has conflicting evidence. Compare two positions for the same audience. Measure purchases per listing entrant and whether shoppers can still find the item they came for. Agree on an acceptable task-completion threshold up front. Reopen the question when the audience, page or hypothesis changes."
       }
     ]
+  },
+  {
+    "name": "Parrot",
+    "niche": "Language learning through video",
+    "audience": "Language learners; the shown example teaches Spanish through Minecraft streams",
+    "platform": "Mobile app; an iPhone interface is shown",
+    "businessModel": "Not established by this source",
+    "stage": "Creator acquisition campaign; overall company stage not established",
+    "mentorSlugs": [
+      "julia-pintar"
+    ],
+    "milestone": {
+      "asOf": "2026-11-08",
+      "signal": "Company-wide scale is not established by this source. The download figure below concerns Julia’s reported campaign, not a separate company milestone.",
+      "source": "https://x.com/juliapintar/status/2119461365652083025"
+    },
+    "cases": [
+      {
+        "id": "parrot-interface-led-ugc",
+        "funnel": "Acquisition",
+        "topics": [
+          "UGC",
+          "language learning",
+          "product demo",
+          "product-as-hook",
+          "anticipation",
+          "content conversion",
+          "downloads"
+        ],
+        "date": "2026-11-08",
+        "source": "https://x.com/juliapintar/status/2119461365652083025",
+        "attribution": "Julia Pintar, agency operator describing a client campaign",
+        "action": "At 02:58–03:12 Julia presents Parrot as an example of content where the app interface makes the video interesting. The displayed clip shows learning Spanish through Minecraft streams. She says her team ran this kind of content for around three months.",
+        "outcome": "Julia reports 90,000 downloads over the campaign. This is not independently audited, not assigned to the single displayed video and not a paid-customer, revenue or incremental-lift result. Spend, attribution method, baseline and retention are not supplied.",
+        "proposedTest": "Sauce proposal: For a product with an immediately understandable interaction, compare an original interface-led opening with a problem-and-solution opening for the same target audience and a bounded budget. Keep the offer and destination fixed; compare qualified visits, activation and attributable paid conversion with acquisition cost as a guardrail. Organic reach differences can confound the comparison."
+      }
+    ]
   }
 ]

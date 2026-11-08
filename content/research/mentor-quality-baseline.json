@@ -2869,10 +2869,34 @@
           "answerBoundary": "Views, interest, installs, activation and paid revenue are distinct. Low views alone do not establish a shadowban, and the talk supplies no independently audited causal lift.",
           "sourceUrl": "https://x.com/juliapintar/status/2118746247960084835",
           "sourceTitle": "Julia Pintar: UGC 101, creator operations and organic app growth"
+        },
+        {
+          "question": "How can our UGC opening make the right audience feel the video was made for them?",
+          "guidance": "Make the intended viewer and their situation recognizable in the opening words. Use belonging and a credible anticipated benefit to connect the hook to the actual product.",
+          "answerBoundary": "Julia’s motivation model is a creative lens, not an independently tested conversion law. Her Printify example does not make gender or side-hustle messaging suitable for every audience.",
+          "sourceId": "409f1c04420f0d50",
+          "sourceUrl": "https://x.com/juliapintar/status/2119461365652083025",
+          "sourceTitle": "Julia Pintar: audience motivation and product-led UGC conversion"
+        },
+        {
+          "question": "Should our UGC teach a solution to a pain point or make the product interface itself the hook?",
+          "guidance": "Choose between teaching how the product solves a concrete problem and making a real product interaction the hook. In either route, combine a useful demonstration with a credible outcome worth the viewer’s effort.",
+          "answerBoundary": "The examples do not isolate conversion lift. Julia’s Parrot download claim is unaudited, and the suggested 20-second pitch is not a universal duration or a guaranteed outcome.",
+          "sourceId": "409f1c04420f0d50",
+          "sourceUrl": "https://x.com/juliapintar/status/2119461365652083025",
+          "sourceTitle": "Julia Pintar: audience motivation and product-led UGC conversion"
+        },
+        {
+          "question": "Our UGC gets shares and questions about downloading or buying; how do we distinguish intent from paid conversion?",
+          "guidance": "Read who comments, separate product and download or buying questions from generic reactions, and look for relevant referrals. Use comments and shares to choose the next creative, then verify installs, activation and payment separately.",
+          "answerBoundary": "Comments and shares are qualitative intent signals, not confirmed purchases or a conversion rate. Manual comment review is sufficient; Julia’s team setup is not a Sauce scraping feature.",
+          "sourceId": "409f1c04420f0d50",
+          "sourceUrl": "https://x.com/juliapintar/status/2119461365652083025",
+          "sourceTitle": "Julia Pintar: audience motivation and product-led UGC conversion"
         }
       ],
-      "reviewedAt": "2026-11-06",
-      "reviewBasis": "Prior source decisions retained. Added the November 6 X talk after full automatic transcript review, 77-frame storyboard screening and inspection of twelve native slide crops. No continuous-video, human-listening or generated-answer review.",
+      "reviewedAt": "2026-11-08",
+      "reviewBasis": "Prior source decisions retained. Added the November 6 X talk after full automatic transcript review, 77-frame storyboard screening and inspection of twelve native slide crops. No continuous-video, human-listening or generated-answer review. November 8 conversion video: full local automatic transcript read and thirteen sampled frames inspected by Codex; compared with her UGC 101 talk, shared audience/promise guidance and product cases. Added three decision scenarios. No human-listening, continuous-video or generated-answer review.",
       "supplementalEvidence": [
         {
           "sourceId": "4c378670bb0e644b",
@@ -2890,7 +2914,7 @@
           "sourceId": "409f1c04420f0d50",
           "sourceUrl": "https://x.com/juliapintar/status/2119461365652083025",
           "checkedAt": "2026-11-08",
-          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+          "verification": "Full local faster-whisper small.en automatic transcript read; twelve sampled frames plus the Parrot example inspected. Original public post/author matched; hosted full-audio extraction and independent evidence gate also passed. Automatic speech can err. No human listening, continuous video viewing or campaign audit."
         }
       ]
     },

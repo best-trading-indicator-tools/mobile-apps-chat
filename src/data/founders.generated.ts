@@ -16523,7 +16523,7 @@ export const FOUNDERS: Founder[] = [
         "type": "x"
       },
       {
-        "title": "Julia Pintar - i’ve generated 14M+ app downloads in 2 years  here’s how you can make...",
+        "title": "Julia Pintar: audience motivation and product-led UGC conversion",
         "url": "https://x.com/juliapintar/status/2119461365652083025",
         "type": "x"
       }
@@ -16730,7 +16730,7 @@ export const FOUNDERS: Founder[] = [
       },
       {
         "id": "409f1c04420f0d50",
-        "title": "Julia Pintar - i’ve generated 14M+ app downloads in 2 years  here’s how you can make...",
+        "title": "Julia Pintar: audience motivation and product-led UGC conversion",
         "url": "https://x.com/juliapintar/status/2119461365652083025",
         "type": "x",
         "evidence": "verified",
@@ -16738,13 +16738,21 @@ export const FOUNDERS: Founder[] = [
         "publishedAt": "2026-11-08",
         "topics": [
           "UGC",
-          "app growth",
           "consumer psychology",
-          "video conversion",
-          "social content",
-          "downloads",
-          "views vs conversions",
-          "product"
+          "motivation",
+          "belonging",
+          "anticipation",
+          "product-as-solution",
+          "product-as-hook",
+          "product demos",
+          "comment intent",
+          "shares",
+          "conversion",
+          "Parrot",
+          "product",
+          "onboarding",
+          "experiment",
+          "revenue"
         ]
       }
     ]

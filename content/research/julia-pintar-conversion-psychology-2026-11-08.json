@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-08",
+  "label": "Mentor knowledge / Julia Pintar / UGC audience motivation and conversion",
+  "sourceUrl": "https://x.com/juliapintar/status/2119461365652083025",
+  "sourceId": "409f1c04420f0d50",
+  "sourceTitle": "Julia Pintar: audience motivation and product-led UGC conversion",
+  "author": "Julia Pintar",
+  "publishedAt": "2026-11-08",
+  "durationSeconds": 289.096,
+  "sourceSha256": "e2c341d28345a24b180082d2ffa456e3433c3a95652ab24c299fdf9cf54293ed",
+  "coverage": "Original public post author and URL matched through X oEmbed; full local automatic transcript read and thirteen original frames inspected by Codex. Hosted full-audio transcription and independent evidence verification passed. No continuous viewing, human listening, real generated-answer review or independent campaign audit.",
+  "transcription": {
+    "method": "faster-whisper small.en / CPU int8, English",
+    "sha256": "fc2d5780324a0194de14f2843621fed7c9721d761b718a0e14fc67ec7ee14b02",
+    "limits": "Automatic transcription can err; uncertain product-name spellings are not used as new facts. Raw transcript and source video remain temporary and are not committed."
+  },
+  "inspectedFrameSeconds": [
+    0,
+    25,
+    50,
+    75,
+    100,
+    125,
+    150,
+    175,
+    181,
+    200,
+    225,
+    250,
+    275
+  ],
+  "existingSourcesCompared": [
+    {
+      "url": "https://x.com/juliapintar/status/2118746247960084835",
+      "coverage": "Existing verified library summary, persona decision principles and shared content-research note read; not a new playback of the older talk."
+    },
+    {
+      "url": "https://x.com/juliapintar/status/2117849144102621289",
+      "coverage": "Existing verified note and sourced opening-angle decision read."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/julia-pintar_i-used-to-watch-starter-story-religiously-activity-7462206744966942720-iRZk",
+      "coverage": "Existing curated desired-outcome guidance in Julia’s library; exact canonical citation is retained in that library. Original LinkedIn post not newly fetched."
+    },
+    {
+      "sourceId": "appmafia-1-0-2-human-psychology",
+      "coverage": "Shared human-psychology summary, proposed application and evidence limits read."
+    },
+    {
+      "sourceId": "ernesto-viral-video-skills-hooks",
+      "coverage": "Shared viewer relevance, clear payoff and truthful-hook guidance read."
+    },
+    {
+      "sourceId": "cal-ai-creative-format",
+      "coverage": "Shared Cal AI product-case action and limits read; external ad analysis reports no conversion outcome."
+    },
+    {
+      "sourceId": "bannerbear-interactive-demo",
+      "coverage": "Shared Bannerbear product-case action and limits read; onsite demo lacks isolated revenue result."
+    }
+  ],
+  "claimComparisons": [
+    {
+      "claim": "Views are not paying customers; repeated 1.5B views/14M downloads introduction",
+      "verdict": "duplicate",
+      "action": "Retain existing views-versus-conversions guidance and historical self-report; no new aggregate result or revenue claim added."
+    },
+    {
+      "claim": "Audience belonging and anticipation explain the creative choice",
+      "verdict": "complementary",
+      "action": "Adds Julia’s Fogg-inspired explanation and immediate audience-address example to her existing audience/pain-point guidance. App Mafia’s broader motivation lesson is separately attributed; neither is a verified universal psychological law."
+    },
+    {
+      "claim": "Product-as-solution versus product-as-hook",
+      "verdict": "complementary",
+      "action": "Adds an explicit choice between a taught workflow and an inherently interesting interaction. Earlier Julia demos and Cal AI/Bannerbear examples support showing value, with different channels and unmeasured causal outcomes."
+    },
+    {
+      "claim": "An appealing practical payoff must justify leaving the feed and trying or paying",
+      "verdict": "complementary",
+      "action": "Adds switching effort and anticipation to the existing clear-promise guidance. The 20-second wording stays a creative heuristic; no earnings or purchase guarantee is adopted."
+    },
+    {
+      "claim": "Download/buy questions, relevant referrals and shares as diagnostics",
+      "verdict": "complementary",
+      "action": "Refines existing comment-intent guidance with specific categories. Preserve Julia’s emphasis while explicitly distinguishing intent proxies from actual payment or causal attribution."
+    },
+    {
+      "claim": "Parrot interface-led content and around three months/90,000 downloads",
+      "verdict": "new attributed case",
+      "action": "Add the source-reported acquisition decision to shared product cases and Julia’s note. Preserve the campaign denominator, missing spend/attribution and absence of paid-customer evidence."
+    }
+  ],
+  "conflictVerdict": "No direct conflict found in the material checked. Existing audience/promise guidance is complementary. No new claim of universal platform mechanics, causal lift or scientifically verified persuasion is made.",
+  "proposedNextStep": "Sauce proposal: compare an original product-as-solution opening with an interface-led opening for the actual audience while holding offer and destination fixed. Use attributable paid conversion and acquisition cost with activation as a guardrail; compare comment-intent categories as diagnostics, not the decision metric. Prefer a route only when downstream evidence supports it; organic distribution and sample size may leave the result unresolved.",
+  "newPublicVisuals": []
+}

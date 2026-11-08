@@ -89,6 +89,9 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 - Locate the failing funnel step: inspect audience fit and product clarity, then app discoverability and store conversion, then downstream activation and full acquisition costs. Match the next change to the observed failure. Views, interest, installs, activation and paid revenue are distinct. Low views alone do not establish a shadowban, and the talk supplies no independently audited causal lift. Source: [Julia Pintar: UGC 101, creator operations and organic app growth](https://x.com/juliapintar/status/2118746247960084835).
 
 Evidence limits: Agency engagement observations do not establish incremental paid conversion. The October 21 article’s image-only scorecards remain unextracted; twelve slides from the separate October 20 talk were inspected.
+- Make the intended viewer and their situation recognizable in the opening words. Use belonging and a credible anticipated benefit to connect the hook to the actual product. Julia’s motivation model is a creative lens, not an independently tested conversion law. Her Printify example does not make gender or side-hustle messaging suitable for every audience. Source: [Julia Pintar: audience motivation and product-led UGC conversion](https://x.com/juliapintar/status/2119461365652083025).
+- Choose between teaching how the product solves a concrete problem and making a real product interaction the hook. In either route, combine a useful demonstration with a credible outcome worth the viewer’s effort. The examples do not isolate conversion lift. Julia’s Parrot download claim is unaudited, and the suggested 20-second pitch is not a universal duration or a guaranteed outcome. Source: [Julia Pintar: audience motivation and product-led UGC conversion](https://x.com/juliapintar/status/2119461365652083025).
+- Read who comments, separate product and download or buying questions from generic reactions, and look for relevant referrals. Use comments and shares to choose the next creative, then verify installs, activation and payment separately. Comments and shares are qualitative intent signals, not confirmed purchases or a conversion rate. Manual comment review is sufficient; Julia’s team setup is not a Sauce scraping feature. Source: [Julia Pintar: audience motivation and product-led UGC conversion](https://x.com/juliapintar/status/2119461365652083025).
 <!-- mentor-quality-baseline:end -->
 
 
@@ -233,9 +236,18 @@ At 20:22–23:03 Julia discusses account warmups, gradual posting and responding
 Source: https://x.com/juliapintar/status/2118746247960084835
 
 
-### Checked source follow-up (2026-11-08)
+## Conversion psychology: new guidance from November 8
 
-Julia Pintar says she runs PlayKit and has generated over 1.5 billion views and 14 million app downloads for consumer-tech clients. She argues that views are not the main success metric; conversion matters more. Her framework, based on B.J. Fogg, says videos need enough motivation and ability, and she focuses on motivation through belonging and anticipation. She gives examples where the opening words target a specific audience, or where the product itself becomes the hook. She recommends checking comments and shares for signs of conversion instead of relying on views alone.
-Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 26.2s, 52.5s, 78.7s, 105s, 131.2s, 157.4s, 183.7s, 209.9s, 236.2s, 262.4s, 288.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript/OCR may contain errors. The post provides examples and reported results, not audited performance data. The video does not establish that all cited client outcomes are independently verified.
+Julia’s [November 8 video](https://x.com/juliapintar/status/2119461365652083025) adds a motivation lens to the existing creator-operations guidance. The first few words should help the intended viewer recognize their own situation. Her Printify example uses a direct audience address; copy the relevance mechanism with original wording rather than assume every product serves that demographic.
+
+Choose the role the product plays in the video. Product-as-solution teaches a path from a real pain point to a desired outcome, with the product doing specific work. Product-as-hook makes a compelling real interaction or result the reason to watch. Her examples pair practical explanation with anticipation. Explain a truthful benefit worth leaving the feed, doing onboarding and trying or paying for the product. The roughly 20-second pitch is a heuristic, not a mandatory video length.
+
+At 03:46–04:30, she adds concrete intent categories to the earlier comment-review advice: questions identifying the product, asking how to download or buy, and recommending it to a relevant friend or relative. Manual review can supply this learning. Use shares and these comments as signals to investigate; they are not actual installs, paying users, a conversion rate or causal attribution.
+
+Her Parrot example at 02:58–03:12 shows a language-learning interface as the creative hook. She reports around three months of content and 90,000 downloads. That is a campaign-level self-report without paid conversion, spend, retention or incremental-lift evidence; the single displayed video does not establish that result. The attributed decision is available in the shared product-case library.
+
+Her Fogg-based model and dopamine language are teaching explanations, not scientific findings verified by Sauce. She focuses on motivation and gives no controlled test of reduced onboarding effort. Existing views-versus-conversions guidance and the repeated aggregate reach claims are already retained in the earlier sources.
+
+Coverage: complete local automatic transcript read and thirteen sampled frames inspected; not continuous video viewing or human listening. Source comparison and limits: content/research/julia-pintar-conversion-psychology-2026-11-08.json.
 
 Source: https://x.com/juliapintar/status/2119461365652083025
